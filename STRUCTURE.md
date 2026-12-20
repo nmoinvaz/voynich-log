@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-19, through tasks T336, T328 and T330. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-19, through task T345. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -140,6 +140,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Near-variant spellings within a letter's key column as the source of near-repeats | near-repeats and word-pair information still missed in every seed | T336 |
 | Junction as a rule on the text's word order | it vanishes across a drawing gap inside a line, in both transcriptions | T328 |
 | Margin avoidance as an eye-skip guard on whole words | given the same first glyph, openings are as alike as chance (edit distance O/E .94) | T330 |
+| Stacked tables, each the same strip of glyph groups started at a new index, one table per letter (Trithemius/Alberti style) | few tables give too few word types; many tables flatten the common words. No setting gives both (Voynich B: 4,757 types, top 10 words 14.7%) | T345; per-word stepping: T007, T308 |
 | Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
 | Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
@@ -159,3 +160,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-19: first version, through T337.
 - 2026-12-19: T336 refuted (near-variant key columns don't make near-repeats); T328: the junction resets across drawing gaps.
 - 2026-12-19: T330: the margin rule is about the first glyph only, not an eye-skip guard on words.
+- 2026-12-19: T345: stacked shifted tables stepped per letter can't make the Voynich's word frequencies.
