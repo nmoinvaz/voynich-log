@@ -8,7 +8,7 @@ Designs (each Voynich word stands for one plaintext letter):
 Phase control: each language's held-out Bible text is enciphered with each design and a random key (layout B spellings and junction),
 then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
-Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES]"""
+Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS]]"""
 import collections, json, math, os, random, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -176,9 +176,9 @@ def job(spec):
     return dict(kind=kind, design=design, lang=lang, layout=layout, gain=out["real"]["score"] - out["shuffled"]["score"], **out)
 
 
-def init(args, moves):
-    global ARGS, MOVES
-    ARGS, MOVES = args, moves
+def init(args, moves, restarts):
+    global ARGS, MOVES, RESTARTS
+    ARGS, MOVES, RESTARTS = args, moves, restarts
 
 
 def run(specs, workers, path):
@@ -186,7 +186,7 @@ def run(specs, workers, path):
     if path.exists():
         for line in path.read_text().splitlines(): r = json.loads(line); done.add((r["kind"], r["design"], r["lang"], r["layout"]))
     todo = [s for s in specs if tuple(s) not in done]
-    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS, MOVES)) as ex, open(path, "a") as f:
+    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS, MOVES, RESTARTS)) as ex, open(path, "a") as f:
         for r in ex.map(job, todo):
             f.write(json.dumps(r, ensure_ascii=False) + "\n"); f.flush()
             print(f"{r['kind']} {r['design']} {r['lang']} {r['layout']}: gain {r['gain']:+.4f}" + (f" acc {r['acc']:.3f}" if "acc" in r else ""), file=sys.stderr, flush=True)
@@ -221,6 +221,7 @@ def report(od):
 if __name__ == "__main__":
     repo, bib, dl, od, workers, phase = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[4]).resolve(), Path(sys.argv[5]), int(sys.argv[6]), sys.argv[7]
     MOVES = int(sys.argv[8]) if len(sys.argv) > 8 else MOVES
+    RESTARTS = int(sys.argv[9]) if len(sys.argv) > 9 else RESTARTS
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
     if phase == "control": run([("control", d, lg, "B") for d in DESIGNS for lg in LANGS], workers, od / "control.jsonl")
     elif phase == "voynich":
