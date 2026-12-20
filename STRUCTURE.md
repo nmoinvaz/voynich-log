@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T350. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T353. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -145,7 +145,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
 | Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
-| Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 13 languages | for the 31 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.21 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic, English untestable (controls fail) | T347 (8-restart rerun T349) |
+| Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 14 languages | for the 37 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.25 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic untestable (controls fail) | T347, T349 |
 | Chant melody (glyphs as pitches) | fails the two-way-step test | music round |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -153,7 +153,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Does the decode fail only because the solver missed? T347's solver misses readable text 1 run in 5; rerun at 8 restarts. Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8-49% attested vs 83%); only large position-bound sets come near (60%) | T349, T350, T351 | T349 running on macmini; T351 to write |
+| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%), although a 4-letter model ranks the true key higher, so the search is the limit | T352, T353 | brute force running on macmini |
+| Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%) | T350, T351 | T351 to write |
 | Were stem-split lines written as two column blocks? Control failed on ZL; on IT2a the openings after a stem avoid the glyph above (O/E .6) without the margin link | T343, T348 | T348 to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
@@ -168,3 +169,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T343 control-failed (ZL); IT2a lead on glyph avoidance after a stem, follow-up T348.
 - 2026-12-20: T347 refuted one-word-one-letter decoding for the 31 readable design x language pairs (best 0.21 of the control's gain).
 - 2026-12-20: T350 undecided: glyph-chunk ciphers look Voynich-like only with large position-bound chunk sets.
+- 2026-12-20: Rust solver (-99% time). T349: one-word-one-letter still no decode (best 0.25). T352: letter-pair codes unreadable by the solver even on known text; brute force T353 running.
