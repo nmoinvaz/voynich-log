@@ -98,7 +98,7 @@ def turns(pages, order, strat, rnd):
 def t207(H, bib):
     rnd = random.Random(207); cases = []
     lp, lo = latin_books(bib); cases.append(("Latin Bible pages (topical control)", {p: [list(c.elements()) for c in v] for p, v in lp.items()}, lo, lambda p: p[0], "topical"))
-    tm = [vx.glyphs(w) for w in vx.timm()]; tp = {i: [tm[i * 200 + j * 40:i * 200 + (j + 1) * 40] for j in range(5)] for i in range(len(tm) // 200)}
+    tm = [tuple(vx.glyphs(w)) for w in vx.timm()]; tp = {i: [tm[i * 200 + j * 40:i * 200 + (j + 1) * 40] for j in range(5)] for i in range(len(tm) // 200)}
     cases.append(("Timm generator pages (copying control)", tp, sorted(tp), lambda p: 0, "copying"))
     for L in "AB":
         pg = defaultdict(list)
