@@ -4,8 +4,10 @@
 //!
 //! stdin, whitespace separated:
 //!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate order lpfile n   (srate: share of moves that change a shift)
-//!   freq[A] toks[n] prev[n]; lpfile holds A^order little-endian f64, the oldest letter most significant
+//!   freq[A] toks[n] prev[n] ngroups {w ids[w]}[ngroups] pairfreq[A*A] grate; lpfile holds A^order little-endian f64, the oldest letter most significant
 //!   score mode only: nt K[nt] ng S[ng]
+//! A group is the 1 or 2 type ids one cipher token stands for (a letter, or a letter pair). Pair groups also get moves that
+//! replace the whole pair with one drawn from pairfreq, a share grate of all moves; with no pair groups the search is as before.
 //! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
@@ -78,7 +80,8 @@ fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
     v
 }
 
-fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
+#[allow(clippy::too_many_arguments)]
+fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -89,8 +92,14 @@ fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1:
     let gaff: Vec<Vec<usize>> = if p.autokey { gocc.iter().map(|o| affected(o, n, p.order)).collect() } else { Vec::new() };
     let types: Vec<usize> = (0..p.nt).filter(|&t| p.cnt[t] > 0).collect();
     let gl: Vec<usize> = if p.autokey { (1..p.ng).filter(|&g| !gocc[g].is_empty()).collect() } else { Vec::new() };
-    let mut order: Vec<usize> = (0..p.nt).collect();
-    order.sort_by_key(|&t| std::cmp::Reverse(p.cnt[t]));
+    let mut order: Vec<usize> = (0..groups.len()).collect();
+    order.sort_by_key(|&g| std::cmp::Reverse(p.cnt[groups[g][0]]));
+    let pg: Vec<usize> = if p.autokey { Vec::new() } else { (0..groups.len()).filter(|&g| groups[g].len() == 2 && p.cnt[groups[g][0]] > 0).collect() };
+    let paff: Vec<Vec<usize>> = groups.iter().map(|g| if g.len() == 2 { let mut o = occ[g[0]].clone(); o.extend(&occ[g[1]]); affected(&o, n, p.order) } else { Vec::new() }).collect();
+    let mut cum = Vec::with_capacity(a * a);
+    let mut acc = 0.0;
+    for &x in pf { acc += x; cum.push(acc); }
+    let ptot: f64 = pg.iter().map(|&g| p.cnt[groups[g][0]] as f64).sum::<f64>().max(1.0);
     let cool = (t1 / t0).powf(1.0 / moves.max(1) as f64);
     let mut best = (f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0);
     let mut delta = vec![0i64; a];
@@ -98,15 +107,33 @@ fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1:
         let mut k = vec![0usize; p.nt];
         let mut s = vec![0usize; p.ng];
         let mut mass = vec![0i64; a];
-        for &t in &order {
-            let mut bc = 0;
-            let mut bv = f64::NEG_INFINITY;
-            for c in 0..a {
-                let v = p.q[c] - mass[c] as f64 / p.tot + rng.unit() * 1e-3;
-                if v > bv { bv = v; bc = c; }
+        let mut pmass = vec![0f64; a * a];
+        for &gi in &order {
+            let g = &groups[gi];
+            if g.len() == 1 {
+                let t = g[0];
+                let mut bc = 0;
+                let mut bv = f64::NEG_INFINITY;
+                for c in 0..a {
+                    let v = p.q[c] - mass[c] as f64 / p.tot + rng.unit() * 1e-3;
+                    if v > bv { bv = v; bc = c; }
+                }
+                k[t] = bc;
+                mass[bc] += p.cnt[t];
+            } else {
+                let w = p.cnt[g[0]];
+                let mut bc = 0;
+                let mut bv = f64::NEG_INFINITY;
+                for x in 0..a * a {
+                    let v = pf[x] / acc - pmass[x] / ptot + rng.unit() * 1e-6;
+                    if v > bv { bv = v; bc = x; }
+                }
+                pmass[bc] += w as f64;
+                k[g[0]] = bc / a;
+                k[g[1]] = bc % a;
+                mass[bc / a] += w;
+                mass[bc % a] += p.cnt[g[1]];
             }
-            k[t] = bc;
-            mass[bc] += p.cnt[t];
         }
         if p.autokey {
             for g in 1..p.ng { s[g] = rng.below(a); }
@@ -119,6 +146,37 @@ fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1:
         for _ in 0..moves {
             let cur = temp;
             temp *= cool;
+            if !pg.is_empty() && rng.unit() < grate {
+                let gi = pg[rng.below(pg.len())];
+                let (v0, v1) = (groups[gi][0], groups[gi][1]);
+                let r = rng.unit() * acc;
+                let x = cum.partition_point(|&c| c <= r).min(a * a - 1);
+                let (na, nb) = (x / a, x % a);
+                if na == k[v0] && nb == k[v1] { continue; }
+                let js = &paff[gi];
+                let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
+                for &i in &occ[v0] { delta[l[i]] -= 1; delta[na] += 1; l[i] = na; }
+                for &i in &occ[v1] { delta[l[i]] -= 1; delta[nb] += 1; l[i] = nb; }
+                let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
+                let mut dk = 0.0;
+                for x in 0..a {
+                    if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
+                }
+                let d = dt - p.lambda * dk;
+                if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                    for x in 0..a { mass[x] += delta[x]; }
+                    k[v0] = na;
+                    k[v1] = nb;
+                    score += d;
+                    ts += dt;
+                } else {
+                    for &i in &occ[v0] { l[i] = k[v0]; }
+                    for &i in &occ[v1] { l[i] = k[v1]; }
+                }
+                delta.iter_mut().for_each(|x| *x = 0);
+                if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
+                continue;
+            }
             let s_move = !gl.is_empty() && rng.unit() < srate;
             let (idx, js, slot, c, dkey) = if s_move {
                 let g = gl[rng.below(gl.len())];
@@ -185,6 +243,10 @@ fn main() {
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
     let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
     let prev: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
+    let ngroups: usize = next().parse().unwrap();
+    let groups: Vec<Vec<usize>> = (0..ngroups).map(|_| { let w: usize = next().parse().unwrap(); (0..w).map(|_| next().parse().unwrap()).collect() }).collect();
+    let pf: Vec<f64> = (0..a * a).map(|_| next().parse().unwrap()).collect();
+    let grate: f64 = next().parse().unwrap();
     let nt = toks.iter().copied().max().map_or(0, |m| (m + 1).max(0) as usize);
     let ng = (prev.iter().copied().max().unwrap_or(-1) + 2) as usize;
     let mut cnt = vec![0i64; nt];
@@ -206,7 +268,7 @@ fn main() {
         return;
     }
     let mut rng = Rng(seed);
-    let (per, k, s) = solve(&p, moves, restarts, &mut rng, t0, t1, srate);
+    let (per, k, s) = solve(&p, &groups, &pf, grate, moves, restarts, &mut rng, t0, t1, srate);
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
 }
