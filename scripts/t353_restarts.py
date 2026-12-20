@@ -25,8 +25,9 @@ def setup(repo, bib, dl, design, lang, order):
     return lm, seq, prev, groups, truth
 
 
-def init(args):
+def init(args, moves, restarts):
     global PROB
+    S.MOVES, S.RESTARTS = moves, restarts  # spawned workers re-import S and would otherwise keep its defaults
     PROB = setup(*args)
 
 
@@ -42,7 +43,7 @@ if __name__ == "__main__":
     assert S.RUST, "set VOYNICH_ANNEAL"
     jl = outp.with_suffix(".jsonl"); done = [json.loads(l) for l in jl.read_text().splitlines()] if jl.exists() else []
     todo = [k for k in range(starts) if k not in {r["seed"] for r in done}]
-    with ProcessPoolExecutor(workers, initializer=init, initargs=((repo, bib, dl, design, lang, order),)) as ex, open(jl, "a") as f:
+    with ProcessPoolExecutor(workers, initializer=init, initargs=((repo, bib, dl, design, lang, order), S.MOVES, S.RESTARTS)) as ex, open(jl, "a") as f:
         for r in ex.map(one, todo):
             f.write(json.dumps(r) + "\n"); f.flush(); done.append(r); print(f"start {r['seed']}: score {r['score']:.4f} acc {r['acc']:.3f}", file=sys.stderr, flush=True)
     done.sort(key=lambda r: -r["score"]); accs = sorted(r["acc"] for r in done)

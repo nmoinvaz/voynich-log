@@ -4,10 +4,11 @@
 //!
 //! stdin, whitespace separated:
 //!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate order lpfile n   (srate: share of moves that change a shift)
-//!   freq[A] toks[n] prev[n] ngroups {w ids[w]}[ngroups] pairfreq[A*A] grate; lpfile holds A^order little-endian f64, the oldest letter most significant
+//!   freq[A] toks[n] prev[n] ngroups {w ids[w]}[ngroups] pairfreq[A*A] grate nfix {id letter}[nfix]; lpfile holds A^order little-endian f64, the oldest letter most significant
 //!   score mode only: nt K[nt] ng S[ng]
 //! A group is the 1 or 2 type ids one cipher token stands for (a letter, or a letter pair). Pair groups also get moves that
 //! replace the whole pair with one drawn from pairfreq, a share grate of all moves; with no pair groups the search is as before.
+//! Fixed ids (a crib) keep their letter and are never moved.
 //! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
@@ -81,7 +82,7 @@ fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
 }
 
 #[allow(clippy::too_many_arguments)]
-fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
+fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -90,11 +91,11 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, moves: usiz
     }
     let taff: Vec<Vec<usize>> = occ.iter().map(|o| affected(o, n, p.order)).collect();
     let gaff: Vec<Vec<usize>> = if p.autokey { gocc.iter().map(|o| affected(o, n, p.order)).collect() } else { Vec::new() };
-    let types: Vec<usize> = (0..p.nt).filter(|&t| p.cnt[t] > 0).collect();
+    let types: Vec<usize> = (0..p.nt).filter(|&t| p.cnt[t] > 0 && fixed[t].is_none()).collect();
     let gl: Vec<usize> = if p.autokey { (1..p.ng).filter(|&g| !gocc[g].is_empty()).collect() } else { Vec::new() };
     let mut order: Vec<usize> = (0..groups.len()).collect();
     order.sort_by_key(|&g| std::cmp::Reverse(p.cnt[groups[g][0]]));
-    let pg: Vec<usize> = if p.autokey { Vec::new() } else { (0..groups.len()).filter(|&g| groups[g].len() == 2 && p.cnt[groups[g][0]] > 0).collect() };
+    let pg: Vec<usize> = if p.autokey { Vec::new() } else { (0..groups.len()).filter(|&g| groups[g].len() == 2 && p.cnt[groups[g][0]] > 0 && groups[g].iter().all(|&v| fixed[v].is_none())).collect() };
     let paff: Vec<Vec<usize>> = groups.iter().map(|g| if g.len() == 2 { let mut o = occ[g[0]].clone(); o.extend(&occ[g[1]]); affected(&o, n, p.order) } else { Vec::new() }).collect();
     let mut cum = Vec::with_capacity(a * a);
     let mut acc = 0.0;
@@ -110,7 +111,14 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, moves: usiz
         let mut pmass = vec![0f64; a * a];
         for &gi in &order {
             let g = &groups[gi];
-            if g.len() == 1 {
+            if g.iter().any(|&v| fixed[v].is_some()) {
+                for &v in g {
+                    let c = fixed[v].unwrap_or(0);
+                    k[v] = c;
+                    mass[c] += p.cnt[v];
+                }
+                if g.len() == 2 { pmass[k[g[0]] * a + k[g[1]]] += p.cnt[g[0]] as f64; }
+            } else if g.len() == 1 {
                 let t = g[0];
                 let mut bc = 0;
                 let mut bv = f64::NEG_INFINITY;
@@ -247,6 +255,14 @@ fn main() {
     let groups: Vec<Vec<usize>> = (0..ngroups).map(|_| { let w: usize = next().parse().unwrap(); (0..w).map(|_| next().parse().unwrap()).collect() }).collect();
     let pf: Vec<f64> = (0..a * a).map(|_| next().parse().unwrap()).collect();
     let grate: f64 = next().parse().unwrap();
+    let nfix: usize = next().parse().unwrap();
+    let mut fixed: Vec<Option<usize>> = Vec::new();
+    for _ in 0..nfix {
+        let v: usize = next().parse().unwrap();
+        let c: usize = next().parse().unwrap();
+        if fixed.len() <= v { fixed.resize(v + 1, None); }
+        fixed[v] = Some(c);
+    }
     let nt = toks.iter().copied().max().map_or(0, |m| (m + 1).max(0) as usize);
     let ng = (prev.iter().copied().max().unwrap_or(-1) + 2) as usize;
     let mut cnt = vec![0i64; nt];
@@ -254,6 +270,7 @@ fn main() {
     let ok: Vec<bool> = (0..n).map(|i| i + 1 >= order && toks[i + 1 - order..=i].iter().all(|&t| t >= 0)).collect();
     let nsc = ok.iter().filter(|&&b| b).count().max(1) as f64;
     let tot = cnt.iter().sum::<i64>() as f64;
+    fixed.resize(nt.max(fixed.len()), None);
     let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, tot, cnt };
     let out = io::stdout();
     let mut out = out.lock();
@@ -268,7 +285,7 @@ fn main() {
         return;
     }
     let mut rng = Rng(seed);
-    let (per, k, s) = solve(&p, &groups, &pf, grate, moves, restarts, &mut rng, t0, t1, srate);
+    let (per, k, s) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate);
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
 }

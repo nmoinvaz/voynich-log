@@ -42,11 +42,11 @@ def token(w, design):
     return w[1:-1] or ("-",)
 
 
-def solve(toks, prev, lm, rnd, autokey, groups=None):
+def solve(toks, prev, lm, rnd, autokey, groups=None, fixed=None):
     """toks: type ids (-1 unknown); prev: index of the previous word's last glyph in the line, or -1 at a line start.
     Letter at i = (K[toks[i]] + S[prev[i]]) mod A, with S fixed at 0 unless autokey. Score = trigram log-probability minus
     LAMBDA x N x KL(decoded letter shares || language shares). Returns (trigram score per scored trigram, K, S)."""
-    if RUST: return solve_rust(toks, prev, lm, rnd, autokey, groups)
+    if RUST: return solve_rust(toks, prev, lm, rnd, autokey, groups, fixed)
     A, lp = lm.A, lm.lp; nt = max(toks) + 1; ng = max(prev) + 2; n = len(toks); q = [max(f, 1e-6) for f in lm.freq]
     occ = [[] for _ in range(nt)]; gocc = [[] for _ in range(ng)]
     for i, t in enumerate(toks):
@@ -124,11 +124,12 @@ def lpfile(lm):
     return lm.lpf
 
 
-def solve_rust(toks, prev, lm, rnd, autokey, groups=None):
+def solve_rust(toks, prev, lm, rnd, autokey, groups=None, fixed=None):
+    fixed = fixed or {}
     groups = groups or [[v] for v in range(max(toks) + 1)]
     head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} {T0!r} {T1!r} {SRATE!r} {getattr(lm, 'order', 3)} {lpfile(lm)} {len(toks)}"
     gs = " ".join(f"{len(g)} " + " ".join(map(str, g)) for g in groups)
-    body = " ".join([head, " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev)), str(len(groups)), gs, " ".join(map(repr, lm.pf)), repr(GRATE)])
+    body = " ".join([head, " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev)), str(len(groups)), gs, " ".join(map(repr, lm.pf)), repr(GRATE), str(len(fixed))] + [f"{v} {c}" for v, c in sorted(fixed.items())])
     out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True).stdout.split("\n")
     return float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()]
 
