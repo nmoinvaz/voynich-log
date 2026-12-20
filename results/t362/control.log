@@ -1,0 +1,53 @@
+control Hebrew B: gain +0.8180 acc 0.974
+control Arabic B: gain +0.3436 acc 0.975
+control Turkish B: gain -0.0671 acc 0.047
+control English B: gain +1.1430 acc 0.983
+## T362: square-table code, solved with controls
+
+Each word: row part + column part (blind split, top 40 parts per side, others unknown). Solver: T347 (Rust), 8 restarts x 4,000,000 moves, order 4 letter model, letter shares held to the language's on the row and column sides separately. Control: Bible text coded with the B layout's own parts (running text), re-split blindly. Solvable: >= 60% of letters.
+
+| Language | Control letters | Control gain | Table covers |
+|---|---:|---:|---:|
+| Latin | 9% | +0.0452 | 100% |
+| Italian | 99% | +0.5095 | 100% |
+| German | 98% | +0.7205 | 100% |
+| French | 94% | +0.1597 | 99% |
+| Spanish | 96% | +0.2915 | 100% |
+| Portuguese | 93% | +0.2953 | 100% |
+| Czech | 96% | +0.3274 | 100% |
+| Polish | 12% | -0.3418 | 96% |
+| Hungarian | 96% | -0.0398 | 100% |
+| Croatian | 97% | +0.1245 | 100% |
+| Dutch | 94% | -0.0314 | 100% |
+| Greek | 9% | +0.0052 | 97% |
+| Hebrew | 97% | +0.8180 | 100% |
+| Arabic | 98% | +0.3436 | 100% |
+| Turkish | 5% | -0.0671 | 100% |
+| English | 98% | +1.1430 | 100% |
+
+### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable languages only
+
+| Layout | Language | Gain | Share | Decoded start |
+|---|---|---:|---:|---|
+| B | Spanish | +0.2173 | 0.75 | `.e.saee..e.eanl..e.e.e.elaname.aiyeico.a.earenelatenarnsadon` |
+| A | Croatian | +0.0895 | 0.72 | `.cneada.tat.c.umotas.vuodumsi.tua.cucuie.ddaodneta.i.c.esisa` |
+| A | French | +0.1026 | 0.64 | `.cnsiri.nen.r.etinit.raaretts.nai.raraee.rloarnune.e.c.uteta` |
+| B | Czech | +0.1383 | 0.42 | `.e.nuea..e.eoti..e.e.e.eiinine.ilpaaim.i.eesasaceivdoddciirn` |
+| B | Croatian | +0.0376 | 0.30 | `.i.oiii..i.iicn..i.i.i.inarati.aoliico.a.iemizieeassinssaabr` |
+| A | Portuguese | +0.0786 | 0.27 | `.icoouo.iai.d.alaiea.dooualms.ioo.dodoea.umtoucoie.e.i.oaeao` |
+| A | Spanish | +0.0609 | 0.21 | `.dcoene.rar.s.osirin.raenossa.rae.sasaia.ntaencore.e.d.onena` |
+| A | German | +0.0993 | 0.14 | `.getama.ene.n.esness.idamesli.eda.ndndes.migameres.e.g.rsess` |
+| B | Italian | -0.0058 | -0.01 | `.e.noee..e.eole..e.e.e.eeinise.iameire.i.easesaraiolodldiipn` |
+| B | German | -0.0600 | -0.08 | `.e.nuee..e.eide..e.e.e.eeitise.irlesei.i.eireuanidasinsnieht` |
+| B | French | -0.0145 | -0.09 | `.e.seee..e.eens..e.e.e.esavane.aumeele.a.eatecatailnerntaidv` |
+| A | Czech | -0.0320 | -0.10 | `.sleete.zez.n.omozas.tiatomhi.zie.ninica.traatlaze.i.s.asisa` |
+| A | Italian | -0.0544 | -0.11 | `.cdaara.nin.t.adonoi.saoradir.naa.tataea.rnoordina.e.c.iieia` |
+| B | Portuguese | -0.0572 | -0.19 | `.e.uoee..e.eosa..e.e.e.eaasate.aadeais.a.eeiesoseaicorcraeps` |
+| A | Hungarian | +0.3748 | none (control gain -0.0398) | `.nraele.nan.t.asonel.saelasct.nae.tataio.lceelrtne.e.n.tlela` |
+| B | Hungarian | +0.1778 | none (control gain -0.0398) | `.e.neee..e.eatc..e.e.e.ecacare.asreeta.a.eesegaleteiacinathc` |
+| A | Dutch | -0.0799 | none (control gain -0.0314) | `.oetoro.iii.t.uneice.gdarunnn.ido.tdtdee.rsearenie.e.o.neeed` |
+| B | Dutch | -0.3059 | none (control gain -0.0314) | `.e.rree..e.eain..e.e.e.enelene.eigedtu.e.eeneneieensalsgeezl` |
+
+- Best: B Spanish, share 0.75; next language in that layout 0.42.
+- Solvable controls: 12 of 16. Rule, fixed before the run: candidate if share >= 0.5 with a 0.2 lead over the next language; refuted if not and >= 8 controls are solvable; undecided with fewer; control-failed with none. Amended after the control results and before the Voynich results: a language whose control gain is <= 0.05 gives no share and is left out. Verdict: candidate decode: inspect the text before any claim
+
