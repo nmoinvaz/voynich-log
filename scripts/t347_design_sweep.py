@@ -9,7 +9,7 @@ Phase control: each language's held-out Bible text is enciphered with each desig
 then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
 Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS]]"""
-import collections, json, math, os, random, sys
+import collections, json, math, os, random, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -25,6 +25,7 @@ LANGS = ["Latin", "Italian", "German", "French", "Spanish", "Portuguese", "Czech
 DESIGNS = ["word", "rest", "core", "ak_word", "ak_rest"]
 MOVES, RESTARTS, MINCOUNT, LAMBDA, SOLVABLE, SEED = 4_000_000, 2, 5, 1.0, .60, 347
 ARGS = None
+RUST = os.environ.get("VOYNICH_ANNEAL")  # path to solver/target/release/anneal; same algorithm, about 50x faster
 
 
 def token(w, design):
@@ -37,6 +38,7 @@ def solve(toks, prev, lm, rnd, autokey):
     """toks: type ids (-1 unknown); prev: index of the previous word's last glyph in the line, or -1 at a line start.
     Letter at i = (K[toks[i]] + S[prev[i]]) mod A, with S fixed at 0 unless autokey. Score = trigram log-probability minus
     LAMBDA x N x KL(decoded letter shares || language shares). Returns (trigram score per scored trigram, K, S)."""
+    if RUST: return solve_rust(toks, prev, lm, rnd, autokey)
     A, lp = lm.A, lm.lp; nt = max(toks) + 1; ng = max(prev) + 2; n = len(toks); q = [max(f, 1e-6) for f in lm.freq]
     occ = [[] for _ in range(nt)]; gocc = [[] for _ in range(ng)]
     for i, t in enumerate(toks):
@@ -87,6 +89,13 @@ def solve(toks, prev, lm, rnd, autokey):
             if score > sb: sb, kb, sbb, tb = score, K[:], S[:], ts
         if sb > best[0]: best = (sb, kb, sbb, tb)
     return best[3] / nsc, best[1], best[2]
+
+
+def solve_rust(toks, prev, lm, rnd, autokey):
+    head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} 2.0 0.01 {len(toks)}"
+    body = " ".join([head, " ".join(map(repr, lm.lp)), " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev))])
+    out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True).stdout.split("\n")
+    return float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()]
 
 
 def encode_stream(pages, design):

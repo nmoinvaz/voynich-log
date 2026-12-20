@@ -1,0 +1,206 @@
+//! Homophonic substitution solver by simulated annealing, a port of `solve()` in scripts/t347_design_sweep.py.
+//! Letter at i = (K[toks[i]] + S[prev[i] + 1]) mod A; S stays 0 unless autokey.
+//! Score = letter-trigram log-probability minus LAMBDA x sum over letters of m ln(m / (tot q)).
+//!
+//! stdin, whitespace separated:
+//!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 n
+//!   lp[A^3] freq[A] toks[n] prev[n]
+//!   score mode only: nt K[nt] ng S[ng]
+//! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
+
+use std::io::{self, Read, Write};
+
+struct Rng(u64);
+
+impl Rng {
+    fn next(&mut self) -> u64 {
+        self.0 = self.0.wrapping_add(0x9E37_79B9_7F4A_7C15);
+        let mut z = self.0;
+        z = (z ^ (z >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
+        z = (z ^ (z >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
+        z ^ (z >> 31)
+    }
+    fn unit(&mut self) -> f64 {
+        (self.next() >> 11) as f64 / (1u64 << 53) as f64
+    }
+    fn below(&mut self, n: usize) -> usize {
+        (((self.next() >> 32) * n as u64) >> 32) as usize
+    }
+}
+
+struct Problem {
+    a: usize,
+    lambda: f64,
+    lp: Vec<f64>,
+    q: Vec<f64>,
+    toks: Vec<i64>,
+    prev: Vec<i64>,
+    autokey: bool,
+    nt: usize,
+    ng: usize,
+    ok: Vec<bool>,
+    nsc: f64,
+    tot: f64,
+    cnt: Vec<i64>,
+}
+
+impl Problem {
+    fn tri(&self, l: &[usize], i: usize) -> f64 {
+        if self.ok[i] { self.lp[(l[i - 2] * self.a + l[i - 1]) * self.a + l[i]] } else { 0.0 }
+    }
+    fn kl(&self, m: i64, c: usize) -> f64 {
+        if m > 0 { let m = m as f64; m * (m / (self.tot * self.q[c])).ln() } else { 0.0 }
+    }
+    fn letters(&self, k: &[usize], s: &[usize]) -> Vec<usize> {
+        self.toks.iter().zip(&self.prev)
+            .map(|(&t, &p)| if t >= 0 { (k[t as usize] + s[(p + 1) as usize]) % self.a } else { 0 })
+            .collect()
+    }
+    fn mass(&self, l: &[usize]) -> Vec<i64> {
+        let mut m = vec![0i64; self.a];
+        for (i, &t) in self.toks.iter().enumerate() {
+            if t >= 0 { m[l[i]] += 1; }
+        }
+        m
+    }
+    fn score(&self, l: &[usize], mass: &[i64]) -> (f64, f64) {
+        let ts: f64 = (0..l.len()).map(|i| self.tri(l, i)).sum();
+        let k: f64 = (0..self.a).map(|c| self.kl(mass[c], c)).sum();
+        (ts, ts - self.lambda * k)
+    }
+}
+
+fn affected(idx: &[usize], n: usize) -> Vec<usize> {
+    let mut v: Vec<usize> = idx.iter().flat_map(|&i| [i, i + 1, i + 2]).filter(|&j| j < n).collect();
+    v.sort_unstable();
+    v.dedup();
+    v
+}
+
+fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64) -> (f64, Vec<usize>, Vec<usize>) {
+    let (a, n) = (p.a, p.toks.len());
+    let mut occ = vec![Vec::new(); p.nt];
+    let mut gocc = vec![Vec::new(); p.ng];
+    for (i, &t) in p.toks.iter().enumerate() {
+        if t >= 0 { occ[t as usize].push(i); gocc[(p.prev[i] + 1) as usize].push(i); }
+    }
+    let taff: Vec<Vec<usize>> = occ.iter().map(|o| affected(o, n)).collect();
+    let gaff: Vec<Vec<usize>> = if p.autokey { gocc.iter().map(|o| affected(o, n)).collect() } else { Vec::new() };
+    let types: Vec<usize> = (0..p.nt).filter(|&t| p.cnt[t] > 0).collect();
+    let gl: Vec<usize> = if p.autokey { (1..p.ng).filter(|&g| !gocc[g].is_empty()).collect() } else { Vec::new() };
+    let mut order: Vec<usize> = (0..p.nt).collect();
+    order.sort_by_key(|&t| std::cmp::Reverse(p.cnt[t]));
+    let cool = (t1 / t0).powf(1.0 / moves.max(1) as f64);
+    let mut best = (f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0);
+    let mut delta = vec![0i64; a];
+    for _ in 0..restarts {
+        let mut k = vec![0usize; p.nt];
+        let mut s = vec![0usize; p.ng];
+        let mut mass = vec![0i64; a];
+        for &t in &order {
+            let mut bc = 0;
+            let mut bv = f64::NEG_INFINITY;
+            for c in 0..a {
+                let v = p.q[c] - mass[c] as f64 / p.tot + rng.unit() * 1e-3;
+                if v > bv { bv = v; bc = c; }
+            }
+            k[t] = bc;
+            mass[bc] += p.cnt[t];
+        }
+        if p.autokey {
+            for g in 1..p.ng { s[g] = rng.below(a); }
+        }
+        let mut l = p.letters(&k, &s);
+        if p.autokey { mass = p.mass(&l); }
+        let (mut ts, mut score) = p.score(&l, &mass);
+        let (mut sb, mut kb, mut sbb, mut tb) = (score, k.clone(), s.clone(), ts);
+        let mut temp = t0;
+        for _ in 0..moves {
+            let cur = temp;
+            temp *= cool;
+            let s_move = !gl.is_empty() && rng.unit() < 0.0005;
+            let (idx, js, slot, c, dkey) = if s_move {
+                let g = gl[rng.below(gl.len())];
+                let c = rng.below(a);
+                if c == s[g] { continue; }
+                (&gocc[g], &gaff[g], g, c, c as i64 - s[g] as i64)
+            } else {
+                let t = types[rng.below(types.len())];
+                let c = rng.below(a);
+                if c == k[t] { continue; }
+                (&occ[t], &taff[t], t, c, c as i64 - k[t] as i64)
+            };
+            let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
+            for &i in idx {
+                let from = l[i];
+                let to = (from as i64 + dkey).rem_euclid(a as i64) as usize;
+                delta[from] -= 1;
+                delta[to] += 1;
+                l[i] = to;
+            }
+            let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
+            let mut dk = 0.0;
+            for x in 0..a {
+                if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
+            }
+            let d = dt - p.lambda * dk;
+            if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                for x in 0..a { mass[x] += delta[x]; }
+                if s_move { s[slot] = c; } else { k[slot] = c; }
+                score += d;
+                ts += dt;
+            } else {
+                for &i in idx { l[i] = (l[i] as i64 - dkey).rem_euclid(a as i64) as usize; }
+            }
+            delta.iter_mut().for_each(|x| *x = 0);
+            if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
+        }
+        if sb > best.0 { best = (sb, kb, sbb, tb); }
+    }
+    (best.3 / p.nsc, best.1, best.2)
+}
+
+fn main() {
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).expect("read stdin");
+    let mut it = input.split_whitespace();
+    let mut next = || it.next().expect("input ended early");
+    let mode = next().to_string();
+    let a: usize = next().parse().unwrap();
+    let lambda: f64 = next().parse().unwrap();
+    let moves: usize = next().parse().unwrap();
+    let restarts: usize = next().parse().unwrap();
+    let seed: u64 = next().parse().unwrap();
+    let autokey = next() == "1";
+    let t0: f64 = next().parse().unwrap();
+    let t1: f64 = next().parse().unwrap();
+    let n: usize = next().parse().unwrap();
+    let lp: Vec<f64> = (0..a * a * a).map(|_| next().parse().unwrap()).collect();
+    let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
+    let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
+    let prev: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
+    let nt = toks.iter().copied().max().map_or(0, |m| (m + 1).max(0) as usize);
+    let ng = (prev.iter().copied().max().unwrap_or(-1) + 2) as usize;
+    let mut cnt = vec![0i64; nt];
+    for &t in &toks { if t >= 0 { cnt[t as usize] += 1; } }
+    let ok: Vec<bool> = (0..n).map(|i| i >= 2 && toks[i] >= 0 && toks[i - 1] >= 0 && toks[i - 2] >= 0).collect();
+    let nsc = ok.iter().filter(|&&b| b).count().max(1) as f64;
+    let tot = cnt.iter().sum::<i64>() as f64;
+    let p = Problem { a, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, tot, cnt };
+    let out = io::stdout();
+    let mut out = out.lock();
+    if mode == "score" {
+        let knt: usize = next().parse().unwrap();
+        let k: Vec<usize> = (0..knt).map(|_| next().parse().unwrap()).collect();
+        let kng: usize = next().parse().unwrap();
+        let s: Vec<usize> = (0..kng).map(|_| next().parse().unwrap()).collect();
+        let l = p.letters(&k, &s);
+        let (ts, score) = p.score(&l, &p.mass(&l));
+        writeln!(out, "{ts:.10} {score:.10}").unwrap();
+        return;
+    }
+    let mut rng = Rng(seed);
+    let (per, k, s) = solve(&p, moves, restarts, &mut rng, t0, t1);
+    let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
+    writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
+}
