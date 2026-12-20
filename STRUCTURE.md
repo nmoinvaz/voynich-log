@@ -1,0 +1,154 @@
+# Voynich word system: what holds so far
+
+Updated 2026-12-19, through task T337. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+
+**Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
+
+Numbers are given as Currier A / Currier B. z is a permutation z-score; O/E is observed over expected.
+
+## The structure
+
+```
+                              ┌───────────────┐                    ┌───────────┐
+                              │ opening above │                    │ next word │
+                              └───────┬───────┘                    └───────────┘
+                                      │                                  ▲
+                                      │                                  │
+                                      │ steers                           │ sets it
+                            ┌╌ word ╌╌│╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│╌╌╌╌╌╌╌╌╌╌╌┐
+                            ╎         ▼                                  │           ╎
+┌───────────────┐   sets it ╎  ┌─────────────┐    picks column    ┌──────┴──────┐    ╎
+│ previous word ├─────────────▶│ first glyph ├───────────────────▶│ core + last │    ╎
+└───────────────┘           ╎  └─────────────┘                    └─────────────┘    ╎
+                            ╎                                             ▲          ╎
+                            └╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┆╌╌╌╌╌╌╌╌╌╌┘
+                                                                          ┆
+                                                                          ┆ spelling
+                                                                          ┆
+                            ┌╌ on the desk (model) ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┆╌╌╌╌╌╌╌╌╌╌┐
+                            ╎                                             ┆          ╎
+                            ╎ ┌────────────────┐    looked up      ┌──────┴─────┐    ╎
+                            ╎ │ plaintext unit ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄▶│ key column │    ╎
+                            ╎ └────────────────┘                   └────────────┘    ╎
+                            ╎                                                        ╎
+                            └╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┘
+```
+
+Solid arrows are measured. Dashed arrows are the best current model's assumption, not a measurement.
+
+1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225).
+2. **The previous word's last glyph sets the next word's first glyph.** This "junction" holds inside a line and avoids repeating the same glyph across the space.
+3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335).
+4. **The junction stops at the line break.** At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening is avoided.
+5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
+
+## Measurements
+
+| Rule | A | B | Latin in the same layout |
+|---|---:|---:|---:|
+| Last glyph → next first glyph (junction, z) | 33.3 | 102.2 | 12.9 / 26.0 |
+| Same glyph on both sides of a space (O/E) | .73 | .80 | — |
+| Junction across a line break (z) | −1.3 | 0.8 | — |
+| Same junction, in-line pairs at the line-break sample size (z) | 10–17 | 28–36 | — |
+| Line opening ↔ opening of the line above (z) | 15.3 | 11.6 | ~0 |
+| Same opening glyph as the line above (O/E) | .48 | .77 | — |
+| Same word twice in a row (O/E) | .94 | .89 | .00 / .07 |
+| Neighbors' endings agree, given the next first glyph (z, exploratory) | 1.9 | 2.8 | 18.2 / 29.1 |
+| Stripping the first glyph raises word-to-word links (×) | 2.16 | 1.85 | 0.89 |
+| Word cores (first and last glyph removed): types | 1,391 | 2,220 | — |
+
+Which part of the word the ending reaches (conditional z, T333–T335):
+
+| Text | Ending → first glyph, given the rest | Ending → rest, given the first glyph | Ending → core, given the first glyph |
+|---|---:|---:|---:|
+| Voynich | 6.04 / 11.79 | 3.03 / 5.12 | 2.61 / 5.70 |
+| Left-to-right model (T335) | 5.93 / 12.36 | 1.65 / 3.65 | 2.12 / 3.37 |
+| Content-first model (T334) | — | — | 9.9 / 28.4 |
+| Latin | 3.3 / 2.9 | 22.8 / 39.8 | — |
+
+The opening glyph as a key to its line (T326, combined z): Voynich words 3–5 1.02, words 6–8 0.06; a planted key 39.3; a planted k/t swap alone 10.5.
+
+Page-level facts that any model must also meet:
+- first lines are a display register (longer words, their own vocabulary);
+- paragraph last lines are short;
+- B shortens line-final words;
+- vocabulary drifts through the herbal A pages;
+- about 42% of the transcribers' uncertain spaces behave as joins.
+
+## How a scribe would arrive at it
+
+Start from the nearest practice of the time and add one craftier step at each stage.
+
+1. **A verbose cipher on the desk.** Italian chanceries around 1400–1450 used homophones: several spellings per letter, often with nulls (Mantua 1401). A verbose variant writes one plaintext letter or pair as a short word-like group, picked from a table (the Naibbe reconstruction). This explains the low-entropy, word-like groups. Period ciphers of the ordinary kind raise entropy instead (T229).
+2. **The pen leads.** A homophone has to be chosen somehow. Instead of rotating tables, the scribe lets the last stroke just written suggest how the next word begins. That gives the junction, and it explains why it stops at the line break, where the pen lifts and travels back.
+3. **Then the key.** With the first glyph decided, the scribe looks in that glyph's column of the key for a spelling of the next letter. This is the order measured in the table above. A key laid out by first glyph is also easier to use at speed.
+4. **The eye guards the margin.** At a new line, the scribe glances at the line above and avoids starting with the same glyph. That is the copyist's guard against eye-skip (homeoarcton). Whether the guard is about the glyph or the whole opening word is T330.
+5. **The key wears in.** Spellings shift through the book, and recent spellings get reused as near-variants. First lines get longer, display spellings.
+
+Each step is a habit, not a secret. A scribe following steps 2, 4 and 5 without any plaintext would also produce most of this structure. Without a plaintext, model 3 loses only word-to-word information and drift (T213). What would separate the two is a fixed key that turns the text into language, or an outside crib.
+
+```mermaid
+sequenceDiagram
+    box rgb(66, 133, 244) Desk
+    participant P as Plaintext
+    participant K as Key (columns by first glyph)
+    end
+    box rgb(52, 168, 83) Scribe
+    participant S as Scribe
+    end
+    box rgb(234, 67, 53) Page
+    participant W as Page
+    end
+    S->>P: read next letter or pair
+    alt start of a line
+        S->>W: look at the opening glyph above
+        S->>S: pick a different opening glyph
+    else inside a line
+        S->>W: look at the last glyph just written
+        S->>S: pick a first glyph that joins it
+    end
+    S->>K: open that first glyph's column
+    K-->>S: spellings of the letter in that column
+    S->>S: prefer a near-variant of a recent word
+    S->>W: write the word
+    Note over S,W: at the line end the pen travels back, so the junction resets
+```
+
+## Best models so far
+
+All three encode German Bible text and borrow their spellings from the Voynich itself. Lower misses are better; the scorecard has 18 traits and the oddity profile 9.
+
+| Model | Scorecard misses | Oddity misses | Decodes |
+|---|---:|---:|---|
+| T250: German through Naibbe tables, scribe's window | 3.4 / 0.0 | 2.8 / 4.2 | not measured |
+| T331: T250 plus the margin rule | 3.4 / 1.2 | 1.4 / 3.8 | not measured |
+| T335: left to right, key columns by first glyph | 5.8 / 5.6 | 1.4 / 3.0 | 100% |
+
+T335 is the first to get the order of choices right. It misses vocabulary traits (drift, near-repeats, word-pair information) because its key gives spellings to letters by frequency alone.
+
+## Ruled out
+
+| Idea | Result | Task |
+|---|---|---|
+| Ordinary 15th-century ciphers (substitution, Mantua homophones, nulls, nomenclators, Tranchedino 1450, abbreviation) | all raise entropy: conditional entropy 3.3–4.3 vs Voynich 2.1–2.3 | T229 |
+| Left-margin acrostic | the margin column holds ~3 bits a line over 9–10 symbols; Latin letters need 3.97 | premise check after T316–T319 |
+| Opening glyph as a key to its line | no effect (above) | T326 |
+| Content-first key (spelling chosen, then first glyph) | leaks the ending into the core (28.4 vs 5.7 in B) | T334 |
+| Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
+| Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
+| Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
+| Chant melody (glyphs as pitches) | fails the two-way-step test | music round |
+| Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
+
+## Open
+
+| Question | Task | State |
+|---|---|---|
+| Key with family-shaped spellings: do near-variant columns recover drift and near-repeats while keeping the order? | T336 | script ready, runner next |
+| Does the junction survive a drawing gap inside a line, or reset as at a line break? | T328 | script ready, runner next |
+| Is the margin guard about the glyph or the whole opening word? | T330 | to write |
+| B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
+
+## Changelog
+
+- 2026-12-19: first version, through T337.
