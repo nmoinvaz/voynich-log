@@ -155,6 +155,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | One invocation (Ihesus, a cross and name) at the head of every page in a fixed code | the commonest page-first word heads 3–4% of pages, no more than line-first words elsewhere | T363 screen |
 | Fixed formulas at paragraph edges (Recipe/Item/Accipe at the start, Amen at the end) in a fixed code | no word opens more than 5% of a section's paragraphs (285 star paragraphs: 2%); only A herbal endings reach 12%, and that is daiin, the commonest word | T365 |
 | Religious invocations and closings as cribs where a scribe writes them (book and section openings and ends, Latin, Italian, German) under a square table | no placement stands out (best z 3.28, bar 3.5); 72% cannot be placed at all, as at random paragraphs | T363 |
+| The plant's name at the head of each herbal page (a word-level crib position) | the page's first word recurs on its page in 4.6% of pages, as later paragraphs' first words do (5.2%, z −0.2); Pliny and Dioscorides poured into the same layout: 23–25% (z 4.1, 3.5) | T373 |
 | Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -191,3 +192,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T362: the Voynich is not a square-table code in any of 12 readable languages.
 - 2026-12-20: T363: religious cribs at openings and ends refuted; T365: no formula word at paragraph edges; T367: Voynich words couple to neighbours like whole natural words (beginning + ending), not letter pairs; T369: no agreement beyond page drift.
 - 2026-12-20: T366, T370: square table refuted in Greek and Latin too (14 languages).
+- 2026-12-20: T373: herbal pages don't open with a recurring name word (no page-head crib position).
