@@ -14,8 +14,11 @@ import t347_design_sweep as S  # noqa: E402
 from t346_decode import LM, bible_letters, bible_u, clean  # noqa: E402
 
 T = S.T
-K, ITERS, NPERM, SOLVABLE, SEED, ARGS = 40, 30, 20, .60, 362, None
+K, ITERS, NPERM, SOLVABLE, SEED, ORDER, ARGS = 40, 30, 20, .60, 362, 4, None
 PREMISE_LANGS, PREMISE_SEEDS = ("Latin", "Italian", "German"), (1, 2, 3)
+
+
+SIDES = [0] * K + [1] * K  # row parts are side 0, column parts side 1
 
 
 def layout_units(repo, layout):
@@ -120,14 +123,14 @@ def shuffled_units(units, rnd):
 
 def job(spec):
     kind, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{lang}-{layout}")
-    text = bible_letters(bib, lang, "tail"); lm = LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
+    text = bible_letters(bib, lang, "tail"); lm = S.NLM(text, ORDER); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
     units = layout_units(repo, layout); truth = None
     if kind == "control":
         _, rows, cols, _, cp, cs = symbols(units); tab = code_table(lm, rows, cols, cp, cs, rnd)
         units, truth, _ = coded(units, bible_letters(bib, lang, "head"), lm, tab, rnd, False)
     sp, rows, cols, cov, _, _ = symbols(units); out = dict(kind=kind, lang=lang, layout=layout, coverage=cov)
     for order, us in (("real", units), ("shuffled", shuffled_units(units, rnd))):
-        toks, words = stream(us, sp, rows, cols); s, Kk, _ = S.solve(toks, [-1] * len(toks), lm, rnd, False)
+        toks, words = stream(us, sp, rows, cols); s, Kk, _ = S.solve(toks, [-1] * len(toks), lm, rnd, False, None, None, SIDES)
         L = [Kk[t] if t >= 0 else -1 for t in toks]
         out[order] = dict(score=s, known=sum(t >= 0 for t in toks) / len(toks), text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
         if order == "real" and truth:
@@ -183,7 +186,7 @@ def report(od):
     sh = lambda r: r["gain"] / max(ctl[r["lang"]]["gain"], 1e-9); nsolv = sum(r["acc"] >= SOLVABLE for r in ctl.values())
     md = ["## T362: square-table code, solved with controls\n",
           f"Each word: row part + column part (blind split, top {K} parts per side, others unknown). Solver: T347 (Rust), {S.RESTARTS} restarts x {S.MOVES:,} "
-          f"moves, order {S.ORDER} letter model. Control: Bible text coded with the B layout's own parts (running text), re-split blindly. "
+          f"moves, order {ORDER} letter model, letter shares held to the language's on the row and column sides separately. Control: Bible text coded with the B layout's own parts (running text), re-split blindly. "
           f"Solvable: >= {SOLVABLE:.0%} of letters.\n", "| Language | Control letters | Control gain | Table covers |", "|---|---:|---:|---:|"]
     md += [f"| {lg} | {ctl[lg]['acc']:.0%} | {ctl[lg]['gain']:+.4f} | {ctl[lg]['coverage']:.0%} |" for lg in S.LANGS if lg in ctl]
     md += ["\n### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable languages only\n",

@@ -6,6 +6,8 @@
 //!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate order lpfile n   (srate: share of moves that change a shift)
 //!   freq[A] toks[n] prev[n] ngroups {w ids[w]}[ngroups] pairfreq[A*A] grate nfix {id letter}[nfix]; lpfile holds A^order little-endian f64, the oldest letter most significant
 //!   score mode only: nt K[nt] ng S[ng]
+//!   optional, last: nsides side[nsides], the side of each type id (missing ids are side 0). Letter shares are then held to the
+//!   language's shares on each side separately, as for the row and column parts of a square table.
 //! A group is the 1 or 2 type ids one cipher token stands for (a letter, or a letter pair). Pair groups also get moves that
 //! replace the whole pair with one drawn from pairfreq, a share grate of all moves; with no pair groups the search is as before.
 //! Fixed ids (a crib) keep their letter and are never moved.
@@ -44,16 +46,21 @@ struct Problem {
     ng: usize,
     ok: Vec<bool>,
     nsc: f64,
-    tot: f64,
     cnt: Vec<i64>,
+    side: Vec<usize>,
+    ns: usize,
+    stot: Vec<f64>,
 }
 
 impl Problem {
     fn tri(&self, l: &[usize], i: usize) -> f64 {
         if self.ok[i] { self.lp[l[i + 1 - self.order..=i].iter().fold(0, |acc, &x| acc * self.a + x)] } else { 0.0 }
     }
-    fn kl(&self, m: i64, c: usize) -> f64 {
-        if m > 0 { let m = m as f64; m * (m / (self.tot * self.q[c])).ln() } else { 0.0 }
+    fn kl(&self, m: i64, b: usize) -> f64 {
+        if m > 0 { let m = m as f64; m * (m / (self.stot[b / self.a] * self.q[b % self.a])).ln() } else { 0.0 }
+    }
+    fn base(&self, i: usize) -> usize {
+        self.side[self.toks[i] as usize] * self.a
     }
     fn letters(&self, k: &[usize], s: &[usize]) -> Vec<usize> {
         self.toks.iter().zip(&self.prev)
@@ -61,15 +68,15 @@ impl Problem {
             .collect()
     }
     fn mass(&self, l: &[usize]) -> Vec<i64> {
-        let mut m = vec![0i64; self.a];
+        let mut m = vec![0i64; self.ns * self.a];
         for (i, &t) in self.toks.iter().enumerate() {
-            if t >= 0 { m[l[i]] += 1; }
+            if t >= 0 { m[self.base(i) + l[i]] += 1; }
         }
         m
     }
     fn score(&self, l: &[usize], mass: &[i64]) -> (f64, f64) {
         let ts: f64 = (0..l.len()).map(|i| self.tri(l, i)).sum();
-        let k: f64 = (0..self.a).map(|c| self.kl(mass[c], c)).sum();
+        let k: f64 = (0..self.ns * self.a).map(|b| self.kl(mass[b], b)).sum();
         (ts, ts - self.lambda * k)
     }
 }
@@ -103,11 +110,12 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     let ptot: f64 = pg.iter().map(|&g| p.cnt[groups[g][0]] as f64).sum::<f64>().max(1.0);
     let cool = (t1 / t0).powf(1.0 / moves.max(1) as f64);
     let mut best = (f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0);
-    let mut delta = vec![0i64; a];
+    let na_ = a * p.ns;
+    let mut delta = vec![0i64; na_];
     for _ in 0..restarts {
         let mut k = vec![0usize; p.nt];
         let mut s = vec![0usize; p.ng];
-        let mut mass = vec![0i64; a];
+        let mut mass = vec![0i64; na_];
         let mut pmass = vec![0f64; a * a];
         for &gi in &order {
             let g = &groups[gi];
@@ -115,19 +123,20 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 for &v in g {
                     let c = fixed[v].unwrap_or(0);
                     k[v] = c;
-                    mass[c] += p.cnt[v];
+                    mass[p.side[v] * a + c] += p.cnt[v];
                 }
                 if g.len() == 2 { pmass[k[g[0]] * a + k[g[1]]] += p.cnt[g[0]] as f64; }
             } else if g.len() == 1 {
                 let t = g[0];
+                let sb0 = p.side[t] * a;
                 let mut bc = 0;
                 let mut bv = f64::NEG_INFINITY;
                 for c in 0..a {
-                    let v = p.q[c] - mass[c] as f64 / p.tot + rng.unit() * 1e-3;
+                    let v = p.q[c] - mass[sb0 + c] as f64 / p.stot[p.side[t]] + rng.unit() * 1e-3;
                     if v > bv { bv = v; bc = c; }
                 }
                 k[t] = bc;
-                mass[bc] += p.cnt[t];
+                mass[sb0 + bc] += p.cnt[t];
             } else {
                 let w = p.cnt[g[0]];
                 let mut bc = 0;
@@ -139,8 +148,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 pmass[bc] += w as f64;
                 k[g[0]] = bc / a;
                 k[g[1]] = bc % a;
-                mass[bc / a] += w;
-                mass[bc % a] += p.cnt[g[1]];
+                mass[p.side[g[0]] * a + bc / a] += w;
+                mass[p.side[g[1]] * a + bc % a] += p.cnt[g[1]];
             }
         }
         if p.autokey {
@@ -163,16 +172,17 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 if na == k[v0] && nb == k[v1] { continue; }
                 let js = &paff[gi];
                 let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
-                for &i in &occ[v0] { delta[l[i]] -= 1; delta[na] += 1; l[i] = na; }
-                for &i in &occ[v1] { delta[l[i]] -= 1; delta[nb] += 1; l[i] = nb; }
+                let (b0, b1) = (p.side[v0] * a, p.side[v1] * a);
+                for &i in &occ[v0] { delta[b0 + l[i]] -= 1; delta[b0 + na] += 1; l[i] = na; }
+                for &i in &occ[v1] { delta[b1 + l[i]] -= 1; delta[b1 + nb] += 1; l[i] = nb; }
                 let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
                 let mut dk = 0.0;
-                for x in 0..a {
+                for x in 0..na_ {
                     if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
                 }
                 let d = dt - p.lambda * dk;
                 if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                    for x in 0..a { mass[x] += delta[x]; }
+                    for x in 0..na_ { mass[x] += delta[x]; }
                     k[v0] = na;
                     k[v1] = nb;
                     score += d;
@@ -201,18 +211,19 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             for &i in idx {
                 let from = l[i];
                 let to = (from as i64 + dkey).rem_euclid(a as i64) as usize;
-                delta[from] -= 1;
-                delta[to] += 1;
+                let b = p.base(i);
+                delta[b + from] -= 1;
+                delta[b + to] += 1;
                 l[i] = to;
             }
             let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
             let mut dk = 0.0;
-            for x in 0..a {
+            for x in 0..na_ {
                 if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
             }
             let d = dt - p.lambda * dk;
             if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                for x in 0..a { mass[x] += delta[x]; }
+                for x in 0..na_ { mass[x] += delta[x]; }
                 if s_move { s[slot] = c; } else { k[slot] = c; }
                 score += d;
                 ts += dt;
@@ -231,7 +242,7 @@ fn main() {
     let mut input = String::new();
     io::stdin().read_to_string(&mut input).expect("read stdin");
     let mut it = input.split_whitespace();
-    let mut next = || it.next().expect("input ended early");
+    let mut next = || it.next().unwrap_or("");
     let mode = next().to_string();
     let a: usize = next().parse().unwrap();
     let lambda: f64 = next().parse().unwrap();
@@ -271,14 +282,25 @@ fn main() {
     let nsc = ok.iter().filter(|&&b| b).count().max(1) as f64;
     let tot = cnt.iter().sum::<i64>() as f64;
     fixed.resize(nt.max(fixed.len()), None);
-    let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, tot, cnt };
+    let (mut sk, mut ss) = (Vec::new(), Vec::new());
+    if mode == "score" {
+        let knt: usize = next().parse().unwrap();
+        sk = (0..knt).map(|_| next().parse().unwrap()).collect();
+        let kng: usize = next().parse().unwrap();
+        ss = (0..kng).map(|_| next().parse().unwrap()).collect();
+    }
+    let nsd = next();
+    let mut side: Vec<usize> = if nsd.is_empty() { Vec::new() } else { let c: usize = nsd.parse().unwrap(); (0..c).map(|_| next().parse().unwrap()).collect() };
+    side.resize(nt, 0);
+    let ns = side.iter().copied().max().map_or(1, |m| m + 1);
+    let mut stot = vec![0f64; ns];
+    for t in 0..nt { stot[side[t]] += cnt[t] as f64; }
+    if ns == 1 { stot[0] = tot; }
+    let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, cnt, side, ns, stot };
     let out = io::stdout();
     let mut out = out.lock();
     if mode == "score" {
-        let knt: usize = next().parse().unwrap();
-        let k: Vec<usize> = (0..knt).map(|_| next().parse().unwrap()).collect();
-        let kng: usize = next().parse().unwrap();
-        let s: Vec<usize> = (0..kng).map(|_| next().parse().unwrap()).collect();
+        let (k, s) = (sk, ss);
         let l = p.letters(&k, &s);
         let (ts, score) = p.score(&l, &p.mass(&l));
         writeln!(out, "{ts:.10} {score:.10}").unwrap();
