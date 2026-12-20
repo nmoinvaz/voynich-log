@@ -144,7 +144,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Avoiding the glyph above as a general habit, or at a block start after a stem | ordinary words lean the other way (O/E 1.10); openings after a stem gap don't avoid it either (O/E .88, z −1.6) once the null is fixed | T348, T357 |
 | Margin avoidance as an eye-skip guard on whole words | given the same first glyph, openings are as alike as chance (edit distance O/E .94) | T330 |
 | Stacked tables, each the same strip of glyph groups started at a new index, one table per letter (Trithemius/Alberti style) | few tables give too few word types; many tables flatten the common words. No setting gives both (Voynich B: 4,757 types, top 10 words 14.7%) | T345; per-word stepping: T007, T308 |
-| Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
+| Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. In B the screen passes with a verbose-cipher Latin control (chosen after plain Latin raised false flags); A lacks power | T337, T340 |
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
 | Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
 | Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 14 languages | for the 37 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.25 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic untestable (controls fail) | T347, T349 |
@@ -180,3 +180,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T338/T339: B hapax insertion candidates are not post-hoc additions or transcription trouble.
 - 2026-12-20: T351/T359/T360: glyph-group ciphers ruled out in 16 languages; the Arabic flag was not a decode.
 - 2026-12-20: T361: mixed-length words (short = one letter, long = two) unreadable even on known text. T237: novelty bursts in A sit at section changes. T323, T324 closed.
+- 2026-12-20: T340: B null-word screen passes with a verbose-cipher Latin control (post hoc).
