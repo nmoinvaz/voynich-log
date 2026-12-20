@@ -8,7 +8,7 @@ Designs (each Voynich word stands for one plaintext letter):
 Phase control: each language's held-out Bible text is enciphered with each design and a random key (layout B spellings and junction),
 then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
-Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report]"""
+Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES]"""
 import collections, json, math, os, random, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -176,9 +176,9 @@ def job(spec):
     return dict(kind=kind, design=design, lang=lang, layout=layout, gain=out["real"]["score"] - out["shuffled"]["score"], **out)
 
 
-def init(args):
-    global ARGS
-    ARGS = args
+def init(args, moves):
+    global ARGS, MOVES
+    ARGS, MOVES = args, moves
 
 
 def run(specs, workers, path):
@@ -186,7 +186,7 @@ def run(specs, workers, path):
     if path.exists():
         for line in path.read_text().splitlines(): r = json.loads(line); done.add((r["kind"], r["design"], r["lang"], r["layout"]))
     todo = [s for s in specs if tuple(s) not in done]
-    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS,)) as ex, open(path, "a") as f:
+    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS, MOVES)) as ex, open(path, "a") as f:
         for r in ex.map(job, todo):
             f.write(json.dumps(r, ensure_ascii=False) + "\n"); f.flush()
             print(f"{r['kind']} {r['design']} {r['lang']} {r['layout']}: gain {r['gain']:+.4f}" + (f" acc {r['acc']:.3f}" if "acc" in r else ""), file=sys.stderr, flush=True)
@@ -210,14 +210,17 @@ def report(od):
                                                      f"{r['gain'] / max(c['gain'], 1e-9):.2f} | `{r['real']['text'][:60]}` |")
     best = max(vo, key=lambda r: r["gain"] / max(ctl[(r["design"], r["lang"])]["gain"], 1e-9)) if vo else None
     if best:
-        share = best["gain"] / max(ctl[(best["design"], best["lang"])]["gain"], 1e-9)
-        md.append(f"\n- Best: {best['layout']} {best['design']} {best['lang']}, share {share:.2f}. "
-                  + ("Candidate decode (share >= 0.5): inspect the text before any claim." if share >= .5 else "No decode: every solvable pair stays under half its control's gain."))
+        sh = lambda r: r["gain"] / max(ctl[(r["design"], r["lang"])]["gain"], 1e-9); share = sh(best)
+        rival = max((sh(r) for r in vo if r is not best and r["layout"] == best["layout"] and r["design"] == best["design"]), default=float("-inf"))
+        ok = share >= .5 and share - rival >= .2
+        md.append(f"\n- Best: {best['layout']} {best['design']} {best['lang']}, share {share:.2f}; next language in that layout and design {rival:.2f}. "
+                  + ("Candidate decode (share >= 0.5, lead >= 0.2): inspect the text before any claim." if ok else "No decode: no solvable pair reaches half its control's gain with a 0.2 lead."))
     (od / "t347.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
 
 
 if __name__ == "__main__":
     repo, bib, dl, od, workers, phase = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[4]).resolve(), Path(sys.argv[5]), int(sys.argv[6]), sys.argv[7]
+    MOVES = int(sys.argv[8]) if len(sys.argv) > 8 else MOVES
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
     if phase == "control": run([("control", d, lg, "B") for d in DESIGNS for lg in LANGS], workers, od / "control.jsonl")
     elif phase == "voynich":
