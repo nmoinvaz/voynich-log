@@ -1,0 +1,16 @@
+## T359: T351's Arabic candidate against generated text
+
+Chunks from 200 pair merges learned on each text; T351 solver (Rust, 8 restarts x 4,000,000 moves), Arabic trigram model. Gain = score in real order minus words shuffled within page. T351's Arabic control gain was +0.0750, the Voynich B gain +0.0832.
+
+| Text | Seed | Gain | Decoded start |
+|---|---:|---:|---|
+| Voynich B | 1 | +0.0557 | `امةولاياهولانيدللايرايياننالوايبلاييرفياايلهوفياييالنوينالاك` |
+| Voynich B | 2 | +0.0521 | `انووساياهولانيسملايراجومنرملمالونالوركلاايمهوكلاييالتميراماي` |
+| Voynich B | 3 | +0.0674 | `التولامايولانمعللاييايلانلالمالحنالليالاايليهالميمالرومنالاي` |
+| T331 generator B, seed 7 | 1 | +0.0099 | `دالهونرلكفكوابالهااعونابكخالهذامكملوالاللييلاكمالاليالومنمعل` |
+| T331 generator B, seed 8 | 1 | +0.0231 | `حالنويلمهيجلهاالمانلريفيايالالدهلينالالاللوالالالاالنبينالين` |
+| T331 generator B, seed 9 | 1 | +0.0197 | `هاللاهميتوماالبتالمداريعاالاليتيليخاالالللالالاليايينواالعوا` |
+
+- Rule, fixed before the run: explained-by-control if any generated text's gain reaches half the Voynich's mean gain; else the candidate stands.
+- Voynich B mean gain +0.0584; generated texts +0.0099, +0.0231, +0.0197. Verdict: candidate stands: the Voynich gains more than generated text under the Arabic model; next, read the decode
+
