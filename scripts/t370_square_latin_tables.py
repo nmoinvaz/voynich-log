@@ -39,14 +39,14 @@ def job(spec):
     return out
 
 
-def init(args, moves, restarts):
-    global ARGS
-    ARGS = args; S.init(args, moves, restarts)
+def init(args, moves, restarts, lang="Latin"):
+    global ARGS, LANG
+    ARGS, LANG = args, lang; S.init(args, moves, restarts)
 
 
 def run(specs, workers, path):
     done = {(r["key"], r["order"], r["part"]) for r in S.load(path)}; todo = [s for s in specs if tuple(s) not in done]
-    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS, S.MOVES, S.RESTARTS)) as ex, open(path, "a") as f:
+    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS, S.MOVES, S.RESTARTS, LANG)) as ex, open(path, "a") as f:
         for r in ex.map(job, todo):
             f.write(json.dumps(r, ensure_ascii=False) + "\n"); f.flush()
             print(f"{r['key']} {r['order']} part {r['part']}: {r['score']:.4f}" + (f" acc {r['acc']:.3f}" if "acc" in r else ""), file=sys.stderr, flush=True)
