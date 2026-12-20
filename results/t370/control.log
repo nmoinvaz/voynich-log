@@ -1,0 +1,64 @@
+a real part 0: -2.9366 acc 0.002
+a real part 1: -2.4345 acc 0.045
+a real part 2: -2.9004 acc 0.002
+a real part 3: -2.9360 acc 0.001
+a real part 4: -2.9683 acc 0.001
+a real part 5: -2.9220 acc 0.003
+a real part 6: -2.9230 acc 0.002
+a real part 7: -2.9056 acc 0.008
+a shuffled part 0: -2.4820
+a shuffled part 1: -2.5074
+a shuffled part 2: -2.5530
+a shuffled part 3: -2.5147
+a shuffled part 4: -2.4787
+a shuffled part 5: -2.4883
+a shuffled part 6: -2.4801
+a shuffled part 7: -2.4649
+b real part 0: -2.1755 acc 0.938
+b real part 1: -2.2012 acc 0.938
+b real part 2: -2.1755 acc 0.938
+b real part 3: -2.1755 acc 0.938
+b real part 4: -2.1755 acc 0.938
+b real part 5: -2.1755 acc 0.938
+b real part 6: -2.2012 acc 0.938
+b real part 7: -2.1755 acc 0.938
+b shuffled part 0: -2.4936
+b shuffled part 1: -2.4935
+b shuffled part 2: -2.5229
+b shuffled part 3: -2.4826
+b shuffled part 4: -2.4826
+b shuffled part 5: -2.5079
+b shuffled part 6: -2.4992
+b shuffled part 7: -2.4380
+c real part 0: -2.1406 acc 0.958
+c real part 1: -2.1406 acc 0.958
+c real part 2: -2.1406 acc 0.958
+c real part 3: -2.1406 acc 0.958
+c real part 4: -2.8322 acc 0.292
+c real part 5: -2.8269 acc 0.319
+c real part 6: -2.1406 acc 0.958
+c real part 7: -2.1406 acc 0.958
+c shuffled part 0: -2.4561
+c shuffled part 1: -2.3951
+c shuffled part 2: -2.4251
+c shuffled part 3: -2.4480
+c shuffled part 4: -2.4857
+c shuffled part 5: -2.5472
+c shuffled part 6: -2.4695
+c shuffled part 7: -2.4546
+## T370: square table in Latin, judged on three fresh control tables
+
+T362 table and solver (two sides, order 4); each solve = 8 parts x 4 restarts x 8,000,000 moves, best part kept.
+
+| Table | Letters (best part) | Real | Shuffled | Gain | Decoded start |
+|---|---:|---:|---:|---:|---|
+| a | 4% | -2.434 | -2.465 | +0.030 | `ratetesesilasiteretaremiaeretemicutemicu` |
+| b | 94% | -2.175 | -2.438 | +0.262 | `inprincipiocreavitdeuscaelumetterramterr` |
+| c | 96% | -2.141 | -2.395 | +0.255 | `inprincipiocreavitdeuscaelumetterramterr` |
+
+| Layout | Voynich real | Fit gap | Gain | Share | Decoded start |
+|---|---:|---:|---:|---:|---|
+
+- Rule, fixed before the run: control-failed if fewer than 2 of 3 tables read >= 60%; candidate if a layout reaches share >= 0.5 (mean control gain > 0.05) and its best real score is within 0.3 per letter of the readable tables' mean; else refuted.
+- Verdict: pending: Voynich phase not run
+
