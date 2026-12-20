@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-19, through task T345 and T342. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T346. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -152,6 +152,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
+| Can a solver read the Voynich if each word (or glyph chunk) is one or two letters with many spellings? A solver reads such a cipher in Latin when spellings are reused (93%) but not when spread thin (1%), so the controls must first match the Voynich's own repetition | T346, T347 | controls; sweep on dh170 next |
 | Were stem-split lines written as two column blocks, each with its own margin? | T343 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
@@ -162,3 +163,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-19: T330: the margin rule is about the first glyph only, not an eye-skip guard on words.
 - 2026-12-19: T345: stacked shifted tables stepped per letter can't make the Voynich's word frequencies.
 - 2026-12-19: T342: near-repeats are not copy-and-adapt edits.
+- 2026-12-20: T346: decoding is feasible only if the scribe reused spellings; controls added to the open list.
