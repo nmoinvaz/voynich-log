@@ -165,6 +165,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 |---|---|---|
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | the square-table form of it is refuted (T362); religious cribs at the openings and ends, which also cover Latin where the free search fails: T363 |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? The echo does not bend spellings (lower-word bend z 2.2 / 0.1, controls 8.6–18), so a direction test can't tell. It sits in whole words: the word above is repeated exactly (O/E 1.51 in B) or at one edit (1.25) more than its first glyph alone (1.06) | T358, T371 | undecided |
+| Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 
 ## Changelog
@@ -194,3 +195,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T366, T370: square table refuted in Greek and Latin too (14 languages).
 - 2026-12-20: T373: herbal pages don't open with a recurring name word (no page-head crib position).
 - 2026-12-20: T371: the vertical echo reuses whole words (exact or one edit), not bent spellings; direction undecided.
+- 2026-12-20: T374: word ends also change before plant stems, not only at line ends (undecided between a joined stroke and a line-end habit).
