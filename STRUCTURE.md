@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-19, through task T337. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-19, through tasks T336 and T328. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -39,7 +39,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225).
 2. **The previous word's last glyph sets the next word's first glyph.** This "junction" holds inside a line and avoids repeating the same glyph across the space.
 3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335).
-4. **The junction stops at the line break.** At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening is avoided.
+4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening is avoided.
 5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
 
 ## Measurements
@@ -50,6 +50,8 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 | Same glyph on both sides of a space (O/E) | .73 | .80 | — |
 | Junction across a line break (z) | −1.3 | 0.8 | — |
 | Same junction, in-line pairs at the line-break sample size (z) | 10–17 | 28–36 | — |
+| Junction across a drawing gap inside a line (z, A+B; same-page in-line pairs 9.1, line breaks 2.0) | 1.31 (IT2a 1.18) | | — |
+| Same glyph across a drawing gap (O/E, A+B; in-line .54) | .98 | | — |
 | Line opening ↔ opening of the line above (z) | 15.3 | 11.6 | ~0 |
 | Same opening glyph as the line above (O/E) | .48 | .77 | — |
 | Same word twice in a row (O/E) | .94 | .89 | .00 / .07 |
@@ -80,7 +82,7 @@ Page-level facts that any model must also meet:
 Start from the nearest practice of the time and add one craftier step at each stage.
 
 1. **A verbose cipher on the desk.** Italian chanceries around 1400–1450 used homophones: several spellings per letter, often with nulls (Mantua 1401). A verbose variant writes one plaintext letter or pair as a short word-like group, picked from a table (the Naibbe reconstruction). This explains the low-entropy, word-like groups. Period ciphers of the ordinary kind raise entropy instead (T229).
-2. **The pen leads.** A homophone has to be chosen somehow. Instead of rotating tables, the scribe lets the last stroke just written suggest how the next word begins. That gives the junction, and it explains why it stops at the line break, where the pen lifts and travels back.
+2. **The pen leads.** A homophone has to be chosen somehow. Instead of rotating tables, the scribe lets the last stroke just written suggest how the next word begins. That gives the junction, and it explains why it stops at the line break, where the pen lifts and travels back. It also stops where the pen has to jump a plant stem in the middle of a line (T328). A rule applied to the words' order in the text would carry on across the stem; a habit of the moving pen would not.
 3. **Then the key.** With the first glyph decided, the scribe looks in that glyph's column of the key for a spelling of the next letter. This is the order measured in the table above. A key laid out by first glyph is also easier to use at speed.
 4. **The eye guards the margin.** At a new line, the scribe glances at the line above and avoids starting with the same glyph. That is the copyist's guard against eye-skip (homeoarcton). Whether the guard is about the glyph or the whole opening word is T330.
 5. **The key wears in.** Spellings shift through the book, and recent spellings get reused as near-variants. First lines get longer, display spellings.
@@ -123,8 +125,9 @@ All three encode German Bible text and borrow their spellings from the Voynich i
 | T250: German through Naibbe tables, scribe's window | 3.4 / 0.0 | 2.8 / 4.2 | not measured |
 | T331: T250 plus the margin rule | 3.4 / 1.2 | 1.4 / 3.8 | not measured |
 | T335: left to right, key columns by first glyph | 5.8 / 5.6 | 1.4 / 3.0 | 100% |
+| T336: T335 with each letter's spellings as near-variants spread through the book | 6.0 / 5.0 | 2.2 / 3.2 | 100% |
 
-T335 is the first to get the order of choices right. It misses vocabulary traits (drift, near-repeats, word-pair information) because its key gives spellings to letters by frequency alone.
+T335 is the first to get the order of choices right. It misses vocabulary traits: drift, near-repeats, word-pair information. T336 made each letter's spellings near-variants of each other; the misses stayed, so near-repeats must come from somewhere else (T342 asks where).
 
 ## Ruled out
 
@@ -134,6 +137,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Left-margin acrostic | the margin column holds ~3 bits a line over 9–10 symbols; Latin letters need 3.97 | premise check after T316–T319 |
 | Opening glyph as a key to its line | no effect (above) | T326 |
 | Content-first key (spelling chosen, then first glyph) | leaks the ending into the core (28.4 vs 5.7 in B) | T334 |
+| Near-variant spellings within a letter's key column as the source of near-repeats | near-repeats and word-pair information still missed in every seed | T336 |
+| Junction as a rule on the text's word order | it vanishes across a drawing gap inside a line, in both transcriptions | T328 |
 | Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
 | Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
@@ -144,11 +149,12 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Key with family-shaped spellings: do near-variant columns recover drift and near-repeats while keeping the order? | T336 | script ready, runner next |
-| Does the junction survive a drawing gap inside a line, or reset as at a line break? | T328 | script ready, runner next |
-| Is the margin guard about the glyph or the whole opening word? | T330 | to write |
+| Is the margin guard about the glyph or the whole opening word? | T330 | script ready, runner next |
+| Were stem-split lines written as two column blocks, each with its own margin? | T343 | to write |
+| Where do near-repeats come from: one-glyph edits at a word's ends? | T342 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
 ## Changelog
 
 - 2026-12-19: first version, through T337.
+- 2026-12-19: T336 refuted (near-variant key columns don't make near-repeats); T328: the junction resets across drawing gaps.
