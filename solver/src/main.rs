@@ -3,7 +3,7 @@
 //! Score = letter-trigram log-probability minus LAMBDA x sum over letters of m ln(m / (tot q)).
 //!
 //! stdin, whitespace separated:
-//!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 n
+//!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate n   (srate: share of moves that change a shift)
 //!   lp[A^3] freq[A] toks[n] prev[n]
 //!   score mode only: nt K[nt] ng S[ng]
 //! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
@@ -77,7 +77,7 @@ fn affected(idx: &[usize], n: usize) -> Vec<usize> {
     v
 }
 
-fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64) -> (f64, Vec<usize>, Vec<usize>) {
+fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -118,7 +118,7 @@ fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1:
         for _ in 0..moves {
             let cur = temp;
             temp *= cool;
-            let s_move = !gl.is_empty() && rng.unit() < 0.0005;
+            let s_move = !gl.is_empty() && rng.unit() < srate;
             let (idx, js, slot, c, dkey) = if s_move {
                 let g = gl[rng.below(gl.len())];
                 let c = rng.below(a);
@@ -174,6 +174,7 @@ fn main() {
     let autokey = next() == "1";
     let t0: f64 = next().parse().unwrap();
     let t1: f64 = next().parse().unwrap();
+    let srate: f64 = next().parse().unwrap();
     let n: usize = next().parse().unwrap();
     let lp: Vec<f64> = (0..a * a * a).map(|_| next().parse().unwrap()).collect();
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
@@ -200,7 +201,7 @@ fn main() {
         return;
     }
     let mut rng = Rng(seed);
-    let (per, k, s) = solve(&p, moves, restarts, &mut rng, t0, t1);
+    let (per, k, s) = solve(&p, moves, restarts, &mut rng, t0, t1, srate);
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
 }

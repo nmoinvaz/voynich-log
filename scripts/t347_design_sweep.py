@@ -8,7 +8,7 @@ Designs (each Voynich word stands for one plaintext letter):
 Phase control: each language's held-out Bible text is enciphered with each design and a random key (layout B spellings and junction),
 then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
-Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS]]"""
+Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS [DESIGNS]]]"""
 import collections, json, math, os, random, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -22,13 +22,18 @@ from t346_decode import LM, bible_letters  # noqa: E402
 T = C.T
 LANGS = ["Latin", "Italian", "German", "French", "Spanish", "Portuguese", "Czech", "Polish", "Hungarian", "Croatian", "Dutch",
          "Greek", "Hebrew", "Arabic", "Turkish", "English"]
-DESIGNS = ["word", "rest", "core", "ak_word", "ak_rest"]
+DESIGNS = ["word", "rest", "core", "ak_word", "ak_rest", "word2", "rest2", "core2"]  # a trailing 2: each token is a letter pair
 MOVES, RESTARTS, MINCOUNT, LAMBDA, SOLVABLE, SEED = 4_000_000, 2, 5, 1.0, .60, 347
+SRATE = float(os.environ.get("VOYNICH_SRATE", ".0005"))  # Rust solver only: share of moves that change a shift
 ARGS = None
 RUST = os.environ.get("VOYNICH_ANNEAL")  # path to solver/target/release/anneal; same algorithm, about 50x faster
 
 
+def width(design): return 2 if design.endswith("2") else 1
+
+
 def token(w, design):
+    design = design.rstrip("2")
     if design in ("word", "ak_word"): return w
     if design in ("rest", "ak_rest"): return w[1:] or ("-",)
     return w[1:-1] or ("-",)
@@ -92,7 +97,7 @@ def solve(toks, prev, lm, rnd, autokey):
 
 
 def solve_rust(toks, prev, lm, rnd, autokey):
-    head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} 2.0 0.01 {len(toks)}"
+    head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} 2.0 0.01 {SRATE!r} {len(toks)}"
     body = " ".join([head, " ".join(map(repr, lm.lp)), " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev))])
     out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True).stdout.split("\n")
     return float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()]
@@ -130,20 +135,26 @@ def cipher(design, lm, plain, V, rnd):
     tc = collections.Counter(token(w, design) for w in words); toks = sorted(tc); rnd.shuffle(toks)
     first = collections.defaultdict(collections.Counter)
     for w in words: first[token(w, design)][w] += 1
-    key = {}; fq = [lm.freq[c] for c in range(A)]
-    for c, t in zip(range(A), toks): key[t] = c
-    for t in toks[A:]: key[t] = rnd.choices(range(A), fq)[0]
+    if width(design) == 1: un, uf, pseq = list(lm.al), [lm.freq[c] for c in range(A)], [ix[c] for c in plain]
+    else:
+        pairs = [tuple(plain[k:k + 2]) for k in range(0, len(plain) - 1, 2)]; pc = collections.Counter(pairs)
+        un = sorted(pc, key=lambda u: (-pc[u], u)); uix = {u: k for k, u in enumerate(un)}; uf = [pc[u] for u in un]; pseq = [uix[u] for u in pairs]
+    U = len(un); key = {}
+    for c, t in zip(range(U), toks): key[t] = c
+    for t in toks[U:]: key[t] = rnd.choices(range(U), uf)[0]
     by = collections.defaultdict(list)
     for t, c in key.items(): by[c].append(t)
     shift = collections.defaultdict(int)
     if design.startswith("ak_"):
         for g in sorted({w[-1] for w in words}): shift[g] = rnd.randrange(A)
     grp = {}
-    for c in range(A):
+    for c in range(U):
         g = collections.defaultdict(list)
         for t in by[c]:
             for w, k in first[t].items(): g[w[0]].append((w, k))
         grp[c] = {h: (sum(k for _, k in v), [w for w, _ in v], [k for _, k in v]) for h, v in g.items()}
+    for c in range(U):
+        if not grp[c]: grp[c] = grp[c % len(toks)]  # more letter pairs than token types: share another pair's spellings
 
     def pick(c, prev):
         hs = list(grp[c]); h = rnd.choices(hs, [grp[c][x][0] * (ratio(prev, x) if prev is not None else 1) for x in hs])[0]
@@ -155,12 +166,12 @@ def cipher(design, lm, plain, V, rnd):
         for nw, wd in pg:
             line, cl = [], 0
             for _ in range(nw):
-                if i >= len(plain): break
-                prev = line[-1][-1] if line else None
-                w = pick((ix[plain[i]] - shift[prev]) % A if prev is not None else ix[plain[i]], prev)
+                if i >= len(pseq): break
+                prev = line[-1][-1] if line else None; u = pseq[i]
+                w = pick((u - shift[prev]) % A if prev is not None and shift else u, prev)
                 if line and cl + len(w) > wd:
-                    lines_pg.append(line); line, cl = [], 0; w = pick(ix[plain[i]], None)
-                line.append(w); cl += len(w); truth.append(plain[i]); i += 1
+                    lines_pg.append(line); line, cl = [], 0; w = pick(u, None)
+                line.append(w); cl += len(w); truth += list(un[u]) if width(design) == 2 else [un[u]]; i += 1
             if line: lines_pg.append(line)
         if lines_pg: pages.append(lines_pg)
     return pages, truth
@@ -171,14 +182,16 @@ def job(spec):
     lm = LM(bible_letters(bib, lang, "tail")); ak = design.startswith("ak_")
     if kind == "control":
         V = structure("B"); n = sum(1 for pg in V for para in pg for ln in para for w in ln)
-        pages, truth = cipher(design, lm, bible_letters(bib, lang, "head")[:n], V, rnd)
+        pages, truth = cipher(design, lm, bible_letters(bib, lang, "head")[:n * width(design)], V, rnd)
     else:
         P = T.build(T.zl_lines(repo), layout, T.headers(repo)); by = collections.defaultdict(list)
         for p in P: by[p["page"]] += [[tuple(w) for w in l] for l in p["lines"]]
         pages, truth = list(by.values()), None
     out = {}
     for order, pg in (("real", pages), ("shuffled", shuffle_pages(pages, rnd))):
-        tk, pv, _ = encode_stream(pg, design); seq, prev, ntype = ids(tk, pv); s, K, S = solve(seq, prev, lm, rnd, ak)
+        tk, pv, _ = encode_stream(pg, design); seq, prev, ntype = ids(tk, pv)
+        if width(design) == 2: seq, prev = [t * 2 + j if t >= 0 else -1 for t in seq for j in (0, 1)], [-1] * (2 * len(seq))
+        s, K, S = solve(seq, prev, lm, rnd, ak)
         L = [(K[t] + (S[p + 1] if ak else 0)) % lm.A if t >= 0 else -1 for t, p in zip(seq, prev)]
         out[order] = dict(score=s, types=ntype, known=sum(t >= 0 for t in seq) / len(seq), text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
         if order == "real" and truth: out["acc"] = sum(1 for x, y in zip(L, truth) if x >= 0 and lm.al[x] == y) / max(sum(x >= 0 for x in L), 1)
@@ -205,13 +218,13 @@ def load(path): return [json.loads(l) for l in path.read_text().splitlines()] if
 
 
 def report(od):
-    ctl = {(r["design"], r["lang"]): r for r in load(od / "control.jsonl")}; vo = load(od / "voynich.jsonl")
+    ctl = {(r["design"], r["lang"]): r for r in load(od / "control.jsonl")}; vo = load(od / "voynich.jsonl"); cols = [d for d in DESIGNS if any(k[0] == d for k in ctl)]
     md = ["## T347: cipher-table designs x languages, each gated by its own control\n",
-          f"Each Voynich word is one plaintext letter. Solver: {RESTARTS} restarts x {MOVES:,} annealing moves, word tokens seen {MINCOUNT}+ times, "
+          f"Each Voynich token is one plaintext letter (designs ending in 2: one letter pair). Solver: {RESTARTS} restarts x {MOVES:,} annealing moves, word tokens seen {MINCOUNT}+ times, "
           f"letter-frequency weight {LAMBDA}. A pair is solvable if its control decodes >= {SOLVABLE:.0%} of letters.\n",
-          "### Controls: letters recovered\n", "| Language | " + " | ".join(DESIGNS) + " |", "|---|" + "---:|" * len(DESIGNS)]
+          "### Controls: letters recovered\n", "| Language | " + " | ".join(cols) + " |", "|---|" + "---:|" * len(cols)]
     for lg in LANGS:
-        md.append(f"| {lg} | " + " | ".join(f"{ctl[(d, lg)]['acc']:.0%}" if (d, lg) in ctl else "" for d in DESIGNS) + " |")
+        md.append(f"| {lg} | " + " | ".join(f"{ctl[(d, lg)]['acc']:.0%}" if (d, lg) in ctl else "" for d in cols) + " |")
     md += ["\n### Voynich: gain (real order minus shuffled) as a share of the control's gain, solvable pairs only\n",
            "| Layout | Design | Language | Gain | Control gain | Share | Decoded start |", "|---|---|---|---:|---:|---:|---|"]
     for r in sorted(vo, key=lambda r: -(r["gain"] / max(ctl[(r["design"], r["lang"])]["gain"], 1e-9))):
@@ -232,7 +245,8 @@ if __name__ == "__main__":
     MOVES = int(sys.argv[8]) if len(sys.argv) > 8 else MOVES
     RESTARTS = int(sys.argv[9]) if len(sys.argv) > 9 else RESTARTS
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
-    if phase == "control": run([("control", d, lg, "B") for d in DESIGNS for lg in LANGS], workers, od / "control.jsonl")
+    designs = sys.argv[10].split(",") if len(sys.argv) > 10 else DESIGNS[:5]
+    if phase == "control": run([("control", d, lg, "B") for d in designs for lg in LANGS], workers, od / "control.jsonl")
     elif phase == "voynich":
         ok = [(r["design"], r["lang"]) for r in load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
         run([("voynich", d, lg, Lg) for d, lg in ok for Lg in "AB"], workers, od / "voynich.jsonl")
