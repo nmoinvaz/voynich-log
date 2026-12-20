@@ -158,7 +158,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? A copyist's eye-skips would also repeat whole words straight above (now 1.44 against 1.28 two lines up) | T358 | to write |
 | Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%). The solver reads a Latin control built that way (98.9%) | T350, T351 | T351 running |
-| B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
+| B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 
 ## Changelog
 
@@ -177,3 +177,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T357 corrected T343/T348/T355/T356: their nulls let a word match itself. No block-start rule after stems; body words echo the glyph above (O/E 1.10).
 - 2026-12-20: T358: the vertical echo is a writing trait (structure item 6).
 - 2026-12-20: T332: no junction hidden under the margin glyph (pooled test with power). T322: lines beside drawings keep the opening rule (undecided, 65 pairs).
+- 2026-12-20: T338/T339: B hapax insertion candidates are not post-hoc additions or transcription trouble.
