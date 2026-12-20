@@ -41,6 +41,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335).
 4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357).
 5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
+6. **A faint vertical echo.** A word's first glyph repeats that of the word straight above it a little more than chance (O/E 1.10, z 7.1), mostly in B. Bible text poured into the same lines and the T331 generator don't do this. Glancing up while writing, or copying from an exemplar with the same line breaks, would (T358).
 
 ## Measurements
 
@@ -155,8 +156,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Question | Task | State |
 |---|---|---|
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
+| Is the vertical echo from glancing up, or from copying an exemplar line for line? A copyist's eye-skips would also repeat whole words straight above (now 1.44 against 1.28 two lines up) | T358 | to write |
 | Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%). The solver reads a Latin control built that way (98.9%) | T350, T351 | T351 running |
-| Words repeat the first glyph of the word straight above (O/E 1.10, z 6.9 with position in the line held; 1.01–1.07 two words away). Glancing up while writing, or copying from an exemplar laid out the same way? Needs a layout control | T355, T357, T358 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
 ## Changelog
@@ -174,3 +175,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T353 brute force fails on letter-pair codes; T354 shows a 100-word crib opens them.
 - 2026-12-20: T348: glyph avoidance after a stem gap is a block-start rule; body words lean the other way (T355).
 - 2026-12-20: T357 corrected T343/T348/T355/T356: their nulls let a word match itself. No block-start rule after stems; body words echo the glyph above (O/E 1.10).
+- 2026-12-20: T358: the vertical echo is a writing trait (structure item 6).
