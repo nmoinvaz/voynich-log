@@ -150,7 +150,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 14 languages | for the 37 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.25 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic untestable (controls fail) | T347, T349 |
 | Each common glyph group (130 or 230 groups by pair merges) one letter, in 16 languages | the solver reads such controls at 95–100%, but the Voynich reaches at most 0.20 of a control's gain; the one flag (Arabic, share 1.11) came from Arabic's small control gain, and independent starts agree on 31% of its letters | T350, T351, T359, T360 |
 | Chant melody (glyphs as pitches) | fails the two-way-step test | music round |
-| A square table over running text: each word a row part plus a column part, letter pairs running on across words | a word's end and the next word's start are coupled at a fifth of the strength of its two halves (R .18–.19); such a code gives .68–.92. Pairing that restarts at each plaintext word (.25–.41) is still open | T362 premise |
+| A square table: each word a row part plus a column part, two letters | over running text the coupling is wrong (end-to-next-start at a fifth of within-word, R .18–.19, vs .68–.92). Solved directly, the solver reads such controls in 12 of 16 languages at 93–99%, but no Voynich reading leads the next language by 0.2 (Spanish .75, Arabic .72) and every decode fits its language far worse than the controls (−2.69 to −3.83 per letter vs −1.86 to −2.50) | T362 |
 | One invocation (Ihesus, a cross and name) at the head of every page in a fixed code | the commonest page-first word heads 3–4% of pages, no more than line-first words elsewhere | T363 screen |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -158,7 +158,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | new search under way: a square table (two small alphabets, letter shares held per side) reads Latin controls at 86%; solve and religious cribs at openings and ends: T362, T363 |
+| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | the square-table form of it is refuted (T362); religious cribs at the openings and ends, which also cover Latin where the free search fails: T363 |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? A copyist's eye-skips would also repeat whole words straight above (now 1.44 against 1.28 two lines up) | T358 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 
@@ -184,3 +184,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T361: mixed-length words (short = one letter, long = two) unreadable even on known text. T237: novelty bursts in A sit at section changes. T323, T324 closed.
 - 2026-12-20: T340: B null-word screen passes with a verbose-cipher Latin control (post hoc).
 - 2026-12-20: T362 premise: square table over running text excluded; word-aligned pairing open. Solver now holds letter shares per side (Latin square-table control 86%). T363: no fixed-code invocation heads the pages.
+- 2026-12-20: T362: the Voynich is not a square-table code in any of 12 readable languages.
