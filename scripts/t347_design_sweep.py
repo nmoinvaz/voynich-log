@@ -1,0 +1,226 @@
+"""T347: brute-force sweep of cipher-table designs x languages, each gated by its own positive control.
+Designs (each Voynich word stands for one plaintext letter):
+  word      the whole word is the token (homophones; the previous word's end only picks which homophone: T335)
+  rest      the word without its first glyph is the token (the pen picks the first glyph, which carries nothing)
+  core      the word without both end glyphs is the token
+  ak_word   the previous word's last glyph picks one of several shifted tables: letter = base[word] + shift[previous end] (mod letters)
+  ak_rest   as ak_word, with the word without its first glyph as the token
+Phase control: each language's held-out Bible text is enciphered with each design and a random key (layout B spellings and junction),
+then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
+Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
+Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report]"""
+import collections, json, math, os, random, sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import mx  # noqa: E402
+import t331_edge_chained as C  # noqa: E402
+from codebook_models import edge_ratio  # noqa: E402
+from scorecard import skeleton, structure  # noqa: E402
+from t346_decode import LM, bible_letters  # noqa: E402
+
+T = C.T
+LANGS = ["Latin", "Italian", "German", "French", "Spanish", "Portuguese", "Czech", "Polish", "Hungarian", "Croatian", "Dutch",
+         "Greek", "Hebrew", "Arabic", "Turkish", "English"]
+DESIGNS = ["word", "rest", "core", "ak_word", "ak_rest"]
+MOVES, RESTARTS, MINCOUNT, LAMBDA, SOLVABLE, SEED = 4_000_000, 2, 5, 1.0, .60, 347
+ARGS = None
+
+
+def token(w, design):
+    if design in ("word", "ak_word"): return w
+    if design in ("rest", "ak_rest"): return w[1:] or ("-",)
+    return w[1:-1] or ("-",)
+
+
+def solve(toks, prev, lm, rnd, autokey):
+    """toks: type ids (-1 unknown); prev: index of the previous word's last glyph in the line, or -1 at a line start.
+    Letter at i = (K[toks[i]] + S[prev[i]]) mod A, with S fixed at 0 unless autokey. Score = trigram log-probability minus
+    LAMBDA x N x KL(decoded letter shares || language shares). Returns (trigram score per scored trigram, K, S)."""
+    A, lp = lm.A, lm.lp; nt = max(toks) + 1; ng = max(prev) + 2; n = len(toks); q = [max(f, 1e-6) for f in lm.freq]
+    occ = [[] for _ in range(nt)]; gocc = [[] for _ in range(ng)]
+    for i, t in enumerate(toks):
+        if t >= 0: occ[t].append(i); gocc[prev[i] + 1].append(i)
+    cnt = [len(o) for o in occ]; tot = sum(cnt)
+    ok = [i >= 2 and toks[i] >= 0 and toks[i - 1] >= 0 and toks[i - 2] >= 0 for i in range(n)]; nsc = max(sum(ok), 1)
+    kl = lambda m, c: m * math.log(m / (tot * q[c])) if m > 0 else 0.0
+    aff = lambda idx: sorted({j for i in idx for j in (i, i + 1, i + 2) if j < n})
+    taff = [aff(o) for o in occ]; gaff = [aff(o) for o in gocc] if autokey else None
+    best = (-1e18, None, None, 0.0)
+    for _ in range(RESTARTS):
+        K = [0] * nt; S = [0] * ng; mass = [0] * A
+        for t in sorted(range(nt), key=lambda t: -cnt[t]):
+            c = max(range(A), key=lambda c: q[c] - mass[c] / tot + rnd.random() * 1e-3); K[t] = c; mass[c] += cnt[t]
+        if autokey:
+            S = [0] + [rnd.randrange(A) for _ in range(ng - 1)]; mass = [0] * A
+        L = [(K[t] + S[prev[i] + 1]) % A if t >= 0 else 0 for i, t in enumerate(toks)]
+        if autokey:
+            for i, t in enumerate(toks):
+                if t >= 0: mass[L[i]] += 1
+        tri = lambda i: lp[(L[i - 2] * A + L[i - 1]) * A + L[i]] if ok[i] else 0.0
+        ts = sum(tri(i) for i in range(n)); score = ts - LAMBDA * sum(kl(mass[c], c) for c in range(A)); sb, kb, sbb, tb = score, K[:], S[:], ts
+        types = [t for t in range(nt) if cnt[t]]; gl = [g for g in range(1, ng) if gocc[g]] if autokey else []; T0, T1 = 2.0, .01
+        for m in range(MOVES):
+            temp = T0 * (T1 / T0) ** (m / MOVES)
+            if gl and rnd.random() < .0005: idx, which = gocc[rnd.choice(gl)], "S"
+            else: which = "K"
+            if which == "K":
+                t = rnd.choice(types); c = rnd.randrange(A)
+                if c == K[t]: continue
+                idx, js, dkey = occ[t], taff[t], c - K[t]
+            else:
+                g = prev[idx[0]] + 1; c = rnd.randrange(A)
+                if c == S[g]: continue
+                js, dkey = gaff[g], c - S[g]
+            old = sum(tri(j) for j in js); moved = collections.Counter()
+            for i in idx: a = L[i]; b = (a + dkey) % A; moved[(a, b)] += 1; L[i] = b
+            dt = sum(tri(j) for j in js) - old; delta = collections.Counter()
+            for (a, b), k in moved.items(): delta[a] -= k; delta[b] += k
+            dk = sum(kl(mass[x] + d, x) - kl(mass[x], x) for x, d in delta.items() if d); d = dt - LAMBDA * dk
+            if d >= 0 or rnd.random() < math.exp(d / temp):
+                for x, dd in delta.items(): mass[x] += dd
+                if which == "K": K[t] = c
+                else: S[g] = c
+                score += d; ts += dt
+            else:
+                for i in idx: L[i] = (L[i] - dkey) % A
+            if score > sb: sb, kb, sbb, tb = score, K[:], S[:], ts
+        if sb > best[0]: best = (sb, kb, sbb, tb)
+    return best[3] / nsc, best[1], best[2]
+
+
+def encode_stream(pages, design):
+    """pages: lists of lines of glyph-tuple words. Returns token strings, previous-end glyphs (None at a line start), and per-page lengths."""
+    tk, pv, sizes = [], [], []
+    for pg in pages:
+        n0 = len(tk)
+        for ln in pg:
+            for k, w in enumerate(ln): tk.append(token(w, design)); pv.append(ln[k - 1][-1] if k else None)
+        sizes.append(len(tk) - n0)
+    return tk, pv, sizes
+
+
+def ids(tk, pv):
+    c = collections.Counter(tk); tid = {w: i for i, w in enumerate(sorted((w for w in c if c[w] >= MINCOUNT), key=lambda w: (-c[w], w)))}
+    gs = sorted({g for g in pv if g is not None}); gid = {g: i for i, g in enumerate(gs)}
+    return [tid.get(w, -1) for w in tk], [gid[g] if g is not None else -1 for g in pv], len(tid)
+
+
+def shuffle_pages(pages, rnd):
+    """Words shuffled within each page, line lengths kept."""
+    out = []
+    for pg in pages:
+        ws = [w for ln in pg for w in ln]; rnd.shuffle(ws); it = iter(ws); out.append([[next(it) for _ in ln] for ln in pg])
+    return out
+
+
+def cipher(design, lm, plain, V, rnd):
+    """Encipher plaintext letters with a random key of the given design, laid out like Voynich B. The junction picks the first glyph
+    (ratio^1 to the previous end) among glyphs under which the target symbol has a spelling; the rest is drawn by its Voynich count."""
+    words = [w for pg in V for para in pg for ln in para for w in ln]; ratio = edge_ratio(V); sk = skeleton(V); A = lm.A; ix = {c: i for i, c in enumerate(lm.al)}
+    tc = collections.Counter(token(w, design) for w in words); toks = sorted(tc); rnd.shuffle(toks)
+    first = collections.defaultdict(collections.Counter)
+    for w in words: first[token(w, design)][w] += 1
+    key = {}; fq = [lm.freq[c] for c in range(A)]
+    for c, t in zip(range(A), toks): key[t] = c
+    for t in toks[A:]: key[t] = rnd.choices(range(A), fq)[0]
+    by = collections.defaultdict(list)
+    for t, c in key.items(): by[c].append(t)
+    shift = collections.defaultdict(int)
+    if design.startswith("ak_"):
+        for g in sorted({w[-1] for w in words}): shift[g] = rnd.randrange(A)
+    grp = {}
+    for c in range(A):
+        g = collections.defaultdict(list)
+        for t in by[c]:
+            for w, k in first[t].items(): g[w[0]].append((w, k))
+        grp[c] = {h: (sum(k for _, k in v), [w for w, _ in v], [k for _, k in v]) for h, v in g.items()}
+
+    def pick(c, prev):
+        hs = list(grp[c]); h = rnd.choices(hs, [grp[c][x][0] * (ratio(prev, x) if prev is not None else 1) for x in hs])[0]
+        return rnd.choices(grp[c][h][1], grp[c][h][2])[0]
+
+    pages, i, truth = [], 0, []
+    for pg in sk:
+        lines_pg = []
+        for nw, wd in pg:
+            line, cl = [], 0
+            for _ in range(nw):
+                if i >= len(plain): break
+                prev = line[-1][-1] if line else None
+                w = pick((ix[plain[i]] - shift[prev]) % A if prev is not None else ix[plain[i]], prev)
+                if line and cl + len(w) > wd:
+                    lines_pg.append(line); line, cl = [], 0; w = pick(ix[plain[i]], None)
+                line.append(w); cl += len(w); truth.append(plain[i]); i += 1
+            if line: lines_pg.append(line)
+        if lines_pg: pages.append(lines_pg)
+    return pages, truth
+
+
+def job(spec):
+    kind, design, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{design}-{lang}-{layout}")
+    lm = LM(bible_letters(bib, lang, "tail")); ak = design.startswith("ak_")
+    if kind == "control":
+        V = structure("B"); n = sum(1 for pg in V for para in pg for ln in para for w in ln)
+        pages, truth = cipher(design, lm, bible_letters(bib, lang, "head")[:n], V, rnd)
+    else:
+        P = T.build(T.zl_lines(repo), layout, T.headers(repo)); by = collections.defaultdict(list)
+        for p in P: by[p["page"]] += [[tuple(w) for w in l] for l in p["lines"]]
+        pages, truth = list(by.values()), None
+    out = {}
+    for order, pg in (("real", pages), ("shuffled", shuffle_pages(pages, rnd))):
+        tk, pv, _ = encode_stream(pg, design); seq, prev, ntype = ids(tk, pv); s, K, S = solve(seq, prev, lm, rnd, ak)
+        L = [(K[t] + (S[p + 1] if ak else 0)) % lm.A if t >= 0 else -1 for t, p in zip(seq, prev)]
+        out[order] = dict(score=s, types=ntype, known=sum(t >= 0 for t in seq) / len(seq), text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
+        if order == "real" and truth: out["acc"] = sum(1 for x, y in zip(L, truth) if x >= 0 and lm.al[x] == y) / max(sum(x >= 0 for x in L), 1)
+    return dict(kind=kind, design=design, lang=lang, layout=layout, gain=out["real"]["score"] - out["shuffled"]["score"], **out)
+
+
+def init(args):
+    global ARGS
+    ARGS = args
+
+
+def run(specs, workers, path):
+    done = set()
+    if path.exists():
+        for line in path.read_text().splitlines(): r = json.loads(line); done.add((r["kind"], r["design"], r["lang"], r["layout"]))
+    todo = [s for s in specs if tuple(s) not in done]
+    with ProcessPoolExecutor(workers, initializer=init, initargs=(ARGS,)) as ex, open(path, "a") as f:
+        for r in ex.map(job, todo):
+            f.write(json.dumps(r, ensure_ascii=False) + "\n"); f.flush()
+            print(f"{r['kind']} {r['design']} {r['lang']} {r['layout']}: gain {r['gain']:+.4f}" + (f" acc {r['acc']:.3f}" if "acc" in r else ""), file=sys.stderr, flush=True)
+
+
+def load(path): return [json.loads(l) for l in path.read_text().splitlines()] if path.exists() else []
+
+
+def report(od):
+    ctl = {(r["design"], r["lang"]): r for r in load(od / "control.jsonl")}; vo = load(od / "voynich.jsonl")
+    md = ["## T347: cipher-table designs x languages, each gated by its own control\n",
+          f"Each Voynich word is one plaintext letter. Solver: {RESTARTS} restarts x {MOVES:,} annealing moves, word tokens seen {MINCOUNT}+ times, "
+          f"letter-frequency weight {LAMBDA}. A pair is solvable if its control decodes >= {SOLVABLE:.0%} of letters.\n",
+          "### Controls: letters recovered\n", "| Language | " + " | ".join(DESIGNS) + " |", "|---|" + "---:|" * len(DESIGNS)]
+    for lg in LANGS:
+        md.append(f"| {lg} | " + " | ".join(f"{ctl[(d, lg)]['acc']:.0%}" if (d, lg) in ctl else "" for d in DESIGNS) + " |")
+    md += ["\n### Voynich: gain (real order minus shuffled) as a share of the control's gain, solvable pairs only\n",
+           "| Layout | Design | Language | Gain | Control gain | Share | Decoded start |", "|---|---|---|---:|---:|---:|---|"]
+    for r in sorted(vo, key=lambda r: -(r["gain"] / max(ctl[(r["design"], r["lang"])]["gain"], 1e-9))):
+        c = ctl[(r["design"], r["lang"])]; md.append(f"| {r['layout']} | {r['design']} | {r['lang']} | {r['gain']:+.4f} | {c['gain']:+.4f} | "
+                                                     f"{r['gain'] / max(c['gain'], 1e-9):.2f} | `{r['real']['text'][:60]}` |")
+    best = max(vo, key=lambda r: r["gain"] / max(ctl[(r["design"], r["lang"])]["gain"], 1e-9)) if vo else None
+    if best:
+        share = best["gain"] / max(ctl[(best["design"], best["lang"])]["gain"], 1e-9)
+        md.append(f"\n- Best: {best['layout']} {best['design']} {best['lang']}, share {share:.2f}. "
+                  + ("Candidate decode (share >= 0.5): inspect the text before any claim." if share >= .5 else "No decode: every solvable pair stays under half its control's gain."))
+    (od / "t347.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
+
+
+if __name__ == "__main__":
+    repo, bib, dl, od, workers, phase = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[4]).resolve(), Path(sys.argv[5]), int(sys.argv[6]), sys.argv[7]
+    ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
+    if phase == "control": run([("control", d, lg, "B") for d in DESIGNS for lg in LANGS], workers, od / "control.jsonl")
+    elif phase == "voynich":
+        ok = [(r["design"], r["lang"]) for r in load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
+        run([("voynich", d, lg, Lg) for d, lg in ok for Lg in "AB"], workers, od / "voynich.jsonl")
+    report(od)
