@@ -1,0 +1,11 @@
+### Layout A (3198 spellings over 435 units; same-glyph spelling pairs one edit apart: T336 0.153, T335 0.008; gamma 1, lam 1.15, phi 1)
+
+- beta recovery (sigma 3): English at beta 1 gives junction z 39.0; recovered beta 1 (PASS)
+- Fit on seed 5, junction z by beta: 0: -0.6, 0.5: 13.9, 1: 36.6, 1.5: 65.8, 2: 71.5; Voynich 33.7 -> beta 1
+- Fit on seed 5, scorecard misses by sigma: 1: 6, 2: 6, 3: 7 -> sigma 2
+
+seed 7: scorecard 6 ['drift', 'firstline', 'halves', 'near', 'types', 'wordmi'], oddity misses 3 {'junction': 31.71, 'junction_same': 0.86, 'break_junction': -0.13, 'margin': 21.9, 'margin_same': 0.53, 'repeat_word': 0.78, 'ends agree | next F': -0.08, 'end -> next core | next F': 3.12, 'opening key': 0.16}, decode 1.000
+seed 8: scorecard 6 ['drift', 'firstline', 'halves', 'near', 'types', 'wordmi'], oddity misses 3 {'junction': 33.32, 'junction_same': 0.82, 'break_junction': 0.77, 'margin': 20.16, 'margin_same': 0.59, 'repeat_word': 1.05, 'ends agree | next F': 0.3, 'end -> next core | next F': 2.89, 'opening key': -0.14}, decode 1.000
+seed 9: scorecard 6 ['drift', 'firstline', 'halves', 'near', 'types', 'wordmi'], oddity misses 2 {'junction': 34.41, 'junction_same': 0.82, 'break_junction': -0.47, 'margin': 20.48, 'margin_same': 0.55, 'repeat_word': 1.18, 'ends agree | next F': 1.15, 'end -> next core | next F': 1.77, 'opening key': 0.49}, decode 1.000
+seed 10: scorecard 6 ['drift', 'firstline', 'halves', 'near', 'types', 'wordmi'], oddity misses 2 {'junction': 30.87, 'junction_same': 0.87, 'break_junction': -0.79, 'margin': 19.75, 'margin_same': 0.53, 'repeat_word': 0.87, 'ends agree | next F': 1.01, 'end -> next core | next F': 2.99, 'opening key': 3.05}, decode 1.000
+seed 11: scorecard 6 ['drift', 'firstline', 'halves', 'near', 'types', 'wordmi'], oddity misses 1 {'junction': 30.29, 'junction_same': 0.8, 'break_junction': -0.23, 'margin': 21.34, 'margin_same': 0.46, 'repeat_word': 0.9, 'ends agree | next F': -0.13, 'end -> next core | next F': 0.07, 'opening key': -1.16}, decode 1.000

@@ -1,0 +1,11 @@
+### Layout B (4757 spellings over 427 units; same-glyph spelling pairs one edit apart: T336 0.142, T335 0.006; gamma 1, lam 1.3, phi 0.05)
+
+- beta recovery (sigma 3): English at beta 1 gives junction z 105.7; recovered beta 1 (PASS)
+- Fit on seed 5, junction z by beta: 0: -1.2, 0.5: 51.6, 1: 105.7, 1.5: 150.4, 2: 200.2; Voynich 91.1 -> beta 1
+- Fit on seed 5, scorecard misses by sigma: 1: 5, 2: 6, 3: 6 -> sigma 1
+
+seed 7: scorecard 4 ['firstline', 'near', 'shorten', 'wordmi'], oddity misses 3 {'junction': 93.35, 'junction_same': 0.79, 'break_junction': -1.46, 'margin': 15.55, 'margin_same': 0.85, 'repeat_word': 0.67, 'ends agree | next F': -0.33, 'end -> next core | next F': 4.31, 'opening key': 0.17}, decode 1.000
+seed 8: scorecard 5 ['firstline', 'linestart', 'near', 'shorten', 'wordmi'], oddity misses 4 {'junction': 107.95, 'junction_same': 0.85, 'break_junction': 0.46, 'margin': 17.01, 'margin_same': 0.9, 'repeat_word': 0.6, 'ends agree | next F': -0.93, 'end -> next core | next F': 3.93, 'opening key': 1.28}, decode 1.000
+seed 9: scorecard 5 ['firstline', 'linestart', 'near', 'shorten', 'wordmi'], oddity misses 2 {'junction': 101.23, 'junction_same': 0.77, 'break_junction': 0.3, 'margin': 15.11, 'margin_same': 0.87, 'repeat_word': 0.79, 'ends agree | next F': 1.89, 'end -> next core | next F': 4.32, 'opening key': 0.93}, decode 1.000
+seed 10: scorecard 5 ['firstline', 'linestart', 'near', 'shorten', 'wordmi'], oddity misses 3 {'junction': 91.14, 'junction_same': 0.78, 'break_junction': 1.05, 'margin': 17.03, 'margin_same': 0.97, 'repeat_word': 0.76, 'ends agree | next F': 0.64, 'end -> next core | next F': 5.02, 'opening key': -1.23}, decode 1.000
+seed 11: scorecard 6 ['drift', 'firstline', 'linestart', 'near', 'shorten', 'wordmi'], oddity misses 4 {'junction': 96.02, 'junction_same': 0.78, 'break_junction': 2.59, 'margin': 16.24, 'margin_same': 0.95, 'repeat_word': 0.74, 'ends agree | next F': -1.39, 'end -> next core | next F': 3.68, 'opening key': 0.86}, decode 1.000
