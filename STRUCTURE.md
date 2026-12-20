@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T360. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T361. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -156,7 +156,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
+| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | needs a crib source or a new search |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? A copyist's eye-skips would also repeat whole words straight above (now 1.44 against 1.28 two lines up) | T358 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 
@@ -179,3 +179,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T332: no junction hidden under the margin glyph (pooled test with power). T322: lines beside drawings keep the opening rule (undecided, 65 pairs).
 - 2026-12-20: T338/T339: B hapax insertion candidates are not post-hoc additions or transcription trouble.
 - 2026-12-20: T351/T359/T360: glyph-group ciphers ruled out in 16 languages; the Arabic flag was not a decode.
+- 2026-12-20: T361: mixed-length words (short = one letter, long = two) unreadable even on known text. T237: novelty bursts in A sit at section changes. T323, T324 closed.
