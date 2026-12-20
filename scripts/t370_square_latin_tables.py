@@ -2,7 +2,8 @@
 smoke run read another at 86%; the solver's reach in Latin is judged on three new tables. Each solve = PARTS independent parts, best kept
 (as T366). If >= 2 of 3 tables are readable (>= 60% of letters), Voynich A and B are solved in Latin, real order and words shuffled within
 page. Share = Voynich gain / mean gain of the readable tables; fit gap = mean best real score of the readable tables - Voynich best real.
-Usage: t370_square_latin_tables.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS [PARTS]]]"""
+Also used for other languages (T372): the 12th argument names the language; its tables are seeded 372-<language>-table-<key>.
+Usage: t370_square_latin_tables.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS [PARTS [LANGUAGE]]]]"""
 import collections, json, random, statistics, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -20,7 +21,7 @@ def setup(key):
         repo, bib, dl = ARGS; text = bible_letters(bib, LANG, "tail"); lm = S.NLM(text, Q.ORDER); pc = collections.Counter(zip(text, text[1:]))
         lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]; layout = "B" if key in TABLES else key; units = Q.layout_units(repo, layout); truth = None
         if key in TABLES:
-            rnd = random.Random(f"370-table-{key}"); _, rows, cols, _, cp, cs = Q.symbols(units)
+            rnd = random.Random(f"370-table-{key}" if LANG == "Latin" else f"372-{LANG}-table-{key}"); _, rows, cols, _, cp, cs = Q.symbols(units)
             tab = Q.code_table(lm, rows, cols, cp, cs, rnd); units, truth, _ = Q.coded(units, bible_letters(bib, LANG, "head"), lm, tab, rnd, False)
         sp, rows, cols, _, _, _ = Q.symbols(units); shuf = Q.shuffled_units(units, random.Random(f"370-shuffle-{key}"))
         CACHE[key] = (lm, units, shuf, sp, rows, cols, truth)
@@ -65,7 +66,7 @@ def readable(od):
 
 def report(od):
     bc, bv = best(S.load(od / "control.jsonl")), best(S.load(od / "voynich.jsonl")); ok = readable(od)
-    md = ["## T370: square table in Latin, judged on three fresh control tables\n",
+    md = [f"## {'T370' if LANG == 'Latin' else 'T372'}: square table in {LANG}, judged on three fresh control tables\n",
           f"T362 table and solver (two sides, order {Q.ORDER}); each solve = {PARTS} parts x {S.RESTARTS} restarts x {S.MOVES:,} moves, best part kept.\n",
           "| Table | Letters (best part) | Real | Shuffled | Gain | Decoded start |", "|---|---:|---:|---:|---:|---|"]
     for t in TABLES:
@@ -81,11 +82,11 @@ def report(od):
             gap, gain = creal - r["score"], r["score"] - s["score"]; share = gain / cgain if cgain > Q.MINGAIN else None
             if share is not None and share >= .5 and gap <= FIT: cands.append(L)
             md.append(f"| {L} | {r['score']:.3f} | {gap:.3f} | {gain:+.3f} | {'none' if share is None else f'{share:.2f}'} | `{r['text'][:50]}` |")
-        verdict = (f"candidate: Latin {', '.join(cands)}; inspect before any claim" if cands else
-                   "refuted: no layout reads as Latin near the controls' fit with share >= 0.5") if bv else "pending: Voynich phase not run"
+        verdict = (f"candidate: {LANG} {', '.join(cands)}; inspect before any claim" if cands else
+                   f"refuted: no layout reads as {LANG} near the controls' fit with share >= 0.5") if bv else "pending: Voynich phase not run"
     md += ["", f"- Rule, fixed before the run: control-failed if fewer than 2 of 3 tables read >= {SOLVABLE:.0%}; candidate if a layout reaches share >= 0.5 "
            f"(mean control gain > {Q.MINGAIN}) and its best real score is within {FIT} per letter of the readable tables' mean; else refuted.", f"- Verdict: {verdict}\n"]
-    (od / "t370.md").write_text("\n".join(md)); print("\n".join(md))
+    (od / ("t370.md" if LANG == "Latin" else f"t372_{LANG}.md")).write_text("\n".join(md)); print("\n".join(md))
 
 
 if __name__ == "__main__":
@@ -93,6 +94,7 @@ if __name__ == "__main__":
     S.MOVES = int(sys.argv[8]) if len(sys.argv) > 8 else 8_000_000
     S.RESTARTS = int(sys.argv[9]) if len(sys.argv) > 9 else 4
     PARTS = int(sys.argv[10]) if len(sys.argv) > 10 else PARTS
+    LANG = sys.argv[11] if len(sys.argv) > 11 else LANG
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
     if phase == "control": run([(t, o, p) for t in TABLES for o in ("real", "shuffled") for p in range(PARTS)], workers, od / "control.jsonl")
     elif phase == "voynich" and len(readable(od)) >= 2: run([(L, o, p) for L in "AB" for o in ("real", "shuffled") for p in range(PARTS)], workers, od / "voynich.jsonl")
