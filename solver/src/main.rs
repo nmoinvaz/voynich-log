@@ -1,10 +1,10 @@
 //! Homophonic substitution solver by simulated annealing, a port of `solve()` in scripts/t347_design_sweep.py.
 //! Letter at i = (K[toks[i]] + S[prev[i] + 1]) mod A; S stays 0 unless autokey.
-//! Score = letter-trigram log-probability minus LAMBDA x sum over letters of m ln(m / (tot q)).
+//! Score = letter n-gram log-probability minus LAMBDA x sum over letters of m ln(m / (tot q)).
 //!
 //! stdin, whitespace separated:
-//!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate n   (srate: share of moves that change a shift)
-//!   lp[A^3] freq[A] toks[n] prev[n]
+//!   mode(solve|score) A lambda moves restarts seed autokey t0 t1 srate order lpfile n   (srate: share of moves that change a shift)
+//!   freq[A] toks[n] prev[n]; lpfile holds A^order little-endian f64, the oldest letter most significant
 //!   score mode only: nt K[nt] ng S[ng]
 //! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
 
@@ -30,6 +30,7 @@ impl Rng {
 
 struct Problem {
     a: usize,
+    order: usize,
     lambda: f64,
     lp: Vec<f64>,
     q: Vec<f64>,
@@ -46,7 +47,7 @@ struct Problem {
 
 impl Problem {
     fn tri(&self, l: &[usize], i: usize) -> f64 {
-        if self.ok[i] { self.lp[(l[i - 2] * self.a + l[i - 1]) * self.a + l[i]] } else { 0.0 }
+        if self.ok[i] { self.lp[l[i + 1 - self.order..=i].iter().fold(0, |acc, &x| acc * self.a + x)] } else { 0.0 }
     }
     fn kl(&self, m: i64, c: usize) -> f64 {
         if m > 0 { let m = m as f64; m * (m / (self.tot * self.q[c])).ln() } else { 0.0 }
@@ -70,8 +71,8 @@ impl Problem {
     }
 }
 
-fn affected(idx: &[usize], n: usize) -> Vec<usize> {
-    let mut v: Vec<usize> = idx.iter().flat_map(|&i| [i, i + 1, i + 2]).filter(|&j| j < n).collect();
+fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
+    let mut v: Vec<usize> = idx.iter().flat_map(|&i| (0..order).map(move |d| i + d)).filter(|&j| j < n).collect();
     v.sort_unstable();
     v.dedup();
     v
@@ -84,8 +85,8 @@ fn solve(p: &Problem, moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1:
     for (i, &t) in p.toks.iter().enumerate() {
         if t >= 0 { occ[t as usize].push(i); gocc[(p.prev[i] + 1) as usize].push(i); }
     }
-    let taff: Vec<Vec<usize>> = occ.iter().map(|o| affected(o, n)).collect();
-    let gaff: Vec<Vec<usize>> = if p.autokey { gocc.iter().map(|o| affected(o, n)).collect() } else { Vec::new() };
+    let taff: Vec<Vec<usize>> = occ.iter().map(|o| affected(o, n, p.order)).collect();
+    let gaff: Vec<Vec<usize>> = if p.autokey { gocc.iter().map(|o| affected(o, n, p.order)).collect() } else { Vec::new() };
     let types: Vec<usize> = (0..p.nt).filter(|&t| p.cnt[t] > 0).collect();
     let gl: Vec<usize> = if p.autokey { (1..p.ng).filter(|&g| !gocc[g].is_empty()).collect() } else { Vec::new() };
     let mut order: Vec<usize> = (0..p.nt).collect();
@@ -175,8 +176,12 @@ fn main() {
     let t0: f64 = next().parse().unwrap();
     let t1: f64 = next().parse().unwrap();
     let srate: f64 = next().parse().unwrap();
+    let order: usize = next().parse().unwrap();
+    let lpfile = next().to_string();
     let n: usize = next().parse().unwrap();
-    let lp: Vec<f64> = (0..a * a * a).map(|_| next().parse().unwrap()).collect();
+    let raw = std::fs::read(&lpfile).expect("read lpfile");
+    let lp: Vec<f64> = raw.chunks_exact(8).map(|b| f64::from_le_bytes(b.try_into().unwrap())).collect();
+    assert_eq!(lp.len(), a.pow(order as u32), "lpfile size");
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
     let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
     let prev: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
@@ -184,10 +189,10 @@ fn main() {
     let ng = (prev.iter().copied().max().unwrap_or(-1) + 2) as usize;
     let mut cnt = vec![0i64; nt];
     for &t in &toks { if t >= 0 { cnt[t as usize] += 1; } }
-    let ok: Vec<bool> = (0..n).map(|i| i >= 2 && toks[i] >= 0 && toks[i - 1] >= 0 && toks[i - 2] >= 0).collect();
+    let ok: Vec<bool> = (0..n).map(|i| i + 1 >= order && toks[i + 1 - order..=i].iter().all(|&t| t >= 0)).collect();
     let nsc = ok.iter().filter(|&&b| b).count().max(1) as f64;
     let tot = cnt.iter().sum::<i64>() as f64;
-    let p = Problem { a, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, tot, cnt };
+    let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, tot, cnt };
     let out = io::stdout();
     let mut out = out.lock();
     if mode == "score" {

@@ -9,7 +9,7 @@ Phase control: each language's held-out Bible text is enciphered with each desig
 then solved; a (design, language) pair is solvable if >= 60% of decoded letters are right.
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
 Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS [DESIGNS]]]"""
-import collections, json, math, os, random, subprocess, sys
+import array, collections, json, math, os, random, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -24,6 +24,7 @@ LANGS = ["Latin", "Italian", "German", "French", "Spanish", "Portuguese", "Czech
          "Greek", "Hebrew", "Arabic", "Turkish", "English"]
 DESIGNS = ["word", "rest", "core", "ak_word", "ak_rest", "word2", "rest2", "core2"]  # a trailing 2: each token is a letter pair
 MOVES, RESTARTS, MINCOUNT, LAMBDA, SOLVABLE, SEED = 4_000_000, 2, 5, 1.0, .60, 347
+ORDER = int(os.environ.get("VOYNICH_ORDER", "3"))  # letters of context in the language model; above 3 needs the Rust solver
 SRATE = float(os.environ.get("VOYNICH_SRATE", ".0005"))  # Rust solver only: share of moves that change a shift
 ARGS = None
 RUST = os.environ.get("VOYNICH_ANNEAL")  # path to solver/target/release/anneal; same algorithm, about 50x faster
@@ -96,9 +97,34 @@ def solve(toks, prev, lm, rnd, autokey):
     return best[3] / nsc, best[1], best[2]
 
 
+class NLM:
+    """Letter n-gram model, each order backing off to the one below: p_k(z|h) = (c(hz) + B p_(k-1)(z|h')) / (c(h) + B).
+    lp holds natural logs for every A^order context and letter, the oldest letter most significant."""
+    def __init__(self, text, order, beta=2.0):
+        self.al = sorted(set(text)); ix = {c: i for i, c in enumerate(self.al)}; A = self.A = len(self.al); s = [ix[c] for c in text]; n = len(s)
+        u = collections.Counter(s); self.freq = [u[i] / n for i in range(A)]; p = [(u[z] + 1) / (n + A) for z in range(A)]; self.order = order
+        for k in range(2, order + 1):
+            grams = collections.Counter(zip(*(s[j:] for j in range(k)))); ctx = collections.Counter(); q = p * A; low = A ** (k - 2)
+            for g, c in grams.items(): ctx[g[:-1]] += c
+            for h, ch in ctx.items():
+                hi = 0
+                for x in h: hi = hi * A + x
+                base = (hi % low) * A
+                for z in range(A): q[hi * A + z] = (grams.get(h + (z,), 0) + beta * p[base + z]) / (ch + beta)
+            p = q
+        self.lp = [math.log(x) for x in p]
+
+
+def lpfile(lm):
+    if not hasattr(lm, "lpf"):
+        fd, lm.lpf = tempfile.mkstemp(suffix=".lp")
+        with os.fdopen(fd, "wb") as f: array.array("d", lm.lp).tofile(f)
+    return lm.lpf
+
+
 def solve_rust(toks, prev, lm, rnd, autokey):
-    head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} 2.0 0.01 {SRATE!r} {len(toks)}"
-    body = " ".join([head, " ".join(map(repr, lm.lp)), " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev))])
+    head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} 2.0 0.01 {SRATE!r} {getattr(lm, 'order', 3)} {lpfile(lm)} {len(toks)}"
+    body = " ".join([head, " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev))])
     out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True).stdout.split("\n")
     return float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()]
 
@@ -179,7 +205,7 @@ def cipher(design, lm, plain, V, rnd):
 
 def job(spec):
     kind, design, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{design}-{lang}-{layout}")
-    lm = LM(bible_letters(bib, lang, "tail")); ak = design.startswith("ak_")
+    lm = NLM(bible_letters(bib, lang, "tail"), ORDER) if ORDER > 3 else LM(bible_letters(bib, lang, "tail")); ak = design.startswith("ak_")
     if kind == "control":
         V = structure("B"); n = sum(1 for pg in V for para in pg for ln in para for w in ln)
         pages, truth = cipher(design, lm, bible_letters(bib, lang, "head")[:n * width(design)], V, rnd)
@@ -195,6 +221,7 @@ def job(spec):
         L = [(K[t] + (S[p + 1] if ak else 0)) % lm.A if t >= 0 else -1 for t, p in zip(seq, prev)]
         out[order] = dict(score=s, types=ntype, known=sum(t >= 0 for t in seq) / len(seq), text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
         if order == "real" and truth: out["acc"] = sum(1 for x, y in zip(L, truth) if x >= 0 and lm.al[x] == y) / max(sum(x >= 0 for x in L), 1)
+    if hasattr(lm, "lpf"): os.unlink(lm.lpf)
     return dict(kind=kind, design=design, lang=lang, layout=layout, gain=out["real"]["score"] - out["shuffled"]["score"], **out)
 
 
