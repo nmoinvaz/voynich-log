@@ -53,7 +53,7 @@ def main(argv):
     for a in ("title", "hypothesis", "rule"):
         ta.add_argument(f"--{a}", required=a == "title", default="")
     ta.add_argument("--parent", default=""); ta.add_argument("--origin", default="new")
-    ta.add_argument("--status", default="todo"); ta.add_argument("--date", default="")
+    ta.add_argument("--status", default="todo"); ta.add_argument("--date", default=""); ta.add_argument("--script", default="")
     tset = ts.add_parser("set"); tset.add_argument("id")
     for a in ("status", "script", "rule", "title", "hypothesis"):
         tset.add_argument(f"--{a}")
@@ -70,7 +70,7 @@ def main(argv):
         tid = next_id(tasks, "T")
         tasks.append({"id": tid, "created": a.date or today(), "origin": a.origin, "parent": a.parent,
                       "title": a.title, "hypothesis": a.hypothesis, "rule": a.rule, "status": a.status,
-                      "script": "", "finding_ids": "", "completed": ""})
+                      "script": a.script, "finding_ids": "", "completed": ""})
         write(TASKS, TCOLS, tasks); print(tid)
     elif a.kind == "task" and a.op == "set":
         row = next(r for r in tasks if r["id"] == a.id)
