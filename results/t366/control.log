@@ -1,0 +1,81 @@
+control Latin B real part 0: -2.4489 acc 0.101
+control Latin B real part 1: -2.8999 acc 0.004
+control Latin B real part 2: -2.9226 acc 0.001
+control Latin B real part 3: -2.4139 acc 0.075
+control Latin B real part 4: -2.4535 acc 0.371
+control Latin B real part 5: -2.4207 acc 0.069
+control Latin B real part 6: -2.4756 acc 0.196
+control Latin B real part 7: -2.9102 acc 0.002
+control Latin B shuffled part 0: -2.4587
+control Latin B shuffled part 1: -2.5083
+control Latin B shuffled part 2: -2.4850
+control Latin B shuffled part 3: -2.4672
+control Latin B shuffled part 4: -2.4833
+control Latin B shuffled part 5: -2.4382
+control Latin B shuffled part 6: -2.4381
+control Latin B shuffled part 7: -2.5539
+control Polish B real part 0: -2.7170 acc 0.053
+control Polish B real part 1: -2.7954 acc 0.429
+control Polish B real part 2: -2.9644 acc 0.477
+control Polish B real part 3: -2.6251 acc 0.125
+control Polish B real part 4: -2.7599 acc 0.641
+control Polish B real part 5: -2.8883 acc 0.143
+control Polish B real part 6: -2.8406 acc 0.494
+control Polish B real part 7: -2.7100 acc 0.125
+control Polish B shuffled part 0: -2.6813
+control Polish B shuffled part 1: -2.6976
+control Polish B shuffled part 2: -2.7007
+control Polish B shuffled part 3: -2.7041
+control Polish B shuffled part 4: -2.7069
+control Polish B shuffled part 5: -2.7297
+control Polish B shuffled part 6: -2.7025
+control Polish B shuffled part 7: -2.7523
+control Greek B real part 0: -2.4159 acc 0.196
+control Greek B real part 1: -2.2306 acc 0.910
+control Greek B real part 2: -2.2306 acc 0.910
+control Greek B real part 3: -2.2306 acc 0.910
+control Greek B real part 4: -2.2306 acc 0.910
+control Greek B real part 5: -2.2306 acc 0.910
+control Greek B real part 6: -2.2306 acc 0.910
+control Greek B real part 7: -2.2306 acc 0.910
+control Greek B shuffled part 0: -2.4934
+control Greek B shuffled part 1: -2.5483
+control Greek B shuffled part 2: -2.5532
+control Greek B shuffled part 3: -2.5406
+control Greek B shuffled part 4: -2.5985
+control Greek B shuffled part 5: -2.4760
+control Greek B shuffled part 6: -2.5225
+control Greek B shuffled part 7: -2.5150
+control Turkish B real part 0: -2.1439 acc 0.073
+control Turkish B real part 1: -2.1327 acc 0.040
+control Turkish B real part 2: -2.2082 acc 0.143
+control Turkish B real part 3: -2.1138 acc 0.463
+control Turkish B real part 4: -2.1905 acc 0.046
+control Turkish B real part 5: -2.0596 acc 0.089
+control Turkish B real part 6: -2.2321 acc 0.103
+control Turkish B real part 7: -2.7197 acc 0.007
+control Turkish B shuffled part 0: -2.0520
+control Turkish B shuffled part 1: -2.1004
+control Turkish B shuffled part 2: -2.0608
+control Turkish B shuffled part 3: -2.0034
+control Turkish B shuffled part 4: -2.0216
+control Turkish B shuffled part 5: -2.0384
+control Turkish B shuffled part 6: -2.0546
+control Turkish B shuffled part 7: -2.0881
+## T366: square table in Latin, Polish, Greek and Turkish with a split search
+
+T362 table and solver (two sides, order 4); each solve = 8 independent parts x 4 restarts x 8,000,000 moves, best part kept. Control texts are T362's. Solvable: best control part reads >= 60%.
+
+| Language | Control letters (best part) | Control real | Control shuffled | Control gain |
+|---|---:|---:|---:|---:|
+| Latin | 8% | -2.414 | -2.438 | +0.024 |
+| Polish | 12% | -2.625 | -2.681 | +0.056 |
+| Greek | 91% | -2.231 | -2.476 | +0.245 |
+| Turkish | 9% | -2.060 | -2.003 | -0.056 |
+
+| Layout | Language | Voynich real | Fit gap to control | Gain | Share | Decoded start |
+|---|---|---:|---:|---:|---:|---|
+
+- Rule, fixed before the run: control-failed if no control reaches 60%; candidate if a Voynich layout reaches share >= 0.5 (control gain > 0.05) and its best real score is within 0.3 per letter of the control's; else refuted.
+- Verdict: refuted: no readable language gives a Voynich decode near its control's fit with share >= 0.5
+

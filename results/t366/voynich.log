@@ -1,0 +1,51 @@
+voynich Greek A real part 0: -3.2654
+voynich Greek A real part 1: -2.9569
+voynich Greek A real part 2: -2.9600
+voynich Greek A real part 3: -3.7266
+voynich Greek A real part 4: -2.8573
+voynich Greek A real part 5: -3.0024
+voynich Greek A real part 6: -2.9550
+voynich Greek A real part 7: -3.8795
+voynich Greek A shuffled part 0: -3.8998
+voynich Greek A shuffled part 1: -3.7806
+voynich Greek A shuffled part 2: -3.9102
+voynich Greek A shuffled part 3: -2.9368
+voynich Greek A shuffled part 4: -2.9304
+voynich Greek A shuffled part 5: -3.8613
+voynich Greek A shuffled part 6: -3.7718
+voynich Greek A shuffled part 7: -4.1204
+voynich Greek B real part 0: -3.1334
+voynich Greek B real part 1: -3.1007
+voynich Greek B real part 2: -3.4588
+voynich Greek B real part 3: -3.7529
+voynich Greek B real part 4: -3.3004
+voynich Greek B real part 5: -3.2061
+voynich Greek B real part 6: -3.1229
+voynich Greek B real part 7: -3.3574
+voynich Greek B shuffled part 0: -3.2466
+voynich Greek B shuffled part 1: -3.2381
+voynich Greek B shuffled part 2: -3.2869
+voynich Greek B shuffled part 3: -3.3246
+voynich Greek B shuffled part 4: -3.4254
+voynich Greek B shuffled part 5: -3.2848
+voynich Greek B shuffled part 6: -3.2987
+voynich Greek B shuffled part 7: -3.5674
+## T366: square table in Latin, Polish, Greek and Turkish with a split search
+
+T362 table and solver (two sides, order 4); each solve = 8 independent parts x 4 restarts x 8,000,000 moves, best part kept. Control texts are T362's. Solvable: best control part reads >= 60%.
+
+| Language | Control letters (best part) | Control real | Control shuffled | Control gain |
+|---|---:|---:|---:|---:|
+| Latin | 8% | -2.414 | -2.438 | +0.024 |
+| Polish | 12% | -2.625 | -2.681 | +0.056 |
+| Greek | 91% | -2.231 | -2.476 | +0.245 |
+| Turkish | 9% | -2.060 | -2.003 | -0.056 |
+
+| Layout | Language | Voynich real | Fit gap to control | Gain | Share | Decoded start |
+|---|---|---:|---:|---:|---:|---|
+| A | Greek | -2.857 | 0.627 | +0.073 | 0.30 | `.οεριδι.ανα.ε.τοναπε.ελιδτοςο.αλι.ελελαν.δειιδειας` |
+| B | Greek | -3.101 | 0.870 | +0.137 | 0.56 | `.α.νλαα..α.αοιτ..α.α.α.ατοδοσα.οιταετα.ο.αημαλειην` |
+
+- Rule, fixed before the run: control-failed if no control reaches 60%; candidate if a Voynich layout reaches share >= 0.5 (control gain > 0.05) and its best real score is within 0.3 per letter of the control's; else refuted.
+- Verdict: refuted: no readable language gives a Voynich decode near its control's fit with share >= 0.5
+
