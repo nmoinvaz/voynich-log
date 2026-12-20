@@ -39,7 +39,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225).
 2. **The previous word's last glyph sets the next word's first glyph.** This "junction" holds inside a line and avoids repeating the same glyph across the space.
 3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335).
-4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357).
+4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). It does not run on hidden under the opening glyph either (T332). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357).
 5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
 6. **A faint vertical echo.** A word's first glyph repeats that of the word straight above it a little more than chance (O/E 1.10, z 7.1), mostly in B. Bible text poured into the same lines and the T331 generator don't do this. Glancing up while writing, or copying from an exemplar with the same line breaks, would (T358).
 
@@ -176,3 +176,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T348: glyph avoidance after a stem gap is a block-start rule; body words lean the other way (T355).
 - 2026-12-20: T357 corrected T343/T348/T355/T356: their nulls let a word match itself. No block-start rule after stems; body words echo the glyph above (O/E 1.10).
 - 2026-12-20: T358: the vertical echo is a writing trait (structure item 6).
+- 2026-12-20: T332: no junction hidden under the margin glyph (pooled test with power). T322: lines beside drawings keep the opening rule (undecided, 65 pairs).
