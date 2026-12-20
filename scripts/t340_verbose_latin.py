@@ -14,7 +14,7 @@ OFFSETS, SEEDS = {"A": 80000, "B": 100000}, (1, 2)
 
 def verbose(V, words, start, seed):
     """Letter -> glyph group; groups ranked by count and letters by count, each rank band of 3 shuffled so the match is not exact."""
-    r = random.Random(seed); vw = [w for p in V for l in p["lines"] for w in l]; segs = [segment(w, bpe(vw, 100)) for w in vw]
+    r = random.Random(seed); vw = [w for p in V for l in p["lines"] for w in l]; mg = bpe(vw, 100); segs = [segment(w, mg) for w in vw]
     gc = collections.Counter(c for s in segs for c in s); lc = collections.Counter(c for w in words for c in w)
     groups = [g for g, _ in gc.most_common()]; letters = [c for c, _ in lc.most_common()]
     for i in range(0, len(groups), 3): band = groups[i:i + 3]; r.shuffle(band); groups[i:i + 3] = band
