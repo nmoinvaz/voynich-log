@@ -1,0 +1,63 @@
+control 100 Latin B: gain +0.4002 acc 0.991
+control 100 Italian B: gain +0.4806 acc 0.991
+control 100 German B: gain +0.5149 acc 0.996
+control 100 French B: gain +0.3282 acc 0.976
+control 100 Spanish B: gain +0.4977 acc 0.985
+control 100 Portuguese B: gain +0.3241 acc 0.988
+control 100 Czech B: gain +0.4036 acc 0.995
+control 100 Polish B: gain +0.5105 acc 0.998
+control 100 Hungarian B: gain +0.4960 acc 0.986
+control 100 Croatian B: gain +0.2738 acc 0.969
+control 100 Dutch B: gain +0.3742 acc 0.993
+control 100 Greek B: gain +0.6338 acc 0.994
+control 100 Hebrew B: gain +0.2165 acc 0.952
+control 100 Arabic B: gain +0.0768 acc 0.375
+control 100 Turkish B: gain +0.2594 acc 0.000
+control 100 English B: gain +0.7302 acc 0.999
+control 200 Latin B: gain +0.4039 acc 0.998
+control 200 Italian B: gain +0.5068 acc 0.991
+control 200 German B: gain +0.5585 acc 0.991
+control 200 French B: gain +0.3319 acc 0.976
+control 200 Spanish B: gain +0.5348 acc 0.980
+control 200 Portuguese B: gain +0.3542 acc 0.987
+control 200 Czech B: gain +0.3915 acc 0.988
+control 200 Polish B: gain +0.4641 acc 0.995
+control 200 Hungarian B: gain +0.4784 acc 0.977
+control 200 Croatian B: gain +0.2862 acc 0.973
+control 200 Dutch B: gain +0.3751 acc 0.986
+control 200 Greek B: gain +0.6816 acc 0.992
+control 200 Hebrew B: gain +0.2037 acc 0.963
+control 200 Arabic B: gain +0.0750 acc 0.881
+control 200 Turkish B: gain +0.6432 acc 0.972
+control 200 English B: gain +0.7380 acc 0.997
+## T351: glyph chunks as letters, solved with controls
+
+Chunks: pair merges learned per layout (100, 200 merges). Solver: T347 (Rust), 8 restarts x 4,000,000 moves, trigram letter model, chunks seen 5+ times. Control: T350 positional mode on layout B. Solvable: >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | 100 merges | 200 merges |
+|---|---:|---:|
+| Latin | 99% | 100% |
+| Italian | 99% | 99% |
+| German | 100% | 99% |
+| French | 98% | 98% |
+| Spanish | 98% | 98% |
+| Portuguese | 99% | 99% |
+| Czech | 99% | 99% |
+| Polish | 100% | 100% |
+| Hungarian | 99% | 98% |
+| Croatian | 97% | 97% |
+| Dutch | 99% | 99% |
+| Greek | 99% | 99% |
+| Hebrew | 95% | 96% |
+| Arabic | 37% | 88% |
+| Turkish | 0% | 97% |
+| English | 100% | 100% |
+
+### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable pairs only
+
+| Layout | Merges | Language | Gain | Control gain | Share | Decoded start |
+|---|---:|---|---:|---:|---:|---|
+- Solvable controls: 30 of 32. Rule: candidate if share >= 0.5 with a 0.2 lead over the next language; refuted if not and >= 8 controls are solvable; undecided with fewer. Verdict: pending: Voynich phase not run
+
