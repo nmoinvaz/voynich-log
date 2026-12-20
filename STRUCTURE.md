@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T355. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T358. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -39,7 +39,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225).
 2. **The previous word's last glyph sets the next word's first glyph.** This "junction" holds inside a line and avoids repeating the same glyph across the space.
 3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335).
-4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). A word that opens a block after a stem gap also avoids the glyph that opens the block above it (O/E .60), but ordinary words do not avoid the word straight above them (O/E 1.11). So the avoidance is a rule for starting a block, not a habit of checking the glyph above (T348).
+4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357).
 5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
 
 ## Measurements
@@ -140,7 +140,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Near-variant spellings within a letter's key column as the source of near-repeats | near-repeats and word-pair information still missed in every seed | T336 |
 | Near-repeats as a copied word with an end glyph changed | they differ at an end no more often than any one-edit pair in the vocabulary (+0.0 points) | T342 |
 | Junction as a rule on the text's word order | it vanishes across a drawing gap inside a line, in both transcriptions | T328 |
-| Avoiding the glyph above as a general habit | ordinary words don't avoid the word straight above (O/E 1.11); only line and block openings do | T348 |
+| Avoiding the glyph above as a general habit, or at a block start after a stem | ordinary words lean the other way (O/E 1.10); openings after a stem gap don't avoid it either (O/E .88, z −1.6) once the null is fixed | T348, T357 |
 | Margin avoidance as an eye-skip guard on whole words | given the same first glyph, openings are as alike as chance (edit distance O/E .94) | T330 |
 | Stacked tables, each the same strip of glyph groups started at a new index, one table per letter (Trithemius/Alberti style) | few tables give too few word types; many tables flatten the common words. No setting gives both (Voynich B: 4,757 types, top 10 words 14.7%) | T345; per-word stepping: T007, T308 |
 | Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. Formally control-failed (Latin false flags), so this is an absence by sensitivity | T337 |
@@ -156,7 +156,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 |---|---|---|
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
 | Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%). The solver reads a Latin control built that way (98.9%) | T350, T351 | T351 running |
-| Words in unsplit lines repeat the first glyph of the word straight above slightly more than chance (O/E 1.11, z +7). Copying by eye from the line above? | T355 | to write |
+| Words repeat the first glyph of the word straight above (O/E 1.10, z 6.9 with position in the line held; 1.01–1.07 two words away). Glancing up while writing, or copying from an exemplar laid out the same way? Needs a layout control | T355, T357, T358 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
 ## Changelog
@@ -173,3 +173,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: Rust solver (-99% time). T349: one-word-one-letter still no decode (best 0.25). T352: letter-pair codes unreadable by the solver even on known text; brute force T353 running.
 - 2026-12-20: T353 brute force fails on letter-pair codes; T354 shows a 100-word crib opens them.
 - 2026-12-20: T348: glyph avoidance after a stem gap is a block-start rule; body words lean the other way (T355).
+- 2026-12-20: T357 corrected T343/T348/T355/T356: their nulls let a word match itself. No block-start rule after stems; body words echo the glyph above (O/E 1.10).
