@@ -1,0 +1,17 @@
+## T342: where near-repeats differ (ZL)
+
+Local near-repeat: a word one edit from one of the previous 3 words in its paragraph (both at least 2 glyphs). Background: all one-edit type pairs of the same text, weighted by the product of their token counts. Difference = local end-edit share minus background, in points, with a 2000-resample bootstrap 95% interval over local pairs.
+
+| Text | Local near-repeats | Edit at first glyph, % | Edit at last glyph, % | Background end-edit share, % | Difference (95% interval) |
+|---|---:|---:|---:|---:|---|
+| Voynich A | 1146 | 53.5 | 20.9 | 77.7 | -3.3 (-5.8 to -0.9) |
+| Voynich B | 2197 | 44.9 | 12.5 | 55.3 | +2.1 (+0.1 to +4.1) |
+| Voynich A+B | 3343 | 47.8 | 15.3 | 63.1 | +0.0 (-1.6 to +1.7) |
+| Positive: T331 seeds 7 (A+B) with a planted copier at 3% | 3092 | 42.8 | 23.5 | 52.8 | +13.5 (+11.8 to +15.2) |
+| Negative: T331 seeds 8 (A+B) | 2101 | 42.7 | 9.8 | 51.9 | +0.6 (-1.7 to +2.7) |
+| Negative: T331 seeds 9 (A+B) | 2076 | 40.2 | 10.7 | 52.4 | -1.5 (-3.6 to +0.8) |
+
+- Positive control (difference >= 10 points, interval above 0): pass.
+- Negative controls (difference < 10 points in both): pass.
+- Verdict (A+B): refuted: local near-repeats are no more end-edited than one-edit pairs at large
+
