@@ -42,6 +42,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). It does not run on hidden under the opening glyph either (T332). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357).
 5. **Line openings carry no message of their own.** The opening glyph doesn't change the rest of its line. The column of openings holds too little information for an acrostic.
 6. **A faint vertical echo.** A word's first glyph repeats that of the word straight above it a little more than chance (O/E 1.10, z 7.1), mostly in B. Bible text poured into the same lines and the T331 generator don't do this. Glancing up while writing, or copying from an exemplar with the same line breaks, would (T358).
+7. **Each word is one unit, not spelled letter pairs.** Split blindly into a beginning and an ending, a Voynich word links to its neighbours the way natural Latin, Italian and German words do (ending-to-next-start .18 of the within-word link, natural .08–.24); letter-pair codes give .25–.92. The links run from ending to next start (the junction), not ending to ending: there is no agreement beyond each page's mix of endings (T362, T367, T369).
 
 ## Measurements
 
@@ -152,6 +153,9 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Chant melody (glyphs as pitches) | fails the two-way-step test | music round |
 | A square table: each word a row part plus a column part, two letters | over running text the coupling is wrong (end-to-next-start at a fifth of within-word, R .18–.19, vs .68–.92). Solved directly, the solver reads such controls in 12 of 16 languages at 93–99%, but no Voynich reading leads the next language by 0.2 (Spanish .75, Arabic .72) and every decode fits its language far worse than the controls (−2.69 to −3.83 per letter vs −1.86 to −2.50) | T362 |
 | One invocation (Ihesus, a cross and name) at the head of every page in a fixed code | the commonest page-first word heads 3–4% of pages, no more than line-first words elsewhere | T363 screen |
+| Fixed formulas at paragraph edges (Recipe/Item/Accipe at the start, Amen at the end) in a fixed code | no word opens more than 5% of a section's paragraphs (285 star paragraphs: 2%); only A herbal endings reach 12%, and that is daiin, the commonest word | T365 |
+| Religious invocations and closings as cribs where a scribe writes them (book and section openings and ends, Latin, Italian, German) under a square table | no placement stands out (best z 3.28, bar 3.5); 72% cannot be placed at all, as at random paragraphs | T363 |
+| Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
 ## Open
@@ -185,3 +189,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T340: B null-word screen passes with a verbose-cipher Latin control (post hoc).
 - 2026-12-20: T362 premise: square table over running text excluded; word-aligned pairing open. Solver now holds letter shares per side (Latin square-table control 86%). T363: no fixed-code invocation heads the pages.
 - 2026-12-20: T362: the Voynich is not a square-table code in any of 12 readable languages.
+- 2026-12-20: T363: religious cribs at openings and ends refuted; T365: no formula word at paragraph edges; T367: Voynich words couple to neighbours like whole natural words (beginning + ending), not letter pairs; T369: no agreement beyond page drift.
