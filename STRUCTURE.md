@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-19, through task T345. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-19, through task T345 and T342. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -127,7 +127,7 @@ All three encode German Bible text and borrow their spellings from the Voynich i
 | T335: left to right, key columns by first glyph | 5.8 / 5.6 | 1.4 / 3.0 | 100% |
 | T336: T335 with each letter's spellings as near-variants spread through the book | 6.0 / 5.0 | 2.2 / 3.2 | 100% |
 
-T335 is the first to get the order of choices right. It misses vocabulary traits: drift, near-repeats, word-pair information. T336 made each letter's spellings near-variants of each other; the misses stayed, so near-repeats must come from somewhere else (T342 asks where).
+T335 is the first to get the order of choices right. It misses vocabulary traits: drift, near-repeats, word-pair information. T336 made each letter's spellings near-variants of each other; the misses stayed, so near-repeats must come from somewhere else. They are not copies with an end changed either (T342).
 
 ## Ruled out
 
@@ -138,6 +138,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Opening glyph as a key to its line | no effect (above) | T326 |
 | Content-first key (spelling chosen, then first glyph) | leaks the ending into the core (28.4 vs 5.7 in B) | T334 |
 | Near-variant spellings within a letter's key column as the source of near-repeats | near-repeats and word-pair information still missed in every seed | T336 |
+| Near-repeats as a copied word with an end glyph changed | they differ at an end no more often than any one-edit pair in the vocabulary (+0.0 points) | T342 |
 | Junction as a rule on the text's word order | it vanishes across a drawing gap inside a line, in both transcriptions | T328 |
 | Margin avoidance as an eye-skip guard on whole words | given the same first glyph, openings are as alike as chance (edit distance O/E .94) | T330 |
 | Stacked tables, each the same strip of glyph groups started at a new index, one table per letter (Trithemius/Alberti style) | few tables give too few word types; many tables flatten the common words. No setting gives both (Voynich B: 4,757 types, top 10 words 14.7%) | T345; per-word stepping: T007, T308 |
@@ -152,7 +153,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Question | Task | State |
 |---|---|---|
 | Were stem-split lines written as two column blocks, each with its own margin? | T343 | to write |
-| Where do near-repeats come from: one-glyph edits at a word's ends? | T342 | to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
 
 ## Changelog
@@ -161,3 +161,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-19: T336 refuted (near-variant key columns don't make near-repeats); T328: the junction resets across drawing gaps.
 - 2026-12-19: T330: the margin rule is about the first glyph only, not an eye-skip guard on words.
 - 2026-12-19: T345: stacked shifted tables stepped per letter can't make the Voynich's word frequencies.
+- 2026-12-19: T342: near-repeats are not copy-and-adapt edits.
