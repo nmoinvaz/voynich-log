@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T358. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T360. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -148,6 +148,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
 | Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
 | Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 14 languages | for the 37 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.25 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic untestable (controls fail) | T347, T349 |
+| Each common glyph group (130 or 230 groups by pair merges) one letter, in 16 languages | the solver reads such controls at 95–100%, but the Voynich reaches at most 0.20 of a control's gain; the one flag (Arabic, share 1.11) came from Arabic's small control gain, and independent starts agree on 31% of its letters | T350, T351, T359, T360 |
 | Chant melody (glyphs as pitches) | fails the two-way-step test | music round |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -157,7 +158,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 |---|---|---|
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? A copyist's eye-skips would also repeat whole words straight above (now 1.44 against 1.28 two lines up) | T358 | to write |
-| Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%). The solver reads a Latin control built that way (98.9%) | T350, T351 | T351 running |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 
 ## Changelog
@@ -178,3 +178,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T358: the vertical echo is a writing trait (structure item 6).
 - 2026-12-20: T332: no junction hidden under the margin glyph (pooled test with power). T322: lines beside drawings keep the opening rule (undecided, 65 pairs).
 - 2026-12-20: T338/T339: B hapax insertion candidates are not post-hoc additions or transcription trouble.
+- 2026-12-20: T351/T359/T360: glyph-group ciphers ruled out in 16 languages; the Arabic flag was not a decode.
