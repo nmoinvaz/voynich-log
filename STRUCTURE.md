@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T353. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-20, through task T354. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -153,7 +153,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%), although a 4-letter model ranks the true key higher, so the search is the limit | T352, T353 | brute force running on macmini |
+| Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded that way (7–11%); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354 | needs a crib source or a new search |
 | Do glyph chunks (a few glyphs = one letter) read? Small chunk sets make non-Voynich words (8–49% attested vs 83%); only large position-bound sets come near (60%) | T350, T351 | T351 to write |
 | Were stem-split lines written as two column blocks? Control failed on ZL; on IT2a the openings after a stem avoid the glyph above (O/E .6) without the margin link | T343, T348 | T348 to write |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3), but page halves disagree (0.6 / 1.5). Do their lines overrun? | T338 | to write |
@@ -170,3 +170,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T347 refuted one-word-one-letter decoding for the 31 readable design x language pairs (best 0.21 of the control's gain).
 - 2026-12-20: T350 undecided: glyph-chunk ciphers look Voynich-like only with large position-bound chunk sets.
 - 2026-12-20: Rust solver (-99% time). T349: one-word-one-letter still no decode (best 0.25). T352: letter-pair codes unreadable by the solver even on known text; brute force T353 running.
+- 2026-12-20: T353 brute force fails on letter-pair codes; T354 shows a 100-word crib opens them.
