@@ -14,7 +14,7 @@ import t347_design_sweep as S  # noqa: E402
 from t346_decode import LM, bible_letters, bible_u, clean  # noqa: E402
 
 T = S.T
-K, ITERS, NPERM, SOLVABLE, SEED, ORDER, ARGS = 40, 30, 20, .60, 362, 4, None
+K, ITERS, NPERM, SOLVABLE, SEED, ORDER, MINGAIN, ARGS = 40, 30, 20, .60, 362, 4, .05, None
 PREMISE_LANGS, PREMISE_SEEDS = ("Latin", "Italian", "German"), (1, 2, 3)
 
 
@@ -183,7 +183,8 @@ def premise_report(repo, bib, od):
 
 def report(od):
     ctl = {r["lang"]: r for r in S.load(od / "control.jsonl")}; vo = S.load(od / "voynich.jsonl")
-    sh = lambda r: r["gain"] / max(ctl[r["lang"]]["gain"], 1e-9); nsolv = sum(r["acc"] >= SOLVABLE for r in ctl.values())
+    low = [r for r in vo if ctl[r["lang"]]["gain"] <= MINGAIN]; vo = [r for r in vo if ctl[r["lang"]]["gain"] > MINGAIN]
+    sh = lambda r: r["gain"] / ctl[r["lang"]]["gain"]; nsolv = sum(r["acc"] >= SOLVABLE for r in ctl.values())
     md = ["## T362: square-table code, solved with controls\n",
           f"Each word: row part + column part (blind split, top {K} parts per side, others unknown). Solver: T347 (Rust), {S.RESTARTS} restarts x {S.MOVES:,} "
           f"moves, order {ORDER} letter model, letter shares held to the language's on the row and column sides separately. Control: Bible text coded with the B layout's own parts (running text), re-split blindly. "
@@ -192,6 +193,7 @@ def report(od):
     md += ["\n### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable languages only\n",
            "| Layout | Language | Gain | Share | Decoded start |", "|---|---|---:|---:|---|"]
     md += [f"| {r['layout']} | {r['lang']} | {r['gain']:+.4f} | {sh(r):.2f} | `{r['real']['text'][:60]}` |" for r in sorted(vo, key=lambda r: -sh(r))]
+    md += [f"| {r['layout']} | {r['lang']} | {r['gain']:+.4f} | none (control gain {ctl[r['lang']]['gain']:+.4f}) | `{r['real']['text'][:60]}` |" for r in low]
     if not nsolv: verdict = "control-failed: no control is solvable"
     elif vo:
         best = max(vo, key=sh); rival = max((sh(r) for r in vo if r is not best and r["layout"] == best["layout"]), default=float("-inf"))
@@ -201,7 +203,8 @@ def report(od):
                    "refuted: no solvable language reaches half its control's gain with a 0.2 lead" if nsolv >= 8 else "undecided: fewer than 8 solvable controls")
     else: verdict = "pending: Voynich phase not run"
     md.append(f"- Solvable controls: {nsolv} of {len(ctl)}. Rule, fixed before the run: candidate if share >= 0.5 with a 0.2 lead over the next "
-              f"language; refuted if not and >= 8 controls are solvable; undecided with fewer; control-failed with none. Verdict: {verdict}\n")
+              f"language; refuted if not and >= 8 controls are solvable; undecided with fewer; control-failed with none. Amended after the control "
+              f"results and before the Voynich results: a language whose control gain is <= {MINGAIN} gives no share and is left out. Verdict: {verdict}\n")
     (od / "t362.md").write_text("\n".join(md)); print("\n".join(md))
 
 
