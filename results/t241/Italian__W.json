@@ -1,0 +1,43 @@
+{
+ "text": "Italian",
+ "mech": "W",
+ "layouts": {
+  "A": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.659419124338829,
+   "decodes": true,
+   "missed": [
+    "len",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.04092007903938679,
+   "tokens": 11194,
+   "code_share": 0.0
+  },
+  "B": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.8187827766028116,
+   "decodes": true,
+   "missed": [
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "wordmi"
+   ],
+   "wordmi": 0.05213100031840066,
+   "tokens": 22996,
+   "code_share": 0.0
+  }
+ }
+}

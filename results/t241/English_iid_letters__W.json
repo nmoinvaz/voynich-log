@@ -1,0 +1,45 @@
+{
+ "text": "English iid letters",
+ "mech": "W",
+ "layouts": {
+  "A": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.6850784623150494,
+   "decodes": true,
+   "missed": [
+    "len",
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.011651295054873589,
+   "tokens": 11194,
+   "code_share": 0.0
+  },
+  "B": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.5857125214136869,
+   "decodes": true,
+   "missed": [
+    "types",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "types",
+    "wordmi"
+   ],
+   "wordmi": 0.015592215021871868,
+   "tokens": 22996,
+   "code_share": 0.0
+  }
+ }
+}

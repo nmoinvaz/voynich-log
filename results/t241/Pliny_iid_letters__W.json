@@ -1,0 +1,45 @@
+{
+ "text": "Pliny iid letters",
+ "mech": "W",
+ "layouts": {
+  "A": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.7210889268631253,
+   "decodes": true,
+   "missed": [
+    "len",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.013533778634622528,
+   "tokens": 11194,
+   "code_share": 0.0
+  },
+  "B": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.5727131830886393,
+   "decodes": true,
+   "missed": [
+    "near",
+    "types",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "types",
+    "wordmi"
+   ],
+   "wordmi": 0.017007365248735872,
+   "tokens": 22996,
+   "code_share": 0.0
+  }
+ }
+}

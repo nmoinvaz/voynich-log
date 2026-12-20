@@ -1,0 +1,41 @@
+{
+ "text": "Latin",
+ "mech": "N",
+ "layouts": {
+  "A": {
+   "K": 100,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.31258245341424445,
+   "decodes": true,
+   "missed": [
+    "halves",
+    "len",
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "halves",
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.04222451992771035,
+   "tokens": 11194,
+   "code_share": 0.08593889583705557
+  },
+  "B": {
+   "K": 100,
+   "beta": 2,
+   "gamma": 1.5,
+   "sigma": 3,
+   "objective": 0.35900507565238593,
+   "decodes": true,
+   "missed": [],
+   "untuned_missed": [],
+   "wordmi": 0.06831520867791721,
+   "tokens": 22996,
+   "code_share": 0.13097930074795616
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "text": "German",
+ "mech": "N",
+ "layouts": {
+  "A": {
+   "K": 100,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.48008514463474045,
+   "decodes": true,
+   "missed": [
+    "halves",
+    "len",
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "halves",
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.07767742373174284,
+   "tokens": 11194,
+   "code_share": 0.1983205288547436
+  },
+  "B": {
+   "K": 100,
+   "beta": 2,
+   "gamma": 1.5,
+   "sigma": 3,
+   "objective": 0.2975342115065578,
+   "decodes": true,
+   "missed": [
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "wordmi"
+   ],
+   "wordmi": 0.117678553371272,
+   "tokens": 22996,
+   "code_share": 0.24486867281266309
+  }
+ }
+}

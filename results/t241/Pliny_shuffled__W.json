@@ -1,0 +1,44 @@
+{
+ "text": "Pliny shuffled",
+ "mech": "W",
+ "layouts": {
+  "A": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.6341507527569554,
+   "decodes": true,
+   "missed": [
+    "len",
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "len",
+    "wordmi"
+   ],
+   "wordmi": 0.034556457948648055,
+   "tokens": 11194,
+   "code_share": 0.0
+  },
+  "B": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 1,
+   "sigma": 3,
+   "objective": 0.4571213698315039,
+   "decodes": true,
+   "missed": [
+    "near",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "wordmi"
+   ],
+   "wordmi": 0.04464030383280813,
+   "tokens": 22996,
+   "code_share": 0.0
+  }
+ }
+}

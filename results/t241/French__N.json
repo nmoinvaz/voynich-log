@@ -1,0 +1,46 @@
+{
+ "text": "French",
+ "mech": "N",
+ "layouts": {
+  "A": {
+   "K": 400,
+   "beta": 1.5,
+   "gamma": 2,
+   "sigma": 2,
+   "objective": 0.45947300148188913,
+   "decodes": true,
+   "missed": [
+    "halves",
+    "len",
+    "reset",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "halves",
+    "len",
+    "reset",
+    "wordmi"
+   ],
+   "wordmi": 0.13935199179504335,
+   "tokens": 11194,
+   "code_share": 0.38547436126496337
+  },
+  "B": {
+   "K": 100,
+   "beta": 2,
+   "gamma": 1.5,
+   "sigma": 3,
+   "objective": 0.24430096178910082,
+   "decodes": true,
+   "missed": [
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "wordmi"
+   ],
+   "wordmi": 0.12226142948280697,
+   "tokens": 22996,
+   "code_share": 0.26622021221081926
+  }
+ }
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voynich anomaly map</title>
+<meta name="claude:search" content="A heat map of the Voynich manuscript's running text, word by word and folio by folio. Pick a measure (place in line, junctions between words, near repeats, odd spelling, or all) and every word is colored by how far it departs from chance; a strip across all folios shows where each anomaly is strongest. Tap a folio to read it and a word to see its numbers. Also known as a text heat map or statistical anomaly viewer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe7d6,#17130f);--ink:light-dark(#2a2018,#eee4d0);--mute:light-dark(#6e5f4c,#a8977f);
+ --panel:light-dark(#f8f3e8,#211b15);--line:light-dark(#d9cdb6,#3a3027);--hot:light-dark(#a3123a,#ff6b8b);--cold:light-dark(#1f4f99,#79a8ff);
+ --sel:light-dark(#2a2018,#eee4d0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(18px,3vw,36px);padding-left:max(4vw,16px);padding-right:max(4vw,16px);max-width:1320px;margin:0 auto}
+h1{text-wrap:balance;font-weight:800;font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:0 0 8px}
+.sub{margin:0;color:var(--mute);max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 28px;margin-top:22px}
+.figs b{display:block;font-size:34px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.figs span{font-size:15px;color:var(--mute);display:block;max-width:34ch}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.seg button{font:500 16px "Alegreya Sans",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--cold);outline-offset:2px}
+.what{margin:6px 0 0;color:var(--mute);min-height:3em;max-width:80ch}
+.scroll{overflow-x:auto}
+.map{display:grid;grid-template-columns:7.5em minmax(588px,1fr);row-gap:3px;margin-top:14px}
+.map .lab{font-size:14px;color:var(--mute);align-self:center;padding-right:8px;white-space:nowrap}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:22px}
+.strip i{display:block;cursor:pointer;border-right:1px solid transparent}
+.strip i.on{outline:2px solid var(--sel);outline-offset:-1px;position:relative;z-index:1}
+.secs{display:grid;grid-auto-flow:column;height:22px;font-size:13px;color:var(--mute)}
+.secs span{overflow:hidden;white-space:nowrap;text-overflow:clip;border-left:1px solid var(--line);padding-left:3px;line-height:22px}
+.lang{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:10px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:22px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.read{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+@media(max-width:860px){.read{grid-template-columns:minmax(0,1fr)}}
+.page{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px clamp(14px,3vw,30px) 22px}
+.ph{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:12px}
+.ph h2{font-size:28px;font-weight:800;margin:0;line-height:1.1}
+.ph .meta{color:var(--mute);font-size:15px}
+.ph .nav{margin-left:auto;display:flex;gap:6px}
+.ph .nav button{font:500 16px "Alegreya Sans",sans-serif;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.text{font-size:17px;line-height:2.05;letter-spacing:.01em}
+.text p{margin:0;display:flex;flex-wrap:wrap;column-gap:.42em}
+.text p.pstart{margin-top:.7em}
+.text .ln{color:var(--mute);font-size:13px;width:2.2em;text-align:right;margin-right:.3em;font-variant-numeric:tabular-nums}
+.w{all:unset;cursor:pointer;padding:0 4px;border-radius:4px;line-height:1.6}
+.w:focus-visible{outline:3px solid var(--cold)}
+.w.cur{box-shadow:0 0 0 2px var(--sel)}
+.card{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card h3{margin:0;font-size:26px;font-weight:800;line-height:1.1;overflow-wrap:anywhere}
+.card .where{color:var(--mute);font-size:14px;margin:2px 0 10px}
+.card dl{margin:0;display:grid;gap:8px}
+.card dt{font-weight:500;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.card dt b{font-variant-numeric:tabular-nums}
+.card dd{margin:0;font-size:14.5px;color:var(--mute);line-height:1.35}
+.card .hint{color:var(--mute);font-size:15px;margin:0}
+.card .x{display:none}
+@media(max-width:860px){.card{display:none}.card.open{display:block;position:fixed;top:auto;left:8px;right:8px;bottom:8px;max-height:48vh;overflow:auto;z-index:5;box-shadow:0 6px 28px rgba(0,0,0,.35)}
+ .card .x{display:block;position:absolute;top:8px;right:8px;font:500 16px "Alegreya Sans",sans-serif;min-height:44px;min-width:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}}
+.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+.foot p{margin:0 0 8px;max-width:90ch}
+.msg{color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){.w{transition:box-shadow .12s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <h1>Voynich words follow their neighbors and their place on the line</h1>
+ <p class="sub">Every word of the running text, colored by how far it departs from chance. Red is more than chance, blue is less, and plain is ordinary. Pick a folio on the strip, then tap a word.</p>
+ <div class="figs" id="figs"><p class="msg" id="load">Loading the text…</p></div>
+</header>
+<section class="band" style="padding-top:0">
+ <div class="seg" id="modes" role="group" aria-label="Measure">
+  <button type="button" id="m-all" data-m="all" aria-pressed="true">All</button>
+  <button type="button" id="m-pos" data-m="pos" aria-pressed="false">Place on the line</button>
+  <button type="button" id="m-junc" data-m="junc" aria-pressed="false">Junctions</button>
+  <button type="button" id="m-rep" data-m="rep" aria-pressed="false">Repeats</button>
+  <button type="button" id="m-odd" data-m="odd" aria-pressed="false">Odd spelling</button>
+ </div>
+ <p class="what" id="what"></p>
+ <div class="scroll"><div class="map" id="map"></div></div>
+ <div class="key" id="key"></div>
+</section>
+<section class="band" style="padding-top:0">
+ <div class="read">
+  <article class="page" id="page" aria-live="polite"></article>
+  <aside class="card" id="card"><p class="hint">Tap a word to see its numbers.</p></aside>
+ </div>
+</section>
+<footer class="band foot">
+ <p>Text: the ZL EVA transcription (ZL3b-n) by René Zandbergen, paragraph text only. Labels, ring and radial text are left out. Scores are worked out separately for Currier language A and B pages.</p>
+ <p><b>Place on the line.</b> For a word that opens or closes a line or paragraph: log2 of how common its first glyph (at a start) or last glyph (at an end) is there, against words mid-line. <b>Junctions.</b> Pointwise mutual information of the previous word's last glyph and this word's first glyph, on the same line. <b>Repeats.</b> The word before is the same word, or one of the three before differs by one glyph; the strip compares each folio with its own words shuffled 20 times. <b>Odd spelling.</b> Bits per glyph under a glyph-pair model of the language, above the language average. <b>All.</b> The largest of the four, each scaled by its spread. Strip colors compare folios with each other.</p>
+ <p>These are descriptions of the transcription, not readings. A strong color says a pattern is there, not what it means.</p>
+</footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const M = {
+ all: {name: "All", what: "Each word colored by its strongest anomaly of the four, scaled by how much that measure usually varies. Only words at least one spread from ordinary are colored.", div: false},
+ pos: {name: "Place on the line", what: "Words that open or close a line or paragraph, colored by how much more (red) or less (blue) common their first or last glyph is there than mid-line. Mid-line words stay plain.", div: true},
+ junc: {name: "Junctions", what: "Each word colored by how strongly the last glyph of the word before and its own first glyph go together (red) or avoid each other (blue). This link across the space is what generated imitations miss.", div: true},
+ rep: {name: "Repeats", what: "Words that repeat the word before (deep red) or differ by one glyph from one of the three before (light red). The strip shows where this happens more than the folio's own words would by chance.", div: false},
+ odd: {name: "Odd spelling", what: "Words whose glyph sequence is rare for their language, in bits per glyph above the average. Many are rare readings or damaged words.", div: false}
+};
+const CLS = {P: "opens a paragraph", S: "opens a line", E: "closes a line", Q: "closes a paragraph", M: "mid-line"};
+const IX = {pos: 2, junc: 3, rep: 4, odd: 5};
+let D, F, mode = "all", cur = 0, sd = {}, fz = {}, picked = null;
+
+function colorOf(z, div) {
+ if (z == null || !isFinite(z)) return "";
+ const a = Math.abs(z), p = a < 1 ? 0 : a < 2 ? 22 : a < 3 ? 42 : 66;
+ if (!p || (!div && z < 0)) return "";
+ return `color-mix(in oklab, var(${z < 0 ? "--cold" : "--hot"}) ${p}%, transparent)`;
+}
+function wz(t, L, m) {
+ if (m === "all") {
+  let best = null, by = null;
+  for (const k of ["pos", "junc", "rep", "odd"]) { const z = wz(t, L, k); if (z != null && (best == null || Math.abs(z) > Math.abs(best))) { best = z; by = k; } }
+  return best == null ? null : Math.abs(best);
+ }
+ const v = t[IX[m]];
+ if (v == null) return null;
+ if (m === "rep") return v === 2 ? 3.2 : v === 1 ? 1.5 : 0;
+ return v / sd[L][m];
+}
+function topOf(t, L) {
+ let best = null, by = null;
+ for (const k of ["pos", "junc", "rep", "odd"]) { const z = wz(t, L, k); if (z != null && (best == null || Math.abs(z) > Math.abs(best))) { best = z; by = k; } }
+ return by;
+}
+function stats() {
+ for (const L of ["A", "B"]) {
+  sd[L] = {};
+  for (const k of ["pos", "junc", "odd"]) {
+   const v = F.filter(f => f.lang === L).flatMap(f => f.lines.flat().map(t => t[IX[k]])).filter(x => x != null);
+   const m = v.reduce((a, b) => a + b, 0) / v.length;
+   sd[L][k] = Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length);
+  }
+ }
+ for (const k of ["pos", "junc", "rep", "odd"]) {
+  const v = F.map(f => f[k]), m = v.reduce((a, b) => a + b, 0) / v.length, s = Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length);
+  fz[k] = F.map(f => (f[k] - m) / s);
+ }
+ fz.all = F.map((_, i) => ["pos", "junc", "rep", "odd"].reduce((a, k) => Math.max(a, Math.abs(fz[k][i])), 0));
+}
+function figs() {
+ const B = D.place.B, A = D.place.A, e = D.edges;
+ const all = F.flatMap(f => f.lines.flat()), n = all.length;
+ const ro = F.reduce((a, f) => a + f.repobs * f.n, 0) / n, re = F.reduce((a, f) => a + f.repexp * f.n, 0) / n;
+ const odd = all.filter(t => t[5] >= 1.5).length;
+ const rows = [
+  [`${Math.round(B.para_p * 100)}%`, `of B paragraphs open with the glyph p, against ${(B.mid_p * 100).toFixed(1)}% of words mid-line (A: ${Math.round(A.para_p * 100)}%)`],
+  [`${e.B.excess.toFixed(2)} bits`, `link a B word's last glyph to the next word's first glyph, beyond shuffled words (A: ${e.A.excess.toFixed(2)})`],
+  [`+${Math.round((ro / re - 1) * 100)}%`, `more near repeats than the same words shuffled within each folio (${(ro * 100).toFixed(1)}% of words against ${(re * 100).toFixed(1)}%)`],
+  [`${(odd / n * 100).toFixed(1)}%`, `of ${n.toLocaleString("en-US")} words are spelled at least 1.5 bits per glyph above their language's average`]
+ ];
+ $("figs").innerHTML = rows.map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+}
+function map() {
+ const runs = []; F.forEach((f, i) => { const r = runs.at(-1); if (r && r.s === f.sec) r.n++; else runs.push({s: f.sec, n: 1}); });
+ const cols = `grid-template-columns:${runs.map(r => r.n + "fr").join(" ")}`;
+ const tip = (f, k) => `${f.f} · ${f.sec} · ${f.lang} · ${M[k].name}`;
+ const row = k => `<div class="lab">${esc(M[k].name)}</div><div class="strip">${F.map((f, i) =>
+  `<i data-i="${i}" title="${esc(tip(f, k))}" style="background:${colorOf(fz[k][i], k !== "all") || "transparent"}"></i>`).join("")}</div>`;
+ $("map").innerHTML = `<div class="lab">Section</div><div class="secs" style="${cols}">${runs.map(r => `<span title="${esc(r.s)}">${esc(r.s)}</span>`).join("")}</div>`
+  + `<div class="lab">Language</div><div class="lang">${F.map(f => `<i style="background:${f.lang === "A" ? "var(--line)" : "var(--mute)"}" title="${esc(f.f)} · ${esc(f.lang)}"></i>`).join("")}</div>`
+  + ["all", "pos", "junc", "rep", "odd"].map(row).join("");
+ mark();
+}
+function mark() { document.querySelectorAll(".strip i").forEach(el => el.classList.toggle("on", +el.dataset.i === cur && el.parentNode.previousElementSibling.textContent === M[mode].name)); }
+function key() {
+ const d = M[mode].div, sw = (c, l) => `<span><i style="background:${c}"></i>${esc(l)}</span>`;
+ $("key").innerHTML = (d ? [sw(colorOf(-3.2, true), "much less than chance"), sw(colorOf(-1.5, true), "less"), sw(colorOf(1.5, true), "more"), sw(colorOf(3.2, true), "much more than chance")]
+  : [sw(colorOf(1.5, false), "a little unusual"), sw(colorOf(2.5, false), "unusual"), sw(colorOf(3.2, false), "very unusual")]).join("")
+  + `<span>Language row: light A, dark B</span>`;
+}
+function page() {
+ const f = F[cur], L = f.lang;
+ let n = 0;
+ const body = f.lines.map((ln, li) => `<p class="${ln[0][1] === "P" && li ? "pstart" : ""}"><span class="ln">${li + 1}</span>${ln.map((t, wi) => {
+  const z = wz(t, L, mode), c = colorOf(z, M[mode].div);
+  return `<button type="button" class="w" data-l="${li}" data-w="${wi}"${c ? ` style="background:${c}"` : ""}>${esc(t[0])}</button>`;
+ }).join("")}</p>`).join("");
+ $("page").innerHTML = `<div class="ph"><h2>${esc(f.f)}</h2><span class="meta">${esc(f.sec)} · language ${esc(L)} · hand ${esc(f.hand ?? "?")} · quire ${esc(f.quire ?? "?")} · ${f.n.toLocaleString("en-US")} words</span>
+  <span class="nav"><button type="button" id="prev" aria-label="Previous folio">←</button><button type="button" id="next" aria-label="Next folio">→</button></span></div><div class="text">${body}</div>`;
+ if (picked && picked.f === cur) word(picked.l, picked.w);
+}
+function word(li, wi) {
+ const f = F[cur], t = f.lines[li][wi], L = f.lang, x = v => (2 ** v);
+ picked = {f: cur, l: li, w: wi};
+ document.querySelectorAll(".w.cur").forEach(e => e.classList.remove("cur"));
+ document.querySelector(`.w[data-l="${li}"][data-w="${wi}"]`)?.classList.add("cur");
+ const prev = wi ? f.lines[li][wi - 1][0] : null, top = topOf(t, L);
+ const glyph = t[1] === "P" || t[1] === "S" ? "first glyph" : "last glyph";
+ const rows = [
+  ["pos", t[2] == null ? "—" : `${x(t[2]).toFixed(2)}×`, t[2] == null ? "Mid-line, so not scored." : `This word ${CLS[t[1]]}. Its ${glyph} is ${x(t[2]).toFixed(2)} times as common there as mid-line.`],
+  ["junc", t[3] == null ? "—" : `${x(t[3]).toFixed(2)}×`, t[3] == null ? "First word on the line, so no junction." : `After “${prev}”, this pairing of glyphs across the space happens ${x(t[3]).toFixed(2)} times as often as chance.`],
+  ["rep", ["none", "near", "same"][t[4]], t[4] === 2 ? "Same word as the one before." : t[4] === 1 ? "One glyph away from one of the three words before." : "No repeat of the three words before."],
+  ["odd", `${t[5] >= 0 ? "+" : ""}${t[5].toFixed(2)}`, `Bits per glyph against the language ${L} average. Higher means a rarer spelling.`]
+ ];
+ $("card").classList.add("open");
+ $("card").innerHTML = `<button type="button" class="x" id="close" aria-label="Close">✕</button><h3>${esc(t[0])}</h3><p class="where">${esc(f.f)} · line ${li + 1} · word ${wi + 1} · strongest: ${esc(M[top]?.name ?? "none")}</p><dl>${rows.map(([k, v, s]) =>
+  `<div><dt><span>${esc(M[k].name)}</span><b>${esc(v)}</b></dt><dd>${esc(s)}</dd></div>`).join("")}</dl>`;
+}
+function setMode(m) {
+ mode = m; document.querySelectorAll("#modes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === m));
+ $("what").textContent = M[m].what; key(); mark(); page();
+}
+function go(i, push = true) {
+ cur = (i + F.length) % F.length; page(); mark();
+ if (push && location.hash.slice(1) !== F[cur].f) history.replaceState(null, "", "#" + F[cur].f);
+}
+function fromHash() { const i = F.findIndex(f => f.f === location.hash.slice(1)); go(i < 0 ? F.findIndex(f => f.f === "f103r") : i, false); }
+
+$("card").addEventListener("click", e => { if (e.target.id === "close") { $("card").classList.remove("open"); picked = null; document.querySelectorAll(".w.cur").forEach(x => x.classList.remove("cur")); } });
+$("modes").addEventListener("click", e => { const b = e.target.closest("button"); if (b) setMode(b.dataset.m); });
+$("map").addEventListener("click", e => { const c = e.target.closest(".strip i"); if (c) { picked = null; go(+c.dataset.i); $("page").scrollIntoView({block: "nearest"}); } });
+$("page").addEventListener("click", e => {
+ if (e.target.id === "prev") return go(cur - 1);
+ if (e.target.id === "next") return go(cur + 1);
+ const w = e.target.closest(".w"); if (w) word(+w.dataset.l, +w.dataset.w);
+});
+document.addEventListener("keydown", e => {
+ if (!F || e.target.closest?.("input,select,textarea")) return;
+ if (e.key === "ArrowLeft") go(cur - 1); else if (e.key === "ArrowRight") go(cur + 1);
+});
+addEventListener("hashchange", () => F && fromHash());
+addEventListener("claude:export", e => F && e.detail.setRows("#page", F[cur].lines.flatMap((ln, li) => ln.map((t, wi) => ({
+ Folio: F[cur].f, Line: li + 1, Word: t[0], Place: CLS[t[1]], "Place score": t[2] ?? "", Junction: t[3] ?? "", Repeat: ["none", "near", "same"][t[4]], "Odd spelling": t[5]})))));
+
+(async () => {
+ try {
+  const r = await fetch("data.json"); const rd = r.body.getReader(); const parts = []; let got = 0;
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $("load").textContent = `Loading the text… ${(got / 1e6).toFixed(1)} MB`; }
+  D = JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer())); F = D.folios;
+  stats(); figs(); map(); $("what").textContent = M[mode].what; key(); fromHash();
+ } catch (err) { $("load").textContent = "The text could not be loaded."; }
+})();
+}
+</script>
+</body>
+</html>

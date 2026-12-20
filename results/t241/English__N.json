@@ -1,0 +1,46 @@
+{
+ "text": "English",
+ "mech": "N",
+ "layouts": {
+  "A": {
+   "K": 100,
+   "beta": 2,
+   "gamma": 2,
+   "sigma": 3,
+   "objective": 0.3714343532883895,
+   "decodes": true,
+   "missed": [
+    "halves",
+    "len",
+    "reset",
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "halves",
+    "len",
+    "reset",
+    "wordmi"
+   ],
+   "wordmi": 0.14606868942838352,
+   "tokens": 11194,
+   "code_share": 0.2866714311238163
+  },
+  "B": {
+   "K": 100,
+   "beta": 2,
+   "gamma": 1.5,
+   "sigma": 2,
+   "objective": 0.4307628046864828,
+   "decodes": true,
+   "missed": [
+    "wordmi"
+   ],
+   "untuned_missed": [
+    "wordmi"
+   ],
+   "wordmi": 0.16338059222099224,
+   "tokens": 22996,
+   "code_share": 0.3359714732997043
+  }
+ }
+}

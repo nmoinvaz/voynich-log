@@ -1,0 +1,41 @@
+{
+ "text": "English shuffled",
+ "mech": "W",
+ "layouts": {
+  "A": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.6119919434719925,
+   "decodes": true,
+   "missed": [
+    "halves",
+    "len",
+    "near"
+   ],
+   "untuned_missed": [
+    "halves",
+    "len"
+   ],
+   "wordmi": 0.058697099640527474,
+   "tokens": 11194,
+   "code_share": 0.0
+  },
+  "B": {
+   "K": 0,
+   "beta": 1.5,
+   "gamma": 0.5,
+   "sigma": 3,
+   "objective": 0.6864404180842879,
+   "decodes": true,
+   "missed": [
+    "near"
+   ],
+   "untuned_missed": [],
+   "wordmi": 0.07628784478425459,
+   "tokens": 22996,
+   "code_share": 0.0
+  }
+ }
+}

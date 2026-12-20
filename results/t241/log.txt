@@ -1,0 +1,56 @@
+Pliny W A {'K': 0, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.7042056952436107, 'decodes': True, 'missed': ['len', 'near', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.03186740112620727, 'tokens': 11194, 'code_share': 0.0}
+Latin W A {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.6927540107983409, 'decodes': True, 'missed': ['len', 'near', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.0335667717019625, 'tokens': 11194, 'code_share': 0.0}
+Pliny N A {'K': 100, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.3792035902051864, 'decodes': True, 'missed': ['halves', 'len', 'near', 'wordmi'], 'untuned_missed': ['halves', 'len', 'wordmi'], 'wordmi': 0.041104127956433964, 'tokens': 11194, 'code_share': 0.09514025370734322}
+Latin N A {'K': 100, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.31258245341424445, 'decodes': True, 'missed': ['halves', 'len', 'near', 'wordmi'], 'untuned_missed': ['halves', 'len', 'wordmi'], 'wordmi': 0.04222451992771035, 'tokens': 11194, 'code_share': 0.08593889583705557}
+Pliny W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.6595984078964725, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.044996513361882776, 'tokens': 22996, 'code_share': 0.0}
+Latin W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 2, 'objective': 0.5400323631646342, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.03998097181114444, 'tokens': 22996, 'code_share': 0.0}
+Italian W A {'K': 0, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.659419124338829, 'decodes': True, 'missed': ['len', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.04092007903938679, 'tokens': 11194, 'code_share': 0.0}
+Italian N A {'K': 400, 'beta': 1.5, 'gamma': 1, 'sigma': 2, 'objective': 0.3929880899292725, 'decodes': True, 'missed': ['halves', 'len', 'near', 'wordmi'], 'untuned_missed': ['halves', 'len', 'wordmi'], 'wordmi': 0.1486459335623868, 'tokens': 11194, 'code_share': 0.33312488833303555}
+Pliny N B {'K': 400, 'beta': 2, 'gamma': 1.5, 'sigma': 2, 'objective': 0.5652404227160934, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.054491578761393725, 'tokens': 22996, 'code_share': 0.19768655418333622}
+Latin N B {'K': 100, 'beta': 2, 'gamma': 1.5, 'sigma': 3, 'objective': 0.35900507565238593, 'decodes': True, 'missed': [], 'untuned_missed': [], 'wordmi': 0.06831520867791721, 'tokens': 22996, 'code_share': 0.13097930074795616}
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 112, in <module>
+    T0, _ = generate(N, CB, toks, sk, 1.0, ratio[L], 0, 0, 3, 1); sc = mean_len([w for pg in T0 for p in pg for l in p for w in l]) / mean_len(words(V[L]))
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 93, in generate
+    c = 5 * len(used) / total; y = choose(tok, cur, c)
+                                   ~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 73, in choose
+    if x not in cache: cache[x] = table_opts(N, x)
+                                  ~~~~~~~~~~^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t234_window_hybrid.py", line 21, in table_opts
+    w = N.g[("prefix", t1, tok[0])] + N.g[("suffix", t2, tok[1])]
+                                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: ('suffix', 'alpha', 'ß')
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 112, in <module>
+    T0, _ = generate(N, CB, toks, sk, 1.0, ratio[L], 0, 0, 3, 1); sc = mean_len([w for pg in T0 for p in pg for l in p for w in l]) / mean_len(words(V[L]))
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 93, in generate
+    c = 5 * len(used) / total; y = choose(tok, cur, c)
+                                   ~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t241_contest.py", line 73, in choose
+    if x not in cache: cache[x] = table_opts(N, x)
+                                  ~~~~~~~~~~^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t234_window_hybrid.py", line 21, in table_opts
+    w = N.g[("prefix", t1, tok[0])] + N.g[("suffix", t2, tok[1])]
+        ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: ('prefix', 'alpha', 'ß')
+Italian W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.8187827766028116, 'decodes': True, 'missed': ['near', 'wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.05213100031840066, 'tokens': 22996, 'code_share': 0.0}
+English W A {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.5297009045360923, 'decodes': True, 'missed': ['halves', 'len'], 'untuned_missed': ['halves', 'len'], 'wordmi': 0.06542397606523256, 'tokens': 11194, 'code_share': 0.0}
+French W A {'K': 0, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.8043886421584532, 'decodes': True, 'missed': ['len', 'near'], 'untuned_missed': ['len'], 'wordmi': 0.050316583535832925, 'tokens': 11194, 'code_share': 0.0}
+English N A {'K': 100, 'beta': 2, 'gamma': 2, 'sigma': 3, 'objective': 0.3714343532883895, 'decodes': True, 'missed': ['halves', 'len', 'reset', 'wordmi'], 'untuned_missed': ['halves', 'len', 'reset', 'wordmi'], 'wordmi': 0.14606868942838352, 'tokens': 11194, 'code_share': 0.2866714311238163}
+Italian N B {'K': 100, 'beta': 2, 'gamma': 1.5, 'sigma': 3, 'objective': 0.29962969758777935, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.10231541923963468, 'tokens': 22996, 'code_share': 0.21964689511219343}
+English W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.3733586968936975, 'decodes': True, 'missed': [], 'untuned_missed': [], 'wordmi': 0.07633704564775386, 'tokens': 22996, 'code_share': 0.0}
+French W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.5491294643679752, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.05004010555674236, 'tokens': 22996, 'code_share': 0.0}
+Pliny shuffled W A {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.6341507527569554, 'decodes': True, 'missed': ['len', 'near', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.034556457948648055, 'tokens': 11194, 'code_share': 0.0}
+French N A {'K': 400, 'beta': 1.5, 'gamma': 2, 'sigma': 2, 'objective': 0.45947300148188913, 'decodes': True, 'missed': ['halves', 'len', 'reset', 'wordmi'], 'untuned_missed': ['halves', 'len', 'reset', 'wordmi'], 'wordmi': 0.13935199179504335, 'tokens': 11194, 'code_share': 0.38547436126496337}
+Pliny shuffled N A {'K': 100, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.49759688158425763, 'decodes': True, 'missed': ['halves', 'len', 'wordmi'], 'untuned_missed': ['halves', 'len', 'wordmi'], 'wordmi': 0.03554402127053287, 'tokens': 11194, 'code_share': 0.08978023941397177}
+English N B {'K': 100, 'beta': 2, 'gamma': 1.5, 'sigma': 2, 'objective': 0.4307628046864828, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.16338059222099224, 'tokens': 22996, 'code_share': 0.3359714732997043}
+Pliny shuffled W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.4571213698315039, 'decodes': True, 'missed': ['near', 'wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.04464030383280813, 'tokens': 22996, 'code_share': 0.0}
+Pliny iid letters W A {'K': 0, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.7210889268631253, 'decodes': True, 'missed': ['len', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.013533778634622528, 'tokens': 11194, 'code_share': 0.0}
+Pliny iid letters N A {'K': 400, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.5737650934490619, 'decodes': True, 'missed': ['len', 'near', 'wordmi'], 'untuned_missed': ['len', 'wordmi'], 'wordmi': 0.006119512862787868, 'tokens': 11194, 'code_share': 0.04252278006074683}
+French N B {'K': 100, 'beta': 2, 'gamma': 1.5, 'sigma': 3, 'objective': 0.24430096178910082, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.12226142948280697, 'tokens': 22996, 'code_share': 0.26622021221081926}
+Pliny iid letters W B {'K': 0, 'beta': 1.5, 'gamma': 1, 'sigma': 3, 'objective': 0.5727131830886393, 'decodes': True, 'missed': ['near', 'types', 'wordmi'], 'untuned_missed': ['types', 'wordmi'], 'wordmi': 0.017007365248735872, 'tokens': 22996, 'code_share': 0.0}
+Pliny shuffled N B {'K': 400, 'beta': 2, 'gamma': 1, 'sigma': 3, 'objective': 0.5721674859159948, 'decodes': True, 'missed': ['wordmi'], 'untuned_missed': ['wordmi'], 'wordmi': 0.04953196430160398, 'tokens': 22996, 'code_share': 0.1997738737171682}
+Pliny iid letters N B {'K': 100, 'beta': 1.5, 'gamma': 0.5, 'sigma': 3, 'objective': 0.7107879096778645, 'decodes': True, 'missed': ['drift', 'types', 'wordmi'], 'untuned_missed': ['types', 'wordmi'], 'wordmi': 0.011267265885688271, 'tokens': 22996, 'code_share': 0.02787441294138111}
