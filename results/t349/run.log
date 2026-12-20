@@ -1,0 +1,95 @@
+control word Latin B: gain +0.3714 acc 0.950
+control word Greek B: gain +0.2694 acc 0.001
+control word Hebrew B: gain +0.0009 acc 0.053
+control word Arabic B: gain +0.0151 acc 0.170
+control word English B: gain +0.6555 acc 0.975
+control rest German B: gain +0.6004 acc 0.975
+control rest Polish B: gain +0.5906 acc 0.982
+control rest Hebrew B: gain +0.0414 acc 0.230
+control rest Arabic B: gain +0.0648 acc 0.045
+control rest English B: gain +0.1870 acc 0.061
+control core Latin B: gain +0.2702 acc 0.382
+control core German B: gain +0.1981 acc 0.042
+control core Polish B: gain +0.2470 acc 0.103
+control core Hungarian B: gain +0.5800 acc 0.954
+control core Hebrew B: gain +0.0434 acc 0.105
+control core Arabic B: gain +0.0761 acc 0.060
+control core English B: gain +0.2658 acc 0.069
+## T347: cipher-table designs x languages, each gated by its own control
+
+Each Voynich word is one plaintext letter. Solver: 8 restarts x 4,000,000 annealing moves, word tokens seen 5+ times, letter-frequency weight 1.0. A pair is solvable if its control decodes >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | word | rest | core | ak_word | ak_rest |
+|---|---:|---:|---:|---:|---:|
+| Latin | 95% | 97% | 38% | 12% | 12% |
+| Italian | 94% | 97% | 98% | 8% | 14% |
+| German | 94% | 97% | 4% | 4% | 17% |
+| French | 92% | 97% | 92% | 16% | 20% |
+| Spanish | 94% | 97% | 97% | 10% | 17% |
+| Portuguese | 92% | 96% | 96% | 11% | 18% |
+| Czech | 93% | 96% | 97% | 5% | 12% |
+| Polish | 97% | 98% | 10% | 9% | 13% |
+| Hungarian | 92% | 96% | 95% | 14% | 17% |
+| Croatian | 91% | 94% | 95% | 13% | 12% |
+| Dutch | 96% | 98% | 98% | 18% | 16% |
+| Greek | 0% | 98% | 98% | 12% | 8% |
+| Hebrew | 5% | 23% | 11% | 8% | 8% |
+| Arabic | 17% | 4% | 6% | 16% | 17% |
+| Turkish | 88% | 95% | 94% | 3% | 3% |
+| English | 98% | 6% | 7% | 10% | 12% |
+
+### Voynich: gain (real order minus shuffled) as a share of the control's gain, solvable pairs only
+
+| Layout | Design | Language | Gain | Control gain | Share | Decoded start |
+|---|---|---|---:|---:|---:|---|
+voynich word Italian A: gain -0.0009
+voynich word Italian B: gain +0.0465
+voynich word German A: gain +0.0171
+voynich word German B: gain +0.0370
+voynich word French A: gain +0.0019
+voynich word French B: gain +0.0452
+voynich word Spanish A: gain +0.0082
+voynich word Spanish B: gain +0.0842
+voynich word Portuguese A: gain +0.0073
+voynich word Portuguese B: gain +0.0489
+voynich word Czech A: gain +0.0115
+voynich word Czech B: gain +0.0203
+voynich word Polish A: gain +0.0049
+voynich word Polish B: gain +0.0514
+voynich word Hungarian A: gain +0.0272
+voynich word Hungarian B: gain +0.0530
+voynich word Croatian A: gain +0.0022
+voynich word Croatian B: gain +0.0428
+voynich word Dutch A: gain +0.0027
+voynich word Dutch B: gain +0.0696
+voynich word Turkish A: gain +0.0023
+voynich word Turkish B: gain +0.0692
+voynich rest Latin A: gain -0.0043
+voynich rest Latin B: gain +0.0233
+voynich rest Italian A: gain +0.0054
+voynich rest Italian B: gain +0.0421
+voynich rest French A: gain +0.0082
+voynich rest French B: gain +0.0582
+voynich rest Spanish A: gain +0.0088
+voynich rest Spanish B: gain +0.0728
+voynich rest Portuguese A: gain -0.0181
+voynich rest Portuguese B: gain +0.0196
+voynich rest Czech A: gain +0.0047
+voynich rest Czech B: gain +0.0408
+voynich rest Hungarian A: gain +0.0212
+voynich rest Hungarian B: gain +0.0612
+voynich rest Croatian A: gain +0.0024
+voynich rest Croatian B: gain +0.0325
+voynich rest Dutch A: gain +0.0312
+voynich rest Dutch B: gain +0.0202
+voynich rest Greek A: gain -0.0018
+voynich rest Greek B: gain +0.0595
+voynich rest Turkish A: gain +0.0066
+voynich rest Turkish B: gain +0.0656
+voynich core Italian A: gain +0.0040
+voynich core Italian B: gain +0.0593
+voynich core French A: gain -0.0099
+/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-pus3ls6_', '/mp-xq8a2jep', '/mp-q3zlekqf', '/mp-gwa3uvvx', '/mp-f3rlnptt'}
+  warnings.warn(
