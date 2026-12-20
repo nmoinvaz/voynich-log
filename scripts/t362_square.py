@@ -56,7 +56,8 @@ def code_table(lm, rows, cols, cp, cs, rnd):
     tab = []
     for parts, cnt in ((rows, cp), (cols, cs)):
         ps = parts[:]; rnd.shuffle(ps); by = collections.defaultdict(list)
-        for i, p in enumerate(ps): by[i if i < lm.A else rnd.choices(range(lm.A), lm.freq)[0]].append((p, cnt[p]))
+        order = list(range(lm.A)) if lm.A <= len(ps) else sorted(range(lm.A), key=lambda c: -lm.freq[c])  # more letters than parts: rarest go without
+        for i, p in enumerate(ps): by[order[i] if i < lm.A else rnd.choices(range(lm.A), lm.freq)[0]].append((p, cnt[p]))
         tab.append(by)
     return tab
 
@@ -66,6 +67,8 @@ def coded(units, plain, lm, tab, rnd, aligned):
     list; an odd last letter is written as a row part alone); else plain is one letter string. Returns units, per-word true letters and
     per-word true (row, column) parts."""
     ix = {c: i for i, c in enumerate(lm.al)}; pick = lambda side, c: rnd.choices(*zip(*tab[side][ix[c]]))[0]
+    ok = lambda c: tab[0][ix[c]] and tab[1][ix[c]]
+    plain = [w for w in ("".join(c for c in w if ok(c)) for w in plain) if w] if aligned else "".join(c for c in plain if ok(c))
     if aligned: chunks = iter([w[i:i + 2] for w in plain for i in range(0, len(w), 2)])
     else: chunks = iter([plain[i:i + 2] for i in range(0, len(plain) - 1, 2)])
     out, truth, parts = [], [], []
