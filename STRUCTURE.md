@@ -201,6 +201,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Each page written in one sitting with a steady change down the page | no common top-to-bottom drift (sign-flip p .06–.72; planted drift p .002) | T413c, F439 |
 | Ink-dip rhythm in doubtful readings (faint ink before each re-dip) | ZL's 695 doubt marks show no period (p .81; planted cycles p .002); IT2a too sparse | T413e, F441 |
 | Line-initial `y` as the line-start form of `o` or `qo` | swapped back, `o` wins 0% and `qo` 0–2% of reps; plants found 100% (exploratory, control fixed after T412a failed) | T412a, F443 |
+| `g` as a line-end form of `m` | another closer fits `g`'s words better in both transcriptions; `m` follows `a`/`o`, `g` follows `e l a o d`. Exploratory: some ZL `g` are IT2a's `m` with a tail; the rest is a line-end sign of its own | T421a, F470 |
+| Rare glyphs `g`, lone `c`, lone `h` as pen slips of a common glyph | they fit their nearest glyph's places far worse than slips would (post hoc bars) | T421d2, F473 |
 | Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -208,8 +210,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
-| Is `g` a line-end form of `m`? Word-final 91–95%, in a line's last word 80%; IT2a reads ZL's `g` as `m` in 25 of 69 aligned spots (exploratory) | T419a | lead |
-| Do B pages share an e-stroke and i-minim habit (one writing session)? r +.22 / +.20, z 3.07 / 2.96 at the bar of 3 | T419c | undecided |
+| Do B pages share an e-stroke and i-minim habit (one writing session)? r +.22 / +.20, z 3.07 / 2.96 at the bar of 3; across page halves +.19 / +.17 (exploratory: IT2a's control power .78, bar .80) | T419c, T421c | undecided |
 | Do labels name words of their own page's text? Latin control failed; exploratory: no more than random section words (lift 1.09 / 1.08) | T413a | control-failed |
 | Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact; A can't decide (recto .062 vs verso .063, CI too wide); the lead does not reach later paragraph heads, so if real it marks a leaf's start | T413f, T418a, T418f | lead |
 | Is the page-head excess an entry-heading habit? Same in every section by a weak test (power 50%); recipe pages show almost none | T418b | undecided |
@@ -286,3 +287,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T419 (agent): the body barely fixes its closer; longer bodies take shorter closers; g as a line-end glyph lead.
 - 2026-12-21: T414 method fixes: items 1, 2, 5, 7 hold on IT2a; quire intervals weaken item 1 and 7 in B and item 6's peak size; item 8's stem rise holds at a tenth.
 - 2026-12-21: T420: the solver reads Naibbe given its true units (.886); T351's blindness is a segmentation failure.
+- 2026-12-21: T421 (agent): g is not m's line-end variant; g, c, h are not slips; ZL's b is IT2a's -en.
