@@ -2,6 +2,13 @@
 
 Rules fixed in nmoinvaz/voynich-log#29 before the run. d = share of eligible types present in an S-B sample of the comparison's size (200 paragraph draws) minus the share present in the comparison section. Baseline: 2000 sets of non-label paragraph types matched by rest count (1, 2-3, 4-9, 10-29, 30+) and glyph length (<= 3, 4, 5, 6, 7+). p = share of baseline sets with d >= the label d.
 
+## Rules (copied from the pre-registration in #29; added to this file after the run)
+
+- Supported if the effect is >= +10 points with p < .01 in both transcriptions and the pseudo-label negative control does not reach the same bar. Refuted if the effect is < +3 points or p >= .2 in both. Else undecided.
+- Positive control: half the eligible label types inserted once into random S-B paragraphs must come out supported.
+- Negative control: non-label types from the pharma pages' own paragraphs, matched to the labels' bands.
+- The power rows (each label inserted once or twice), the p (labels lower) column and the Lc/Lf rows were added after a smoke run had shown the control failing. They are post hoc.
+
 ## ZL
 
 Pharma label types 226 (Lc + Lf), eligible (>= 1 token in the rest) 89. Tokens: S-B 10,820, H-B 3,447, B-B 6,226, rest 18,168, pharma paragraphs 2,302.
