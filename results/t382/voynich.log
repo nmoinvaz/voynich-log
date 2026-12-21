@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-i16/scripts/t382_f116v_cribs.py", line 266, in <module>
+    init(args); ok, _ = control_verdict(load(out / "control.json")); assert ok, "controls failed: do not score the Voynich"
+                                                                            ^^
+AssertionError: controls failed: do not score the Voynich
