@@ -1,0 +1,17 @@
+## T404: words split across line breaks?
+
+Joined = (last word of a line + first word of the next) is a type used mid-line at least twice. Null: the first word re-drawn from another line of the same page, 1000 draws.
+
+| Text | Line breaks | Joined | Null | Excess | z |
+|---|---:|---:|---:|---:|---:|
+| Latin in the Voynich's lines | 3311 | 0.0000 | 0.0010 | -0.0010 | -2.0 |
+| Latin, 10% of line ends split | 3311 | 0.0489 | 0.0014 | +0.0475 | 71.2 |
+| Voynich ZL A+B | 3311 | 0.0079 | 0.0081 | -0.0002 | -0.1 |
+| Voynich ZL A | 1323 | 0.0045 | 0.0051 | -0.0006 | -0.3 |
+| Voynich ZL B | 1988 | 0.0055 | 0.0065 | -0.0010 | -0.6 |
+| Voynich IT A+B | 3277 | 0.0058 | 0.0063 | -0.0005 | -0.4 |
+| Voynich IT A | 1304 | 0.0031 | 0.0052 | -0.0022 | -1.2 |
+| Voynich IT B | 1973 | 0.0025 | 0.0046 | -0.0021 | -1.5 |
+
+Controls: pass. Verdict: no split words.
+exit 0

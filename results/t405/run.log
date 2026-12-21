@@ -1,0 +1,17 @@
+## T405: do paragraph-last lines use words of their own?
+
+JS divergence within word-length bins between one line's inner words and the other lines'; paragraphs of 3+ lines. 500 draws.
+
+| Text | Paragraphs | Last line: JS | Null | p | First line: JS | Null | p |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Latin in the Voynich's lines | 649 | 0.3170 | 0.2730 | 0.002 | 0.2747 | 0.2729 | 0.285 |
+| Latin, closing register planted in last lines | 649 | 0.4042 | 0.2779 | 0.002 | 0.2878 | 0.2770 | 0.002 |
+| Voynich ZL A | 232 | 0.3798 | 0.3145 | 0.002 | 0.4175 | 0.3217 | 0.002 |
+| Voynich ZL B | 417 | 0.2676 | 0.2215 | 0.002 | 0.3073 | 0.2227 | 0.002 |
+| Voynich IT A | 235 | 0.3709 | 0.3214 | 0.002 | 0.4310 | 0.3299 | 0.002 |
+| Voynich IT B | 413 | 0.2702 | 0.2300 | 0.002 | 0.3154 | 0.2302 | 0.002 |
+
+Controls: FAIL.
+- A: control-failed.
+- B: control-failed.
+exit 0
