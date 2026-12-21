@@ -1,0 +1,1 @@
+The layout pours (*.lines.jsonl) are not on main, because the Heptameron transcription claims all rights reserved. They are on branch agent/t468-spellbook at 5e2ade2 and regenerate from dl/t468_*/clean.txt with scripts/t468_spellbook.py.
