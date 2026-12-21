@@ -294,3 +294,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T424 (agent): castled words ruled out beyond about a tenth of tokens; castling can't make the sorted glyph order.
 - 2026-12-21: T422 (agent): squeezed last space at the margin holds on held-out lines; recto lead undecidable; chess-move cipher ruled out (T426, exploratory).
 - 2026-12-21: T423, T425: a blind word-halves solver reads Naibbe (.79) but finds no language in the Voynich (best share .31); no false alarm on Timm's text (.37).
+- 2026-12-21: T427: an order-5 model reads Naibbe better (.90) but its search fails half the Bible controls, so it can't decide the Voynich; rerun with more restarts (T429).
