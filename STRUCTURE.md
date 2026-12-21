@@ -158,6 +158,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Fixed formulas at paragraph edges (Recipe/Item/Accipe at the start, Amen at the end) in a fixed code | no word opens more than 5% of a section's paragraphs (285 star paragraphs: 2%); only A herbal endings reach 12%, and that is daiin, the commonest word | T365 |
 | Religious invocations and closings as cribs where a scribe writes them (book and section openings and ends, Latin, Italian, German) under a square table | no placement stands out (best z 3.28, bar 3.5); 72% cannot be placed at all, as at random paragraphs | T363 |
 | The plant's name at the head of each herbal page (a word-level crib position) | the page's first word recurs on its page in 4.6% of pages, as later paragraphs' first words do (5.2%, z −0.2); Pliny and Dioscorides poured into the same layout: 23–25% (z 4.1, 3.5) | T373 |
+| Glyph groups as letters once the positional forms are cleaned | `m` written back as `r`, and `k`/`t` merged: best share of a control's gain .16–.21 in 15 languages (uncleaned .17–.20; decode bar .5) | T381 (F393) |
 | `p` and `f` as display forms of one glyph in first lines | swapped back, first-line words become body words as often with `t` as with `k` (p: 54% vs 53%, written 32%); the same lift shows in body lines (49% → 71%), so the swap test cannot say whether they are display forms at all | T376, F390 |
 | Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
@@ -209,3 +210,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: F390 corrects T376: the p/f swap lift is the same in body lines; the k/t-class reading is withdrawn.
 - 2026-12-20: F391 corrects T375 after a code review: m does not clearly recur before stems; deficits centered (r -.118, l -.049).
 - 2026-12-20: T379: line-initial sh (and ch) delete into ordinary words more than mid-line; open lead.
+- 2026-12-20: T381: decode on cleaned text refuted; the positional forms do not hide a glyph-group cipher.
