@@ -9,6 +9,7 @@ Each test's rule, falsifier, competing mechanism and controls are in its script'
 | T434c | After a plant stem, does the next word open like a line start? R = post-stem shift over the line-start shift | Half-swapped plant R .63 / .53; mid-line swap -.01 / -.01; Naibbe and Timm poured with the gaps: CI includes 0 | R .670 (.553 to .804) | R .641 (.535 to .756) | supported |
 | T434d | When the last word is fitted, does the body or the closer give way? | Closer-fit and whole-fit pours give the same split | not scored | not scored | control-failed |
 | T434e | Does the end before a stem change as much as the start after it? Delta = R_start - R_end | Symmetric plant Delta includes 0, asymmetric plant above 0. Version 1 (foreign-page plants) failed its IT2a symmetric control | Delta +.430 (+.279 to +.571) | Delta +.370 (+.218 to +.517) | supported (asymmetric), in B; A near symmetric |
+| T434g | Does the scribe carry part of a word to the next line? E = excess of line-end + line-start joins that form a word while one part is not a word | Splits planted at 10% of breaks: E +.050 / +.058; at 3%: +.016 / +.018. Naibbe and Timm pours: no fragment joins. Version 1 (any join) failed on Timm's word-pair coupling; version 2's rule tripped on rounding with 0 hits | E +.000 (-.000 to +.001), 1 join | E +.000 (-.000 to +.001), 1 join | refuted: splits below about 0.2% of breaks |
 
 ## Specificity
 
@@ -25,5 +26,7 @@ Each test's rule, falsifier, competing mechanism and controls are in its script'
 ## What it says about the scribe
 
 The scribe did not lay out a finished text. Where a line breaks does not depend on the word that follows, yet the line is filled to a width and its last word is sized to the room left. So the word at each line end was chosen knowing the room, and the line break came before the next word was chosen. This fits writing or enciphering at the pen (Timm's generator does the same, harder). It does not fit copying a prepared text or ciphertext with other line breaks. After a plant stem he restarts the next word with line-start forms, but in B he does not end the word before the stem as at a line end. He treats the stem as a new start once he has crossed it, without planning for it beforehand.
+
+He never splits a word across a line break (T434g: 1 fragment join in about 2,300 breaks, where 3% planted splits are found at E +.016). Whole words don't join across the break either, unlike Timm's poured stream.
 
 Open: which part of the fitted word gives way (T434d control-failed); whether the text after a stem could be a separate column rather than the line's continuation (T357's missing margin rule after gaps argues against it, not tested here); quire T's intermediate G.
