@@ -1,0 +1,91 @@
+plain
+castled
+Latin
+Italian
+German
+## T424c: castling then a cipher
+
+| Text | OI | PI | MF | A* |
+|---|---:|---:|---:|---:|
+| Voynich ZL A | 0.853 | 0.506 | 0.777 | 1.262 |
+| Voynich ZL B | 0.894 | 0.552 | 0.811 | 1.303 |
+| Voynich IT A | 0.851 | 0.506 | 0.779 | 1.264 |
+| Voynich IT B | 0.893 | 0.551 | 0.810 | 1.303 |
+| Timm & Schinner | 0.843 | 0.422 | 0.706 | 1.322 |
+| Naibbe (Pliny) | 0.883 | 0.510 | 0.746 | 1.273 |
+| Natural range, 17 plain texts | 0.638-0.719 | 0.112-0.240 | 0.266-0.453 | 1.217-1.471 |
+| Voynich band B (d = 10% of range) | 0.843-0.902 | 0.493-0.564 | 0.758-0.829 | 1.236-1.328 |
+
+### Panel texts plain and castled (no key)
+
+| Text | OI plain / half / edge | PI plain / half / edge | MF plain / half / edge | A* plain / half / edge |
+|---|---|---|---|---|
+| Latin | 0.651 / 0.649 / 0.654 | 0.157 / 0.317 / 0.294 | 0.338 / 0.318 / 0.395 | 1.357 / 1.053 / 1.062 |
+| Italian | 0.678 / 0.673 / 0.679 | 0.212 / 0.336 / 0.302 | 0.394 / 0.330 / 0.335 | 1.270 / 0.963 / 0.988 |
+| German | 0.719 / 0.693 / 0.702 | 0.196 / 0.326 / 0.276 | 0.345 / 0.356 / 0.396 | 1.248 / 1.064 / 1.118 |
+| French | 0.690 / 0.671 / 0.688 | 0.194 / 0.365 / 0.332 | 0.391 / 0.370 / 0.417 | 1.217 / 1.046 / 1.067 |
+| Spanish | 0.682 / 0.658 / 0.666 | 0.184 / 0.346 / 0.334 | 0.362 / 0.345 / 0.352 | 1.326 / 0.983 / 1.020 |
+| Czech | 0.680 / 0.667 / 0.669 | 0.135 / 0.343 / 0.301 | 0.318 / 0.377 / 0.363 | 1.398 / 1.015 / 1.029 |
+| Polish | 0.674 / 0.657 / 0.664 | 0.124 / 0.318 / 0.286 | 0.307 / 0.346 / 0.336 | 1.288 / 1.059 / 1.080 |
+| Hungarian | 0.648 / 0.662 / 0.654 | 0.149 / 0.308 / 0.290 | 0.297 / 0.308 / 0.362 | 1.427 / 1.034 / 1.059 |
+| Finnish | 0.662 / 0.662 / 0.655 | 0.180 / 0.355 / 0.331 | 0.324 / 0.359 / 0.356 | 1.331 / 0.977 / 0.977 |
+| Turkish | 0.671 / 0.660 / 0.660 | 0.138 / 0.306 / 0.281 | 0.266 / 0.342 / 0.351 | 1.471 / 1.042 / 1.041 |
+| Portuguese | 0.665 / 0.646 / 0.655 | 0.184 / 0.338 / 0.304 | 0.362 / 0.335 / 0.346 | 1.331 / 1.041 / 1.044 |
+| Romanian | 0.661 / 0.682 / 0.683 | 0.112 / 0.331 / 0.311 | 0.334 / 0.333 / 0.344 | 1.307 / 1.043 / 1.053 |
+| Dutch | 0.701 / 0.675 / 0.683 | 0.240 / 0.344 / 0.329 | 0.422 / 0.363 / 0.446 | 1.264 / 0.928 / 0.991 |
+| English | 0.719 / 0.697 / 0.705 | 0.212 / 0.374 / 0.266 | 0.453 / 0.431 / 0.448 | 1.269 / 1.074 / 1.125 |
+| Croatian | 0.664 / 0.648 / 0.655 | 0.131 / 0.336 / 0.306 | 0.367 / 0.327 / 0.323 | 1.388 / 0.989 / 1.025 |
+| Swedish | 0.700 / 0.684 / 0.687 | 0.163 / 0.379 / 0.305 | 0.337 / 0.384 / 0.408 | 1.345 / 1.004 / 0.975 |
+| Pliny NH 20-27 | 0.638 / 0.645 / 0.644 | 0.147 / 0.316 / 0.290 | 0.304 / 0.320 / 0.381 | 1.384 / 1.075 / 1.096 |
+
+| Median of 17 | 0.674 / 0.662 / 0.666 | 0.163 / 0.336 / 0.302 | 0.338 / 0.345 / 0.362 | 1.331 / 1.041 / 1.044 |
+
+### Castling then a key (Latin, Italian, German)
+
+| Language | Key | Move | OI | PI | MF | A* | Inside B on all four |
+|---|---|---|---:|---:|---:|---:|---|
+| Latin | none | plain | 0.651 | 0.157 | 0.338 | 1.357 | no |
+| Latin | none | half | 0.649 | 0.317 | 0.318 | 1.053 | no |
+| Latin | none | edge | 0.654 | 0.294 | 0.395 | 1.062 | no |
+| Latin | homophonic | plain | 0.649 | 0.157 | 0.339 | 1.362 | no |
+| Latin | homophonic | half | 0.647 | 0.317 | 0.324 | 1.053 | no |
+| Latin | homophonic | edge | 0.652 | 0.294 | 0.401 | 1.055 | no |
+| Latin | verbose | plain | 0.626 | 0.169 | 0.229 | 1.271 | no |
+| Latin | verbose | half | 0.641 | 0.197 | 0.215 | 1.252 | no |
+| Latin | verbose | edge | 0.639 | 0.198 | 0.269 | 1.245 | no |
+| Italian | none | plain | 0.678 | 0.212 | 0.394 | 1.270 | no |
+| Italian | none | half | 0.673 | 0.336 | 0.330 | 0.963 | no |
+| Italian | none | edge | 0.679 | 0.302 | 0.335 | 0.988 | no |
+| Italian | homophonic | plain | 0.674 | 0.212 | 0.397 | 1.270 | no |
+| Italian | homophonic | half | 0.670 | 0.336 | 0.334 | 0.975 | no |
+| Italian | homophonic | edge | 0.676 | 0.302 | 0.339 | 1.002 | no |
+| Italian | verbose | plain | 0.662 | 0.222 | 0.308 | 1.282 | no |
+| Italian | verbose | half | 0.656 | 0.193 | 0.233 | 1.265 | no |
+| Italian | verbose | edge | 0.657 | 0.191 | 0.224 | 1.276 | no |
+| German | none | plain | 0.719 | 0.196 | 0.345 | 1.248 | no |
+| German | none | half | 0.693 | 0.326 | 0.356 | 1.064 | no |
+| German | none | edge | 0.702 | 0.276 | 0.396 | 1.118 | no |
+| German | homophonic | plain | 0.716 | 0.196 | 0.347 | 1.248 | no |
+| German | homophonic | half | 0.690 | 0.326 | 0.362 | 1.060 | no |
+| German | homophonic | edge | 0.699 | 0.276 | 0.399 | 1.118 | no |
+| German | verbose | plain | 0.674 | 0.205 | 0.276 | 1.307 | no |
+| German | verbose | half | 0.660 | 0.255 | 0.284 | 1.274 | no |
+| German | verbose | edge | 0.663 | 0.235 | 0.308 | 1.282 | no |
+
+### Gap to the Voynich band, median over Latin, Italian, German (0 = inside)
+
+| Key | Move | OI | PI | MF | A* |
+|---|---|---:|---:|---:|---:|
+| none | plain | 0.165 | 0.297 | 0.413 | 0.000 |
+| none | half | 0.170 | 0.166 | 0.428 | 0.183 |
+| none | edge | 0.164 | 0.199 | 0.363 | 0.174 |
+| homophonic | plain | 0.168 | 0.297 | 0.411 | 0.000 |
+| homophonic | half | 0.173 | 0.166 | 0.424 | 0.183 |
+| homophonic | edge | 0.167 | 0.199 | 0.359 | 0.181 |
+| verbose | plain | 0.181 | 0.288 | 0.482 | 0.000 |
+| verbose | half | 0.187 | 0.296 | 0.525 | 0.000 |
+| verbose | edge | 0.186 | 0.294 | 0.489 | 0.000 |
+
+Premise (Voynich outside the natural range): OI yes, PI yes. Negative control (homophonic key alone moves OI, PI, MF by < d): OI pass, PI pass, MF pass.
+
+Verdict: castling does not produce the Voynich's sorting.
