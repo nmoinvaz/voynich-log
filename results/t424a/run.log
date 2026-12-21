@@ -1,0 +1,151 @@
+Latin
+Italian
+German
+French
+Spanish
+Czech
+Polish
+Hungarian
+Finnish
+Turkish
+Portuguese
+Romanian
+Dutch
+English
+Croatian
+Swedish
+Pliny NH 20-27
+## T424a: castling and vowel placement
+
+Panel: 17 texts, 40,000 words each. Natural range R at p = 0 (Sukhotin re-derived on each text):
+
+| Measure | Min | Max |
+|---|---:|---:|
+| A* | 1.217 | 1.471 |
+| B1* | 0.093 | 0.874 |
+| V first | 0.111 | 0.455 |
+| V interior | 0.425 | 0.602 |
+| V last | 0.188 | 0.893 |
+| 3-runs | 0.014 | 0.116 |
+| template H | 4.757 | 7.120 |
+
+### Negative control: held-out languages at p = 0
+
+| Language | A* | B1* | Inside R on both |
+|---|---:|---:|---|
+| Slovak | 1.404 | 0.173 | yes |
+| Slovene | 1.398 | 0.181 | yes |
+| Danish | 1.338 | 0.492 | yes |
+| Norwegian | 1.320 | 0.562 | yes |
+| Lithuanian | 1.373 | 0.190 | yes |
+| Icelandic | 1.267 | 0.512 | yes |
+| Albanian | 1.335 | 0.224 | yes |
+| Basque-NT | 1.403 | 0.173 | yes |
+
+Negative control (8/8 inside, bar 7): pass. Positive control (share of panel texts outside R at p = 1 on A* or B1*, bar .90): half 1.00, edge 1.00: pass.
+
+### Castled curves (median over the panel) and detection thresholds
+
+| Move | p | A* | B1* | V first | V interior | V last | 3-runs | template H | Sukhotin agreement with true vowels (median) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| half | 0.00 | 1.331 | 0.297 | 0.237 | 0.516 | 0.530 | 0.056 | 5.513 | 100% |
+| half | 0.05 | 1.297 | 0.430 | 0.225 | 0.525 | 0.509 | 0.065 | 5.540 | 100% |
+| half | 0.10 | 1.272 | 0.565 | 0.214 | 0.536 | 0.485 | 0.075 | 5.555 | 100% |
+| half | 0.15 | 1.245 | 0.688 | 0.203 | 0.543 | 0.465 | 0.087 | 5.565 | 100% |
+| half | 0.20 | 1.217 | 0.832 | 0.193 | 0.540 | 0.443 | 0.101 | 5.566 | 100% |
+| half | 0.25 | 1.187 | 0.974 | 0.179 | 0.517 | 0.316 | 0.113 | 5.559 | 100% |
+| half | 0.30 | 1.159 | 1.122 | 0.185 | 0.553 | 0.295 | 0.123 | 5.588 | 98% |
+| half | 0.40 | 1.121 | 1.324 | 0.166 | 0.544 | 0.267 | 0.141 | 5.717 | 98% |
+| half | 0.50 | 1.086 | 1.515 | 0.152 | 0.562 | 0.299 | 0.170 | 5.745 | 97% |
+| half | 0.60 | 1.048 | 1.640 | 0.163 | 0.581 | 0.253 | 0.209 | 5.737 | 95% |
+| half | 0.75 | 1.011 | 1.552 | 0.207 | 0.599 | 0.269 | 0.264 | 5.904 | 87% |
+| half | 1.00 | 1.041 | 1.333 | 0.301 | 0.590 | 0.345 | 0.304 | 6.572 | 65% |
+| edge | 0.00 | 1.331 | 0.297 | 0.237 | 0.516 | 0.530 | 0.056 | 5.513 | 100% |
+| edge | 0.05 | 1.298 | 0.417 | 0.227 | 0.526 | 0.509 | 0.066 | 5.562 | 100% |
+| edge | 0.10 | 1.270 | 0.569 | 0.214 | 0.535 | 0.487 | 0.079 | 5.593 | 100% |
+| edge | 0.15 | 1.240 | 0.697 | 0.206 | 0.542 | 0.467 | 0.089 | 5.602 | 100% |
+| edge | 0.20 | 1.220 | 0.800 | 0.197 | 0.547 | 0.446 | 0.105 | 5.599 | 100% |
+| edge | 0.25 | 1.190 | 0.965 | 0.193 | 0.540 | 0.429 | 0.116 | 5.813 | 98% |
+| edge | 0.30 | 1.161 | 1.035 | 0.188 | 0.549 | 0.409 | 0.130 | 5.803 | 98% |
+| edge | 0.40 | 1.132 | 1.325 | 0.171 | 0.554 | 0.362 | 0.156 | 5.778 | 98% |
+| edge | 0.50 | 1.086 | 1.467 | 0.177 | 0.583 | 0.320 | 0.185 | 5.884 | 95% |
+| edge | 0.60 | 1.052 | 1.561 | 0.190 | 0.581 | 0.306 | 0.215 | 5.955 | 92% |
+| edge | 0.75 | 1.010 | 1.435 | 0.250 | 0.595 | 0.302 | 0.256 | 6.061 | 81% |
+| edge | 1.00 | 1.044 | 1.169 | 0.358 | 0.599 | 0.409 | 0.313 | 6.774 | 62% |
+
+| Move | Measure | Detection threshold p* (>= 90% of panel outside R) |
+|---|---|---:|
+| half | A* | 0.4 |
+| half | B1* | 0.3 |
+| edge | A* | 0.4 |
+| edge | B1* | 0.3 |
+
+### Sukhotin's split under full castling (p = 1)
+
+| Text | Plain | half, p=1 | agreement | edge, p=1 | agreement |
+|---|---|---|---:|---|---:|
+| Latin | aeiou | beilmnpqr | 52% | dehilnqrs | 50% |
+| Italian | aeiou | eimoqruvz | 77% | bcegioqrvz | 69% |
+| German | aceiopu | aefhnsvwz | 58% | abefhnsvz | 58% |
+| French | aeiouy | aefhoqrx | 76% | aehnoqrx | 71% |
+| Spanish | aeiou | aejmoqr | 77% | acefghopqt | 75% |
+| Czech | aeiouy | acdeglors | 65% | acdeglors | 65% |
+| Polish | aehiosuy | abehmopsz | 62% | abefhmopsz | 62% |
+| Hungarian | aceiouy | aceglnrt | 61% | abcefghntz | 60% |
+| Finnish | aeiouy | adeglnrt | 52% | aeglnrt | 53% |
+| Turkish | aeiou | acemnort | 57% | aegknopr | 57% |
+| Portuguese | aeioq | aelnoqrz | 74% | aelnoqrz | 74% |
+| Romanian | aeiou | adilnpr | 57% | adilnpr | 57% |
+| Dutch | aeiosu | abcegiosvw | 85% | acegikprs | 76% |
+| English | adeiotu | aeijoprw | 87% | eijlnoprt | 59% |
+| Croatian | aeiou | aehlorsz | 70% | aejorsz | 68% |
+| Swedish | aeiouy | abefikou | 94% | abefhikou | 89% |
+| Pliny NH 20-27 | aeiouy | dehilnqrsy | 47% | bcdefgimpqty | 48% |
+
+### Voynich
+
+| Cell | Vowel-like | A* | B1* | V first | V interior | V last | 3-runs | template H |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| ZL A | a e n o y | 1.262 | 0.484 | 0.251 | 0.525 | 0.532 | 0.094 | 5.496 |
+| ZL B | a e n o y | 1.303 | 0.373 | 0.298 | 0.491 | 0.690 | 0.136 | 5.905 |
+| IT A | a e n o y | 1.264 | 0.482 | 0.251 | 0.525 | 0.533 | 0.095 | 5.502 |
+| IT B | a e n o y | 1.303 | 0.376 | 0.300 | 0.490 | 0.687 | 0.140 | 5.877 |
+
+### Castling rate each text needs to reach the Voynich (A*, B1*), and the allowed rate
+
+| Cell | Move | Allowed rate P | Text giving P | Latin c(A*), c(B1*) | Italian c(A*), c(B1*) | Pliny c(A*), c(B1*) |
+|---|---|---:|---|---|---|---|
+| ZL A | half | 0.11 | Croatian | 0.15, 0.02 | 0.02, 0.11 | 0.16, 0.06 |
+| ZL A | edge | 0.11 | Croatian | 0.14, 0.02 | 0.02, 0.11 | 0.16, 0.06 |
+| ZL B | half | 0.07 | Croatian | 0.08, 0.00 | 0.00, 0.08 | 0.11, 0.04 |
+| ZL B | edge | 0.07 | Croatian | 0.08, 0.00 | 0.00, 0.08 | 0.11, 0.04 |
+| IT A | half | 0.11 | Croatian | 0.14, 0.02 | 0.01, 0.11 | 0.16, 0.06 |
+| IT A | edge | 0.11 | Croatian | 0.14, 0.02 | 0.01, 0.11 | 0.16, 0.06 |
+| IT B | half | 0.08 | Croatian | 0.08, 0.00 | 0.00, 0.08 | 0.11, 0.04 |
+| IT B | edge | 0.07 | Croatian | 0.08, 0.00 | 0.00, 0.08 | 0.11, 0.04 |
+
+### Per-text crossing points, ZL A, half move (exploratory detail)
+
+| Text | c(A*) | c(B1*) |
+|---|---:|---:|
+| Latin | 0.15 | 0.02 |
+| Italian | 0.02 | 0.11 |
+| German | 0.00 | 0.00 |
+| French | 0.00 | 0.00 |
+| Spanish | 0.12 | 0.11 |
+| Czech | 0.24 | 0.06 |
+| Polish | 0.05 | 0.07 |
+| Hungarian | 0.22 | 0.08 |
+| Finnish | 0.10 | 0.07 |
+| Turkish | 0.30 | 0.08 |
+| Portuguese | 0.15 | 0.09 |
+| Romanian | 0.08 | 0.08 |
+| Dutch | 0.01 | 0.00 |
+| English | 0.02 | 0.00 |
+| Croatian | 0.21 | 0.11 |
+| Swedish | 0.23 | 0.03 |
+| Pliny NH 20-27 | 0.16 | 0.06 |
+
+Allowed castling rate, highest over cells and moves: 0.11.
+
+Verdict: majority castling refuted.
