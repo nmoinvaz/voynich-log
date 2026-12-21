@@ -9,10 +9,10 @@
    minus its first glyph), so a different vocabulary after stems can't make R.
 4. T434a with the first glyph stripped from the next line's first and second words, in case line-start glyphs were added
    after the line was laid out (they would blur the carried word's length).
-6. Tall glyphs (k, t, p, f and the bench gallows) in the first two glyphs, and the second glyph of o-initial words, for
-   LS, PG and MID tokens (pooled), to ask whether post-stem words keep tall strokes away from the drawing.
 5. T434c's first-glyph shares, page-matched: LS, PG and MID shares on the pages with stem gaps, each page weighted by its
    PG count (T434c's printed table pools all pages, so section mix enters it). Labels pooled, for reference.
+6. Tall glyphs (k, t, p, f and the bench gallows) in the first two glyphs, and the second glyph of o-initial words, for
+   LS, PG and MID tokens (pooled), to ask whether post-stem words keep tall strokes away from the drawing.
 
 Usage: t434r_robustness.py REPO BIBLES WORK DL OUT_DIR
 """
