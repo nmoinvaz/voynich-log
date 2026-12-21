@@ -16,7 +16,10 @@ refuted: no crib passes in either; otherwise undecided.
 Controls first: held-out Latin and German Bible letters laid on the ZL paragraph and word shapes, homophonic key onto the commonest ZL
 units, a crib planted once (Latin L2, German L3a) with one glyph swapped. Pass: at E 2 the planted window is the real best and beats
 all NCTL shuffled bests, and the same text with nothing planted passes at most 1 of 12 tests.
-Usage: t382_f116v_cribs.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [NSHUF]"""
+Exploratory, added after the German control failed: an optional LANGS argument (comma-separated) limits the letter models and the
+control arms; with Latin alone the Latin control is rerun under the Latin model only, then the Voynich is scored. Its outcome is
+exploratory; T382's verdict stays control-failed.
+Usage: t382_f116v_cribs.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [NSHUF] [LANGS]"""
 import collections, json, math, random, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -149,7 +152,8 @@ def control_text(pars, plain, plant, rnd):
 
 
 def init(args):
-    repo, bib = args
+    global LANGS
+    repo, bib, LANGS = args
     lms, plain = [], {}
     for lang in LANGS:
         tail = bible_letters(bib, lang, "tail"); plain[lang] = bible_letters(bib, lang, "head") + tail[-HELD:]
@@ -256,7 +260,8 @@ def load(path):
 
 if __name__ == "__main__":
     a = sys.argv; repo, bib, out = Path(a[1]).resolve(), Path(a[2]).resolve(), Path(a[5]); workers, mode = int(a[6]), a[7]
-    nshuf = int(a[8]) if len(a) > 8 else None; out.mkdir(parents=True, exist_ok=True); args = (repo, bib)
+    nshuf = int(a[8]) if len(a) > 8 and a[8] != "-" else None; out.mkdir(parents=True, exist_ok=True)
+    LANGS = tuple(a[9].split(",")) if len(a) > 9 else LANGS; args = (repo, bib, LANGS)
     if mode == "control":
         n = nshuf or NCTL; res = run([f"{lg}{t}" for lg in LANGS for t in "+-"], n, args, workers); dump(res, out / "control.json")
         ok, md = control_verdict(res); md = [f"## T382 controls ({n} shuffles)\n"] + md
