@@ -1,0 +1,93 @@
+naibbe 100 Latin N: gain +0.0460
+naibbe 100 Italian N: gain +0.0127
+naibbe 100 German N: gain +0.0214
+naibbe 100 French N: gain -0.0102
+naibbe 100 Spanish N: gain +0.0189
+naibbe 100 Portuguese N: gain +0.0233
+naibbe 100 Czech N: gain -0.0240
+naibbe 100 Polish N: gain -0.0294
+naibbe 100 Hungarian N: gain +0.0142
+naibbe 100 Croatian N: gain +0.0231
+naibbe 100 Dutch N: gain +0.0308
+naibbe 100 Greek N: gain +0.0101
+naibbe 100 Hebrew N: gain +0.0179
+naibbe 100 English N: gain +0.0307
+naibbe 200 Latin N: gain -0.0026
+naibbe 200 Italian N: gain +0.0315
+naibbe 200 German N: gain +0.0250
+naibbe 200 French N: gain +0.0016
+naibbe 200 Spanish N: gain +0.0315
+naibbe 200 Portuguese N: gain -0.0211
+naibbe 200 Czech N: gain +0.0264
+naibbe 200 Polish N: gain +0.0216
+naibbe 200 Hungarian N: gain +0.0114
+naibbe 200 Croatian N: gain -0.0174
+naibbe 200 Dutch N: gain +0.0094
+naibbe 200 Greek N: gain +0.0505
+naibbe 200 Hebrew N: gain +0.0106
+naibbe 200 Arabic N: gain +0.0252
+naibbe 200 Turkish N: gain +0.0272
+naibbe 200 English N: gain +0.0352
+## T351: glyph chunks as letters, solved with controls
+
+Chunks: pair merges learned per layout (100, 200 merges). Solver: T347 (Rust), 8 restarts x 4,000,000 moves, trigram letter model, chunks seen 5+ times. Control: T350 positional mode on layout B. Solvable: >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | 100 merges | 200 merges |
+|---|---:|---:|
+| Latin | 99% | 100% |
+| Italian | 99% | 99% |
+| German | 100% | 99% |
+| French | 98% | 98% |
+| Spanish | 98% | 98% |
+| Portuguese | 99% | 99% |
+| Czech | 99% | 99% |
+| Polish | 100% | 100% |
+| Hungarian | 99% | 98% |
+| Croatian | 97% | 97% |
+| Dutch | 99% | 99% |
+| Greek | 99% | 99% |
+| Hebrew | 95% | 96% |
+| Arabic | 37% | 88% |
+| Turkish | 0% | 97% |
+| English | 100% | 100% |
+
+### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable pairs only
+
+| Layout | Merges | Language | Gain | Control gain | Share | Decoded start |
+|---|---:|---|---:|---:|---:|---|
+| N | 200 | Arabic | +0.0252 | +0.0750 | 0.34 | `وامنالالهاالاالشانيالايةالعنبرانيوخواساااللايالولبنوبنونيمان` |
+| N | 100 | Latin | +0.0460 | +0.4002 | 0.12 | `ceetsusataiesaereeensiemiteiuliasasentceretuiueunisuturinest` |
+| N | 100 | Croatian | +0.0231 | +0.2738 | 0.08 | `noicselovaiosaamaaaniiatiieieniuvireninemaceiouosiloievinahc` |
+| N | 100 | Hebrew | +0.0179 | +0.2165 | 0.08 | `אתוויראתחמותיתתאיתייהולאואלוריהשובוליהאלאתאלםלמבישאבהראויייו` |
+| N | 100 | Dutch | +0.0308 | +0.3742 | 0.08 | `eneellamanengrneinideinoeetetheiunerveetenenentndeeneloivige` |
+| N | 200 | Greek | +0.0505 | +0.6816 | 0.07 | `οτιοτατονετονταφιαιτοεοςποιοςελραοςοτιτσπααπατοιαποιποιρασνο` |
+| N | 100 | Portuguese | +0.0233 | +0.3241 | 0.07 | `emeeamadosemastastsasrraesnetaoiusedaeenatelodscasecemarasae` |
+| N | 200 | Czech | +0.0264 | +0.3915 | 0.07 | `asienebezisemnalilineiipnevocactiavaliscseasideieteitoitiace` |
+| N | 200 | Italian | +0.0315 | +0.5068 | 0.06 | `aniepocorenormemiticoealmorerantearavinrsoosecoeudeedeeteane` |
+| N | 200 | Spanish | +0.0315 | +0.5348 | 0.06 | `eraemalonerosdecirahoeanlorosetraesuladrdeadacoeeleeloerayle` |
+| N | 200 | Hebrew | +0.0106 | +0.2037 | 0.05 | `האוהיהעשויאםואתאימנעהיהיאםוןוהומלהוהעיאואתהאלמדילשהישרימלהיה` |
+| N | 200 | English | +0.0352 | +0.7380 | 0.05 | `eittananheinhatisusanethitinheouteheauoeertetatscatsatsuteit` |
+| N | 200 | Polish | +0.0216 | +0.4641 | 0.05 | `iauieroieialealacszuuiimurctuieuuipiezaaobiouoiumsiustuuuiai` |
+| N | 200 | German | +0.0250 | +0.5585 | 0.04 | `aeunenendeenderehinunetmunhnsaeisadieneeernesunsrinsinsisaen` |
+| N | 200 | Turkish | +0.0272 | +0.6432 | 0.04 | `ircasusunarınrapmdebeaiglacenirdaigosılslaulasiaelaalaadaina` |
+| N | 100 | English | +0.0307 | +0.7302 | 0.04 | `dstahmasintshncorcrhietotantlheuuudshednocelesttheatemiehrha` |
+| N | 100 | German | +0.0214 | +0.5149 | 0.04 | `desruurandseieereeeiauelsheseinclddeindereneneeeinuenuruieir` |
+| N | 100 | Spanish | +0.0189 | +0.4977 | 0.04 | `ndeallodonedisleiliraesueadedioaesscrondelacodrsiaasoleerila` |
+| N | 100 | Hungarian | +0.0142 | +0.4960 | 0.03 | `cnaenduresantslellltiaceaamadteiescttacmelerolgniaenadoatlbe` |
+| N | 100 | Italian | +0.0127 | +0.4806 | 0.03 | `areollororirurceicidiinoiasimtaielandaasecocirrstiasaloidico` |
+| N | 200 | Dutch | +0.0094 | +0.3751 | 0.02 | `deeteleloeeneeneenderedcalelidenidsheseeenreiarenntendeniuet` |
+| N | 200 | Hungarian | +0.0114 | +0.4784 | 0.02 | `ieaneselaaesaenaalcusaimercztieltifieaeeegnetesalsnaszalteen` |
+| N | 100 | Greek | +0.0101 | +0.6338 | 0.02 | `υταοιμηκανετιντεντνικεσηεατεπιεσανυπιαυτετογοτλτιααταμωεινιο` |
+| N | 200 | French | +0.0016 | +0.3319 | 0.00 | `eaeietetleanleiesuseteicestrleentedeeteeetteterabuiauianteai` |
+| N | 200 | Latin | -0.0026 | +0.4039 | -0.01 | `iaseteiereaetoeomusqueihieretituiitetmaiineiiausdaesaesuiite` |
+| N | 100 | French | -0.0102 | +0.3282 | -0.03 | `steellemesetinleiliriaueeetedleaunsdrestelecetspleepeliarile` |
+| N | 100 | Polish | -0.0294 | +0.5105 | -0.06 | `ucuuipouoszciuloiliiuacozuczzielisrliaucolegecuniaonapoaiiiu` |
+| N | 100 | Czech | -0.0240 | +0.4036 | -0.06 | `ieilaapemeieziaceaesitenicuiescidriesiiucanetaaesimeiartseal` |
+| N | 200 | Portuguese | -0.0211 | +0.3542 | -0.06 | `doaramemaeosaoroaseenetnirevitosedacaeoeosroearessrescesehar` |
+| N | 200 | Croatian | -0.0174 | +0.2862 | -0.06 | `noicelenaiocaomoasieliiponacinesinaretouadcaielimscistisirac` |
+
+- Best: N 200 merges Arabic, share 0.34; next language in that layout and setting 0.07.
+- Solvable controls: 30 of 32. Rule: candidate if share >= 0.5 with a 0.2 lead over the next language; refuted if not and >= 8 controls are solvable; undecided with fewer. Verdict: refuted: no solvable pair reaches half its control's gain with a 0.2 lead
+
