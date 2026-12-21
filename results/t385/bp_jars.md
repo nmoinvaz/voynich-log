@@ -11,3 +11,4 @@ Same statistic as T385b; baseline types also matched on the share of their rest 
 
 - Rule: label-specific herbal lean if the effect under the extended matching is <= -10 points with p (lower) < .01 in both transcriptions.
 - Outcome (exploratory): label-specific lean (ZL: -11.8 points, p 0.0015; IT2a: -14.3 points, p 0.0000)
+- Later exploratory check (bx_otherlabels.md): every label set leans toward herbal B at matched count and length. Zodiac: -7.3 / -3.8 points. Astro and cosmo: -14.3 / -8.3. Bath: -12.3 / -15.2. Text pages: -8.2 / -1.1. The lean belongs to label words in general, not to the pharma jars.
