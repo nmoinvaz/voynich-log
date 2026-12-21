@@ -103,6 +103,11 @@ def parts(zl, W, rnd):
     later = collections.Counter(w for ls in R for k, _, _ in ls for w in W[k][1:])
     md.append(f"\nLabels with 2+ words: {sum(len(W[k]) > 1 for ls in R for k, _, _ in ls)} of {sum(map(len, R))}; commonest added words: "
               + ", ".join(f"`{w}` {n}" for w, n in later.most_common(8)) + "\n")
+    one = [len(G.findall(W[k][0])) for ls in R for k, _, _ in ls if len(W[k]) == 1]; two = [W[k] for ls in R for k, _, _ in ls if len(W[k]) == 2]
+    f2, s2 = [len(G.findall(a)) for a, _ in two], [len(G.findall(b)) for _, b in two]
+    md += ["| Label kind | Labels | First word glyphs | Second word glyphs | All glyphs |", "|---|---:|---:|---:|---:|",
+           f"| one word | {len(one)} | {statistics.mean(one):.2f} | | {statistics.mean(one):.2f} |",
+           f"| two words | {len(two)} | {statistics.mean(f2):.2f} | {statistics.mean(s2):.2f} | {statistics.mean(a + b for a, b in zip(f2, s2)):.2f} |", ""]
     return md
 
 
