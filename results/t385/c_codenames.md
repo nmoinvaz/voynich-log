@@ -2,6 +2,13 @@
 
 Rules fixed in nmoinvaz/voynich-log#29 before the run. Mid-line B hapax tokens scored as T337 E1 / T338; high = top 20%, low = bottom 50%. X/df against an even rate per mid-line word; Delta = X/df(high) - X/df(low, subsampled to high's size, 200 draws). Null: labels permuted among high + low tokens, 2000 times (20 low subsamples each). Controls plant 1% of B tokens as unique gibberish.
 
+### Rules (copied from the pre-registration in #29)
+
+- Name-like if Delta > 0 with p < .01. Null-like if Delta < 0 with p < .01. Else undecided.
+- Controls: 1% of B tokens planted as unique gibberish at random in-line gaps on all pages must come out null-like. The same number planted on a random 20% of pages must come out name-like.
+- Why the null control fails: planted nulls fill only 74 of the 434 high tokens in ZL (17%). Their own X/df is .92 (even), while the real high tokens sit at 2.11. The real high group's page concentration swamps a 1% plant.
+
+
 | Transcription | Text | High / low tokens | Pages | X/df high | X/df low | Delta | p (Delta > 0) | p (Delta < 0) | Outcome |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|
 | ZL | Control: 232 nulls at random gaps, all pages | 434 / 1084 | 82 | 1.95 | 1.26 | +0.69 | 0.0050 | 0.9955 | name-like |

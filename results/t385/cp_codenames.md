@@ -2,6 +2,8 @@
 
 Controls replaced after T385c failed; rule posted in nmoinvaz/voynich-log#29 before this run. Mid-line B tokens of types used once (hapax) or 2-4 times (rare), scored as T337 E1. Delta per class as in T385c; D = Delta(hapax) - Delta(rare). Null: class labels permuted within page, 1000 times.
 
+A smoke run on the Voynich (10 permutations, D +0.96, p .27) was seen before this run. The rule had been posted and was not changed.
+
 | Transcription | Text | Hapax / rare tokens | Delta hapax | Delta rare | D | p (D > 0) | Outcome |
 |---|---|---|---:|---:|---:|---:|---|
 | ZL | Control: 232 nulls at random gaps, all pages | 2170 / 1748 | +0.69 | -0.03 | +0.72 | 0.0879 | not name-like |

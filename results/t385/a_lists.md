@@ -2,6 +2,13 @@
 
 Rules fixed in nmoinvaz/voynich-log#29 before the run.
 
+## Rules (copied from the pre-registration in #29; added to this file after the run)
+
+- **a1.** Candidates are types of <= 3 glyphs with >= 40 tokens, plus the pooled class of <= 2-glyph words. Gaps are taken between successive occurrences inside a paragraph. Null: words shuffled within paragraph, 500 times. A unit is list-like if gap CV z <= -3, gap-1 share <= the null mean, and gaps 2-5 z >= +3. Supported if a unit flags in S-B in both transcriptions; refuted if none does in either. Controls: a planted list in 50% of S-B paragraphs must flag the planted type; Latin Bible poured into S-B must flag nothing.
+- **a2.** Dependence = (MI(stem; k | final) - shuffled mean) / H(k | final); variety = H(k | final). S-B is subsampled to H-B's i-token count (200 draws, 500 shuffles each). Count-like if S-B dependence <= .5 x H-B's and the variety gain is >= .10 bits, in both transcriptions. Refuted if the ratio is >= .8 or the gain < .03 bits, in both. Controls: 30% of S-B k redrawn must be count-like; S-B alternate pages against the other half must not.
+- **a3.** O/E of an i-word right after the unit, against 500 within-line shuffles. Supported if S-B O/E >= 1.3, p < .01, and above H-B's. Exploratory because a1 flagged nothing.
+- Low-count smoke runs (20 shuffles) were seen before this run; the rules were not changed.
+
 ## ZL
 
 S-B 285 paragraphs, 10,820 tokens; H-B 66, 3,447; B-B 89, 6,226.
