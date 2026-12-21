@@ -167,6 +167,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
 | A pharmacist's lists in the recipes (a separator word every 2–3 words; `i`-runs as counts after short words) | no type recurs at list rhythm (best `chey` z +2.0 / +1.7; a 10% planted list gives +13.7); `i`-runs are no freer of their stems in recipes than in herbal B | T385, F403 |
 | Jar labels named again in the recipes | labels recur in herbal B more than in recipes (−12 / −14 points), and so do zodiac, cosmological and bath labels: a trait of label words, not of jars (control-failed) | T385, F404 |
+| A fast scribe's reduced table: vowels one glyph each, consonants merged | at the Voynich's 15 consonant-like glyphs the lowest language's glyph entropy is 2.98 bits vs the Voynich's 2.09–2.32; even 4 consonant glyphs leave 2.59–2.84. The low entropy comes from fixed glyph order, not a small alphabet | T394, F412 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
 ## Open
@@ -180,7 +181,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Does the scribe prefix a `ch`/`sh` stroke where a line begins? Deleting the first `sh` of a line-initial word leaves an ordinary word 78% of the time, against 56% mid-line (z 5.6; IT2a 7.9); matched for length +.13/+.23, and `ch` +.13. The glyphs that rise at line starts (`y`, `s`, `d`, `t`) show no such lead-in | T379 (F392) | supported by its rule, length-confounded in part |
 | Are the f116v marginal phrases (`michiton oladabas`, `six marix morix vix`, `so nim geismich`) enciphered in the text under a homophonic key? T382's German control failed (plant −2.363 vs shuffled best −2.346 at E 2), so the Voynich was not scored; the Latin control passed. A Latin-only rerun is exploratory | T382, T393 | running (#33) |
 | Are the star labels astrolabe star names (Aldebaran, Altair, Vega as engraved ca. 1400) under one key? ZL fits 41 name letters vs 29 for other labels (p .0125), IT2a only 35 vs 30 (p .16); the bar was .0025 in both. Forced matches ride on the `al-` of Arabic names meeting `o`-initial labels | T390 | undecided |
-| Which language do the commonest words' vowel/consonant patterns point to? Without a cipher the patterns name a language 99% of the time; under a homophonic key Sukhotin's split moves and own-language hits fall to 62–77%, so no reading. Exploratory nearest: A French/Spanish, B Lithuanian/Italian | T392 | control-failed |
+| Which language do the commonest words' vowel/consonant patterns point to? Without a cipher the patterns name a language 99% of the time; under a homophonic key Sukhotin's split moves and own-language hits fall to 62–77%, so no reading. Exploratory nearest: A French/Spanish, B Lithuanian/Italian. With vowels one glyph each (T394) the test works (controls 92–100%), but A's French lead is thin and past the control range's q95, and B sits farther from every language than a homophonic-consonant cipher ever does | T392, T394 | undecided |
 
 ## Changelog
 
@@ -227,3 +228,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T385: no pharmacist's list rhythm and no jar labels named in recipes; two rows added to Ruled out. Item 9 moved into the structure list.
 - 2026-12-21: T382 control-failed (German plant), Latin-only rerun T393 running; T390 star names undecided; T392 vowel patterns can't name a language under homophones. Three Open rows added.
 - 2026-12-21: T388 methods audit: prior-work line added under the items; junction strength restated in bits (F411); within-page null halves A's core link (F410).
+- 2026-12-21: T394: merged consonants can't lower entropy to the Voynich's; with vowels fixed the language test works but names no language.
