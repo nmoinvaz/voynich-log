@@ -17,7 +17,9 @@ Phase voynich: Voynich A and B with the selected segmenter, each solvable langua
 share = Voynich gain / control gain. Rule, fixed before running (T351's): candidate if a share >= .5 with a .2 lead over the
 next language in that layout; refuted if none and >= 8 controls are solvable; undecided otherwise. Arabic is reported but
 not decided on (T351's known artifact).
-Usage: t423_halves_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [naibbe|control|voynich|report] [MOVES [RESTARTS]]"""
+Phase timm (false-alarm check, T425): the selected segmenter on Timm's generated text (first 10,832 words, 250-word pages,
+layout N), each solvable language; false alarm if a non-Arabic share >= .5 with a .2 lead, else no false alarm.
+Usage: t423_halves_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [naibbe|control|voynich|timm|report] [MOVES [RESTARTS]]"""
 import collections, json, math, os, random, re, statistics, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -98,7 +100,8 @@ def naibbe_job(spec):
 def job(spec):
     kind, seg, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{seg}-{lang}-{layout}")
     lm = O.lm_from(bible_letters(bib, lang, "tail"))
-    cp = segment(C.layout_pages(repo, layout), seg, random.Random(f"{SEED}-seg-{layout}")); truth = None
+    pages = C.text_pages(repo, "timm") if layout == "N" else C.layout_pages(repo, layout)
+    cp = segment(pages, seg, random.Random(f"{SEED}-seg-{layout}")); truth = None
     if kind == "control": cp, truth = C.control(cp, bible_letters(bib, lang, "head"), lm, rnd)
     out = {}
     for order, pg in (("real", cp), ("shuffled", C.shuffle_words(cp, rnd))):
@@ -160,6 +163,13 @@ def report(od):
         if rs and sh(rs[0]) >= .5 and (len(rs) == 1 or sh(rs[0]) - sh(rs[1]) >= .2): cand.append(f"{lay} {rs[0]['lang']} {sh(rs[0]):.2f}")
     verdict = ("candidate: " + ", ".join(cand)) if cand else ("refuted: no language reaches half its control's gain with a .2 lead" if nsolv >= 8 else "undecided: fewer than 8 solvable controls")
     md.append(f"\n- Solvable controls: {nsolv} of {len(ctl)}. Verdict: {verdict}\n")
+    tm = S.load(od / "timm.jsonl")
+    if tm:
+        md += ["### Timm's generated text (false-alarm check)\n", "| Language | Gain | Share | Text |", "|---|---:|---:|---|"]
+        md += [f"| {r['lang']} | {r['gain']:+.4f} | {sh(r):.2f} | `{r['real']['text'][:60]}` |" for r in sorted(tm, key=lambda r: -sh(r))]
+        rs = sorted((r for r in tm if r["lang"] != "Arabic"), key=sh, reverse=True)
+        fa = bool(rs) and sh(rs[0]) >= .5 and (len(rs) == 1 or sh(rs[0]) - sh(rs[1]) >= .2)
+        md.append(f"\n- Timm verdict: {'false alarm: ' + rs[0]['lang'] if fa else 'no false alarm'} (best non-Arabic {rs[0]['lang'] if rs else '-'} {sh(rs[0]) if rs else 0:.2f})\n")
     (od / "t423.md").write_text("\n".join(md)); print("\n".join(md))
 
 
@@ -171,11 +181,12 @@ if __name__ == "__main__":
     if phase == "naibbe":
         run(naibbe_job, [(sg, k) for sg in SEGMENTERS for k in range(NSEEDS)],
             lambda r: (r["seg"], r["seed"]), workers, od / "naibbe.jsonl")
-    elif phase in ("control", "voynich"):
+    elif phase in ("control", "voynich", "timm"):
         best, med = selected(od)
         if not med or med[best] < READ_BAR: print(f"stop: no segmenter reads Naibbe ({med})", file=sys.stderr)
         elif phase == "control": run(job, [("control", best, lg, "B") for lg in S.LANGS], lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / "control.jsonl")
         else:
             ok = [r["lang"] for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
-            run(job, [("voynich", best, lg, L) for lg in ok for L in "AB"], lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / "voynich.jsonl")
+            specs = [("timm", best, lg, "N") for lg in ok] if phase == "timm" else [("voynich", best, lg, L) for lg in ok for L in "AB"]
+            run(job, specs, lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / f"{phase}.jsonl")
     report(od)
