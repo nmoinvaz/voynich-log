@@ -7,6 +7,7 @@ often stands for; unit types with no known truth keep the found letter). If the 
 reading (model-limited: more search cannot fix it).
 Rule, fixed before running: over the cases that fail (accuracy < .60), model-limited if >= 3 of 4 are, search-limited if >= 3 of 4
 are, else mixed. Order-3 rows for the same cases are a reference.
+acc423 is T423's own accuracy (Naibbe: hits over all letters; controls: hits over known units), for comparison with T429.
 Cases: Naibbe mdl seeds 0, 1, 2; controls (layout B) Latin, Italian, French, Spanish, Portuguese, Croatian.
 VOYNICH_ORDER sets the order; MOVES and RESTARTS are arguments.
 Usage: t436_order5_diag.py REPO BIBLES WORK DL OUT.jsonl WORKERS MOVES RESTARTS"""
@@ -49,6 +50,7 @@ def case(spec):
         rnd = random.Random(f"{H.SEED}-control-mdl-{x}-B"); lm = O.lm_from(H.bible_letters(bib, x, "tail"))
         cp = H.segment(C.layout_pages(repo, "B"), "mdl", random.Random(f"{H.SEED}-seg-B"))
         cp, tt = C.control(cp, H.bible_letters(bib, x, "head"), lm, rnd); seq, nt = C.stream(cp)
+        C.shuffle_words(cp, rnd)  # T423's job draws its shuffled copy before the real solve; keeps the solve seeds equal
     prev = [-1] * len(seq); s, K, Sh = S.solve(seq, prev, lm, rnd, False)
     votes = collections.defaultdict(collections.Counter)
     for t, y in zip(seq, tt):
@@ -56,8 +58,10 @@ def case(spec):
     T = [votes[t].most_common(1)[0][0] if votes[t] else K[t] for t in range(len(K))]
     acc = lambda key: sum(1 for t, y in zip(seq, tt) if t >= 0 and y is not None and lm.al[key[t]].translate(O.NORM) == y.translate(O.NORM)) / max(1, sum(1 for y in tt if y is not None))
     fs, ts = score_rust(seq, prev, lm, K, Sh), score_rust(seq, prev, lm, T, Sh)
+    if kind == "naibbe": a423 = sum(1 for t, y in zip(seq, tt) if t >= 0 and y is not None and lm.al[K[t]].translate(O.NORM) == y.translate(O.NORM)) / len(truth)
+    else: a423 = sum(1 for t, y in zip(seq, tt) if t >= 0 and lm.al[K[t]] == y) / max(1, sum(t >= 0 for t in seq))
     if hasattr(lm, "lpf"): os.unlink(lm.lpf)
-    return dict(kind=kind, case=x, order=getattr(lm, "order", 3), moves=S.MOVES, restarts=S.RESTARTS, acc_found=acc(K), acc_true=acc(T),
+    return dict(kind=kind, case=x, order=getattr(lm, "order", 3), moves=S.MOVES, restarts=S.RESTARTS, acc_found=acc(K), acc_true=acc(T), acc423=a423,
                 solve_score=s, found=fs, true=ts, limited="search" if ts[1] > fs[1] else "model", types=nt)
 
 
