@@ -28,6 +28,7 @@ ORDER = int(os.environ.get("VOYNICH_ORDER", "3"))  # letters of context in the l
 T0, T1 = float(os.environ.get("VOYNICH_T0", "2.0")), float(os.environ.get("VOYNICH_T1", "0.01"))  # Rust solver only: annealing start and end temperatures
 GRATE = float(os.environ.get("VOYNICH_GRATE", ".5"))  # Rust solver only: share of moves that replace a whole letter pair
 SRATE = float(os.environ.get("VOYNICH_SRATE", ".0005"))  # Rust solver only: share of moves that change a shift
+NOISE_SET = [x for x in os.environ.get("VOYNICH_NOISE_SET", "").split(",") if x]  # Rust solver only: one run per start-key noise, same seed; the best score wins
 ARGS = None
 RUST = os.environ.get("VOYNICH_ANNEAL")  # path to solver/target/release/anneal; same algorithm, about 50x faster
 
@@ -131,8 +132,12 @@ def solve_rust(toks, prev, lm, rnd, autokey, groups=None, fixed=None, sides=None
     head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} {T0!r} {T1!r} {SRATE!r} {getattr(lm, 'order', 3)} {lpfile(lm)} {len(toks)}"
     gs = " ".join(f"{len(g)} " + " ".join(map(str, g)) for g in groups)
     body = " ".join([head, " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev)), str(len(groups)), gs, " ".join(map(repr, lm.pf)), repr(GRATE), str(len(fixed))] + [f"{v} {c}" for v, c in sorted(fixed.items())] + ([str(len(sides))] + list(map(str, sides)) if sides else []))
-    out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True).stdout.split("\n")
-    return float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()]
+    best = None
+    for noise in NOISE_SET or [None]:
+        env = None if noise is None else {**os.environ, "VOYNICH_INIT_NOISE": noise}
+        out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True, env=env).stdout.split("\n")
+        if best is None or float(out[0]) > best[0]: best = (float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()])
+    return best
 
 
 def encode_stream(pages, design):
