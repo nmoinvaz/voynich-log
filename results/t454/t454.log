@@ -1,0 +1,36 @@
+a A {'recovered': 0.4, 'in_both_lists': 0.7333333333333333, 'S': 0.5236702004953846, 'starts_at_best': 1} {'recovered': 0.6, 'in_both_lists': 0.8, 'S': 0.6388589998471651, 'starts_at_best': 1}
+a B {'recovered': 0.5, 'in_both_lists': 0.7666666666666667, 'S': 0.5550035738732231, 'starts_at_best': 1} {'recovered': 0.6666666666666666, 'in_both_lists': 0.8, 'S': 0.7021104112482316, 'starts_at_best': 1}
+b A {'S': 0.45823581219193976, 'random_share': 1.0, 'random_q99': 0.08420632654821468, 'shuffled_share': 1.0, 'shuffled_mean': 0.3200355554662817, 'shuffled_q99': 0.36659167159739126, 'starts_at_best': 1, 'beats': True}
+b B {'S': 0.5121523755536551, 'random_share': 1.0, 'random_q99': 0.08574296907622508, 'shuffled_share': 1.0, 'shuffled_mean': 0.3111364098001276, 'shuffled_q99': 0.35401167132659594, 'starts_at_best': 1, 'beats': True}
+timm Bible {'S': 0.34374897453168046, 'random_share': 1.0, 'random_q99': 0.07872617039129394, 'shuffled_share': 0.9833333333333333, 'shuffled_mean': 0.30094813585450225, 'shuffled_q99': 0.34956447840963073, 'starts_at_best': 1, 'beats': False}
+timm Pliny {'S': 0.36531064174848193, 'random_share': 1.0, 'random_q99': 0.07584392949245683, 'shuffled_share': 1.0, 'shuffled_mean': 0.31074616428496105, 'shuffled_q99': 0.35188346899097517, 'starts_at_best': 1, 'beats': True}
+## T454: common words as single signs
+
+Latin Bible 534,301 words, Pliny 406,352, Voynich A 11,194, B 22,996, Timm 10,832.
+
+### Control (a): relabeled Latin Bible
+
+| Size | Words | Recovered of 30 | In both top lists | S |
+|---|---:|---:|---:|---:|
+| A | 11,194 | 40% | 73% | 0.524 |
+| A lines, 200k words (descriptive) | 199,994 | 60% | 80% | 0.639 |
+| B | 22,996 | 50% | 77% | 0.555 |
+| B lines, 200k words (descriptive) | 199,995 | 67% | 80% | 0.702 |
+
+### Control (b): Italian Bible against Latin Bible
+
+| Source vs reference | S | Random matchings below | Shuffled S, mean | Shuffled S, q99 | Shuffled below | Beats |
+|---|---:|---:|---:|---:|---:|---|
+| Italian, A size | 0.458 | 100.0% | 0.320 | 0.367 | 100.0% | yes |
+| Italian, B size | 0.512 | 100.0% | 0.311 | 0.354 | 100.0% | yes |
+
+Controls pass: False
+
+### Timm's generator (descriptive, B line lengths)
+
+| Source vs reference | S | Random matchings below | Shuffled S, mean | Shuffled S, q99 | Shuffled below | Beats |
+|---|---:|---:|---:|---:|---:|---|
+| Timm vs Bible | 0.344 | 100.0% | 0.301 | 0.350 | 98.3% | no |
+| Timm vs Pliny | 0.365 | 100.0% | 0.311 | 0.352 | 100.0% | yes |
+
+Verdict: **control-failed** (Voynich not scored)
