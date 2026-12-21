@@ -1,0 +1,23 @@
+| Voynich ZL | B | 29 | 0.041 | 0.043 | -0.0019 | -0.0128 to +0.0077 | 0.6158 |
+| Voynich ZL | A (descriptive) | 30 | 0.049 | 0.044 | +0.0051 | -0.0085 to +0.0174 | 0.2302 |
+| Voynich IT2a | B | 30 | 0.042 | 0.043 | -0.0010 | -0.0108 to +0.0075 | 0.5656 |
+| Voynich IT2a | A (descriptive) | 30 | 0.049 | 0.043 | +0.0067 | -0.0062 to +0.0190 | 0.1584 |
+## T418f: does B's recto lead reach the later paragraph heads?
+
+Later heads = first lines of a page's 2+ line paragraphs after its first paragraph. d = mean p/f share of a recto's later heads minus the verso's, same leaf. Null: sign flips per leaf; one-sided p for rectos ahead. CI: leaves resampled.
+
+| Control (B, Latin in the ZL lines, 20 pours) | Leaves | Result | Bar |
+|---|---:|---|---|
+| Negative: no plant | 29 | false alarms 1/20 (p <= .05); mean dbar +0.0004 | at most 3 |
+| Positive: recto later heads +0.011 (q 0.1, mean added +0.0138) | 29 | detected 19/20 (p <= .05) | at least 10 |
+
+Controls: pass.
+
+| Text | Layout | Leaves | Recto later heads p/f | Verso later heads p/f | dbar | 95% CI | p (rectos ahead) |
+|---|---|---:|---:|---:|---:|---|---:|
+| Voynich ZL | B | 29 | 0.041 | 0.043 | -0.0019 | -0.0128 to +0.0077 | 0.6158 |
+| Voynich ZL | A (descriptive) | 30 | 0.049 | 0.044 | +0.0051 | -0.0085 to +0.0174 | 0.2302 |
+| Voynich IT2a | B | 30 | 0.042 | 0.043 | -0.0010 | -0.0108 to +0.0075 | 0.5656 |
+| Voynich IT2a | A (descriptive) | 30 | 0.049 | 0.043 | +0.0067 | -0.0062 to +0.0190 | 0.1584 |
+
+- B: p ZL 0.6158, IT2a 0.5656; CI upper ZL +0.0077, IT2a +0.0075 (bar 0.011): refuted (the recto lead does not reach later heads).
