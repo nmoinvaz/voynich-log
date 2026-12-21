@@ -154,15 +154,18 @@ def report(od):
     ctl = {r["lang"]: r for r in S.load(od / "control.jsonl")}; vo = S.load(od / "voynich.jsonl")
     md += ["### Controls: letters recovered (layout B units)\n", "| Language | Accuracy |", "|---|---:|"] + [f"| {k} | {r['acc']:.0%} |" for k, r in ctl.items()]
     sh = lambda r: r["gain"] / max(ctl[r["lang"]]["gain"], 1e-9)
-    md += ["\n### Voynich\n", "| Layout | Language | Gain | Control gain | Share | Text |", "|---|---|---:|---:|---:|---|"]
-    for r in sorted(vo, key=lambda r: -sh(r)):
-        md.append(f"| {r['layout']} | {r['lang']} | {r['gain']:+.4f} | {ctl[r['lang']]['gain']:+.4f} | {sh(r):.2f} | `{r['real']['text'][:60]}` |")
     nsolv = sum(r["acc"] >= SOLVABLE for r in ctl.values()); cand = []
-    for lay in "AB":
-        rs = sorted((r for r in vo if r["layout"] == lay and r["lang"] != "Arabic"), key=sh, reverse=True)
-        if rs and sh(rs[0]) >= .5 and (len(rs) == 1 or sh(rs[0]) - sh(rs[1]) >= .2): cand.append(f"{lay} {rs[0]['lang']} {sh(rs[0]):.2f}")
-    verdict = ("candidate: " + ", ".join(cand)) if cand else ("refuted: no language reaches half its control's gain with a .2 lead" if nsolv >= 8 else "undecided: fewer than 8 solvable controls")
-    md.append(f"\n- Solvable controls: {nsolv} of {len(ctl)}. Verdict: {verdict}\n")
+    if vo:
+        md += ["\n### Voynich\n", "| Layout | Language | Gain | Control gain | Share | Text |", "|---|---|---:|---:|---:|---|"]
+        for r in sorted(vo, key=lambda r: -sh(r)):
+            md.append(f"| {r['layout']} | {r['lang']} | {r['gain']:+.4f} | {ctl[r['lang']]['gain']:+.4f} | {sh(r):.2f} | `{r['real']['text'][:60]}` |")
+        for lay in "AB":
+            rs = sorted((r for r in vo if r["layout"] == lay and r["lang"] != "Arabic"), key=sh, reverse=True)
+            if rs and sh(rs[0]) >= .5 and (len(rs) == 1 or sh(rs[0]) - sh(rs[1]) >= .2): cand.append(f"{lay} {rs[0]['lang']} {sh(rs[0]):.2f}")
+        verdict = ("candidate: " + ", ".join(cand)) if cand else ("refuted: no language reaches half its control's gain with a .2 lead" if nsolv >= 8 else "undecided: fewer than 8 solvable controls")
+        md.append(f"\n- Solvable controls: {nsolv} of {len(ctl)}. Verdict: {verdict}\n")
+    else:
+        md.append(f"\n- Solvable controls: {nsolv} of {len(ctl)}. The Voynich was not scored in this run.\n")
     tm = S.load(od / "timm.jsonl")
     if tm:
         md += ["### Timm's generated text (false-alarm check)\n", "| Language | Gain | Share | Text |", "|---|---:|---:|---|"]
