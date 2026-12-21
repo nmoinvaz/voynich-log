@@ -50,6 +50,22 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 
 10. **Every word closes with a closing unit.** 92–96% of words end in `y`, `n`, `r`, `l`, `m`, `s` or `g`. The glyphs `a` and `i` live only inside the closing cluster (`a` or `o`, then `i`s, then `n`, `r`, `l`, `m` or `s`): about 99% of what follows `i` is `i`, `n`, `r`, `m` or `l`, so `n` is not the final shape of a free letter `i`. Uncertain spaces follow a word ending in `o` 5x as often as one ending in a closer (35% vs 6.5%), so most of the few words without a closer may not be word ends. No natural alphabet, human gibberish or dyslexic errors lock glyphs to word ends this hard (end lock .78 A, .81 B; best of 79 languages .58, Greek and Hebrew with final letters .52, best gibberish .54); only texts built from the Voynich's own word tables come near (Naibbe .74, Timm .71) (T402, F426; the cluster counts are descriptive). Each glyph keeps its own place: `n` ends 99% of the words it is in and `y` 81–91%, while `a` and `e` sit mid-word 84–99%; in Italian every vowel ends 9–49% of its words. A word-first `y` is followed by `k`/`t` like `o-`/`qo-`, and 36–38% of `y`-first words open a line, against 11–14% of all words (descriptive, T401 data). No dyslexic writing: swapped neighbors are .008 of one-edit variants, below plain Bible text (T403, F427). Labels close too: 92% of label words end in a closer, as matched running text does, so the closing unit belongs to the word, not to the next word or a sentence (T409, F433).
 
+**Which items are the Voynich's own** (T389 calibration panel: 14 texts poured into the Voynich's lines, 5 in their own lines; Voynich-specific = Voynich positive, at most 20% of the panel positive, shuffled Voynich negative):
+
+| Item | Panel texts positive | Verdict |
+|---|---|---|
+| 1 Three parts | 0/14 | Voynich-specific |
+| 2 Junction | 1/14 (Sworn Book) | specific only by its same-glyph avoidance; the junction alone is in every text |
+| 3 First glyph first | 0/14 | Voynich-specific |
+| 4 Stops at pen jumps | 1/19 (hymns) | Voynich-specific |
+| 5 Openings carry no message | 13/18 | generic (it claims an absence) |
+| 6 Vertical echo | 1/19 (Timm, own lines) | specific against language, not against a copying generator |
+| 7 Word is one unit | 8/14 | generic: groups the Voynich with natural words (8 of 9), not with ciphers or generators (0 of 5) |
+| 8 Line-end form | 1/19 (Timm, own lines) | specific against language, not against a copying generator |
+| 10 End lock | 0/19 | Voynich-specific |
+
+Item 9 was not on the panel. ZL only; no planted controls per panel text (T389, F454–F455).
+
 **Prior work** (from the T388 audit; *not read* means known only through a citing paper). Item 1's split into a start, a core and an end is old: Tiltman 1967, Stolfi's prefix–midfix–suffix and core–mantle–crust; ours adds which part carries the links. Item 2, the junction: Currier 1976 (*not read*), Smith & Ponzi 2019 (*not read*), Rozanova & Temerev 2026 (0.197 bits, y→q). In bits at equal pair counts it is 4x Pliny's in A and 9x in B (F411). Item 4, the line-break reset: Rozanova & Temerev 2026; Currier's "the line is a functional entity". Item 6, the vertical echo: Timm 2014. Item 8, line-final `m`: Timm 2014, Smith 2016. Not yet found elsewhere: the junction stopping at stem gaps (T328), the margin-glyph rule (T330), `m` for `r` given the word (T375), the marks' ties to the next word (T383).
 
 ## Measurements
@@ -264,3 +280,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T413 (agent): page head is a display line beyond paragraph heads; no page-long drift; no ink-dip rhythm.
 - 2026-12-21: T412 (agent): neighbors set q, a/o, l/r, ch/sh; e and i stroke counts are free like a tally; bench gallows carry the k/t choice.
 - 2026-12-21: T418 (agent): recto lead not in later heads; A recto/verso undecided; column echo of last glyphs and margin squeeze as leads.
+- 2026-12-21: T389 calibration panel: seven of nine items are the Voynich's own; items 6 and 8 also appear in Timm's copying generator.
