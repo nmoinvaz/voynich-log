@@ -29,6 +29,8 @@ over the first glyphs seen with R (random z per end glyph and class). Identity-l
 Word-type: f redrawn from P(f | R) alone, so the end glyph acts only through R. Pass: class-led p < .01 in >= 9 of 10;
 identity-led p < .01 in <= 1 of 10; word-type z_g < 3 in >= 9 of 10.
 Specificity: Naibbe and Timm (consecutive words in 250-word pages, as T437).
+Run 1 (t439a_controls_v1.md) gave p = 1/201 when X <= 0 (S undefined); p is now undefined there. Only the word-type
+row's p count changed; its pass rule is on z_g.
 Descriptive (Voynich phase): T437's marginal entry-class share S (no R, null within page) for the Voynich and for the
 word-type synthetic, i.e. how much of T437's class link word types alone would carry.
 
@@ -119,7 +121,7 @@ def score(P, rnd, cond=True, part=PEN_E, nrand=NRAND):
         m = base[:]; rnd.shuffle(m); rs.append(xval(W, N, m) / xg if xg > 0 else float("nan"))
     rs.sort()
     return dict(n=N, X=xg, z=z, S=s, med=statistics.median(rs), q99=rs[int(.99 * len(rs))],
-                p=(1 + sum(x >= s for x in rs)) / (1 + len(rs)))
+                p=(1 + sum(x >= s for x in rs)) / (1 + len(rs)) if s == s else float("nan"))
 
 
 def model(P):
