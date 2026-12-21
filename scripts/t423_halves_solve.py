@@ -19,6 +19,7 @@ next language in that layout; refuted if none and >= 8 controls are solvable; un
 not decided on (T351's known artifact).
 Phase timm (false-alarm check, T425): the selected segmenter on Timm's generated text (first 10,832 words, 250-word pages,
 layout N), each solvable language; false alarm if a non-Arabic share >= .5 with a .2 lead, else no false alarm.
+VOYNICH_ORDER sets the letter model's order: 3 (default) is the trigram, 4 or 5 use T347's back-off model, capped for large alphabets.
 Usage: t423_halves_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [naibbe|control|voynich|timm|report] [MOVES [RESTARTS]]"""
 import collections, json, math, os, random, re, statistics, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -93,7 +94,7 @@ def naibbe_job(spec):
     hit = sum(1 for x, y in zip(L, tt) if y is not None and x >= 0 and lm.al[x].translate(O.NORM) == y.translate(O.NORM))
     match = sum(1 for tpg, bpg in zip(tpages, bp) for tw, bw in zip(tpg, bpg) if [u[1] for u in tw] == [u[1] for u in bw])
     if hasattr(lm, "lpf"): os.unlink(lm.lpf)
-    return dict(kind="naibbe", seg=seg, seed=seed, acc=hit / len(truth), split_match=match / sum(len(pg) for pg in tpages),
+    return dict(kind="naibbe", seg=seg, seed=seed, order=getattr(lm, "order", 3), acc=hit / len(truth), split_match=match / sum(len(pg) for pg in tpages),
                 types=nt, text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
 
 
@@ -110,7 +111,7 @@ def job(spec):
         out[order] = dict(score=s, types=nt, known=sum(t >= 0 for t in seq) / len(seq), text="".join(lm.al[x] if x >= 0 else "." for x in L[:400]))
         if order == "real" and truth: out["acc"] = sum(1 for x, y in zip(L, truth) if x >= 0 and lm.al[x] == y) / max(sum(x >= 0 for x in L), 1)
     if hasattr(lm, "lpf"): os.unlink(lm.lpf)
-    return dict(kind=kind, seg=seg, lang=lang, layout=layout, gain=out["real"]["score"] - out["shuffled"]["score"], **out)
+    return dict(kind=kind, seg=seg, lang=lang, layout=layout, order=getattr(lm, "order", 3), gain=out["real"]["score"] - out["shuffled"]["score"], **out)
 
 
 def init(args, moves, restarts):
@@ -139,7 +140,7 @@ def selected(od):
 def report(od):
     best, med = selected(od); nb = S.load(od / "naibbe.jsonl")
     md = ["## T423: blind word halves, Naibbe first, then the Voynich\n",
-          f"Solver: T347 (Rust), {S.RESTARTS} restarts x {S.MOVES:,} moves, units seen {S.MINCOUNT}+ times.\n",
+          f"Solver: T347 (Rust), {S.RESTARTS} restarts x {S.MOVES:,} moves, units seen {S.MINCOUNT}+ times, letter model order {S.ORDER}.\n",
           "### Naibbe (positive control, Bible-Latin model)\n", "| Segmenter | Seeds | Accuracy, median (min-max) | Words split as the cipher did | Unit types | Text (seed 0) |",
           "|---|---:|---|---:|---:|---|"]
     for sg in SEGMENTERS:

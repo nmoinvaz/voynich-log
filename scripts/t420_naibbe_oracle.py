@@ -48,7 +48,9 @@ def parse(repo):
 
 
 def lm_from(text):
-    lm = LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
+    o = S.ORDER
+    while o > 3 and len(set(text)) ** o > 3e7: o -= 1  # cap the table near 240 MB for large alphabets
+    lm = S.NLM(text, o) if o > 3 else LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
     return lm
 
 
