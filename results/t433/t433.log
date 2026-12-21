@@ -1,0 +1,15 @@
+Hebrew22 alphabet: 22
+('control', 'mdl', 'Hebrew', 'B') acc 0.157 gain +0.0120
+('control', 'mdl', 'Hebrew22', 'B') acc 0.045 gain +0.0085
+## T433: Hebrew with final forms folded
+
+Solver: T347 (Rust), 8 restarts x 4,000,000 moves, letter model order 3, mdl segmenter.
+
+| Control | Letters | Accuracy | Gain |
+|---|---:|---:|---:|
+| Hebrew | 41 | 16% | +0.0120 |
+| Hebrew22 | 22 | 4% | +0.0085 |
+
+Verdict: undecided: the Hebrew22 control is not solvable (< .60); Hebrew stays untestable with this solver
+
+exit 0
