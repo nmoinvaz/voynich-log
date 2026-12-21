@@ -170,6 +170,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? The echo does not bend spellings (lower-word bend z 2.2 / 0.1, controls 8.6–18), so a direction test can't tell. It sits in whole words: the word above is repeated exactly (O/E 1.51 in B) or at one edit (1.25) more than its first glyph alone (1.06) | T358, T371 | undecided |
 | Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
+| Does the scribe prefix a `ch`/`sh` stroke where a line begins? Deleting the first `sh` of a line-initial word leaves an ordinary word 78% of the time, against 56% mid-line (z 5.6; IT2a 7.9); matched for length +.13/+.23, and `ch` +.13. The glyphs that rise at line starts (`y`, `s`, `d`, `t`) show no such lead-in | T379 (F392) | supported by its rule, length-confounded in part |
 
 ## Changelog
 
@@ -207,3 +208,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T380: the line-break reset is not an artifact of the positional forms.
 - 2026-12-20: F390 corrects T376: the p/f swap lift is the same in body lines; the k/t-class reading is withdrawn.
 - 2026-12-20: F391 corrects T375 after a code review: m does not clearly recur before stems; deficits centered (r -.118, l -.049).
+- 2026-12-20: T379: line-initial sh (and ch) delete into ordinary words more than mid-line; open lead.
