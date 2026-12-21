@@ -1,0 +1,36 @@
+| Voynich ZL | A | 54 | 0.062 | 0.063 | -0.0008 | -0.0177 to +0.0155 | 0.5358 |
+| Voynich ZL | B (exploratory) | 36 | 0.068 | 0.055 | +0.0122 | -0.0027 to +0.0267 | 0.0566 |
+| Voynich IT2a | A | 54 | 0.063 | 0.063 | -0.0003 | -0.0163 to +0.0149 | 0.5158 |
+| Voynich IT2a | B (exploratory) | 36 | 0.070 | 0.056 | +0.0142 | -0.0013 to +0.0292 | 0.0374 |
+## T418a: recto versus verso page heads (A by the rule; B exploratory)
+
+Page head = first line of a page's first paragraph (2+ lines). d = p/f share of the recto head minus the verso head of the same leaf. Null: sign flips per leaf, 10000 draws; one-sided p for rectos ahead. CI: leaves resampled, 5000 draws.
+
+| Control (A, Latin in the ZL lines, 20 pours) | Leaves | Result | Bar |
+|---|---:|---|---|
+| Negative: no plant | 54 | false alarms 2/20 (p <= .05); mean dbar +0.0010 | at most 3 |
+| Positive: recto heads +0.011 (q 0.08, mean added +0.0114) | 54 | detected 12/20 (p <= .05) | at least 10 |
+
+Controls: pass.
+
+| Text | Layout | Leaves | Recto head p/f | Verso head p/f | dbar | 95% CI | p (rectos ahead) |
+|---|---|---:|---:|---:|---:|---|---:|
+| Voynich ZL | A | 54 | 0.062 | 0.063 | -0.0008 | -0.0177 to +0.0155 | 0.5358 |
+| Voynich ZL | B (exploratory) | 36 | 0.068 | 0.055 | +0.0122 | -0.0027 to +0.0267 | 0.0566 |
+| Voynich IT2a | A | 54 | 0.063 | 0.063 | -0.0003 | -0.0163 to +0.0149 | 0.5158 |
+| Voynich IT2a | B (exploratory) | 36 | 0.070 | 0.056 | +0.0142 | -0.0013 to +0.0292 | 0.0374 |
+
+- A: p ZL 0.5358, IT2a 0.5158; CI upper ZL +0.0155, IT2a +0.0149 (bar 0.011): undecided.
+
+Exploratory: page-head p/f share by side and quire half (a-f: recto on the sheet's outer face, u-z: inner face).
+
+| Text | Layout | Half | Recto heads (n) | Verso heads (n) |
+|---|---|---|---|---|
+| Voynich ZL | A | outer half a-f | 0.062 (27) | 0.069 (27) |
+| Voynich ZL | A | inner half u-z | 0.060 (30) | 0.057 (30) |
+| Voynich ZL | B | outer half a-f | 0.069 (21) | 0.059 (18) |
+| Voynich ZL | B | inner half u-z | 0.062 (20) | 0.055 (23) |
+| Voynich IT2a | A | outer half a-f | 0.062 (27) | 0.070 (27) |
+| Voynich IT2a | A | inner half u-z | 0.061 (30) | 0.056 (30) |
+| Voynich IT2a | B | outer half a-f | 0.070 (21) | 0.059 (18) |
+| Voynich IT2a | B | inner half u-z | 0.065 (20) | 0.056 (23) |
