@@ -98,6 +98,7 @@ The opening glyph as a key to its line (T326, combined z): Voynich words 3–5 1
 
 Page-level facts that any model must also meet:
 - first lines are a display register (longer words, their own vocabulary);
+- the space before a line's last word is squeezed at the margin: on held-out lines it is marked uncertain 2.6x as often as matched mid-line spaces (ZL only, since IT2a marks no uncertain spaces; T422b, F478);
 - a page's first line is a stronger display line than later paragraph heads: 1.4–1.5x their share of `p`/`f` gallows (A .064 vs .044, B .058–.061 vs .041–.042; body lines .003), in the words after the big initial; later heads stay level down the page, a step rather than a fade (T413d, F440; T413f exploratory, F442);
 - paragraph last lines are short;
 - B shortens line-final words;
@@ -204,6 +205,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | `g` as a line-end form of `m` | another closer fits `g`'s words better in both transcriptions; `m` follows `a`/`o`, `g` follows `e l a o d`. Exploratory: some ZL `g` are IT2a's `m` with a tail; the rest is a line-end sign of its own | T421a, F470 |
 | Rare glyphs `g`, lone `c`, lone `h` as pen slips of a common glyph | they fit their nearest glyph's places far worse than slips would (post hoc bars) | T421d2, F473 |
 | Castled words (vowels to the middle, consonants to the ends) | castling breaks vowel alternation: at most 7–11% of tokens could be castled (A .11, B .07–.08), about 0.5% if by whim; castling sorts by class, not glyph by glyph, so it can't make the rigid glyph order or the end lock | T424, F474–F476 |
+| A cipher of fixed chess-like moves inside the word (e.g. a rook letter slides to the far end) | fixed moves sort each word, leaving no anagram pairs, but a fifth of the Voynich's types have one (.19–.21 vs European Bibles .03–.07); moves can't lower glyph entropy (exploratory) | T426, F477 |
 | Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -213,10 +215,9 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 |---|---|---|
 | Do B pages share an e-stroke and i-minim habit (one writing session)? r +.22 / +.20, z 3.07 / 2.96 at the bar of 3; across page halves +.19 / +.17 (exploratory: IT2a's control power .78, bar .80) | T419c, T421c | undecided |
 | Do labels name words of their own page's text? Latin control failed; exploratory: no more than random section words (lift 1.09 / 1.08) | T413a | control-failed |
-| Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact; A can't decide (recto .062 vs verso .063, CI too wide); the lead does not reach later paragraph heads, so if real it marks a leaf's start | T413f, T418a, T418f | lead |
+| Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact; A can't decide (recto .062 vs verso .063, CI too wide); the lead does not reach later paragraph heads, so if real it marks a leaf's start | T413f, T418a, T418f | undecidable: no untouched page heads left (T422c) |
 | Is the page-head excess an entry-heading habit? Same in every section by a weak test (power 50%); recipe pages show almost none | T418b | undecided |
-| Do last glyphs echo the word straight above? B exploratory: O/E 1.05 (z 4.6 / 3.7), half the first-glyph echo; A plant failed | T418e | lead |
-| Is the space before a line's last word squeezed? ZL exploratory: uncertain 2.2x as often; plant failed. IT2a marks no uncertain spaces, so space tests are ZL-only | T418d2 | lead |
+| Do last glyphs echo the word straight above? B exploratory: O/E 1.05, only at the word straight above, separate from the first-glyph echo and not near-copies; the manuscript lacks the power to score it (z 3 reached ~60% at that size) | T418e, T422a | lead, underpowered |
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | the square-table form of it is refuted (T362); religious cribs at the openings and ends, which also cover Latin where the free search fails: T363 |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? The echo does not bend spellings (lower-word bend z 2.2 / 0.1, controls 8.6–18), so a direction test can't tell. It sits in whole words: the word above is repeated exactly (O/E 1.51 in B) or at one edit (1.25) more than its first glyph alone (1.06) | T358, T371 | undecided |
 | Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
@@ -290,3 +291,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T420: the solver reads Naibbe given its true units (.886); T351's blindness is a segmentation failure.
 - 2026-12-21: T421 (agent): g is not m's line-end variant; g, c, h are not slips; ZL's b is IT2a's -en.
 - 2026-12-21: T424 (agent): castled words ruled out beyond about a tenth of tokens; castling can't make the sorted glyph order.
+- 2026-12-21: T422 (agent): squeezed last space at the margin holds on held-out lines; recto lead undecidable; chess-move cipher ruled out (T426, exploratory).
