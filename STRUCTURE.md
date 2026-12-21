@@ -162,6 +162,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Idea | Result | Task |
 |---|---|---|
 | Ordinary 15th-century ciphers (substitution, Mantua homophones, nulls, nomenclators, Tranchedino 1450, abbreviation) | all raise entropy: conditional entropy 3.3–4.3 vs Voynich 2.1–2.3 | T229 |
+| Long and short vowels written by doubling the sign (e/ee, i/ii as short/long, as in Roman paastores or pre-Hus Czech) | where long vowels are written double, the word fixes the count (R .56–.82 in Finnish, Estonian, Czech, Slovak, Hungarian); the Voynich runs are mostly free (R .09–.18). Even a scribe who marks length only sometimes keeps doubles rarer than the Voynich's; matching it needs random counts in half the words. Triple runs are 2–3.5% vs ≤ .06% | T438, F493 |
 | Left-margin acrostic | the margin column holds ~3 bits a line over 9–10 symbols; Latin letters need 3.97 | premise check after T316–T319 |
 | Opening glyph as a key to its line | no effect (above) | T326 |
 | Content-first key (spelling chosen, then first glyph) | leaks the ending into the core (28.4 vs 5.7 in B) | T334 |
@@ -300,3 +301,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T430–T433: the junction is only partly a pen-stroke rule; the closer trade-off is shared with generators; zodiac labels lengthen along their rings; Hebrew stays untestable.
 - 2026-12-21: T435: zodiac labels lengthen where there is room; the scribe adds a short second word in wide spots.
 - 2026-12-21: T437: the end glyph picks the class of the next word's first stroke; classing the end glyph itself adds nothing.
+- 2026-12-21: T438: the e and i runs are not long and short vowels written by doubling.
