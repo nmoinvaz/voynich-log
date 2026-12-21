@@ -122,7 +122,7 @@ if __name__ == "__main__":
     for L in "AB":
         sk = SC.skeleton(V[L]); vm = SC.mean_len(SC.words(V[L])); res[L] = {"Voynich": measures(V[L], SEED)}
         for name, s in S.items():
-            off = 0 if L == "A" else 30000
+            off = 30000 if L == "B" and len(s) > 200000 else 0  # as scorecard: B takes later Latin, the short controls whole
             res[L][name] = measures(SC.wrap_into(s[off:], sk, SC.mean_len(s[:20000]) / vm), SEED)
         print(L, "done", file=sys.stderr, flush=True)
     lines = ["## T448: abbreviated Latin against the Voynich", "", "Signs per word, sample: " + "; ".join(
