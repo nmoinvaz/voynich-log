@@ -112,6 +112,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     let mut best = (f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0);
     let na_ = a * p.ns;
     let mut delta = vec![0i64; na_];
+    let noise: f64 = std::env::var("VOYNICH_INIT_NOISE").ok().and_then(|v| v.parse().ok()).unwrap_or(1e-3);
     for _ in 0..restarts {
         let mut k = vec![0usize; p.nt];
         let mut s = vec![0usize; p.ng];
@@ -132,7 +133,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let mut bc = 0;
                 let mut bv = f64::NEG_INFINITY;
                 for c in 0..a {
-                    let v = p.q[c] - mass[sb0 + c] as f64 / p.stot[p.side[t]] + rng.unit() * 1e-3;
+                    let v = p.q[c] - mass[sb0 + c] as f64 / p.stot[p.side[t]] + rng.unit() * noise;
                     if v > bv { bv = v; bc = c; }
                 }
                 k[t] = bc;
