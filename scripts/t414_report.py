@@ -119,14 +119,16 @@ def part2():
 
 
 # ---------------------------------------------------------------- part 3
-def iv(s, k, nd=3):
-    x = s[k]; fmt = (lambda y: f"{y:.{nd}f}")
-    return x, f"{fmt(x['est'])} [{fmt(x['basic'][0])}, {fmt(x['basic'][1])}]", f"[{fmt(x['pct'][0])}, {fmt(x['pct'][1])}]", f"{fmt(x['loqo_min'])}–{fmt(x['loqo_max'])}"
+def jack(est, vals):
+    g = len(vals); m = sum(vals) / g; se = ((g - 1) / g * sum((v - m) ** 2 for v in vals)) ** .5
+    return [est - 1.96 * se, est + 1.96 * se]
 
 
 def flips(b, test):
     return [q for q, v in b["loqo"].items() if not test(v)]
 
+
+WORD = {"1", "3", "5", "7"}  # judged by the jackknife: duplicated quires repeat exact word pairs, which the shuffle nulls never do
 
 STATS = [  # item, layouts, key, label, decimals, rule (lo, hi) -> pass, point test for LOQO flips
     ("1", "AB", "t219_diff", "T219 both off − first off (ratio units; bar .30)", 2, lambda lo, hi: lo > .3, lambda v: v["t219_diff"] > .3),
@@ -151,44 +153,55 @@ STATS = [  # item, layouts, key, label, decimals, rule (lo, hi) -> pass, point t
     ("8", "AB_all", "m_line", "Line-final m, centered excess share (bar .02)", 3, lambda lo, hi: lo >= .02, lambda v: v["m_line"] >= .02),
     ("8", "AB_all", "r_line", "Line-final r, centered excess share", 3, None, None),
     ("8", "AB_all", "m_gap", "m before a stem, centered excess share", 3, None, None),
+    ("10", "AB", "end_lock", "End lock (T402)", 3, None, None),
 ]
 
 
 def part3():
     md = ["# T414 part 3: quire bootstrap and leave-one-quire-out\n",
-          "Quires drawn with replacement within A or B (A+B items from all quires); 1,000 draws for glyph-level statistics (items 2, 4, 6, 8), "
-          "200 for word-level ones and the descriptive items (1, 3, 5, 7). Nulls inside a draw: 20 shuffles. Interval: basic bootstrap 95% "
-          "(judged); percentile 95% beside it (duplicated quires inflate plug-in MI, so the percentile interval sits high). "
-          "LOQO: the statistic with each quire left out. Rule: `RULE.md`.\n",
-          "| Item | Statistic | Variant | Layout | Estimate [basic 95%] | Percentile 95% | Leave one quire out | Rule under the interval | Quires whose removal flips it |",
-          "|---|---|---|---|---|---|---|---|---|"]
+          "Quires drawn with replacement within A or B (A+B items from all quires), 1,000 draws, nulls inside a draw with 20 shuffles. "
+          "Leave-one-quire-out (LOQO): the statistic with each quire left out (17–18 quires per layout). Rule: `RULE.md`.\n",
+          "**Deviation, decided after the first word-level bootstrap (item 1, ZL A, 200 draws; kept as `boot/boot_item1_ZL_A.json`):** a quire drawn twice "
+          "repeats its exact word pairs, which the shuffle nulls never repeat, so word-level MI excess inflates several-fold (T225 a0b0: estimate .079, "
+          "bootstrap percentile .32–1.29). The bootstrap is unusable there. Word-level and descriptive items (1, 3, 5, 7) are judged by the delete-one-quire "
+          "jackknife 95% interval from the LOQO runs (estimate ± 1.96 SE), with no bootstrap draws. Glyph-level items (2, 4, 6, 8, 10) are judged by the "
+          "pre-declared basic bootstrap interval; the jackknife is shown beside it. Bias = bootstrap mean − estimate.\n",
+          "| Item | Statistic | Variant | Layout | Estimate | Judged 95% interval | Basic bootstrap 95% | Percentile 95% (bias) | Jackknife 95% | LOQO min–max | Rule under the interval | LOQO quires that flip the point rule |",
+          "|---|---|---|---|---:|---|---|---|---|---|---|---|"]
     res = {}
     for item, scope, key, label, nd, rule, pt in STATS:
         for var in ("ZL", "IT2a"):
             for L in (("A", "B") if scope == "AB" else ("AB",)):
                 b = boot(item, var, L)
-                if not b or key not in b["summary"]: continue
-                x, est, pct, lo = iv(b["summary"], key, nd); verdict = "descriptive"; fl = ""
+                if not b or key not in b["est"]: continue
+                f = lambda y: f"{y:.{nd}f}"; e = b["est"][key]; sm = b["summary"].get(key, {})
+                jk = jack(e, [v[key] for v in b["loqo"].values()])
+                bb = sm.get("basic"); pc = sm.get("pct"); use_boot = item not in WORD and bb
+                judged = bb if use_boot else jk
+                lo_hi = f"{f(min(v[key] for v in b['loqo'].values()))}–{f(max(v[key] for v in b['loqo'].values()))}"
+                verdict, fl = "descriptive", ""
                 if rule == "range":
                     d = p12(var, "whole", "T367")["rule"][L][key]; a, z = d["lo"] / 1.5, d["hi"] * 1.5
-                    ok = a <= x["basic"][0] and x["basic"][1] <= z; verdict = f"{'pass' if ok else 'FAIL'} (inside {a:.3f}–{z:.3f})"
+                    ok = a <= judged[0] and judged[1] <= z; verdict = f"{'pass' if ok else 'FAIL'} (inside {a:.3f}–{z:.3f})"
                     fl = ", ".join(q for q, v in b["loqo"].items() if not a <= v[key] <= z)
                 elif rule:
-                    ok = rule(*x["basic"]); verdict = "pass" if ok else "FAIL"; fl = ", ".join(flips(b, pt))
+                    ok = rule(*judged); verdict = "pass" if ok else "FAIL"; fl = ", ".join(flips(b, pt))
                 else: ok = None
                 res[(item, key, var, L)] = ok
-                md.append(f"| {item} | {label} | {var} | {L} | {est} | {pct} | {lo} | {verdict} | {fl or '—'} |")
-    md += ["", "## Item 1: T225 pick across draws\n", "| Variant | Layout | Best cell has a ≥ 1 and b ≥ 1 (share of draws; bar .95) | Best cell counts | Rule |", "|---|---|---:|---|---|"]
+                md.append(f"| {item} | {label} | {var} | {L} | {f(e)} | [{f(judged[0])}, {f(judged[1])}] ({'basic' if use_boot else 'jackknife'}) | "
+                          + (f"[{f(bb[0])}, {f(bb[1])}]" if bb else "—") + " | "
+                          + (f"[{f(pc[0])}, {f(pc[1])}] ({sm['mean'] - e:+.{nd}f})" if pc else "—")
+                          + f" | [{f(jk[0])}, {f(jk[1])}] | {lo_hi} | {verdict} | {fl or '—'} |")
+    md += ["", "## Item 1: T225 pick with each quire left out\n", "| Variant | Layout | LOQO runs whose best cell has a ≥ 1 and b ≥ 1 | Best cells | Rule (all runs) |", "|---|---|---:|---|---|"]
+    from collections import Counter
     for var in ("ZL", "IT2a"):
         for L in "AB":
             b = boot("1", var, L)
             if not b: continue
-            share = sum(d["pick_both"] for d in b["draws"]) / len(b["draws"])
             cells = [k for k in b["est"] if k.startswith("a") and len(k) == 4]
-            from collections import Counter
-            cnt = Counter(max(cells, key=lambda c: d[c]) for d in b["draws"])
-            res[("1", "pick", var, L)] = share >= .95
-            md.append(f"| {var} | {L} | {share:.2f} | {', '.join(f'{k} {v}' for k, v in cnt.most_common())} | {'pass' if share >= .95 else 'FAIL'} |")
+            cnt = Counter(max(cells, key=lambda c: v[c]) for v in b["loqo"].values()); n = len(b["loqo"])
+            k = sum(v["pick_both"] for v in b["loqo"].values()); res[("1", "pick", var, L)] = k == n
+            md.append(f"| {var} | {L} | {k:.0f} of {n} | {', '.join(f'{c} {m}' for c, m in cnt.most_common())} | {'pass' if k == n else 'FAIL'} |")
     (OD / "part3_intervals.md").write_text("\n".join(md) + "\n")
     return res
 

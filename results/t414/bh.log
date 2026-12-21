@@ -1,0 +1,110 @@
+ZL m {'glyph': 'm', 'excess': 0.0146897301027724, 'z': 2.5795424833154024, 'line_excess': 0.1420589249506677, 'line_z': 36.16809568911056, 'p_up': 0.004946564447835796, 'adj_up': 0.020610685199315814, 'bh_up': True, 'p_two': 0.009893128895671592, 'adj_two': 0.030916027798973723, 'bh_two': True}
+IT2a m {'glyph': 'm', 'excess': 0.01632640468699488, 'z': 3.1051752263822205, 'line_excess': 0.15215901582104222, 'line_z': 33.860007811322866, 'p_up': 0.0009508316546930908, 'adj_up': 0.004373825611588217, 'bh_up': True, 'p_two': 0.0019016633093861817, 'adj_two': 0.006248322302268882, 'bh_two': True}
+[
+{
+"task": "T343",
+"trans": "ZL",
+"look": "post-gap opening link (MI)",
+"z": -1.33,
+"p": 0.9082408643497192,
+"p_adj": 1.0,
+"bh_pass": false,
+"source": "results/t343.md"
+},
+{
+"task": "T343",
+"trans": "IT2a",
+"look": "post-gap opening link (MI)",
+"z": -2.74,
+"p": 0.9969280407813496,
+"p_adj": 1.0,
+"bh_pass": false,
+"source": "results/t343_it2a.md"
+},
+{
+"task": "T348",
+"trans": "ZL",
+"look": "word straight above, same first glyph",
+"z": 7.0,
+"p": 1.2798125438858348e-12,
+"p_adj": 3.5834751228803376e-12,
+"bh_pass": true,
+"source": "results/t348_ZL3b-n.md"
+},
+{
+"task": "T348",
+"trans": "IT2a",
+"look": "word straight above, same first glyph",
+"z": 7.4,
+"p": 6.809224890620008e-14,
+"p_adj": 4.766457423434005e-13,
+"bh_pass": true,
+"source": "results/t348_IT2a-n.md"
+},
+{
+"task": "T355",
+"trans": "ZL",
+"look": "d = 0, position held",
+"z": 2.1,
+"p": 0.01786442056281656,
+"p_adj": 0.027789098653270203,
+"bh_pass": true,
+"source": "results/t355_ZL3b-n.md"
+},
+{
+"task": "T355",
+"trans": "IT2a",
+"look": "d = 0, position held",
+"z": 2.4,
+"p": 0.008197535924596135,
+"p_adj": 0.01639507184919227,
+"bh_pass": true,
+"source": "results/t355_IT2a-n.md"
+},
+{
+"task": "T356",
+"trans": "ZL",
+"look": "same whole word, line above",
+"z": -10.5,
+"p": 1.0,
+"p_adj": 1.0,
+"bh_pass": false,
+"source": "results/t356_ZL3b-n.md"
+},
+{
+"task": "T356",
+"trans": "IT2a",
+"look": "same whole word, line above",
+"z": -11.1,
+"p": 1.0,
+"p_adj": 1.0,
+"bh_pass": false,
+"source": "results/t356_IT2a-n.md"
+},
+{
+"task": "T357",
+"trans": "ZL",
+"look": "d = 0, no self-matches",
+"z": 6.9,
+"p": 2.600126965638169e-12,
+"p_adj": 6.066962919822394e-12,
+"bh_pass": true,
+"source": "results/t357_ZL3b-n.md"
+},
+{
+"task": "T357",
+"trans": "IT2a",
+"look": "d = 0, no self-matches",
+"z": 7.5,
+"p": 3.1908916729109203e-14,
+"p_adj": 4.4672483420752885e-13,
+"bh_pass": true,
+"source": "results/t357_IT2a-n.md"
+},
+{
+"task": "T358",
+"trans": "ZL",
+"look": "echo d = 0 (rule: z >= 4)",
+"z": 7.1,
+"p": 6.237844463331639e-13,
+"p_adj": 2.1832455621660738e-

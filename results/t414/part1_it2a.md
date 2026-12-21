@@ -38,17 +38,17 @@ Context rows (not in the rule):
 
 | Variant | Test | z A | z B | combined |
 |---|---|---:|---:|---:|
-| ZL | Voynich | opening -> words 6-8 | -0.12 | 0.20 | 0.06 |
-| ZL | Voynich | word 2 -> words 4-6 | 2.34 | 3.94 | 4.45 |
-| IT2a | Voynich | opening -> words 6-8 | 1.61 | 0.68 | 1.62 |
-| IT2a | Voynich | word 2 -> words 4-6 | 0.57 | 2.98 | 2.51 |
-| ZL-join | Voynich | opening -> words 6-8 | 0.34 | -0.49 | -0.11 |
-| ZL-join | Voynich | word 2 -> words 4-6 | 0.26 | 1.22 | 1.05 |
+| ZL | Voynich: opening -> words 6-8 | -0.12 | 0.20 | 0.06 |
+| ZL | Voynich: word 2 -> words 4-6 | 2.34 | 3.94 | 4.45 |
+| IT2a | Voynich: opening -> words 6-8 | 1.61 | 0.68 | 1.62 |
+| IT2a | Voynich: word 2 -> words 4-6 | 0.57 | 2.98 | 2.51 |
+| ZL-join | Voynich: opening -> words 6-8 | 0.34 | -0.49 | -0.11 |
+| ZL-join | Voynich: word 2 -> words 4-6 | 0.26 | 1.22 | 1.05 |
 
 ## Item 7: T367 word profile (R end-start / R end-end / R start-start, natural range widened 1.5x in brackets)
 
 | Variant | Null | A | B | Rule (word-like in A and B) |
 |---|---|---|---|---|
-| ZL | whole | 0.18 (0.06–0.36) / 0.09 (0.05–0.34) / 0.11 (0.07–0.51): word-like | 0.18 (0.05–0.28) / 0.06 (0.05–0.26) / 0.09 (0.06–0.41): word-like | pass |
-| IT2a | whole | 0.17 (0.06–0.38) / 0.09 (0.06–0.35) / 0.11 (0.07–0.50): word-like | 0.18 (0.05–0.28) / 0.06 (0.05–0.26) / 0.11 (0.06–0.41): word-like | pass |
-| ZL-join | whole | 0.13 (0.06–0.39) / 0.08 (0.05–0.35) / 0.09 (0.07–0.51): word-like | 0.20 (0.05–0.28) / 0.08 (0.05–0.26) / 0.10 (0.06–0.38): word-like | pass |
+| ZL | whole | 0.185 (0.060–0.36) / 0.088 (0.055–0.34) / 0.114 (0.070–0.51): word-like | 0.180 (0.050–0.28) / 0.064 (0.047–0.26) / 0.090 (0.056–0.41): word-like | pass |
+| IT2a | whole | 0.173 (0.057–0.38) / 0.086 (0.059–0.35) / 0.106 (0.065–0.50): word-like | 0.184 (0.050–0.28) / 0.064 (0.049–0.26) / 0.105 (0.057–0.41): word-like | pass |
+| ZL-join | whole | 0.131 (0.062–0.39) / 0.083 (0.054–0.35) / 0.094 (0.069–0.51): word-like | 0.198 (0.052–0.28) / 0.081 (0.047–0.26) / 0.103 (0.056–0.38): word-like | pass |
