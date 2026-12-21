@@ -2,8 +2,8 @@
 
 Scribe's process. Lines on one page differ in width where a drawing takes room. (a) A scribe filling running text into
 whatever width he has writes the words as they come; a narrow line just holds fewer of them, and the words inside the
-line are as long as anywhere. (b) A scribe who sets a fixed amount of text per line (one unit, verse-like; the Voynich's
-lines reset like verse lines, T131-T133) or who picks spellings with the line's width in mind writes shorter spellings
+line are as long as anywhere. (b) A scribe who sets a fixed amount of text per line (one unit, verse-like; the junction
+resets at every line break, which prose wrapped to the same widths does not do, T110 and T116) or who picks spellings with the line's width in mind writes shorter spellings
 in narrow lines. Then word length inside the line follows the width.
 
 Statistic. Lines: P0, clean, no drawing gap, neither the first nor the last line of a paragraph, at least 4 words. Inner
