@@ -1,0 +1,52 @@
+negative 0
+negative 1
+negative 2
+negative 3
+negative 4
+negative 5
+negative 6
+negative 7
+negative 8
+negative 9
+doubled 0
+doubled 1
+doubled 2
+doubled 3
+doubled 4
+doubled 5
+doubled 6
+doubled 7
+doubled 8
+doubled 9
+| ends in m or g | 0.144 (609) | 0.069 | 2.25 | 1.63 to 2.94 |
+| ends otherwise | 0.131 (2522) | 0.069 | 2.34 | 1.98 to 2.73 |
+| length 1-2 | 0.309 (495) | 0.069 | 4.38 | 3.22 to 6.01 |
+| length 3-4 | 0.136 (1343) | 0.069 | 1.89 | 1.50 to 2.34 |
+| length 5+ | 0.063 (1293) | 0.069 | 1.85 | 1.37 to 2.42 |
+## T422e (exploratory): doubtful last spaces by the last word (ZL only)
+
+k1 = space before the last word of non-final lines (with and without drawing gaps); reference = mid-line spaces of the same page (T422b). Mantel-Haenszel OR, strata page x left last glyph class x right length; CI: pages resampled.
+
+### Controls (marks shuffled within page and context; 10 runs)
+
+| Split | Negative: CI above 1 | Doubled k1 rate: CI above 1 |
+|---|---:|---:|
+| ends in m or g | 0/10 | 10/10 |
+| ends otherwise | 1/10 | 10/10 |
+| length 1-2 | 2/10 | 8/10 |
+| length 3-4 | 0/10 | 10/10 |
+| length 5+ | 0/10 | 10/10 |
+
+Controls: FAIL (negative at most 1 of 10 in every split; doubled rate at least 8 of 10 in the not-m/g and 5+ splits).
+
+### Voynich ZL
+
+| Split of k1 by the last word | k1 rate (n) | Reference rate | OR | 95% CI |
+|---|---|---:|---:|---|
+| ends in m or g | 0.144 (609) | 0.069 | 2.25 | 1.63 to 2.94 |
+| ends otherwise | 0.131 (2522) | 0.069 | 2.34 | 1.98 to 2.73 |
+| length 1-2 | 0.309 (495) | 0.069 | 4.38 | 3.22 to 6.01 |
+| length 3-4 | 0.136 (1343) | 0.069 | 1.89 | 1.50 to 2.34 |
+| length 5+ | 0.063 (1293) | 0.069 | 1.85 | 1.37 to 2.42 |
+
+- Not m/g OR 2.34 (1.98 to 2.73); 5+ OR 1.85 (1.37 to 2.42): control-failed (exploratory).
