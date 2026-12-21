@@ -1,0 +1,31 @@
+| ZL | control: dip cycle 35 | 695 | 409 | 45.10 | 36 | 0.0020 |
+| ZL | control: dip cycle 70 | 695 | 369 | 47.79 | 72 | 0.0020 |
+| ZL | control: uniform | 695 | 409 | 5.03 | 76 | 0.0938 |
+| ZL | control: line ends | 695 | 391 | 2.03 | 30 | 0.6946 |
+| ZL | Voynich | 695 | 425 | 2.21 | 54 | 0.8064 |
+| IT2a | control: dip cycle 35 | 79 | 52 | 3.36 | 28 | 0.3653 |
+| IT2a | control: dip cycle 70 | 79 | 52 | 3.33 | 78 | 0.3234 |
+| IT2a | control: uniform | 79 | 56 | 2.41 | 30 | 0.7325 |
+| IT2a | control: line ends | 79 | 64 | 2.09 | 68 | 0.7725 |
+| IT2a | Voynich | 79 | 68 | 1.30 | 102 | 0.9840 |
+## T413e: do doubtful readings follow a re-dipping rhythm?
+
+Cross-line pairs of doubt events up to 240 characters apart; R(P) for P 20-120; null permutes line patterns within the paragraph (500 draws). S = max R(P) / null mean.
+
+| Transcription | Text | Events | Pairs | S | Best P | p |
+|---|---|---:|---:|---:|---:|---:|
+| ZL | control: dip cycle 35 | 695 | 409 | 45.10 | 36 | 0.0020 |
+| ZL | control: dip cycle 70 | 695 | 369 | 47.79 | 72 | 0.0020 |
+| ZL | control: uniform | 695 | 409 | 5.03 | 76 | 0.0938 |
+| ZL | control: line ends | 695 | 391 | 2.03 | 30 | 0.6946 |
+| ZL | Voynich | 695 | 425 | 2.21 | 54 | 0.8064 |
+| ZL | controls | | | | | pass |
+| IT2a | control: dip cycle 35 | 79 | 52 | 3.36 | 28 | 0.3653 |
+| IT2a | control: dip cycle 70 | 79 | 52 | 3.33 | 78 | 0.3234 |
+| IT2a | control: uniform | 79 | 56 | 2.41 | 30 | 0.7325 |
+| IT2a | control: line ends | 79 | 64 | 2.09 | 68 | 0.7725 |
+| IT2a | Voynich | 79 | 68 | 1.30 | 102 | 0.9840 |
+| IT2a | controls | | | | | FAIL |
+
+Calls: ZL none (controls pass), IT2a none (controls FAIL).
+Verdict: none (ZL alone; IT2a controls failed).
