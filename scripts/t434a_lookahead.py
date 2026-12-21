@@ -199,7 +199,8 @@ if __name__ == "__main__":
             else: verdict = "undecided"
             tb = statistics.mean(bar.values())
             spec = ("Timm's own lines also fall under the bar (CI upper %.3f < %.3f): shared with the generator" % (st["hi"], tb) if st["hi"] < tb else
-                    "Timm's own lines reach the bar (G %.3f, CI upper %.3f vs %.3f): not shared" % (st["G"], st["hi"], tb))
+                    "Timm's own lines look ahead (CI lower %.3f > 0, G %.3f >= %.3f): not shared" % (st["lo"], st["G"], tb) if st["lo"] > 0 and st["G"] >= tb else
+                    "Timm's own lines can't place it (G %+.3f, CI %+.3f to %+.3f spans 0 and the bar %.3f): specificity against Timm undecided" % (st["G"], st["lo"], st["hi"], tb))
             md.append(f"- Specificity: {spec}.")
         md.append(f"- Verdict by the fixed rule: **{verdict}**\n")
     (outd / ("t434a_controls.md" if phase == "controls" else "t434a.md")).write_text("\n".join(md)); print("\n".join(md))
