@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-20, through task T361. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T467. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -179,7 +179,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Stacked tables, each the same strip of glyph groups started at a new index, one table per letter (Trithemius/Alberti style) | few tables give too few word types; many tables flatten the common words. No setting gives both (Voynich B: 4,757 types, top 10 words 14.7%) | T345; per-word stepping: T007, T308 |
 | Null words or glued-on null glyphs inserted after writing | none found; plants found at 1% of B and 3% of A tokens. In B the screen passes with a verbose-cipher Latin control (chosen after plain Latin raised false flags); A lacks power | T337, T340 |
 | Numbers with a remainder and roll-over count (mod 6/7, Latin/Greek letter values) | no better than a surrogate | mod tests |
-| Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded | repeat screen |
+| Word-repeat patterns of 108 languages under simple schemes | 538 of 540 language × scheme pairs excluded, but only without a spelling habit: reusing the last homophone lets letter and 2-letter schemes pass (F544, exploratory) | repeat screen |
 | Each word one plaintext letter, as whole word, word minus first glyph, or word core, in 14 languages | for the 37 pairs whose own control the solver reads at 88–98%, the Voynich reaches at most 0.25 of the control's gain (needs 0.5); shifted tables, Hebrew, Arabic untestable (controls fail) | T347, T349 |
 | Each common glyph group (130 or 230 groups by pair merges) one letter, in 16 languages | the solver reads such controls at 95–100%, but the Voynich reaches at most 0.20 of a control's gain; the one flag (Arabic, share 1.11) came from Arabic's small control gain, and independent starts agree on 31% of its letters | T350, T351, T359, T360 |
 | Chant melody (glyphs as pitches) | fails the two-way-step test | music round |

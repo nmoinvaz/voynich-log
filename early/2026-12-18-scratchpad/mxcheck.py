@@ -1,0 +1,11 @@
+import sys; sys.path.insert(0, '/Users/nathan/Source/voynich-log/scripts')
+import collections, mx
+mx.setup(sys.argv[1], sys.argv[4])
+rows = mx.load(); print(len(rows))
+r = rows[100]; print(r['genre'], r['v'][:120]); t = mx.parse(r['v']); print(t[:6])
+s = mx.sample(rows); print(len(s))
+p = mx.chant_text(s[:2]); print(p[0][:8])
+print(mx.chant_text(s[:1], coding='interval')[0][:8])
+v = mx.voynich_text('A'); print(len(v), v[0][:12])
+print(collections.Counter(b for pg in mx.chant_text(s) for b, _ in pg))
+print(collections.Counter(b for pg in v for b, _ in pg))

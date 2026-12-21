@@ -1,0 +1,18 @@
+import sys
+sys.path.insert(0, "/Users/nathan/Source/voynich-log/scripts")
+from diagrams import Diagram
+d = Diagram()
+d.group("margin", "left margin")
+d.group("line", "line")
+d.group("right", "ends")
+d.node("m0", "line i start", col=0, row=0, group="margin")
+d.node("m1", "line i+1 start", col=0, row=1, group="margin", note="often an added d/y/s")
+d.node("w0", "word k", col=1, row=0, group="line")
+d.node("w1", "word k+1", col=2, row=0, group="line", note="endings don't agree")
+d.node("e0", "line i end", col=3, row=0, group="right", note="no junction across break")
+d.node("e1", "line i+1 end", col=3, row=1, group="right", note="no rhyme")
+d.node("r1", "rest of line", col=1, row=1, note="opening sets no key")
+d.edge("m0", "m1", "linked")
+d.edge("w0", "w1", "junction")
+d.save(sys.argv[1])
+print(d.ascii())
