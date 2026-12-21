@@ -203,6 +203,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Line-initial `y` as the line-start form of `o` or `qo` | swapped back, `o` wins 0% and `qo` 0–2% of reps; plants found 100% (exploratory, control fixed after T412a failed) | T412a, F443 |
 | `g` as a line-end form of `m` | another closer fits `g`'s words better in both transcriptions; `m` follows `a`/`o`, `g` follows `e l a o d`. Exploratory: some ZL `g` are IT2a's `m` with a tail; the rest is a line-end sign of its own | T421a, F470 |
 | Rare glyphs `g`, lone `c`, lone `h` as pen slips of a common glyph | they fit their nearest glyph's places far worse than slips would (post hoc bars) | T421d2, F473 |
+| Castled words (vowels to the middle, consonants to the ends) | castling breaks vowel alternation: at most 7–11% of tokens could be castled (A .11, B .07–.08), about 0.5% if by whim; castling sorts by class, not glyph by glyph, so it can't make the rigid glyph order or the end lock | T424, F474–F476 |
 | Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -288,3 +289,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T414 method fixes: items 1, 2, 5, 7 hold on IT2a; quire intervals weaken item 1 and 7 in B and item 6's peak size; item 8's stem rise holds at a tenth.
 - 2026-12-21: T420: the solver reads Naibbe given its true units (.886); T351's blindness is a segmentation failure.
 - 2026-12-21: T421 (agent): g is not m's line-end variant; g, c, h are not slips; ZL's b is IT2a's -en.
+- 2026-12-21: T424 (agent): castled words ruled out beyond about a tenth of tokens; castling can't make the sorted glyph order.
