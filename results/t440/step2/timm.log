@@ -1,0 +1,14 @@
+stop: no segmenter reads Naibbe ({'mdl': 0.16440092165898618, 'closer': 0.021918202764976958})
+## T423: blind word halves, Naibbe first, then the Voynich
+
+Solver: T347 (Rust), 32 restarts x 4,000,000 moves, units seen 5+ times, letter model order 5.
+
+### Naibbe (positive control, Bible-Latin model)
+
+| Segmenter | Seeds | Accuracy, median (min-max) | Words split as the cipher did | Unit types | Text (seed 0) |
+|---|---:|---|---:|---:|---|
+| mdl | 3 | 0.164 (0.134-0.903) | 0.931 | 436 | `ipomiferaearboressaequemitioribussucisvoluptatemprimaecibisa` |
+| closer | 3 | 0.022 (0.011-0.035) | 0.209 | 642 | `mitisli.itisetinineseastetedetenimipuminitesetettudetematetu` |
+
+Verdict: control-failed: no blind segmenter reads Naibbe (best mdl 0.164 < 0.6); the Voynich was not scored
+
