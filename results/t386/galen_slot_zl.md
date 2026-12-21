@@ -1,6 +1,6 @@
 ## T386 test 1: a Galen degree slot at the head of herbal pages (ZL3b-n.txt)
 
-Window: first 12 words of a paragraph; T = summed excess page hits of the top 16 units over random 12-word windows of the same pages (200 draws), per page; z against those draws. D = T(page heads) - max(T other contexts) on 40-page subsets (20 subsets).
+Window: first 12 words of a paragraph; T = summed excess page hits of the top 16 units over the page's 12-word blocks aligned on that paragraph start (v2; null: a random block per page, 200 draws), per page; z against those draws. D = T(page heads) - max(T other contexts) on 40-page subsets (20 subsets).
 
 | Text | Mode | Pages | T, all pages | z | T, subsets | Top units (excess pages) |
 |---|---|---:|---:|---:|---:|---|

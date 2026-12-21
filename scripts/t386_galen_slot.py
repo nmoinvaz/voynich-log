@@ -117,8 +117,8 @@ if __name__ == "__main__":
     texts = [("Pliny poured (plain)", "base", pour_pages(H, ch)), ("Pliny + formula, plain spelling", "pos", plant(pour_pages(H, ch), False, r)),
              ("Pliny + formula, 3 homophones, ends varied", "pos2", plant(pour_pages(H, ch), True, r)), ("Latin Bible chunks poured", "neg", pour_pages(H, bc))]
     md = [f"## T386 test 1: a Galen degree slot at the head of herbal pages ({src})\n",
-          f"Window: first {W} words of a paragraph; T = summed excess page hits of the top {TOPK} units over random {W}-word windows of the "
-          f"same pages ({NNULL} draws), per page; z against those draws. D = T(page heads) - max(T other contexts) on {N0}-page subsets "
+          f"Window: first {W} words of a paragraph; T = summed excess page hits of the top {TOPK} units over the page's {W}-word blocks "
+          f"aligned on that paragraph start (v2; null: a random block per page, {NNULL} draws), per page; z against those draws. D = T(page heads) - max(T other contexts) on {N0}-page subsets "
           f"({SUBS} subsets).\n", "| Text | Mode | Pages | T, all pages | z | T, subsets | Top units (excess pages) |", "|---|---|---:|---:|---:|---:|---|"]
     res = {}
     for mode in ("core", "whole"):
