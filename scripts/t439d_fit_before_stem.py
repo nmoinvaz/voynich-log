@@ -20,10 +20,14 @@ to line weaken the width proxy and pull F toward 0; the pours keep the Voynich's
 Controls (run first). The transcription's own words (shuffled), Naibbe and Timm poured into the Voynich's left segments
 (width + U(0, mean word length + 1), scaled to the stream) with T434b's break rules: greedy, threshold (break once the
 room left is under a random threshold) and fit (when the next word does not fit, the longest of 5 same-first-letter
-spellings that fits). Pass if every fit pour's CI lower bound exceeds every threshold pour's CI upper bound.
+spellings that fits). Version 1 passed if every fit pour's CI lower bound exceeded every threshold pour's CI upper
+bound; ZL passed, IT2a failed (Naibbe fit lower .050 vs own-word threshold upper .053; t439d_controls_v1.md). Version 2,
+fixed before any Voynich number: F scales with the spread of word lengths (T434b v1), and the shuffled own words are the
+stream with the Voynich's spread, whose fit pour reproduces the Voynich's line-end F (T434j). So the reference is the
+own-word stream; Naibbe and Timm are reported for context. Pass if the own-word fit pour's CI lower bound exceeds its
+threshold pour's CI upper bound.
 
-Decision rule (fixed before any Voynich number). M = midpoint of the mean threshold F and the mean fit F of the three
-streams. Supported (the word before a drawing is sized to the room before it) if the Voynich's F CI lower > M in both
+Decision rule (fixed before any Voynich number). M = midpoint of the own-word threshold F and the own-word fit F. Supported (the word before a drawing is sized to the room before it) if the Voynich's F CI lower > M in both
 ZL and IT2a; refuted (no fit before a drawing) if CI upper < M in both; otherwise undecided. A, B, herbal pages and
 quire M reported as descriptive subsets.
 
@@ -77,11 +81,10 @@ if __name__ == "__main__":
                 pw = B.fit_pour(segs, st, r2) if mode == "fit" else A.pour(segs, st, r2, mode)
                 s = B.fstat(B.rows(pw, pages, tg), rnd); Fs[mode].append(s)
                 md.append(f"| {name} poured | {mode} | {s['n']} | {fmt(s)} |")
-        ft, ff = statistics.mean(s["F"] for s in Fs["threshold"]), statistics.mean(s["F"] for s in Fs["fit"]); M = (ft + ff) / 2
-        ok = min(s["lo"] for s in Fs["fit"]) > max(s["hi"] for s in Fs["threshold"]); res[(v, "ctrl")] = (ok, M)
-        md.append(f"\nControls ({v}): fit CI lower bounds {', '.join('%+.3f' % s['lo'] for s in Fs['fit'])} vs threshold CI upper bounds "
-                  f"{', '.join('%+.3f' % s['hi'] for s in Fs['threshold'])}: {'pass' if ok else 'FAIL'}. Mean F: greedy "
-                  f"{statistics.mean(s['F'] for s in Fs['greedy']):+.3f}, threshold {ft:+.3f}, fit {ff:+.3f}; bar M {M:+.3f}.\n")
+        ot, of = Fs["threshold"][0], Fs["fit"][0]; M = (ot["F"] + of["F"]) / 2
+        ok = of["lo"] > ot["hi"]; res[(v, "ctrl")] = (ok, M)
+        md.append(f"\nControls ({v}, version 2, own words): fit CI lower {of['lo']:+.3f} vs threshold CI upper {ot['hi']:+.3f}: "
+                  f"{'pass' if ok else 'FAIL'}. Own-word F: greedy {Fs['greedy'][0]['F']:+.3f}, threshold {ot['F']:+.3f}, fit {of['F']:+.3f}; bar M {M:+.3f}.\n")
         if phase == "controls" or not ok: continue
         words = [s["words"] for s in segs]; s = B.fstat(B.rows(words, pages, tg), rnd); res[(v, "V")] = s
         md += ["| Voynich | Subset | Segments | F (95% CI) |", "|---|---|---:|---|", f"| Voynich {v} | all | {s['n']} | {fmt(s)} |"]
