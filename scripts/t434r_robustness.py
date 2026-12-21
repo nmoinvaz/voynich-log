@@ -7,6 +7,8 @@
    their m-final last words removed (is the fit only the line-final m?).
 3. T434c given the rest of the word: the first-glyph score compared against MID and LS tokens with the same rest (the word
    minus its first glyph), so a different vocabulary after stems can't make R.
+4. T434a with the first glyph stripped from the next line's first and second words, in case line-start glyphs were added
+   after the line was laid out (they would blur the carried word's length).
 
 Usage: t434r_robustness.py REPO BIBLES WORK DL OUT_DIR
 """
@@ -73,4 +75,11 @@ if __name__ == "__main__":
         bs.sort()
         md.append(f"| {v} | {sum(len(by[p]['PG']) for p in pages)} | {sum(len(by[p]['LS']) for p in pages)} | {a:+.3f} | {b:+.3f} | "
                   f"{a / b:+.3f} ({bs[25]:+.3f} to {bs[974]:+.3f}) |")
+    md += ["", "### 4. T434a with the first glyph stripped from the next line's first and second words\n", "| Transcription | Pairs | G (95% CI) | beta x1 | beta x2 |", "|---|---:|---|---:|---:|"]
+    for v in ("ZL", "IT2a"):
+        L = T.vlines(repo, v); idx = A.eligible(L); pages = [l["page"] for l in L]; words = [l["words"] for l in L]; rows = []
+        for i in idx:
+            a, b = words[i], words[i + 1]
+            rows.append((pages[i], T.width(a), len(b[0]) - len(C.first(b[0])) + 1, len(b[1]) - len(C.first(b[1])) + 1, T.width(b), len(a[-1]) + 1))
+        s = A.gstat(rows, random.Random(A.SEED)); md.append(f"| {v} | {s['n']} | {A.fmt(s)} | {s['b1']:+.3f} | {s['b2']:+.3f} |")
     (outd / "t434r.md").write_text("\n".join(md)); print("\n".join(md))
