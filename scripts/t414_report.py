@@ -128,7 +128,7 @@ def flips(b, test):
     return [q for q, v in b["loqo"].items() if not test(v)]
 
 
-WORD = {"1", "3", "5", "7"}  # judged by the jackknife: duplicated quires repeat exact word pairs, which the shuffle nulls never do
+WORD = {"1", "3", "5", "7", "9"}  # judged by the jackknife: duplicated quires repeat exact word pairs, which the shuffle nulls never do
 
 STATS = [  # item, layouts, key, label, decimals, rule (lo, hi) -> pass, point test for LOQO flips
     ("1", "AB", "t219_diff", "T219 both off − first off (ratio units; bar .30)", 2, lambda lo, hi: lo > .3, lambda v: v["t219_diff"] > .3),
@@ -153,6 +153,7 @@ STATS = [  # item, layouts, key, label, decimals, rule (lo, hi) -> pass, point t
     ("8", "AB_all", "m_line", "Line-final m, centered excess share (bar .02)", 3, lambda lo, hi: lo >= .02, lambda v: v["m_line"] >= .02),
     ("8", "AB_all", "r_line", "Line-final r, centered excess share", 3, None, None),
     ("8", "AB_all", "m_gap", "m before a stem, centered excess share", 3, None, None),
+    ("9", "AB_all", "next_cmi_excess", "sh plume -> next first glyph, given the frame (bits excess)", 4, None, None),
     ("10", "AB", "end_lock", "End lock (T402)", 3, None, None),
 ]
 
@@ -163,7 +164,7 @@ def part3():
           "Leave-one-quire-out (LOQO): the statistic with each quire left out (17–18 quires per layout). Rule: `RULE.md`.\n",
           "**Deviation, decided after the first word-level bootstrap (item 1, ZL A, 200 draws; kept as `boot/boot_item1_ZL_A.json`):** a quire drawn twice "
           "repeats its exact word pairs, which the shuffle nulls never repeat, so word-level MI excess inflates several-fold (T225 a0b0: estimate .079, "
-          "bootstrap percentile .32–1.29). The bootstrap is unusable there. Word-level and descriptive items (1, 3, 5, 7) are judged by the delete-one-quire "
+          "bootstrap percentile .32–1.29). The bootstrap is unusable there. Word-level and descriptive items (1, 3, 5, 7; and 9, whose strata are word frames, run later at 200 draws and showing the same inflation) are judged by the delete-one-quire "
           "jackknife 95% interval from the LOQO runs (estimate ± 1.96 SE), with no bootstrap draws. Glyph-level items (2, 4, 6, 8, 10) are judged by the "
           "pre-declared basic bootstrap interval; the jackknife is shown beside it. Bias = bootstrap mean − estimate.\n",
           "| Item | Statistic | Variant | Layout | Estimate | Judged 95% interval | Basic bootstrap 95% | Percentile 95% (bias) | Jackknife 95% | LOQO min–max | Rule under the interval | LOQO quires that flip the point rule |",
