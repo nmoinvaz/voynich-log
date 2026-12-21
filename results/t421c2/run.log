@@ -1,0 +1,11 @@
+ZL 0.975 0.845
+IT 0.95 0.74
+## T421c2 (exploratory): T421c's B power with 200 draws
+
+Same design as T421c's controls, s = 0.15, 200 draws, null 300 permutations per draw.
+
+| Transcription | Negative: share z < 2 (95% CI) | Positive: share z >= 2 (95% CI) | Positive mean z |
+|---|---|---|---:|
+| ZL | 0.97 (0.95-1.00) | 0.84 (0.79-0.90) | +2.87 |
+| IT | 0.95 (0.92-0.98) | 0.74 (0.68-0.80) | +2.71 |
+nice -n 10 python3 -I -B  . /Users/nathan/Source/voynich-log/dl/bible     41.95s user 0.22s system 36% cpu 1:54.41 total
