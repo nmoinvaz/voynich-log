@@ -170,3 +170,105 @@ Word-level MI and entropy on heavy-tailed counts carry bias and noise that shrin
 - "Ruled out": T229's "all raise entropy" covers six period ciphers with uniform homophone choice and uniform 10% nulls. Bowern & Gaskell (2022) find bigraph encodings and some patterned nulls lower conditional entropy to Voynich levels. The row should name its scope.
 - Item 7's "like natural words" uses one genre (three Bible translations) for the natural range. Rozanova & Temerev find the reverse hierarchy in the Voynich: order sits at the edges (edge-to-identity ratio 2.9 vs .10–.24 in prose). The two statistics differ, but the panel should run both.
 - Line-final forms (item 8) could be partly a reading effect where the margin crowds the glyphs; both transcriptions read the same crowded ink. Glyph bounding boxes (as used by Rozanova & Temerev for spaces) would test it. Low priority.
+
+## 4. Reference texts and generators for the panel (#32)
+
+Each entry says what it can calibrate. "Own lines" means the source keeps real line breaks, so line-level tests (items 4, 5, 6, 8) can run on its own layout, not just poured into Voynich lines. Paths under `dl/` are `/Users/nathan/Source/voynich-log/dl` (gitignored); `archive/` is `/Users/nathan/Source/voynich-research`.
+
+### 4.1 Already on disk
+
+| Text or generator | Kind | Calibrates | Location | Notes |
+|---|---|---|---|---|
+| Bible, 110 languages | Prose translation, one genre | All items; the current natural baseline | `dl/bible/*.xml` | Loaded by `vx.bible`, `t227_228.bible_u` |
+| Pliny, *Naturalis historia* 20–27 | Latin botanical prose | 2, 4, 7, 8 | `dl/pliny` | CC BY-SA 4.0 (SOURCE.md) |
+| Dioscorides | Greek herbal | 1, 7, 8 (word-final ς kept by `clean`: a real positional form) | `dl/dioscorides/dioscorides.xml` | 17,065 ς |
+| Herodotus | Greek prose | 2, 7 | `dl/herodotus/herodotus.xml` | |
+| Hebrew Bible (WLC) | Abjad with five word-final letter forms | 8 (positional-form detector, word end) | `dl/oshb/oshb.zip`; `scripts/plain_heb.txt` | Pinned by S118 |
+| Apicius | Latin recipes, list-like | 2, 6, 7 (catalogue-type control) | `dl/apicius/*.shtml` | HTML, needs a reader |
+| *Regimen sanitatis* | Latin medical verse | 4, 5 (line = verse) | `dl/regimen/*.HTM` (106 files) | Used by T387 |
+| Dante, *Commedia* | Italian verse, own lines | 4, 5, 6 (true line units, rhyme) | `dl/verse/dante.txt` | Gutenberg header to strip |
+| Latin hymns | Verse | 4, 5 | `dl/verse/hymni.html` | |
+| *Liber iuratus*, *Ars notoria* | Latin magic, formulaic | 6, 7 (repetition, invocation) | `dl/magic/*.htm` | |
+| Astrolabe rete tables | Star-name lists | 2, 6 (catalogue-type) | `dl/astrolabe/*.html` | Small |
+| Cantus chant | Music (non-linguistic sequence) | Negative for every "language-like" reading | `dl/cantus` | Volpiano; `mx.chant_text` |
+| Basse danse | Dance notation (non-linguistic) | Same | `dl/bassedanse/brussels.html` | Small |
+| Timm & Schinner generator output | Self-citation, own lines and 29-line pages, copies from the same page | 2, 4, 6 (strongest competitor for the echo) | `archive/voynich_phase6/data/timm_generated_text.txt` (1,200 lines, 10,832 words) | Must be loaded with its lines, not through `vx.timm()` |
+| Naibbe ciphertext and tables | Verbose homophonic cipher | 1, 2, 3, 7 | `archive/voynich_20261028/controls/generated/naibbe_ciphertext.txt`, `controls/references/naibbe_tables.csv`; `results/naibbe/sr_*` | Rozanova & Temerev find it has almost no edge coupling |
+| Markov surrogates | Glyph-level order-k | Junction and entropy floors | `archive/voynich_phase19/data/markov_models.json`; `scripts/noise_sur.py` | Fit to the Voynich: use as a floor, not an independent text |
+| Period ciphers (T229) | Substitution, Mantua, nulls, Lavinde, Tranchedino, abbreviation | 1, 2, 7, 8 | `scripts/t229_period.py`; `scripts/classical.py` | Decrypt-checked |
+| Model 3, model 4 | Planted junction (start glyph adapts) | Positive controls for 1, 2, 3 | `scripts/t213_model3.py` (`Junction`), `scripts/t215_217_218.py` (`Model4`) | |
+| T331, T335, T336 | Voynich-fit generators | Model rows only | `scripts/t331_edge_chained.py`, `t335_left_to_right.py`, `t336_family_homophones.py` | Not independent negatives: built from the Voynich |
+
+Not usable: `dl/stars/try.out` is an error page; `dl/x_bttp` and `dl/x_chant` are social posts.
+
+### 4.2 To fetch
+
+| Text or generator | Kind | Calibrates | Source | Terms and caveats |
+|---|---|---|---|---|
+| Gaskell & Bowern gibberish (42 samples) and their 75 meaningful texts | Human-made meaningless text with line breaks; comparison corpus with original lines where possible | 2, 4, 5, 6, 8; the gibberish hypothesis | github.com/danielgaskell/voynich, `data/gibberish_transcriptions.zip`, `data/meaningful.zip` | No license file: local analysis only, nothing committed. Samples are 1–3 pages; pool them or use per-sample statistics |
+| Yale historical corpus | 18 medieval texts; diplomatic and normalized pairs (Codex Wormianus, Necrologium Lundense, Napier casebooks); Steganographia, Picatrix, Secretum secretorum | 8 (word-final ſ/s, ꝛ, abbreviation marks), 1, 7 | github.com/chirila/Voynich-public, `Corpora/Historical_texts` | No license file. The diplomatic copies checked have line breaks flattened (Codex Wormianus is one line), so word-level forms only |
+| Menota diplomatic XML | Old Norse manuscripts with `<lb/>` and abbreviations | 4, 8 (line-end forms in a real scribal text) | clarino.uib.no/menota (source of the Yale Codex Wormianus) | Terms to check |
+| CATMuS Medieval | 160,000+ graphemic line transcriptions, 200+ manuscripts, 8th–16th c. | 8, 4 | huggingface.co/datasets/CATMuS/medieval | CC BY 4.0. The card lists no page id or line order: check whether lines can be regrouped by page before use |
+| A herbal or species catalogue | Entry-per-plant lists (e.g. Linnaeus, *Species plantarum*; a Latin *Herbarius*) | 2, 6, 7: the text type that beats the Voynich on edge coupling | Biodiversity Heritage Library or Latin text archives; source to pick | Rozanova & Temerev's Linnaeus control: .322 bits edge information |
+| Timm & Schinner generator source | Java, configurable | 2, 4, 6 with fresh seeds and settings | github.com/TorstenTimm/SelfCitationTextgenerator | MIT. Running downloaded code needs your approval; the on-disk output may be enough |
+| Rozanova & Temerev replication scripts | Reference implementations of edge order, separator classes and quire bootstrap | Gap 3, item 2 cross-check | Named in arXiv:2608.17096 (`reproduce_edge_order.py` and others); location not checked | Read before reuse |
+
+### 4.3 Suggested panel order
+
+1. In Voynich lines, all items: Bible (Latin, Italian, German, plus Hebrew and Greek with final forms), Pliny, Dioscorides, Apicius, *Liber iuratus*, chant, Timm (re-cut), Naibbe, period ciphers.
+2. In their own lines, items 4, 5, 6, 8: Dante, *Regimen*, hymns, Timm (native lines), Gaskell gibberish, Menota.
+3. Report per item: the Voynich's rank and the share of panel texts the rule calls positive, split by "no plaintext", "plaintext, no cipher", "cipher".
+
+## 5. Sources
+
+### Read
+
+"Full" means the whole text was read; otherwise the sections named. Two PLOS ONE articles were read through a page fetch that summarized the methods; they are marked "summary".
+
+| Source | URL | Read |
+|---|---|---|
+| Sproat 2010, "Ancient symbols, computational linguistics, and the reviewing practices of the general science journals", *Computational Linguistics* 36(3) | https://aclanthology.org/J10-3012.pdf | Full |
+| Gaskell & Bowern 2022, "Gibberish after all?", Voynich 2022, CEUR 3313 | https://ceur-ws.org/Vol-3313/paper4.pdf | Full |
+| Bowern & Gaskell 2022, "Enciphered after all?", CEUR 3313 | https://ceur-ws.org/Vol-3313/paper6.pdf | Abstract, method list |
+| Zattera 2022, "A new transliteration alphabet ...", CEUR 3313 | https://ceur-ws.org/Vol-3313/paper10.pdf | Abstract, section 2 |
+| Feaster 2022, "Rightward and downward grapheme distributions", CEUR 3313 | https://ceur-ws.org/Vol-3313/paper12.pdf | Introduction, section 5 |
+| Zandbergen 2022, "Transliteration of the Voynich MS text" (keynote), CEUR 3313 | https://ceur-ws.org/Vol-3313/keynote1.pdf | Sections 1–3, 5 |
+| Davis 2022, "Voynich paleography" (keynote), CEUR 3313 | https://ceur-ws.org/Vol-3313/keynote2.pdf | Sections 1–3 |
+| Rozanova & Temerev 2026, "A glyph is not a letter, a token is not a word, a space is not a space", arXiv:2608.17096 | https://arxiv.org/abs/2608.17096 | Abstract, sections 1, 2.4, 2.10, 3.2, 3.3 |
+| Montemurro & Zanette 2013, "Keywords and co-occurrence patterns in the Voynich manuscript", *PLOS ONE* 8(6) | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0066344 | Summary |
+| Amancio et al. 2013, "Probing the statistical properties of unknown texts", *PLOS ONE* 8(7) | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067310 | Summary (equations lost in extraction) |
+| Matlach, Janečková & Dostál 2022, "The Voynich manuscript: symbol roles revisited", *PLOS ONE* 17(1) | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260948 | Summary |
+| Lindemann & Bowern 2020, "Character entropy in modern and historical texts", arXiv:2010.14697 | https://arxiv.org/abs/2010.14697 | Abstract, sections 3.1, 3.3 |
+| Timm 2014, "How the Voynich manuscript was created", arXiv:1407.6639 | https://arxiv.org/abs/1407.6639 | Sections 3, 5, parts of 6 |
+| Reddy & Knight 2011, "What we know about the Voynich manuscript", LaTeCH | https://aclanthology.org/W11-1511.pdf | Sections 6–9 |
+| Knight, Nair, Rathod & Yamada 2006, "Unsupervised analysis for decipherment problems" | https://aclanthology.org/P06-2065.pdf | Sections 1–3, 6, 9 |
+| Ravi & Knight 2008, "Attacking decipherment problems optimally with low-order n-gram models" | https://aclanthology.org/D08-1085.pdf | Abstract, introduction |
+| Ravi & Knight 2011, "Bayesian inference for Zodiac and other homophonic ciphers" | https://aclanthology.org/P11-1025.pdf | Abstract |
+| Hauer & Kondrak 2016, "Decoding anagrammed texts written in an unknown language and script", *TACL* 4 | https://aclanthology.org/Q16-1006.pdf | Abstract, sections 1, 5, 6 |
+| Gerlach, Font-Clos & Altmann 2016, "Similarity of symbol frequency distributions with heavy tails", arXiv:1510.00277 | https://arxiv.org/abs/1510.00277 | Abstract |
+| Altmann, Pierrehumbert & Motter 2009, "Beyond word frequency", arXiv:0901.2349 | https://arxiv.org/abs/0901.2349 | Abstract |
+| Gelman & Loken 2013, "The garden of forking paths" | http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf | Sections 1, 4.3–4.4 |
+| Dwork et al. 2015, "Preserving statistical validity in adaptive data analysis", arXiv:1411.2664 | https://arxiv.org/abs/1411.2664 | Abstract, introduction |
+| Benjamini & Hochberg 1995, "Controlling the false discovery rate", *JRSS B* 57(1) | https://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf | Summary, section 1 |
+| Timm & Schinner, SelfCitationTextgenerator repository | https://github.com/TorstenTimm/SelfCitationTextgenerator | README, file list, license |
+| Gaskell, voynich repository | https://github.com/danielgaskell/voynich | README, file list |
+| Yale Voynich-public repository | https://github.com/chirila/Voynich-public | File list; two diplomatic texts sampled |
+| CATMuS Medieval dataset card | https://huggingface.co/datasets/CATMuS/medieval | Card (summary) |
+
+### Not read
+
+| Source | Why | Known through |
+|---|---|---|
+| Sproat 2014, "A statistical comparison of written language and nonlinguistic symbol systems", *Language* 90(2) | Paywall | Abstract and supplement description in search results |
+| Rao et al. 2009, *Science* 324 | Paywall | Sproat 2010 |
+| Lee, Jonathan & Ziman 2010, *Proc. R. Soc. A* | Publisher refused | Sproat 2010 |
+| Bowern & Lindemann 2021, *Annual Review of Linguistics* 7 | Paywall | Cited by STRUCTURE.md and Gaskell & Bowern 2022 |
+| Timm & Schinner 2020, *Cryptologia* 44(1) | Paywall | Timm 2014; generator repository; Rozanova & Temerev 2026 |
+| Greshko 2025, "The Naibbe cipher", *Cryptologia* | Paywall | Secondary coverage in search results; the archive's Naibbe tables |
+| Davis 2020, "How many glyphs and how many scribes?", *Manuscript Studies* 5(1) | Not fetched | Davis 2022 keynote |
+| Smith & Ponzi 2019, "Glyph combinations across word breaks", *Cryptologia* 43(6) | Paywall | Feaster 2022 |
+| Currier 1976 | Not fetched | Reddy & Knight 2011; Feaster 2022; Rozanova & Temerev 2026 |
+| Parisel 2026a | Not located | Rozanova & Temerev 2026 |
+| Stolfi 2000 (word grammar) | Not fetched | Zattera 2022; Rozanova & Temerev 2026 |
+| Lancaster et al. 2018, "Surrogate data for hypothesis testing of physical systems", *Physics Reports* 748 | Repository server did not answer | Search result abstract |
+| Künsch 1989 (block bootstrap); Efron & Tibshirani 1993; Benjamini & Yekutieli 2001 | Not fetched | General knowledge only; not relied on |
