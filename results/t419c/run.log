@@ -1,0 +1,60 @@
+ZL A e
+ZL A i
+ZL B e
+ZL B i
+IT A e
+IT A i
+IT B e
+IT B i
+## T419c: do the stroke counts drift with the writing session?
+
+Page residual = mean (run length - frame mean), pages with >= 10 tokens. S1: sheet partners' squared residual difference, z > 0 = more alike than pages of the same quire, layout, hand and illustration type (5000 permutations). S2: e-i page correlation, same null. Sheets: 34 (Counter({'A': 19, 'B': 15})).
+
+### Controls (lengths shuffled within frame; plants move 15% of runs by one stroke per sheet or page)
+
+| Transcription | Layout | Test | Negative: share z < 2 (mean z) | Positive: share z >= 3 (mean z) | Pass |
+|---|---|---|---|---|---|
+| ZL | A | S1 e | 0.95 (+0.7) | 0.10 (+1.2) | FAIL |
+| ZL | A | S1 i | 1.00 (-0.4) | 0.00 (+1.4) | FAIL |
+| ZL | A | S2 e-i | 0.90 (+0.4) | 0.60 (+2.9) | FAIL |
+| ZL | B | S1 e | 1.00 (+0.0) | 0.55 (+3.3) | FAIL |
+| ZL | B | S1 i | 0.95 (-0.2) | 0.25 (+2.8) | FAIL |
+| ZL | B | S2 e-i | 1.00 (+0.1) | 1.00 (+4.8) | pass |
+| IT | A | S1 e | 1.00 (+0.2) | 0.00 (+1.1) | FAIL |
+| IT | A | S1 i | 1.00 (+0.4) | 0.05 (+2.0) | FAIL |
+| IT | A | S2 e-i | 1.00 (-0.2) | 0.35 (+2.7) | FAIL |
+| IT | B | S1 e | 1.00 (-0.2) | 0.60 (+3.3) | FAIL |
+| IT | B | S1 i | 0.95 (-0.4) | 0.15 (+2.2) | FAIL |
+| IT | B | S2 e-i | 0.90 (+0.4) | 1.00 (+4.9) | pass |
+
+### Voynich
+
+| Transcription | Layout | Test | Units | Statistic | z |
+|---|---|---|---|---:|---:|
+| ZL | A | S1 e: sheet partners | 44 pairs | 0.0188 | -0.31 |
+| ZL | A | S1 i: sheet partners | 58 pairs | 0.0101 | +1.78 |
+| ZL | A | S2: e and i on the same page | 57 pages | r = +0.310 | +0.86 |
+| ZL | B | S1 e: sheet partners | 60 pairs | 0.0076 | +1.74 |
+| ZL | B | S1 i: sheet partners | 54 pairs | 0.0314 | +1.52 |
+| ZL | B | S2: e and i on the same page | 72 pages | r = +0.215 | +3.07 |
+| IT | A | S1 e: sheet partners | 44 pairs | 0.0190 | -0.28 |
+| IT | A | S1 i: sheet partners | 56 pairs | 0.0082 | +1.87 |
+| IT | A | S2: e and i on the same page | 57 pages | r = +0.227 | +0.32 |
+| IT | B | S1 e: sheet partners | 60 pairs | 0.0084 | +1.60 |
+| IT | B | S1 i: sheet partners | 54 pairs | 0.0337 | +1.30 |
+| IT | B | S2: e and i on the same page | 72 pages | r = +0.201 | +2.96 |
+
+### Descriptive: mean page residual by hand (pages)
+
+| Transcription | Layout | Glyph | Hands |
+|---|---|---|---|
+| ZL | A | e | hand 1: -0.001 (64) |
+| ZL | A | i | hand 1: +0.010 (87) |
+| ZL | B | e | hand 2: -0.068 (42), hand 3: +0.047 (26), hand 5: -0.092 (7) |
+| ZL | B | i | hand 2: +0.003 (41), hand 3: +0.008 (26), hand 5: -0.025 (4) |
+| IT | A | e | hand 1: +0.003 (64) |
+| IT | A | i | hand 1: +0.006 (87) |
+| IT | B | e | hand 2: -0.068 (42), hand 3: +0.044 (26), hand 5: -0.098 (7) |
+| IT | B | i | hand 2: +0.010 (41), hand 3: +0.002 (26), hand 5: -0.018 (4) |
+
+Verdict: A S1 e: control-failed; A S1 i: control-failed; A S2 e-i: control-failed; B S1 e: control-failed; B S1 i: control-failed; B S2 e-i: undecided (ZL tied, IT2a undecided).
