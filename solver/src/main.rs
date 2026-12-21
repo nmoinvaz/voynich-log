@@ -122,6 +122,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     }
     let wmax = (0..p.nt).map(|t| toff[t + 1] - toff[t]).chain((0..groups.len()).map(|g| poff[g + 1] - poff[g])).max().unwrap_or(0);
     let (mut nv, mut ni) = (vec![0f64; wmax], vec![0u32; wmax]);
+    let den: Vec<f64> = (0..a * p.ns).map(|b| p.stot[b / a] * p.q[b % a]).collect();
+    let klf = |m: i64, b: usize| -> f64 { if m > 0 { let m = m as f64; m * (m / den[b]).ln() } else { 0.0 } };
     let fast = !p.autokey && groups.iter().all(|g| g.len() == 1 || g[0] != g[1]);
     let mut cum = Vec::with_capacity(a * a);
     let mut acc = 0.0;
@@ -184,6 +186,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let mut tv = vec![0f64; n];
             let mut ix = vec![0u32; n];
             for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
+            let mut klv: Vec<f64> = (0..na_).map(|x| klf(mass[x], x)).collect();
             for _ in 0..moves {
                 let cur = temp;
                 temp *= cool;
@@ -217,7 +220,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     }
                     let d = dt - p.lambda * dk;
                     if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                        for x in 0..na_ { mass[x] += delta[x]; }
+                        for x in 0..na_ { if delta[x] != 0 { mass[x] += delta[x]; klv[x] = klf(mass[x], x); } }
                         for m in lo..hi { let j = pj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
                         k[v0] = na;
                         k[v1] = nb;
@@ -237,24 +240,31 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let mut new = -0.0f64;
                 for m in lo..hi {
                     let j = tj[m] as usize;
-                    old += tv[j];
                     let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
-                    let v = p.lp[q];
-                    new += v;
-                    nv[m - lo] = v;
-                    ni[m - lo] = q as u32;
+                    debug_assert!(j < n && q < p.lp.len() && m - lo < wmax);
+                    // SAFETY: tj holds positions below n, a window index stays below a^order, and no type has more than wmax windows
+                    unsafe {
+                        old += *tv.get_unchecked(j);
+                        let v = *p.lp.get_unchecked(q);
+                        new += v;
+                        *nv.get_unchecked_mut(m - lo) = v;
+                        *ni.get_unchecked_mut(m - lo) = q as u32;
+                    }
                 }
                 let dt = new - old;
                 let b = p.side[t] * a;
                 let (x0, x1) = if k[t] < c { (b + k[t], b + c) } else { (b + c, b + k[t]) };
                 let (e0, e1) = if k[t] < c { (-p.cnt[t], p.cnt[t]) } else { (p.cnt[t], -p.cnt[t]) };
+                let (k0, k1) = (klf(mass[x0] + e0, x0), klf(mass[x1] + e1, x1));
                 let mut dk = 0.0;
-                dk += p.kl(mass[x0] + e0, x0) - p.kl(mass[x0], x0);
-                dk += p.kl(mass[x1] + e1, x1) - p.kl(mass[x1], x1);
+                dk += k0 - klv[x0];
+                dk += k1 - klv[x1];
                 let d = dt - p.lambda * dk;
                 if d >= 0.0 || rng.unit() < (d / cur).exp() {
                     mass[x0] += e0;
                     mass[x1] += e1;
+                    klv[x0] = k0;
+                    klv[x1] = k1;
                     for m in lo..hi { let j = tj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
                     k[t] = c;
                     score += d;
