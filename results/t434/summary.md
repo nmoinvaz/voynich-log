@@ -17,6 +17,7 @@ Each test's rule, falsifier, competing mechanism and controls are in its script'
 | T434l | Does the scribe avoid a paragraph's last word alone on a line? W = share of paragraphs whose last line holds one word | Pours keeping each paragraph's word count and widths: W .068-.103. Same pour with lone words pulled up: .013 / .021. Bar .050 / .054 | W .000 (0 of 398) | W .004 (2 of 513) | supported: widows avoided, not by squeezing; Timm has it by design (min 15 characters) |
 | T434m | How are short last lines avoided: longer spellings (stretch), filler (padding), or neither? D = inner-word length, last two lines minus middle lines | Pours -.054 to +.060; stretch plant +.98 / +.89; padding plant -.22 / -.26 | D -.043 (-.141 to +.055) | D -.073 (-.151 to +.003) | undecided: no stretch; padding not excluded |
 | T434n | Are B one-off words the filler on paragraphs' last lines? H = one-off share, last line minus middle lines (B) | Pours -.015 to +.006; made-up-word padding +.080 / +.077; bar .039 / .042 | H +.022 (+.005 to +.037) | H +.007 (-.006 to +.022) | refuted: not at padding strength (ZL's small excess noted) |
+| T434o | After a stem, is `qoX` written as `oX` (q dropped, same rest X)? Exploratory: lead from T434c's post-stem shares | ZL passes. IT2a fails twice: v1's whole-text reference (negative -.100), then v2's Naibbe pour +.082. Only 119-170 matched tokens | not scored | not scored | control-failed |
 
 ## Specificity
 
@@ -46,7 +47,7 @@ Open:
 - Which part of the fitted word gives way (T434d control-failed).
 - Whether the scribe plans two words ahead (T434j control-failed).
 - How B paragraph ends adapt: padding with common short words is not excluded (T434m).
-- Why q, t and k vanish after stems. A test on ring starts failed its control (T434f).
+- Why q, t and k vanish after stems. A test on ring starts failed its control (T434f). So did a test of q dropped from the same word (T434o). Post-stem words hold more gallows in their first two glyphs than mid-line words (.37 vs .30), so it is not tall strokes kept away from the drawing. 70% of post-stem o-words go on with k or t (ok-, ot-), against 59% mid-line.
 - Whether the herbal-vs-quire-M difference before stems reflects the order in which drawing and text were made. Coding gap kinds from the images would test it.
 - Whether text after a stem could be a separate column. T357's missing margin rule after gaps argues against it; it was not tested here.
 - Quire T's intermediate G.
