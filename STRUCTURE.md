@@ -176,6 +176,9 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
 | B one-off words carry an insertion signature (bridge z 2.9–4.3, page halves disagree). They don't lengthen their lines (T338) and don't sit at transcription trouble (T339): if inserted, then while writing. Are they nulls written on the fly, or ordinary rare words? | T340, T341 | to write |
 | Does the scribe prefix a `ch`/`sh` stroke where a line begins? Deleting the first `sh` of a line-initial word leaves an ordinary word 78% of the time, against 56% mid-line (z 5.6; IT2a 7.9); matched for length +.13/+.23, and `ch` +.13. The glyphs that rise at line starts (`y`, `s`, `d`, `t`) show no such lead-in | T379 (F392) | supported by its rule, length-confounded in part |
+| Are the f116v marginal phrases (`michiton oladabas`, `six marix morix vix`, `so nim geismich`) enciphered in the text under a homophonic key? T382's German control failed (plant −2.363 vs shuffled best −2.346 at E 2), so the Voynich was not scored; the Latin control passed. A Latin-only rerun is exploratory | T382, T393 | running (#33) |
+| Are the star labels astrolabe star names (Aldebaran, Altair, Vega as engraved ca. 1400) under one key? ZL fits 41 name letters vs 29 for other labels (p .0125), IT2a only 35 vs 30 (p .16); the bar was .0025 in both. Forced matches ride on the `al-` of Arabic names meeting `o`-initial labels | T390 | undecided |
+| Which language do the commonest words' vowel/consonant patterns point to? Without a cipher the patterns name a language 99% of the time; under a homophonic key Sukhotin's split moves and own-language hits fall to 62–77%, so no reading. Exploratory nearest: A French/Spanish, B Lithuanian/Italian | T392 | control-failed |
 
 ## Changelog
 
@@ -220,3 +223,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T383: the sh plume and the k/t loop behave like letters that tell words apart, not free variants, ornaments, hand habits or abbreviations; item 9 added.
 - 2026-12-21: T391: vowel-like and consonant-like glyphs are placed inside words like a natural alphabet's, not like a verbose cipher's.
 - 2026-12-21: T385: no pharmacist's list rhythm and no jar labels named in recipes; two rows added to Ruled out. Item 9 moved into the structure list.
+- 2026-12-21: T382 control-failed (German plant), Latin-only rerun T393 running; T390 star names undecided; T392 vowel patterns can't name a language under homophones. Three Open rows added.
