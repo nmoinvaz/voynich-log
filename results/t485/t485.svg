@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="478" viewBox="0 0 1160 478" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1160" height="478" fill="#fcfcfb"/>
+<text x="60.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Stroke-count variants: the reader can undo too few of them to make new words</text>
+<text x="60.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">T466's cipher, Latin, seed 461. Solid line: Voynich B; dashed: Voynich A. Shaded: the rule's singleton and h2 limits around Voynich A.</text>
+<text x="1140.0" y="62.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">any stroke change, A (does not decrypt)</text>
+<circle cx="881.2" cy="58" r="4.5" fill="#7a7668"/>
+<text x="865.2" y="62.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">readable only, B</text>
+<circle cx="753.1" cy="58" r="4.5" fill="#2a78d6"/>
+<text x="737.1" y="62.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">readable only, A</text>
+<circle cx="625.0" cy="58" r="4.5" fill="#eb6834"/>
+<text x="70.0" y="91.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Letters the reader recovers</text>
+<line x1="83.2" y1="105.0" x2="83.2" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="83.2" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="215.0" y1="105.0" x2="215.0" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="215.0" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="346.8" y1="105.0" x2="346.8" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="346.8" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="70.0" y1="347.3" x2="360.0" y2="347.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="351.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60%</text>
+<line x1="70.0" y1="231.9" x2="360.0" y2="231.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="235.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">80%</text>
+<line x1="70.0" y1="116.5" x2="360.0" y2="116.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="120.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100%</text>
+<line x1="70.0" y1="405.0" x2="360.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="105.0" x2="70.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<text x="215.0" y="439.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">rate v of attempting a stroke change</text>
+<text x="26.5" y="255.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 26.5 255.0)">plaintext letters (share)</text>
+<g><rect x="77.7" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0: 1.000</title></g>
+<g><rect x="104.0" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.1: 1.000</title></g>
+<g><rect x="143.6" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.25: 1.000</title></g>
+<g><rect x="209.5" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.5: 1.000</title></g>
+<g><rect x="275.4" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.75: 1.000</title></g>
+<g><rect x="341.3" y="111.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 1: 1.000</title></g>
+<g><circle cx="83.2" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0: 1.000</title></g>
+<g><circle cx="109.5" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.1: 1.000</title></g>
+<g><circle cx="149.1" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.25: 1.000</title></g>
+<g><circle cx="215.0" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.5: 1.000</title></g>
+<g><circle cx="280.9" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.75: 1.000</title></g>
+<g><circle cx="346.8" cy="116.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 1: 1.000</title></g>
+<g><polygon points="83.2,110.0 89.7,116.5 83.2,123.0 76.7,116.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0: 1.000</title></g>
+<g><polygon points="109.5,134.4 116.0,140.9 109.5,147.4 103.0,140.9" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.1: 0.958</title></g>
+<g><polygon points="149.1,170.1 155.6,176.6 149.1,183.1 142.6,176.6" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.25: 0.896</title></g>
+<g><polygon points="215.0,226.1 221.5,232.6 215.0,239.1 208.5,232.6" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.5: 0.799</title></g>
+<g><polygon points="280.9,283.4 287.4,289.9 280.9,296.4 274.4,289.9" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.75: 0.699</title></g>
+<g><polygon points="346.8,342.2 353.3,348.7 346.8,355.2 340.3,348.7" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 1: 0.598</title></g>
+<circle cx="149.1" cy="116.5" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="154.2" y1="125.1" x2="179.1" y2="166.5" stroke="#0b0b0b" stroke-width="1"/>
+<text x="183.1" y="170.5" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">chosen on A: v = 0.25</text>
+<text x="445.0" y="91.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Singleton share</text>
+<line x1="458.2" y1="105.0" x2="458.2" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="458.2" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="590.0" y1="105.0" x2="590.0" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="590.0" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="721.8" y1="105.0" x2="721.8" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="721.8" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="445.0" y1="355.0" x2="735.0" y2="355.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="439.0" y="359.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50%</text>
+<line x1="445.0" y1="255.0" x2="735.0" y2="255.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="439.0" y="259.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60%</text>
+<line x1="445.0" y1="155.0" x2="735.0" y2="155.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="439.0" y="159.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">70%</text>
+<line x1="445.0" y1="405.0" x2="735.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<line x1="445.0" y1="105.0" x2="445.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<text x="590.0" y="439.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">rate v of attempting a stroke change</text>
+<text x="407.9" y="255.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 407.9 255.0)">singleton types (share)</text>
+<rect x="445" y="105.0" width="290" height="131.1" fill="#eb6834" fill-opacity="0.10"/>
+<line x1="445.0" y1="176.2" x2="735.0" y2="176.2" stroke="#2a78d6" stroke-width="1.5"/>
+<line x1="445" y1="167.4" x2="735" y2="167.4" stroke="#eb6834" stroke-width="1.5" stroke-dasharray="4 3"/>
+<g><rect x="452.7" y="255.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0: 0.594</title></g>
+<g><rect x="479.0" y="254.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.1: 0.595</title></g>
+<g><rect x="518.6" y="250.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.25: 0.599</title></g>
+<g><rect x="584.5" y="258.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.5: 0.591</title></g>
+<g><rect x="650.4" y="256.4" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.75: 0.593</title></g>
+<g><rect x="716.3" y="264.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 1: 0.585</title></g>
+<g><circle cx="458.2" cy="354.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0: 0.500</title></g>
+<g><circle cx="484.5" cy="344.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.1: 0.511</title></g>
+<g><circle cx="524.1" cy="346.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.25: 0.508</title></g>
+<g><circle cx="590.0" cy="336.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.5: 0.519</title></g>
+<g><circle cx="655.9" cy="346.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.75: 0.509</title></g>
+<g><circle cx="721.8" cy="350.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 1: 0.505</title></g>
+<g><polygon points="458.2,254.6 464.7,261.1 458.2,267.6 451.7,261.1" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0: 0.594</title></g>
+<g><polygon points="484.5,240.7 491.0,247.2 484.5,253.7 478.0,247.2" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.1: 0.608</title></g>
+<g><polygon points="524.1,223.7 530.6,230.2 524.1,236.7 517.6,230.2" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.25: 0.625</title></g>
+<g><polygon points="590.0,226.5 596.5,233.0 590.0,239.5 583.5,233.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.5: 0.622</title></g>
+<g><polygon points="655.9,226.1 662.4,232.6 655.9,239.1 649.4,232.6" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.75: 0.622</title></g>
+<g><polygon points="721.8,231.9 728.3,238.4 721.8,244.9 715.3,238.4" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 1: 0.617</title></g>
+<circle cx="524.1" cy="256.4" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="528.2" y1="265.5" x2="554.1" y2="322.4" stroke="#0b0b0b" stroke-width="1"/>
+<text x="558.1" y="326.4" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">chosen on A: v = 0.25</text>
+<text x="820.0" y="91.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">h2, characters</text>
+<line x1="833.2" y1="105.0" x2="833.2" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="833.2" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="965.0" y1="105.0" x2="965.0" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="965.0" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="1096.8" y1="105.0" x2="1096.8" y2="405.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="1096.8" y="420.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="820.0" y1="367.5" x2="1110.0" y2="367.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="814.0" y="371.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.00</text>
+<line x1="820.0" y1="292.5" x2="1110.0" y2="292.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="814.0" y="296.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.10</text>
+<line x1="820.0" y1="217.5" x2="1110.0" y2="217.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="814.0" y="221.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.20</text>
+<line x1="820.0" y1="142.5" x2="1110.0" y2="142.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="814.0" y="146.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2.30</text>
+<line x1="820.0" y1="405.0" x2="1110.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<line x1="820.0" y1="105.0" x2="820.0" y2="405.0" stroke="#52514e" stroke-width="1"/>
+<text x="965.0" y="439.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">rate v of attempting a stroke change</text>
+<text x="776.5" y="255.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 776.5 255.0)">h2 (bits)</text>
+<rect x="820" y="147.7" width="290" height="225.0" fill="#eb6834" fill-opacity="0.10"/>
+<line x1="820.0" y1="370.4" x2="1110.0" y2="370.4" stroke="#2a78d6" stroke-width="1.5"/>
+<line x1="820" y1="260.2" x2="1110" y2="260.2" stroke="#eb6834" stroke-width="1.5" stroke-dasharray="4 3"/>
+<g><rect x="827.7" y="250.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0: 2.149</title></g>
+<g><rect x="854.0" y="250.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.1: 2.149</title></g>
+<g><rect x="893.6" y="249.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.25: 2.150</title></g>
+<g><rect x="959.5" y="249.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.5: 2.151</title></g>
+<g><rect x="1025.4" y="253.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 0.75: 2.145</title></g>
+<g><rect x="1091.3" y="242.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>readable only, A, v 1: 2.159</title></g>
+<g><circle cx="833.2" cy="259.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0: 2.144</title></g>
+<g><circle cx="859.5" cy="257.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.1: 2.146</title></g>
+<g><circle cx="899.1" cy="258.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.25: 2.146</title></g>
+<g><circle cx="965.0" cy="260.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.5: 2.143</title></g>
+<g><circle cx="1030.9" cy="263.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 0.75: 2.138</title></g>
+<g><circle cx="1096.8" cy="263.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>readable only, B, v 1: 2.139</title></g>
+<g><polygon points="833.2,249.2 839.7,255.7 833.2,262.2 826.7,255.7" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0: 2.149</title></g>
+<g><polygon points="859.5,251.3 866.0,257.8 859.5,264.3 853.0,257.8" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.1: 2.146</title></g>
+<g><polygon points="899.1,261.0 905.6,267.5 899.1,274.0 892.6,267.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.25: 2.133</title></g>
+<g><polygon points="965.0,261.2 971.5,267.7 965.0,274.2 958.5,267.7" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.5: 2.133</title></g>
+<g><polygon points="1030.9,269.0 1037.4,275.5 1030.9,282.0 1024.4,275.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 0.75: 2.123</title></g>
+<g><polygon points="1096.8,278.2 1103.3,284.7 1096.8,291.2 1090.3,284.7" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>any stroke change, A (does not decrypt), v 1: 2.110</title></g>
+<circle cx="899.1" cy="255.0" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="903.2" y1="264.1" x2="929.1" y2="321.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="933.1" y="325.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">chosen on A: v = 0.25</text>
+<text x="16.0" y="466.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t485_inside.py  ·  Greshko Naibbe tables  ·  Apple M5, 32 GB, macOS 27.0.1</text>
+<a href="github.com/nmoinvaz/voynich-log"><text x="1144" y="466" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
