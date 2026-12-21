@@ -81,3 +81,20 @@ Pass = within 25% of the Voynich value at n tokens.
 | Latin Pliny light | 34,737 | 10,000 | 0.087 | 0.149 | 0.745 | 0.685 | fail | pass | no |
 | Latin Pliny heavy | 34,737 | 10,000 | 0.087 | 0.149 | 0.738 | 0.685 | fail | pass | no |
 | Italian Bible plain | 34,737 | 10,000 | 0.078 | 0.149 | 0.558 | 0.685 | fail | pass | no |
+
+## Verdict
+
+Accepted by the fixed rule: ZL replicates, and Timm and Naibbe each fail a gate against ZL all.
+
+- The edge gate does the work. Timm (.011 of .147) and Naibbe (.003 of .188) fail it.
+- The singleton gate fails only Naibbe, and only at 23,000 tokens or more. Below about 11,000
+  tokens every text here is within 25%.
+
+Limits (exploratory, seen after scoring):
+
+- Currier B fails the edge gate against ZL all (.241 vs .170), and A and IT2a fail it against B.
+  The band is narrower than the manuscript's own spread. Compare a candidate with the language it
+  imitates.
+- Against A, and against ZL all at 10,000 tokens, abbreviated Latin Bible passes both gates
+  (.142-.152 bits, 60% singletons). Pliny does not, and neither does at full length.
+- The Voynich reference at n tokens is its first n, so it is mostly herbal A when n is near 10,000.
