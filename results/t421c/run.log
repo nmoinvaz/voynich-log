@@ -1,0 +1,43 @@
+ZL B 0.15 0.98 0.84 3.0620686528461944
+ZL A 0.15 1.0 0.46 1.4641101137650265
+IT B 0.15 0.98 0.78 2.598701503628971
+IT A 0.15 1.0 0.34 0.6525878004323831
+## T421c: is the e/i stroke habit held across the page?
+
+X = mean of r(e first half, i second half) and r(i first half, e second half), half residuals over >= 5 tokens; null permutes second halves among pages of the same quire, layout, hand and illustration type (2000x). Controls: 50 draws; negative = i pages permuted within stratum; positive = negative plus a shared one-stroke shift on a share s of each page's runs, s calibrated to the Voynich B full-page S2 z.
+
+### Calibration (B): plant share s against the Voynich's full-page S2 z
+
+| Transcription | s | Plant mean full-page z | Voynich full-page z |
+|---|---:|---:|---:|
+| ZL | 0.050 | +0.57 | +2.99 |
+| ZL | 0.075 | +0.91 | +2.99 |
+| ZL | 0.100 | +1.90 | +2.99 |
+| ZL | 0.125 | +2.53 | +2.99 |
+| ZL | 0.150 | +3.08 | +2.99 |
+| IT | 0.050 | +0.32 | +2.90 |
+| IT | 0.075 | +0.35 | +2.90 |
+| IT | 0.100 | +1.52 | +2.90 |
+| IT | 0.125 | +2.70 | +2.90 |
+| IT | 0.150 | +3.05 | +2.90 |
+
+### Controls
+
+| Transcription | Layout | s | Negative: share z < 2 (mean z) | Positive: share z >= 2 (mean z) | Pass |
+|---|---|---:|---|---|---|
+| ZL | B | 0.150 | 0.98 (-0.11) | 0.84 (+2.90) | pass |
+| ZL | A | 0.150 | 1.00 (-0.11) | 0.46 (+1.72) | FAIL |
+| IT | B | 0.150 | 0.98 (-0.03) | 0.78 (+2.74) | FAIL |
+| IT | A | 0.150 | 1.00 (-0.08) | 0.34 (+1.58) | FAIL |
+
+### Voynich
+
+| Transcription | Layout | Pages | X (cross-half, cross-glyph r) | z | Full-page e-i r (z) | e first-second half r (z) | i first-second half r (z) | Within-half e-i r (z) |
+|---|---|---:|---:|---:|---|---|---|---|
+| ZL | B | 66 | +0.189 | +3.06 | +0.215 (+2.99) | +0.482 (+1.50) | +0.579 (+3.71) | +0.144 (+2.57) |
+| ZL | A | 38 | +0.326 | +1.46 | +0.310 (+0.83) | +0.205 (+0.50) | +0.147 (-0.10) | +0.189 (-0.48) |
+| IT | B | 66 | +0.166 | +2.60 | +0.201 (+2.90) | +0.528 (+2.00) | +0.575 (+3.68) | +0.144 (+2.64) |
+| IT | A | 38 | +0.217 | +0.65 | +0.227 (+0.32) | +0.234 (+0.90) | -0.062 (-0.56) | +0.110 (-0.60) |
+
+Verdict: B: control-failed (ZL pass, IT2a fail); A: control-failed (ZL fail, IT2a fail).
+nice -n 10 python3 -I -B  . /Users/nathan/Source/voynich-log/dl/bible     30.72s user 0.16s system 75% cpu 40.749 total
