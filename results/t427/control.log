@@ -1,0 +1,52 @@
+control mdl None Latin B: acc 0.157 gain +0.3843
+control mdl None Italian B: acc 1.000 gain +1.9468
+control mdl None German B: acc 0.417 gain +0.5544
+control mdl None French B: acc 0.054 gain +0.3154
+control mdl None Spanish B: acc 0.048 gain +0.3797
+control mdl None Portuguese B: acc 0.129 gain +0.2887
+control mdl None Czech B: acc 0.071 gain -0.0050
+control mdl None Polish B: acc 0.071 gain +0.2347
+control mdl None Hungarian B: acc 0.999 gain +1.7538
+control mdl None Croatian B: acc 0.141 gain +0.0774
+control mdl None Dutch B: acc 0.258 gain +0.1603
+control mdl None Greek B: acc 1.000 gain +2.6313
+control mdl None Hebrew B: acc 0.089 gain +0.0327
+control mdl None Arabic B: acc 0.148 gain +0.0439
+control mdl None Turkish B: acc 0.999 gain +2.6996
+control mdl None English B: acc 1.000 gain +2.4348
+## T423: blind word halves, Naibbe first, then the Voynich
+
+Solver: T347 (Rust), 8 restarts x 4,000,000 moves, units seen 5+ times, letter model order 5.
+
+### Naibbe (positive control, Bible-Latin model)
+
+| Segmenter | Seeds | Accuracy, median (min-max) | Words split as the cipher did | Unit types | Text (seed 0) |
+|---|---:|---|---:|---:|---|
+| mdl | 3 | 0.903 (0.189-0.909) | 0.931 | 436 | `ipomiferaearboressaequemitioribussucisvoluptatemprimaecibisa` |
+| closer | 3 | 0.017 (0.015-0.022) | 0.209 | 642 | `resesge.eteautetenarioanitatisimeselaretetutitoscadatarituta` |
+
+Selected segmenter: mdl (median 0.903 >= 0.6).
+
+### Controls: letters recovered (layout B units)
+
+| Language | Accuracy |
+|---|---:|
+| Latin | 16% |
+| Italian | 100% |
+| German | 42% |
+| French | 5% |
+| Spanish | 5% |
+| Portuguese | 13% |
+| Czech | 7% |
+| Polish | 7% |
+| Hungarian | 100% |
+| Croatian | 14% |
+| Dutch | 26% |
+| Greek | 100% |
+| Hebrew | 9% |
+| Arabic | 15% |
+| Turkish | 100% |
+| English | 100% |
+
+- Solvable controls: 5 of 16. The Voynich was not scored in this run.
+
