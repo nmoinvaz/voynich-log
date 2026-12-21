@@ -87,7 +87,8 @@ def control(job):
 def score(job): return job, N.gate(run("Latin", "A", *job))
 
 
-if __name__ == "__main__":
+def setup():
+    global OUT, V, SK, VM, FITTED, UNITS, INIT
     repo, dl, OUT = Path(sys.argv[1]).resolve(), Path(sys.argv[4]).resolve(), Path(sys.argv[5]).resolve()
     mx.setup(repo, dl); OUT.mkdir(parents=True, exist_ok=True)
     N.cipher, N.decoder = N.load_archive(repo)
@@ -96,6 +97,10 @@ if __name__ == "__main__":
     N.OE, FITTED = N.charts(V["A"])
     UNITS = {lang: N.units_of(lang) for lang in ("Latin", "Italian")}
     INIT = Modifying.__init__; N.Scribe = Modifying
+
+
+if __name__ == "__main__":
+    setup()
     pool = multiprocessing.get_context("fork").Pool(2)
 
     # controls
