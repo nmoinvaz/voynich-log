@@ -186,6 +186,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Are the f116v marginal phrases (`michiton oladabas`, `six marix morix vix`, `so nim geismich`) enciphered in the text under a homophonic key? T382's German control failed (plant −2.363 vs shuffled best −2.346 at E 2), so the Voynich was not scored; the Latin control passed. A Latin-only rerun is exploratory | T382, T393 | running (#33) |
 | Are the star labels astrolabe star names (Aldebaran, Altair, Vega as engraved ca. 1400) under one key? ZL fits 41 name letters vs 29 for other labels (p .0125), IT2a only 35 vs 30 (p .16); the bar was .0025 in both. Forced matches ride on the `al-` of Arabic names meeting `o`-initial labels | T390 | undecided |
 | Which language do the commonest words' vowel/consonant patterns point to? Without a cipher the patterns name a language 99% of the time; under a homophonic key Sukhotin's split moves and own-language hits fall to 62–77%, so no reading. Exploratory nearest: A French/Spanish, B Lithuanian/Italian. With vowels one glyph each (T394) the test works (controls 92–100%), but A's French lead is thin and past the control range's q95, and B sits farther from every language than a homophonic-consonant cipher ever does | T392, T394 | undecided |
+| Where does a word carry its page's topic? No slot dominates (page specificity .01–.07 of each slot's entropy). In A the last two glyphs are more page-specific than the first two (.061 vs .044), the reverse of Latin, Italian and German stems; B's gallows choice is nearly page-neutral. Timm's text is twice as page-bound as the Voynich in every slot. A word's start set by the previous word would carry less of the page's own content | T397 | undecided |
 
 ## Changelog
 
@@ -235,3 +236,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T394: merged consonants can't lower entropy to the Voynich's; with vowels fixed the language test works but names no language.
 - 2026-12-21: T386: the vertical echo is not from copying a draft; no Galen-degree head words, no two-key A/B, no planet-day cycle.
 - 2026-12-21: T395: slot columns are chosen together, not independently; prefix tied to core, the two ends nearly independent.
+- 2026-12-21: T396 control-failed (no odometer step, exploratory; only the crust ends carry to the next word); T397 undecided (topic not in one slot; A's ends more topical than its starts).
