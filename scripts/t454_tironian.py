@@ -1,6 +1,6 @@
 """T454: do the commonest Voynich words keep the neighbours of the commonest abbreviated-Latin words?
 See results/t454/plan.md. Usage: t454_tironian.py REPO BIBLES WORK DL OUTDIR"""
-import json, random, sys
+import html, json, random, re, sys
 from collections import Counter
 from itertools import cycle
 from pathlib import Path
@@ -12,6 +12,13 @@ from t448_abbreviated_latin import abbreviate, norm, pliny  # noqa: E402
 
 SEED, K, STARTS, RANDOM, SHUFFLES, LAM, HELD = 454, 30, 10, 1000, 300, .5, 300000
 SWAPS = [(a, b) for a in range(K) for b in range(a + 1, K)]
+
+
+def bible(dl, name):
+    """Every word of a Bible; vx.bible stops at 60,000."""
+    raw = (dl / "bible" / f"{name}.xml").read_text(encoding="utf-8")
+    segs = re.findall(r"<seg(?:\s[^>]*)?>(.*?)</seg>", raw, flags=re.S)
+    return [w for seg in segs for w in re.findall(r"[^\W\d_]+", html.unescape(seg).casefold())]
 
 
 def cut(words, lengths, whole=False):
@@ -55,7 +62,7 @@ def match(S, T, seed):
             p, obj = P[i], o[i]
         objs.append(obj)
         if best is None or obj > best[1]: best = (p, obj)
-    return best[0], float(scores(S, T, best[0][None])[0][0]), sum(o > best[1] - 1e-9 for o in objs)
+    return best[0], float(scores(S, T, best[0][None])[0][0]), int(sum(o > best[1] - 1e-9 for o in objs))
 
 
 def judge(src, T, label):
@@ -98,8 +105,8 @@ HEAD = ["| Source vs reference | S | Random matchings below | Shuffled S, mean |
 if __name__ == "__main__":
     mx.setup(sys.argv[1], sys.argv[4]); repo, dl, out = Path(sys.argv[1]), Path(sys.argv[4]), Path(sys.argv[5])
     abbr = lambda ws: [abbreviate(w, True) for w in ws]
-    bib = abbr([w for w in map(norm, vx.bible("Latin")) if w]); pl = abbr(pliny(dl))
-    ita = [tuple(w) for w in vx.bible("Italian")]; timm = [tuple(vx.glyphs(w)) for w in vx.timm()]
+    bib = abbr([w for w in map(norm, bible(dl, "Latin")) if w]); pl = abbr(pliny(dl))
+    ita = [tuple(w) for w in bible(dl, "Italian")]; timm = [tuple(vx.glyphs(w)) for w in vx.timm()]
     V = {L: [[tuple(g) for g in ws] for lang, _, ws, _, _ in zl_lines(repo) if lang == L] for L in "AB"}
     lens = {L: [len(l) for l in V[L]] for L in "AB"}
     res, ok = {}, True
