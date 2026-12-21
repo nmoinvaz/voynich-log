@@ -44,6 +44,8 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 6. **A faint vertical echo.** A word's first glyph repeats that of the word straight above it a little more than chance (O/E 1.10, z 7.1), mostly in B. Bible text poured into the same lines and the T331 generator don't do this. Glancing up while writing, or copying from an exemplar with the same line breaks, would (T358).
 7. **Each word is one unit, not spelled letter pairs.** Split blindly into a beginning and an ending, a Voynich word links to its neighbours the way natural Latin, Italian and German words do (ending-to-next-start .18 of the within-word link, natural .08–.24); letter-pair codes give .25–.92. The links run from ending to next start (the junction), not ending to ending: there is no agreement beyond each page's mix of endings (T362, T367, T369).
 
+8. **`m` is `r` written at the line end.** Given the rest of the word, line-final words end in `m` 15 points more and in `r` 9 points less than mid-line words. Swapping `m` back to `r` turns 77% of line-final `m` words into ordinary mid-line words (other glyphs 10%), in both transcriptions. Before a plant stem `r` is avoided too, but replaced by `y`/`n`, not `m`. So the scribe wrote one letter in two shapes, a connecting `r` and a terminal `m`, like the positional letter forms of his time (T375).
+
 ## Measurements
 
 | Rule | A | B | Latin in the same layout |
@@ -196,3 +198,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T373: herbal pages don't open with a recurring name word (no page-head crib position).
 - 2026-12-20: T371: the vertical echo reuses whole words (exact or one edit), not bent spellings; direction undecided.
 - 2026-12-20: T374: word ends also change before plant stems, not only at line ends (undecided between a joined stroke and a line-end habit).
+- 2026-12-20: T375: m is r's line-end form (structure item 8); r is avoided before any pen jump.
