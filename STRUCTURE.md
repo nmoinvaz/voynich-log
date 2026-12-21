@@ -211,3 +211,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: F391 corrects T375 after a code review: m does not clearly recur before stems; deficits centered (r -.118, l -.049).
 - 2026-12-20: T379: line-initial sh (and ch) delete into ordinary words more than mid-line; open lead.
 - 2026-12-20: T381: decode on cleaned text refuted; the positional forms do not hide a glyph-group cipher.
+- 2026-12-20: T387: run-on medical verse (Regimen sanitatis) can't be tested by ending periodicity: list-like Latin prose (Pliny) bumps nearly as much; control-failed, Voynich not scored.

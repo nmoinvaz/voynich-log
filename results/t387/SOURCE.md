@@ -1,0 +1,1 @@
+Regimen sanitatis Salernitanum (short version, 103 chapters, 397 lines): https://www.intratext.com/IXT/LAT0580/_INDEX.HTM, pages _P1.HTM to _P2W.HTM fetched 2026-12-20 into dl/regimen/ (gitignored). Each <p> is one verse line.
