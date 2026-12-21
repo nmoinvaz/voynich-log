@@ -110,7 +110,7 @@ SOURCES = {
     "agrippa": (lambda d: agrippa(d), "all.wiki"),
     "heptameron": (lambda d: peterson(d / "heptamer.htm", "EPTAMERON"), "heptamer.htm"),
     "notoria": (lambda d: peterson(d / "notoria.htm", "Ars Notoria Quam Creator"), "notoria.htm"),
-    "menghi": (lambda d: ocr(d / "flagellum1683_djvu.txt"), "flagellum1683_djvu.txt"),
+    "exorcism": (lambda d: ocr(d / "locatellus_djvu.txt"), "locatellus_djvu.txt"),
 }
 
 if __name__ == "__main__":
