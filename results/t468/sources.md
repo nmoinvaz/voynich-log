@@ -7,8 +7,9 @@ The works are all printed before 1929 (in fact before 1700) and are public domai
 | Agrippa, De occulta philosophia libri III | 1533 | Latin Wikisource, Pagina: namespace of the 1533 djvu, proofread level 3 for most pages (CC BY-SA) | https://la.wikisource.org/wiki/De_Occulta_Philosophia_libri_III (MediaWiki API, `prop=revisions`) |
 | Heptameron, attributed to Pietro d'Abano | Latin of the 1559 printing | J. H. Peterson's digital edition; the page claims copyright on the edition (all rights reserved). Only the old Latin column is used, locally, for counts | https://www.esotericarchives.com/solomon/heptamer.htm |
 | Ars notoria | Latin as printed with Agrippa's Opera, about 1600 | J. H. Peterson, transcription CC BY 4.0; only the old Latin column is used | https://esotericarchives.com/notoria/notoria.htm (copy already in `dl/magic/`) |
-| Menghi, Flagellum daemonum | 1683 | archive.org OCR | https://archive.org/download/bub_gb_Fm4W3ILHzBwC/bub_gb_Fm4W3ILHzBwC_djvu.txt (rejected, see below) |
-| Thesaurus exorcismorum | Cologne, 17th century | archive.org OCR | https://archive.org/details/thesaurus-exorcismorum-atque-conjurationum-terribilium-part-1 |
+| Menghi, Flagellum daemonum (several printings) | 1577-1727 | archive.org OCR | rejected: OCR too poor |
+| Locatellus, Exorcismi potentissimi (OCR exorcism manual) | 1680 | archive.org OCR | https://archive.org/details/per_witchcraft-in-europe-and-america_locatellus-petrus_1680_580 |
+| Thesaurus exorcismorum | 17th century | archive.org OCR | https://archive.org/details/thesaurus-exorcismorum-atque-conjurationum-terribilium-part-1 (not used) |
 
 ## Cleaning
 - Wikisource: page headers, margin notes, chapter numbers, tables, Greek and Hebrew dropped; abbreviation templates expanded as
@@ -21,6 +22,7 @@ The works are all printed before 1929 (in fact before 1700) and are public domai
 
 ## sha256 of the files read
 ```
+1d5b920fd63b542c5b4c53dd470acf8f4aa1cc57660c46cc6504facd1d68e716  t468_exorcism/locatellus_djvu.txt
 acbc25e6bfb5c9f6902bd7349225fe219b60b86d62dbacd6675692d684bceda4  t468_agrippa/all.wiki
 dd07784f9e764c8bcf863ce1b6c6e57b560f9edfb8f568361c829c434d2fa238  t468_agrippa/templates.json
 07e47f4f3fbf33bc8c20977b179f7a04ea42ca363297cbbb7dcf4f68fe92e234  t468_heptameron/heptamer.htm
