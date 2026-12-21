@@ -2,7 +2,8 @@
 T430 found the pen and Stolfi classes hold 30-56% of the junction, short of its bar. Here each side is classed alone, the other
 kept as exact glyphs: exit only (end classes x start glyphs) and entry only (end glyphs x start classes), each against 1,000
 random partitions of the same sizes, as in T430. Then the end glyph -> start class table (observed / expected), and the entry-only
-share on Naibbe and Timm (consecutive words within 250-word pages, null permuted within page).
+share on Naibbe and Timm (consecutive words within 250-word pages, null permuted within page). Last, the same excess MI across
+line breaks (last word of a line -> first word of the next line, null permuted within page) against spaces in the line.
 Usage: t437_entry_side.py REPO BIBLES WORK DL OUT.md"""
 import collections, random, statistics, sys
 from pathlib import Path
@@ -51,4 +52,11 @@ if __name__ == "__main__":
         c = by[e]; m = sum(c.values())
         md.append(f"| {e} | {m:,} | " + " | ".join(f"{c[k] / m / (tot[k] / n):.2f}" for k in ("curve", "tall", "other")) + " |")
     md.append(f"\nShares overall: curve {tot['curve'] / n:.3f}, tall {tot['tall'] / n:.3f}, other straight {tot['other'] / n:.3f}.\n")
+    md += ["### Across line breaks (excess MI, bits per pair)\n", "| Text | Junction | Pairs | Glyph excess MI | Entry-class excess MI |", "|---|---|---:|---:|---:|"]
+    for v, f in J.FILES.items():
+        allp = T.pairs(T.lines(repo / "voynich_20261028/data" / f))
+        for kind in ("space", "break"):
+            P = [p for p in allp if p[0] == kind and p[3] in J.EI and p[4] in J.SI]
+            tabs = J.tables(P if kind == "space" else [(k, pg, False, a, b) for k, pg, _, a, b in P], rnd)
+            md.append(f"| {v} | {kind} | {len(P):,} | {J.excess(tabs, IR, IC, len(J.ENDS), len(J.STARTS)):+.4f} | {J.excess(tabs, IR, J.maps(J.PEN)[1], len(J.ENDS), J.maps(J.PEN)[3]):+.4f} |")
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text("\n".join(md)); print("\n".join(md))
