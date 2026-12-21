@@ -1,0 +1,53 @@
+timm mdl None Italian N: acc nan gain +0.0177
+timm mdl None Hungarian N: acc nan gain -0.0340
+timm mdl None Greek N: acc nan gain +0.0509
+timm mdl None Turkish N: acc nan gain +0.0814
+timm mdl None English N: acc nan gain +0.0963
+## T423: blind word halves, Naibbe first, then the Voynich
+
+Solver: T347 (Rust), 8 restarts x 4,000,000 moves, units seen 5+ times, letter model order 5.
+
+### Naibbe (positive control, Bible-Latin model)
+
+| Segmenter | Seeds | Accuracy, median (min-max) | Words split as the cipher did | Unit types | Text (seed 0) |
+|---|---:|---|---:|---:|---|
+| mdl | 3 | 0.903 (0.189-0.909) | 0.931 | 436 | `ipomiferaearboressaequemitioribussucisvoluptatemprimaecibisa` |
+| closer | 3 | 0.017 (0.015-0.022) | 0.209 | 642 | `resesge.eteautetenarioanitatisimeselaretetutitoscadatarituta` |
+
+Selected segmenter: mdl (median 0.903 >= 0.6).
+
+### Controls: letters recovered (layout B units)
+
+| Language | Accuracy |
+|---|---:|
+| Latin | 16% |
+| Italian | 100% |
+| German | 42% |
+| French | 5% |
+| Spanish | 5% |
+| Portuguese | 13% |
+| Czech | 7% |
+| Polish | 7% |
+| Hungarian | 100% |
+| Croatian | 14% |
+| Dutch | 26% |
+| Greek | 100% |
+| Hebrew | 9% |
+| Arabic | 15% |
+| Turkish | 100% |
+| English | 100% |
+
+- Solvable controls: 5 of 16. The Voynich was not scored in this run.
+
+### Timm's generated text (false-alarm check)
+
+| Language | Gain | Share | Text |
+|---|---:|---:|---|
+| English | +0.0963 | 0.04 | `mearereamemeheheadesheretssratahessehebesetiiheadehehe.iabea` |
+| Turkish | +0.0814 | 0.03 | `sentacaccesedadarcandayaannyaaisecsadabusaitasarsemama.bcbur` |
+| Greek | +0.0509 | 0.02 | `μεσκενειμεμετοταιμοιταταοιιταναναανατεδεταισενοονετατε.λνδεο` |
+| Italian | +0.0177 | 0.01 | `saslorotdesetatotcarteroirrroieniametomanoenalaitanono.lrmai` |
+| Hungarian | -0.0340 | -0.02 | `neiroselleneteteivetteleattleaateatetemetedsstettetete.msmet` |
+
+- Timm verdict: no false alarm (best non-Arabic English 0.04)
+
