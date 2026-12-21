@@ -26,6 +26,10 @@ Quires drawn with replacement within A or B (A+B items from all quires), 1,000 d
 | 1 | T225 whole-word excess a0b0 (bits) | ZL | B | 0.186 | [0.070, 0.301] (jackknife) | — | — | [0.070, 0.301] | 0.120–0.192 | descriptive | — |
 | 1 | T225 whole-word excess a0b0 (bits) | IT2a | A | 0.069 | [0.050, 0.089] (jackknife) | — | — | [0.050, 0.089] | 0.055–0.065 | descriptive | — |
 | 1 | T225 whole-word excess a0b0 (bits) | IT2a | B | 0.171 | [0.051, 0.292] (jackknife) | — | — | [0.051, 0.292] | 0.101–0.174 | descriptive | — |
+| 2 | In-line junction excess (bits) | ZL | A | 0.099 | [0.078, 0.101] (basic) | [0.078, 0.101] | [0.097, 0.120] (+0.008) | [0.084, 0.114] | 0.093–0.102 | pass | — |
+| 2 | In-line junction excess (bits) | ZL | B | 0.209 | [0.193, 0.234] (basic) | [0.193, 0.234] | [0.184, 0.225] (+0.003) | [0.190, 0.228] | 0.202–0.213 | pass | — |
+| 2 | Same glyph across the space (O/E; avoidance if < 1) | ZL | A | 0.634 | [0.564, 0.689] (basic) | [0.564, 0.689] | [0.579, 0.704] (+0.008) | [0.544, 0.724] | 0.612–0.662 | pass | — |
+| 2 | Same glyph across the space (O/E; avoidance if < 1) | ZL | B | 0.749 | [0.702, 0.824] (basic) | [0.702, 0.824] | [0.674, 0.796] (+0.002) | [0.663, 0.835] | 0.723–0.785 | pass | — |
 | 3 | End -> first glyph given rest (bits excess) | ZL | A | 0.0144 | [0.0093, 0.0196] (jackknife) | — | — | [0.0093, 0.0196] | 0.0130–0.0159 | descriptive | — |
 | 3 | End -> first glyph given rest (bits excess) | ZL | B | 0.0166 | [0.0133, 0.0199] (jackknife) | — | — | [0.0133, 0.0199] | 0.0155–0.0173 | descriptive | — |
 | 3 | End -> first glyph given rest (bits excess) | IT2a | A | 0.0135 | [0.0075, 0.0195] (jackknife) | — | — | [0.0075, 0.0195] | 0.0119–0.0151 | descriptive | — |
@@ -52,6 +56,9 @@ Quires drawn with replacement within A or B (A+B items from all quires), 1,000 d
 | 7 | R start-start | ZL | B | 0.090 | [0.046, 0.134] (jackknife) | — | — | [0.046, 0.134] | 0.087–0.114 | FAIL (inside 0.056–0.412) | — |
 | 7 | R start-start | IT2a | A | 0.104 | [0.076, 0.132] (jackknife) | — | — | [0.076, 0.132] | 0.093–0.107 | pass (inside 0.065–0.505) | — |
 | 7 | R start-start | IT2a | B | 0.105 | [0.062, 0.148] (jackknife) | — | — | [0.062, 0.148] | 0.090–0.122 | pass (inside 0.057–0.409) | — |
+| 8 | Line-final m, centered excess share (bar .02) | ZL | AB | 0.142 | [0.085, 0.196] (basic) | [0.085, 0.196] | [0.089, 0.200] (-0.001) | [0.071, 0.214] | 0.109–0.158 | pass | — |
+| 8 | Line-final r, centered excess share | ZL | AB | -0.118 | [-0.164, -0.079] (basic) | [-0.164, -0.079] | [-0.158, -0.073] (+0.001) | [-0.175, -0.061] | -0.132–-0.094 | descriptive | — |
+| 8 | m before a stem, centered excess share | ZL | AB | 0.015 | [0.001, 0.028] (basic) | [0.001, 0.028] | [0.002, 0.029] (-0.000) | [-0.004, 0.034] | 0.007–0.021 | descriptive | — |
 
 ## Item 1: T225 pick with each quire left out
 
