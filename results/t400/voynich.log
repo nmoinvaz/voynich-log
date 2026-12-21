@@ -1,0 +1,153 @@
+voynich-mirror 100 Latin A: gain +0.0101
+voynich-mirror 100 Latin B: gain -0.0008
+voynich-mirror 100 Italian A: gain +0.0110
+voynich-mirror 100 Italian B: gain +0.0230
+voynich-mirror 100 German A: gain +0.0227
+voynich-mirror 100 German B: gain +0.0008
+voynich-mirror 100 French A: gain +0.0053
+voynich-mirror 100 French B: gain +0.0149
+voynich-mirror 100 Spanish A: gain +0.0223
+voynich-mirror 100 Spanish B: gain +0.0257
+voynich-mirror 100 Portuguese A: gain -0.0248
+voynich-mirror 100 Portuguese B: gain +0.0179
+voynich-mirror 100 Czech A: gain -0.0460
+voynich-mirror 100 Czech B: gain -0.0050
+voynich-mirror 100 Polish A: gain +0.0157
+voynich-mirror 100 Polish B: gain +0.0029
+voynich-mirror 100 Hungarian A: gain -0.0061
+voynich-mirror 100 Hungarian B: gain +0.0080
+voynich-mirror 100 Croatian A: gain +0.0065
+voynich-mirror 100 Croatian B: gain +0.0048
+voynich-mirror 100 Dutch A: gain -0.0001
+voynich-mirror 100 Dutch B: gain +0.0010
+voynich-mirror 100 Greek A: gain +0.0350
+voynich-mirror 100 Greek B: gain +0.0255
+voynich-mirror 100 Hebrew A: gain -0.0088
+voynich-mirror 100 Hebrew B: gain -0.0166
+voynich-mirror 100 English A: gain +0.0163
+voynich-mirror 100 English B: gain -0.0288
+voynich-mirror 200 Latin A: gain +0.0059
+voynich-mirror 200 Latin B: gain +0.0326
+voynich-mirror 200 Italian A: gain +0.0081
+voynich-mirror 200 Italian B: gain +0.0143
+voynich-mirror 200 German A: gain +0.0000
+voynich-mirror 200 German B: gain +0.0371
+voynich-mirror 200 French A: gain -0.0254
+voynich-mirror 200 French B: gain -0.0052
+voynich-mirror 200 Spanish A: gain +0.0081
+voynich-mirror 200 Spanish B: gain +0.0299
+voynich-mirror 200 Portuguese A: gain +0.0155
+voynich-mirror 200 Portuguese B: gain +0.0280
+voynich-mirror 200 Czech A: gain +0.0217
+voynich-mirror 200 Czech B: gain -0.0278
+voynich-mirror 200 Polish A: gain +0.0038
+voynich-mirror 200 Polish B: gain +0.0072
+voynich-mirror 200 Hungarian A: gain +0.0028
+voynich-mirror 200 Hungarian B: gain +0.0216
+voynich-mirror 200 Croatian A: gain +0.0001
+voynich-mirror 200 Croatian B: gain -0.0251
+voynich-mirror 200 Dutch A: gain -0.0133
+voynich-mirror 200 Dutch B: gain +0.0068
+voynich-mirror 200 Greek A: gain +0.0219
+voynich-mirror 200 Greek B: gain +0.0282
+voynich-mirror 200 Hebrew A: gain +0.0006
+voynich-mirror 200 Hebrew B: gain -0.0032
+voynich-mirror 200 Arabic A: gain -0.0154
+voynich-mirror 200 Arabic B: gain -0.0092
+voynich-mirror 200 Turkish A: gain -0.0005
+voynich-mirror 200 Turkish B: gain +0.0269
+voynich-mirror 200 English A: gain +0.0140
+voynich-mirror 200 English B: gain +0.0406
+## T351: glyph chunks as letters, solved with controls
+
+Chunks: pair merges learned per layout (100, 200 merges). Solver: T347 (Rust), 8 restarts x 4,000,000 moves, trigram letter model, chunks seen 5+ times. Control: T350 positional mode on layout B. Solvable: >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | 100 merges | 200 merges |
+|---|---:|---:|
+| Latin | 99% | 100% |
+| Italian | 99% | 99% |
+| German | 100% | 99% |
+| French | 98% | 98% |
+| Spanish | 98% | 98% |
+| Portuguese | 99% | 99% |
+| Czech | 99% | 99% |
+| Polish | 100% | 100% |
+| Hungarian | 99% | 98% |
+| Croatian | 97% | 97% |
+| Dutch | 99% | 99% |
+| Greek | 99% | 99% |
+| Hebrew | 95% | 96% |
+| Arabic | 37% | 88% |
+| Turkish | 0% | 97% |
+| English | 100% | 100% |
+
+### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable pairs only
+
+| Layout | Merges | Language | Gain | Control gain | Share | Decoded start |
+|---|---:|---|---:|---:|---:|---|
+| B | 200 | Latin | +0.0326 | +0.4039 | 0.08 | `rerapicpenuraeiiesuisreutotaainiiniinetsaedeinieeonusietatlt` |
+| B | 200 | Portuguese | +0.0280 | +0.3542 | 0.08 | `osesoeaoseremtessesmieurapanonadcamcouoessoscoeseramaelosoio` |
+| B | 200 | German | +0.0371 | +0.5585 | 0.07 | `tenuinnieneneinueneacneenenegineinainednuegeinneeenohnidudsd` |
+| B | 200 | Spanish | +0.0299 | +0.5348 | 0.06 | `ioralarlaseretaeinealroereropeleenaelolsoitaelaiaelesaalolsl` |
+| A | 200 | Czech | +0.0217 | +0.3915 | 0.06 | `altenevatsizarayiecsiiveiineaiorcvyvynasmpoiveiivaaryvamnane` |
+| A | 100 | Greek | +0.0350 | +0.6338 | 0.06 | `τεακονοαναιαατικςαοπειαοτονοααπανιοιιταοςοςατκατδιοανυιαοαςτ` |
+| B | 100 | Portuguese | +0.0179 | +0.3241 | 0.06 | `saoaelasoaotemarsasdetoitaomantarradesreiraoaasecoraseedesea` |
+| B | 200 | English | +0.0406 | +0.7380 | 0.06 | `fnecoehonhdeteetuonsherditicethtthstorastuantoeuethloerataea` |
+| B | 100 | Spanish | +0.0257 | +0.4977 | 0.05 | `enossuieiiociasaaseeicealsoastesuelelaenaelosraitoeleieelaed` |
+| B | 100 | Italian | +0.0230 | +0.4806 | 0.05 | `inordipiipodeereariaedoagroestesaavilaalaavornaepoavieealaet` |
+| B | 100 | French | +0.0149 | +0.3282 | 0.05 | `enistiaeiaitaeseeseeateiuseeldolaamuneoniomerteadiomeaeeneel` |
+| B | 200 | Hungarian | +0.0216 | +0.4784 | 0.05 | `mzmosadsznemevaenniesmiececoaeleeleesicatnazesaneelosaictctc` |
+| A | 100 | Spanish | +0.0223 | +0.4977 | 0.04 | `soedenaesereasesnealareasasaeylesialeseananersettraeneleaens` |
+| A | 100 | German | +0.0227 | +0.5149 | 0.04 | `enleserdelunueiaensenunseresntedeiraielreredeahreisdedanrtee` |
+| A | 200 | Portuguese | +0.0155 | +0.3542 | 0.04 | `ostomorrtsasoreaaissaeraoaporoorrraradednpaorooaraorarondote` |
+| B | 200 | Turkish | +0.0269 | +0.6432 | 0.04 | `lenigclgenunıecaaneeyneununıdenaaneayecrladeaycaaonıscaclclc` |
+| B | 200 | Greek | +0.0282 | +0.6816 | 0.04 | `τενωμειμενανοτεεινωαυναανονηκουοοναουατιαιθεουειαουετεετατιτ` |
+| B | 100 | Greek | +0.0255 | +0.6338 | 0.04 | `ονκνραηοτηπνιανοανοωινιιυνιασουσυουυςαονιουισταιεπουοιαοςααε` |
+| A | 200 | Greek | +0.0219 | +0.6816 | 0.03 | `τααμοςοδαειητικυιμεειτοςιιενδιαιεουουενοτρυιοςπιοιτιυοττοτον` |
+| A | 100 | Polish | +0.0157 | +0.5105 | 0.03 | `uauniziiluuiuuapziezuuieuileisziluieauuizizuupobteeizdeiiazu` |
+| B | 200 | Italian | +0.0143 | +0.5068 | 0.03 | `uilogaigilelovaoidiablieroredeneunaudileaidiudaiionataelalsl` |
+| A | 100 | Latin | +0.0101 | +0.4002 | 0.03 | `teulinaeruaeitecneestaeetareeaseriatetuananuscudsmeensteaint` |
+| A | 100 | Croatian | +0.0065 | +0.2738 | 0.02 | `ondedaccediimoveaiiaoiiioceiinaceicivodcacalaelooiicaiiiciao` |
+| A | 100 | Italian | +0.0110 | +0.4806 | 0.02 | `elmatonnemaeletaoenoaaenenonesoneinetemnonomaavaaennoteenioe` |
+| A | 100 | English | +0.0163 | +0.7302 | 0.02 | `islehetraldsnihtesteudstitotsheraltehiltetelethathtrehesteei` |
+| A | 200 | English | +0.0140 | +0.7380 | 0.02 | `teirorosietitutntmtetdonutunseoueononesedlfuordtostunotdatin` |
+| B | 200 | Dutch | +0.0068 | +0.3751 | 0.02 | `mineueiuineneheeeneaanienenamurearaalidneezialeeeeredeededid` |
+| B | 100 | Croatian | +0.0048 | +0.2738 | 0.02 | `iadaeguimuvesraicaiisedlianraomarieiecielienaiisovieisiiecio` |
+| B | 100 | Hungarian | +0.0080 | +0.4960 | 0.02 | `alecszsassiccocoacaeccealceotteteelesaelaelemnecmielacaesaan` |
+| A | 100 | French | +0.0053 | +0.3282 | 0.02 | `eltoleltetsinelaeiretsirelericeterleletleleceavuierteieilsee` |
+| A | 200 | Italian | +0.0081 | +0.5068 | 0.02 | `aldatonedsilauaoiaesiinoiitoeiiumnonodesnseiroeineauoranraco` |
+| B | 200 | Polish | +0.0072 | +0.4641 | 0.02 | `yladzuzzneiaiuunzezmramioiorydoipomprmaiczanpruzirotsuuacaua` |
+| A | 200 | Spanish | +0.0081 | +0.5348 | 0.02 | `soolelapoaaosedlariaaralsaenpooesalalisotcisellaanselertesen` |
+| A | 200 | Latin | +0.0059 | +0.4039 | 0.01 | `estutirsttiseieiieetioreiirisitigriricubnuainiairoeiinentede` |
+| A | 200 | Polish | +0.0038 | +0.4641 | 0.01 | `oitaielatuuuozaeuauuucleiuzaaczzrleletopssziieiulaozeiusdoia` |
+| A | 200 | Hungarian | +0.0028 | +0.4784 | 0.01 | `atmonelsmcalanaeaoscaoleaadesiannlelemezraaaceealaanecortame` |
+| B | 100 | Polish | +0.0029 | +0.5105 | 0.01 | `acenryzalzedconoonaacdeusneoiieiestamoslusteizaciestacuamoui` |
+| A | 200 | Hebrew | +0.0006 | +0.2037 | 0.00 | `ההעמולאיעמובהויתוךהמויאתווכליוהודאתאתהוהיהםווללוארהותוהישהאת` |
+| B | 100 | Dutch | +0.0010 | +0.3742 | 0.00 | `eninnoaemadnieneeneeineeenienienaerareereerinneiddereieereed` |
+| B | 100 | German | +0.0008 | +0.5149 | 0.00 | `seieellsaliednebnestdeirteinendeigedengergeieerdmigesdntenne` |
+| A | 200 | Croatian | +0.0001 | +0.2862 | 0.00 | `omdesenodiidoiuaiaiiiuneiicaoiiiinananavoaiiseainooiasoocona` |
+| A | 200 | German | +0.0000 | +0.5585 | 0.00 | `esdasesnduuretaeuunuuiserutenistssesedenrstrretusieterardede` |
+| A | 100 | Dutch | -0.0001 | +0.3742 | -0.00 | `doereniereieademneendieedireeinereitedeininenmahsleeneteiend` |
+| A | 200 | Turkish | -0.0005 | +0.6432 | -0.00 | `ceesanucecaacisrabecadunrauncıdieururaradgrranmaulciraldacin` |
+| B | 100 | Latin | -0.0008 | +0.4002 | -0.00 | `isrrtueitetntareariitntiortaseuseunibaoliontssatetoniteobaee` |
+| A | 100 | Hungarian | -0.0061 | +0.4960 | -0.01 | `alzatetcezccsamaecnesccnatencyeceatomazteteteazsaencetoctiea` |
+| B | 100 | Czech | -0.0050 | +0.4036 | -0.01 | `imecvysivsetiaciaciaiteizcealselousezaodiosencaineosiiiozais` |
+| B | 200 | Hebrew | -0.0032 | +0.2037 | -0.02 | `ותיווהרותלויכאהאומרהשילויעישאשלואלהאמלביהואתאמהויעלייהובהבנב` |
+| B | 200 | French | -0.0052 | +0.3319 | -0.02 | `lireueiuireraseermeeurietotaduneaneamilseruiamereoneteelelsl` |
+| A | 200 | Dutch | -0.0133 | +0.3751 | -0.04 | `deoneneloeeedarrelteedelieenlobacereronebrtienneendaredbeden` |
+| B | 100 | English | -0.0288 | +0.7302 | -0.04 | `unhlsatuhthsieleeluiisheulhettotoaconeaneachtsoithacuieaneet` |
+| A | 100 | Hebrew | -0.0088 | +0.2165 | -0.04 | `ויאריםוישאהייולותיאהוהיאווםאילהישבוללואותותכלוכגותאיםאליואתו` |
+| B | 200 | Czech | -0.0278 | +0.3915 | -0.07 | `idesiioirenetiitiezlsernonodhrynvelveraiciprveiiibyziilacaua` |
+| A | 100 | Portuguese | -0.0248 | +0.3241 | -0.08 | `ardesesseduemataaesesuesasaseheseosotadsasacaaciaosseaoeseaa` |
+| A | 200 | French | -0.0254 | +0.3319 | -0.08 | `teetenateleetimneteletanreentesieanantlptdirenteastinettetor` |
+| B | 100 | Hebrew | -0.0166 | +0.2165 | -0.08 | `ולהנתייוריםשרבנעינוארשכואנהבמיעמואתשליאחואתהלובריםאתוריאלייי` |
+| B | 200 | Croatian | -0.0251 | +0.2862 | -0.09 | `crcogangrzacevaeimsescraieiooodiodeobrioaiprobaiiedicaiiaini` |
+| A | 100 | Czech | -0.0460 | +0.4036 | -0.11 | `atbecelnobiicanaeicediicalocirenoulinableleboapmzacneiiiliea` |
+| B | 200 | Arabic | -0.0092 | +0.0750 | -0.12 | `ونللمانمنلالاهااالااجلااياياوالاالاالايوماونالاااالاعابيمييي` |
+| A | 200 | Arabic | -0.0154 | +0.0750 | -0.20 | `ماانعلاناواامانلالموامالماالنوقاطالالالامحلمالماانمالاومامال` |
+
+- Best: B 200 merges Latin, share 0.08; next language in that layout and setting 0.08.
+- Solvable controls: 30 of 32. Rule: candidate if share >= 0.5 with a 0.2 lead over the next language; refuted if not and >= 8 controls are solvable; undecided with fewer. Verdict: refuted: no solvable pair reaches half its control's gain with a 0.2 lead
+
