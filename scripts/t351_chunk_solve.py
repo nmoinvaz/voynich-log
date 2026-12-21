@@ -5,9 +5,12 @@ solver on chunk ids. A (merges, language) pair is solvable if >= 60% of letters 
 and B (chunks learned per layout), in real order and with words shuffled within each page; share = Voynich gain / control gain.
 Phase voynich-rev (T399): the same Voynich solve with each word's chunks in reverse order, as if each plaintext word had been written
 backwards before enciphering; it reads control.jsonl from OUTDIR (copy T351's) and writes voynich.jsonl there. Phase voynich-mirror
-(T400): each word's glyphs reversed before chunks are learned, as if the enciphered word had been written backwards.
-Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|voynich-mirror|report] [MOVES [RESTARTS]]"""
-import collections, json, os, random, sys
+(T400): each word's glyphs reversed before chunks are learned, as if the enciphered word had been written backwards. Phases naibbe
+(T415) and timm (T416) solve texts of known nature the same way: the Naibbe verbose cipher of Pliny's Latin (a positive check that
+the solver can read a verbose cipher) and Timm's generator output (no language: a false-alarm check), first 23,000 words in
+250-word pages, layout N.
+Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|voynich-mirror|naibbe|timm|report] [MOVES [RESTARTS]]"""
+import collections, json, os, random, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -24,6 +27,12 @@ def layout_pages(repo, layout):
     P = T.build(T.zl_lines(repo), layout, T.headers(repo)); by = collections.defaultdict(list)
     for p in P: by[p["page"]] += [tuple(w) for l in p["lines"] for w in l]
     return list(by.values())
+
+
+def text_pages(repo, kind, n=23000, per=250):
+    p = repo / ("voynich_20261028/controls/generated/naibbe_ciphertext.txt" if kind == "naibbe" else "voynich_phase6/data/timm_generated_text.txt")
+    ws = [tuple(re.findall(r"cth|ckh|cph|cfh|ch|sh|[a-z]", w)) for l in open(p) if not l.startswith("#") for w in l.split() if w.isalpha()][:n]
+    return [ws[i:i + per] for i in range(0, len(ws), per)]
 
 
 def chunk_pages(pages, m):
@@ -74,7 +83,7 @@ def stream(pages):
 def job(spec):
     kind, m, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{m}-{lang}-{layout}")
     text = bible_letters(bib, lang, "tail"); lm = LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
-    lp = layout_pages(repo, layout)
+    lp = text_pages(repo, kind) if kind in ("naibbe", "timm") else layout_pages(repo, layout)
     if kind == "voynich-mirror": lp = [[tuple(reversed(w)) for w in pg] for pg in lp]
     cp = chunk_pages(lp, m); truth = None
     if kind == "control": cp, truth = control(cp, bible_letters(bib, lang, "head"), lm, rnd)
@@ -141,4 +150,7 @@ if __name__ == "__main__":
     elif phase in ("voynich", "voynich-rev", "voynich-mirror"):
         ok = [(r["merges"], r["lang"]) for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
         run([(phase, m, lg, L) for m, lg in ok for L in "AB"], workers, od / "voynich.jsonl")
+    elif phase in ("naibbe", "timm"):
+        ok = [(r["merges"], r["lang"]) for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
+        run([(phase, m, lg, "N") for m, lg in ok], workers, od / "voynich.jsonl")
     report(od)
