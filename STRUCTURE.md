@@ -163,6 +163,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
+9. **The marks are letters, not ornaments.** Given the rest of the word, the `sh` plume (the stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3; after `sh` the next word starts with `q` 11 points more than after `ch`) and to nearby plumes (+10%). The `k`/`t` loop ties to nearby loops (+10%). Real Latin and German letter contrasts tie the same way. The plume is not an abbreviation (it falls where space is tight: last word .70) and not a hand's habit; inside hand 2 the loop drifts with the section (z 7.3 / 7.4). It rises on a paragraph's first line (+17%) and a line's first words, which is layout, not letter (T383, F398–F401).
+
 ## Open
 
 | Question | Task | State |
@@ -213,3 +215,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T381: decode on cleaned text refuted; the positional forms do not hide a glyph-group cipher.
 - 2026-12-20: T387: run-on medical verse (Regimen sanitatis) can't be tested by ending periodicity: list-like Latin prose (Pliny) bumps nearly as much; control-failed, Voynich not scored.
 - 2026-12-20: T384: common words bend to the junction like rare ones (no whole-word code); the junction holds around circles; line-final m does not follow the fold side.
+- 2026-12-21: T383: the sh plume and the k/t loop behave like letters that tell words apart, not free variants, ornaments, hand habits or abbreviations; item 9 added.
