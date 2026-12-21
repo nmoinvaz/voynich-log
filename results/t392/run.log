@@ -1,0 +1,135 @@
+## T392: languages whose commonest words share the Voynich's vowel/consonant patterns
+
+78 alphabetic Bible languages (>= 80,000 words). Profile: top 200 word types as CV templates, token-weighted; JSD in bits. core = words of 3+ symbols with the first and last symbol dropped, on both sides.
+
+### Control: each language's held-out half under a random homophonic key onto Voynich glyph units
+
+| Mode | Own first | Own top 3 | Own JSD median | q95 | max | Median margin | Control |
+|---|---:|---:|---:|---:|---:|---:|---|
+| full | 77% | 86% | 0.105 | 0.483 | 0.860 | 0.072 | FAIL |
+| core | 62% | 71% | 0.102 | 0.448 | 0.706 | 0.044 | FAIL |
+
+Control misses (own language not first):
+
+| Mode | Language | Own rank | Best match |
+|---|---|---:|---|
+| full | Afrikaans | 3 | Vietnamese |
+| full | Basque-NT | 4 | English |
+| full | Danish | 2 | Norwegian |
+| full | Dinka-NT | 61 | Tachelhit-NT |
+| full | English | 6 | Syriac-NT |
+| full | Esperanto | 26 | Hebrew |
+| full | Finnish | 2 | Esperanto |
+| full | German | 9 | Syriac-NT |
+| full | Italian | 39 | Tachelhit-NT |
+| full | Nahuatl-NT | 2 | Finnish |
+| full | Polish | 2 | Russian |
+| full | Q'eqchi' | 12 | Esperanto |
+| full | Shuar-NT | 6 | Aukan-NT |
+| full | Slovene | 6 | Farsi |
+| full | Spanish | 19 | Farsi |
+| full | Syriac-NT | 2 | Hebrew |
+| full | Turkish | 2 | Aukan-NT |
+| full | Xhosa | 66 | Nahuatl-NT |
+| core | Afrikaans | 14 | Syriac-NT |
+| core | Ashaninka-NT | 9 | Ewe-NT |
+| core | Basque-NT | 55 | Farsi |
+| core | Chamorro-PART | 6 | Aukan-NT |
+| core | Dinka-NT | 62 | Tachelhit-NT |
+| core | English | 30 | Vietnamese |
+| core | Esperanto | 45 | Ewe-NT |
+| core | Estonian-PART | 6 | Hebrew |
+| core | Finnish | 8 | Icelandic |
+| core | German | 2 | Syriac-NT |
+| core | Icelandic | 3 | Vietnamese |
+| core | Italian | 53 | Arabic |
+| core | Lithuanian | 4 | Vietnamese |
+| core | Manx-PART | 2 | Hebrew |
+| core | Maori | 11 | Akawaio-NT |
+| core | Nahuatl-NT | 12 | Somali |
+| core | Paite | 6 | Hebrew |
+| core | Polish | 12 | Uma-NT |
+| core | Portuguese | 6 | Norwegian |
+| core | Q'eqchi' | 2 | Greek |
+| core | Quichua-NT | 16 | Latvian-NT |
+| core | Romani-NT | 2 | Icelandic |
+| core | Shuar-NT | 14 | Aukan-NT |
+| core | Slovak | 2 | Czech |
+| core | Slovene | 25 | English |
+| core | Somali | 15 | Syriac-NT |
+| core | Spanish | 54 | Syriac-NT |
+| core | Syriac-NT | 2 | Hebrew |
+| core | Turkish | 23 | Creole |
+| core | Xhosa | 74 | Q'eqchi' |
+
+### Voynich
+
+| Cell | Variant | Vowel-like | 1st | JSD | 2nd | JSD | 3rd | JSD | 4th | JSD | 5th | JSD |
+|---|---|---|---|---:|---|---:|---|---:|---|---:|---|---:|
+| ZL A | raw | a e n o y | French | 0.197 | Spanish | 0.204 | Creole | 0.211 | Esperanto | 0.220 | Portuguese | 0.232 |
+| ZL A | midline | a e n o y | French | 0.186 | Spanish | 0.203 | Esperanto | 0.219 | Creole | 0.226 | Afrikaans | 0.232 |
+| ZL A | core | a e n o y | French | 0.113 | Syriac-NT | 0.126 | Afrikaans | 0.134 | Vietnamese | 0.139 | Norwegian | 0.142 |
+| ZL B | raw | a e n o y | Lithuanian | 0.272 | Italian | 0.297 | Turkish | 0.332 | Portuguese | 0.332 | Latvian-NT | 0.334 |
+| ZL B | midline | a e n o y | Lithuanian | 0.283 | Italian | 0.309 | Quichua-NT | 0.336 | Latvian-NT | 0.346 | Camsa-NT | 0.346 |
+| ZL B | core | a e n o y | Cabecar-NT | 0.183 | Romani-NT | 0.183 | Croatian | 0.185 | Romanian | 0.190 | Maori | 0.191 |
+| IT A | raw | a e n o y | French | 0.210 | Esperanto | 0.211 | Spanish | 0.222 | Creole | 0.224 | Danish | 0.233 |
+| IT A | midline | a e n o y | French | 0.201 | Esperanto | 0.210 | Spanish | 0.220 | Afrikaans | 0.226 | Creole | 0.240 |
+| IT A | core | a e n o y | French | 0.116 | Syriac-NT | 0.131 | Afrikaans | 0.135 | Norwegian | 0.146 | Vietnamese | 0.146 |
+| IT B | raw | a e n o y | Lithuanian | 0.277 | Italian | 0.321 | Latvian-NT | 0.328 | Quichua-NT | 0.328 | Turkish | 0.337 |
+| IT B | midline | a e n o y | Lithuanian | 0.287 | Quichua-NT | 0.325 | Italian | 0.331 | Latvian-NT | 0.340 | Indonesian | 0.345 |
+| IT B | core | a e n o y | Romani-NT | 0.178 | Croatian | 0.182 | Cabecar-NT | 0.183 | Romanian | 0.187 | Maori | 0.191 |
+
+### Commonest words beside the best language's (ZL, midline)
+
+**A** (best: French)
+
+| Rank | Voynich | Template | French | Template |
+|---:|---|---|---|---|
+| 1 | daiin | CVCCV | et | VC |
+| 2 | chol | CVC | de | CV |
+| 3 | s | C | a | V |
+| 4 | chor | CVC | la | CV |
+| 5 | shol | CVC | il | VC |
+| 6 | chy | CV | le | CV |
+| 7 | ol | VC | les | CVC |
+| 8 | chey | CVV | l | C |
+| 9 | or | VC | que | CVV |
+| 10 | sho | CV | d | C |
+| 11 | dy | CV | dit | CVC |
+| 12 | cthy | CV | je | CV |
+| 13 | aiin | VCCV | des | CVC |
+| 14 | dain | CVCV | en | VC |
+| 15 | y | V | qui | CVV |
+| 16 | cheol | CVVC | fils | CVCC |
+| 17 | dar | CVC | est | VCC |
+| 18 | dal | CVC | dans | CVCC |
+| 19 | o | V | lui | CVV |
+| 20 | shor | CVC | pour | CVVC |
+
+**B** (best: Lithuanian)
+
+| Rank | Voynich | Template | Lithuanian | Template |
+|---:|---|---|---|---|
+| 1 | chedy | CVCV | ir | VC |
+| 2 | shedy | CVCV | savo | CVCV |
+| 3 | ol | VC | jis | CVC |
+| 4 | aiin | VCCV | is | VC |
+| 5 | qokeedy | CVCVVCV | kad | CVC |
+| 6 | qokedy | CVCVCV | ji | CV |
+| 7 | ar | VC | i | V |
+| 8 | qokain | CVCVCV | jo | CV |
+| 9 | or | VC | as | VC |
+| 10 | chey | CVV | buvo | CVCV |
+| 11 | qokeey | CVCVVV | viespats | CVVCCVCC |
+| 12 | qokaiin | CVCVCCV | su | CV |
+| 13 | daiin | CVCCV | jie | CVV |
+| 14 | shey | CVV | mano | CVCV |
+| 15 | al | VC | tavo | CVCV |
+| 16 | okaiin | VCVCCV | tare | CVCV |
+| 17 | dar | CVC | dievas | CVVCVC |
+| 18 | qokal | CVCVC | yra | VCV |
+| 19 | qokar | CVCVC | o | V |
+| 20 | l | C | ju | CV |
+
+Verdict: A midline: control-failed; A core: control-failed; B midline: control-failed; B core: control-failed.
+exit 0
