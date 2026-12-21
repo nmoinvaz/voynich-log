@@ -124,5 +124,7 @@ if __name__ == "__main__":
         sha = hashlib.sha256((d / src).read_bytes()).hexdigest()
         lines.append(f"| {name} | {len(ws):,} | {len(set(ws)):,} | {share:.2%} | {bad} | {'yes' if share <= .05 and not bad else 'NO'} | `{sha}` |")
         print(name, ws[:40], ws[-40:], collections.Counter(w for w in ws if w in STOP).most_common(8))
+    (dl / "t468_grimoire").mkdir(exist_ok=True)
+    (dl / "t468_grimoire/clean.txt").write_text("".join((dl / f"t468_{n}/clean.txt").read_text() for n in ("heptameron", "notoria")))
     out.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
