@@ -1,0 +1,13 @@
+# T418: new structure on the page, round 2 (issue #43)
+
+Archive revision 816e49d8. Transcriptions ZL3b-n and IT2a-n. Each sub-test fixes its process, falsifier, controls and rule in its
+script's docstring before running.
+
+| Sub-test | Verdict | Key numbers | Controls | Caveats | For the log |
+|---|---|---|---|---|---|
+| T418a recto vs verso page heads (A by the rule) | undecided | A, per leaf: recto .062 / .063 vs verso .063 / .063, dbar -.0008 / -.0003 (95% CI -.018 to +.016), p .54 / .52 (54 leaves); B exploratory: recto .068 / .070 vs verso .055 / .056, dbar +.012 / +.014, p .057 / .037 (36 leaves) | Latin poured: false alarms 2/20 (bar 3); B-sized plant (+.011, q .08) found 12/20 (bar 10) | A's side means for pages with 2+ heads were printed in T413f, so A was not blind; the CI cannot exclude a B-sized excess; quire-half split (exploratory) shows nothing in A | Rectos and versos of the same leaf open with the same p/f share in A (.062 vs .063); B's recto lead stays a B-only lead that A can neither confirm nor rule out. |
+| T418b page-head excess by section | same in every section (weak) | D (page head minus later heads): A herbal +.026 / +.025 (p .0002), A pharma +.007 / +.008 (p .22 / .20); B herbal +.015 / +.018 (p .054 / .031), biological +.015 / +.015 (p .031), recipes +.003 / +.005 (p .34 / .22); heterogeneity p A .18 / .19, B .44 / .49 | Latin poured: false alarms 0-2/20; uniform plant found in recipes 20/20; herbal-only plant found by heterogeneity 10/20 (at the bar) | heterogeneity has only 50% power for a herbal-only effect; recipes not shown to carry the excess | By the rule the page-head excess does not differ by section, but the test is weak: the recipe pages, whose paragraphs are separate starred entries, show almost none (+.003 to +.005) against +.015 to +.026 in herbal and biological pages, so an entry-heading habit is not excluded. |
+| T418c last-word shortening in lines that stop short | control-failed | B, matched F (full lines) ZL +.22 (-.05 to +.56), IT2a +.41 (+.15 to +.68); short paragraph-final lines -.44 / -.40 | Latin poured: matched F too noisy (CI about +-.6); margin plant read 0/10, line-end plant 0/10 | Latin word lengths too variable for the matched-strata design | The Latin control could not resolve a B-sized shortening, so the margin-fitting test is not scored. |
+| T418d squeezed spaces near the margin | control-failed | stopped before any Voynich row | shuffled marks read OR k1 1.4-1.6 (supported 3/10, bar 1): strata pooled pages | redesigned as T418d2 | The first squeeze test pooled pages in its strata and its shuffled control fired; no Voynich result. |
+
+Last updated with T418d.
