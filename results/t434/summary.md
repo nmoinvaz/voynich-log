@@ -47,7 +47,7 @@ He never leaves a paragraph's last word alone on a line, and seldom two or three
 Open:
 - Which part of the fitted word gives way (T434d control-failed).
 - Whether the scribe plans two words ahead (T434j control-failed).
-- How B paragraph ends adapt. Longer spellings, one-off words and short fillers are all ruled out (T434m, T434n, T434p).
+- How B paragraph ends adapt. One-off words (T434n) and short fillers (T434p) are refuted. Longer spellings lie far outside T434m's CI, though its verdict is undecided because padding was not excluded there.
 - Why q, t and k vanish after stems. A test on ring starts failed its control (T434f). So did a test of q dropped from the same word (T434o). Post-stem words hold more gallows in their first two glyphs than mid-line words (.37 vs .30), so it is not tall strokes kept away from the drawing. 70% of post-stem o-words go on with k or t (ok-, ot-), against 59% mid-line.
 - Whether the herbal-vs-quire-M difference before stems reflects the order in which drawing and text were made. Coding gap kinds from the images would test it.
 - Whether text after a stem could be a separate column. T357's missing margin rule after gaps argues against it; it was not tested here.
