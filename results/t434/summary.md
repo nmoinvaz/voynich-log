@@ -18,6 +18,7 @@ Each test's rule, falsifier, competing mechanism and controls are in its script'
 | T434m | How are short last lines avoided: longer spellings (stretch), filler (padding), or neither? D = inner-word length, last two lines minus middle lines | Pours -.054 to +.060; stretch plant +.98 / +.89; padding plant -.22 / -.26 | D -.043 (-.141 to +.055) | D -.073 (-.151 to +.003) | undecided: no stretch; padding not excluded |
 | T434n | Are B one-off words the filler on paragraphs' last lines? H = one-off share, last line minus middle lines (B) | Pours -.015 to +.006; made-up-word padding +.080 / +.077; bar .039 / .042 | H +.022 (+.005 to +.037) | H +.007 (-.006 to +.022) | refuted: not at padding strength (ZL's small excess noted) |
 | T434o | After a stem, is `qoX` written as `oX` (q dropped, same rest X)? Exploratory: lead from T434c's post-stem shares | ZL passes. IT2a fails twice: v1's whole-text reference (negative -.100), then v2's Naibbe pour +.082. Only 119-170 matched tokens | not scored | not scored | control-failed |
+| T434p | Are short last lines padded with the zodiac scribe's fillers (ar, am, al, dy, arar; T435)? H = filler share, last line minus middle lines (B) | Pours -.008 to +.008; filler padding +.102 / +.111; bar .054 / .059 | H +.004 (-.006 to +.016) | H +.010 (+.001 to +.021) | refuted: no filler on last lines |
 
 ## Specificity
 
@@ -41,12 +42,12 @@ The scribe did not lay out a finished text. Where a line breaks does not depend 
 
 After a plant stem he restarts the next word with line-start forms. In B he does not end the word before the stem as at a line end. He treats the stem as a new start once he has crossed it, without planning for it beforehand. Around the herbal's plant stems he does end it almost as at a line end (exploratory).
 
-He never leaves a paragraph's last word alone on a line, and seldom two or three (T434l). He does not squeeze them into the line above, and in B he does not carry words down either. The paragraph's own end adapts, which fits composing at the pen better than copying a fixed text. It leaves no trace in spelling length (T434m). One-off words do not gather on last lines at padding strength (T434n). A page's last line ends as short as any other paragraph's (T434i), so text was not run on until the page filled. Each page holds whole paragraphs.
+He never leaves a paragraph's last word alone on a line, and seldom two or three (T434l). He does not squeeze them into the line above, and in B he does not carry words down either. The paragraph's own end adapts, which fits composing at the pen better than copying a fixed text. It leaves no trace in spelling length (T434m). One-off words do not gather on last lines at padding strength (T434n), and neither do the zodiac scribe's fillers or short words of any kind (T434p). Either ordinary words are added or held back, which no word-level test can see, or the text's units end where a line is well filled. A page's last line ends as short as any other paragraph's (T434i), so text was not run on until the page filled. Each page holds whole paragraphs.
 
 Open:
 - Which part of the fitted word gives way (T434d control-failed).
 - Whether the scribe plans two words ahead (T434j control-failed).
-- How B paragraph ends adapt: padding with common short words is not excluded (T434m).
+- How B paragraph ends adapt. Longer spellings, one-off words and short fillers are all ruled out (T434m, T434n, T434p).
 - Why q, t and k vanish after stems. A test on ring starts failed its control (T434f). So did a test of q dropped from the same word (T434o). Post-stem words hold more gallows in their first two glyphs than mid-line words (.37 vs .30), so it is not tall strokes kept away from the drawing. 70% of post-stem o-words go on with k or t (ok-, ot-), against 59% mid-line.
 - Whether the herbal-vs-quire-M difference before stems reflects the order in which drawing and text were made. Coding gap kinds from the images would test it.
 - Whether text after a stem could be a separate column. T357's missing margin rule after gaps argues against it; it was not tested here.
