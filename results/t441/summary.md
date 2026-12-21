@@ -5,7 +5,7 @@ Branch `runs/i59-t441`, archive revision 816e49d8. Sources and download hashes a
 None of the tests here favors a newly made language over a cipher. Two of the three ways one maker could have built the text are refuted as the source of the Voynich's word-end lock:
 
 - A new script for a spoken language: no designed script reaches the lock with a word-sized vocabulary (T441a).
-- Invented roots inside a natural grammar: Lingua Ignota roots in Latin or German keep the natural lock (T441c, T441c2).
+- Invented roots inside a natural grammar: Lingua Ignota roots in Latin or German keep the natural lock (T441c, T441c2). So does the one invented language of the period with running text, Dee and Kelley's Enochian (T441e).
 
 The third way is Friedman's a priori class code. It could not be tested by topic: two topic measures failed their controls (T441b, T441b3). One exploratory measure goes against it in A only (T441b2).
 
@@ -28,6 +28,7 @@ The third way is Friedman's a priori class code. It could not be tested by topic
 | T441c | Do invented roots in a natural grammar split common and rare words apart? | **FAIL**: Lingua Ignota Latin and German S .022–.038, inside the natural .008–.064 | not scored | not scored | **control-failed** | fc2ba41 |
 | T441c (second rule) | Can invented roots in a natural grammar make the end lock? | the same texts | V .777 (T402) | | **no**: MF .36–.42 | fc2ba41 |
 | T441c2 (descriptive) | Does one medieval coiner's habit lock word ends? | pass: Hildegard's Latin and German glosses are within .10 of their Bible types | label types .547, text types .614 | label types .539, text types .614 | **falls short**: Lingua Ignota .344, its Latin glosses .334 | 52b7e1a, f59a3db |
+| T441e | Does Enochian running text (Keys 1–19, 1,194 words) lock word ends? | pass: final-s lift +.088 at this size (bar +.03); English .462 vs .419 | V .777 (T402) | | **falls short**: MF .324, type level .243 (Voynich label types .539–.547) | 7a9f140, 9c0f409 |
 | T441d | Do the content words ignore Zipf's law of abbreviation, as made vocabularies should? | **FAIL** at A: class code −.245 and Lingua Ignota Latin −.254 fall below the natural max −.180 | not scored | not scored | **control-failed** | b758f33 |
 
 V is the end lock (T402's MF). T is the distinct units per 10,000 tokens. The graph is [t441a.svg](t441a.svg).
@@ -39,7 +40,7 @@ V is the end lock (T402's MF). T is the distinct units per 10,000 tokens. The gr
 | 1. A priori class code (Wilkins, Dalgarno; Friedman) | Words sharing a first core symbol share a class, so they share subject matter. Synonyms merge into one code. Fixed slots. | **untestable by topic** at this size. In A, local reuse exceeds what a merging code gives (exploratory). Rigid slots fit, but they also fit Timm and Naibbe (T389, T402). | T441b, T441b3 control-failed; T441b2 |
 | 1b. Dictionary code with grammatical letters (Beck; D'Imperio, Tiltman's lean) | Roots of 1–3 symbols; endings follow the source grammar, so the root fixes about half its ending, as in Latin | **does not fit**: the body fixes only a sixth to a fifth of its closer (natural .43–.50) | T419b (prior). Any root code that keeps the source's endings inherits the source's paradigms. This is my inference, not run here. |
 | 2. New script for a spoken language (Mesrop, Sejong, Sequoyah, missionaries) | Natural-language word statistics in a regular script. Slot scripts may give final signs their own forms. | **does not fit**: the only text that reaches the end lock is Korean written as syllable blocks, with 510 units per 10k tokens (Voynich 2,537–3,026). Cherokee .537. | T441a; T402 (79 alphabets); F052 and T042 (syllables fail on repeats and length) |
-| 3. Invented roots in a natural grammar (Lingua Ignota, Balaibalan) | Natural endings and function words, odd roots (Bowern & Lindemann) | **does not fit**: the Voynich's oddest traits are in its endings (end lock .78–.81 against at most .58 in 79 languages; free closers). Invented roots leave the lock natural (.36–.42). | T441c second rule, T441c2; items 10 and T419b (prior) |
+| 3. Invented roots in a natural grammar (Lingua Ignota, Balaibalan) | Natural endings and function words, odd roots (Bowern & Lindemann) | **does not fit**: the Voynich's oddest traits are in its endings (end lock .78–.81 against at most .58 in 79 languages; free closers). Invented roots leave the lock natural (.36–.42), and Enochian running text sits at .324. | T441c second rule, T441c2, T441e; items 10 and T419b (prior) |
 
 Against the two competing mechanisms: a cipher of a natural written language is already excluded for ordinary period methods (T229, T402). Timm's generator shares the rigid slots (end lock .710) and the local reuse (A 1.11). None of the T441 tests separates a made language from that generator.
 
@@ -52,7 +53,7 @@ Against the two competing mechanisms: a cipher of a natural written language is 
 
 ## Open leads
 
-- **Enochian (Dee and Kelley, 1580s)** is the one invented language of the period with running text. Its end lock and local reuse would test mechanism 3 on real running text. The sacred-texts.com copy was blocked; another public-domain source is needed.
+- **Enochian beyond the end lock.** At 1,194 words its local reuse and junction are underpowered here. A longer Enochian text (Dee's 48 Claves with the Aethyr calls) would allow T062's ratio.
 - **Wilkins' *Essay* (1668)** prints the Lord's Prayer and Creed in the philosophical language. That is too short for the token measures, but enough for type-level structure.
 - **A Beck-style dictionary code against T395's slot ties** (caveat 3).
 - **A powered class-code test** needs a larger topic contrast than pages. Voynich sections are confounded with hands and with A/B, or the test needs a crib.
@@ -68,3 +69,4 @@ Against the two competing mechanisms: a cipher of a natural written language is 
 - T441c: `scripts/t441c_invented_roots.py`, `results/t441/t441c_controls.md`
 - T441c2: `scripts/t441c2_coiner_types.py`, `results/t441/t441c2_controls.md`, `results/t441/t441c2.md`
 - T441d: `scripts/t441d_brevity.py`, `results/t441/t441d_controls.md`
+- T441e: `scripts/t441e_enochian.py`, `results/t441/t441e_controls.md`, `results/t441/t441e.md`

@@ -50,7 +50,26 @@ Each claim is cited with its URL. "Source says" is what the source states; "Infe
 | t441_lingua_ignota/lingua_ignota_reverse_engineered.md | same repo, `04_constructed_mystical_languages/lingua_ignota_reverse_engineered.md` | 459dde7b46772990873a1c12865b53ae85ce73ce6eeaee42a23b5f0cee38bfb9 |
 | t441_steinmeyer3/diealthochdeutsc03steiuoft_djvu.txt | https://archive.org/download/diealthochdeutsc03steiuoft/diealthochdeutsc03steiuoft_djvu.txt (1895, public domain) | cc0556912c39a8be483d8c48a8a9c25397b6e8dcfb684b8f02f151b7130b4e08 |
 | t441_roget/roget_pg10681.txt | https://www.gutenberg.org/cache/epub/10681/pg10681.txt (Project Gutenberg, public domain in the US) | 20de698e5db9d5c8e9dc9a50e0c8be53483b14f4cb3d0c879bf85c6d17d32a12 |
+| t441_enochian_keys/keys.md | https://raw.githubusercontent.com/jonnyg23/mahabrain/main/sacred_obsidian_vault/eso/enoch/keys.md (MIT repo, commit b00aa504; a 1992 lexicon file by "AZOTH" holding the Geoffrey James corrected Keys 1–19) | e3c9fe69412ebe30c272d515c0d1550290b9437427bd4c8516eaac2ca6b92e78 |
+| t441_enochian_keys/callench.md | same repo, `sacred_obsidian_vault/eso/enoch/callench.md` (a sacred-texts.com mirror; not used) | af239bb5d94a07bc3fa7614a6713c2d143a7bd1129306e535e38261588c6c28f |
 
-Two first attempts (media.defense.gov for Tiltman, apps.dtic.mil for D'Imperio) returned "Access Denied" HTML; those files were moved to the Trash.
+Three attempts returned block pages and were moved to the Trash: media.defense.gov (Tiltman), apps.dtic.mil and a Wayback nsa.gov path (D'Imperio), and sacred-texts.com/eso/enoch/callench.htm (Cloudflare).
 
 The GitHub JSON has 713 of the 1,011 entries and visible errors against the 1895 edition (entry 5 "Liuionz" for *diabolus*, where the edition has "Diuueliz"; entry 14 "Imschiol" for "Inischiol"). It is not used; the word list is parsed from the edition's OCR instead.
+
+## Enochian
+
+- Source says: Enochian, "an 'angelic' English-like language invented in the 16th Century by Edward Kelly and John Dee", is one of three well-attested pre-modern conlangs (Bowern & Lindemann 2021, §1.2, URL above).
+- Source says: the lexicon file's keys are "The Geoffrey James corrected Keys", typed in upper case with Y as I and U as V (keys.md header, URL in the downloads table). Inference: the 1,194 words are Dee's spelling as corrected by James (1984), not Crowley's phonetic forms.
+
+## Not read
+
+- Stolfi's East-Asian (tonal, monosyllabic) hypothesis pages (https://www.ic.unicamp.br/~stolfi/voynich/97-11-23-tonal/ and https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/) returned 404. A search summary says he later lost faith in it after finding binomial word lengths in East-Asian languages too; that is unverified here.
+- Timm (2016), "Co-Occurrence Patterns in the Voynich Manuscript", https://arxiv.org/abs/1601.07435: only the abstract was read ("the distribution of words within the manuscript is not compatible with natural languages").
+
+## What each mechanism predicts (inference)
+
+- A priori class code: shared first core symbols mean a shared class and so shared topic; synonyms merge into one code; slots are fixed. Endings, if any, follow the source grammar.
+- New script for a spoken language: everything at word level stays natural (Zipf, paradigms, repeats); only sign shapes and possibly positional sign forms are new.
+- Invented roots in a natural grammar: function words and endings stay natural; roots carry the inventor's letter habits.
+- A cipher of a written language: like the new script, plus whatever the cipher method adds (homophones, nulls, verbose groups).
