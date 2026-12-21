@@ -193,7 +193,10 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Question | Task | State |
 |---|---|---|
 | Do labels name words of their own page's text? Latin control failed; exploratory: no more than random section words (lift 1.09 / 1.08) | T413a | control-failed |
-| Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact | T413f | lead |
+| Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact; A can't decide (recto .062 vs verso .063, CI too wide); the lead does not reach later paragraph heads, so if real it marks a leaf's start | T413f, T418a, T418f | lead |
+| Is the page-head excess an entry-heading habit? Same in every section by a weak test (power 50%); recipe pages show almost none | T418b | undecided |
+| Do last glyphs echo the word straight above? B exploratory: O/E 1.05 (z 4.6 / 3.7), half the first-glyph echo; A plant failed | T418e | lead |
+| Is the space before a line's last word squeezed? ZL exploratory: uncertain 2.2x as often; plant failed. IT2a marks no uncertain spaces, so space tests are ZL-only | T418d2 | lead |
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | the square-table form of it is refuted (T362); religious cribs at the openings and ends, which also cover Latin where the free search fails: T363 |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? The echo does not bend spellings (lower-word bend z 2.2 / 0.1, controls 8.6–18), so a direction test can't tell. It sits in whole words: the word above is repeated exactly (O/E 1.51 in B) or at one edit (1.25) more than its first glyph alone (1.06) | T358, T371 | undecided |
 | Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
@@ -260,3 +263,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T415: the chunk solver is blind to the Naibbe verbose cipher; its negatives leave that family open.
 - 2026-12-21: T413 (agent): page head is a display line beyond paragraph heads; no page-long drift; no ink-dip rhythm.
 - 2026-12-21: T412 (agent): neighbors set q, a/o, l/r, ch/sh; e and i stroke counts are free like a tally; bench gallows carry the k/t choice.
+- 2026-12-21: T418 (agent): recto lead not in later heads; A recto/verso undecided; column echo of last glyphs and margin squeeze as leads.
