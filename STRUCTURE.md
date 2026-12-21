@@ -46,6 +46,8 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 
 8. **`m` stands mostly for `r` at the line end.** Given the rest of the word, line-final words end in `m` 14 points more than mid-line words (z 36, both transcriptions), while `r` falls 12 points, `l` 5 and `o` 2. `n` hardly moves (+1), which fits `m` as `-iin` (Bowern & Lindemann 2021) poorly. The swap test cannot pick the partner: swapping `m` back gives ordinary mid-line words for `r` 77%, `l` 76%, `iin` 71%. Before a plant stem `r` is avoided too (−7), but replaced by `d`/`y`/`n`; `m` barely rises there (z 2.6/3.1), so the form belongs to the line end, not to every pen jump. Paragraph ends use the same `m` (z 14–16). It is not a space-saver: versos, whose line ends meet the fold, raise it by at most 4 points (exploratory; T384a, F395), and lines ending in `m` are not fuller (T194). E. M. Smith proposed `m` as `r`'s line-final form in 2016; this confirms it in two transcriptions (T375, T377; corrections F388, F391).
 
+9. **The marks are letters, not ornaments.** Given the rest of the word, the `sh` plume (the stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3; after `sh` the next word starts with `q` 11 points more than after `ch`) and to nearby plumes (+10%). The `k`/`t` loop ties to nearby loops (+10%). Real Latin and German letter contrasts tie the same way. The plume is not an abbreviation (it falls where space is tight: last word .70) and not a hand's habit; inside hand 2 the loop drifts with the section (z 7.3 / 7.4). It rises on a paragraph's first line (+17%) and a line's first words, which is layout, not letter (T383, F398–F401).
+
 ## Measurements
 
 | Rule | A | B | Latin in the same layout |
@@ -161,9 +163,9 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Glyph groups as letters once the positional forms are cleaned | `m` written back as `r`, and `k`/`t` merged: best share of a control's gain .16–.21 in 15 languages (uncleaned .17–.20; decode bar .5) | T381 (F393) |
 | `p` and `f` as display forms of one glyph in first lines | swapped back, first-line words become body words as often with `t` as with `k` (p: 54% vs 53%, written 32%); the same lift shows in body lines (49% → 71%), so the swap test cannot say whether they are display forms at all | T376, F390 |
 | Grammatical agreement between neighbouring word endings | the ending-to-ending link is mostly each page's own mix of endings; with partners shuffled within page it falls below natural text, near the generator | T368, T369 |
+| A pharmacist's lists in the recipes (a separator word every 2–3 words; `i`-runs as counts after short words) | no type recurs at list rhythm (best `chey` z +2.0 / +1.7; a 10% planted list gives +13.7); `i`-runs are no freer of their stems in recipes than in herbal B | T385, F403 |
+| Jar labels named again in the recipes | labels recur in herbal B more than in recipes (−12 / −14 points), and so do zodiac, cosmological and bath labels: a trait of label words, not of jars (control-failed) | T385, F404 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
-
-9. **The marks are letters, not ornaments.** Given the rest of the word, the `sh` plume (the stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3; after `sh` the next word starts with `q` 11 points more than after `ch`) and to nearby plumes (+10%). The `k`/`t` loop ties to nearby loops (+10%). Real Latin and German letter contrasts tie the same way. The plume is not an abbreviation (it falls where space is tight: last word .70) and not a hand's habit; inside hand 2 the loop drifts with the section (z 7.3 / 7.4). It rises on a paragraph's first line (+17%) and a line's first words, which is layout, not letter (T383, F398–F401).
 
 ## Open
 
@@ -217,3 +219,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T384: common words bend to the junction like rare ones (no whole-word code); the junction holds around circles; line-final m does not follow the fold side.
 - 2026-12-21: T383: the sh plume and the k/t loop behave like letters that tell words apart, not free variants, ornaments, hand habits or abbreviations; item 9 added.
 - 2026-12-21: T391: vowel-like and consonant-like glyphs are placed inside words like a natural alphabet's, not like a verbose cipher's.
+- 2026-12-21: T385: no pharmacist's list rhythm and no jar labels named in recipes; two rows added to Ruled out. Item 9 moved into the structure list.
