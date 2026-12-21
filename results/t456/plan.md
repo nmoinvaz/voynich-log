@@ -35,3 +35,19 @@ passes both, the gates do not separate them.
 
 ## Abstaining
 Fewer than 5,000 tokens in a candidate: print the values but give no pass/fail.
+
+## Chosen definition (written after step 1, before any other text was scored)
+Step 1 (`replication.md`, rows finished so far): every variant on ZL paragraph loci gives within-line
+excess .179-.191 bits and singletons .677-.680.
+
+- ZL3b, paragraph loci, all lines, no labels.
+- Edge MI: MI(last symbol of a word; first symbol of the next word in the same line) minus its mean
+  over 100 shuffles of the word order inside each line (the paper's stated null).
+- Voynich symbols: the `gates.py` glyph tokens. The paper also joins iin, in and ee, which moves the
+  value by .002; that would join letters in the Latin controls' alphabet too, so it is not used.
+- Other texts: their own letters or signs; generated files: symbols as stored.
+- Voynich value at 32,747 tokens: .186 bits, singletons .677 (paper: .197, .697 of 7,022 types; we
+  count 6,684 types, so their token cleaning differs a little).
+
+Lines: Timm keeps its own lines. Naibbe (its file lines are not manuscript lines), Latin and Italian
+are poured into the Voynich paragraph layout with `scorecard.wrap_into`. Timm poured is also shown.
