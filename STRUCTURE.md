@@ -172,6 +172,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | A and B as one language under two glyph keys | best re-keying recovers .01–.02 of a same-language overlap (Latin vs Italian .18); A and B differ in word cores, not end glyphs | T386, F416 |
 | A seven-word planet-day cycle through the bath, star and astronomical text | z −1.3 / −.9 (cycles of 16+ repeats within 4 lines; shorter or wider cycles not excluded) | T386, F417 |
 | Words read off a table whose columns are chosen one by one (a Llull-style volvelle's rings, a number's digits, a table's coordinates) | the five slot layers are tied beyond free combination (D .07–.11 vs 0) and use only 56–69% of the word types free choice would give | T395, F418 |
+| Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
 ## Open
@@ -238,3 +239,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T395: slot columns are chosen together, not independently; prefix tied to core, the two ends nearly independent.
 - 2026-12-21: T396 control-failed (no odometer step, exploratory; only the crust ends carry to the next word); T397 undecided (topic not in one slot; A's ends more topical than its starts).
 - 2026-12-21: T393 (exploratory): f116v cribs under the Latin model fit no better than in shuffled text. T398: no language read backwards matches the vowel lean (exploratory; control failed).
+- 2026-12-21: T399, T400: backwards and mirrored words don't read either; forward stays the best direction.
