@@ -165,6 +165,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 |---|---|---|
 | Ordinary 15th-century ciphers (substitution, Mantua homophones, nulls, nomenclators, Tranchedino 1450, abbreviation) | all raise entropy: conditional entropy 3.3–4.3 vs Voynich 2.1–2.3 | T229 |
 | Long and short vowels written by doubling the sign (e/ee, i/ii as short/long, as in Roman paastores or pre-Hus Czech) | where long vowels are written double, the word fixes the count (R .56–.82 in Finnish, Estonian, Czech, Slovak, Hungarian); the Voynich runs are mostly free (R .09–.18). Even a scribe who marks length only sometimes keeps doubles rarer than the Voynich's; matching it needs random counts in half the words. Triple runs are 2–3.5% vs ≤ .06% | T438, F493 |
+| Words written to a fixed spoken length, some signs said long and some short | the best long/short split makes Voynich beat counts no more even than German's (R .87 vs .87; planted budget .74). The words are more even than European words (CV .35–.37 vs .45–.60) but no more than Hebrew and Arabic, which leave most vowels unwritten (.32 / .36), or the generators | T443, F519 |
 | Left-margin acrostic | the margin column holds ~3 bits a line over 9–10 symbols; Latin letters need 3.97 | premise check after T316–T319 |
 | Opening glyph as a key to its line | no effect (above) | T326 |
 | Content-first key (spelling chosen, then first glyph) | leaks the ending into the core (28.4 vs 5.7 in B) | T334 |
@@ -309,3 +310,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T438: the e and i runs are not long and short vowels written by doubling.
 - 2026-12-21: T434 (agent round 4): lines are composed at the pen; after a stem the scribe restarts as at a line start; paragraphs never end on a lone word.
 - 2026-12-21: T439 (agent round 5): four tests undecided at their bars, one control-failed; exploratory: a curve-first rule after stems, B paragraphs end near half a line, the word before a stem starts like a line end.
+- 2026-12-21: T443: words are not written to a fixed spoken length; their evenness matches Hebrew, Arabic and the generators.
