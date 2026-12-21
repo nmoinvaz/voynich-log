@@ -318,3 +318,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T441 (agent): not a new script for a spoken language, nor invented roots in a natural grammar; Friedman's a priori class code stays untested; F055 corrected (B's local reuse is inside the natural spread).
 - 2026-12-21: T444: two starts per solve make 10 of 16 controls readable at order 5 (held out, still 6 of 10); the Voynich reads as none of the 10 (best share .05).
 - 2026-12-21: T446: longer restarts read Portuguese, Polish and Croatian; the Voynich reads as none of them (best .26), so 13 of 16 languages are excluded at order 5.
+- 2026-12-21: T448: standard scribal abbreviation moves Latin only a third of the way to the Voynich's end lock (.47-.51 vs .78-.81); undecided, and Timm still fits better.
