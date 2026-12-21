@@ -6,7 +6,7 @@ Per glyph: excess at a position = observed minus expected from the in-line distr
 gap and line excess vectors, z against the same shuffle. Pairing: for line-final tokens ending in an excess glyph a, the in-line
 endings of the same heads (which glyph a replaces), against the in-line tokens ending in a. Check: undoing the pairing at line ends
 (a -> its partner b) should turn line-final words into words used mid-line, more than a random partner.
-Usage: t375_final_forms.py REPO TRANSCRIPTION OUT.md [NPERM]"""
+Usage: t375_final_forms.py REPO BIBLES WORK DL TRANSCRIPTION OUT.md [NPERM]"""
 import collections, random, statistics, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -89,7 +89,7 @@ def undo(L, a, b, end=True):
 
 
 if __name__ == "__main__":
-    repo, src, outp = Path(sys.argv[1]).resolve(), sys.argv[2], Path(sys.argv[3]); nperm = int(sys.argv[4]) if len(sys.argv) > 4 else NPERM
+    repo, src, outp = Path(sys.argv[1]).resolve(), sys.argv[5], Path(sys.argv[6]); nperm = int(sys.argv[7]) if len(sys.argv) > 7 else NPERM
     r = random.Random(375); L = lines(repo / src)
     md = [f"## T375: line-end letter forms ({src})\n", f"Excess = observed minus expected from in-line use given the rest of the word, share of the position's tokens; "
           f"z against shuffling positions within each head ({nperm} draws). Paragraph edges left out.\n"]
