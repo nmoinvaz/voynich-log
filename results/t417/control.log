@@ -1,0 +1,79 @@
+control 400 Latin B: gain +0.3937 acc 0.983
+control 400 Italian B: gain +0.5108 acc 0.983
+control 400 German B: gain +0.5596 acc 0.985
+control 400 French B: gain +0.3407 acc 0.969
+control 400 Spanish B: gain +0.5533 acc 0.976
+control 400 Portuguese B: gain +0.3558 acc 0.974
+control 400 Czech B: gain +0.4072 acc 0.985
+control 400 Polish B: gain +0.4946 acc 0.993
+control 400 Hungarian B: gain +0.5092 acc 0.968
+control 400 Croatian B: gain +0.3065 acc 0.960
+control 400 Dutch B: gain +0.3732 acc 0.988
+control 400 Greek B: gain +0.6879 acc 0.986
+control 400 Hebrew B: gain +0.1593 acc 0.961
+control 400 Arabic B: gain +0.0582 acc 0.868
+control 400 Turkish B: gain +0.6779 acc 0.964
+control 400 English B: gain +0.7369 acc 0.995
+control 800 Latin B: gain +0.3926 acc 0.976
+control 800 Italian B: gain +0.4941 acc 0.979
+control 800 German B: gain +0.5297 acc 0.985
+control 800 French B: gain +0.3581 acc 0.961
+control 800 Spanish B: gain +0.5480 acc 0.971
+control 800 Portuguese B: gain +0.3603 acc 0.972
+control 800 Czech B: gain +0.3756 acc 0.971
+control 800 Polish B: gain +0.4720 acc 0.995
+control 800 Hungarian B: gain +0.5188 acc 0.965
+control 800 Croatian B: gain +0.2896 acc 0.952
+control 800 Dutch B: gain +0.3754 acc 0.980
+control 800 Greek B: gain +0.6893 acc 0.973
+control 800 Hebrew B: gain +0.1595 acc 0.940
+control 800 Arabic B: gain +0.0741 acc 0.825
+control 800 Turkish B: gain +0.6823 acc 0.958
+control 800 English B: gain +0.7164 acc 0.993
+control 1600 Latin B: gain +0.3940 acc 0.961
+control 1600 Italian B: gain +0.4757 acc 0.976
+control 1600 German B: gain +0.5151 acc 0.972
+control 1600 French B: gain +0.3537 acc 0.960
+control 1600 Spanish B: gain +0.5244 acc 0.965
+control 1600 Portuguese B: gain +0.3599 acc 0.958
+control 1600 Czech B: gain +0.3622 acc 0.959
+control 1600 Polish B: gain +0.2215 acc 0.098
+control 1600 Hungarian B: gain +0.5085 acc 0.958
+control 1600 Croatian B: gain +0.2723 acc 0.933
+control 1600 Dutch B: gain +0.4025 acc 0.973
+control 1600 Greek B: gain +0.6839 acc 0.978
+control 1600 Hebrew B: gain +0.0548 acc 0.401
+control 1600 Arabic B: gain +0.0746 acc 0.372
+control 1600 Turkish B: gain +0.7155 acc 0.942
+control 1600 English B: gain +0.7040 acc 0.991
+## T351: glyph chunks as letters, solved with controls
+
+Chunks: pair merges learned per layout (400, 800, 1600 merges). Solver: T347 (Rust), 8 restarts x 4,000,000 moves, trigram letter model, chunks seen 5+ times. Control: T350 positional mode on layout B. Solvable: >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | 400 merges | 800 merges | 1600 merges |
+|---|---:|---:|---:|
+| Latin | 98% | 98% | 96% |
+| Italian | 98% | 98% | 98% |
+| German | 99% | 99% | 97% |
+| French | 97% | 96% | 96% |
+| Spanish | 98% | 97% | 97% |
+| Portuguese | 97% | 97% | 96% |
+| Czech | 99% | 97% | 96% |
+| Polish | 99% | 99% | 10% |
+| Hungarian | 97% | 97% | 96% |
+| Croatian | 96% | 95% | 93% |
+| Dutch | 99% | 98% | 97% |
+| Greek | 99% | 97% | 98% |
+| Hebrew | 96% | 94% | 40% |
+| Arabic | 87% | 82% | 37% |
+| Turkish | 96% | 96% | 94% |
+| English | 99% | 99% | 99% |
+
+### Voynich: gain (real order minus words shuffled within page) as a share of the control's gain, solvable pairs only
+
+| Layout | Merges | Language | Gain | Control gain | Share | Decoded start |
+|---|---:|---|---:|---:|---:|---|
+- Solvable controls: 45 of 48. Rule: candidate if share >= 0.5 with a 0.2 lead over the next language; refuted if not and >= 8 controls are solvable; undecided with fewer. Verdict: pending: Voynich phase not run
+
