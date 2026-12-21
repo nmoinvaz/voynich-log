@@ -4,8 +4,9 @@ word position), grouped into words by the Voynich's chunks-per-word sequence and
 solver on chunk ids. A (merges, language) pair is solvable if >= 60% of letters come back. Solvable pairs are then solved on Voynich A
 and B (chunks learned per layout), in real order and with words shuffled within each page; share = Voynich gain / control gain.
 Phase voynich-rev (T399): the same Voynich solve with each word's chunks in reverse order, as if each plaintext word had been written
-backwards before enciphering; it reads control.jsonl from OUTDIR (copy T351's) and writes voynich.jsonl there.
-Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|report] [MOVES [RESTARTS]]"""
+backwards before enciphering; it reads control.jsonl from OUTDIR (copy T351's) and writes voynich.jsonl there. Phase voynich-mirror
+(T400): each word's glyphs reversed before chunks are learned, as if the enciphered word had been written backwards.
+Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|voynich-mirror|report] [MOVES [RESTARTS]]"""
 import collections, json, os, random, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -73,7 +74,9 @@ def stream(pages):
 def job(spec):
     kind, m, lang, layout = spec; repo, bib, dl = ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"{SEED}-{kind}-{m}-{lang}-{layout}")
     text = bible_letters(bib, lang, "tail"); lm = LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
-    cp = chunk_pages(layout_pages(repo, layout), m); truth = None
+    lp = layout_pages(repo, layout)
+    if kind == "voynich-mirror": lp = [[tuple(reversed(w)) for w in pg] for pg in lp]
+    cp = chunk_pages(lp, m); truth = None
     if kind == "control": cp, truth = control(cp, bible_letters(bib, lang, "head"), lm, rnd)
     if kind == "voynich-rev": cp = [[tuple(reversed(s)) for s in pg] for pg in cp]
     out = {}
@@ -135,7 +138,7 @@ if __name__ == "__main__":
     S.RESTARTS = int(sys.argv[9]) if len(sys.argv) > 9 else 8
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
     if phase == "control": run([("control", m, lg, "B") for m in MERGES for lg in S.LANGS], workers, od / "control.jsonl")
-    elif phase in ("voynich", "voynich-rev"):
+    elif phase in ("voynich", "voynich-rev", "voynich-mirror"):
         ok = [(r["merges"], r["lang"]) for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
         run([(phase, m, lg, L) for m, lg in ok for L in "AB"], workers, od / "voynich.jsonl")
     report(od)
