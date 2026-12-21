@@ -1,7 +1,8 @@
 """T386 test 1: a Galen degree slot at the head of herbal pages ("calida est et sicca in secundo gradu"), allowing what archive S129
 did not: homophone spellings and ends that adapt to the neighbours (word cores, first and last glyph removed).
-Statistic T: windows of the first W words of a paragraph, one per page. h(x) = pages whose window holds unit x; E(x) = the same from
-random W-word windows elsewhere on the page (NNULL draws). T = sum of the TOPK largest h(x) - E(x), per page; z against the null
+Statistic T: windows of the first W words of a paragraph, one per page. h(x) = pages whose window holds unit x; E(x) = its expectation
+when any of the page's W-word blocks (aligned on that paragraph start) plays the window; null: a random block per page (NNULL draws).
+v2: v1 drew null windows only outside the head, so head-only words had E = 0 and the Bible control failed (z 4.8). T = sum of the TOPK largest h(x) - E(x), per page; z against the null
 draws scored the same way. Contexts: herbal page heads; herbal second-paragraph heads; page heads outside the herbal section.
 D = T(herbal page heads) - max(T of the two other contexts), each on random subsets of N0 pages (SUBS subsets, mean).
 Controls: Pliny NH 20-27 chapters poured into the Voynich herbal layout, plain and with the formula planted at the head
@@ -35,13 +36,14 @@ def page_paras(L, sec, keep):
 
 
 def windows(pages, which):
-    """(window, pool) per page: the first W words of paragraph `which` (0 page head, 1 second paragraph); pool = the page's other words."""
+    """Per page, the page's W-word blocks aligned on the start of paragraph `which` (0 page head, 1 second paragraph): (blocks, index of
+    the target block). The null lets any block play the target, so the test block is exchangeable with the others under no position effect."""
     out = []
     for ps in pages.values():
         if len(ps) <= which or len(ps[which]) < W: continue
         flat = [w for p in ps for w in p]; start = sum(len(p) for p in ps[:which])
-        pool = flat[:start] + flat[start + W:]
-        if len(pool) >= W: out.append((ps[which][:W], pool))
+        firsts = sorted({start + W * k for k in range(-(start // W), (len(flat) - start) // W + 1) if start + W * k >= 0 and start + W * k + W <= len(flat)})
+        if len(firsts) >= 2: out.append(([flat[s:s + W] for s in firsts], firsts.index(start)))
     return out
 
 
@@ -50,18 +52,22 @@ def tstat(items, mode, r):
         h = collections.Counter()
         for win in wins: h.update({u for u in (unit(w, mode) for w in win) if u is not None})
         return h
-    obs = hits([w for w, _ in items]); nulls = []
-    for _ in range(NNULL):
-        ws = []
-        for _, pool in items:
-            s = r.randrange(len(pool) - W + 1); ws.append(pool[s:s + W])
-        nulls.append(hits(ws))
+    U = [[{u for u in (unit(w, mode) for w in b) if u is not None} for b in blocks] for blocks, _ in items]
     E = collections.Counter()
-    for h in nulls: E.update(h)
-    E = {k: v / NNULL for k, v in E.items()}; n = len(items)
-    top = lambda h: sum(sorted((c - E.get(k, 0.) for k, c in h.items()), reverse=True)[:TOPK]) / n
+    for bl in U:
+        for b in bl:
+            for u in b: E[u] += 1 / len(bl)
+    obs = collections.Counter()
+    for bl, (_, i) in zip(U, items): obs.update(bl[i])
+    nulls = []
+    for _ in range(NNULL):
+        h = collections.Counter()
+        for bl in U: h.update(bl[r.randrange(len(bl))])
+        nulls.append(h)
+    n = len(items)
+    top = lambda h: sum(sorted((c - E[k] for k, c in h.items()), reverse=True)[:TOPK]) / n
     t = top(obs); tn = [top(h) for h in nulls]
-    best = sorted(((c - E.get(k, 0.), k) for k, c in obs.items()), reverse=True)[:6]
+    best = sorted(((c - E[k], k) for k, c in obs.items()), reverse=True)[:6]
     return t, (t - statistics.mean(tn)) / (statistics.pstdev(tn) or 1e-9), best
 
 
@@ -121,7 +127,7 @@ if __name__ == "__main__":
             md.append(f"| {name} | {mode} | {len(it)} | {t:.3f} | {z:.1f} | {ts:.3f} | {', '.join(''.join(map(str, k)) + f' {v:.1f}' for v, k in best[:4])} |")
             print(md[-1], file=sys.stderr, flush=True)
     ok = res[("pos", "core")][1] >= 4 and res[("pos", "whole")][1] >= 4 and res[("pos2", "core")][1] >= 4 and res[("neg", "core")][1] < 3 and res[("neg", "whole")][1] < 3
-    dpos = {m: res[("pos2", m)][2] - res[("base", m)][2] for m in ("core", "whole")}
+    dpos = {"core": res[("pos2", "core")][2] - res[("base", "core")][2], "whole": res[("pos", "whole")][2] - res[("base", "whole")][2]}
     verdicts = {}
     if ok and sys.argv[7:] != ["control"]:
         md += ["", "| Voynich context | Mode | Pages | T, all pages | z | T, subsets | Top units (excess pages) |", "|---|---|---:|---:|---:|---:|---|"]
@@ -135,7 +141,7 @@ if __name__ == "__main__":
             v = "supported" if zh >= 4 and d >= .5 * dpos[mode] else "refuted" if d <= .25 * dpos[mode] or zh < 2 else "undecided"
             verdicts[mode] = (d, v)
     md += ["", f"- Controls (formula found at z >= 4, plain in both modes and homophones in core mode; Bible chunks z < 3): {'pass' if ok else 'FAIL'}.",
-           f"- Planted formula's added excess on subsets (homophone version minus plain Pliny): core {dpos['core']:.3f}, whole {dpos['whole']:.3f}.",
+           f"- Planted formula's added excess on subsets over plain Pliny (core: homophone version; whole: plain spelling, since the homophone version randomises whole forms): core {dpos['core']:.3f}, whole {dpos['whole']:.3f}.",
            "- Rule, fixed before the run: per mode, supported if herbal page heads reach z >= 4 and D >= half the planted excess; refuted if "
            "D <= a quarter of it or z < 2; else undecided. Core mode is primary; both transcriptions."]
     md += [f"- Voynich {m}: D = {d:+.3f}; {v}" for m, (d, v) in verdicts.items()] or [f"- Verdict: {'control-failed' if not ok else 'controls only'}"]
