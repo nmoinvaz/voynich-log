@@ -82,6 +82,7 @@ The opening glyph as a key to its line (T326, combined z): Voynich words 3–5 1
 
 Page-level facts that any model must also meet:
 - first lines are a display register (longer words, their own vocabulary);
+- a page's first line is a stronger display line than later paragraph heads: 1.4–1.5x their share of `p`/`f` gallows (A .064 vs .044, B .058–.061 vs .041–.042; body lines .003), in the words after the big initial; later heads stay level down the page, a step rather than a fade (T413d, F440; T413f exploratory, F442);
 - paragraph last lines are short;
 - B shortens line-final words;
 - vocabulary drifts through the herbal A pages;
@@ -181,6 +182,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | A closing register in paragraph-last lines | size-matched, at most slight (B p .002 / .03, A .04 / .49); first lines differ strongly | T405, T408, F429, F432 |
 | Glyphs as the sounds of a known language (shape reading, or vowels and consonants by frequency) | best D 1.09–1.14 (Russian, Croatian) vs .91 for a real cipher decoded the same way | T411, F435 |
 | *Caveat on the solver rows:* T351's chunk solver cannot read a real verbose cipher (Naibbe's Latin: share .12 / −.01 vs bar .5), so its negatives do not exclude the Naibbe family | larger chunk vocabularies under test (T417) | T415, F436 |
+| Each page written in one sitting with a steady change down the page | no common top-to-bottom drift (sign-flip p .06–.72; planted drift p .002) | T413c, F439 |
+| Ink-dip rhythm in doubtful readings (faint ink before each re-dip) | ZL's 695 doubt marks show no period (p .81; planted cycles p .002); IT2a too sparse | T413e, F441 |
 | Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -188,6 +191,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 
 | Question | Task | State |
 |---|---|---|
+| Do labels name words of their own page's text? Latin control failed; exploratory: no more than random section words (lift 1.09 / 1.08) | T413a | control-failed |
+| Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact | T413f | lead |
 | Each word two letters (or short words one letter, long words two)? The solver cannot read even known text coded either way (pairs 7–11%; mixed lengths 6–17% in 16 languages, T361); a 4-letter model ranks the true key higher, but 640 brute-force starts never find it (max 13.5%). A crib of the 100 commonest words' meanings opens it (80%); with no known Voynich word, that crib is out of reach | T352, T353, T354, T361 | the square-table form of it is refuted (T362); religious cribs at the openings and ends, which also cover Latin where the free search fails: T363 |
 | Is the vertical echo from glancing up, or from copying an exemplar line for line? The echo does not bend spellings (lower-word bend z 2.2 / 0.1, controls 8.6–18), so a direction test can't tell. It sits in whole words: the word above is repeated exactly (O/E 1.51 in B) or at one edit (1.25) more than its first glyph alone (1.06) | T358, T371 | undecided |
 | Is the junction made from both ends? Word ends change before any pen jump: at line ends (z 40) and before a stem inside a line (z 8.7 ZL, 7.9 IT2a), less than at line ends at that sample size (16.8). In A, ends before a stem look like line ends; in B less so. Partly a joined stroke, partly a line-end habit | T374 | undecided |
@@ -252,3 +257,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: item 10 (closing units; T402). T402, T403: no language, gibberish or dyslexic writer locks word ends; no dyslexic swaps.
 - 2026-12-21: T404–T411: whole words at line ends, labels close, lines not vocabulary units, no closing register, no language as sounds.
 - 2026-12-21: T415: the chunk solver is blind to the Naibbe verbose cipher; its negatives leave that family open.
+- 2026-12-21: T413 (agent): page head is a display line beyond paragraph heads; no page-long drift; no ink-dip rhythm.
