@@ -44,7 +44,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 6. **A faint vertical echo.** A word's first glyph repeats that of the word straight above it a little more than chance (O/E 1.10, z 7.1), mostly in B. Bible text poured into the same lines and the T331 generator don't do this. Glancing up while writing, or copying from an exemplar with the same line breaks, would (T358).
 7. **Each word is one unit, not spelled letter pairs.** Split blindly into a beginning and an ending, a Voynich word links to its neighbours the way natural Latin, Italian and German words do (ending-to-next-start .18 of the within-word link, natural .08–.24); letter-pair codes give .25–.92. The links run from ending to next start (the junction), not ending to ending: there is no agreement beyond each page's mix of endings (T362, T367, T369).
 
-8. **`m` is `r` written at the line end.** Given the rest of the word, line-final words end in `m` 15 points more and in `r` 9 points less than mid-line words. Swapping `m` back to `r` turns 77% of line-final `m` words into ordinary mid-line words (other glyphs 10%), in both transcriptions. Before a plant stem `r` is avoided too, but replaced by `y`/`n`, not `m`. So the scribe wrote one letter in two shapes, a connecting `r` and a terminal `m`, like the positional letter forms of his time. Paragraph ends use the same `m` (z 14–16; in B it swaps back to `r`, 46% → 77%) (T375, T377).
+8. **`m` stands mostly for `r` at the line end.** Given the rest of the word, line-final words end in `m` 15 points more than mid-line words, while `r` falls 9 points, `l` 2 and `o` 2: together about what `m` gains. `n` rises instead (+3), which fits `m` as `-iin` (Bowern & Lindemann 2021) poorly. The swap test cannot pick the partner: swapping `m` back gives ordinary mid-line words for `r` 77%, `l` 75%, `iin` 71%. Before a plant stem `r` is avoided too, but replaced by `y`/`n`, not `m`. Paragraph ends use the same `m` (z 14–16). So the scribe wrote a terminal `m` where the line or paragraph stops, like the positional letter forms of his time. E. M. Smith proposed `m` as `r`'s line-final form in 2016; this confirms the deficit pattern in two transcriptions (T375, T377; correction F388).
 
 ## Measurements
 
@@ -203,3 +203,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-20: T376: p and f stand for the gallows class (k or t), not one letter.
 - 2026-12-20: T377: paragraph ends use the same terminal m as line ends.
 - 2026-12-20: T372: square table refuted in Polish and Turkish too (16 languages).
+- 2026-12-20: F388 corrects item 8: the swap test does not single out r (l 75%, iin 71%); m = r rests on the deficits and was proposed by Smith (2016).
