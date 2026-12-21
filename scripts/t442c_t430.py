@@ -14,7 +14,7 @@ Descriptive (not part of the bar): ZL and IT2a restricted to the same gap-free l
 alone does; and the new transcription with all its lines (gap junctions counted as spaces).
 Usage: t442c_t430.py REPO BIBLES WORK DL OUT_DIR controls|score NAME
 """
-import random, statistics, sys
+import os, random, statistics, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import t328_gap_junction as T  # noqa: E402
@@ -35,7 +35,8 @@ def nogap_ref(dl, f):
         m = G.V.LOCUS.match(raw)
         if m and m[4].startswith("P") and (m[1], int(m[2])) in drop: continue
         keep.append(raw)
-    out.parent.mkdir(parents=True, exist_ok=True); out.write_text("\n".join(keep) + "\n", encoding="utf-8"); return str(out)
+    part = out.with_suffix(f".{os.getpid()}.part"); out.parent.mkdir(parents=True, exist_ok=True)
+    part.write_text("\n".join(keep) + "\n", encoding="utf-8"); os.replace(part, out); return str(out)
 
 
 IR, IC = list(range(len(J.ENDS))), list(range(len(J.STARTS)))

@@ -6,7 +6,7 @@ without gap marks of their own (GC, FG): their in-line junctions then never span
 The old loaders join REPO / "voynich_20261028/data" / FILE; an absolute FILE replaces that prefix, so the returned
 path can be put straight into their FILES dicts or passed as their file argument.
 """
-import json, re
+import json, os, re
 from pathlib import Path
 import t442_ivtff as V
 
@@ -30,7 +30,8 @@ def eva_path(repo, dl, name, nogap=False):
     dl = Path(dl).resolve(); src = dl / "ivtff" / NATIVE[name]; T = dict(tables()[name])
     for d in DIGRAPHS.get(name, ()):  # digraph units render before their single letters
         T[d] = T.get(d, "?")
-    out = dl / "ivtff_eva" / f"{name}-eva{'-nogap' if nogap else ''}.txt"; tmp = out.with_suffix(".tmp")
+    out = dl / "ivtff_eva" / f"{name}-eva{'-nogap' if nogap else ''}.txt"; final, out = out, out.with_suffix(f".{os.getpid()}.part")
+    tmp = out.with_suffix(".tmp")
     if DIGRAPHS.get(name):
         txt = src.read_text(encoding="utf-8")
         for i, d in enumerate(DIGRAPHS[name]): txt = txt.replace(d, f"@{200 + i:03d};")
@@ -45,4 +46,5 @@ def eva_path(repo, dl, name, nogap=False):
             if m and m[4].startswith("P") and (m[1], int(m[2])) in drop: continue
             keep.append(raw)
         out.write_text("\n".join(keep) + "\n", encoding="utf-8")
-    return str(out)
+    os.replace(out, final)
+    return str(final)

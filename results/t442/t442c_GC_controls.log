@@ -1,0 +1,20 @@
+pen strokes class-led 10
+pen strokes identity-led 0
+Stolfi classes class-led 10
+Stolfi classes identity-led 0
+## T442c: T430 replicated on GC (gap lines of ZL/IT2a dropped)
+
+26,208 in-line space pairs; glyph excess MI 0.1667 nats.
+
+### Controls (synthetic pairs, GC size and strength)
+
+| Partition | Kind | Runs with p < .005 | Median S | Pass |
+|---|---|---:|---:|---|
+| pen strokes | class-led | 10/10 | 1.00 | yes |
+| pen strokes | identity-led | 0/10 | 0.06 | yes |
+| Stolfi classes | class-led | 10/10 | 1.00 | yes |
+| Stolfi classes | identity-led | 0/10 | 0.25 | yes |
+
+Controls passed.
+
+nice -n 10 python3 -I -B $S/t442c_t430.py .  $S  $O controls GC  27.13s user 0.07s system 99% cpu 27.212 total
