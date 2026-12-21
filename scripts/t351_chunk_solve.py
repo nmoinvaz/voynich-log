@@ -8,7 +8,7 @@ backwards before enciphering; it reads control.jsonl from OUTDIR (copy T351's) a
 (T400): each word's glyphs reversed before chunks are learned, as if the enciphered word had been written backwards. Phases naibbe
 (T415) and timm (T416) solve texts of known nature the same way: the Naibbe verbose cipher of Pliny's Latin (a positive check that
 the solver can read a verbose cipher) and Timm's generator output (no language: a false-alarm check), first 23,000 words in
-250-word pages, layout N.
+250-word pages, layout N. Env T351_MERGES (default 100,200) sets the merge counts (T417: 400,800,1600).
 Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|voynich-mirror|naibbe|timm|report] [MOVES [RESTARTS]]"""
 import collections, json, os, random, re, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -20,7 +20,8 @@ from t346_decode import LM, bible_letters  # noqa: E402
 from t350_chunk_premise import bpe, segment  # noqa: E402
 
 T = S.T
-MERGES, SOLVABLE, SEED, ARGS = (100, 200), .60, 351, None
+MERGES = tuple(int(x) for x in os.environ.get("T351_MERGES", "100,200").split(","))
+SOLVABLE, SEED, ARGS = .60, 351, None
 
 
 def layout_pages(repo, layout):
