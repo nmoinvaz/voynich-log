@@ -48,6 +48,8 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 
 9. **The marks are letters, not ornaments.** Given the rest of the word, the `sh` plume (the stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3; after `sh` the next word starts with `q` 11 points more than after `ch`) and to nearby plumes (+10%). The `k`/`t` loop ties to nearby loops (+10%). Real Latin and German letter contrasts tie the same way. The plume is not an abbreviation (it falls where space is tight: last word .70) and not a hand's habit; inside hand 2 the loop drifts with the section (z 7.3 / 7.4). It rises on a paragraph's first line (+17%) and a line's first words, which is layout, not letter (T383, F398–F401).
 
+**Prior work** (from the T388 audit; *not read* means known only through a citing paper). Item 1's split into a start, a core and an end is old: Tiltman 1967, Stolfi's prefix–midfix–suffix and core–mantle–crust; ours adds which part carries the links. Item 2, the junction: Currier 1976 (*not read*), Smith & Ponzi 2019 (*not read*), Rozanova & Temerev 2026 (0.197 bits, y→q). In bits at equal pair counts it is 4x Pliny's in A and 9x in B (F411). Item 4, the line-break reset: Rozanova & Temerev 2026; Currier's "the line is a functional entity". Item 6, the vertical echo: Timm 2014. Item 8, line-final `m`: Timm 2014, Smith 2016. Not yet found elsewhere: the junction stopping at stem gaps (T328), the margin-glyph rule (T330), `m` for `r` given the word (T375), the marks' ties to the next word (T383).
+
 ## Measurements
 
 | Rule | A | B | Latin in the same layout |
@@ -224,3 +226,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T391: vowel-like and consonant-like glyphs are placed inside words like a natural alphabet's, not like a verbose cipher's.
 - 2026-12-21: T385: no pharmacist's list rhythm and no jar labels named in recipes; two rows added to Ruled out. Item 9 moved into the structure list.
 - 2026-12-21: T382 control-failed (German plant), Latin-only rerun T393 running; T390 star names undecided; T392 vowel patterns can't name a language under homophones. Three Open rows added.
+- 2026-12-21: T388 methods audit: prior-work line added under the items; junction strength restated in bits (F411); within-page null halves A's core link (F410).
