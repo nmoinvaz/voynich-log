@@ -180,6 +180,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | The line as a unit of vocabulary (one entry per line) | same-line vs across-break similarity D +.02, CI includes 0 | T407, F431 |
 | A closing register in paragraph-last lines | size-matched, at most slight (B p .002 / .03, A .04 / .49); first lines differ strongly | T405, T408, F429, F432 |
 | Glyphs as the sounds of a known language (shape reading, or vowels and consonants by frequency) | best D 1.09–1.14 (Russian, Croatian) vs .91 for a real cipher decoded the same way | T411, F435 |
+| *Caveat on the solver rows:* T351's chunk solver cannot read a real verbose cipher (Naibbe's Latin: share .12 / −.01 vs bar .5), so its negatives do not exclude the Naibbe family | larger chunk vocabularies under test (T417) | T415, F436 |
 | Words written backwards: plaintext words reversed before enciphering, or enciphered words written mirror-wise | solver share .18 (groups reversed) and .08 (glyphs mirrored) vs forward .20 and a decode bar of .5; no language read backwards matches the vowel lean either (exploratory) | T398–T400, F421, F424, F425 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
@@ -250,3 +251,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T399, T400: backwards and mirrored words don't read either; forward stays the best direction.
 - 2026-12-21: item 10 (closing units; T402). T402, T403: no language, gibberish or dyslexic writer locks word ends; no dyslexic swaps.
 - 2026-12-21: T404–T411: whole words at line ends, labels close, lines not vocabulary units, no closing register, no language as sounds.
+- 2026-12-21: T415: the chunk solver is blind to the Naibbe verbose cipher; its negatives leave that family open.
