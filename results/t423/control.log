@@ -1,0 +1,57 @@
+control mdl None Latin B: acc 0.965 gain +0.2377
+control mdl None Italian B: acc 0.976 gain +0.2818
+control mdl None German B: acc 0.974 gain +0.3112
+control mdl None French B: acc 0.627 gain +0.1236
+control mdl None Spanish B: acc 0.588 gain +0.1437
+control mdl None Portuguese B: acc 0.970 gain +0.1723
+control mdl None Czech B: acc 0.025 gain +0.0576
+control mdl None Polish B: acc 0.103 gain -0.1020
+control mdl None Hungarian B: acc 0.964 gain +0.3245
+control mdl None Croatian B: acc 0.458 gain +0.0586
+control mdl None Dutch B: acc 0.972 gain +0.2352
+control mdl None Greek B: acc 0.972 gain +0.4436
+control mdl None Hebrew B: acc 0.157 gain +0.0120
+control mdl None Arabic B: acc 0.301 gain -0.0285
+control mdl None Turkish B: acc 0.947 gain +0.4814
+control mdl None English B: acc 0.991 gain +0.4558
+## T423: blind word halves, Naibbe first, then the Voynich
+
+Solver: T347 (Rust), 8 restarts x 4,000,000 moves, units seen 5+ times.
+
+### Naibbe (positive control, Bible-Latin model)
+
+| Segmenter | Seeds | Accuracy, median (min-max) | Words split as the cipher did | Unit types | Text (seed 0) |
+|---|---:|---|---:|---:|---|
+| mdl | 3 | 0.792 (0.785-0.796) | 0.931 | 436 | `itomiteraearborestaequemitioribussusisvetuptatemprimeecibisa` |
+| closer | 3 | 0.013 (0.007-0.018) | 0.209 | 642 | `semense.etenntederomiuntatinatateseriserecutotuodicisosifusi` |
+
+Selected segmenter: mdl (median 0.792 >= 0.6).
+
+### Controls: letters recovered (layout B units)
+
+| Language | Accuracy |
+|---|---:|
+| Latin | 96% |
+| Italian | 98% |
+| German | 97% |
+| French | 63% |
+| Spanish | 59% |
+| Portuguese | 97% |
+| Czech | 2% |
+| Polish | 10% |
+| Hungarian | 96% |
+| Croatian | 46% |
+| Dutch | 97% |
+| Greek | 97% |
+| Hebrew | 16% |
+| Arabic | 30% |
+| Turkish | 95% |
+| English | 99% |
+
+### Voynich
+
+| Layout | Language | Gain | Control gain | Share | Text |
+|---|---|---:|---:|---:|---|
+
+- Solvable controls: 10 of 16. Verdict: refuted: no language reaches half its control's gain with a .2 lead
+
