@@ -1,0 +1,26 @@
+| Latin in the Voynich's lines | A | 1225 | 1.97 | 2.15 / 3.97 | 0.47 | weaker | 0.061 / 0.059 | 193, -1.14 |
+| Latin in the Voynich's lines | B | 1975 | 2.44 | 0.74 / 2.64 | 0.88 | as mid-line | 0.067 / 0.062 | 460, -0.09 |
+| Voynich ZL, 50% of last words swapped by length | A | 1225 | 6.26 | 10.70 / 14.13 | 0.46 | weaker | 0.022 / 0.018 | 193, 3.10 |
+| Voynich ZL, 50% of last words swapped by length | B | 1975 | 17.33 | 34.76 / 40.16 | 0.43 | weaker | 0.024 / 0.023 | 460, 7.43 |
+| Voynich ZL | A | 1225 | 13.72 | 10.56 / 13.75 | 1.03 | as mid-line | 0.016 / 0.018 | 193, 3.11 |
+| Voynich ZL | B | 1975 | 50.26 | 34.19 / 40.51 | 1.18 | as mid-line | 0.024 / 0.023 | 460, 6.08 |
+| Voynich IT2a | A | 1217 | 14.00 | 8.19 / 11.55 | 1.17 | as mid-line | 0.014 / 0.018 | 208, 3.11 |
+| Voynich IT2a | B | 1957 | 43.48 | 33.35 / 38.23 | 1.25 | as mid-line | 0.022 / 0.024 | 475, 5.29 |
+## T413b: is a line's last word picked to fit the space left?
+
+Junction z into the last word of margin lines vs 100 samples of mid-line pairs matched by page and right-word length; 100 within-page permutations each.
+
+| Text | Layout | Last pairs | z last | Matched mid: 5th pct / median | Excess ratio | Call | Same glyph last / mid | Paragraph-last lines: n, z |
+|---|---|---:|---:|---|---:|---|---|---|
+| Latin in the Voynich's lines | A | 1225 | 1.97 | 2.15 / 3.97 | 0.47 | weaker | 0.061 / 0.059 | 193, -1.14 |
+| Latin in the Voynich's lines | B | 1975 | 2.44 | 0.74 / 2.64 | 0.88 | as mid-line | 0.067 / 0.062 | 460, -0.09 |
+| Voynich ZL, 50% of last words swapped by length | A | 1225 | 6.26 | 10.70 / 14.13 | 0.46 | weaker | 0.022 / 0.018 | 193, 3.10 |
+| Voynich ZL, 50% of last words swapped by length | B | 1975 | 17.33 | 34.76 / 40.16 | 0.43 | weaker | 0.024 / 0.023 | 460, 7.43 |
+| Voynich ZL | A | 1225 | 13.72 | 10.56 / 13.75 | 1.03 | as mid-line | 0.016 / 0.018 | 193, 3.11 |
+| Voynich ZL | B | 1975 | 50.26 | 34.19 / 40.51 | 1.18 | as mid-line | 0.024 / 0.023 | 460, 6.08 |
+| Voynich IT2a | A | 1217 | 14.00 | 8.19 / 11.55 | 1.17 | as mid-line | 0.014 / 0.018 | 208, 3.11 |
+| Voynich IT2a | B | 1957 | 43.48 | 33.35 / 38.23 | 1.25 | as mid-line | 0.022 / 0.024 | 475, 5.29 |
+
+Controls: FAIL (Latin at or above the 5th pct; plant below it, both layouts).
+- A: ZL as mid-line, IT2a as mid-line: control-failed.
+- B: ZL as mid-line, IT2a as mid-line: control-failed.
