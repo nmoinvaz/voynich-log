@@ -3,7 +3,9 @@ Control: held-out Bible letters enciphered chunk by chunk as in T350 positional 
 word position), grouped into words by the Voynich's chunks-per-word sequence and laid out on the Voynich pages; solved with the T347
 solver on chunk ids. A (merges, language) pair is solvable if >= 60% of letters come back. Solvable pairs are then solved on Voynich A
 and B (chunks learned per layout), in real order and with words shuffled within each page; share = Voynich gain / control gain.
-Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS]]"""
+Phase voynich-rev (T399): the same Voynich solve with each word's chunks in reverse order, as if each plaintext word had been written
+backwards before enciphering; it reads control.jsonl from OUTDIR (copy T351's) and writes voynich.jsonl there.
+Usage: t351_chunk_solve.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|voynich-rev|report] [MOVES [RESTARTS]]"""
 import collections, json, os, random, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -73,6 +75,7 @@ def job(spec):
     text = bible_letters(bib, lang, "tail"); lm = LM(text); pc = collections.Counter(zip(text, text[1:])); lm.pf = [pc[(x, y)] for x in lm.al for y in lm.al]
     cp = chunk_pages(layout_pages(repo, layout), m); truth = None
     if kind == "control": cp, truth = control(cp, bible_letters(bib, lang, "head"), lm, rnd)
+    if kind == "voynich-rev": cp = [[tuple(reversed(s)) for s in pg] for pg in cp]
     out = {}
     for order, pg in (("real", cp), ("shuffled", shuffle_words(cp, rnd))):
         seq, nt = stream(pg); s, K, _ = S.solve(seq, [-1] * len(seq), lm, rnd, False)
@@ -132,7 +135,7 @@ if __name__ == "__main__":
     S.RESTARTS = int(sys.argv[9]) if len(sys.argv) > 9 else 8
     ARGS = (repo, bib, dl); od.mkdir(parents=True, exist_ok=True); mx.setup(str(repo), str(dl))
     if phase == "control": run([("control", m, lg, "B") for m in MERGES for lg in S.LANGS], workers, od / "control.jsonl")
-    elif phase == "voynich":
+    elif phase in ("voynich", "voynich-rev"):
         ok = [(r["merges"], r["lang"]) for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
-        run([("voynich", m, lg, L) for m, lg in ok for L in "AB"], workers, od / "voynich.jsonl")
+        run([(phase, m, lg, L) for m, lg in ok for L in "AB"], workers, od / "voynich.jsonl")
     report(od)
