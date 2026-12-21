@@ -1,0 +1,25 @@
+## T410: words split around drawings?
+
+Joined = the two words written together make a type used at least twice. Null: right words permuted within kind (gap pairs per layout, space pairs per page).
+
+| Text | Kind | Pairs | Joined | Null | Excess | z |
+|---|---|---:|---:|---:|---:|---:|
+| Latin in the Voynich's lines | gap | 732 | 0.0000 | 0.0012 | -0.0012 | -1.0 |
+| Latin in the Voynich's lines | space | 29435 | 0.0002 | 0.0015 | -0.0013 | -6.3 |
+| Latin, 30% of gaps moved inside a word | gap | 732 | 0.1626 | 0.0048 | +0.1578 | 65.2 |
+| Latin, 30% of gaps moved inside a word | space | 29586 | 0.0003 | 0.0015 | -0.0012 | -5.3 |
+| Voynich ZL A+B | gap | 732 | 0.0369 | 0.0227 | +0.0142 | 2.9 |
+| Voynich ZL A+B | space | 29435 | 0.0614 | 0.0287 | +0.0327 | 37.9 |
+| Voynich ZL A | gap | 518 | 0.0328 | 0.0189 | +0.0139 | 2.6 |
+| Voynich ZL A | space | 9119 | 0.0502 | 0.0254 | +0.0248 | 16.2 |
+| Voynich ZL B | gap | 214 | 0.0280 | 0.0151 | +0.0130 | 1.7 |
+| Voynich ZL B | space | 20316 | 0.0539 | 0.0223 | +0.0316 | 34.4 |
+| Voynich IT A+B | gap | 769 | 0.0338 | 0.0220 | +0.0118 | 2.5 |
+| Voynich IT A+B | space | 29086 | 0.0434 | 0.0211 | +0.0223 | 28.0 |
+| Voynich IT A | gap | 556 | 0.0360 | 0.0189 | +0.0171 | 3.3 |
+| Voynich IT A | space | 8968 | 0.0292 | 0.0171 | +0.0122 | 10.2 |
+| Voynich IT B | gap | 213 | 0.0188 | 0.0114 | +0.0074 | 1.1 |
+| Voynich IT B | space | 20118 | 0.0389 | 0.0166 | +0.0223 | 25.6 |
+
+Controls: pass. Verdict: undecided.
+exit 0

@@ -1,0 +1,43 @@
+## T411: glyphs read as sounds: which language appears?
+
+D = per-letter log-likelihood of real held-out text minus that of the converted Voynich (lower reads more like the language).
+
+### Control: real ciphers decoded by the frequency key
+
+| Language | D for its own language | Lowest-D language | Rank of the true one |
+|---|---:|---|---:|
+| Achuar-NT | 0.611 | Achuar-NT | 1 |
+| Aukan-NT | 1.004 | Serbian | 11 |
+| Coptic-NT | 0.904 | Coptic-NT | 1 |
+| Esperanto | 0.870 | Esperanto | 1 |
+| Greek | 1.907 | Arabic | 40 |
+| Latin | 0.628 | Latin | 1 |
+| Norwegian | 1.073 | Norwegian | 1 |
+| Russian | 1.239 | Russian | 1 |
+| Swahili-NT | 0.913 | Swahili-NT | 1 |
+| Uma-NT | 0.284 | Uma-NT | 1 |
+
+True language first in 8 of 10 (pass). Bar = median true-language D = 0.909.
+
+### Voynich
+
+| Key | Transcription | Layout | Lowest D: top 5 languages | Bar |
+|---|---|---|---|---:|
+| frequency | ZL | A | Russian 1.13, Croatian 1.23, Serbian 1.25, Bulgarian 1.28, Czech 1.28 | 0.91 |
+| shape | ZL | A | Slovak 1.55, Czech 1.59, Polish 1.84, Manx-PART 1.89, Slovene 1.91 | 0.91 |
+| frequency | ZL | B | Croatian 1.10, Russian 1.20, Bulgarian 1.27, Slovene 1.34, Farsi 1.44 | 0.91 |
+| shape | ZL | B | Czech 1.58, Slovak 1.59, Manx-PART 1.77, Polish 1.84, Somali 2.05 | 0.91 |
+| frequency | IT | A | Russian 1.14, Croatian 1.22, Serbian 1.25, Czech 1.28, Bulgarian 1.28 | 0.91 |
+| shape | IT | A | Slovak 1.55, Czech 1.59, Polish 1.83, Manx-PART 1.90, Slovene 1.91 | 0.91 |
+| frequency | IT | B | Croatian 1.09, Russian 1.19, Bulgarian 1.27, Slovene 1.33, Farsi 1.43 | 0.91 |
+| shape | IT | B | Czech 1.57, Slovak 1.58, Manx-PART 1.78, Polish 1.83, Somali 2.05 | 0.91 |
+
+- frequency key, A: no language appears (ZL Russian 1.13, IT2a Russian 1.14; bar 0.91).
+- frequency key, B: no language appears (ZL Croatian 1.10, IT2a Croatian 1.09; bar 0.91).
+- shape key, A: no language appears (ZL Slovak 1.55, IT2a Slovak 1.55; bar 0.91).
+- shape key, B: no language appears (ZL Czech 1.58, IT2a Czech 1.57; bar 0.91).
+
+Sample, ZL B read with Croatian's frequency key: `pkaone osijjv moe obkos reprae eprase iju robo raphse srae isaaose enagae rase edase se ragase`
+
+Sample, ZL B read by shape: `psheoky odaiir qoy ofshod chypchey ypchedy ain chofo chephdy dchey adeeody ykecthey chedy ytedy dy checthedy`
+exit 0
