@@ -4,7 +4,9 @@ A candidate written in EVA passes only if h2 is within .15 bit of Voynich ZL par
 at the same token count. Controls: plain Latin must fail and Naibbe must pass, else no verdicts.
 
 Usage: t460_h2.py REPO BIBLES WORK DL study OUT.md
-       t460_h2.py REPO BIBLES WORK DL score FILE.lines.jsonl ...   files must hold EVA symbols"""
+       t460_h2.py REPO BIBLES WORK DL score FILE.lines.jsonl ...   files must hold EVA symbols
+
+Run `score` only on EVA text: the verdict means nothing for another alphabet."""
 import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -80,7 +82,9 @@ if __name__ == "__main__":
     if sys.argv[5] == "study":
         study(Path(sys.argv[4]), Path(sys.argv[6]))
     else:
-        ref = T.voynich(); print("\n".join(HEAD), flush=True)
-        for f in sys.argv[6:]:
-            n, m = measure(T.load(f), ref, True)
-            print(row(Path(f).name.removesuffix(".lines.jsonl"), n, m, "pass" if passes(m) else "fail"), flush=True)
+        files = [(Path(f).name.removesuffix(".lines.jsonl"), T.load(f)) for f in sys.argv[6:]]
+        for title, lang in (("Against ZL all (verdict)", None), ("Against Currier A", "A"), ("Against Currier B", "B")):
+            ref = T.voynich(lang); print("\n".join(["", f"### {title}", ""] + HEAD), flush=True)
+            for name, lines in files:
+                n, m = measure(lines, ref, True)
+                print(row(name, n, m, "pass" if passes(m) else "fail"), flush=True)

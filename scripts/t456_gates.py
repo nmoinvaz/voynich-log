@@ -136,7 +136,7 @@ if __name__ == "__main__":
     if sys.argv[5] == "study":
         study(Path(sys.argv[4]), Path(sys.argv[6]))
     else:
-        R = Reference(voynich())
-        print("\n".join(HEAD), flush=True)
-        for f in sys.argv[6:]:
-            print(row(Path(f).name.removesuffix(".lines.jsonl"), load(f), R), flush=True)
+        files = [(Path(f).name.removesuffix(".lines.jsonl"), load(f)) for f in sys.argv[6:]]
+        for title, lang in (("Against ZL all (verdict)", None), ("Against Currier A", "A"), ("Against Currier B", "B")):
+            R = Reference(voynich(lang)); print("\n".join(["", f"### {title}", ""] + HEAD), flush=True)
+            for name, T in files: print(row(name, T, R), flush=True)
