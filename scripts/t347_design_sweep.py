@@ -10,7 +10,7 @@ then solved; a (design, language) pair is solvable if >= 60% of decoded letters 
 Phase voynich: each solvable pair is solved on Voynich A and B, real order and words shuffled within page.
 Usage: t347_design_sweep.py REPO BIBLES WORK DL OUTDIR WORKERS [control|voynich|report] [MOVES [RESTARTS [DESIGNS]]]"""
 import array, collections, json, math, os, random, subprocess, sys, tempfile
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import mx  # noqa: E402
@@ -29,6 +29,7 @@ T0, T1 = float(os.environ.get("VOYNICH_T0", "2.0")), float(os.environ.get("VOYNI
 GRATE = float(os.environ.get("VOYNICH_GRATE", ".5"))  # Rust solver only: share of moves that replace a whole letter pair
 SRATE = float(os.environ.get("VOYNICH_SRATE", ".0005"))  # Rust solver only: share of moves that change a shift
 NOISE_SET = [x for x in os.environ.get("VOYNICH_NOISE_SET", "").split(",") if x]  # Rust solver only: one run per start-key noise, same seed; the best score wins
+NOISE_PARALLEL = os.environ.get("VOYNICH_NOISE_PARALLEL") == "1"  # run the NOISE_SET solves at once: one process each
 ARGS = None
 RUST = os.environ.get("VOYNICH_ANNEAL")  # path to solver/target/release/anneal; same algorithm, about 50x faster
 
@@ -132,10 +133,15 @@ def solve_rust(toks, prev, lm, rnd, autokey, groups=None, fixed=None, sides=None
     head = f"solve {lm.A} {LAMBDA!r} {MOVES} {RESTARTS} {rnd.getrandbits(63)} {int(autokey)} {T0!r} {T1!r} {SRATE!r} {getattr(lm, 'order', 3)} {lpfile(lm)} {len(toks)}"
     gs = " ".join(f"{len(g)} " + " ".join(map(str, g)) for g in groups)
     body = " ".join([head, " ".join(map(repr, lm.freq)), " ".join(map(str, toks)), " ".join(map(str, prev)), str(len(groups)), gs, " ".join(map(repr, lm.pf)), repr(GRATE), str(len(fixed))] + [f"{v} {c}" for v, c in sorted(fixed.items())] + ([str(len(sides))] + list(map(str, sides)) if sides else []))
-    best = None
-    for noise in NOISE_SET or [None]:
+    def one(noise):
         env = None if noise is None else {**os.environ, "VOYNICH_INIT_NOISE": noise}
-        out = subprocess.run([RUST], input=body, capture_output=True, text=True, check=True, env=env).stdout.split("\n")
+        return subprocess.run([RUST], input=body, capture_output=True, text=True, check=True, env=env).stdout.split("\n")
+    noises = NOISE_SET or [None]
+    if NOISE_PARALLEL and len(noises) > 1:
+        with ThreadPoolExecutor(len(noises)) as ex: outs = list(ex.map(one, noises))
+    else: outs = map(one, noises)
+    best = None
+    for out in outs:
         if best is None or float(out[0]) > best[0]: best = (float(out[0]), [int(x) for x in out[1].split()], [int(x) for x in out[2].split()])
     return best
 

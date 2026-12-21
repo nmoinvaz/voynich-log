@@ -121,6 +121,8 @@ def init(args, moves, restarts):
 
 SHARD = os.environ.get("VOYNICH_SHARD")  # "i/n": run every n-th pending job from the i-th, to split a phase across machines
 SPECULATE = os.environ.get("VOYNICH_SPECULATE") == "1"  # voynich, timm: run every language before the controls are known
+LANGS = [x for x in os.environ.get("VOYNICH_LANGS", "").split(",") if x] or S.LANGS  # control, voynich, timm: only these languages
+assert set(LANGS) <= set(S.LANGS), LANGS
 
 
 def run(fn, specs, key, workers, path):
@@ -193,9 +195,9 @@ if __name__ == "__main__":
     elif phase in ("control", "voynich", "timm"):
         best, med = selected(od)
         if not med or med[best] < READ_BAR: print(f"stop: no segmenter reads Naibbe ({med})", file=sys.stderr)
-        elif phase == "control": run(job, [("control", best, lg, "B") for lg in S.LANGS], lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / "control.jsonl")
+        elif phase == "control": run(job, [("control", best, lg, "B") for lg in LANGS], lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / "control.jsonl")
         else:
-            ok = list(S.LANGS) if SPECULATE else [r["lang"] for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
+            ok = list(LANGS) if SPECULATE else [r["lang"] for r in S.load(od / "control.jsonl") if r["acc"] >= SOLVABLE]
             specs = [("timm", best, lg, "N") for lg in ok] if phase == "timm" else [("voynich", best, lg, L) for lg in ok for L in "AB"]
             run(job, specs, lambda r: (r["kind"], r["seg"], r["lang"], r["layout"]), workers, od / f"{phase}.jsonl")
     if not SPECULATE: report(od)
