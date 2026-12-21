@@ -1,0 +1,49 @@
+## T391: vowel-like and consonant-like placement inside words
+
+### Sukhotin calibration on natural languages
+
+| Language | Vowels found | Token agreement with a e i o u y |
+|---|---|---:|
+| Latin | aeiou | 100% |
+| Italian | aeiou | 100% |
+| German | aceiopu | 97% |
+| French | aeiouy | 100% |
+| Spanish | aeiou | 98% |
+| Czech | aeiouy | 100% |
+| Polish | aehiosuy | 94% |
+| Hungarian | aceiouy | 100% |
+| Finnish | aeiouy | 100% |
+| Turkish | aeiou | 96% |
+
+Sukhotin control: pass; leave-one-out panel classification 19/19: pass.
+
+### Features
+
+| Text | Group | Vowel-like symbols | A* | V first | V interior | V last | 3-runs | template H | Nearest |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| Latin | letter | | 1.356 | 0.291 | 0.523 | 0.330 | 0.067 | 6.424 | |
+| Italian | letter | | 1.271 | 0.188 | 0.425 | 0.893 | 0.041 | 5.333 | |
+| German | letter | | 1.247 | 0.278 | 0.548 | 0.188 | 0.054 | 5.405 | |
+| French | letter | | 1.217 | 0.221 | 0.541 | 0.347 | 0.059 | 5.575 | |
+| Spanish | letter | | 1.325 | 0.192 | 0.516 | 0.530 | 0.030 | 5.223 | |
+| Czech | letter | | 1.397 | 0.111 | 0.442 | 0.597 | 0.058 | 5.421 | |
+| Polish | letter | | 1.288 | 0.266 | 0.521 | 0.704 | 0.116 | 6.393 | |
+| Hungarian | letter | | 1.427 | 0.264 | 0.487 | 0.289 | 0.050 | 5.883 | |
+| Finnish | letter | | 1.330 | 0.190 | 0.526 | 0.554 | 0.014 | 6.382 | |
+| Turkish | letter | | 1.471 | 0.240 | 0.436 | 0.397 | 0.113 | 6.158 | |
+| Latin homophonic | letter | | 1.363 | 0.709 | 0.473 | 0.670 | 0.059 | 6.412 | |
+| Latin verbose 1 | verbose | | 1.270 | 0.577 | 0.477 | 0.297 | 0.278 | 9.267 | |
+| Latin verbose 2 | verbose | | 1.262 | 0.619 | 0.480 | 0.227 | 0.288 | 9.296 | |
+| Italian homophonic | letter | | 1.269 | 0.811 | 0.575 | 0.107 | 0.041 | 5.337 | |
+| Italian verbose 1 | verbose | | 1.282 | 0.607 | 0.463 | 0.525 | 0.216 | 8.283 | |
+| Italian verbose 2 | verbose | | 1.245 | 0.640 | 0.514 | 0.726 | 0.270 | 7.943 | |
+| German homophonic | letter | | 1.248 | 0.278 | 0.548 | 0.188 | 0.054 | 5.405 | |
+| German verbose 1 | verbose | | 1.307 | 0.835 | 0.458 | 0.495 | 0.202 | 7.736 | |
+| German verbose 2 | verbose | | 1.260 | 0.845 | 0.417 | 0.317 | 0.222 | 7.755 | |
+| Voynich ZL A | ? | a e n o y | 1.262 | 0.251 | 0.525 | 0.532 | 0.094 | 5.496 | letter (1.22 vs 3.53) |
+| Voynich ZL B | ? | a e n o y | 1.303 | 0.298 | 0.491 | 0.690 | 0.136 | 5.905 | letter (1.51 vs 3.08) |
+| Voynich IT A | ? | a e n o y | 1.265 | 0.251 | 0.525 | 0.533 | 0.095 | 5.502 | letter (1.20 vs 3.53) |
+| Voynich IT B | ? | a e n o y | 1.303 | 0.300 | 0.490 | 0.687 | 0.140 | 5.877 | letter (1.52 vs 3.06) |
+
+Verdict: letter-like placement.
+exit 0
