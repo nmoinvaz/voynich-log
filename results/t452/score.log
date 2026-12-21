@@ -1,0 +1,120 @@
+## T452: mixed Latin and vernacular against the Voynich A-B split
+
+### Voynich A-B trait differences (B - A), ranked by |diff| / band
+
+| Rank | Trait | A | B | B - A | |diff|/band | Target |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | Edge MI excess | +0.119 | +0.225 | +0.106 | 3.59 | yes |
+| 2 | R (edge / within-word) | 0.08 | 0.14 | +0.053 | 2.52 | yes |
+| 3 | Halves MI / entropy | +0.189 | +0.259 | +0.069 | 1.47 | yes |
+| 4 | Word-pair MI excess | +0.060 | +0.082 | +0.022 | 1.44 | yes |
+| 5 | Last-sign share R_last | 0.491 | 0.615 | +0.124 | 1.01 | yes |
+| 6 | Types per 10k tokens | 2,966 | 2,307 | -659.000 | 0.89 | yes |
+| 7 | Near-repeat excess | +24.9% | +29.4% | +0.045 | 0.72 |  |
+| 8 | Word-length CV (signs) | 0.390 | 0.354 | -0.036 | 0.37 |  |
+| 9 | End lock MF | 0.775 | 0.814 | +0.038 | 0.20 |  |
+| 10 | Vocabulary drift (rho, p) | +0.27 | +0.25 | -0.013 | 0.19 |  |
+| 11 | Line reset (across / within) | 0.00 | 0.01 | +0.009 | 0.06 |  |
+| 12 | Types with a one-edit neighbor | 99.9% | 99.7% | -0.002 | 0.01 |  |
+
+Glyph-bigram JSD between Voynich A and B: 0.0938 bits
+
+### Pair scores (seed 452): directions of the 6 target traits reproduced
+
+| A layout | B layout | Score | Reproduced | JSD A-B (bits) |
+|---|---|---:|---|---:|
+| Pliny (baseline) | Latin | 4 | halves, wordmi, Rlast, types | 0.0601 |
+| Latin (baseline) | Pliny | 0 | - | 0.0465 |
+| Timm (A-vs-B of one text) | Timm | 0 | - | 0.0001 |
+| Latin (same text) | Latin | 2 | halves, Rlast | 0.0191 |
+| Italian_0.25 (same text) | Italian_0.25 | 2 | halves, Rlast | 0.0166 |
+| Italian_0.5 (same text) | Italian_0.5 | 2 | halves, Rlast | 0.0159 |
+| Italian_0.75 (same text) | Italian_0.75 | 2 | halves, Rlast | 0.0160 |
+| German_0.25 (same text) | German_0.25 | 2 | halves, Rlast | 0.0167 |
+| German_0.5 (same text) | German_0.5 | 2 | halves, Rlast | 0.0167 |
+| German_0.75 (same text) | German_0.75 | 2 | halves, Rlast | 0.0179 |
+| Italian_1 (same text) | Italian_1 | 1 | halves | 0.0169 |
+| German_1 (same text) | German_1 | 1 | halves | 0.0220 |
+| German_0.5 | German_1 | 4 | halves, wordmi, Rlast, types | 0.0544 |
+| German_0.75 | German_1 | 4 | halves, wordmi, Rlast, types | 0.0310 |
+| Italian_0.75 | Italian_1 | 4 | halves, wordmi, Rlast, types | 0.0249 |
+| German_0.25 | German_1 | 3 | halves, Rlast, types | 0.0935 |
+| German_0.25 | Latin | 3 | halves, wordmi, Rlast | 0.0370 |
+| German_0.5 | Latin | 3 | halves, wordmi, Rlast | 0.0680 |
+| Italian_0.25 | Italian_1 | 3 | halves, Rlast, types | 0.0615 |
+| Italian_0.25 | Latin | 3 | halves, wordmi, Rlast | 0.0217 |
+| Italian_0.5 | Italian_1 | 3 | halves, Rlast, types | 0.0399 |
+| Italian_0.5 | Latin | 3 | halves, wordmi, Rlast | 0.0328 |
+| Latin | German_1 | 3 | halves, Rlast, types | 0.1591 |
+| Latin | Italian_1 | 3 | halves, Rlast, types | 0.0919 |
+| German_0.25 | German_0.5 | 2 | halves, Rlast | 0.0212 |
+| German_0.25 | German_0.75 | 2 | halves, Rlast | 0.0438 |
+| German_0.25 | Italian_0.25 | 2 | halves, Rlast | 0.0369 |
+| German_0.5 | German_0.25 | 2 | wordmi, Rlast | 0.0292 |
+| German_0.5 | German_0.75 | 2 | halves, Rlast | 0.0226 |
+| German_0.5 | Italian_0.5 | 2 | halves, Rlast | 0.0710 |
+| German_0.75 | Italian_0.75 | 2 | halves, Rlast | 0.1164 |
+| German_0.75 | Latin | 2 | R, wordmi | 0.1098 |
+| Italian_0.25 | Italian_0.5 | 2 | halves, Rlast | 0.0205 |
+| Italian_0.25 | Italian_0.75 | 2 | halves, Rlast | 0.0337 |
+| Italian_0.5 | German_0.5 | 2 | halves, Rlast | 0.0529 |
+| Italian_0.5 | Italian_0.25 | 2 | wordmi, Rlast | 0.0198 |
+| Italian_0.5 | Italian_0.75 | 2 | halves, Rlast | 0.0212 |
+| Italian_0.75 | German_0.75 | 2 | halves, Rlast | 0.0953 |
+| Latin | German_0.75 | 2 | halves, Rlast | 0.0921 |
+| Latin | Italian_0.75 | 2 | halves, Rlast | 0.0556 |
+| German_0.75 | German_0.25 | 1 | wordmi | 0.0559 |
+| German_1 | Italian_1 | 1 | halves | 0.1812 |
+| German_1 | Latin | 1 | wordmi | 0.1727 |
+| Italian_0.25 | German_0.25 | 1 | Rlast | 0.0268 |
+| Italian_0.75 | Italian_0.25 | 1 | wordmi | 0.0306 |
+| Italian_0.75 | Latin | 1 | wordmi | 0.0509 |
+| Italian_1 | German_1 | 1 | halves | 0.1628 |
+| Italian_1 | Latin | 1 | wordmi | 0.0822 |
+| Latin | German_0.25 | 1 | Rlast | 0.0276 |
+| Latin | German_0.5 | 1 | Rlast | 0.0518 |
+| Latin | Italian_0.25 | 1 | Rlast | 0.0230 |
+| Latin | Italian_0.5 | 1 | Rlast | 0.0349 |
+| German_0.75 | German_0.5 | 0 | - | 0.0280 |
+| German_1 | German_0.25 | 0 | - | 0.1041 |
+| German_1 | German_0.5 | 0 | - | 0.0604 |
+| German_1 | German_0.75 | 0 | - | 0.0325 |
+| Italian_0.75 | Italian_0.5 | 0 | - | 0.0188 |
+| Italian_1 | Italian_0.25 | 0 | - | 0.0541 |
+| Italian_1 | Italian_0.5 | 0 | - | 0.0337 |
+| Italian_1 | Italian_0.75 | 0 | - | 0.0212 |
+
+### Verdict
+
+| Quantity | Value |
+|---|---:|
+| Best Bible-vs-Pliny score (better order) | 4 |
+| Best mix-pair score of 48 | 4 |
+| Mix pairs scoring >= 4 | 3 |
+| Timm A-vs-B score | 0 |
+| Best same-text score | 2 |
+| Baseline with Bible in A, Pliny in B only (not the fixed rule) | 0 |
+| Exploratory: mix pairs with JSD within 25% of the Voynich's (n) / best score among them | 9 / 3 |
+| Seed 453: best mix / pairs >= 4 / verdict | 4 / 4 / refuted |
+| Seed 454: best mix / pairs >= 4 / verdict | 4 / 3 / refuted |
+
+Verdict: refuted
+Specific to mixing (beats Timm A-vs-B and every same-text pair): True
+
+### Traits per text and layout (primary seed)
+
+| Trait | Latin A | Latin B | Pliny A | Pliny B | Timm A | Timm B | Italian_0.25 A | Italian_0.25 B | Italian_0.5 A | Italian_0.5 B | Italian_0.75 A | Italian_0.75 B | Italian_1 A | Italian_1 B | German_0.25 A | German_0.25 B | German_0.5 A | German_0.5 B | German_0.75 A | German_0.75 B | German_1 A | German_1 B |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Edge MI excess (Voynich +0.119 / +0.225) | +0.050 | +0.033 | +0.062 | +0.034 | +0.018 | +0.018 | +0.041 | +0.027 | +0.036 | +0.021 | +0.030 | +0.020 | +0.036 | +0.027 | +0.027 | +0.025 | +0.023 | +0.018 | +0.020 | +0.015 | +0.026 | +0.016 |
+| R (edge / within-word) (Voynich 0.08 / 0.14) | 0.07 | 0.05 | 0.09 | 0.05 | 0.01 | 0.01 | 0.06 | 0.04 | 0.06 | 0.03 | 0.05 | 0.03 | 0.05 | 0.04 | 0.04 | 0.04 | 0.04 | 0.03 | 0.03 | 0.02 | 0.03 | 0.02 |
+| Line reset (across / within) (Voynich 0.00 / 0.01) | 1.20 | 1.06 | 0.87 | 0.51 | 2.29 | 1.57 | 0.58 | 1.07 | 0.61 | 0.42 | 1.34 | 0.79 | 0.76 | 0.54 | 0.52 | 0.72 | 2.27 | 0.23 | 3.08 | 0.44 | 1.23 | 1.51 |
+| Word-pair MI excess (Voynich +0.060 / +0.082) | +0.197 | +0.179 | +0.168 | +0.048 | +0.056 | +0.056 | +0.119 | +0.104 | +0.085 | +0.060 | +0.065 | +0.042 | +0.102 | +0.081 | +0.106 | +0.097 | +0.074 | +0.057 | +0.067 | +0.059 | +0.115 | +0.109 |
+| Near-repeat excess (Voynich +24.9% / +29.4%) | -33.0% | -39.9% | -12.3% | +16.2% | +15.2% | +22.5% | -14.6% | -21.0% | -4.9% | -10.7% | -0.2% | -1.2% | +5.5% | +3.3% | -24.6% | -27.6% | -17.9% | -16.0% | -10.5% | -2.1% | +3.8% | +25.4% |
+| Types with a one-edit neighbor (Voynich 99.9% / 99.7%) | 58.6% | 58.3% | 54.6% | 66.4% | 97.3% | 97.3% | 61.4% | 59.2% | 60.2% | 59.0% | 59.8% | 58.8% | 55.7% | 57.3% | 59.7% | 58.4% | 60.9% | 59.9% | 63.2% | 61.1% | 64.0% | 62.9% |
+| Halves MI / entropy (Voynich +0.189 / +0.259) | +0.290 | +0.323 | +0.185 | +0.174 | +0.281 | +0.281 | +0.264 | +0.296 | +0.269 | +0.307 | +0.299 | +0.343 | +0.366 | +0.429 | +0.260 | +0.292 | +0.268 | +0.305 | +0.301 | +0.346 | +0.378 | +0.443 |
+| Vocabulary drift (rho, p) (Voynich +0.27 / +0.25) | +0.18 | +0.15 | +0.47 | +0.23 | +0.09 | +0.17 | +0.18 | +0.14 | +0.21 | +0.12 | +0.21 | +0.13 | +0.25 | +0.16 | +0.16 | +0.13 | +0.17 | +0.14 | +0.16 | +0.15 | +0.19 | +0.19 |
+| Types per 10k tokens (Voynich 2,966 / 2,307) | 2,649 | 3,068 | 4,272 | 4,896 | 2,121 | 2,121 | 2,901 | 3,355 | 2,856 | 3,252 | 2,618 | 2,873 | 1,995 | 2,129 | 2,927 | 3,323 | 2,822 | 3,184 | 2,515 | 2,756 | 1,826 | 1,926 |
+| End lock MF (Voynich 0.775 / 0.814) | 0.353 | 0.327 | 0.327 | 0.294 | 0.715 | 0.715 | 0.324 | 0.300 | 0.311 | 0.288 | 0.312 | 0.288 | 0.331 | 0.310 | 0.336 | 0.316 | 0.328 | 0.316 | 0.335 | 0.331 | 0.354 | 0.359 |
+| Word-length CV (signs) (Voynich 0.390 / 0.354) | 0.492 | 0.492 | 0.488 | 0.482 | 0.327 | 0.327 | 0.497 | 0.495 | 0.500 | 0.496 | 0.498 | 0.496 | 0.494 | 0.492 | 0.495 | 0.495 | 0.504 | 0.496 | 0.500 | 0.495 | 0.494 | 0.491 |
+| Last-sign share R_last (Voynich 0.491 / 0.615) | 0.750 | 0.808 | 0.757 | 0.722 | 0.515 | 0.514 | 0.751 | 0.805 | 0.765 | 0.812 | 0.784 | 0.821 | 0.806 | 0.830 | 0.749 | 0.800 | 0.762 | 0.809 | 0.786 | 0.816 | 0.809 | 0.829 |
+| Tokens poured | 11194 | 22996 | 11194 | 22996 | 10777 | 10495 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 | 11194 | 22996 |
