@@ -3,7 +3,7 @@
 Scribe's process tested: in a language people speak, frequent words wear short (Zipf's law of abbreviation), and a letter cipher
 of such a text keeps each word's relative length. A maker who builds words (Wilkins' class codes, Beck's numbers, Hildegard's
 coinages) sets their length by the scheme or by whim, not by how often they will be used, so among content words length should
-barely follow frequency. Timm (2016, arXiv 1601.07435) and Hermes (2022) note the Voynich's near-binomial word lengths.
+barely follow frequency. Hermes (2022, CEUR-WS 3313 paper 7) notes the Voynich's near-binomial type and token lengths.
 Measure: rho = Spearman correlation of a type's log count and its length in symbols, over types with >= 3 tokens ranked below the
 50 commonest (the content range; function words and particles left out). Descriptive: the same over all types with >= 3 tokens.
 Positive controls (newly made vocabularies from real text): the KJV coded through Roget's Thesaurus (class, section, head digits,
