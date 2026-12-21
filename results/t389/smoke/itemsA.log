@@ -1,0 +1,13 @@
+Voynich: loaded in 0s {'L_lines': 4023, 'L_words': 34190, 'P_words': {'A': 11194, 'B': 22996}}
+  item 1: positive=True score=0.5412274389477061 (2.6s)
+  item 3: positive=True score=3.01913927863477 (7.8s)
+  item 5: positive=True score=-1.0150980597732588 (4.8s)
+  item 7: positive=True score=-0.0 (2.3s)
+  item 10: positive=True score=0.7767881393774853 (0.0s)
+Latin Bible: loaded in 2s {'L_lines': 4023, 'L_words': 34190, 'P_words': {'A': 11194, 'B': 22996}}
+  item 1: positive=False score=-0.8501381845318924 (3.1s)
+  item 3: positive=False score=-41.788308521925636 (19.0s)
+  item 5: positive=False score=-3.180157663082061 (12.8s)
+  item 7: positive=True score=-0.0 (2.1s)
+  item 10: positive=False score=0.33671549544868645 (0.0s)
+nice -n 10 python3 -I -B  . /Users/nathan/Source/voynich-log/dl/bible    1    41.73s user 0.23s system 72% cpu 57.578 total
