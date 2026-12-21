@@ -9,6 +9,8 @@
    minus its first glyph), so a different vocabulary after stems can't make R.
 4. T434a with the first glyph stripped from the next line's first and second words, in case line-start glyphs were added
    after the line was laid out (they would blur the carried word's length).
+5. T434c's first-glyph shares, page-matched: LS, PG and MID shares on the pages with stem gaps, each page weighted by its
+   PG count (T434c's printed table pools all pages, so section mix enters it). Labels pooled, for reference.
 
 Usage: t434r_robustness.py REPO BIBLES WORK DL OUT_DIR
 """
@@ -82,4 +84,19 @@ if __name__ == "__main__":
             a, b = words[i], words[i + 1]
             rows.append((pages[i], T.width(a), len(b[0]) - len(C.first(b[0])) + 1, len(b[1]) - len(C.first(b[1])) + 1, T.width(b), len(a[-1]) + 1))
         s = A.gstat(rows, random.Random(A.SEED)); md.append(f"| {v} | {s['n']} | {A.fmt(s)} | {s['b1']:+.3f} | {s['b2']:+.3f} |")
+    gl = ["o", "ch", "q", "sh", "d", "y", "s", "t", "k", "a", "l", "cth", "p"]
+    md += ["", "### 5. First-glyph shares on pages with stem gaps, weighted by each page's post-stem count\n"]
+    for v in ("ZL", "IT2a"):
+        L = T.vlines(repo, v); toks = C.tokens(L); by = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
+        for t in toks: by[t[0]][t[2]][C.first(t[3])] += 1
+        gp = [p for p in by if by[p]["PG"] and by[p]["MID"] and by[p]["LS"]]
+        md += [f"{v}, {len(gp)} pages:\n", "| Position | " + " | ".join(gl) + " |", "|---|" + "---:|" * len(gl)]
+        for k in ("LS", "PG", "MID"):
+            acc = collections.Counter(); W = 0
+            for p in gp:
+                w = sum(by[p]["PG"].values()); n = sum(by[p][k].values()); W += w
+                for g, c in by[p][k].items(): acc[g] += w * c / n
+            md.append(f"| {k} | " + " | ".join(f"{acc[g] / W:.3f}" for g in gl) + " |")
+        lab = collections.Counter(C.first(w) for x in T.vlabels(repo, v) for w in x["words"]); n = sum(lab.values())
+        md += [f"| labels (all pages) | " + " | ".join(f"{lab[g] / n:.3f}" for g in gl) + " |", ""]
     (outd / "t434r.md").write_text("\n".join(md)); print("\n".join(md))
