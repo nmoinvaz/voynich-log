@@ -1,0 +1,71 @@
+ZL g own sign
+ZL x own sign
+ZL b own sign
+ZL j own sign
+ZL c own sign
+ZL h own sign
+IT g own sign
+IT x own sign
+IT c own sign
+IT h own sign
+## T419a: rare glyphs: slips, extra marks, or signs of their own?
+
+Attested = the changed word occurs >= 2 times in the same transcription's paragraph text. S* = share of a glyph's tokens made ordinary by its best single substitute; D = by deleting it. Controls: 200 draws at each glyph's own token count.
+
+### Controls
+
+| Transcription | Glyph | n | Slip: true unit named | Slip S* mean (5th pct) | Mark D mean (5th pct) | Letter S* mean (95th pct) | Letter D mean (95th pct) | Pass |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ZL | `g` | 114 | 0.66 | 0.74 (0.50) | 0.82 (0.75) | 0.57 (0.82) | 0.55 (0.84) | FAIL |
+| ZL | `x` | 19 | 0.59 | 0.76 (0.53) | 0.82 (0.68) | 0.59 (0.84) | 0.55 (0.84) | FAIL |
+| ZL | `b` | 15 | 0.60 | 0.74 (0.53) | 0.80 (0.67) | 0.57 (0.87) | 0.55 (0.93) | FAIL |
+| ZL | `j` | 10 | 0.60 | 0.74 (0.40) | 0.83 (0.60) | 0.60 (1.00) | 0.58 (0.90) | FAIL |
+| ZL | `c` | 94 | 0.61 | 0.75 (0.53) | 0.81 (0.76) | 0.56 (0.81) | 0.56 (0.85) | FAIL |
+| ZL | `h` | 183 | 0.61 | 0.75 (0.54) | 0.81 (0.77) | 0.57 (0.81) | 0.58 (0.81) | FAIL |
+| IT | `g` | 70 | 0.67 | 0.74 (0.49) | 0.82 (0.74) | 0.57 (0.83) | 0.56 (0.87) | FAIL |
+| IT | `x` | 25 | 0.57 | 0.75 (0.48) | 0.81 (0.68) | 0.59 (0.88) | 0.58 (0.88) | FAIL |
+| IT | `c` | 115 | 0.60 | 0.74 (0.50) | 0.82 (0.77) | 0.56 (0.82) | 0.55 (0.83) | FAIL |
+| IT | `h` | 162 | 0.71 | 0.73 (0.50) | 0.81 (0.76) | 0.57 (0.83) | 0.53 (0.81) | FAIL |
+
+Controls: FAIL.
+
+### Voynich (NOT SCORED: control failed; exploratory only)
+
+| Transcription | Glyph | Tokens | S* (partner) | D | Any substitute | Top partners (tokens) | A / B (descriptive) | Reading |
+|---|---|---:|---|---:|---:|---|---|---|
+| ZL | `g` | 114 | 0.44 (`l`) | 0.35 | 0.68 | l 50, y 49, r 47 | A 67: S* 0.45 (y), D 0.42; B 47: S* 0.51 (l), D 0.26 | own sign |
+| ZL | `x` | 19 | 0.47 (`d`) | 0.58 | 0.63 | d 9, l 9, k 9 | A 0; B 19: S* 0.47 (d), D 0.58 | own sign |
+| ZL | `b` | 15 | 0.80 (`y`) | 0.20 | 0.80 | y 12, s 7, o 4 | A 13: S* 0.77 (y), D 0.15; B 2 | own sign |
+| ZL | `j` | 10 | 0.40 (`r`) | 0.10 | 0.70 | r 4, d 3, l 3 | A 6; B 4 | own sign |
+| ZL | `c` | 94 | 0.43 (`o`) | 0.57 | 0.60 | o 40, y 30, ch 23 | A 68: S* 0.44 (o), D 0.59; B 26: S* 0.38 (o), D 0.54 | own sign |
+| ZL | `h` | 183 | 0.25 (`e`) | 0.34 | 0.27 | e 45, d 20, ch 10 | A 79: S* 0.29 (e), D 0.39; B 104: S* 0.21 (e), D 0.31 | own sign |
+| IT | `g` | 70 | 0.53 (`y`) | 0.41 | 0.74 | y 37, o 29, s 29 | A 41: S* 0.56 (y), D 0.46; B 29: S* 0.52 (o), D 0.34 | own sign |
+| IT | `x` | 25 | 0.44 (`d`) | 0.60 | 0.68 | d 11, l 11, k 11 | A 0; B 25: S* 0.44 (d), D 0.60 | own sign |
+| IT | `c` | 115 | 0.37 (`o`) | 0.43 | 0.48 | o 43, y 34, ch 24 | A 64: S* 0.53 (o), D 0.66; B 51: S* 0.18 (o), D 0.16 | own sign |
+| IT | `h` | 162 | 0.30 (`e`) | 0.38 | 0.33 | e 48, d 27, ch 17 | A 50: S* 0.32 (e), D 0.38; B 112: S* 0.29 (e), D 0.38 | own sign |
+
+Glyphs under 10 tokens (descriptive):
+
+| Transcription | Glyph | Tokens | Words |
+|---|---|---:|---|
+| ZL | `u` | 7 | chckhodu, chkcheeu, dareu, du, teedu, tu |
+| ZL | `z` | 4 | azg, chzs, tazain, zepchy |
+| ZL | `v` | 1 | vor |
+| IT | `z` | 2 | tazain, zepchy |
+
+### Descriptive: the other transcription at the same spot, and placement
+
+| Transcription | Glyph | Aligned | Same glyph there | One-glyph swap (top readings) | Other | Word-first / word-last glyph | Line-first / line-last word | Paragraph first line |
+|---|---|---:|---:|---|---:|---|---|---|
+| ZL | `g` | 69 | 0.48 | 0.45 (m 25, d 5, y 1) | 0.07 | 0.11 / 0.95 (all glyphs 0.22) | 0.02 / 0.80 (0.13 / 0.12) | 0.15 (0.21) |
+| ZL | `x` | 11 | 0.82 | 0.00 () | 0.18 | 0.32 / 0.26 (all glyphs 0.22) | 0.11 / 0.11 (0.13 / 0.12) | 0.16 (0.21) |
+| ZL | `b` | 9 | 0.00 | 0.67 (n 5, s 1) | 0.33 | 0.00 / 1.00 (all glyphs 0.22) | 0.27 / 0.07 (0.13 / 0.12) | 0.07 (0.21) |
+| ZL | `j` | 7 | 0.00 | 0.86 (d 4, m 2) | 0.14 | 0.10 / 0.30 (all glyphs 0.22) | 0.00 / 0.40 (0.13 / 0.12) | 0.30 (0.21) |
+| ZL | `c` | 59 | 0.59 | 0.14 (e 8) | 0.27 | 0.46 / 0.00 (all glyphs 0.22) | 0.05 / 0.17 (0.13 / 0.12) | 0.21 (0.21) |
+| ZL | `h` | 117 | 0.58 | 0.11 (e 11, ch 1, (none) 1) | 0.31 | 0.00 / 0.01 (all glyphs 0.22) | 0.07 / 0.13 (0.13 / 0.12) | 0.31 (0.21) |
+| IT | `g` | 36 | 0.92 | 0.00 () | 0.08 | 0.20 / 0.91 (all glyphs 0.22) | 0.00 / 0.80 (0.13 / 0.11) | 0.14 (0.22) |
+| IT | `x` | 13 | 0.69 | 0.08 (l 1) | 0.23 | 0.24 / 0.24 (all glyphs 0.22) | 0.08 / 0.16 (0.13 / 0.11) | 0.28 (0.22) |
+| IT | `c` | 67 | 0.52 | 0.09 (e 6) | 0.39 | 0.54 / 0.03 (all glyphs 0.22) | 0.12 / 0.16 (0.13 / 0.11) | 0.22 (0.22) |
+| IT | `h` | 99 | 0.69 | 0.13 (e 12, (none) 1) | 0.18 | 0.01 / 0.01 (all glyphs 0.22) | 0.08 / 0.14 (0.13 / 0.11) | 0.31 (0.22) |
+
+Verdict: control-failed.
