@@ -39,10 +39,10 @@ def matched_sets(W, strata, key, r, nset):
     return out
 
 
-def evaluate(S, T, rest, labels, pool_types, r, pseudo_pool=None):
+def evaluate(S, T, rest, labels, pool_types, r, pseudo_pool=None, extra=None):
     """Returns dict with d_label, baseline median, effect, p, n eligible, and pseudo-label results."""
     rc = collections.Counter(toks(rest)); allt = collections.Counter(toks(S) + toks(T) + toks(rest))
-    elig = sorted(w for w in labels if rc[w] >= 1); key = {w: band(rc[w], len(w)) for w in set(elig) | set(pool_types) | set(pseudo_pool or [])}
+    elig = sorted(w for w in labels if rc[w] >= 1); key = {w: band(rc[w], len(w)) + ((extra(w),) if extra else ()) for w in set(elig) | set(pool_types) | set(pseudo_pool or [])}
     strata = collections.defaultdict(list)
     for w in sorted(pool_types):
         if rc[w] >= 1 and w not in labels: strata[key[w]].append(w)
