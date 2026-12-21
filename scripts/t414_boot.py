@@ -160,6 +160,22 @@ def item7(units, r, nperm):
     return {k: p[k] for k in ("R_es", "R_ee", "R_ss", "within", "es", "ee", "ss", "cov")}
 
 
+def item9(L, r, nperm):
+    """T383a plume -> next word: I(sh vs ch; next word's first glyph | frame) in bits, minus the mean over marks permuted within
+    (frame, page), as T383a's null."""
+    import t383_context as X
+    T = X.tokens(L, X.CLASSES["plume"]); marks = [t["mark"] for t in T]; S = X.strata(T)
+    mixed = {t["frame"] for t in T if t["mark"]} & {t["frame"] for t in T if not t["mark"]}
+    P = X.prep(T, "next", mixed); o = X.cmi(P, marks)[0]; nul = []
+    for _ in range(nperm):
+        pm = marks[:]
+        for idx in S:
+            v = [pm[x] for x in idx]; r.shuffle(v)
+            for x, y in zip(idx, v): pm[x] = y
+        nul.append(X.cmi(P, pm)[0])
+    return dict(next_cmi_excess=(o - statistics.mean(nul)) / math.log(2), slots=len(P["idx"]))
+
+
 def item10(L, r, nperm):
     """T402 end lock: mean P(word-final | last symbol) over 150-word windows (200 random windows), words of 2+ glyphs."""
     import t402_end_lock as EL
@@ -169,7 +185,7 @@ def item10(L, r, nperm):
 ITEMS = {  # item: (data kind, per-layout or A+B, estimate perms, function)
     "2": ("P", "AB", 200, item2), "3": ("P", "AB", 100, item3), "4": ("L", "AB", 200, item4), "5": ("P", "AB", 1000, item5),
     "6": ("L", "all", 1000, item6), "8": ("L", "all", 500, item8), "1": ("S", "AB", 3, item1), "7": ("P", "AB", 20, item7),
-    "10": ("L", "AB", 0, item10)}
+    "9": ("L", "all", 300, item9), "10": ("L", "AB", 0, item10)}
 
 
 def interval(est, xs):
