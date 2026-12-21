@@ -57,3 +57,10 @@ exactly that many words). "Within 25%" is |E - V| / V <= 0.25.
 For the chosen setting (seed 455): `gates.py` edge excess, singleton share and h2 at equal tokens. Near-repeat excess.
 How many scan settings per chart fall within 25% on edge excess. Anything added after seeing results is labeled
 exploratory.
+
+## Exploratory, added after the verdict (cannot change it)
+
+Every one of the 108 scan settings overshot A's edge excess (lowest +0.216 against +0.138), so the refutation line was
+met from above: the one-head chart couples too strongly even at j = 0.25. The arm repeats the scan with
+j in {0.05, 0.1, 0.15}, everything else unchanged (same charts, s, moves, choice rule; five seeds on A and B).
+It is post hoc, and B has been seen once at another setting.
