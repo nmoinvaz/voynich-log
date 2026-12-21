@@ -36,7 +36,7 @@ Numbers are given as Currier A / Currier B. z is a permutation z-score; O/E is o
 
 Solid arrows are measured. Dashed arrows are the best current model's assumption, not a measurement.
 
-1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225).
+1. **A word has three parts.** About one glyph at each end adapts to the neighbors. The core between them carries the word-to-word links (T219, T225). Inside the word the columns are chosen together, not one by one: in Stolfi's five layers they are tied about as tightly as a syllable script's slots (D .07 A, .11 B; Korean, Latin, Italian syllables .12–.14; free columns 0), though Timm's copying generator ties them as much as A. The prefix goes with the core (`qo-` with `k`/`t`), while the two ends barely depend on each other, as if each were set by a different neighbor (T395, F418; the tie pattern is exploratory).
 2. **The previous word's last glyph sets the next word's first glyph.** This "junction" holds inside a line and avoids repeating the same glyph across the space.
 3. **The first glyph is chosen first, then the rest of the word.** The ending predicts the first glyph whatever follows it. It predicts the rest only through the first glyph (T334, T335). It is chosen anew for every token: the commonest words (`aiin`, `ol`, `edy`) bend their first glyph to the previous ending as much as rare ones, so they are not fixed code words written from memory (T384b, F396).
 4. **The junction stops wherever the pen jumps:** at the line break, and also where a plant stem splits a line (T328). It does not run on hidden under the opening glyph either (T332). At a line start, the first glyph is steered by the opening glyph of the line above instead. The same opening glyph is avoided; the rest of the opening word is not (T330). Ordinary words do the opposite: they repeat the first glyph of the word straight above a little more than chance (O/E 1.10, T355, T357). The stop is not the positional forms hiding a junction: pairs where neither side is one (no `m` before, no `y`/`s`/`d`/`t` after) show none either (z −1.2 vs 17–21 in-line; T380). A curved line is no jump: in hand 4's text written around circles the junction keeps 86–95% of its strength (IT2a by its rule, ZL exploratory; T384c, F397), so the junction follows the moving pen, not a straight line.
@@ -171,6 +171,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | Galen's degrees (hot/cold in the first to fourth degree) as a closed word set at the herbal page heads, with homophones and changed end glyphs | core z 2.4 / 2.2, no head excess (D −.14, needed +1.31); the plain formula was already refuted by archive S129 | T386, F415 |
 | A and B as one language under two glyph keys | best re-keying recovers .01–.02 of a same-language overlap (Latin vs Italian .18); A and B differ in word cores, not end glyphs | T386, F416 |
 | A seven-word planet-day cycle through the bath, star and astronomical text | z −1.3 / −.9 (cycles of 16+ repeats within 4 lines; shorter or wider cycles not excluded) | T386, F417 |
+| Words read off a table whose columns are chosen one by one (a Llull-style volvelle's rings, a number's digits, a table's coordinates) | the five slot layers are tied beyond free combination (D .07–.11 vs 0) and use only 56–69% of the word types free choice would give | T395, F418 |
 | Decoding by word substitution | a solver recovers 33% of Bible-coded and 16–20% of Pliny-coded test text, so a Voynich-length decode is out of reach without a crib | T221–T223 |
 
 ## Open
@@ -233,3 +234,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T388 methods audit: prior-work line added under the items; junction strength restated in bits (F411); within-page null halves A's core link (F410).
 - 2026-12-21: T394: merged consonants can't lower entropy to the Voynich's; with vowels fixed the language test works but names no language.
 - 2026-12-21: T386: the vertical echo is not from copying a draft; no Galen-degree head words, no two-key A/B, no planet-day cycle.
+- 2026-12-21: T395: slot columns are chosen together, not independently; prefix tied to core, the two ends nearly independent.
