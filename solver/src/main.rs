@@ -104,6 +104,25 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     order.sort_by_key(|&g| std::cmp::Reverse(p.cnt[groups[g][0]]));
     let pg: Vec<usize> = if p.autokey { Vec::new() } else { (0..groups.len()).filter(|&g| groups[g].len() == 2 && p.cnt[groups[g][0]] > 0 && groups[g].iter().all(|&v| fixed[v].is_none())).collect() };
     let paff: Vec<Vec<usize>> = groups.iter().map(|g| if g.len() == 2 { let mut o = occ[g[0]].clone(); o.extend(&occ[g[1]]); affected(&o, n, p.order) } else { Vec::new() }).collect();
+    let pw: Vec<usize> = (0..p.order).map(|d| a.pow(d as u32)).collect();
+    let weight = |t: usize, j: usize| -> u32 { (j + 1 - p.order..=j).filter(|&i| p.toks[i] == t as i64).map(|i| pw[j - i]).sum::<usize>() as u32 };
+    let (mut toff, mut tj, mut tw) = (vec![0usize; p.nt + 1], Vec::new(), Vec::new());
+    if !p.autokey {
+        for t in 0..p.nt {
+            for &j in &taff[t] { if p.ok[j] { tj.push(j as u32); tw.push(weight(t, j)); } }
+            toff[t + 1] = tj.len();
+        }
+    }
+    let (mut poff, mut pj, mut pw0, mut pw1) = (vec![0usize; groups.len() + 1], Vec::new(), Vec::new(), Vec::new());
+    for gi in 0..groups.len() {
+        if !p.autokey && groups[gi].len() == 2 && groups[gi][0] != groups[gi][1] {
+            for &j in &paff[gi] { if p.ok[j] { pj.push(j as u32); pw0.push(weight(groups[gi][0], j)); pw1.push(weight(groups[gi][1], j)); } }
+        }
+        poff[gi + 1] = pj.len();
+    }
+    let wmax = (0..p.nt).map(|t| toff[t + 1] - toff[t]).chain((0..groups.len()).map(|g| poff[g + 1] - poff[g])).max().unwrap_or(0);
+    let (mut nv, mut ni) = (vec![0f64; wmax], vec![0u32; wmax]);
+    let fast = !p.autokey && groups.iter().all(|g| g.len() == 1 || g[0] != g[1]);
     let mut cum = Vec::with_capacity(a * a);
     let mut acc = 0.0;
     for &x in pf { acc += x; cum.push(acc); }
@@ -161,21 +180,145 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         let (mut ts, mut score) = p.score(&l, &mass);
         let (mut sb, mut kb, mut sbb, mut tb) = (score, k.clone(), s.clone(), ts);
         let mut temp = t0;
-        for _ in 0..moves {
-            let cur = temp;
-            temp *= cool;
-            if !pg.is_empty() && rng.unit() < grate {
-                let gi = pg[rng.below(pg.len())];
-                let (v0, v1) = (groups[gi][0], groups[gi][1]);
-                let r = rng.unit() * acc;
-                let x = cum.partition_point(|&c| c <= r).min(a * a - 1);
-                let (na, nb) = (x / a, x % a);
-                if na == k[v0] && nb == k[v1] { continue; }
-                let js = &paff[gi];
+        if fast {  // no autokey: a type's occurrences share one letter, so a move adds dkey x a fixed weight to each window's index
+            let mut tv = vec![0f64; n];
+            let mut ix = vec![0u32; n];
+            for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
+            for _ in 0..moves {
+                let cur = temp;
+                temp *= cool;
+                if !pg.is_empty() && rng.unit() < grate {
+                    let gi = pg[rng.below(pg.len())];
+                    let (v0, v1) = (groups[gi][0], groups[gi][1]);
+                    let r = rng.unit() * acc;
+                    let x = cum.partition_point(|&c| c <= r).min(a * a - 1);
+                    let (na, nb) = (x / a, x % a);
+                    if na == k[v0] && nb == k[v1] { continue; }
+                    let (d0, d1) = (na as i64 - k[v0] as i64, nb as i64 - k[v1] as i64);
+                    let (lo, hi) = (poff[gi], poff[gi + 1]);
+                    let mut old = -0.0f64;
+                    let mut new = -0.0f64;
+                    for m in lo..hi {
+                        let j = pj[m] as usize;
+                        old += tv[j];
+                        let q = (ix[j] as i64 + d0 * pw0[m] as i64 + d1 * pw1[m] as i64) as usize;
+                        let v = p.lp[q];
+                        new += v;
+                        nv[m - lo] = v;
+                        ni[m - lo] = q as u32;
+                    }
+                    let dt = new - old;
+                    let (b0, b1) = (p.side[v0] * a, p.side[v1] * a);
+                    delta[b0 + k[v0]] -= p.cnt[v0]; delta[b0 + na] += p.cnt[v0];
+                    delta[b1 + k[v1]] -= p.cnt[v1]; delta[b1 + nb] += p.cnt[v1];
+                    let mut dk = 0.0;
+                    for x in 0..na_ {
+                        if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
+                    }
+                    let d = dt - p.lambda * dk;
+                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                        for x in 0..na_ { mass[x] += delta[x]; }
+                        for m in lo..hi { let j = pj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
+                        k[v0] = na;
+                        k[v1] = nb;
+                        score += d;
+                        ts += dt;
+                    }
+                    delta.iter_mut().for_each(|x| *x = 0);
+                    if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
+                    continue;
+                }
+                let t = types[rng.below(types.len())];
+                let c = rng.below(a);
+                if c == k[t] { continue; }
+                let dkey = c as i64 - k[t] as i64;
+                let (lo, hi) = (toff[t], toff[t + 1]);
+                let mut old = -0.0f64;
+                let mut new = -0.0f64;
+                for m in lo..hi {
+                    let j = tj[m] as usize;
+                    old += tv[j];
+                    let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
+                    let v = p.lp[q];
+                    new += v;
+                    nv[m - lo] = v;
+                    ni[m - lo] = q as u32;
+                }
+                let dt = new - old;
+                let b = p.side[t] * a;
+                let (x0, x1) = if k[t] < c { (b + k[t], b + c) } else { (b + c, b + k[t]) };
+                let (e0, e1) = if k[t] < c { (-p.cnt[t], p.cnt[t]) } else { (p.cnt[t], -p.cnt[t]) };
+                let mut dk = 0.0;
+                dk += p.kl(mass[x0] + e0, x0) - p.kl(mass[x0], x0);
+                dk += p.kl(mass[x1] + e1, x1) - p.kl(mass[x1], x1);
+                let d = dt - p.lambda * dk;
+                if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                    mass[x0] += e0;
+                    mass[x1] += e1;
+                    for m in lo..hi { let j = tj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
+                    k[t] = c;
+                    score += d;
+                    ts += dt;
+                }
+                if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
+            }
+        } else {
+            for _ in 0..moves {
+                let cur = temp;
+                temp *= cool;
+                if !pg.is_empty() && rng.unit() < grate {
+                    let gi = pg[rng.below(pg.len())];
+                    let (v0, v1) = (groups[gi][0], groups[gi][1]);
+                    let r = rng.unit() * acc;
+                    let x = cum.partition_point(|&c| c <= r).min(a * a - 1);
+                    let (na, nb) = (x / a, x % a);
+                    if na == k[v0] && nb == k[v1] { continue; }
+                    let js = &paff[gi];
+                    let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
+                    let (b0, b1) = (p.side[v0] * a, p.side[v1] * a);
+                    for &i in &occ[v0] { delta[b0 + l[i]] -= 1; delta[b0 + na] += 1; l[i] = na; }
+                    for &i in &occ[v1] { delta[b1 + l[i]] -= 1; delta[b1 + nb] += 1; l[i] = nb; }
+                    let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
+                    let mut dk = 0.0;
+                    for x in 0..na_ {
+                        if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
+                    }
+                    let d = dt - p.lambda * dk;
+                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                        for x in 0..na_ { mass[x] += delta[x]; }
+                        k[v0] = na;
+                        k[v1] = nb;
+                        score += d;
+                        ts += dt;
+                    } else {
+                        for &i in &occ[v0] { l[i] = k[v0]; }
+                        for &i in &occ[v1] { l[i] = k[v1]; }
+                    }
+                    delta.iter_mut().for_each(|x| *x = 0);
+                    if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
+                    continue;
+                }
+                let s_move = !gl.is_empty() && rng.unit() < srate;
+                let (idx, js, slot, c, dkey) = if s_move {
+                    let g = gl[rng.below(gl.len())];
+                    let c = rng.below(a);
+                    if c == s[g] { continue; }
+                    (&gocc[g], &gaff[g], g, c, c as i64 - s[g] as i64)
+                } else {
+                    let t = types[rng.below(types.len())];
+                    let c = rng.below(a);
+                    if c == k[t] { continue; }
+                    (&occ[t], &taff[t], t, c, c as i64 - k[t] as i64)
+                };
                 let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
-                let (b0, b1) = (p.side[v0] * a, p.side[v1] * a);
-                for &i in &occ[v0] { delta[b0 + l[i]] -= 1; delta[b0 + na] += 1; l[i] = na; }
-                for &i in &occ[v1] { delta[b1 + l[i]] -= 1; delta[b1 + nb] += 1; l[i] = nb; }
+                for &i in idx {
+                    let from = l[i];
+                    let to = (from as i64 + dkey).rem_euclid(a as i64) as usize;
+                    let b = p.base(i);
+                    delta[b + from] -= 1;
+                    delta[b + to] += 1;
+                    l[i] = to;
+                }
                 let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
                 let mut dk = 0.0;
                 for x in 0..na_ {
@@ -184,55 +327,15 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let d = dt - p.lambda * dk;
                 if d >= 0.0 || rng.unit() < (d / cur).exp() {
                     for x in 0..na_ { mass[x] += delta[x]; }
-                    k[v0] = na;
-                    k[v1] = nb;
+                    if s_move { s[slot] = c; } else { k[slot] = c; }
                     score += d;
                     ts += dt;
                 } else {
-                    for &i in &occ[v0] { l[i] = k[v0]; }
-                    for &i in &occ[v1] { l[i] = k[v1]; }
+                    for &i in idx { l[i] = (l[i] as i64 - dkey).rem_euclid(a as i64) as usize; }
                 }
                 delta.iter_mut().for_each(|x| *x = 0);
                 if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
-                continue;
             }
-            let s_move = !gl.is_empty() && rng.unit() < srate;
-            let (idx, js, slot, c, dkey) = if s_move {
-                let g = gl[rng.below(gl.len())];
-                let c = rng.below(a);
-                if c == s[g] { continue; }
-                (&gocc[g], &gaff[g], g, c, c as i64 - s[g] as i64)
-            } else {
-                let t = types[rng.below(types.len())];
-                let c = rng.below(a);
-                if c == k[t] { continue; }
-                (&occ[t], &taff[t], t, c, c as i64 - k[t] as i64)
-            };
-            let old: f64 = js.iter().map(|&j| p.tri(&l, j)).sum();
-            for &i in idx {
-                let from = l[i];
-                let to = (from as i64 + dkey).rem_euclid(a as i64) as usize;
-                let b = p.base(i);
-                delta[b + from] -= 1;
-                delta[b + to] += 1;
-                l[i] = to;
-            }
-            let dt = js.iter().map(|&j| p.tri(&l, j)).sum::<f64>() - old;
-            let mut dk = 0.0;
-            for x in 0..na_ {
-                if delta[x] != 0 { dk += p.kl(mass[x] + delta[x], x) - p.kl(mass[x], x); }
-            }
-            let d = dt - p.lambda * dk;
-            if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                for x in 0..na_ { mass[x] += delta[x]; }
-                if s_move { s[slot] = c; } else { k[slot] = c; }
-                score += d;
-                ts += dt;
-            } else {
-                for &i in idx { l[i] = (l[i] as i64 - dkey).rem_euclid(a as i64) as usize; }
-            }
-            delta.iter_mut().for_each(|x| *x = 0);
-            if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
         }
         if sb > best.0 { best = (sb, kb, sbb, tb); }
     }
