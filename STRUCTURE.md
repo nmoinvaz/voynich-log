@@ -319,3 +319,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T444: two starts per solve make 10 of 16 controls readable at order 5 (held out, still 6 of 10); the Voynich reads as none of the 10 (best share .05).
 - 2026-12-21: T446: longer restarts read Portuguese, Polish and Croatian; the Voynich reads as none of them (best .26), so 13 of 16 languages are excluded at order 5.
 - 2026-12-21: T448: standard scribal abbreviation moves Latin only a third of the way to the Voynich's end lock (.47-.51 vs .78-.81); undecided, and Timm still fits better.
+- 2026-12-21: T459: whether hand rather than topic drives vocabulary is untestable by quire blocks: only the herbal section mixes hands, where hand 1 is Currier A and hands 2/3/5 are B; the planted-change control failed (F539). `$H` in ZL3b is Davis's hand.
