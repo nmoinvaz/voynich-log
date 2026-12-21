@@ -1,0 +1,76 @@
+"""T434r (exploratory, designed after T434a-c were scored): robustness checks, no decision rules.
+
+1. T434a in glyph units: widths counted in glyphs (cth ckh cph cfh ch sh as one) instead of EVA characters, Voynich and the
+   five greedy pours.
+2. T434b inside the Voynich: paragraph-final lines stop where the text stops, not at the margin, so if F measures fitting
+   to the margin it should vanish there (width proxy: the previous full line of the paragraph). Also full lines with
+   their m-final last words removed (is the fit only the line-final m?).
+3. T434c given the rest of the word: the first-glyph score compared against MID and LS tokens with the same rest (the word
+   minus its first glyph), so a different vocabulary after stems can't make R.
+
+Usage: t434r_robustness.py REPO BIBLES WORK DL OUT_DIR
+"""
+import collections, random, re, statistics, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import t434_load as T  # noqa: E402
+import t434a_lookahead as A  # noqa: E402
+import t434b_last_word_fill as B  # noqa: E402
+import t434c_restart_after_stem as C  # noqa: E402
+
+GL = re.compile(r"cth|ckh|cph|cfh|ch|sh")
+MAP = {"cth": "T", "ckh": "K", "cph": "P", "cfh": "F", "ch": "C", "sh": "S"}
+
+
+def glyphs(w): return GL.sub(lambda m: MAP[m[0]], w)
+
+
+if __name__ == "__main__":
+    repo, bibles, outd = Path(sys.argv[1]).resolve(), Path(sys.argv[2]), Path(sys.argv[5])
+    md = ["## T434r (exploratory): robustness of T434a-c\n"]
+    streams = {"Latin": T.bible_words(bibles, "Latin"), "Italian": T.bible_words(bibles, "Italian"), "German": T.bible_words(bibles, "German"),
+               "Naibbe": [glyphs(w) for w in T.naibbe_words(repo)], "Timm": [glyphs(w) for w in T.timm_words(repo)]}
+    md += ["### 1. T434a with widths in glyphs\n", "| Transcription | Voynich G (95% CI) | Greedy pours: G (lowest CI lower bound) |", "|---|---|---|"]
+    for v in ("ZL", "IT2a"):
+        L = T.vlines(repo, v)
+        for l in L: l["words"] = [glyphs(w) for w in l["words"]]
+        idx = A.eligible(L); pages = [l["page"] for l in L]; rnd = random.Random(A.SEED)
+        sv = A.gstat(A.rows_from([l["words"] for l in L], pages, idx), rnd)
+        gs = [A.gstat(A.rows_from(A.pour(L, st, random.Random(A.SEED + len(n)), "greedy"), pages, idx), rnd) for n, st in streams.items()]
+        md.append(f"| {v} | {A.fmt(sv)} | {', '.join('%+.3f' % s['G'] for s in gs)} ({min(s['lo'] for s in gs):+.3f}) |")
+    md += ["", "### 2. T434b on paragraph-final lines, and without m-final last words\n", "| Transcription | Line set | Lines | F (95% CI) |", "|---|---|---:|---|"]
+    for v in ("ZL", "IT2a"):
+        L = T.vlines(repo, v); pages = [l["page"] for l in L]; words = [l["words"] for l in L]; rnd = random.Random(B.SEED)
+        tg = B.targets(L)
+        fin = [(i, [i - 1]) for i, l in enumerate(L) if l["pend"] and not l["pstart"] and l["clean"] and not l["gap"] and l["ltype"] == "P0"
+               and len(l["words"]) >= 3 and i > 0 and L[i - 1]["page"] == l["page"] and B.full_line(L[i - 1])]
+        nom = [(i, nb) for i, nb in tg if not words[i][-1].endswith("m")]
+        for name, t in (("full lines (T434b)", tg), ("full lines, last word not ending in m", nom), ("paragraph-final lines", fin)):
+            s = B.fstat(B.rows(words, pages, t), rnd); md.append(f"| {v} | {name} | {s['n']} | {B.fmt(s)} |")
+    md += ["", "### 3. T434c given the rest of the word\n",
+           "Each PG and LS token's score minus the mean score of MID tokens with the same rest (word minus first glyph); tokens whose rest "
+           "has no MID token are dropped. R = PG shift / LS shift. 95% CI from 1,000 page bootstraps.\n",
+           "| Transcription | PG tokens kept | LS tokens kept | PG shift | LS shift | R (95% CI) |", "|---|---:|---:|---:|---:|---|"]
+    for v in ("ZL", "IT2a"):
+        L = T.vlines(repo, v); toks = C.tokens(L); fold = C.folds(toks); s = C.scores(toks, fold); rnd = random.Random(C.SEED)
+        rest = lambda w: w[len(C.first(w)):]
+        mid = collections.defaultdict(list)
+        for t, x in zip(toks, s):
+            if t[2] == "MID": mid[rest(t[3])].append(x)
+        mm = {r: sum(v_) / len(v_) for r, v_ in mid.items()}
+        gpages = {t[0] for t in toks if t[2] == "PG"}
+        rows = [(t[0], t[2], x - mm[rest(t[3])]) for t, x in zip(toks, s) if t[2] in ("PG", "LS") and rest(t[3]) in mm and t[0] in gpages]
+        by = collections.defaultdict(lambda: collections.defaultdict(list))
+        for p, k, d in rows: by[p][k].append(d)
+        pages = sorted(p for p in by if by[p]["PG"])
+
+        def ratio(ps):
+            a = [d for p in ps for d in by[p]["PG"]]; b = [d for p in ps for d in by[p]["LS"]]
+            return sum(a) / len(a), sum(b) / len(b)
+        a, b = ratio(pages); bs = []
+        for _ in range(1000):
+            x, y = ratio([pages[rnd.randrange(len(pages))] for _ in pages]); bs.append(x / y)
+        bs.sort()
+        md.append(f"| {v} | {sum(len(by[p]['PG']) for p in pages)} | {sum(len(by[p]['LS']) for p in pages)} | {a:+.3f} | {b:+.3f} | "
+                  f"{a / b:+.3f} ({bs[25]:+.3f} to {bs[974]:+.3f}) |")
+    (outd / "t434r.md").write_text("\n".join(md)); print("\n".join(md))
