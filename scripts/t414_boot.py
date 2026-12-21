@@ -160,9 +160,16 @@ def item7(units, r, nperm):
     return {k: p[k] for k in ("R_es", "R_ee", "R_ss", "within", "es", "ee", "ss", "cov")}
 
 
+def item10(L, r, nperm):
+    """T402 end lock: mean P(word-final | last symbol) over 150-word windows (200 random windows), words of 2+ glyphs."""
+    import t402_end_lock as EL
+    return dict(end_lock=EL.windows([tuple(w) for l in L for w in l[2]], r))
+
+
 ITEMS = {  # item: (data kind, per-layout or A+B, estimate perms, function)
     "2": ("P", "AB", 200, item2), "3": ("P", "AB", 100, item3), "4": ("L", "AB", 200, item4), "5": ("P", "AB", 1000, item5),
-    "6": ("L", "all", 1000, item6), "8": ("L", "all", 500, item8), "1": ("S", "AB", 3, item1), "7": ("P", "AB", 20, item7)}
+    "6": ("L", "all", 1000, item6), "8": ("L", "all", 500, item8), "1": ("S", "AB", 3, item1), "7": ("P", "AB", 20, item7),
+    "10": ("L", "AB", 0, item10)}
 
 
 def interval(est, xs):
