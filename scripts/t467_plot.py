@@ -38,7 +38,7 @@ for p, (move, title) in enumerate((("jump", "Finger moves to any row"), ("slide"
     if c["move"] == move:
         i = S.index(c["s"])
         callout(svg, xm(c["j"]) + (i - 1.5) * 7, ym(d["grid"][f"A_s{int(c['s'] * 10):02d}_{move}_j{int(c['j'] * 100):03d}"]["median"]),
-                f"chosen; {d['heldout']['median']} on held-out B", dx=-30, dy=56)
+                f"chosen; {d['heldout']['median']} on held-out B", dx=40, dy=20)
     if p: better_hint(svg, x, Y, 390, H, "inside", label="better", reverse=True)
 h = footnote(svg, ["scripts/t467_walk_junction.py", "T448 12-trait harness", "j = 0 from T455"], "", [], Y + H + 44,
              "https://github.com/nmoinvaz/voynich-log")
