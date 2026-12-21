@@ -23,14 +23,33 @@ def vlines(repo, variant):
         if not m: continue
         pg = m[1]; md = meta.get(pg, {})
         t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[5])
-        gap = "<->" in t; t = t.replace("<->", ".")
+        gap = "<->" in t; t = t.replace("<->", ".GAP.")
         pstart, pend = "<%>" in t or m[3] == "@", "<$>" in t
         t = re.sub(r"<[^>]*>", "", t); t = re.sub(r"\{([^}]*)\}", r"\1", t).replace(",", ".")
-        toks = [x for x in t.split(".") if x]
+        toks, gapb, g = [], [], False
+        for x in t.split("."):
+            if x == "GAP": g = True
+            elif x: toks.append(x); gapb.append(g and len(toks) > 1); g = False
         words = [x for x in toks if re.fullmatch(r"[a-z]+", x)]
         if not words: continue
         out.append(dict(page=pg, num=int(m[2]), lang=md.get("L"), quire=md.get("Q"), hand=md.get("H"), ill=md.get("I"),
-                        ltype=m[4], loc=m[3], words=words, clean=len(words) == len(toks), gap=gap, pstart=pstart, pend=pend))
+                        ltype=m[4], loc=m[3], words=words, clean=len(words) == len(toks), gap=gap, pstart=pstart, pend=pend,
+                        toks=toks, gapb=gapb))
+    return out
+
+
+def vlabels(repo, variant):
+    """Label loci (L-type) as dicts: page, ltype (La, Lc, ...), words (clean EVA tokens only)."""
+    meta, out = {}, []
+    for raw in open(Path(repo) / "voynich_20261028/data" / FILES[variant], encoding="utf-8"):
+        h = HEAD.match(raw)
+        if h: meta[h[1]] = dict(re.findall(r"\$(\w)=(\w+)", h[2])); continue
+        m = re.match(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)(L\w?)>\s*(.*)", raw)
+        if not m: continue
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[5]).replace("<->", ".")
+        t = re.sub(r"<[^>]*>", "", t); t = re.sub(r"\{([^}]*)\}", r"\1", t).replace(",", ".")
+        words = [x for x in t.split(".") if re.fullmatch(r"[a-z]+", x)]
+        if words: out.append(dict(page=m[1], ltype=m[4], lang=meta.get(m[1], {}).get("L"), words=words))
     return out
 
 
