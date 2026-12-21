@@ -1,0 +1,46 @@
+| Latin in the Voynich's lines | A | 3159 | above | 1.016 | 0.4 | 1.021 | 0.5 |
+| German in the Voynich's lines | A | 3193 | above | 1.018 | 0.5 | 0.986 | -0.4 |
+| Latin, 2% closing echo planted | A | 3163 | above | 1.090 | 2.4 | 1.023 | 0.6 |
+| Latin in the Voynich's lines | B | 10420 | above | 1.016 | 0.7 | 1.028 | 1.0 |
+| German in the Voynich's lines | B | 10397 | above | 1.016 | 0.6 | 0.947 | -2.5 |
+| Latin, 2% closing echo planted | B | 10427 | above | 1.142 | 6.1 | 1.027 | 1.0 |
+| Voynich ZL | A | 3192 | above | 1.052 | 2.0 | 0.974 | -0.8 |
+| Voynich ZL | A | 2320 | two_up | 1.035 | 1.1 | 1.045 | 1.2 |
+| Voynich ZL | A | 2757 | other | 1.030 | 1.1 | 0.954 | -1.4 |
+| Voynich ZL | B | 9927 | above | 1.055 | 4.6 | 1.035 | 1.7 |
+| Voynich ZL | B | 7012 | two_up | 1.021 | 1.5 | 1.021 | 0.9 |
+| Voynich ZL | B | 8745 | other | 1.014 | 1.1 | 0.988 | -0.5 |
+| Voynich IT2a | A | 2837 | above | 1.060 | 2.2 | 0.969 | -0.9 |
+| Voynich IT2a | A | 2085 | two_up | 1.021 | 0.6 | 1.046 | 1.1 |
+| Voynich IT2a | A | 2434 | other | 0.979 | -0.7 | 1.008 | 0.2 |
+| Voynich IT2a | B | 9798 | above | 1.045 | 3.7 | 1.023 | 1.1 |
+| Voynich IT2a | B | 6938 | two_up | 1.016 | 1.1 | 0.999 | -0.0 |
+| Voynich IT2a | B | 8524 | other | 0.997 | -0.3 | 1.018 | 0.8 |
+## T418e: do closing units stack in columns beyond whole words and first glyphs?
+
+Pairs: lower word (not first or last in its line) and the word above covering its last glyph (not first or last in its line); kept when the words and their first glyphs differ. Null: lower words permuted within (page, fifth of line, parity class), 1000 permutations, filter reapplied.
+
+| Text | Layout | Pairs | Pair set | Same last glyph O/E | z | Same length O/E | z |
+|---|---|---:|---|---:|---:|---:|---:|
+| Latin in the Voynich's lines | A | 3159 | above | 1.016 | 0.4 | 1.021 | 0.5 |
+| German in the Voynich's lines | A | 3193 | above | 1.018 | 0.5 | 0.986 | -0.4 |
+| Latin, 2% closing echo planted | A | 3163 | above | 1.090 | 2.4 | 1.023 | 0.6 |
+| Latin in the Voynich's lines | B | 10420 | above | 1.016 | 0.7 | 1.028 | 1.0 |
+| German in the Voynich's lines | B | 10397 | above | 1.016 | 0.6 | 0.947 | -2.5 |
+| Latin, 2% closing echo planted | B | 10427 | above | 1.142 | 6.1 | 1.027 | 1.0 |
+| Voynich ZL | A | 3192 | above | 1.052 | 2.0 | 0.974 | -0.8 |
+| Voynich ZL | A | 2320 | two_up | 1.035 | 1.1 | 1.045 | 1.2 |
+| Voynich ZL | A | 2757 | other | 1.030 | 1.1 | 0.954 | -1.4 |
+| Voynich ZL | B | 9927 | above | 1.055 | 4.6 | 1.035 | 1.7 |
+| Voynich ZL | B | 7012 | two_up | 1.021 | 1.5 | 1.021 | 0.9 |
+| Voynich ZL | B | 8745 | other | 1.014 | 1.1 | 0.988 | -0.5 |
+| Voynich IT2a | A | 2837 | above | 1.060 | 2.2 | 0.969 | -0.9 |
+| Voynich IT2a | A | 2085 | two_up | 1.021 | 0.6 | 1.046 | 1.1 |
+| Voynich IT2a | A | 2434 | other | 0.979 | -0.7 | 1.008 | 0.2 |
+| Voynich IT2a | B | 9798 | above | 1.045 | 3.7 | 1.023 | 1.1 |
+| Voynich IT2a | B | 6938 | two_up | 1.016 | 1.1 | 0.999 | -0.0 |
+| Voynich IT2a | B | 8524 | other | 0.997 | -0.3 | 1.018 | 0.8 |
+
+Controls: FAIL (Bibles: not O/E >= 1.05 with z >= 3; planted 2% echo z >= 3; both layouts).
+- A: above O/E ZL 1.052 (z 2.0), IT2a 1.060 (z 2.2): control-failed.
+- B: above O/E ZL 1.055 (z 4.6), IT2a 1.045 (z 3.7): control-failed.
