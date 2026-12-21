@@ -1,0 +1,41 @@
+negative 0
+negative 1
+negative 2
+negative 3
+negative 4
+negative 5
+negative 6
+negative 7
+negative 8
+negative 9
+doubled 0
+doubled 1
+doubled 2
+doubled 3
+doubled 4
+doubled 5
+doubled 6
+doubled 7
+doubled 8
+doubled 9
+## T422g (exploratory): doubtful last spaces on rectos and versos (ZL only)
+
+k1 = space before the last word of non-final lines; reference = mid-line spaces of the same page. Mantel-Haenszel OR, strata page x left last glyph class x right length; CI: pages resampled. On a verso the line ends at the gutter.
+
+### Controls (marks shuffled within page and context; 10 runs)
+
+| Side | Negative: CI above 1 | Doubled k1 rate: CI above 1 |
+|---|---:|---:|
+| recto | 0/10 | 10/10 |
+| verso | 0/10 | 10/10 |
+
+Controls: pass.
+
+### Voynich ZL
+
+| Side | Pages | k1 rate (n) | Mid rate (n) | OR | 95% CI |
+|---|---:|---|---|---:|---|
+| recto | 98 | 0.126 (1594) | 0.069 (7833) | 2.14 | 1.77 to 2.59 |
+| verso | 98 | 0.141 (1537) | 0.070 (7333) | 2.49 | 1.93 to 3.09 |
+
+- Recto OR 2.14 (1.77 to 2.59), verso 2.49 (1.93 to 3.09); recto / verso 0.86: squeeze-compatible (rectos show it too) (exploratory).

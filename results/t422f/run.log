@@ -1,0 +1,43 @@
+ZL 0
+ZL 1
+ZL 2
+ZL 3
+ZL 4
+ZL 5
+ZL 6
+ZL 7
+ZL 8
+ZL 9
+IT2a 0
+IT2a 1
+IT2a 2
+IT2a 3
+IT2a 4
+IT2a 5
+IT2a 6
+IT2a 7
+IT2a 8
+IT2a 9
+## T422f: do B lines broken by a drawing shrink their last word?
+
+Non-final, non-first paragraph lines with a drawing gap (held out from T418c2). s = mean length of middle words (not first, last, or touching a gap) minus the word's length, glyph units; positive = shorter. Cells: mean (95% CI, pages resampled), lines.
+
+### Controls (B, words shuffled within page)
+
+| Transcription | Negative: CI includes 0 (s_m / s_s) | Plant at the lead's size: CI above 0 (s_m / s_s) | Plant mean s_m / s_s |
+|---|---|---|---|
+| ZL | 8/10 / 10/10 | 4/10 / 7/10 | +0.25 / +0.32 |
+| IT2a | 9/10 / 9/10 | 4/10 / 4/10 | +0.28 / +0.26 |
+
+Controls: FAIL (negative includes 0 in 9+ of 10, plant above 0 in 8+ of 10, both measures, both transcriptions).
+
+### Voynich
+
+| Text | s_m: last word at the margin | s_s: last word ahead of a gap | s_p: first word after a gap |
+|---|---|---|---|
+| Voynich ZL B | +0.44 (+0.22 to +0.77), 133 | +0.41 (+0.08 to +0.68), 132 | -0.25 (-0.52 to +0.01), 133 |
+| Voynich ZL A (descriptive) | -0.26 (-0.44 to -0.09), 326 | +0.13 (-0.14 to +0.38), 322 | -0.06 (-0.31 to +0.19), 271 |
+| Voynich IT2a B | +0.33 (+0.07 to +0.70), 124 | +0.46 (+0.20 to +0.76), 124 | -0.45 (-0.66 to -0.24), 123 |
+| Voynich IT2a A (descriptive) | -0.11 (-0.28 to +0.05), 334 | +0.29 (+0.08 to +0.50), 330 | -0.02 (-0.26 to +0.22), 287 |
+
+- B margin (s_m): control-failed; B stem (s_s): control-failed.
