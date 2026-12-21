@@ -86,7 +86,7 @@ def inject(L, where, r):
 def call(m, ctl_ok):
     e = m["end"]; z1, z2, z3 = e["line"]["z"], e["gap"]["z"], e["line vs gap"]["z"]; med, p5 = e["matched"]
     if not ctl_ok: return "control-failed: a control did not behave as fixed"
-    if z1 < 2: return "refuted: word ends do not change at line ends; only the start adapts (forward)"
+    if z1 < 2: return "refuted: word ends do not change at line ends"
     if z1 >= 3 and med < 3: return "undecided: line ends differ, but the gap sample is too small to tell"
     if z1 >= 3 and z2 >= 3 and z2 >= p5: return "supported: ends change before any pen jump, at line ends and before stems; the end is written for the next stroke"
     if z1 >= 3 and z2 < 2: return "refuted: ends change at line ends only, a line-end habit, not a joined stroke"
