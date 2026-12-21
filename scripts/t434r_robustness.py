@@ -9,6 +9,8 @@
    minus its first glyph), so a different vocabulary after stems can't make R.
 4. T434a with the first glyph stripped from the next line's first and second words, in case line-start glyphs were added
    after the line was laid out (they would blur the carried word's length).
+6. Tall glyphs (k, t, p, f and the bench gallows) in the first two glyphs, and the second glyph of o-initial words, for
+   LS, PG and MID tokens (pooled), to ask whether post-stem words keep tall strokes away from the drawing.
 5. T434c's first-glyph shares, page-matched: LS, PG and MID shares on the pages with stem gaps, each page weighted by its
    PG count (T434c's printed table pools all pages, so section mix enters it). Labels pooled, for reference.
 
@@ -99,4 +101,13 @@ if __name__ == "__main__":
             md.append(f"| {k} | " + " | ".join(f"{acc[g] / W:.3f}" for g in gl) + " |")
         lab = collections.Counter(C.first(w) for x in T.vlabels(repo, v) for w in x["words"]); n = sum(lab.values())
         md += [f"| labels (all pages) | " + " | ".join(f"{lab[g] / n:.3f}" for g in gl) + " |", ""]
+    md += ["### 6. Tall glyphs near the start, and what follows a first o\n", "| Transcription | Position | Tall glyph in first two | o-words: k second | t second | l second |", "|---|---|---:|---:|---:|---:|"]
+    TALL = ("k", "t", "p", "f", "cth", "ckh", "cph", "cfh")
+    for v in ("ZL", "IT2a"):
+        toks = C.tokens(T.vlines(repo, v)); n = collections.Counter(); tall = collections.Counter(); g2 = collections.defaultdict(collections.Counter)
+        for _, _, k, w in toks:
+            g = C.G1.findall(w); n[k] += 1; tall[k] += any(x in TALL for x in g[:2])
+            if g[0] == "o" and len(g) > 1: g2[k][g[1]] += 1
+        for k in ("LS", "PG", "MID"):
+            m = sum(g2[k].values()); md.append(f"| {v} | {k} | {tall[k] / n[k]:.3f} | {g2[k]['k'] / m:.2f} | {g2[k]['t'] / m:.2f} | {g2[k]['l'] / m:.2f} |")
     (outd / "t434r.md").write_text("\n".join(md)); print("\n".join(md))
