@@ -197,7 +197,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 | The line as a unit of vocabulary (one entry per line) | same-line vs across-break similarity D +.02, CI includes 0 | T407, F431 |
 | A closing register in paragraph-last lines | size-matched, at most slight (B p .002 / .03, A .04 / .49); first lines differ strongly | T405, T408, F429, F432 |
 | Glyphs as the sounds of a known language (shape reading, or vowels and consonants by frequency) | best D 1.09–1.14 (Russian, Croatian) vs .91 for a real cipher decoded the same way | T411, F435 |
-| *Caveat on the solver rows:* T351's chunk solver cannot read a real verbose cipher (Naibbe's Latin: share .12 / −.01 vs bar .5), so its negatives do not exclude the Naibbe family | larger chunk vocabularies under test (T417) | T415, F436 |
+| *Caveat on the solver rows:* T351's chunk solver cannot read a real verbose cipher (Naibbe's Latin: share .12–.23 at 100–1,600 merges vs bar .5), so its negatives do not exclude the Naibbe family. Handed Naibbe's true units, the solver reads it (.886), so the failure is in finding units; a blind word-halves solver is under test (T423) | T415, T417, T420, F436, F456, F468 |
 | Each page written in one sitting with a steady change down the page | no common top-to-bottom drift (sign-flip p .06–.72; planted drift p .002) | T413c, F439 |
 | Ink-dip rhythm in doubtful readings (faint ink before each re-dip) | ZL's 695 doubt marks show no period (p .81; planted cycles p .002); IT2a too sparse | T413e, F441 |
 | Line-initial `y` as the line-start form of `o` or `qo` | swapped back, `o` wins 0% and `qo` 0–2% of reps; plants found 100% (exploratory, control fixed after T412a failed) | T412a, F443 |
@@ -285,3 +285,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T389 calibration panel: seven of nine items are the Voynich's own; items 6 and 8 also appear in Timm's copying generator.
 - 2026-12-21: T419 (agent): the body barely fixes its closer; longer bodies take shorter closers; g as a line-end glyph lead.
 - 2026-12-21: T414 method fixes: items 1, 2, 5, 7 hold on IT2a; quire intervals weaken item 1 and 7 in B and item 6's peak size; item 8's stem rise holds at a tenth.
+- 2026-12-21: T420: the solver reads Naibbe given its true units (.886); T351's blindness is a segmentation failure.
