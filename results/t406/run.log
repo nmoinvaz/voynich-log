@@ -1,0 +1,25 @@
+## T406: are non-closing words fragments of the next word?
+
+N = left word ends in a symbol that ends under 20% of its words; C = the rest. Joined = the two words written together make a type used at least twice. Null: right words permuted within page and class, 500 draws.
+
+| Text | N symbols | Class | Pairs | Joined | Null | Excess | z |
+|---|---|---|---:|---:|---:|---:|---:|
+| Latin in the Voynich's lines | abcdefghilnopqruvxyz | N | 13734 | 0.0002 | 0.0025 | -0.0023 | -5.7 |
+| Latin in the Voynich's lines |  | C | 15701 | 0.0002 | 0.0002 | +0.0000 | 0.1 |
+| Latin, 5% of words cut in two | abcdefghilnopqruvxyz | N | 14172 | 0.0434 | 0.0039 | +0.0395 | 79.7 |
+| Latin, 5% of words cut in two |  | C | 15263 | 0.0062 | 0.0003 | +0.0059 | 40.3 |
+| Voynich ZL A+B | accfhchckhcphcthdefhikopqshtvz | N | 1816 | 0.2120 | 0.1569 | +0.0551 | 10.2 |
+| Voynich ZL A+B |  | C | 27619 | 0.0515 | 0.0241 | +0.0274 | 35.8 |
+| Voynich ZL A | accfhchckhcphcthdefhikopqshtvz | N | 826 | 0.2010 | 0.1586 | +0.0424 | 5.1 |
+| Voynich ZL A |  | C | 8293 | 0.0352 | 0.0178 | +0.0174 | 13.7 |
+| Voynich ZL B | accfhchckhcphcthdefhijkopqshtz | N | 990 | 0.1758 | 0.1203 | +0.0555 | 7.4 |
+| Voynich ZL B |  | C | 19326 | 0.0477 | 0.0202 | +0.0275 | 30.7 |
+| Voynich IT A+B | accfhchckhcphcthdefhikopqshtz | N | 1604 | 0.1128 | 0.0907 | +0.0222 | 4.4 |
+| Voynich IT A+B |  | C | 27482 | 0.0394 | 0.0185 | +0.0209 | 28.9 |
+| Voynich IT A | accfhchckhcphcthdefhikopqshtz | N | 748 | 0.1056 | 0.1041 | +0.0015 | 0.2 |
+| Voynich IT A |  | C | 8220 | 0.0223 | 0.0119 | +0.0104 | 10.4 |
+| Voynich IT B | accfhchckhcphcthdefhikopqsht | N | 856 | 0.0841 | 0.0543 | +0.0298 | 5.1 |
+| Voynich IT B |  | C | 19262 | 0.0369 | 0.0157 | +0.0212 | 26.7 |
+
+Controls: pass. Verdict: undecided.
+exit 0
