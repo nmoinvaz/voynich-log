@@ -1,0 +1,30 @@
+n ['0.99', '1.00', '1.00', '1.00']
+y ['0.82', '0.98', '1.00', '1.00']
+other ['0.87', '0.90', '0.97', '0.95']
+## T421b: is ZL's `b` a closer written after e strokes, and is there power to tell?
+
+ZL paragraph words, any position. Features: first glyph, length, place in the line, line word count (the glyph before the closer left out). Candidates: final glyphs with >= 200 tokens (`l`, `m`, `n`, `o`, `r`, `s`, `y`). `b` tokens: 15 (A 13, B 2). 200 draws per plant.
+
+### Power control: share of draws in which a planted sample is named by its true source
+
+| Plant | n = 15 | n = 30 | n = 60 | n = 120 |
+|---|---:|---:|---:|---:|
+| `n` | 0.99 | 1.00 | 1.00 | 1.00 |
+| `y` | 0.82 | 0.98 | 1.00 | 1.00 |
+| `other` | 0.87 | 0.90 | 0.97 | 0.95 |
+
+Controls at `b`'s own count: pass.
+
+Voynich: best candidates `y` -5.80, `n` -5.92, `l` -6.07, `r` -6.08; winner `y` (support 0.65).
+
+### Descriptive: what closes a word after an e-run (word-final glyph right after the last e)
+
+| Transcription | Words with e right before the last glyph | Last glyph (share) |
+|---|---:|---|
+| ZL | 4527 | `y` 0.792 (3586), `o` 0.082 (373), `s` 0.055 (247), `d` 0.041 (185), `e` 0.005 (23), `k` 0.005 (21), `g` 0.004 (18), `b` 0.003 (15), `t` 0.003 (12) |
+| IT | 4526 | `y` 0.793 (3587), `o` 0.082 (369), `s` 0.055 (250), `d` 0.042 (192), `e` 0.005 (23), `k` 0.004 (19), `g` 0.004 (16), `n` 0.003 (14), `r` 0.003 (13) |
+
+ZL `b` words: cheeb, cheeb, cheeb, cheeeb, choteeeb, ctheeb, oeeeb, okshodeeeb, oleeeb, oteeeb, qokeeeb, sheeeb, soeeb, tcheeb, ykeeb.
+
+Verdict: undecided.
+nice -n 10 python3 -I -B  . /Users/nathan/Source/voynich-log/dl/bible     2.48s user 0.03s system 67% cpu 3.703 total

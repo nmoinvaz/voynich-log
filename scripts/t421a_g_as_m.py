@@ -61,7 +61,7 @@ class Models:
             if t["final"] in cands: self.add(t, 1)
         for t in T:
             for f in FEATS: self.vals[f].add(self.v(t, f))
-        self.vals["pen"].add("other")
+        if "pen" in self.vals: self.vals["pen"].add("other")
 
     def v(self, t, f):
         x = t["f"][f]
