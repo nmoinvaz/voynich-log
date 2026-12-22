@@ -1,0 +1,24 @@
+step,value,kind,failing_checks,first_failures,reading:pages/starts/X/p
+page,last,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+page,locus,variant,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+ltype,P,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+ltype,any,variant,12,ZL-X ZL-E ZL-critical-X ZL-margins-sha256 ZL-other-group IT-X,ZL:48/264/134/0.503815 IT:56/281/145/0.426708
+comment,strip,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+comment,keep,variant,17,ZL-pages ZL-variable-pages ZL-starts ZL-X ZL-E ZL-upper-p,ZL:46/260/132/0.565469 IT:56/281/146/0.426708
+numeric,rv1,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+numeric,rv,variant,27,ZL-pages ZL-variable-pages ZL-starts ZL-X ZL-E ZL-upper-p,ZL:42/250/128/0.523654 IT:50/264/137/0.464038
+numeric,notRos,variant,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+end,dollar,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+end,start,variant,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+orphan,skip,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+orphan,attach,variant,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+hl,strict,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+hl,any,variant,28,ZL-pages ZL-variable-pages ZL-starts ZL-X ZL-E ZL-upper-p,ZL:51/285/144/0.586481 IT:59/302/155/0.509856
+hash,list,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+hash,tuple,variant,2,ZL-margins-sha256 IT-margins-sha256,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+hash,variable,variant,2,ZL-margins-sha256 IT-margins-sha256,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+draw,randrange,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+draw,randint,variant,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+draw,float,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+call,ge,default,0,,ZL:48/264/135/0.503815 IT:56/281/146/0.426708
+call,gt,variant,3,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-plant-calls,ZL:48/264/135/0.503815 IT:56/281/146/0.426708

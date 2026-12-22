@@ -1,0 +1,54 @@
+check,result,detail
+ZL-pages,pass,got 48 expect 48
+ZL-variable-pages,pass,got 40 expect 40
+ZL-starts,pass,got 264 expect 264
+ZL-X,pass,got 135 expect 135
+ZL-X-prefix-vs-numbered,pass,prefix 135 numbered 135
+ZL-E,pass,got 134.57 expect 134.57
+ZL-upper-p,pass,got 0.5038 expect 0.5038
+ZL-critical-X,pass,got 148 expect 148
+ZL-size,pass,got 0.042948 expect 0.042948
+ZL-size<=.05,pass,exact 0.042948
+ZL-power,pass,got 0.895780 expect 0.895780
+ZL-power>=.80,pass,exact 0.895780
+ZL-observed-p<=.05,info,no: observed p 0.503815
+ZL-page-law-dp-vs-gap,pass,0 pages disagree
+ZL-margins-sha256,pass,536b0e91f79e96cb
+ZL-margins-sha256-tuple,info,differs d3ec7540a047459e
+ZL-margins-sha256-variable,info,differs d4114296aa7084b5
+ZL-Q20-group,pass,got pages 22 starts 206 X 102 E 103.61 p 0.6200; expect 22 206 102 103.61 0.6200
+ZL-other-group,pass,got pages 26 starts 58 X 33 E 30.97 p 0.3186; expect 26 58 33 30.97 0.3186
+IT-pages,pass,got 56 expect 56
+IT-variable-pages,pass,got 43 expect 43
+IT-starts,pass,got 281 expect 281
+IT-X,pass,got 146 expect 146
+IT-X-prefix-vs-numbered,pass,prefix 146 numbered 146
+IT-E,pass,got 144.04 expect 144.04
+IT-upper-p,pass,got 0.4267 expect 0.4267
+IT-critical-X,pass,got 158 expect 158
+IT-size,pass,got 0.042112 expect 0.042112
+IT-size<=.05,pass,exact 0.042112
+IT-power,pass,got 0.908494 expect 0.908494
+IT-power>=.80,pass,exact 0.908494
+IT-observed-p<=.05,info,no: observed p 0.426708
+IT-page-law-dp-vs-gap,pass,0 pages disagree
+IT-margins-sha256,pass,7148c434b28469a1
+IT-margins-sha256-tuple,info,differs 94df5764d6d1108e
+IT-margins-sha256-variable,info,differs 68c66e1c0fd97de8
+IT-Q20-group,pass,got pages 22 starts 210 X 107 E 106.14 p 0.4797; expect 22 210 107 106.14 0.4797
+IT-other-group,pass,got pages 34 starts 71 X 39 E 37.90 p 0.4372; expect 34 71 39 37.90 0.4372
+ZL-pages-all-in-IT,pass,0 ZL pages not in IT: 
+shared-pages-differing-paragraph-count,pass,got 18 expect 18
+IT-only-pages,pass,got 8 expect 8
+toy-dp-vs-permutations,pass,"820 of 820 cases (ties, all-even, both first parities)"
+toy-gap-vs-permutations,pass,820 of 820 cases
+toy-numbered-vs-prefix,pass,0 mismatches of 243 length lists
+toy-index-mutant-fails,pass,mutant disagrees on 123 of 243 length lists
+ZL-sampled-null-calls,pass,got 9 expect 9 (not decisive)
+ZL-sampled-plant-calls,pass,got 185 expect 185 (not decisive)
+ZL-gate-null<=16,pass,got 9
+ZL-gate-plant>=160,pass,got 185
+IT-sampled-null-calls,pass,got 7 expect 7 (not decisive)
+IT-sampled-plant-calls,pass,got 181 expect 181 (not decisive)
+IT-gate-null<=16,pass,got 7
+IT-gate-plant>=160,pass,got 181
