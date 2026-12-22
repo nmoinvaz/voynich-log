@@ -85,11 +85,12 @@ edit("missing script", "T265", "script", "t265_dials.py", at("scripts/t265_dials
 edit("missing script", "T352", "script", "t347_design_sweep.py (designs word2, rest2, core2)", f"{at('scripts/t347_design_sweep.py', 'core2')}; commits 50d4fcd, 0e5973c")
 
 # 4. Later findings that change an earlier one
-ST = f"{at('STRUCTURE.md', 'carry no message of their own')}"
+ST = f"{at('STRUCTURE.md', 'carry no message of their own')}; {at('STRUCTURE.md', 'Left-margin acrostic')}"
 for rid in ("F319", "F320", "F321"):
-    note("missing correction note", rid, "Correction (F324, F325, F339): not the letters of an acrostic or a key. An opening glyph does not change the rest of its line, and openings avoid repeating the glyph just above. "
-         "Refined by F685 and F710: a few directed pairs carry the link, and in B the gallows avoidance holds only across paragraph breaks", f"F324; F325; F339; F685; F710; {ST}")
-for rid, extra in (("F393", ""), ("F424", ""), ("F425", "")):
+    note("missing correction note", rid, "Correction (F324, F325, F339): read this as a habit at the left margin, not as an acrostic or a key. An opening glyph does not change the rest of its line, openings avoid repeating "
+         "the glyph just above, and the column holds too little for an acrostic. Refined by F685 and F710: a few directed pairs carry the link, and in B the gallows avoidance holds only across paragraph breaks",
+         f"F324; F325; F339; F685; F710; {ST}")
+for rid in ("F393", "F424", "F425"):
     note("solver blind to verbose ciphers", rid, "Note (F436, F456, F468): this uses T351's segmenter, which cannot read the Naibbe cipher (Latin share .12 against a bar of .5) because it does not find its units. "
          "So this refutes only ciphers that write one letter per glyph group, not verbose ciphers like Naibbe", "F436; F456; F468")
 note("beyond the audit: later finding", "F362", "Note (F436, F456, F468): the segmenter cannot read the Naibbe cipher, so reading like no language does not exclude verbose ciphers", "F436; F456; F468")
@@ -134,7 +135,7 @@ edit("beyond the audit: script names no such file", "T563", "script", "scripts/t
 edit("beyond the audit: result file does not exist", "F683", "result_file", "results/t600/controls.md", at("results/t600/controls.md", r"64\.0"))
 edit("beyond the audit: result file does not exist", "F693", "result_file", "results/t615/controls.md", at("results/t615/controls.md", r"14\.0"))
 for rid, new, path, pat in [("F562", "results/t465/run.log", "results/t465/run.log", r"f=0\.40 detected 8/20"), ("F585", "results/t496/control.log", "results/t496/control.log", r"f=0\.20: rule 13/20"),
-                            ("F594", "results/t520/power.log", "results/t520/power.log", r"f=0\.09"), ("F610", "results/t528/score.log, results/t528/control.log", "results/t528/score.log", r"0\.73851")]:
+                            ("F594", "results/t520/control_v2.log, results/t520/power.log", "results/t520/power.log", r"f=0\.09"), ("F610", "results/t528/score.log, results/t528/control.log", "results/t528/score.log", r"0\.73851")]:
     edit("beyond the audit: result file is the plan, without results", rid, "result_file", new, at(path, pat))
 for t, h, d in [("T245", "ad89c98", "2026-12-19"), ("T344", "980c5e8", "2026-12-19"), ("T346", "3d4b995", "2026-12-20"), ("T352", "50d4fcd", "2026-12-20"), ("T354", "4ba479b", "2026-12-20"), ("T435", "8568261", "2026-12-21"),
                 ("T437", "6c5bd2c", "2026-12-21"), ("T445", "dd68ed1", "2026-12-21"), ("T552", "21e2c21", "2026-12-21"), ("T558", "21e2c21", "2026-12-21"), ("T560", "21e2c21", "2026-12-21")]:
