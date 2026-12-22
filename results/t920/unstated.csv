@@ -1,0 +1,13 @@
+switch,draws,checks,fails,first_failing_check,first_failing_detail
+base,1000,86,0,"",""
+near=slots,1000,86,30,"ZL3b length null_mean","here 0.04259 t895 0.01449 tol 0.00102"
+drop=cut,1000,86,22,"ZL3b length pairs","here 28507 t895 28663"
+single=last,1000,86,2,"reader ZL3b strata_of_one","here 917 t895 918"
+strata=multi,1000,86,2,"reader ZL3b strata_of_one","here 919 t895 918"
+corr=pairend,1000,86,6,"ZL3b length observed","here 0.10575 t895 0.10350"
+corr=token,1000,86,6,"ZL3b length observed","here 0.10533 t895 0.10350"
+gallows=first,1000,86,8,"ZL3b gallows observed","here 0.14601 t895 0.14848"
+band=multi,1000,86,4,"reader ZL3b strata","here 4382 t895 4376"
+p=plain,1000,86,0,"",""
+edit=letters,1000,86,42,"ZL3b length pairs","here 28801 t895 28663"
+suffix=drop,1000,86,0,"",""
