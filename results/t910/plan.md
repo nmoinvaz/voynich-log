@@ -12,7 +12,7 @@ draws, (1 + draws at or above C) / 1,001.
 
 Gate per cell, committed before any real C: 200 homing plants at the .4 share, detected at p < .0125 in at least
 80%, else the cell is untestable. At most 10% false positives at p < .0125 on 200 pure-rotation draws, else the cell
-is control-failed. Both failing gives control-failed.
+is control-failed.
 
 Verdict per cell: supported if p < .0125. Refuted if the 95% upper bound of the excess is below the plant's excess
 in that cell as measured in the gate. Undecided otherwise. Per language (A, B): supported if ZL3b and IT2a both are,
@@ -40,3 +40,10 @@ passes in either of its cells.
 
 selftest, margins, gate (four cells), placebo, score. Score refuses unless this file matches plan.sha256 and every
 gate and placebo file exists.
+
+## Deviations
+
+- The first commit (ae2d07fc) said that a cell failing both gate tests is control-failed. The filed rule gives
+  untestable only for plant detection under 80% and control-failed only for null false positives over 10%, so that
+  sentence is removed. Detection under 80% with false positives at or under 10% is untestable. False positives over
+  10% is control-failed, whatever the detection. No gate row had been read when this was amended.
