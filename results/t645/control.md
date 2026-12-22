@@ -1,0 +1,9 @@
+- T580 B seed 900, seed 0: 0% reads 0.913 (T607 type-level ceiling 0.913, tolerance 0.02): pass
+- T580 B seed 900, seed 0: 100% reads 0.126 at split match 0.690 (T587 mdl 0.126 at 0.690): pass
+- T580 B seed 900, seed 1: 0% reads 0.913 (T607 type-level ceiling 0.913, tolerance 0.02): pass
+- T580 B seed 900, seed 1: 100% reads 0.138 at split match 0.695 (T587 mdl 0.138 at 0.695): pass
+- T580 B seed 900, seed 2: 0% reads 0.913 (T607 type-level ceiling 0.913, tolerance 0.02): pass
+- T580 B seed 900, seed 2: 100% reads 0.132 at split match 0.715 (T587 mdl 0.132 at 0.715): pass
+- T535 B seed 610, seed 0: 0% reads 0.840 at split match 0.933; 100% reads 0.073 at 0.724 (T587 mdl 0.073 at 0.724): match
+- T535 B seed 610, seed 1: 0% reads 0.840 at split match 0.933; 100% reads 0.095 at 0.712 (T587 mdl 0.095 at 0.712): match
+- T535 B seed 610, seed 2: 0% reads 0.840 at split match 0.933; 100% reads 0.068 at 0.707 (T587 mdl 0.068 at 0.707): match
