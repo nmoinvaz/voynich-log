@@ -88,6 +88,8 @@ class Text:
                     word = raw_word.strip()
                 elif not re.fullmatch(r"(?:[a-z]|@\d+;)+" if mode == "rare" else "[a-z]+", word):
                     self.excluded[slot] = reason(plain)
+                elif mode == "long" and len(GLYPH.findall(word)) < 2:
+                    self.excluded[slot] = "other"
                 self.words.append(word)
             if slots:
                 self.rows.append(Row(page, int(num), info.get("L", "-"), info.get("H"), info.get("Q"),
@@ -303,6 +305,8 @@ def compare(text, rows, kind, mutate=False):
 def fixtures(mutate):
     def make(*lines):
         return Text(["<f1r> <! $L=A>"] + [f"<f1r.{i},+P0> {s}" for i, s in enumerate(lines, 1)])
+    t = Text(["<f1r> <! $L=A>", "<f1r.1,+P0> al.ch.ok"], "long")
+    require(compare(t, t.rows, "pair")[0]["false_other"] == 1, "single glyph filter")
     t = make("a.a.?.a.a.a")
     c, _ = compare(t, t.rows, "pair", mutate)
     require([c[k] for k in ("native", "emitted", "false", "lost", "unknown_kept")] == [5,4,1,2,3],

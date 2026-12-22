@@ -105,7 +105,10 @@ def catalog():
     add(783, "t702_rho", "no-open", "AB", both=True)
     for f, mod in [(799, "t690_hands"), (831, "t719_halves"), (873, "t718_common")]:
         add(f, mod, "pair", "A B A1 A-1 B2 B3 B5", both=True)
-    add(809, "t691_hands", "space gap break-para", "AB hand1 hand2 hand3 hand4 hand5 A-1", both=True)
+    groups = "AB hand1 hand2 hand3 hand4 hand5 A-1"
+    add(809, "t691_hands", "gap break-para", groups, both=True)
+    add(809, "t691_hands", "space", groups, selection="break-para-pages", both=True)
+    add(809, "t691_hands", "space break-para", groups, selection="gap-pages", both=True)
     for mode in ("plain", "join"):
         add(850, "t754_join", parser=mode)
     for mod in ("t777_junction", "t777_premise"):
@@ -127,6 +130,8 @@ def loaders():
             mode = "fused-gap"
         elif seed.startswith(("t442_", "t434_load.toks")):
             mode = "written"
+        elif seed == "t409_label_closers.words":
+            mode = "long"
         elif seed == "t434_load.vlines":
             mode = "layout"
         elif seed.startswith("t621_"):
@@ -260,6 +265,8 @@ def main(out):
             if row["unit"] in kinds:
                 base.append([seed, *[row[k] for k in header]])
     write(out/"loader_screens.csv", ["loader", *header], base)
+    write(out/"loader_flags.csv", ["loader", *header],
+          [r for r in base if r[-1] not in ("", "unscored")])
     print(len(names), "findings,", len(scripts), "sources,", len(output), "mapped rows,", len(flags), "flags")
 
 

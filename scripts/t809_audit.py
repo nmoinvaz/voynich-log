@@ -7,7 +7,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from t809_slots import Text, REASONS, compare, fixtures, require
+from t809_slots import Text, REASONS, compare, fixtures, require, units
 
 FIELDS = ("native emitted false lost lost_excluded lost_retained false_unreadable false_numeric "
           "false_mixed false_other lost_unreadable lost_numeric lost_mixed lost_other "
@@ -61,7 +61,6 @@ def sample(text, scope, selection):
             if kind == "gap" and gaps:
                 keep.add(row.page)
         if kind != "gap":
-            from t809_slots import units
             pages = {i: row.page for row in rows for i in row.slots}
             keep = {pages[a] for a, b in units(text, rows, False, kind)}
         rows = [row for row in rows if row.page in keep]
@@ -72,7 +71,7 @@ def sample(text, scope, selection):
 
 def sets():
     standard = ["A", "B", "AB"]
-    for mode in ["plain", "braceless", "fused-gap", "join", "rare", "written"]:
+    for mode in ["plain", "braceless", "fused-gap", "join", "rare", "written", "long"]:
         for scope in standard:
             kinds = ["pair", "break-page", "break-start", "break-para"]
             if mode != "fused-gap":
@@ -89,9 +88,9 @@ def sets():
             elif mode == "written":
                 kinds += ["marked-first", "marked-later"]
             yield mode, scope, "all", kinds
-    for scope in standard:
+    for scope in standard + ["hand1", "hand2", "hand3", "hand4", "hand5", "A-1"]:
         yield "plain", scope, "gap-pages", ["space", "break-para"]
-    yield "plain", "AB", "break-para-pages", ["space"]
+        yield "plain", scope, "break-para-pages", ["space"]
     for kind in ("gap-unmarked", "break-unmarked"):
         yield "plain", "AB", kind+"-pages", ["space-unmarked"]
     for scope in ["A", "B", "all-P"]:
@@ -127,6 +126,12 @@ def verify(counts, records):
     for reading, space, brk in (("ZL3b", 9476, 1348), ("IT2a", 9521, 1279)):
         anchor((reading, "plain", "AB", "gap-pages", "space"), space)
         anchor((reading, "plain", "AB", "gap-pages", "break-para"), brk)
+    for reading, total, false in [("ZL3b", 29055, 964), ("IT2a", 29288, 442)]:
+        key = reading, "long", "AB", "all", "pair"
+        anchor(key, total)
+        require(counts[key]["false"] == false, "single glyph filter shifted")
+    for lang, n in [("A", 793), ("B", 1614)]:
+        anchor(("ZL3b", "braceless", lang, "all", "literal-doubtful"), n)
     for lang, positions in [("A", (1550, 1425, 1271, 1087, 897, 1931, 1514)),
                             ("B", (2452, 2405, 2325, 2206, 2061, 6684, 2439))]:
         for label, n in zip("first 2 3 4 5 6 last".split(), positions):
@@ -186,4 +191,5 @@ def run(repo, out, independent):
 
 if __name__ == "__main__":
     fixtures("--mutate=barrier" in sys.argv)
+    require(rates(Counter(emitted=20, false=1, lost=2))[-1] == "lost", "strict threshold")
     run(*map(Path, sys.argv[1:4]))
