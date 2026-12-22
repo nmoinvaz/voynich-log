@@ -1,0 +1,130 @@
+{
+ "reading": "IT2a",
+ "dropped": {
+  "paragraphs": 744,
+  "unreadable line 2": 5,
+  "unreadable later line": 9,
+  "one line": 28
+ },
+ "lines": 3265,
+ "line2": 711,
+ "main_line2": 664,
+ "main_later": 1393,
+ "matched_later_share": 0.1585535960324742,
+ "units_by_language": {
+  "A": 222,
+  "B": 442
+ },
+ "classes": {
+  "p": [
+   336,
+   31,
+   13
+  ],
+  "t": [
+   177,
+   176,
+   37
+  ],
+  "k": [
+   78,
+   20,
+   3
+  ],
+  "f": [
+   32,
+   2,
+   1
+  ],
+  "q": [
+   25,
+   432,
+   8
+  ],
+  "o": [
+   22,
+   400,
+   9
+  ],
+  "d": [
+   13,
+   470,
+   3
+  ],
+  "s": [
+   12,
+   291,
+   3
+  ],
+  "y": [
+   7,
+   414,
+   2
+  ],
+  "H": [
+   5,
+   150,
+   2
+  ],
+  "X": [
+   3,
+   73,
+   0
+  ],
+  "C": [
+   1,
+   95,
+   0
+  ]
+ },
+ "gate": {
+  "paragraph and class (filed)": {
+   "movable": 66,
+   "testable": false,
+   "planted": {
+    "detected": 0,
+    "at_05": 4,
+    "ratio_mean": 0.4948727583927906,
+    "median_p": 0.1937806219378062
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.0039932929389246,
+    "median_p": 0.5221477852214779
+   }
+  },
+  "page and class": {
+   "movable": 203,
+   "testable": false,
+   "planted": {
+    "detected": 0,
+    "at_05": 1,
+    "ratio_mean": 0.5110202380332464,
+    "median_p": 0.256644158743051
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.023465253681827,
+    "median_p": 0.778887034509714
+   }
+  },
+  "language and class": {
+   "movable": 664,
+   "testable": false,
+   "planted": {
+    "detected": 10,
+    "at_05": 18,
+    "ratio_mean": 0.5110202380332464,
+    "median_p": 0.010432353746707165
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.023465253681827,
+    "median_p": 0.5746913047827019
+   }
+  }
+ }
+}

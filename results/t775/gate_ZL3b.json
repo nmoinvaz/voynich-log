@@ -1,0 +1,130 @@
+{
+ "reading": "ZL3b",
+ "dropped": {
+  "paragraphs": 710,
+  "unreadable later line": 7,
+  "unreadable line 2": 2,
+  "no paragraph mark": 1
+ },
+ "lines": 3296,
+ "line2": 707,
+ "main_line2": 664,
+ "main_later": 1411,
+ "matched_later_share": 0.14388132355849065,
+ "units_by_language": {
+  "A": 221,
+  "B": 443
+ },
+ "classes": {
+  "p": [
+   336,
+   32,
+   13
+  ],
+  "t": [
+   161,
+   185,
+   33
+  ],
+  "k": [
+   77,
+   22,
+   4
+  ],
+  "f": [
+   32,
+   2,
+   1
+  ],
+  "q": [
+   25,
+   428,
+   7
+  ],
+  "o": [
+   21,
+   400,
+   8
+  ],
+  "X": [
+   21,
+   70,
+   1
+  ],
+  "d": [
+   11,
+   474,
+   3
+  ],
+  "s": [
+   11,
+   304,
+   3
+  ],
+  "y": [
+   8,
+   423,
+   2
+  ],
+  "H": [
+   3,
+   152,
+   1
+  ],
+  "C": [
+   1,
+   97,
+   0
+  ]
+ },
+ "gate": {
+  "paragraph and class (filed)": {
+   "movable": 62,
+   "testable": false,
+   "planted": {
+    "detected": 3,
+    "at_05": 6,
+    "ratio_mean": 0.5008520301994097,
+    "median_p": 0.16058394160583941
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.0090310493463552,
+    "median_p": 0.41445855414458554
+   }
+  },
+  "page and class": {
+   "movable": 191,
+   "testable": false,
+   "planted": {
+    "detected": 1,
+    "at_05": 4,
+    "ratio_mean": 0.5003286738460143,
+    "median_p": 0.13797698818784404
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.0074609802861691,
+    "median_p": 0.7207452767975481
+   }
+  },
+  "language and class": {
+   "movable": 649,
+   "testable": false,
+   "planted": {
+    "detected": 10,
+    "at_05": 18,
+    "ratio_mean": 0.5003286738460143,
+    "median_p": 0.010288144604247236
+   },
+   "full": {
+    "detected": 0,
+    "at_05": 0,
+    "ratio_mean": 1.0074609802861691,
+    "median_p": 0.6022258938713067
+   }
+  }
+ }
+}

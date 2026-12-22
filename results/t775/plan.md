@@ -21,25 +21,24 @@ Beside: line 2 against all later lines, raw, exchanged within paragraph. Also bo
 
 ## Units per upper class
 
-Counted before any line-2 share. `C` is ch, `H` is sh, `X` any other glyph. "Can move" means the paragraph has a later line under the same class.
+Counted before any line-2 share. These are the script's counts from the gate; the first commit's quick count kept lines with an unreadable opener and was off by a few. `C` is ch, `H` is sh, `X` any other glyph. "Can move" means the paragraph has a later line under the same class.
 
 The later-line row for q counts line 3s below a line 2 that opens on q. It carries a trace of line 2's q share, which T774 had already shown.
 
 | Upper class | ZL3b line 2 | ZL3b later | ZL3b can move | IT2a line 2 | IT2a later | IT2a can move |
 |---|---:|---:|---:|---:|---:|---:|
-| p | 336 | 32 | 13 | 338 | 31 | 13 |
-| t | 162 | 185 | 33 | 178 | 177 | 37 |
+| p | 336 | 32 | 13 | 336 | 31 | 13 |
+| t | 161 | 185 | 33 | 177 | 176 | 37 |
 | k | 77 | 22 | 4 | 78 | 20 | 3 |
 | f | 32 | 2 | 1 | 32 | 2 | 1 |
-| q | 26 | 428 | 7 | 25 | 432 | 8 |
+| q | 25 | 428 | 7 | 25 | 432 | 8 |
 | X | 21 | 70 | 1 | 3 | 73 | 0 |
-| y | 8 | 424 | 3 | 7 | 414 | 2 |
+| y | 8 | 423 | 2 | 7 | 414 | 2 |
 | H | 3 | 152 | 1 | 5 | 150 | 2 |
 | C | 1 | 97 | 0 | 1 | 95 | 0 |
-| none | 0 | 4 | 0 | 2 | 6 | 0 |
-| o (dropped) | 21 | 401 | 8 | 22 | 400 | 9 |
+| o (dropped) | 21 | 400 | 8 | 22 | 400 | 9 |
 | s (dropped) | 11 | 304 | 3 | 12 | 291 | 3 |
-| d (dropped) | 11 | 475 | 3 | 13 | 472 | 3 |
+| d (dropped) | 11 | 474 | 3 | 13 | 470 | 3 |
 
 So the filed exchange can move few line-2 units. Line 2 mostly sits under a gallows, and a later line rarely opens on the same one.
 
