@@ -46,7 +46,7 @@ the gate to be tried; the gate decides whether they are enough to call.
 
 ## Units, mid-line pool and strata with both classes (before any observed D)
 
-| Reading | Section | Line-start units | Mid-line pool | Pages | Strata included | Line-start units in included strata |
+| Reading | Section | Restart units | Mid-line pool | Pages | Strata included | Line-start units in included strata |
 |---|---|---:|---:|---:|---:|---:|
 | ZL3b | AB | 181 | 7160 | 196 | 26 | 171 |
 | ZL3b | A | 147 | 2425 | 114 | 23 | 139 |
@@ -55,7 +55,7 @@ the gate to be tried; the gate decides whether they are enough to call.
 | IT2a | A | 161 | 2393 | 114 | 26 | 152 |
 | IT2a | B | 29 | 4723 | 82 | 7 | 21 |
 
-## Line-start / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)
+## Restart / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)
 
 **ZL3b**
 

@@ -446,12 +446,12 @@ def run_report(dl, out, names):
     md = ["# T778 tables\n"]
     cnt = json.loads((out / "count.json").read_text())
     md += ["## Units, mid-line pool and strata with both classes (before any observed D)\n",
-           "| Reading | Section | Line-start units | Mid-line pool | Pages | Strata included | Line-start units in included strata |", "|---|---|---:|---:|---:|---:|---:|"]
+           "| Reading | Section | Restart units | Mid-line pool | Pages | Strata included | Line-start units in included strata |", "|---|---|---:|---:|---:|---:|---:|"]
     for name, row in cnt.items():
         for sec in ("AB", "A", "B"):
             r = row[sec]
             md.append(f"| {name} | {sec} | {r['ls']} | {r['mid']} | {r['pages']} | {r['included']} | {r['ls_included']} |")
-    md += ["", "## Line-start / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)\n"]
+    md += ["", "## Restart / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)\n"]
     for name, row in cnt.items():
         md += [f"**{name}**\n", "| Prefix | Length | f=0 | f=1 | f 2-4 | f 5-19 | f 20+ |", "|---|---|---|---|---|---|---|"]
         n1, n0 = row["AB"]["n1"], row["AB"]["n0"]
@@ -475,7 +475,7 @@ def run_report(dl, out, names):
     if not ss:
         (out / "tables.md").write_text("\n".join(md))
         return
-    md += ["", "## D: line-start chR minus mid-line chR, mean of log(1 + f(R)) within strata\n",
+    md += ["", "## D: restart chR minus mid-line chR, mean of log(1 + f(R)) within strata\n",
            "| Reading | Section | Units (in included strata) | D | 95% interval | Old 0/1 rest-is-a-word, same strata | 95% interval | Call |", "|---|---|---:|---:|---|---:|---|---|"]
     for n, r in ss.items():
         for sec in ("AB", "A", "B"):
@@ -483,14 +483,14 @@ def run_report(dl, out, names):
             call = r["call"] if sec == "AB" else "post hoc"
             md.append(f"| {n} | {sec} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] | {fmt(b['d01'])} | [{fmt(b['lo01'])}, {fmt(b['hi01'])}] | {call} |")
     md += ["", "## Post hoc: D within parts of the strata (seen after the call; no gate)\n",
-           "| Reading | Section | Part | Line-start units | D | 95% interval |", "|---|---|---|---:|---:|---|"]
+           "| Reading | Section | Part | Restart units | D | 95% interval |", "|---|---|---|---:|---:|---|"]
     for n, r in ss.items():
         for sec in ("AB", "A", "B"):
             for part, v in r[sec]["splits"].items():
                 md.append(f"| {n} | {sec} | {part} | {v['units']} | {fmt(v['d'])} | [{fmt(v['lo'])}, {fmt(v['hi'])}] |")
     md += ["", "## Mean s by included stratum, A+B pooled\n"]
     for n, r in ss.items():
-        md += [f"**{n}**\n", "| Prefix | Length | f(chR) | Line-start n | mean s | Mid-line n | mean s |", "|---|---|---|---:|---:|---:|---:|"]
+        md += [f"**{n}**\n", "| Prefix | Length | f(chR) | Restart n | mean s | Mid-line n | mean s |", "|---|---|---|---:|---:|---:|---:|"]
         for c in r["AB"]["cells"]:
             p, ln, fb = c["stratum"]
             md.append(f"| {p} | {ln} | {fb} | {c['n1']} | {c['s1']:.3f} | {c['n0']} | {c['s0']:.3f} |")
