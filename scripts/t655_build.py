@@ -90,7 +90,8 @@ FLAGGED = [
      "word German, .94 at order 3, gives .153 / .168",
      "results/t352_notes.md:10-13"),
     ("F346", "caveats", ("replace", "Trigram model only"),
-     "The 7-10% is the trigram model. The result file also has order 4 and 5 runs, at .069-.122 on the pair controls, "
+     "The 7-10% is the trigram model. The result file also has order 4 and 5 runs, at .069-.122 on the pair and "
+     "shifted-table controls, "
      "but they read word German, which order 3 reads at .94, at only .153 / .168, so those runs failed their own "
      "control (T648)",
      "results/t352_notes.md:5-7; results/t352_notes.md:10-13"),
@@ -163,7 +164,7 @@ NEW_FINDINGS = [
      "uncertain space after o 375 / 1,080, after a closer 1,869 / 28,540, other 179 / 859",
      NONE,
      LATE + "; counted when item 10 was written (commit 7424acb) and never logged; rerun 2026-12-22 with today's loaders, "
-     "same numbers as the summary; after-i shares are ZL only and rounded, so their sums are approximate; descriptive",
+     "the same numbers STRUCTURE.md gave; after-i shares are ZL only and rounded, so their sums are approximate; descriptive",
      "results/t655/rerun/yn_facts.txt",
      "results/t655/rerun/yn_facts.txt:2; results/t655/rerun/yn_facts.txt:8; results/t655/rerun/yn_facts.txt:15; "
      "results/t655/rerun/yn_facts.txt:21; results/t655/rerun/yn_facts.txt:29; results/t655/rerun/yn_facts.txt:37; "
