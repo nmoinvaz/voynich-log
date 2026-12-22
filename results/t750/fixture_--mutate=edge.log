@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 286, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 165, in fixture
+    check([decision(((1.1, 2), (1.2, 2))), decision(((.9, 1.1), (1.0, 1.2))), decision(((1.1, 2), (.9, 1.2))),
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           decision(((1.0, 2), (1.2, 2)))] == ["beyond length", "length only", "mixed", "mixed"], "decision")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: decision

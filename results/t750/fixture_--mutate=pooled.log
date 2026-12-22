@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 286, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 162, in fixture
+    check(isclose(exact[0], brute) and abs(null[:, 0].mean() - brute) < .05, "exchange mean")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: exchange mean

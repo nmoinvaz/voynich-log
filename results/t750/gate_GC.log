@@ -1,0 +1,36 @@
+{
+ "reading": "GC",
+ "raise_by": 1.3,
+ "copies": 20,
+ "need": 16,
+ "samples": {
+  "All": {
+   "detected": 14,
+   "unraised_detected": 0,
+   "planted": 1.2326561967638472,
+   "unraised_ratio": 1.041418196417837,
+   "long_final_gaps": 1216,
+   "movable_gaps": 1153,
+   "pages": 206
+  },
+  "A": {
+   "detected": 6,
+   "unraised_detected": 0,
+   "planted": 1.2188024566424727,
+   "unraised_ratio": 0.9513770114270086,
+   "long_final_gaps": 263,
+   "movable_gaps": 232,
+   "pages": 114
+  },
+  "B": {
+   "detected": 13,
+   "unraised_detected": 0,
+   "planted": 1.2334224856599705,
+   "unraised_ratio": 0.9755545954202305,
+   "long_final_gaps": 912,
+   "movable_gaps": 904,
+   "pages": 82
+  }
+ },
+ "testable": false
+}
