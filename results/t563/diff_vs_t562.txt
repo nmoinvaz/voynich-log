@@ -1,0 +1,23 @@
+1c1
+< """T562: dose test of the pen lift between prefix and suffix halves. Plan: results/t562/plan.md.
+---
+> """T563: registered rerun of T562 on seeds 780-784, reader bar 98.5%. Plan: results/t563/plan.md. Identical to t562_inner_lift_dose.py except SEEDS, BAR and report strings.
+8a9,10
+> import t459_hands as _H  # noqa: E402
+> _H.page_info.__defaults__ = (Path(sys.argv[4]) / 'ivtff/ZL3b-n.txt',)  # t459 hardcodes a macOS path
+12c14
+< DOSES, SEEDS, BAR = (0.0, .05, .1, .2), range(770, 775), .99
+---
+> DOSES, SEEDS, BAR = (0.0, .05, .1, .2), range(780, 785), .985
+90c92
+<     def dump(): (OUT / "t562.json").write_text(json.dumps(res, indent=1) + "\n")
+---
+>     def dump(): (OUT / "t563.json").write_text(json.dumps(res, indent=1) + "\n")
+98c100
+<     say("## T562 controls", "", "Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.", "")
+---
+>     say("## T563 controls", "", "Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.", "")
+149c151
+<     say("", f"5-6. Reader at least 99%, no shared spelling, no changed edge on all {len(xs)} texts: "
+---
+>     say("", f"5-6. Reader at least 98.5%, no shared spelling, no changed edge on all {len(xs)} texts: "
