@@ -24,7 +24,7 @@ for p, L in enumerate("BA"):
     bars = [(2 if L == "B" else 3, f"favored: median at or under {2 if L == 'B' else 3}")]
     if L == "B": bars.append((5, "refuted: median 5 or more"))
     for v, label in bars:
-        svg.line(x0, Y(v), x0 + W, Y(v), D.INK, 1.5); svg.text(x0 + 4, Y(v) - 5, label, size=10)
+        svg.line(x0, Y(v), x0 + W, Y(v), D.INK, 1.5); svg.text(x0 + W - 4, Y(v) - 7, label, size=10, anchor="end")
     for i, (name, n, color, shape) in enumerate(TEXTS):
         vs = [len(x["misses"]) for x in runs(n, L)]
         m = statistics.median(vs)
