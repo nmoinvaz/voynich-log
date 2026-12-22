@@ -1,0 +1,328 @@
+script,reach,seed,path
+anomaly_map.py,wrapper,t130_133.zl_lines,anomaly_map.<script> > anomaly_map.build > t130_133.zl_lines
+cipher_demo.py,wrapper,t130_133.zl_lines,cipher_demo.<script> > scorecard.structure > t130_133.zl_lines
+codebook_models.py,wrapper,t130_133.zl_lines,codebook_models.<script> > scorecard.structure > t130_133.zl_lines
+scorecard.py,direct,t130_133.zl_lines,scorecard.<script> > t130_133.zl_lines
+t045_separators.py,wrapper,vx.lines,t045_separators.<script> > vx.voynich_pages > vx.lines
+t049_change_types.py,wrapper,vx.lines,t049_change_types.<script> > vx.voynich_pages > vx.lines
+t052_respell.py,wrapper,vx.lines,t052_respell.<script> > vx.voynich > vx.lines
+t054_selfcite.py,wrapper,vx.lines,t054_selfcite.<script> > vx.voynich_pages > vx.lines
+t056_edge_lines.py,direct,vx.lines,t056_edge_lines.<script> > vx.lines
+t057_edge_cells.py,direct,vx.lines,t057_edge_cells.<script> > vx.lines
+t059_line_edges.py,direct,vx.lines,t059_line_edges.<script> > vx.lines
+t060_edge_pos.py,direct,vx.lines,t060_edge_pos.<script> > vx.lines
+t061_repeat_sources.py,direct,vx.lines,t061_repeat_sources.<script> > vx.lines
+t062_burst.py,wrapper,vx.lines,t062_burst.<script> > vx.voynich_pages > vx.lines
+t063_two_processes.py,wrapper,vx.lines,t063_two_processes.<script> > vx.voynich_pages > vx.lines
+t064_wordlen.py,wrapper,vx.lines,t064_wordlen.<script> > vx.voynich > vx.lines
+t065_scribes.py,direct,vx.lines,t065_scribes.<script> > vx.lines
+t066_stream.py,direct,vx.lines,t066_stream.<script> > vx.lines
+t067_space_pred.py,direct,vx.lines,t067_space_pred.<script> > vx.lines
+t068_naibbe.py,direct,vx.lines,t068_naibbe.<script> > vx.lines
+t070_unit_cipher.py,wrapper,vx.lines,t070_unit_cipher.<script> > vx.voynich > vx.lines
+t071_stream_cut.py,wrapper,vx.lines,t071_stream_cut.<script> > vx.voynich_pages > vx.lines
+t073_syll_spaces.py,direct,vx.lines,t073_syll_spaces.<script> > vx.lines
+t075_s_d.py,direct,vx.lines,t075_s_d.<script> > vx.lines
+t076_m_n.py,direct,vx.lines,t076_m_n.<script> > vx.lines
+t077_surplus.py,direct,vx.lines,t077_surplus.<script> > vx.lines
+t078_first_line.py,direct,vx.lines,t078_first_line.<script> > vx.lines
+t079_len_rhythm.py,direct,vx.lines,t079_len_rhythm.<script> > vx.lines
+t080_len_local.py,direct,vx.lines,t080_len_local.<script> > vx.lines
+t081_first_line_macer.py,direct,vx.lines,t081_first_line_macer.<script> > vx.lines
+t082_herbal_ab.py,direct,vx.lines,t082_herbal_ab.<script> > vx.lines
+t083_ab_bimodal.py,direct,vx.lines,t083_ab_bimodal.<script> > vx.lines
+t084_085_zipf_heaps.py,wrapper,vx.lines,t084_085_zipf_heaps.<script> > vx.voynich > vx.lines
+t088_labels.py,direct,vx.lines,t088_labels.<script> > vx.lines
+t089_end_forms.py,direct,vx.lines,t089_end_forms.<script> > vx.lines
+t090_m_short.py,direct,vx.lines,t090_m_short.<script> > vx.lines
+t091_page_tradeoff.py,direct,vx.lines,t091_page_tradeoff.<script> > vx.lines
+t093_094_145_146_148.py,wrapper,t130_133.zl_lines,t093_094_145_146_148.<script> > t093_094_145_146_148.t146 > t130_133.zl_lines
+t095_100_battery.py,wrapper,vx.lines,t095_100_battery.<script> > mx.voynich_text > vx.lines
+t101_104.py,wrapper,vx.lines,t101_104.<script> > mx.voynich_text > vx.lines
+t105_chords.py,wrapper,vx.lines,t105_chords.<script> > vx.voynich > vx.lines
+t106_verse.py,wrapper,vx.lines,t106_verse.<script> > mx.voynich_text > vx.lines
+t107_rhythm.py,wrapper,vx.lines,t107_rhythm.<script> > vx.voynich > vx.lines
+t109_112.py,wrapper,vx.lines,t109_112.<script> > mx.voynich_text > vx.lines
+t113_116.py,wrapper,vx.lines,t113_116.<script> > mx.voynich_text > vx.lines
+t117_122.py,wrapper,vx.lines,t117_122.<script> > mx.voynich_text > vx.lines
+t123_126.py,wrapper,vx.lines,t123_126.<script> > mx.voynich_text > vx.lines
+t127_129_092.py,wrapper,vx.lines,t127_129_092.<script> > mx.voynich_text > vx.lines
+t130_133.py,direct,t130_133.zl_lines,t130_133.<script> > t130_133.zl_lines
+t135_137.py,direct,t130_133.zl_lines,t135_137.<script> > t130_133.zl_lines
+t138_141.py,direct,t130_133.zl_lines,t138_141.<script> > t130_133.zl_lines
+t142_143.py,direct,t130_133.zl_lines,t142_143.<script> > t130_133.zl_lines
+t147_lord.py,direct,t130_133.zl_lines,t147_lord.<script> > t130_133.zl_lines
+t149_lord_match.py,direct,t130_133.zl_lines,t149_lord_match.<script> > t130_133.zl_lines
+t150_read.py,direct,t130_133.zl_lines,t150_read.<script> > t130_133.zl_lines
+t151_bigram_noise.py,direct,t130_133.zl_lines,t151_bigram_noise.<script> > t130_133.zl_lines
+t152_shift.py,wrapper,vx.lines,t152_shift.<script> > t152_shift.voy_pages > vx.lines
+t154_initials.py,direct,t130_133.zl_lines,t154_initials.<script> > t130_133.zl_lines
+t156_161.py,wrapper,t130_133.zl_lines,t156_161.<script> > t156_161.t156 > t156_161.voy_paras > t130_133.zl_lines
+t162_169.py,wrapper,t130_133.zl_lines,t162_169.<script> > t162_169.t168_169 > t156_161.voy_paras > t130_133.zl_lines
+t170_176.py,wrapper,t130_133.zl_lines,t170_176.<script> > t170_176.t176 > t130_133.zl_lines
+t177_183.py,wrapper,t130_133.zl_lines,t177_183.<script> > t177_183.t183 > t177_183.voy_pages > t130_133.zl_lines
+t184_192.py,wrapper,t130_133.zl_lines,t184_192.<script> > t184_192.t188 > t130_133.zl_lines
+t193_200.py,wrapper,t130_133.zl_lines,t193_200.<script> > t193_200.t193 > t130_133.zl_lines
+t201_205.py,wrapper,vx.lines,t201_205.<script> > t201_205.t203 > vx.lines
+t206_208.py,wrapper,t130_133.zl_lines,t206_208.<script> > t206_208.t208 > t156_161.voy_paras > t130_133.zl_lines
+t213_model3.py,wrapper,t130_133.zl_lines,t213_model3.<script> > scorecard.structure > t130_133.zl_lines
+t214_chol.py,direct,vx.lines,t214_chol.<script> > vx.lines
+t215_217_218.py,wrapper,t130_133.zl_lines,t215_217_218.<script> > scorecard.structure > t130_133.zl_lines
+t216_junction.py,wrapper,t130_133.zl_lines,t216_junction.<script> > scorecard.structure > t130_133.zl_lines
+t219_core.py,wrapper,t130_133.zl_lines,t219_core.<script> > scorecard.structure > t130_133.zl_lines
+t220_solver.py,wrapper,t130_133.zl_lines,t220_solver.<script> > scorecard.structure > t130_133.zl_lines
+t221_solver2.py,wrapper,t130_133.zl_lines,t221_solver2.<script> > scorecard.structure > t130_133.zl_lines
+t223_solver3.py,wrapper,t130_133.zl_lines,t223_solver3.<script> > scorecard.structure > t130_133.zl_lines
+t224_ends.py,wrapper,t130_133.zl_lines,t224_ends.<script> > scorecard.structure > t130_133.zl_lines
+t225_grid.py,wrapper,t130_133.zl_lines,t225_grid.<script> > scorecard.structure > t130_133.zl_lines
+t226_langs.py,wrapper,t130_133.zl_lines,t226_langs.<script> > scorecard.structure > t130_133.zl_lines
+t227_228.py,wrapper,t130_133.zl_lines,t227_228.<script> > scorecard.structure > t130_133.zl_lines
+t229_period.py,wrapper,t130_133.zl_lines,t229_period.<script> > scorecard.structure > t130_133.zl_lines
+t230_lowent.py,wrapper,t130_133.zl_lines,t230_lowent.<script> > scorecard.structure > t130_133.zl_lines
+t231_naibbe_hybrid.py,wrapper,t130_133.zl_lines,t231_naibbe_hybrid.<script> > scorecard.structure > t130_133.zl_lines
+t233_window.py,wrapper,t130_133.zl_lines,t233_window.<script> > t177_183.voy_pages > t130_133.zl_lines
+t234_window_hybrid.py,wrapper,t130_133.zl_lines,t234_window_hybrid.<script> > scorecard.structure > t130_133.zl_lines
+t235_fine.py,wrapper,t130_133.zl_lines,t235_fine.<script> > scorecard.structure > t130_133.zl_lines
+t236_intro.py,wrapper,t130_133.zl_lines,t236_intro.<script> > scorecard.structure > t130_133.zl_lines
+t237_bursts.py,wrapper,t130_133.zl_lines,t237_bursts.<script> > scorecard.structure > t130_133.zl_lines
+t238_reverse.py,wrapper,t130_133.zl_lines,t238_reverse.<script> > scorecard.structure > t130_133.zl_lines
+t239_chain.py,wrapper,t130_133.zl_lines,t239_chain.<script> > scorecard.structure > t130_133.zl_lines
+t240_langs.py,wrapper,t130_133.zl_lines,t240_langs.<script> > scorecard.structure > t130_133.zl_lines
+t241_contest.py,wrapper,t130_133.zl_lines,t241_contest.<script> > scorecard.structure > t130_133.zl_lines
+t242_wordedge.py,wrapper,t130_133.zl_lines,t242_wordedge.<script> > scorecard.structure > t130_133.zl_lines
+t243_delta.py,wrapper,t130_133.zl_lines,t243_delta.<script> > scorecard.structure > t130_133.zl_lines
+t244_seeds.py,wrapper,t130_133.zl_lines,t244_seeds.<script> > scorecard.structure > t130_133.zl_lines
+t245_sorted.py,wrapper,t130_133.zl_lines,t245_sorted.<script> > scorecard.structure > t130_133.zl_lines
+t246_fixA.py,wrapper,t130_133.zl_lines,t246_fixA.<script> > scorecard.structure > t130_133.zl_lines
+t247_huffman.py,wrapper,t130_133.zl_lines,t247_huffman.<script> > scorecard.structure > t130_133.zl_lines
+t248_packing.py,wrapper,t130_133.zl_lines,t248_packing.<script> > scorecard.structure > t130_133.zl_lines
+t249_extra.py,wrapper,t130_133.zl_lines,t249_extra.<script> > scorecard.structure > t130_133.zl_lines
+t250_layout.py,wrapper,t130_133.zl_lines,t250_layout.<script> > scorecard.structure > t130_133.zl_lines
+t251_norm.py,direct,t130_133.zl_lines,t251_norm.<script> > t130_133.zl_lines
+t252_joins.py,wrapper,t130_133.zl_lines,t252_joins.<script> > scorecard.structure > t130_133.zl_lines
+t253_control.py,wrapper,t130_133.zl_lines,t253_control.<script> > scorecard.structure > t130_133.zl_lines
+t253_pages.py,wrapper,t130_133.zl_lines,t253_pages.<script> > t177_183.voy_pages > t130_133.zl_lines
+t254_page_offset.py,wrapper,t130_133.zl_lines,t254_page_offset.<script> > scorecard.structure > t130_133.zl_lines
+t255_e_habit.py,wrapper,t130_133.zl_lines,t255_e_habit.<script> > scorecard.structure > t130_133.zl_lines
+t256_gear.py,wrapper,t130_133.zl_lines,t256_gear.<script> > scorecard.structure > t130_133.zl_lines
+t257_where.py,wrapper,t130_133.zl_lines,t257_where.<script> > scorecard.structure > t130_133.zl_lines
+t259_separation.py,wrapper,t130_133.zl_lines,t259_separation.<script> > scorecard.structure > t130_133.zl_lines
+t260_steps.py,wrapper,t130_133.zl_lines,t260_steps.<script> > scorecard.structure > t130_133.zl_lines
+t262_263.py,wrapper,t130_133.zl_lines,t262_263.<script> > scorecard.structure > t130_133.zl_lines
+t264_window_wander.py,wrapper,t130_133.zl_lines,t264_window_wander.<script> > scorecard.structure > t130_133.zl_lines
+t265_dials.py,wrapper,t130_133.zl_lines,t265_dials.<script> > scorecard.structure > t130_133.zl_lines
+t266_join_habit.py,wrapper,t130_133.zl_lines,t266_join_habit.<script> > scorecard.structure > t130_133.zl_lines
+t267_splits.py,wrapper,t130_133.zl_lines,t267_splits.<script> > scorecard.structure > t130_133.zl_lines
+t268_crosspage.py,direct,t130_133.zl_lines,t268_crosspage.<script> > t130_133.zl_lines
+t269_quire.py,direct,t130_133.zl_lines,t269_quire.<script> > t130_133.zl_lines
+t270_axes.py,wrapper,t130_133.zl_lines,t270_axes.<script> > scorecard.structure > t130_133.zl_lines
+t271_axes2.py,wrapper,t130_133.zl_lines,t271_axes2.<script> > scorecard.structure > t130_133.zl_lines
+t272_memory.py,wrapper,t130_133.zl_lines,t272_memory.<script> > scorecard.structure > t130_133.zl_lines
+t273_memory2.py,wrapper,t130_133.zl_lines,t273_memory2.<script> > scorecard.structure > t130_133.zl_lines
+t274_decompose.py,direct,t130_133.zl_lines,t274_decompose.<script> > t130_133.zl_lines
+t275_scalefree.py,wrapper,t130_133.zl_lines,t275_scalefree.<script> > scorecard.structure > t130_133.zl_lines
+t276_topic_code.py,wrapper,t130_133.zl_lines,t276_topic_code.<script> > scorecard.structure > t130_133.zl_lines
+t277_memory2scale.py,wrapper,t130_133.zl_lines,t277_memory2scale.<script> > scorecard.structure > t130_133.zl_lines
+t278_free_variants.py,wrapper,t130_133.zl_lines,t278_free_variants.<script> > scorecard.structure > t130_133.zl_lines
+t279_breadth.py,wrapper,t130_133.zl_lines,t279_breadth.<script> > scorecard.structure > t130_133.zl_lines
+t281_lineage.py,wrapper,t130_133.zl_lines,t281_lineage.<script> > scorecard.structure > t130_133.zl_lines
+t282_sheets.py,wrapper,t130_133.zl_lines,t282_sheets.<script> > t282_sheets.load > t130_133.zl_lines
+t291_quire_reset.py,wrapper,t130_133.zl_lines,t291_quire_reset.<script> > t282_sheets.load > t130_133.zl_lines
+t292_singulion.py,wrapper,t130_133.zl_lines,t292_singulion.<script> > t282_sheets.load > t130_133.zl_lines
+t293_matched.py,wrapper,t130_133.zl_lines,t293_matched.<script> > t282_sheets.load > t130_133.zl_lines
+t295_hidden.py,wrapper,t130_133.zl_lines,t295_hidden.<script> > t295_common.voynich_pages > t130_133.zl_lines
+t296_indicator.py,wrapper,t130_133.zl_lines,t296_indicator.<script> > t295_common.voynich_pages > t130_133.zl_lines
+t297_indicator2.py,wrapper,t130_133.zl_lines,t297_indicator2.<script> > t295_common.voynich_pages > t130_133.zl_lines
+t298_indicator3.py,wrapper,t130_133.zl_lines,t298_indicator3.<script> > t295_common.voynich_pages > t130_133.zl_lines
+t299_nest.py,wrapper,t130_133.zl_lines,t299_nest.<script> > t282_sheets.load > t130_133.zl_lines
+t300_nest2.py,wrapper,t130_133.zl_lines,t300_nest2.<script> > t282_sheets.load > t130_133.zl_lines
+t301_partner_d2.py,wrapper,t130_133.zl_lines,t301_partner_d2.<script> > t282_sheets.load > t130_133.zl_lines
+t302_key_consistency.py,wrapper,t130_133.zl_lines,t302_key_consistency.<script> > t295_common.voynich_pages > t130_133.zl_lines
+t303_sheet_map.py,wrapper,t130_133.zl_lines,t303_sheet_map.<script> > t282_sheets.load > t130_133.zl_lines
+t304_parallel.py,direct,t130_133.zl_lines,t304_parallel.<script> > t130_133.zl_lines
+t305_seriate.py,wrapper,t130_133.zl_lines,t305_seriate.<script> > t282_sheets.load > t130_133.zl_lines
+t306_aligned.py,wrapper,t130_133.zl_lines,t306_aligned.<script> > t282_sheets.load > t130_133.zl_lines
+t306b_gradient.py,wrapper,t130_133.zl_lines,t306b_gradient.<script> > t282_sheets.load > t130_133.zl_lines
+t307_cylinder.py,direct,t130_133.zl_lines,t307_cylinder.<script> > t130_133.zl_lines
+t308_cylinder2.py,wrapper,t130_133.zl_lines,t308_cylinder2.<script> > t308_cylinder2.voynich > t130_133.zl_lines
+t309_reset.py,wrapper,t130_133.zl_lines,t309_reset.<script> > t307_cylinder.voynich > t130_133.zl_lines
+t316_acrostic.py,direct,t130_133.zl_lines,t316_acrostic.<script> > t130_133.zl_lines
+t317_acrostic_order.py,direct,t130_133.zl_lines,t317_acrostic_order.<script> > t130_133.zl_lines
+t318_acrostic_position.py,direct,t130_133.zl_lines,t318_acrostic_position.<script> > t130_133.zl_lines
+t319_acrostic_order2.py,direct,t130_133.zl_lines,t319_acrostic_order2.<script> > t130_133.zl_lines
+t323_grammar_copier.py,wrapper,vx.lines,t323_grammar_copier.<script> > vx.voynich_pages > vx.lines
+t325_oddity_screen.py,direct,t130_133.zl_lines,t325_oddity_screen.<script> > t130_133.zl_lines
+t326_opening_key.py,direct,t130_133.zl_lines,t326_opening_key.<script> > t130_133.zl_lines
+t331_edge_chained.py,wrapper,t130_133.zl_lines,t331_edge_chained.<script> > scorecard.structure > t130_133.zl_lines
+t333_separable_edge.py,wrapper,t130_133.zl_lines,t333_separable_edge.<script> > scorecard.structure > t130_133.zl_lines
+t334_family_tables.py,wrapper,t130_133.zl_lines,t334_family_tables.<script> > scorecard.structure > t130_133.zl_lines
+t335_left_to_right.py,wrapper,t130_133.zl_lines,t335_left_to_right.<script> > scorecard.structure > t130_133.zl_lines
+t336_family_homophones.py,wrapper,t130_133.zl_lines,t336_family_homophones.<script> > scorecard.structure > t130_133.zl_lines
+t345_rotated_tables.py,wrapper,t130_133.zl_lines,t345_rotated_tables.<script> > scorecard.structure > t130_133.zl_lines
+t346_decode.py,wrapper,t130_133.zl_lines,t346_decode.<script> > scorecard.structure > t130_133.zl_lines
+t347_design_sweep.py,wrapper,t130_133.zl_lines,t347_design_sweep.<script> > t347_design_sweep.run > t347_design_sweep.job > scorecard.structure > t130_133.zl_lines
+t353_restarts.py,wrapper,t130_133.zl_lines,t353_restarts.<script> > t353_restarts.init > t353_restarts.setup > scorecard.structure > t130_133.zl_lines
+t354_crib.py,wrapper,t130_133.zl_lines,t354_crib.<script> > t354_crib.init > t353_restarts.init > t353_restarts.setup > scorecard.structure > t130_133.zl_lines
+t361_mixed_length.py,wrapper,t130_133.zl_lines,t361_mixed_length.<script> > t361_mixed_length.run > t361_mixed_length.job > scorecard.structure > t130_133.zl_lines
+t389_explore.py,wrapper,t130_133.zl_lines,t389_explore.<script> > t389_panel.voynich > t130_133.zl_lines
+t389_panel.py,wrapper,t130_133.zl_lines,t389_panel.<script> > t389_panel.voynich > t130_133.zl_lines
+t414_bh.py,wrapper,vx.lines,t414_bh.<script> > t414_bh.<main> > t414_load.<main> > vx.lines
+t414_boot.py,wrapper,vx.lines,t414_boot.<script> > t414_boot.<main> > t414_load.<main> > vx.lines
+t414_load.py,wrapper,vx.lines,t414_load.<script> > t414_load.<main> > vx.lines
+t414_p12.py,wrapper,t130_133.zl_lines,t414_p12.<script> > scorecard.structure > t130_133.zl_lines
+t414_p1b.py,wrapper,vx.lines,t414_p1b.<script> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t414_t219_seeds.py,wrapper,vx.lines,t414_t219_seeds.<script> > t414_t219_seeds.<main> > t414_load.<main> > vx.lines
+t419c_stroke_sessions.py,wrapper,t130_133.zl_lines,t419c_stroke_sessions.<script> > t282_sheets.load > t130_133.zl_lines
+t421c2_power_check.py,wrapper,t130_133.zl_lines,t421c2_power_check.<script> > t282_sheets.load > t130_133.zl_lines
+t421c_stroke_halves.py,wrapper,t130_133.zl_lines,t421c_stroke_halves.<script> > t282_sheets.load > t130_133.zl_lines
+t448_abbreviated_latin.py,wrapper,t130_133.zl_lines,t448_abbreviated_latin.<script> > scorecard.structure > t130_133.zl_lines
+t449_formula_copy.py,wrapper,t130_133.zl_lines,t449_formula_copy.<script> > t449_formula_copy.main > t449_formula_copy.setup > scorecard.structure > t130_133.zl_lines
+t450_lull.py,wrapper,t130_133.zl_lines,t450_lull.<script> > t450_lull.run_layout > scorecard.structure > t130_133.zl_lines
+t451_label_names.py,wrapper,t130_133.zl_lines,t451_label_names.<script> > scorecard.structure > t130_133.zl_lines
+t452_mix.py,wrapper,t130_133.zl_lines,t452_mix.<script> > t452_mix.run_texts > scorecard.structure > t130_133.zl_lines
+t453_disk.py,wrapper,t130_133.zl_lines,t453_disk.<script> > t453_disk.voynich > t130_133.zl_lines
+t454_tironian.py,direct,t130_133.zl_lines,t454_tironian.<script> > t130_133.zl_lines
+t455_table_walk.py,wrapper,t130_133.zl_lines,t455_table_walk.<script> > scorecard.structure > t130_133.zl_lines
+t456_gates.py,wrapper,t130_133.zl_lines,t456_gates.<script> > t456_gates.voynich > t130_133.zl_lines
+t459_graph.py,wrapper,t130_133.zl_lines,t459_graph.<script> > t459_graph.<main> > t130_133.zl_lines
+t459_hands.py,wrapper,t130_133.zl_lines,t459_hands.<script> > t459_hands.main > t459_hands.load > t130_133.zl_lines
+t460_h2.py,wrapper,t130_133.zl_lines,t460_h2.<script> > t456_gates.voynich > t130_133.zl_lines
+t461_naibbe_state.py,wrapper,t130_133.zl_lines,t461_naibbe_state.<script> > scorecard.structure > t130_133.zl_lines
+t461_seeds.py,wrapper,t130_133.zl_lines,t461_seeds.<script> > t461_seeds.<main> > scorecard.structure > t130_133.zl_lines
+t465_bifolio.py,wrapper,t130_133.zl_lines,t465_bifolio.<script> > t465_bifolio.main > t459_hands.load > t130_133.zl_lines
+t466_b_all.py,wrapper,t130_133.zl_lines,t466_b_all.<script> > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t466_unfitted.py,wrapper,t130_133.zl_lines,t466_unfitted.<script> > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t467_walk_junction.py,wrapper,t130_133.zl_lines,t467_walk_junction.<script> > scorecard.structure > t130_133.zl_lines
+t468_spellbook.py,wrapper,t130_133.zl_lines,t468_spellbook.<script> > t468_spellbook.explore > scorecard.structure > t130_133.zl_lines
+t477_one_key_per_sheet.py,wrapper,t130_133.zl_lines,t477_one_key_per_sheet.<script> > t477_one_key_per_sheet.load_text > t130_133.zl_lines
+t478_score.py,wrapper,t130_133.zl_lines,t478_score.<script> > t478_score.<main> > t606_pair_scorecard.<main> > t582_vocab.<main> > t575_topic.<main> > scorecard.structure > t130_133.zl_lines
+t479_check.py,wrapper,t130_133.zl_lines,t479_check.<script> > t479_check.<main> > t479_word_sum.voynich > scorecard.structure > t130_133.zl_lines
+t479_word_sum.py,wrapper,t130_133.zl_lines,t479_word_sum.<script> > t479_word_sum.main > t479_word_sum.job > t479_word_sum.voynich > scorecard.structure > t130_133.zl_lines
+t480_abugida.py,direct,t130_133.zl_lines,t480_abugida.<script> > t130_133.zl_lines
+t481_sworn.py,wrapper,t130_133.zl_lines,t481_sworn.<script> > t389_panel.poured > t389_panel.voynich > t130_133.zl_lines
+t483_hash_seed.py,wrapper,t130_133.zl_lines,t483_hash_seed.<script> > t483_hash_seed.one > scorecard.structure > t130_133.zl_lines
+t484_b_follow.py,wrapper,t130_133.zl_lines,t484_b_follow.<script> > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t485_inside.py,wrapper,t130_133.zl_lines,t485_inside.<script> > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t486_low_j.py,wrapper,t130_133.zl_lines,t486_low_j.<script> > scorecard.structure > t130_133.zl_lines
+t486_walk_unfitted.py,wrapper,t130_133.zl_lines,t486_walk_unfitted.<script> > scorecard.structure > t130_133.zl_lines
+t487_sheet_revision.py,wrapper,t130_133.zl_lines,t487_sheet_revision.<script> > scorecard.structure > t130_133.zl_lines
+t487_sweep.py,wrapper,t130_133.zl_lines,t487_sweep.<script> > scorecard.structure > t130_133.zl_lines
+t489_fusion.py,wrapper,t130_133.zl_lines,t489_fusion.<script> > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t490_table_mix.py,wrapper,t130_133.zl_lines,t490_table_mix.<script> > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t492_swaps.py,wrapper,t130_133.zl_lines,t492_swaps.<script> > scorecard.structure > t130_133.zl_lines
+t496_hands_in_B.py,wrapper,t130_133.zl_lines,t496_hands_in_B.<script> > t496_hands_in_B.main > t459_hands.load > t130_133.zl_lines
+t497_fusion_deck.py,wrapper,t130_133.zl_lines,t497_fusion_deck.<script> > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t498_sheet_mutate.py,wrapper,t130_133.zl_lines,t498_sheet_mutate.<script> > scorecard.structure > t130_133.zl_lines
+t500_walk_bj.py,wrapper,t130_133.zl_lines,t500_walk_bj.<script> > scorecard.structure > t130_133.zl_lines
+t501_finger.py,wrapper,t130_133.zl_lines,t501_finger.<script> > scorecard.structure > t130_133.zl_lines
+t502_shared_heads.py,wrapper,t130_133.zl_lines,t502_shared_heads.<script> > scorecard.structure > t130_133.zl_lines
+t503_quires.py,wrapper,t130_133.zl_lines,t503_quires.<script> > t503_quires.<main> > scorecard.structure > t130_133.zl_lines
+t503_sheet_common.py,wrapper,t130_133.zl_lines,t503_sheet_common.<script> > scorecard.structure > t130_133.zl_lines
+t504_deck_fusion.py,wrapper,t130_133.zl_lines,t504_deck_fusion.<script> > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t505_word_chart.py,wrapper,t130_133.zl_lines,t505_word_chart.<script> > scorecard.structure > t130_133.zl_lines
+t506_quire_stock.py,wrapper,t130_133.zl_lines,t506_quire_stock.<script> > t506_quire_stock.setup > scorecard.structure > t130_133.zl_lines
+t507_coined.py,wrapper,t130_133.zl_lines,t507_coined.<script> > scorecard.structure > t130_133.zl_lines
+t509_deck_fresh.py,wrapper,t130_133.zl_lines,t509_deck_fresh.<script> > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t510_suffix_chart.py,wrapper,t130_133.zl_lines,t510_suffix_chart.<script> > scorecard.structure > t130_133.zl_lines
+t511_one_scribe.py,wrapper,t130_133.zl_lines,t511_one_scribe.<script> > t511_one_scribe.main > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t512_explore.py,wrapper,t130_133.zl_lines,t512_explore.<script> > t512_revised_tables.quires > t130_133.zl_lines
+t512_revised_tables.py,wrapper,t130_133.zl_lines,t512_revised_tables.<script> > t512_revised_tables.quires > t130_133.zl_lines
+t513_core_chart.py,wrapper,t130_133.zl_lines,t513_core_chart.<script> > scorecard.structure > t130_133.zl_lines
+t514_beyond.py,wrapper,t130_133.zl_lines,t514_beyond.<script> > scorecard.structure > t130_133.zl_lines
+t514_diag.py,wrapper,t130_133.zl_lines,t514_diag.<script> > t514_diag.<main> > scorecard.structure > t130_133.zl_lines
+t514_pen_slips.py,wrapper,t130_133.zl_lines,t514_pen_slips.<script> > scorecard.structure > t130_133.zl_lines
+t515_split_scan.py,wrapper,t130_133.zl_lines,t515_split_scan.<script> > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t516_abugida_groups.py,direct,t130_133.zl_lines,t516_abugida_groups.<script> > t130_133.zl_lines
+t518_slot_target.py,wrapper,t130_133.zl_lines,t518_slot_target.<script> > t518_slot_target.main > scorecard.structure > t130_133.zl_lines
+t519_one_key_per_quire.py,direct,t130_133.zl_lines,t519_one_key_per_quire.<script> > t130_133.zl_lines
+t520_line_hands.py,wrapper,t130_133.zl_lines,t520_line_hands.<script> > t520_line_hands.main > t520_line_hands.load_pages > t130_133.zl_lines
+t520_power.py,wrapper,t130_133.zl_lines,t520_power.<script> > t520_power.main > t520_line_hands.load_pages > t130_133.zl_lines
+t523_signs_vs_generators.py,wrapper,t130_133.zl_lines,t523_signs_vs_generators.<script> > t523_signs_vs_generators.build_texts > scorecard.structure > t130_133.zl_lines
+t524_one_cipher.py,wrapper,t130_133.zl_lines,t524_one_cipher.<script> > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t526_fusion_types.py,wrapper,t130_133.zl_lines,t526_fusion_types.<script> > t526_fusion_types.main > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t528_hands_10pct.py,wrapper,t130_133.zl_lines,t528_hands_10pct.<script> > t528_hands_10pct.main > t520_line_hands.load_pages > t130_133.zl_lines
+t529_irregular_splits.py,wrapper,t130_133.zl_lines,t529_irregular_splits.<script> > t529_irregular_splits.main > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t531_combined.py,wrapper,t130_133.zl_lines,t531_combined.<script> > t531_combined.setup > t512_revised_tables.quires > t130_133.zl_lines
+t535_combined_edge.py,wrapper,t130_133.zl_lines,t535_combined_edge.<script> > t531_combined.setup > t512_revised_tables.quires > t130_133.zl_lines
+t540_split_slots.py,wrapper,t130_133.zl_lines,t540_split_slots.<script> > t540_split_slots.main > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t541_voynich_pairs.py,wrapper,t130_133.zl_lines,t541_voynich_pairs.<script> > t541_voynich_pairs.<main> > scorecard.structure > t130_133.zl_lines
+t549_glance_habits.py,wrapper,t130_133.zl_lines,t549_glance_habits.<script> > t549_glance_habits.controls > t130_133.zl_lines
+t552_quire_jackknife.py,wrapper,t130_133.zl_lines,t552_quire_jackknife.<script> > t552_quire_jackknife.main > t552_quire_jackknife.setup > t552_quire_jackknife.named_structure > t130_133.zl_lines
+t552_report.py,wrapper,t130_133.zl_lines,t552_report.<script> > t552_report.<main> > t552_quire_jackknife.setup > t552_quire_jackknife.named_structure > t130_133.zl_lines
+t554_sheet_revisions.py,wrapper,t130_133.zl_lines,t554_sheet_revisions.<script> > t554_sheet_revisions.setup > t130_133.zl_lines
+t555_null.py,wrapper,t130_133.zl_lines,t555_null.<script> > scorecard.structure > t130_133.zl_lines
+t555_two_way.py,wrapper,t130_133.zl_lines,t555_two_way.<script> > scorecard.structure > t130_133.zl_lines
+t556_swaps4.py,wrapper,t130_133.zl_lines,t556_swaps4.<script> > scorecard.structure > t130_133.zl_lines
+t558_it2a_split.py,wrapper,t130_133.zl_lines,t558_it2a_split.<script> > t558_it2a_split.main > t558_it2a_split.run_zl > t540_split_slots.main > t504_deck_fusion.setup > t489_fusion.setup > t466_unfitted.setup > scorecard.structure > t130_133.zl_lines
+t567_sheet_memory.py,wrapper,t130_133.zl_lines,t567_sheet_memory.<script> > t554_sheet_revisions.setup > t130_133.zl_lines
+t575_topic.py,wrapper,t130_133.zl_lines,t575_topic.<script> > t575_topic.pagenames > t130_133.zl_lines
+t582_vocab.py,wrapper,t130_133.zl_lines,t582_vocab.<script> > scorecard.structure > t130_133.zl_lines
+t584_hands_coupling.py,wrapper,t130_133.zl_lines,t584_hands_coupling.<script> > t584_hands_coupling.load > t130_133.zl_lines
+t584_permute.py,wrapper,t130_133.zl_lines,t584_permute.<script> > t584_hands_coupling.load > t130_133.zl_lines
+t600_practice_hand.py,wrapper,t130_133.zl_lines,t600_practice_hand.<script> > t600_practice_hand.load > t130_133.zl_lines
+t606_pair_scorecard.py,wrapper,t130_133.zl_lines,t606_pair_scorecard.<script> > t554_sheet_revisions.setup > t130_133.zl_lines
+t609_topical.py,wrapper,t130_133.zl_lines,t609_topical.<script> > t609_topical.t554 > t554_sheet_revisions.setup > t130_133.zl_lines
+t611_openings.py,wrapper,t130_133.zl_lines,t611_openings.<script> > t611_openings.sample > t130_133.zl_lines
+t614_practice_perm.py,wrapper,t130_133.zl_lines,t614_practice_perm.<script> > t600_practice_hand.load > t130_133.zl_lines
+t616_report.py,wrapper,t130_133.zl_lines,t616_report.<script> > t616_report.<main> > t606_pair_scorecard.<main> > t582_vocab.<main> > t575_topic.<main> > scorecard.structure > t130_133.zl_lines
+t617_spelling.py,wrapper,t130_133.zl_lines,t617_spelling.<script> > t617_spelling.score > t554_sheet_revisions.setup > t130_133.zl_lines
+t626_openings.py,wrapper,t130_133.zl_lines,t626_openings.<script> > t626_openings.main > t611_openings.sample > t130_133.zl_lines
+t629_share.py,wrapper,t130_133.zl_lines,t629_share.<script> > t629_share.main > t282_sheets.load > t130_133.zl_lines
+t632_shares.py,wrapper,t130_133.zl_lines,t632_shares.<script> > t632_shares.check > t611_openings.sample > t130_133.zl_lines
+t634_codebook.py,wrapper,t130_133.zl_lines,t634_codebook.<script> > t634_codebook.score > t554_sheet_revisions.setup > t130_133.zl_lines
+t640_line_copy.py,wrapper,t130_133.zl_lines,t640_line_copy.<script> > t640_line_copy.<main> > t640_line_copy.layout > t130_133.zl_lines
+t646_explore.py,wrapper,t130_133.zl_lines,t646_explore.<script> > t646_explore.main > scorecard.structure > t130_133.zl_lines
+t646_run.py,wrapper,vx.lines,t646_run.<script> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t657_rate.py,wrapper,t130_133.zl_lines,t657_rate.<script> > t657_rate.main > t657_rate.counts > t657_rate.zl > t130_133.zl_lines
+t658_pairs.py,wrapper,vx.lines,t658_pairs.<script> > t658_pairs.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t665_pairs.py,wrapper,vx.lines,t665_pairs.<script> > t665_pairs.<main> > t658_pairs.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t677_gate.py,wrapper,vx.lines,t677_gate.<script> > t677_gate.<main> > t658_pairs.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t677_prep.py,wrapper,t130_133.zl_lines,t677_prep.<script> > t677_prep.main > t389_panel.text > t389_panel.voynich > t130_133.zl_lines
+t677_score.py,wrapper,t130_133.zl_lines,t677_score.<script> > t677_score.main > t677_score.openings > t389_panel.voynich > t130_133.zl_lines
+t683_report.py,wrapper,t130_133.zl_lines,t683_report.<script> > t683_report.controls > t683_report.voynich_open > t389_panel.voynich > t130_133.zl_lines
+t686_run.py,wrapper,t130_133.zl_lines,t686_run.<script> > t686_run.score > t686_run.beside > t389_panel.voynich > t130_133.zl_lines
+t689_hands.py,wrapper,vx.lines,t689_hands.<script> > t689_hands.<main> > t414_load.<main> > vx.lines
+t690_hands.py,wrapper,vx.lines,t690_hands.<script> > t690_hands.<main> > t414_load.<main> > vx.lines
+t691_hands.py,wrapper,vx.lines,t691_hands.<script> > t691_hands.<main> > t414_load.<main> > vx.lines
+t698_pairs.py,wrapper,vx.lines,t698_pairs.<script> > t698_pairs.<main> > t665_pairs.<main> > t658_pairs.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t709_spaces.py,wrapper,vx.lines,t709_spaces.<script> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t710_pour.py,wrapper,t130_133.zl_lines,t710_pour.<script> > t710_pour.main > scorecard.structure > t130_133.zl_lines
+t713_splits.py,wrapper,vx.lines,t713_splits.<script> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t714_glyphs.py,wrapper,vx.lines,t714_glyphs.<script> > t714_glyphs.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t718_calib.py,wrapper,vx.lines,t718_calib.<script> > t718_calib.<main> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t718_common.py,wrapper,vx.lines,t718_common.<script> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t718_explore.py,wrapper,vx.lines,t718_explore.<script> > t718_explore.<main> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t718_gate.py,wrapper,vx.lines,t718_gate.<script> > t718_gate.<main> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t718_score.py,wrapper,vx.lines,t718_score.<script> > t718_score.<main> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t718_xgate.py,wrapper,vx.lines,t718_xgate.<script> > t718_xgate.<main> > t718_gate.<main> > t718_common.<main> > t689_hands.<main> > t414_load.<main> > vx.lines
+t719_halves.py,wrapper,vx.lines,t719_halves.<script> > t719_halves.<main> > t690_hands.<main> > t414_load.<main> > vx.lines
+t722_edits.py,wrapper,vx.lines,t722_edits.<script> > t722_edits.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t722_kinds.py,wrapper,vx.lines,t722_kinds.<script> > t722_kinds.<main> > t714_glyphs.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t725_units.py,wrapper,vx.lines,t725_units.<script> > t725_units.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t728_gaps.py,wrapper,vx.lines,t728_gaps.<script> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t728_thirds.py,wrapper,vx.lines,t728_thirds.<script> > t728_thirds.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t733_after.py,wrapper,vx.lines,t733_after.<script> > t733_after.<main> > t733_strata.<main> > t725_units.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t733_strata.py,wrapper,vx.lines,t733_strata.<script> > t733_strata.<main> > t725_units.<main> > t414_bh.<main> > t414_load.<main> > vx.lines
+t734_joined.py,wrapper,vx.lines,t734_joined.<script> > t734_joined.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t734_rows.py,wrapper,vx.lines,t734_rows.<script> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t744_shared.py,wrapper,vx.lines,t744_shared.<script> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t744_source.py,wrapper,vx.lines,t744_source.<script> > t744_source.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t748_marks.py,wrapper,vx.lines,t748_marks.<script> > t748_marks.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t749_gaps.py,wrapper,vx.lines,t749_gaps.<script> > t749_gaps.<main> > t749_odds.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t749_odds.py,wrapper,vx.lines,t749_odds.<script> > t749_odds.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t751_join.py,wrapper,vx.lines,t751_join.<script> > t751_join.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t753_gaps.py,wrapper,vx.lines,t753_gaps.<script> > t753_gaps.<main> > t749_gaps.<main> > t749_odds.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t754_join.py,wrapper,vx.lines,t754_join.<script> > t754_join.<main> > t690_hands.<main> > t414_load.<main> > vx.lines
+t755_old.py,wrapper,vx.lines,t755_old.<script> > t755_old.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t755_power.py,wrapper,vx.lines,t755_power.<script> > t755_power.<main> > t749_odds.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t756_section.py,wrapper,vx.lines,t756_section.<script> > t756_section.<main> > t755_old.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_coverage.py,wrapper,vx.lines,t757_coverage.<script> > t757_coverage.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_edits.py,wrapper,vx.lines,t757_edits.<script> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_end.py,wrapper,vx.lines,t757_end.<script> > t757_end.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_graph.py,wrapper,vx.lines,t757_graph.<script> > t757_graph.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_input.py,wrapper,vx.lines,t757_input.<script> > t757_input.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_panel.py,wrapper,vx.lines,t757_panel.<script> > t757_panel.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_rows.py,wrapper,vx.lines,t757_rows.<script> > t757_rows.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t757_split.py,wrapper,vx.lines,t757_split.<script> > t757_split.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t758_odds.py,wrapper,vx.lines,t758_odds.<script> > t758_odds.<main> > t755_old.<main> > t744_shared.<main> > t728_gaps.<main> > t713_splits.<main> > t709_spaces.<main> > t646_explore.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
+t764_groups.py,wrapper,vx.lines,t764_groups.<script> > t764_groups.<main> > t757_edits.<main> > t734_rows.<main> > t646_run.<main> > t414_p1b.<main> > t414_load.<main> > vx.lines
