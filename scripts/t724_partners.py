@@ -179,7 +179,7 @@ def run_report(out):
         md += table(["Partner", "Units", "Pages", "Total O", "Total E", "O/E", "Interval", "p"],
                     [(lab, s["partners"][k]["n"], s["partners"][k]["pages"], s["partners"][k]["total"], f"{s['partners'][k]['expected']:.1f}", f"{s['partners'][k]['oe']:.2f}",
                       f"{s['partners'][k]['lo']:.2f} to {s['partners'][k]['hi']:.2f}", f"{s['partners'][k]['p']:.4f}") for lab, k in allrows]
-                    + [("Beside: line n's opener under... line n+1's opener, same lines", s["openers"]["n"], s["openers"]["pages"], s["openers"]["total"], f"{s['openers']['expected']:.1f}",
+                    + [("Beside: line n's opener above line n+1's opener, same lines", s["openers"]["n"], s["openers"]["pages"], s["openers"]["total"], f"{s['openers']['expected']:.1f}",
                         f"{s['openers']['oe']:.2f}", f"{s['openers']['lo']:.2f} to {s['openers']['hi']:.2f}", f"{s['openers']['p']:.4f}")]) + [""]
         md.append(f"### {n}: O/E per pair (descriptive)\n")
         md += table(["Partner", *names7], [(lab, *((f"{o}/{e:.1f} = {o / e:.2f}" if e else f"{o}/0") for o, e in zip(v["counts"], v["exp_by_pair"])))

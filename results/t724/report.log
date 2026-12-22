@@ -1,0 +1,108 @@
+# T724: after a plant stem, which word does the restart pair with?
+
+ZL3b verdict: **glance**. (i) post-stem word above 49 against 31.4 (O/E 1.56, interval 1.28 to 1.88, p 0.0001); (ii) first word of line n 33 against 37.6 (O/E 0.88, interval 0.61 to 1.12, p 0.8701); (iii) own line's first word 58 against 49.8 (O/E 1.16, interval 0.96 to 1.39, p 0.0581).
+
+## Power gate (exchanged data only)
+
+| Reading | Partner | Units | Pages | Exact E | Null sd | Cut (p < .05) | Planted total | Completed | Detected of 20 | False of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | (i) post-stem word above | 452 | 87 | 31.36 | 4.08 | 39 | 43 | 20 | 20 | 0 | testable |
+| ZL3b | (ii) first word of line n | 452 | 87 | 37.56 | 4.47 | 46 | 51 | 20 | 20 | 0 | testable |
+| ZL3b | (iii) own line's first word | 452 | 87 | 49.80 | 4.83 | 59 | 68 | 20 | 20 | 2 | testable |
+| IT2a | (i) post-stem word above | 465 | 90 | 33.91 | 4.19 | 42 | 46 | 20 | 20 | 1 | testable |
+| IT2a | (ii) first word of line n | 465 | 90 | 39.24 | 4.54 | 48 | 54 | 20 | 20 | 1 | testable |
+| IT2a | (iii) own line's first word | 465 | 90 | 51.20 | 4.94 | 60 | 70 | 20 | 20 | 1 | testable |
+
+## ZL3b: observed (verdict **glance**)
+
+| Partner | Units | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| (i) post-stem word above | 452 | 87 | 49 | 31.4 | 1.56 | 1.28 to 1.88 | 0.0001 |
+| (ii) first word of line n | 452 | 87 | 33 | 37.6 | 0.88 | 0.61 to 1.12 | 0.8701 |
+| (iii) own line's first word | 452 | 87 | 58 | 49.8 | 1.16 | 0.96 to 1.39 | 0.0581 |
+| Beside: line n's opener above line n+1's opener, same lines | 452 | 87 | 101 | 57.2 | 1.76 | 1.55 to 1.98 | 0.0001 |
+
+### ZL3b: O/E per pair (descriptive)
+
+| Partner | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| (i) post-stem word above | 21/12.2 = 1.71 | 7/6.2 = 1.13 | 7/5.8 = 1.22 | 5/3.0 = 1.69 | 2/1.5 = 1.36 | 3/1.2 = 2.55 | 4/1.6 = 2.54 |
+| (ii) first word of line n | 8/7.9 = 1.01 | 5/4.4 = 1.15 | 0/2.4 = 0.00 | 3/2.5 = 1.21 | 3/2.4 = 1.27 | 10/12.8 = 0.78 | 4/5.2 = 0.76 |
+| (iii) own line's first word | 17/13.6 = 1.25 | 5/7.1 = 0.71 | 4/3.0 = 1.35 | 4/2.7 = 1.47 | 4/3.7 = 1.08 | 18/13.9 = 1.30 | 6/5.9 = 1.01 |
+| Openers, same lines | 8/5.2 = 1.53 | 15/6.4 = 2.33 | 33/16.1 = 2.05 | 16/12.7 = 1.26 | 8/4.8 = 1.67 | 11/6.1 = 1.81 | 10/6.0 = 1.68 |
+
+### ZL3b: same-glyph pairs (O / E)
+
+| Class | (i) post-stem word above | (ii) first word of line n | (iii) own line's first word | Openers, same lines |
+|---|---|---|---|---|
+| q | 0 / 3.7 | 7 / 5.0 | 4 / 4.6 | 4 / 19.6 |
+| C | 16 / 23.8 | 6 / 7.3 | 8 / 8.5 | 0 / 4.2 |
+| H | 3 / 5.8 | 1 / 2.1 | 3 / 2.3 | 0 / 4.2 |
+| o | 16 / 32.3 | 17 / 15.9 | 20 / 18.8 | 2 / 18.6 |
+| d | 15 / 24.2 | 15 / 14.3 | 30 / 18.8 | 4 / 18.7 |
+| y | 12 / 17.3 | 8 / 7.9 | 8 / 9.0 | 1 / 8.1 |
+| s | 8 / 10.8 | 2 / 3.7 | 4 / 4.4 | 2 / 6.8 |
+| t | 1 / 1.4 | 0 / 0.6 | 1 / 0.3 | 2 / 6.9 |
+| k | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 | 1 / 1.7 |
+| p | 0 / 0.1 | 0 / 0.0 | 0 / 0.0 | 1 / 2.0 |
+| f | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 | 0 / 0.4 |
+| X | 2 / 2.0 | 0 / 0.4 | 1 / 0.3 | 0 / 1.6 |
+
+| Partner | Same-glyph O | Same-glyph E | O/E |
+|---|---|---|---|
+| (i) post-stem word above | 73 | 121.5 | 0.60 |
+| (ii) first word of line n | 56 | 57.1 | 0.98 |
+| (iii) own line's first word | 79 | 66.9 | 1.18 |
+| Openers, same lines | 17 | 92.8 | 0.18 |
+
+## IT2a: observed (verdict **glance**)
+
+| Partner | Units | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| (i) post-stem word above | 465 | 90 | 50 | 33.9 | 1.47 | 1.21 to 1.75 | 0.0003 |
+| (ii) first word of line n | 465 | 90 | 35 | 39.2 | 0.89 | 0.64 to 1.14 | 0.8517 |
+| (iii) own line's first word | 465 | 90 | 58 | 51.2 | 1.13 | 0.93 to 1.35 | 0.1019 |
+| Beside: line n's opener above line n+1's opener, same lines | 465 | 90 | 103 | 57.4 | 1.80 | 1.59 to 2.01 | 0.0001 |
+
+### IT2a: O/E per pair (descriptive)
+
+| Partner | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| (i) post-stem word above | 21/12.7 = 1.66 | 7/6.0 = 1.16 | 6/5.8 = 1.03 | 6/4.5 = 1.35 | 2/1.6 = 1.26 | 4/1.8 = 2.17 | 4/1.5 = 2.67 |
+| (ii) first word of line n | 8/7.9 = 1.01 | 4/4.2 = 0.95 | 0/3.4 = 0.00 | 4/3.4 = 1.19 | 3/2.5 = 1.21 | 12/13.3 = 0.90 | 4/4.6 = 0.86 |
+| (iii) own line's first word | 16/13.6 = 1.18 | 6/7.1 = 0.85 | 5/3.5 = 1.41 | 5/3.5 = 1.42 | 3/4.1 = 0.72 | 18/14.0 = 1.29 | 5/5.4 = 0.93 |
+| Openers, same lines | 8/5.5 = 1.46 | 16/6.9 = 2.33 | 33/15.9 = 2.08 | 17/13.6 = 1.25 | 8/4.6 = 1.75 | 10/5.0 = 2.01 | 11/6.0 = 1.82 |
+
+### IT2a: same-glyph pairs (O / E)
+
+| Class | (i) post-stem word above | (ii) first word of line n | (iii) own line's first word | Openers, same lines |
+|---|---|---|---|---|
+| q | 0 / 4.6 | 5 / 4.3 | 4 / 4.7 | 4 / 18.9 |
+| C | 16 / 24.9 | 6 / 6.9 | 8 / 8.2 | 0 / 3.9 |
+| H | 3 / 5.9 | 1 / 2.0 | 3 / 2.4 | 0 / 4.4 |
+| o | 17 / 31.1 | 19 / 17.2 | 20 / 19.7 | 3 / 21.2 |
+| d | 17 / 26.4 | 16 / 16.2 | 30 / 19.1 | 4 / 19.9 |
+| y | 12 / 17.5 | 9 / 8.2 | 8 / 9.4 | 1 / 7.6 |
+| s | 9 / 12.4 | 2 / 3.7 | 4 / 4.4 | 1 / 5.0 |
+| t | 1 / 1.4 | 0 / 0.6 | 1 / 0.3 | 2 / 6.9 |
+| k | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 | 1 / 1.7 |
+| p | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 | 2 / 2.3 |
+| f | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 |
+| X | 2 / 2.5 | 0 / 0.3 | 1 / 0.3 | 0 / 1.2 |
+
+| Partner | Same-glyph O | Same-glyph E | O/E |
+|---|---|---|---|
+| (i) post-stem word above | 77 | 126.7 | 0.61 |
+| (ii) first word of line n | 58 | 59.4 | 0.98 |
+| (iii) own line's first word | 79 | 68.6 | 1.15 |
+| Openers, same lines | 18 | 93.1 | 0.19 |
+
+# T724 notes
+
+- **Glance (ZL3b, primary).** Only the post-stem word above carries the seven pairs: 49 against 31.4 (O/E 1.56, interval 1.28 to 1.88, p .0001). Line n's first word does not (33 against 37.6, O/E .88, p .870). The own line's first word is borderline and misses the cut (58 against 49.8, O/E 1.16, interval .96 to 1.39, p .0581). IT2a (beside) gives the same pattern: (i) 50 against 33.9 (1.47, p .0003), (ii) 35 against 39.2 (.89, p .852), (iii) 58 against 51.2 (1.13, p .102).
+- **The glance call rests on a p of .058.** If (iii) had come in below .05 the rule would have given own-line. The point O/E for (iii) is 1.16, against 1.56 for (i). No recall: (ii) is below expectation.
+- **The gate passed everywhere.** Plants at 1.37 were detected in 20 of 20 trials for all three partners on both readings (false positives 0 to 2 of 20).
+- **Same-glyph pairs:** only the post-stem partner avoids repeating the glyph (73 against 121.5, O/E .60; IT2a .61). Line n's opener (.98) and the own opener (1.18; IT2a .98 and 1.15) do not. Openers on the same lines avoid it strongly (17 against 92.8, O/E .18).
+- **Beside, line n's opener above line n+1's opener on the same 452 units:** 101 against 57.2 (O/E 1.76, interval 1.55 to 1.98); IT2a 1.80. The post-stem interval (1.28 to 1.88) contains 1.76.
+- The (i) interval here (1.28 to 1.88) differs slightly from T721's (1.30 to 1.88) because the bootstrap seed is 724 here. The counts are the same (49 against 31.4).
+
