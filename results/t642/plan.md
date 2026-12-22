@@ -10,7 +10,7 @@ T580 B 900 and T535 B 610, seeds 0-2: T610's arms mdl, a, b3, b10, c3, c10 and o
 
 ## Best key
 
-- Each keyed unit takes the true letter (j=i, v=u) it has most often over its **fit-stream tokens** in rightly split words. This is the rule T436 used for F509.
+- Each keyed unit takes the true letter (the model's own letter; j folds to i and v to u only if the model lacks the letter) it has most often over its **fit-stream tokens** in rightly split words. This is the rule T436 used for F509.
 - **Units with no true letter** (only in wrongly split words; 40-48% of keyed units and 14-23% of fit tokens in the mdl-split arms): each fit token votes for the true letters of the glyphs it covers, one vote per glyph. No found key is used.
 - **Ties** go to the lowest letter index.
 - **Unknown ids** (-1 rare, -2 doubted) stay as they are in the stream.
@@ -51,3 +51,19 @@ Over the cells whose found key reads under .20 of all words (T610's `acc_all`; 3
 - T610's ceiling key (votes over every rightly split word, not only fit tokens).
 - In the rerun cells, T436's fallback: units with no true letter keep the found letter.
 - The count without the oracle cells.
+
+## Amendment (coordinator's decision on #251; after the controls, before any verdict cell was scored)
+
+- **Controls.** The rerun control passed, 8 of 8. The 1% reading-cell control **failed** and stays reported as failed: gaps of 16.1-17.8% as first committed (the best key folded v to u, which the model keeps apart), then 1.08, 1.45 and 1.32% with the lookup fixed (`diag.log`).
+- **Fix.** The best key takes the model's own letter, as written above. The first version of this plan said "v=u".
+- **Rule.** It replaces the two verdict rows above. With margin = (found - best) / |found| on the letter model:
+
+| Cell counts as | Condition |
+|---|---|
+| Search at fault | best key outscores the found key |
+| Model at fault | margin > 2% (above the 1.45% seen in cells that read) |
+| Neither | margin from 0 to 2% |
+
+The verdict still needs one side in >= 2/3 of all cells that read under .20, neutral cells included in the denominator, else mixed.
+
+- Margins are reported against the reading cells' baseline, and `t642.md` states this amendment next to the verdict.

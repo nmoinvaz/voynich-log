@@ -1,5 +1,5 @@
 """T642: why the reading-cell control failed. Score mode on the three reading cells only. Run from voynich-research
-with t642.py's environment: t642_diag.py WORKTREE DL"""
+with t642.py's environment: t642_diag.py WORKTREE DL. Runs against t642.py as of commit 03f1f00, before the lookup fix."""
 import collections, inspect, json, sys
 from pathlib import Path
 W, D = Path(sys.argv[1]), Path(sys.argv[2])
