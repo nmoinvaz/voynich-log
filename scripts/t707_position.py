@@ -199,10 +199,127 @@ def gate(data):
     return store
 
 
+def counts(records):
+    return Counter(a+b for _, _, _, a, b in records if a+b in LINKS)
+
+
+def bootstrap(records, pages, weights, fault=""):
+    # Recompute both margins in each stratum after drawing whole pages.
+    groups = defaultdict(list)
+    for lang, sec, page, a, b in records:
+        groups[lang, sec].append((pages[page], a, b))
+    obs = np.zeros(len(weights))
+    exp = np.zeros(len(weights))
+    for group in groups.values():
+        ids = sorted({p for p, _, _ in group})
+        index = {p: j for j, p in enumerate(ids)}
+        stats = np.zeros((len(ids), 16), dtype=np.int64)
+        for p, a, b in group:
+            stats[index[p]] += [1, int(a+b in LINKS)] + [a == x for x, _ in LINKS] + [b == y for _, y in LINKS]
+        summed = weights[:, ids] @ stats
+        obs += summed[:, 1]
+        exp += (summed[:, 2:9]*summed[:, 9:]).sum(axis=1) / np.maximum(1, summed[:, 0])
+    if fault == "page":
+        exp[1] += 1
+    # Check the unchanged inventory and the first resample against literal duplication.
+    for i in (0, 1):
+        sample = [r for r in records for _ in range(weights[i, pages[r[2]]])]
+        direct = float(sum(expected(blind(sample)).values()))
+        require(obs[i] == sum(counts(sample).values()) and abs(exp[i]-direct) < 1e-8, "page multiplicity")
+    ok = exp[1:] > 0
+    lo, hi = np.percentile(obs[1:][ok]/exp[1:][ok], [2.5, 97.5])
+    return lo, hi, int((~ok).sum())
+
+
+def decision(bounds):
+    if "Middle" not in bounds:
+        return "untestable"
+    low, high = bounds["Middle"]
+    if "1→2" in bounds and bounds["1→2"][0] > high:
+        return "front-loaded"
+    if all(a <= high and b >= low for a, b in bounds.values()):
+        return "even"
+    return "mixed"
+
+
+def check_pages(fault):
+    toy = edges([("A", "H", "p1", "yo"), ("A", "H", "p1", "so"),
+                 ("A", "H", "p2", "oq")])["1→2"]
+    bootstrap(toy, {"p1": 0, "p2": 1}, np.array([[1, 1], [2, 0], [0, 2]]), fault)
+    ref = {"Middle": (1., 2.)}
+    require([decision({**ref, "1→2": x}) for x in ((2., 3.), (2.1, 3.), (.1, .9))]
+            == ["even", "front-loaded", "mixed"] and decision({}) == "untestable", "interval decision")
+
+
+def compare(name, paras):
+    across = [(lang, sec, page, a[-1], b[0])
+              for (lang, sec, page, a), (lg, _, pg, b) in zip(paras, paras[1:])
+              if (lang, page) == (lg, pg)]
+    pages = {r[2] for r in across}
+    inside = [r for r in edges(paras)["1→2"] if r[2] in pages]
+    values = []
+    for records in (across, inside):
+        observed = sum(counts(records).values())
+        exp = float(sum(expected(blind(records)).values()))
+        values.append((len(records), observed, exp, observed/exp))
+    (n, o, e, ratio), (_, _, _, first) = values
+    target = {"ZL3b": (23, 19.1, 1.20, 2.23), "IT2a": (27, 19.9, 1.36, 2.60)}
+    require((o, round(e, 1), round(ratio, 2), round(first, 2)) == target[name],
+            f"{name} cross-break mismatch {values}")
+    for label, (n, o, e, ratio) in zip(("Cross-break", "1→2 on break pages"), values):
+        row(name, label, n, o, f"{e:.5f}", f"{ratio:.5f}", f"{o/n:.3%}", f"{e/n:.3%}")
+
+
+def score(data, controls):
+    print("# Opening pairs by paragraph position")
+    table("T705 comparison", "Reading Scope Edges O E O/E Observed-share Expected-share")
+    for name in ("ZL3b", "IT2a"):
+        compare(name, data[name])
+    rows, details = [], []
+    for name, paras in data.items():
+        parts = edges(paras)
+        seen = sum((counts(r) for r in parts.values()), Counter())
+        require(tuple(seen[k] for k in LINKS) == REFERENCE[name], "T658 totals differ")
+        bounds = {}
+        for lang in ("AB", "A", "B"):
+            pages = {p: i for i, p in enumerate(sorted({p for lg, _, p, _ in paras if lg in lang}))}
+            rng = Random(1707)
+            w = [np.ones(len(pages), dtype=np.int64)]
+            for _ in range(2000):
+                w.append(np.bincount(rng.choices(range(len(pages)), k=len(pages)), minlength=len(pages)))
+            weights = np.stack(w)
+            for part, records in parts.items():
+                subset = [r for r in records if r[0] in lang]
+                ok, draws = controls[name, part]
+                observed, exp = counts(subset), expected(blind(subset))
+                o, e = sum(observed.values()), float(sum(exp.values()))
+                lo, hi, lost = bootstrap(subset, pages, weights)
+                if lang == "AB" and ok:
+                    bounds[part] = lo, hi
+                status = ("yes" if ok else "no") if lang == "AB" else "beside"
+                rows.append((name, lang, part, status, len(subset), o, f"{e:.5f}", f"{o/e:.5f}",
+                             f"{lo:.5f}", f"{hi:.5f}", lost, f"{pvalue(draws[lang], o):.5f}",
+                             f"{o/len(subset):.3%}", f"{e/len(subset):.3%}"))
+                for k in LINKS:
+                    ratio = f"{float(observed[k]/exp[k]):.5f}" if exp[k] else "—"
+                    details.append((name, lang, part, "→".join(screen.NAME[c] for c in k),
+                                    observed[k], f"{float(exp[k]):.5f}", ratio,
+                                    f"{observed[k]/len(subset):.3%}", f"{float(exp[k])/len(subset):.3%}"))
+        if name == "ZL3b":
+            print(f"\n**ZL decision · {decision(bounds)}** on " + ", ".join(bounds) + ".")
+    table("Positions", "Reading Scope Position Testable Edges O E O/E Low High Undefined-draws Upper-p Observed-share Expected-share")
+    for record in rows:
+        row(*record)
+    table("Individual pairs", "Reading Scope Position Pair O E O/E Observed-share Expected-share")
+    for record in details:
+        row(*record)
+
+
 if __name__ == "__main__":
     mode = sys.argv[5]
     fault = next((a[9:] for a in sys.argv if a.startswith("--mutate=")), "")
     fixture(fault)
+    check_pages(fault)
     if mode == "fixture":
         sys.exit(0)
     data = dict(readings(Path(sys.argv[1]), Path(sys.argv[4])))
