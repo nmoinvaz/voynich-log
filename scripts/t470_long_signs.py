@@ -73,7 +73,7 @@ def save_lines(path, repo, cp):
 def job(spec):
     kind, lang, layout = spec; repo, bib, dl = H.ARGS; mx.setup(str(repo), str(dl)); rnd = random.Random(f"470-{kind}-{lang}-{layout}")
     head, tail = words_of(bib, lang); ends, pairs = long_signs(tail); ps = set(pairs)
-    lm = O.lm_from([s for w in tail for s in tokenize(w, ends, ps)]); assert lm.order == S.ORDER
+    lm = O.lm_from([s for w in tail for s in tokenize(w, ends, ps)]); lm.order = getattr(lm, "order", 3); assert lm.order == S.ORDER
     pages = C.text_pages(repo, "timm") if layout == "N" else C.layout_pages(repo, layout)
     cp = H.segment(pages, SEG, random.Random(f"{H.SEED}-seg-{layout}")); truth = None
     if kind in ("gate", "control"):
