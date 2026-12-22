@@ -1,0 +1,564 @@
+{
+ "A": {
+  "word i -> word i+1|L|F": {
+   "n": 9637,
+   "mi_z": 33.30050330558991,
+   "same_O": 199,
+   "same_E": 271.19,
+   "same_z": -6.787043965990061
+  },
+  "word i -> word i+1|F|F": {
+   "n": 9637,
+   "mi_z": 12.421339004585093,
+   "same_O": 1462,
+   "same_E": 1470.875,
+   "same_z": -0.42043230155510486
+  },
+  "word i -> word i+1|L|L": {
+   "n": 9637,
+   "mi_z": 0.5470065171230031,
+   "same_O": 2296,
+   "same_E": 2312.505,
+   "same_z": -0.6483726442890537
+  },
+  "word i -> word i+1|F|L": {
+   "n": 9637,
+   "mi_z": 1.187111859076732,
+   "same_O": 377,
+   "same_E": 360.585,
+   "same_z": 1.600775828632099
+  },
+  "word i -> word i+1|len|len": {
+   "n": 9637,
+   "mi_z": 5.528457933543059,
+   "same_O": 1889,
+   "same_E": 1858.245,
+   "same_z": 1.151085794150329
+  },
+  "word i -> word i+1|word|word": {
+   "n": 9637,
+   "same_O": 95,
+   "same_E": 101.165,
+   "same_z": -0.8670399418265063
+  },
+  "word i -> word i+2|L|F": {
+   "n": 8087,
+   "mi_z": -0.8023597296224032,
+   "same_O": 289,
+   "same_E": 278.935,
+   "same_z": 0.8777404979621841
+  },
+  "word i -> word i+2|F|F": {
+   "n": 8087,
+   "mi_z": 0.18440151375263325,
+   "same_O": 1238,
+   "same_E": 1212.115,
+   "same_z": 1.0068465417142918
+  },
+  "word i -> word i+2|L|L": {
+   "n": 8087,
+   "mi_z": 0.8691746728139459,
+   "same_O": 1925,
+   "same_E": 1889.405,
+   "same_z": 1.3473861992941172
+  },
+  "word i -> word i+2|F|L": {
+   "n": 8087,
+   "mi_z": -1.6960434297953146,
+   "same_O": 322,
+   "same_E": 313.315,
+   "same_z": 0.8424269482580784
+  },
+  "word i -> word i+2|len|len": {
+   "n": 8087,
+   "mi_z": -0.5936579826543649,
+   "same_O": 1522,
+   "same_E": 1545.22,
+   "same_z": -0.8257795917238837
+  },
+  "word i -> word i+2|word|word": {
+   "n": 8087,
+   "same_O": 87,
+   "same_E": 83.865,
+   "same_z": 0.44632597913989597
+  },
+  "word i -> word i+3|L|F": {
+   "n": 6573,
+   "mi_z": -0.43033848497903493,
+   "same_O": 246,
+   "same_E": 244.015,
+   "same_z": 0.22367737819090494
+  },
+  "word i -> word i+3|F|F": {
+   "n": 6573,
+   "mi_z": -0.3338561500891787,
+   "same_O": 980,
+   "same_E": 962.26,
+   "same_z": 0.8707778686030909
+  },
+  "word i -> word i+3|L|L": {
+   "n": 6573,
+   "mi_z": 2.58007538988425,
+   "same_O": 1557,
+   "same_E": 1533.16,
+   "same_z": 1.0086996026106754
+  },
+  "word i -> word i+3|F|L": {
+   "n": 6573,
+   "mi_z": -1.1129029171821776,
+   "same_O": 249,
+   "same_E": 254.65,
+   "same_z": -0.546110427773237
+  },
+  "word i -> word i+3|len|len": {
+   "n": 6573,
+   "mi_z": -0.10074684366603726,
+   "same_O": 1241,
+   "same_E": 1251.595,
+   "same_z": -0.4775328552100359
+  },
+  "word i -> word i+3|word|word": {
+   "n": 6573,
+   "same_O": 72,
+   "same_E": 65.965,
+   "same_z": 0.9785714882194418
+  },
+  "line start -> next line start|F|F": {
+   "n": 1323,
+   "mi_z": 15.287694184240749,
+   "same_O": 64,
+   "same_E": 133.215,
+   "same_z": -7.869977726480206
+  },
+  "line start -> next line start|L|L": {
+   "n": 1323,
+   "mi_z": 1.029088157740804,
+   "same_O": 307,
+   "same_E": 283.855,
+   "same_z": 2.349002128172527
+  },
+  "line start -> next line start|F|L": {
+   "n": 1323,
+   "mi_z": -0.289660747261598,
+   "same_O": 59,
+   "same_E": 68.975,
+   "same_z": -1.6745353660660838
+  },
+  "line start -> next line start|L|F": {
+   "n": 1323,
+   "mi_z": -0.8685909677644894,
+   "same_O": 98,
+   "same_E": 87.855,
+   "same_z": 1.5841128620292293
+  },
+  "line start -> next line start|len|len": {
+   "n": 1323,
+   "mi_z": 0.5395266643893906,
+   "same_O": 245,
+   "same_E": 250.1,
+   "same_z": -0.472810358095948
+  },
+  "line start -> next line start|word|word": {
+   "n": 1323,
+   "same_O": 2,
+   "same_E": 4.635,
+   "same_z": -1.2763957834044095
+  },
+  "line start -> next line start|nw|nw": {
+   "n": 1323,
+   "mi_z": 10.940112512580896,
+   "same_O": 334,
+   "same_E": 280.99,
+   "same_z": 5.197560918977192
+  },
+  "line start -> start two lines down|F|F": {
+   "n": 1089,
+   "mi_z": 2.0673147748433136,
+   "same_O": 158,
+   "same_E": 131.945,
+   "same_z": 3.3185839237583914
+  },
+  "line start -> start two lines down|word|word": {
+   "n": 1089,
+   "same_O": 4,
+   "same_E": 4.66,
+   "same_z": -0.40663342705983907
+  },
+  "line end -> next line end|F|F": {
+   "n": 1323,
+   "mi_z": 0.3870451053233238,
+   "same_O": 225,
+   "same_E": 216.94,
+   "same_z": 0.8353053719445603
+  },
+  "line end -> next line end|L|L": {
+   "n": 1323,
+   "mi_z": -1.192592779032502,
+   "same_O": 301,
+   "same_E": 297.25,
+   "same_z": 0.38562067781895626
+  },
+  "line end -> next line end|F|L": {
+   "n": 1323,
+   "mi_z": -0.04115348956361147,
+   "same_O": 45,
+   "same_E": 51.025,
+   "same_z": -1.2689308363934217
+  },
+  "line end -> next line end|L|F": {
+   "n": 1323,
+   "mi_z": 0.5946658515250673,
+   "same_O": 46,
+   "same_E": 51.005,
+   "same_z": -1.0772792798976238
+  },
+  "line end -> next line end|len|len": {
+   "n": 1323,
+   "mi_z": 3.075992373925438,
+   "same_O": 253,
+   "same_E": 241.19,
+   "same_z": 1.1522971263544708
+  },
+  "line end -> next line end|word|word": {
+   "n": 1323,
+   "same_O": 16,
+   "same_E": 16.355,
+   "same_z": -0.1334268286886999
+  },
+  "line end -> next line start|L|F": {
+   "n": 1323,
+   "mi_z": -1.3150563220034857,
+   "same_O": 87,
+   "same_E": 95.935,
+   "same_z": -1.4086897592444434
+  },
+  "line end -> next line start|F|F": {
+   "n": 1323,
+   "mi_z": 0.936568542261094,
+   "same_O": 186,
+   "same_E": 175.765,
+   "same_z": 1.2581290893744141
+  },
+  "line end -> next line start|L|L": {
+   "n": 1323,
+   "mi_z": 1.496723070669002,
+   "same_O": 246,
+   "same_E": 233.855,
+   "same_z": 1.178216027062249
+  },
+  "line end -> next line start|word|word": {
+   "n": 1323,
+   "same_O": 2,
+   "same_E": 3.54,
+   "same_z": -0.9535283833510972
+  },
+  "word above -> word below (same rank)|F|F": {
+   "n": 7279,
+   "mi_z": -1.1979735367318178,
+   "same_O": 1156,
+   "same_E": 1184.41,
+   "same_z": -1.3216642837725099
+  },
+  "word above -> word below (same rank)|L|L": {
+   "n": 7279,
+   "mi_z": -0.4416000590361392,
+   "same_O": 1690,
+   "same_E": 1683.645,
+   "same_z": 0.25390179480832836
+  },
+  "word above -> word below (same rank)|L|F": {
+   "n": 7279,
+   "mi_z": 1.1435263006834435,
+   "same_O": 280,
+   "same_E": 260.585,
+   "same_z": 1.9692373443828854
+  },
+  "word above -> word below (same rank)|word|word": {
+   "n": 7279,
+   "same_O": 84,
+   "same_E": 81.15,
+   "same_z": 0.4070701725297371
+  }
+ },
+ "B": {
+  "word i -> word i+1|L|F": {
+   "n": 20530,
+   "mi_z": 102.23941684106141,
+   "same_O": 464,
+   "same_E": 579.835,
+   "same_z": -6.759684803565187
+  },
+  "word i -> word i+1|F|F": {
+   "n": 20530,
+   "mi_z": 26.793547247296473,
+   "same_O": 3232,
+   "same_E": 3367.305,
+   "same_z": -3.385448822087249
+  },
+  "word i -> word i+1|L|L": {
+   "n": 20530,
+   "mi_z": 7.928506238653629,
+   "same_O": 6215,
+   "same_E": 6290.875,
+   "same_z": -1.9122896005156376
+  },
+  "word i -> word i+1|F|L": {
+   "n": 20530,
+   "mi_z": -0.8946388452970114,
+   "same_O": 725,
+   "same_E": 703.745,
+   "same_z": 1.2385220183170356
+  },
+  "word i -> word i+1|len|len": {
+   "n": 20530,
+   "mi_z": 17.990176850145076,
+   "same_O": 4004,
+   "same_E": 3902.43,
+   "same_z": 2.3708572238441654
+  },
+  "word i -> word i+1|word|word": {
+   "n": 20530,
+   "same_O": 188,
+   "same_E": 212.415,
+   "same_z": -2.0249541225587118
+  },
+  "word i -> word i+2|L|F": {
+   "n": 18078,
+   "mi_z": -0.08945887147201392,
+   "same_O": 596,
+   "same_E": 607.66,
+   "same_z": -0.6697341278966719
+  },
+  "word i -> word i+2|F|F": {
+   "n": 18078,
+   "mi_z": 4.829458711054001,
+   "same_O": 3147,
+   "same_E": 2953.815,
+   "same_z": 5.048831575975919
+  },
+  "word i -> word i+2|L|L": {
+   "n": 18078,
+   "mi_z": 1.7048237583632078,
+   "same_O": 5636,
+   "same_E": 5546.525,
+   "same_z": 2.0023597347182016
+  },
+  "word i -> word i+2|F|L": {
+   "n": 18078,
+   "mi_z": -2.5028111583562893,
+   "same_O": 655,
+   "same_E": 629.02,
+   "same_z": 1.3896434328904308
+  },
+  "word i -> word i+2|len|len": {
+   "n": 18078,
+   "mi_z": 0.1887480706684569,
+   "same_O": 3445,
+   "same_E": 3433.145,
+   "same_z": 0.2654155786341919
+  },
+  "word i -> word i+2|word|word": {
+   "n": 18078,
+   "same_O": 218,
+   "same_E": 190.67,
+   "same_z": 2.319259429899507
+  },
+  "word i -> word i+3|L|F": {
+   "n": 15639,
+   "mi_z": -1.8008949159781087,
+   "same_O": 532,
+   "same_E": 535.08,
+   "same_z": -0.2097843450454149
+  },
+  "word i -> word i+3|F|F": {
+   "n": 15639,
+   "mi_z": -1.0264932591283566,
+   "same_O": 2567,
+   "same_E": 2531.565,
+   "same_z": 1.1013234811446657
+  },
+  "word i -> word i+3|L|L": {
+   "n": 15639,
+   "mi_z": -0.5773103847941022,
+   "same_O": 4678,
+   "same_E": 4729.84,
+   "same_z": -1.3100083096494552
+  },
+  "word i -> word i+3|F|L": {
+   "n": 15639,
+   "mi_z": -0.6378610276128103,
+   "same_O": 572,
+   "same_E": 548.605,
+   "same_z": 1.4112618233196763
+  },
+  "word i -> word i+3|len|len": {
+   "n": 15639,
+   "mi_z": -2.7028033624167342,
+   "same_O": 2866,
+   "same_E": 2941.755,
+   "same_z": -1.9645270468509655
+  },
+  "word i -> word i+3|word|word": {
+   "n": 15639,
+   "same_O": 160,
+   "same_E": 160.26,
+   "same_z": -0.027116838148694866
+  },
+  "line start -> next line start|F|F": {
+   "n": 1988,
+   "mi_z": 11.628649475100598,
+   "same_O": 182,
+   "same_E": 236.01,
+   "same_z": -5.262575521999835
+  },
+  "line start -> next line start|L|L": {
+   "n": 1988,
+   "mi_z": 0.3101678889730119,
+   "same_O": 609,
+   "same_E": 596.085,
+   "same_z": 1.1100352368532624
+  },
+  "line start -> next line start|F|L": {
+   "n": 1988,
+   "mi_z": 0.1049007929139446,
+   "same_O": 120,
+   "same_E": 123.17,
+   "same_z": -0.5544271575020704
+  },
+  "line start -> next line start|L|F": {
+   "n": 1988,
+   "mi_z": 0.09718782386446541,
+   "same_O": 138,
+   "same_E": 147.195,
+   "same_z": -1.4380011826424943
+  },
+  "line start -> next line start|len|len": {
+   "n": 1988,
+   "mi_z": -1.044305770644436,
+   "same_O": 397,
+   "same_E": 407.88,
+   "same_z": -0.8940719723673626
+  },
+  "line start -> next line start|word|word": {
+   "n": 1988,
+   "same_O": 13,
+   "same_E": 16.92,
+   "same_z": -1.2106841198273868
+  },
+  "line start -> next line start|nw|nw": {
+   "n": 1988,
+   "mi_z": 6.639226995337293,
+   "same_O": 409,
+   "same_E": 374.715,
+   "same_z": 2.9123794647174917
+  },
+  "line start -> start two lines down|F|F": {
+   "n": 1511,
+   "mi_z": 1.049715511986444,
+   "same_O": 246,
+   "same_E": 203.32,
+   "same_z": 5.061706280039215
+  },
+  "line start -> start two lines down|word|word": {
+   "n": 1511,
+   "same_O": 15,
+   "same_E": 17.515,
+   "same_z": -0.8151258149504622
+  },
+  "line end -> next line end|F|F": {
+   "n": 1988,
+   "mi_z": 0.5386104317237778,
+   "same_O": 349,
+   "same_E": 333.88,
+   "same_z": 1.4156484256923425
+  },
+  "line end -> next line end|L|L": {
+   "n": 1988,
+   "mi_z": 1.6690807812855408,
+   "same_O": 534,
+   "same_E": 529.065,
+   "same_z": 0.45984981104689354
+  },
+  "line end -> next line end|F|L": {
+   "n": 1988,
+   "mi_z": 0.11640917175227522,
+   "same_O": 83,
+   "same_E": 77.92,
+   "same_z": 0.8318529442447247
+  },
+  "line end -> next line end|L|F": {
+   "n": 1988,
+   "mi_z": 0.9313590683113354,
+   "same_O": 79,
+   "same_E": 76.45,
+   "same_z": 0.49830260812095156
+  },
+  "line end -> next line end|len|len": {
+   "n": 1988,
+   "mi_z": 0.7882376629002772,
+   "same_O": 378,
+   "same_E": 377.715,
+   "same_z": 0.02507402565167554
+  },
+  "line end -> next line end|word|word": {
+   "n": 1988,
+   "same_O": 18,
+   "same_E": 14.425,
+   "same_z": 1.1893974127537172
+  },
+  "line end -> next line start|L|F": {
+   "n": 1988,
+   "mi_z": 0.7926015021173789,
+   "same_O": 178,
+   "same_E": 160.445,
+   "same_z": 2.6123924085945305
+  },
+  "line end -> next line start|F|F": {
+   "n": 1988,
+   "mi_z": -0.528812144750694,
+   "same_O": 194,
+   "same_E": 191.285,
+   "same_z": 0.2984710191806693
+  },
+  "line end -> next line start|L|L": {
+   "n": 1988,
+   "mi_z": 0.7275784012323788,
+   "same_O": 495,
+   "same_E": 466.575,
+   "same_z": 2.68262612869433
+  },
+  "line end -> next line start|word|word": {
+   "n": 1988,
+   "same_O": 4,
+   "same_E": 2.84,
+   "same_z": 0.7300942086320465
+  },
+  "word above -> word below (same rank)|F|F": {
+   "n": 15117,
+   "mi_z": 1.3186581858544282,
+   "same_O": 2725,
+   "same_E": 2679.35,
+   "same_z": 1.320872458937058
+  },
+  "word above -> word below (same rank)|L|L": {
+   "n": 15117,
+   "mi_z": 0.4721367388278023,
+   "same_O": 4799,
+   "same_E": 4791.52,
+   "same_z": 0.2125060371890736
+  },
+  "word above -> word below (same rank)|L|F": {
+   "n": 15117,
+   "mi_z": 0.9810984938746683,
+   "same_O": 470,
+   "same_E": 478.265,
+   "same_z": -0.5978391672864825
+  },
+  "word above -> word below (same rank)|word|word": {
+   "n": 15117,
+   "same_O": 177,
+   "same_E": 172.455,
+   "same_z": 0.49726960667180736
+  }
+ }
+}
