@@ -159,6 +159,9 @@ def table(head, rows):
 
 def run_report(out):
     md = ["# T701: do the opening pairs hold in each section a hand wrote?\n"]
+    z = out / "score_ZL3b.json"
+    if z.exists():
+        md.append(f"ZL3b verdict: **{json.loads(z.read_text())['verdict']}**.\n")
     for name in READINGS:
         gp, sp = out / f"gate_{name}.json", out / f"score_{name}.json"
         if not gp.exists():
@@ -183,6 +186,9 @@ def run_report(out):
             md += table(["Group", *names], [(g, *((f"{o}/{e:.1f} = {o / e:.2f}" if e else f"{o}/0") for o, e in zip(v["counts"], v["expected"])))
                                             for g, v in score["groups"].items()])
         md.append("")
+    notes = out / "notes.md"
+    if notes.exists():
+        md.append(notes.read_text())
     (out / "t701.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
 
