@@ -27,7 +27,7 @@ VARIANTS = {
     "no_cap": dict(label="no cap, no run-on (T572's scribe)", x=None, ph=PH, tables=4, q=None, orig=True),
     "six_tables": dict(label="six tables (k 6)", x=.25, ph=PH, tables=6, q=None, orig=False),
     "chart_off": dict(label="chart off (q 0)", x=.25, ph=PH, tables=4, q=0, orig=False),
-    "one_table": dict(label="one table (k 1)", x=.25, ph=PH, tables=1, q=None, orig=False),
+    "three_tables": dict(label="three tables (k 3, in place of k 1)", x=.25, ph=PH, tables=3, q=None, orig=False),
 }
 STORED = {"t580": "t580/B_seed900", "no_cap": None}
 
