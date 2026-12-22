@@ -1,0 +1,1 @@
+Main keeps the ten registered T577 texts (c 1.0, seeds 870-874). The c .5 texts (results/t577/half/) and the word-bounded c 0 baseline (results/t577/base/) are on branch agent/t577-sheet-copy at b24c332.
