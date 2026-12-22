@@ -1,5 +1,5 @@
 location,statement,class,finding,evidence
-L7 header,Numbers are given as Currier A / Currier B.,number differs,F496 F498 F518 F398 F494 F495 F415 F417 F403 F404 F428 F432 F459 F437 F381 F392 F511 F491,"medium: 21 pairs in items 4, 9 and 11 and in the ruled-out and open tables are ZL / IT2a, not A / B, so a reader takes a transcription check for a section difference. One label fix per pair is in corrections.csv"
+L7 header,Numbers are given as Currier A / Currier B.,number differs,F496 F498 F518 F398 F494 F495 F415 F417 F403 F404 F428 F432 F459 F437 F381 F392 F511 F491,"medium: about 20 pairs in items 4, 9 and 11 and in the ruled-out and open tables are ZL / IT2a, not A / B, so a reader takes a transcription check for a section difference. One label fix per pair is in corrections.csv"
 L37 diagram caption,Solid arrows are measured.,overstated,F467 F330,"medium: the arrow from first glyph to core stands for an order of choice. That order is an exploratory reading of T334/T335, and in bits both directions are equal (F467)"
 L39 item 1,**A word has three parts.** About one glyph at each end adapts to the neighbors.,supported,F217 F223,T219 and T225 supported; both-off beats first-off in A and B
 L39 item 1,It holds in IT2a and under a within-page null,overstated,F462 F410,"medium: the rule still passes, but the within-page null removes 44% (ZL) and 57% (IT2a) of A's core link, so about half of it is page vocabulary"
@@ -225,3 +225,13 @@ L271 open,| Is there a curve-first rule after stems?,supported,F516,".27, .05, .
 L272 open,| How do B paragraph ends avoid a lone last word?,supported,F504 F505 F506 F508 F512 F517 F524,matches; the longer-spelling part rests on a plant in an undecided test
 L273 open,| Is the junction a pen-stroke rule,overstated,F492 F485 F511 F521 F522 F523,"medium: that the class part sits on the entry side is from F492, chosen after T430 and exploratory; the state column gives it as fact"
 L274 open,| Do zodiac ring labels count their place?,outdated,F491 F638 F651 F609,"medium: T559 found no lengthening by clock angle under its registered rule. The rise follows the transcriber's numbering, which every transcription shares (T569). The room reading is exploratory"
+L5 header,"The same habits could also produce meaningless text, so this structure is not proof of a cipher.",supported,F213,"twin A, scribe with a random plaintext"
+L17 diagram (previous word to first glyph; core and last to next word),sets it,overstated,F325 F466 F396,medium: as item 2. The tie is firm but explains 2-4% of the choice
+L17 diagram (opening above to first glyph),steers,supported,F321 F325,avoidance of the same opening glyph
+L20 diagram (first glyph to core and last),picks column,overstated,F467 F330,major: item 3's order drawn as a measured arrow. Corrected in the caption
+L42 item 4,The same opening glyph is avoided; the rest of the opening word is not (T330).,supported,F339,".94, z -2.3; a half-strength guard would be missed"
+L49 item 9,The `k`/`t` loop ties to nearby loops (+10%).,supported,F398,z 6.1 / 5.6; Latin and German pairs alike
+L57 calibration rule,**Which items are the Voynich's own** (T389 calibration panel,supported,F454,"14 poured, 5 in own lines, limit 20%"
+L125 how a scribe,sequenceDiagram,supported,F330 F336,"a model drawing: T335's order plus T336's near-variants, both refuted by their rules as fits. It sits under a model heading"
+L165 current model,T535 uses the concentrated deck (s 2) in both sections.,supported,F617,matches
+L192 earlier model,"the misses stayed, so near-repeats must come from somewhere else",supported,F336,missed in every seed
