@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T621. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T628. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -433,6 +433,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T620: hand 2's k/t change peaks at f75v/f76r but cannot be tied to a boundary (F690).
 - 2026-12-22: T621: m is the only line-end form; @175; and sh-to-ch fail the screen; F401 corrected (F691).
 - 2026-12-22: T611: y-words and t-words open later lines of a paragraph; the excess is spread over many words (F692).
+- 2026-12-22: T615: split share cannot show a local vocabulary, since a page-local plant moves one-offs and splits together (F693, control failed).
+- 2026-12-22: T613: the label o-mark test cannot see an o put on an ordinary word, which lands at the token baseline (F694, control failed).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
