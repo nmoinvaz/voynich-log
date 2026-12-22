@@ -66,6 +66,9 @@ word from a later line. ZL3b's unplanted copies pass at the limit.
 * The script's selftest enumerates every flip of a small case (mean R exactly 1) and checks that the
   plant keeps line lengths and each paragraph's words.
 * The gate and controls were committed before the manuscript's line order was scored.
+* ZL3b's 6 of 200 unplanted calls is at the limit, and chance gives that many about 2% of the time.
+  After scoring, 2,000 more shuffled ZL3b copies gave 29 calls at p <= .01 (1.45%) and 100 at
+  p <= .05 (5.0%). The two readings together gave 7 of 400.
 
 ## Run
 
