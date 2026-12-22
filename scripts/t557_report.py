@@ -66,35 +66,45 @@ for m in ARMS:
                       " | ".join(SC.fmt(k, x["t448"][k]) + ("" if k not in x["misses"] else " ✗") for x in new[m][L])
                       + f" | {sum(k not in x['misses'] for x in new[m][L])}/5 |")
 md += ["", "Graph: `t557.svg` (`scripts/t557_report.py`)."]
-reading = out / "reading.md"
-(out / "t557.md").write_text("\n".join(md) + "\n" + ("\n" + reading.read_text() if reading.exists() else ""))
+READING = """
+## Reading (exploratory, decides nothing)
+
+- Neither glyph-tied boundary is enough. R is out of band on all 20 verdict texts. Edge is in band only for arm inside in B (5/5).
+- Arm inside is lower than arm between on edge and R in both sections (B .330 vs .355 and .186 vs .209; A .233 vs .260 and .135 vs .153).
+- The between-entry chances barely move edge: the four between cells on B span +.349 to +.365, and T544 (blind at both) is at +.344.
+- Lifts inside entries do move it. Arm between is T546's cell arm plus a blind .1 lift inside entries, and edge goes from +.237 to +.355 in B and +.116 to +.260 in A (different seeds). R goes from .132 to .209 and .061 to .153.
+- Arm inside's grid agrees: raising p_o, the lift after a non-final prefix glyph, from .1 to .3 raises B edge from about +.32 to +.40-.43. Raising p_f from .5 to .95 changes it little.
+- So T546's cell arm had low edge because it never lifted inside an entry, not because it lifted by the glyph between entries. A lift at the meeting point turns the prefix-suffix junction into a word boundary.
+- The cost is split share: the lifts that raise it are the ones that raise edge.
+"""
+(out / "t557.md").write_text("\n".join(md) + "\n" + READING)
 print("\n".join(md))
 
 ALL = {**OLD, "T557 inside": new["inside"], "T557 between": new["between"]}
-NAMES = (("T544", "blind both"), ("T546 half", "glyph both"), ("T546 cell", "glyph between,"),
-         ("T557 inside", "glyph inside"), ("T557 between", "glyph between"))
+NAMES = ("T544: blind", "T546 half: glyph both", "T546 cell: no inner lift", "T557: glyph inside", "T557: glyph between")
 W, PW, PH, TOP = 900, 780, 200, 100
 svg = dg.Svg(W)
 dg.caption(svg, 16, 24, "Edge coupling, R and split share by where the pen lift follows the glyph",
            "Dots: single texts, five seeds each. Lines: the Voynich. T546 cell never lifts inside an entry.")
-dg.legend(svg, 880, 62, [("cipher B / Voynich B", dg.SERIES[0]), ("cipher A / Voynich A", dg.SERIES[1])])
+dg.legend(svg, 880, 62, [("cipher B", dg.SERIES[0]), ("cipher A", dg.SERIES[1])])
 PANELS = (("Edge MI excess between words", "edge MI excess (bits)", lambda y: y["gates"]["edge"], (0, .5), "{:.2f}"),
           ("R: edge coupling over within-word coupling", "R", lambda y: y["t448"]["R"], (0, .28), "{:.2f}"),
           ("Split share of one-off word types", "split share (%)", lambda y: y["split"], (0, .6), "{:.0%}"))
 for p, (title, label, f, lim, yfmt) in enumerate(PANELS):
     top = TOP + p * (PH + 70)
     svg.text(62, top - 8, title, size=11, fill=dg.INK)
-    X, Y = dg.axes(svg, 62, top, PW, PH, (-.5, len(NAMES) - .5), lim, "scribe", label, xfmt=lambda v: "",
+    X, Y = dg.axes(svg, 62, top, PW, PH, (-.5, len(NAMES) - .5), lim, "where the pen lift reads the glyph", label, xfmt=lambda v: "",
                    yfmt=lambda v, yfmt=yfmt: yfmt.format(v))
-    for i, (a, b) in enumerate(NAMES):
+    for i, a in enumerate(NAMES):
         svg.text(X(i), top + PH + 14, a, size=10, anchor="middle")
-        svg.text(X(i), top + PH + 26, b.rstrip(","), size=10, anchor="middle")
-    for L, col, shape, shift in (("B", dg.SERIES[0], "circle", -.12), ("A", dg.SERIES[1], "square", .12)):
+    for L, col, shape, shift in (("B", dg.SERIES[0], "circle", -.2), ("A", dg.SERIES[1], "square", .2)):
         v = f(V[L]); svg.line(62, Y(v), 62 + PW, Y(v), col, 1.5)
         svg.text(62 + PW + 3, Y(v) + 4, f"Voy. {L}", size=10)
         for i, d in enumerate(ALL.values()):
             for k, y in enumerate(d[L]):
-                dg.marker(svg, shape, X(i + shift + (k - 2) * .04), Y(f(y)), col, f"{NAMES[i][0]}, {L}: {f(y):.3f}")
+                dg.marker(svg, shape, X(i + shift + (k - 2) * .075), Y(f(y)), col, f"{NAMES[i]}, {L}: {f(y):.3f}")
+    if p == 0:
+        dg.callout(svg, X(4 - .2), Y(med(new["between"]["B"], f)), "inner lifts added to T546 cell", dx=-70, dy=-30)
 height = dg.footnote(svg, ["scripts/t557_lift_boundary.py; t544 and t546 results", "Latin Bible, first 56,000 letters",
                            "seeds: T544 660-664, T546 680-684, T557 750-754"], dg.host_specs(),
                      ["not a blind design: the question came from T544 and T546 results"], TOP + 3 * (PH + 70) + 6,

@@ -1,0 +1,168 @@
+## T557 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+0. Final set from 22,996 Voynich B words: b g l m n r u y (as T546).
+1. Arm inside, p_f 0.1, p_o 0.1, blind 0.85, against `results/t544/B_seed660`: lines byte-identical, layout byte-identical; reader 99.3037%, recorded 99.3037%.
+1. Arm inside, p_f 0.1, p_o 0.1, blind 0.85, against `results/t544/A_seed660`: lines byte-identical, layout byte-identical; reader 99.3081%, recorded 99.3081%.
+2. Arm between, p_f 0.85, p_o 0.3, blind 0.0, against `results/t546/cell/B_seed680`: lines byte-identical, layout byte-identical; reader 99.3895%, recorded 99.3895%.
+2. Arm between, p_f 0.85, p_o 0.3, blind 0.0, against `results/t546/cell/A_seed680`: lines byte-identical, layout byte-identical; reader 99.1514%, recorded 99.1514%.
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+4. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+   T529 ratio on the Voynich: A 0.95, B 1.09 (pass)
+   Adjacent pairs joining regular, Voynich: A 8.2%, B 6.8% (pass)
+wrote ('grid', 'inside', 'B', 0.95, 0.1, 481) (0.9938, 0)
+wrote ('grid', 'inside', 'B', 0.95, 0.1, 480) (0.9935, 0)
+wrote ('grid', 'inside', 'B', 0.95, 0.3, 480) (0.9946, 0)
+wrote ('grid', 'inside', 'B', 0.95, 0.1, 482) (0.9946, 0)
+wrote ('grid', 'inside', 'B', 0.95, 0.3, 481) (0.9942, 0)
+wrote ('grid', 'inside', 'B', 0.95, 0.3, 482) (0.9945, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.1, 480) (0.9942, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.1, 481) (0.9942, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.3, 480) (0.9949, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.1, 482) (0.9952, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.3, 481) (0.9943, 0)
+wrote ('grid', 'inside', 'B', 0.5, 0.3, 482) (0.9943, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.1, 480) (0.9928, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.1, 481) (0.9923, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.1, 482) (0.993, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.3, 480) (0.9937, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.3, 481) (0.9928, 0)
+wrote ('grid', 'between', 'B', 0.95, 0.3, 482) (0.9936, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.1, 480) (0.9927, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.1, 481) (0.9932, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.1, 482) (0.9929, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.3, 480) (0.9928, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.3, 481) (0.9927, 0)
+wrote ('grid', 'between', 'B', 0.85, 0.3, 482) (0.9935, 0)
+
+| Kind | Arm | Section | p_f | p_o | Seed | Recovered | Lines read with skips | Shared | Edges changed | Written words | Pairs split |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| grid | inside | B | 0.95 | 0.1 | 480 | 99.35% | 0 | 0 | 0 | 23,064 | 3,172 |
+| grid | inside | B | 0.95 | 0.1 | 481 | 99.38% | 0 | 0 | 0 | 23,059 | 3,225 |
+| grid | inside | B | 0.95 | 0.1 | 482 | 99.46% | 0 | 0 | 0 | 23,050 | 3,198 |
+| grid | inside | B | 0.95 | 0.3 | 480 | 99.46% | 0 | 0 | 0 | 23,122 | 4,754 |
+| grid | inside | B | 0.95 | 0.3 | 481 | 99.42% | 0 | 0 | 0 | 23,085 | 4,776 |
+| grid | inside | B | 0.95 | 0.3 | 482 | 99.45% | 0 | 0 | 0 | 23,118 | 4,789 |
+| grid | inside | B | 0.5 | 0.1 | 480 | 99.42% | 0 | 0 | 0 | 23,046 | 2,238 |
+| grid | inside | B | 0.5 | 0.1 | 481 | 99.42% | 0 | 0 | 0 | 23,036 | 2,256 |
+| grid | inside | B | 0.5 | 0.1 | 482 | 99.52% | 0 | 0 | 0 | 23,047 | 2,290 |
+| grid | inside | B | 0.5 | 0.3 | 480 | 99.49% | 0 | 0 | 0 | 23,087 | 3,924 |
+| grid | inside | B | 0.5 | 0.3 | 481 | 99.43% | 0 | 0 | 0 | 23,069 | 3,972 |
+| grid | inside | B | 0.5 | 0.3 | 482 | 99.43% | 0 | 0 | 0 | 23,058 | 4,006 |
+| grid | between | B | 0.95 | 0.1 | 480 | 99.28% | 0 | 0 | 0 | 23,020 | 1,294 |
+| grid | between | B | 0.95 | 0.1 | 481 | 99.23% | 0 | 0 | 0 | 23,023 | 1,307 |
+| grid | between | B | 0.95 | 0.1 | 482 | 99.30% | 0 | 0 | 0 | 23,023 | 1,334 |
+| grid | between | B | 0.95 | 0.3 | 480 | 99.37% | 0 | 0 | 0 | 23,026 | 1,265 |
+| grid | between | B | 0.95 | 0.3 | 481 | 99.28% | 0 | 0 | 0 | 23,021 | 1,287 |
+| grid | between | B | 0.95 | 0.3 | 482 | 99.36% | 0 | 0 | 0 | 23,023 | 1,304 |
+| grid | between | B | 0.85 | 0.1 | 480 | 99.27% | 0 | 0 | 0 | 23,037 | 1,423 |
+| grid | between | B | 0.85 | 0.1 | 481 | 99.32% | 0 | 0 | 0 | 23,026 | 1,443 |
+| grid | between | B | 0.85 | 0.1 | 482 | 99.29% | 0 | 0 | 0 | 23,035 | 1,502 |
+| grid | between | B | 0.85 | 0.3 | 480 | 99.28% | 0 | 0 | 0 | 23,020 | 1,389 |
+| grid | between | B | 0.85 | 0.3 | 481 | 99.27% | 0 | 0 | 0 | 23,027 | 1,406 |
+| grid | between | B | 0.85 | 0.3 | 482 | 99.35% | 0 | 0 | 0 | 23,031 | 1,466 |
+scored ('grid', 'inside', 'B', 0.95, 0.1, 480) 4 ['R', 'wordmi', 'types', 'CV'] 0.516 0.73 0.327
+scored ('grid', 'inside', 'B', 0.95, 0.1, 481) 4 ['wordmi', 'near', 'types', 'CV'] 0.517 0.73 0.318
+scored ('grid', 'inside', 'B', 0.95, 0.3, 480) 5 ['edge', 'R', 'wordmi', 'near', 'CV'] 0.583 0.735 0.397
+scored ('grid', 'inside', 'B', 0.95, 0.1, 482) 5 ['R', 'wordmi', 'near', 'types', 'CV'] 0.485 0.728 0.321
+scored ('grid', 'inside', 'B', 0.95, 0.3, 481) 5 ['edge', 'R', 'wordmi', 'near', 'CV'] 0.588 0.731 0.399
+scored ('grid', 'inside', 'B', 0.95, 0.3, 482) 5 ['edge', 'R', 'wordmi', 'near', 'CV'] 0.584 0.74 0.39
+scored ('grid', 'inside', 'B', 0.5, 0.1, 480) 5 ['R', 'wordmi', 'near', 'types', 'CV'] 0.493 0.723 0.316
+scored ('grid', 'inside', 'B', 0.5, 0.1, 481) 3 ['R', 'types', 'CV'] 0.501 0.732 0.326
+scored ('grid', 'inside', 'B', 0.5, 0.3, 480) 6 ['edge', 'R', 'wordmi', 'near', 'types', 'CV'] 0.56 0.735 0.418
+scored ('grid', 'inside', 'B', 0.5, 0.1, 482) 3 ['R', 'types', 'CV'] 0.482 0.725 0.322
+scored ('grid', 'inside', 'B', 0.5, 0.3, 481) 6 ['edge', 'R', 'wordmi', 'near', 'types', 'CV'] 0.574 0.731 0.426
+scored ('grid', 'inside', 'B', 0.5, 0.3, 482) 7 ['edge', 'R', 'wordmi', 'near', 'types', 'MF', 'CV'] 0.558 0.74 0.429
+scored ('grid', 'between', 'B', 0.95, 0.1, 480) 6 ['edge', 'R', 'wordmi', 'near', 'types', 'CV'] 0.293 0.715 0.347
+scored ('grid', 'between', 'B', 0.95, 0.1, 481) 6 ['edge', 'R', 'wordmi', 'near', 'types', 'CV'] 0.3 0.727 0.354
+scored ('grid', 'between', 'B', 0.95, 0.1, 482) 4 ['edge', 'R', 'types', 'CV'] 0.273 0.732 0.349
+scored ('grid', 'between', 'B', 0.95, 0.3, 480) 5 ['edge', 'R', 'wordmi', 'types', 'CV'] 0.335 0.706 0.352
+scored ('grid', 'between', 'B', 0.95, 0.3, 481) 6 ['edge', 'R', 'wordmi', 'near', 'types', 'CV'] 0.309 0.711 0.344
+scored ('grid', 'between', 'B', 0.95, 0.3, 482) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.331 0.716 0.352
+scored ('grid', 'between', 'B', 0.85, 0.1, 480) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.302 0.78 0.365
+scored ('grid', 'between', 'B', 0.85, 0.1, 481) 4 ['edge', 'R', 'types', 'CV'] 0.315 0.796 0.364
+scored ('grid', 'between', 'B', 0.85, 0.1, 482) 4 ['edge', 'R', 'types', 'CV'] 0.293 0.798 0.371
+scored ('grid', 'between', 'B', 0.85, 0.3, 480) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.342 0.772 0.352
+scored ('grid', 'between', 'B', 0.85, 0.3, 481) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.341 0.782 0.356
+scored ('grid', 'between', 'B', 0.85, 0.3, 482) 4 ['edge', 'R', 'types', 'CV'] 0.336 0.781 0.375
+
+Arm inside: cells with all three readings at 99% or more: [(0.95, 0.1), (0.95, 0.3), (0.5, 0.1), (0.5, 0.3)]; with split share within 25%: [(0.5, 0.1)]; chosen: (0.5, 0.1).
+
+Arm between: cells with all three readings at 99% or more: [(0.95, 0.1), (0.95, 0.3), (0.85, 0.1), (0.85, 0.3)]; with split share within 25%: [(0.95, 0.3), (0.85, 0.3)]; chosen: (0.85, 0.3).
+wrote ('verdict', 'inside', 'B', 0.5, 0.1, 750) (0.9944, 0)
+wrote ('verdict', 'inside', 'B', 0.5, 0.1, 751) (0.9938, 0)
+wrote ('verdict', 'inside', 'B', 0.5, 0.1, 752) (0.994, 0)
+wrote ('verdict', 'inside', 'B', 0.5, 0.1, 753) (0.9959, 0)
+wrote ('verdict', 'inside', 'A', 0.5, 0.1, 750) (0.9928, 0)
+wrote ('verdict', 'inside', 'B', 0.5, 0.1, 754) (0.9944, 0)
+wrote ('verdict', 'inside', 'A', 0.5, 0.1, 751) (0.993, 0)
+wrote ('verdict', 'inside', 'A', 0.5, 0.1, 752) (0.9921, 0)
+wrote ('verdict', 'inside', 'A', 0.5, 0.1, 753) (0.993, 0)
+wrote ('verdict', 'inside', 'A', 0.5, 0.1, 754) (0.9938, 0)
+wrote ('verdict', 'between', 'B', 0.85, 0.3, 750) (0.993, 0)
+wrote ('verdict', 'between', 'B', 0.85, 0.3, 751) (0.9932, 0)
+wrote ('verdict', 'between', 'B', 0.85, 0.3, 752) (0.9934, 0)
+wrote ('verdict', 'between', 'B', 0.85, 0.3, 753) (0.9936, 0)
+wrote ('verdict', 'between', 'A', 0.85, 0.3, 750) (0.9923, 0)
+wrote ('verdict', 'between', 'B', 0.85, 0.3, 754) (0.9932, 0)
+wrote ('verdict', 'between', 'A', 0.85, 0.3, 751) (0.9917, 0)
+wrote ('verdict', 'between', 'A', 0.85, 0.3, 752) (0.9933, 0)
+wrote ('verdict', 'between', 'A', 0.85, 0.3, 753) (0.9931, 0)
+wrote ('verdict', 'between', 'A', 0.85, 0.3, 754) (0.9929, 0)
+
+| Kind | Arm | Section | p_f | p_o | Seed | Recovered | Lines read with skips | Shared | Edges changed | Written words | Pairs split |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| verdict | inside | B | 0.5 | 0.1 | 750 | 99.44% | 0 | 0 | 0 | 23,049 | 2,242 |
+| verdict | inside | B | 0.5 | 0.1 | 751 | 99.38% | 0 | 0 | 0 | 23,036 | 2,203 |
+| verdict | inside | B | 0.5 | 0.1 | 752 | 99.40% | 0 | 0 | 0 | 23,041 | 2,251 |
+| verdict | inside | B | 0.5 | 0.1 | 753 | 99.59% | 0 | 0 | 0 | 23,041 | 2,166 |
+| verdict | inside | B | 0.5 | 0.1 | 754 | 99.44% | 0 | 0 | 0 | 23,036 | 2,259 |
+| verdict | inside | A | 0.5 | 0.1 | 750 | 99.28% | 0 | 0 | 0 | 11,228 | 1,121 |
+| verdict | inside | A | 0.5 | 0.1 | 751 | 99.30% | 0 | 0 | 0 | 11,220 | 1,068 |
+| verdict | inside | A | 0.5 | 0.1 | 752 | 99.21% | 0 | 0 | 0 | 11,221 | 1,140 |
+| verdict | inside | A | 0.5 | 0.1 | 753 | 99.30% | 0 | 0 | 0 | 11,215 | 1,076 |
+| verdict | inside | A | 0.5 | 0.1 | 754 | 99.38% | 0 | 0 | 0 | 11,211 | 1,133 |
+| verdict | between | B | 0.85 | 0.3 | 750 | 99.30% | 0 | 0 | 0 | 23,023 | 1,396 |
+| verdict | between | B | 0.85 | 0.3 | 751 | 99.32% | 0 | 0 | 0 | 23,022 | 1,363 |
+| verdict | between | B | 0.85 | 0.3 | 752 | 99.34% | 0 | 0 | 0 | 23,023 | 1,438 |
+| verdict | between | B | 0.85 | 0.3 | 753 | 99.36% | 0 | 0 | 0 | 23,029 | 1,387 |
+| verdict | between | B | 0.85 | 0.3 | 754 | 99.32% | 0 | 0 | 0 | 23,024 | 1,478 |
+| verdict | between | A | 0.85 | 0.3 | 750 | 99.23% | 0 | 0 | 0 | 11,201 | 722 |
+| verdict | between | A | 0.85 | 0.3 | 751 | 99.17% | 0 | 0 | 0 | 11,208 | 655 |
+| verdict | between | A | 0.85 | 0.3 | 752 | 99.33% | 0 | 0 | 0 | 11,207 | 709 |
+| verdict | between | A | 0.85 | 0.3 | 753 | 99.31% | 0 | 0 | 0 | 11,206 | 685 |
+| verdict | between | A | 0.85 | 0.3 | 754 | 99.29% | 0 | 0 | 0 | 11,205 | 714 |
+
+Arms with a verdict text read under 99%: none
+scored ('verdict', 'inside', 'B', 0.5, 0.1, 751) 3 ['R', 'types', 'CV'] 0.458 0.728 0.335
+scored ('verdict', 'inside', 'B', 0.5, 0.1, 750) 3 ['R', 'types', 'CV'] 0.471 0.728 0.328
+scored ('verdict', 'inside', 'B', 0.5, 0.1, 752) 3 ['R', 'types', 'CV'] 0.486 0.723 0.33
+scored ('verdict', 'inside', 'B', 0.5, 0.1, 753) 3 ['R', 'types', 'CV'] 0.461 0.731 0.331
+scored ('verdict', 'inside', 'A', 0.5, 0.1, 750) 4 ['edge', 'R', 'near', 'CV'] 0.373 0.735 0.224
+scored ('verdict', 'inside', 'B', 0.5, 0.1, 754) 4 ['R', 'near', 'types', 'CV'] 0.461 0.725 0.325
+scored ('verdict', 'inside', 'A', 0.5, 0.1, 751) 4 ['edge', 'R', 'wordmi', 'CV'] 0.376 0.737 0.239
+scored ('verdict', 'inside', 'A', 0.5, 0.1, 752) 4 ['edge', 'R', 'wordmi', 'CV'] 0.389 0.732 0.233
+scored ('verdict', 'inside', 'A', 0.5, 0.1, 753) 3 ['edge', 'R', 'CV'] 0.367 0.736 0.238
+scored ('verdict', 'inside', 'A', 0.5, 0.1, 754) 4 ['edge', 'R', 'wordmi', 'CV'] 0.375 0.753 0.226
+scored ('verdict', 'between', 'B', 0.85, 0.3, 750) 4 ['edge', 'R', 'types', 'CV'] 0.33 0.77 0.354
+scored ('verdict', 'between', 'B', 0.85, 0.3, 751) 4 ['edge', 'R', 'types', 'CV'] 0.331 0.775 0.356
+scored ('verdict', 'between', 'B', 0.85, 0.3, 752) 5 ['edge', 'R', 'wordmi', 'types', 'CV'] 0.33 0.776 0.35
+scored ('verdict', 'between', 'B', 0.85, 0.3, 753) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.327 0.772 0.355
+scored ('verdict', 'between', 'A', 0.85, 0.3, 750) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.279 0.789 0.26
+scored ('verdict', 'between', 'A', 0.85, 0.3, 751) 6 ['edge', 'R', 'near', 'types', 'CV', 'Rlast'] 0.265 0.785 0.265
+scored ('verdict', 'between', 'B', 0.85, 0.3, 754) 4 ['edge', 'R', 'types', 'CV'] 0.324 0.781 0.356
+scored ('verdict', 'between', 'A', 0.85, 0.3, 752) 5 ['edge', 'R', 'wordmi', 'types', 'CV'] 0.291 0.783 0.26
+scored ('verdict', 'between', 'A', 0.85, 0.3, 753) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.249 0.778 0.252
+scored ('verdict', 'between', 'A', 0.85, 0.3, 754) 5 ['edge', 'R', 'near', 'types', 'CV'] 0.241 0.791 0.253
+Arm inside: does not pass {'B': {'split': 0.4612758694260721, 'edge': 5, 'R': 0, 'split_ok': True, 'edge_ok': True, 'R_ok': False}, 'A': {'split': 0.3748271092669433, 'edge': 0, 'R': 0, 'split_ok': True, 'edge_ok': False, 'R_ok': False}}
+Arm between: does not pass {'B': {'split': 0.33029931734640294, 'edge': 0, 'R': 0, 'split_ok': True, 'edge_ok': False, 'R_ok': False}, 'A': {'split': 0.2652200120554551, 'edge': 0, 'R': 0, 'split_ok': True, 'edge_ok': False, 'R_ok': False}}
+verdict: refuted
