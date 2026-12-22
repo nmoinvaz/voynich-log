@@ -37,7 +37,7 @@ independent uniform keys in [0,1). Subtract strength from q keys and add
 strength to ch keys, then sort ascending. Use strengths from 0 to 1 in
 steps of .1, ending in a full sort. For each reading reuse 500 sets of
 keys across strengths. Report mean F and D and choose the closest mean D
-to T643's observed difference (40 ZL, 39 IT2a), breaking ties toward weaker
+to T643's observed difference (40 ZL, 39 IT2a), breaking ties toward stronger
 pull. Generate 20 fresh unconditioned drift controls at that strength.
 
 Require both orientation and block p < .01 and a strictly larger D per
