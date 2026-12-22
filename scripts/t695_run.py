@@ -202,33 +202,34 @@ def scores(texts, made):
 def tables(x, voynich):
     pick = lambda group, hand, seeds: [x[f"{group}|{hand}|{s}"]["d"] for s in seeds]
     md = ["# T695 tables", "", "## Median D over seeds", "",
-          "| Text | Hand | Seeds | Median D | Lowest | Highest | Band | In band |", "|---|---|---|---:|---:|---:|---|---|"]
+          "| Text | Hand | Seeds | Median D | Lowest seed | Highest seed | Band | In band |", "|---|---|---|---:|---:|---:|---|---|"]
     band = {"A": f"{WANT_A - .1:+.3f} to {WANT_A + .1:+.3f}", "B": f"{WANT_B * 1.2:+.3f} to {WANT_B * .8:+.3f}"}
     inside = {"A": lambda d: abs(d - WANT_A) <= .1, "B": lambda d: abs(d - WANT_B) <= .2 * abs(WANT_B)}
     for h in "AB":
         v = voynich[f"ZL3b-{h}"]
-        md.append(f"| Voynich ZL | {h} | — | {v['d']:+.3f} | {v['low']:+.3f} | {v['high']:+.3f} | {band[h]} | — |")
+        md.append(f"| Voynich ZL | {h} | — | {v['d']:+.3f} (95% {v['low']:+.3f} to {v['high']:+.3f}) | — | — | "
+                  f"{h}: {band[h]} | — |")
 
     def line(name, hand, seeds, values, against):
         m = median(values)
         md.append(f"| {name} | {hand} | {seeds} | {m:+.3f} | {min(values):+.3f} | {max(values):+.3f} | "
-                  f"{against}: {band[against]} | {yes(inside[against](m))} |")
+                  f"{'; '.join(f'{h}: {band[h]}' for h in against)} | "
+                  f"{'; '.join(f'{h}: {yes(inside[h](m))}' for h in against)} |")
         return m
 
     result = {}
     for group, name in (("pair", "Pair (T595)"), ("arm c", "Arm c (T649)")):
         a, b = (line(name, h, "980-984", pick(group, h, SEEDS), h) for h in "AB")
-        result[name] = verdict(a, b), a, b
+        result[name] = a, b, verdict(a, b)
     line("Arm c, further seeds (beside)", "A", "1040-1044", pick("arm c", "A", MORE), "A")
     for cut in ("own paragraphs", "29-line pages"):
-        values = pick(f"Timm, {cut}", "—", TIMM)
         beside = "" if cut == "own paragraphs" else " (beside)"
-        for against in "BA":
-            m = line(f"Timm, {cut}{beside}", "—", "19, 1, 2, 3", values, against)
+        m = line(f"Timm, {cut}{beside}", "—", "19, 1, 2, 3", pick(f"Timm, {cut}", "—", TIMM), "BA")
         if not beside:
-            result["Timm"] = verdict(m, m), m, m
+            reading = "makes (B bands)" if inside["B"](m) else "misses" if m > -.1 else "partial (B bands)"
+            result["Timm, one text for both"] = None, m, reading
     md += ["", "## Reading under the rule", "", "| Text | A | B | Reading |", "|---|---:|---:|---|"]
-    md += [f"| {n} | {a:+.3f} | {b:+.3f} | {v} |" for n, (v, a, b) in result.items()]
+    md += [f"| {n} | {'—' if a is None else f'{a:+.3f}'} | {b:+.3f} | {v} |" for n, (a, b, v) in result.items()]
     md += ["", "## Every text", "",
            "D with its 95% page interval, the exact null SD, and the lines left out: before an opener read as a "
            "split (Split), openers cut (Cut) and lines under four words (Short).", "",
