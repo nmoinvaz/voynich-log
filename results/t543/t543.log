@@ -1,0 +1,94 @@
+### Plaintexts
+
+| Plaintext | Letters available | First 80 used | Last 80 used | Model words |
+|---|---:|---|---|---:|
+| italian | 265,276 | `inprincipiodiocreoilcieloelaterraoralaterraerainformeedesertaeletenebrericopriva` | `lacasadisuamadretuttequestecoseorarebeccaavevaunfratellochiamatolabanoelabanocor` | 40,007 |
+| pliny20 | 1,050,770 | `maximumhineopusnaturaeordiemuretcibossuoshomininarrabimusfateriquecogemusignotae` | `ibusexeocataplasmainposuitcumapioitemvulvarumdolorideditquebibendumcumanetopartu` | 343,835 |
+
+### 1. T533's Latin Bible seed 600 reproduced
+
+| Section | Lines | Layout | Reader |
+|---|---|---|---:|
+| B | byte-identical | byte-identical | 99.52% |
+| A | byte-identical | byte-identical | 99.55% |
+
+### 2. T518's own controls
+
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+read_job ('italian', 'B', 651) {'recovered': 0.9950352896975552, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'B', 650) {'recovered': 0.9948912723674004, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'B', 652) {'recovered': 0.9946489726027398, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'B', 653) {'recovered': 0.9933913043478261, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'A', 650) {'recovered': 0.9949027130720746, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'B', 654) {'recovered': 0.9953034003381552, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'A', 651) {'recovered': 0.9948354486017251, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'A', 652) {'recovered': 0.9944042132982225, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'A', 653) {'recovered': 0.9945809841808528, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 'A', 654) {'recovered': 0.9955041394813312, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'B', 650) {'recovered': 0.9971647899002327, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'B', 651) {'recovered': 0.9966723022837667, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'B', 652) {'recovered': 0.9978328339041096, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'B', 653) {'recovered': 0.9959866220735786, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'A', 650) {'recovered': 0.9992326664839682, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'B', 654) {'recovered': 0.9972357156275999, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'A', 651) {'recovered': 0.9991209274215702, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'A', 652) {'recovered': 0.9986284836515251, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'A', 653) {'recovered': 0.9983578739941978, 'shared': 0, 'edges_changed': 0}
+read_job ('pliny20', 'A', 654) {'recovered': 0.9986293108174791, 'shared': 0, 'edges_changed': 0}
+
+### 3. Reader and tables, every text
+
+| Plaintext | Section | Seed | Recovered | Shared spellings | Entries with an edge changed |
+|---|---|---:|---:|---:|---:|
+| italian | B | 650 | 99.49% | 0 | 0 |
+| italian | B | 651 | 99.50% | 0 | 0 |
+| italian | B | 652 | 99.46% | 0 | 0 |
+| italian | B | 653 | 99.34% | 0 | 0 |
+| italian | B | 654 | 99.53% | 0 | 0 |
+| italian | A | 650 | 99.49% | 0 | 0 |
+| italian | A | 651 | 99.48% | 0 | 0 |
+| italian | A | 652 | 99.44% | 0 | 0 |
+| italian | A | 653 | 99.46% | 0 | 0 |
+| italian | A | 654 | 99.55% | 0 | 0 |
+| pliny20 | B | 650 | 99.72% | 0 | 0 |
+| pliny20 | B | 651 | 99.67% | 0 | 0 |
+| pliny20 | B | 652 | 99.78% | 0 | 0 |
+| pliny20 | B | 653 | 99.60% | 0 | 0 |
+| pliny20 | B | 654 | 99.72% | 0 | 0 |
+| pliny20 | A | 650 | 99.92% | 0 | 0 |
+| pliny20 | A | 651 | 99.91% | 0 | 0 |
+| pliny20 | A | 652 | 99.86% | 0 | 0 |
+| pliny20 | A | 653 | 99.84% | 0 | 0 |
+| pliny20 | A | 654 | 99.86% | 0 | 0 |
+
+Texts failing: none
+score_job ('italian', 'B', 650) {'near': 0.4027867599506145, 'misses': ['wordmi', 'near', 'types']}
+score_job ('italian', 'B', 651) {'near': 0.3668942942603983, 'misses': ['wordmi']}
+score_job ('italian', 'B', 652) {'near': 0.3150158299412029, 'misses': ['wordmi']}
+score_job ('italian', 'B', 653) {'near': 0.28673995961409027, 'misses': ['wordmi']}
+score_job ('italian', 'A', 650) {'near': 0.6398282340311325, 'misses': ['edge', 'R', 'wordmi', 'near', 'types']}
+score_job ('italian', 'B', 654) {'near': 0.24383769434963987, 'misses': ['wordmi', 'types']}
+score_job ('italian', 'A', 651) {'near': 0.6299790356394128, 'misses': ['near', 'types']}
+score_job ('italian', 'A', 652) {'near': 0.6986604060212676, 'misses': ['reset', 'near', 'types']}
+score_job ('italian', 'A', 653) {'near': 0.5355805243445693, 'misses': ['near']}
+score_job ('italian', 'A', 654) {'near': 0.640880056777857, 'misses': ['edge', 'reset', 'wordmi', 'near', 'types']}
+score_job ('pliny20', 'B', 650) {'near': 0.330849765559766, 'misses': ['wordmi', 'types']}
+score_job ('pliny20', 'B', 651) {'near': 0.30899705014749257, 'misses': ['types']}
+score_job ('pliny20', 'B', 652) {'near': 0.2938445127690281, 'misses': ['wordmi', 'types']}
+score_job ('pliny20', 'B', 653) {'near': 0.3108348134991119, 'misses': ['wordmi', 'types']}
+score_job ('pliny20', 'B', 654) {'near': 0.2106154714850368, 'misses': ['near', 'types']}
+score_job ('pliny20', 'A', 650) {'near': 0.5080419064482808, 'misses': ['edge', 'near', 'types']}
+score_job ('pliny20', 'A', 652) {'near': 0.5335463258785942, 'misses': ['wordmi', 'near', 'types']}
+score_job ('pliny20', 'A', 651) {'near': 0.5724097618003801, 'misses': ['edge', 'R', 'wordmi', 'near', 'types']}
+score_job ('pliny20', 'A', 653) {'near': 0.392622247640835, 'misses': ['near', 'types']}
+score_job ('pliny20', 'A', 654) {'near': 0.5080447232069814, 'misses': ['edge', 'R', 'wordmi', 'near', 'types']}
+verdict: favored
