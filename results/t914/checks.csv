@@ -1,0 +1,67 @@
+check,result,detail
+sha256 ZL3b-n.txt,pass,bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+sha256 IT2a-n.txt,pass,7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+ZL all pages,pass,here 70 t888 70
+ZL all long,pass,here 141 t888 141
+ZL all rest,pass,here 222 t888 222
+ZL all pf,pass,here 235 t888 235
+ZL all long_pf,pass,here 90 t888 90
+ZL all rest_pf,pass,here 145 t888 145
+ZL all expected,pass,here 90.259571 t888 90.259571
+ZL all upper_p,pass,here 0.575171292 t888 0.575171292
+ZL all expected exact,pass,here 90.259571 t888 90.259571
+ZL all upper_p exact,pass,here 0.575171292 t888 0.575171292
+ZL no20 pages,pass,here 47 t888 47
+ZL no20 long,pass,here 57 t888 57
+ZL no20 rest,pass,here 77 t888 77
+ZL no20 pf,pass,here 79 t888 79
+ZL no20 long_pf,pass,here 35 t888 35
+ZL no20 rest_pf,pass,here 44 t888 44
+ZL no20 expected,pass,here 33.046429 t888 33.046429
+ZL no20 upper_p,pass,here 0.2703389987 t888 0.2703389987
+ZL no20 expected exact,pass,here 33.046429 t888 33.046429
+ZL no20 upper_p exact,pass,here 0.2703389987 t888 0.2703389987
+IT2a all pages,pass,here 77 t888 77
+IT2a all long,pass,here 139 t888 139
+IT2a all rest,pass,here 236 t888 236
+IT2a all pf,pass,here 237 t888 237
+IT2a all long_pf,pass,here 88 t888 88
+IT2a all rest_pf,pass,here 149 t888 149
+IT2a all expected,pass,here 84.966442 t888 84.966442
+IT2a all upper_p,pass,here 0.2702357624 t888 0.2702357624
+IT2a all expected exact,pass,here 84.966442 t888 84.966442
+IT2a all upper_p exact,pass,here 0.2702357624 t888 0.2702357624
+IT2a no20 pages,pass,here 54 t888 54
+IT2a no20 long,pass,here 63 t888 63
+IT2a no20 rest,pass,here 84 t888 84
+IT2a no20 pf,pass,here 86 t888 86
+IT2a no20 long_pf,pass,here 41 t888 41
+IT2a no20 rest_pf,pass,here 45 t888 45
+IT2a no20 expected,pass,here 35.863095 t888 35.863095
+IT2a no20 upper_p,pass,here 0.03215716098 t888 0.03215716098
+IT2a no20 expected exact,pass,here 35.863095 t888 35.863095
+IT2a no20 upper_p exact,pass,here 0.03215716098 t888 0.03215716098
+ZL coverage pages,pass,here 70 t888 70
+ZL coverage variable,pass,here 44 t888 44
+ZL margins page by page,pass,0 differ 
+gate ZL odds 1 cutoff,pass,here 98 t888 98
+gate ZL odds 1 exact,pass,here 0.0360093354 t888 0.0360093354
+gate ZL odds 2 cutoff,pass,here 98 t888 98
+gate ZL odds 2 exact,pass,here 0.8313446967 t888 0.8313446967
+ZL margin hash,pass,"all pages (page,long,other,pf)"
+IT2a coverage pages,pass,here 77 t888 77
+IT2a coverage variable,pass,here 47 t888 47
+IT2a margins page by page,pass,0 differ 
+gate IT2a odds 1 cutoff,pass,here 93 t888 93
+gate IT2a odds 1 exact,pass,here 0.0332125114 t888 0.0332125114
+gate IT2a odds 2 cutoff,pass,here 93 t888 93
+gate IT2a odds 2 exact,pass,here 0.8331301755 t888 0.8331301755
+IT2a margin hash,pass,"all pages (page,long,other,pf)"
+t760 census ZL A,pass,"here pages 114 heads 234 unreadable 0 t760 (114, 234, 0)"
+t760 census ZL B,pass,"here pages 82 heads 475 unreadable 0 t760 (82, 475, 0)"
+t760 census IT2a A,pass,"here pages 114 heads 253 unreadable 2 t760 (114, 253, 2)"
+t760 census IT2a B,pass,"here pages 82 heads 491 unreadable 0 t760 (82, 491, 0)"
+toy tail x=0,pass,36/36
+toy tail x=1,pass,33/36
+toy tail x=2,pass,18/36
+toy tail x=3,pass,3/36
