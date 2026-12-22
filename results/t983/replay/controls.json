@@ -1,0 +1,63 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "x": 0.0,
+   "ph": 0.05,
+   "seed": 890,
+   "reference": "B_seed890",
+   "identical": [
+    true,
+    true
+   ],
+   "recovered": 0.9922274493761506,
+   "then": 0.9922274493761506,
+   "shared": 0,
+   "edges_changed": 0,
+   "over_cap": 0,
+   "pass": true
+  },
+  {
+   "x": 1.0,
+   "ph": 0.05,
+   "seed": 480,
+   "reference": "k3_h050_B_seed480",
+   "identical": [
+    true,
+    true
+   ],
+   "recovered": 0.9910294866715716,
+   "then": 0.9910294866715716,
+   "shared": 0,
+   "edges_changed": 0,
+   "over_cap": 0,
+   "pass": true
+  },
+  {
+   "x": 1.0,
+   "ph": 0.1,
+   "seed": 481,
+   "reference": "k3_h100_B_seed481",
+   "identical": [
+    true,
+    true
+   ],
+   "recovered": 0.9951447943001609,
+   "then": 0.9951447943001609,
+   "shared": 0,
+   "edges_changed": 0,
+   "over_cap": 0,
+   "pass": true
+  }
+ ],
+ "expected": {
+  "2": [
+   6382.675130666629,
+   6382.675130666629
+  ],
+  "3": [
+   5302.204543564689,
+   5302.204543564689
+  ]
+ }
+}
