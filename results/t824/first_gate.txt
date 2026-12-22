@@ -1,0 +1,8 @@
+Synthetic gate stopped before manuscript input. The duplicate fixture expected
+two exact-span matches even though one focal line has a longer glyph stream.
+Columns are left X, right X, shared string, focal, shared partner and exact span.
+
+ValueError: duplicate copies expected (3, 2, 2, 2, 2, 2) got (3, 2, 2, 2, 2, 0)
+
+The deliberately broken focal-only matcher was also rejected as required.
+ValueError: relocated partner expected (2, 2, 2, 1, 0, 0) got (2, 2, 2, 1, 1, 0)
