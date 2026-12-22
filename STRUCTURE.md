@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T489. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T500. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -333,3 +333,5 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T489: running two cipher words together now and then (6% of pairs) brings the cipher's one-off words to 66% (A) and 61% (B) and matches word-length spread, but too few joined words split into two common words (10%/21% vs 33%/41%) (F558).
 - 2026-12-21: T486: T467's sheet walk needs its fitted chart at the fixed setting; an unfitted chart at low j fits A as well (2 misses, exploratory) but not B (F564). T487 (sheet per quire), T470 (long and short signs), T472 (tables in turn) and T465 (hand by bifolio) failed their controls (F559, F563, F560, F562).
 - 2026-12-21: T482: zodiac label rings of exactly ten are commoner than chance, as decans of a 30-label sign predict; no Pythagorean 1-2-3-4 grouping (F561).
+- 2026-12-21: T500: one chart drawn up in advance serves both sections if the B scribe follows it more often (j .35 vs .15); B then passes the four gates narrowly but misses 5 of 12 (F565).
+- 2026-12-21: T498: copying each quire's sheet from the previous one with one-glyph changes gives vocabulary drift (restocking did not), at half the Voynich's size and with a swollen word stock (F566).
