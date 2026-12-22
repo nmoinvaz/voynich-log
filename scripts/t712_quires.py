@@ -21,6 +21,7 @@ sys.argv = ARGS
 
 SEED, MIN_PARAS, MIN_LINES, BOOT, HET_DRAWS, SIDE = 712, 20, 50, 2000, 10000, 40
 T.SEED = SEED
+T.GATE_P = .05
 MUTATE = next((a.split("=")[1] for a in ARGS if a.startswith("--mutate=")), "")
 T.MUTATE = MUTATE if MUTATE in ("hands", "plant") else ""
 READINGS = ("ZL3b", "IT2a")

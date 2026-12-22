@@ -35,9 +35,9 @@ exact value, and a 10,000-shuffle null (middle lines shuffled, T643's `shuffled`
 ## Power gate (committed before any observed count)
 
 Per group, as T668 and T701: plant the seven pairs at the pooled T658 ratio (647 over its exact
-ZL expectation, about 1.37) into 20 fresh shuffles, using T668's `gate_group`. A group detected at
-p < .05 (the gate's cut is .01 in T668's function; this task takes `gate_group` as it is, the
-cut is the one T668 and T701 used) in fewer than 16 of 20 is untestable.
+ZL expectation, about 1.37) into 20 fresh shuffles, using T668's `gate_group` with its cut set to
+p < .05 as the issue states (T668 and T701 used .01). A group detected in fewer than 16 of 20 is
+untestable. A group's false positives among 20 unplanted shuffles are listed beside.
 
 ## Trend and heterogeneity, per hand with at least 4 testable quires
 
