@@ -203,7 +203,67 @@ def voynich(repo, dl, mutation):
     row("Same direction in ZL3b and GC2a, before and after displacement", rep.replace(". After: ", " / ").rstrip("."))
 
 
+def admitted():
+    saved = (ROOT.parent / "t652/candidates.md").read_text().split("## Power and admission")[1]
+    return [r.split("|")[1].strip() for r in saved.splitlines() if r.endswith("| yes |")]
+
+
+def gate_list():
+    print("## Gate results\n")
+    print("Appended after the gates ran on shuffles and before any observed pair was counted.")
+    print("Clean counts unplanted shuffles without a BH call. Powered counts pairs detected in")
+    print("at least 16 of 20 single plants. Per-manuscript tables are in [gate](gate/).\n")
+    table_rows = ["| ID | Language | Blocks | Lines | Eligible | Clean | Powered | Gate |",
+                  "|---|---|---:|---:|---:|---:|---:|---|"]
+    passing = []
+    for key in admitted():
+        g = json.loads((ROOT / "gate" / f"{key}.json").read_text())
+        table_rows.append(f"| {key} | {g['language']} | {g['blocks']} | {g['lines']} | {g['eligible']} | "
+                          f"{g['clean']}/20 | {g['powered']} | {'pass' if g['passed'] else 'set aside'} |")
+        if g["passed"]:
+            passing.append(key)
+    print("\n".join(table_rows))
+    print(f"\nPassing manuscripts: {', '.join(passing) or 'none'}.")
+
+
+def summary():
+    plan = (ROOT / "plan.md").read_text()
+    passing = next(r for r in plan.splitlines() if r.startswith("Passing manuscripts:"))
+    passing = [k for k in passing.split(":")[1].strip(" .").split(", ") if k != "none"]
+    print("| ID | Language | Lines | Eligible | Powered | Excess | O/E range | Deficits | Kept deficits |")
+    print("|---|---|---:|---:|---:|---:|---|---:|---:|")
+    counts = []
+    for key in admitted():
+        g = json.loads((ROOT / "gate" / f"{key}.json").read_text())
+        if key not in passing:
+            print(f"| {key} | {g['language']} | {g['lines']} | {g['eligible']} | {g['powered']} | "
+                  "set aside | — | — | — |")
+            continue
+        o = json.loads((ROOT / "observed" / f"{key}.json").read_text())
+        ratios = [n/e for _, n, e in o["excess"]]
+        span = f"{min(ratios):.3f}–{max(ratios):.3f}" if ratios else "—"
+        counts.append(len(o["excess"]))
+        print(f"| {key} | {g['language']} | {g['lines']} | {g['eligible']} | {g['powered']} | "
+              f"{len(o['excess'])} | {span} | {o['deficits']} | {len(o['kept'])} |")
+    if not counts:
+        verdict = "Untestable"
+    elif 4*sum(c >= 7 for c in counts) >= len(counts):
+        verdict = "Ordinary-like"
+    elif all(c < 3 for c in counts):
+        verdict = "Unusual"
+    else:
+        verdict = "Mixed"
+    print(f"\n{verdict}. {sum(c >= 7 for c in counts)}/{len(counts)} scored manuscripts have at least 7 "
+          f"excess pairs, {sum(c >= 3 for c in counts)} have at least 3.")
+
+
 def main(repo, dl, cache, mode, key, mutation):
+    if mode == "list":
+        gate_list()
+        return
+    if mode == "summary":
+        summary()
+        return
     fixtures(mutation)
     if mode == "voynich":
         voynich(repo, dl, mutation)
@@ -233,7 +293,8 @@ def main(repo, dl, cache, mode, key, mutation):
 if __name__ == "__main__":
     args = [a for a in sys.argv[5:] if not a.startswith("--")]
     flags = [a for a in sys.argv[5:] if a.startswith("--")]
-    mode = next((f[2:] for f in flags if f in ("--gate", "--observe", "--voynich")), "voynich")
+    mode = next((f[2:] for f in flags if f in ("--gate", "--observe", "--voynich", "--list", "--summary")),
+                "voynich")
     main(Path(sys.argv[1]), Path(sys.argv[4]), Path(args[0]) if args else None, mode,
          args[1] if len(args) > 1 else None,
          next((f.split("=")[1] for f in flags if f.startswith("--mutate=")), ""))
