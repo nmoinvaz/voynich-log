@@ -1,0 +1,94 @@
+{
+ "rows": [
+  [
+   "C1 fixture end runs",
+   4,
+   4,
+   true
+  ],
+  [
+   "C1 fixture end pages",
+   2,
+   2,
+   true
+  ],
+  [
+   "C1 fixture end D",
+   -0.4097222222222222,
+   -0.4097222222222222,
+   true
+  ],
+  [
+   "C1 fixture end SE",
+   0.3680555555555556,
+   0.3680555555555556,
+   true
+  ],
+  [
+   "C1 fixture end total",
+   4,
+   4,
+   true
+  ],
+  [
+   "C1 fixture end unseen",
+   0,
+   0,
+   true
+  ],
+  [
+   "C1 fixture placebo runs",
+   4,
+   4,
+   true
+  ],
+  [
+   "C1 fixture placebo pages",
+   2,
+   2,
+   true
+  ],
+  [
+   "C1 fixture placebo D",
+   0.0,
+   -1.3877787807814457e-17,
+   true
+  ],
+  [
+   "C1 fixture placebo SE",
+   0.16666666666666666,
+   0.16666666666666669,
+   true
+  ]
+ ],
+ "res": {
+  "end": {
+   "runs": 4,
+   "pages": 2,
+   "D": -0.4097222222222222,
+   "SE": 0.3680555555555556,
+   "p": 0.13280965102338,
+   "share": 0.25,
+   "expected": 0.6666666666666666,
+   "lower": -1.0151736111111112,
+   "total": 4,
+   "unseen": 0,
+   "nolevel": 0
+  },
+  "placebo": {
+   "runs": 4,
+   "pages": 2,
+   "D": -1.3877787807814457e-17,
+   "SE": 0.16666666666666669,
+   "p": 0.49999999999999994,
+   "share": 0.0,
+   "expected": 0.0,
+   "lower": -0.2741666666666667,
+   "total": 4,
+   "unseen": 0,
+   "nolevel": 0
+  },
+  "supported": false,
+  "refuted": false
+ }
+}

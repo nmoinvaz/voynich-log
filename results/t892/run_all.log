@@ -1,0 +1,48 @@
+('C1 fixture end runs', 4, 4, True)
+('C1 fixture end pages', 2, 2, True)
+('C1 fixture end D', -0.4097222222222222, -0.4097222222222222, True)
+('C1 fixture end SE', 0.3680555555555556, 0.3680555555555556, True)
+('C1 fixture end total', 4, 4, True)
+('C1 fixture end unseen', 0, 0, True)
+('C1 fixture placebo runs', 4, 4, True)
+('C1 fixture placebo pages', 2, 2, True)
+('C1 fixture placebo D', 0.0, -1.3877787807814457e-17, True)
+('C1 fixture placebo SE', 0.16666666666666666, 0.16666666666666669, True)
+{
+ "ZL": {
+  "copies": 100,
+  "unplanted_supported": 0,
+  "unplanted_refuted": 99,
+  "unplanted_meanD": 0.000607927012107869,
+  "plant_copies": 20,
+  "plant_supported": 20,
+  "plant_meanD": -0.10891748297983586
+ },
+ "IT": {
+  "copies": 100,
+  "unplanted_supported": 2,
+  "unplanted_refuted": 97,
+  "unplanted_meanD": 0.0006419298665913341,
+  "plant_copies": 20,
+  "plant_supported": 20,
+  "plant_meanD": -0.10999890447739716
+ },
+ "repeat": null
+}
+ZL 451 80 695 244 -0.06237093830713336 0.022483415222446804 0.00276784798327645 | plc 1180 -0.0020397431920473968 0.012748856910512878 0.4364428206274653
+IT 450 80 661 211 -0.07795534387054721 0.022364586593277246 0.00024546231212968506 | plc 1163 0.0007442750383632948 0.013620296263458915 0.5217891792911834
+identical
+V1 comma joins ZL 435 815 380 -0.0506 0.0247 0.0202 | plc 1162 -0.0041 0.371
+V1 comma joins IT 450 661 211 -0.078 0.0224 0.0002 | plc 1163 0.0007 0.522
+V2 mid from 0 ZL 457 695 238 -0.0658 0.0221 0.0015 | plc 1189 -0.0064 0.303
+V2 mid from 0 IT 456 661 205 -0.0815 0.022 0.0001 | plc 1172 -0.0039 0.385
+V3 collapse both ZL 456 695 239 -0.0626 0.0223 0.0025 | plc 1189 -0.0051 0.345
+V3 collapse both IT 454 661 207 -0.0782 0.0222 0.0002 | plc 1170 -0.001 0.469
+V4 braces opaque ZL 449 689 240 -0.0631 0.0227 0.0027 | plc 1181 -0.0014 0.456
+V4 braces opaque IT 450 661 211 -0.078 0.0224 0.0002 | plc 1163 0.0007 0.522
+V5 @ unreadable ZL 451 686 235 -0.0623 0.0225 0.0028 | plc 1180 -0.002 0.438
+V5 @ unreadable IT 450 661 211 -0.078 0.0224 0.0002 | plc 1163 0.0007 0.522
+V6 jackknife refit ZL 451 695 244 -0.0624 0.025 0.0064 | plc 1180 -0.002 0.438
+V6 jackknife refit IT 450 661 211 -0.078 0.0253 0.001 | plc 1163 0.0007 0.522
+V7 apostrophe dropped ZL 451 695 244 -0.0625 0.0225 0.0027 | plc 1181 -0.0024 0.426
+V7 apostrophe dropped IT 450 661 211 -0.078 0.0224 0.0002 | plc 1163 0.0007 0.522

@@ -1,0 +1,153 @@
+variant,reading,part,quantity,t867,recount,abs diff,result(3 dec),class
+primary,ZL,input,sha256 equal (1=yes),1,1,0,pass,decisive
+primary,ZL,line end,runs,451,451,0,pass,decisive
+primary,ZL,line end,pages,80,80,0,pass,decisive
+primary,ZL,line end,D,-0.06254669874566848,-0.06237093830713336,0.0001757604385351219,FAIL,decisive
+primary,ZL,line end,SE,0.022507044441348933,0.022483415222446804,2.3629218902129767e-05,FAIL,decisive
+primary,ZL,line end,p,0.002726467125741078,0.00276784798327645,4.138085753537229e-05,pass,decisive
+primary,ZL,placebo,runs,1181,1180,1,FAIL,decisive
+primary,ZL,placebo,pages,83,83,0,pass,decisive
+primary,ZL,placebo,D,-0.0023604268787275717,-0.0020397431920473968,0.00032068368668017495,pass,decisive
+primary,ZL,placebo,SE,0.012736438246027803,0.012748856910512878,1.2418664485074754e-05,pass,decisive
+primary,ZL,placebo,p,0.4264856347369491,0.4364428206274653,0.009957185890516196,FAIL,decisive
+primary,ZL,line end,all line-end runs,695,695,0,pass,secondary
+primary,ZL,line end,unseen frame,244,244,0,pass,secondary
+primary,ZL,line end,share of 2+,0.36807095343680707,0.36807095343680707,0.0,pass,secondary
+primary,ZL,line end,share expected,0.4433320200474149,0.4431866733883127,0.0001453466591022079,pass,secondary
+primary,ZL,line end,lower bound,-0.09957078685168748,-0.09935615634805836,0.00021463050362911795,FAIL,secondary
+primary,ZL,call,supported,1,1,0,pass,secondary
+primary,ZL,call,refuted,0,0,0,pass,secondary
+primary,ZL,beside e runs,runs,269,269,0,pass,secondary
+primary,ZL,beside e runs,pages,65,65,0,pass,secondary
+primary,ZL,beside e runs,D,-0.05102598154440585,-0.05072763154884014,0.00029834999556570957,pass,secondary
+primary,ZL,beside e runs,SE,0.02418525027085054,0.024133124293897593,5.212597695294571e-05,pass,secondary
+primary,ZL,beside e runs,p,0.0174378991964376,0.017776993111409956,0.00033909391497235694,FAIL,secondary
+primary,ZL,beside i runs,runs,182,182,0,pass,secondary
+primary,ZL,beside i runs,pages,73,73,0,pass,secondary
+primary,ZL,beside i runs,D,-0.09336796299293132,-0.09336796299293132,0.0,pass,secondary
+primary,ZL,beside i runs,SE,0.03647580439482081,0.0364758043948208,6.938893903907228e-18,pass,secondary
+primary,ZL,beside i runs,p,0.00523777804140728,0.005237778041407293,1.3010426069826053e-17,pass,secondary
+primary,ZL,beside Currier A,runs,317,316,1,FAIL,secondary
+primary,ZL,beside Currier A,pages,104,104,0,pass,secondary
+primary,ZL,beside Currier A,D,-0.021189767760061394,-0.020930562145639587,0.00025920561442180703,pass,secondary
+primary,ZL,beside Currier A,SE,0.02412904222896676,0.02419788418972082,6.884196075405968e-05,pass,secondary
+primary,ZL,beside Currier A,p,0.1899216113466327,0.19352628625025448,0.003604674903621763,FAIL,secondary
+primary,ZL,beside paragraph-final B,runs,233,233,0,pass,secondary
+primary,ZL,beside paragraph-final B,pages,65,65,0,pass,secondary
+primary,ZL,beside paragraph-final B,D,-0.0526218272044455,-0.05221646759186913,0.0004053596125763656,FAIL,secondary
+primary,ZL,beside paragraph-final B,SE,0.029797210650602122,0.02977695267697936,2.0257973622761494e-05,pass,secondary
+primary,ZL,beside paragraph-final B,p,0.03869805619684145,0.03975067750092953,0.0010526213040880847,FAIL,secondary
+primary,IT,input,sha256 equal (1=yes),1,1,0,pass,decisive
+primary,IT,line end,runs,450,450,0,pass,decisive
+primary,IT,line end,pages,80,80,0,pass,decisive
+primary,IT,line end,D,-0.07795534387054723,-0.07795534387054721,1.3877787807814457e-17,pass,decisive
+primary,IT,line end,SE,0.022364586593277242,0.022364586593277246,3.469446951953614e-18,pass,decisive
+primary,IT,line end,p,0.0002454623121296894,0.00024546231212968506,4.336808689942018e-18,pass,decisive
+primary,IT,placebo,runs,1163,1163,0,pass,decisive
+primary,IT,placebo,pages,82,82,0,pass,decisive
+primary,IT,placebo,D,0.0007442750383632975,0.0007442750383632948,2.710505431213761e-18,pass,decisive
+primary,IT,placebo,SE,0.013620296263458913,0.013620296263458915,1.734723475976807e-18,pass,decisive
+primary,IT,placebo,p,0.5217891792911835,0.5217891792911834,1.1102230246251565e-16,pass,decisive
+primary,IT,line end,all line-end runs,661,661,0,pass,secondary
+primary,IT,line end,unseen frame,211,211,0,pass,secondary
+primary,IT,line end,share of 2+,0.3422222222222222,0.3422222222222222,0.0,pass,secondary
+primary,IT,line end,share expected,0.4359262576235152,0.4359262576235152,0.0,pass,secondary
+primary,IT,line end,lower bound,-0.11474508881648829,-0.11474508881648829,0.0,pass,secondary
+primary,IT,call,supported,1,1,0,pass,secondary
+primary,IT,call,refuted,0,0,0,pass,secondary
+primary,IT,beside e runs,runs,266,266,0,pass,secondary
+primary,IT,beside e runs,pages,63,63,0,pass,secondary
+primary,IT,beside e runs,D,-0.06286620477546338,-0.06286620477546337,1.3877787807814457e-17,pass,secondary
+primary,IT,beside e runs,SE,0.023262680701487046,0.023262680701487046,0.0,pass,secondary
+primary,IT,beside e runs,p,0.0034415386727676242,0.003441538672767641,1.691355389077387e-17,pass,secondary
+primary,IT,beside i runs,runs,184,184,0,pass,secondary
+primary,IT,beside i runs,pages,71,71,0,pass,secondary
+primary,IT,beside i runs,D,-0.11292294665127796,-0.11292294665127796,0.0,pass,secondary
+primary,IT,beside i runs,SE,0.03992113389765958,0.039921133897659576,6.938893903907228e-18,pass,secondary
+primary,IT,beside i runs,p,0.002337233763909567,0.002337233763909541,2.6020852139652106e-17,pass,secondary
+primary,IT,beside Currier A,runs,306,306,0,pass,secondary
+primary,IT,beside Currier A,pages,101,101,0,pass,secondary
+primary,IT,beside Currier A,D,-0.021618652914757563,-0.021618652914757567,3.469446951953614e-18,pass,secondary
+primary,IT,beside Currier A,SE,0.024049952828655942,0.02404995282865594,3.469446951953614e-18,pass,secondary
+primary,IT,beside Currier A,p,0.1843512992655,0.18435129926549987,1.3877787807814457e-16,pass,secondary
+primary,IT,beside paragraph-final B,runs,241,241,0,pass,secondary
+primary,IT,beside paragraph-final B,pages,63,63,0,pass,secondary
+primary,IT,beside paragraph-final B,D,-0.045884352416397635,-0.045884352416397635,0.0,pass,secondary
+primary,IT,beside paragraph-final B,SE,0.026628135523430015,0.026628135523430015,0.0,pass,secondary
+primary,IT,beside paragraph-final B,p,0.04243042753293216,0.042430427532932136,2.7755575615628914e-17,pass,secondary
+V7 apostrophe dropped,ZL,input,sha256 equal (1=yes),1,1,0,pass,decisive
+V7 apostrophe dropped,ZL,line end,runs,451,451,0,pass,decisive
+V7 apostrophe dropped,ZL,line end,pages,80,80,0,pass,decisive
+V7 apostrophe dropped,ZL,line end,D,-0.06254669874566848,-0.06254669874566848,0.0,pass,decisive
+V7 apostrophe dropped,ZL,line end,SE,0.022507044441348933,0.022507044441348933,0.0,pass,decisive
+V7 apostrophe dropped,ZL,line end,p,0.002726467125741078,0.0027264671257410944,1.6479873021779667e-17,pass,decisive
+V7 apostrophe dropped,ZL,placebo,runs,1181,1181,0,pass,decisive
+V7 apostrophe dropped,ZL,placebo,pages,83,83,0,pass,decisive
+V7 apostrophe dropped,ZL,placebo,D,-0.0023604268787275717,-0.002360426878727573,1.3010426069826053e-18,pass,decisive
+V7 apostrophe dropped,ZL,placebo,SE,0.012736438246027803,0.012736438246027805,1.734723475976807e-18,pass,decisive
+V7 apostrophe dropped,ZL,placebo,p,0.4264856347369491,0.4264856347369491,0.0,pass,decisive
+V7 apostrophe dropped,ZL,line end,all line-end runs,695,695,0,pass,secondary
+V7 apostrophe dropped,ZL,line end,unseen frame,244,244,0,pass,secondary
+V7 apostrophe dropped,ZL,line end,share of 2+,0.36807095343680707,0.36807095343680707,0.0,pass,secondary
+V7 apostrophe dropped,ZL,line end,share expected,0.4433320200474149,0.44333202004741495,5.551115123125783e-17,pass,secondary
+V7 apostrophe dropped,ZL,line end,lower bound,-0.09957078685168748,-0.09957078685168748,0.0,pass,secondary
+V7 apostrophe dropped,ZL,call,supported,1,1,0,pass,secondary
+V7 apostrophe dropped,ZL,call,refuted,0,0,0,pass,secondary
+V7 apostrophe dropped,ZL,beside e runs,runs,269,269,0,pass,secondary
+V7 apostrophe dropped,ZL,beside e runs,pages,65,65,0,pass,secondary
+V7 apostrophe dropped,ZL,beside e runs,D,-0.05102598154440585,-0.05102598154440586,6.938893903907228e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside e runs,SE,0.02418525027085054,0.024185250270850542,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside e runs,p,0.0174378991964376,0.017437899196437623,2.42861286636753e-17,pass,secondary
+V7 apostrophe dropped,ZL,beside i runs,runs,182,182,0,pass,secondary
+V7 apostrophe dropped,ZL,beside i runs,pages,73,73,0,pass,secondary
+V7 apostrophe dropped,ZL,beside i runs,D,-0.09336796299293132,-0.09336796299293132,0.0,pass,secondary
+V7 apostrophe dropped,ZL,beside i runs,SE,0.03647580439482081,0.0364758043948208,6.938893903907228e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside i runs,p,0.00523777804140728,0.005237778041407293,1.3010426069826053e-17,pass,secondary
+V7 apostrophe dropped,ZL,beside Currier A,runs,317,317,0,pass,secondary
+V7 apostrophe dropped,ZL,beside Currier A,pages,104,104,0,pass,secondary
+V7 apostrophe dropped,ZL,beside Currier A,D,-0.021189767760061394,-0.021189767760061397,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside Currier A,SE,0.02412904222896676,0.024129042228966755,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside Currier A,p,0.1899216113466327,0.18992161134663266,5.551115123125783e-17,pass,secondary
+V7 apostrophe dropped,ZL,beside paragraph-final B,runs,233,233,0,pass,secondary
+V7 apostrophe dropped,ZL,beside paragraph-final B,pages,65,65,0,pass,secondary
+V7 apostrophe dropped,ZL,beside paragraph-final B,D,-0.0526218272044455,-0.0526218272044455,0.0,pass,secondary
+V7 apostrophe dropped,ZL,beside paragraph-final B,SE,0.029797210650602122,0.029797210650602125,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,ZL,beside paragraph-final B,p,0.03869805619684145,0.03869805619684141,3.469446951953614e-17,pass,secondary
+V7 apostrophe dropped,IT,input,sha256 equal (1=yes),1,1,0,pass,decisive
+V7 apostrophe dropped,IT,line end,runs,450,450,0,pass,decisive
+V7 apostrophe dropped,IT,line end,pages,80,80,0,pass,decisive
+V7 apostrophe dropped,IT,line end,D,-0.07795534387054723,-0.07795534387054721,1.3877787807814457e-17,pass,decisive
+V7 apostrophe dropped,IT,line end,SE,0.022364586593277242,0.022364586593277246,3.469446951953614e-18,pass,decisive
+V7 apostrophe dropped,IT,line end,p,0.0002454623121296894,0.00024546231212968506,4.336808689942018e-18,pass,decisive
+V7 apostrophe dropped,IT,placebo,runs,1163,1163,0,pass,decisive
+V7 apostrophe dropped,IT,placebo,pages,82,82,0,pass,decisive
+V7 apostrophe dropped,IT,placebo,D,0.0007442750383632975,0.0007442750383632948,2.710505431213761e-18,pass,decisive
+V7 apostrophe dropped,IT,placebo,SE,0.013620296263458913,0.013620296263458915,1.734723475976807e-18,pass,decisive
+V7 apostrophe dropped,IT,placebo,p,0.5217891792911835,0.5217891792911834,1.1102230246251565e-16,pass,decisive
+V7 apostrophe dropped,IT,line end,all line-end runs,661,661,0,pass,secondary
+V7 apostrophe dropped,IT,line end,unseen frame,211,211,0,pass,secondary
+V7 apostrophe dropped,IT,line end,share of 2+,0.3422222222222222,0.3422222222222222,0.0,pass,secondary
+V7 apostrophe dropped,IT,line end,share expected,0.4359262576235152,0.4359262576235152,0.0,pass,secondary
+V7 apostrophe dropped,IT,line end,lower bound,-0.11474508881648829,-0.11474508881648829,0.0,pass,secondary
+V7 apostrophe dropped,IT,call,supported,1,1,0,pass,secondary
+V7 apostrophe dropped,IT,call,refuted,0,0,0,pass,secondary
+V7 apostrophe dropped,IT,beside e runs,runs,266,266,0,pass,secondary
+V7 apostrophe dropped,IT,beside e runs,pages,63,63,0,pass,secondary
+V7 apostrophe dropped,IT,beside e runs,D,-0.06286620477546338,-0.06286620477546337,1.3877787807814457e-17,pass,secondary
+V7 apostrophe dropped,IT,beside e runs,SE,0.023262680701487046,0.023262680701487046,0.0,pass,secondary
+V7 apostrophe dropped,IT,beside e runs,p,0.0034415386727676242,0.003441538672767641,1.691355389077387e-17,pass,secondary
+V7 apostrophe dropped,IT,beside i runs,runs,184,184,0,pass,secondary
+V7 apostrophe dropped,IT,beside i runs,pages,71,71,0,pass,secondary
+V7 apostrophe dropped,IT,beside i runs,D,-0.11292294665127796,-0.11292294665127796,0.0,pass,secondary
+V7 apostrophe dropped,IT,beside i runs,SE,0.03992113389765958,0.039921133897659576,6.938893903907228e-18,pass,secondary
+V7 apostrophe dropped,IT,beside i runs,p,0.002337233763909567,0.002337233763909541,2.6020852139652106e-17,pass,secondary
+V7 apostrophe dropped,IT,beside Currier A,runs,306,306,0,pass,secondary
+V7 apostrophe dropped,IT,beside Currier A,pages,101,101,0,pass,secondary
+V7 apostrophe dropped,IT,beside Currier A,D,-0.021618652914757563,-0.021618652914757567,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,IT,beside Currier A,SE,0.024049952828655942,0.02404995282865594,3.469446951953614e-18,pass,secondary
+V7 apostrophe dropped,IT,beside Currier A,p,0.1843512992655,0.18435129926549987,1.3877787807814457e-16,pass,secondary
+V7 apostrophe dropped,IT,beside paragraph-final B,runs,241,241,0,pass,secondary
+V7 apostrophe dropped,IT,beside paragraph-final B,pages,63,63,0,pass,secondary
+V7 apostrophe dropped,IT,beside paragraph-final B,D,-0.045884352416397635,-0.045884352416397635,0.0,pass,secondary
+V7 apostrophe dropped,IT,beside paragraph-final B,SE,0.026628135523430015,0.026628135523430015,0.0,pass,secondary
+V7 apostrophe dropped,IT,beside paragraph-final B,p,0.04243042753293216,0.042430427532932136,2.7755575615628914e-17,pass,secondary
