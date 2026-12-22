@@ -1,0 +1,53 @@
+## T539 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. f .08 against T535 B seed 610: lines byte-identical, layout byte-identical.
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+wrote ('B', 630) {'recovered': 0.9969503505671778, 'shared': 0, 'habit': 10072, 'edges_changed': 0, 'codes_changed': 100, 'tried': 168, 'fallback': 88, 'stuck': 35}
+wrote ('B', 631) {'recovered': 0.9962663170495354, 'shared': 0, 'habit': 9975, 'edges_changed': 0, 'codes_changed': 102, 'tried': 168, 'fallback': 81, 'stuck': 46}
+wrote ('B', 632) {'recovered': 0.9958387961010089, 'shared': 0, 'habit': 10066, 'edges_changed': 0, 'codes_changed': 112, 'tried': 168, 'fallback': 87, 'stuck': 37}
+wrote ('B', 633) {'recovered': 0.99472724163484, 'shared': 0, 'habit': 10095, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'stuck': 32, 'fallback': 83}
+wrote ('A', 630) {'recovered': 0.9959231217239372, 'shared': 0, 'habit': 5108, 'edges_changed': 0, 'codes_changed': 125, 'tried': 210, 'fallback': 112, 'stuck': 45}
+wrote ('B', 634) {'recovered': 0.9961523114632617, 'shared': 0, 'habit': 9950, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'fallback': 89, 'stuck': 32}
+wrote ('A', 631) {'recovered': 0.9946418171228888, 'shared': 0, 'habit': 5018, 'edges_changed': 0, 'codes_changed': 123, 'tried': 210, 'fallback': 104, 'stuck': 57}
+wrote ('A', 632) {'recovered': 0.9942341292952824, 'shared': 0, 'habit': 5047, 'edges_changed': 0, 'codes_changed': 131, 'tried': 210, 'fallback': 112, 'stuck': 45}
+wrote ('A', 633) {'recovered': 0.9949912638322655, 'shared': 0, 'habit': 5050, 'edges_changed': 0, 'codes_changed': 127, 'tried': 210, 'stuck': 45, 'fallback': 108}
+wrote ('A', 634) {'recovered': 0.9956901572510192, 'shared': 0, 'habit': 4989, 'edges_changed': 0, 'codes_changed': 129, 'tried': 210, 'fallback': 117, 'stuck': 41}
+
+3 and 4. Tables and reader:
+
+| Section | Seed | Recovered | Shared | Entries with an edge changed | Entries changed, last quire | Draws | Stuck |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B | 630 | 99.70% | 0 | 0 | 100 | 168 | 35 |
+| B | 631 | 99.63% | 0 | 0 | 102 | 168 | 46 |
+| B | 632 | 99.58% | 0 | 0 | 112 | 168 | 37 |
+| B | 633 | 99.47% | 0 | 0 | 107 | 168 | 32 |
+| B | 634 | 99.62% | 0 | 0 | 107 | 168 | 32 |
+| A | 630 | 99.59% | 0 | 0 | 125 | 210 | 45 |
+| A | 631 | 99.46% | 0 | 0 | 123 | 210 | 57 |
+| A | 632 | 99.42% | 0 | 0 | 131 | 210 | 45 |
+| A | 633 | 99.50% | 0 | 0 | 127 | 210 | 45 |
+| A | 634 | 99.57% | 0 | 0 | 129 | 210 | 41 |
+
+Controls pass on the verdict texts: True
+scored ('B', 630) 1 ['wordmi']
+scored ('B', 631) 1 ['wordmi']
+scored ('B', 632) 2 ['wordmi', 'near']
+scored ('B', 633) 1 ['wordmi']
+scored ('A', 630) 3 ['wordmi', 'near', 'halves']
+scored ('B', 634) 2 ['wordmi', 'halves']
+scored ('A', 631) 3 ['wordmi', 'near', 'halves']
+scored ('A', 632) 4 ['R', 'wordmi', 'near', 'halves']
+scored ('A', 633) 5 ['R', 'wordmi', 'near', 'halves', 'Rlast']
+scored ('A', 634) 3 ['wordmi', 'halves', 'Rlast']
+verdict: undecided
