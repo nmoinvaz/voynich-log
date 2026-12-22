@@ -17,8 +17,8 @@ Correlation D of word length between touching words, with p in parentheses.
 | A, ZL | +.066 (.001) | +.033 (.009) | +.025 (.011) | +.018 (.11) | beside |
 | A, IT2a | +.075 (.004) | +.032 (.020) | +.032 (.001) | +.032 (.020) | beside |
 
-The last two holds keep the last glyph rule's hold too. IT2a marks no doubtful space, so its certain
-column repeats the rule's. The first column equals F901's D exactly (code check).
+Every hold keeps the first glyph, and certain spaces only uses the rule's hold. IT2a marks no doubtful
+space, so that column repeats the rule's. The first column equals F901's D exactly (code check).
 
 Held over free is .44 (ZL) and .46 (IT2a) in B.
 
@@ -56,7 +56,7 @@ glyphs for more than half.
 
 - **The verdict is for the one-glyph junction, as filed.** Under two glyphs the rest (+.019, +.024) is
   still above chance but below the bar. Part of it follows the second glyph from the end.
-- **A longer hold was not tried.** Three glyphs would leave too few words free to move.
+- **A longer hold was not tried.** Fewer words could move under it.
 - **With certain spaces only, ZL is at +.034,** just under the bar. F907 found that doubtful spaces
   carry part of the tie.
 - **A slow drift leaks a little** (+.008). Real words two and three apart show no tie under the same hold
