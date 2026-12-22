@@ -39,3 +39,20 @@ A tie between shape and q at the line level is called by both, every time. Neith
 A third stratification C, the line itself, was counted with `scripts/t791_linec.py` (output in `linec.txt`). Of 1,000 plant runs: C 652, A and B 875, all three 617. Of 200 tied-line runs: C 16.
 
 Scoring waits for the coordinator's ruling on C.
+
+## Amendment (ruled before scoring)
+
+The gate above fails on the tied line plant: A and B both call it in 200 of 200. As filed, the test is untestable. Commit 44d2c835 keeps that gate. The coordinator's amended rule (tasks.csv, issue #394):
+
+- C: the same 3-df statistic with class labels shuffled within line, 10,000 shuffles, Random(791).
+- Supported needs A, B and C each p <= .05. Refuted is unchanged: B p > .05 with the gate passed. Otherwise undecided.
+- Gate: the +8 plant found by A and B in at least 150 of 200. Each tied plant (word, page, line) called by A, B and C together in at most 20 of 200.
+- The +8 plant's rate under all three is reported beside.
+
+The ruling does not mention the filed none and independent-clustering arms. They stay, at most 20 of 200 by both A and B.
+
+The new gate uses Random(793) and replaces `gate.json`.
+
+## New gate (still no real score)
+
+Passed. The +8 plant was found by A and B in 171 of 200, and by all three in 127. The none and independent-clustering arms were called by A and B in 3 to 5. The tied word, page and line plants were called by all three in 7, 2 and 7.

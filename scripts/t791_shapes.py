@@ -19,10 +19,11 @@ SH, CH, Q = "!%+235", "1", "4"
 CLASSES = ("2", "3", "5", "rare")
 GLYPHS = {"2": 3152, "3": 495, "5": 378, "%": 133, "+": 87, "!": 44}  # paragraph loci
 UNITS = {"2": 2956, "3": 459, "5": 349, "rare": 237}
-INFORMATIVE = {"A": [2439, 797], "B": [2389, 729]}  # units and non-2 units in strata holding 2 and non-2
+INFORMATIVE = {"A": [2439, 797], "B": [2389, 729], "C": [1378, 601]}  # units and non-2 units in strata holding 2 and non-2
 PLANT, CLUSTER_SD, CONTROL_GAP, CONTROL_P = .08, 1, .05, .001
 STRATA = {"A": lambda u: (u["page"], u["word"][-2:]),
-          "B": lambda u: (u["section"], u["language"], u["word"])}
+          "B": lambda u: (u["section"], u["language"], u["word"]),
+          "C": lambda u: u["line"]}
 HEADER = re.compile(r"<(f\w+)>\s+<!(.*?)>")
 LOCUS = re.compile(r"<(f[\w.]+),[@+*=&~/!]P\w?>\s*(.*)")
 
@@ -166,15 +167,17 @@ def stand_in(sh, rng, shapes, rate, cells, kind):
     return np.minimum(drawn, len(CLASSES) - 1), (rng.random(n) < p).astype(int)
 
 
-ARMS = (("shape effect +8", "plant", ">=", 150), ("none", "none", "<=", 20),
-        ("word clustering", "independent word", "<=", 20), ("page clustering", "independent page", "<=", 20),
-        ("line clustering", "independent line", "<=", 20))
-BESIDE = (("correlated word", "correlated word"), ("correlated page", "correlated page"),
-          ("correlated line", "correlated line"))
+# arm, stand-in kind, tests that must call it, side and bar of 200 runs
+ARMS = (("shape effect +8", "plant", "AB", ">=", 150), ("none", "none", "AB", "<=", 20),
+        ("word clustering", "independent word", "AB", "<=", 20),
+        ("page clustering", "independent page", "AB", "<=", 20),
+        ("line clustering", "independent line", "AB", "<=", 20),
+        ("tied word", "correlated word", "ABC", "<=", 20), ("tied page", "correlated page", "ABC", "<=", 20),
+        ("tied line", "correlated line", "ABC", "<=", 20))
 
 
 def gate(sh, meta, out):
-    rng = Random(SEED + 1)
+    rng = Random(SEED + 2)
     designs = {name: Strata(ids(sh, key)) for name, key in STRATA.items()}
     shuffles = {name: d.shuffles(generator(rng)) for name, d in designs.items()}
     draw = generator(rng)
@@ -185,21 +188,20 @@ def gate(sh, meta, out):
     cells = {"A": ids(sh, STRATA["A"]), "word": ids(sh, lambda u: u["word"]),
              "page": ids(sh, lambda u: u["page"]), "line": ids(sh, lambda u: u["line"])}
 
-    def arm(name, kind):
-        hits = np.zeros(3, int)
+    arms = []
+    for name, kind, tests, side, bar in ARMS:
+        hits = Counter()
         for _ in range(RUNS):
             labels, y = stand_in(sh, draw, shapes, rate, cells, kind)
-            a, b = (designs[s].test(labels, y, shuffles[s])[1] <= ALPHA for s in "AB")
-            hits += (a, b, a and b)
-        print(f"{name}: A {hits[0]}, B {hits[1]}, both {hits[2]} of {RUNS}", flush=True)
-        return {"arm": name, "A": int(hits[0]), "B": int(hits[1]), "both": int(hits[2]), "runs": RUNS}
-    arms = []
-    for name, kind, side, bar in ARMS:
-        a = arm(name, kind)
-        a |= {"bar": f"{side} {bar}", "passed": a["both"] >= bar if side == ">=" else a["both"] <= bar}
+            called = {s: designs[s].test(labels, y, shuffles[s])[1] <= ALPHA for s in STRATA}
+            hits.update({s: called[s] for s in STRATA})
+            hits.update({"AB": called["A"] and called["B"], "ABC": all(called.values())})
+        a = {"arm": name} | {s: int(hits[s]) for s in (*STRATA, "AB", "ABC")}
+        a |= {"runs": RUNS, "counted": tests, "bar": f"{side} {bar}",
+              "passed": a[tests] >= bar if side == ">=" else a[tests] <= bar}
+        print(f"{name}: " + ", ".join(f"{s} {a[s]}" for s in (*STRATA, "AB", "ABC")), flush=True)
         arms.append(a)
-    beside = [arm(name, kind) for name, kind in BESIDE]
-    result = {"arms": arms, "passed": all(a["passed"] for a in arms), "beside": beside, **meta}
+    result = {"arms": arms, "passed": all(a["passed"] for a in arms), **meta}
     (out / "gate.json").write_text(json.dumps(result, indent=1) + "\n")
 
 
@@ -224,9 +226,9 @@ def score(sh, ch, meta, out):
             d = Strata(ids(sh, key))
             stat, p = d.test(shapes, y, d.shuffles(generator(rng)))
             tests[name] = {"statistic": round(stat, 3), "p": round(p, 5)}
-        a, b = tests["A"]["p"] <= ALPHA, tests["B"]["p"] <= ALPHA
+        called = {name: t["p"] <= ALPHA for name, t in tests.items()}
         result["tests"] = tests
-        result["verdict"] = "supported" if a and b else "refuted" if not b else "undecided"
+        result["verdict"] = "supported" if all(called.values()) else "refuted" if not called["B"] else "undecided"
         classes = {}
         for j, name in enumerate(CLASSES):
             rows = [u for u in both if u["shape"] in (j, None)]
@@ -272,12 +274,12 @@ def report(out):
     g, s = (json.loads((out / f"{n}.json").read_text()) for n in ("gate", "score"))
     info = s["informative"]
     text = ["# T791 tables", "", f"Units: {sum(s['units'].values()):,} sh words with a next word on the line, "
-            f"and {s['ch_units']:,} ch words for the control. Informative: A {info['A'][0]:,}, B {info['B'][0]:,}.",
-            "", "## Gate", "", "| Plant | A | B | Both | Bar on both |", "|---|---:|---:|---:|---|"]
-    text += [f"| {a['arm']} | {a['A']} | {a['B']} | {a['both']} | {a['bar']} |" for a in g["arms"]]
-    text += ["", "Beside, not part of the rule: shape and q driven by the same cluster effect.", "",
-             "| Plant | A | B | Both |", "|---|---:|---:|---:|"]
-    text += [f"| {a['arm']} | {a['A']} | {a['B']} | {a['both']} |" for a in g["beside"]]
+            f"and {s['ch_units']:,} ch words for the control. Informative: "
+            + ", ".join(f"{k} {v[0]:,}" for k, v in info.items()) + ".",
+            "", "## Gate", "", "| Plant | A | B | C | A and B | All three | Bar | On |",
+            "|---|---:|---:|---:|---:|---:|---|---|"]
+    text += [f"| {a['arm']} | {a['A']} | {a['B']} | {a['C']} | {a['AB']} | {a['ABC']} | {a['bar']} | "
+             f"{'A and B' if a['counted'] == 'AB' else 'all three'} |" for a in g["arms"]]
     c = s["control"]
     text += ["", "Counts are of 200 runs.", "", "## Control", "",
              f"sh against ch in v101: +{100 * c['gap']:.1f} points, p = {c['p']:.4f}.", "",
