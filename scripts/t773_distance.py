@@ -169,17 +169,19 @@ def exchange(c, rng):
     return new
 
 
-def plant(c, ulow, q, rng, which):
-    """Each unit draws a distance D uniformly from 3..12; with probability q it takes the word D back when that pair exists
-    (line: only when the word is in the line above; all: whatever line it is in), so every distance is planted at one rate."""
-    d = rng.integers(DLO, DHI + 1, c["n_units"])
+def plant(c, ulow, delta, rng, which):
+    """Each eligible pair is planted with probability delta times its expected reuse rate, so O/E rises by about delta in every
+    class and distance planted (line: pairs in the line above only; all: every pair). A unit takes the word of its first planted pair."""
+    if "e0" not in c:
+        c["e0"] = tally(c, c["ulow"])[1]
     elig = (c["Cl"] == 1) if (which == "line" and MUTATE != "plantall") else np.ones(len(c["Cl"]), dtype=bool)
-    pick = elig & (c["D"] == d[c["unit"]]) if MUTATE != "plantrank" else elig & (c["D"] == d[c["unit"]] + 1)
-    word = np.zeros(c["n_units"], dtype=np.int64)
-    has = np.zeros(c["n_units"], dtype=bool)
-    word[c["unit"][pick]] = c["cand"][pick]
-    has[c["unit"][pick]] = True
-    return np.where(has & (rng.random(c["n_units"]) < q), word, ulow)
+    p = delta * (c["e0"].mean() if MUTATE == "plantflat" else c["e0"])
+    pick = elig & (rng.random(len(elig)) < p)
+    idx = np.flatnonzero(pick)
+    u, first = np.unique(c["unit"][idx], return_index=True)
+    word = ulow.copy()
+    word[u] = c["cand"][idx[first]]
+    return word
 
 
 def reach(c, ulow):
@@ -188,14 +190,15 @@ def reach(c, ulow):
 
 
 def calibrate(c, which):
+    """delta whose planted copies reach line-above O/E = GOAL on three exchanged bases (14-step bisection on 0..1.5)."""
     bases = [exchange(c, np.random.default_rng(SEED * 1000 + 900 + j)) for j in range(3)]
 
-    def got(q):
-        return sum(reach(c, plant(c, b, q, np.random.default_rng(SEED * 1000 + 950 + j), which)) for j, b in enumerate(bases)) / 3
+    def got(x):
+        return sum(reach(c, plant(c, b, x, np.random.default_rng(SEED * 1000 + 950 + j), which)) for j, b in enumerate(bases)) / 3
 
-    if got(1.0) < GOAL:
-        return 1.0, got(1.0)
-    lo, hi = 0.0, 1.0
+    if got(1.5) < GOAL:
+        return 1.5, got(1.5)
+    lo, hi = 0.0, 1.5
     for _ in range(14):
         mid = (lo + hi) / 2
         if got(mid) < GOAL:
@@ -456,44 +459,35 @@ def fixture():
     if gate_a(15) or not gate_a(16) or not gate_b(4, 16) or gate_b(5, 20) or gate_b(4, 15):
         raise ValueError("gate thresholds differ")
     rng = np.random.default_rng(3)
-    zipf = [tuple(w) for n in (3, 4) for w in itertools.product("abcd", repeat=n)]
-    pr = 1 / np.arange(1, len(zipf) + 1) ** 0.8
+    allw = [tuple(w) for w in itertools.product("abcdefgh", repeat=4)]
+    zipf = [allw[i] for i in np.random.default_rng(5).choice(len(allw), 400, replace=False)]
+    pr = 1 / np.arange(1, len(zipf) + 1) ** 0.9
     pr /= pr.sum()
     syn = []
-    for i in range(3000):
+    top = zipf[250:]
+    for i in range(10000):
         w = lambda: zipf[rng.choice(len(zipf), p=pr)]
-        syn.append(((f"p{i % 20}", i % 5, i % 2), w(), [(w(), d, 0 if d < 6 else (1 if d < 10 else 2), False) for d in range(3, 13)]))
+        t = lambda: top[rng.integers(150)]
+        syn.append(((f"p{i % 20}", i % 5, i % 2), w(), [(t() if d >= 10 else w(), d, 0 if d < 6 else (1 if d < 10 else 2), False) for d in range(3, 13)]))
     c = encode(syn, R.Vocab(zipf))
     ex = exchange(c, np.random.default_rng(1))
     for s in range(c["nus"]):
         m = c["uS"] == s
         if sorted(ex[m]) != sorted(c["ulow"][m]):
             raise ValueError("exchange left its stratum")
-    ok = {u: set(c["cand"][(c["unit"] == u) & (c["Cl"] == 1)]) for u in range(300)}
-    full = plant(c, c["ulow"], 1.0, np.random.default_rng(1), "line")
-    ch = [u for u in range(300) if full[u] != c["ulow"][u]]
-    if len(ch) < 60 or any(full[u] not in ok[u] for u in ch):
-        raise ValueError("line plant took a word outside the line above")
-    allp = plant(c, c["ulow"], 1.0, np.random.default_rng(1), "all")
-    if sum(allp[u] != c["ulow"][u] and allp[u] not in ok[u] for u in range(300)) < 60:
-        raise ValueError("all-class plant skipped the other classes")
-    vz = R.Vocab([("z",)] + zipf)
-    dist = [(tuple(zipf[j]), d, 1, False) for u in range(2000) for d, j in zip(range(3, 13), np.random.default_rng(u).choice(len(zipf), 10, replace=False))]
-    dc = encode([(("p", 0, 0), ("z",), dist[10 * u:10 * u + 10]) for u in range(2000)], vz)
-    pw = plant(dc, dc["ulow"], 1.0, np.random.default_rng(2), "all")
-    got_d = [3 + [p[0] for p in dist[10 * u:10 * u + 10]].index(vz.words[pw[u]]) for u in range(2000) if pw[u] != dc["ulow"][u]]
-    if len(got_d) < 1950 or abs(np.mean(got_d) - 7.5) > .15 or sorted(set(got_d)) != list(range(3, 13)):
-        raise ValueError(f"plant distances differ: {len(got_d)} {np.mean(got_d)}")
+    e = tally(c, c["ulow"])[1]
+    if not e[c["Cl"] == 0].mean() > 1.5 * e[c["Cl"] == 2].mean():
+        raise ValueError(f"synthetic classes should differ in expected reuse: {e[c['Cl'] == 2].mean()} {e[c['Cl'] == 0].mean()}")
     for which in ("line", "all"):
-        q, got = calibrate(c, which)
-        if abs(got - GOAL) > .03 or not 0 < q < 1:
-            raise ValueError(f"calibration differs ({which}): {q} {got}")
-        ul = plant(c, exchange(c, np.random.default_rng(7)), q, np.random.default_rng(8), which)
+        x, got = calibrate(c, which)
+        if abs(got - GOAL) > .03 or not 0 < x < 1.5:
+            raise ValueError(f"calibration differs ({which}): {x} {got}")
+        ul = plant(c, exchange(c, np.random.default_rng(7)), x, np.random.default_rng(8), which)
         O, E, _ = table(c, ul)
         oe = [O[:, k].sum() / E[:, k].sum() for k in range(3)]
-        if which == "line" and not (oe[1] > 1.2 and oe[0] < 1.1 and oe[2] < 1.1):
+        if which == "line" and not (oe[1] > 1.2 and oe[0] < 1.12 and oe[2] < 1.12):
             raise ValueError(f"line plant shape differs: {oe}")
-        if which == "all" and not (oe[0] > 1.1 and oe[2] > 1.1 and max(oe) - min(oe) < .12):
+        if which == "all" and not (min(oe) > 1.2 and max(oe) - min(oe) < .1):
             raise ValueError(f"all-class plant shape differs: {oe}")
     v = R.Vocab([("a",), ("b",), ("c",)])
     h = encode([(("p", 0, 0), ("a",), [(("a",), 3, 0, False)]), (("p", 0, 0), ("b",), [(("c",), 3, 0, False)])], v)

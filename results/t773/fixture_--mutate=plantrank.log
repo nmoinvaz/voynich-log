@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 511, in <module>
-    fixture()
-    ~~~~~~~^^
-  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 486, in fixture
-    raise ValueError(f"plant distances differ: {len(got_d)} {np.mean(got_d)}")
-ValueError: plant distances differ: 1795 7.999442896935933
