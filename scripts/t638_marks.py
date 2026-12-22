@@ -1,5 +1,6 @@
 """T638. Do marked paragraph starts lean on the gallows? See results/t638/plan.md.
-Usage: t638_marks.py REPO BIBLES WORK DL STAGE   (facts | controls | score; score refuses unless controls.json passed)"""
+Usage: t638_marks.py REPO BIBLES WORK DL STAGE   (facts | controls | score | posthoc)
+score and posthoc refuse unless controls.json passed."""
 from collections import Counter
 from math import comb, exp
 import json
@@ -265,23 +266,57 @@ def facts(texts):
               f"{(b & m).sum()} | {(b & m & ~t.known).sum()} | {(b & m & med).sum()} |")
 
 
-def score(texts, dl):
+HEAD = "| {} | Under full: gallows / starts | Under short: gallows / starts | D | 95% interval | p | Mean D when permuted | Call |\n|---|---:|---:|---:|---:|---:|---:|---|"
+
+
+def row(label, r):
+    share = lambda k, n: f"{k}/{n} ({k/n:.1%})" if n else "0/0"
+    print(f"| {label} | {share(r['full_gal'], r['full'])} | {share(r['short_gal'], r['short'])} | {r['D']:+.3f} | {r['lo']:+.3f} to {r['hi']:+.3f} | "
+          f"{r['p']:.4f} | {r['center']:+.3f} | {r['call']} |")
+    return r
+
+
+def gate():
     state = json.loads((OUT / "controls.json").read_text())
     if not state["gate"]:
         sys.exit("controls failed; the marks are not scored")
-    head = "| {} | Under full: gallows / starts | Under short: gallows / starts | D | 95% interval | p | Mean D when permuted | Call |\n|---|---:|---:|---:|---:|---:|---:|---|"
-    def row(label, r):
-        share = lambda k, n: f"{k}/{n} ({k/n:.1%})" if n else "0/0"
-        print(f"| {label} | {share(r['full_gal'], r['full'])} | {share(r['short_gal'], r['short'])} | {r['D']:+.3f} | {r['lo']:+.3f} to {r['hi']:+.3f} | "
-              f"{r['p']:.4f} | {r['center']:+.3f} | {r['call']} |")
-        return r
-    print("# T638 · Gallows openings of marked starts by the line above\n\n## Fixed test\n\n" + head.format("Reading"))
+    return state
+
+
+def marks_of(zl, dl, name):
+    at = {(m[1], int(m[2])): "<%>" in m[5] for m in map(LOCUS.match, open(dl / "ivtff" / f"{name}-n.txt", encoding="utf-8")) if m}
+    return np.array([at.get(r["key"], False) for r in zl.rows])
+
+
+def posthoc(texts, dl):
+    gate()
+    print("# T638 · Centered and right-set lines, chosen after seeing the result\n")
+    zl = texts["ZL3b"]
+    kind = np.array([r["type"] for r in zl.rows])
+    set_in = np.isin(kind, ["Pc", "Pr", "Pt"])
+    names = ("ZL3b", "IT2a", "GC2a", "FG2a")
+    marks = {n: marks_of(zl, dl, n) if n != "ZL3b" else zl.mark for n in names}
+    print("Loci by type and the marks each file puts on them, over ZL's loci.\n")
+    print("| Type | Loci | " + " | ".join(names) + " |\n|---|---:" + "|---:" * 4 + "|")
+    for k in sorted(set(kind)):
+        print(f"| {k} | {(kind == k).sum()} | " + " | ".join(str((marks[n] & (kind == k)).sum()) for n in names) + " |")
+    print("\nThe fixed test without starts of type Pc, Pr and Pt.\n\n" + HEAD.format("Marks and glyphs"))
+    for name, t in texts.items():
+        plain = np.array([r["type"] not in ("Pc", "Pr", "Pt") for r in t.rows])
+        row(f"{name}, own glyphs", judge(cells(t, t.mark, t.short(t.mark), plain)))
+    for name in names[1:]:
+        row(f"{name}, ZL's glyphs", judge(cells(zl, marks[name], zl.short(marks[name]), ~set_in)))
+
+
+def score(texts, dl):
+    state = gate()
+    print("# T638 · Gallows openings of marked starts by the line above\n\n## Fixed test\n\n" + HEAD.format("Reading"))
     main = {name: row(name, judge(cells(t, t.mark, t.short(t.mark)))) for name, t in texts.items()}
     calls = {r["call"] for r in main.values()}
     verdict = calls.pop() if len(calls) == 1 else "undecided"
     if verdict == "leaning" and not state["eye"]["false"] or verdict == "not leaning" and not state["eye"]["power"]:
         verdict = f"undecided (the rule alone says {verdict}; the editor who judges by eye blocks it)"
-    print(f"\n**{verdict[0].upper() + verdict[1:]}.**\n\n## Sensitivity, no bearing on the verdict\n\n" + head.format("Subset"))
+    print(f"\n**{verdict[0].upper() + verdict[1:]}.**\n\n## Sensitivity, no bearing on the verdict\n\n" + HEAD.format("Subset"))
     for name, t in texts.items():
         s = t.short(t.mark)
         for lang in "AB":
@@ -293,12 +328,10 @@ def score(texts, dl):
         clear[1:] = ~t.gap[:-1]
         row(f"{name}, no drawing gap in the line above", judge(cells(t, t.mark, s, clear)))
     zl = texts["ZL3b"]
-    print("\n## Marks other files put on the same lines, read with ZL's glyphs\n\n" + head.format("Marks from"))
+    print("\n## Marks other files put on the same lines, read with ZL's glyphs\n\n" + HEAD.format("Marks from"))
     marks = {"ZL3b": zl.mark}
     for name in ("IT2a", "GC2a", "FG2a"):
-        path = dl / "ivtff" / f"{name}-n.txt"
-        at = {(m[1], int(m[2])): "<%>" in m[5] for m in map(LOCUS.match, open(path, encoding="utf-8")) if m}
-        marks[name] = np.array([at.get(r["key"], False) for r in zl.rows])
+        marks[name] = marks_of(zl, dl, name)
         row(name, judge(cells(zl, marks[name], zl.short(marks[name]))))
     print("\n| Lines one apart, ZL glyphs | Lines | Gallows opening | Under a full line | Under a full line, gallows opening |\n|---|---:|---:|---:|---:|")
     s = zl.short(zl.mark)
@@ -324,4 +357,4 @@ if __name__ == "__main__":
         controls(paths)
     else:
         texts = {k: Text(parse(p)) for k, p in paths.items()}
-        facts(texts) if stage == "facts" else score(texts, dl)
+        {"facts": lambda: facts(texts), "score": lambda: score(texts, dl), "posthoc": lambda: posthoc(texts, dl)}[stage]()
