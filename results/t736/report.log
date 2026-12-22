@@ -1,0 +1,151 @@
+# T736: is the restart tie after a plant stem shared by every hand and section?
+
+**ZL3b**: hands untestable, sections untestable, Currier untestable. Overall (hands and sections): **untestable**.
+
+**IT2a**: hands untestable, sections untestable, Currier untestable. Overall (hands and sections): **untestable**.
+
+## Groups (pairs and pages)
+
+## ZL3b: 452 post-stem pairs on 87 pages
+
+| Family | Group | Pairs | Pages | Gated (floor 20) |
+|---|---|---:|---:|---|
+| hand | 1 | 314 | 66 | yes |
+| hand | 2 | 103 | 14 | yes |
+| hand | 3 | 11 | 3 | no |
+| hand | 5 | 24 | 4 | yes |
+| section | B | 45 | 4 | yes |
+| section | C | 1 | 1 | no |
+| section | H | 394 | 78 | yes |
+| section | P | 12 | 4 | no |
+| currier | A | 314 | 66 | yes |
+| currier | B | 138 | 21 | yes |
+
+## IT2a: 465 post-stem pairs on 90 pages
+
+| Family | Group | Pairs | Pages | Gated (floor 20) |
+|---|---|---:|---:|---|
+| hand | 1 | 333 | 69 | yes |
+| hand | 2 | 97 | 14 | yes |
+| hand | 3 | 11 | 3 | no |
+| hand | 5 | 24 | 4 | yes |
+| section | B | 39 | 3 | yes |
+| section | C | 1 | 1 | no |
+| section | H | 392 | 79 | yes |
+| section | P | 33 | 7 | yes |
+| currier | A | 333 | 69 | yes |
+| currier | B | 132 | 21 | yes |
+
+
+## ZL3b: power gate (exchanged data only)
+
+| Group | Pairs | Pages | Exact E | Cut (p < .05) | Planted total | Completed | Detected of 20 | False of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|---|
+| hand|1 | 314 | 66 | 12.33 | 18 | 17 | 20 | 1 | 1 | untestable |
+| hand|2 | 103 | 14 | 14.33 | 20 | 20 | 20 | 20 | 0 | testable |
+| hand|3 | 11 | 3 | - | - | - | - | - | - | below floor |
+| hand|5 | 24 | 4 | 3.85 | 7 | 5 | 20 | 0 | 0 | untestable |
+| section|B | 45 | 4 | 5.50 | 9 | 8 | 20 | 1 | 1 | untestable |
+| section|C | 1 | 1 | - | - | - | - | - | - | below floor |
+| section|H | 394 | 78 | 24.24 | 31 | 33 | 20 | 20 | 0 | testable |
+| section|P | 12 | 4 | - | - | - | - | - | - | below floor |
+| currier|A | 314 | 66 | 12.33 | 18 | 17 | 20 | 1 | 1 | untestable |
+| currier|B | 138 | 21 | 19.03 | 25 | 26 | 20 | 20 | 0 | testable |
+
+## ZL3b: observed (p and interval for gated groups; counts for all are descriptive)
+
+| Group | Pairs | Pages | Total O | Total E | O/E | Interval | p | Testable |
+|---|---|---|---|---|---|---|---|---|
+| all pairs | 452 | 87 | 49 | 31.4 | 1.56 | 1.26 to 1.88 | 0.0001 | - |
+| hand|1 | 314 | 66 | 20 | 12.3 | 1.62 | - | - | no |
+| hand|2 | 103 | 14 | 21 | 14.3 | 1.47 | 1.00 to 1.98 | 0.0113 | yes |
+| hand|3 | 11 | 3 | 1 | 0.9 | 1.17 | - | - | no |
+| hand|5 | 24 | 4 | 7 | 3.8 | 1.82 | - | - | no |
+| section|B | 45 | 4 | 8 | 5.5 | 1.46 | - | - | no |
+| section|C | 1 | 1 | 0 | 0.0 | - | - | - | no |
+| section|H | 394 | 78 | 38 | 24.2 | 1.57 | 1.22 to 1.96 | 0.0001 | yes |
+| section|P | 12 | 4 | 3 | 1.6 | 1.85 | - | - | no |
+| currier|A | 314 | 66 | 20 | 12.3 | 1.62 | - | - | no |
+| currier|B | 138 | 21 | 29 | 19.0 | 1.52 | 1.12 to 1.96 | 0.0017 | yes |
+
+### ZL3b: O/E per pair (descriptive)
+
+| Group | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| hand|1 | 12/5.0 | 2/3.3 | 3/2.2 | 1/0.8 | 0/0.3 | 1/0.5 | 1/0.2 |
+| hand|2 | 7/4.3 | 2/2.1 | 3/3.1 | 3/1.9 | 2/1.2 | 1/0.5 | 3/1.3 |
+| hand|3 | 1/0.9 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| hand|5 | 1/2.0 | 3/0.8 | 1/0.5 | 1/0.2 | 0/0 | 1/0.2 | 0/0 |
+| section|B | 1/0.6 | 1/0.6 | 1/1.4 | 1/1.0 | 2/1.2 | 0/0 | 2/0.7 |
+| section|C | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| section|H | 19/11.3 | 6/5.6 | 4/3.1 | 4/1.9 | 0/0.3 | 3/1.2 | 2/0.9 |
+| section|P | 1/0.4 | 0/0 | 2/1.2 | 0/0 | 0/0 | 0/0 | 0/0 |
+| currier|A | 12/5.0 | 2/3.3 | 3/2.2 | 1/0.8 | 0/0.3 | 1/0.5 | 1/0.2 |
+| currier|B | 9/7.2 | 5/2.9 | 4/3.6 | 4/2.2 | 2/1.2 | 2/0.7 | 3/1.3 |
+
+### ZL3b: same-glyph O/E (descriptive; O/E where E is at least 1)
+
+| Class | hand|1 | hand|2 | hand|3 | hand|5 | section|B | section|C | section|H | section|P | currier|A | currier|B |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C | 15/22.1 = 0.68 | 1/1.2 = 0.83 | - | - | - | - | 16/23.8 = 0.67 | - | 15/22.1 = 0.68 | 1/1.7 = 0.57 |
+| H | 2/3.6 = 0.55 | 1/1.9 = 0.54 | - | - | - | - | 3/4.9 = 0.61 | - | 2/3.6 = 0.55 | 1/2.2 = 0.46 |
+| o | 4/14.8 = 0.27 | 6/10.8 = 0.55 | 2/3.0 = 0.68 | 4/3.7 = 1.08 | 2/3.8 = 0.53 | - | 13/26.6 = 0.49 | 1/1.9 = 0.53 | 4/14.8 = 0.27 | 12/17.5 = 0.69 |
+| d | 13/20.4 = 0.64 | 2/2.9 = 0.70 | - | - | 2/1.8 = 1.10 | - | 13/22.4 = 0.58 | - | 13/20.4 = 0.64 | 2/3.8 = 0.53 |
+| y | 8/12.1 = 0.66 | 3/2.8 = 1.09 | - | 1/1.6 = 0.63 | - | - | 11/16.4 = 0.67 | - | 8/12.1 = 0.66 | 4/5.2 = 0.77 |
+
+## IT2a: power gate (exchanged data only)
+
+| Group | Pairs | Pages | Exact E | Cut (p < .05) | Planted total | Completed | Detected of 20 | False of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|---|
+| hand|1 | 333 | 69 | 13.98 | 20 | 19 | 20 | 1 | 1 | untestable |
+| hand|2 | 97 | 14 | 15.34 | 21 | 21 | 20 | 20 | 0 | testable |
+| hand|3 | 11 | 3 | - | - | - | - | - | - | below floor |
+| hand|5 | 24 | 4 | 3.72 | 7 | 5 | 20 | 0 | 0 | untestable |
+| section|B | 39 | 3 | 5.39 | 9 | 7 | 20 | 1 | 1 | untestable |
+| section|C | 1 | 1 | - | - | - | - | - | - | below floor |
+| section|H | 392 | 79 | 24.60 | 32 | 34 | 20 | 20 | 1 | testable |
+| section|P | 33 | 7 | 3.92 | 7 | 5 | 20 | 1 | 1 | untestable |
+| currier|A | 333 | 69 | 13.98 | 20 | 19 | 20 | 1 | 1 | untestable |
+| currier|B | 132 | 21 | 19.92 | 26 | 27 | 20 | 20 | 0 | testable |
+
+## IT2a: observed (p and interval for gated groups; counts for all are descriptive)
+
+| Group | Pairs | Pages | Total O | Total E | O/E | Interval | p | Testable |
+|---|---|---|---|---|---|---|---|---|
+| all pairs | 465 | 90 | 50 | 33.9 | 1.47 | 1.22 to 1.74 | 0.0003 | - |
+| hand|1 | 333 | 69 | 20 | 14.0 | 1.43 | - | - | no |
+| hand|2 | 97 | 14 | 23 | 15.3 | 1.50 | 1.10 to 1.96 | 0.0058 | yes |
+| hand|3 | 11 | 3 | 1 | 0.9 | 1.17 | - | - | no |
+| hand|5 | 24 | 4 | 6 | 3.7 | 1.61 | - | - | no |
+| section|B | 39 | 3 | 8 | 5.4 | 1.48 | - | - | no |
+| section|C | 1 | 1 | 0 | 0.0 | - | - | - | no |
+| section|H | 392 | 79 | 37 | 24.6 | 1.50 | 1.19 to 1.87 | 0.0006 | yes |
+| section|P | 33 | 7 | 5 | 3.9 | 1.28 | - | - | no |
+| currier|A | 333 | 69 | 20 | 14.0 | 1.43 | - | - | no |
+| currier|B | 132 | 21 | 30 | 19.9 | 1.51 | 1.17 to 1.89 | 0.0012 | yes |
+
+### IT2a: O/E per pair (descriptive)
+
+| Group | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| hand|1 | 12/5.7 | 1/2.6 | 3/2.5 | 1/1.4 | 0/0.4 | 2/1.1 | 1/0.2 |
+| hand|2 | 7/4.2 | 3/2.3 | 3/3.1 | 4/2.8 | 2/1.2 | 1/0.5 | 3/1.3 |
+| hand|3 | 1/0.9 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| hand|5 | 1/1.9 | 3/1.1 | 0/0.2 | 1/0.2 | 0/0 | 1/0.2 | 0/0 |
+| section|B | 1/0.6 | 1/0.6 | 1/1.4 | 1/0.9 | 2/1.2 | 0/0 | 2/0.6 |
+| section|C | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| section|H | 18/10.9 | 6/5.4 | 3/2.9 | 5/2.9 | 0/0.4 | 3/1.2 | 2/0.9 |
+| section|P | 2/1.1 | 0/0 | 2/1.5 | 0/0.6 | 0/0 | 1/0.7 | 0/0 |
+| currier|A | 12/5.7 | 1/2.6 | 3/2.5 | 1/1.4 | 0/0.4 | 2/1.1 | 1/0.2 |
+| currier|B | 9/7.0 | 6/3.4 | 3/3.4 | 5/3.0 | 2/1.2 | 2/0.7 | 3/1.3 |
+
+### IT2a: same-glyph O/E (descriptive; O/E where E is at least 1)
+
+| Class | hand|1 | hand|2 | hand|3 | hand|5 | section|B | section|C | section|H | section|P | currier|A | currier|B |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C | 15/23.4 = 0.64 | 1/1.2 = 0.83 | - | - | - | - | 16/23.8 = 0.67 | 0/1.1 = 0.00 | 15/23.4 = 0.64 | 1/1.5 = 0.69 |
+| H | 2/4.0 = 0.51 | 1/1.6 = 0.63 | - | - | - | - | 3/4.9 = 0.61 | - | 2/4.0 = 0.51 | 1/1.9 = 0.52 |
+| o | 7/17.3 = 0.40 | 4/7.3 = 0.55 | 2/3.0 = 0.68 | 4/3.5 = 1.15 | 0/1.4 = 0.00 | - | 13/24.4 = 0.53 | 4/5.2 = 0.77 | 7/17.3 = 0.40 | 10/13.7 = 0.73 |
+| d | 15/23.0 = 0.65 | 2/2.5 = 0.82 | - | - | 2/1.7 = 1.19 | - | 12/22.2 = 0.54 | 3/2.5 = 1.20 | 15/23.0 = 0.65 | 2/3.4 = 0.59 |
+| y | 8/11.2 = 0.71 | 3/3.3 = 0.90 | - | 1/2.1 = 0.48 | - | - | 11/16.4 = 0.67 | - | 8/11.2 = 0.71 | 4/6.3 = 0.64 |
+

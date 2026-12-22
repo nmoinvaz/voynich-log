@@ -137,14 +137,16 @@ def run_gate(dl, out, name):
     (out / f"gate_{name}.json").write_text(json.dumps(res, indent=1))
 
 
-def stat(rows):
+def stat(rows, full=True):
     by = B.strata(rows)
-    null = B.null_of(by, Random(SEED))
     o, e = B.total(by), sum(B.expected(by))
-    lo, hi = T.bootstrap(by, SEED)
+    p = lo = hi = None
+    if full:
+        null = B.null_of(by, Random(SEED))
+        p, (lo, hi) = B.T.tail(null, o), T.bootstrap(by, SEED)
     tab = T.pair_tab(by, T.SEVEN)
     same = T.pair_tab(by, [(c, c) for c in T.CODES])
-    return dict(n=sum(len(a) for a, _ in by.values()), pages=len(by), total=o, expected=e, oe=o / e if e else None, p=B.T.tail(null, o), lo=lo, hi=hi,
+    return dict(n=sum(len(a) for a, _ in by.values()), pages=len(by), total=o, expected=e, oe=o / e if e else None, p=p, lo=lo, hi=hi,
                 counts=[t[0] for t in tab], exp_by_pair=[t[1] for t in tab], same=[(c, *t) for c, t in zip(T.CODES, same)])
 
 
@@ -160,7 +162,7 @@ def run_score(dl, out, name):
     for fam in FAMILIES:
         for g, v in sorted(s[fam].items()):
             key = f"{fam}|{g}"
-            res["groups"][key] = dict(stat(v), testable=gate[key]["testable"])
+            res["groups"][key] = dict(stat(v, gate[key]["testable"]), testable=gate[key]["testable"])
         left = sum(1 for r in rows if info[r[0]][ATTR[fam]] is None)
         if sum(len(v) for v in s[fam].values()) != len(rows) - left:
             raise ValueError(f"{fam} groups do not add back")
