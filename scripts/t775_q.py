@@ -39,6 +39,9 @@ def units(path):
     """One dict per paragraph line from the second on, and the drop counts."""
     rows, words, paras = J.read(path)
     out, dropped = [], Counter()
+    firsts = {}
+    for n, para in enumerate(paras):
+        firsts.setdefault(rows[para[0]][1], n)
     for n, para in enumerate(paras):
         head = rows[para[0]]
         dropped["paragraphs"] += 1
@@ -55,7 +58,7 @@ def units(path):
                 dropped["unreadable line 2" if pos == 2 else "unreadable later line"] += 1
                 continue
             out.append(dict(lang=head[0], page=head[1], para=n, second=pos == 2, upper=a, q=int(b == "q"),
-                            gallows=H.classify(head[2]) in T.GALLOWS))
+                            first=firsts[head[1]] == n, gallows=H.classify(head[2]) in T.GALLOWS))
     return out, dict(dropped)
 
 
@@ -238,6 +241,26 @@ def run_gate(out, name):
               "testable" if g["testable"] else "untestable", flush=True)
 
 
+def by_class(found):
+    """upper class -> [line-2 units, line-2 q, later lines, later q] over all pages."""
+    total = defaultdict(lambda: [0, 0, 0, 0])
+    for page in counts_by_page(found).values():
+        for c, row in page.items():
+            total[c] = [a + b for a, b in zip(total[c], row)]
+    return dict(total)
+
+
+def by_place(found):
+    """Line 2 and later q counts by the paragraph's place on its page and its head."""
+    out = []
+    for first, where in ((True, "page's first paragraph"), (False, "later paragraph")):
+        for head, label in HEADS[1:]:
+            part = [u for u in pick(found, head=head) if u["first"] == first]
+            two, later = [u["q"] for u in part if u["second"]], [u["q"] for u in part if not u["second"]]
+            out.append((where, label, sum(two), len(two), sum(later), len(later)))
+    return out
+
+
 def t707_shares(path):
     """The class-matched and raw counts under T707's own paragraph reader."""
     out = []
@@ -258,6 +281,7 @@ def run_score(out, name):
             part = pick(found, scope, head)
             res["main"][f"{scope} {head}"] = compare(main_set(part), FILED)
             res["raw"][f"{scope} {head}"] = compare(part, FILED, by_class=False)
+    res["classes"], res["place"] = by_class(main_set(found)), by_place(found)
     other = t707_shares(T.data(name))
     res["t707_reader"] = dict(main=compare(main_set(other), FILED), raw=compare(other, FILED, by_class=False))
     (out / f"score_{name}.json").write_text(json.dumps(res, indent=1) + "\n")
@@ -316,6 +340,24 @@ def run_report(out):
         md += table(["Reading", "Language", "Heads", *head],
                     [(n, label, hlabel, *total_row(s[key][f"{scope} {h}"])) for n, s in scores.items()
                      for scope, label in SCOPES for h, hlabel in HEADS])
+    md += ["", "## Where E comes from, A and B (added after scoring)\n",
+           "Main set. E is line-2 units times the later lines' q share, class by class.\n"]
+    rows = []
+    for n, s in scores.items():
+        found = {c: r for c, r in s["classes"].items() if r[0] and r[2]}
+        groups = [(c, [found[c]]) for c in sorted(found, key=lambda c: -found[c][0])]
+        groups += [(label, [r for c, r in found.items() if (c in "pf") == inside])
+                   for label, inside in (("p and f", True), ("all but p and f", False))]
+        for label, part in groups:
+            n2, q2, n3, q3 = (sum(r[i] for r in part) for i in range(4))
+            e = sum(r[0] * r[3] / r[2] for r in part)
+            rows.append((n, label, f"{q2} of {n2}", f"{q2 / n2:.1%}", f"{q3} of {n3}", f"{q3 / n3:.1%}", f"{e:.1f}",
+                         f"{q2 / e:.2f}" if e else "—"))
+    md += table(["Reading", "Upper class", "Line 2 q", "Share", "Later q", "Share", "E", "O/E"], rows)
+    md += ["", "## By the paragraph's place on the page (added after scoring)\n", "All upper classes.\n"]
+    md += table(["Reading", "Paragraph", "Heads", "Line 2 q", "Share", "Later q", "Share"],
+                [(n, where, head, f"{a} of {b}", f"{a / b:.1%}", f"{c} of {d}", f"{c / d:.1%}")
+                 for n, s in scores.items() for where, head, a, b, c, d in s["place"]])
     md += ["", "## Exchange test detail, A and B, all heads\n"]
     md += table(["Reading", "Comparison", "Can move", "Line 2 q", "Exchange mean", "Simulated p", "Exact p"],
                 [(n, key, x["movable"], x["exchange_observed"], f"{x['exchange_expected']:.1f}", f"{x['p']:.4f}",
