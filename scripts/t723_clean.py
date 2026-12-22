@@ -233,6 +233,33 @@ def screen(repo, dl):
     return prepared, tests
 
 
+def report(prepared, tests):
+    print("# T723 · Full and selected line contrasts")
+    print("\nClean and complement intervals use Random(723). Only eligible clean rows decide.")
+    selected = {t: [] for t in POS}
+    table("Estimates", "Section Target Sample Lines Pages Full-D D Low High Role")
+    for key, (sd, full, clean, rest) in prepared.items():
+        sec, target = key
+        deciding = tests[key] and key != ("A", "Main")
+        total = 0.
+        for name, records in [("Clean", clean), ("Complement", rest)]:
+            if not records:
+                row(sec, target, name, 0, 0, f"{full:+.6f}", "—", "—", "—", "empty")
+                continue
+            pages = Pages([k[0] for k, _ in records])
+            ci = pages.estimate([old.d(w, sd, POS[target]) for k, w in records])
+            total += ci[0]*len(records)
+            use = deciding and name == "Clean"
+            if use:
+                selected[target].append((full, ci))
+            row(sec, target, name, len(records), pages.n, f"{full:+.6f}", *(f"{x:+.6f}" for x in ci),
+                "deciding" if use else "descriptive")
+        check(isclose(total/(len(clean)+len(rest)), full, abs_tol=1e-12), "weighted reconstruction")
+    table("Decision", "Target Eligible-sections Result")
+    for target, pairs in selected.items():
+        row(target, len(pairs), decision(pairs))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=["fixture", "gate", "score"])
