@@ -38,6 +38,15 @@ def protect(roots):
     sys.addaudithook(audit)
 
 
+def normalize(out):
+    for path in out.iterdir():
+        if path.suffix in (".md", ".out") and path.stat().st_size:
+            original = path.read_text()
+            rendered = "\n".join(s.rstrip() for s in original.rstrip().splitlines())+"\n"
+            if original != rendered:
+                path.write_text(rendered)
+
+
 def run(job, original):
     out = ROOT / "all" / job
     out.mkdir(parents=True, exist_ok=True)
@@ -54,6 +63,7 @@ def run(job, original):
         with (out / f"{job}.out").open("w") as stdout, (out / "stderr.log").open("w") as stderr:
             with redirect_stdout(stdout), redirect_stderr(stderr):
                 base.child(job, "GC", target, out)
+    normalize(out)
     (out / "done").write_text("ok\n")
 
 
