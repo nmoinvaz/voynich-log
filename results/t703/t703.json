@@ -1,0 +1,134 @@
+{
+ "replication": "replicated",
+ "a": "undecided",
+ "median": {
+  "B0": -0.0620588602057823,
+  "B100": -0.28643422926944184,
+  "A0": 0.2514514431728889,
+  "A50": 0.14706442248338047,
+  "A100": 0.08342798536684624
+ },
+ "held": {
+  "B0": {
+   "edge": 5,
+   "R": 5,
+   "reset": 5,
+   "wordmi": 4,
+   "near": 5,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "B100": {
+   "edge": 5,
+   "R": 5,
+   "reset": 5,
+   "wordmi": 5,
+   "near": 5,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "A0": {
+   "edge": 5,
+   "R": 4,
+   "reset": 4,
+   "wordmi": 5,
+   "near": 2,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "A50": {
+   "edge": 5,
+   "R": 5,
+   "reset": 5,
+   "wordmi": 5,
+   "near": 1,
+   "oneedit": 5,
+   "halves": 0,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "A100": {
+   "edge": 5,
+   "R": 4,
+   "reset": 3,
+   "wordmi": 5,
+   "near": 1,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  }
+ },
+ "reading": {
+  "B100": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "kept",
+   "wordmi": "kept",
+   "near": "kept",
+   "oneedit": "kept",
+   "halves": "kept",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  },
+  "A50": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "kept",
+   "wordmi": "kept",
+   "near": "neither",
+   "oneedit": "kept",
+   "halves": "lost",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  },
+  "A100": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "neither",
+   "wordmi": "kept",
+   "near": "neither",
+   "oneedit": "kept",
+   "halves": "kept",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  }
+ },
+ "sound": {
+  "B0": true,
+  "B100": true,
+  "A0": true,
+  "A50": true,
+  "A100": true
+ }
+}
