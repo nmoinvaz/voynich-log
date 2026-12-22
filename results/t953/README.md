@@ -1,6 +1,6 @@
 # T953: do Voynich lines fill a width as tightly as medieval scribes' lines do? (#556)
 
-**Answer: refuted; B's lines fit a width, but inside the medieval range and more loosely than every prose witness.** R is .789 (ZL3b-B) and .814 (IT2a-B), both below the shuffle level (p_low .001) and inside the natural range .348 to 1.030, so both B calls are natural-like. Of the 17 medieval witnesses only the verse witness P1 (1.03) is looser; the next looser-than-prose end is H2 at .777. All B gates and the leave-one-witness-out control passed, the `python -I` rerun was byte-identical, and the plan hash matched at scoring.
+**Answer: refuted; B's lines fit a width, but inside the medieval range and more loosely than every prose witness.** R is .789 (ZL3b-B) and .814 (IT2a-B), both below the shuffle level (p_low .001) and inside the natural range .348 to 1.030, so both B calls are natural-like. Of the 17 medieval witnesses only the verse witness P1 (1.03) is looser; the loosest prose witness is H2 at .777. All B gates and the leave-one-witness-out control passed, the `python -I` rerun was byte-identical, and the plan hash matched at scoring.
 
 Plan and rule: `plan.md` (hash in `plan.sha256`, committed before the gate run). Script: `scripts/t953_fill.py`. Graph: `t953.svg` from `scripts/t953_graph.py`.
 
@@ -25,7 +25,7 @@ Medieval witnesses (17, 600+ interior lines), sorted:
 | .51 to .58 | H13 .515, H11 .537, V06 .563, VA .578, H1 .582 |
 | .74 to 1.03 | H3 .740, H2 .777, P1 1.030 |
 
-Voynich B at .79 and .81 sits above 15 of 17 witnesses. The medieval scribes who fill a margin cut line-total variation to half or less of what their word counts allow; the Voynich cuts it by about a fifth.
+Voynich B at .79 and .81 sits above 16 of 17 witnesses. Fourteen of the medieval witnesses cut line-total variation to .58 or less of what their word counts allow; the Voynich B cuts it by about a fifth.
 
 ## Acceptance
 
