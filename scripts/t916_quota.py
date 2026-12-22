@@ -255,7 +255,7 @@ def cmd_score(P, out, dl):
     for need in ("gates.csv", "controls.csv", "determinism.csv"):
         if not (out / need).exists(): sys.exit(f"missing {need}")
     bad = [r for r in csv.DictReader(open(out / "gates.csv")) if r["result"] == "FAIL"] + [r for r in csv.DictReader(open(out / "controls.csv")) if r["result"] != "pass"] + [r for r in csv.DictReader(open(out / "determinism.csv")) if r["identical"] != "True"]
-    if bad: sys.exit(f"gates or controls failed, no manuscript R computed: {bad[:5]}")
+    failed = bool(bad)
     rows = [["cell", "class", "lines_7plus", "share", "R", "p_low", "p_high", "R_lo", "R_hi", "call"]]; calls_ = {}
     for name, (c, L) in cells(P).items():
         r = analyze(c, f"score:{name}", DRAWS, BOOT); calls_[name] = list(r["call"]); rows += score_rows(name, c, r)
@@ -264,6 +264,7 @@ def cmd_score(P, out, dl):
     qb = [sum(calls_[f"{rd}-B"][k] == "quota" for rd in READINGS) == 2 for k in range(6)]
     eb = [all(calls_[f"{rd}-B"][k] in ("even", "clustered") for rd in READINGS) for k in range(6)]
     v = "supported" if sum(qb) >= 3 else ("refuted" if sum(eb) >= 5 else "undecided")
+    if failed: v = f"control-failed (B reading, descriptive and outside the verdict: {v})"
     print("verdict", v, "quota classes", [CLASSES[k] for k in range(6) if qb[k]], "even/clustered classes", [CLASSES[k] for k in range(6) if eb[k]])
     (out / "verdict.txt").write_text(f"{v}\nquota in both B readings: {[CLASSES[k] for k in range(6) if qb[k]]}\neven or clustered in both: {[CLASSES[k] for k in range(6) if eb[k]]}\n{calls_}\n")
 
