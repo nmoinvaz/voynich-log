@@ -1,0 +1,54 @@
+task,title,findings,matched,primary,status,rationale,sources
+660,Gallows below gallows in the third transcription,F739,0,,excluded,title outside frame,
+661,"Do line openings run in an order down the paragraph, or only in pairs?",F757,1,ZL,sorted,series uses paragraph order from load. enumerate_trails sorts distinct successors. Sampler sorts queues by key and each destination list. LINKS only tests membership. GC also decides through the same sampler.,t661_load t644_position t661_runs t661_sampler
+662,Does the tie between line openings cross a page turn?,F743,1,,excluded,gate failed,
+663,Does the Voynich scribe shorten a line's last word more than ordinary scribes?,F744,1,,excluded,gate failed,
+664,Who already reported the word-level structure items?,F769,0,,excluded,title outside frame,
+665,Do ordinary scribes' line openings show directed pairs?,F774,1,,excluded,ordinary manuscripts only. ZL is a control,
+666,Can a scribe who looks at the opener above also make the opening tie?,F764,0,,excluded,title outside frame,
+667,Does the scribe shorten a line's last word? Redo with an exact null,F758,1,ZL,ordered,report takes lines in section and locus order. page_ci assigns a page its first occurrence index via setdefault and draws integer indices. A and B share this rule.,t667_length t663_lines t663_length
+668,Is the opening chain one scribe's habit or shared by every hand?,F760,0,,excluded,title outside frame,
+669,"Do pages share words by subject inside a hand? Topic side, with a bar that allows for chance",F761,0,,excluded,title outside frame,
+670,"Is B's short last word tied to the line break, on the same pages?",F762,1,,excluded,gate failed,
+671,"Coordinate list: word rhythm, reused types and line drift",F749,1,,excluded,coords.rhythm uses an analytic shuffle expectation. Random names occur only in the gazetteer,
+672,"Folded text: mirror positions in words, lines and pages",F750 F751,1,ZL,ordered,voynich appends lines to pages on first encounter. judge draws indices into page accumulators in that order. F750 only. The page fold F751 stopped at its gate.,fold
+673,Sexagesimal tables: word statistics of base-60 astronomical tables,F752,0,,excluded,title outside frame,
+674,Base sign plus marks as one letter: the lookup-table bound,F753,0,,excluded,title outside frame,
+675,Word as number: alphabet positions written as one number,F754,0,,excluded,title outside frame,
+676,"Running key, autokey and per-word hash: their word statistics",F755,0,,excluded,title outside frame,
+677,Do the opening pairs appear in poured text or in a copying generator?,F767,0,,excluded,title outside frame,
+678,Is line-final m shared by every hand?,F779,1,ZL,ordered,side groups positions in token order by head. shuffled visits groups in first occurrence order. The glyph set is sorted. bootstrap sorts page keys before choice.,t678_hands t328_gap_junction t374_end_knows t375_final_forms t389_panel
+679,Are the opening pairs pairs of glyphs or pairs of words?,F763,0,,excluded,title outside frame,
+680,Does the independent reading also mark crowded spaces before a line's last word?,F765,1,,excluded,GC decides. ZL is a reproduction and secondary comparison,
+681,Do the readers disagree more about the space before a line's last word?,F766,1,ZL against GC,ordered,ZL against GC. inventory appends matched keys by section and ZL locus order. Other reading is a lookup. Margins appends mobile rows in that order for shuffle.,t681_gaps t659_final t663_lines
+682,"Measure word-gap widths on the page images, blind to line position",,1,,excluded,no scored result,
+683,"Can a scribe who avoids repeating the opener above, and weighs pairs inside his tally, make the opening tie?",F777,0,,excluded,title outside frame,
+684,Is the long first word of a continuing line ordinary?,,1,,excluded,dropped before scoring,
+685,Are the line-start shares shared by every hand?,F770,1,,excluded,exact primary tails. Random draws only in the power check,
+686,Does Timm's generator in its own lines make directed opening pairs?,F773,1,,excluded,synthetic only,
+687,Do words shrink across the inside of a line?,F768,1,,excluded,gate failed,
+688,Do words shrink across the inside of a line? Redo with a line minimum,F771,1,ZL,ordered,measure uses page_ci on filtered line lists. Text sets only select keys and validate coverage. Page indices follow first occurrence and each interval resets the seed.,t688_slope t687_slope t663_lines t663_length
+689,"Are items 1 and 3 (word parts, first glyph first) shared by every hand?",F798,0,,excluded,title outside frame,
+690,"Are items 2 and 7 (the junction, word as one unit) shared by every hand?",F799,0,,excluded,title outside frame,
+691,"Are items 4 and 5 (junction stops at breaks, no key at openings) shared by every hand?",F808 F809,0,,excluded,title outside frame,
+692,"Are items 6 and 10 (vertical echo, closing unit) shared by every hand?",F804,0,,excluded,title outside frame,
+693,Is B's short last word one hand's habit?,F775,0,,excluded,title outside frame,
+694,Do ordinary scribes echo the word above?,F785,0,,excluded,title outside frame,
+695,Does the best cipher scribe pair shorten a line's last word?,F776,1,,excluded,generated text only,
+696,Rerun two of T618's solves on another machine,F815,0,,excluded,title outside frame,
+697,Is the early rise inside the line the second word's? (exploratory),F778,1,ZL,ordered,report filters the frozen lists through matched. Both page_ci calls and their difference use first occurrence. DECIDING is sorted for the call.,t697_second t688_slope t687_slope t663_lines t663_length
+698,Do ordinary scribes hide weaker opening pairs?,F787,0,,excluded,title outside frame,
+699,Does fitting the last word to the room left give the pair B's short last word?,F781,0,,excluded,title outside frame,
+700,"Are items 9 and 11 (marks as letters, lines made to fit) shared by every hand?",F784,1,ZL,ordered,Only F clears the hand gate. Layout.target_idx filters line order. page_mats appends by first eligible page occurrence. fstat draws matrix indices. G uses the same grouping. Item 9 strata follow token order and use sets for counts.,t700_hands t434_load t434a_lookahead t434b_last_word_fill t383_context
+701,Do the opening pairs hold in each section a hand wrote?,F780,0,,excluded,title outside frame,
+702,Do line openings pair like neighboring words in a line?,F783,1,ZL,sorted,by_page sorts distinct page names. rho_interval draws integer counts on the common row axis. Pair columns are frozen before scoring.,t702_rho t658_screen
+703,Does the margin habit replicate on fresh seeds and fit A too?,F782,0,,excluded,title outside frame,
+704,Why does the Voynich start a line on a long word? (exploratory),F786,1,ZL,ordered,annotate and adjust retain the block stream. summarize calls page_ci in sample order. The page set gives only the displayed size.,t704_first t663_lines t663_length
+705,Do the opening pairs cross a paragraph break?,F788,1,ZL,sorted,breaks follows paragraph order. strata appends to lower and upper lists then sorts stratum keys. exchanged shuffles the lower list in that order.,t705_break t644_position
+706,Does an A scribe who tests the room before a join fit A's last word?,F789,0,,excluded,title outside frame,
+707,Where in the paragraph is the opening tie strongest?,F795,1,ZL,sorted,blind sorts language and section keys and both lists before exchange. score assigns page indices by sorted page name before sampling weights. Links are membership tests.,t707_position
+708,Do words straight above each other pair like line openers?,F796,1,ZL,sorted,collect builds d0 pairs in line order. prepare sorts the page union for rho_interval. strata sorts keys before null_of shuffles lower values. The random other-line comparison is outside d0.,t708_glance t357_null_audit t328_gap_junction t702_rho t705_break
+709,Does item 7's ending link depend on where readers put spaces? (exploratory),F797,0,,excluded,title outside frame,
+710,Does the cipher pair end a paragraph on a long word when paragraphs end with the plaintext's verses?,F802,1,,excluded,generated text only,
+711,Do readers see a gap after a line-initial y or t?,F801,1,ZL,ordered,samples iterates blocks in source order. pools appends events by first eligible page occurrence. draw and interval use this order. Separator offsets only test membership. GC uses the same path.,t711_gaps t704_first t663_lines t680_spaces
+712,Does the opening tie change through a hand's quires?,F800,0,,excluded,title outside frame,
