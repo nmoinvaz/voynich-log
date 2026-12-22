@@ -33,7 +33,7 @@ Per-cell values are in `curves.csv`, the groups in `summary.csv`.
 
 - Same direction in both readings and both sections: the next Voynich glyph gains nothing from a third preceding glyph, with or without the space symbol. B is closer to zero than A.
 - Timm's generator and the Naibbe ciphertext sit between the Voynich and the Bibles: order 3 helps by a few hundredths of a bit with the space, and not without it.
-- Not matched for glyph count or alphabet: the Bible stretches are cut by 11,200 and 23,000 words, so they have about the Voynich's glyph counts, but the alphabets differ (Bibles 22 to 40 letters, Voynich 20+). The curve at orders 3 and up depends on both.
+- Not matched for glyph count or alphabet: the Bible stretches are cut by 11,200 and 23,000 words, so they have about the Voynich's glyph counts, but the alphabet sizes differ between the Bibles and the Voynich. The curve at orders 3 and up depends on both.
 - The A result was seen before any rule, so the A cells cannot back a confirmatory finding; B was run only here, and it follows A.
 
 ## Checks
