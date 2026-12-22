@@ -55,3 +55,12 @@ absolute full values. Otherwise mixed. Show each clean and complement
 estimate regardless of power. Agreement is a selection criterion. It cannot
 detect shared transcription errors or separate the effects of line selection
 from the effects of transcription.
+
+## Alignment clarification before gating
+
+The initial inventory check caught fully legible one-token lines that
+T653 excludes for lack of a second position. The audit found this was the
+only discrepancy. As agreed with the coordinator, after missing loci,
+classify any line with just one token in any reading as a nonaligned
+singleton. These cannot qualify as clean. The ZL samples still use their
+original eligibility rules. No plant or clean estimate had run.
