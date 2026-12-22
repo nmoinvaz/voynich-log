@@ -1,0 +1,15 @@
+pages 32 lines 377 final classes ['g', 'l', 'm', 'n', 'r', 's', 'y']
+PRIMARY o (control failed; report only) {"obs": 0.204, "p": 0.65516, "z": -0.541}
+PRIMARY a (controlled) {"obs": 0.1263, "p": 0.73851, "z": -0.63609}
+PRIMARY erun (control failed; report only) {"obs": 0.21681, "p": 0.64777, "z": -0.54608}
+PRIMARY final (control failed; report only) {"obs": 1.8567, "p": 0.95609, "z": -1.19956}
+YARDSTICK hand 2 quire D (4/20) {"o": {"obs": 0.0055, "p": 0.9452, "z": -0.5133}, "a": {"obs": 0.1988, "p": 0.7129, "z": -0.5839}, "erun": {"obs": 0.9793, "p": 0.3691, "z": -0.1108}, "final": {"obs": 44.6751, "p": 0.0104, "z": 3.4796}}
+YARDSTICK hand 2 quire E (8/20) {"o": {"obs": 0.079, "p": 0.7757, "z": -0.5803}, "a": {"obs": 0.1984, "p": 0.7279, "z": -0.6813}, "erun": {"obs": 3.1383, "p": 0.0905, "z": 1.3162}, "final": {"obs": 5.1867, "p": 0.664, "z": -0.5496}}
+YARDSTICK hand 2 quire F (4/20) {"o": {"obs": 0.3811, "p": 0.5583, "z": -0.3914}, "a": {"obs": 4.4516, "p": 0.0588, "z": 1.8096}, "erun": {"obs": 3.5281, "p": 0.0786, "z": 1.4652}, "final": {"obs": 22.537, "p": 0.1196, "z": 1.1332}}
+YARDSTICK hand 2 quire G (4/20) {"o": {"obs": 1.3048, "p": 0.3083, "z": -0.0919}, "a": {"obs": 1.9869, "p": 0.19, "z": 0.4225}, "erun": {"obs": 6.1071, "p": 0.0167, "z": 3.06}, "final": {"obs": 9.7979, "p": 0.4862, "z": -0.217}}
+VERDICT refuted for a at >= 10%
+EXPL block null {"blocks": {"D2": 4, "E2": 8, "F2": 4, "F5": 4, "G2": 4, "H5": 2, "Q3": 6}, "relabelings": 12, "p": {"o": 0.8333333333333334, "a": 0.6666666666666666, "erun": 0.8333333333333334, "final": 1.0}}
+EXPL F hand5 vs hand2 {"o": {"obs": 0.24862673039564673, "p": 0.6571428571428571}, "a": {"obs": 0.08410117620150732, "p": 0.7142857142857143}, "erun": {"obs": 1.3955523465817932, "p": 0.34285714285714286}, "final": {"obs": 5.343974627998947, "p": 0.7714285714285715}}
+EXPL 2 vs 3 {"o": {"obs": 0.6099, "p": 0.4511, "z": -0.3038}, "a": {"obs": 0.1229, "p": 0.757, "z": -0.5877}, "erun": {"obs": 0.3843, "p": 0.55, "z": -0.4364}, "final": {"obs": 9.9589, "p": 0.3744, "z": 0.0694}}
+EXPL 2 vs 5 {"o": {"obs": 0.024, "p": 0.8782, "z": -0.6017}, "a": {"obs": 2.1157, "p": 0.1639, "z": 0.6533}, "erun": {"obs": 0.0042, "p": 0.9511, "z": -0.7387}, "final": {"obs": 2.8201, "p": 0.8998, "z": -0.9465}}
+EXPL effect size (page-value difference, planted-f equivalent; sign: planted group = minority) {"o": {"hand2_minus_3and5": -0.003304533323185324, "planted10_shift_minority_minus_rest": -0.013617678473078007, "f_equivalent_if_hand2_were_the_changed_group": 0.024266495421509243}, "a": {"hand2_minus_3and5": 0.0009392883713773598, "planted10_shift_minority_minus_rest": 0.01201546158940969, "f_equivalent_if_hand2_were_the_changed_group": 0.007817330731640301}, "erun": {"hand2_minus_3and5": -0.015123373816615729, "planted10_shift_minority_minus_rest": 0.09666369718386628, "f_equivalent_if_hand2_were_the_changed_group": -0.015645350071650174}}
