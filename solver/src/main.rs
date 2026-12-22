@@ -13,7 +13,11 @@
 //! Fixed ids (a crib) keep their letter and are never moved.
 //! A negative id is an unknown letter: -1 a unit seen too rarely, -2 a unit the caller doubts. It gets no letter, counts as
 //! nothing in the letter shares, and adds no letter-model term; the next term is the first full window after it.
-//! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
+//!   solve mode, optional, after the sides: lattice rate ntypes {ncand {len id[len]}[ncand]}[ntypes] nwords type[nwords]
+//! With a lattice, each word token is one of its word type's candidate splits (runs of type ids), starting at candidate 0, whose
+//! concatenation over the words is toks. A share rate of the moves puts one word type on another candidate, and the score gains
+//! sum over type ids of n ln(n / M), n the id's tokens and M the known letters. Ids in a type with 2+ candidates must be known.
+//! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
 
@@ -61,6 +65,20 @@ impl Problem {
     fn kl(&self, m: i64, b: usize) -> f64 {
         if m > 0 { let m = m as f64; m * (m / (self.stot[b / self.a] * self.q[b % self.a])).ln() } else { 0.0 }
     }
+    /// Letter-model index of the window ending at slot j, or None where the slot is empty or the window is not all known letters.
+    fn window(&self, unit: &[i64], k: &[usize], j: usize) -> Option<usize> {
+        if unit[j] == EMPTY { return None; }
+        let (mut x, mut w, mut got) = (0, 1, 0);
+        for &u in unit[..=j].iter().rev() {
+            if u == EMPTY { continue; }
+            if u < 0 { return None; }
+            x += k[u as usize] * w;
+            w *= self.a;
+            got += 1;
+            if got == self.order { return Some(x); }
+        }
+        None
+    }
     fn base(&self, i: usize) -> usize {
         self.side[self.toks[i] as usize] * self.a
     }
@@ -83,6 +101,40 @@ impl Problem {
     }
 }
 
+const EMPTY: i64 = i64::MIN;
+
+struct Lattice {
+    rate: f64,
+    cands: Vec<Vec<Vec<i64>>>,
+    words: Vec<usize>,
+}
+
+/// The stream's fixed layout: each word token owns as many slots as its type's longest candidate.
+struct Slots {
+    start: Vec<usize>,
+    wt: Vec<usize>,
+    of: Vec<Vec<usize>>,
+    open: Vec<usize>,
+}
+
+impl Slots {
+    fn new(lat: &Lattice) -> Slots {
+        let (mut start, mut wt, mut of) = (vec![0], Vec::new(), vec![Vec::new(); lat.cands.len()]);
+        for (i, &w) in lat.words.iter().enumerate() {
+            of[w].push(i);
+            wt.extend(std::iter::repeat(w).take(lat.cands[w].iter().map(Vec::len).max().unwrap()));
+            start.push(wt.len());
+        }
+        let open = (0..lat.cands.len()).filter(|&w| lat.cands[w].len() > 1 && !of[w].is_empty()).collect();
+        Slots { start, wt, of, open }
+    }
+    fn write(&self, unit: &mut [i64], w: usize, cand: &[i64]) {
+        for &t in &self.of[w] {
+            for (i, slot) in unit[self.start[t]..self.start[t + 1]].iter_mut().enumerate() { *slot = cand.get(i).copied().unwrap_or(EMPTY); }
+        }
+    }
+}
+
 fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
     let mut v: Vec<usize> = idx.iter().flat_map(|&i| (0..order).map(move |d| i + d)).filter(|&j| j < n).collect();
     v.sort_unstable();
@@ -91,7 +143,7 @@ fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
 }
 
 #[allow(clippy::too_many_arguments)]
-fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64) -> (f64, Vec<usize>, Vec<usize>) {
+fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64, lat: Option<&Lattice>) -> (f64, Vec<usize>, Vec<usize>, Vec<u8>) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -132,7 +184,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     for &x in pf { acc += x; cum.push(acc); }
     let ptot: f64 = pg.iter().map(|&g| p.cnt[groups[g][0]] as f64).sum::<f64>().max(1.0);
     let cool = (t1 / t0).powf(1.0 / moves.max(1) as f64);
-    let mut best = (f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0);
+    let slots = lat.map(Slots::new);
+    let (mut best, mut bestc, mut bestn) = ((f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0), Vec::new(), p.nsc);
     let na_ = a * p.ns;
     let mut delta = vec![0i64; na_];
     let noise: f64 = std::env::var("VOYNICH_INIT_NOISE").ok().and_then(|v| v.parse().ok()).unwrap_or(1e-3);
@@ -184,7 +237,147 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         let (mut ts, mut score) = p.score(&l, &mass);
         let (mut sb, mut kb, mut sbb, mut tb) = (score, k.clone(), s.clone(), ts);
         let mut temp = t0;
-        if fast {  // no autokey: a type's occurrences share one letter, so a move adds dkey x a fixed weight to each window's index
+        let (mut cb, mut nb) = (Vec::new(), p.nsc);
+        if let (Some(lat), Some(sl)) = (lat, &slots) {
+            let ns = sl.wt.len();
+            let mut choice = vec![0u8; lat.cands.len()];
+            let mut unit = vec![EMPTY; ns];
+            for w in 0..lat.cands.len() { sl.write(&mut unit, w, &lat.cands[w][0]); }
+            let mut occ: Vec<Vec<u32>> = vec![Vec::new(); p.nt];
+            for (j, &u) in unit.iter().enumerate() { if u >= 0 { occ[u as usize].push(j as u32); } }
+            let (mut ix, mut tv, mut ok) = (vec![0u32; ns], vec![0f64; ns], vec![false; ns]);
+            let mut nok = 0i64;
+            for j in 0..ns {
+                if let Some(x) = p.window(&unit, &k, j) { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; nok += 1; }
+            }
+            let (mut stot, mut dens) = (p.stot[0], den.clone());
+            let lk = |m: i64, d: f64| -> f64 { if m > 0 { let m = m as f64; m * (m / d).ln() } else { 0.0 } };
+            let nln = |n: i64| -> f64 { if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 } };
+            let mut klv: Vec<f64> = (0..a).map(|x| lk(mass[x], dens[x])).collect();
+            let mut dix = vec![0i64; ns];
+            let (mut touched, mut saved, mut newv, mut dn) = (Vec::<usize>::new(), Vec::<(u32, f64, bool)>::new(), Vec::<(u32, f64)>::new(), Vec::<(usize, i64)>::new());
+            for _ in 0..moves {
+                let cur = temp;
+                temp *= cool;
+                touched.clear();
+                let mut next = 0;
+                if !sl.open.is_empty() && rng.unit() < lat.rate {
+                    let w = sl.open[rng.below(sl.open.len())];
+                    let was = choice[w] as usize;
+                    let mut c = rng.below(lat.cands[w].len() - 1);
+                    if c >= was { c += 1; }
+                    let f = sl.of[w].len() as i64;
+                    for &t in &sl.of[w] {
+                        let (mut j, end, mut after) = (sl.start[t], sl.start[t + 1], 0);
+                        while j < ns && (j < end || after + 1 < p.order) {
+                            if j >= end && unit[j] != EMPTY && sl.wt[j] != w { after += 1; }
+                            if j >= next { touched.push(j); next = j + 1; }
+                            j += 1;
+                        }
+                    }
+                    saved.clear();
+                    saved.extend(touched.iter().map(|&j| (ix[j], tv[j], ok[j])));
+                    let mut old = -0.0f64;
+                    for &j in &touched { old += tv[j]; }
+                    sl.write(&mut unit, w, &lat.cands[w][c]);
+                    let (mut new, mut dok) = (-0.0f64, 0i64);
+                    for &j in &touched {
+                        dok -= ok[j] as i64;
+                        match p.window(&unit, &k, j) {
+                            Some(x) => { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; dok += 1; }
+                            None => { tv[j] = 0.0; ok[j] = false; }
+                        }
+                        new += tv[j];
+                    }
+                    let mut m2 = mass.clone();
+                    dn.clear();
+                    let (from, to) = (&lat.cands[w][was], &lat.cands[w][c]);
+                    for (cand, sign) in [(from, -f), (to, f)] {
+                        for &u in cand {
+                            let u = u as usize;
+                            m2[k[u]] += sign;
+                            match dn.iter_mut().find(|x| x.0 == u) { Some(x) => x.1 += sign, None => dn.push((u, sign)) }
+                        }
+                    }
+                    let stot2 = stot + (f * (to.len() as i64 - from.len() as i64)) as f64;
+                    let k_old: f64 = klv.iter().sum();
+                    let k_new: f64 = (0..a).map(|x| lk(m2[x], stot2 * p.q[x])).sum();
+                    let du: f64 = dn.iter().map(|&(u, d)| nln(occ[u].len() as i64 + d) - nln(occ[u].len() as i64)).sum::<f64>()
+                        - (stot2 * stot2.ln() - stot * stot.ln());
+                    let dt = new - old;
+                    let d = dt - p.lambda * (k_new - k_old) + du;
+                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                        mass = m2;
+                        stot = stot2;
+                        for x in 0..a { dens[x] = stot * p.q[x]; klv[x] = lk(mass[x], dens[x]); }
+                        for &(u, _) in &dn {
+                            occ[u].retain(|&j| sl.wt[j as usize] != w);
+                            for &t in &sl.of[w] {
+                                for j in sl.start[t]..sl.start[t + 1] { if unit[j] == u as i64 { occ[u].push(j as u32); } }
+                            }
+                            occ[u].sort();
+                        }
+                        choice[w] = c as u8;
+                        nok += dok;
+                        score += d;
+                        ts += dt;
+                    } else {
+                        sl.write(&mut unit, w, &lat.cands[w][was]);
+                        for (&j, &(x, v, o)) in touched.iter().zip(&saved) { ix[j] = x; tv[j] = v; ok[j] = o; }
+                    }
+                } else {
+                    let t = types[rng.below(types.len())];
+                    let c = rng.below(a);
+                    if c == k[t] { continue; }
+                    let dkey = c as i64 - k[t] as i64;
+                    for &i in &occ[t] {
+                        let (mut j, mut d) = (i as usize, 0);
+                        while d < p.order && j < ns {
+                            if unit[j] != EMPTY {
+                                if ok[j] {
+                                    dix[j] += dkey * pw[d] as i64;
+                                    if j >= next { touched.push(j); next = j + 1; }
+                                }
+                                d += 1;
+                            }
+                            j += 1;
+                        }
+                    }
+                    newv.clear();
+                    let mut old = -0.0f64;
+                    let mut new = -0.0f64;
+                    for &j in &touched {
+                        old += tv[j];
+                        let q = (ix[j] as i64 + dix[j]) as usize;
+                        dix[j] = 0;
+                        let v = p.lp[q];
+                        new += v;
+                        newv.push((q as u32, v));
+                    }
+                    let dt = new - old;
+                    let cnt = occ[t].len() as i64;
+                    let (x0, x1) = if k[t] < c { (k[t], c) } else { (c, k[t]) };
+                    let (e0, e1) = if k[t] < c { (-cnt, cnt) } else { (cnt, -cnt) };
+                    let (k0, k1) = (lk(mass[x0] + e0, dens[x0]), lk(mass[x1] + e1, dens[x1]));
+                    let mut dk = 0.0;
+                    dk += k0 - klv[x0];
+                    dk += k1 - klv[x1];
+                    let d = dt - p.lambda * dk;
+                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                        mass[x0] += e0;
+                        mass[x1] += e1;
+                        klv[x0] = k0;
+                        klv[x1] = k1;
+                        for (&j, &(x, v)) in touched.iter().zip(&newv) { ix[j] = x; tv[j] = v; }
+                        k[t] = c;
+                        score += d;
+                        ts += dt;
+                    }
+                }
+                if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); cb.clone_from(&choice); tb = ts; nb = nok.max(1) as f64; }
+            }
+            if cb.is_empty() { cb = vec![0u8; lat.cands.len()]; }
+        } else if fast {  // no autokey: a type's occurrences share one letter, so a move adds dkey x a fixed weight to each window's index
             let mut tv = vec![0f64; n];
             let mut ix = vec![0u32; n];
             for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
@@ -349,9 +542,9 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 if score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); tb = ts; }
             }
         }
-        if sb > best.0 { best = (sb, kb, sbb, tb); }
+        if sb > best.0 { best = (sb, kb, sbb, tb); bestc = cb; bestn = nb; }
     }
-    (best.3 / p.nsc, best.1, best.2)
+    (best.3 / bestn, best.1, best.2, bestc)
 }
 
 fn main() {
@@ -405,8 +598,25 @@ fn main() {
         let kng: usize = next().parse().unwrap();
         ss = (0..kng).map(|_| next().parse().unwrap()).collect();
     }
-    let nsd = next();
-    let mut side: Vec<usize> = if nsd.is_empty() { Vec::new() } else { let c: usize = nsd.parse().unwrap(); (0..c).map(|_| next().parse().unwrap()).collect() };
+    let mut tail = next();
+    let mut side: Vec<usize> = Vec::new();
+    if !tail.is_empty() && tail != "lattice" {
+        let c: usize = tail.parse().unwrap();
+        side = (0..c).map(|_| next().parse().unwrap()).collect();
+        tail = next();
+    }
+    let lattice = if tail == "lattice" {
+        let rate: f64 = next().parse().unwrap();
+        let ntypes: usize = next().parse().unwrap();
+        let cands: Vec<Vec<Vec<i64>>> = (0..ntypes).map(|_| {
+            let nc: usize = next().parse().unwrap();
+            (0..nc).map(|_| { let len: usize = next().parse().unwrap(); (0..len).map(|_| next().parse().unwrap()).collect() }).collect()
+        }).collect();
+        let nwords: usize = next().parse().unwrap();
+        Some(Lattice { rate, cands, words: (0..nwords).map(|_| next().parse().unwrap()).collect() })
+    } else {
+        None
+    };
     side.resize(nt, 0);
     let ns = side.iter().copied().max().map_or(1, |m| m + 1);
     let mut stot = vec![0f64; ns];
@@ -422,8 +632,16 @@ fn main() {
         writeln!(out, "{ts:.10} {score:.10}").unwrap();
         return;
     }
+    if let Some(lat) = &lattice {
+        assert!(!p.autokey && p.ns == 1 && groups.iter().all(|g| g.len() == 1), "a lattice needs single ids, no autokey and no sides");
+        assert!(lat.words.iter().flat_map(|&w| lat.cands[w][0].iter()).eq(p.toks.iter()), "candidate 0 of the words must spell toks");
+        assert!(lat.cands.iter().filter(|c| c.len() > 1).all(|c| c.len() <= 256 && c.iter().flatten().all(|&u| u >= 0 && (u as usize) < p.nt && p.cnt[u as usize] > 0)), "ids with a choice must be known and in toks");
+    }
     let mut rng = Rng(seed);
-    let (per, k, s) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate);
+    let (per, k, s, choice) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate, lattice.as_ref());
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
+    if lattice.is_some_and(|l| l.cands.iter().any(|c| c.len() > 1)) {
+        writeln!(out, "{}", join(&choice.iter().map(|&c| c as usize).collect::<Vec<_>>())).unwrap();
+    }
 }
