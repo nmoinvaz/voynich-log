@@ -48,3 +48,7 @@ The single genuinely untried thing is the one the issue registers: **a frozen-ke
 What would prove me wrong: a frozen key that reads held-out Voynich pages as running Latin better than (a) the same pages with words exchanged and (b) Timm's text, at a meaningful margin, on a measure fixed in advance. That would end "no message." Anything short — including a positive control that itself fails, which F666 makes likely for the full model — keeps my judgment, and the verdict would be control-failed or refuted, not a reading.
 
 My honest prior, stated for the record: the plan will most likely return **Claim A refuted on the Voynich and Claim B control-failed** — i.e., the same conclusion as T538, tightened and registered. I do not expect a reading. I expect the value of T814 to be registering the one test that could have produced it, so the "no message" side has a clean, falsifiable claim instead of a pile of near-misses.
+
+## 5. Outcome (added after stage 1)
+
+Stage 1 came back exactly as predicted: **control-failed**. seg_lift matched .77–.84 of true splits (below F728's ~88% cliff) and the solver read .07–.21 against the .60 bar, while the same solver read the ciphers at .97–.99 given the true splits. The Italian cells failed even with true splits because the Latin letter model cannot read Italian — a design flaw of the control, not of the method. This does not change the judgment above; it confirms the segmentation wall is the barrier and that no stage 2 or Voynich decode is warranted. See `report.md` for the full table.
