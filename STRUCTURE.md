@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T501. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T503. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -337,3 +337,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T498: copying each quire's sheet from the previous one with one-glyph changes gives vocabulary drift (restocking did not), at half the Voynich's size and with a swollen word stock (F566).
 - 2026-12-21: T490: a B scribe who favors a few cards brings the cipher's glyph entropy to B's (2.002 vs 1.996) with the coupling kept, but loses one-off words (F567). T497: fusion on that deck nearly matches B's one-off words and their splits, but its reader fell just under 99%, so no verdict (F568).
 - 2026-12-21: T501: the sheet walk's excess of near-identical neighbors comes from fingers that keep their row; a scribe who almost always moves (stay .05) matches near-repeats in A and B, but then the walk loses its word-to-word information (word-pair MI +.010 vs +.060) (F569).
+- 2026-12-21: T503 (supported by its rule): a sheet copied quire to quire with a fifth of its rows revised toward parts already common gives vocabulary drift at the Voynich's size without swelling the word stock; misses 3 of 12 on A and 1 on held-out B, the best match yet. Still fails one-off words (B .393 vs .679), uses a fitted chart, and part of its drift is the sheet narrowing (F570).
