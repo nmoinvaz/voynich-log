@@ -1,0 +1,101 @@
+## T553 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. Every pair weight 1 against T535 B seed 610: lines byte-identical, layout byte-identical. With pair counts the text differs.
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+3. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. r 0:
+
+| Section | Seed | Drift rho | p |
+|---|---:|---:|---:|
+| B | 730 | +0.029 | 0.219 |
+| B | 731 | +0.015 | 0.358 |
+| B | 732 | -0.004 | 0.527 |
+| B | 733 | +0.007 | 0.353 |
+| B | 734 | -0.011 | 0.627 |
+| A | 730 | -0.023 | 0.721 |
+| A | 731 | -0.004 | 0.502 |
+| A | 732 | -0.037 | 0.861 |
+| A | 733 | -0.047 | 0.910 |
+| A | 734 | -0.035 | 0.871 |
+
+No drift: True
+wrote ('full', 'B', 730) {'recovered': 0.9953509140575751, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 14, 15, 15, 14, 17, 16, 20], 'tried': 168, 'fallback': 90, 'stuck': 39}
+wrote ('full', 'B', 731) {'recovered': 0.9956931429615515, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 20, 18, 16, 18, 15, 18, 16], 'tried': 168, 'fallback': 92, 'stuck': 29}
+wrote ('full', 'B', 732) {'recovered': 0.9946197050023621, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 14, 16, 17, 17, 15, 14, 18], 'tried': 168, 'fallback': 87, 'stuck': 43}
+wrote ('full', 'B', 733) {'recovered': 0.9951285946257399, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 16, 18, 17, 19, 16, 18, 19], 'tried': 168, 'stuck': 31, 'fallback': 87}
+wrote ('full', 'A', 730) {'recovered': 0.994249785038693, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 14, 15, 15, 14, 17, 16, 20, 18, 16], 'tried': 210, 'fallback': 113, 'stuck': 47}
+wrote ('full', 'B', 734) {'recovered': 0.9943887985736012, 'shared': 0, 'edges_changed': 0, 'per_quire': [17, 15, 18, 17, 17, 19, 17, 16], 'tried': 168, 'fallback': 94, 'stuck': 32}
+wrote ('full', 'A', 731) {'recovered': 0.9940717795342875, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 20, 18, 16, 18, 15, 18, 16, 16, 18], 'tried': 210, 'fallback': 113, 'stuck': 37}
+wrote ('full', 'A', 732) {'recovered': 0.9931760786631562, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 14, 16, 17, 17, 15, 14, 18, 16, 16], 'tried': 210, 'fallback': 113, 'stuck': 53}
+wrote ('full', 'A', 733) {'recovered': 0.9946891261198434, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 16, 18, 17, 19, 16, 18, 19, 15, 17], 'tried': 210, 'stuck': 41, 'fallback': 109}
+wrote ('full', 'A', 734) {'recovered': 0.994476027029926, 'shared': 0, 'edges_changed': 0, 'per_quire': [17, 15, 18, 17, 17, 19, 17, 16, 17, 16], 'tried': 210, 'fallback': 119, 'stuck': 41}
+wrote ('replace', 'B', 730) {'recovered': 0.9950619878125657, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 14, 15, 15, 14, 17, 16, 19], 'tried': 168, 'fallback': 90, 'stuck': 40}
+wrote ('replace', 'B', 731) {'recovered': 0.9950666910286863, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 20, 18, 16, 18, 15, 18, 16], 'tried': 168, 'fallback': 89, 'stuck': 29}
+wrote ('replace', 'B', 732) {'recovered': 0.9944622329536508, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 14, 16, 17, 17, 15, 14, 18], 'tried': 168, 'fallback': 86, 'stuck': 43}
+wrote ('replace', 'B', 733) {'recovered': 0.9946047875962496, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 16, 18, 17, 19, 16, 16, 14], 'tried': 168, 'stuck': 38, 'fallback': 84}
+wrote ('replace', 'A', 730) {'recovered': 0.9944110060189166, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 14, 15, 15, 14, 17, 16, 19, 17, 16], 'tried': 210, 'fallback': 113, 'stuck': 49}
+wrote ('replace', 'B', 734) {'recovered': 0.9941790340342965, 'shared': 0, 'edges_changed': 0, 'per_quire': [17, 15, 18, 17, 17, 19, 17, 16], 'tried': 168, 'fallback': 95, 'stuck': 32}
+wrote ('replace', 'A', 731) {'recovered': 0.9933240760521256, 'shared': 0, 'edges_changed': 0, 'per_quire': [18, 20, 18, 16, 18, 15, 18, 16, 16, 18], 'tried': 210, 'fallback': 110, 'stuck': 37}
+wrote ('replace', 'A', 732) {'recovered': 0.9927999570146687, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 14, 16, 17, 17, 15, 14, 18, 16, 16], 'tried': 210, 'fallback': 112, 'stuck': 53}
+wrote ('replace', 'A', 733) {'recovered': 0.9937235126870876, 'shared': 0, 'edges_changed': 0, 'per_quire': [14, 16, 18, 17, 19, 16, 16, 14, 17, 16], 'tried': 210, 'stuck': 47, 'fallback': 108}
+wrote ('replace', 'A', 734) {'recovered': 0.9934570417247667, 'shared': 0, 'edges_changed': 0, 'per_quire': [17, 15, 18, 17, 17, 19, 17, 16, 17, 16], 'tried': 210, 'fallback': 121, 'stuck': 41}
+
+4. Tables and reader:
+
+| Arm | Section | Seed | Recovered | Shared | Entries with an edge changed | Draws | Stuck | Entries changed per quire |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| full | B | 730 | 99.54% | 0 | 0 | 168 | 39 | 18 14 15 15 14 17 16 20 |
+| full | B | 731 | 99.57% | 0 | 0 | 168 | 29 | 18 20 18 16 18 15 18 16 |
+| full | B | 732 | 99.46% | 0 | 0 | 168 | 43 | 14 14 16 17 17 15 14 18 |
+| full | B | 733 | 99.51% | 0 | 0 | 168 | 31 | 14 16 18 17 19 16 18 19 |
+| full | B | 734 | 99.44% | 0 | 0 | 168 | 32 | 17 15 18 17 17 19 17 16 |
+| full | A | 730 | 99.42% | 0 | 0 | 210 | 47 | 18 14 15 15 14 17 16 20 18 16 |
+| full | A | 731 | 99.41% | 0 | 0 | 210 | 37 | 18 20 18 16 18 15 18 16 16 18 |
+| full | A | 732 | 99.32% | 0 | 0 | 210 | 53 | 14 14 16 17 17 15 14 18 16 16 |
+| full | A | 733 | 99.47% | 0 | 0 | 210 | 41 | 14 16 18 17 19 16 18 19 15 17 |
+| full | A | 734 | 99.45% | 0 | 0 | 210 | 41 | 17 15 18 17 17 19 17 16 17 16 |
+| replace | B | 730 | 99.51% | 0 | 0 | 168 | 40 | 18 14 15 15 14 17 16 19 |
+| replace | B | 731 | 99.51% | 0 | 0 | 168 | 29 | 18 20 18 16 18 15 18 16 |
+| replace | B | 732 | 99.45% | 0 | 0 | 168 | 43 | 14 14 16 17 17 15 14 18 |
+| replace | B | 733 | 99.46% | 0 | 0 | 168 | 38 | 14 16 18 17 19 16 16 14 |
+| replace | B | 734 | 99.42% | 0 | 0 | 168 | 32 | 17 15 18 17 17 19 17 16 |
+| replace | A | 730 | 99.44% | 0 | 0 | 210 | 49 | 18 14 15 15 14 17 16 19 17 16 |
+| replace | A | 731 | 99.33% | 0 | 0 | 210 | 37 | 18 20 18 16 18 15 18 16 16 18 |
+| replace | A | 732 | 99.28% | 0 | 0 | 210 | 53 | 14 14 16 17 17 15 14 18 16 16 |
+| replace | A | 733 | 99.37% | 0 | 0 | 210 | 47 | 14 16 18 17 19 16 16 14 17 16 |
+| replace | A | 734 | 99.35% | 0 | 0 | 210 | 41 | 17 15 18 17 17 19 17 16 17 16 |
+
+Controls pass on the verdict texts: True
+scored ('full', 'B', 731) 1 ['types'] 2.22 (0.3909577791916399, 0.004975124378109453)
+scored ('full', 'B', 730) 1 ['types'] 2.249 (0.24277547120723106, 0.004975124378109453)
+scored ('full', 'B', 732) 2 ['wordmi', 'types'] 2.161 (0.12611184575739948, 0.004975124378109453)
+scored ('full', 'B', 733) 1 ['types'] 2.208 (0.16393577162060982, 0.004975124378109453)
+scored ('full', 'A', 730) 1 ['halves'] 2.216 (0.34804432178550365, 0.004975124378109453)
+scored ('full', 'B', 734) 1 ['types'] 2.208 (0.22002897876626393, 0.004975124378109453)
+scored ('full', 'A', 731) 1 ['halves'] 2.203 (0.35888605704466353, 0.004975124378109453)
+scored ('full', 'A', 732) 2 ['halves', 'Rlast'] 2.145 (0.2207356131941505, 0.004975124378109453)
+scored ('full', 'A', 733) 2 ['near', 'halves'] 2.187 (0.20583434049811408, 0.004975124378109453)
+scored ('full', 'A', 734) 3 ['R', 'near', 'halves'] 2.191 (0.20883834351618247, 0.004975124378109453)
+scored ('replace', 'B', 730) 1 ['types'] 2.264 (0.20608472628410232, 0.004975124378109453)
+scored ('replace', 'B', 731) 2 ['near', 'types'] 2.222 (0.43887426556259285, 0.004975124378109453)
+scored ('replace', 'B', 732) 2 ['wordmi', 'types'] 2.167 (0.10515039068122935, 0.004975124378109453)
+scored ('replace', 'B', 733) 1 ['types'] 2.206 (0.24414987684532996, 0.004975124378109453)
+scored ('replace', 'B', 734) 1 ['types'] 2.211 (0.1957256131200638, 0.004975124378109453)
+scored ('replace', 'A', 730) 3 ['R', 'near', 'halves'] 2.235 (0.2632822034346282, 0.004975124378109453)
+scored ('replace', 'A', 731) 4 ['reset', 'near', 'halves', 'Rlast'] 2.194 (0.3797342693750315, 0.004975124378109453)
+scored ('replace', 'A', 732) 5 ['R', 'reset', 'near', 'halves', 'Rlast'] 2.149 (0.1672964808125313, 0.004975124378109453)
+scored ('replace', 'A', 733) 3 ['near', 'halves', 'Rlast'] 2.178 (0.31232709769325234, 0.004975124378109453)
+scored ('replace', 'A', 734) 3 ['R', 'near', 'halves'] 2.194 (0.28719945646199685, 0.004975124378109453)
+{'B': {'h2c': 2.2080383627790705, 'drift_matched': 5, 'split': 0.26826637907791856, 'misses': 1, 't535_split': 0.263044065963774, 't535_h2c': 2.2463543805895596}, 'A': {'h2c': 2.190647374859043, 'drift_matched': 5, 'split': 0.16342573438146463, 'misses': 2, 't535_split': 0.1618966253737719, 't535_h2c': 2.211330604198036}}
+verdict: refuted
