@@ -9,3 +9,45 @@ read_job ('bible', 0.1, 480) {'recovered': 0.9945550632573533, 'near': -0.005141
 read_job ('bible', 0.25, 882) {'recovered': 0.9951889666969583, 'near': 0.20702826585179523, 'shared': 0, 'edges_changed': 0}
 read_job ('bible', 0.1, 481) {'recovered': 0.9946062567421791, 'near': -0.07118911457306265, 'shared': 0, 'edges_changed': 0}
 read_job ('bible', 0.1, 482) {'recovered': 0.9959865146893563, 'near': -0.010727056019070202, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 480) {'recovered': 0.994234772860727, 'near': 0.20207927225471067, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 481) {'recovered': 0.9947141316073355, 'near': 0.11930498030104064, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 482) {'recovered': 0.9955584095895542, 'near': 0.17647058823529393, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 480) {'recovered': 0.994234772860727, 'near': 0.23193239937736254, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 481) {'recovered': 0.993581445523193, 'near': 0.19591035836001236, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 482) {'recovered': 0.994862738802376, 'near': 0.2659768715763846, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.4, 480) {'recovered': 0.9935941920674745, 'near': 0.450287129827722, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.4, 481) {'recovered': 0.9938511326860842, 'near': 0.2524871714315635, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.4, 482) {'recovered': 0.994220581152673, 'near': 0.4379414732593341, 'shared': 0, 'edges_changed': 0}
+
+### 2. Planted h .25, seeds 880-882
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed | Near-repeat excess |
+|---|---:|---:|---:|---:|---:|---:|
+| Latin Bible | 0.25 | 880 | 99.46% | 0 | 0 | +11.8% |
+| Latin Bible | 0.25 | 881 | 99.56% | 0 | 0 | +15.2% |
+| Latin Bible | 0.25 | 882 | 99.52% | 0 | 0 | +20.7% |
+
+### 3. Reader and tables, fit texts
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed | Near-repeat excess |
+|---|---:|---:|---:|---:|---:|---:|
+| Latin Bible | 0.1 | 480 | 99.46% | 0 | 0 | -0.5% |
+| Latin Bible | 0.1 | 481 | 99.46% | 0 | 0 | -7.1% |
+| Latin Bible | 0.1 | 482 | 99.60% | 0 | 0 | -1.1% |
+| Latin Bible | 0.2 | 480 | 99.42% | 0 | 0 | +20.2% |
+| Latin Bible | 0.2 | 481 | 99.47% | 0 | 0 | +11.9% |
+| Latin Bible | 0.2 | 482 | 99.56% | 0 | 0 | +17.6% |
+| Latin Bible | 0.3 | 480 | 99.42% | 0 | 0 | +23.2% |
+| Latin Bible | 0.3 | 481 | 99.36% | 0 | 0 | +19.6% |
+| Latin Bible | 0.3 | 482 | 99.49% | 0 | 0 | +26.6% |
+| Latin Bible | 0.4 | 480 | 99.36% | 0 | 0 | +45.0% |
+| Latin Bible | 0.4 | 481 | 99.39% | 0 | 0 | +25.2% |
+| Latin Bible | 0.4 | 482 | 99.42% | 0 | 0 | +43.8% |
+
+Planted target near-repeat excess +15.2%: fitted h 0.2 (planted 0.25; pass within .1).
+
+Fit against Voynich A +24.9%: medians h 0.1 -1.1%, h 0.2 +17.6%, h 0.3 +23.2%, h 0.4 +43.8%. Chosen h 0.3.
+read_job ('bible', 0.3, 721) {'recovered': 0.9943285179240235, 'near': 0.20211057582014225, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 720) {'recovered': 0.9948889008446764, 'near': 0.26605296056370054, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 723) {'recovered': 0.9954785229841748, 'near': 0.19341563786008242, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 722) {'recovered': 0.994738819992484, 'near': 0.18087418497947372, 'shared': 0, 'edges_changed': 0}
