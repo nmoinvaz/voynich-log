@@ -34,3 +34,8 @@ Same opening 0.05, echo d = 0 1.58, peak +0.584; line starts redirected 298, mid
 | Text | Echo d = 0, lines shuffled | Same opening, lines shuffled | Same word, words shuffled | Pass |
 |---|---:|---:|---:|---|
 | Voynich A | 1.01 | 0.95 | 0.98 | yes |
+| Voynich B | 1.05 | 1.03 | 1.03 | yes |
+| T535 A seed 610 | 1.02 | 1.00 | 0.99 | yes |
+| T535 B seed 610 | 1.00 | 0.97 | 1.08 | yes |
+
+Controls pass: True
