@@ -1,0 +1,54 @@
+check,passed,detail
+F709 logged verdict undecided,True,undecided
+F709 task T633,True,
+"F709 parsed p ZL B1, IT2a B1",True,"{'ZL': 1.0, 'IT2a': 1.0}"
+"F709 control passed (20/20, 0/20)",True,
+F709 script prints the same call,True,
+F709 floor .0505 stated,True,
+F793 logged verdict undecided,True,undecided
+F793 task T494,True,
+F793 8 cells at line,True,
+F793 8 cells at paragraph,True,
+F793 8 cells at page,True,
+F793 k*(mix) line A recomputed,True,20 vs 20
+F793 allowed column line A,True,
+F793 k*(mix) line B recomputed,True,20 vs 20
+F793 allowed column line B,True,
+F793 k*(mix) paragraph A recomputed,True,10 vs 10
+F793 allowed column paragraph A,True,
+F793 k*(mix) paragraph B recomputed,True,10 vs 10
+F793 allowed column paragraph B,True,
+F793 k*(mix) page A recomputed,True,2 vs 2
+F793 allowed column page A,True,
+F793 k*(mix) page B recomputed,True,2 vs 2
+F793 allowed column page B,True,
+F793 controls 192/192 and 20/20,True,
+F793 literal allowed at line and paragraph only,True,"['line', 'paragraph']"
+F793 script's undecided comes from the exploratory branch,True,
+F860 logged verdict undecided,True,undecided
+F860 task T768,True,
+F860 recomputed call matches script's call,True,neither neither
+F860 gate 19 and 17,True,
+F860 interval holds 0 and the plant,True,
+F860 plant calibrated to 1.10,True,
+F860 gate run stamp before score stamp,True,05:23:15 05:24:28
+F741 logged verdict refuted,True,refuted
+F741 task T458,True,
+F741 parsed 18 Bible counts,True,18
+F741 signature half untestable at 200 and 1000 in both dialects,True,
+F741 C4 .740 and C6 .732 below .75,True,
+F741 C5 passed (9 of 10 gibberish),True,
+F759 logged verdict refuted,True,refuted
+F759 task T618,True,
+F759 medians .116 and .106,True,"{'L': 0.116, 'L+a': 0.106}"
+F759 T610 best arm .149,True,0.149
+F759 all controls passed,True,
+F759 literal refuted by issue form too (no better than .149),True,
+F759 blind arm split no whole word,True,
+F791 logged verdict refuted,True,refuted
+F791 task T634,True,
+F791 parsed 5 arm (a) rows,True,"['Poured Latin, (a) running Bible', '(a) running Bible, m 0', '(a) running Bible, m 0.5', '(a) running Bible, m 0.9', '(a) running Bible, m 1']"
+F791 poured (a) -3.39,True,-3.39
+F791 (a) medians -.80 to +.32,True,"{'(a) running Bible, m 0': -0.1, '(a) running Bible, m 0.5': 0.32, '(a) running Bible, m 0.9': -0.8, '(a) running Bible, m 1': -0.22}"
+F791 controls held (5 rows of Held = yes),True,
+F791 arm (d) m1 -8.16,True,
