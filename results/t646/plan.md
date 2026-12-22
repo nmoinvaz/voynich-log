@@ -27,7 +27,7 @@ EVA letters (T442's pooled table). IT2a is not swapped, so its rows, where a scr
   lines out. Loaders that need the gap's place see an ordinary space there.
 - GC marks uncertain spaces (`,`). They count as spaces, as in ZL.
 
-Three scripts hold checks against ZL's own logged counts (T611, T636, T630). Those checks run on ZL only.
+Two scored scripts hold checks against ZL's own logged counts (T611, T630). Those checks run on ZL only.
 T326 runs through T414's replay, which reproduced it exactly and leaves out context rows only.
 
 ## Control first
@@ -110,19 +110,29 @@ share is how purely the GC unit maps to one EVA string (T442b).
 | 11e | no paragraph ends on a lone word | t434l (F504) | 0 of 398, bar .050 | upper bound under the bar | kept; paragraph marks are the editor's |
 | 11f | pages hold whole paragraphs | t434i (F501) | D +.008 (-.047 to +.064), bar +.091 | upper bound under E1/4 | kept; as above |
 | L1 | the `y` excess at line starts is not a few formula words | t611 (F692) | top ten hold 33.5% / 37.2% | under 50% in A and B | kept |
-| L2 | in A a gallows line is rarely followed by another, roles fixed | t636 (F714) | O/E .559, p .0025 | O/E < .7 at p < .01 inside paragraphs | gallows: kept |
-| L3 | in B the paragraph roles explain it | t636 (F714) | O/E 1.05 inside, 1.07 across | O/E .85-1.15 inside and across | kept |
-| L4 | `q` stands above `ch`, in that order | t643 (F718) | 63 vs 37.1, 23 reverse, p 1.6e-7 | p < .01 for both F and D | kept |
 | L5 | no alternation beyond the line above | t630 (F713) | 1.18 vs 1.42 / 1.11 vs 1.135 | lag-2 O/E at or under the chain's 95th percentile in A and B | kept |
 
-47 rows. The rows of one script are not independent of each other, and 4e and 11d ask one question twice.
+44 rows. The rows of one script are not independent of each other, and 4e and 11d ask one question twice.
+
+## Covered by other tasks
+
+Moved out of the scored list by the coordinator, before any GC score. The ZL controls of L2-L4 had already run and returned.
+They are not in the tally.
+
+| Row | Claim | ZL value | Covered by |
+|---|---|---|---|
+| L2 | in A a gallows line is rarely followed by another, roles fixed (T636, F714) | O/E .559, p .0025 | T660 (#269) |
+| L3 | in B the paragraph roles explain it (T636, F714) | O/E 1.05 inside, 1.07 across | T660 (#269) |
+| L4 | `q` stands above `ch`, in that order (T643, F718) | 63 vs 37.1, 23 reverse, p 1.6e-7 | T651 (F729): replicates, 62 against 25 |
+| - | every directed pair of line openings | T635's ten pairs | T658 (#267) |
+| - | whether the three readings agree on line-final `m`, glyph by glyph | - | T659 (#268). Rows 8a-8c stay here: GC keeps `m` apart (`p Q P`) |
 
 ## Quoted, not rerun
 
 | Claim | GC result | Source |
 |---|---|---|
 | line starts: shares of `y`, `t`, `ch` | 12 of 12 comparisons pass, largest change 6.7% | T637, F715 |
-| unlike openings are tied; directed pairs; gallows short in A only (T635's bars) | MI z 7.0 / 12.7 (bar 4); 9 and 9 of 10 pairs above 1.3 (bar 3); gallows .43 / 1.09 | T637, secondary table |
+| unlike openings are tied (T635's bar). Its directed pairs and gallows went to T658 and T660 | MI z 7.0 / 12.7 (bar 4) | T637, secondary table |
 | junction by pen classes (open question, not a numbered item) | p .041 / .056, bar .005: undecided, as in ZL | T442, F521 |
 | the entry side holds the class part (no bar) | entry p .004, exit p .38 | T442, F522 |
 | entry class with the rest fixed (open question) | p .050, bar .01: undecided; ZL p .008 | T442, F523 |

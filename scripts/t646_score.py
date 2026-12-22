@@ -329,7 +329,8 @@ def rL5(R):
 
 
 ROWS = ["1a", "1b", "1c", "1d", "1e", "1f", "1g", "1h", "1i", "2a", "2b", "3a", "3b", "4a", "4b", "4c", "4d", "4e", "4f", "5a", "6a", "6b", "7a", "7b", "7c",
-        "8a", "8b", "8c", "9a", "9b", "9c", "9d", "9e", "10a", "10b", "10c", "11a", "11b", "11c", "11d", "11e", "11f", "L1", "L2", "L3", "L4", "L5"]
+        "8a", "8b", "8c", "9a", "9b", "9c", "9d", "9e", "10a", "10b", "10c", "11a", "11b", "11c", "11d", "11e", "11f", "L1", "L5"]
+COVERED = ["L2", "L3", "L4"]  # T660, T660, T651: ZL control only
 
 
 def call(r):
@@ -372,13 +373,14 @@ def main():
     for name, d in (("ZL", z), ("GC", g)):
         if d == "-": continue
         R = Run(d)
-        for k in ROWS:
+        for k in ROWS + (COVERED if name == "ZL" else []):
             try: r = globals()["r" + k](R)
             except (FileNotFoundError, IndexError, KeyError, TypeError, ValueError, AttributeError) as e: r = dict(error=f"{type(e).__name__}: {e}")
             r["call"] = call(r); res.setdefault(k, {})[name] = r
     names = [n for n, d in (("ZL", z), ("GC", g)) if d != "-"]
     L = ["| Row | " + " | ".join(f"{n} value | {n} call" for n in names) + " |", "|---|" + "---|" * 2 * len(names)]
-    for k in ROWS: L.append(f"| {k} | " + " | ".join(f"{res[k][n].get('value', res[k][n].get('error'))} | {res[k][n]['call']}" for n in names) + " |")
+    for k in COVERED: res[k]["GC"] = dict(value="-", call="covered elsewhere")
+    for k in ROWS + COVERED: L.append(f"| {k} | " + " | ".join(f"{res[k][n].get('value', res[k][n].get('error'))} | {res[k][n]['call']}" for n in names) + " |")
     for n in names: L.append(f"\n{n}: " + ", ".join(f"{v} {k}" for k, v in Counter(res[k][n]["call"] for k in ROWS).most_common()))
     Path(md).write_text("\n".join(L) + "\n", encoding="utf-8"); Path(js).write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"); print("\n".join(L))
     if len(names) == 2: Path(md).with_name("table.md").write_text(report(res, Path(__file__).resolve().parent.parent / "results/t646/plan.md"), encoding="utf-8")
