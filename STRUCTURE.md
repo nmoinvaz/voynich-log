@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T467. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T489. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -330,3 +330,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T467: a sheet of word parts read with a junction habit (start the next word at a prefix row suiting the last glyph, fresh at each line) misses only 3 of 12 traits on A and 4 on B, the closest of any mechanism; its chart is fitted, it overshoots near-repeats, and it lacks drift (F552).
 - 2026-12-21: T484: following the chart more strictly (q .70 vs .50) gives B its doubled coupling, but not its singletons or lower h2 (F554). T485: stroke-count variants are not where new word types come from; cutting every e/i run to one stroke barely lowers the Voynich's own singletons (F555).
 - 2026-12-21: T453: no full cipher-disk turn at lines opened by rare glyphs (F556). T454: the common-word-sign matcher failed its control (F557). T471: the habit repeat screen failed its control (F553). Bible samples in all these tests are the first 60,000 words (Genesis to early Exodus).
+- 2026-12-21: T489: running two cipher words together now and then (6% of pairs) brings the cipher's one-off words to 66% (A) and 61% (B) and matches word-length spread, but too few joined words split into two common words (10%/21% vs 33%/41%) (F558).
+- 2026-12-21: T486: T467's sheet walk needs its fitted chart at the fixed setting; an unfitted chart at low j fits A as well (2 misses, exploratory) but not B (F564). T487 (sheet per quire), T470 (long and short signs), T472 (tables in turn) and T465 (hand by bifolio) failed their controls (F559, F563, F560, F562).
+- 2026-12-21: T482: zodiac label rings of exactly ten are commoner than chance, as decans of a 30-label sign predict; no Pythagorean 1-2-3-4 grouping (F561).
