@@ -5,7 +5,7 @@ import json, sys
 from bisect import bisect_left
 from itertools import accumulate
 from pathlib import Path
-from statistics import fmean
+from statistics import fmean, pstdev
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -43,7 +43,10 @@ def pour(words, ends, skel, scale, limit):
 def measure(paragraphs):
     rows, terminal, c = D.lines.collect(D.blocks(paragraphs), True)
     words = sum(len(line) for _, p in paragraphs for line in p)
-    return dict(D.score(rows, terminal), paragraphs=len(paragraphs), words=words, dropped=c["split"], cut=c["guessed"])
+    sizes = [([len(w) for w in line], i + 1 == len(p)) for _, p in paragraphs for i, line in enumerate(p) if len(line) >= 4]
+    spread = pstdev(x for s, ends in sizes if not ends for x in s)
+    return dict(D.score(rows, terminal), paragraphs=len(paragraphs), words=words, dropped=c["split"], cut=c["guessed"],
+                raw_final=fmean(D.old.d(s, spread) for s, ends in sizes if ends))
 
 
 def lengths(verses):
@@ -61,6 +64,7 @@ def lengths(verses):
 
 def main():
     repo, bibles = Path(sys.argv[1]).resolve(), sys.argv[2]
+    vx.REPO = repo
     verses = [v for v in C.verses(bibles) if v[1]]
     words = [w for _, ws in verses for w in ws]
     head = vx.bible("Latin")
