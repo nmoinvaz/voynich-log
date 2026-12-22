@@ -1,5 +1,5 @@
 """T949: of two word forms one glyph apart on a page, which is used first? Plan: results/t949/plan.md.
-Usage: t949.py REPO DL OUTDIR gate|score
+Usage: t949_run.py REPO DL OUTDIR gate|score
 gate never scores the manuscript's own word order. score refuses unless plan.sha256 matches plan.md and gate.json exists."""
 import gzip
 import hashlib
