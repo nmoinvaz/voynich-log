@@ -1,0 +1,70 @@
+{
+ "arms": [
+  {
+   "arm": "word preference",
+   "sd": 0.5,
+   "called": 200,
+   "runs": 200,
+   "bar": ">= 160",
+   "passed": true
+  },
+  {
+   "arm": "none",
+   "sd": 0,
+   "called": 10,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "local copying",
+   "sd": 1,
+   "called": 20,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "line drift",
+   "sd": 1,
+   "called": 3,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "raw": {
+  "8": 9429,
+  "7": 2370,
+  "6": 88
+ },
+ "d_tokens": 11232,
+ "units": {
+  "tokens": 8077,
+  "types": 117,
+  "covered": 5527,
+  "share": 0.229
+ },
+ "quires": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "Q",
+  "S",
+  "T"
+ ],
+ "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f"
+}
