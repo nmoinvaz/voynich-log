@@ -67,8 +67,8 @@ Run from the worktree root.
 ## Where the text disagrees
 
 - F418, "tightest tie": in ZL B the mantle prefix-core pair (.311, t395.md line 30) is above crust prefix-core
-  (.260, line 26). The sentence holds for ZL A only. The same numbers are in the filed t395.md.
-- F418, Timm crust prefix-core .10: the value is .094642 (t395.md line 26 shows .095). .10 rounds an already rounded number.
+  (.260, line 27). The sentence holds for ZL A only. The same numbers are in the filed t395.md.
+- F418, Timm crust prefix-core .10: the value is .094642 (t395.md line 27 shows .095). .10 rounds an already rounded number.
 - F418, S .99-1.01 for independent columns: the largest is 1.004719 (t395.md shows 1.005). Same double rounding.
 - None of the three touches the rule's inputs (D and S per cell) or the verdict.
 - The pair table is computed for ZL only, so the pair claims have no IT2a check.
