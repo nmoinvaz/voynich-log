@@ -1,0 +1,102 @@
+# T730: when the line above has no stem split, what does a restart pair with?
+
+ZL3b verdict: **untestable**. (i) word straight above (T358, d = 0) 3 against 3.0 (O/E 1.00, interval 1.00 to 1.00, p 1.0000); (ii) first word of line n 9 against 9.0 (O/E 1.00, interval 1.00 to 1.00, p 1.0000).
+
+## Power gate (exchanged data only)
+
+| Reading | Partner | Units | Pages | Exact E | Null sd | Cut (p < .05) | Planted total | Completed | Detected of 20 | False of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | (i) word straight above (T358, d = 0) | 47 | 46 | 3.00 | 0.00 | 4 | 4 | 0 | 0 | 0 | untestable |
+| ZL3b | (ii) first word of line n | 47 | 46 | 9.00 | 0.00 | 10 | 12 | 0 | 0 | 0 | untestable |
+| IT2a | (i) word straight above (T358, d = 0) | 44 | 42 | 2.00 | 0.00 | 3 | 3 | 0 | 0 | 0 | untestable |
+| IT2a | (ii) first word of line n | 44 | 42 | 7.00 | 1.00 | 9 | 10 | 0 | 0 | 0 | untestable |
+
+## ZL3b: observed (verdict **untestable**)
+
+47 units on 46 pages. The word straight above is line n's first word in 1 of them; the restart is the second word of line n+1 in 1.
+
+| Partner | Units | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 47 | 46 | 3 | 3.0 | 1.00 | 1.00 to 1.00 | 1.0000 |
+| (ii) first word of line n | 47 | 46 | 9 | 9.0 | 1.00 | 1.00 to 1.00 | 1.0000 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 2078 | 390 | 224 | 213.2 | 1.05 | 0.96 to 1.14 | 0.1646 |
+
+### ZL3b: O/E per pair (descriptive)
+
+| Partner | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 1/1.0 = 1.00 | 0/0 | 0/0 | 0/0 | 0/0 | 2/2.0 = 1.00 | 0/0 |
+| (ii) first word of line n | 3/3.0 = 1.00 | 3/3.0 = 1.00 | 0/0 | 0/0 | 0/0 | 2/2.0 = 1.00 | 1/1.0 = 1.00 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 18/13.4 = 1.34 | 16/17.2 = 0.93 | 52/55.2 = 0.94 | 28/22.8 = 1.23 | 1/5.2 = 0.19 | 72/68.0 = 1.06 | 37/31.4 = 1.18 |
+
+### ZL3b: same-glyph pairs (O / E)
+
+| Class | (i) word straight above (T358, d = 0) | (ii) first word of line n | Beside: T708's mid-line d = 0 pairs on the same pages |
+|---|---|---|---|
+| q | 0 / 0.0 | 0 / 0.0 | 71 / 64.9 |
+| C | 0 / 0.0 | 0 / 0.0 | 104 / 88.6 |
+| H | 0 / 0.0 | 0 / 0.0 | 22 / 22.3 |
+| o | 7 / 7.0 | 3 / 2.5 | 102 / 94.7 |
+| d | 2 / 2.0 | 1 / 1.0 | 50 / 47.6 |
+| y | 0 / 0.0 | 1 / 1.0 | 5 / 6.4 |
+| s | 1 / 0.5 | 0 / 0.0 | 1 / 1.0 |
+| t | 0 / 0.0 | 0 / 0.0 | 10 / 9.3 |
+| k | 0 / 0.0 | 0 / 0.0 | 17 / 11.7 |
+| p | 1 / 1.0 | 0 / 0.0 | 0 / 0.0 |
+| f | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 |
+| X | 0 / 0.0 | 0 / 0.0 | 12 / 8.7 |
+
+| Partner | Same-glyph O | Same-glyph E | O/E |
+|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 11 | 10.5 | 1.05 |
+| (ii) first word of line n | 5 | 4.5 | 1.11 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 394 | 355.2 | 1.11 |
+
+## IT2a: observed (verdict **untestable**)
+
+44 units on 42 pages. The word straight above is line n's first word in 2 of them; the restart is the second word of line n+1 in 2.
+
+| Partner | Units | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 44 | 42 | 2 | 2.0 | 1.00 | 1.00 to 1.00 | 1.0000 |
+| (ii) first word of line n | 44 | 42 | 6 | 7.0 | 0.86 | 0.50 to 1.00 | 1.0000 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 1488 | 348 | 138 | 134.7 | 1.02 | 0.91 to 1.14 | 0.3629 |
+
+### IT2a: O/E per pair (descriptive)
+
+| Partner | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 1/1.0 = 1.00 | 0/0 | 0/0 | 0/0 | 0/0 | 1/1.0 = 1.00 | 0/0 |
+| (ii) first word of line n | 2/2.5 = 0.80 | 2/2.0 = 1.00 | 0/0 | 0/0 | 0/0 | 1/1.5 = 0.67 | 1/1.0 = 1.00 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 20/13.1 = 1.53 | 15/16.3 = 0.92 | 28/28.1 = 1.00 | 14/14.5 = 0.97 | 1/3.0 = 0.34 | 44/44.8 = 0.98 | 16/15.0 = 1.07 |
+
+### IT2a: same-glyph pairs (O / E)
+
+| Class | (i) word straight above (T358, d = 0) | (ii) first word of line n | Beside: T708's mid-line d = 0 pairs on the same pages |
+|---|---|---|---|
+| q | 0 / 0.0 | 0 / 0.0 | 30 / 24.5 |
+| C | 0 / 0.0 | 0 / 0.0 | 91 / 82.0 |
+| H | 0 / 0.0 | 0 / 0.0 | 19 / 18.0 |
+| o | 6 / 6.0 | 4 / 3.5 | 51 / 52.0 |
+| d | 3 / 3.0 | 1 / 1.0 | 50 / 44.7 |
+| y | 0 / 0.0 | 1 / 1.0 | 5 / 5.9 |
+| s | 1 / 0.5 | 0 / 0.0 | 3 / 1.6 |
+| t | 0 / 0.0 | 0 / 0.0 | 8 / 9.0 |
+| k | 0 / 0.0 | 0 / 0.0 | 17 / 11.5 |
+| p | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 |
+| f | 0 / 0.0 | 0 / 0.0 | 0 / 0.0 |
+| X | 0 / 0.0 | 0 / 0.0 | 1 / 2.3 |
+
+| Partner | Same-glyph O | Same-glyph E | O/E |
+|---|---|---|---|
+| (i) word straight above (T358, d = 0) | 10 | 9.5 | 1.05 |
+| (ii) first word of line n | 6 | 5.5 | 1.09 |
+| Beside: T708's mid-line d = 0 pairs on the same pages | 275 | 251.7 | 1.09 |
+
+# T730 notes
+
+- **Untestable.** There are 47 units on 46 pages on ZL3b (44 on 42 on IT2a), where T721 had 452. Nearly every page has one unit, so exchanging lower words within a page changes nothing. The plant completed in 0 of 20 trials for both partners on both readings.
+- **The observed totals are the expected ones by construction.** On ZL3b (i) is 3 against 3.0 and (ii) is 9 against 9.0, both p 1.0000. They carry no information about either partner.
+- **Beside, T708's mid-line d = 0 pairs on the same pages:** 224 against 213.2 (O/E 1.05, interval .96 to 1.14, p .1646) on ZL3b, 138 against 134.7 on IT2a. They do not pair above expectation, as in T708.
+- A test of this question needs a stratum wider than a page, such as the whole text. That changes the null and would need its own plan and gate.
+
