@@ -1,0 +1,7 @@
+#!/bin/bash
+# Usage: t829_run.sh fixture|gate|placebo|score [OUTDIR]
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+nice -n 10 uv run -q --python python3.14 --with numpy python -I -B "$here/t829_junction.py" \
+  "$HOME/Source/voynich-log/dl/ivtff" "${2:-$here/../results/t829}" "$1"
