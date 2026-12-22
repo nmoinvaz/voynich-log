@@ -1,0 +1,497 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="574" viewBox="0 0 700 574" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="700" height="574" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="bold">T515: split share of the fused cipher on Currier A's layout</text>
+<text x="16.0" y="46.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Voynich A 33.2%; line at 75% of it, 24.9%. Readable cells at the line or above: 15</text>
+<text x="16.0" y="62.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">one-off words that split into two common words, mean of seeds 520 and 521; darker = higher; orange outline = at the line; × = reader under 99%</text>
+<text x="375.0" y="90.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">f, share of word pairs run together</text>
+<text x="127.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.00</text>
+<text x="189.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.03</text>
+<text x="251.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.06</text>
+<text x="313.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.09</text>
+<text x="375.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.12</text>
+<text x="437.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.15</text>
+<text x="499.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.18</text>
+<text x="561.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.21</text>
+<text x="623.0" y="106.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.24</text>
+<text x="16.0" y="106.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="normal">s, deck exponent</text>
+<text x="86.0" y="128.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<g><title>s 0, f 0.00: split share 6.2% (seeds 5.7%, 6.6%), reader 99.67%, singletons 59.5%</title><rect x="97" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.16" />
+<text x="127.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.2%</text>
+</g>
+<g><title>s 0, f 0.03: split share 9.0% (seeds 8.8%, 9.1%), reader 99.59%, singletons 62.5%</title><rect x="159" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.21" />
+<text x="189.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">9.0%</text>
+</g>
+<g><title>s 0, f 0.06: split share 10.5% (seeds 10.8%, 10.2%), reader 99.58%, singletons 65.8%</title><rect x="221" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.23" />
+<text x="251.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10.5%</text>
+</g>
+<g><title>s 0, f 0.09: split share 12.0% (seeds 13.5%, 10.6%), reader 99.47%, singletons 69.1%</title><rect x="283" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="313.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.0%</text>
+</g>
+<g><title>s 0, f 0.12: split share 12.0% (seeds 12.2%, 11.8%), reader 99.44%, singletons 72.4%</title><rect x="345" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="375.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.0%</text>
+</g>
+<g><title>s 0, f 0.15: split share 12.4% (seeds 12.4%, 12.3%), reader 99.51%, singletons 74.8%</title><rect x="407" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.27" />
+<text x="437.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.4%</text>
+</g>
+<g><title>s 0, f 0.18: split share 12.0% (seeds 12.5%, 11.5%), reader 99.36%, singletons 76.7%</title><rect x="469" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="499.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.0%</text>
+</g>
+<g><title>s 0, f 0.21: split share 11.8% (seeds 12.3%, 11.3%), reader 99.33%, singletons 78.4%</title><rect x="531" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="561.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">11.8%</text>
+</g>
+<g><title>s 0, f 0.24: split share 11.3% (seeds 11.1%, 11.6%), reader 99.18%, singletons 80.4%</title><rect x="593" y="113" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.25" />
+<text x="623.0" y="128.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">11.3%</text>
+</g>
+<text x="86.0" y="152.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.125</text>
+<g><title>s 0.125, f 0.00: split share 5.8% (seeds 5.9%, 5.7%), reader 99.59%, singletons 58.3%</title><rect x="97" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.15" />
+<text x="127.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5.8%</text>
+</g>
+<g><title>s 0.125, f 0.03: split share 9.9% (seeds 10.1%, 9.8%), reader 99.59%, singletons 63.0%</title><rect x="159" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.22" />
+<text x="189.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">9.9%</text>
+</g>
+<g><title>s 0.125, f 0.06: split share 11.0% (seeds 10.7%, 11.3%), reader 99.49%, singletons 66.6%</title><rect x="221" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.24" />
+<text x="251.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">11.0%</text>
+</g>
+<g><title>s 0.125, f 0.09: split share 12.5% (seeds 12.8%, 12.2%), reader 99.40%, singletons 68.9%</title><rect x="283" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.27" />
+<text x="313.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.5%</text>
+</g>
+<g><title>s 0.125, f 0.12: split share 12.0% (seeds 11.9%, 12.1%), reader 99.39%, singletons 71.5%</title><rect x="345" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="375.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.0%</text>
+</g>
+<g><title>s 0.125, f 0.15: split share 13.6% (seeds 13.5%, 13.6%), reader 99.43%, singletons 74.1%</title><rect x="407" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="437.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.6%</text>
+</g>
+<g><title>s 0.125, f 0.18: split share 12.6% (seeds 12.1%, 13.2%), reader 99.29%, singletons 76.2%</title><rect x="469" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.27" />
+<text x="499.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.6%</text>
+</g>
+<g><title>s 0.125, f 0.21: split share 12.2% (seeds 12.7%, 11.7%), reader 99.28%, singletons 78.3%</title><rect x="531" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="561.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.2%</text>
+</g>
+<g><title>s 0.125, f 0.24: split share 12.2% (seeds 12.9%, 11.4%), reader 99.20%, singletons 79.9%</title><rect x="593" y="137" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.26" />
+<text x="623.0" y="152.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.2%</text>
+</g>
+<text x="86.0" y="176.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.25</text>
+<g><title>s 0.25, f 0.00: split share 5.5% (seeds 5.1%, 6.0%), reader 99.61%, singletons 58.6%</title><rect x="97" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.15" />
+<text x="127.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5.5%</text>
+</g>
+<g><title>s 0.25, f 0.03: split share 9.2% (seeds 9.3%, 9.2%), reader 99.58%, singletons 62.9%</title><rect x="159" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.21" />
+<text x="189.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">9.2%</text>
+</g>
+<g><title>s 0.25, f 0.06: split share 12.3% (seeds 12.5%, 12.2%), reader 99.41%, singletons 65.0%</title><rect x="221" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.27" />
+<text x="251.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.3%</text>
+</g>
+<g><title>s 0.25, f 0.09: split share 13.7% (seeds 13.6%, 13.7%), reader 99.41%, singletons 69.2%</title><rect x="283" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="313.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.7%</text>
+</g>
+<g><title>s 0.25, f 0.12: split share 13.1% (seeds 13.2%, 13.1%), reader 99.35%, singletons 71.3%</title><rect x="345" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.28" />
+<text x="375.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.1%</text>
+</g>
+<g><title>s 0.25, f 0.15: split share 13.9% (seeds 13.9%, 13.9%), reader 99.32%, singletons 73.6%</title><rect x="407" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="437.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.9%</text>
+</g>
+<g><title>s 0.25, f 0.18: split share 13.1% (seeds 13.1%, 13.0%), reader 99.34%, singletons 76.1%</title><rect x="469" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.28" />
+<text x="499.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.1%</text>
+</g>
+<g><title>s 0.25, f 0.21: split share 13.1% (seeds 13.5%, 12.7%), reader 99.13%, singletons 78.1%</title><rect x="531" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.28" />
+<text x="561.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.1%</text>
+</g>
+<g><title>s 0.25, f 0.24: split share 12.7% (seeds 13.0%, 12.3%), reader 99.17%, singletons 80.2%</title><rect x="593" y="161" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.27" />
+<text x="623.0" y="176.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12.7%</text>
+</g>
+<text x="86.0" y="200.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.375</text>
+<g><title>s 0.375, f 0.00: split share 6.4% (seeds 6.5%, 6.2%), reader 99.60%, singletons 57.6%</title><rect x="97" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.16" />
+<text x="127.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.4%</text>
+</g>
+<g><title>s 0.375, f 0.03: split share 10.4% (seeds 9.9%, 10.9%), reader 99.44%, singletons 61.4%</title><rect x="159" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.23" />
+<text x="189.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10.4%</text>
+</g>
+<g><title>s 0.375, f 0.06: split share 13.4% (seeds 13.4%, 13.4%), reader 99.42%, singletons 64.8%</title><rect x="221" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.28" />
+<text x="251.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.4%</text>
+</g>
+<g><title>s 0.375, f 0.09: split share 14.7% (seeds 14.4%, 14.9%), reader 99.41%, singletons 67.6%</title><rect x="283" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.31" />
+<text x="313.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.7%</text>
+</g>
+<g><title>s 0.375, f 0.12: split share 14.4% (seeds 14.6%, 14.2%), reader 99.37%, singletons 71.2%</title><rect x="345" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="375.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.4%</text>
+</g>
+<g><title>s 0.375, f 0.15: split share 15.2% (seeds 15.4%, 15.0%), reader 99.35%, singletons 73.9%</title><rect x="407" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="437.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.2%</text>
+</g>
+<g><title>s 0.375, f 0.18: split share 14.1% (seeds 13.9%, 14.4%), reader 99.30%, singletons 75.8%</title><rect x="469" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="499.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.1%</text>
+</g>
+<g><title>s 0.375, f 0.21: split share 13.9% (seeds 14.1%, 13.7%), reader 99.24%, singletons 77.8%</title><rect x="531" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="561.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.9%</text>
+</g>
+<g><title>s 0.375, f 0.24: split share 13.8% (seeds 14.6%, 13.0%), reader 99.15%, singletons 79.2%</title><rect x="593" y="185" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="623.0" y="200.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.8%</text>
+</g>
+<text x="86.0" y="224.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<g><title>s 0.5, f 0.00: split share 6.0% (seeds 6.2%, 5.7%), reader 99.57%, singletons 55.8%</title><rect x="97" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.15" />
+<text x="127.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.0%</text>
+</g>
+<g><title>s 0.5, f 0.03: split share 10.7% (seeds 11.2%, 10.2%), reader 99.47%, singletons 60.5%</title><rect x="159" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.24" />
+<text x="189.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10.7%</text>
+</g>
+<g><title>s 0.5, f 0.06: split share 13.5% (seeds 13.8%, 13.2%), reader 99.50%, singletons 64.7%</title><rect x="221" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="251.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.5%</text>
+</g>
+<g><title>s 0.5, f 0.09: split share 14.3% (seeds 13.7%, 14.9%), reader 99.41%, singletons 68.5%</title><rect x="283" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="313.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.3%</text>
+</g>
+<g><title>s 0.5, f 0.12: split share 15.2% (seeds 15.1%, 15.3%), reader 99.35%, singletons 70.8%</title><rect x="345" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.31" />
+<text x="375.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.2%</text>
+</g>
+<g><title>s 0.5, f 0.15: split share 15.6% (seeds 16.4%, 14.8%), reader 99.40%, singletons 73.4%</title><rect x="407" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="437.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.6%</text>
+</g>
+<g><title>s 0.5, f 0.18: split share 15.5% (seeds 16.3%, 14.7%), reader 99.18%, singletons 75.6%</title><rect x="469" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="499.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.5%</text>
+</g>
+<g><title>s 0.5, f 0.21: split share 15.5% (seeds 15.4%, 15.6%), reader 99.21%, singletons 77.6%</title><rect x="531" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="561.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.5%</text>
+</g>
+<g><title>s 0.5, f 0.24: split share 14.4% (seeds 15.0%, 13.9%), reader 99.13%, singletons 79.3%</title><rect x="593" y="209" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="623.0" y="224.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.4%</text>
+</g>
+<text x="86.0" y="248.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.625</text>
+<g><title>s 0.625, f 0.00: split share 6.5% (seeds 6.4%, 6.6%), reader 99.59%, singletons 55.6%</title><rect x="97" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.16" />
+<text x="127.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.5%</text>
+</g>
+<g><title>s 0.625, f 0.03: split share 11.7% (seeds 11.3%, 12.0%), reader 99.50%, singletons 61.6%</title><rect x="159" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.25" />
+<text x="189.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">11.7%</text>
+</g>
+<g><title>s 0.625, f 0.06: split share 14.6% (seeds 14.1%, 15.1%), reader 99.43%, singletons 65.1%</title><rect x="221" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="251.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.6%</text>
+</g>
+<g><title>s 0.625, f 0.09: split share 16.1% (seeds 16.7%, 15.5%), reader 99.47%, singletons 68.4%</title><rect x="283" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.33" />
+<text x="313.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.1%</text>
+</g>
+<g><title>s 0.625, f 0.12: split share 15.7% (seeds 16.2%, 15.2%), reader 99.25%, singletons 71.0%</title><rect x="345" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="375.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.7%</text>
+</g>
+<g><title>s 0.625, f 0.15: split share 16.1% (seeds 17.0%, 15.3%), reader 99.33%, singletons 73.6%</title><rect x="407" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.33" />
+<text x="437.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.1%</text>
+</g>
+<g><title>s 0.625, f 0.18: split share 16.1% (seeds 16.6%, 15.6%), reader 99.29%, singletons 75.8%</title><rect x="469" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.33" />
+<text x="499.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.1%</text>
+</g>
+<g><title>s 0.625, f 0.21: split share 15.5% (seeds 15.7%, 15.2%), reader 99.25%, singletons 77.9%</title><rect x="531" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="561.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.5%</text>
+</g>
+<g><title>s 0.625, f 0.24: split share 15.0% (seeds 15.5%, 14.5%), reader 99.07%, singletons 79.2%</title><rect x="593" y="233" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.31" />
+<text x="623.0" y="248.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.0%</text>
+</g>
+<text x="86.0" y="272.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.75</text>
+<g><title>s 0.75, f 0.00: split share 7.2% (seeds 7.4%, 7.1%), reader 99.57%, singletons 57.5%</title><rect x="97" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.18" />
+<text x="127.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7.2%</text>
+</g>
+<g><title>s 0.75, f 0.03: split share 11.5% (seeds 10.7%, 12.4%), reader 99.55%, singletons 60.9%</title><rect x="159" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.25" />
+<text x="189.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">11.5%</text>
+</g>
+<g><title>s 0.75, f 0.06: split share 14.4% (seeds 13.5%, 15.2%), reader 99.49%, singletons 65.6%</title><rect x="221" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.30" />
+<text x="251.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.4%</text>
+</g>
+<g><title>s 0.75, f 0.09: split share 16.3% (seeds 15.4%, 17.2%), reader 99.41%, singletons 68.5%</title><rect x="283" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.33" />
+<text x="313.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.3%</text>
+</g>
+<g><title>s 0.75, f 0.12: split share 16.4% (seeds 17.1%, 15.6%), reader 99.42%, singletons 72.1%</title><rect x="345" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="375.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.4%</text>
+</g>
+<g><title>s 0.75, f 0.15: split share 16.7% (seeds 17.1%, 16.3%), reader 99.37%, singletons 73.5%</title><rect x="407" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="437.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.7%</text>
+</g>
+<g><title>s 0.75, f 0.18: split share 17.1% (seeds 17.4%, 16.8%), reader 99.19%, singletons 75.5%</title><rect x="469" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="499.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.1%</text>
+</g>
+<g><title>s 0.75, f 0.21: split share 16.4% (seeds 16.3%, 16.6%), reader 99.12%, singletons 78.0%</title><rect x="531" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="561.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.4%</text>
+</g>
+<g><title>s 0.75, f 0.24: split share 15.5% (seeds 16.3%, 14.7%), reader 99.12%, singletons 79.7%</title><rect x="593" y="257" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="623.0" y="272.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.5%</text>
+</g>
+<text x="86.0" y="296.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.875</text>
+<g><title>s 0.875, f 0.00: split share 6.7% (seeds 7.1%, 6.2%), reader 99.55%, singletons 54.9%</title><rect x="97" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.17" />
+<text x="127.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.7%</text>
+</g>
+<g><title>s 0.875, f 0.03: split share 13.5% (seeds 13.7%, 13.3%), reader 99.49%, singletons 60.7%</title><rect x="159" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.28" />
+<text x="189.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.5%</text>
+</g>
+<g><title>s 0.875, f 0.06: split share 16.0% (seeds 15.0%, 17.0%), reader 99.46%, singletons 63.9%</title><rect x="221" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.33" />
+<text x="251.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.0%</text>
+</g>
+<g><title>s 0.875, f 0.09: split share 17.4% (seeds 17.1%, 17.7%), reader 99.47%, singletons 68.0%</title><rect x="283" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="313.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.4%</text>
+</g>
+<g><title>s 0.875, f 0.12: split share 17.7% (seeds 17.6%, 17.8%), reader 99.35%, singletons 70.1%</title><rect x="345" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.36" />
+<text x="375.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.7%</text>
+</g>
+<g><title>s 0.875, f 0.15: split share 19.1% (seeds 19.1%, 19.0%), reader 99.32%, singletons 73.4%</title><rect x="407" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.38" />
+<text x="437.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.1%</text>
+</g>
+<g><title>s 0.875, f 0.18: split share 18.5% (seeds 19.3%, 17.6%), reader 99.29%, singletons 75.5%</title><rect x="469" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.37" />
+<text x="499.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18.5%</text>
+</g>
+<g><title>s 0.875, f 0.21: split share 17.5% (seeds 18.5%, 16.4%), reader 99.19%, singletons 77.6%</title><rect x="531" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="561.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.5%</text>
+</g>
+<g><title>s 0.875, f 0.24: split share 17.2% (seeds 17.0%, 17.3%), reader 99.13%, singletons 79.2%</title><rect x="593" y="281" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="623.0" y="296.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.2%</text>
+</g>
+<text x="86.0" y="320.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<g><title>s 1, f 0.00: split share 6.6% (seeds 6.2%, 6.9%), reader 99.61%, singletons 54.5%</title><rect x="97" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.16" />
+<text x="127.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.6%</text>
+</g>
+<g><title>s 1, f 0.03: split share 13.6% (seeds 13.8%, 13.5%), reader 99.54%, singletons 59.2%</title><rect x="159" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.29" />
+<text x="189.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">13.6%</text>
+</g>
+<g><title>s 1, f 0.06: split share 17.2% (seeds 16.1%, 18.3%), reader 99.46%, singletons 64.0%</title><rect x="221" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="251.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.2%</text>
+</g>
+<g><title>s 1, f 0.09: split share 18.7% (seeds 18.5%, 18.8%), reader 99.43%, singletons 67.2%</title><rect x="283" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.38" />
+<text x="313.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18.7%</text>
+</g>
+<g><title>s 1, f 0.12: split share 20.1% (seeds 20.0%, 20.2%), reader 99.42%, singletons 70.7%</title><rect x="345" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.40" />
+<text x="375.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.1%</text>
+</g>
+<g><title>s 1, f 0.15: split share 19.3% (seeds 19.9%, 18.6%), reader 99.39%, singletons 72.6%</title><rect x="407" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="437.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.3%</text>
+</g>
+<g><title>s 1, f 0.18: split share 19.3% (seeds 19.5%, 19.1%), reader 99.34%, singletons 75.2%</title><rect x="469" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="499.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.3%</text>
+</g>
+<g><title>s 1, f 0.21: split share 19.6% (seeds 20.1%, 19.1%), reader 99.25%, singletons 77.4%</title><rect x="531" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="561.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.6%</text>
+</g>
+<g><title>s 1, f 0.24: split share 18.6% (seeds 19.4%, 17.9%), reader 99.21%, singletons 78.8%</title><rect x="593" y="305" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.37" />
+<text x="623.0" y="320.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18.6%</text>
+</g>
+<text x="86.0" y="344.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.125</text>
+<g><title>s 1.125, f 0.00: split share 6.7% (seeds 5.9%, 7.5%), reader 99.49%, singletons 54.7%</title><rect x="97" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.17" />
+<text x="127.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.7%</text>
+</g>
+<g><title>s 1.125, f 0.03: split share 15.0% (seeds 14.6%, 15.4%), reader 99.51%, singletons 60.2%</title><rect x="159" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.31" />
+<text x="189.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.0%</text>
+</g>
+<g><title>s 1.125, f 0.06: split share 19.3% (seeds 18.2%, 20.4%), reader 99.38%, singletons 63.5%</title><rect x="221" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="251.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.3%</text>
+</g>
+<g><title>s 1.125, f 0.09: split share 19.7% (seeds 20.6%, 18.8%), reader 99.38%, singletons 66.9%</title><rect x="283" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="313.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.7%</text>
+</g>
+<g><title>s 1.125, f 0.12: split share 20.4% (seeds 20.5%, 20.2%), reader 99.45%, singletons 71.3%</title><rect x="345" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="375.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.4%</text>
+</g>
+<g><title>s 1.125, f 0.15: split share 20.9% (seeds 21.8%, 20.0%), reader 99.38%, singletons 72.7%</title><rect x="407" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="437.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.9%</text>
+</g>
+<g><title>s 1.125, f 0.18: split share 20.5% (seeds 21.0%, 20.0%), reader 99.33%, singletons 74.8%</title><rect x="469" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="499.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.5%</text>
+</g>
+<g><title>s 1.125, f 0.21: split share 20.6% (seeds 21.0%, 20.1%), reader 99.26%, singletons 77.5%</title><rect x="531" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="561.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.6%</text>
+</g>
+<g><title>s 1.125, f 0.24: split share 19.5% (seeds 20.5%, 18.5%), reader 99.18%, singletons 78.9%</title><rect x="593" y="329" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="623.0" y="344.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.5%</text>
+</g>
+<text x="86.0" y="368.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.25</text>
+<g><title>s 1.25, f 0.00: split share 6.7% (seeds 6.4%, 7.0%), reader 99.56%, singletons 53.6%</title><rect x="97" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.17" />
+<text x="127.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.7%</text>
+</g>
+<g><title>s 1.25, f 0.03: split share 14.7% (seeds 14.0%, 15.5%), reader 99.55%, singletons 59.6%</title><rect x="159" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.31" />
+<text x="189.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">14.7%</text>
+</g>
+<g><title>s 1.25, f 0.06: split share 18.5% (seeds 17.2%, 19.8%), reader 99.44%, singletons 64.7%</title><rect x="221" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.37" />
+<text x="251.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18.5%</text>
+</g>
+<g><title>s 1.25, f 0.09: split share 20.4% (seeds 19.9%, 20.9%), reader 99.41%, singletons 67.3%</title><rect x="283" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="313.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.4%</text>
+</g>
+<g><title>s 1.25, f 0.12: split share 21.0% (seeds 22.0%, 20.0%), reader 99.42%, singletons 70.3%</title><rect x="345" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.42" />
+<text x="375.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.0%</text>
+</g>
+<g><title>s 1.25, f 0.15: split share 21.2% (seeds 21.7%, 20.6%), reader 99.42%, singletons 73.3%</title><rect x="407" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.42" />
+<text x="437.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.2%</text>
+</g>
+<g><title>s 1.25, f 0.18: split share 21.5% (seeds 22.7%, 20.3%), reader 99.33%, singletons 74.8%</title><rect x="469" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.43" />
+<text x="499.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.5%</text>
+</g>
+<g><title>s 1.25, f 0.21: split share 20.4% (seeds 20.8%, 19.9%), reader 99.27%, singletons 77.1%</title><rect x="531" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.40" />
+<text x="561.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.4%</text>
+</g>
+<g><title>s 1.25, f 0.24: split share 20.5% (seeds 21.5%, 19.6%), reader 99.21%, singletons 78.6%</title><rect x="593" y="353" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="623.0" y="368.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.5%</text>
+</g>
+<text x="86.0" y="392.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.375</text>
+<g><title>s 1.375, f 0.00: split share 7.5% (seeds 7.8%, 7.2%), reader 99.56%, singletons 53.0%</title><rect x="97" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.18" />
+<text x="127.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7.5%</text>
+</g>
+<g><title>s 1.375, f 0.03: split share 15.6% (seeds 15.2%, 16.0%), reader 99.54%, singletons 57.9%</title><rect x="159" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.32" />
+<text x="189.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15.6%</text>
+</g>
+<g><title>s 1.375, f 0.06: split share 20.5% (seeds 19.6%, 21.4%), reader 99.35%, singletons 63.6%</title><rect x="221" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.41" />
+<text x="251.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20.5%</text>
+</g>
+<g><title>s 1.375, f 0.09: split share 21.8% (seeds 22.2%, 21.4%), reader 99.42%, singletons 67.4%</title><rect x="283" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.43" />
+<text x="313.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.8%</text>
+</g>
+<g><title>s 1.375, f 0.12: split share 23.3% (seeds 23.1%, 23.5%), reader 99.41%, singletons 70.1%</title><rect x="345" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.46" />
+<text x="375.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">23.3%</text>
+</g>
+<g><title>s 1.375, f 0.15: split share 22.6% (seeds 23.6%, 21.7%), reader 99.24%, singletons 73.1%</title><rect x="407" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.44" />
+<text x="437.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.6%</text>
+</g>
+<g><title>s 1.375, f 0.18: split share 22.7% (seeds 23.9%, 21.4%), reader 99.37%, singletons 75.1%</title><rect x="469" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.44" />
+<text x="499.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.7%</text>
+</g>
+<g><title>s 1.375, f 0.21: split share 21.9% (seeds 21.8%, 22.0%), reader 99.29%, singletons 76.9%</title><rect x="531" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.43" />
+<text x="561.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.9%</text>
+</g>
+<g><title>s 1.375, f 0.24: split share 21.5% (seeds 21.7%, 21.3%), reader 99.21%, singletons 79.2%</title><rect x="593" y="377" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.42" />
+<text x="623.0" y="392.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.5%</text>
+</g>
+<text x="86.0" y="416.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.5</text>
+<g><title>s 1.5, f 0.00: split share 7.8% (seeds 8.1%, 7.5%), reader 99.56%, singletons 52.2%</title><rect x="97" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.19" />
+<text x="127.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7.8%</text>
+</g>
+<g><title>s 1.5, f 0.03: split share 16.5% (seeds 17.2%, 15.9%), reader 99.56%, singletons 58.5%</title><rect x="159" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="189.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.5%</text>
+</g>
+<g><title>s 1.5, f 0.06: split share 19.2% (seeds 19.0%, 19.5%), reader 99.45%, singletons 63.6%</title><rect x="221" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.39" />
+<text x="251.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">19.2%</text>
+</g>
+<g><title>s 1.5, f 0.09: split share 22.0% (seeds 22.2%, 21.8%), reader 99.49%, singletons 67.5%</title><rect x="283" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.43" />
+<text x="313.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.0%</text>
+</g>
+<g><title>s 1.5, f 0.12: split share 23.6% (seeds 23.6%, 23.7%), reader 99.43%, singletons 69.8%</title><rect x="345" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.46" />
+<text x="375.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">23.6%</text>
+</g>
+<g><title>s 1.5, f 0.15: split share 23.7% (seeds 23.6%, 23.7%), reader 99.37%, singletons 73.4%</title><rect x="407" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.46" />
+<text x="437.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">23.7%</text>
+</g>
+<g><title>s 1.5, f 0.18: split share 22.9% (seeds 23.3%, 22.4%), reader 99.33%, singletons 75.3%</title><rect x="469" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.45" />
+<text x="499.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.9%</text>
+</g>
+<g><title>s 1.5, f 0.21: split share 23.3% (seeds 23.5%, 23.1%), reader 99.24%, singletons 77.2%</title><rect x="531" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.46" />
+<text x="561.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">23.3%</text>
+</g>
+<g><title>s 1.5, f 0.24: split share 21.5% (seeds 22.1%, 20.9%), reader 99.23%, singletons 79.2%</title><rect x="593" y="401" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.42" />
+<text x="623.0" y="416.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.5%</text>
+</g>
+<text x="86.0" y="440.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.625</text>
+<g><title>s 1.625, f 0.00: split share 7.4% (seeds 7.8%, 7.0%), reader 99.52%, singletons 52.1%</title><rect x="97" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.18" />
+<text x="127.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7.4%</text>
+</g>
+<g><title>s 1.625, f 0.03: split share 16.9% (seeds 17.2%, 16.6%), reader 99.58%, singletons 58.1%</title><rect x="159" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="189.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.9%</text>
+</g>
+<g><title>s 1.625, f 0.06: split share 21.4% (seeds 20.6%, 22.2%), reader 99.41%, singletons 63.5%</title><rect x="221" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.42" />
+<text x="251.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.4%</text>
+</g>
+<g><title>s 1.625, f 0.09: split share 22.6% (seeds 22.4%, 22.7%), reader 99.42%, singletons 67.4%</title><rect x="283" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.44" />
+<text x="313.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.6%</text>
+</g>
+<g><title>s 1.625, f 0.12: split share 25.1% (seeds 24.6%, 25.6%), reader 99.49%, singletons 71.0%</title><rect x="345" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="375.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.1%</text>
+</g>
+<g><title>s 1.625, f 0.15: split share 25.5% (seeds 25.2%, 25.7%), reader 99.46%, singletons 72.5%</title><rect x="407" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="437.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.5%</text>
+</g>
+<g><title>s 1.625, f 0.18: split share 24.5% (seeds 24.3%, 24.8%), reader 99.42%, singletons 75.4%</title><rect x="469" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="499.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.5%</text>
+</g>
+<g><title>s 1.625, f 0.21: split share 24.4% (seeds 24.8%, 24.1%), reader 99.29%, singletons 77.2%</title><rect x="531" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="561.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.4%</text>
+</g>
+<g><title>s 1.625, f 0.24: split share 23.2% (seeds 23.3%, 23.1%), reader 99.26%, singletons 78.9%</title><rect x="593" y="425" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.46" />
+<text x="623.0" y="440.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">23.2%</text>
+</g>
+<text x="86.0" y="464.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.75</text>
+<g><title>s 1.75, f 0.00: split share 7.6% (seeds 7.2%, 8.1%), reader 99.46%, singletons 51.5%</title><rect x="97" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.18" />
+<text x="127.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">7.6%</text>
+</g>
+<g><title>s 1.75, f 0.03: split share 16.5% (seeds 16.2%, 16.8%), reader 99.53%, singletons 58.7%</title><rect x="159" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.34" />
+<text x="189.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">16.5%</text>
+</g>
+<g><title>s 1.75, f 0.06: split share 21.5% (seeds 20.5%, 22.5%), reader 99.45%, singletons 63.0%</title><rect x="221" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.43" />
+<text x="251.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">21.5%</text>
+</g>
+<g><title>s 1.75, f 0.09: split share 24.4% (seeds 24.7%, 24.2%), reader 99.52%, singletons 66.3%</title><rect x="283" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="313.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.4%</text>
+</g>
+<g><title>s 1.75, f 0.12: split share 25.7% (seeds 25.6%, 25.8%), reader 99.43%, singletons 70.2%</title><rect x="345" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.50" stroke="#eb6834" stroke-width="1.5"/>
+<text x="375.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.7%</text>
+</g>
+<g><title>s 1.75, f 0.15: split share 25.6% (seeds 26.9%, 24.3%), reader 99.46%, singletons 72.6%</title><rect x="407" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.50" stroke="#eb6834" stroke-width="1.5"/>
+<text x="437.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.6%</text>
+</g>
+<g><title>s 1.75, f 0.18: split share 25.9% (seeds 26.7%, 25.2%), reader 99.40%, singletons 75.1%</title><rect x="469" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.50" stroke="#eb6834" stroke-width="1.5"/>
+<text x="499.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.9%</text>
+</g>
+<g><title>s 1.75, f 0.21: split share 24.3% (seeds 25.9%, 22.8%), reader 99.27%, singletons 77.0%</title><rect x="531" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.47" />
+<text x="561.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.3%</text>
+</g>
+<g><title>s 1.75, f 0.24: split share 24.1% (seeds 23.5%, 24.8%), reader 99.32%, singletons 78.7%</title><rect x="593" y="449" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.47" />
+<text x="623.0" y="464.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.1%</text>
+</g>
+<text x="86.0" y="488.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.875</text>
+<g><title>s 1.875, f 0.00: split share 6.9% (seeds 6.5%, 7.4%), reader 99.53%, singletons 52.6%</title><rect x="97" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.17" />
+<text x="127.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.9%</text>
+</g>
+<g><title>s 1.875, f 0.03: split share 17.1% (seeds 16.2%, 17.9%), reader 99.53%, singletons 58.4%</title><rect x="159" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.35" />
+<text x="189.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">17.1%</text>
+</g>
+<g><title>s 1.875, f 0.06: split share 22.6% (seeds 21.1%, 24.2%), reader 99.40%, singletons 63.3%</title><rect x="221" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.44" />
+<text x="251.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">22.6%</text>
+</g>
+<g><title>s 1.875, f 0.09: split share 24.8% (seeds 26.1%, 23.4%), reader 99.44%, singletons 66.6%</title><rect x="283" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="313.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.8%</text>
+</g>
+<g><title>s 1.875, f 0.12: split share 25.0% (seeds 24.6%, 25.5%), reader 99.48%, singletons 70.0%</title><rect x="345" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="375.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.0%</text>
+</g>
+<g><title>s 1.875, f 0.15: split share 26.8% (seeds 26.9%, 26.8%), reader 99.44%, singletons 72.7%</title><rect x="407" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.52" stroke="#eb6834" stroke-width="1.5"/>
+<text x="437.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">26.8%</text>
+</g>
+<g><title>s 1.875, f 0.18: split share 26.2% (seeds 26.0%, 26.4%), reader 99.44%, singletons 75.6%</title><rect x="469" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.51" stroke="#eb6834" stroke-width="1.5"/>
+<text x="499.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">26.2%</text>
+</g>
+<g><title>s 1.875, f 0.21: split share 25.1% (seeds 26.4%, 23.8%), reader 99.29%, singletons 77.3%</title><rect x="531" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="561.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.1%</text>
+</g>
+<g><title>s 1.875, f 0.24: split share 24.8% (seeds 25.4%, 24.2%), reader 99.32%, singletons 78.5%</title><rect x="593" y="473" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="623.0" y="488.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.8%</text>
+</g>
+<text x="86.0" y="512.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<g><title>s 2, f 0.00: split share 6.1% (seeds 4.7%, 7.5%), reader 99.57%, singletons 51.0%</title><rect x="97" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.16" />
+<text x="127.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6.1%</text>
+</g>
+<g><title>s 2, f 0.03: split share 18.3% (seeds 18.0%, 18.5%), reader 99.50%, singletons 56.8%</title><rect x="159" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.37" />
+<text x="189.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">18.3%</text>
+</g>
+<g><title>s 2, f 0.06: split share 24.8% (seeds 24.3%, 25.2%), reader 99.48%, singletons 62.0%</title><rect x="221" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.48" />
+<text x="251.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">24.8%</text>
+</g>
+<g><title>s 2, f 0.09: split share 25.1% (seeds 24.7%, 25.6%), reader 99.46%, singletons 66.5%</title><rect x="283" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="313.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.1%</text>
+</g>
+<g><title>s 2, f 0.12: split share 26.9% (seeds 26.2%, 27.5%), reader 99.49%, singletons 70.1%</title><rect x="345" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.52" stroke="#eb6834" stroke-width="1.5"/>
+<text x="375.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">26.9%</text>
+</g>
+<g><title>s 2, f 0.15: split share 28.7% (seeds 28.1%, 29.2%), reader 99.43%, singletons 72.4%</title><rect x="407" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.55" stroke="#0b0b0b" stroke-width="2"/>
+<text x="437.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">28.7%</text>
+</g>
+<g><title>s 2, f 0.18: split share 26.6% (seeds 25.9%, 27.2%), reader 99.41%, singletons 75.2%</title><rect x="469" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.51" stroke="#eb6834" stroke-width="1.5"/>
+<text x="499.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">26.6%</text>
+</g>
+<g><title>s 2, f 0.21: split share 26.2% (seeds 26.4%, 26.0%), reader 99.31%, singletons 76.5%</title><rect x="531" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.51" stroke="#eb6834" stroke-width="1.5"/>
+<text x="561.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">26.2%</text>
+</g>
+<g><title>s 2, f 0.24: split share 25.3% (seeds 26.2%, 24.5%), reader 99.34%, singletons 78.6%</title><rect x="593" y="497" width="60" height="22" rx="3" fill="#2a78d6" fill-opacity="0.49" stroke="#eb6834" stroke-width="1.5"/>
+<text x="623.0" y="512.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">25.3%</text>
+</g>
+<text x="16.0" y="542.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="normal">Ringed: highest readable cell, s 2, f 0.15, 28.7% (-13.7% against Voynich A).</text>
+<text x="16.0" y="562.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t515_split_scan.py  ·  r2, q .50, m .25  ·  plaintext: Latin Bible  ·  Apple M5, 32 GB, macOS 27.0.1</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="684" y="562" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>

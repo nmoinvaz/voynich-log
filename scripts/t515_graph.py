@@ -13,7 +13,7 @@ top = max(at(s, f)["split"] for s in S for f in FS)
 svg = Svg(W)
 svg.text(16, 24, "T515: split share of the fused cipher on Currier A's layout", size=15, fill=INK, weight="bold")
 caption(svg, 16, 46, f"Voynich A {V['split']:.1%}; line at 75% of it, {line:.1%}. Readable cells at the line or above: {len(d['reach'])}",
-        "one-off words that split into two common words, mean of seeds 520 and 521; darker = higher; × = reader under 99%")
+        "one-off words that split into two common words, mean of seeds 520 and 521; darker = higher; orange outline = at the line; × = reader under 99%")
 svg.text(X + CW * len(FS) / 2, Y - 22, "f, share of word pairs run together", size=11, fill=INK, anchor="middle")
 for j, f in enumerate(FS):
     svg.text(X + (j + .5) * CW, Y - 6, f"{f:.2f}", size=10, anchor="middle", tabular=True)
