@@ -1,0 +1,1 @@
+Main keeps the T546 verdict texts for both readings (results/t546/ for half, results/t546/cell/ for cell; seeds 680-684). The fit-grid texts (results/t546/grid/) are on branch agent/t546-final-pen-lift at 1b8a1d8.
