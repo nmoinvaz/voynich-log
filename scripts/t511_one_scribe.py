@@ -141,13 +141,15 @@ def main():
     md += ["", "Traits missed:", ""] + [f"- {L} seed {i}: {', '.join(misses[L, i]) or 'none'}" for L in "AB" for i in SEEDS]
     md += ["", "## Verdict", ""] + [f"- {L}{' (decides nothing)' if L == 'A' else ''}: " +
                                      "; ".join(f"{k}: {'yes' if v else 'no'}" for k, v in checks[L].items()) for L in "AB"]
+    gates_ok = {L: N.passes(MED[L], V[L]) for L in "AB"}
+    md += [f"- gates on the medians (edge and singletons within 25%), {L}: " + "; ".join(f"{k}: {'yes' if v else 'no'}" for k, v in gates_ok[L].items()) for L in "AB"]
     md += [f"- B median misses {MED['B']['misses']} (refuted at 7), singletons {MED['B']['single']:.1%} (refuted under 55%)",
            f"- lowest recovery over the ten verdict texts: {min(ctl.values()):.2%}", f"- Verdict: {verdict}"]
     (OUT / "t511.md").write_text("\n".join(md) + "\n"); say("\n".join(md))
     drop = lambda r: {k: v for k, v in r.items() if k != "t448"}
     json.dump({"fit": fit, "control": control_json, "voynich": {L: drop(V[L]) for L in "AB"}, "voynich_gates": VX, "median": MED,
                "seeds": {f"{L}|{i}": {**drop(r), "misses": misses[L, i]} for (L, i), r in M.items()},
-               "gates": {f"{L}|{i}": r for (L, i), r in G.items()}, "checks": checks, "verdict": verdict},
+               "gates": {f"{L}|{i}": r for (L, i), r in G.items()}, "checks": checks, "gates_ok": gates_ok, "verdict": verdict},
               open(OUT / "t511.json", "w"), indent=1)
 
 
