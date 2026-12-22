@@ -53,3 +53,17 @@ A class carries B's residual by the issue rule if its restoration alone
 leaves an interval containing zero and each other single-class restoration
 leaves an interval strictly above zero. Otherwise call it shared or unresolved.
 The test is exploratory and cannot identify which transcription is correct.
+
+## Pre-score audit
+
+The native-line check stopped before scoring on one drawing gap. ZL f34r.5
+has a `<~>` marker after glyph 23. The native reader treats it as a boundary.
+T369's scoring reader strips it. Every other selected line matches its
+scoring stream and all glyphs match. Within the span from position 21 to 29
+the scored ZL cut is at 28, the scored GC cut at 23. This is a shift.
+Counting the native gap would turn the discrepancy into a merge.
+
+Use the effective scoring boundaries throughout, retaining T714's exact
+sample and estimates. Require the precise native discrepancy above and
+no others. The event definitions and exact zero requirement are unchanged.
+The report will show the native counts alongside the scoring counts.
