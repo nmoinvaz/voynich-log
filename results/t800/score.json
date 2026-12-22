@@ -1,0 +1,112 @@
+{
+ "inputs": {
+  "ZL": {
+   "file": "ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "paragraphs": 414,
+   "last_lines": 414,
+   "last_lines_in_B_test": 331,
+   "other_lines_in_B_test": 1475,
+   "words_last": 2243,
+   "words_other": 13657,
+   "last_words_in_unfitted_cells": 0
+  },
+  "IT": {
+   "file": "IT2a-n.txt",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+   "paragraphs": 407,
+   "last_lines": 407,
+   "last_lines_in_B_test": 327,
+   "other_lines_in_B_test": 1459,
+   "words_last": 2248,
+   "words_other": 13280,
+   "last_words_in_unfitted_cells": 0
+  },
+  "Timm": {
+   "file": "timm_generated_text.txt",
+   "sha256": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+   "paragraphs": 214,
+   "last_lines": 214,
+   "last_lines_in_B_test": 124,
+   "other_lines_in_B_test": 736,
+   "words_last": 934,
+   "words_other": 6489,
+   "last_words_in_unfitted_cells": 0
+  }
+ },
+ "scores": {
+  "ZL": {
+   "A": {
+    "effect": 0.003318873991581341,
+    "se": 0.010035061521400379,
+    "z": 0.3307278171143884,
+    "p": 0.3704250443038426
+   },
+   "B": {
+    "effect": 0.07490650903822092,
+    "se": 0.020848341652210733,
+    "z": 3.592924093810499,
+    "p": 0.0001634939318003138
+   },
+   "rates": {
+    "last": {
+     "match": 0.31297369594293356,
+     "chance": 0.24431941907007063
+    },
+    "other": {
+     "match": 0.3298674672329208,
+     "chance": 0.26944943260244075
+    }
+   }
+  },
+  "IT": {
+   "A": {
+    "effect": 0.015302098692591137,
+    "se": 0.009883180875935595,
+    "z": 1.5482969384735215,
+    "p": 0.060775410611662445
+   },
+   "B": {
+    "effect": 0.07352860603478832,
+    "se": 0.02062673338433168,
+    "z": 3.564723733261688,
+    "p": 0.00018211981955155253
+   },
+   "rates": {
+    "last": {
+     "match": 0.326067615658363,
+     "chance": 0.24465979449220485
+    },
+    "other": {
+     "match": 0.3208584337349398,
+     "chance": 0.26503349845673135
+    }
+   }
+  },
+  "Timm": {
+   "A": {
+    "effect": 0.016679756172767946,
+    "se": 0.01892181101548683,
+    "z": 0.8815095002860011,
+    "p": 0.18902105713155548
+   },
+   "B": {
+    "effect": -0.02810875634631886,
+    "se": 0.03507996633387863,
+    "z": -0.8012766055357559,
+    "p": 0.7885142343737752
+   },
+   "rates": {
+    "last": {
+     "match": 0.45610278372591007,
+     "chance": 0.3687405821238797
+    },
+    "other": {
+     "match": 0.4208660810602558,
+     "chance": 0.3617911793747824
+    }
+   }
+  }
+ },
+ "verdict": "undecided"
+}
