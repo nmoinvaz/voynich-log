@@ -35,7 +35,7 @@ B second half minus first, in points (standard error):
 
 ## Why the gate did not catch it
 
-The gate drew outcomes from chance rates. Those carry no real position profile, so a fitted model that is wrong for short lines could not fail there. A placebo on real outcomes would have shown it: mark some non-last lines as last, matched on word count to the real ones or just short, and require B to stay quiet.
+The gate drew outcomes from chance rates. Those carry no real position profile, so a fitted model that is wrong for short lines could not fail there. A placebo on real outcomes could show it: mark some non-last lines as last, matched on word count to the real ones or just short, and require B to stay quiet.
 
 ## Limits
 
