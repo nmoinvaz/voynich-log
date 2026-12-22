@@ -335,3 +335,4 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T482: zodiac label rings of exactly ten are commoner than chance, as decans of a 30-label sign predict; no Pythagorean 1-2-3-4 grouping (F561).
 - 2026-12-21: T500: one chart drawn up in advance serves both sections if the B scribe follows it more often (j .35 vs .15); B then passes the four gates narrowly but misses 5 of 12 (F565).
 - 2026-12-21: T498: copying each quire's sheet from the previous one with one-glyph changes gives vocabulary drift (restocking did not), at half the Voynich's size and with a swollen word stock (F566).
+- 2026-12-21: T490: a B scribe who favors a few cards brings the cipher's glyph entropy to B's (2.002 vs 1.996) with the coupling kept, but loses one-off words (F567). T497: fusion on that deck nearly matches B's one-off words and their splits, but its reader fell just under 99%, so no verdict (F568).
