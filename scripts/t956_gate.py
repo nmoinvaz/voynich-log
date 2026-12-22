@@ -142,7 +142,8 @@ def fixtures(late=False):
     require("".join(r.hand for r in carry) == "344@@???5@", "carry, unset and reset")
     require([r.para for r in carry[:3]] == [1, 0, 2], "end-only split across label")
     require([r.flag for r in carry if r.flag] == ["conflict", "malformed"], "tag errors")
-    require(verdict([head, carry, head]) == "undecided", "uncertain")
+    require(verdict([head, carry, head]) == "refuted", "mixed despite unknowns")
+    require(verdict([head, carry[:8], head]) == "undecided", "uncertain")
     require(verdict([head, head, []]) == verdict([head, head, head[:2]]) == "undecided", "missing")
     require(setting("<@H=2") == ("?", "malformed"), "unterminated tag")
     require(assign(["<f1r> <! $H=1>", "<f1r.1,@P0> <@H=2>a"])[0].flag ==
