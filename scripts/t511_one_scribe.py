@@ -46,7 +46,8 @@ def main():
           "", "### 1. Saved texts reproduced", "", "| Saved text | Byte-identical |", "|---|---|"]
     ok = True
     for L, q, s, f, task, seed in (("A", .5, .625, .12, "t504", 470), ("B", .7, .625, .12, "t504", 470), ("B", .7, 2, .06, "t509", 480)):
-        path = f"{task}/{name(q, s, f)}_{L}_seed{seed}.lines.jsonl"
+        stem = name(q, s, f) if task == "t504" else "r2_q070_m025_fixed_s200_f006"  # T509 writes s times 100
+        path = f"{task}/{stem}_{L}_seed{seed}.lines.jsonl"
         same = F.dump(text(L, q, s, f, seed)) == (RES / path).read_text(); ok &= same
         md.append(f"| {path} | {same} |")
     say("\n".join(md))
