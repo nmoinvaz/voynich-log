@@ -466,6 +466,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-22: T667: B's continuing lines end on a shorter word, beyond 20 of 21 ordinary scribes; A does not (F758). T618: a moving split lattice does not let the solver read our own cipher text (F759).
 - 2026-12-22: T668: the seven opening pairs hold in Davis's hands 1, 2 and 3 alike (F760).
 - 2026-12-22: T669: within one hand, pages of a section share words beyond chance; whether a hand has its own word stock cannot be seen (F761).
+- 2026-12-22: T670: the same-page check of B's short last word is underpowered (F762).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
