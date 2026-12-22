@@ -455,7 +455,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-22: T644: q above ch is a tie between neighboring lines only (F727). T641: ordinary scribes' line starts could not be measured on 400-600 lines (F721). T457: the topic test failed its own controls (F720). T642: on wrongly split text the letter model prefers a wrong key on T580, open on T535 (F722). T483: 203 record cells repaired (F726).
 - 2026-12-22: T651: q above ch replicates in GC2a (F729). T645: the solver reads our cipher only once about 88% of word tokens are split right; mdl gets 69-72% (F728).
 - 2026-12-22: T648: 111 statements reworded to match their findings (F730).
-- 2026-12-22: T647: every line pattern we measured had been reported before, with a measure, except any gallows below any gallows; credits added (F734).
+- 2026-12-22: T647: every line pattern we measured had been reported before, with a measure, except any gallows below any gallows; credits added (F733).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
