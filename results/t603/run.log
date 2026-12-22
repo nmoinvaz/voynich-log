@@ -1,0 +1,54 @@
+## T603 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. c 0 against T577's no-copy B seed 870: lines byte-identical, layout byte-identical (reader 99.34%).
+1. c 0 against T577's no-copy B seed 871: lines byte-identical, layout byte-identical (reader 99.36%).
+1. c 0 against T577's no-copy B seed 872: lines byte-identical, layout byte-identical (reader 99.33%).
+1. c 0 against T577's no-copy B seed 873: lines byte-identical, layout byte-identical (reader 99.34%).
+1. c 0 against T577's no-copy B seed 874: lines byte-identical, layout byte-identical (reader 99.39%).
+1. c 0 against T577's no-copy A seed 870: lines byte-identical, layout byte-identical (reader 99.30%).
+1. c 0 against T577's no-copy A seed 871: lines byte-identical, layout byte-identical (reader 99.19%).
+1. c 0 against T577's no-copy A seed 872: lines byte-identical, layout byte-identical (reader 99.26%).
+1. c 0 against T577's no-copy A seed 873: lines byte-identical, layout byte-identical (reader 99.28%).
+1. c 0 against T577's no-copy A seed 874: lines byte-identical, layout byte-identical (reader 99.36%).
+2. Voynich through T554's partner-excess code: -12.12 (bootstrap -16.59 to -7.72, 30 sheets), nesting slope +1.689: matches.
+verdict: controls-only
+wrote 0.25|B|1010 {'recovered': 0.9939223284730547, 'reused': 0.23474816978037363, 'reused_one_half': 0.0054406528783454014, 'ambiguous': 165}
+wrote 0.25|B|1011 {'recovered': 0.9934381369893615, 'reused': 0.23473557692307692, 'reused_one_half': 0.0047676282051282055, 'ambiguous': 151}
+wrote 0.5|B|1010 {'recovered': 0.9926956424767905, 'reused': 0.46461575389046683, 'reused_one_half': 0.010241228947473697, 'ambiguous': 261}
+wrote 0.25|B|1012 {'recovered': 0.9916015462054006, 'reused': 0.23768104376970037, 'reused_one_half': 0.004309140964768783, 'ambiguous': 156}
+wrote 0.5|B|1011 {'recovered': 0.9921257643872337, 'reused': 0.46955128205128205, 'reused_one_half': 0.009134615384615385, 'ambiguous': 295}
+wrote 0.5|B|1012 {'recovered': 0.9906560249172669, 'reused': 0.47448429956509597, 'reused_one_half': 0.009655667717352273, 'ambiguous': 265}
+wrote 0.75|B|1010 {'recovered': 0.9928350386127297, 'reused': 0.7053246389566749, 'reused_one_half': 0.015041805016601992, 'ambiguous': 273}
+wrote 0.75|B|1011 {'recovered': 0.9900873984307375, 'reused': 0.7042467948717949, 'reused_one_half': 0.014463141025641026, 'ambiguous': 318}
+wrote 1|B|1010 {'recovered': 0.9925283671136637, 'reused': 0.953114373724847, 'reused_one_half': 0.020322438692643118, 'ambiguous': 91}
+wrote 0.75|B|1012 {'recovered': 0.9900998359242471, 'reused': 0.7080955990902925, 'reused_one_half': 0.014603199936160875, 'ambiguous': 317}
+wrote 1|B|1011 {'recovered': 0.9907296233211403, 'reused': 0.9533653846153847, 'reused_one_half': 0.019471153846153846, 'ambiguous': 96}
+wrote 1|B|1012 {'recovered': 0.9900998359242471, 'reused': 0.9537964329888681, 'reused_one_half': 0.020149223955631807, 'ambiguous': 76}
+scored 0.25|B|1010 5 ['edge', 'R', 'wordmi', 'near', 'halves'] near 0.052 mi 0.142
+scored 0.25|B|1011 5 ['edge', 'R', 'wordmi', 'near', 'halves'] near 0.113 mi 0.153
+scored 0.25|B|1012 5 ['edge', 'R', 'wordmi', 'near', 'halves'] near 0.176 mi 0.134
+scored 0.5|B|1010 6 ['edge', 'R', 'reset', 'wordmi', 'near', 'halves'] near 0.009 mi 0.111
+scored 0.5|B|1011 5 ['edge', 'R', 'wordmi', 'near', 'halves'] near 0.02 mi 0.104
+scored 0.5|B|1012 4 ['edge', 'R', 'near', 'halves'] near 0.031 mi 0.097
+scored 0.75|B|1010 5 ['edge', 'R', 'reset', 'near', 'halves'] near -0.084 mi 0.09
+scored 0.75|B|1011 5 ['edge', 'R', 'reset', 'near', 'halves'] near -0.049 mi 0.085
+scored 0.75|B|1012 4 ['edge', 'R', 'near', 'halves'] near 0.005 mi 0.081
+scored 1|B|1010 6 ['edge', 'R', 'reset', 'wordmi', 'near', 'halves'] near -0.262 mi 0.165
+scored 1|B|1011 6 ['edge', 'R', 'reset', 'wordmi', 'near', 'halves'] near -0.205 mi 0.152
+scored 1|B|1012 7 ['edge', 'R', 'reset', 'wordmi', 'near', 'halves', 'drift'] near -0.27 mi 0.141
+chosen c 0.75 {'0.25': {'median misses': 5, 'total misses': 15, 'lowest reader': 0.9916015462054006, 'eligible': True}, '0.5': {'median misses': 5, 'total misses': 15, 'lowest reader': 0.9906560249172669, 'eligible': True}, '0.75': {'median misses': 5, 'total misses': 14, 'lowest reader': 0.9900873984307375, 'eligible': True}, '1': {'median misses': 6, 'total misses': 19, 'lowest reader': 0.9900998359242471, 'eligible': True}}
+wrote 0.75|B|1013 {'recovered': 0.9877592085406071, 'reused': 0.7076114854026307, 'reused_one_half': 0.014356753288418352, 'ambiguous': 317}
+wrote 0.75|B|1014 {'recovered': 0.9923529904272836, 'reused': 0.7055502162421913, 'reused_one_half': 0.01529713278872337, 'ambiguous': 262}
+wrote 0.75|B|1015 {'recovered': 0.9892614080107107, 'reused': 0.7011006603962378, 'reused_one_half': 0.014568741244746847, 'ambiguous': 304}
+wrote 0.75|B|1016 {'recovered': 0.9908115958219292, 'reused': 0.7031055900621118, 'reused_one_half': 0.014105389701462632, 'ambiguous': 294}
+wrote 0.75|A|1013 {'recovered': 0.9904533241868175, 'reused': 0.6514139665265067, 'reused_one_half': 0.03743095061423036, 'ambiguous': 211}
+wrote 0.75|B|1017 {'recovered': 0.9925539628534776, 'reused': 0.7122849139655862, 'reused_one_half': 0.014365746298519408, 'ambiguous': 277}
+wrote 0.75|A|1014 {'recovered': 0.9922722881981931, 'reused': 0.6525375092235796, 'reused_one_half': 0.036648356153152414, 'ambiguous': 162}
+wrote 0.75|A|1015 {'recovered': 0.988689325906559, 'reused': 0.6516319501394128, 'reused_one_half': 0.038461538461538464, 'ambiguous': 165}
+wrote 0.75|A|1016 {'recovered': 0.9901306406526328, 'reused': 0.6414876985106558, 'reused_one_half': 0.03694561013741463, 'ambiguous': 199}
+wrote 0.75|A|1017 {'recovered': 0.9914764601567416, 'reused': 0.652202606830556, 'reused_one_half': 0.03893746906451081, 'ambiguous': 161}
+
+3. Reader on the ten verdict texts at the chosen c 0.75: lowest 98.78%; pass: False.
+verdict: control-failed
