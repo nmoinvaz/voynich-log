@@ -1,0 +1,27 @@
+## T579 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. T572 base, cap 0, section B, seed 850, against `results/t572/B_seed850`: lines byte-identical, layout byte-identical; reader 99.2279%, recorded 99.2279%; shared 0, edges changed 0, over cap 0 (pass).
+1. T572 base, cap 0, section A, seed 850, against `results/t572/A_seed850`: lines byte-identical, layout byte-identical; reader 99.1667%, recorded 99.1667%; shared 0, edges changed 0, over cap 0 (pass).
+2. T547 base, cap 2, section B, seed 690, against `results/t547/B_seed690`: lines byte-identical, layout byte-identical; reader 99.3757%, recorded 99.3757%; shared 0, edges changed 0, over cap 0 (pass).
+2. T547 base, cap 2, section A, seed 690, against `results/t547/A_seed690`: lines byte-identical, layout byte-identical; reader 99.3693%, recorded 99.3693%; shared 0, edges changed 0, over cap 0 (pass).
+1 / 18 k2_h050_B_seed480 (0.9925, 0.409, 2056, 0.193, 0.346, ['edge', 'wordmi', 'halves'])
+2 / 18 k2_h050_B_seed481 (0.9956, 0.318, 2265, 0.198, 0.356, ['edge', 'wordmi', 'halves'])
+3 / 18 k2_h050_B_seed482 (0.9941, 0.412, 2044, 0.197, 0.364, ['edge', 'wordmi', 'halves'])
+4 / 18 k2_h100_B_seed480 (0.9922, 0.552, 2033, 0.24, 0.361, ['wordmi', 'halves'])
+5 / 18 k2_h100_B_seed482 (0.9941, 0.497, 2043, 0.24, 0.383, ['wordmi', 'halves'])
+6 / 18 k2_h100_B_seed481 (0.9961, 0.519, 2218, 0.233, 0.374, ['halves'])
+7 / 18 k2_h200_B_seed481 (0.9954, 0.659, 2077, 0.308, 0.41, ['R', 'wordmi', 'halves'])
+8 / 18 k2_h200_B_seed480 (0.9928, 0.69, 1950, 0.307, 0.396, ['R', 'wordmi', 'halves'])
+9 / 18 k2_h200_B_seed482 (0.9934, 0.669, 1926, 0.306, 0.414, ['R', 'wordmi', 'halves'])
+10 / 18 k3_h050_B_seed480 (0.991, 0.475, 2798, 0.315, 0.383, ['R', 'wordmi'])
+11 / 18 k3_h050_B_seed482 (0.993, 0.48, 2811, 0.31, 0.406, ['R', 'near'])
+12 / 18 k3_h050_B_seed481 (0.9948, 0.462, 2989, 0.318, 0.397, ['R', 'types'])
+13 / 18 k3_h100_B_seed480 (0.992, 0.542, 2750, 0.332, 0.397, ['edge', 'R', 'wordmi', 'near'])
+14 / 18 k3_h100_B_seed481 (0.9951, 0.523, 2916, 0.337, 0.41, ['edge', 'R', 'types'])
+15 / 18 k3_h100_B_seed482 (0.9931, 0.55, 2741, 0.335, 0.418, ['edge', 'R'])
+16 / 18 k3_h200_B_seed480 (0.9915, 0.603, 2643, 0.368, 0.423, ['edge', 'R', 'wordmi', 'near'])
+17 / 18 k3_h200_B_seed482 (0.9927, 0.571, 2646, 0.371, 0.446, ['edge', 'R', 'wordmi', 'CV'])
+18 / 18 k3_h200_B_seed481 (0.9954, 0.565, 2812, 0.371, 0.439, ['edge', 'R'])
+unsound: []
