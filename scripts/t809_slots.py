@@ -1,5 +1,5 @@
 """T809. Trace native paragraph slots through deletion and compare directed occurrences."""
-from collections import Counter, defaultdict
+from collections import Counter
 from dataclasses import dataclass
 import re
 
@@ -44,6 +44,7 @@ class Text:
 
     def __init__(self, raw, mode="plain"):
         self.rows, self.labels, self.words, self.excluded = [], [], [], {}
+        self.uncertain = set()
         meta = {}
         for line in raw:
             header = re.match(r"<(f\d+[rv]\d?)>\s", line)
@@ -59,9 +60,12 @@ class Text:
             text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
             marked, end = "<%>" in text, "<$>" in text
             text = text.replace("<->", "" if mode == "fused-gap" else ".GAP.")
-            text = re.sub(r"<[^>]*>", "", text).replace(",", "" if mode == "join" else ".")
+            text = re.sub(r"<[^>]*>", "", text).replace(",", "" if mode == "join" else ".,")
             slots, gaps, gap = [], set(), False
             for raw_word in text.split("."):
+                if raw_word.startswith(","):
+                    self.uncertain.add(len(self.words))
+                    raw_word = raw_word[1:]
                 if raw_word == "GAP":
                     gap = True
                     continue
@@ -103,27 +107,88 @@ class Text:
                 yield row, slots, gaps
 
 
+def far(a, b, threshold):
+    if abs(len(a) - len(b)) > threshold:
+        return True
+    dist = list(range(len(b) + 1))
+    for i, left in enumerate(a, 1):
+        row = [i]
+        for j, right in enumerate(b, 1):
+            row.append(min(row[-1] + 1, dist[j] + 1, dist[j-1] + (left != right)))
+        dist = row
+    return dist[-1] > threshold
+
+
 def units(text, rows, native, kind):
     """One yield per unit. Within-line filters are applied on each view separately."""
     old = tail = head = None
+    if kind in ("common", "top30", "one-off", "rare-word"):
+        pool = [r for r in text.rows if r.language == "B"] if kind in ("one-off", "rare-word") else rows
+        freq = Counter(text.words[i] for row in pool for i in row.slots if i not in text.excluded)
+        top = {w for w, _ in freq.most_common(30)}
     for row, slots, gaps in text.lines(rows, native):
         if kind.startswith("break-"):
             if old and row.page == old.page:
                 if (kind == "break-page" or
                         (not row.start and (kind == "break-start" or not old.end))):
-                    yield (tail, slots[0])
-            old, tail = row, slots[-1]
+                    if kind == "break-four":
+                        if len(tail) >= 2 and len(slots) >= 2:
+                            yield (*tail[-2:], *slots[:2])
+                    elif kind != "break-unmarked" or (
+                            not text.words[tail[-1]].endswith("m") and
+                            GLYPH.findall(text.words[slots[0]])[:1] not in (["y"], ["s"], ["t"], ["d"])):
+                        yield (tail[-1], slots[0])
+            old, tail = row, slots
             continue
         if not old or old.page != row.page or old.end or row.marked:
             head = row
         old = row
-        if kind in ("triple", "triple-space"):
+        if kind == "four":
+            for i in range(len(slots)-3):
+                yield tuple(slots[i:i+4])
+            continue
+        if kind in ("triple", "triple-space", "one-off", "rare-word"):
             for i in range(len(slots) - 2):
-                if kind == "triple" or (slots[i+1] not in gaps and slots[i+2] not in gaps):
+                if kind in ("one-off", "rare-word"):
+                    f = freq[text.words[slots[i+1]]]
+                    if f == 1 and kind == "one-off" or 2 <= f <= 4 and kind == "rare-word":
+                        yield tuple(slots[i:i+3])
+                elif kind == "triple" or (slots[i+1] not in gaps and slots[i+2] not in gaps):
                     yield tuple(slots[i:i+3])
             continue
         for k, (a, b) in enumerate(zip(slots, slots[1:])):
             if kind == "space" and b in gaps or kind == "gap" and b not in gaps:
+                continue
+            if kind == "no-open" and k == 0:
+                continue
+            if kind in ("literal-clear", "literal-doubtful"):
+                if b != a+1 or (b in text.uncertain) != (kind == "literal-doubtful"):
+                    continue
+            if kind.startswith("pos-"):
+                pos = "first" if not k else "last" if k == len(slots)-2 else str(min(k+1, 6))
+                if kind != "pos-" + pos:
+                    continue
+            if kind.startswith("junction-"):
+                if not k or b in gaps:
+                    continue
+                label = ("plast" if row.end else "last") if k == len(slots)-2 else "mid"
+                if kind != "junction-" + label:
+                    continue
+            if kind == "gap-unmarked":
+                right = GLYPH.findall(text.words[b])
+                if (b not in gaps or text.words[a].endswith("m") or
+                        right and right[0] in ("y", "s", "d", "t")):
+                    continue
+            if kind in ("long-right", "space-long"):
+                if len(GLYPH.findall(text.words[b])) < 2 or (kind == "space-long" and b in gaps):
+                    continue
+            if kind == "far2" and not far(text.words[a], text.words[b], 2):
+                continue
+            if kind == "far1" and not far(GLYPH.findall(text.words[a]), GLYPH.findall(text.words[b]), 1):
+                continue
+            if kind == "common" and min(freq[text.words[a]], freq[text.words[b]]) < 5:
+                continue
+            if kind == "top30" and not (text.words[a] in top and text.words[b] in top):
                 continue
             if kind == "touch":
                 if not 2 <= k <= len(slots) - 3 or any(x in gaps for x in slots[k:k+3]):
@@ -152,6 +217,8 @@ def compare(text, rows, kind, mutate=False):
             counts["false_" + next(s for s in REASONS if s in skipped)] += 1
             counts["blocked_unknown"] += "unreadable" in skipped and not mutate
             counts["multiple"] += len(skipped) > 1
+            counts["apostrophe"] += any("'" in text.words[i] for i in range(link[0]+1, link[-1])
+                                        if text.excluded.get(i) == "other" and "unreadable" not in skipped)
             if len(examples) < 2:
                 examples.append(" ".join(text.labels[i] for i in link))
         else:
