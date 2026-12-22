@@ -233,14 +233,14 @@ def cmd_det(out, args):
 
 def score_one(P, dl, med, out, name, kind="word", head=HEAD, body=BODY):
     texts, ntok, bs = make_texts(P, dl, med, name, kind)
-    rows = natural_rows_kind(texts, f"{name}:{kind}:{head}") if (kind, head) != ("word", HEAD) else natural_read(out, name)[0]
+    rows = natural_rows_kind(texts, head, body) if (kind, head) != ("word", HEAD) else natural_read(out, name)[0]
     Cs = [float(r["C"] if isinstance(r, dict) else r[3]) for r in rows]; lo, hi = min(Cs), max(Cs)
     t = cell_text(P, name, kind); c = float(curve(np.bincount(t.ids, minlength=t.V)[None, :].astype(float), head, body)[0]); bl, bh = band(t, nrng(f"score:{name}:{kind}:{head}"), head, body)
     return t, c, bl, bh, lo, hi, call(c, bl, bh, lo, hi), len(Cs)
 
 
-def natural_rows_kind(texts, label):
-    return [[k, t.n, t.V, f"{point(t):.5f}"] for k, t in texts.items()]
+def natural_rows_kind(texts, head, body):
+    return [[k, t.n, t.V, f"{point(t, head, body):.5f}"] for k, t in texts.items()]
 
 
 def cmd_score(P, out, dl, med):

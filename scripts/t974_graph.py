@@ -10,7 +10,7 @@ sc = {r["cell"]: r for r in rd("scores.csv")}; nat = rd("natural_ZL3b-B.csv")
 rows = ["ZL3b-B", "IT2a-B", "ZL3b-A", "IT2a-A"]
 svg = D.Svg(860)
 D.caption(svg, 16, 24, "Does the Voynich head-to-body bend fall outside natural texts?",
-          "C = slope of log frequency on log rank over ranks 11-300 minus the slope over ranks 1-10. C < 0: head flatter than body. Bars: 95% page-block band. Gray: natural min to max at B size.")
+          "C = slope over ranks 11-300 minus slope over ranks 1-10 (log-log). Bars: 95% page-block band. Gray: natural min to max.")
 x, y, w, step = 130, 84, 700, 44
 h = step * (len(rows) + 3)
 vals = [float(r["C"]) for r in nat] + [float(sc[c][k]) for c in rows for k in ("C", "band_lo", "band_hi")]
@@ -33,5 +33,5 @@ for j, (lab, f, si) in enumerate(kinds):
         if f(r["text"]):
             svg.add(f'<circle cx="{X(float(r["C"])):.1f}" cy="{cy:.1f}" r="4" fill="{D.SERIES[si]}" opacity=".75"><title>{r["text"]}: C {float(r["C"]):.3f}</title></circle>')
 D.legend(svg, x + w, 66, [("B cells", D.SERIES[0]), ("A cells", D.SERIES[1]), ("Natural texts", D.SERIES[2]), ("Natural range", D.SERIES[-1])])
-height = D.footnote(svg, ["scripts/t974_zipfshape.py", "ZL3b-n and IT2a-n P lines; natural: 19 Bibles, Pliny, T652 witnesses with at least the cell's tokens (hashes recorded)", "1,000 page-block draws per cell"], "", [], y + h + 44)
+height = D.footnote(svg, ["scripts/t974_zipfshape.py", "ZL3b-n and IT2a-n P lines; natural texts cut to B size (hashes recorded)", "1,000 page-block draws per cell"], "", [], y + h + 44)
 (out / "t974.svg").write_text(svg.finish(height))
