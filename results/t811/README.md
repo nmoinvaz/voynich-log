@@ -49,6 +49,19 @@ No call: CD2a lacks 66 language tags (F883). Three rows did not run, each becaus
 - T630 prints "Required controls pass: False". That is control 1, which compares against ZL's logged values. T646's
   wrapper drops it for a served reading.
 
+## Reruns
+
+| Run | Job files compared | Byte-identical |
+|---|---:|---:|
+| FG2a | 112 | 110 |
+| CD2a | 108 | 106 |
+
+- The files that differ are `t419b.md` and `t419b.out`, in the column of T419b's planted control. It moves by .01 with
+  Python's hash seed, which T646 also records. Two runs with `PYTHONHASHSEED=0` are byte-identical. The job children run
+  with `-I`, which ignores the variable.
+- The FG2a scores are byte-identical. The CD2a scores differ only in the folder name inside L5's error message.
+- The map check and `zl/repro.json` are byte-identical.
+
 ## Limits
 
 - All readers saw the same pages. This rules out the reader as the source of an item, not chance in the pages.
