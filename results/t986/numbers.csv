@@ -1,0 +1,25 @@
+number,logged,replayed,match
+"F591 split share A / B, %",26.7 / 38.6,26.7 / 38.6,yes
+"F591 split share Voynich, %",33.2 / 41.2,33.2 / 41.2,yes
+"F591 singletons A / B, %",72.7 / 72.3,72.7 / 72.3,yes
+"F591 singletons Voynich, %",68.8 / 67.9,68.8 / 67.9,yes
+F591 edge excess A / B,+.127 / +.238,+.127 / +.238,yes
+F591 edge excess Voynich,+.138 / +.250,+.138 / +.250,yes
+"F591 reader, lowest and highest, %",99.38 / 99.50,99.38 / 99.50,yes
+F591 median misses A / B,6 / 5,6 / 5,yes
+F591 traits missed by all ten seeds include,"wordmi, near, drift","wordmi, near, drift",yes
+F591 h2 glyphs A / Voynich,2.173 / 2.324,2.173 / 2.324,yes
+"F591 h2 glyphs A, past the .15 bar, bit",.001,.001,yes
+F591 B types per 10k / Voynich,3118 / 2307,3118 / 2307,yes
+F591 B word-length CV / Voynich,.478 / .354,.478 / .354,yes
+F591 B seed 550 misses,"wordmi, near, drift, types, CV","wordmi, near, drift, types, CV",yes
+"Reading: seeds passing split, singletons and edge",10,10,yes
+Reading: B seeds passing h2,5,5,yes
+"Reading: A h2 glyphs difference, bit",-.151,-.151,yes
+Reading: A seeds passing h2,2,2,yes
+Reading: fewest misses on any seed above 4,yes,yes,yes
+"Reading: A alone, missed on all five A seeds","R, halves, Rlast","R, halves, Rlast",yes
+"Reading: B alone, missed on all five B seeds","types, CV","types, CV",yes
+Exploratory: T509 median misses (logged t509.json),3,3,yes
+"Exploratory: types per 10k, T509 (logged t509.md) to T524",2383 / 3118,2383 / 3118,yes
+"Exploratory: word-length CV, T509 to T524",.384 / .478,.384 / .478,yes

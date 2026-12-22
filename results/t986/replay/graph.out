@@ -1,0 +1,19 @@
+| Panel | Voynich A | Seeds A | Voynich B | Seeds B |
+|---|---:|---:|---:|---:|
+| Split share | 33% | 5/5 | 41% | 5/5 |
+| Singletons | 69% | 5/5 | 68% | 5/5 |
+| h2, characters (bit) | 2.14 | 5/5 | 2.00 | 5/5 |
+| h2, glyphs (bit) | 2.32 | 2/5 | 2.09 | 5/5 |
+| Edge MI excess, gates.py (bit) | 0.14 | 5/5 | 0.25 | 5/5 |
+| Edge MI excess | 0.12 | 5/5 | 0.23 | 5/5 |
+| R (edge / within-word) | 0.08 | 0/5 | 0.14 | 5/5 |
+| Line reset (across / within) | 0.00 | 4/5 | 0.01 | 5/5 |
+| Word-pair MI excess | 0.06 | 0/5 | 0.08 | 0/5 |
+| Near-repeat excess | 25% | 0/5 | 29% | 0/5 |
+| Types with a one-edit neighbor | 100% | 5/5 | 100% | 5/5 |
+| Halves MI / entropy | 0.19 | 0/5 | 0.26 | 5/5 |
+| Vocabulary drift (rho; needs p < .01) | 0.27 | 0/5 | 0.25 | 0/5 |
+| Types per 10k tokens | 2,966 | 5/5 | 2,307 | 0/5 |
+| End lock MF | 0.78 | 5/5 | 0.81 | 5/5 |
+| Word-length CV (signs) | 0.39 | 5/5 | 0.35 | 0/5 |
+| Last-sign share R_last | 0.49 | 0/5 | 0.61 | 5/5 |
