@@ -142,6 +142,7 @@ def gate_one(pages, odds, rng):
     d = total["both ends"] - total["forward only"]
     res = dict(pages=len(names), units=len(pages), norm=float(np.sqrt(d @ d)), se={}, plants={})
     gap = (odds["both ends"] - odds["forward only"]) ** 2
+    res["filed_forward"] = float(share(total["forward only"], total["filed"], total["both ends"]))
     for truth in TRUTHS:
         p = odds[truth]
         res.setdefault("best_se", {})[truth] = float(np.divide(gap, p, out=np.zeros_like(p), where=p > 0).sum() ** -.5)
@@ -239,11 +240,13 @@ def run_report(out):
                 [[n, need, *(f"{g['needs'][str(need)]['best_se'][t]:.2f}" for t in TRUTHS)]
                  for n, g in gates.items() for need in NEEDS])
     md += ["\n## The filed statistic\n",
-           "As filed, forward only was P(ending \\| body), without the next word's first glyph. On the same planted "
-           "copies it reads well above 0 when forward only is true.\n"]
-    rows = [[n, need, t, f"{mean([r['filed']['s'] for r in g['needs'][str(need)]['plants'][t]]):+.2f}"]
-            for n, g in gates.items() for need in NEEDS for t in TRUTHS]
-    md += table(["Reading", "Body seen", "Planted", "Mean filed s"], rows)
+           "As filed, forward only was P(ending \\| body), without the next word's first glyph. It reads well above 0 "
+           "when forward only is true. The expected value is exact, and the means are over the planted copies.\n"]
+    rows = [[n, need, f"{g['needs'][str(need)]['filed_forward']:+.2f}",
+             *(f"{mean([r['filed']['s'] for r in g['needs'][str(need)]['plants'][t]]):+.2f}" for t in TRUTHS)]
+            for n, g in gates.items() for need in NEEDS]
+    md += table(["Reading", "Body seen", "Expected, forward only true", "Mean, forward only planted",
+                 "Mean, both ends planted"], rows)
     md += ["\n## Not run\n", "- The score: the gate failed.",
            "- The control on line-final words: it needs first-line endings.", "\n![plants](t777.svg)"]
     (out / "t777.md").write_text("\n".join(md) + "\n", encoding="utf-8")
