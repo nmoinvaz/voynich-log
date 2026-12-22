@@ -1,7 +1,7 @@
 """T649: gate on the controls, measure the traits beside, apply the rule, draw the graph. Plan: results/t649/plan.md.
 Usage: PYTHONHASHSEED=0 python -P -s -B t649_report.py REPO BIBLES WORK DL OUTDIR SLOTDL controls|report
        ... beside A|B none|a|b|c SEED"""
-import json, os, re, statistics, sys
+import itertools, json, os, statistics, sys
 from fractions import Fraction
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -12,10 +12,10 @@ import t448_abbreviated_latin as T448  # noqa: E402
 import t632_shares as T632  # noqa: E402
 import t643_exact as EX  # noqa: E402
 import t643_order as ORDER  # noqa: E402
-from t649_openers import BAND, FREE, GLYPHS, SEEDS, close_to, counts, share, targets  # noqa: E402
+from t649_openers import BAND, FREE, GLYPHS, SEEDS, close_to, counts, later, share, targets  # noqa: E402
 
 SC = T448.SC
-RES, ARMS = HERE.parent / "results", ("none", *FREE)
+RES, ARMS, EXTRA = HERE.parent / "results", ("none", *FREE), range(1040, 1045)
 NAMES = {"none": "none", "a": "a, spelling", "b": "b, line break", "c": "c, both"}
 med = statistics.median
 
@@ -82,6 +82,36 @@ def beside(out, repo, L, arm, seed):
     print(L, arm, seed, {k: v if isinstance(v, dict) else round(v, 2) for k, v in x.items()}, flush=True)
 
 
+def recount(out, R):
+    """The shares counted again from the saved files."""
+    from t549_glance_habits import load as saved
+    for L in "AB":
+        for a in ARMS:
+            for s, x in zip(SEEDS, R[L][a]):
+                assert {g: list(c) for g, c in counts(later(saved(text(out, L, a, s)))).items()} == x["later"], (L, a, s)
+
+
+def more_seeds(out):
+    """Exploratory: A's coupling on T616's seeds, its v0 texts being T595's scribe untouched."""
+    old = json.loads((RES / "t616/runs_A.json").read_text())
+    sets = {"980-984": ([load(out, "A", "none", s) for s in SEEDS], [load(out, "A", "c", s) for s in SEEDS]),
+            "1040-1044": ([old[f"v0_seed{s}"] for s in EXTRA], [load(out, "A", "c", s) for s in EXTRA])}
+    sets["all ten"] = tuple(a + b for a, b in zip(*sets.values()))
+    md = ["", "## Exploratory: A's coupling on five more seeds", "", "Chosen after the verdict and changing nothing in it. No freedom on seeds 1040-1044 is T616's v0.", "",
+          "| Seeds | Arm | Edge MI, median | In band | R, median | In band | Edge excess inside lines, median |", "|---|---|---:|---:|---:|---:|---:|"]
+    for name, pair in sets.items():
+        for arm, xs in zip(("none", "c"), pair):
+            md.append(f"| {name} | {NAMES[arm]} | {med(x['t448']['edge'] for x in xs):.4f} | {sum('edge' not in x['misses'] for x in xs)}/{len(xs)} | "
+                      f"{med(x['t448']['R'] for x in xs):.4f} | {sum('R' not in x['misses'] for x in xs)}/{len(xs)} | {med(x['gates']['edge'] for x in xs):.4f} |")
+    v = old["voynich"]["t448"]
+    md += ["", "| Trait | Mean change under c, ten seeds | Two-sided sign-flip p |", "|---|---:|---:|"]
+    for k, name in (("edge", "Edge MI"), ("R", "R")):
+        d = [b["t448"][k] - a["t448"][k] for a, b in zip(*sets["all ten"])]
+        p = sum(abs(sum(x * s for x, s in zip(d, signs))) >= abs(sum(d)) - 1e-12 for signs in itertools.product((1, -1), repeat=len(d))) / 2 ** len(d)
+        md.append(f"| {name} | {sum(d) / len(d):+.4f} | {p:.3f} |")
+    return [*md, "", f"The bands start at {v['edge'] * .75:.4f} for edge MI and {v['R'] * .75:.4f} for R."]
+
+
 def verdict(M, want, held, which):
     near = {L: {g: close_to(M[L]["c"][which][g], want[L][g]) for g in GLYPHS} for L in "AB"}
     if all(all(x.values()) for x in near.values()) and all(held.values()): return "can", near
@@ -96,6 +126,7 @@ def report(out, repo):
     want = {pos: {L: {g: share(Z[L][pos][g]) for g in GLYPHS} for L in "AB"} for pos in ("later", "all")}
     R = {L: {a: [load(out, L, a, s) for s in SEEDS] for a in ARMS} for L in "AB"}
     B = {L: {a: [json.loads((out / "beside" / f"{L}_{a}_seed{s}.json").read_text()) for s in SEEDS] for a in ARMS} for L in "AB"}
+    recount(out, R)
     M, bad = {L: {} for L in "AB"}, []
     for L in "AB":
         for a in ARMS:
@@ -106,7 +137,8 @@ def report(out, repo):
                        "seeds_near": {g: sum(close_to(share(x["later"][g]), want["later"][L][g]) for x in xs) for g in GLYPHS},
                        "chance": {g: med(b["chance"][g] for b in bs) for g in GLYPHS},
                        "in_band": {k: sum(k not in x["misses"] for x in xs) for k in T448.KEYS}, "misses": med(len(x["misses"]) for x in xs),
-                       "y_lines": med(x["later"]["y"][0] / x["later_lines"] for x in xs), "lines": med(x["lines"] for x in xs),
+                       "respelled": med(x["log"].get("respelled", 0) / x["later_lines"] for x in xs),
+                       "moved": med((x["log"].get("broke early", 0) + x["log"].get("squeezed in", 0)) / x["later_lines"] for x in xs), "y_lines": med(x["later"]["y"][0] / x["later_lines"] for x in xs), "lines": med(x["lines"] for x in xs),
                        "recovered": min(x["recovered"] for x in xs), "log": {k: med(x["log"].get(k, 0) for x in xs) for k in ("respelled", "broke early", "squeezed in")},
                        "firsts": statistics.mean(m[0] for m in menus), "firsts_spread": {n: sum(m[0] == n for m in menus) / len(menus) for n in sorted({m[0] for m in menus})},
                        "has": {n: sum(m[i] for m in menus) / len(menus) for i, n in enumerate(("y", "t", "not ch", "y in view", "t in view"), 1)},
@@ -142,17 +174,17 @@ def report(out, repo):
     md += [f"| {L} | {NAMES[a]} | " + " | ".join(str(M[L][a]["seeds_near"][g]) for g in GLYPHS) + " |" for L in "AB" for a in ARMS]
     md += ["", "## What his tables offer at a line start", "",
            "First glyphs: how many different first glyphs his tables give the one word he must write next. Offered: share of line starts where some "
-           "spelling of that word begins so. In view: the same over every word he weighed for that line start.", "",
+           "spelling of that word begins so. In view: the same over every word he weighed for that line start, his default spelling alone where he may not choose.", "",
            "| Section | Arm | First glyphs, mean | y offered | t offered | Not ch offered | y in view | t in view |", "|---|---|---:|---:|---:|---:|---:|---:|"]
     md += [f"| {L} | {NAMES[a]} | {M[L][a]['firsts']:.2f} | " + " | ".join(pc(v) for v in M[L][a]["has"].values()) + " |" for L in "AB" for a in ARMS]
-    md += ["", "| Section | " + " | ".join(f"{n} first glyphs" for n in range(1, 7)) + " |", "|---|" + "---:|" * 6]
+    md += ["", "Share of line starts by how many first glyphs are offered:", "", "| Section | " + " | ".join(map(str, range(1, 7))) + " |", "|---|" + "---:|" * 6]
     md += [f"| {L}, arm none | " + " | ".join(pc(M[L]["none"]["firsts_spread"].get(n, 0)) for n in range(1, 7)) + " |" for L in "AB"]
     md += ["", "Highest later-line y share he could reach under c by always taking y when it is in view, his inside words unchanged: "
            + ", ".join(f"{L} {pc(M[L]['c']['y_cap'])}" for L in "AB") + ".",
-           "", "## What he did", "", "| Section | Arm | Later lines opened by y | Spellings changed | Broke early | Squeezed in | Lines | Reader, lowest |", "|---|---|---:|---:|---:|---:|---:|---:|"]
+           "", "## What he did", "", "| Section | Arm | Later lines opened by y | Openers respelled | Breaks moved | of these early | late | Lines | Reader, lowest |", "|---|---|" + "---:|" * 7]
     for L in "AB":
-        md.append(f"| {L} | Voynich | {pc(Z[L]['later']['y'][0] / Zlines[L])} | - | - | - | - | - |")
-        md += [f"| {L} | {NAMES[a]} | {pc(M[L][a]['y_lines'])} | {M[L][a]['log']['respelled']:g} | {M[L][a]['log']['broke early']:g} | {M[L][a]['log']['squeezed in']:g} | "
+        md.append(f"| {L} | Voynich | {pc(Z[L]['later']['y'][0] / Zlines[L])} | - | - | - | - | - | - |")
+        md += [f"| {L} | {NAMES[a]} | {pc(M[L][a]['y_lines'])} | {pc(M[L][a]['respelled'])} | {pc(M[L][a]['moved'])} | {M[L][a]['log']['broke early']:g} | {M[L][a]['log']['squeezed in']:g} | "
                f"{M[L][a]['lines']:g} | {M[L][a]['recovered']:.2%} |" for a in ARMS]
     md += ["", "## Shares beside", "", "| Section | Arm | y, chance | t, chance | ch, chance | y, overall | t, overall | ch, overall |", "|---|---|" + "---:|" * 6]
     for L in "AB":
@@ -170,6 +202,7 @@ def report(out, repo):
     md += [f"| {SC.LABEL[k]} | " + " | ".join(str(M[L][a]["in_band"][k]) for L in "AB" for a in ARMS) + " |" for k in T448.KEYS]
     md.append("| Median traits missed | " + " | ".join(f"{M[L][a]['misses']:g}" for L in "AB" for a in ARMS) + " |")
     md += ["", "![Later-line shares per arm and section](t649.svg)"]
+    if all((out / "runs" / f"A_c_seed{s}.json").exists() for s in EXTRA): md += more_seeds(out)
     notes = out / "notes.md"
     if notes.exists(): md += ["", notes.read_text().rstrip()]
     (out / "t649.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
@@ -177,15 +210,15 @@ def report(out, repo):
 
 
 def graph(R, M, want, call, out):
-    svg = dg.Svg(960)
+    svg = dg.Svg(1060)
     dg.caption(svg, 16, 24, "How often words in y, t and ch open a later line, by what the scribe may choose",
                "Dots: seeds 980-984. Bar: median. Shaded: within 20% of the manuscript's share (line).")
-    dg.legend(svg, 944, 60, [("model text", dg.SERIES[0]), ("Voynich", dg.SERIES[7])])
+    dg.legend(svg, 1044, 60, [("model text", dg.SERIES[0]), ("Voynich", dg.SERIES[7])])
     top, W, H = 100, 240, 210
     for L in "AB":
         svg.text(70, top - 10, f"Section {L}", 12, dg.INK, weight="bold")
         for i, g in enumerate(GLYPHS):
-            x0, hi, w = 70 + i * 305, (.16 if g == "ch" else .5), want[L][g]
+            x0, hi, w = 70 + i * 340, (.16 if g == "ch" else .5), want[L][g]
             X, Y = dg.axes(svg, x0, top, W, H, (-.5, 3.5), (0, hi), "what he may choose", f"{g}-words opening a line (share)", xfmt=lambda v: "", yfmt=lambda v: f"{v:.0%}")
             svg.add(f'<rect x="{x0}" y="{Y(w * (1 + BAND)):.1f}" width="{W}" height="{Y(w * (1 - BAND)) - Y(w * (1 + BAND)):.1f}" fill="{dg.SERIES[7]}" fill-opacity="0.15"/>')
             svg.line(x0, Y(w), x0 + W, Y(w), dg.SERIES[7], 2)
@@ -193,7 +226,7 @@ def graph(R, M, want, call, out):
             for j, a in enumerate(ARMS):
                 svg.text(X(j), top + H + 15, ("nothing", "spelling", "break", "both")[j], 11, anchor="middle")
                 m = M[L][a]["later"][g]
-                svg.line(X(j) - 20, Y(m), X(j) + 20, Y(m), dg.SERIES[0], 3)
+                svg.line(X(j) - 28, Y(m), X(j) + 28, Y(m), dg.SERIES[0], 3)
                 for k, x in enumerate(R[L][a]):
                     v = share(x["later"][g])
                     dg.marker(svg, "circle", X(j) - 14 + 7 * k, Y(v), dg.SERIES[0], f"{L} {g}, {NAMES[a]}, seed {SEEDS[k]}: {v:.1%}")
