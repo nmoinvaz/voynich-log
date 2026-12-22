@@ -1,0 +1,4 @@
+control,what,result,pass,source
+C1,F709 IT2a floor above its bar (known unreachable),floor 0.0505 vs bar 0.01,pass,results/t633/README.md:10; tasks.csv:634
+C2,F718 stored exact p under its bar (known reachable),min stored p 8.7e-13 vs bar 0.01,pass,findings.csv:719; tasks.csv:644
+C3,"ties with every order of 7: plan said at least 14 (rotation x reflection); the group is shift x unit multiplier, 42","ties with identity [42, 42, 42, 42]",pass,scripts/t838_floors.py tie_count
