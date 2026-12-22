@@ -1,0 +1,15 @@
+pages 32 lines 377 final classes ['g', 'l', 'm', 'n', 'r', 's', 'y']
+control plant oa f=0.00: o <.01 0/20 <.05 1/20 med 0.5431 | a <.01 0/20 <.05 0/20 med 0.6295
+control plant oa f=0.10: o <.01 5/20 <.05 11/20 med 0.0491 | a <.01 20/20 <.05 20/20 med 0.0005
+control plant erun f=0.00: erun <.01 0/20 <.05 2/20 med 0.5725
+control plant erun f=0.10: erun <.01 9/20 <.05 17/20 med 0.0160
+control plant final f=0.00: final <.01 1/20 <.05 1/20 med 0.5578
+control plant final f=0.10: final <.01 1/20 <.05 8/20 med 0.0882
+control plant erun f=0.15 [exploratory]: erun <.01 18/20 <.05 19/20 med 0.0004
+control plant erun f=0.20 [exploratory]: erun <.01 19/20 <.05 20/20 med 0.0000
+control plant final f=0.15 [exploratory]: final <.01 8/20 <.05 14/20 med 0.0180
+control plant final f=0.20 [exploratory]: final <.01 14/20 <.05 18/20 med 0.0043
+CONTROL o: {'positive': False, 'negative': True, 'p01_at_10': 5, 'p01_at_0': 0, 'pass': False}
+CONTROL a: {'positive': True, 'negative': True, 'p01_at_10': 20, 'p01_at_0': 0, 'pass': True}
+CONTROL erun: {'positive': False, 'negative': True, 'p01_at_10': 9, 'p01_at_0': 0, 'pass': False}
+CONTROL final: {'positive': False, 'negative': True, 'p01_at_10': 1, 'p01_at_0': 1, 'pass': False}
