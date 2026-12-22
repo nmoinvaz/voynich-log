@@ -8,6 +8,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 orig = sys.argv[:]
 mode, workers = orig[7], int(orig[6])
+sys.path.insert(0, orig[3])
 sys.argv = orig[:6] + ["gate"]
 import t488_repeat_bands as b  # noqa: E402
 sys.argv = orig
