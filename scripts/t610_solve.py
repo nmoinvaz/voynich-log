@@ -51,7 +51,7 @@ def fit_stream(arm, words, sure):
     """words: unit tuples per word token; sure: a flag per word token. Returns the id per unit and unit -> id."""
     flat = [u for w in words for u in w]; ok = [s for w, s in zip(words, sure) for _ in w]
     total = collections.Counter(flat); in_sure = {u for u, s in zip(flat, ok) if s}
-    kind, m = arm[0], int(arm[1:] or 0)
+    kind, m = arm[:1], int(arm[1:] or 0)
     if kind == "a": doubt = [not s for s in ok]
     elif kind == "b": doubt = [total[u] < m or u not in in_sure for u in flat]
     elif kind == "c": doubt = [not s or total[u] < m for u, s in zip(flat, ok)]
