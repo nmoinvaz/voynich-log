@@ -442,6 +442,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T612: alternation of openers not scored; the plant was too small for B (F699, control failed).
 - 2026-12-22: T616: spelling the line's first word without the junction is what the model already does; the y line-start excess needs a habit that writes y (F700).
 - 2026-12-22: T479: a word as the sum of its sign values gives no decode in any language (F701).
+- 2026-12-22: T617: even the same plaintext on both leaves, at any number of tables, gives partner excess -1 to -2 because each copy is spelled anew; plain Latin poured in gives -12.25, the Voynich's level, so partner likeness needs words written the same way each time (F702).
+- 2026-12-22: T627, T628: the label o-mark and local-vocabulary tests lack the power to see a plant at the manuscript's size; both lines are closed (F703, F704).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
