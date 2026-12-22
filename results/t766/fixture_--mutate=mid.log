@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t766_starts.py", line 357, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t766_starts.py", line 183, in fixture
+    raise ValueError(f"units differ: {pg}")
+ValueError: units differ: {'f1r': {'ring': ['y', 't'], 'line': ['y', 'ch'], 'mid': ['y', 'd', 'ch', 'q', 'y', 'ch', 't', 'sh', 'ch', 'ch', 'o', 'y', 'k', 'd', 'ch', 'sh', 't', 'y'], 'label': ['d']}, 'f1v': {'ring': ['o'], 'line': ['ch', 's'], 'mid': ['d', 'o', 'ch', 'o', 'o', 'y', 's', 'y'], 'label': []}, 'f2r': {'ring': ['ch'], 'line': [], 'mid': ['ch', 'o'], 'label': []}}

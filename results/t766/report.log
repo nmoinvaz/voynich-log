@@ -1,0 +1,16 @@
+# T766: do ring and circle starts carry the line-start glyph shares?
+
+Verdict (ZL3b primary, gate first): **untestable**. IT2a, scored the same way: untestable.
+
+## Power gate: line-start odds planted in ring starts (mid-line words and counts only)
+
+| Reading | Ring pages | Ring units | Mid-line words | Line starts | Planted odds (interval) | Detected of 20 | False positives of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|
+| ZL3b | 28 | 209 | 2584 | 3343 | 1.26 (1.13 to 1.40) | 4 | 0 | untestable |
+| IT2a | 28 | 212 | 2556 | 3330 | 1.25 (1.12 to 1.39) | 5 | 0 | untestable |
+
+## Beside, post hoc: the same gate for each glyph alone (planted odds are that glyph's line-start odds; ch is detected when the interval lies below 1)
+
+| Reading | Glyph | Planted odds (interval) | Detected of 20 | False positives of 20 | Gate |
+|---|---|---|---|---|---|
+| ZL3b | y | 5.67 (4.82 to 6.72) | 20 | 1 | testable |
