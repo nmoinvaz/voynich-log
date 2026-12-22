@@ -1,0 +1,564 @@
+{
+ "counts": {
+  "IT2a A 1": {
+   "First": 210,
+   "Last": 429,
+   "gapped": 456,
+   "lines": 1477,
+   "segments": 1012,
+   "usable": 648
+  },
+  "IT2a A 3": {
+   "gapped": 0,
+   "lines": 80,
+   "segments": 0,
+   "usable": 0
+  },
+  "IT2a B 2": {
+   "First": 115,
+   "Last": 121,
+   "gapped": 122,
+   "lines": 1228,
+   "segments": 280,
+   "usable": 227
+  },
+  "IT2a B 3": {
+   "First": 12,
+   "Last": 17,
+   "gapped": 17,
+   "lines": 1099,
+   "segments": 36,
+   "usable": 28
+  },
+  "IT2a B 5": {
+   "First": 35,
+   "Last": 33,
+   "gapped": 31,
+   "lines": 94,
+   "segments": 67,
+   "usable": 64
+  },
+  "IT2a B ?": {
+   "gapped": 0,
+   "lines": 45,
+   "segments": 0,
+   "usable": 0
+  },
+  "ZL3b A 1": {
+   "First": 197,
+   "Last": 407,
+   "gapped": 428,
+   "lines": 1477,
+   "segments": 948,
+   "usable": 599
+  },
+  "ZL3b A 3": {
+   "gapped": 0,
+   "lines": 80,
+   "segments": 0,
+   "usable": 0
+  },
+  "ZL3b B 2": {
+   "First": 115,
+   "Last": 127,
+   "gapped": 130,
+   "lines": 1227,
+   "segments": 291,
+   "usable": 235
+  },
+  "ZL3b B 3": {
+   "First": 10,
+   "Last": 17,
+   "gapped": 16,
+   "lines": 1100,
+   "segments": 33,
+   "usable": 26
+  },
+  "ZL3b B 5": {
+   "First": 35,
+   "Last": 32,
+   "gapped": 31,
+   "lines": 94,
+   "segments": 67,
+   "usable": 63
+  },
+  "ZL3b B ?": {
+   "gapped": 0,
+   "lines": 45,
+   "segments": 0,
+   "usable": 0
+  }
+ },
+ "gate": {
+  "IT2a-A First interior": {
+   "found": 3,
+   "mean": 0.12276748362051174,
+   "noisy": 2,
+   "ok": false,
+   "pages": 32,
+   "shift": 0.09227830046438323,
+   "targets": 110
+  },
+  "IT2a-A First line": {
+   "found": 5,
+   "mean": 0.10228630821988138,
+   "noisy": 1,
+   "ok": false,
+   "pages": 57,
+   "shift": 0.09227830046438323,
+   "targets": 210
+  },
+  "IT2a-A First segment": {
+   "found": 2,
+   "mean": 0.09631143361686212,
+   "noisy": 0,
+   "ok": false,
+   "pages": 57,
+   "shift": 0.09227830046438323,
+   "targets": 210
+  },
+  "IT2a-A Last interior": {
+   "found": 1,
+   "mean": -0.006272153302942831,
+   "noisy": 1,
+   "ok": false,
+   "pages": 77,
+   "shift": -0.020589901073665703,
+   "targets": 385
+  },
+  "IT2a-A Last line": {
+   "found": 1,
+   "mean": -0.03689116639471243,
+   "noisy": 1,
+   "ok": false,
+   "pages": 78,
+   "shift": -0.020589901073665703,
+   "targets": 429
+  },
+  "IT2a-A Last segment": {
+   "found": 2,
+   "mean": -0.015815163365284563,
+   "noisy": 1,
+   "ok": false,
+   "pages": 78,
+   "shift": -0.020589901073665703,
+   "targets": 429
+  },
+  "IT2a-B First interior": {
+   "found": 2,
+   "mean": 0.07083530671406833,
+   "noisy": 0,
+   "ok": false,
+   "pages": 21,
+   "shift": 0.07908817453671628,
+   "targets": 127
+  },
+  "IT2a-B First line": {
+   "found": 3,
+   "mean": 0.0681293667803643,
+   "noisy": 0,
+   "ok": false,
+   "pages": 25,
+   "shift": 0.07908817453671628,
+   "targets": 162
+  },
+  "IT2a-B First segment": {
+   "found": 5,
+   "mean": 0.11365431712049737,
+   "noisy": 2,
+   "ok": false,
+   "pages": 25,
+   "shift": 0.07908817453671628,
+   "targets": 162
+  },
+  "IT2a-B Last interior": {
+   "found": 13,
+   "mean": -0.17577464210379393,
+   "noisy": 0,
+   "ok": false,
+   "pages": 24,
+   "shift": -0.17598244651708392,
+   "targets": 137
+  },
+  "IT2a-B Last line": {
+   "found": 11,
+   "mean": -0.17099681135292227,
+   "noisy": 0,
+   "ok": false,
+   "pages": 24,
+   "shift": -0.17598244651708392,
+   "targets": 171
+  },
+  "IT2a-B Last segment": {
+   "found": 12,
+   "mean": -0.16704608775829738,
+   "noisy": 0,
+   "ok": false,
+   "pages": 24,
+   "shift": -0.17598244651708392,
+   "targets": 171
+  },
+  "ZL3b-A First interior": {
+   "found": 2,
+   "mean": 0.1017699389584628,
+   "noisy": 1,
+   "ok": false,
+   "pages": 36,
+   "shift": 0.09072263819036225,
+   "targets": 97
+  },
+  "ZL3b-A First line": {
+   "found": 4,
+   "mean": 0.09597370878614987,
+   "noisy": 1,
+   "ok": false,
+   "pages": 56,
+   "shift": 0.09072263819036225,
+   "targets": 197
+  },
+  "ZL3b-A First segment": {
+   "found": 5,
+   "mean": 0.11622803367167897,
+   "noisy": 1,
+   "ok": false,
+   "pages": 56,
+   "shift": 0.09072263819036225,
+   "targets": 197
+  },
+  "ZL3b-A Last interior": {
+   "found": 0,
+   "mean": -0.0042782483301286225,
+   "noisy": 0,
+   "ok": false,
+   "pages": 76,
+   "shift": 0.005596289287701033,
+   "targets": 368
+  },
+  "ZL3b-A Last line": {
+   "found": 2,
+   "mean": 0.009623334859891215,
+   "noisy": 2,
+   "ok": false,
+   "pages": 76,
+   "shift": 0.005596289287701033,
+   "targets": 407
+  },
+  "ZL3b-A Last segment": {
+   "found": 0,
+   "mean": 0.013424055914339292,
+   "noisy": 0,
+   "ok": false,
+   "pages": 76,
+   "shift": 0.005596289287701033,
+   "targets": 407
+  },
+  "ZL3b-B First interior": {
+   "found": 4,
+   "mean": 0.09049112035304693,
+   "noisy": 1,
+   "ok": false,
+   "pages": 20,
+   "shift": 0.07384587255568646,
+   "targets": 128
+  },
+  "ZL3b-B First line": {
+   "found": 7,
+   "mean": 0.09557071093123057,
+   "noisy": 0,
+   "ok": false,
+   "pages": 26,
+   "shift": 0.07384587255568646,
+   "targets": 160
+  },
+  "ZL3b-B First segment": {
+   "found": 2,
+   "mean": 0.07787384177748718,
+   "noisy": 0,
+   "ok": false,
+   "pages": 26,
+   "shift": 0.07384587255568646,
+   "targets": 160
+  },
+  "ZL3b-B Last interior": {
+   "found": 7,
+   "mean": -0.10402843378096724,
+   "noisy": 0,
+   "ok": false,
+   "pages": 26,
+   "shift": -0.12248695335733865,
+   "targets": 144
+  },
+  "ZL3b-B Last line": {
+   "found": 7,
+   "mean": -0.1135685121998026,
+   "noisy": 0,
+   "ok": false,
+   "pages": 26,
+   "shift": -0.12248695335733865,
+   "targets": 176
+  },
+  "ZL3b-B Last segment": {
+   "found": 7,
+   "mean": -0.10209404309183731,
+   "noisy": 0,
+   "ok": false,
+   "pages": 26,
+   "shift": -0.12248695335733865,
+   "targets": 176
+  }
+ },
+ "observed": {
+  "IT2a-A First interior": {
+   "group": 4.281818181818182,
+   "hi": 0.21428445469065474,
+   "lo": -0.20642208284078162,
+   "other_length": 3.897765315492588,
+   "point": 0.0014408935689023132,
+   "target_length": 3.9,
+   "targets": 110
+  },
+  "IT2a-A First line": {
+   "group": 9.385714285714286,
+   "hi": 0.0427803965334418,
+   "lo": -0.25462301924770764,
+   "other_length": 4.061093096794138,
+   "point": -0.1038705939900523,
+   "target_length": 3.9,
+   "targets": 210
+  },
+  "IT2a-A First segment": {
+   "group": 4.147619047619048,
+   "hi": 0.2135863801146532,
+   "lo": -0.08646249501028612,
+   "other_length": 3.804816836602551,
+   "point": 0.0613727832954851,
+   "target_length": 3.9,
+   "targets": 210
+  },
+  "IT2a-A Last interior": {
+   "group": 4.714285714285714,
+   "hi": -0.058067069869768964,
+   "lo": -0.33206748844831857,
+   "other_length": 4.066246134817563,
+   "point": -0.19511858239308982,
+   "target_length": 3.7636363636363637,
+   "targets": 385
+  },
+  "IT2a-A Last line": {
+   "group": 8.48018648018648,
+   "hi": -0.1417900368246382,
+   "lo": -0.36735441954347714,
+   "other_length": 4.173953080493822,
+   "point": -0.2504383458869253,
+   "target_length": 3.7855477855477857,
+   "targets": 429
+  },
+  "IT2a-A Last segment": {
+   "group": 5.400932400932401,
+   "hi": -0.1883701956039197,
+   "lo": -0.4473821636274704,
+   "other_length": 4.269614140068685,
+   "point": -0.3121192700078178,
+   "target_length": 3.7855477855477857,
+   "targets": 429
+  },
+  "IT2a-B First interior": {
+   "group": 4.062992125984252,
+   "hi": 0.5677796249847066,
+   "lo": 0.1675221474212741,
+   "other_length": 4.1682789651293595,
+   "point": 0.34510777715787894,
+   "target_length": 4.700787401574803,
+   "targets": 127
+  },
+  "IT2a-B First line": {
+   "group": 9.75925925925926,
+   "hi": 0.590520051056234,
+   "lo": 0.2172357173261868,
+   "other_length": 4.261812553016257,
+   "point": 0.39439381847360666,
+   "target_length": 4.87037037037037,
+   "targets": 162
+  },
+  "IT2a-B First segment": {
+   "group": 4.530864197530864,
+   "hi": 0.7050335466825671,
+   "lo": 0.31899854890062124,
+   "other_length": 4.107098765432099,
+   "point": 0.49466064557826067,
+   "target_length": 4.87037037037037,
+   "targets": 162
+  },
+  "IT2a-B Last interior": {
+   "group": 4.255474452554744,
+   "hi": -0.349129597651202,
+   "lo": -0.7381296783890834,
+   "other_length": 4.520837678136948,
+   "point": -0.5409559981522348,
+   "target_length": 3.6861313868613137,
+   "targets": 137
+  },
+  "IT2a-B Last line": {
+   "group": 9.602339181286549,
+   "hi": -0.24803469176581588,
+   "lo": -0.6044285824363395,
+   "other_length": 4.424045772291386,
+   "point": -0.41883300952682934,
+   "target_length": 3.7777777777777777,
+   "targets": 171
+  },
+  "IT2a-B Last segment": {
+   "group": 4.7251461988304095,
+   "hi": -0.3388307476396527,
+   "lo": -0.7306922422030061,
+   "other_length": 4.579420774157616,
+   "point": -0.519528356022902,
+   "target_length": 3.7777777777777777,
+   "targets": 171
+  },
+  "ZL3b-A First interior": {
+   "group": 3.5257731958762886,
+   "hi": 0.3037445361497878,
+   "lo": -0.11301968636090834,
+   "other_length": 3.6890034364261166,
+   "point": 0.07288716410268188,
+   "target_length": 3.804123711340206,
+   "targets": 97
+  },
+  "ZL3b-A First line": {
+   "group": 8.776649746192893,
+   "hi": -0.0066985910303642635,
+   "lo": -0.26128741344891343,
+   "other_length": 3.995531273576959,
+   "point": -0.12251296127552248,
+   "target_length": 3.802030456852792,
+   "targets": 197
+  },
+  "ZL3b-A First segment": {
+   "group": 3.7055837563451774,
+   "hi": 0.23381848841381567,
+   "lo": -0.03703318189155529,
+   "other_length": 3.644464587865603,
+   "point": 0.09976113554646607,
+   "target_length": 3.802030456852792,
+   "targets": 197
+  },
+  "ZL3b-A Last interior": {
+   "group": 4.709239130434782,
+   "hi": 0.04035886369917791,
+   "lo": -0.27657364315107874,
+   "other_length": 3.9911857315389923,
+   "point": -0.11313294940625902,
+   "target_length": 3.8125,
+   "targets": 368
+  },
+  "ZL3b-A Last line": {
+   "group": 8.174447174447174,
+   "hi": -0.05516274429694032,
+   "lo": -0.3140592987872425,
+   "other_length": 4.112360787121553,
+   "point": -0.18158937664469577,
+   "target_length": 3.8255528255528257,
+   "targets": 407
+  },
+  "ZL3b-A Last segment": {
+   "group": 5.405405405405405,
+   "hi": -0.1030395636462251,
+   "lo": -0.39749826567571045,
+   "other_length": 4.210591846118161,
+   "point": -0.24378331530935934,
+   "target_length": 3.8255528255528257,
+   "targets": 407
+  },
+  "ZL3b-B First interior": {
+   "group": 4.140625,
+   "hi": 0.5044965892131942,
+   "lo": 0.007286050358837268,
+   "other_length": 4.159635416666666,
+   "point": 0.2396657804374238,
+   "target_length": 4.546875,
+   "targets": 128
+  },
+  "ZL3b-B First line": {
+   "group": 9.8125,
+   "hi": 0.4758368744223054,
+   "lo": 0.08805357248753996,
+   "other_length": 4.237961881868132,
+   "point": 0.2666183287527466,
+   "target_length": 4.66875,
+   "targets": 160
+  },
+  "ZL3b-B First segment": {
+   "group": 4.63125,
+   "hi": 0.5914677580924296,
+   "lo": 0.19594149231772276,
+   "other_length": 4.059523809523809,
+   "point": 0.37705512733627167,
+   "target_length": 4.66875,
+   "targets": 160
+  },
+  "ZL3b-B Last interior": {
+   "group": 4.416666666666667,
+   "hi": -0.20960601554954844,
+   "lo": -0.6227029144717328,
+   "other_length": 4.499801587301587,
+   "point": -0.4253766360829979,
+   "target_length": 3.8125,
+   "targets": 144
+  },
+  "ZL3b-B Last line": {
+   "group": 9.625,
+   "hi": -0.11672305940370914,
+   "lo": -0.4791089098171499,
+   "other_length": 4.404219722827677,
+   "point": -0.30292279307473363,
+   "target_length": 3.914772727272727,
+   "targets": 176
+  },
+  "ZL3b-B Last segment": {
+   "group": 4.8977272727272725,
+   "hi": -0.20306483200025982,
+   "lo": -0.6098075493360502,
+   "other_length": 4.569636093073593,
+   "point": -0.4053003525454228,
+   "target_length": 3.914772727272727,
+   "targets": 176
+  }
+ },
+ "traits": {
+  "IT2a-A": {
+   "First": 0.18455660092876647,
+   "Last": -0.041179802147331405,
+   "sd": 1.550901853989263
+  },
+  "IT2a-B": {
+   "First": 0.15817634907343256,
+   "Last": -0.35196489303416784,
+   "sd": 1.5430206784410825
+  },
+  "ZL3b-A": {
+   "First": 0.1814452763807245,
+   "Last": 0.011192578575402066,
+   "sd": 1.579431390030628
+  },
+  "ZL3b-B": {
+   "First": 0.14769174511137292,
+   "Last": -0.2449739067146773,
+   "sd": 1.6157483251324682
+  }
+ },
+ "verdicts": {
+  "IT2a First interior": "no verdict",
+  "IT2a First line": "no verdict",
+  "IT2a First segment": "no verdict",
+  "IT2a Last interior": "no verdict",
+  "IT2a Last line": "no verdict",
+  "IT2a Last segment": "no verdict",
+  "ZL3b First interior": "no verdict",
+  "ZL3b First line": "no verdict",
+  "ZL3b First segment": "no verdict",
+  "ZL3b Last interior": "no verdict",
+  "ZL3b Last line": "no verdict",
+  "ZL3b Last segment": "no verdict"
+ }
+}
