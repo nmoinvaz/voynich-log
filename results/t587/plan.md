@@ -58,3 +58,10 @@ A regenerated text differs from the stored one, the adapter check fails, or a so
 ## Deviation
 
 The main checkout `~/Source/voynich-log` is on another run's branch, so this run works in the worktree `~/Source/voynich-log-i16` on `runs/i203-t587` from origin/main.
+
+## Added before the first solve
+
+- Precedence: the verdict is the first condition met in the rule table's order (decodable blind, crib needed, out of reach). The report lists any others also met. None met gives undecided.
+- Best and worst runs are chosen over all arms of a text. Each shows the solved letters and the true letters at the same positions.
+- A smoke run at 20,000 moves x 2 restarts checked every arm's code path and the report. Its numbers are discarded.
+- Run: `scripts/t587_run.sh` runs the blind phase, then the crib phase (which picks the better segmenter from the blind phase), then the report. Output in `results/t587/` (`solve.jsonl`, logs).
