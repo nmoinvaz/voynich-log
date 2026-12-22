@@ -1,0 +1,75 @@
+t580 a seed 0: acc 0.146 fit words 0.882 windows 0.556
+t580 a seed 1: acc 0.120 fit words 0.884 windows 0.562
+t580 b3 seed 0: acc 0.111 fit words 0.905 windows 0.661
+t580 b3 seed 1: acc 0.121 fit words 0.907 windows 0.667
+t580 a seed 2: acc 0.116 fit words 0.901 windows 0.619
+t580 b3 seed 2: acc 0.088 fit words 0.922 windows 0.716
+t580 c3 seed 0: acc 0.152 fit words 0.890 windows 0.578
+t580 c3 seed 1: acc 0.109 fit words 0.892 windows 0.582
+t580 b10 seed 0: acc 0.113 fit words 0.872 windows 0.567
+t580 c3 seed 2: acc 0.146 fit words 0.909 windows 0.640
+t580 b10 seed 1: acc 0.086 fit words 0.873 windows 0.571
+t580 b10 seed 2: acc 0.127 fit words 0.888 windows 0.616
+t580 oracle seed 0: acc 0.129 fit words 0.679 windows 0.209
+t580 oracle seed 1: acc 0.279 fit words 0.685 windows 0.217
+t580 oracle seed 2: acc 0.585 fit words 0.705 windows 0.253
+t580 c10 seed 0: acc 0.149 fit words 0.859 windows 0.501
+t580 c10 seed 1: acc 0.194 fit words 0.860 windows 0.503
+t580 c10 seed 2: acc 0.117 fit words 0.877 windows 0.555
+t535 a seed 0: acc 0.094 fit words 0.853 windows 0.501
+t535 a seed 1: acc 0.129 fit words 0.846 windows 0.484
+t535 a seed 2: acc 0.119 fit words 0.844 windows 0.478
+t535 b3 seed 0: acc 0.080 fit words 0.876 windows 0.596
+t535 b3 seed 1: acc 0.096 fit words 0.869 windows 0.576
+t535 b3 seed 2: acc 0.093 fit words 0.870 windows 0.579
+t535 c3 seed 1: acc 0.082 fit words 0.852 windows 0.498
+t535 c3 seed 0: acc 0.093 fit words 0.858 windows 0.515
+t535 b10 seed 0: acc 0.089 fit words 0.852 windows 0.534
+t535 b10 seed 1: acc 0.179 fit words 0.846 windows 0.518
+t535 b10 seed 2: acc 0.117 fit words 0.845 windows 0.516
+t535 c3 seed 2: acc 0.116 fit words 0.849 windows 0.493
+t535 oracle seed 0: acc 0.604 fit words 0.714 windows 0.285
+t535 oracle seed 1: acc 0.080 fit words 0.701 windows 0.263
+t535 c10 seed 1: acc 0.104 fit words 0.831 windows 0.451
+t535 c10 seed 2: acc 0.132 fit words 0.827 windows 0.442
+t535 c10 seed 0: acc 0.115 fit words 0.837 windows 0.465
+t535 oracle seed 2: acc 0.583 fit words 0.697 windows 0.258
+naibbe a seed 0: acc 0.902 fit words 0.956 windows 0.829
+naibbe a seed 1: acc 0.895 fit words 0.951 windows 0.815
+naibbe a seed 2: acc 0.900 fit words 0.956 windows 0.833
+naibbe b3 seed 1: acc 0.895 fit words 0.967 windows 0.890
+naibbe b3 seed 0: acc 0.900 fit words 0.970 windows 0.900
+naibbe b3 seed 2: acc 0.898 fit words 0.972 windows 0.907
+naibbe b10 seed 0: acc 0.899 fit words 0.961 windows 0.872
+naibbe c3 seed 1: acc 0.895 fit words 0.952 windows 0.818
+naibbe c3 seed 0: acc 0.901 fit words 0.956 windows 0.832
+naibbe c3 seed 2: acc 0.900 fit words 0.957 windows 0.836
+naibbe b10 seed 1: acc 0.894 fit words 0.958 windows 0.863
+naibbe b10 seed 2: acc 0.898 fit words 0.963 windows 0.879
+naibbe c10 seed 0: acc 0.899 fit words 0.948 windows 0.806
+naibbe c10 seed 1: acc 0.894 fit words 0.944 windows 0.793
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t610_solve.py", line 102, in job
+    seq, tid = fit_stream(dict(true="", mdl="", oracle="a").get(arm, arm), words, flags)
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t610_solve.py", line 54, in fit_stream
+    kind, m = arm[0], int(arm[1:] or 0)
+              ~~~^^^
+IndexError: string index out of range
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t610_solve.py", line 205, in <module>
+    r = fut.result(); f.write(json.dumps(r) + "\n"); f.flush()
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+IndexError: string index out of range

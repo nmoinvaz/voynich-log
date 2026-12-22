@@ -11,6 +11,8 @@
 //! A group is the 1 or 2 type ids one cipher token stands for (a letter, or a letter pair). Pair groups also get moves that
 //! replace the whole pair with one drawn from pairfreq, a share grate of all moves; with no pair groups the search is as before.
 //! Fixed ids (a crib) keep their letter and are never moved.
+//! A negative id is an unknown letter: -1 a unit seen too rarely, -2 a unit the caller doubts. It gets no letter, counts as
+//! nothing in the letter shares, and adds no letter-model term; the next term is the first full window after it.
 //! stdout, solve: "per_trigram score" / K / S; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
