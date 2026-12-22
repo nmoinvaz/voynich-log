@@ -1,0 +1,8 @@
+#!/bin/bash
+# Usage: t901_run.sh gate|score [OUTDIR]
+# T901_PY_FLAGS replaces -I -B, to run without isolated mode.
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+nice -n 10 uv run -q --python python3.14 --with numpy python ${T901_PY_FLAGS--I -B} \
+  "$here/t901_edges.py" "$HOME/Source/voynich-log/dl" "${2:-$here/../results/t901}" "$1"
