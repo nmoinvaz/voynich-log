@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T654. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T660. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -457,6 +457,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-22: T648: 111 statements reworded to match their findings (F730).
 - 2026-12-22: T647: every line pattern we measured had been reported before, with a measure, except any gallows below any gallows; credits added (F733).
 - 2026-12-22: T652: no ordinary prose scribe of 21 has Voynich-sized line-start preferences (F736). T653, T654: line openings are read as consistently as other words (F732, F734). T508: the repeat spectrum cannot separate schemes either (F735).
+- 2026-12-22: T660: A's shortage of gallows lines below gallows lines returns in GC2a (F739). T659: line-final m is read alike by all three readings, and its excess holds on unanimous line ends (F738). T657: the end-to-start rate test failed its control (F737).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
