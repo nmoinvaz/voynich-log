@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t751_join.py", line 200, in <module>
+    fixture(MUTATE)
+    ~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t751_join.py", line 134, in fixture
+    check(decision(15, 0) == "untestable" and decision(16, .049) == "same pairs"
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          and decision(16, .05 if fault != "edge" else .049) == "not", "decision thresholds")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: decision thresholds
