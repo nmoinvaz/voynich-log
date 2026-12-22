@@ -1,0 +1,125 @@
+
+### 0. Spellings per table
+
+414 rows, 414 distinct codes (table, role, letter).
+
+### 1. h 0
+
+Reading `table`: B against T509 seeds 480-484 5/5, A against T489 seeds 1-5 5/5 byte-identical.
+Reading `card`: B against T509 seeds 480-484 5/5, A against T489 seeds 1-5 5/5 byte-identical.
+
+### 2. Planted near-repeats (rate .2), B
+
+| Seed | Near-repeat excess |
+|---:|---:|
+| 480 | +405.4% |
+| 481 | +387.6% |
+| 482 | +386.2% |
+| 483 | +387.7% |
+| 484 | +392.5% |
+
+All above 0: True
+
+### Reading `table`: texts identical to h 0 (A and B, fit and verdict seeds)
+
+| h | Identical |
+|---:|---:|
+| 0.1 | 16/16 |
+| 0.25 | 16/16 |
+| 0.5 | 16/16 |
+| 1.0 | 16/16 |
+fit ('table', 'B', 0, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.1, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.1, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.1, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.25, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.25, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.25, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.5, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.5, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 0.5, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 1.0, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 1.0, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('table', 'B', 1.0, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0, 480) 0.9944 -0.124 0.242 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0, 481) 0.9952 -0.134 0.231 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0, 482) 0.995 -0.125 0.24 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.1, 480) 0.9943 0.006 0.243 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.1, 481) 0.995 -0.028 0.235 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.1, 482) 0.9947 -0.002 0.237 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.25, 480) 0.9942 0.124 0.23 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.25, 481) 0.9938 0.15 0.236 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.25, 482) 0.9939 0.157 0.236 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.5, 480) 0.9921 0.42 0.243 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.5, 481) 0.9919 0.395 0.235 ['wordmi', 'near', 'drift']
+fit ('card', 'B', 0.5, 482) 0.9933 0.398 0.24 ['wordmi', 'near', 'drift', 'types']
+fit ('card', 'B', 1.0, 480) 0.9899 1.01 0.25 ['wordmi', 'near', 'drift', 'types']
+fit ('card', 'B', 1.0, 481) 0.9907 0.948 0.242 ['wordmi', 'near', 'drift', 'types']
+fit ('card', 'B', 1.0, 482) 0.9907 1.016 0.25 ['wordmi', 'near', 'drift', 'types']
+verdict_runs ('table', 'B', 0.1, 560) 0.9953 -0.084 0.243 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0.1, 561) 0.9947 -0.115 0.243 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0.1, 562) 0.9948 -0.117 0.236 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0.1, 563) 0.9946 -0.099 0.244 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'A', 0.1, 560) 0.9954 -0.099 0.133 ['near', 'drift', 'Rlast']
+verdict_runs ('table', 'B', 0.1, 564) 0.9951 -0.118 0.244 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'A', 0.1, 561) 0.9945 -0.055 0.119 ['R', 'near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0.1, 562) 0.9961 -0.09 0.129 ['near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0.1, 563) 0.9956 -0.132 0.111 ['edge', 'R', 'near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0.1, 564) 0.9951 -0.129 0.121 ['edge', 'R', 'near', 'drift', 'Rlast']
+verdict_runs ('table', 'B', 0, 560) 0.9953 -0.084 0.243 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0, 561) 0.9947 -0.115 0.243 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0, 562) 0.9948 -0.117 0.236 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'B', 0, 563) 0.9946 -0.099 0.244 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'A', 0, 560) 0.9954 -0.099 0.133 ['near', 'drift', 'Rlast']
+verdict_runs ('table', 'B', 0, 564) 0.9951 -0.118 0.244 ['wordmi', 'near', 'drift']
+verdict_runs ('table', 'A', 0, 561) 0.9945 -0.055 0.119 ['R', 'near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0, 562) 0.9961 -0.09 0.129 ['near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0, 563) 0.9956 -0.132 0.111 ['edge', 'R', 'near', 'drift', 'Rlast']
+verdict_runs ('table', 'A', 0, 564) 0.9951 -0.129 0.121 ['edge', 'R', 'near', 'drift', 'Rlast']
+verdict_runs ('card', 'B', 0.5, 560) 0.9927 0.469 0.242 ['wordmi', 'near', 'drift']
+verdict_runs ('card', 'B', 0.5, 561) 0.9922 0.357 0.242 ['wordmi', 'drift']
+verdict_runs ('card', 'B', 0.5, 562) 0.9925 0.416 0.242 ['wordmi', 'near', 'drift', 'types']
+verdict_runs ('card', 'B', 0.5, 563) 0.9927 0.399 0.24 ['wordmi', 'near', 'drift', 'types']
+verdict_runs ('card', 'A', 0.5, 560) 0.9951 0.619 0.133 ['near', 'drift']
+verdict_runs ('card', 'B', 0.5, 564) 0.9926 0.347 0.25 ['wordmi', 'drift', 'types']
+verdict_runs ('card', 'A', 0.5, 561) 0.9948 0.587 0.119 ['R', 'near', 'drift']
+verdict_runs ('card', 'A', 0.5, 562) 0.9945 0.602 0.128 ['R', 'near', 'drift']
+verdict_runs ('card', 'A', 0.5, 563) 0.9952 0.658 0.121 ['R', 'near', 'drift']
+verdict_runs ('card', 'A', 0.5, 564) 0.9947 0.551 0.126 ['near', 'drift']
+
+### 3. Reading `table`: reader on the verdict seeds, h = 0.1
+
+| Layout | Seed | Recovered |
+|---|---:|---:|
+| B | 560 | 99.53% |
+| B | 561 | 99.47% |
+| B | 562 | 99.48% |
+| B | 563 | 99.46% |
+| B | 564 | 99.51% |
+| A | 560 | 99.54% |
+| A | 561 | 99.45% |
+| A | 562 | 99.61% |
+| A | 563 | 99.56% |
+| A | 564 | 99.51% |
+
+All at 99% or more: True
+
+### 3. Reading `card`: reader on the verdict seeds, h = 0.5
+
+| Layout | Seed | Recovered |
+|---|---:|---:|
+| B | 560 | 99.27% |
+| B | 561 | 99.22% |
+| B | 562 | 99.25% |
+| B | 563 | 99.27% |
+| B | 564 | 99.26% |
+| A | 560 | 99.51% |
+| A | 561 | 99.48% |
+| A | 562 | 99.45% |
+| A | 563 | 99.52% |
+| A | 564 | 99.47% |
+
+All at 99% or more: True
+verdict: untestable

@@ -1,4 +1,4 @@
-"""Tables of T525 from t525.json. Usage: t525_report.py RESULTS_DIR (results/t525)"""
+"""Tables of T525 from t525.json. Usage: t525_report.py REPO BIBLES WORK DL OUTDIR (results/t525)"""
 import json, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scorecard as SC  # noqa: E402
 import t448_abbreviated_latin as T448  # noqa: E402
 
-out = Path(sys.argv[1]); R = json.load(open(out / "t525.json"))
+out = Path(sys.argv[5]); R = json.load(open(out / "t525.json"))
 V, med = R["voynich"], statistics.median
 TITLE = {"table": "Reading 1, the issue's rule: inside the chart's table",
          "card": "Reading 2, not the issue's rule: the habit takes the card's place"}
@@ -68,4 +68,16 @@ for rd in ("table", "card"):
         md += ["", f"Missed at h {best}: " + "; ".join(
             f"seed {560 + i}: {', '.join(x['misses']) or 'none'}" for i, x in enumerate(runs("verdict_runs", rd, L, best)))]
 md += ["", "## Verdict", "", f"- Issue #141: **{R['verdict']}**.", f"- Reading 2 (not the issue's rule): {R['checks']['card']['rule']}."]
+md += ["", "## Reading", "",
+       "- A table holds one spelling per letter and role, so the habit as the issue states it has no choice: every occasion, at every h. "
+       "The texts are h 0's. `B_seed56N` and `A_seed56N` are therefore plain T509 and T489 settings on new seeds.",
+       "- The issue's refutation clause is met, but only because nothing changes. The run says nothing about a habit of the pen.",
+       "- Reading 2 keeps the chart's choice and lets the habit stand in for the card. Junction coupling holds: B edge excess "
+       "+0.242 at h .5, against +0.243 at h 0 and the Voynich's +0.250. B misses stay at 3.",
+       "- Near-repeats turn positive under reading 2, but B overshoots at h .5 (+39.9% against +29.4%) and held-out A overshoots more "
+       "(+60.2% against +24.9%). h .25 gave B +15.0% on the fit seeds.",
+       "- Exploratory: B's level lies between h .25 and h .5. No h in between was run.",
+       "- Reading 2 lowers B's split share (35.3% to 29.8%, Voynich 41.2%). Word-pair MI and vocabulary drift stay missed.",
+       "- Texts of reading 2 are saved as `card_<A|B>_seed56N`.",
+       "", "Graph: `t525.svg` (`scripts/t525_graph.py`). Tables: `scripts/t525_report.py`."]
 (out / "t525.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
