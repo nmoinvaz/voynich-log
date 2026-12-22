@@ -1,0 +1,8 @@
+pages 32 {'2': 20, '5': 6, '3': 6}
+control f=0.00: rule 0/20 | freq p<.01 0/20 | bigram p<.01 0/20 | median p freq 0.6426 bigram 0.5855
+control f=0.01: rule 0/20 | freq p<.01 0/20 | bigram p<.01 0/20 | median p freq 0.5647 bigram 0.5770
+control f=0.02: rule 0/20 | freq p<.01 0/20 | bigram p<.01 0/20 | median p freq 0.6212 bigram 0.5777
+control f=0.05: rule 0/20 | freq p<.01 0/20 | bigram p<.01 0/20 | median p freq 0.4543 bigram 0.4662
+control f=0.10: rule 0/20 | freq p<.01 1/20 | bigram p<.01 1/20 | median p freq 0.1404 bigram 0.2488
+control f=0.20: rule 13/20 | freq p<.01 17/20 | bigram p<.01 4/20 | median p freq 0.0031 bigram 0.0335
+control positive pass: False negative pass: True
