@@ -217,6 +217,25 @@ def run_gate(dl, out, names):
                                        "testable")})
 
 
+def run_fa(dl, out, names, n=400):
+    for name in names:
+        C, idx, groups = setup(dl, name)
+        T = tab(C["words"])
+        srt = sorted(mean(r) for r in null_matrix(C, groups, idx, NULL, random.Random(SEED), T))
+        pool = pool_for(C, groups)
+        rng = random.Random(f"{SEED}-fa")
+        hits = 0
+        for _ in range(n):
+            row = []
+            for _g, ps, pr in groups:
+                asg = draw_group(rng, C, idx, pool, ps, pr)
+                row += [frac(T[asg[a]], T[asg[b]]) for a, b in pr]
+            hits += pval(mean(row), srt) <= ALPHA[name]
+        res = {"reading": name, "pages": len(C["pages"]), "sets": n, "called": hits, "alpha": ALPHA[name]}
+        (out / f"fa_{name}.json").write_text(json.dumps(res))
+        print(res)
+
+
 def split_rows(rows, groups):
     cols, k = {}, 0
     for g, _ps, pr in groups:
@@ -298,7 +317,7 @@ def run_report(out, names):
                   f"{fmt(a['obs'] - a['null_mean'], 4)} | {a['p']:.4f} | {s['alpha']} | {'passes' if call[n] else 'does not pass'} |")
     gok = all(g["testable"] for g in gates.values()) and len(gates) == len(names)
     zl = gates.get("ZL3b", {}).get("testable", False)
-    overall = ("untestable" if not zl else "supported" if all(call.values()) and len(call) == len(names)
+    overall = ("untestable" if not zl else "supported" if gok and all(call.values())
                else "refuted (sizes the gate sees)" if gok and not any(call.values()) else "undecided")
     md.append(f"\nOverall: **{overall}**.\n")
     for n, s in sc.items():
@@ -422,5 +441,5 @@ if __name__ == "__main__":
     phase = ARGS[6]
     names = next((a.split(",") for a in ARGS[7:] if not a.startswith("--")), list(READINGS))
     OUT.mkdir(parents=True, exist_ok=True)
-    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names),
+    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names), "fa": lambda: run_fa(DL, OUT, names),
      "report": lambda: run_report(OUT, names)}[phase]()
