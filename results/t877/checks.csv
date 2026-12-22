@@ -1,0 +1,39 @@
+check,case,stored,recomputed,bar,result,where
+tokens,IT2a-A,11081,11081,equal,pass,results/t865/scores.csv:2
+pairs,IT2a-A,9524,9524,equal,pass,results/t865/scores.csv:2
+delta,IT2a-A,0.0365,0.036507,<= 0.0005,pass,results/t865/scores.csv:2
+tokens,IT2a-B,22797,22797,equal,pass,results/t865/scores.csv:3
+pairs,IT2a-B,20331,20331,equal,pass,results/t865/scores.csv:3
+delta,IT2a-B,0.0590,0.059025,<= 0.0005,pass,results/t865/scores.csv:3
+tokens,ZL3b-A,11194,11194,equal,pass,results/t865/scores.csv:4
+pairs,ZL3b-A,9637,9637,equal,pass,results/t865/scores.csv:4
+delta,ZL3b-A,0.0432,0.043164,<= 0.0005,pass,results/t865/scores.csv:4
+tokens,ZL3b-B,23002,23039,equal,FAIL,results/t865/scores.csv:5
+pairs,ZL3b-B,20536,20562,equal,FAIL,results/t865/scores.csv:5
+delta,ZL3b-B,0.0506,0.050528,<= 0.0005,pass,results/t865/scores.csv:5
+bible-delta,English:A:0,-0.0851,-0.085151,<= 0.0005,pass,results/t865/controls_stretches.csv:17
+bible-delta,English:A:1,-0.1186,-0.118471,<= 0.0005,pass,results/t865/controls_stretches.csv:65
+bible-delta,English:A:2,-0.2119,-0.211818,<= 0.0005,pass,results/t865/controls_stretches.csv:113
+bible-delta,English:A:3,-0.1952,-0.195217,<= 0.0005,pass,results/t865/controls_stretches.csv:160
+bible-delta,English:A:4,-0.1541,-0.154291,<= 0.0005,pass,results/t865/controls_stretches.csv:18
+bible-delta,Finnish:A:0,-0.0002,-0.000157,<= 0.0005,pass,results/t865/controls_stretches.csv:115
+bible-delta,Finnish:A:1,0.0057,0.005708,<= 0.0005,pass,results/t865/controls_stretches.csv:162
+bible-delta,Finnish:A:2,-0.0961,-0.096007,<= 0.0005,pass,results/t865/controls_stretches.csv:20
+bible-delta,Finnish:A:3,-0.0456,-0.045626,<= 0.0005,pass,results/t865/controls_stretches.csv:68
+bible-delta,Finnish:A:4,-0.0306,-0.030491,<= 0.0005,pass,results/t865/controls_stretches.csv:116
+bible-delta,German:A:0,-0.0202,-0.020235,<= 0.0005,pass,results/t865/controls_stretches.csv:120
+bible-delta,German:A:1,-0.0908,-0.090814,<= 0.0005,pass,results/t865/controls_stretches.csv:167
+bible-delta,German:A:2,-0.1681,-0.168113,<= 0.0005,pass,results/t865/controls_stretches.csv:25
+bible-delta,German:A:3,-0.0836,-0.083667,<= 0.0005,pass,results/t865/controls_stretches.csv:73
+bible-delta,German:A:4,-0.0825,-0.082487,<= 0.0005,pass,results/t865/controls_stretches.csv:121
+bible-delta,Latin:A:0,-0.1139,-0.113897,<= 0.0005,pass,results/t865/controls_stretches.csv:32
+bible-delta,Latin:A:1,-0.1203,-0.120342,<= 0.0005,pass,results/t865/controls_stretches.csv:80
+bible-delta,Latin:A:2,-0.1679,-0.167907,<= 0.0005,pass,results/t865/controls_stretches.csv:128
+bible-delta,Latin:A:3,-0.1695,-0.169552,<= 0.0005,pass,results/t865/controls_stretches.csv:175
+bible-delta,Latin:A:4,-0.1092,-0.109166,<= 0.0005,pass,results/t865/controls_stretches.csv:33
+bible-median,190 stretches,-0.1555,-0.155276,<= 0.0005,pass,results/t865/README.md:3
+set iteration,T865 script,,the one ordered use of a set is sorted; the other set is only tested for membership,no order dependence,pass,scripts/t865_alternation.py:64 and :219
+gap parse,T865 script,,<-> and <~> become dots before other marks are deleted,spaces before deletion,pass,scripts/t865_alternation.py:38-39
+shuffle unit,T865 script,,sort key is page index plus a uniform draw; pairs are fixed positions inside lines,within page and line slots kept,pass,scripts/t865_alternation.py:60 and :88-89
+page filter,ZL3b-B fRos,,"header and locus patterns need f<number><r|v>, so the 11 P loci of fRos ($L=B) are dropped",stated reading: every P line of an A or B page,cause,scripts/t865_alternation.py:34 and :36; dl/ivtff/ZL3b-n.txt:5253
+rerun,recount CSVs,,"cells.csv, bible20.csv, bible190.csv and noros.csv match byte for byte with python -I and without it (PYTHONHASHSEED=4242)",byte-identical,pass,scripts/t877_recount.py

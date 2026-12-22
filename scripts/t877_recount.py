@@ -211,8 +211,9 @@ def check(out):
     for r in read("code_review.csv"):
         rows.append([r["check"], r["case"], "", r["finding"], r["bar"], r["result"], r["where"]])
     write(out / "checks.csv", ["check", "case", "stored", "recomputed", "bar", "result", "where"], rows)
-    bad = [r for r in rows if r[5] != "pass"]
-    print(f"{len(rows) - len(bad)} of {len(rows)} pass")
+    bad = [r for r in rows if r[5] == "FAIL"]
+    ran = sum(r[5] in ("pass", "FAIL") for r in rows)
+    print(f"{ran - len(bad)} of {ran} pass")
     for r in bad:
         print(*r)
 
