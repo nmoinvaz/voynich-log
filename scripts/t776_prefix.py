@@ -364,6 +364,19 @@ def run_gate(dl, out, names):
         (out / f"gate_{name}.json").write_text(json.dumps(row))
 
 
+def masked(e, M, mask):
+    n, sm = sums(e, e["st"], e["s"])
+    m = mask.astype(float)
+    d = float(dstat(m * n[1].sum(0), m * sm[1].sum(0), n[0].sum(0), sm[0].sum(0)))
+    b = dstat(m * (M @ n[1]), m * (M @ sm[1]), M @ n[0], M @ sm[0])
+    lo, hi = np.nanpercentile(b, [2.5, 97.5])
+    return dict(d=d, lo=float(lo), hi=float(hi), units=int(((m * n[1].sum(0)) * ((n[1].sum(0) >= MIN_LS) & (n[0].sum(0) >= MIN_MID))).sum()))
+
+
+SPLITS = {"f(chR) 20+": lambda k: k % NF == 4, "f(chR) under 20": lambda k: k % NF < 4,
+          "ch": lambda k: k // (NL * NF) == 0, "sh": lambda k: k // (NL * NF) == 1}
+
+
 def block(e, M):
     d, lo, hi = interval(e, e["st"], e["s"], M)
     d01, lo01, hi01 = interval(e, e["st"], e["s01"], M)
@@ -372,8 +385,9 @@ def block(e, M):
     n, sm = sums(e, e["st"], e["s"])
     cells = [dict(k=int(k), stratum=list(sname(int(k))), n1=int(n1[k]), n0=int(n0[k]), s1=float(sm[1].sum(0)[k] / n1[k]),
                   s0=float(sm[0].sum(0)[k] / n0[k])) for k in np.flatnonzero(inc)]
+    splits = {name: masked(e, M, np.array([fn(k) for k in range(NS)])) for name, fn in SPLITS.items()}
     return dict(units=int(n1.sum()), mid=int(n0.sum()), pages=e["P"], included=int(inc.sum()), ls_included=int(n1[inc].sum()),
-                d=d, lo=lo, hi=hi, d01=d01, lo01=lo01, hi01=hi01, cells=cells)
+                d=d, lo=lo, hi=hi, d01=d01, lo01=lo01, hi01=hi01, cells=cells, splits=splits)
 
 
 def run_score(dl, out, names):
@@ -436,6 +450,12 @@ def run_report(dl, out, names):
             b = r[sec]
             call = r["call"] if sec == "AB" else "post hoc"
             md.append(f"| {n} | {sec} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] | {fmt(b['d01'])} | [{fmt(b['lo01'])}, {fmt(b['hi01'])}] | {call} |")
+    md += ["", "## Post hoc: D within parts of the strata (seen after the call; no gate)\n",
+           "| Reading | Section | Part | Line-start units | D | 95% interval |", "|---|---|---|---:|---:|---|"]
+    for n, r in ss.items():
+        for sec in ("AB", "A", "B"):
+            for part, v in r[sec]["splits"].items():
+                md.append(f"| {n} | {sec} | {part} | {v['units']} | {fmt(v['d'])} | [{fmt(v['lo'])}, {fmt(v['hi'])}] |")
     md += ["", "## Mean s by included stratum, A+B pooled\n"]
     for n, r in ss.items():
         md += [f"**{n}**\n", "| Prefix | Length | f(chR) | Line-start n | mean s | Mid-line n | mean s |", "|---|---|---|---:|---:|---:|---:|"]
