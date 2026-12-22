@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 506, in <module>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "beside": run_beside, "report": run_report}[phase](dl, out, names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 506, in <lambda>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "beside": run_beside, "report": run_report}[phase](dl, out, names)
+                           ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 325, in fixture
+    raise ValueError(f"prefix plant shape differs on {kind}: {res[kind][1]}")
+ValueError: prefix plant shape differs on prefix: {'prefix': 0.0, 'lex': 3.4042118248703956}

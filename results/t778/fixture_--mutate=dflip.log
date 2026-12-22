@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 506, in <module>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "beside": run_beside, "report": run_report}[phase](dl, out, names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 506, in <lambda>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "beside": run_beside, "report": run_report}[phase](dl, out, names)
+                           ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t778_restart.py", line 275, in fixture
+    raise ValueError(f"d differs: {d}")
+ValueError: d differs: 0.125
