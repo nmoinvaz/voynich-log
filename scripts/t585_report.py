@@ -108,7 +108,7 @@ for a in SEEN + NEW:
     dg.marker(svg, shape[a[0]], X(mi[a]), Y(m), {"n": NC, "l": LC}.get(a[0], SEENC),
               f"{label(a)}: predicted {mi[a]:.4f}, edge {m:+.3f}")
 for a, text, dx, dy in (("r_gamma2", "r to gamma2 (seen)", -30, -30), ("y_beta1", "y to beta1 (seen)", 20, 24),
-                        ("n_alpha", "r2", 34, 44)):
+                        ("n_alpha", "r2", -52, -30)):
     dg.callout(svg, X(mi[a]), Y(med(map(gate, arm_runs(a)))), text, dx, dy)
 svg.text(x + w - 8, y + h - 12, f"Spearman rho: new arms {rho['new']:+.2f}, all 24 {rho['all']:+.2f}", size=11, fill=dg.INK, anchor="end")
 dg.better_hint(svg, x, y, w, h, "right", label="toward Voynich")
