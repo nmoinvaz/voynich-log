@@ -1,0 +1,15 @@
+id,check,result,detail
+C1,T841 paragraph lists and short/empty counts,pass,
+C2,T841 interior lengths per paragraph,pass,
+C3,"T841 paragraphs, pairs, sum, S, E, R pooled/A/B to 3 decimals",pass,
+C4,T841 no pair crosses page/start/end; first and last excluded,pass,
+C5,"own 9,999 shuffles: p<=.05, mean within .5% of exact E",pass,ZL3b p=0.0001 k=0 mean=7182.5 exact=7181.6; IT2a p=0.0001 k=0 mean=7076.7 exact=7074.7
+C6,"T841 stored draws: count, tail, mean vs exact E, A+B=pooled",pass,
+C7,"T850 samples: paragraph keys, size, positions, eligibility",pass,
+C8,T850 pairs.csv rows equal recount,pass,"same pairs, different order (informational)"
+C9,"T850 gap 2, no adjacent lines, no break crossed",pass,
+C10,"T850 pages, paragraphs, pairs, S, E, R to 3 decimals",pass,
+C11,"T850 own 9,999 shuffles: primary p<=.05, mean near exact E",pass,ZL3b par0 p=0.0001 k=0 mean=433.4 exact=433.4; ZL3b par1 p=0.0001 k=0 mean=380.5 exact=380.5; IT2a par0 p=0.0001 k=0 mean=429.5 exact=429.2; IT2a par1 p=0.0002 k=1 mean=359.0 exact=359.1
+C13,"README tables equal recount (6 T841 rows, 4 T850 rows)",pass, matched=10
+C11b,"T850 stored draws: count, tail, mean vs exact E",pass,
+C12,"Static read of t841_gate/t850_gate/score for set iteration and off-by-one (exploratory, after C1-C11)",pass,"Sets only test membership (t841_gate.py:63,64,69). Draw order is fixed by sorted(by_size.items()) at t841_gate.py:116. Short-paragraph cutoff len(part)<6 at t841_gate.py:37 gives n-2>=4 interiors. t850_gate.py:39 keeps >=4 retained; :41 requires gap 2; :52 prints 1-based positions from 0-based range(parity,n,2). Seed index uses sorted NAMES at t850_gate.py:28 as the plan states. No defect found. Not reviewed: T846/T849 clear labels."

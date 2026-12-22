@@ -1,0 +1,13 @@
+id,check,result,detail
+C1,T841 paragraph lists and short/empty counts,FAIL,"ZL3b: mine 257 theirs 258 only-mine [('B', 'f84v', '21', '51')] only-theirs [('B', 'f84v', '21', '41'), ('B', 'f84v', '42', '51')]"
+C2,T841 interior lengths per paragraph,pass,
+C3,"T841 paragraphs, pairs, sum, S, E, R pooled/A/B to 3 decimals",FAIL,"ZL3b pooled: mine (257, 1631, 4794, 2.9393010423053343, 4.587612401673513, 35.92961250969877) theirs (258, 1628, 4748, 2.916462, 4.41132, 33.8869); ZL3b B: mine (134, 891, 2534, 2.8439955106621775, 4.4236799343474145, 35.70973594675931) theirs (135, 888, 2488, 2.801802, 4.099923, 31.6621)"
+C4,T841 no pair crosses page/start/end; first and last excluded,FAIL,ZL3b f84v.41 end mark inside paragraph
+C5,"own 9,999 shuffles: p<=.05, mean within .5% of exact E",pass,ZL3b p=0.0001 k=0 mean=7481.2 exact=7482.4; IT2a p=0.0001 k=0 mean=7076.7 exact=7074.7
+C6,"T841 stored draws: count, tail, mean vs exact E, A+B=pooled",FAIL,ZL3b draw mean 7182.2 vs exact 7482.4
+C7,"T850 samples: paragraph keys, size, positions, eligibility",pass,
+C8,T850 pairs.csv rows equal recount,pass,"same pairs, different order (informational)"
+C9,"T850 gap 2, no adjacent lines, no break crossed",pass,
+C10,"T850 pages, paragraphs, pairs, S, E, R to 3 decimals",pass,
+C11,"T850 own 9,999 shuffles: primary p<=.05, mean near exact E",pass,ZL3b par0 p=0.0001 k=0 mean=433.4 exact=433.4; ZL3b par1 p=0.0001 k=0 mean=380.5 exact=380.5; IT2a par0 p=0.0001 k=0 mean=429.5 exact=429.2; IT2a par1 p=0.0002 k=1 mean=359.0 exact=359.1
+C11b,"T850 stored draws: count, tail, mean vs exact E",pass,
