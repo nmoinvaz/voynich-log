@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T547. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T554. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -157,9 +157,9 @@ The scribe enciphers Latin with Naibbe-style tables: each letter or letter pair 
 | T535: card habit, edge-keeping revisions, words run together at .08 | 1 | 2 | 610-614 | registered, nothing fitted; best so far |
 | T543: T533's scribe on the Italian Bible | 1 | 3 | 650-654 | registered |
 | T543: T533's scribe on Pliny's plant books | 2 | 3 | 650-654 | registered |
-| T544: no run-together words, pen lifted between half-word units | 4 | 4 | 660-664 | first to match split share and singletons in both sections |
+| T544: no run-together words, pen lifted between half-word units | 4 | 4 | 660-664 | matches split share and singletons in both sections without running words together (T524 matched both with run-together words, missing 6/5) |
 
-The gaps left: one-off words that split into two common words (B 24-28% vs 41.2% unless the pen lifts between half-words), A's near-repeats, too many word types, and h2.
+T535 uses the concentrated deck (s 2) in both sections. T533 and T543 used it only in B, with the unconcentrated deck (s 0) in A, which may explain A's extra word types there (F617). The gaps left: one-off words that split into two common words (B 24-28% vs 41.2% unless the pen lifts between half-words), A's near-repeats, too many word types, and h2.
 
 ![Seeds that miss each trait, by model](https://gist.githubusercontent.com/nmoinvaz/9ccdd235d7f1346b9d2646f282fe98e2/raw/voynich_t535_trait_misses.svg)
 
@@ -387,6 +387,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: **T535 (registered, nothing fitted): the combined scribe with edge-keeping revisions replicates T533's level on new seeds: B misses 1 of 12, A 2; still too many word types in B, split share and h2 off (F606).**
 - 2026-12-22: **T543 (registered): the T533 scribe fits the Italian Bible (B 1, A 3 misses) and Pliny's plant books (B 2, A 3) as well as the Latin Bible, so the fit belongs to the mechanism, not the plaintext; split share, A's near-repeats and the type count fail the same way on all three (F614).**
 - 2026-12-22: T541: joins allowed only into well-formed words are too rare to matter (F613, corrects F608's reading). T545: a weaker echo habit for A alone leaves A at 4 misses (F615). T544: pen lifts between half-word units match split share and singletons in both sections but miss 4 traits (F616).
+- 2026-12-22: T548 review of all graphs: T544 was not the first to fit split share and singletons (T524 was, with run-together words); A in T533, T543 and T545 used the unconcentrated deck, so its excess types may be a deck effect; one-off words always arrive with new word types, and the drift and echo repairs raise h2 (F617).
 - 2026-12-22: T539: without run-together words the combined scribe matches B's type count but loses the one-off words (F607). T529: in the Voynich, one-off words split into two common words regardless of slot regularity (ratio .95/1.09), while the cipher's run-together words split only when irregular (ratio 4-9) (F608, corrected by F613). T541: joins allowed only into well-formed words are too rare to matter (1.2% of cipher pairs vs 6.8-8.2% of Voynich pairs) (F613).
 - 2026-12-22: T527: ring labels lengthen clockwise (rho +.165, p .003) (F609). T528: hands in herbal B differ by no o-to-a habit of 10% or more (F610). T537 (blind read of a T533 cipher) is blocked.
 - 2026-12-21: T532: several spellings per letter make near-repeats but cost coupling and split share; one spelling per table with the card habit (T525, T533) stays better (F602 caveat, F605). T447: shorter, more restarts solve more order-5 cases, all three Naibbe seeds at .90 (F603). T499 step 1: long-and-short signs read at .97-.99 in Latin and Italian at order 3 (F604); the 16-language Voynich run is under way.
