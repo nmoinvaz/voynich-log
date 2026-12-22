@@ -1,0 +1,29 @@
+cell,gate,count,of,bar,result
+IT2a-A,source plant called template (both nulls),998,1000,900,pass
+IT2a-A,null plant called template,4,1000,30,pass
+IT2a-A,weak plant (d .02) called template,38,1000,200,pass
+IT2a-A,length-gradient plant fires the plain null,828,1000,900,FAIL
+IT2a-A,length-gradient plant called template (length-held),41,1000,30,FAIL
+IT2a-A,null plant called free,22,1000,700,info
+IT2a-A,"calibrated d (source, weak, length)",0.0999/0.0200/0.0699,1000,0.1/0.02/0.07,info
+IT2a-B,source plant called template (both nulls),1000,1000,900,pass
+IT2a-B,null plant called template,0,1000,30,pass
+IT2a-B,weak plant (d .02) called template,6,1000,200,pass
+IT2a-B,length-gradient plant fires the plain null,1000,1000,900,pass
+IT2a-B,length-gradient plant called template (length-held),0,1000,30,pass
+IT2a-B,null plant called free,763,1000,700,pass
+IT2a-B,"calibrated d (source, weak, length)",0.0600/0.0200/0.0500,1000,0.06/0.02/0.05,info
+ZL3b-A,source plant called template (both nulls),992,1000,900,pass
+ZL3b-A,null plant called template,1,1000,30,pass
+ZL3b-A,weak plant (d .02) called template,0,1000,200,pass
+ZL3b-A,length-gradient plant fires the plain null,964,1000,900,pass
+ZL3b-A,length-gradient plant called template (length-held),13,1000,30,pass
+ZL3b-A,null plant called free,33,1000,700,info
+ZL3b-A,"calibrated d (source, weak, length)",0.1000/0.0200/0.0700,1000,0.1/0.02/0.07,info
+ZL3b-B,source plant called template (both nulls),1000,1000,900,pass
+ZL3b-B,null plant called template,0,1000,30,pass
+ZL3b-B,weak plant (d .02) called template,11,1000,200,pass
+ZL3b-B,length-gradient plant fires the plain null,1000,1000,900,pass
+ZL3b-B,length-gradient plant called template (length-held),0,1000,30,pass
+ZL3b-B,null plant called free,778,1000,700,pass
+ZL3b-B,"calibrated d (source, weak, length)",0.0600/0.0200/0.0500,1000,0.06/0.02/0.05,info
