@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T534. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T535. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -353,5 +353,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T526: running words together is what gives the cipher the Voynich's irregular word types (slot-regular types fall 37-42 points from f 0 to .15; the deck moves them 1-2) (F596). T522 (registered): strict per-quire table revisions give drift 5/5 in A and B, readable, at a cost in coupling (F597). T525: picking the card nearest a recent word keeps coupling and makes near-repeats positive, overshooting at h .5 (F598).
 - 2026-12-21: T523: the word-sign matcher cannot separate sign words from Timm-style copying even against meaningless generators; the Tironian line is closed for this measure (F599).
 - 2026-12-21: T530 (registered): revising tables per quire only inside each spelling keeps the junction coupling and still gives drift in A and B; B now misses only 2-3 of 12 traits (word-pair MI, near-repeats, halves), the closest model in B (F600).
+- 2026-12-21: T531: the combined cipher scribe (deck s 2, strict revisions, nearest-card habit, run-together words) matches word-pair MI and drift on every text for the first time, near-repeats on most; coupling is lost to the revisions and B has too many types: B misses 3, A 4 (F601).
 - 2026-12-21: T506/T507: T503's drift comes with the sheet narrowing quire by quire, which the Voynich does not show (F577); coining new forms on the sheet buys one-off words only by swelling the stock (F578). T510: an ending-to-core chart gives A too little word-to-word information (F576).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
