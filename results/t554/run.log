@@ -60,10 +60,10 @@ Traceback (most recent call last):
   File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/pool.py", line 125, in worker
     result = (True, func(*args, **kwds))
                     ~~~~^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/t554-sheet-revisions/scripts/t554_sheet_revisions.py", line 143, in score
+  File "WT/scripts/t554_sheet_revisions.py", line 143, in score
     x = B.measure(read(stem(job)), L)
                   ~~~~^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/t554-sheet-revisions/scripts/t554_sheet_revisions.py", line 120, in read
+  File "WT/scripts/t554_sheet_revisions.py", line 120, in read
     T = [[[next(lines) for _ in range(n)] for n in page] for page in json.loads(Path(f"{p}.layout.json").read_text())]
                                 ~~~~~^^^
 TypeError: 'list' object cannot be interpreted as an integer
@@ -72,7 +72,7 @@ TypeError: 'list' object cannot be interpreted as an integer
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/t554-sheet-revisions/scripts/t554_sheet_revisions.py", line 216, in <module>
+  File "WT/scripts/t554_sheet_revisions.py", line 216, in <module>
     for j, x in pool.imap_unordered(score, [j for j in JOBS if "undecodable" not in run(j)], 1):
                 ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/pool.py", line 873, in next

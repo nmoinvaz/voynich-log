@@ -161,6 +161,8 @@ if __name__ == "__main__":
     def stop(verdict):
         res["verdict"] = verdict; dump(); print("verdict:", verdict, flush=True); sys.exit()
 
+    def run(j): return res["runs"]["|".join(map(str, j))]
+
     if sys.argv[7:] == ["score"]:  # score the texts already written and checked
         res = json.loads((OUT / "t554.json").read_text())
         assert all("recovered" in x for x in res["runs"].values()) and len(res["runs"]) == len(JOBS)
@@ -198,7 +200,6 @@ if __name__ == "__main__":
         for j, x in pool.imap_unordered(write, JOBS, 1):
             res["runs"]["|".join(map(str, j))] = x; dump(); print("wrote", j, x, flush=True)
         pool.close(); pool.join()
-        run = lambda j: res["runs"]["|".join(map(str, j))]
         say("", "4. Tables and reader:", "",
             "| Arm | Section | Seed | Recovered | Shared | Edges changed | Table sets | Draws | Stuck | Entries changed, last set |",
             "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",
