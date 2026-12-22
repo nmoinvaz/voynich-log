@@ -10,12 +10,12 @@ res = json.load(open(root / "t491.json"))
 names = {"rec": "relabeled Latin", "timm": "Timm", "walk": "table walk", "V": "Voynich"}
 kinds = {"rec": ("circle", D.SERIES[0]), "timm": ("square", D.SERIES[1]), "walk": ("diamond", D.SERIES[2]), "V": ("triangle", D.SERIES[3])}
 svg = D.Svg(860)
-x, y, w, row = 210, 74, 600, 28
+x, y, w, row = 200, 74, 560, 28
 h = row * len(res)
 D.caption(svg, 16, 24, "Matching score of each text against its own within-line shuffles",
           "Line = 299 shuffled copies from lowest to 99th percentile, tick = their mean, mark = the unshuffled text.")
 svg.text(16, 56, "A mark right of its line beats the null. The meaningless texts should not.", size=10)
-X, _ = D.axes(svg, x, y, w, h, (.2, .65), (0, len(res)), "matching score S (mean cosine of 30 matched profiles)", "test",
+X, _ = D.axes(svg, x, y, w, h, (-.1, .65), (0, len(res)), "matching score S (mean cosine of 30 matched profiles)", "test",
               xfmt=lambda v: f"{v:g}", yfmt=lambda v: "")
 for i, (job, r) in enumerate(res.items()):
     kind, L, *ref = job.split("_"); shape, color = kinds[kind]
@@ -29,6 +29,7 @@ for i, (job, r) in enumerate(res.items()):
     D.marker(svg, shape, X(r["S"]), cy, color, f"{label}: S {r['S']:.3f}, p {p:.3f}")
     svg.text(X(r["S"]) + 11, cy + 4, f"{r['S']:.3f}", size=10, tabular=True)
     print(f"{label:28s} S {r['S']:.3f}  shuffled mean {mean:.3f}  q99 {q99:.3f}  p {p:.3f}")
+svg.parts = [p for p in svg.parts if ">test</text>" not in p]  # rows are named, so no y title
 D.better_hint(svg, x, y, w, h, "axis", label="higher S")
 height = D.footnote(svg, ["t491_tironian.py", "200 annealed starts of 20,000 swaps", "references: Latin Bible, Pliny"],
                     D.host_specs(), ["shared Mac under heavy load (affects run time only)"], y + h + 30, "github.com/nmoinvaz/voynich-log")
