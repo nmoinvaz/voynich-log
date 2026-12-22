@@ -1,0 +1,9 @@
+/Users/nathan/Source/voynich-log/scripts/t769_gap.py:127: RuntimeWarning: invalid value encountered in divide
+  oe = o / e
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t769_gap.py", line 445, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t769_gap.py", line 401, in fixture
+    raise ValueError(f"matched d differs: {matched_d(O3, E3, N3)} {want}")
+ValueError: matched d differs: -0.6000000000000001 -0.8000000000000003

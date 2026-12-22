@@ -1,0 +1,9 @@
+/Users/nathan/Source/voynich-log/scripts/t769_gap.py:127: RuntimeWarning: invalid value encountered in divide
+  oe = o / e
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t769_gap.py", line 445, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t769_gap.py", line 393, in fixture
+    raise ValueError(f"word-excluded expectation differs: {Ew.sum()} {brute} {Ow.sum()}")
+ValueError: word-excluded expectation differs: 2.5 1.75 4.0
