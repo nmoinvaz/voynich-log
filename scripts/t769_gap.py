@@ -280,7 +280,7 @@ def run_score(dl, out, names):
             row["words"] = summary(tally(cw, cw["lo"], words=True), SEED + 10)
             cl = encode(rs, "len")
             tl = tally(cl, cl["lo"])
-            row["matched_d"] = float(matched_d(*tl))
+            row["matched_d"] = float(matched_d(*(x.sum(-1) for x in tl)))
             row["matched_ci"] = interval(tl, np.random.default_rng(SEED + 20), which="m")
             row["len_split"] = summary(tl, SEED + 30)
             cg = encode(rs, "g")
