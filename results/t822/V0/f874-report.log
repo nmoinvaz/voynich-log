@@ -1,0 +1,21 @@
+# T782 tables
+
+## Gate: 20 copies each, plant = x% of the later page's words drawn from its partner
+
+| Reading | Groups | Pairs | Null mean | Null sd | Alpha | 1% | 2% | 3% (need 16) | 4% | 5% | Random sets called (limit 2) | Testable |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| ZL3b | 9 | 14 | 0.1606 | 0.0163 | 0.0125 | 16 | 20 | 20 | 20 | 20 | 1 | yes |
+| IT2a | 9 | 14 | 0.1547 | 0.0163 | 0.05 | 20 | 20 | 20 | 20 | 20 | 4 | no |
+
+## Shared tokens over the shorter page, pairs 4+ herbal pages apart
+
+| Reading | Pages | Pairs | Observed | Null mean | Null 95% | Excess | p | Needed p | Call |
+|---|---:|---:|---:|---:|---|---:|---:|---:|---|
+| ZL3b | 127 | 14 | 0.1889 | 0.1606 | 0.1301 to 0.1933 | +0.0282 | 0.0434 | 0.0125 | does not pass |
+| IT2a | 127 | 14 | 0.1875 | 0.1547 | 0.1237 to 0.1872 | +0.0328 | 0.0246 | 0.05 | passes |
+
+Overall: **undecided**.
+
+## ZL3b: by group (tokens)
+
+| Group | Pairs | Observed | Null mean | Null 95% | p | Without this group: observed | p |

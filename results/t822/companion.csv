@@ -1,0 +1,23 @@
+finding,variant,item,bar_20_draws,result_20,bar_1000_draws,result_1000,passes_1000
+F874,V0,ZL3b gate,"plant>=16/20, false<=2/20","20/20, 1/20","plant>=800/1000, false<=100/1000","1000/1000, 10/1000",True
+F874,V0,IT2a gate,"plant>=16/20, false<=2/20","20/20, 4/20","plant>=800/1000, false<=100/1000","1000/1000, 55/1000",True
+F880,V0,set a ZL3b gate,"plant>=16/20, false<=2/20","20/20, 1/20","plant>=800/1000, false<=100/1000","1000/1000, 10/1000",True
+F880,V0,set a IT2a gate,"plant>=16/20, false<=2/20","20/20, 4/20","plant>=800/1000, false<=100/1000","1000/1000, 55/1000",True
+F880,V0,set b ZL3b gate,"plant>=16/20, false<=2/20","20/20, 1/20","plant>=800/1000, false<=100/1000","1000/1000, 10/1000",True
+F880,V0,set b IT2a gate,"plant>=16/20, false<=2/20","20/20, 3/20","plant>=800/1000, false<=100/1000","1000/1000, 65/1000",True
+F880,V0,set c ZL3b gate,"plant>=16/20, false<=2/20","18/20, 0/20","plant>=800/1000, false<=100/1000","867/1000, 12/1000",True
+F880,V0,set c IT2a gate,"plant>=16/20, false<=2/20","20/20, 2/20","plant>=800/1000, false<=100/1000","1000/1000, 62/1000",True
+F763,V0,ZL3b controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
+F763,V0,IT2a controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
+F763,V0,GC2a controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
+F874,V1,ZL3b gate,"plant>=16/20, false<=2/20","20/20, 0/20","plant>=800/1000, false<=100/1000","1000/1000, 9/1000",True
+F874,V1,IT2a gate,"plant>=16/20, false<=2/20","20/20, 4/20","plant>=800/1000, false<=100/1000","1000/1000, 55/1000",True
+F880,V1,set a ZL3b gate,"plant>=16/20, false<=2/20","20/20, 0/20","plant>=800/1000, false<=100/1000","1000/1000, 9/1000",True
+F880,V1,set a IT2a gate,"plant>=16/20, false<=2/20","20/20, 4/20","plant>=800/1000, false<=100/1000","1000/1000, 55/1000",True
+F880,V1,set b ZL3b gate,"plant>=16/20, false<=2/20","20/20, 0/20","plant>=800/1000, false<=100/1000","1000/1000, 12/1000",True
+F880,V1,set b IT2a gate,"plant>=16/20, false<=2/20","20/20, 3/20","plant>=800/1000, false<=100/1000","1000/1000, 65/1000",True
+F880,V1,set c ZL3b gate,"plant>=16/20, false<=2/20","20/20, 0/20","plant>=800/1000, false<=100/1000","947/1000, 15/1000",True
+F880,V1,set c IT2a gate,"plant>=16/20, false<=2/20","20/20, 2/20","plant>=800/1000, false<=100/1000","1000/1000, 62/1000",True
+F763,V1,ZL3b controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
+F763,V1,IT2a controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
+F763,V1,GC2a controls,"clean<=1/20, plant>=18/20","0/20, 20/20","clean<=50/1000, plant>=900/1000","0/1000, 1000/1000",True
