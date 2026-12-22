@@ -106,3 +106,19 @@ saving the state before each injection for the matched-rate copy. Verify
 every unplanted result against the original. Report attained mean peaks
 and both pass lists. Apply the same detection and verdict rules. Never
 choose rates using detection counts or observed comparison scores.
+
+### Interpretation and descriptive breakdown after the registered result
+
+The coordinator specified a minimum of three passing manuscripts for the
+matched comparison. Below that minimum report untestable at the ZL peak.
+This affects only the post-observation check. ZL itself barely clears the
+item's peak threshold. Requiring frequent detections close to the cutoff
+can leave few manuscripts even with a real effect.
+
+For the two registered positives P1 and H2, report the T371 class counts
+at offset zero alongside T389's observed +1 ratio. Use T371's seeded
+permutations and mutually exclusive classes in their original order.
+One edit can change the initial. Also show the subset of one-edit pairs
+with the same initial, so exact, same-initial one-edit and initial-only
+matches sum to all central initial matches. Check against T371 on an
+artificial text before measuring. This breakdown is descriptive only.
