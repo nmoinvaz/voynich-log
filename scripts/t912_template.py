@@ -297,7 +297,7 @@ def cmd_score(P, out, dl):
     bad = [r for r in gr if r["result"] not in ("pass", "info") and not r["cell"].endswith("-A")] + [r for r in csv.DictReader(open(out / "controls.csv")) if r["result"] not in ("pass", "info")] + [r for r in csv.DictReader(open(out / "determinism.csv")) if r["identical"] != "True"]
     if bad: sys.exit(f"gates or controls failed, no manuscript Q computed: {bad}")
     print("A cells with a failed gate (control-failed, not scored):", failA)
-    rows = [["cell", "lines_7plus", "interior_tokens", "K_types", "Q", "E0_base", "E0_held", "d_base", "d_held", "p_base", "p_held", "boot_hi_d_base", "call"]]; calls = {}; per = []
+    rows = [["cell", "lines_7plus", "interior_tokens", "K_types", "Q", "E0_base", "E0_held", "d_base", "d_held", "p_base", "p_held", "boot_hi_d_base", "descriptive_call"]]; calls = {}; per = []
     for name, (c, L) in cells(P).items():
         if name in failA: calls[name] = "control-failed"; rows.append([name] + [""] * 11 + ["control-failed"]); continue
         r = analyze(c, f"score:{name}", DRAWS, BOOT); call = "template" if r["template"] else ("free" if r["free"] else "undecided"); calls[name] = call
@@ -309,9 +309,10 @@ def cmd_score(P, out, dl):
     with (out / "scores.csv").open("w", newline="") as f: csv.writer(f).writerows(rows)
     with (out / "types.csv").open("w", newline="") as f: w = csv.writer(f); w.writerow(["cell", "type", "interior_tokens", "mean_place", "z_base"]); w.writerows(per)
     b = [calls["ZL3b-B"], calls["IT2a-B"]]
-    v = "supported" if all(x == "template" for x in b) else ("refuted" if all(x == "free" for x in b) else "undecided")
-    print("verdict", v, calls)
-    (out / "verdict.txt").write_text(f"{v}\n{calls}\n")
+    desc = "supported" if all(x == "template" for x in b) else ("refuted" if all(x == "free" for x in b) else "undecided")
+    v = "control-failed" if failA else desc
+    print("verdict", v, "(B descriptive reading, outside the verdict:", desc + ")" if failA else ")", calls)
+    (out / "verdict.txt").write_text(f"{v}\nB reading, descriptive and outside the verdict when an A gate failed: {desc}\n{calls}\n")
 
 
 def cmd_beside(P, out, repo, dl, mode=None):
