@@ -32,6 +32,7 @@
 - **The dropped pairs are unusually alike.** The 916 of 12,815 touching pairs with a doubtful space, 7%, carried about a third of T806's lag-1 total. This is arithmetic on the two E1 values, done after the score.
 - **IT2a does not settle it.** It has no doubtful mark and shows the full tie. If its transcriber split words in the same places, the splits are in it too.
 - **No placebo on real text in this gate.** T806's, on the same words and statistic, read E1 +.011 on pairs that never touch.
+- **No pair jumps a dropped word.** The loader checks on every line that words and separators match one for one, so an unreadable word keeps its place (T809). T809's row for the T806 rule counts 12,725 B pairs in ZL. That was a reconstruction made before T806 froze; the script has 12,815.
 
 ## Files
 
