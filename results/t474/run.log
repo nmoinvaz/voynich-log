@@ -1,0 +1,61 @@
+control ak_word Latin B: gain +0.1549 acc 0.062
+control ak_word Italian B: gain +0.3848 acc 0.131
+control ak_word German B: gain +0.3656 acc 0.126
+control ak_word French B: gain +0.4961 acc 0.091
+control ak_word Spanish B: gain +0.2495 acc 0.077
+control ak_word Portuguese B: gain -0.1095 acc 0.059
+control ak_word Czech B: gain +0.2529 acc 0.070
+control ak_word Polish B: gain +0.1114 acc 0.042
+control ak_word Hungarian B: gain +0.3886 acc 0.090
+control ak_word Croatian B: gain +0.1655 acc 0.115
+control ak_word Dutch B: gain +0.6523 acc 0.144
+control ak_word Greek B: gain +0.2453 acc 0.154
+control ak_word Hebrew B: gain -0.2136 acc 0.179
+control ak_word Arabic B: gain -0.4050 acc 0.179
+control ak_word Turkish B: gain +0.4718 acc 0.113
+control ak_word English B: gain +0.3160 acc 0.066
+control ak_rest Latin B: gain +0.3117 acc 0.102
+control ak_rest Italian B: gain -0.1523 acc 0.129
+control ak_rest German B: gain -0.0268 acc 0.097
+control ak_rest French B: gain +0.3532 acc 0.221
+control ak_rest Spanish B: gain +0.3342 acc 0.121
+control ak_rest Portuguese B: gain -0.4846 acc 0.086
+control ak_rest Czech B: gain -0.0609 acc 0.077
+control ak_rest Polish B: gain +0.3325 acc 0.090
+control ak_rest Hungarian B: gain -0.1970 acc 0.141
+control ak_rest Croatian B: gain -0.0656 acc 0.131
+control ak_rest Dutch B: gain -0.1373 acc 0.125
+control ak_rest Greek B: gain +0.0114 acc 0.074
+control ak_rest Hebrew B: gain +0.1535 acc 0.091
+control ak_rest Arabic B: gain -0.4797 acc 0.194
+control ak_rest Turkish B: gain +0.6576 acc 0.170
+control ak_rest English B: gain +0.5242 acc 0.039
+## T347: cipher-table designs x languages, each gated by its own control
+
+Each Voynich token is one plaintext letter (designs ending in 2: one letter pair). Solver: 8 restarts x 16,000,000 annealing moves, word tokens seen 5+ times, letter-frequency weight 1.0. A pair is solvable if its control decodes >= 60% of letters.
+
+### Controls: letters recovered
+
+| Language | ak_word | ak_rest |
+|---|---:|---:|
+| Latin | 6% | 10% |
+| Italian | 13% | 13% |
+| German | 13% | 10% |
+| French | 9% | 22% |
+| Spanish | 8% | 12% |
+| Portuguese | 6% | 9% |
+| Czech | 7% | 8% |
+| Polish | 4% | 9% |
+| Hungarian | 9% | 14% |
+| Croatian | 11% | 13% |
+| Dutch | 14% | 12% |
+| Greek | 15% | 7% |
+| Hebrew | 18% | 9% |
+| Arabic | 18% | 19% |
+| Turkish | 11% | 17% |
+| English | 7% | 4% |
+
+### Voynich: gain (real order minus shuffled) as a share of the control's gain, solvable pairs only
+
+| Layout | Design | Language | Gain | Control gain | Share | Decoded start |
+|---|---|---|---:|---:|---:|---|
