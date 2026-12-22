@@ -1,0 +1,28 @@
+## T338-T339: B hapax insertion candidates (ZL)
+
+Mid-line B hapax tokens scored as in T337 E1 (left unlinked + bridge linked + right unlinked). High: top 20% (412 tokens); low: bottom 50% (1029). Labels permuted within page, 5000 times; p is one-sided (high above low).
+
+### T338: do their lines run long?
+
+Middle lines of paragraphs with 4+ lines; excess = the line's glyphs and spaces minus the median of the paragraph's other middle lines.
+
+| Text | Lines high / low | Mean excess high | Mean excess low | Difference | p |
+|---|---|---:|---:|---:|---:|
+| Voynich B | 152 / 351 | -0.09 | +0.17 | -0.26 | 0.8038 |
+| Voynich B + 3% gibberish nulls (control) | 220 / 392 | +3.78 | +0.78 | +3.00 | 0.0002 |
+
+- Rule, fixed before the run: control passes if the planted text shows a difference >= 2 glyphs with p < 0.01. Supported if the Voynich difference is >= 1.5 glyphs with p < 0.01; refuted if under 0.5 glyph or p >= 0.2; else undecided.
+- Verdict: refuted
+
+### T339: do they sit at transcription trouble?
+
+| Flag | Rate high | Rate low | Ratio | p |
+|---|---:|---:|---:|---:|
+| uncertain space | 0.000 | 0.000 | 0.00 | 1.0000 |
+| alternate reading | 0.000 | 0.000 | 0.00 | 1.0000 |
+| drawing gap | 0.041 | 0.028 | 1.46 | 0.3661 |
+| any of the three | 0.041 | 0.028 | 1.46 | 0.3657 |
+
+- Rule, fixed before the run: supported if the any-flag rate of high tokens is >= 1.5x that of low tokens with p < 0.01; refuted if under 1.1x or p >= 0.2; else undecided.
+- Verdict: refuted
+

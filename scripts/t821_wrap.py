@@ -2,7 +2,7 @@
 
 Usage: t821_wrap.py MAP DL OUTDIR PRODUCER.py [producer args ...]
 MAP: id (ZL3b-n.txt answered by itself), it2a (ZL3b-n.txt answered by IT2a-n.txt), exchange (ZL3b and IT2a answer each other).
-Counts the opens served per name in OUTDIR/served_MAP_PRODUCER.json and exits 1 if a mapped name was never opened.
+Counts the opens served per name in OUTDIR/served_MAP_PRODUCER.json and exits 1 if a mapped name was never opened, unless T821_IDLE_OK is set (phases that read no input).
 """
 import atexit
 import builtins
@@ -37,11 +37,11 @@ def main():
     out = Path(out).resolve()
     out.mkdir(parents=True, exist_ok=True)
     served = install(MAPS[kind], Path(dl).resolve())
-    tag = out / f"served_{kind}_{Path(script).stem}.json"
+    tag = out / f"served_{kind}_{Path(script).stem}_{Path(args[-1]).name}.json"
 
     def done():
         tag.write_text(json.dumps(served) + "\n")
-        if not all(served.values()):
+        if not all(served.values()) and not os.environ.get("T821_IDLE_OK"):
             print(f"t821_wrap: never opened {[k for k, v in served.items() if not v]}", file=sys.stderr)
             os._exit(1)
     atexit.register(done)

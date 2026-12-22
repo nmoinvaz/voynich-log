@@ -1,0 +1,37 @@
+## T395: slot columns, chosen on their own or together?
+
+Slots (Stolfi's layers): crust prefix, mantle prefix, core, mantle suffix, crust suffix. Coverage (tokens that conform): ZL A 92.3%, ZL B 95.9%, IT A 92.3%, IT B 95.9%, Timm 96.4%.
+
+| Text | Slots | Tokens | Sum of slot entropies (bits) | TC (bits) | D (excess / sum) | Sparsity S |
+|---|---:|---:|---:|---:|---:|---:|
+| Voynich ZL A | 5 | 10,232 | 11.587 | 2.136 | 0.072 | 0.688 |
+| Voynich ZL B | 5 | 21,853 | 12.097 | 2.485 | 0.110 | 0.558 |
+| Voynich IT A | 5 | 10,232 | 11.587 | 2.136 | 0.072 | 0.688 |
+| Voynich IT B | 5 | 21,853 | 12.097 | 2.485 | 0.111 | 0.558 |
+| Independent columns (ZL A marginals) | 5 | 10,232 | 11.542 | 1.275 | 0.002 | 1.005 |
+| Independent columns (ZL B marginals) | 5 | 21,853 | 12.118 | 1.133 | -0.000 | 1.009 |
+| Independent columns (IT A marginals) | 5 | 10,232 | 11.488 | 1.252 | 0.000 | 0.994 |
+| Independent columns (IT B marginals) | 5 | 21,853 | 12.053 | 1.109 | -0.000 | 1.004 |
+| Timm generator | 5 | 10,438 | 10.811 | 1.770 | 0.070 | 0.587 |
+| Korean syllable blocks | 3 | 112,316 | 8.552 | 1.188 | 0.135 | 0.311 |
+| Latin syllables | 3 | 83,454 | 9.924 | 1.502 | 0.140 | 0.274 |
+| Italian syllables | 3 | 75,117 | 8.751 | 1.104 | 0.116 | 0.301 |
+
+Calibration: pass.
+
+### Which columns are tied (excess MI over the smaller slot entropy, ZL)
+
+| Pair | ZL A | ZL B | Timm |
+|---|---:|---:|---:|
+| crust prefix – mantle prefix | 0.057 | 0.096 | -0.004 |
+| crust prefix – core | 0.217 | 0.256 | 0.095 |
+| crust prefix – mantle suffix | 0.062 | 0.086 | 0.064 |
+| crust prefix – crust suffix | 0.037 | 0.042 | 0.031 |
+| mantle prefix – core | 0.175 | 0.306 | 0.372 |
+| mantle prefix – mantle suffix | 0.023 | 0.053 | 0.123 |
+| mantle prefix – crust suffix | 0.011 | 0.074 | 0.004 |
+| core – mantle suffix | 0.100 | 0.154 | 0.083 |
+| core – crust suffix | 0.083 | 0.101 | 0.046 |
+| mantle suffix – crust suffix | 0.094 | 0.166 | 0.274 |
+
+Verdict: bound, as in spelling.

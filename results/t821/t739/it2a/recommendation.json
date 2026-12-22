@@ -1,0 +1,26 @@
+{
+ "recommended": "binomial",
+ "criteria": {
+  "fixed": {
+   "max_fp": 0.0483,
+   "max_drop": 2.5,
+   "max_rise": 96.0,
+   "e80": 15.053670634920634,
+   "ok": false
+  },
+  "binomial": {
+   "max_fp": 0.0483,
+   "max_drop": -0.0,
+   "max_rise": 15.5,
+   "e80": 40.131960359901534,
+   "ok": true
+  },
+  "midp": {
+   "max_fp": 0.0695,
+   "max_drop": 3.0,
+   "max_rise": 96.0,
+   "e80": 15.053670634920634,
+   "ok": false
+  }
+ }
+}

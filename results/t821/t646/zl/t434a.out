@@ -1,0 +1,64 @@
+## T434a: does the line break know the next word?
+
+G = beta(second word of line k+1) - beta(first word of line k+1) in a within-page OLS of line k's length on both, on line k+1's length and on line k's last word (EVA characters; Bible letters). Greedy filling of a fixed text gives G near +0.5. 95% CI from 1,000 page-cluster bootstraps.
+
+### ZL: 2273 eligible line pairs
+
+| Text | Break rule | Pairs | G (95% CI) | beta x1 | beta x2 | Elasticity |
+|---|---|---:|---|---:|---:|---:|
+| Latin poured | greedy | 2270 | +0.522 (+0.397 to +0.645) | -0.485 | +0.037 | -0.96 |
+| Latin poured | threshold | 2272 | -0.031 (-0.176 to +0.124) | +0.090 | +0.060 | -0.92 |
+| Italian poured | greedy | 2253 | +0.473 (+0.360 to +0.587) | -0.418 | +0.055 | -0.98 |
+| Italian poured | threshold | 2271 | -0.051 (-0.223 to +0.114) | +0.012 | -0.039 | -0.96 |
+| German poured | greedy | 2262 | +0.503 (+0.360 to +0.626) | -0.496 | +0.006 | -0.95 |
+| German poured | threshold | 2263 | -0.056 (-0.272 to +0.157) | -0.056 | -0.112 | -0.90 |
+| Naibbe poured | greedy | 2271 | +0.583 (+0.367 to +0.822) | -0.639 | -0.056 | -1.00 |
+| Naibbe poured | threshold | 2270 | -0.119 (-0.353 to +0.128) | +0.192 | +0.073 | -0.97 |
+| Timm poured | greedy | 2272 | +0.543 (+0.365 to +0.729) | -0.563 | -0.019 | -1.01 |
+| Timm poured | threshold | 2264 | +0.011 (-0.212 to +0.256) | +0.041 | +0.053 | -0.92 |
+
+Controls (ZL): greedy CI lower > 0 in 5/5 (pass); threshold CI includes 0 in 5/5 (pass); G_ctrl +0.522, bar +0.261.
+
+| Voynich | own lines | Pairs | G (95% CI) | beta x1 | beta x2 | Elasticity |
+|---|---|---:|---|---:|---:|---:|
+| Voynich ZL | all | 2273 | -0.115 (-0.293 to +0.078) | +0.159 | +0.044 | -0.97 |
+| Voynich ZL | A | 736 | -0.193 (-0.510 to +0.143) | +0.136 | -0.057 | -1.00 |
+| Voynich ZL | B | 1523 | -0.080 (-0.327 to +0.143) | +0.171 | +0.091 | -0.95 |
+| Voynich ZL | quire T (f103-f116, full-width text) | 706 | +0.115 (-0.156 to +0.434) | +0.079 | +0.193 | -0.94 |
+| Voynich ZL | all, without line k's last word (version 1 model) | 2273 | -0.109 (-0.310 to +0.095) | +0.160 | +0.051 | |
+
+### IT2a: 2487 eligible line pairs
+
+| Text | Break rule | Pairs | G (95% CI) | beta x1 | beta x2 | Elasticity |
+|---|---|---:|---|---:|---:|---:|
+| Latin poured | greedy | 2483 | +0.582 (+0.476 to +0.693) | -0.561 | +0.021 | -0.99 |
+| Latin poured | threshold | 2482 | +0.065 (-0.086 to +0.223) | -0.041 | +0.024 | -0.92 |
+| Italian poured | greedy | 2475 | +0.556 (+0.432 to +0.680) | -0.527 | +0.029 | -0.93 |
+| Italian poured | threshold | 2481 | +0.071 (-0.068 to +0.213) | -0.062 | +0.009 | -0.86 |
+| German poured | greedy | 2474 | +0.359 (+0.201 to +0.519) | -0.353 | +0.006 | -0.98 |
+| German poured | threshold | 2481 | +0.179 (+0.009 to +0.343) | -0.076 | +0.103 | -0.84 |
+| Naibbe poured | greedy | 2483 | +0.363 (+0.150 to +0.574) | -0.420 | -0.057 | -0.95 |
+| Naibbe poured | threshold | 2482 | +0.107 (-0.091 to +0.342) | +0.058 | +0.165 | -0.92 |
+| Timm poured | greedy | 2486 | +0.638 (+0.425 to +0.844) | -0.627 | +0.011 | -1.01 |
+| Timm poured | threshold | 2481 | -0.159 (-0.390 to +0.086) | +0.127 | -0.033 | -0.92 |
+
+Controls (IT2a): greedy CI lower > 0 in 5/5 (pass); threshold CI includes 0 in 4/5 (pass); G_ctrl +0.556, bar +0.278.
+
+| Voynich | own lines | Pairs | G (95% CI) | beta x1 | beta x2 | Elasticity |
+|---|---|---:|---|---:|---:|---:|
+| Voynich IT2a | all | 2487 | -0.068 (-0.275 to +0.130) | +0.103 | +0.034 | -0.93 |
+| Voynich IT2a | A | 796 | -0.249 (-0.560 to +0.103) | +0.093 | -0.156 | -0.95 |
+| Voynich IT2a | B | 1675 | +0.020 (-0.211 to +0.256) | +0.100 | +0.120 | -0.92 |
+| Voynich IT2a | quire T (f103-f116, full-width text) | 780 | +0.154 (-0.134 to +0.470) | -0.011 | +0.143 | -0.92 |
+| Voynich IT2a | all, without line k's last word (version 1 model) | 2487 | -0.063 (-0.254 to +0.126) | +0.100 | +0.038 | |
+
+### Generators in their own lines
+
+| Text | Pairs | G (95% CI) | beta x1 | beta x2 | Elasticity |
+|---|---:|---|---:|---:|---:|
+| Timm, own 29-line pages | 1158 | -0.207 (-0.794 to +0.339) | +0.390 | +0.183 | -0.66 |
+| Naibbe, own rows (not physical lines; descriptive) | 948 | +1.944 (-1.032 to +5.075) | -0.832 | +1.112 | -1.12 |
+
+- Specificity: Timm's own lines can't place it (G -0.207, CI -0.794 to +0.339 spans 0 and the bar 0.270): specificity against Timm undecided.
+- Verdict by the fixed rule: **refuted: the line breaks ignore the next word**
+

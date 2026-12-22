@@ -1,0 +1,7 @@
+stage1_a exit 0
+stage1_b exit 0
+stage2_a exit 0
+stage2_b exit 1
+report exit 1
+stage2_b exit 0 (rerun after dl/regimen)
+report exit 0 (rerun)

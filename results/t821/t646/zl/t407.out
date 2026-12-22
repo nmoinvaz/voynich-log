@@ -1,0 +1,16 @@
+## T407: is the line a unit of vocabulary?
+
+Inner words; pairs at reading distance 3-6, same line vs across one break; similar = same type or one edit. Expected from shuffling words at each position index among the paragraph's lines (100 draws).
+
+| Text | Paragraphs | Same line obs/exp | Across a break obs/exp | D | 95% CI |
+|---|---:|---:|---:|---:|---|
+| Latin in the Voynich's lines | 711 | 0.923 | 1.009 | -0.089 | -0.187 to +0.020 |
+| Latin, same-line copies planted | 711 | 2.190 | 0.725 | +1.105 | +1.017 to +1.197 |
+| Voynich ZL A+B | 711 | 1.158 | 1.131 | +0.024 | -0.025 to +0.070 |
+| Voynich ZL A | 234 | 1.151 | 1.148 | +0.003 | -0.092 to +0.101 |
+| Voynich ZL B | 477 | 1.153 | 1.127 | +0.023 | -0.049 to +0.092 |
+| Voynich IT A+B | 717 | 1.149 | 1.127 | +0.019 | -0.033 to +0.075 |
+| Voynich IT A | 239 | 1.169 | 1.129 | +0.035 | -0.064 to +0.128 |
+| Voynich IT B | 478 | 1.147 | 1.118 | +0.026 | -0.038 to +0.094 |
+
+Controls: pass. Verdict: not vocabulary units.
