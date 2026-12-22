@@ -1,0 +1,35 @@
+id,check,expected,got,status
+C01,ZL3b T784-eligible pages,131,131,pass
+C02,IT2a T784-eligible pages,136,136,pass
+C03,ZL3b adjacent pairs,251,251,pass
+C04,IT2a adjacent pairs,282,282,pass
+C05,ZL3b variable pages (T885),119,119,pass
+C06,IT2a variable pages (T885),127,127,pass
+C07,ZL3b T885 last-short,33,33,pass
+C08,IT2a T885 last-short,49,49,pass
+C09,ZL T885 margin hash,a9d32d35cd289f89386c778aa95eedcc1b3ed1fa59b515933b58ee16e4ed52e3,a9d32d35cd289f89386c778aa95eedcc1b3ed1fa59b515933b58ee16e4ed52e3,pass
+C10,IT T885 margin hash,c6789305a014b3a001be257c3534615a120a5561ea6dba56f4c6112f6b3ec2c2,c6789305a014b3a001be257c3534615a120a5561ea6dba56f4c6112f6b3ec2c2,pass
+C11,eligible in both,131,131,pass
+C12,identical ordered P keys,131,131,pass
+C13,pages with >=2 union starts after first P line,73,73,pass
+C14,variable pages,28,28,pass
+C15,sum n,221,221,pass
+C16,sum k,33,33,pass
+C17,X,19,19,pass
+C18,null mean (sum k/n),10.64,10.6444,pass
+C19a,"exact upper p, two exact routes agree",equal,equal,pass
+C19,exact upper p to 3 s.f.,0.000785,0.000785,pass
+C20,"margins.csv page-by-page (n,k)",0,0,pass
+C21,T886 margin hash,e7c67c31e7b752b05b99017780b9b996a27b6f533154faa6fba01f60fa9b5760,e7c67c31e7b752b05b99017780b9b996a27b6f533154faa6fba01f60fa9b5760,pass
+C22,"ZL merges,drops","16,1","16,1",pass
+C23,"IT merges,drops","2,0","2,0",pass
+C24,ZL short before->after,14->29,14->29,pass
+C25,IT short before->after,26->27,26->27,pass
+C26,ZL minus IT gap points,-16.44->+2.74,-16.44->+2.74,pass
+C27,ZL insertions giving a one-line closing paragraph,12,12,pass
+C28,drop cases are f84v.46 in ZL only,f84v.46 ZL,f84v.46 ZL,pass
+C29,"repairs.csv per-page agreement (locus, kind, lengths before/after)",0,0,pass
+C30,"T886 code (t886_gate.py, t886_score.py) follows the stated rule: file-order dict iteration for first/last (t886_gate.py:65,82), merge = open state of the prefix (t886_gate.py:90), insert flag restarts a paragraph (t886_gate.py:34)",no divergence,no divergence,pass
+C31,control cutoff and exact probabilities (cutoff 16; null .0251094; fourfold .935621),16; .025109; .935621,16; .025109; .935621,pass
+C32,"seeded calls in 200 with Random(886), integer weights over prod C(n,k) (seed dependent)",5; 186,5; 186,pass
+C33,mismatch traced to fRos,none expected,"none: fRos is non-numeric, outside T784 eligible sets in both readings; 131 common pages unaffected",pass
