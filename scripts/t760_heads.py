@@ -49,15 +49,15 @@ def classify(word, fault=None):
     return word[0] if word[0] in "ptkf" else "N"
 
 
-def marked(path):
+def marked(path, pages=r"f\d+[rv]\d?"):
     """(language, page, head word, None, start, end) for every paragraph-text line."""
     lang, out = {}, []
     for raw in path.read_text(encoding="utf-8").splitlines():
-        header = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
+        header = re.match(rf"<({pages})>\s.*\$L=([AB])", raw)
         if header:
             lang[header[1]] = header[2]
             continue
-        line = re.match(r"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?P\w?>\s*(.*)", raw)
+        line = re.match(rf"<({pages})\.\d+,[@+*=~&]?P\w?>\s*(.*)", raw)
         if line and lang.get(line[1]):
             out.append((lang[line[1]], line[1], first_word(line[2]), None, "<%>" in line[2], "<$>" in line[2]))
     return out
@@ -365,7 +365,7 @@ def cells(row_label, s):
 STATS = "Pages Pairs O E O/E p Low High"
 
 
-def report(ready, passed):
+def report(repo, ready, passed):
     print("# T760 · Consecutive paragraph heads")
     main = {key: score(data, observed_counts(pages, data), null) for key, (pages, data, null) in ready.items()}
     print(f"\nDecision — A: {call(passed['ZL', 'A'], main['ZL', 'A'])}. B: {call(passed['ZL', 'B'], main['ZL', 'B'])}.")
@@ -377,7 +377,7 @@ def report(ready, passed):
     for (name, lg), (pages, _, _) in ready.items():
         for letter, label in (("r", "recto"), ("v", "verso")):
             cells((name, lg, label), measured({p: s for p, s in pages.items() if side(p)[1] == letter}))
-    table("First head against the rest, beside", f"Reading Language Pairs-used {STATS}")
+    table("First head against the rest, beside", f"Reading Language Subset {STATS}")
     for (name, lg), (pages, _, _) in ready.items():
         opening, later = first_and_later(pages)
         cells((name, lg, "first to second"), opening)
@@ -404,6 +404,14 @@ def report(ready, passed):
     for (name, lg), (pages, _, _) in ready.items():
         words = [w for s in pages.values() for _, w in s]
         row(name, lg, len(words), sum("@" in w for w in words))
+    table("With the rosettes page, added after the result", f"Reading Language {STATS} Call")
+    for name, file in READINGS.items():
+        every = heads(marked(repo / "voynich_20261028/data" / file, r"f(?:\d+[rv]\d?|Ros)"))
+        for lg in "AB":
+            s = measured(every[lg])
+            row(name, lg, s["pages"], s["pairs"], s["o"], f3(s["e"]), f3(s["oe"]), f"{s['p']:.4f}", f3(s["low"]),
+                f3(s["high"]), call(passed[name, lg], s))
+    print("\nThe loader's page pattern leaves out fRos. Its marked blocks sit around a diagram.")
 
 
 def main():
@@ -423,7 +431,7 @@ def main():
         print(buf.getvalue(), end="")
     else:
         check((OUT / "gate.md").read_text() == buf.getvalue(), "gate changed")
-        report(ready, passed)
+        report(args.repo, ready, passed)
 
 
 if __name__ == "__main__":
