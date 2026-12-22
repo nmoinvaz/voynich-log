@@ -39,7 +39,7 @@ IT2a-B last stands exactly at the held-out natural-like bar (29 of 29). A's plan
 
 ## Beside (no verdict)
 
-**Paragraph-first lines removed** (about 90 lines per B cell, 142 per A cell; their tokens stay in the one-off flags). The effect does not depend on opening lines.
+**Paragraph-first lines removed** (108 lines per B cell, 142 per A cell; their tokens stay in the one-off flags). The effect does not depend on opening lines.
 
 | Cell | E_first | Call | E_last | Call |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ A's first-word excess shrinks to the Bible range once paragraph openings go; B's
 | E_last | 15 of 15 | 12 | +.002 to +.116 | 13 |
 | E_first | 2 of 15 | 0 | -.044 to +.007 | 0 |
 
-Nine long witnesses read significantly below the null at the first word (p_low <= .0025; all H witnesses with 4,000+ lines, among others). So a one-off excess at the line end is ordinary on real lines, up to +.116 (H3). A one-off excess at the line start is not seen in any medieval witness; Voynich B's +.068 has no medieval counterpart here. Per witness values are in `medieval.csv` (24 witnesses, short ones included with their counts).
+Nine long witnesses read significantly below the null at the first word (p_low <= .0025; all nine long H witnesses). So a one-off excess at the line end is ordinary on real lines, up to +.116 (H3). A one-off excess at the line start is not seen in any medieval witness; Voynich B's +.068 has no medieval counterpart here. Per witness values are in `medieval.csv` (24 witnesses, short ones included with their counts).
 
 ## What ran
 
