@@ -116,7 +116,7 @@ for p, (label, f, lim, fm) in enumerate(PANELS):
     low = p == 0
     dg.callout(svg, X(0), Y(med(soft0["B"], f)), "T546", dx=30, dy=32 if low else -30)
     dg.callout(svg, X(1.0), Y(med(hard["B"], f)), "T547 (blind base)", dx=-60, dy=30 if low else 36)
-    dg.callout(svg, X(best), Y(med(new["B"], f)), f"c {best}, fresh seeds", dx=-60, dy=-34 if low else 56)
+    dg.callout(svg, X(best), Y(med(new["B"], f)), f"c {best}, fresh seeds", dx=-60, dy=50 if low else -52)
 height = dg.footnote(svg, ["scripts/t561_soft_cap.py; results/t546, t547", "diamonds: B fit 480-482",
                            "Latin Bible, first 56,000 letters", "seeds 680-684, 760-764, 690-694"], dg.host_specs(),
                      ["not a blind design: the soft cap was proposed after T546 and T547 were seen"], y0 + 10 + 2 * PH + 70 + 40,
