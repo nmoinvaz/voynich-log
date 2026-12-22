@@ -248,29 +248,32 @@ def line_odds(pg):
 
 def run_gate(dl, out, names):
     fixture()
+    glyph = next((a.split("=")[1] for a in ARGS if a.startswith("--glyph=")), None)
+    tag = f"gate_{glyph}" if glyph else "gate"
     for name in names:
         pg = pages_of(read(dl, name))
         ring_pages = {p: d for p, d in pg.items() if d["ring"] and d["mid"]}
-        base = rows(ring_pages, "ring", "mid")
-        ratio = line_odds(pg)
-        lo, hi = interval(rows(pg, "line", "mid"), SEED)
+        base = rows(ring_pages, "ring", "mid", glyph)
+        ratio = mh(rows(pg, "line", "mid", glyph))
+        lo, hi = interval(rows(pg, "line", "mid", glyph), SEED)
+        down = ratio < 1
         rng, nrng = Random(SEED), np.random.default_rng(SEED)
 
         def detect(r):
-            lo_, _ = interval(r, rng=nrng)
-            return lo_ is not None and lo_ > 1
+            lo_, hi_ = interval(r, rng=nrng)
+            return hi_ is not None and hi_ < 1 if down else lo_ is not None and lo_ > 1
 
         plain = [detect(plant_hits(base, 1.0, rng)) for _ in range(TRIALS)]
         planted = []
         for _ in range(TRIALS):
             r = plant_hits(base, ratio, rng)
             lo_, hi_ = interval(r, rng=nrng)
-            planted.append(dict(odds=mh(r), lo=lo_, hi=hi_, detected=bool(lo_ is not None and lo_ > 1)))
+            planted.append(dict(odds=mh(r), lo=lo_, hi=hi_, detected=bool(hi_ is not None and hi_ < 1 if down else lo_ is not None and lo_ > 1)))
         found = sum(t["detected"] for t in planted)
-        res = dict(reading=name, ring_pages=len(base), ring_units=sum(v[1] for v in base.values()), mid_words=sum(v[3] for v in base.values()),
+        res = dict(reading=name, glyph=glyph or "y, t or ch", ring_pages=len(base), ring_units=sum(v[1] for v in base.values()), mid_words=sum(v[3] for v in base.values()),
                    plant_odds=ratio, plant_lo=lo, plant_hi=hi, line_units=sum(len(d["line"]) for d in pg.values()), false_positives=sum(plain),
                    detected=found, testable=enough(found), trials=planted)
-        (out / f"gate_{name}.json").write_text(json.dumps(res, indent=1))
+        (out / f"{tag}_{name}.json").write_text(json.dumps(res, indent=1))
         print(name, {k: v for k, v in res.items() if k != "trials"}, flush=True)
 
 
@@ -329,6 +332,11 @@ def run_report(out):
     md += table(["Reading", "Ring pages", "Ring units", "Mid-line words", "Line starts", "Planted odds (interval)", "Detected of 20", "False positives of 20", "Gate"],
                 [(n, g["ring_pages"], g["ring_units"], g["mid_words"], g["line_units"], f"{g['plant_odds']:.2f} ({g['plant_lo']:.2f} to {g['plant_hi']:.2f})", g["detected"], g["false_positives"],
                   "testable" if g["testable"] else "untestable") for n, g in gates.items()]) + [""]
+    post = [json.loads((out / f"gate_{g}_{n}.json").read_text()) for g in GLYPHS for n in READINGS if (out / f"gate_{g}_{n}.json").exists()]
+    if post:
+        md.append("## Beside, post hoc: the same gate for each glyph alone (planted odds are that glyph's line-start odds; ch is detected when the interval lies below 1)\n")
+        md += table(["Reading", "Glyph", "Planted odds (interval)", "Detected of 20", "False positives of 20", "Gate"],
+                    [(g["reading"], g["glyph"], f"{g['plant_odds']:.2f} ({g['plant_lo']:.2f} to {g['plant_hi']:.2f})", g["detected"], g["false_positives"], "testable" if g["testable"] else "untestable") for g in post]) + [""]
     cnt = out / "count.json"
     if cnt.exists():
         c = json.loads(cnt.read_text())
