@@ -1,0 +1,11 @@
+PASS hand line counts equal T668's {'1': 1477, '2': 1227, '3': 1180, '5': 94, 'A-1': 80}
+PASS base keeps page multisets 
+PASS base keeps line lengths and first words 
+PASS base differs from the text 
+PASS plant keeps page multisets 
+PASS plant keeps first words 
+FAIL plant raises the peak (-0.06, -0.06)
+PASS true text's fast peak is the pooled one 0.0532
+FAIL calibration reaches its target on the pooled text (0.0, 0.0)
+PASS unplanted base is near zero (-0.015, -0.8)
+FIXTURE FAIL
