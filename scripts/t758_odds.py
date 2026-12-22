@@ -208,6 +208,13 @@ def report(repo, dl, records, sec, ready, passed):
     table("Contributions", "Variant Reader Pages Strata Positive-ad Positive-bc Expected")
     for values in details:
         row(*values)
+    table("Comparable gaps, added after the result",
+          "Variant Reader Common-gaps Common-comparable Never-gaps Never-comparable")
+    for (variant, reader), (_, _, _, totals, _) in ready.items():
+        mixed = [(n, h) for n, h, m in totals.values() if 0 < h < n]
+        row(variant, reader, sum(h for n, h, m in totals.values()), sum(h for n, h in mixed),
+            sum(n - h for n, h, m in totals.values()), sum(n - h for n, h in mixed))
+    print("\nA gap is comparable when its stratum holds both common and never-seen joins.")
 
 
 def main():
