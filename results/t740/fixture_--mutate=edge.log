@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t740_final.py", line 247, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t740_final.py", line 137, in fixture
+    check(decision(edge, edge) == "gap count", "edge: interval ending at one is not below one")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: edge: interval ending at one is not below one
