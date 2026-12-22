@@ -62,3 +62,10 @@ Not in the verdict.
 The gate left both ZL sections untestable, and θ = 0 gives T well below 0. Beside the θ = 0 mean, report the 2.5 to
 97.5 percentiles of T over its 200 draws, for both room measures, and where the observed T falls among them.
 Descriptive only.
+
+## Added after the observed values were read
+
+Post hoc, takes no part in the verdict. The θ = 0 draw takes words from the whole page, which are shorter than real
+final words. So also permute the real final words across the section's final lines, 2,000 times
+(`Random(3716)`), recompute room and terciles, and report T's mean, 2.5 and 97.5 percentiles and the share of
+permutations at or above the observed T, for both room measures.
