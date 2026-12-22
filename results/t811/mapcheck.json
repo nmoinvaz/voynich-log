@@ -1,0 +1,593 @@
+{
+ "FG2a": {
+  "rows": [
+   {
+    "value": "seven pairs: rows",
+    "t742": 3190,
+    "native": 3190,
+    "served": 3190,
+    "same": true
+   },
+   {
+    "value": "seven pairs: pages",
+    "t742": 194,
+    "native": 194,
+    "served": 194,
+    "same": true
+   },
+   {
+    "value": "seven pairs: total",
+    "t742": 636,
+    "native": 636,
+    "served": 636,
+    "same": true
+   },
+   {
+    "value": "seven pairs: expected",
+    "t742": 367.4333699158474,
+    "native": 367.4333699158474,
+    "served": 367.4333699158474,
+    "same": true
+   },
+   {
+    "value": "seven pairs: counts",
+    "t742": [
+     87,
+     107,
+     130,
+     120,
+     74,
+     64,
+     54
+    ],
+    "native": [
+     87,
+     107,
+     130,
+     120,
+     74,
+     64,
+     54
+    ],
+    "served": [
+     87,
+     107,
+     130,
+     120,
+     74,
+     64,
+     54
+    ],
+    "same": true
+   },
+   {
+    "value": "seven pairs: exp_by_pair",
+    "t742": [
+     63.551862167757314,
+     74.24697962275891,
+     63.360024127631945,
+     68.96360840516958,
+     49.66522207498103,
+     21.713380129789435,
+     25.932293387759152
+    ],
+    "native": [
+     63.551862167757314,
+     74.24697962275891,
+     63.360024127631945,
+     68.96360840516958,
+     49.66522207498103,
+     21.713380129789435,
+     25.932293387759152
+    ],
+    "served": [
+     63.551862167757314,
+     74.24697962275891,
+     63.360024127631945,
+     68.96360840516958,
+     49.66522207498103,
+     21.713380129789435,
+     25.932293387759152
+    ],
+    "same": true
+   },
+   {
+    "value": "map check: aligned",
+    "t742": 2362,
+    "native": 2362,
+    "served": 2362,
+    "same": true
+   },
+   {
+    "value": "map check: unmapped",
+    "t742": 5,
+    "native": 5,
+    "served": 5,
+    "same": true
+   },
+   {
+    "value": "map check: agree8",
+    "t742": 2338,
+    "native": 2338,
+    "served": 2338,
+    "same": true
+   },
+   {
+    "value": "map check: agree12",
+    "t742": 2331,
+    "native": 2331,
+    "served": 2331,
+    "same": true
+   },
+   {
+    "value": "map check: confusion",
+    "t742": {
+     "ch|ch": 78,
+     "d|d": 375,
+     "d|other": 1,
+     "d|y": 1,
+     "o|d": 2,
+     "o|o": 312,
+     "o|other": 2,
+     "other|d": 1,
+     "other|other": 564,
+     "other|q": 4,
+     "other|s": 1,
+     "q|other": 1,
+     "q|q": 304,
+     "s|other": 2,
+     "s|s": 256,
+     "s|unmapped": 2,
+     "sh|ch": 1,
+     "sh|q": 1,
+     "sh|sh": 126,
+     "y|ch": 1,
+     "y|other": 1,
+     "y|unmapped": 3,
+     "y|y": 323
+    },
+    "native": {
+     "ch|ch": 78,
+     "d|d": 375,
+     "d|other": 1,
+     "d|y": 1,
+     "o|d": 2,
+     "o|o": 312,
+     "o|other": 2,
+     "other|d": 1,
+     "other|other": 564,
+     "other|q": 4,
+     "other|s": 1,
+     "q|other": 1,
+     "q|q": 304,
+     "s|other": 2,
+     "s|s": 256,
+     "s|unmapped": 2,
+     "sh|ch": 1,
+     "sh|q": 1,
+     "sh|sh": 126,
+     "y|ch": 1,
+     "y|other": 1,
+     "y|unmapped": 3,
+     "y|y": 323
+    },
+    "served": {
+     "ch|ch": 78,
+     "d|d": 375,
+     "d|other": 1,
+     "d|y": 1,
+     "o|d": 2,
+     "o|o": 312,
+     "o|other": 2,
+     "other|d": 1,
+     "other|other": 564,
+     "other|q": 4,
+     "other|s": 1,
+     "q|other": 1,
+     "q|q": 304,
+     "s|other": 2,
+     "s|s": 256,
+     "s|unmapped": 2,
+     "sh|ch": 1,
+     "sh|q": 1,
+     "sh|sh": 126,
+     "y|ch": 1,
+     "y|other": 1,
+     "y|unmapped": 3,
+     "y|y": 323
+    },
+    "same": true
+   },
+   {
+    "value": "openers: lines",
+    "t742": 3919,
+    "native": null,
+    "served": 3919,
+    "same": true
+   },
+   {
+    "value": "openers: first_token_skipped",
+    "t742": 22,
+    "native": null,
+    "served": 22,
+    "same": true
+   },
+   {
+    "value": "openers: no_opener",
+    "t742": 0,
+    "native": null,
+    "served": 0,
+    "same": true
+   },
+   {
+    "value": "openers: classes",
+    "t742": {
+     "ch": 135,
+     "d": 604,
+     "f": 31,
+     "k": 100,
+     "o": 515,
+     "other": 98,
+     "p": 374,
+     "q": 522,
+     "s": 406,
+     "sh": 190,
+     "t": 387,
+     "y": 557
+    },
+    "native": null,
+    "served": {
+     "ch": 135,
+     "d": 604,
+     "f": 31,
+     "k": 100,
+     "o": 515,
+     "other": 98,
+     "p": 374,
+     "q": 522,
+     "s": 406,
+     "sh": 190,
+     "t": 387,
+     "y": 557
+    },
+    "same": true
+   }
+  ],
+  "loaders": {
+   "rows": 3190,
+   "pages": 194,
+   "total": 632,
+   "expected": 366.88139974979055,
+   "counts": [
+    87,
+    106,
+    129,
+    119,
+    74,
+    62,
+    55
+   ],
+   "exp_by_pair": [
+    63.73675622107242,
+    74.36241973819904,
+    63.48121949573134,
+    68.10033279189398,
+    49.34667950643846,
+    21.65027003726758,
+    26.203721959187725
+   ]
+  },
+  "tokens": 33233,
+  "unreadable": 254,
+  "gap_flags": 639,
+  "sha256": "5b6212d037eae0536c0a74685d17e191ad9ee53c9e261965484f786cad0f5f14",
+  "rebuilt_same": true,
+  "passed": true
+ },
+ "CD2a": {
+  "rows": [
+   {
+    "value": "seven pairs: rows",
+    "t742": 1932,
+    "native": 1932,
+    "served": 1932,
+    "same": true
+   },
+   {
+    "value": "seven pairs: pages",
+    "t742": 131,
+    "native": 131,
+    "served": 131,
+    "same": true
+   },
+   {
+    "value": "seven pairs: total",
+    "t742": 427,
+    "native": 427,
+    "served": 427,
+    "same": true
+   },
+   {
+    "value": "seven pairs: expected",
+    "t742": 243.8032543629403,
+    "native": 243.8032543629403,
+    "served": 243.8032543629403,
+    "same": true
+   },
+   {
+    "value": "seven pairs: counts",
+    "t742": [
+     55,
+     45,
+     100,
+     85,
+     58,
+     45,
+     39
+    ],
+    "native": [
+     55,
+     45,
+     100,
+     85,
+     58,
+     45,
+     39
+    ],
+    "served": [
+     55,
+     45,
+     100,
+     85,
+     58,
+     45,
+     39
+    ],
+    "same": true
+   },
+   {
+    "value": "seven pairs: exp_by_pair",
+    "t742": [
+     35.61295499452964,
+     31.87421838631596,
+     53.31779127759438,
+     49.67884991030498,
+     35.95030117390175,
+     17.991158580231446,
+     19.37798004006214
+    ],
+    "native": [
+     35.61295499452964,
+     31.87421838631596,
+     53.31779127759438,
+     49.67884991030498,
+     35.95030117390175,
+     17.991158580231446,
+     19.37798004006214
+    ],
+    "served": [
+     35.61295499452964,
+     31.87421838631596,
+     53.31779127759438,
+     49.67884991030498,
+     35.95030117390175,
+     17.991158580231446,
+     19.37798004006214
+    ],
+    "same": true
+   },
+   {
+    "value": "map check: aligned",
+    "t742": 1382,
+    "native": 1382,
+    "served": 1382,
+    "same": true
+   },
+   {
+    "value": "map check: unmapped",
+    "t742": 5,
+    "native": 5,
+    "served": 5,
+    "same": true
+   },
+   {
+    "value": "map check: agree8",
+    "t742": 1344,
+    "native": 1344,
+    "served": 1344,
+    "same": true
+   },
+   {
+    "value": "map check: agree12",
+    "t742": 1342,
+    "native": 1342,
+    "served": 1342,
+    "same": true
+   },
+   {
+    "value": "map check: confusion",
+    "t742": {
+     "ch|ch": 57,
+     "ch|o": 2,
+     "ch|other": 1,
+     "d|ch": 1,
+     "d|d": 191,
+     "d|o": 1,
+     "d|other": 1,
+     "d|unmapped": 1,
+     "o|o": 186,
+     "o|other": 2,
+     "o|unmapped": 1,
+     "o|y": 1,
+     "other|d": 2,
+     "other|o": 3,
+     "other|other": 296,
+     "other|s": 1,
+     "q|o": 4,
+     "q|q": 257,
+     "s|other": 1,
+     "s|s": 140,
+     "s|sh": 2,
+     "s|unmapped": 1,
+     "sh|ch": 3,
+     "sh|o": 1,
+     "sh|sh": 68,
+     "y|o": 4,
+     "y|other": 2,
+     "y|q": 1,
+     "y|unmapped": 2,
+     "y|y": 149
+    },
+    "native": {
+     "ch|ch": 57,
+     "ch|o": 2,
+     "ch|other": 1,
+     "d|ch": 1,
+     "d|d": 191,
+     "d|o": 1,
+     "d|other": 1,
+     "d|unmapped": 1,
+     "o|o": 186,
+     "o|other": 2,
+     "o|unmapped": 1,
+     "o|y": 1,
+     "other|d": 2,
+     "other|o": 3,
+     "other|other": 296,
+     "other|s": 1,
+     "q|o": 4,
+     "q|q": 257,
+     "s|other": 1,
+     "s|s": 140,
+     "s|sh": 2,
+     "s|unmapped": 1,
+     "sh|ch": 3,
+     "sh|o": 1,
+     "sh|sh": 68,
+     "y|o": 4,
+     "y|other": 2,
+     "y|q": 1,
+     "y|unmapped": 2,
+     "y|y": 149
+    },
+    "served": {
+     "ch|ch": 57,
+     "ch|o": 2,
+     "ch|other": 1,
+     "d|ch": 1,
+     "d|d": 191,
+     "d|o": 1,
+     "d|other": 1,
+     "d|unmapped": 1,
+     "o|o": 186,
+     "o|other": 2,
+     "o|unmapped": 1,
+     "o|y": 1,
+     "other|d": 2,
+     "other|o": 3,
+     "other|other": 296,
+     "other|s": 1,
+     "q|o": 4,
+     "q|q": 257,
+     "s|other": 1,
+     "s|s": 140,
+     "s|sh": 2,
+     "s|unmapped": 1,
+     "sh|ch": 3,
+     "sh|o": 1,
+     "sh|sh": 68,
+     "y|o": 4,
+     "y|other": 2,
+     "y|q": 1,
+     "y|unmapped": 2,
+     "y|y": 149
+    },
+    "same": true
+   },
+   {
+    "value": "openers: lines",
+    "t742": 2175,
+    "native": null,
+    "served": 2175,
+    "same": true
+   },
+   {
+    "value": "openers: first_token_skipped",
+    "t742": 14,
+    "native": null,
+    "served": 14,
+    "same": true
+   },
+   {
+    "value": "openers: no_opener",
+    "t742": 0,
+    "native": null,
+    "served": 0,
+    "same": true
+   },
+   {
+    "value": "openers: classes",
+    "t742": {
+     "ch": 95,
+     "d": 299,
+     "f": 17,
+     "k": 54,
+     "o": 313,
+     "other": 67,
+     "p": 163,
+     "q": 397,
+     "s": 215,
+     "sh": 115,
+     "t": 188,
+     "y": 252
+    },
+    "native": null,
+    "served": {
+     "ch": 95,
+     "d": 299,
+     "f": 17,
+     "k": 54,
+     "o": 313,
+     "other": 67,
+     "p": 163,
+     "q": 397,
+     "s": 215,
+     "sh": 115,
+     "t": 188,
+     "y": 252
+    },
+    "same": true
+   }
+  ],
+  "loaders": {
+   "rows": 1932,
+   "pages": 131,
+   "total": 422,
+   "expected": 242.5877739004204,
+   "counts": [
+    55,
+    44,
+    97,
+    84,
+    58,
+    45,
+    39
+   ],
+   "exp_by_pair": [
+    35.469033638108286,
+    31.88076600536358,
+    52.446760480905695,
+    49.055933243638314,
+    35.57727485811228,
+    18.947788792124815,
+    19.210216882167405
+   ]
+  },
+  "tokens": 16231,
+  "unreadable": 165,
+  "gap_flags": 507,
+  "sha256": "bd61a9dfeaa116f686b2474c71904bf82fbe5702d0fb6aff44e84d6710bdeeaf",
+  "rebuilt_same": true,
+  "passed": true
+ }
+}
