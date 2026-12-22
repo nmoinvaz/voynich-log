@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 425, in <module>
+    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "report": lambda: run_report(OUT, names)}[phase]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 425, in <lambda>
+    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names),
+                        ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 341, in fixture
+    assert (SEED, NULL, TRIALS, GATE_X, MIN_DIST, TOL, FALSE_MAX) == (782, 10000, 20, 0.03, 4, 0.3, 2), "constants differ"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: constants differ
