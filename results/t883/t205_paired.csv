@@ -1,0 +1,8 @@
+original,expanded
+## T205: recheck after the ligature fix,## T205: recheck after the ligature fix
+| Test | Measure | Before | After | Bar | Verdict changes? |,| Test | Measure | Before | After | Bar | Verdict changes? |
+|---|---|---:|---:|---|---|,|---|---|---:|---:|---|---|
+| T001 repeat screen | A lag 1 / lag 2 | 1.25 / 1.38 | 1.25 / 1.38 | sets the pass bar | - |,| T001 repeat screen | A lag 1 / lag 2 | 1.25 / 1.38 | 1.25 / 1.38 | sets the pass bar | - |
+| T001 repeat screen | B lag 1 / lag 2 | 1.24 / 1.57 | 1.24 / 1.54 | sets the pass bar | - |,| T001 repeat screen | B lag 1 / lag 2 | 1.24 / 1.57 | 1.25 / 1.57 | sets the pass bar | - |
+"| T001 repeat screen | language x scheme pairs passing | 2 of 540 | 2 of 540 | lag 1 >= 1.05, lag 2 >= 1.18 (was 1.06, 1.17) | no |","| T001 repeat screen | language x scheme pairs passing | 2 of 540 | 2 of 540 | lag 1 >= 1.06, lag 2 >= 1.18 (was 1.06, 1.17) | no |"
+"Passing pairs now: Ewe-NT chunk 3, Swahili-NT chunk 2","Passing pairs now: Ewe-NT chunk 3, Swahili-NT chunk 2"

@@ -1,0 +1,19 @@
+original,expanded
+## T130: adjacent non-initial lines sharing their first glyph,## T130: adjacent non-initial lines sharing their first glyph
+| Language | Pairs | Real | Shuffled | Ratio | Lower-tail p |,| Language | Pairs | Real | Shuffled | Ratio | Lower-tail p |
+|---|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|
+"| A | 1,064 | 5.6% | 13.7% | 0.41 | 0.005 |","| A | 1,064 | 5.6% | 13.7% | 0.41 | 0.005 |"
+"| B | 1,379 | 10.3% | 15.6% | 0.66 | 0.005 |","| B | 1,381 | 10.3% | 15.6% | 0.66 | 0.005 |"
+"## T131: B -m share of last words, paragraph-final vs other lines, by words per line","## T131: B -m share of last words, paragraph-final vs other lines, by words per line"
+| Words per line | Final lines | -m | Other lines | -m | Ratio |,| Words per line | Final lines | -m | Other lines | -m | Ratio |
+|---|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|
+| <= 6 | 249 | 6.8% | 159 | 8.2% | 0.84 |,| <= 6 | 253 | 6.7% | 166 | 7.8% | 0.86 |
+| 7-9 | 171 | 7.6% | 546 | 15.0% | 0.51 |,| 7-9 | 171 | 7.6% | 546 | 15.0% | 0.51 |
+"| 10+ | 55 | 16.4% | 1,286 | 23.9% | 0.69 |","| 10+ | 55 | 16.4% | 1,286 | 23.9% | 0.69 |"
+"## T132/T133: JS divergence, odd vs even, against random two-way splits","## T132/T133: JS divergence, odd vs even, against random two-way splits"
+| Language | Test | Real | Split mean | Ratio | Percentile |,| Language | Test | Real | Split mean | Ratio | Percentile |
+|---|---|---:|---:|---:|---:|,|---|---|---:|---:|---:|---:|
+| A | odd vs even lines | 0.00045 | 0.00067 | 0.67 | 12% |,| A | odd vs even lines | 0.00045 | 0.00067 | 0.67 | 12% |
+| A | odd vs even words | 0.00119 | 0.00067 | 1.77 | 99% |,| A | odd vs even words | 0.00119 | 0.00067 | 1.77 | 99% |
+| B | odd vs even lines | 0.00019 | 0.00031 | 0.62 | 7% |,| B | odd vs even lines | 0.00019 | 0.00031 | 0.60 | 4% |
+| B | odd vs even words | 0.00064 | 0.00025 | 2.55 | 100% |,| B | odd vs even words | 0.00063 | 0.00025 | 2.50 | 100% |
