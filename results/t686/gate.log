@@ -1,0 +1,56 @@
+{
+ "port": {
+  "byte_for_byte": true,
+  "within_2_percent": true,
+  "generated": {
+   "lines": 1200,
+   "words": 10832,
+   "types": 2228,
+   "word_length": 4.704671344165436,
+   "line_length": 50.494166666666665
+  },
+  "stored": {
+   "lines": 1200,
+   "words": 10832,
+   "types": 2228,
+   "word_length": 4.704671344165436,
+   "line_length": 50.494166666666665
+  },
+  "stored_file_sha256": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2"
+ },
+ "sha256": {
+  "runs": {
+   "19": "b6cbeff13faecb33f01c2a50f3c7b22258adc9217373dd5c431a30fb3e491c5a",
+   "1": "8b598002871d395732ead6ac78cf017d38b57185517750944c38ecb4c00c4ddb",
+   "2": "b43e0eb3775ad485fc9c240678976f1811c9e285f04a55d78383624c92258e45",
+   "3": "38b218c443767ff6038c6d54c33485f7ffc0ee0b1c10b88f6e0a256ba62e3104"
+  },
+  "coded": {
+   "Timm 4,800 lines": "c563294b7fd7fc153b7b152c5f39636073431e221749872ab0a937e35252e7fc",
+   "Timm 4,800 lines, own paragraphs": "dfbf0f139be275ef92a28e40bf2ed0026cf0186fd787688ae4bb6af3f0b1a68b",
+   "First 1,200 lines": "c78853c8df1c8a0aa057ff00594267189f79248168b3900c7736e917cf673123"
+  }
+ },
+ "first_coded_equals_t677": true
+}
+# T686 · Power gate (no observed count)
+
+| Text | Stage | Paragraphs | Lines | Eligible pairs | Found 16/20 or more | Gate | Clean shuffles with no call | Calls in 20 shuffles |
+|---|---:|---:|---:|---:|---:|---|---:|---:|
+| Timm 4,800 lines | 2 | 168 | 4800 | 116 | 60 | pass | 20/20 | 0 |
+| Timm 4,800 lines, own paragraphs | 2 | 947 | 4800 | 90 | 36 | pass | 20/20 | 0 |
+| First 1,200 lines | 2 | 42 | 1200 | 64 | 13 | set aside | 20/20 | 0 |
+| Voynich ZL3b | — | 712 | 4023 | 89 | 51 | pass | 19/20 | 1 |
+
+## Classes
+
+| Text | Eleven named opening symbols, commonest first |
+|---|---|
+| Timm 4,800 lines | ch o a k d p y sh q t f |
+| Timm 4,800 lines, own paragraphs | ch o a k d p y sh q t f |
+| First 1,200 lines | ch o a d k p y q t sh f |
+| Voynich ZL3b | q ch sh o d y s t k p f |
+
+first 1,200 lines gate equals T677's: True
+ZL powered: 51
+exit 0
