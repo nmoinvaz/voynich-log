@@ -1,4 +1,4 @@
-"""Tables of T531. Usage: t531_report.py RESULTS_DIR (results/t531)"""
+"""Tables of T531. Usage: t531_report.py REPO BIBLES WORK DL OUTDIR (results/t531)"""
 import json, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import t448_abbreviated_latin as T448  # noqa: E402
 
 SC = T448.SC
-out = Path(sys.argv[1]); R = json.load(open(out / "t531.json"))
+out = Path(sys.argv[5]); R = json.load(open(out / "t531.json"))
 V, f, h = R["voynich"], R["chosen"]["f"], R["chosen"]["h"]
 SEEDS = range(580, 585)
 RUNS = {L: [R["verdict_runs"][f"{L}|{h}|{f}|{i}"] for i in SEEDS] for L in "AB"}
@@ -64,4 +64,13 @@ P("", "## Verdict", "", f"- Median misses: B {R['median_misses']['B']} (favored 
   f"A {R['median_misses']['A']} (favored needs at most 3).",
   f"- Lowest recovery over the ten verdict texts: {min(x['recovered'] for L in 'AB' for x in RUNS[L]):.2%}.",
   f"- Verdict: **{R['verdict']}**")
+P("", "## Reading (exploratory, decides nothing)", "",
+  "- B's miss count is T509's: 3. Word-pair MI, near-repeats and drift are now matched; edge MI, R and types per 10k are not.",
+  "- Edge MI and R miss on all ten texts. T522 lost both under strict revisions alone.",
+  "- Types per 10k miss on all five B texts (3,114 against 2,307). T522's revisions alone gave 2,471 and T525's habit alone 2,901 (h .5).",
+  "- A has 4 median misses. It takes drift and word pairs; halves and near-repeats are matched on only 2 of 5 seeds.",
+  "- Split share stays low: B 27.7% against 41.2%, A 17.1% against 33.2%.",
+  "- The chosen cell has h at the top of the grid. It had 2 median misses on the fit seeds and 3 on fresh seeds.",
+  "- Two cells tied at 2 fit misses (f .08 h .4 and f .10 h .33); near-repeat distance decided.",
+  "", "Graph: `t531.svg` (`scripts/t531_graph.py`).")
 (out / "t531.md").write_text("\n".join(md) + "\n"); print("\n".join(md))

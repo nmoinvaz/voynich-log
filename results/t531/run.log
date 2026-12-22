@@ -53,3 +53,29 @@ fit ('B', 0.4, 0.12, 480, False) (0.9964, 0.303, 3, ['edge', 'types', 'CV'])
 fit ('B', 0.4, 0.12, 481, False) (0.996, 0.276, 4, ['edge', 'R', 'types', 'CV'])
 fit ('B', 0.4, 0.12, 482, False) (0.9951, 0.369, 4, ['edge', 'near', 'types', 'CV'])
 chosen f 0.08 h 0.4
+verdict_runs ('B', 0.4, 0.08, 581, True) (0.9955, 0.26, 4, ['edge', 'R', 'reset', 'types'])
+verdict_runs ('B', 0.4, 0.08, 580, True) (0.9952, 0.244, 3, ['edge', 'R', 'types'])
+verdict_runs ('B', 0.4, 0.08, 583, True) (0.9969, 0.174, 4, ['edge', 'R', 'near', 'types'])
+verdict_runs ('B', 0.4, 0.08, 582, True) (0.9962, 0.294, 3, ['edge', 'R', 'types'])
+verdict_runs ('A', 0.4, 0.08, 580, True) (0.9934, 0.388, 3, ['edge', 'R', 'near'])
+verdict_runs ('B', 0.4, 0.08, 584, True) (0.9937, 0.301, 3, ['edge', 'R', 'types'])
+verdict_runs ('A', 0.4, 0.08, 581, True) (0.9942, 0.301, 3, ['edge', 'R', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 582, True) (0.9941, 0.271, 4, ['edge', 'R', 'reset', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 583, True) (0.9973, 0.327, 4, ['edge', 'R', 'near', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 584, True) (0.993, 0.313, 4, ['edge', 'R', 'near', 'Rlast'])
+
+Reader and spellings shared between letters on any table, verdict texts:
+
+| Layout | Seed | Recovered | Shared |
+|---|---:|---:|---:|
+| B | 580 | 99.52% | 0 |
+| B | 581 | 99.55% | 0 |
+| B | 582 | 99.62% | 0 |
+| B | 583 | 99.69% | 0 |
+| B | 584 | 99.37% | 0 |
+| A | 580 | 99.34% | 0 |
+| A | 581 | 99.42% | 0 |
+| A | 582 | 99.41% | 0 |
+| A | 583 | 99.73% | 0 |
+| A | 584 | 99.30% | 0 |
+verdict: undecided
