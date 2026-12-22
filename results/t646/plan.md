@@ -51,6 +51,11 @@ Each script's own controls are run on GC's lines too. If one that the script req
 For items that claim an absence (no key, no split words) "met" means the script returns the same negative verdict. Its
 opposite verdict contradicts. A result between the two is weaker.
 
+**Two clarifications, added before any GC score.** A claimed effect is contradicted only by the other sign at p < .05. Some
+scripts call z < 2 "distinct" or "refuted"; that is a null, so it stays "weaker, at chance". A claimed absence or class
+(spelled, context-set, word-like) is contradicted by the script's opposite reading. `scripts/t646_score.py` holds every bar
+as code. It scores ZL and GC alike, and each ZL row must come out as "replicates".
+
 **Verdict, fixed in the issue.** The structure stands if >= 80% of testable items replicate and none contradicts. In doubt
 if any contradicts. Otherwise partial. The tally counts the scored rows below, one per claim with its own bar. As checks on
 the counting, I also report it per task, per numbered item, and with the quoted rows added. They do not change the verdict.
