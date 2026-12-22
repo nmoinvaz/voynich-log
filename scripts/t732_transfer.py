@@ -227,7 +227,7 @@ def sets(dl, repo):
 
 
 def rows_for(pairs, per, name, idx):
-    return [per[name][i] for i in idx]
+    return [pairs[i]["row"] if name == "ZL3b" else per[name][i] for i in idx]
 
 
 def run_inventory(dl, repo, out):
