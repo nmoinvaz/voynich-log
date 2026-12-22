@@ -3,7 +3,7 @@ import json, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from data_graphs import INK, INK_SOFT, SERIES, Svg, axes, caption, callout, footnote, host_specs, marker  # noqa: E402
+from data_graphs import INK, INK_SOFT, SERIES, Svg, axes, better_arrow, caption, callout, footnote, host_specs, marker  # noqa: E402
 
 out = Path(sys.argv[1]); rd = out.parent
 R = json.loads((out / "t567.json").read_text()); V, VS = R["voynich"], R["voynich sheet"]
@@ -73,7 +73,7 @@ items = [("Voynich", {"all": VS["partner"]})] + series
 allx = [v for _, d in items for v in d.values()] + list(VCI)
 xr = (min(-18, min(allx) - 1.5), max(3, max(allx) + 1.5))
 sign = lambda v: f"{v:+.0f}" if v else "0"
-xm, ym = axes(svg, x0, y0, pw, ph, xr, (0, len(items)), "partner-leaf excess (d2 x 1000), lower is more alike", "text",
+xm, ym = axes(svg, x0, y0, pw, ph, xr, (0, len(items)), "partner-leaf excess (d2 x 1000), lower is more alike", "model",
               xfmt=sign, yfmt=lambda v: "")
 for e in VCI: svg.line(xm(e), y0, xm(e), y0 + ph, SERIES[0])
 svg.line(xm(0), y0, xm(0), y0 + ph, INK_SOFT)
@@ -86,6 +86,7 @@ for i, (name, d) in enumerate(items):
 callout(svg, xm(VS["partner"]), ym(len(items) - .5), f"Voynich {VS['partner']:+.2f}, lines: 95% interval", dx=70, dy=2)
 y = ym(.5)
 callout(svg, xm(med(series[-1][1].values())), y, f"T567 median {med(series[-1][1].values()):+.2f}", dx=-110, dy=-2)
+better_arrow(svg, x0 + pw - 20, y0 - 8, x0 + pw - 150, y0 - 8, label="partners alike")
 height = footnote(svg, ["Voynich: ZL3b-n.txt", "t303_sheet_map.py (seeds 21-25)", "t535_combined_edge.py (610-614)",
                         "t554_sheet_revisions.py (740-744)", "t567_sheet_memory.py (820-824)"], host_specs(), [], y0 + ph + 50)
 (out / "t567.svg").write_text(svg.finish(height))
