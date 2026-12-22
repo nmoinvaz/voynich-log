@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t751_join.py", line 200, in <module>
+    fixture(MUTATE)
+    ~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t751_join.py", line 129, in fixture
+    X.fixture(fault if fault in ("rank", "line", "tail") else "")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t745_exchange.py", line 126, in fixture
+    raise ValueError("line totals failed")
+ValueError: line totals failed
