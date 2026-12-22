@@ -52,7 +52,7 @@ def control(lm, layout, rnd):
         if need <= set(by): break
     words = {x: ([w for w, _ in v], [k for _, k in v]) for x, v in by.items()}
     it = iter(lm.plain); pages = [[[rnd.choices(*words[next(it)])[0] for _ in ln] for ln in pg] for pg in V]
-    return pages, [val[g] for g in signs] + [c]
+    return pages, (val, c)
 
 
 def solve_input(pages, lm, truth=None, seed=SEED):
@@ -64,7 +64,7 @@ def solve_input(pages, lm, truth=None, seed=SEED):
         c = collections.Counter(ix[g] for g in w); c[len(signs)] = 1
         out.append(f"{len(c)} " + " ".join(f"{g} {k}" for g, k in c.items()))
     out.append(" ".join(map(str, toks)))
-    if truth is not None: out.append(" ".join(map(str, truth)))
+    if truth is not None: out.append(" ".join(map(str, [truth[0][g] for g in signs] + [truth[1]])))
     return "\n".join(out), signs, stream, ix, len(tid)
 
 
