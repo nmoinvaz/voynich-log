@@ -75,8 +75,17 @@ for m in ARMS:
     md += ["", f"Lowest recovery over the arm's ten verdict texts: {min(x['recovered'] for L in 'BA' for x in new[m][L]):.2%}. "
            f"Cells keeping split share within 50% with edge in band: {len(A['keeps'])} of 4."]
 md += ["", "Graph: `t546.svg` (`scripts/t546_report.py`)."]
-reading = out / "reading.md"
-(out / "t546.md").write_text("\n".join(md) + "\n" + ("\n" + reading.read_text() if reading.exists() else ""))
+READING = """
+## Reading (exploratory, decides nothing)
+
+- The two arms fail in opposite ways. The glyph rule at every half-unit keeps T544's split share. The rule at whole table entries keeps edge coupling and R at Voynich B levels. Neither does both.
+- Half arm against T544: edge excess falls only a little (B +0.319 from +0.344, A +0.238 from +0.244), and so does R (B 0.176 from 0.195). B edge is now in band on 5/5 seeds; R is not (1/5), and A has neither (0/5).
+- Half arm also brings types per 10k into band on all ten texts (2,640 and 2,722 against T544's 3,585 and 3,682) and raises the end lock to 0.78/0.80 (Voynich 0.81/0.78). h2 falls from 2.34 to 2.20 characters in B (Voynich 2.00).
+- Its costs: word-pair MI is about double the Voynich on all ten texts, B near-repeats fall below the band (0/5), and the T529 ratio drops from T544's 0.71 to 0.46. Word-length CV stays near 0.50.
+- Why: about 91% of table entries end in a final glyph against 19% of prefix halves. The glyph rule is therefore close to T544's blind rule in where it lifts, but the lifts now follow the glyph.
+- Cell arm: the same 91% means few spaces are dropped between entries, so split share stays at 22.7% (B) and 16.0% (A) and singletons run high (78%). Its B texts miss only types and word-length CV.
+"""
+(out / "t546.md").write_text("\n".join(md) + "\n" + READING)
 print("\n".join(md))
 
 NAMES = ["T544", *(f"{a:g}".lstrip("0") + " / " + f"{b:g}".lstrip("0") for a, b in CELLS), "680-684"]
