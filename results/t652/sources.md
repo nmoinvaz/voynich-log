@@ -107,3 +107,17 @@ aids. No automatic aggregate was used as a witness. Collection-level exclusions 
 (ShareAlike in TEI), [Bielefeld Anglicana](https://huggingface.co/datasets/digital-history-bielefeld/image-text_anglicana-legal-texts)
 (Open Government Licence), and anonymous or mixed short archival extracts. No measurements
 were made on sources with incompatible rights.
+
+## Input checks
+
+[SHA256SUMS](SHA256SUMS) pins the new inputs, including the dated Vienna inventory
+and processing guidelines. The Vienna team expands abbreviations and normalizes i/j
+and u/v. Lowercase u and uppercase V are distinct in the source. Folding case does
+not undo that editorial convention. Region line counts exclude blank placeholders,
+which are particularly common in H6, H8, H10 and H11.
+
+Recreate the Paris cache file with the following request from the download root.
+
+```sh
+nice -n 10 curl --range 905265614-913791911 -fsSL -o t652_endp/xml-only.zip https://zenodo.org/api/records/7575693/files/e-NDP_dataset.zip/content
+```
