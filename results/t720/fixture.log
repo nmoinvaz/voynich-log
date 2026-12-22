@@ -1,0 +1,12 @@
+PASS hand line counts equal T668's {'1': 1477, '2': 1227, '3': 1180, '5': 94, 'A-1': 80}
+PASS percentile helper equals numpy's linear 95th 
+PASS base keeps length and glyph multiset of every word 
+PASS base differs from the text 
+PASS plant takes each word from the original or the base 
+PASS plant restores about the share q of changed words 0.503
+PASS q = 1 gives the text, q = 0 gives the base 
+PASS planted value lies between base and real (0.246, 0.401, 0.822)
+PASS item 6 base keeps first words and lengths 
+PASS item 6 plant raises the fast peak (-0.06, -0.0289)
+FIXTURE PASS
+rc=0

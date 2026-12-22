@@ -1,0 +1,56 @@
+# Order of work (T720)
+
+Nothing is committed from this sprite. Hashes and times below show plan.md (with the calibration section) and the scripts existed before the item 10 gate rows were written.
+
+Tue Dec 22 11:42:57 AM UTC 2026
+
+416cc1fb194027432d93fd1bb9a2936b9b147f18d45cf3f7b91593acb7d3510b  plan.md
+4aeaf75877c2bdc06dca8a21f05c88490eaedeb7c982308f59ecc656b603dfa8  calib6.json
+89c592594af7aa2544cdb3505f68ba50e0a2d4fb0a44d02d0fffffea6eb30064  calib10.json
+6d14bf65611293056a830fbff7fda280e964f62aef5c3ff833d4d8e39f9f2fd7  fixture.log
+2fd67e71e4a10babf9e2645259a25b9405a9a9b85c7a358400789a0668100a08  fixture_mutate_plant.log
+ace33f73ca166d9b68064b1099b4774717a18633b6988aa021c57cae506c0ddf  ../../scripts/t720_diag6.py
+cf0988c6b52d95877053ef167dad88cbe45b3025e3a0b09f93d682ddb48329da  ../../scripts/t720_gate.py
+40e854fa0aa3a75eff418a164f9857018ca28e560852c6d3e81ec96161bd857f  ../../scripts/t720_lib.py
+f54197baaacddf07a8afc1734143fc0ce829835099de7e7ed2aa39f376f1fe93  ../../scripts/t720_real.py
+0ca46dbf6b9bb8407560acf1fa4410198d569a81e5f7b5595fe24aae41115c03  ../../scripts/t720_report.py
+
+Gate outputs (written before real item 10 values were opened; real_6 files remain unopened):
+Tue Dec 22 11:43:58 AM UTC 2026
+d66bd2c4add20ae06da653552c0633147170473e74cc44fbd813d0e864cb5296  plan.md
+82363cd67fafc3c6e114c8a508483d34e137089424255e93a6d2c70ccb9ff5bf  gate.json
+51c63f9fee25175bfbad7444f74ac45c7e06818abd7ef1b662ebf7b35c78e1ea  gate_table.md
+2ea535e018184d75d2b14795f44256acd7ead3e63f18de02e5aa2126c750579a  gate10_IT2a_1A.jsonl
+4471eed280b4abb1461fae79dee98915716cb4c265c8b4288fd905700fc37448  gate10_IT2a_2B.jsonl
+716c9060c97f071e1622841acd015aadacbd73048ee7e8c224b6ad986ce4129b  gate10_IT2a_3A.jsonl
+a9f14076bd84a442762a142db06417b7fe6521e1a73f498c64b8321c7382a9c1  gate10_IT2a_3B.jsonl
+b973950f66cdf9e73ab7bfd7ea8907993a2aabba671c66bf2f855c8df6460e24  gate10_IT2a_5B.jsonl
+fc057c5ccb865fbe062314ab50bfddd7493ba86727f65d0d13fd12f300bad3ee  gate10_IT2a_A-1A.jsonl
+d5382441dae399f65901ff8767ad8a0e340ea4f880858708832d376acb5ae57a  gate10_ZL3b_1A.jsonl
+b86164836232e19e94e4f403cb9d96808adf8982d19450b6a77adde133d980cd  gate10_ZL3b_2B.jsonl
+5b23f29ed8baad2500d5db5d31425fd4ed1a9c7c908dcad10365366d96968e8b  gate10_ZL3b_3A.jsonl
+a3a2a488f5a27c83e4ef54ec4dc8d342ec04fcd8ef647afa5b9af6c6e80d8042  gate10_ZL3b_3B.jsonl
+a3732217c65b5c0eccd30fa88be7eab64fe9ef298592e5f489cf820132e76ed6  gate10_ZL3b_5B.jsonl
+c903d71233c7dad58a0f659753f07e7889debf8befd897138af93807d5cdd622  gate10_ZL3b_A-1A.jsonl
+ed1bbc6fac35e1c11d8e10e5e72d513fac70c68b80f2b133712e2736c4ae85ad  real_10_IT2a.json
+1e977f96795b43d01397aade2ac64552bd164150ac917f8a90110302b6ce53c0  real_10_ZL3b.json
+f7a9e50fc445ae2f0fed142e4beecb9c3041972d2e466effd5ca4e0c23f5b5ac  real_6_IT2a.json
+f060d8fe79973f19683e0c38b1a8211837797626361c4d22b608fa2beac7a6ac  real_6_ZL3b.json
+
+Final outputs (after the score, diagnostics and graph):
+Tue Dec 22 11:51:55 AM UTC 2026
+38834372d54c75b0d19fd37e4534b5a199f0a895dbbece9c2397a409b6dfdd34  plan.md
+2ede5d259129ec1d2f343ef05def3be2220c59702c2d9a98cd76b8e12bc6d51b  verdict.json
+15899732c68bca856d5a9b8d9fb559d060a9f13d8ccae7b0970966cbe23b11b3  score_tables.md
+dd3c682dd806462f29762f73b2e05baaa8e2c66da9aaa6ce576c9fd2dfabf0eb  diag6_0_5.json
+49fb21a586ef0895bd5ae013fbbe20111f032b42e9322bbc8095a5779cf7bd3f  diag6_10_15.json
+4e28c25a85de6731829f3444c3f2b1fb665216a1e101cc6a3192d5e2cae5a435  diag6_5_10.json
+f43679af1717b0d5a4c4e9f0373d386b37c8beddb2824909aec3721c336eea14  ctrl10.json
+89c7af0965fcba3d6a72e71515168910b57b7f91d8a1b4e14a8fc0dee6ad92bf  t720.svg
+c078051bb59868a94e496a8c5043567d6174d850d1950c480f8b3795117af4e7  ../../scripts/t720_ctrl10.py
+ace33f73ca166d9b68064b1099b4774717a18633b6988aa021c57cae506c0ddf  ../../scripts/t720_diag6.py
+cf0988c6b52d95877053ef167dad88cbe45b3025e3a0b09f93d682ddb48329da  ../../scripts/t720_gate.py
+380a4159d131a68785edf3f0c84fcf0cd67357af10ad613033f96527c5d4e4ba  ../../scripts/t720_graph.py
+40e854fa0aa3a75eff418a164f9857018ca28e560852c6d3e81ec96161bd857f  ../../scripts/t720_lib.py
+f54197baaacddf07a8afc1734143fc0ce829835099de7e7ed2aa39f376f1fe93  ../../scripts/t720_real.py
+72655b49847f79f96192681a221b890845de3a31bcf9c8b5cff863f70f47376f  ../../scripts/t720_report.py
