@@ -1,0 +1,33 @@
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib64/python3.15/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/nathan/Source/voynich-log-wt/t845/scripts/t845_solve.py", line 91, in job
+    lm = O.lm_from(L.bible_letters(bib, "Latin", "tail"))
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t845/scripts/t346_decode.py", line 27, in bible_letters
+    ws = [clean(w) for w in bible_u(bib, lang)]; ws = [w for w in ws if w]
+                            ~~~~~~~^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t845/scripts/t227_228.py", line 15, in bible_u
+    raw = (bibles / f"{name}.xml").read_text(encoding="utf-8"); out = []
+  File "/usr/lib64/python3.15/pathlib/__init__.py", line 986, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.15/pathlib/__init__.py", line 970, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/voynich-research/Latin.xml'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/nathan/Source/voynich-log-wt/t845/scripts/t845_solve.py", line 280, in <module>
+    r = fut.result()
+  File "/usr/lib64/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/voynich-research/Latin.xml'
