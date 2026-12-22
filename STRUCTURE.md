@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T603. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T606. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -419,6 +419,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
 - 2026-12-22: T598: random dropped spaces add a new word type per join and break types long before the joined one-offs reach the manuscript's share; its joined one-offs must replace other rare words, not add to them (F670).
 - 2026-12-22: T589: slips on copied cipher words undo the sharing between partner leaves and cost coupling; copying runs is not the partner-leaf habit (F671).
+- 2026-12-22: T599: labels' one-off words are no more often two common words joined than running text's at the same size, so rare names were not spelled out of syllable codes; 96.6% of herbal first words begin with a gallows (F674).
+- 2026-12-22: T582: B's paragraphs do not change vocabulary like new chapters (drop +.006 against +.03 to +.06), so its paragraph-start glyph jump is not a change of subject (F672). T516: with marks read as glyph groups the Voynich still starts words with marks too often for an abugida (2.3% A, 4.2% B against 2%) (F673).
 - 2026-12-22: T575: B's small jump in glyph mix at paragraph starts is the size a change of topic alone gives (Latin with a new chapter per paragraph: +.0116 against the Voynich's +.0132), so no sign change is needed there (F653). T573: the cipher puts y inside words 6 to 8 times as often as the Voynich, which keeps non-final y mostly at word starts (F654). T574: the sign lists on the key-like pages do not order the junction step; any order passes the null the junction gives (F652). T569: every EVA transcription shares one ring-label numbering, so transcriber against page cannot be tested here (F651).
 - 2026-12-22: T576: coupling does not follow how concentrated a table's openings are, and sending a second common ending to a q-heavy table lowers it; the chart seems to couple best when its targets differ from one another (F655).
 - 2026-12-22: T549: the best cipher model has none of the Voynich's ties to the line above (no echo, no avoidance of the opening above, no tie between line openings: MI z about 0 against 15.3 in A and 11.6 in B) and writes the same word twice in a row less often than chance (O/E .65 against .94; corrected from 'a word from the line above', F659); glance habits fix only the echo (F656).
