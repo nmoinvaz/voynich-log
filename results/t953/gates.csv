@@ -1,0 +1,54 @@
+cell,gate,count,of,bar,result
+IT2a-A,shuffled copy called outside natural,2,1000,10,pass
+IT2a-A,tight plant (R 0.32) called below natural,1000,1000,900,pass
+IT2a-A,tight plant called natural-like,0,1000,100,pass
+IT2a-A,loose plant (R 1.05) called above natural,857,1000,900,info-FAIL
+IT2a-A,loose plant called natural-like,56,1000,100,pass
+IT2a-A,info: shuffled copy called natural-like,993,1000,,info
+IT2a-A,info: natural min / max,0.3478/1.0300,1000,,info
+IT2a-A,"info: null S sd / mean, relative",0.0114/0.2563,1000,,info
+IT2a-A,info: null R 0.25 / 99.75 pct,0.9709/1.0296,1000,,info
+IT2a-A,info: tight plant calibrated R / q,0.3200/5.5298,1000,0.32,info
+IT2a-A,info: tight plant R mean/sd,0.3203/0.0039,1000,,info
+IT2a-A,info: loose plant calibrated R / q,1.0501/0.0758,1000,1.05,info
+IT2a-A,info: loose plant R mean/sd,1.0478/0.0117,1000,,info
+IT2a-B,shuffled copy called outside natural,0,1000,10,pass
+IT2a-B,tight plant (R 0.32) called below natural,1000,1000,900,pass
+IT2a-B,tight plant called natural-like,0,1000,100,pass
+IT2a-B,loose plant (R 1.05) called above natural,999,1000,900,pass
+IT2a-B,loose plant called natural-like,1,1000,100,pass
+IT2a-B,info: shuffled copy called natural-like,1000,1000,,info
+IT2a-B,info: natural min / max,0.3478/1.0300,1000,,info
+IT2a-B,"info: null S sd / mean, relative",0.0072/0.2307,1000,,info
+IT2a-B,info: null R 0.25 / 99.75 pct,0.9806/1.0199,1000,,info
+IT2a-B,info: tight plant calibrated R / q,0.3200/52.5024,1000,0.32,info
+IT2a-B,info: tight plant R mean/sd,0.3190/0.0009,1000,,info
+IT2a-B,info: loose plant calibrated R / q,1.0501/0.0836,1000,1.05,info
+IT2a-B,info: loose plant R mean/sd,1.0509/0.0070,1000,,info
+ZL3b-A,shuffled copy called outside natural,0,1000,10,pass
+ZL3b-A,tight plant (R 0.32) called below natural,1000,1000,900,pass
+ZL3b-A,tight plant called natural-like,0,1000,100,pass
+ZL3b-A,loose plant (R 1.05) called above natural,826,1000,900,info-FAIL
+ZL3b-A,loose plant called natural-like,53,1000,100,pass
+ZL3b-A,info: shuffled copy called natural-like,994,1000,,info
+ZL3b-A,info: natural min / max,0.3478/1.0300,1000,,info
+ZL3b-A,"info: null S sd / mean, relative",0.0123/0.2644,1000,,info
+ZL3b-A,info: null R 0.25 / 99.75 pct,0.9675/1.0370,1000,,info
+ZL3b-A,info: tight plant calibrated R / q,0.3201/4.7974,1000,0.32,info
+ZL3b-A,info: tight plant R mean/sd,0.3221/0.0043,1000,,info
+ZL3b-A,info: loose plant calibrated R / q,1.0500/0.0768,1000,1.05,info
+ZL3b-A,info: loose plant R mean/sd,1.0488/0.0118,1000,,info
+ZL3b-B,shuffled copy called outside natural,0,1000,10,pass
+ZL3b-B,tight plant (R 0.32) called below natural,1000,1000,900,pass
+ZL3b-B,tight plant called natural-like,0,1000,100,pass
+ZL3b-B,loose plant (R 1.05) called above natural,976,1000,900,pass
+ZL3b-B,loose plant called natural-like,24,1000,100,pass
+ZL3b-B,info: shuffled copy called natural-like,1000,1000,,info
+ZL3b-B,info: natural min / max,0.3478/1.0300,1000,,info
+ZL3b-B,"info: null S sd / mean, relative",0.0072/0.2378,1000,,info
+ZL3b-B,info: null R 0.25 / 99.75 pct,0.9803/1.0201,1000,,info
+ZL3b-B,info: tight plant calibrated R / q,0.3200/19.3726,1000,0.32,info
+ZL3b-B,info: tight plant R mean/sd,0.3187/0.0019,1000,,info
+ZL3b-B,info: loose plant calibrated R / q,1.0500/0.0690,1000,1.05,info
+ZL3b-B,info: loose plant R mean/sd,1.0449/0.0075,1000,,info
+medieval,leave-one-witness-out called outside natural,2,17,2,pass
