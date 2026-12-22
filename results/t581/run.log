@@ -1,0 +1,21 @@
+## T581 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. x 0.25, p_h 0.05, B seed 900, against `results/t580/B_seed900`: lines byte-identical, layout byte-identical; reader 99.2185%, recorded 99.2185%; shared 0, edges changed 0, over limit 0 (pass).
+2. The reader bar of 98.5% is checked on every later text (`grid.json`, `verdict.json`).
+stage controls exit 0
+1 / 12 x050_h025_B_seed480 (0.9927, 0.413, 2480, 0.593, 0.244, 0.355, ['wordmi'])
+2 / 12 x050_h025_B_seed481 (0.9949, 0.389, 2685, 0.604, 0.262, 0.37, ['halves'])
+3 / 12 x050_h025_B_seed482 (0.9937, 0.415, 2426, 0.596, 0.253, 0.38, ['wordmi', 'halves'])
+4 / 12 x050_h038_B_seed480 (0.9918, 0.476, 2496, 0.6, 0.253, 0.359, ['wordmi'])
+5 / 12 x050_h038_B_seed482 (0.9939, 0.442, 2508, 0.599, 0.258, 0.385, ['wordmi', 'halves'])
+6 / 12 x050_h038_B_seed481 (0.9949, 0.458, 2683, 0.605, 0.258, 0.374, ['halves'])
+7 / 12 x075_h025_B_seed480 (0.9923, 0.39, 2616, 0.635, 0.277, 0.364, ['wordmi'])
+8 / 12 x075_h025_B_seed481 (0.9943, 0.392, 2842, 0.641, 0.292, 0.379, ['R', 'halves'])
+9 / 12 x075_h025_B_seed482 (0.9923, 0.37, 2662, 0.642, 0.284, 0.389, ['R'])
+10 / 12 x075_h038_B_seed480 (0.9923, 0.505, 2634, 0.636, 0.278, 0.368, ['wordmi'])
+11 / 12 x075_h038_B_seed481 (0.9953, 0.435, 2863, 0.645, 0.295, 0.386, ['R', 'halves'])
+12 / 12 x075_h038_B_seed482 (0.9924, 0.447, 2623, 0.633, 0.283, 0.393, ['R'])
+unsound: []
+stage grid exit 0
