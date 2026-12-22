@@ -1,0 +1,12 @@
+voy_planted {'H/1': (21, 99), 'H/2': (5, 180), 'B/2': (4, 460), 'S/3': (4, 774)}
+## T477 voy_planted
+
+Sheets: 34; recovered (g >= .5): 33 (97%)
+
+| Stratum | Sheets | N per half | Delta planted | Recovery g (mean) | Recovered | 
+|---|---:|---:|---:|---:|---:|
+| H/1 | 21 | 99 | 0.1090 | 0.72 | 21/21 |
+| H/2 | 5 | 180 | 0.1808 | 0.74 | 4/5 |
+| B/2 | 4 | 460 | 0.3739 | 0.91 | 4/4 |
+| S/3 | 4 | 774 | 0.3496 | 1.00 | 4/4 |
+nice -n 10 python3 -I -B -u ~/w93/scripts/t477_one_key_per_sheet.py .       554.87s user 0.31s system 383% cpu 2:24.76 total
