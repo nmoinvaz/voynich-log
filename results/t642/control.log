@@ -1,0 +1,11 @@
+pass rerun t580 mdl 0 stored -3.1303017563 rerun -3.1303017563 score mode -3.1303017563
+pass rerun t580 a 0 stored -3.1762308777 rerun -3.1762308777 score mode -3.1762308777
+pass rerun t580 b3 0 stored -3.1449826763 rerun -3.1449826763 score mode -3.1449826763
+pass rerun t580 b10 0 stored -3.1787929837 rerun -3.1787929837 score mode -3.1787929837
+pass rerun t580 c3 0 stored -3.1395284152 rerun -3.1395284152 score mode -3.1395284152
+pass rerun t580 c10 0 stored -3.1853474811 rerun -3.1853474811 score mode -3.1853474811
+pass rerun t580 oracle 2 stored -1.9365436954 rerun -1.9365436954 score mode -1.9365436954
+pass rerun t580 true 0 stored -1.7262216581 rerun -1.7262216581 score mode -1.7262216581
+FAIL reading t580 oracle 2 best -2.281587 found -1.936544 gap 17.8175%
+FAIL reading t535 oracle 0 best -2.091049 found -1.800650 gap 16.1275%
+FAIL reading t535 oracle 2 best -2.116629 found -1.801946 gap 17.4635%
