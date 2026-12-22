@@ -4,7 +4,7 @@
 0 excess pairs. The Voynich has 10 (ZL3b), 7 (GC2a) and 8 (IT2a). The hypothesis that a copying generator working
 from the line above makes these pairs is not supported for this generator.
 
-Plan: `plan.md`, committed before anything ran on the longer text. Full pair tables: `tables.md`.
+Plan: `plan.md`, committed before any pair count, ratio or MI of the longer text. Full pair tables: `tables.md`.
 
 ## Rule
 
@@ -105,7 +105,7 @@ Limits of the zero:
 - On pages, only y→o, o→q and q→ch of the seven are powered. Counts vary more within a 29-line page than within
   the generator's short paragraphs, so the same 1.7× plant for y→d, d→q and q→sh is not significant there.
 - d→q has no power on either cut, and s→q is not eligible.
-- The plant is 1.7× expected. The Voynich's y→o, y→d, o→q, d→q and s→q excesses are 1.25× to 1.40×, so power
+- The plant is 1.7× expected. The Voynich's y→o, y→d, o→q, d→q and s→q excesses have O/E 1.25 to 1.40, so power
   to find an effect of that size in the generator is lower than the gate count suggests.
 
 ## Same-opening O/E and opening MI z
@@ -123,7 +123,8 @@ z also grows with the number of pairs.
 | seed 2 | 1158 | 0.954 | 0.180 | 3.62 |
 | seed 3 | 1158 | 0.985 | 0.205 | 3.05 |
 
-The generator does tie an opening to the one above (MI z 10.3 pooled). It does not avoid repeating the opening
+Adjacent openings in the generator are not independent (MI z 10.3 pooled). Part of that may come from its
+paragraph starts falling inside pages; this run did not separate it. It does not avoid repeating the opening
 (O/E .99), and no above→below pair passes as an excess.
 
 ## Run
