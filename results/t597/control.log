@@ -1,0 +1,10 @@
+ctl_true r0: acc 0.913 split 0.977 resplit None types 3672 solve 96.5s resplit 0.0s
+ctl_naibbe r0: acc 0.903 split 0.931 resplit None types 4686 solve 112.4s resplit 0.0s
+ctl_true r1: acc 0.902 split 0.957 resplit 448 types 3672 solve 97.2s resplit 0.6s
+ctl_naibbe r1: acc 0.969 split 0.982 resplit 305 types 4686 solve 138.6s resplit 0.6s
+ctl_true r2: acc 0.901 split 0.953 resplit 75 types 3672 solve 99.0s resplit 0.6s
+ctl_naibbe r2: acc 0.973 split 0.984 resplit 61 types 4686 solve 146.7s resplit 0.6s
+ctl_true r3: acc 0.901 split 0.952 resplit 29 types 3672 solve 108.9s resplit 0.6s FINAL rule
+ctl_naibbe r3: acc 0.974 split 0.985 resplit 7 types 4686 solve 109.4s resplit 0.6s FINAL rule
+ctl_true: final accuracy 0.901 (bar 0.95), stop rule at round 3: FAIL
+ctl_naibbe: final accuracy 0.974 (bar 0.85), stop rule at round 3: pass
