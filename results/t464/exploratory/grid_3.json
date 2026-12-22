@@ -1,0 +1,86 @@
+[
+ {
+  "M1": 0.8504439996913687,
+  "tok": 0.4719767441860465,
+  "word": 0.8043609835090823,
+  "N": 860,
+  "V": 477.3,
+  "M1_min": 0.8251028806584362,
+  "M1_max": 0.8763326226012793,
+  "M1_sd": 0.011992252562069977,
+  "name": "p_suggest=0.4",
+  "setting": {
+   "p_suggest": 0.4,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.838219914232023,
+  "tok": 0.4518217054263566,
+  "word": 0.7837336171810968,
+  "N": 860,
+  "V": 463.53333333333336,
+  "M1_min": 0.8141025641025641,
+  "M1_max": 0.85625,
+  "M1_sd": 0.009077931262244536,
+  "name": "mix=add/remove only",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "add/remove only",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8451347768353695,
+  "tok": 0.4951550387596899,
+  "word": 0.7988687164887166,
+  "N": 860,
+  "V": 503.8666666666667,
+  "M1_min": 0.8180039138943248,
+  "M1_max": 0.8771929824561403,
+  "M1_sd": 0.012486721184325106,
+  "name": "p_reuse_last=0.3",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0.3,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8447756916081923,
+  "tok": 0.4903875968992248,
+  "word": 0.7950730457071332,
+  "N": 860,
+  "V": 499.23333333333335,
+  "M1_min": 0.8105906313645621,
+  "M1_max": 0.8755274261603375,
+  "M1_sd": 0.015315958859396782,
+  "name": "source=uniform",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "uniform",
+   "force_len": true
+  },
+  "seeds": 30
+ }
+]

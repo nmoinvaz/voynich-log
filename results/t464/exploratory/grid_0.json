@@ -1,0 +1,128 @@
+[
+ {
+  "M1": 0.8443172109826703,
+  "tok": 0.48953488372093024,
+  "word": 0.795318322507431,
+  "N": 860,
+  "V": 498.59,
+  "M1_min": 0.8076109936575053,
+  "M1_max": 0.8792079207920792,
+  "M1_sd": 0.011672236362489739,
+  "name": "default",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 100
+ },
+ {
+  "M1": 0.8546323488120486,
+  "tok": 0.43031007751937983,
+  "word": 0.8105915647713646,
+  "N": 860,
+  "V": 433,
+  "M1_min": 0.8302752293577982,
+  "M1_max": 0.8811659192825112,
+  "M1_sd": 0.011491237066842235,
+  "name": "p_suggest=0.6",
+  "setting": {
+   "p_suggest": 0.6,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8394894149202141,
+  "tok": 0.41403100775193796,
+  "word": 0.7890917269039823,
+  "N": 860,
+  "V": 424.06666666666666,
+  "M1_min": 0.7889447236180904,
+  "M1_max": 0.8819444444444444,
+  "M1_sd": 0.01769364544960015,
+  "name": "mix=combine/split only",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "combine/split only",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8399695593766375,
+  "tok": 0.49089147286821705,
+  "word": 0.7916800278271775,
+  "N": 860,
+  "V": 502.6,
+  "M1_min": 0.8198019801980198,
+  "M1_max": 0.8647058823529412,
+  "M1_sd": 0.010976518153220817,
+  "name": "max_repeat=1",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 1,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8503185213847912,
+  "tok": 0.4960852713178295,
+  "word": 0.8030541858345032,
+  "N": 860,
+  "V": 501.7,
+  "M1_min": 0.8249496981891348,
+  "M1_max": 0.8904109589041096,
+  "M1_sd": 0.012912206186084203,
+  "name": "source=text",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "text",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "name": "label+ring fill, default",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "M1": 0.8644772526172138,
+  "tok": 0.5277164827816784,
+  "word": 0.7902318847123037,
+  "N": 997,
+  "V": 608.5333333333333,
+  "M1_min": 0.8445945945945946,
+  "M1_max": 0.8903225806451613,
+  "M1_sd": 0.0110016642509184,
+  "seeds": 30
+ }
+]

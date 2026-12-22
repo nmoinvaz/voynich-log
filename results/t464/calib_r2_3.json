@@ -1,0 +1,1330 @@
+{
+ "target": [
+  0.5394973070017953,
+  0.11096750369276219,
+  0.6772649779183361,
+  0.7248917827937463
+ ],
+ "rows": [
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.2,
+    "lam": 20,
+    "p_global": 0.8,
+    "top_n": 20,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 7,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.579688187614245,
+    0.06302314130969966,
+    0.6782987877455984,
+    0.7108057744524521
+   ],
+   "maxdev": 0.04794436238306253
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0.1,
+    "lam": 60,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 8,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5768186682461115,
+    0.06539266371245692,
+    0.6286357749585739,
+    0.6776418714330875
+   ],
+   "maxdev": 0.04862920295976214
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.3,
+    "lam": 3,
+    "p_global": 0.8,
+    "top_n": 30,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5627269095533214,
+    0.062007631708517974,
+    0.6315815398660478,
+    0.6973743242774837
+   ],
+   "maxdev": 0.048959871984244216
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.3,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 20,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5692745674002403,
+    0.06019202363367799,
+    0.632656871306804,
+    0.7422281713278306
+   ],
+   "maxdev": 0.0507754800590842
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.3,
+    "lam": 8,
+    "p_global": 0.5,
+    "top_n": 10,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 7,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5915051320408518,
+    0.0680083702609552,
+    0.7117535181979465,
+    0.7430339149099118
+   ],
+   "maxdev": 0.05200782503905643
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.15,
+    "lam": 3,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 8,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5829414341446678,
+    0.05286804529788282,
+    0.6218706943858455,
+    0.6994841553382879
+   ],
+   "maxdev": 0.05809945839487937
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0,
+    "lam": 20,
+    "p_global": 0.8,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.600246971528588,
+    0.06406942392909896,
+    0.6981120248561615,
+    0.7132959500629096
+   ],
+   "maxdev": 0.060749664526792646
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.15,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 20,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6026363178215369,
+    0.06908542589857214,
+    0.635668045373595,
+    0.7086553139657905
+   ],
+   "maxdev": 0.0631390108197416
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.15,
+    "lam": 20,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6041818649762063,
+    0.0687161496799606,
+    0.6585041405587495,
+    0.7340592492339444
+   ],
+   "maxdev": 0.06468455797441097
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.2,
+    "lam": 3,
+    "p_global": 0.2,
+    "top_n": 20,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 8,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5761054138392402,
+    0.07062407680945347,
+    0.6114053726146234,
+    0.696918862705702
+   ],
+   "maxdev": 0.06585960530371271
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.05,
+    "lam": 20,
+    "p_global": 0.5,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.576057671927303,
+    0.06105366814377154,
+    0.6819809908657732,
+    0.6588191266268586
+   ],
+   "maxdev": 0.06607265616688773
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.2,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 10,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.56592051162009,
+    0.04154357459379616,
+    0.6857964625705909,
+    0.6867237120711552
+   ],
+   "maxdev": 0.06942392909896603
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0,
+    "lam": 20,
+    "p_global": 0.5,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 12,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6090039597035121,
+    0.05588380108321024,
+    0.7330408885842478,
+    0.7048811415624836
+   ],
+   "maxdev": 0.06950665270171674
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.15,
+    "lam": 60,
+    "p_global": 0.8,
+    "top_n": 10,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5594849418819959,
+    0.05471442639094042,
+    0.6827096217284487,
+    0.6551943933975711
+   ],
+   "maxdev": 0.0696973893961752
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.05,
+    "lam": 8,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 6,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6108640833691731,
+    0.0789327917282127,
+    0.6430078458470291,
+    0.7006638209431421
+   ],
+   "maxdev": 0.07136677636737776
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.1,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6111141655774325,
+    0.0693931560807484,
+    0.6342059753676063,
+    0.7085219065710875
+   ],
+   "maxdev": 0.07161685857563715
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.1,
+    "lam": 60,
+    "p_global": 0.5,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 7,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5973683459831751,
+    0.08419497784342687,
+    0.6202538581006855,
+    0.6517177938963286
+   ],
+   "maxdev": 0.07317398889741777
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0.15,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5543026106268234,
+    0.04437469226981782,
+    0.6331087721453464,
+    0.6509166381377479
+   ],
+   "maxdev": 0.07397514465599841
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.1,
+    "lam": 20,
+    "p_global": 0.5,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 12,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.614056123531191,
+    0.07299359921221074,
+    0.6697838406206198,
+    0.71474401558362
+   ],
+   "maxdev": 0.07455881652939567
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.3,
+    "lam": 20,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.616371818852278,
+    0.099273756770064,
+    0.6426865353704772,
+    0.6877856264668302
+   ],
+   "maxdev": 0.07687451185048266
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.3,
+    "lam": 8,
+    "p_global": 0,
+    "top_n": 10,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5317835702597823,
+    0.042282127031019204,
+    0.5967781856275352,
+    0.6789279630942684
+   ],
+   "maxdev": 0.08048679229080091
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.1,
+    "lam": 8,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5868588418819433,
+    0.06326932545544067,
+    0.5960700730605204,
+    0.6741139756974044
+   ],
+   "maxdev": 0.08119490485781566
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.1,
+    "lam": 20,
+    "p_global": 0,
+    "top_n": 30,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6243937414467022,
+    0.09576563269325455,
+    0.6468825769671694,
+    0.7139822562437383
+   ],
+   "maxdev": 0.08489643444490691
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.2,
+    "lam": 60,
+    "p_global": 0.8,
+    "top_n": 10,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 12,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6251414466046705,
+    0.0801944854751354,
+    0.7577814881009889,
+    0.7474654504118842
+   ],
+   "maxdev": 0.0856441396028752
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.2,
+    "lam": 20,
+    "p_global": 0.8,
+    "top_n": 20,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6256107759111644,
+    0.07825578532742491,
+    0.6966988784275091,
+    0.7257932185580652
+   ],
+   "maxdev": 0.0861134689093691
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.15,
+    "lam": 8,
+    "p_global": 0.8,
+    "top_n": 10,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 10,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6256279869728667,
+    0.07339364844903988,
+    0.7058903321780069,
+    0.6910736720420108
+   ],
+   "maxdev": 0.08613067997107138
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0.1,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 7,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5638773326521855,
+    0.05659158050221566,
+    0.5904293304666821,
+    0.6711139266050227
+   ],
+   "maxdev": 0.08683564745165395
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.05,
+    "lam": 8,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6071835937724471,
+    0.07194731659281142,
+    0.5896972035671139,
+    0.6433862452695952
+   ],
+   "maxdev": 0.0875677743512222
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.3,
+    "lam": 60,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 12,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5914477147526818,
+    0.0612383062530773,
+    0.5894843646705121,
+    0.7023878443407093
+   ],
+   "maxdev": 0.08778061324782394
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0,
+    "lam": 20,
+    "p_global": 0,
+    "top_n": 60,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 6,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5641910959997987,
+    0.06810068931560807,
+    0.5894450077010793,
+    0.6356031245291378
+   ],
+   "maxdev": 0.08928865826460852
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.05,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6305714311033671,
+    0.07400910881339241,
+    0.6309840113112813,
+    0.7148202440801658
+   ],
+   "maxdev": 0.09107412410157179
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 12,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6318780691311225,
+    0.06496184145741014,
+    0.7307139772022911,
+    0.7179360255892255
+   ],
+   "maxdev": 0.09238076212932722
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.05,
+    "lam": 8,
+    "p_global": 0.8,
+    "top_n": 20,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 6,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6335904286006667,
+    0.08419497784342689,
+    0.7247563770463034,
+    0.7470366295365629
+   ],
+   "maxdev": 0.0940931215988714
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.1,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 10,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6356092194659303,
+    0.08259478089611029,
+    0.6736132612418178,
+    0.7263697777125561
+   ],
+   "maxdev": 0.09611191246413497
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.2,
+    "lam": 3,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 8,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5801577902203403,
+    0.06456179222058099,
+    0.5805793050344774,
+    0.682957078378786
+   ],
+   "maxdev": 0.09668567288385865
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.1,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 60,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.640796802042252,
+    0.09665805022156573,
+    0.6166630663466306,
+    0.6729613988441616
+   ],
+   "maxdev": 0.10129949504045666
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.1,
+    "lam": 60,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 7,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6409914924226345,
+    0.09204209748892171,
+    0.6264577564743042,
+    0.6631056553478841
+   ],
+   "maxdev": 0.10149418542083921
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.3,
+    "lam": 20,
+    "p_global": 0.5,
+    "top_n": 30,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5872783679696536,
+    0.05591457410142787,
+    0.5726496856224441,
+    0.7007860759778435
+   ],
+   "maxdev": 0.10461529229589195
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0,
+    "lam": 60,
+    "p_global": 0.8,
+    "top_n": 30,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6441475739444043,
+    0.07991752831117677,
+    0.6504050942888525,
+    0.7190980035626494
+   ],
+   "maxdev": 0.10465026694260893
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.05,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 12,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6441484497048483,
+    0.07828655834564253,
+    0.6272465354849835,
+    0.7255776930708083
+   ],
+   "maxdev": 0.10465114270305298
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0,
+    "lam": 60,
+    "p_global": 0,
+    "top_n": 10,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0,
+    "max_glyphs": 6,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6448428099308012,
+    0.08241014278680453,
+    0.7346118307445466,
+    0.7187430530860857
+   ],
+   "maxdev": 0.10534550292900591
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.15,
+    "lam": 8,
+    "p_global": 0,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.648812119788871,
+    0.1030588380108321,
+    0.5710767846788597,
+    0.6890080376684778
+   ],
+   "maxdev": 0.10931481278707567
+  },
+  {
+   "setting": {
+    "p_novel": 0.15,
+    "p_copy": 0.15,
+    "lam": 3,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 10,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.568793835805484,
+    0.050775480059084194,
+    0.5652334583707295,
+    0.6754299292162138
+   ],
+   "maxdev": 0.1120315195476066
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.05,
+    "lam": 20,
+    "p_global": 0,
+    "top_n": 30,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 10,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6523776588504987,
+    0.09164204825209256,
+    0.6502048739177828,
+    0.7182790870930555
+   ],
+   "maxdev": 0.11288035184870338
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0.2,
+    "lam": 20,
+    "p_global": 0.5,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 10,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6543017571645368,
+    0.09991999015263417,
+    0.5945116159989555,
+    0.6779538941411838
+   ],
+   "maxdev": 0.11480445016274143
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0.3,
+    "lam": 8,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 7,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5199854429386878,
+    0.05554529788281635,
+    0.5743358842453197,
+    0.6074909762587594
+   ],
+   "maxdev": 0.11740080653498697
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.05,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 10,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 6,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6610284730754141,
+    0.10324347612013786,
+    0.7508456898093248,
+    0.7579334563563181
+   ],
+   "maxdev": 0.1215311660736188
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.2,
+    "lam": 60,
+    "p_global": 0,
+    "top_n": 60,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 8,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6655007590934364,
+    0.09250369276218612,
+    0.5609408008011159,
+    0.6705434752682269
+   ],
+   "maxdev": 0.1260034520916411
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.15,
+    "lam": 3,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6205488221328062,
+    0.07247045790251108,
+    0.550245868362694,
+    0.641814305976768
+   ],
+   "maxdev": 0.1270191095556421
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.1,
+    "lam": 3,
+    "p_global": 0.8,
+    "top_n": 20,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 7,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6709122466744418,
+    0.12826193993106844,
+    0.7396445047436231,
+    0.7726220560811105
+   ],
+   "maxdev": 0.1314149396726465
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.15,
+    "lam": 3,
+    "p_global": 0.2,
+    "top_n": 20,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 12,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.671247955661971,
+    0.11795297882816347,
+    0.7023107617825374,
+    0.7823710261959917
+   ],
+   "maxdev": 0.13175064866017572
+  },
+  {
+   "setting": {
+    "p_novel": 0.12,
+    "p_copy": 0.05,
+    "lam": 60,
+    "p_global": 0.2,
+    "top_n": 60,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5707791460435608,
+    0.058345642540620385,
+    0.5438649577142339,
+    0.6143297466082847
+   ],
+   "maxdev": 0.13340002020410213
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0,
+    "lam": 60,
+    "p_global": 0.5,
+    "top_n": 20,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6752008165704961,
+    0.10742860659773511,
+    0.746692995276462,
+    0.7843644980693443
+   ],
+   "maxdev": 0.1357035095687008
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.15,
+    "lam": 20,
+    "p_global": 0,
+    "top_n": 20,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 10,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6794635050390465,
+    0.1228151157065485,
+    0.6898558951363627,
+    0.7866430983139177
+   ],
+   "maxdev": 0.1399661980372512
+  },
+  {
+   "setting": {
+    "p_novel": 0.4,
+    "p_copy": 0.15,
+    "lam": 8,
+    "p_global": 0.2,
+    "top_n": 30,
+    "flat": false,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 12,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6894300361481454,
+    0.13321639586410636,
+    0.6725970256486035,
+    0.7552007035783965
+   ],
+   "maxdev": 0.14993272914635003
+  },
+  {
+   "setting": {
+    "p_novel": 0.5,
+    "p_copy": 0.1,
+    "lam": 20,
+    "p_global": 0.2,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.6947568922631254,
+    0.11866075824716887,
+    0.5992751184448953,
+    0.7082782458395145
+   ],
+   "maxdev": 0.1552595852613301
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.3,
+    "lam": 3,
+    "p_global": 0,
+    "top_n": 30,
+    "flat": true,
+    "tokw": true,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 8,
+    "p_suggest": 0.4,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.57247791203237,
+    0.06016125061546036,
+    0.5118017871124699,
+    0.6913680367900704
+   ],
+   "maxdev": 0.16546319080586613
+  },
+  {
+   "setting": {
+    "p_novel": 0.3,
+    "p_copy": 0,
+    "lam": 3,
+    "p_global": 0.8,
+    "top_n": 60,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.3,
+    "max_glyphs": 10,
+    "p_suggest": 0.3,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.7167895299010703,
+    0.1547575086164451,
+    0.722989715248228,
+    0.7283005550058665
+   ],
+   "maxdev": 0.17729222289927493
+  },
+  {
+   "setting": {
+    "p_novel": 0.2,
+    "p_copy": 0.3,
+    "lam": 3,
+    "p_global": 0,
+    "top_n": 60,
+    "flat": false,
+    "tokw": true,
+    "p_reuse_last": 0.1,
+    "max_glyphs": 10,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5940070803339207,
+    0.056745445593303794,
+    0.4697817782631886,
+    0.6024283536553925
+   ],
+   "maxdev": 0.20748319965514744
+  },
+  {
+   "setting": {
+    "p_novel": 0.25,
+    "p_copy": 0.3,
+    "lam": 3,
+    "p_global": 0,
+    "top_n": 60,
+    "flat": true,
+    "tokw": false,
+    "p_reuse_last": 0.5,
+    "max_glyphs": 7,
+    "p_suggest": 0.5,
+    "max_repeat": 3
+   },
+   "stats": [
+    0.5752799930817608,
+    0.05831486952240276,
+    0.44436344252070653,
+    0.6251766779797033
+   ],
+   "maxdev": 0.23290153539762953
+  }
+ ]
+}
