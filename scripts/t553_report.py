@@ -1,4 +1,4 @@
-"""T553 report and graph from t553.json. Usage: t553_report.py OUTDIR (results/t553)"""
+"""T553 report and graph from t553.json. Usage: t553_report.py REPO BIBLES WORK DL OUTDIR (results/t553)"""
 import json, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -7,7 +7,7 @@ import data_graphs as dg  # noqa: E402
 import scorecard as SC  # noqa: E402
 import t448_abbreviated_latin as T448  # noqa: E402
 
-out = Path(sys.argv[1]).resolve(); R = json.load(open(out / "t553.json")); V = R["voynich"]
+out = Path(sys.argv[5]).resolve(); R = json.load(open(out / "t553.json")); V = R["voynich"]
 OLD = json.load(open(out.parent / "t535" / "t535.json"))["runs"]
 NEW, BASE = range(730, 735), range(610, 615)
 new = lambda a, L: [R["runs"][f"{a}|{L}|{s}"] for s in NEW]
@@ -86,7 +86,7 @@ for row_, (key, label) in enumerate((("h2", "h2, characters (bits)"), ("rho", "v
         if key == "h2" and L == "B":
             svg.line(x, Y(BAR), x + W, Y(BAR), dg.WARN, 1.5)
             svg.text(x + 4, Y(BAR) - 4, "bar 2.146", size=10)
-            dg.callout(svg, X(3), Y(statistics.median(b)), f"T553 median {statistics.median(b):.3f}", dx=30, dy=30)
+            dg.callout(svg, X(3), Y(statistics.median(b)), f"T553 median {statistics.median(b):.3f}", dx=24, dy=48)
         for j, (vals, shape, name, seeds) in enumerate(((a, "circle", "T535", BASE), (b, "square", "T553", NEW))):
             for i, (v, s) in enumerate(zip(vals, seeds)):
                 dg.marker(svg, shape, X(i + 1) + (j - .5) * 12, Y(v), dg.SERIES[j], f"{name} {L} seed {s}: {v:.3f}")
