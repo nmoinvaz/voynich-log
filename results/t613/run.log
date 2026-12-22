@@ -1,0 +1,7 @@
+label tokens 964, pool 32280 tokens, running o-word tokens 6862
+label o tokens 513, label o one-offs 323; null one-off o-words per sample 95.2
+calibration halves {'hits': 71, 'of': 1000, 'passed': True}
+calibration one-offs {'hits': 31, 'of': 1000, 'passed': True, 'mean_oneoff_o_words': 95.25}
+planted {'tokens': 15, 'oneoffs': 19}
+control failed: label set not scored
+nice -n 10 python3 -I -B -u ~/w229/scripts/t613_label_o.py . ~/w229/dl/bible   50.93s user 0.13s system 98% cpu 51.993 total
