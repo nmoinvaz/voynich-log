@@ -1,8 +1,8 @@
 """T656 step 1: pages, labels and page pairs per kind, before any cosine is computed.
-Usage: python -I -B t656_counts.py SCRIPTS DATA MAP_REPO OUTDIR"""
+Usage: python -I -B t656_counts.py SCRIPTS DATA MAP_REPO T457_OUT OUTDIR  (T457_OUT unused, as in the other t656 scripts)"""
 import collections, sys
 from pathlib import Path
-SCRIPTS, DATA, REPO, OUT = map(Path, sys.argv[1:5])
+SCRIPTS, DATA, REPO, _, OUT = map(Path, sys.argv[1:6])
 sys.path.insert(0, str(SCRIPTS))
 import t656_vocab as V  # noqa: E402
 
