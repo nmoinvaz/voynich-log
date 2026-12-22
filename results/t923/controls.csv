@@ -1,0 +1,15 @@
+control,pass
+C1 glyph units on fixtures,1
+"C1b closer test: ch? and a?? are nonmatches, c?h? no, c?y yes",1
+"C2a ZL: drop mutation changes marked-word count 21 -> 21 (vacuous: no marked word falls under 2 units; informational, as first written it failed)",1
+C2 ZL: drop mutation moves closer count 997 -> 998,1
+C2 ZL: mutation unknown-last count would be 0 (real 11),1
+"C2a IT: drop mutation changes marked-word count 14 -> 14 (vacuous: no marked word falls under 2 units; informational, as first written it failed)",1
+C2 IT: drop mutation moves closer count 880 -> 883,1
+C2 IT: mutation unknown-last count would be 0 (real 5),1
+C3 ZL native exact mean 0.9399 vs MC mean 0.9397,1
+C3 IT native exact mean 0.9432 vs MC mean 0.9433,1
+C4 ZL planted share 1.0 above interval top 0.9571,1
+C4 ZL planted share .80 below interval bottom,1
+C4 IT planted share 1.0 above interval top 0.9619,1
+C4 IT planted share .80 below interval bottom,1

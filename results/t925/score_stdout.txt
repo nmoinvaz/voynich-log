@@ -1,0 +1,37 @@
+lines | 672 | 672 | 0 | pass |  | results/t919/intervals.csv:7
+pages | 114 | 114 | 0 | pass |  | results/t919/intervals.csv:7
+leaves | 54 | 54 | 0 | pass |  | results/t919/intervals.csv:7
+mean D (6 decimals) | +0.083126 | +0.083126 | 0 | pass |  | results/t919/intervals.csv:7
+scale SD (9 decimals) | 1.579431390 | 1.579431390 | 0 | pass |  | results/t919/intervals.csv:7
+page_lo printed to 6 decimals | +0.008126 | +0.008126 | 0 | pass |  | results/t919/intervals.csv:7
+page_lo within 3 draw SE (SE 0.00241) | 0.008126 | 0.008126098790094302 | 0.007227271638824416 | pass |  | results/t919/intervals.csv:7
+page_hi printed to 6 decimals | +0.158806 | +0.158806 | 0 | pass |  | results/t919/intervals.csv:7
+page_hi within 3 draw SE (SE 0.00226) | 0.158806 | 0.15880608612423255 | 0.0067940319557369695 | pass |  | results/t919/intervals.csv:7
+leaf_lo printed to 6 decimals | -0.000033 | -0.000033 | 0 | pass |  | results/t919/intervals.csv:7
+leaf_lo within 3 draw SE (SE 0.00265) | -3.3e-05 | -3.250642690882334e-05 | 0.007957453210887625 | pass |  | results/t919/intervals.csv:7
+leaf_hi printed to 6 decimals | +0.170522 | +0.170522 | 0 | pass |  | results/t919/intervals.csv:7
+leaf_hi within 3 draw SE (SE 0.00267) | 0.170522 | 0.17052150346229067 | 0.00802343782509375 | pass |  | results/t919/intervals.csv:7
+leaf lower end within 3 draw SE of zero | 0.0 | -3.250642690882334e-05 | 0.007957453210887625 | pass |  | results/t919/intervals.csv:7
+bridge variant i lines | 813 | 813 | 0 | pass |  | results/t919/intervals.csv:6
+bridge variant i pages | 114 | 114 | 0 | pass |  | results/t919/intervals.csv:6
+bridge variant i leaves | 54 | 54 | 0 | pass |  | results/t919/intervals.csv:6
+bridge variant i mean D | +0.181445 | +0.181445 | 0 | pass |  | results/t919/intervals.csv:6
+bridge T667 eligible lines (829) | 829 | 829 | 0 | pass |  | results/t919/intervals.csv:2
+README row text equals recount | | ZL A | 672 | 114 | 54 | 0 | +0.083126 | +0.008126 to +0.158806 | −0.000033 to +0.170522 | | | ZL A | 672 | 114 | 54 | 0 | +0.083126 | +0.008126 to +0.158806 | −0.000033 to +0.170522 | | 0 | pass |  | results/t919/README.md:25
+descriptive: 1M page 2.5/97.5 | +.005735 / +.159418 | +0.005735 / +0.159418 |  | descriptive |  | results/t919/descriptive.csv
+descriptive: 1M leaf 2.5/97.5 | -.003916 / +.170773 | -0.003916 / +0.170773 |  | descriptive |  | results/t919/descriptive.csv
+descriptive: 1M fraction <=0 pages / leaves | .017663 / .030644 | 0.017663 / 0.030644 |  | descriptive |  | results/t919/descriptive.csv
+SE page [0.00240909 0.00226468] SE leaf [0.00265248 0.00267448]
+baseline (reviewed conventions) (672, 114, 54, '+0.083126', '+0.008126', '+0.158806', '-0.000033', '+0.170522') True
+no continuation guessing at all (1004, 114, 54, '+0.310427', '+0.238748', '+0.381042', '+0.236922', '+0.382560') False
+guess by joined-word frequency only (no zero-count rule) (1003, 114, 54, '+0.312855', '+0.242685', '+0.383013', '+0.240488', '+0.384923') False
+only ? makes a word unreadable (apostrophes and @codes kept) (679, 114, 54, '+0.066152', '-0.006743', '+0.139041', '-0.012898', '+0.150066') False
+comma does not split words (463, 113, 54, '+0.043494', '-0.048959', '+0.133462', '-0.051807', '+0.139830') False
+drawing gaps do not split words (657, 113, 54, '-0.047328', '-0.117774', '+0.021582', '-0.127263', '+0.027973') False
+non-P locus ends a block (664, 113, 54, '+0.073233', '-0.003791', '+0.146274', '-0.012852', '+0.159558') False
+locus * starts a block (672, 114, 54, '+0.083126', '+0.008126', '+0.158806', '-0.000033', '+0.170522') True
+[a:b] takes b (670, 114, 54, '+0.075489', '-0.004786', '+0.155392', '-0.011525', '+0.167578') False
+next opener need not be readable (684, 114, 54, '+0.087349', '+0.012395', '+0.162171', '+0.004043', '+0.173358') False
+scale over readable-first lines only (672, 114, 54, '+0.083121', '+0.008126', '+0.158796', '-0.000033', '+0.170511') False
+all plain choices together (no guessing, only ? unreadable, * starts, non-P breaks, comma splits) (1014, 113, 54, '+0.301424', '+0.228862', '+0.372861', '+0.226879', '+0.376551') False
+rng.choice draws: 0.008126098790094302 0.15880608612423255 -3.250642690882334e-05 0.17052150346229067

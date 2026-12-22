@@ -1,0 +1,43 @@
+check,reading,mine,T904,tolerance,pass,source
+labels,ZL native,1072,1072,exact,1,results/t904/f433.csv:2
+closing share,ZL native,0.924,0.924,3 decimals,1,results/t904/f433.csv:2
+interval low,ZL native,0.921,0.921,T904 stream,1,results/t904/f433.csv:2
+interval high,ZL native,0.957,0.957,T904 stream,1,results/t904/f433.csv:2
+matched mean,ZL native,0.940,0.940,3 decimals,1,results/t904/f433.csv:2
+unknown first/last native,ZL native,0/0,0/0,exact,1,results/t904/f433.csv:2
+labels,IT native,945,945,exact,1,results/t904/f433.csv:3
+closing share,IT native,0.924,0.924,3 decimals,1,results/t904/f433.csv:3
+interval low,IT native,0.923,0.923,T904 stream,1,results/t904/f433.csv:3
+interval high,IT native,0.962,0.962,T904 stream,1,results/t904/f433.csv:3
+matched mean,IT native,0.943,0.943,3 decimals,1,results/t904/f433.csv:3
+unknown first/last native,IT native,0/0,0/0,exact,1,results/t904/f433.csv:3
+labels,ZL restored,1093,1093,exact,1,results/t904/f433.csv:4
+closing share,ZL restored,0.912,0.912,3 decimals,1,results/t904/f433.csv:4
+interval low,ZL restored,0.922,0.922,T904 stream,1,results/t904/f433.csv:4
+interval high,ZL restored,0.957,0.957,T904 stream,1,results/t904/f433.csv:4
+unknown first,ZL restored,1,1,exact,1,results/t904/README.md:16-17
+unknown last,ZL restored,11,11,exact,1,results/t904/README.md:16-17
+labels,IT restored,959,959,exact,1,results/t904/f433.csv:5
+closing share,IT restored,0.918,0.918,3 decimals,1,results/t904/f433.csv:5
+interval low,IT restored,0.924,0.924,T904 stream,1,results/t904/f433.csv:5
+interval high,IT restored,0.961,0.961,T904 stream,1,results/t904/f433.csv:5
+unknown first,IT restored,3,3,exact,1,results/t904/README.md:16-17
+unknown last,IT restored,5,5,exact,1,results/t904/README.md:16-17
+call native,ZL,as text,as text,exact,1,results/t904/f433.csv
+call restored,ZL,less,less,exact,1,results/t904/README.md:15-17
+call native,IT,as text,as text,exact,1,results/t904/f433.csv
+call restored,IT,less,less,exact,1,results/t904/README.md:15-17
+running sample identical,ZL,1,1,exact,1,results/t904/README.md:25
+running sample identical,IT,1,1,exact,1,results/t904/README.md:25
+gate eligible,ZL,1180,1180,exact,1,results/t904/gate.csv
+gate marked,ZL,21,21,exact,1,results/t904/gate.csv
+gate eligible,IT,1046,1046,exact,1,results/t904/gate.csv
+gate marked,IT,23,23,exact,1,results/t904/gate.csv
+interval low within MC range (10 streams),ZL native,0.9179-0.9216,0.921,range +- 1 draw step,1,results/t904/f433.csv:2
+interval high within MC range (10 streams),ZL native,0.9571-0.9590,0.957,range +- 1 draw step,1,results/t904/f433.csv:2
+interval low within MC range (10 streams),ZL restored,0.9195-0.9222,0.922,range +- 1 draw step,1,results/t904/f433.csv:4
+interval high within MC range (10 streams),ZL restored,0.9561-0.9588,0.957,range +- 1 draw step,1,results/t904/f433.csv:4
+interval low within MC range (10 streams),IT native,0.9228-0.9238,0.923,range +- 1 draw step,1,results/t904/f433.csv:3
+interval high within MC range (10 streams),IT native,0.9608-0.9630,0.962,range +- 1 draw step,1,results/t904/f433.csv:3
+interval low within MC range (10 streams),IT restored,0.9218-0.9249,0.924,range +- 1 draw step,1,results/t904/f433.csv:5
+interval high within MC range (10 streams),IT restored,0.9604-0.9635,0.961,range +- 1 draw step,1,results/t904/f433.csv:5

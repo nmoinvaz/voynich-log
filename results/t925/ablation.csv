@@ -1,0 +1,14 @@
+step switched,lines,pages,leaves,mean_D,page_lo,page_hi,leaf_lo,leaf_hi,matches_printed
+baseline (reviewed conventions),672,114,54,+0.083126,+0.008126,+0.158806,-0.000033,+0.170522,yes
+no continuation guessing at all,1004,114,54,+0.310427,+0.238748,+0.381042,+0.236922,+0.382560,no
+guess by joined-word frequency only (no zero-count rule),1003,114,54,+0.312855,+0.242685,+0.383013,+0.240488,+0.384923,no
+only ? makes a word unreadable (apostrophes and @codes kept),679,114,54,+0.066152,-0.006743,+0.139041,-0.012898,+0.150066,no
+comma does not split words,463,113,54,+0.043494,-0.048959,+0.133462,-0.051807,+0.139830,no
+drawing gaps do not split words,657,113,54,-0.047328,-0.117774,+0.021582,-0.127263,+0.027973,no
+non-P locus ends a block,664,113,54,+0.073233,-0.003791,+0.146274,-0.012852,+0.159558,no
+locus * starts a block,672,114,54,+0.083126,+0.008126,+0.158806,-0.000033,+0.170522,yes
+[a:b] takes b,670,114,54,+0.075489,-0.004786,+0.155392,-0.011525,+0.167578,no
+next opener need not be readable,684,114,54,+0.087349,+0.012395,+0.162171,+0.004043,+0.173358,no
+scale over readable-first lines only,672,114,54,+0.083121,+0.008126,+0.158796,-0.000033,+0.170511,no
+"all plain choices together (no guessing, only ? unreadable, * starts, non-P breaks, comma splits)",1014,113,54,+0.301424,+0.228862,+0.372861,+0.226879,+0.376551,no
+draws by rng.choice instead of rng.integers,672,114,54,+0.083126,+0.008126,+0.158806,-0.000033,+0.170522,yes

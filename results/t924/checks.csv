@@ -1,0 +1,78 @@
+check,case,cell,recount,filed,pass_,filed_at,decisive
+C1,pairs lag 2,ZL3b-A,8087,8087,pass,results/t879/reader.csv:4,yes
+C1,pairs lag 3,ZL3b-A,6573,6573,pass,results/t879/reader.csv:4,yes
+C1,pairs lag 4,ZL3b-A,5150,5150,pass,results/t879/reader.csv:4,yes
+C1,pairs lag 5,ZL3b-A,3883,3883,pass,results/t879/reader.csv:4,yes
+C1,pooled pairs,ZL3b-A,23693,23693,pass,results/t879/scores.csv:10,yes
+C2,pooled d25 to 4 decimals,ZL3b-A,0.0359,0.0359,pass,results/t879/scores.csv:10,yes
+C3,p_pos at or under .0025 and within 3 se,ZL3b-A,0.00010,0.00010,pass,results/t879/scores.csv:10,yes
+C4,cell call,ZL3b-A,reaches,reaches,pass,results/t879/scores.csv:10,yes
+C5,tokens,ZL3b-A,11194,11194,pass,results/t879/reader.csv:4,no
+C5,types,ZL3b-A,3198,3198,pass,results/t879/reader.csv:4,no
+C5,pages,ZL3b-A,114,114,pass,results/t879/reader.csv:4,no
+C5,lines,ZL3b-A,1557,1557,pass,results/t879/reader.csv:4,no
+C6,"null sd (3 sig. figs, Monte Carlo)",ZL3b-A,0.00625,0.00610,pass,results/t879/nullsd.csv:4,no
+C7,"bootstrap upper 97.5% (Monte Carlo, within .001)",ZL3b-A,0.0520,0.0513,pass,results/t879/scores.csv:10,no
+C8,"single-lag d, lag 2",ZL3b-A,0.0371,0.0371,pass,results/t879/beside.csv:12,no
+C8,"single-lag d, lag 3",ZL3b-A,0.0330,0.0330,pass,results/t879/beside.csv:13,no
+C8,"single-lag d, lag 4",ZL3b-A,0.0395,0.0395,pass,results/t879/beside.csv:14,no
+C8,"single-lag d, lag 5",ZL3b-A,0.0333,0.0333,pass,results/t879/beside.csv:15,no
+C1,pairs lag 2,ZL3b-B,18084,18084,pass,results/t879/reader.csv:5,yes
+C1,pairs lag 3,ZL3b-B,15645,15645,pass,results/t879/reader.csv:5,yes
+C1,pairs lag 4,ZL3b-B,13240,13240,pass,results/t879/reader.csv:5,yes
+C1,pairs lag 5,ZL3b-B,10915,10915,pass,results/t879/reader.csv:5,yes
+C1,pooled pairs,ZL3b-B,57884,57884,pass,results/t879/scores.csv:13,yes
+C2,pooled d25 to 4 decimals,ZL3b-B,0.0335,0.0335,pass,results/t879/scores.csv:13,yes
+C3,p_pos at or under .0025 and within 3 se,ZL3b-B,0.00010,0.00010,pass,results/t879/scores.csv:13,yes
+C4,cell call,ZL3b-B,reaches,reaches,pass,results/t879/scores.csv:13,yes
+C5,tokens,ZL3b-B,23002,23002,pass,results/t879/reader.csv:5,no
+C5,types,ZL3b-B,4754,4754,pass,results/t879/reader.csv:5,no
+C5,pages,ZL3b-B,82,82,pass,results/t879/reader.csv:5,no
+C5,lines,ZL3b-B,2466,2466,pass,results/t879/reader.csv:5,no
+C6,"null sd (3 sig. figs, Monte Carlo)",ZL3b-B,0.00400,0.00409,pass,results/t879/nullsd.csv:5,no
+C7,"bootstrap upper 97.5% (Monte Carlo, within .001)",ZL3b-B,0.0425,0.0423,pass,results/t879/scores.csv:13,no
+C8,"single-lag d, lag 2",ZL3b-B,0.0349,0.0349,pass,results/t879/beside.csv:17,no
+C8,"single-lag d, lag 3",ZL3b-B,0.0230,0.0230,pass,results/t879/beside.csv:18,no
+C8,"single-lag d, lag 4",ZL3b-B,0.0388,0.0388,pass,results/t879/beside.csv:19,no
+C8,"single-lag d, lag 5",ZL3b-B,0.0398,0.0398,pass,results/t879/beside.csv:20,no
+C1,pairs lag 2,IT2a-A,7974,7974,pass,results/t879/reader.csv:2,yes
+C1,pairs lag 3,IT2a-A,6459,6459,pass,results/t879/reader.csv:2,yes
+C1,pairs lag 4,IT2a-A,5037,5037,pass,results/t879/reader.csv:2,yes
+C1,pairs lag 5,IT2a-A,3774,3774,pass,results/t879/reader.csv:2,yes
+C1,pooled pairs,IT2a-A,23244,23244,pass,results/t879/scores.csv:4,yes
+C2,pooled d25 to 4 decimals,IT2a-A,0.0346,0.0346,pass,results/t879/scores.csv:4,yes
+C3,p_pos at or under .0025 and within 3 se,IT2a-A,0.00010,0.00010,pass,results/t879/scores.csv:4,yes
+C4,cell call,IT2a-A,reaches,reaches,pass,results/t879/scores.csv:4,yes
+C5,tokens,IT2a-A,11081,11081,pass,results/t879/reader.csv:2,no
+C5,types,IT2a-A,3243,3243,pass,results/t879/reader.csv:2,no
+C5,pages,IT2a-A,114,114,pass,results/t879/reader.csv:2,no
+C5,lines,IT2a-A,1557,1557,pass,results/t879/reader.csv:2,no
+C6,"null sd (3 sig. figs, Monte Carlo)",IT2a-A,0.00626,0.00635,pass,results/t879/nullsd.csv:2,no
+C7,"bootstrap upper 97.5% (Monte Carlo, within .001)",IT2a-A,0.0510,0.0513,pass,results/t879/scores.csv:4,no
+C8,"single-lag d, lag 2",IT2a-A,0.0399,0.0399,pass,results/t879/beside.csv:2,no
+C8,"single-lag d, lag 3",IT2a-A,0.0226,0.0226,pass,results/t879/beside.csv:3,no
+C8,"single-lag d, lag 4",IT2a-A,0.0524,0.0524,pass,results/t879/beside.csv:4,no
+C8,"single-lag d, lag 5",IT2a-A,0.0202,0.0202,pass,results/t879/beside.csv:5,no
+C1,pairs lag 2,IT2a-B,17881,17881,pass,results/t879/reader.csv:3,yes
+C1,pairs lag 3,IT2a-B,15444,15444,pass,results/t879/reader.csv:3,yes
+C1,pairs lag 4,IT2a-B,13042,13042,pass,results/t879/reader.csv:3,yes
+C1,pairs lag 5,IT2a-B,10719,10719,pass,results/t879/reader.csv:3,yes
+C1,pooled pairs,IT2a-B,57086,57086,pass,results/t879/scores.csv:7,yes
+C2,pooled d25 to 4 decimals,IT2a-B,0.0315,0.0315,pass,results/t879/scores.csv:7,yes
+C3,p_pos at or under .0025 and within 3 se,IT2a-B,0.00010,0.00010,pass,results/t879/scores.csv:7,yes
+C4,cell call,IT2a-B,reaches,reaches,pass,results/t879/scores.csv:7,yes
+C5,tokens,IT2a-B,22797,22797,pass,results/t879/reader.csv:3,no
+C5,types,IT2a-B,4813,4813,pass,results/t879/reader.csv:3,no
+C5,pages,IT2a-B,82,82,pass,results/t879/reader.csv:3,no
+C5,lines,IT2a-B,2466,2466,pass,results/t879/reader.csv:3,no
+C6,"null sd (3 sig. figs, Monte Carlo)",IT2a-B,0.00401,0.00415,FAIL,results/t879/nullsd.csv:3,no
+C7,"bootstrap upper 97.5% (Monte Carlo, within .001)",IT2a-B,0.0416,0.0417,pass,results/t879/scores.csv:7,no
+C8,"single-lag d, lag 2",IT2a-B,0.0383,0.0383,pass,results/t879/beside.csv:7,no
+C8,"single-lag d, lag 3",IT2a-B,0.0199,0.0199,pass,results/t879/beside.csv:8,no
+C8,"single-lag d, lag 4",IT2a-B,0.0367,0.0367,pass,results/t879/beside.csv:9,no
+C8,"single-lag d, lag 5",IT2a-B,0.0307,0.0307,pass,results/t879/beside.csv:10,no
+C9,"pooled pairs within 23,000 to 58,000",all,23244..57884,"23,000 to 58,000",pass,results/t879/README.md:24,no
+C9,pooled d within +.031 to +.036,all,0.0315..0.0359,+.031 to +.036,pass,results/t879/README.md:3,no
+C9,upper bounds within +.042 to +.051,all,0.0416..0.0520,+.042 to +.051,FAIL,results/t879/README.md:3,no
+C9,single-lag d within +.020 to +.052,all,0.0199..0.0524,+.020 to +.052,pass,results/t879/README.md:66,no
+C4,V3 supported (all four reach),all,supported,supported,pass,results/t879/scores.csv:10-13,yes

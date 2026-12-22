@@ -1,0 +1,13 @@
+control,result,detail
+"tokenize: alt, brace, comma, gap, apostrophe, ?, @code",pass,"('oal', 'che', 'x', None, None, None)"
+tokenize: pilcrow and end flags,pass,
+glyph units,pass,
+D toy,pass,
+leaf grouping,pass,
+"toy file: records, starts, unreadable-last, B page, guessed fragment, final line",pass,"[('f1r', 1, True, (2, 3, 5, 3, 2)), ('f1r', 2, False, (3, 5, 2, 2, 3)), ('f1r', 5, True, (2, 3, 5, 2, 3))]"
+toy file: variant ii drops paragraph first lines,pass,
+boot: draw equals weighted mean of drawn blocks,pass,
+boot: equal block means give a point interval,pass,
+"toy: exact binomial 8 page draws gives +-.75, 4 leaf draws +-1, leaf wider",pass,[-0.75  0.75] [-1.  1.]
+mutation: losing a face changes the leaf draws (check trips),pass,
+unequal page weights: weighted mean equals line mean,pass,
