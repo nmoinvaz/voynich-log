@@ -1,0 +1,14 @@
+control,value,expected,passed
+C1 exact null mean of numerator,0.00e+00,0,True
+C1 formula SE vs exact SD of d under exchange,1.826642 vs 1.826642,equal,True
+C2 parse ol<->oltchey.char,"['ol', 'oltchey', 'char'] ['d', 's']","['ol', 'oltchey', 'char'] ['d', 's']",True
+"C2 parse [{cto}:@194;]a.b,c","['ctoa', 'b', 'c'] ['s', 'c']","['ctoa', 'b', 'c'] ['s', 'c']",True
+C2 units cthres,"['cth', 'r', 'e', 's']","['cth','r','e','s']",True
+C2 units c'y,"['c', ""'"", 'y']","['c', ""'"", 'y']",True
+C2 units @130;chy,"['@130;', 'ch', 'y']","['@130;','ch','y']",True
+C4 ZL3b shift m scores by .5: d change,0.500000,0.5,False
+C5 ZL3b shuffled labels z mean/sd (300),-0.01/1.04,about 0/1,True
+"C6 ZL3b planted +.5, mean d (100)",0.513,0.5 within .05,True
+C4 IT2a shift m scores by .5: d change,0.500000,0.5,False
+C5 IT2a shuffled labels z mean/sd (300),-0.07/1.05,about 0/1,True
+"C6 IT2a planted +.5, mean d (100)",0.491,0.5 within .05,True

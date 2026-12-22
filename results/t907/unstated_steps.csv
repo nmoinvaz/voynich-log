@@ -1,0 +1,16 @@
+step,plan_says,reviewed_code_does,code_location,moves_a_decisive_number
+Which section is "recipe",tasks.csv: $I=S; plan.md silent on the tag,page header $I == S,scripts/t889_order.py:53,no (n 292 / 298 match)
+Which loci are paragraph text,plan.md: "over P loci",locus type's second character must be P (@P0 +P0 *P0 +Pc +Pr =Pt),scripts/t889_order.py:40,no
+Paragraph end,plan.md: <%> to <$>,<$> resets the open paragraph; a line with no words is not counted as a line,scripts/t889_order.py:43-46,no
+Line 2,"rule: ""line 2""",second non-empty line of the paragraph; paragraphs with one line are left out of L (m),scripts/t889_order.py:45 and 193ff,no (m 292 / 291 match)
+Markup removed,plan.md names only [a:b] and rare-glyph codes,"<!..> then every <..> removed; <-> and <~> become '.'; braces deleted, contents kept",scripts/t889_order.py:19-22,small: dropping brace contents moves E_S 25.35 -> 25.39 in ZL
+Word separators,rule: drawing gaps are word spaces; commas not mentioned,"'.' ',' and whitespace all split words (a comma ends the first word)",scripts/t889_order.py:22,small: commas not splitting moves E_L 15.51 -> 15.42 in ZL
+Apostrophe,not mentioned,kept as a one-glyph unit (fc'hhdar gives key c'),scripts/t889_order.py:13,no for S L D; yes for the one-unit arm's E_S in ZL (67.96 with it; 68.66 without)
+Rare-glyph unit,"plan.md: ""one unit""",regex @digits; with the semicolon,scripts/t889_order.py:13,no
+Unit list,rule: "EVA units"; plan.md silent,cth ckh cph cfh ch sh then single characters; ee ii are two units,scripts/t889_order.py:13,no
+Leading gallows,"rule: dropped; ""bench gallows read as ch""",only a single k t p f in first position is dropped; a leading bench gallows becomes ch (not dropped); bench gallows at later positions stay as written,scripts/t889_order.py:26-27,no (reading it at every position gives the same S L D)
+Short or odd words,not mentioned,key is the first two units left (fewer if the word is short); ? is an ordinary unit (no head or line-2 key holds one),scripts/t889_order.py:24-28,no
+Pairs across page breaks,plan.md: "paired in file order"; README reports 24 beside,heads of all pages form one sequence; the 24 page-break pairs are inside S and the exchange,scripts/t889_order.py:60-62 and 211,no (changes S only if excluded; not run)
+Null,plan.md: exchange; rule silent on D's null,heads and line-2 keys exchanged by independent permutations; D null = difference of the two exchanged counts with the same scaling,scripts/t889_order.py:73-77,decides p_D
+p smoothing,not mentioned,(hits + 1) / (draws + 1) for p_high p_low p_D,scripts/t889_order.py:79-82,no (changes .0004 by under 1e-5)
+fRos,rule: fRos is a page,not reached: fRos is $I=C and no recipe paragraph,scripts/t889_order.py:53,no

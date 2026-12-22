@@ -1,0 +1,13 @@
+step,plan says,t898 convention (read from code),effect if read otherwise (sensitivity.csv),code location
+L and P tokens,"all L tokens versus P tokens","locus type letter: first letter of the type (L labels, P paragraphs); C and R lines excluded",not varied,scripts/t898_gate.py:56 (kind[0] not in "LP")
+Locus sign,not stated,"sign set @ + * = ~ & / ! (also !); the page set adds fRos","IT2a loses one label word '?ds??o' (f89v2.26 sign !): label 1045, flags 22, matched 137/17, p .0297 instead of .0158 (verdict unchanged)",scripts/t442_ivtff.py:18; scripts/t898_gate.py:35
+Glyph units,"glyph count ... vx.glyphs","cth ckh cph cfh ch sh as one unit each; other letters one; each ? one extra unit","no digraphs: ZL p .0300 IT2a .0085; ch/sh only: ZL .0254 IT2a .0135; all remain <= .05 but matched counts change",scripts/vx.py:74-75 via song_check TOK
+Apostrophes and @nnn; codes,not stated,"a token with any char outside [a-z?] is dropped whole ({c'y} keeps c'y after brace strip and is dropped)",not varied,scripts/t898_gate.py:60 (fullmatch)
+ZL [a:b] alternatives,not stated,first reading kept,"second reading: ZL targets 1181 flags 23, controls flags 120, matched 17/20, p .0371; drop: p .0421. Counts fail, verdict same",scripts/t442_ivtff.py:23
+ZL {..} ligature braces,not stated,"brace removed, contents kept","drop contents: ZL 1167 labels, matched 196/505, p .0348",scripts/t442_ivtff.py:25
+Comments <!..> <@..> and other <..>,not stated,removed,not varied,scripts/t442_ivtff.py:24,33
+Commas,"boundary","word boundary like '.'",not varied (stated),scripts/t442_ivtff.py:32
+Drawing gaps <-> <~>,"boundary","word boundary",not varied (stated),scripts/t442_ivtff.py:32
+fRos,"T442 with fRos admitted; fRos removed","page name fRos (locus regex widened by hand); numeric arm = pages matching f\d+[rv]\d?",not varied,scripts/t898_gate.py:35
+Length with ?,"each ? as one unit",len(glyphs)+count('?'),"? adds nothing (the pilot margins): ZL p .0012 IT2a p .0009",scripts/t898_gate.py:61
+Expected / MH formulas,"expected flags, MH odds","expected = sum a*d/n; MH = sum x(b-y)/n over sum y(a-x)/n; informative = both groups and 0<d<n",not varied,scripts/t898_score.py
