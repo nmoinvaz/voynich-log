@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import t728_thirds as thirds
 import t711_gaps as chain
 from t728_thirds import old, prev, prior, row, table
+from t734_rows import joined_file
 
 base = prev.prev
 ROOT = Path(__file__).resolve().parents[1] / "results/t734"
@@ -197,16 +198,103 @@ def gate(dl, tmp):
     return *baseline, targets
 
 
+def parse_gc(path, targets=None, variant="original"):
+    language, sections = {}, {}
+    lines, counts = [], defaultdict(Counter)
+    used = set()
+    for raw in path.read_text().splitlines():
+        header = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
+        if header:
+            language[header[1]] = header[2]
+            continue
+        m = re.match(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)", raw)
+        if not m or m[1] not in language:
+            continue
+        sec, key = language[m[1]], (m[1], int(m[2]))
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[4]).replace("<->", ".")
+        start, end = "<%>" in t or m[3] == "@", "<$>" in t
+        t = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", t))
+        pieces = re.split(r"[.,]", t)
+        possible = {i for i, sep in enumerate(re.findall(r"[.,]", t), 1) if sep == ","}
+        cuts = set()
+        if variant == "all":
+            cuts = possible
+        elif variant == "only" and key in targets:
+            used.add(key)
+            cuts = targets[key]
+            if not cuts <= possible:
+                raise ValueError("rendered separator differs")
+        words = groups(pieces, cuts)
+        stats = counts[sec]
+        stats["cuts"] += len(cuts)
+        stats["retokenized"] += sum(tuple(prev.glyphs("".join(w))) != w for w in words)
+        stats["lines"] += bool(words)
+        stats["groups"] += len(words)
+        stats["glyphs"] += sum(map(len, words))
+        if words:
+            lines.append((sec, m[1], words, start, end))
+    if variant == "only" and used != targets.keys():
+        raise ValueError("unseen marked cut")
+    headers = prev.gc.iv.read(path)[0]
+    for sec in "AB":
+        sections[sec] = base.Q.T.build(lines, sec, headers)
+    return sections, counts
+
+
+def report(tmp, path, samples, values, blocks, targets):
+    readings, inventories = {}, {}
+    for variant in ("original", "all", "only"):
+        readings[variant], inventories[variant] = parse_gc(path, targets, variant)
+    if readings["original"] != samples:
+        raise ValueError("original GC scoring stream differs")
+    serialized = tmp / "joined.txt"
+    joined_file(path, serialized)
+    actual = prev.units(serialized)
+    for sec in "AB":
+        parsed = [line for u in readings["all"][sec] for line in u["lines"]]
+        expected = [[tuple(prev.glyphs("".join(word))) for word in line] for line in parsed]
+        if expected != [line for u in actual[sec] for line in u["lines"]]:
+            raise ValueError("serialized GC groups differ")
+    print("# T734 · GC ending link after joining comma groups")
+    table("T369 samples", "Section Reading Joins Lines Words Glyphs Retokenized")
+    for sec in "AB":
+        for variant, counts in inventories.items():
+            row(sec, variant, *(counts[sec][name] for name in ("cuts", "lines", "groups", "glyphs", "retokenized")))
+    singles = {variant: single369(units) for variant, units in readings.items()}
+    table("Paired jackknife", "Section Reading T369 Mean SE Difference Paired-SE Distance")
+    for sec in "AB":
+        reference = values[sec, "ZL"]
+        for variant, units in readings.items():
+            measured = values[sec, "GC2a"] if variant == "original" else estimate(units[sec], blocks[sec])
+            raw, jack = measured
+            diff, se, z = paired(measured, reference)
+            row(sec, variant, single_value(singles[variant], sec), f"{mean(raw):.6f}", f"{base.se(0, jack):.6f}",
+                f"{diff:+.6f}", f"{se:.6f}", f"{z:+.4f}")
+            if sec == "A" and variant == "all":
+                verdict = decision(mean(raw), diff, se)
+            sys.stdout.flush()
+    print("\nExploratory rule in A — " + ("spacing explains 7b." if verdict else "spacing does not explain 7b."))
+
+
+
 def main(args):
     fixture(args.mutate)
     dl = Path(sys.argv[4])
     with TemporaryDirectory(dir=ROOT) as folder:
         tmp = Path(folder)
-        gate(dl, tmp)
+        if args.control:
+            gate(dl, tmp)
+            return
+        output = StringIO()
+        with redirect_stdout(output):
+            bundle = gate(dl, tmp)
+        if output.getvalue().encode() != (ROOT / "control.md").read_bytes():
+            raise ValueError("control output changed")
+        report(tmp, *bundle)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--control", action="store_true", required=True)
+    parser.add_argument("--control", action="store_true")
     parser.add_argument("--mutate", choices=("chain", "mask", "pair", "edge"))
     main(parser.parse_args(prev.ARGS))
