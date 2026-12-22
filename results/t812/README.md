@@ -18,7 +18,7 @@ A pilot before the plan was frozen (seed 8120, 20 bases, ZL3b base) printed the 
 | Language | Observed D | D_all matched | D_all full | Shuffle 5th-95th (20 bases) | Euler D (10 redraws) |
 |---|---:|---:|---:|---|---|
 | A | .084 | .182 | .156 | .151 to .265 | .081 to .168 |
-| B | .154 | .144 | .123 | .183 to .226 | .144 to .176 |
+| B | .154 | .144 | .123 | .183 to .226 | .142 to .176 |
 
 Both lie below the shuffle band. Read with the gate failures, they say nothing about the manuscript. The coordinator ruled that the pilot's gate outcome decides, and the formal 200-base run confirms it.
 
@@ -33,4 +33,4 @@ Both lie below the shuffle band. Read with the gate failures, they say nothing a
 
 - A has 99 pages with 9 or more P lines and 6,559 (ZL3b) and 6,655 (IT2a) tokens of 4+ units; 2,705 and 2,764 have a far set of 20 words. B has 78 pages.
 - The end plant raises G(last two) above the bar in every cell (20 of 20). In A its effect on D is small against the null spread (D_past_bar 0 of 20).
-- Euler bases were run as a reference only. The Latin pours are not tied to the manuscript's own topic structure, so gate 3 is a weak test of direction in A, where each poured page holds about 30 tokens.
+- Euler bases were run as a reference only. The Latin pours are not tied to the manuscript's own topic structure, so gate 3 is a weak test of direction in A, where each poured page holds about 66 tokens.
