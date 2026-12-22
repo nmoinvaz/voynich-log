@@ -24,7 +24,12 @@ DEFAULTS = {
     "place_base": 0,
     "pooled": "all",       # or "targets"
     "sd": "sample",        # or "population"
+    "folio": "any",        # or "numbered": only pages named like f12r or f85v2
+    "order": "file",       # page order: "file" or "name"
 }
+# conventions of the reviewed code, read after the first recount
+REVIEWED = dict(DEFAULTS, pooled="targets", sd="population", folio="numbered", order="name",
+                lower=False)
 
 
 def below_normal():
@@ -58,22 +63,27 @@ def words_of(text, opt):
 
 
 def b_lines(path, opt):
-    lines, language = [], None
+    pages, language, page = {}, None, None
     with open(path, encoding="latin-1") as handle:
         for raw in handle:
             if raw.startswith("#"):
                 continue
             head = re.match(r"<(f[^.,>]+)>(.*)", raw)
             if head:
+                page = head.group(1)
                 found = re.search(r"\$L=(\w)", head.group(2))
                 language = found.group(1) if found else None
                 continue
             locus = re.match(r"<f[^.>]+\.[^,>]+,.(\w)[^>]*>(.*)", raw)
-            if locus and language == "B" and locus.group(1) in opt["locus"]:
-                words = words_of(locus.group(2), opt)
-                if words:
-                    lines.append(words)
-    return lines
+            if not (locus and language == "B" and locus.group(1) in opt["locus"]):
+                continue
+            if opt["folio"] == "numbered" and not re.fullmatch(r"f\d+[rv]\d?", page):
+                continue
+            words = words_of(locus.group(2), opt)
+            if words:
+                pages.setdefault(page, []).append(words)
+    names = sorted(pages) if opt["order"] == "name" else list(pages)
+    return [line for name in names for line in pages[name]]
 
 
 class Types:
@@ -196,7 +206,7 @@ def main(dl, out):
               "shuffle_mean", "shuffle_sd", "z"]
     rows, draws = [], []
     for reading, name in READINGS:
-        row, values = recount(os.path.join(dl, "ivtff", name), reading, DEFAULTS)
+        row, values = recount(os.path.join(dl, "ivtff", name), reading, REVIEWED)
         rows.append([row[k] for k in header])
         draws += [[reading, i, v] for i, v in enumerate(values)]
     write_csv(os.path.join(out, "recount.csv"), header, rows)
