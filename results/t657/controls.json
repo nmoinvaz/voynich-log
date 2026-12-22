@@ -1,0 +1,318 @@
+{
+ "C1": {
+  "passed": true,
+  "rows": [
+   {
+    "check": "RF1b-e A words",
+    "mine": 9892,
+    "stored": 9892,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A native",
+    "mine": 71.02948383146584,
+    "stored": 71.02948383146584,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A native vs Parisel",
+    "mine": 71.02948383146584,
+    "stored": 71.0,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A 1000",
+    "mine": 69.76180550875227,
+    "stored": 69.76180550875227,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A one piece",
+    "mine": 69.04162168645796,
+    "stored": 69.04162168645796,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A shuffled in lines native",
+    "mine": 69.07343658550009,
+    "stored": 69.07343658550009,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e A shuffled in lines 1000",
+    "mine": 67.62033135973425,
+    "stored": 67.62033135973425,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B words",
+    "mine": 19640,
+    "stored": 19640,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B native",
+    "mine": 64.2779818078154,
+    "stored": 64.2779818078154,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B native vs Parisel",
+    "mine": 64.2779818078154,
+    "stored": 64.3,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B 1000",
+    "mine": 62.71659718379781,
+    "stored": 62.71659718379781,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B one piece",
+    "mine": 62.76304284465171,
+    "stored": 62.76304284465171,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B shuffled in lines native",
+    "mine": 63.48338579071983,
+    "stored": 63.48338579071983,
+    "passed": true
+   },
+   {
+    "check": "RF1b-e B shuffled in lines 1000",
+    "mine": 62.076548821668474,
+    "stored": 62.076548821668474,
+    "passed": true
+   },
+   {
+    "check": "Latin one piece",
+    "mine": 22.05307758664434,
+    "stored": 22.05307758664434,
+    "passed": true
+   },
+   {
+    "check": "Latin A-length native",
+    "mine": 21.475295222710663,
+    "stored": 21.475295222710663,
+    "passed": true
+   },
+   {
+    "check": "Latin A-length 1000",
+    "mine": 21.47288805504546,
+    "stored": 21.47288805504546,
+    "passed": true
+   },
+   {
+    "check": "Latin B-length native",
+    "mine": 21.10029944173488,
+    "stored": 21.10029944173488,
+    "passed": true
+   },
+   {
+    "check": "Latin B-length 1000",
+    "mine": 20.562180382355994,
+    "stored": 20.562180382355994,
+    "passed": true
+   },
+   {
+    "check": "Italian one piece",
+    "mine": 44.590114526823385,
+    "stored": 44.590114526823385,
+    "passed": true
+   },
+   {
+    "check": "Italian A-length native",
+    "mine": 46.28016175228853,
+    "stored": 46.28016175228853,
+    "passed": true
+   },
+   {
+    "check": "Italian A-length 1000",
+    "mine": 48.41888580729164,
+    "stored": 48.41888580729164,
+    "passed": true
+   },
+   {
+    "check": "Italian B-length native",
+    "mine": 49.21883684082703,
+    "stored": 49.21883684082703,
+    "passed": true
+   },
+   {
+    "check": "Italian B-length 1000",
+    "mine": 50.775781092739805,
+    "stored": 50.775781092739805,
+    "passed": true
+   },
+   {
+    "check": "German one piece",
+    "mine": 26.836805901704714,
+    "stored": 26.836805901704714,
+    "passed": true
+   },
+   {
+    "check": "German A-length native",
+    "mine": 30.40301709970301,
+    "stored": 30.40301709970301,
+    "passed": true
+   },
+   {
+    "check": "German A-length 1000",
+    "mine": 30.02607713313187,
+    "stored": 30.02607713313187,
+    "passed": true
+   },
+   {
+    "check": "German B-length native",
+    "mine": 27.185360094454502,
+    "stored": 27.185360094454502,
+    "passed": true
+   },
+   {
+    "check": "German B-length 1000",
+    "mine": 29.666850025461574,
+    "stored": 29.666850025461574,
+    "passed": true
+   }
+  ]
+ },
+ "C2": {
+  "passed": false,
+  "rows": [
+   {
+    "p": 0.2,
+    "seed": 657,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 11.726797584614603,
+    "table": 9.768102704622724,
+    "bound": 18.64246206931547,
+    "fall": true,
+    "agree": false
+   },
+   {
+    "p": 0.2,
+    "seed": 657,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 11.988684738596636,
+    "table": 11.092588084559448,
+    "bound": 17.18411150079247,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.2,
+    "seed": 658,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 11.493377987517126,
+    "table": 9.504237073121226,
+    "bound": 18.64246206931547,
+    "fall": true,
+    "agree": false
+   },
+   {
+    "p": 0.2,
+    "seed": 658,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 11.957878539957168,
+    "table": 10.550791683036667,
+    "bound": 17.18411150079247,
+    "fall": true,
+    "agree": false
+   },
+   {
+    "p": 0.2,
+    "seed": 659,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 11.508601004719136,
+    "table": 9.560054802861927,
+    "bound": 18.64246206931547,
+    "fall": true,
+    "agree": false
+   },
+   {
+    "p": 0.2,
+    "seed": 659,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 10.660467093613047,
+    "table": 10.24445118039493,
+    "bound": 17.18411150079247,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 657,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 0.08118942507738366,
+    "table": 0.0761150860100472,
+    "bound": 12.02653879332217,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 657,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 0.19521995804700232,
+    "table": 0.13678421065428092,
+    "bound": 11.115069687995293,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 658,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 0.0,
+    "table": 0.0,
+    "bound": 12.02653879332217,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 658,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 0.23272143379785354,
+    "table": 0.1001290183375717,
+    "bound": 11.115069687995293,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 659,
+    "size": "one piece",
+    "base": 22.05307758664434,
+    "text": 0.0,
+    "table": 0.0,
+    "bound": 12.02653879332217,
+    "fall": true,
+    "agree": true
+   },
+   {
+    "p": 0.5,
+    "seed": 659,
+    "size": "1000",
+    "base": 20.230139375990586,
+    "text": 0.07347706607822664,
+    "table": 0.07347706607822664,
+    "bound": 11.115069687995293,
+    "fall": true,
+    "agree": true
+   }
+  ]
+ }
+}
