@@ -259,6 +259,22 @@ def summary():
         verdict = "Mixed"
     print(f"\n{verdict}. {sum(c >= 7 for c in counts)}/{len(counts)} scored manuscripts have at least 7 "
           f"excess pairs, {sum(c >= 3 for c in counts)} have at least 3.")
+    print("\n## Descriptive, outside the decision\n")
+    print("| Text | Eligible | Raw two-sided p < .05 | Smallest p | Pair | O/E |")
+    print("|---|---:|---:|---:|---|---:|")
+    sources = [("ZL3b (T658)", (ROOT.parent / "t658/tables.md").read_text(), "ZL3b")]
+    sources += [(key, (ROOT / "observed" / f"{key}.md").read_text(), key) for key in passing]
+    rows = []
+    for name, text, title in sources:
+        section = text.split(f"\n## {title}\n")[1].split("\n## ")[0]
+        cells = [[c.strip() for c in r.split("|")[1:-1]] for r in section.splitlines()
+                 if r.startswith("| ") and r.split("|")[3].strip().isdigit()]
+        best = min(cells, key=lambda c: float(c[7]))
+        low = sum(float(c[7]) < .05 for c in cells)
+        excess = sum(c[9] == "yes" and float(c[4]) > 1 for c in cells)
+        print(f"| {name} | {len(cells)} | {low} | {float(best[7]):.3g} | {best[0]}→{best[1]} | {best[4]} |")
+        rows.append({"text": name, "eligible": len(cells), "raw05": low, "excess": excess})
+    (ROOT / "descriptive.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n")
 
 
 def main(repo, dl, cache, mode, key, mutation):
