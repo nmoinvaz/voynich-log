@@ -15,9 +15,11 @@
 //! nothing in the letter shares, and adds no letter-model term; the next term is the first full window after it.
 //!   solve mode, optional, after the sides: lattice rate ntypes {ncand {len id[len]}[ncand]}[ntypes] nwords type[nwords]
 //! With a lattice, each word token is one of its word type's candidate splits (runs of type ids), starting at candidate 0, whose
-//! concatenation over the words is toks. A share rate of the moves puts one word type on another candidate, and the score gains
+//! concatenation over the words is toks. A positive rate is the share of moves that tries one random split. A negative rate alternates
+//! key moves with exact split-coordinate sweeps every -rate moves, capped at four times the key-move budget. The score gains
 //! sum over type ids of n ln(n / M), n the id's tokens and M the known letters. Ids in a type with 2+ candidates must be known.
-//! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; score: "trigram_sum score".
+//! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; exact mode adds a line with
+//! key proposals, candidate evaluations, sweeps per restart and total work units; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
 
@@ -142,8 +144,27 @@ fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
     v
 }
 
+fn exact_schedule(lat: &Lattice, sl: &Slots, moves: usize) -> (Vec<bool>, Vec<usize>) {
+    let mut order = sl.open.clone();
+    order.sort_by_key(|&w| std::cmp::Reverse(sl.of[w].len()));
+    let cost: usize = order.iter().map(|&w| lat.cands[w].len()).sum();
+    if lat.rate >= 0.0 || moves == 0 || cost == 0 { return (Vec::new(), order); }
+    let period = (-lat.rate) as usize;
+    assert!(period > 0 && period as f64 == -lat.rate, "the exact sweep period must be a positive integer");
+    let requested: Vec<usize> = (period..moves).step_by(period).collect();
+    let count = requested.len().min(3 * moves / cost);
+    let mut points = vec![false; moves];
+    if count == 1 {
+        points[*requested.last().unwrap()] = true;
+    } else if count > 1 {
+        for i in 0..count { points[requested[i * (requested.len() - 1) / (count - 1)]] = true; }
+    }
+    assert!(moves + count * cost <= 4 * moves, "exact sweep budget");
+    (points, order)
+}
+
 #[allow(clippy::too_many_arguments)]
-fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64, lat: Option<&Lattice>) -> (f64, Vec<usize>, Vec<usize>, Vec<u8>) {
+fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64, lat: Option<&Lattice>) -> (f64, Vec<usize>, Vec<usize>, Vec<u8>, [usize; 3]) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -185,6 +206,12 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     let ptot: f64 = pg.iter().map(|&g| p.cnt[groups[g][0]] as f64).sum::<f64>().max(1.0);
     let cool = (t1 / t0).powf(1.0 / moves.max(1) as f64);
     let slots = lat.map(Slots::new);
+    let (exact_points, exact_order) = match (lat, slots.as_ref()) {
+        (Some(l), Some(s)) => exact_schedule(l, s, moves),
+        _ => (Vec::new(), Vec::new()),
+    };
+    let exact_sweeps = exact_points.iter().filter(|&&b| b).count();
+    let mut exact_evals = 0usize;
     let (mut best, mut bestc, mut bestn) = ((f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0), Vec::new(), p.nsc);
     let na_ = a * p.ns;
     let mut delta = vec![0i64; na_];
@@ -256,16 +283,32 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let mut klv: Vec<f64> = (0..a).map(|x| lk(mass[x], dens[x])).collect();
             let mut dix = vec![0i64; ns];
             let (mut touched, mut saved, mut newv, mut dn) = (Vec::<usize>::new(), Vec::<(u32, f64, bool)>::new(), Vec::<(u32, f64)>::new(), Vec::<(usize, i64)>::new());
-            for _ in 0..moves {
+            let mut proposals = Vec::new();
+            let mut sweep = 0usize;
+            for move_index in 0..moves {
                 let cur = temp;
                 temp *= cool;
-                touched.clear();
-                let mut next = 0;
-                if !sl.open.is_empty() && rng.unit() < lat.rate {
+                proposals.clear();
+                let exact = exact_points.get(move_index).copied().unwrap_or(false);
+                if exact {
+                    for i in 0..exact_order.len() {
+                        let w = exact_order[(i + sweep) % exact_order.len()];
+                        for c in 0..lat.cands[w].len() { proposals.push((w, c)); }
+                    }
+                    sweep += 1;
+                } else if !sl.open.is_empty() && rng.unit() < lat.rate {
                     let w = sl.open[rng.below(sl.open.len())];
                     let was = choice[w] as usize;
                     let mut c = rng.below(lat.cands[w].len() - 1);
                     if c >= was { c += 1; }
+                    proposals.push((w, c));
+                }
+                if !proposals.is_empty() {
+                    for &(w, c) in &proposals {
+                    touched.clear();
+                    let mut next = 0;
+                    let was = choice[w] as usize;
+                    if exact { exact_evals += 1; }
                     let f = sl.of[w].len() as i64;
                     for &t in &sl.of[w] {
                         let (mut j, end, mut after) = (sl.start[t], sl.start[t + 1], 0);
@@ -306,7 +349,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         - (stot2 * stot2.ln() - stot * stot.ln());
                     let dt = new - old;
                     let d = dt - p.lambda * (k_new - k_old) + du;
-                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                    let take = if exact { c != was && d > 0.0 } else { d >= 0.0 || rng.unit() < (d / cur).exp() };
+                    if take {
                         mass = m2;
                         stot = stot2;
                         for x in 0..a { dens[x] = stot * p.q[x]; klv[x] = lk(mass[x], dens[x]); }
@@ -325,7 +369,12 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         sl.write(&mut unit, w, &lat.cands[w][was]);
                         for (&j, &(x, v, o)) in touched.iter().zip(&saved) { ix[j] = x; tv[j] = v; ok[j] = o; }
                     }
-                } else {
+                    }
+                }
+                if exact && score > sb { sb = score; kb.clone_from(&k); sbb.clone_from(&s); cb.clone_from(&choice); tb = ts; nb = nok.max(1) as f64; }
+                if exact || proposals.is_empty() {
+                    touched.clear();
+                    let mut next = 0;
                     let t = types[rng.below(types.len())];
                     let c = rng.below(a);
                     if c == k[t] { continue; }
@@ -544,7 +593,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         }
         if sb > best.0 { best = (sb, kb, sbb, tb); bestc = cb; bestn = nb; }
     }
-    (best.3 / bestn, best.1, best.2, bestc)
+    let stats = if lat.is_some_and(|l| l.rate < 0.0) { [moves * restarts, exact_evals, exact_sweeps] } else { [0; 3] };
+    (best.3 / bestn, best.1, best.2, bestc, stats)
 }
 
 fn main() {
@@ -638,10 +688,13 @@ fn main() {
         assert!(lat.cands.iter().filter(|c| c.len() > 1).all(|c| c.len() <= 256 && c.iter().flatten().all(|&u| u >= 0 && (u as usize) < p.nt && p.cnt[u as usize] > 0)), "ids with a choice must be known and in toks");
     }
     let mut rng = Rng(seed);
-    let (per, k, s, choice) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate, lattice.as_ref());
+    let (per, k, s, choice, stats) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate, lattice.as_ref());
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
-    if lattice.is_some_and(|l| l.cands.iter().any(|c| c.len() > 1)) {
+    if lattice.as_ref().is_some_and(|l| l.cands.iter().any(|c| c.len() > 1)) {
         writeln!(out, "{}", join(&choice.iter().map(|&c| c as usize).collect::<Vec<_>>())).unwrap();
+    }
+    if lattice.as_ref().is_some_and(|l| l.rate < 0.0) {
+        writeln!(out, "exact {} {} {} {}", stats[0], stats[1], stats[2], stats[0] + stats[1]).unwrap();
     }
 }

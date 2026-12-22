@@ -1,0 +1,41 @@
+{
+ "passed": true,
+ "controls": [
+  {
+   "control": "positive-rate stdout is byte-identical",
+   "passed": true,
+   "baseline_sha256": "ab07064774a63b9156b9ff85dcd2f17f2515b534c086270b7cf61b6f7de8c6b8",
+   "new_sha256": "ab07064774a63b9156b9ff85dcd2f17f2515b534c086270b7cf61b6f7de8c6b8"
+  },
+  {
+   "control": "synthetic exact sweep reaches brute-force global optimum",
+   "passed": true,
+   "expected": -2.0,
+   "got": -2.0,
+   "choice": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "control": "synthetic work cap and accounting",
+   "passed": true,
+   "got": [
+    4,
+    12,
+    2,
+    16
+   ],
+   "expected": [
+    4,
+    12,
+    2,
+    16
+   ],
+   "budget_multiple": 4.0
+  }
+ ],
+ "binary_sha256": "9853d0120a5c8c18c7329cacb74b16d118ff37143acfe9e0a3cd2789ec65d7f4",
+ "baseline_sha256": "142bca59e870e61cebc029aa9b366a25a95f87b9bb9251ba89478cfc084c3c7e"
+}
