@@ -49,3 +49,28 @@ does. Call in itself if no variant gives either section an interval including
 zero. Otherwise mixed. IT2a, GC2a and all manuscript results are descriptive.
 Uniform deletion cannot isolate a prefix specific to the opener. A category
 under this rule does not establish a cause.
+
+## Correction before any observed measure
+
+The [owner's corrected rule](https://github.com/nmoinvaz/voynich-log/issues/307#issuecomment-7947810290)
+supersedes the variants above. The first process stopped inside T667's shuffled controls
+before any observed D or variant. Keep the uniform-deletion identity above as an
+arithmetic check only. For each line with lengths x, one less at every position
+gives (x₁−1) − mean(x₂−1, …) = x₁ − mean(x₂, …). The fixed scale and page
+draws preserve equality. This cannot identify an opening effect.
+
+| Label | Corrected comparison |
+|---|---|
+| i | Original T667 First |
+| ii | Omit paragraph or block first lines |
+| iii | Delete one initial y or t on every word beginning with either glyph |
+| iv | Omit lines opening with a y or t word |
+| v | Apply ii and corrected iii together |
+
+For iii and v, use original atomic EVA initials in every position. Keep zero-length
+slots and original compound glyph boundaries. Keep T667's original fixed SD for
+all variants. Report average direct glyph loss per word, per opener and per other
+word (equal-line mean), along with discarded-line counts and raw length changes.
+Check internal deletion as well as opener deletion in a toy example. The 21
+manuscripts receive i and ii only, using T663's boundary rules. Keep the decision
+rule, prior calibration and reproduction checks above. Graph the five ZL variants.
