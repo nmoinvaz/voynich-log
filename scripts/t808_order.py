@@ -426,7 +426,14 @@ def other_frames(f, books, leaves, nested):
     # Project the published common partner reference onto its own identities.
     for (ids, label), rows in list(f.items()):
         if ids == "743" and not label.endswith("increasing"):
-            f["847", label+" reference only"] = rows
+            f["847 876" if label.startswith("ZL3b") else "847", label+" reference only"] = rows
+        if ids == "296":
+            f["876 882", label+" reference only"] = rows
+        if ids == "874":
+            f["878 880", label+" reference only"] = rows
+            f["880", label+" literal"] = {p:1 for p in rows if p != ("f27r", "f42r")}
+            f["880", label+" no arum"] = {p:1 for p in rows if p not in
+                                         {("f27r", "f42r"), ("f28r", "f42r")}}
         if ids == "294 303 305 706" and label in ("partner", "partner B"):
             f["636 646 659 671 677 686 702 791", label+" reference only"] = rows
         if ids == "301 302 305" and label == "nest leaves":
@@ -442,6 +449,8 @@ def extra_checks(f):
             check(len(values) == expected[frame], f"{key} {len(values)}")
         if labels == "874":
             check(len(values) == 14, "herbal pairs")
+        if labels == "880":
+            check(len(values) == (13 if frame.endswith("literal") else 12), "herbal sensitivity")
         if labels == "690" and frame.endswith("gaps"):
             gaps = [(int(a), int(b)) for a, b in re.findall(
                 r"^\| \d+ \| f(\d+)[rv]\d? / f(\d+)[rv]", (RESULTS/"t620/t620.md").read_text(), re.M)]
@@ -535,7 +544,7 @@ def inventory(initial):
             why = "running word distances or synthetic previous-page inputs"
         elif number in {"F463", "F464", "F465", "F466", "F632", "F660", "F662", "F873"}:
             why = "whole quire omission or held-out group only"
-        elif number in {"F876", "F847"}:
+        elif number in {"F883"}:
             why = "audit of other inputs"
         elif number == "F200":
             why = "labels per result file"
@@ -575,7 +584,7 @@ def sweep(models, books, initial):
                                    ("reclassified", [x for x in ref.keys() & alt.keys() if ref[x] != alt[x]])]:
                     examples.extend((key, title, kind, seq(u)) for u in sorted(keys))
             ranges[ids, title, key[0]].append((key, *out))
-            scope = ("reference" if title.endswith("only") else
+            scope = ("reference" if title.endswith("reference only") else
                      "unscored" if "planned blocks" in title else
                      "diagnostic" if title.endswith("increasing") or title == "M reference path" else "physical")
             cases.append((key, ids, title, scope, *out))
