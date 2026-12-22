@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T595. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T597. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -413,6 +413,8 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T591: keeping gamma2 on the four-table scribe does not carry T585's two-section fit over; A's coupling stays at +.20 to +.23 in every arm, so the A gap sits in the lift, cap and run-on habits or in how often A follows the chart, not in which tables are kept (F663).
 - 2026-12-22: **T592: split share depends on how much text is measured; the scribe matches it only at full size, and in 4,000 words the manuscript has about three times as many one-off words made of two common words (A 263 against 92) (F664).**
 - 2026-12-22: T593: following the chart less closes only half of A's coupling gap; along the model line, run-on is what lifts A's coupling out of band (x 0 +.141, x .25 +.192), while the six-table scribe without pen habits keeps A in band: A and B may be two scribes with different desks (F665).
+- 2026-12-22: **T587: our own best cipher cannot be read blind: given the true word splits the solver reads T580's text at 99% of letters, but blind only 13%, though 69% of words are split right; a 100-word crib gives 36%. Decoding a cipher of this kind turns on finding the splits (F666).**
+- 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: T575: B's small jump in glyph mix at paragraph starts is the size a change of topic alone gives (Latin with a new chapter per paragraph: +.0116 against the Voynich's +.0132), so no sign change is needed there (F653). T573: the cipher puts y inside words 6 to 8 times as often as the Voynich, which keeps non-final y mostly at word starts (F654). T574: the sign lists on the key-like pages do not order the junction step; any order passes the null the junction gives (F652). T569: every EVA transcription shares one ring-label numbering, so transcriber against page cannot be tested here (F651).
 - 2026-12-22: T576: coupling does not follow how concentrated a table's openings are, and sending a second common ending to a q-heavy table lowers it; the chart seems to couple best when its targets differ from one another (F655).
 - 2026-12-22: T549: the best cipher model has none of the Voynich's ties to the line above (no echo, no avoidance of the opening above, no tie between line openings: MI z about 0 against 15.3 in A and 11.6 in B) and writes the same word twice in a row less often than chance (O/E .65 against .94; corrected from 'a word from the line above', F659); glance habits fix only the echo (F656).
