@@ -27,3 +27,16 @@ stage controls exit 0
 18 / 18 x050_h100_B_seed481 (0.9962, 0.532, 2604, 0.613, 0.3, 0.395, ['R', 'halves'])
 unsound: []
 stage grid exit 0
+chosen 0.25|0.05 eligible 
+1 / 10 x025_h050_B_seed901 (0.9939, 0.431, 2357, 0.557, 0.236, 0.353, ['wordmi', 'halves'])
+2 / 10 x025_h050_B_seed900 (0.9922, 0.5, 2276, 0.557, 0.238, 0.368, ['wordmi', 'halves'])
+3 / 10 x025_h050_B_seed903 (0.9917, 0.498, 2221, 0.55, 0.218, 0.358, ['wordmi', 'halves'])
+4 / 10 x025_h050_B_seed902 (0.9941, 0.486, 2386, 0.562, 0.234, 0.362, ['halves', 'Rlast'])
+5 / 10 x025_h050_A_seed900 (0.992, 0.306, 2390, 0.591, 0.192, 0.359, ['edge', 'R', 'wordmi', 'halves'])
+6 / 10 x025_h050_B_seed904 (0.9937, 0.458, 2399, 0.557, 0.246, 0.36, ['halves'])
+7 / 10 x025_h050_A_seed901 (0.9918, 0.338, 2423, 0.611, 0.197, 0.346, ['edge', 'R', 'wordmi', 'near', 'halves'])
+8 / 10 x025_h050_A_seed902 (0.9933, 0.319, 2398, 0.576, 0.189, 0.353, ['edge', 'R', 'wordmi', 'near', 'halves'])
+9 / 10 x025_h050_A_seed903 (0.9916, 0.346, 2328, 0.6, 0.185, 0.354, ['edge', 'R', 'wordmi', 'near', 'halves'])
+10 / 10 x025_h050_A_seed904 (0.9922, 0.334, 2519, 0.612, 0.192, 0.356, ['edge', 'R', 'wordmi', 'near', 'halves'])
+verdict: undecided {'B': {'edge_trait': 5, 'R_trait': 5, 'types': 2357.0, 'singletons': 0.5569115815691158, 'split': 0.4858426966292135, 'edge': 0.23568945129462307, 'misses': 2, 'reader': 0.9917194491254576, 'holds': {'edge': True, 'R': True, 'types': True, 'singletons': False, 'split': True, 'misses': False}}, 'A': {'edge_trait': 0, 'R_trait': 0, 'types': 2398.0, 'singletons': 0.5997619992066641, 'split': 0.3335358444714459, 'edge': 0.191538766301411, 'misses': 5, 'reader': 0.9915752002373183, 'holds': {'edge': False, 'R': False, 'types': False, 'singletons': False, 'split': True, 'misses': False}}}
+stage verdict exit 0
