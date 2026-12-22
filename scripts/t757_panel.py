@@ -43,6 +43,40 @@ def display(key, result):
     return value.replace(" in ", " vs ") if key == "10c" else value
 
 
+def controls(fault):
+    readers = {"original": panel.Run(prior.ARCHIVE / "zl")}
+    readers.update({name: prior.Jobs(ROOT / name / "all") for name in METHODS})
+    print("\n## T327 controls for rows 2a, 2b and 4c")
+    print("\n| Reading | A rhyme z | A margin z | B rhyme z | B margin z | Negative cells | Allowed | Pass |")
+    print("|---|---:|---:|---:|---:|---:|---:|---|")
+    for name, reader in readers.items():
+        pos, count = {}, 0
+        for record in reader.json("t327c.out"):
+            tag = record["text"]
+            a, b = record["fx"], record["fy"]
+            if tag == "planted":
+                if a == b == "L":
+                    pos[record["lang"], record["pairing"]] = record["same_z"]
+            elif "nw" not in (a, b) and (tag != "linestyle" or record["pairing"].startswith("word i")):
+                count += len(record["cells"])
+        z = [pos[sec, pair] for sec in "AB" for pair in ("word i -> word i+1", "line end -> next line end")]
+        ok = min(z[::2]) >= 4 and max(z[1::2]) <= -4 and count <= 3
+        verify(ok == panel.c327(reader), "T327 controls")
+        print("| " + name + " | " + " | ".join(f"{v:+.2f}" for v in z) + f" | {count} | 3 | {ok} |")
+    print("\n## T380 controls for row 4a")
+    print("\n| Reading | Plain z | Planted all z | Below | Planted unmarked z | At least | Pass |")
+    print("|---|---:|---:|---:|---:|---:|---|")
+    for name, reader in readers.items():
+        plain = float(reader.table("t380.md", ["Latin in the Voynich's lines", "all", "line break"])[4])
+        a, b = [reader.table("t380.md", ["Latin, line-final letter written M", k, "line break"])
+                for k in ("all", "unmarked")]
+        x, y = float(a[4]), float(b[4])
+        lo, hi = float(a[5].split("/")[0]), max(3., float(b[5].split("/")[0]))
+        ok = plain >= 3 and x < lo and y >= hi
+        verify((not ok if fault else ok) == panel.r4a(reader)["control"], "T380 controls")
+        print(f"| {name} | {plain:.1f} | {x:.1f} | {lo:.1f} | {y:.1f} | {hi:.1f} | {ok} |")
+
+
 def report(fault):
     fixture(fault)
     original = prior.verify(False)
@@ -77,9 +111,10 @@ def report(fault):
     verify(seen == panel.ROWS, "missing or extra panel rows")
     print("\nThe 7b row uses T369's historical single-seed call. See the separate paired analysis.")
     print("T646 assigned L2 through L4 elsewhere. They stay outside this comparison.")
+    controls(fault == "plant")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mutate", choices=("rule", "control"))
+    parser.add_argument("--mutate", choices=("rule", "control", "plant"))
     report(parser.parse_args().mutate)
