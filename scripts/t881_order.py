@@ -302,7 +302,7 @@ def gate(dl):
 
 def parts_checks(dl):
     words = t.parse("daiin<->chol.shey<~>qo?ey")
-    check([len(w) for w, _ in words] == [4, 3, 3, 5], f"parse {words}")
+    check([("".join(w), g) for w, g in words] == [("daiin", 0), ("chol", 1), ("shey", 1), ("qo?ey", 2)], f"parse {words}")
     check(one_edit(tuple("abc"), tuple("abd")) and one_edit(tuple("abc"), tuple("ac"))
           and not one_edit(tuple("abc"), tuple("abc")) and not one_edit(tuple("abc"), tuple("cab")), "one_edit")
     for name in NAMES:
