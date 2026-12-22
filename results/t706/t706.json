@@ -1,0 +1,117 @@
+{
+ "verdict": "partial",
+ "median": {
+  "q 0": 0.2514514431728889,
+  "q 1": 0.016013680430440318,
+  "q 1, p 1": -0.25386764754698704,
+  "p 1, q 0 (T703)": 0.08342798536684624
+ },
+ "held": {
+  "q 0": {
+   "edge": 5,
+   "R": 4,
+   "reset": 4,
+   "wordmi": 5,
+   "near": 2,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "q 1": {
+   "edge": 4,
+   "R": 4,
+   "reset": 5,
+   "wordmi": 4,
+   "near": 0,
+   "oneedit": 5,
+   "halves": 0,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "q 1, p 1": {
+   "edge": 5,
+   "R": 5,
+   "reset": 3,
+   "wordmi": 4,
+   "near": 3,
+   "oneedit": 5,
+   "halves": 3,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  },
+  "p 1, q 0 (T703)": {
+   "edge": 5,
+   "R": 4,
+   "reset": 3,
+   "wordmi": 5,
+   "near": 1,
+   "oneedit": 5,
+   "halves": 2,
+   "drift": 5,
+   "types": 5,
+   "MF": 5,
+   "CV": 5,
+   "Rlast": 5
+  }
+ },
+ "reading": {
+  "q 1": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "kept",
+   "wordmi": "kept",
+   "near": "lost",
+   "oneedit": "kept",
+   "halves": "lost",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  },
+  "q 1, p 1": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "neither",
+   "wordmi": "kept",
+   "near": "kept",
+   "oneedit": "kept",
+   "halves": "kept",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  },
+  "p 1, q 0 (T703)": {
+   "edge": "kept",
+   "R": "kept",
+   "reset": "neither",
+   "wordmi": "kept",
+   "near": "neither",
+   "oneedit": "kept",
+   "halves": "kept",
+   "drift": "kept",
+   "types": "kept",
+   "MF": "kept",
+   "CV": "kept",
+   "Rlast": "kept"
+  }
+ },
+ "sound": {
+  "q 0": true,
+  "q 1": true,
+  "q 1, p 1": true,
+  "p 1, q 0 (T703)": true
+ }
+}
