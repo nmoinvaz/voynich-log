@@ -148,8 +148,8 @@ def raised_copy(rows, rng, factor):
 
 def gate_reading(rows, factor=RAISE):
     rng = Random(SEED)
-    hits = sum(raised_copy(rows, rng, factor)[0] > 0 for _ in range(COPIES))
-    fp = sum(raised_copy(rows, rng, 1.0)[0] > 0 for _ in range(COPIES))
+    hits = int(sum(raised_copy(rows, rng, factor)[0] > 0 for _ in range(COPIES)))
+    fp = int(sum(raised_copy(rows, rng, 1.0)[0] > 0 for _ in range(COPIES)))
     return hits, fp
 
 
