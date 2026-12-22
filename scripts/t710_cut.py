@@ -1,5 +1,5 @@
 """T710: the Latin Bible's verses, and closing a paragraph at the nearest verse end. Plan: results/t710/plan.md."""
-import html, os, re, unicodedata
+import html, os, random, re, unicodedata
 from bisect import bisect_left
 from itertools import accumulate
 from pathlib import Path
@@ -19,8 +19,9 @@ def verses(bibles):
     return out
 
 
-def unit_ends(all_verses, clean, units):
-    """{units used: whether the last one crosses into the next verse} at each verse end in the stream."""
+def unit_ends(all_verses, clean, units, shuffle=None):
+    """{units used: whether the last one crosses into the next verse} at each verse end in the stream.
+    With shuffle, the verses' letter counts are put in a random order first, so the places fall anywhere in the text."""
     text, total, offsets = "".join(units), 0, []
     for _, words in all_verses:
         if total >= len(text): break
@@ -28,6 +29,10 @@ def unit_ends(all_verses, clean, units):
         assert text[total:total + len(s)] == s[:len(text) - total], "verses and plaintext differ"
         total += len(s)
         if total <= len(text): offsets.append(total)
+    if shuffle is not None:
+        sizes = [b - a for a, b in zip([0, *offsets], offsets)]
+        random.Random(shuffle).shuffle(sizes)
+        offsets = list(accumulate(sizes))
     cum = list(accumulate(map(len, units)))
     ends = {}
     for off in offsets:

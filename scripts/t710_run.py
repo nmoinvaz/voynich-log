@@ -1,5 +1,5 @@
 """T710: T595's pair closing its paragraphs at verse ends. Plan: results/t710/plan.md.
-Usage: PYTHONHASHSEED=0 python -P -s -B t710_run.py REPO BIBLES WORK DL OUTDIR SLOTDL a|b0|b A|B SEED
+Usage: PYTHONHASHSEED=0 python -P -s -B t710_run.py REPO BIBLES WORK DL OUTDIR SLOTDL a|b0|b|r A|B SEED
 OUTDIR takes the texts; the record goes to results/t710/runs."""
 import importlib.util, json, os, sys, time
 from pathlib import Path
@@ -65,16 +65,16 @@ def closing(cut, T):
 def main():
     assert os.environ.get("PYTHONHASHSEED") == "0" and not sys.flags.ignore_environment
     out, arm, L, seed = Path(sys.argv[5]).resolve(), sys.argv[7], sys.argv[8], int(sys.argv[9])
-    assert arm in ("a", "b0", "b") and L in "AB"
+    assert arm in ("a", "b0", "b", "r") and L in "AB"
     name = f"{arm}_{L}_seed{seed}"
     out.mkdir(parents=True, exist_ok=True); (ROOT / "runs").mkdir(parents=True, exist_ok=True)
-    if arm == "b": assert json.loads((ROOT / "controls.json").read_text())["pass"], "control-failed"
+    if arm in ("b", "r"): assert json.loads((ROOT / "controls.json").read_text())["pass"], "control-failed"
     record = ROOT / "runs" / f"{name}.json"
     t0, cut = time.time(), None
-    if arm == "b":
+    if arm in ("b", "r"):
         import t461_naibbe_state as N0
-        found = C.verses(sys.argv[2])
-        cut = C.Cut(lambda units: C.unit_ends(found, N0.cipher.clean_line, units))
+        found, shuffle = C.verses(sys.argv[2]), f"places {seed}" if arm == "r" else None
+        cut = C.Cut(lambda units: C.unit_ends(found, N0.cipher.clean_line, units, shuffle))
     elif arm == "b0": cut = C.Cut()
     make, V, dump, layout = {"A": desk_a, "B": desk_b}[L](out, cut)
     V.voynich(L)
