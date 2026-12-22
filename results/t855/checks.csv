@@ -1,0 +1,48 @@
+id,cell,check,expected,observed,result,location
+C1[primary],IT2a-A,tokens,10534,11081,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C2[primary],IT2a-A,types,567,616,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C3[primary],IT2a-A,rho 3dp,-0.235,-0.250,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C1[primary],IT2a-B,tokens,22584,22797,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C2[primary],IT2a-B,types,1001,1017,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C3[primary],IT2a-B,rho 3dp,-0.239,-0.241,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C1[primary],ZL3b-A,tokens,10672,11194,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C2[primary],ZL3b-A,types,569,606,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C3[primary],ZL3b-A,rho 3dp,-0.228,-0.248,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C1[primary],ZL3b-B,tokens,22782,23033,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent | scripts/t848_brevity.py:41,43 (page regex f\d+[rv]\d?; fRos has $L=B and 11 P lines in ZL3b); plan.md silent"
+C2[primary],ZL3b-B,types,983,1001,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent | scripts/t848_brevity.py:41,43 (page regex f\d+[rv]\d?; fRos has $L=B and 11 P lines in ZL3b); plan.md silent"
+C3[primary],ZL3b-B,rho 3dp,-0.245,-0.238,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent | scripts/t848_brevity.py:41,43 (page regex f\d+[rv]\d?; fRos has $L=B and 11 P lines in ZL3b); plan.md silent"
+C1[reading],IT2a-A,tokens,10534,10534,pass,
+C2[reading],IT2a-A,types,567,567,pass,
+C3[reading],IT2a-A,rho 3dp,-0.235,-0.235,pass,
+C1[reading],IT2a-B,tokens,22584,22584,pass,
+C2[reading],IT2a-B,types,1001,1001,pass,
+C3[reading],IT2a-B,rho 3dp,-0.239,-0.239,pass,
+C1[reading],ZL3b-A,tokens,10672,10672,pass,
+C2[reading],ZL3b-A,types,569,569,pass,
+C3[reading],ZL3b-A,rho 3dp,-0.228,-0.228,pass,
+C1[reading],ZL3b-B,tokens,22782,22782,pass,
+C2[reading],ZL3b-B,types,983,983,pass,
+C3[reading],ZL3b-B,rho 3dp,-0.245,-0.245,pass,
+C4,P:IT2a-A,float rho vs Fraction-rank rho,-0.249797,-0.249797,pass,
+C5,P:IT2a-A,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,P:IT2a-B,float rho vs Fraction-rank rho,-0.240846,-0.240846,pass,
+C5,P:IT2a-B,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,P:ZL3b-A,float rho vs Fraction-rank rho,-0.247740,-0.247740,pass,
+C5,P:ZL3b-A,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,P:ZL3b-B,float rho vs Fraction-rank rho,-0.238237,-0.238237,pass,
+C5,P:ZL3b-B,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,join_nofros:IT2a-A,float rho vs Fraction-rank rho,-0.235315,-0.235315,pass,
+C5,join_nofros:IT2a-A,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,join_nofros:IT2a-B,float rho vs Fraction-rank rho,-0.239339,-0.239339,pass,
+C5,join_nofros:IT2a-B,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,join_nofros:ZL3b-A,float rho vs Fraction-rank rho,-0.228028,-0.228028,pass,
+C5,join_nofros:ZL3b-A,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C4,join_nofros:ZL3b-B,float rho vs Fraction-rank rho,-0.245331,-0.245331,pass,
+C5,join_nofros:ZL3b-B,"p_neg (10,000 perms) <= .0005 and rho <= -.15",<=.0005,0.00010,pass,
+C6,all,tokenization differs from plan text: <-> joined,plan silent; IVTFF: word space,joined,FAIL,"scripts/t848_brevity.py:45 (<[^>]*> deleted, <-> joins its neighbors; IVTFF says <-> is a word space); plan.md silent"
+C6,"ZL3b-A,ZL3b-B",page filter drops fRos (ZL3b $L=B),plan silent; fRos is Currier B in ZL3b,dropped,FAIL,"scripts/t848_brevity.py:41,43 (page regex f\d+[rv]\d?; fRos has $L=B and 11 P lines in ZL3b); plan.md silent"
+C6,all,"A/B split from $L= (A,B only), P* loci only, [a:b] first branch, {..} unwrapped, ',' and '.' separate, [a-z]+ filter, ch/sh one glyph, 3+ tokens",as plan,same,pass,"scripts/t848_brevity.py:28,42-46,58"
+C6,all,"set iteration: types sorted by (-count, word); mid-ranks make order irrelevant; input files identical (sha256) to dl/ivtff",n/a,no effect,pass,"scripts/t848_brevity.py:58-59,63"
+C7,gates,every gate copy uses rnd.permutation(y) before planting/testing; real rho and real pairing never enter; cell's x vector and y multiset enter by design,no real pairing,none,pass,"scripts/t848_brevity.py:115,173"
+C7,controls,"Bible text only; stretch size constants 11,200 and 23,000 echo Voynich token counts (not rho)",no Voynich rho,none,pass,"scripts/t848_brevity.py:21,245,248"
+C7,"nullsd,score order","nullsd permutes y; score refuses to run unless gates, controls and determinism pass",no early rho,none,pass,"scripts/t848_brevity.py:153-158,287-296"
