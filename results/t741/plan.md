@@ -15,6 +15,9 @@ f102v2 f102v1.
 
 Kept, 174 pages (88 recto, 86 verso) with 3,643 paragraph lines.
 
+Added before the gate ran: T727's reader does not read `fRos`, so the loader meets 32 of the 33 excluded pages (476
+lines). The kept pages are unchanged.
+
 ## Marks and positions
 
 ZL3b-n primary, GC2a beside (converted, as T727). Gaps are T735's: `t735_lines.gaps` over T727's readers, matched to
