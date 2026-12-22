@@ -1,0 +1,23 @@
+label tokens 964, pool 32280, running o-word tokens 6862
+running o-words with established remainder: 0.541
+null one-off o-words per sample 95.0; established share 0.332
+label o tokens 513, label o one-offs 323 (counts only)
+power 30% {'tokens': 12, 'oneoffs': 20} mean diff {'tokens': 0.04803637341563555, 'oneoffs': 0.11207197442484206} mean n {'tokens': 403.1, 'oneoffs': 276.4}
+power 35% {'tokens': 11, 'oneoffs': 20}
+power 40% {'tokens': 13, 'oneoffs': 20}
+power 45% {'tokens': 16, 'oneoffs': 18}
+power 50% {'tokens': 16, 'oneoffs': 19}
+power 55% {'tokens': 18, 'oneoffs': 18}
+power 60% {'tokens': 20, 'oneoffs': 17}
+power 65% too few words whose o-prefixed form is a non-word
+power 70% too few words whose o-prefixed form is a non-word
+power 75% too few words whose o-prefixed form is a non-word
+power 80% too few words whose o-prefixed form is a non-word
+power 85% too few words whose o-prefixed form is a non-word
+power 90% too few words whose o-prefixed form is a non-word
+power 95% too few words whose o-prefixed form is a non-word
+power 100% too few words whose o-prefixed form is a non-word
+smallest plant share detected in >= 18 of 20 for both sets: 0.55
+calibration halves {'hits': 41, 'of': 1000, 'passed': True}
+calibration one-offs {'hits': 23, 'of': 1000, 'passed': True, 'mean_oneoff_o_words': 95.668}
+control failed: label set not scored
