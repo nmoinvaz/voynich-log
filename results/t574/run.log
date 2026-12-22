@@ -1,0 +1,63 @@
+[    87s] control f57v ring A plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 0.9 | iid share p<.05: 0.065 (25s)
+[    87s] control f57v ring B plant found at q .2/.4/.8: [15, 20, 20] | wrong-order share p<.001: 0.9 | iid share p<.05: 0.05 (51s)
+[    87s] control f49v column A plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 1.0 | iid share p<.05: 0.045 (22s)
+[    87s] control f49v column B plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 1.0 | iid share p<.05: 0.09 (46s)
+[    87s] control f66r column A plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 1.0 | iid share p<.05: 0.035 (26s)
+[    87s] control f66r column B plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 0.95 | iid share p<.05: 0.065 (53s)
+[    87s] control f76r column A plant found at q .2/.4/.8: [20, 20, 20] | wrong-order share p<.001: 1.0 | iid share p<.05: 0.06 (21s)
+[    87s] control f76r column B plant found at q .2/.4/.8: [16, 20, 20] | wrong-order share p<.001: 1.0 | iid share p<.05: 0.095 (39s)
+[    87s] gate f57v ring A plant>=18: True iid in 3-8%: True
+[    87s] gate f57v ring B plant>=18: True iid in 3-8%: True
+[    87s] gate f49v column A plant>=18: True iid in 3-8%: True
+[    87s] gate f49v column B plant>=18: True iid in 3-8%: False
+[    87s] gate f66r column A plant>=18: True iid in 3-8%: True
+[    87s] gate f66r column B plant>=18: True iid in 3-8%: True
+[    87s] gate f76r column A plant>=18: True iid in 3-8%: True
+[    87s] gate f76r column B plant>=18: True iid in 3-8%: False
+[    87s] CONTROL PASS per list: {'f57v ring': True, 'f49v column': False, 'f66r column': True, 'f76r column': False}
+[     0s] score lists scored: ['f57v ring', 'f66r column'] | unscored: ['f49v column', 'f76r column']
+[     2s] PRIMARY f57v ring|A {'H': 3.3297, 'null_mean': 3.4384, 'null_sd': 0.0135, 'z': -8.0184, 'p': 0.0005, 'pairs': 3476, 'all_inline_pairs': 9637, 'coverage': 0.3607}
+[     2s] ORDER f57v ring|A {'orders': 2000, 'p_order': 0.3058470764617691, 'tied_with_key': 0, 'min_H': 2.73810301489497, 'mean_H': 3.382364055242307, 'rule_pass_share_p<.001': 0.9, 'rule_pass_share_p<.05': 0.965, 'rule_orders': 200}
+[     2s] EXPLORE f57v ring|A {'key_page_included': (0.0005, -8.29), 'linear': (0.0005, -10.13), 'fp_merged': (0.0005, -8.64)}
+[     2s] PRIMARY f57v ring|B {'H': 3.2451, 'null_mean': 3.3039, 'null_sd': 0.01, 'z': -5.8441, 'p': 0.0005, 'pairs': 7558, 'all_inline_pairs': 20530, 'coverage': 0.3681}
+[     2s] ORDER f57v ring|B {'orders': 2000, 'p_order': 0.40229885057471265, 'tied_with_key': 0, 'min_H': 2.7304759873502196, 'mean_H': 3.2575570301888903, 'rule_pass_share_p<.001': 0.73, 'rule_pass_share_p<.05': 0.79, 'rule_orders': 200}
+[     2s] EXPLORE f57v ring|B {'key_page_included': (0.0005, -5.99), 'linear': (0.0005, -4.29), 'fp_merged': (0.0005, -10.12)}
+[     2s] PRIMARY f66r column|A {'H': 3.429, 'null_mean': 3.3956, 'null_sd': 0.0115, 'z': 2.9027, 'p': 0.998, 'pairs': 4333, 'all_inline_pairs': 9637, 'coverage': 0.4496}
+[     2s] ORDER f66r column|A {'orders': 2000, 'p_order': 0.05347326336831584, 'tied_with_key': 0, 'min_H': 2.9882450993466163, 'mean_H': 3.59288950098844, 'rule_pass_share_p<.001': 0.76, 'rule_pass_share_p<.05': 0.865, 'rule_orders': 200}
+[     2s] EXPLORE f66r column|A {'key_page_included': (0.999, 2.9), 'linear': (0.3628, -0.34)}
+[     2s] PRIMARY f66r column|B {'H': 3.313, 'null_mean': 3.2908, 'null_sd': 0.0086, 'z': 2.5803, 'p': 0.9955, 'pairs': 8651, 'all_inline_pairs': 20269, 'coverage': 0.4268}
+[     2s] ORDER f66r column|B {'orders': 2000, 'p_order': 0.12493753123438281, 'tied_with_key': 0, 'min_H': 2.9858350981807047, 'mean_H': 3.425204243307949, 'rule_pass_share_p<.001': 0.845, 'rule_pass_share_p<.05': 0.905, 'rule_orders': 200}
+[     2s] EXPLORE f66r column|B {'key_page_included': (0.9945, 2.42), 'linear': (0.0185, -2.07)}
+[     2s] RULE per long list: {'f57v ring': True, 'f66r column': False} ORDER CHECK: {'f57v ring': False, 'f66r column': False} VERDICT: undecided (rule met, junction without order)
+[     2s] done
+[    85s] iid_more (exploratory, 1000 new files) f49v column B {'share_p<.05': 0.051, 'files': 1000}
+[    85s] iid_more (exploratory, 1000 new files) f76r column B {'share_p<.05': 0.041, 'files': 1000}
+[    85s] iid_more (exploratory, 1000 new files) f49v column A {'share_p<.05': 0.055, 'files': 1000}
+[    85s] iid_more (exploratory, 1000 new files) f76r column A {'share_p<.05': 0.036, 'files': 1000}
+[     0s] score_all lists scored: ['f57v ring', 'f49v column', 'f66r column', 'f76r column'] | unscored: []
+[     5s] PRIMARY f57v ring|A {'H': 3.3297, 'null_mean': 3.4384, 'null_sd': 0.0135, 'z': -8.0184, 'p': 0.0005, 'pairs': 3476, 'all_inline_pairs': 9637, 'coverage': 0.3607}
+[     5s] ORDER f57v ring|A {'orders': 2000, 'p_order': 0.3058470764617691, 'tied_with_key': 0, 'min_H': 2.73810301489497, 'mean_H': 3.382364055242307, 'rule_pass_share_p<.001': 0.9, 'rule_pass_share_p<.05': 0.965, 'rule_orders': 200}
+[     5s] EXPLORE f57v ring|A {'key_page_included': (0.0005, -8.29), 'linear': (0.0005, -10.13), 'fp_merged': (0.0005, -8.64)}
+[     5s] PRIMARY f57v ring|B {'H': 3.2451, 'null_mean': 3.3039, 'null_sd': 0.01, 'z': -5.8441, 'p': 0.0005, 'pairs': 7558, 'all_inline_pairs': 20530, 'coverage': 0.3681}
+[     5s] ORDER f57v ring|B {'orders': 2000, 'p_order': 0.40229885057471265, 'tied_with_key': 0, 'min_H': 2.7304759873502196, 'mean_H': 3.2575570301888903, 'rule_pass_share_p<.001': 0.73, 'rule_pass_share_p<.05': 0.79, 'rule_orders': 200}
+[     5s] EXPLORE f57v ring|B {'key_page_included': (0.0005, -5.99), 'linear': (0.0005, -4.29), 'fp_merged': (0.0005, -10.12)}
+[     5s] PRIMARY f49v column|A {'H': 3.257, 'null_mean': 3.248, 'null_sd': 0.0124, 'z': 0.7232, 'p': 0.7721, 'pairs': 2770, 'all_inline_pairs': 9522, 'coverage': 0.2909}
+[     5s] ORDER f49v column|A {'orders': 2000, 'p_order': 0.9270364817591205, 'tied_with_key': 0, 'min_H': 2.5794820047713007, 'mean_H': 3.1180577866058408, 'rule_pass_share_p<.001': 0.65, 'rule_pass_share_p<.05': 0.79, 'rule_orders': 200}
+[     5s] EXPLORE f49v column|A {'key_page_included': (0.7821, 0.79), 'linear': (0.5482, 0.14)}
+[     5s] PRIMARY f49v column|B {'H': 2.7496, 'null_mean': 2.9407, 'null_sd': 0.0122, 'z': -15.6245, 'p': 0.0005, 'pairs': 5265, 'all_inline_pairs': 20530, 'coverage': 0.2565}
+[     5s] ORDER f49v column|B {'orders': 2000, 'p_order': 0.4452773613193403, 'tied_with_key': 0, 'min_H': 2.4026577574902643, 'mean_H': 2.745400515281346, 'rule_pass_share_p<.001': 1.0, 'rule_pass_share_p<.05': 1.0, 'rule_orders': 200}
+[     5s] EXPLORE f49v column|B {'key_page_included': (0.0005, -15.5), 'linear': (0.0005, -13.38)}
+[     5s] PRIMARY f66r column|A {'H': 3.429, 'null_mean': 3.3956, 'null_sd': 0.0115, 'z': 2.9027, 'p': 0.998, 'pairs': 4333, 'all_inline_pairs': 9637, 'coverage': 0.4496}
+[     5s] ORDER f66r column|A {'orders': 2000, 'p_order': 0.05347326336831584, 'tied_with_key': 0, 'min_H': 2.9882450993466163, 'mean_H': 3.59288950098844, 'rule_pass_share_p<.001': 0.76, 'rule_pass_share_p<.05': 0.865, 'rule_orders': 200}
+[     5s] EXPLORE f66r column|A {'key_page_included': (0.999, 2.9), 'linear': (0.3628, -0.34)}
+[     5s] PRIMARY f66r column|B {'H': 3.313, 'null_mean': 3.2908, 'null_sd': 0.0086, 'z': 2.5803, 'p': 0.9955, 'pairs': 8651, 'all_inline_pairs': 20269, 'coverage': 0.4268}
+[     5s] ORDER f66r column|B {'orders': 2000, 'p_order': 0.12493753123438281, 'tied_with_key': 0, 'min_H': 2.9858350981807047, 'mean_H': 3.425204243307949, 'rule_pass_share_p<.001': 0.845, 'rule_pass_share_p<.05': 0.905, 'rule_orders': 200}
+[     5s] EXPLORE f66r column|B {'key_page_included': (0.9945, 2.42), 'linear': (0.0185, -2.07)}
+[     5s] PRIMARY f76r column|A {'H': 2.5308, 'null_mean': 2.692, 'null_sd': 0.0098, 'z': -16.4185, 'p': 0.0005, 'pairs': 2252, 'all_inline_pairs': 9637, 'coverage': 0.2337}
+[     5s] ORDER f76r column|A {'orders': 5040, 'p_order': 0.3, 'tied_with_key': 42, 'min_H': 2.4076060524235956, 'mean_H': 2.5652839853150207, 'rule_pass_share_p<.001': 1.0, 'rule_pass_share_p<.05': 1.0, 'rule_orders': 5040}
+[     5s] EXPLORE f76r column|A {'key_page_included': (0.0005, -16.48), 'linear': (0.0005, -13.21)}
+[     5s] PRIMARY f76r column|B {'H': 2.6005, 'null_mean': 2.6864, 'null_sd': 0.0075, 'z': -11.4853, 'p': 0.0005, 'pairs': 3571, 'all_inline_pairs': 20017, 'coverage': 0.1784}
+[     5s] ORDER f76r column|B {'orders': 5040, 'p_order': 0.675, 'tied_with_key': 42, 'min_H': 2.381523032103184, 'mean_H': 2.564383364634211, 'rule_pass_share_p<.001': 0.9, 'rule_pass_share_p<.05': 0.95, 'rule_orders': 5040}
+[     5s] EXPLORE f76r column|B {'key_page_included': (0.0005, -11.16), 'linear': (0.0005, -14.63)}
+[     5s] RULE per long list: {'f57v ring': True, 'f49v column': False, 'f66r column': False} ORDER CHECK: {'f57v ring': False, 'f49v column': False, 'f66r column': False} VERDICT: undecided (rule met, junction without order)
+[     5s] done
