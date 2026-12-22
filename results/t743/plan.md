@@ -24,7 +24,7 @@ n is the number of pairs in the unit.
 
 | Units | Code | Null and plant | Level |
 |---|---|---|---|
-| T705, T721, T724, T726, T730, T732, T736, T737 | `t739_gate.sweep_unit` | page or stratum exchange, `t705_break.plant` | .05 |
+| T705, T721, T724, T726, T730, T732, T736, T737 | `t739_gate.sweep_unit` | page or stratum exchange (`t705_break`), T739's plant (`t708_glance.plant`) | .05 |
 | T662 | `t662_turn` | draw within pool; extra hits up to the goal | .01 |
 | T668, T701 | `t668_hands` | middle lines shuffled in paragraphs; `plant` | .01 |
 | T712 | `t668_hands` | the same | .05 |
