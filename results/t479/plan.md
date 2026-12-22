@@ -34,3 +34,12 @@ The key with the higher fitness is kept. Both scores are reported.
 - Control below 60%: no score for that language and layout.
 - If a control fails and the found key's fitness is below the true key's, the failure is the search's, and nothing is said about the Voynich.
 - Further languages (the T347 list) are run only if Latin and Italian pass.
+
+## Amendment 1 (after the first Latin control, before any Voynich or Timm scoring)
+First solver (`control_first_solver.jsonl`): Latin A recovered 100%, Latin B 7% with a key of far lower fitness than the true one. A search failure. The annealer got 5% and 9%.
+
+Diagnosis on the Latin B control: the beam reports the rank of the true key at each step. Two changes, both tuned on controls only:
+- **Fitness.** Trigram log-probability minus KL favors a letter histogram proportional to the square of the language's when many words are scored without context. It is replaced by the likelihood of the words: trigram log-probability minus sum over letters of n(letter) x log(n(letter)/words). Each word is then one of the homophones of its letter.
+- **Kicks.** After the beam's coordinate descent, reset 1-4 values at random, descend, keep what improves, stop after 200 tries without gain.
+
+The gain stays the mean trigram log-probability, real minus shuffled. The fitness gain is reported beside it. All controls are rerun with this solver.

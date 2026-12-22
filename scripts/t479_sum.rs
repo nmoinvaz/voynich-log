@@ -1,7 +1,9 @@
 // T479: find sign values v (and a constant) so that letter(word) = (sum of v over its signs + c) mod A reads best.
-// Build: rustc -C opt-level=3 -C target-cpu=native t479_sum.rs -o OUT. Input on stdin, see t479_word_sum.py.
+// Build: rustc -C opt-level=3 -C target-cpu=native t479_sum.rs -o OUT. Input on stdin, see t479_word_sum.py. With a
+// true key on input, the beam reports where that key ranks at each step.
 use std::io::Read;
 
+const KICKS: usize = 200;
 struct Rng(u64);
 impl Rng {
     fn next(&mut self) -> u64 { self.0 ^= self.0 << 13; self.0 ^= self.0 >> 7; self.0 ^= self.0 << 17; self.0 }
@@ -11,7 +13,7 @@ impl Rng {
 
 struct P {
     a: usize, nv: usize, lambda: f64,
-    lp3: Vec<f64>, lp2: Vec<f64>, lp1: Vec<f64>, q: Vec<f64>,
+    lp3: Vec<f64>, lp2: Vec<f64>, lp1: Vec<f64>,
     types: Vec<Vec<(usize, usize)>>, // (variable, count); the constant is variable nv - 1
     toks: Vec<usize>, cnt: Vec<usize>,
     aff: Vec<Vec<(usize, usize)>>, // per variable: (type, count)
@@ -19,8 +21,8 @@ struct P {
 
 impl P {
     fn letter(&self, t: usize, v: &[u8]) -> usize { self.types[t].iter().map(|&(g, c)| c * v[g] as usize).sum::<usize>() % self.a }
-    fn kl(&self, hist: &[usize], tot: usize) -> f64 {
-        hist.iter().zip(&self.q).map(|(&m, &q)| if m > 0 { m as f64 * (m as f64 / (tot as f64 * q)).ln() } else { 0.0 }).sum()
+    fn ent(&self, hist: &[usize], tot: usize) -> f64 {
+        hist.iter().map(|&m| if m > 0 { m as f64 * (m as f64 / tot as f64).ln() } else { 0.0 }).sum()
     }
     fn tri(&self, l: &[usize]) -> f64 {
         let (a, a2) = (self.a, self.a * self.a);
@@ -35,7 +37,7 @@ impl P {
         for (t, &x) in l.iter().enumerate() { hist[x] += self.cnt[t]; }
         (l, hist)
     }
-    fn fit(&self, l: &[usize], hist: &[usize]) -> f64 { self.tri(l) - self.lambda * self.kl(hist, self.toks.len()) }
+    fn fit(&self, l: &[usize], hist: &[usize]) -> f64 { self.tri(l) - self.lambda * self.ent(hist, self.toks.len()) }
     fn shift(&self, var: usize, d: usize, l: &mut [usize], hist: &mut [usize]) {
         for &(t, c) in &self.aff[var] {
             let n = (l[t] + c * d) % self.a;
@@ -93,7 +95,7 @@ impl P {
         best
     }
     // fix one value at a time; a word is scored as soon as all its signs have values
-    fn beam(&self, width: usize, m: usize) -> (f64, Vec<u8>) {
+    fn beam(&self, width: usize, m: usize, tv: &[u8]) -> (f64, Vec<u8>) {
         let (a, nv) = (self.a, self.nv);
         let m = m.min(self.toks.len());
         let toks = &self.toks[..m];
@@ -106,7 +108,8 @@ impl P {
                 let mut s = set.clone(); s[g] = true;
                 let done = toks.iter().filter(|&&t| full(t, &s)).count();
                 let uses: usize = self.aff[g].iter().map(|&(t, c)| self.cnt[t] * c).sum();
-                (done, uses)
+                let pairs = toks.windows(2).filter(|w| full(w[0], &s) && full(w[1], &s)).count();
+                (pairs, done, uses)
             }).unwrap();
             set[g] = true; order.push(g);
         }
@@ -157,7 +160,7 @@ impl P {
                     for (sl, after, before) in &jobs { s += at(&l, sl, *after) - at(&l, sl, *before); }
                     hist.copy_from_slice(h);
                     for &(sl, k) in &counts { hist[l[sl]] += k; }
-                    let rank = if done > 0 { s - self.lambda * self.kl(&hist, done) } else { s };
+                    let rank = if done > 0 { s - self.lambda * self.ent(&hist, done) } else { s };
                     kids.push((rank, s, i as u32, x as u8));
                 }
             }
@@ -170,12 +173,28 @@ impl P {
                 for &(sl, k) in &counts { h[self.letter(need[sl], &v)] += k; }
                 (s, v, h)
             }).collect();
+            if !tv.is_empty() {
+                let rank = beam.iter().position(|b| (0..nv).all(|j| !set[j] || b.1[j] == tv[j]));
+                eprintln!("  step var {} words {} true key rank {:?}", g, done, rank);
+            }
         }
         let mut best = (f64::MIN, vec![]);
         for (_, v, _) in beam.iter().take(20) {
             let mut v = v.clone();
             let f = self.descend(&mut v);
             if f > best.0 { best = (f, v); }
+        }
+        self.kick(best)
+    }
+    // reset one to four values at random, descend again, keep what improves
+    fn kick(&self, mut best: (f64, Vec<u8>)) -> (f64, Vec<u8>) {
+        let mut rng = Rng(479_479_479);
+        let mut stale = 0;
+        while stale < KICKS {
+            let mut v = best.1.clone();
+            for _ in 0..1 + rng.below(4) { v[rng.below(self.nv)] = rng.below(self.a) as u8; }
+            let f = self.descend(&mut v);
+            if f > best.0 + 1e-6 { best = (f, v); stale = 0; } else { stale += 1; }
         }
         best
     }
@@ -189,7 +208,7 @@ fn main() {
     let (a, nv, ntype, ntok) = (int() as usize, int() as usize, int() as usize, int() as usize);
     let (lambda, restarts, moves, width, btok, seed, truth) = (int(), int() as usize, int() as usize, int() as usize, int() as usize, int() as u64, int() as usize);
     let mut vec = |n: usize| (0..n).map(|_| int()).collect::<Vec<f64>>();
-    let (lp3, lp2, lp1, q) = (vec(a * a * a), vec(a * a), vec(a), vec(a));
+    let (lp3, lp2, lp1, _) = (vec(a * a * a), vec(a * a), vec(a), vec(a));
     let types: Vec<Vec<(usize, usize)>> = (0..ntype).map(|_| { let k = int() as usize; (0..k).map(|_| (int() as usize, int() as usize)).collect() }).collect();
     let toks: Vec<usize> = (0..ntok).map(|_| int() as usize).collect();
     let tv: Vec<u8> = (0..if truth == 1 { nv } else { 0 }).map(|_| int() as u8).collect();
@@ -197,15 +216,17 @@ fn main() {
     for &t in &toks { cnt[t] += 1; }
     let mut aff = vec![vec![]; nv];
     for (t, ty) in types.iter().enumerate() { for &(g, c) in ty { aff[g].push((t, c)); } }
-    let p = P { a, nv, lambda, lp3, lp2, lp1, q, types, toks, cnt, aff };
+    let p = P { a, nv, lambda, lp3, lp2, lp1, types, toks, cnt, aff };
     let show = |name: &str, f: f64, v: &[u8]| {
         let (l, _) = p.state(v);
         println!("{} {} {} {}", name, f, p.tri(&l) / (ntok - 2) as f64, v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" "));
     };
     if truth == 1 { let (l, h) = p.state(&tv); show("truth", p.fit(&l, &h), &tv); }
-    let (f, v) = p.beam(width, btok);
+    let (f, v) = p.beam(width, btok, &tv);
     show("beam", f, &v);
-    let mut rng = Rng(seed * 2654435761 + 88172645463325252);
-    let (f, v) = p.anneal(restarts, moves, &mut rng);
-    show("anneal", f, &v);
+    if restarts > 0 {
+        let mut rng = Rng(seed * 2654435761 + 88172645463325252);
+        let (f, v) = p.anneal(restarts, moves, &mut rng);
+        show("anneal", f, &v);
+    }
 }

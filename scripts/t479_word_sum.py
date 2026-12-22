@@ -55,7 +55,7 @@ def control(lm, layout, rnd):
     return pages, [val[g] for g in signs] + [c]
 
 
-def solve(pages, lm, truth=None, seed=SEED):
+def solve_input(pages, lm, truth=None, seed=SEED):
     signs = signs_of(pages); ix = {g: i for i, g in enumerate(signs)}; stream = [w for pg in pages for ln in pg for w in ln]
     tid = {}; toks = [tid.setdefault(w, len(tid)) for w in stream]
     head = [lm.A, len(signs) + 1, len(tid), len(toks), LAMBDA, RESTARTS, MOVES, WIDTH, BEAMTOK, seed, int(truth is not None)]
@@ -65,13 +65,18 @@ def solve(pages, lm, truth=None, seed=SEED):
         out.append(f"{len(c)} " + " ".join(f"{g} {k}" for g, k in c.items()))
     out.append(" ".join(map(str, toks)))
     if truth is not None: out.append(" ".join(map(str, truth)))
-    p = subprocess.run([BIN], input="\n".join(out), capture_output=True, text=True, check=True)
+    return "\n".join(out), signs, stream, ix, len(tid)
+
+
+def solve(pages, lm, truth=None, seed=SEED):
+    text, signs, stream, ix, ntype = solve_input(pages, lm, truth, seed)
+    p = subprocess.run([BIN], input=text, capture_output=True, text=True, check=True)
     res = {}
     for line in p.stdout.split("\n"):
         if line: f = line.split(); res[f[0]] = dict(fit=float(f[1]), score=float(f[2]), v=[int(x) for x in f[3:]])
     res["best"] = max(("beam", "anneal"), key=lambda k: res[k]["fit"]); v = res[res["best"]]["v"]
     res["letters"] = [(sum(v[ix[g]] for g in w) + v[-1]) % lm.A for w in stream]
-    res["signs"] = signs; res["words"], res["types"] = len(toks), len(tid)
+    res["signs"] = signs; res["words"], res["types"] = len(stream), ntype
     return res
 
 
