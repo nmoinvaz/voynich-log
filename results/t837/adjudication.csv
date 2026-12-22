@@ -1,0 +1,57 @@
+num_id,line,f_ids,token,parser_class,parser_how,hand_class,reason,context
+100,47,F467,77%,absent,,absent,"swap-test shares come from F388/F391, not the cited F467","er: swapping `m` back gives ordinary mid-line words for `r` 77%, `l` 76%, `iin` 71%. Before a plant ste"
+101,47,F467,76%,absent,,absent,`l` 76% is F391's pre-correction value; F388 (not cited here) gives 75%; line 310 says 75%,"ing `m` back gives ordinary mid-line words for `r` 77%, `l` 76%, `iin` 71%. Before a plant stem `r` is "
+102,47,F467,71%,absent,,absent,"swap-test shares come from F388/F391, not the cited F467","k gives ordinary mid-line words for `r` 77%, `l` 76%, `iin` 71%. Before a plant stem `r` is avoided too"
+103,47,F467,−7,absent,,absent,r change before stems (-7) is not in F467,"`l` 76%, `iin` 71%. Before a plant stem `r` is avoided too (−7), but replaced by `d`/`y`/`n`; `m` rise"
+109,49,F689,7.4,conflict_candidate,,absent,"z 7.4/7.3 are in F398 (T383a), not F689 whose z are matched variants (12.4, 8.2, 3.8; IT2a 7.9, 3.3)"," stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3, ZL / IT2a; after `sh` the next w"
+110,49,F689,7.3,conflict_candidate,,absent,"z 7.4/7.3 are in F398 (T383a), not F689 whose z are matched variants (12.4, 8.2, 3.8; IT2a 7.9, 3.3)","e that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3, ZL / IT2a; after `sh` the next word st"
+112,49,F689,10%,absent,,absent,+10% nearby plumes is in F398,"nk, not a line register, T619, F689) and to nearby plumes (+10%)"
+114,49,F401,.94,absent,,absent,long-line .94 and last-word .70 are in no cited row,"The plume is not a space-saving stroke (long lines .94; last word .70, exploratory); whether m"
+115,49,F401,.70,absent,,absent,long-line .94 and last-word .70 are in no cited row,"ume is not a space-saving stroke (long lines .94; last word .70, exploratory); whether marks abbreviate"
+117,51,F708,60%,match,exact,absent,false match: quoted A 60% (ZL) hit F708 IT2a B 60%; F708 gives A 65% for the same quantity; transcription unstated: near-conflict,"nes of a paragraph only; `t` is strongest on first lines (A 60%, B 56% of t-words open them, later line"
+118,51,F708,56%,conflict_candidate,,absent,quoted 56% is the ZL value (results/t632); F708 gives IT2a 60% for B; transcription unstated in STRUCTURE.md: near-conflict,"a paragraph only; `t` is strongest on first lines (A 60%, B 56% of t-words open them, later lines 31% a"
+119,51,F708,34%,conflict_candidate,,absent,later-line t shares 31%/34% not in F708,"nes (A 60%, B 56% of t-words open them, later lines 31% and 34%; F708)"
+251,63,F467,14,absent,,absent,panel count 14 not in F467 (panel is F454),| 3 First glyph first | 0/14 | Voynich-specific as a z contrast; in 
+349,105,F478,1.33,absent,,absent,"odds ratio 1.33 belongs to T680, not F478"," lean the same way, short of the registered bar (odds ratio 1.33, T680);"
+386,155,F666,99%,match,scale,match,non-exact match read by hand: same quantity,A reader who holds the tables recovers the plaintext at 99% or more; our solver without them reads 
+387,155,F666,7,match,scale,match,non-exact match read by hand: same quantity,"the plaintext at 99% or more; our solver without them reads 7-13% (T587, F666)"
+388,155,F666,13%,match,scale,match,non-exact match read by hand: same quantity,"e plaintext at 99% or more; our solver without them reads 7-13% (T587, F666)"
+392,161,F668,.08,match,scale,absent,"false match: .08 hit ""within 8%"" in F668, a different quantity",": card habit, edge-keeping revisions, words run together at .08 | 1 | 2 | 610-614 | registered, setting"
+396,161,F668,614,absent,,artifact,"task range 610-614 in a table cell, not a quantity","-keeping revisions, words run together at .08 | 1 | 2 | 610-614 | registered, settings fixed in advance"
+421,167,F664,28%,match,trunc,absent,"false match: quoted 28% (B 24-28%) hit 28.7% below the whole-section, a different quantity", left: one-off words that split into two common words (B 24-28% vs 41.2%; pen lifts or four tables reac
+479,204,F528,.77,match,trunc,match,non-exact match read by hand: same quantity,ned roots keep word ends at natural levels (lock .32–.42 vs .77); the Voynich's oddest traits are in it
+481,205,F322,3.04,absent,,absent,T655 margin-column bits not in F322,"h no null (T655) put the margin column at ~3 bits a line (A 3.04, B 3.11) over 9–10 symbols where Pliny'"
+482,205,F322,3.11,absent,,absent,T655 margin-column bits not in F322,"l (T655) put the margin column at ~3 bits a line (A 3.04, B 3.11) over 9–10 symbols where Pliny's Latin "
+483,205,F322,9,absent,,absent,T655 margin-column bits not in F322,"t the margin column at ~3 bits a line (A 3.04, B 3.11) over 9–10 symbols where Pliny's Latin letters "
+484,205,F322,10,absent,,absent,T655 margin-column bits not in F322,"the margin column at ~3 bits a line (A 3.04, B 3.11) over 9–10 symbols where Pliny's Latin letters nee"
+485,205,F322,3.97,absent,,absent,T655 margin-column bits not in F322, B 3.11) over 9–10 symbols where Pliny's Latin letters need 3.97. T319 found no second-order link but ha
+495,214,F333,4,absent,,absent,plant-list sizes and detection rates not in F333 row, inserted after writing | none found; plants from a list of 4 null words are found at 1% of B and 3% 
+497,214,F333,3%,absent,,absent,plant-list sizes and detection rates not in F333 row,"plants from a list of 4 null words are found at 1% of B and 3% of A tokens, but a list of 40 is mostly"
+498,214,F333,40,absent,,absent,plant-list sizes and detection rates not in F333 row,"ords are found at 1% of B and 3% of A tokens, but a list of 40 is mostly missed. The glued-on glyph sc"
+501,216,F544,108,absent,,absent,108 languages not in F544,| Word-repeat patterns of 108 languages under simple schemes | 538 of
+744,266,F392,.75,absent,,absent,T776-T779 values not in F392,"est is a commoner word for line-start words (log frequency +.75, three transcriptions, both plants told"
+745,266,F392,.48,match,coarse,absent,"false match: +.48 hit "".5"" in F392, a different quantity","ry word; restarts after a plant stem carry it too (A alone +.48 and +.43; exploratory, T778); with lang"
+746,266,F392,.43,absent,,absent,T776-T779 values not in F392,"restarts after a plant stem carry it too (A alone +.48 and +.43; exploratory, T778); with language held"
+747,266,F392,.65,absent,,absent,T776-T779 values not in F392,"nd +.43; exploratory, T778); with language held both stay (+.65 and +.42), while labels show none on fe"
+748,266,F392,.42,absent,,absent,T776-T779 values not in F392,"exploratory, T778); with language held both stay (+.65 and +.42), while labels show none on few units ("
+749,266,F392,.03,absent,,absent,T776-T779 values not in F392,"stay (+.65 and +.42), while labels show none on few units (+.03, -.65 to +.77; T779) | T379 (F392), T77"
+750,266,F392,-.65,absent,,absent,T776-T779 values not in F392,"(+.65 and +.42), while labels show none on few units (+.03, -.65 to +.77; T779) | T379 (F392), T776, T77"
+751,266,F392,.77,match,scale,absent,"false match: +.77 hit ""IT2a 77% vs 46%"", a different quantity"," +.42), while labels show none on few units (+.03, -.65 to +.77; T779) | T379 (F392), T776, T778, T779 "
+773,272,F496 F499 F507,.37,absent,,absent,T439 values not in F496/F499/F507,"t off the drawing (post-stem words hold more gallows early, .37 vs .30); 70% of post-stem `o`-words go "
+774,272,F496 F499 F507,.30,absent,,absent,T439 values not in F496/F499/F507,"he drawing (post-stem words hold more gallows early, .37 vs .30); 70% of post-stem `o`-words go on `ok-"
+775,272,F496 F499 F507,70%,absent,,absent,T439 values not in F496/F499/F507,"wing (post-stem words hold more gallows early, .37 vs .30); 70% of post-stem `o`-words go on `ok-`/`ot-"
+776,272,F496 F499 F507,59%,match,scale,absent,"false match: 59% mid-line hit "".59"" given the rest of the word, a different quantity", .37 vs .30); 70% of post-stem `o`-words go on `ok-`/`ot-` (59% mid-line). Ring starts and a dropped-`q
+795,275,F485 F492 F511 F521 F522 F523,18%,match,scale,match,non-exact match read by hand: same quantity,"ext word's first stroke, and three classes hold 58% (random 18%, p .002–.004); classing the end glyph a"
+863,361,F001 F544,16,absent,,absent,follow-up count not in F001/F544, repeat exclusion holds only for habit-free schemes (F544); 16 follow-ups filed (T468-T483).
+878,367,F558,6%,match,scale,match,non-exact match read by hand: same quantity,2-21: T489: running two cipher words together now and then (6% of pairs) brings the cipher's one-off w
+985,402,F634,25%,conflict_candidate,,absent,"consistent by range: F634 says 23-27% (quoted ""near 25%"")",in rate drives word types while split share levels off near 25% (F634)
+995,406,F641 F643,23%,conflict_candidate,,absent,23% against 9% not in F641/F643, by something other than a space far more than the Voynich (23% against 9%) (F643)
+1024,414,F660,77%,conflict_candidate,,absent,"consistent by range: F660 gives 78% and 76% (quoted ""about 77%"")","it of section B compares quire 13 with quire 20 (each about 77% of its half), which differ beyond band "
+1042,420,F666,99%,match,scale,match,non-exact match read by hand: same quantity," given the true word splits the solver reads T580's text at 99% of letters, but blind only 13%, though "
+1043,420,F666,13%,match,scale,match,non-exact match read by hand: same quantity," solver reads T580's text at 99% of letters, but blind only 13%, though 69% of words are split right; a"
+1077,455,F721,400,absent,,absent,400-600 lines not in F721,641: ordinary scribes' line starts could not be measured on 400-600 lines (F721)
+1078,455,F721,600,absent,,absent,400-600 lines not in F721, ordinary scribes' line starts could not be measured on 400-600 lines (F721)
+1085,464,F746 F747 F748 F749 F750 F751 F752 F753 F754 F755 F756,47,absent,,absent,47 empty cells not in F746-F756,"- 2026-12-22: T655: 47 empty control cells filled, five unlogg"
+1149,474,F918,77,match,scale,match,non-exact match read by hand: same quantity,agent's blind splitter for the table-cipher model gets only 77 to 84% of word splits right on our own 
+1150,474,F918,84%,match,scale,match,non-exact match read by hand: same quantity,s blind splitter for the table-cipher model gets only 77 to 84% of word splits right on our own ciphers
+1172,476,F668,20%,conflict_candidate,,absent,"consistent by range: F668 gives 23.7% and 19.3% (quoted ""about 20%"")","o common words (split share at 4,000 words 7% against about 20%) (F668).**"
