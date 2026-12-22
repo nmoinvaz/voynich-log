@@ -2,6 +2,7 @@
 Pages and labels, the four pair kinds, T457's TF-IDF cosine and the stratified label nulls. Plan: results/t656/plan.md.
 Needs scikit-learn < 1.2 (Python 3.10), as T457."""
 import csv, json, re
+from collections import Counter
 from pathlib import Path
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -18,8 +19,9 @@ MIN_PAIRS = 200
 
 
 def ivtff(path):
-    """Page headers and every page's words over all loci, cleaned as t130_133.zl_lines cleans paragraph lines."""
-    hdr, words = {}, {}
+    """Page headers, every page's words over all loci (cleaned as t130_133.zl_lines cleans paragraph lines),
+    and the number of words on each of its lines that keeps any."""
+    hdr, words, shape = {}, {}, {}
     for raw in open(path, encoding="utf-8"):
         h = re.match(r"<(f\d+[rv]\d?)>\s*<!(.*)>", raw)
         if h:
@@ -30,8 +32,11 @@ def ivtff(path):
             continue
         t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[2]).replace("<->", ".")
         t = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", t)).replace(",", ".")
-        words.setdefault(m[1], []).extend(x for x in t.split(".") if re.fullmatch(r"[a-z]+", x))
-    return hdr, words
+        line = [x for x in t.split(".") if re.fullmatch(r"[a-z]+", x)]
+        words.setdefault(m[1], []).extend(line)
+        if line:
+            shape.setdefault(m[1], []).append(len(line))
+    return hdr, words, shape
 
 
 def codes(xs):
@@ -43,13 +48,14 @@ class Pages:
     """Pages with at least 50 words and a hand in the released map, with their labels as strings and codes."""
 
     def __init__(self, data, map_repo, variant="ZL"):
-        hdr, words = ivtff(Path(data) / FILES[variant])
+        hdr, words, shape = ivtff(Path(data) / FILES[variant])
         rel = {r["folio"]: r for r in csv.DictReader(open(Path(map_repo) / MAP, encoding="utf-8"))}
         self.variant = variant
         self.pages = [p for p in hdr if len(words.get(p, [])) >= MIN_WORDS and ALIAS.get(p, p) in rel]
         self.dropped = {"under 50 words": [p for p in hdr if len(words.get(p, [])) < MIN_WORDS],
                         "no hand in the map": [p for p in hdr if len(words.get(p, [])) >= MIN_WORDS and ALIAS.get(p, p) not in rel]}
         self.words = [words[p] for p in self.pages]
+        self.shape = [shape[p] for p in self.pages]
         self.size = np.array([len(w) for w in self.words])
         rank = np.empty(len(self.size), int)
         rank[np.argsort(self.size, kind="stable")] = np.arange(len(self.size))
@@ -92,6 +98,31 @@ def cosines(pages):
     """T457's measure (t457_diagnose.shared): TF-IDF over whole pages, cosine of every pair."""
     X = TfidfVectorizer(max_df=.95, min_df=2).fit_transform([" ".join(w) for w in pages])
     return (X @ X.T).toarray()
+
+
+def plant(P, words, groups, targets, rng, size=20, share=.05):
+    """One list of `size` word types per group, disjoint, drawn from the types met 5 to 50 times with two or more letters.
+    On each target page, round(share x its words) positions are replaced by uniform draws from its group's list."""
+    n = Counter(w for ws in P.words for w in ws)
+    pool = sorted(w for w, c in n.items() if 5 <= c <= 50 and len(w) >= 2)
+    names = sorted(set(groups))
+    pick = rng.choice(len(pool), size * len(names), replace=False)
+    lists = {g: [pool[x] for x in pick[size * k:size * (k + 1)]] for k, g in enumerate(names)}
+    out = [list(w) for w in words]
+    for p in targets:
+        for x in rng.choice(len(out[p]), round(share * len(out[p])), replace=False):
+            out[p][x] = lists[groups[p]][rng.integers(size)]
+    return out
+
+
+def lines(P, pages):
+    """Each page's words laid back into its manuscript lines."""
+    out = []
+    for shape, words in zip(P.shape, pages):
+        assert len(words) == sum(shape)
+        it = iter(words)
+        out.append([[next(it) for _ in range(n)] for n in shape])
+    return out
 
 
 def means(P, C):

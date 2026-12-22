@@ -4,7 +4,6 @@ c2: planted section vocabulary, S > H.  c3: label permutations of the real pages
 Usage: python -I -B t656_controls.py SCRIPTS DATA MAP_REPO T457_OUT OUTDIR CONTROL [FIRST_SEED LAST_SEED]
 Writes OUTDIR/controls/<control>_<seed>.json, one file per seed, so the seeds can run in parts."""
 import ast, json, sys
-from collections import Counter
 from pathlib import Path
 SCRIPTS, DATA, REPO, T457_OUT, OUT = map(Path, sys.argv[1:6])
 WHAT = sys.argv[6]
@@ -14,7 +13,7 @@ import numpy as np  # noqa: E402
 from sklearn.feature_extraction.text import TfidfVectorizer  # noqa: E402
 import t656_vocab as V  # noqa: E402
 
-DRAWS, LIST, SHARE = 10_000, 20, .05
+DRAWS = 10_000
 (OUT / "controls").mkdir(parents=True, exist_ok=True)
 
 
@@ -40,24 +39,10 @@ def c1(_):
             "t656 cosines": ours, "pass": ok}
 
 
-def plant(P, words, groups, targets, rng):
-    """One list of LIST word types per group, disjoint; SHARE of the words on each target page replaced from its list."""
-    n = Counter(w for ws in P.words for w in ws)
-    pool = sorted(w for w, c in n.items() if 5 <= c <= 50 and len(w) >= 2)
-    names = sorted(set(groups))
-    pick = rng.choice(len(pool), LIST * len(names), replace=False)
-    lists = {g: [pool[x] for x in pick[LIST * k:LIST * (k + 1)]] for k, g in enumerate(names)}
-    out = [list(w) for w in words]
-    for p in targets:
-        for x in rng.choice(len(out[p]), round(SHARE * len(out[p])), replace=False):
-            out[p][x] = lists[groups[p]][rng.integers(LIST)]
-    return out
-
-
 def c2(seed):
     k = P.kinds()
     targets = np.union1d(P.i[k["S"]], P.j[k["S"]])
-    words = plant(P, P.words, P.labels["section"], targets, np.random.default_rng(100 + seed))
+    words = V.plant(P, P.words, P.labels["section"], targets, np.random.default_rng(100 + seed))
     C = V.cosines(words)
     r = V.null(P, C, "section", DRAWS, 1100 + seed)
     return {"seed": seed, "planted pages": len(targets), "means": V.means(P, C), **r, "pass": r["S-H"]["p"] < .01}
@@ -76,7 +61,7 @@ def c3(seed):
 
 
 def c4(seed):
-    words = plant(P, P.words, P.labels["hand"], range(len(P.pages)), np.random.default_rng(400 + seed))
+    words = V.plant(P, P.words, P.labels["hand"], range(len(P.pages)), np.random.default_rng(400 + seed))
     C = V.cosines(words)
     r = V.null(P, C, "hand", DRAWS, 1400 + seed)
     return {"seed": seed, "means": V.means(P, C), **r, "p < .01": {t: r[t]["p"] < .01 for t in r}}
