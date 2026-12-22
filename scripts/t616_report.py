@@ -73,7 +73,7 @@ def flat(x):
 def graph(res, out):
     svg = dg.Svg(900)
     dg.caption(svg, 16, 24, "Share of y-words that open a line, by how the first word is spelled",
-               "Dots: seeds 1040-1044. Bar: median. No variant moves toward the manuscript.")
+               "Dots: seeds 1040-1044. Bar: median. No variant comes near the manuscript (red line).")
     dg.legend(svg, 884, 56, [("model text", dg.SERIES[0]), ("its general line-start share", dg.SERIES[-1]),
                              ("Voynich y share", dg.SERIES[7])])
     names = {"v0": "v0 as is", "v1": "v1 no junction", "v2": "v2 as after -y", "v1c": "v1c card only"}
@@ -94,9 +94,9 @@ def graph(res, out):
             for k, x in enumerate(xs):
                 dg.marker(svg, "circle", X(i) - 14 + 7 * k, Y(x["y"]), dg.SERIES[0],
                           f"{v} {L} seed {SEEDS[k]}: {x['y']:.1%} (general {x['general']:.1%})")
-            svg.text(X(i), Y(mid) + 22, f"{mid:.1%}", 11, anchor="middle", tabular=True)
+            svg.text(X(i), Y(min(x["y"] for x in xs)) + 20, f"{mid:.1%}", 11, anchor="middle", tabular=True)
         if L == "A":
-            dg.callout(svg, X(2), Y(res["medians"][L]["v2"]["y"]), "after -y the chart names a table poor in y", dx=60, dy=-50)
+            dg.callout(svg, X(2), Y(res["medians"][L]["v2"]["y"]), "v2 on A: up, still below general", dx=60, dy=-50)
         top += 310
     height = dg.footnote(svg, ["scripts/t616_line_start.py, t616_report.py", "T595 scribes on the Latin Bible", "ZL3b"],
                          dg.host_specs(), [], top - 30, "github.com/nmoinvaz/voynich-log")
@@ -159,6 +159,12 @@ if __name__ == "__main__":
     md += ["", "## T448 misses by seed", "", "| Section | Variant | " + " | ".join(map(str, SEEDS)) + " |", "|---|---|" + "---|" * len(SEEDS)]
     md += [f"| {L} | {v} | " + " | ".join(", ".join(res["runs"][L][v][str(s)]["miss_list"]) or "none" for s in SEEDS) + " |"
            for L in "AB" for v in VARIANTS]
-    md += ["", "![y line-start share per variant and section](t616.svg)"]
+    md += ["", "![y line-start share per variant and section](t616.svg)", "", "## Notes (written after the numbers; exploratory)", "",
+           "- y-words open 14.8% of the manuscript's A lines (231 of 1,557) and 14.4% of its B lines (355 of 2,466). In v0 they open about 2% of model lines.",
+           "- The plan expected v2 not to raise y on A. It did, from 7.0% to 10.7%. The count of one y entry in gamma1 ignored how often its letter (s) comes up. It stays below the general share.",
+           "- On B, v2 is v0 with other random draws, as the plan said: gamma1 is not on that desk.",
+           "- Dropping the glance at line starts (v1c) changes y little, so the glance is not what keeps y out.",
+           "- These variants change only how the first word is spelled. None of them tests a different word choice, an added stroke, or a form used only at line starts.",
+           "- v0 on these seeds misses a median 4 T448 traits on A (T595, seeds 980-984: 2)."]
     (out / "t616.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
     graph(res, out)
