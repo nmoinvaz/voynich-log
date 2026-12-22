@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 184, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 166, in main
+    if jobs[:1] == ["--child"]: return child(jobs[1], reading, jobs[2], outdir)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 158, in child
+    elif job in ("t611", "t636"): f(reading)
+                                  ~^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 92, in t636
+    M.main(Path(sys.argv[1]), "")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t636_roles.py", line 254, in main
+    row(name, lg, *(f"{v:.3f}" for v in baseline(d, name, mutation == "flag")))
+                                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t636_roles.py", line 70, in baseline
+    raise ValueError("T635 baseline mismatch")
+ValueError: T635 baseline mismatch

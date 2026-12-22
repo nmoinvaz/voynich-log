@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 184, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 166, in main
+    if jobs[:1] == ["--child"]: return child(jobs[1], reading, jobs[2], outdir)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 158, in child
+    elif job in ("t611", "t636"): f(reading)
+                                  ~^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t646_run.py", line 77, in t611
+    if reading == "ZL": M.reproduce(data, False)
+                        ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/nathan/Source/voynich-log-wt/t821/scripts/t611_openings.py", line 69, in reproduce
+    raise ValueError(f"F679 mismatch {lg} {label}: {check}")
+ValueError: F679 mismatch A all: {'words': 11081, 'lines': 1557, 'y_words': 688, 'y_open': 226, 'y_share_open': 0.32848837209302323, 'all_open': 0.14051078422525043}

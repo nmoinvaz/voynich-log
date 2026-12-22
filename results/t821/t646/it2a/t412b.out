@@ -1,0 +1,56 @@
+## T412b: run lengths of e and i, spelled or counted?
+
+Frame share R = excess I(length; frame) / H(length), null = length shuffled within page (100x); 95% interval from half-page subsamples.
+
+### Controls (Bible words poured into the Voynich's ZL lines)
+
+| Text | Letter | Runs | Lengths 1/2/3/4+ | R (95%) |
+|---|---|---:|---|---|
+| Latin | r | 8274 | 0.93 / 0.07 / 0.00 / 0.00 | 0.590 (0.563 to 0.617) |
+| Latin | s | 10365 | 0.96 / 0.04 / 0.00 / 0.00 | 0.628 (0.599 to 0.657) |
+| Latin | l | 3861 | 0.86 / 0.14 / 0.00 / 0.00 | 0.594 (0.565 to 0.622) |
+| Italian | l | 7852 | 0.83 / 0.17 / 0.00 / 0.00 | 0.773 (0.753 to 0.793) |
+| Italian | t | 5409 | 0.88 / 0.12 / 0.00 / 0.00 | 0.694 (0.666 to 0.723) |
+| Italian | s | 6676 | 0.87 / 0.13 / 0.00 / 0.00 | 0.771 (0.749 to 0.793) |
+| Italian | c | 5058 | 0.89 / 0.11 / 0.00 / 0.00 | 0.759 (0.733 to 0.786) |
+| German | l | 3494 | 0.79 / 0.21 / 0.00 / 0.00 | 0.740 (0.711 to 0.770) |
+| German | t | 5681 | 0.91 / 0.09 / 0.00 / 0.00 | 0.723 (0.698 to 0.749) |
+| German | n | 12153 | 0.97 / 0.03 / 0.00 / 0.00 | 0.579 (0.545 to 0.612) |
+| Latin, r lengths redrawn in all runs (free) | r | | | 0.008 |
+| Latin, r lengths redrawn in half the runs | r | | | 0.130 |
+
+Lowest natural R 0.579; controls pass (free <= .05, natural >= .5, free < half < natural).
+
+### Voynich
+
+| Text | Glyph | Runs | Lengths 1/2/3/4+ | R (95%) | Reading |
+|---|---|---:|---|---|---|
+| ZL A | e | 2579 | 0.71 / 0.26 / 0.03 / 0.00 | 0.131 (0.104 to 0.159) | partly free |
+| ZL A | i | 1967 | 0.22 / 0.76 / 0.02 / 0.00 | 0.143 (0.101 to 0.185) | partly free |
+| ZL B | e | 9785 | 0.66 / 0.31 / 0.03 / 0.00 | 0.174 (0.154 to 0.194) | partly free |
+| ZL B | i | 4553 | 0.43 / 0.55 / 0.03 / 0.00 | 0.089 (0.063 to 0.115) | counted |
+| IT A | e | 2579 | 0.71 / 0.26 / 0.03 / 0.00 | 0.129 (0.100 to 0.157) | counted |
+| IT A | i | 1967 | 0.22 / 0.76 / 0.02 / 0.00 | 0.145 (0.100 to 0.190) | partly free |
+| IT B | e | 9785 | 0.66 / 0.31 / 0.03 / 0.00 | 0.174 (0.154 to 0.193) | partly free |
+| IT B | i | 4553 | 0.43 / 0.55 / 0.03 / 0.00 | 0.090 (0.067 to 0.113) | counted |
+| Timm generator | e | 2273 | 0.55 / 0.44 / 0.01 / 0.00 | 0.098 (0.067 to 0.129) | descriptive |
+| Timm generator | i | 2589 | 0.54 / 0.43 / 0.03 / 0.00 | 0.085 (0.065 to 0.105) | descriptive |
+| Naibbe cipher | e | 15761 | 0.59 / 0.37 / 0.04 / 0.00 | 0.268 (0.256 to 0.280) | descriptive |
+| Naibbe cipher | i | 7605 | 0.44 / 0.52 / 0.04 / 0.00 | 0.235 (0.221 to 0.249) | descriptive |
+
+Transcription check (descriptive): aligned ZL / IT2a words with the same frame whose run lengths differ: e 0.000 of 12364, i 0.000 of 6520.
+
+### Exploratory: what else sets the length, given the frame (excess bits, z)
+
+| Text | Glyph | Line's last word | Next word's first glyph | Previous word's last glyph | Page |
+|---|---|---|---|---|---|
+| ZL A | e | +0.0006 (0.2) | -0.0096 (-1.3) | -0.0121 (-2.2) | +0.0042 (0.6) |
+| ZL A | i | +0.0026 (0.6) | -0.0099 (-1.5) | +0.0028 (0.4) | +0.0101 (1.4) |
+| ZL B | e | +0.0014 (1.2) | +0.0040 (1.5) | +0.0048 (2.3) | +0.0286 (8.4) |
+| ZL B | i | +0.0019 (1.1) | +0.0091 (2.0) | +0.0060 (1.7) | +0.0883 (14.2) |
+| IT A | e | -0.0005 (-0.2) | -0.0085 (-1.5) | -0.0114 (-2.3) | +0.0051 (0.8) |
+| IT A | i | +0.0020 (0.8) | -0.0078 (-0.9) | +0.0028 (0.5) | +0.0104 (1.6) |
+| IT B | e | +0.0009 (0.7) | +0.0039 (1.3) | +0.0049 (2.1) | +0.0270 (7.6) |
+| IT B | i | +0.0017 (0.9) | +0.0079 (2.1) | +0.0053 (1.3) | +0.0889 (15.9) |
+
+Verdict: e A: undecided; e B: partly free; i A: partly free; i B: counted.
