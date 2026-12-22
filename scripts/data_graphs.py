@@ -240,13 +240,16 @@ def better_hint(svg, x, y, w, h, where="corner", label="better", reverse=False):
 
 
 def legend(svg, right, y, items):
-    """Dots and labels right-aligned at right, items as (label, color)."""
-    lx = right
-    for label, color in reversed(items):
-        svg.text(lx, y, label, size=11, fill=INK, anchor="end")
-        lx -= text_width(label, 11) + 10
-        svg.add(f'<circle cx="{lx:.1f}" cy="{y - 4}" r="4.5" fill="{color}"/>')
-        lx -= 16
+    """Dots and labels right-aligned at right, items as (label, color).
+
+    The row is one text run, so each dot stays beside its own label whatever
+    widths the font gives the labels.
+    """
+    run = "".join(
+        f'<tspan dx="{16 if k else 0}" font-size="14" fill="{color}">\u25cf</tspan>'
+        f'<tspan dx="5" fill="{INK}">{esc(label)}</tspan>'
+        for k, (label, color) in enumerate(items))
+    svg.add(f'<text x="{right:.1f}" y="{y}" font-size="11" text-anchor="end">{run}</text>')
 
 
 def caption(svg, x, y, title, sub):
@@ -342,17 +345,16 @@ def heat_header(svg, x, y, cols, w):
 def heat_key(svg, right, y, better="faster", worse="slower"):
     """Swatches for better, worse and within the noise, right-aligned at right, and
     the opacity steps on the line below."""
-    x = right
-    svg.text(x, y, "plain: within noise", size=11, fill=INK, anchor="end")
-    x -= text_width("plain: within noise", 11) + 18
-    for label, color in ((worse, HEAT_WORSE), (better, HEAT_BETTER)):
-        svg.text(x, y, label, size=11, fill=INK, anchor="end")
-        x -= text_width(label, 11) + 6
-        for _, op in HEAT_STEPS:
-            x -= 14
-            svg.add(f'<rect x="{x:.1f}" y="{y - 10:.1f}" width="12" height="12" rx="2" '
-                    f'fill="{color}" fill-opacity="{op}"/>')
-        x -= 14
+    # One text run, as in legend, so the swatches stay beside their labels
+    run = ""
+    for label, color in ((better, HEAT_BETTER), (worse, HEAT_WORSE)):
+        for k, (_, op) in enumerate(reversed(HEAT_STEPS)):
+            gap = 18 if run and not k else 1
+            run += (f'<tspan dx="{gap}" font-size="15" fill="{color}" fill-opacity="{op}">'
+                    f'\u25a0</tspan>')
+        run += f'<tspan dx="5" fill="{INK}">{esc(label)}</tspan>'
+    run += f'<tspan dx="18" fill="{INK}">plain: within noise</tspan>'
+    svg.add(f'<text x="{right:.1f}" y="{y}" font-size="11" text-anchor="end">{run}</text>')
     svg.text(right, y + 16, f"darker: {HEAT_STEPS[1][0]:.0f}% and {HEAT_STEPS[0][0]:.0f}% or more",
              size=10, anchor="end")
 
