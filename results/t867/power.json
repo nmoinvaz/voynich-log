@@ -1,0 +1,79 @@
+{
+ "runs": 1000,
+ "IT": {
+  "unplanted": {
+   "runs": 1000,
+   "supported": 12,
+   "refuted": 967,
+   "p at most .005": 12,
+   "mean D": -0.0005287534535774499,
+   "sd D": 0.023358870530091475,
+   "mean SE": 0.021559813755165403,
+   "mean placebo D": 0.00015022207279207384
+  },
+  "habit": {
+   "runs": 1000,
+   "supported": 4,
+   "refuted": 977,
+   "p at most .005": 4,
+   "mean D": -0.0011302347681599026,
+   "sd D": 0.02150813083719654,
+   "mean SE": 0.02138775381202155,
+   "mean placebo D": 6.466338522833284e-05
+  },
+  "plant": {
+   "runs": 1000,
+   "supported": 967,
+   "refuted": 9,
+   "p at most .005": 968,
+   "mean D": -0.10046509409700685,
+   "sd D": 0.02207234039782478,
+   "mean SE": 0.02221354160388615,
+   "mean placebo D": -0.0005730557306886834
+  },
+  "chance an arm fails": {
+   "unplanted supported": 0.03473044475156022,
+   "unplanted refuted": 3.6252616566478935e-06,
+   "habit": 0.0001742036964378755,
+   "plant": 0.0004003363114104541
+  }
+ },
+ "ZL": {
+  "unplanted": {
+   "runs": 1000,
+   "supported": 3,
+   "refuted": 983,
+   "p at most .005": 3,
+   "mean D": 0.000998306969021653,
+   "sd D": 0.021438018762363564,
+   "mean SE": 0.02128947643718777,
+   "mean placebo D": 0.0003936412400528745
+  },
+  "habit": {
+   "runs": 1000,
+   "supported": 6,
+   "refuted": 986,
+   "p at most .005": 6,
+   "mean D": 0.0005208991878333165,
+   "sd D": 0.021436840165989644,
+   "mean SE": 0.02086310272065459,
+   "mean placebo D": -0.0008619213361483291
+  },
+  "plant": {
+   "runs": 1000,
+   "supported": 978,
+   "refuted": 5,
+   "p at most .005": 978,
+   "mean D": -0.10115191358748814,
+   "sd D": 0.02209866663822752,
+   "mean SE": 0.021855196359368903,
+   "mean placebo D": -2.5759858394136803e-05
+  },
+  "chance an arm fails": {
+   "unplanted supported": 3.6553688012558675e-05,
+   "unplanted refuted": 5.160150085004034e-11,
+   "habit": 0.001429802720600559,
+   "plant": 6.060097539883902e-05
+  }
+ }
+}
