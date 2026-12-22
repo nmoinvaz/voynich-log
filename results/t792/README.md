@@ -31,7 +31,7 @@ Flagged findings:
 Notes:
 - F123 and F124 are the two T785 already found to reproduce only under the logged-era reader. The other eight are new candidates; F050 is the only supported one.
 - 81 of the 112 findings have no T763 position unit, so their share is the corpus-wide token share (1.04%, under the bar). They are not flagged, but 3.09% of word types are new with letters: a finding that counts word types or vocabulary could shift more than its token share shows.
-- Counting spelling, not membership, gives larger shares than T763's `counts.csv` for the same unit (F050 A/break: 37 here, 15 there). The flag here uses the spelling count the issue asks for. Under T763's membership count F050, F095, F119 and F138 would not flag.
+- Counting spelling, not membership, gives larger shares than T763's `counts.csv` for the same unit (F050 A/break: 37 here, 15 there). The flag here uses the spelling count the issue asks for. Under T763's membership count only F123 and F124 (page-adjacent, 29/1443) flag; the other eight do not.
 - tier B findings rest on a task or T763 candidate script, not on the result file's own script; none flagged.
 - 39 pre-fix findings reach no changed reader (they use `repeat_screen` or script-local readers that still discard braces).
 - Static call graph: reach by name through imports and function bodies, so a script that imports a reader and never calls it counts as reaching it.
