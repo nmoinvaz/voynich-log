@@ -1,0 +1,15 @@
+## T487: the sheet of word parts revised at each new quire
+
+Sheets: A: 11; B: 9. Voynich drift: A: rho +0.267, p 0.005; B: rho +0.254, p 0.005.
+
+### Controls
+
+1. Harness: Timm misses 7 in A and 4 in B: pass
+A 0 [3, 3, 3, 4, 3] [0.039, 0.001, 0.021, 0.009, -0.021]
+B 0 [4, 4, 4, 4, 4] [0.036, -0.006, 0.036, 0.076, -0.024]
+2. r = 0 against T467: misses A [3, 3, 3, 4, 3] (T467 [3, 3, 3, 4, 3]), B [4, 4, 4, 4, 4] (T467 [4, 4, 4, 4, 4]); 6 of 6 saved texts byte-identical: pass
+A 1.0 [5, 5, 5, 4, 4] [0.148, 0.043, 0.043, -0.009, -0.034]
+3. Legality, each word on the sheet in use (control runs): pass
+4. The mechanism can make drift, A: rho at r = 1 +0.148 +0.043 +0.043 -0.009 -0.034 (highest p 0.856); at r = 0 +0.039 +0.001 +0.021 +0.009 -0.021: FAIL
+
+Verdict: control-failed
