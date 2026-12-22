@@ -132,6 +132,12 @@ def echo(lines, r=None):
     return {"echo": res[0][1], "echo_z": res[0][2], "peak": peak, "n": res[0][0]}
 
 
+# Only the two cells scored are counted. The pairings before them stay, so the random stream and the
+# numbers are those of the full screen.
+Q.T.PAIRINGS = {"word i -> word i+1": [("word", "word")], "word i -> word i+2": [], "word i -> word i+3": [],
+                "line start -> next line start": [("F", "F")]}
+
+
 def openings(paras, L):
     rec = {(d["pairing"], d["fx"], d["fy"]): d for d in Q.T.screen(paras, (7 if L == "A" else 1007) + 13)}
     o, w = rec["line start -> next line start", "F", "F"], rec["word i -> word i+1", "word", "word"]
@@ -308,7 +314,7 @@ def key(job): return "|".join(map(str, job))
 
 
 def jobs(js):
-    for j, x in pool.imap_unordered(run, js, 1):
+    for j, x in pool.imap_unordered(run, [j for j in js if key(j) not in res["runs"]], 1):
         res["runs"][key(j)] = x; save()
         f = x.get("four", {})
         print(j, x.get("undecodable") or (round(x.get("recovered", 1), 4), {k: round(f[k], 3) for k in ("peak", "open", "word")},
@@ -320,7 +326,8 @@ if __name__ == "__main__":
     assert os.environ.get("PYTHONHASHSEED") == "0" and not sys.flags.ignore_environment
     setup()
     OUT = U.OUT; OUT.mkdir(parents=True, exist_ok=True); RES = HERE.parent / "results"
-    md, res = [], {"runs": {}}
+    done = json.loads((OUT / "t549.json").read_text())["runs"] if (OUT / "t549.json").exists() else {}
+    md, res = [], {"runs": done}
     if not controls(): stop("control-failed")
     for L in "AB":
         S.VOY[L] = {"words": SC.words(SC.structure(L))}
