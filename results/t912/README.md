@@ -29,7 +29,7 @@ CONTROL-FAILED. IT2a-A failed both length-plant gates (828 of 1,000 against a ba
 
 - B types with z > 2 (plain null): 10 of 52 (IT2a), 14 of 58 (ZL3b). Late types: `otar` (.636 mean place, z 3.7), `ar`, `otal`, `chedy` (.545, z 2.3). Early types: `qokey`, `qokeey`, `qokeedy`, `shey` (mean place .36 to .45, z -2 to -3). 25 of 52 and 27 of 58 types sit late.
 - A first-line cells have no K types (92 lines or fewer); later lines give the same d as the whole cell.
-- Beside, same rule: 21 of 22 Timm and Naibbe texts call free, one calls template; Dante verse calls template (d .053, .036).
+- Beside, same rule: all 21 Timm and Naibbe texts call free; Dante verse calls template (d .053, .036).
 - Plot: `t912.svg`. Tables: `scores.csv`, `types.csv`, `beside.csv`, `beside_edges.csv`.
 
 ## Deviations
