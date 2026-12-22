@@ -57,6 +57,15 @@ md += ["", "### The 12 T448 traits", ""] + table([(SC.LABEL[k], trait(k), fmts[k
 md += ["", "### Traits missed (of 12)", "", "| Text | Median | Per seed |", "|---|---:|---|"]
 md += [f"| {L}, y to {name(t)} | {med(len(x['misses']) for x in texts[t, L]):g} | "
        + "; ".join(", ".join(x["misses"]) or "none" for x in texts[t, L]) + " |" for L in "BA" for t in ARMS]
+md += ["", "## Reading (exploratory, decides nothing)", "",
+       "- y to gamma1 couples well above every other arm, in both sections and on every seed.",
+       "- alpha, the other q-heavy table, loses 31% of r2's B edge. It is also the table the deck gives on 44 of 52 cards, so this "
+       "arm mixes both readings.",
+       "- gamma2 opens the fewest spellings with q and couples as much as alpha. Without it the five other arms rank almost as the "
+       "q share does; with it rho is +0.64. The q share alone does not order the arms.",
+       "- gamma1 and gamma2 are both one-card tables and differ by 0.077 bits, so rarity alone does not explain the coupling either.",
+       "- Even the lowest arm keeps about half of r2's B edge. No arm leaves y to the cards, so the share carried by the other four "
+       "chart entries is not measured here."]
 (out / "t571.md").write_text("\n".join(md) + "\n")
 print("\n".join(md))
 
