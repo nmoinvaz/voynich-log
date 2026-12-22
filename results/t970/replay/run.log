@@ -1,0 +1,80 @@
+## T535 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. Edge-keeping off against T531 B seed 580: lines byte-identical, layout byte-identical.
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+wrote ('full', 'B', 610) {'recovered': 0.9930278884462151, 'shared': 0, 'habit': 10729, 'edges_changed': 0, 'codes_changed': 95, 'tried': 168, 'stuck': 46, 'fallback': 86}
+wrote ('full', 'B', 611) {'recovered': 0.9945060722359498, 'shared': 0, 'habit': 10863, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'stuck': 34, 'fallback': 86}
+wrote ('full', 'B', 612) {'recovered': 0.9951002227171493, 'shared': 0, 'habit': 10782, 'edges_changed': 0, 'codes_changed': 106, 'tried': 168, 'stuck': 33, 'fallback': 95}
+wrote ('full', 'B', 613) {'recovered': 0.9956465867666728, 'shared': 0, 'habit': 10787, 'edges_changed': 0, 'codes_changed': 103, 'tried': 168, 'fallback': 91, 'stuck': 38}
+wrote ('full', 'B', 614) {'recovered': 0.9958086655839052, 'shared': 0, 'habit': 10879, 'edges_changed': 0, 'codes_changed': 115, 'tried': 168, 'fallback': 95, 'stuck': 29}
+wrote ('full', 'A', 610) {'recovered': 0.9925668449197861, 'shared': 0, 'habit': 5292, 'edges_changed': 0, 'codes_changed': 119, 'tried': 210, 'stuck': 53, 'fallback': 111}
+wrote ('full', 'A', 611) {'recovered': 0.9946135200646378, 'shared': 0, 'habit': 5368, 'edges_changed': 0, 'codes_changed': 122, 'tried': 210, 'stuck': 41, 'fallback': 110}
+wrote ('full', 'A', 612) {'recovered': 0.9934464976364418, 'shared': 0, 'habit': 5369, 'edges_changed': 0, 'codes_changed': 124, 'tried': 210, 'stuck': 41, 'fallback': 120}
+wrote ('full', 'A', 613) {'recovered': 0.9948511665325824, 'shared': 0, 'habit': 5356, 'edges_changed': 0, 'codes_changed': 129, 'tried': 210, 'fallback': 113, 'stuck': 45}
+wrote ('full', 'A', 614) {'recovered': 0.993520055695389, 'shared': 0, 'habit': 5407, 'edges_changed': 0, 'codes_changed': 136, 'tried': 210, 'fallback': 122, 'stuck': 36}
+wrote ('h0', 'B', 610) {'recovered': 0.9954917173411617, 'shared': 0, 'habit': 0, 'edges_changed': 0, 'codes_changed': 95, 'tried': 168, 'stuck': 46, 'fallback': 86}
+wrote ('h0', 'B', 611) {'recovered': 0.9966352978287156, 'shared': 0, 'habit': 0, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'stuck': 34, 'fallback': 86}
+wrote ('h0', 'B', 612) {'recovered': 0.9968819599109131, 'shared': 0, 'habit': 0, 'edges_changed': 0, 'codes_changed': 106, 'tried': 168, 'stuck': 33, 'fallback': 95}
+wrote ('r0', 'B', 610) {'recovered': 0.993394841685888, 'shared': 0, 'habit': 10715, 'edges_changed': 0, 'codes_changed': 0}
+wrote ('r0', 'B', 611) {'recovered': 0.9928500078860207, 'shared': 0, 'habit': 10836, 'edges_changed': 0, 'codes_changed': 0}
+wrote ('r0', 'B', 612) {'recovered': 0.9930040613127211, 'shared': 0, 'habit': 10764, 'edges_changed': 0, 'codes_changed': 0}
+wrote ('f0', 'B', 610) {'recovered': 0.993530182978966, 'shared': 0, 'habit': 9919, 'edges_changed': 0, 'codes_changed': 95, 'tried': 168, 'stuck': 46, 'fallback': 86}
+wrote ('f0', 'B', 611) {'recovered': 0.9957817933078721, 'shared': 0, 'habit': 10089, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'stuck': 34, 'fallback': 86}
+wrote ('f0', 'B', 612) {'recovered': 0.996237815652967, 'shared': 0, 'habit': 9966, 'edges_changed': 0, 'codes_changed': 106, 'tried': 168, 'stuck': 33, 'fallback': 95}
+
+3 and 4. Tables and reader:
+
+| Arm | Section | Seed | Recovered | Shared | Entries with an edge changed | Entries changed, last quire | Draws | Stuck |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| full | B | 610 | 99.30% | 0 | 0 | 95 | 168 | 46 |
+| full | B | 611 | 99.45% | 0 | 0 | 107 | 168 | 34 |
+| full | B | 612 | 99.51% | 0 | 0 | 106 | 168 | 33 |
+| full | B | 613 | 99.56% | 0 | 0 | 103 | 168 | 38 |
+| full | B | 614 | 99.58% | 0 | 0 | 115 | 168 | 29 |
+| full | A | 610 | 99.26% | 0 | 0 | 119 | 210 | 53 |
+| full | A | 611 | 99.46% | 0 | 0 | 122 | 210 | 41 |
+| full | A | 612 | 99.34% | 0 | 0 | 124 | 210 | 41 |
+| full | A | 613 | 99.49% | 0 | 0 | 129 | 210 | 45 |
+| full | A | 614 | 99.35% | 0 | 0 | 136 | 210 | 36 |
+| h0 | B | 610 | 99.55% | 0 | 0 | 95 | 168 | 46 |
+| h0 | B | 611 | 99.66% | 0 | 0 | 107 | 168 | 34 |
+| h0 | B | 612 | 99.69% | 0 | 0 | 106 | 168 | 33 |
+| r0 | B | 610 | 99.34% | 0 | 0 | 0 | 0 | 0 |
+| r0 | B | 611 | 99.29% | 0 | 0 | 0 | 0 | 0 |
+| r0 | B | 612 | 99.30% | 0 | 0 | 0 | 0 | 0 |
+| f0 | B | 610 | 99.35% | 0 | 0 | 95 | 168 | 46 |
+| f0 | B | 611 | 99.58% | 0 | 0 | 107 | 168 | 34 |
+| f0 | B | 612 | 99.62% | 0 | 0 | 106 | 168 | 33 |
+
+Controls pass on the verdict texts: True
+scored ('full', 'B', 610) 4 ['wordmi', 'near', 'drift', 'types'] 0.244
+scored ('full', 'B', 611) 2 ['wordmi', 'types'] 0.245
+scored ('full', 'B', 612) 1 ['types'] 0.242
+scored ('full', 'B', 613) 1 ['types'] 0.242
+scored ('full', 'B', 614) 1 ['types'] 0.252
+scored ('full', 'A', 610) 3 ['R', 'near', 'halves'] 0.121
+scored ('full', 'A', 611) 2 ['near', 'halves'] 0.124
+scored ('full', 'A', 612) 1 ['near'] 0.125
+scored ('full', 'A', 613) 2 ['near', 'halves'] 0.128
+scored ('full', 'A', 614) 2 ['near', 'halves'] 0.127
+scored ('h0', 'B', 610) 3 ['wordmi', 'near', 'halves'] 0.244
+scored ('h0', 'B', 611) 3 ['wordmi', 'near', 'halves'] 0.242
+scored ('h0', 'B', 612) 2 ['wordmi', 'near'] 0.246
+scored ('r0', 'B', 610) 3 ['wordmi', 'drift', 'types'] 0.236
+scored ('r0', 'B', 611) 3 ['wordmi', 'drift', 'types'] 0.238
+scored ('r0', 'B', 612) 3 ['wordmi', 'drift', 'types'] 0.24
+scored ('f0', 'B', 610) 3 ['wordmi', 'near', 'drift'] 0.235
+scored ('f0', 'B', 611) 2 ['wordmi', 'halves'] 0.251
+scored ('f0', 'B', 612) 2 ['wordmi', 'near'] 0.242
+verdict: favored
