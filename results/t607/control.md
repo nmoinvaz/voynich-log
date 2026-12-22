@@ -1,0 +1,7 @@
+- as is regenerates results/t580/B_seed900 (lines, layout): pass
+- as is unit records equal results/t587/t580_B_units.jsonl byte for byte: pass
+- no cap, no run-on equals T572's own make((4, B, .05, 900)) (lines, layout): pass
+- as is round 0, seed 0: accuracy 0.126 and split match 0.690; T587 mdl arm 0.126 and 0.690: pass
+- as is round 0, seed 1: accuracy 0.138 and split match 0.695; T587 mdl arm 0.138 and 0.695: pass
+- as is round 0, seed 2: accuracy 0.132 and split match 0.715; T587 mdl arm 0.132 and 0.715: pass
+- Naibbe loop control (seed 0): 0.903 at round 0 to 0.974 at round 3, stop rule (bar 0.85): pass
