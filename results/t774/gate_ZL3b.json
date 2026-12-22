@@ -1,0 +1,61 @@
+{
+ "reading": "ZL3b",
+ "dropped": {
+  "same-page breaks": 514,
+  "head not a gallows": 70,
+  "line 2 opener unreadable": 1,
+  "no paragraph mark": 1
+ },
+ "pages_with_one_unit": 71,
+ "units_by_language": {
+  "A": 102,
+  "B": 340
+ },
+ "control": {
+  "pages": 144,
+  "observed": 504,
+  "expected": 310.0527369698421,
+  "ratio": 1.6255299176701754,
+  "p": 9.999000099990002e-05,
+  "cut": 332,
+  "interval": [
+   1.5308180581703037,
+   1.716898873211734
+  ],
+  "counts": [
+   63,
+   89,
+   89,
+   106,
+   66,
+   49,
+   42
+  ],
+  "counts_expected": [
+   43.40262371193648,
+   59.23856142201143,
+   51.2784778326799,
+   67.7130254553399,
+   48.78036586664479,
+   17.333023869796477,
+   22.30665881143315
+  ],
+  "units": 2119
+ },
+ "control_ok": true,
+ "gate": {
+  "pages": 144,
+  "movable": 371,
+  "expected": 56.409795759795756,
+  "null_mean": 56.4238,
+  "null_sd": 3.959468848216892,
+  "cut": 64,
+  "goal_mean": 78.65,
+  "planted_mean": 78.65,
+  "completed": 20,
+  "detected": 20,
+  "false": 1,
+  "testable": true,
+  "units": 442
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "reading": "IT2a",
+ "dropped": {
+  "same-page breaks": 548,
+  "head not a gallows": 100,
+  "line 2 opener unreadable": 2,
+  "previous paragraph has one line": 8,
+  "new paragraph has one line": 4
+ },
+ "pages_with_one_unit": 71,
+ "units_by_language": {
+  "A": 97,
+  "B": 337
+ },
+ "control": {
+  "pages": 143,
+  "observed": 491,
+  "expected": 301.8298301627713,
+  "ratio": 1.6267444464823528,
+  "p": 9.999000099990002e-05,
+  "cut": 324,
+  "interval": [
+   1.5315211638343675,
+   1.7193585929282373
+  ],
+  "counts": [
+   60,
+   85,
+   89,
+   104,
+   66,
+   46,
+   41
+  ],
+  "counts_expected": [
+   41.232671354488104,
+   57.301991845000074,
+   51.478547063599116,
+   67.33431369967148,
+   46.78566167152956,
+   16.269122138075588,
+   21.427522390407365
+  ],
+  "units": 2058
+ },
+ "control_ok": true,
+ "gate": {
+  "pages": 143,
+  "movable": 363,
+  "expected": 55.98213453213452,
+  "null_mean": 56.0112,
+  "null_sd": 3.6826722037129507,
+  "cut": 63,
+  "goal_mean": 73.8,
+  "planted_mean": 73.85,
+  "completed": 20,
+  "detected": 19,
+  "false": 2,
+  "testable": true,
+  "units": 434
+ }
+}
