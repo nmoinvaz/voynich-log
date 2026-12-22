@@ -203,12 +203,12 @@ for L in "AB":
     W, X0, Y0, PW, PH = 940, 70, 96, 820, 460
     svg = dg.Svg(W)
     dg.caption(svg, 16, 24, f"Section {L}: split share against word types",
-               "Cells: J commonest short words, chance j of writing straight on; medians of fit seeds 480-482. Lines join rising j.")
+               "Cells: J commonest short words, chance j of writing straight on; medians of fit seeds 480-482. Lines join rising j. T598, T602: their chosen cells.")
     look = {J: (dg.SERIES[i], dg.SHAPES[i]) for i, J in enumerate(JS)}
     other = {"T598": (dg.SERIES[3], dg.SHAPES[3], t598["final"][f"{L}|{t598['chosen']}"]),
              "T602": (dg.SERIES[4], dg.SHAPES[5], t602["final"]["|".join(map(str, (L, *t602['chosen'][L])))])}
-    dg.legend(svg, W - 16, 62, [(f"J {J} ({look[J][1]}s)", look[J][0]) for J in JS]
-              + [(f"{n} chosen ({'inverted ' if s == 'triangle-down' else ''}triangles)", c) for n, (c, s, _) in other.items()])
+    dg.legend(svg, W - 16, 62, [(f"J {J}, {look[J][1]}", look[J][0]) for J in JS]
+              + [(f"{n}, {s.replace('triangle-down', 'inverted triangle')}", c) for n, (c, s, _) in other.items()])
     vt, vsplit = val("types", voy[L]), 100 * val("split4000", voy[L])
     xy = lambda s: (s["medians"]["types"], 100 * s["medians"]["split4000"])
     pts = {(J, j): xy(gs[L, J, j]) for J, j in [(0, 0), *cells[L]]}
@@ -226,7 +226,7 @@ for L in "AB":
     svg.line(X0, Y(.5 * vsplit), X0 + PW, Y(.5 * vsplit), dg.INK_SOFT, 1)
     svg.text(X0 + 6, Y(.5 * vsplit) - 6, "half the Voynich's split share", 11, dg.INK_SOFT)
     svg.text(X(.9 * vt) + 4, Y0 + PH - 8, "types within 10%", 11, dg.INK_SOFT)
-    svg.text(X0 + PW - 6, Y(1.25 * vsplit) + 14, "split within 25%", 11, dg.INK_SOFT, anchor="end")
+    svg.text(X(1.1 * vt) + 8, Y(1.25 * vsplit) + 14, "split within 25%", 11, dg.INK_SOFT)
     for J in JS:
         color, shape = look[J]
         line = [(X(pts[c][0]), Y(pts[c][1]), c) for c in [(0, 0), *((J, j) for j in js)] if c in pts]
@@ -234,7 +234,7 @@ for L in "AB":
         for x, y, c in line[1:]:
             dg.marker(svg, shape, x, y, color, f"J {J}, j {c[1]:g}: {pts[c][0]:,.0f} types, split {pts[c][1]:.1f}%")
     dg.marker(svg, "circle", X(pts[0, 0][0]), Y(pts[0, 0][1]), dg.INK, f"j 0: {pts[0, 0][0]:,.0f} types, split {pts[0, 0][1]:.1f}%")
-    svg.text(X(pts[0, 0][0]) - 9, Y(pts[0, 0][1]) + 4, "j 0", 11, dg.INK_SOFT, anchor="end")
+    svg.text(X(pts[0, 0][0]) + 4, Y(pts[0, 0][1]) + 20, "j 0", 11, dg.INK_SOFT, anchor="middle")
     for n, (color, shape, s) in other.items():
         x, y = xy(s)
         dg.marker(svg, shape, X(x), Y(y), color, f"{n} chosen cell, verdict seeds: {x:,.0f} types, split {y:.1f}%")
@@ -243,7 +243,8 @@ for L in "AB":
     dg.marker(svg, look[chosen[L][0]][1], X(m["types"]), Y(100 * m["split4000"]), dg.INK,
               f"verdict seeds, {label(L)}: {m['types']:,.0f} types, split {m['split4000']:.1%}")
     dg.callout(svg, X(m["types"]), Y(100 * m["split4000"]),
-               f"chosen {label(L)}, verdict seeds: {m['types']:,.0f}, {m['split4000']:.1%}", dx=40, dy=110)
+               f"chosen {label(L)}, verdict seeds: {m['types']:,.0f}, {m['split4000']:.1%}",
+               dx=-30 if L == "A" else 40, dy=-150 if L == "A" else 110)
     dg.better_hint(svg, X0, Y0, PW, PH, "inside", label="more split")
     height = dg.footnote(svg, ["scripts/t608_short_joins.py and t608_report.py (T598, T602: verdict-seed medians)",
                                "Latin Bible, first 56,000 letters; ZL3b"],
