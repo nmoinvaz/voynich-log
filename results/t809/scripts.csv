@@ -1,0 +1,1207 @@
+script,map763,map792,readers,candidate_lines,literal_lines,findings
+absence_test,1,0,,79,44,F010
+anomaly_map,1,1,t130_133.zl_lines,28 50 51 59 69 103 108,,
+b_control,1,0,sonify.lines_of,13,,F026
+chant_key,1,0,chant_match.voynich_lines,54,,F029
+chant_lib,1,0,chant_match.voynich_lines,95,,F033
+chant_match,1,0,chant_match.voynich_lines,,36,F028
+chord_order,1,0,repeat_screen.voynich_by_language,,,F024
+cipher_demo,1,1,t130_133.zl_lines,25,,F338
+classical,1,0,sonify.lines_of,,,F014
+codebook_fit,1,0,repeat_screen.voynich_by_language,,,F006
+codebook_fit2,1,0,repeat_screen.voynich_by_language,,,F006
+codebook_models,1,1,t130_133.zl_lines,20 49,,F208 F209 F210 F211
+common,1,0,,37,,
+compare8,1,0,repeat_screen.voynich_by_language,,,
+coords,1,0,,,,F749
+cycles,1,0,chant_match.voynich_lines,19,,F037
+data_graphs,1,0,,,,
+datatypes_screen,1,0,repeat_screen.voynich_by_language,,119 130 139,F003
+diagrams,1,0,,770,,
+families,1,0,,46,,F002 F723 F724 F725 F756
+fingerprint,1,0,,12 15,,F755
+fold,1,0,,,40,F750 F751
+frame_strip,1,0,repeat_screen.voynich_by_language,,,F020
+gates,1,0,,29 30 62,,
+glyph_chart,1,0,,,,F019
+glyph_dist,1,0,repeat_screen.voynich_by_language,,,F019
+group_songs,1,0,sonify.lines_of,,,F022
+guido_songs,1,0,sonify.lines_of,,42,F015
+lm,1,0,,,,
+magic_test,1,0,repeat_screen.voynich_by_language,43,,F008
+marks_bound,1,0,,17 23 24,,F753
+match_duet,1,0,chant_match.voynich_lines,,,F034
+modifier_test,1,0,repeat_screen.voynich_by_language,,,F017
+music_feel,1,0,sonify.lines_of,,,F027
+mx,1,0,vx.lines,204 210 225,,
+neume_test,1,0,repeat_screen.voynich_by_language,47 71,,F021
+noise,1,0,,,,
+noise_sur,1,0,,,,
+normalize_test,1,0,repeat_screen.voynich_by_language,46,,F011
+nulls_affix,1,0,t130_133.zl_lines,14 34 35 67,,F333
+nulls_class,1,0,t130_133.zl_lines,24,,F334
+nulls_class2,1,0,t130_133.zl_lines,21,,
+nulls_freq_bands,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,
+nulls_gen,1,0,t130_133.zl_lines,,,
+nulls_hapax_confirm,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,25,
+nulls_hapax_explore,1,0,t130_133.zl_lines,21,,F335
+nulls_hapax_firstline,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,22,,
+nulls_hapax_where,1,0,t130_133.zl_lines,25,,
+nulls_mix,1,0,t130_133.zl_lines,31,,
+nulls_n1c,1,0,t130_133.zl_lines,19,,
+nulls_screen,1,0,t130_133.zl_lines,56 69,,F331 F332 F333 F334 F335
+numeral_tables,1,0,repeat_screen.voynich_by_language,92,,F040 F041
+period_test,1,0,repeat_screen.voynich_by_language,,,F007
+piano,1,0,sonify.lines_of,,,F014
+prep,1,0,,,,
+prep2,1,0,,,,
+prep3,1,0,,,,
+repeat_screen,1,0,repeat_screen.voynich_by_language,62 63,78,F001 F544
+roles,1,0,sonify.lines_of,,,F018
+round2,1,0,,60,,F002 F723 F724 F725 F756
+scale_direction,1,0,repeat_screen.voynich_by_language,,,F004
+scale_test,1,0,repeat_screen.voynich_by_language,26,,F005
+scan,1,0,,29,,F002 F723 F724 F725 F756
+scorecard,1,1,t130_133.zl_lines,70 73 76 77 83,,F208 F209 F210 F211
+sing_b,1,0,sonify.lines_of,,,F031
+sing_key,1,0,sonify.lines_of,,,F030
+slot_types,1,0,repeat_screen.voynich_by_language,,,F032
+soggetto,1,0,chant_match.voynich_lines,,,F038
+song_check,1,0,repeat_screen.voynich_by_language,40,,F004
+sonify,1,0,sonify.lines_of,,46,F013
+stage1,1,0,,,,F002 F723 F724 F725 F756
+strict,1,0,,44,,F002 F723 F724 F725 F756
+structure_diagram,1,0,,,,
+sukhotin,1,0,repeat_screen.voynich_by_language,12,,F016
+survivor,1,0,repeat_screen.voynich_by_language,,,F036
+syllable_test,1,0,repeat_screen.voynich_by_language,,,F012
+t042_syllables,1,0,repeat_screen.voynich_by_language,,,F042
+t043_tallies,1,0,chant_match.voynich_lines,17,,F043
+t044_ab_spectra,1,0,repeat_screen.voynich_by_language,,,F044
+t045_separators,1,1,vx.lines,14,,F049
+t046_047_mono,1,0,repeat_screen.voynich_by_language,,,F052 F053
+t048_055_genres,1,0,repeat_screen.voynich_by_language,,,F057 F058
+t049_change_types,1,1,vx.lines,,,F080
+t050_ab_spectra_matched,1,0,repeat_screen.voynich_by_language,,,F045
+t051_uniformity,1,0,chant_match.voynich_lines,,,F046
+t052_respell,1,1,vx.lines,,,F081
+t053_chunks,1,0,chant_match.voynich_lines,15,,F047
+t054_selfcite,1,1,vx.lines,,,F048
+t056_edge_lines,1,1,vx.lines,14 15,,F050
+t057_edge_cells,1,1,vx.lines,,,F061
+t058_edge_verses,1,0,,25 26,,F051
+t059_line_edges,1,1,vx.lines,,,F072
+t060_edge_pos,1,1,vx.lines,19,,F071
+t061_repeat_sources,1,1,vx.lines,9 28 29,,F054
+t062_burst,1,1,vx.lines,,,F055
+t063_two_processes,1,1,vx.lines,,,F056
+t064_wordlen,1,1,vx.lines,,,F059
+t065_scribes,1,1,vx.lines,,,F060
+t066_stream,1,1,vx.lines,12 14,,F062
+t067_space_pred,1,1,vx.lines,,,F068
+t068_naibbe,1,1,repeat_screen.voynich_by_language vx.lines,,,F063
+t069_gen,1,0,,,,F064
+t069_naibbe_sr,1,0,,,,F064
+t070_unit_cipher,1,1,repeat_screen.voynich_by_language vx.lines,,,F065
+t071_stream_cut,1,1,vx.lines,,,F066
+t072_uncertain,1,0,t072_uncertain.inline,31,31 28 28,F067
+t073_syll_spaces,1,1,vx.lines,,,F069
+t074_two_syll,1,0,repeat_screen.voynich_by_language,13,,F070
+t075_s_d,1,1,vx.lines,,,F073
+t076_m_n,1,1,vx.lines,,,F074
+t077_surplus,1,1,vx.lines,,,F075
+t078_first_line,1,1,vx.lines,,,F078
+t079_len_rhythm,1,1,vx.lines,8,,F076
+t080_len_local,1,1,vx.lines,18,,F077
+t081_first_line_macer,1,1,vx.lines,,13,F079
+t082_herbal_ab,1,1,vx.lines,,,F089
+t083_ab_bimodal,1,1,vx.lines,,,F090
+t084_085_zipf_heaps,1,1,vx.lines,,,F082 F083
+t086_087_line_shape,1,0,t086_087_line_shape.rows,,22,F084 F085
+t088_labels,1,1,vx.lines,,16,F091
+t089_end_forms,1,1,vx.lines,,,F086
+t090_m_short,1,1,vx.lines,,,F087
+t091_page_tradeoff,1,1,vx.lines,,,F088
+t093_094_145_146_148,1,1,t130_133.zl_lines vx.lines,107,144 68,F153 F154 F155 F156 F157
+t095_100_battery,1,1,vx.lines,,,F092 F093 F094 F095 F096 F097
+t101_104,1,1,repeat_screen.voynich_by_language vx.lines,,,F098 F099 F100 F101
+t105_chords,1,1,vx.lines,,,F104
+t106_verse,1,1,vx.lines,,,F102
+t107_rhythm,1,1,vx.lines,,,F105
+t108_recitation,1,0,repeat_screen.voynich_by_language,,,F103
+t109_112,1,1,repeat_screen.voynich_by_language vx.lines,115,,F106 F107 F108 F109
+t113_116,1,1,repeat_screen.voynich_by_language vx.lines,,,F110 F111 F112 F113
+t117_122,1,1,vx.lines,95 96,19 64,F114 F115 F116 F118 F119
+t123_126,1,1,vx.lines,36 37 45,16 57,F120 F121 F122 F123
+t127_129_092,1,1,t127_129_092.para_lines vx.lines,13,43,F124 F125 F126 F127
+t130_133,1,1,t130_133.zl_lines,57,20,F128 F129 F130 F131 F152
+t134_verse_piano,1,0,sonify.lines_of,,,F132
+t135_137,1,1,t130_133.zl_lines vx.lines,53,,F133 F134 F135
+t138_141,1,1,t130_133.zl_lines vx.lines,27,68,F136 F137 F138 F139
+t142_143,1,1,t130_133.zl_lines vx.lines,23,,F140 F141
+t144_b_piano,1,0,t144_b_piano.page_lines,,19,F142
+t147_lord,1,1,t130_133.zl_lines,,38 46,F143
+t149_lord_match,1,1,t130_133.zl_lines,,15,F144
+t150_read,1,1,t130_133.zl_lines,37 39,15,F145
+t151_bigram_noise,1,1,t130_133.zl_lines,33 35 49,,F146
+t152_shift,1,1,vx.lines,15,,F147
+t153_odd,1,0,,36 40,23,F148 F149 F152
+t154_initials,1,1,t130_133.zl_lines,,,F150 F151
+t156_161,1,1,t130_133.zl_lines,,34,F158 F159 F160 F161 F162 F163
+t162_169,1,1,t130_133.zl_lines,86 87 100 103,27,F164 F165 F166 F167 F168 F169 F170 F171
+t170_176,1,1,t130_133.zl_lines,34 39 42 128 170 174,,F172 F173 F174 F175 F176 F177 F178
+t177_183,1,1,t130_133.zl_lines,60,48,F179 F180 F181 F182 F183 F184 F185
+t184_192,1,1,t130_133.zl_lines,100 113,,F186 F187 F188 F189 F190 F191 F192 F193 F194
+t193_200,1,1,t130_133.zl_lines vx.lines,72 80,,F195 F196 F197 F198 F199 F200 F201 F202
+t201_205,1,1,t130_133.zl_lines t201_205.zl_fixed_by_language vx.lines,50,70 172,F203 F204 F205 F206 F207
+t206_208,1,1,t130_133.zl_lines,81,,F357 F358 F359
+t213_model3,1,1,t130_133.zl_lines,,,F213
+t214_chol,1,1,vx.lines,19 45 46 47,,F212
+t215_217_218,1,1,t130_133.zl_lines,14,,F215 F216 F218
+t216_junction,1,1,t130_133.zl_lines,20,,F214
+t219_core,1,1,t130_133.zl_lines,,,F217
+t220_solver,1,1,t130_133.zl_lines,14,,F220
+t221_solver2,1,1,t130_133.zl_lines,24,16,F219
+t223_solver3,1,1,t130_133.zl_lines,27 48,20,F224
+t224_ends,1,1,t130_133.zl_lines,,,F222
+t225_grid,1,1,t130_133.zl_lines,,,F223
+t226_langs,1,1,t130_133.zl_lines,,,F225 F226
+t227_228,1,1,t130_133.zl_lines,,,F227 F228
+t229_period,1,1,t130_133.zl_lines,26 51 63,,F229
+t230_lowent,1,1,t130_133.zl_lines,,,F230
+t231_naibbe_hybrid,1,1,t130_133.zl_lines,63,,F231
+t233_window,1,1,t130_133.zl_lines,,,F232
+t234_window_hybrid,1,1,t130_133.zl_lines,,,F233
+t235_fine,1,1,t130_133.zl_lines,,,F235
+t236_intro,1,1,t130_133.zl_lines,,,F234
+t237_bursts,1,1,t130_133.zl_lines,,,F365
+t238_reverse,1,1,t130_133.zl_lines,18 21,,F236
+t239_chain,1,1,t130_133.zl_lines,26 59,,F237
+t240_langs,1,1,t130_133.zl_lines,,,F238
+t241_contest,1,1,t130_133.zl_lines,41,,F241 F247
+t241_summary,1,0,,,,F241
+t242_wordedge,1,1,t130_133.zl_lines,,,F239
+t243_delta,1,1,t130_133.zl_lines,21,,F240
+t244_seeds,1,1,t130_133.zl_lines,,,F242 F243
+t245_sorted,1,1,t130_133.zl_lines,18,,F244
+t246_fixA,1,1,t130_133.zl_lines,22,,F246
+t247_huffman,1,1,t130_133.zl_lines,,,F245
+t248_packing,1,1,t130_133.zl_lines,16,,F248
+t249_extra,1,1,t130_133.zl_lines,,,F249
+t250_layout,1,1,t130_133.zl_lines,,,F251
+t251_norm,1,1,t130_133.zl_lines,,,F250
+t252_joins,1,1,t130_133.zl_lines,,,F252
+t253_control,1,1,t130_133.zl_lines,,,F253 F254
+t253_pages,1,1,t130_133.zl_lines,,,F253 F254
+t254_page_offset,1,1,t130_133.zl_lines,,,F255
+t255_e_habit,1,1,t130_133.zl_lines,,,F256
+t256_gear,1,1,t130_133.zl_lines,,,F257
+t257_where,1,1,t130_133.zl_lines,66,,F258 F259
+t259_plot,1,0,,,,F260
+t259_separation,1,1,t130_133.zl_lines,,,F260
+t260_steps,1,1,t130_133.zl_lines,,,F261 F262
+t262_263,1,1,t130_133.zl_lines,,,F263 F264
+t264_window_wander,1,1,t130_133.zl_lines,,,F265
+t265_dials,1,1,t130_133.zl_lines,,,F268 F269
+t266_join_habit,1,1,t130_133.zl_lines,28,,F266
+t267_splits,1,1,t130_133.zl_lines,,,F267
+t268_crosspage,1,1,t130_133.zl_lines,,,F270
+t269_quire,1,1,t130_133.zl_lines,,,F271
+t270_axes,1,1,t130_133.zl_lines,,,F272
+t271_axes2,1,1,t130_133.zl_lines,,,F273
+t272_memory,1,1,t130_133.zl_lines,,,F274
+t273_memory2,1,1,t130_133.zl_lines,,,F275
+t274_decompose,1,1,t130_133.zl_lines,,,F276
+t275_scalefree,1,1,t130_133.zl_lines,,,F277
+t276_topic_code,1,1,t130_133.zl_lines,,,F278
+t277_memory2scale,1,1,t130_133.zl_lines,,,F279
+t278_free_variants,1,1,t130_133.zl_lines,,,F280
+t279_breadth,1,1,t130_133.zl_lines,,,F281
+t280_s79_pages,1,0,,,,F282
+t281_lineage,1,1,t130_133.zl_lines,,,F283
+t282_sheets,1,1,t130_133.zl_lines,,,F284
+t283_in_view,1,0,,,,F285
+t284_local,1,0,,,,F286
+t285_mix,1,0,,,,F287
+t286_near_pen,1,0,,,,F288
+t286_plot,1,0,,,,F288
+t287_retune,1,0,,,,F289
+t288_grammar,1,0,,,,F290
+t289_fuse,1,0,,,,F291
+t290_favorites,1,0,,,,F293
+t291_quire_reset,1,1,t130_133.zl_lines,,,F292
+t292_singulion,1,1,t130_133.zl_lines,,,F294
+t293_matched,1,1,t130_133.zl_lines,,,F295
+t294_catchwords,1,0,t294_catchwords.loci,,15,F296
+t295_common,1,0,t130_133.zl_lines,,,F297
+t295_hidden,1,1,t130_133.zl_lines,,,F297
+t296_indicator,1,1,t130_133.zl_lines,,,F298
+t297_indicator2,1,1,t130_133.zl_lines,,,F299
+t298_indicator3,1,1,t130_133.zl_lines,22,,F300
+t299_nest,1,1,t130_133.zl_lines,64,,F301
+t300_nest2,1,1,t130_133.zl_lines,64,,F302
+t301_partner_d2,1,1,t130_133.zl_lines,,,F303
+t302_key_consistency,1,1,t130_133.zl_lines,,,F304
+t303_plot,1,0,,,,F305
+t303_sheet_map,1,1,t130_133.zl_lines,,,F305
+t304_parallel,1,1,t130_133.zl_lines,,,F306
+t305_seriate,1,1,t130_133.zl_lines,52 107 188,,F307
+t306_aligned,1,1,t130_133.zl_lines,,,
+t306b_gradient,1,1,t130_133.zl_lines,,,F308
+t307_cylinder,1,1,t130_133.zl_lines,,,F309 F310
+t308_cylinder2,1,1,t130_133.zl_lines,,,F311
+t309_reset,1,1,t130_133.zl_lines,,,F312
+t310_known_forms,1,0,,,,F313
+t311_fresh_message,1,0,,59,,F314
+t312_biliteral,1,0,,21 22 25,,F315
+t313_leak,1,0,,,,F316
+t314_biliteral_page,1,0,,,,F317
+t315_biliteral_all,1,0,,17 40 41,,F318
+t316_acrostic,1,1,t130_133.zl_lines,39,,F319
+t317_acrostic_order,1,1,t130_133.zl_lines,18,,F320
+t318_acrostic_position,1,1,t130_133.zl_lines,,,F321
+t319_acrostic_order2,1,1,t130_133.zl_lines,19 20 51,,F322
+t322_stacked_margin,1,0,t322_stacked_margin.lines,,23,F355
+t323_grammar_copier,1,1,vx.lines,,,F366
+t324_fresh_classes,1,0,,25,,F367
+t325_oddity_screen,1,1,t130_133.zl_lines,153,,F323
+t326_opening_key,1,1,t130_133.zl_lines,,,F324
+t327_oddity_screen2,1,0,t130_133.zl_lines,,,F325
+t328_gap_junction,1,0,t328_gap_junction.lines,36,26,F337
+t329_strip_margin,1,0,t130_133.zl_lines,,,F326
+t330_margin_word,1,0,t130_133.zl_lines,,,F339
+t331_edge_chained,1,1,t130_133.zl_lines,25,,F327
+t332_strip_margin_pooled,1,0,t130_133.zl_lines,,,F356
+t333_separable_edge,1,1,t130_133.zl_lines,,,F328
+t334_family_tables,1,1,t130_133.zl_lines,,,F329
+t335_left_to_right,1,1,t130_133.zl_lines,,,F330
+t336_family_homophones,1,1,t130_133.zl_lines,,,F336
+t338_339,1,0,t130_133.zl_lines,,33,F360 F361
+t340_verbose_latin,1,0,t130_133.zl_lines,20,,F369
+t342_near_repeats,1,0,t130_133.zl_lines,,,F341
+t343_stem_columns,1,0,t328_gap_junction.lines,,,F343
+t345_rotated_tables,1,1,t130_133.zl_lines,,,F340
+t346_decode,1,1,t130_133.zl_lines,35 141,,F342
+t347_design_sweep,1,1,t130_133.zl_lines,155 183 228,,F344 F346 F347 F574
+t348_vertical_avoid,1,0,t328_gap_junction.lines,,,F350
+t350_chunk_premise,1,0,t130_133.zl_lines,24 35 51,,F345
+t351_chunk_solve,1,0,t130_133.zl_lines,86,,F362 F424 F425 F436 F456 F469
+t353_restarts,1,1,t130_133.zl_lines,20,,F349
+t354_crib,1,1,t130_133.zl_lines,,,F348
+t355_vertical_repeat,1,0,t328_gap_junction.lines,,,F351
+t356_vertical_word,1,0,t328_gap_junction.lines,,,F352
+t357_null_audit,1,0,t328_gap_junction.lines,,,F353
+t358_vertical_echo,1,0,t328_gap_junction.lines,,,F354
+t359_arabic_check,1,0,t130_133.zl_lines,25,,F363
+t360_arabic_read,1,0,,,,F364
+t361_mixed_length,1,1,t130_133.zl_lines,76,,F368
+t362_square,1,0,t130_133.zl_lines,72 73 105 129,,F370 F372
+t363_cribs,1,0,t130_133.zl_lines,38,,F371 F374
+t364_square_check,1,0,t130_133.zl_lines,20,,
+t365_paragraph_formulas,1,0,t130_133.zl_lines,,,F373
+t366_square_latin,1,0,t130_133.zl_lines,21,,F378
+t367_word_profile,1,0,t130_133.zl_lines,22,,F375 F465
+t368_agreement,1,0,t130_133.zl_lines,43,,F376 F377
+t370_square_latin_tables,1,0,t130_133.zl_lines,21,,F379 F386
+t371_echo_direction,1,0,t328_gap_junction.lines,,,F381
+t373_herbal_names,1,0,t130_133.zl_lines,,43,F380
+t374_end_knows,1,0,t328_gap_junction.lines,,,F382
+t375_final_forms,1,0,t328_gap_junction.lines,,,F383 F388 F391
+t376_display_forms,1,0,t328_gap_junction.lines,,,F384 F390
+t377_paragraph_end_forms,1,0,t328_gap_junction.lines,,,F385
+t378_allographs,1,0,t328_gap_junction.lines,25 26,,F387
+t379_lead_in,1,0,t328_gap_junction.lines,,,F392
+t380_reset_without_forms,1,0,t328_gap_junction.lines,,,F389
+t381_clean_decode,1,0,t130_133.zl_lines,,,F393
+t382_f116v_cribs,1,0,,92 177,54,F406 F422
+t383_abbrev,1,0,t328_gap_junction.lines,,,F398 F399 F400 F401
+t383_context,1,0,t328_gap_junction.lines,55 56,,F398 F399 F400 F401
+t383_explore,1,0,t328_gap_junction.lines,20,,F398 F399 F400 F401
+t383_fingerprint,1,0,t328_gap_junction.lines,29,,F398 F399 F400 F401
+t383_hands,1,0,t328_gap_junction.lines,,,F398 F399 F400 F401
+t383_hands2,1,0,t328_gap_junction.lines,,,F398 F399 F400 F401
+t383_natural,1,0,t328_gap_junction.lines,,,F398 F399 F400 F401
+t383_profile,1,0,t328_gap_junction.lines,,,F398 F399 F400 F401
+t383_rare,1,0,,,,F398 F399 F400 F401
+t384_fold_side,1,0,t328_gap_junction.lines,,,F395 F396 F397
+t384_memorized,1,0,t328_gap_junction.lines,22,,F395 F396 F397
+t384_ring_junction,1,0,,,29,F395 F396 F397
+t385_a1p_lists,1,0,t385_common.paragraphs,,,F403 F404 F405
+t385_a_lists,1,0,t385_common.paragraphs,156,,F403 F404 F405
+t385_ax_minims,1,0,t385_ax_minims.lines,,15,F403 F404 F405
+t385_b_jars,1,0,t385_common.paragraphs,,,F403 F404 F405
+t385_bp_jars,1,0,t385_common.paragraphs,,,F403 F404 F405
+t385_bx_list,1,0,t385_common.paragraphs,,,F403 F404 F405
+t385_bx_otherlabels,1,0,t385_common.paragraphs,,,F403 F404 F405
+t385_c_codenames,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F403 F404 F405
+t385_common,1,0,t385_common.paragraphs,,47 31,F403 F404 F405
+t385_cp_codenames,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F403 F404 F405
+t385_cx_explore,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F403 F404 F405
+t386_ab_ends,1,0,t328_gap_junction.lines,,,F414 F415 F416 F417
+t386_abab,1,0,t328_gap_junction.lines,16 21 44,,F414 F415 F416 F417
+t386_common,1,0,t328_gap_junction.lines,,38,F414 F415 F416 F417
+t386_copy_runs,1,0,t328_gap_junction.lines,,,F414 F415 F416 F417
+t386_galen_slot,1,0,t328_gap_junction.lines,,,F414 F415 F416 F417
+t386_planet_cycle,1,0,t328_gap_junction.lines,,,F414 F415 F416 F417
+t386_two_keys,1,0,t328_gap_junction.lines,,,F414 F415 F416 F417
+t387_runon_rhyme,1,0,t328_gap_junction.lines,94 96,,F394
+t389_explore,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F454 F455
+t389_panel,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F454 F455
+t389_report,1,0,,,,F454 F455
+t390_star_labels,1,0,,,56,F407
+t391_vowel_placement,1,0,t328_gap_junction.lines,32 54 57 78,,F402
+t392_cv_language,1,0,t328_gap_junction.lines,,,F408
+t392_explore,1,0,,,,F408
+t394_vowels_fixed,1,0,t328_gap_junction.lines,,,F412 F413
+t395_slot_columns,1,0,t328_gap_junction.lines,,,F418
+t396_slot_carry,1,0,t328_gap_junction.lines,31,,F419
+t397_slot_topic,1,0,t328_gap_junction.lines,,,F420
+t398_backwards_vowels,1,0,t328_gap_junction.lines,,,F421
+t401_final_forms,1,0,t328_gap_junction.lines,36 37,,F423
+t402_end_lock,1,0,t328_gap_junction.lines,49,,F426
+t403_dyslexic,1,0,t328_gap_junction.lines,,,F427
+t404_split_words,1,0,t328_gap_junction.lines,,,F428
+t405_last_lines,1,0,t328_gap_junction.lines,,,F429
+t406_fragments,1,0,t328_gap_junction.lines,31 32,,F430
+t407_line_unit,1,0,t328_gap_junction.lines,,,F431
+t408_last_lines_sized,1,0,t328_gap_junction.lines,,,F432
+t409_label_closers,1,0,t409_label_closers.words,,28,F433
+t410_gap_split,1,0,t328_gap_junction.lines,29,,F434
+t411_phonetic,1,0,t328_gap_junction.lines,,,F435
+t412a2_line_start_y,1,0,t328_gap_junction.lines,,,F443
+t412a_line_start_y,1,0,t328_gap_junction.lines,,,F443
+t412b2_run_lengths_common,1,0,t328_gap_junction.lines,,,F444
+t412b_run_lengths,1,0,t328_gap_junction.lines,64,,F444
+t412c_bench_gallows,1,0,t328_gap_junction.lines,,,F445
+t412d2_switch_context_page,1,0,t328_gap_junction.lines,,,F446
+t412d_switch_map,1,0,t328_gap_junction.lines,41 66 109,,F446
+t412e_stroke_hands,1,0,t328_gap_junction.lines,,,F447
+t413a2_label_power,1,0,t409_label_closers.words,,,F437
+t413a_label_own_page,1,0,t409_label_closers.words,,,F437
+t413b_last_word_junction,1,0,t328_gap_junction.lines,41,,F438
+t413c_page_session,1,0,t328_gap_junction.lines,,,F439
+t413d2_page_head_parts,1,0,t328_gap_junction.lines,,,F440
+t413d_page_head,1,0,t328_gap_junction.lines,,,F440
+t413e_ink_dip,1,0,,,,F441
+t413f_head_decline,1,0,t328_gap_junction.lines,,,F442
+t414_bh,1,1,t328_gap_junction.lines vx.lines,,,F462 F463 F464 F465 F466 F467
+t414_boot,1,1,t130_133.zl_lines t328_gap_junction.lines t414_load.lines_any t414_load.vx_lines_any vx.lines,88,,F462 F463 F464 F465 F466 F467
+t414_load,1,1,t414_load.lines_any t414_load.vx_lines_any vx.lines,,31 54,F462 F463 F464 F465 F466 F467
+t414_p12,1,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any,34 76,,F462 F463 F464 F465 F466 F467
+t414_p1b,1,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F462 F463 F464 F465 F466 F467
+t414_report,1,0,,,,F462 F463 F464 F465 F466 F467
+t414_t219_seeds,1,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F462 F463 F464 F465 F466 F467
+t418a_recto_head,1,0,t328_gap_junction.lines,,,F448
+t418b_head_by_section,1,0,t328_gap_junction.lines,,,F449
+t418c2_line_end_groups,1,0,,,,F451
+t418c_short_line_end,1,0,,,49,F451
+t418d2_margin_squeeze_page,1,0,,,,F452
+t418d3_last_space_groups,1,0,,,,F452
+t418d_margin_squeeze,1,0,,,,F452
+t418e_vertical_close,1,0,t328_gap_junction.lines,,,F453
+t418f_recto_later_heads,1,0,t328_gap_junction.lines,,,F450
+t419a_rare_glyphs,1,0,t328_gap_junction.lines,,,F457
+t419b2_paradigm_checks,1,0,t328_gap_junction.lines,,,F458
+t419b_paradigms,1,0,t328_gap_junction.lines,50 52 61,,F458
+t419c_stroke_sessions,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F459
+t419d2_budget_checks,1,0,t328_gap_junction.lines,,,F460
+t419d_length_budget,1,0,t328_gap_junction.lines,,,F460
+t419e_stroke_hands_power,1,0,t328_gap_junction.lines,,,F461
+t420_naibbe_oracle,1,0,,53,,F468
+t421a_g_as_m,1,0,t328_gap_junction.lines,,,F470
+t421b_b_after_e,1,0,t328_gap_junction.lines,,,F471
+t421c2_power_check,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F472
+t421c_stroke_halves,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F472
+t421d2_rare_contexts_bar,1,0,t328_gap_junction.lines,,,F473
+t421d_rare_contexts,1,0,t328_gap_junction.lines,43,,F473
+t422a_close_echo_peak,1,0,t328_gap_junction.lines,,,F479
+t422b_stem_squeeze,1,0,,,,F478
+t422c_recto_untouched,1,0,t328_gap_junction.lines,,,F480
+t422d_recipe_entry_heads,1,0,t328_gap_junction.lines,,,F481
+t422e_last_space_word,1,0,,,,
+t422f_gap_line_shrink,1,0,,,,
+t422g_last_space_side,1,0,,,,
+t423_halves_solve,1,0,t130_133.zl_lines,,,F482 F483 F484 F490 F510 F531 F532 F536 F537
+t424a_castle_placement,1,0,t328_gap_junction.lines,75,,F474
+t424a_cv_sources,1,0,t328_gap_junction.lines,,,F474
+t424b_castled_pairs,1,0,t328_gap_junction.lines,,,F475
+t424c_castle_cipher,1,0,t328_gap_junction.lines,,,F476
+t426_anagram_pairs,1,0,t328_gap_junction.lines,,,F477
+t430_stroke_junction,1,0,t328_gap_junction.lines,,,F485
+t431_width_budget,1,0,t328_gap_junction.lines,,,F486 F487
+t432_zodiac_count,1,0,,,,F488
+t432b_zodiac_checks,1,0,,,,F488
+t433_hebrew22,1,0,t130_133.zl_lines,,,F489
+t434_load,1,0,t434_load.toks t434_load.vlines,,33 51,
+t434a2_lookahead_checks,1,0,t434_load.toks t434_load.vlines,,,F494
+t434a_lookahead,1,0,t434_load.toks t434_load.vlines,,,F494
+t434b2_fill_checks,1,0,t434_load.toks t434_load.vlines,,,F495
+t434b_last_word_fill,1,0,t434_load.toks t434_load.vlines,,,F495
+t434c_restart_after_stem,1,0,t434_load.toks t434_load.vlines,,,F496
+t434d_fit_part,1,0,t434_load.toks t434_load.vlines,,,F497
+t434e_stem_asymmetry,1,0,t434_load.toks t434_load.vlines,,,F498
+t434f_unsteered_starts,1,0,t434_load.toks t434_load.vlines,,57 115,F499
+t434g_split_words,1,0,t434_load.toks t434_load.vlines,56 96,,F500
+t434h_hands,1,0,t434_load.toks t434_load.vlines,,,
+t434i_page_end,1,0,t434_load.toks t434_load.vlines,,,F501
+t434j_two_word_fit,1,0,t434_load.toks t434_load.vlines,,,F502
+t434k_narrow_lines,1,0,t434_load.toks t434_load.vlines,,,F503
+t434l_widows,1,0,t434_load.toks t434_load.vlines,,,F504
+t434m_paragraph_end_words,1,0,t434_load.toks t434_load.vlines,,,F505
+t434n_final_line_hapax,1,0,t434_load.toks t434_load.vlines,,,F506
+t434o_q_after_stem,1,0,t434_load.toks t434_load.vlines,,,F507
+t434p_final_line_filler,1,0,t434_load.toks t434_load.vlines,,,F508
+t434r_robustness,1,0,t434_load.toks t434_load.vlines,86,,
+t434t_timm_own_lines,1,0,,,,
+t435_zodiac_room,1,0,,,81,F491
+t436_order5_diag,1,0,t130_133.zl_lines,,,F509 F534 F535 F549 F603
+t437_entry_side,1,0,t328_gap_junction.lines,42,,F492
+t438_vowel_length,1,0,t328_gap_junction.lines,,,F493
+t439a_entry_given_rest,1,0,t328_gap_junction.lines,64 72,,F511
+t439b2_last_line_counts,1,0,t434_load.toks t434_load.vlines,,,F512 F517
+t439b3_timm_last_lines,1,0,,,,F512 F517
+t439b_paragraph_end_mass,1,0,t434_load.toks t434_load.vlines,,,F512 F517
+t439c2_pre_stem_checks,1,0,t434_load.toks t434_load.vlines,36,,F513 F516 F518
+t439c3_curve_ban,1,0,t434_load.toks t434_load.vlines,,,F513 F516 F518
+t439c4_length_check,1,0,t434_load.toks t434_load.vlines,,,F513 F516 F518
+t439c_stem_neighbors,1,0,t434_load.toks t434_load.vlines,64,,F513 F516 F518
+t439d_fit_before_stem,1,0,t434_load.toks t434_load.vlines,,,F514
+t439e_half_line_holdout,1,0,t434_load.toks t434_load.vlines,,,F515
+t441a_designed_scripts,1,0,t328_gap_junction.lines,,,F525
+t441a_plot,1,0,,,,F525
+t441b2_code_bunching,1,0,t328_gap_junction.lines,,,F526 F527
+t441b3_class_pooled,1,0,t328_gap_junction.lines,,,F526 F527
+t441b_taxonomy,1,0,t328_gap_junction.lines,,,F526 F527
+t441c2_coiner_types,1,0,t328_gap_junction.lines,,,F528
+t441c_invented_roots,1,0,t328_gap_junction.lines,,,F528
+t441d_brevity,1,0,t328_gap_junction.lines,,,F529
+t441e_enochian,1,0,,,,
+t442_ivtff,1,0,t442_ivtff.read,,,
+t442_load,1,0,t442_ivtff.read,,,
+t442a_survey,1,0,t442_ivtff.read,,,F520
+t442b_map,1,0,t442_ivtff.read,,53,
+t442c_t430,1,0,t328_gap_junction.lines t442_ivtff.read,,,F521
+t442d_t439a,1,0,t328_gap_junction.lines t442_ivtff.read,,,F523
+t442e_t437,1,0,t328_gap_junction.lines t442_ivtff.read,,,F522
+t442f_t439e,1,0,t434_load.toks t434_load.vlines t442_ivtff.read,,,F524
+t442g_t439a_spacing,1,0,t328_gap_junction.lines t442_ivtff.read,,,
+t443_duration_budget,1,0,t328_gap_junction.lines,,,F519
+t448_abbreviated_latin,1,1,t130_133.zl_lines,,,F538
+t449_formula_copy,1,1,t130_133.zl_lines,,,F545
+t450_lull,1,1,t130_133.zl_lines,,,F546
+t451_label_names,1,1,t130_133.zl_lines,,,F547
+t452_mix,1,1,t130_133.zl_lines,113,,F548
+t452_score,1,0,,,,F548
+t453_disk,1,1,t130_133.zl_lines,,,F556
+t453_graph,1,0,,,,F556
+t454_search,1,0,t130_133.zl_lines,,,F557
+t454_tironian,1,1,t130_133.zl_lines,37,,F557
+t455_plot,1,0,,,,F541
+t455_table_walk,1,1,t130_133.zl_lines,,,F541
+t456_gates,1,1,t130_133.zl_lines t456_replicate.loci,,,F542
+t456_replicate,1,0,t456_replicate.loci,,21,F542
+t457_batches,1,0,,,158,F720
+t457_controls,1,0,,,,F720
+t457_diagnose,1,0,,,,F720
+t457_graph,1,0,,,,F720
+t457_score,1,0,,,,F720
+t457_topics,1,0,,,,F720
+t458_classifier,1,0,t434_load.toks t434_load.vlines,,,F741
+t458_features,1,0,,100 101 102 103,,F741
+t458_report,1,0,,,,F741
+t458_selfcite,1,0,,209,,F741
+t458_signatures,1,0,,59 71,,F741
+t459_graph,1,1,t130_133.zl_lines,,,F539
+t459_hands,1,1,t130_133.zl_lines,,,F539
+t460_graph,1,0,,,,F543
+t460_h2,1,1,t130_133.zl_lines t456_replicate.loci,,,F543
+t461_graph,1,0,,,,F540
+t461_naibbe_state,1,1,t130_133.zl_lines,47,,F540
+t461_seeds,1,1,t130_133.zl_lines,,,F540
+t463_slots,1,0,,,56,F582
+t463b_agree,1,0,,,,F582
+t464_calib,1,0,,,,F612
+t464_controls,1,0,,40 48,,F612
+t464_labels,1,0,,,,F612
+t464_lib,1,0,,103 170,,F612
+t464_premise,1,0,,,,F612
+t464_report,1,0,,,,F612
+t465_bifolio,1,1,t130_133.zl_lines,,,F562
+t466_b_all,1,1,t130_133.zl_lines,,,F550
+t466_graph,1,0,,,,F550
+t466_unfitted,1,1,t130_133.zl_lines,,,F550
+t467_plot,1,0,,,,F552
+t467_walk_junction,1,1,t130_133.zl_lines,25,,F552
+t468_clean,1,0,,,25,F551
+t468_graph,1,0,,,,F551
+t468_spellbook,1,1,repeat_screen.voynich_by_language t130_133.zl_lines,39,,F551
+t470_long_signs,1,0,t130_133.zl_lines,28 36 46,,F563 F604 F657
+t471_diag,1,0,repeat_screen.voynich_by_language,31,,F553
+t471_plot,1,0,,,,F553
+t471_repeat_habit,1,0,repeat_screen.voynich_by_language,64,,F553
+t472_cycle_tables,1,0,t130_133.zl_lines,,,F560
+t476_f76r_exact,1,0,t476_key_order.read_zl,,,F642
+t476_key_order,1,0,t476_key_order.read_zl,83,38,F642
+t477_one_key_per_sheet,1,1,t130_133.zl_lines,,,F583
+t478_boot,1,0,,,,F794
+t478_look,1,0,,,,F794
+t478_score,1,1,t130_133.zl_lines t328_gap_junction.lines,71 106 107,,F794
+t479_check,1,1,t130_133.zl_lines,,,F701
+t479_report,1,0,,,,F701
+t479_word_sum,1,1,t130_133.zl_lines,28,,F701
+t480_abugida,1,1,t130_133.zl_lines t328_gap_junction.lines,41,,F581
+t480_graph,1,0,,,,F581
+t481_sworn,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F688
+t482_tetractys,1,0,,,,F561
+t482b_decan_check,1,0,,,,F561
+t483_apply,1,0,,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_apply_test,1,0,,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_bible_cap,1,0,,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_corrections,1,0,,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_early_inline,1,0,repeat_screen.voynich_by_language,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_hash_seed,1,1,t130_133.zl_lines,,,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t484_b_follow,1,1,t130_133.zl_lines,,,F554
+t484_graph,1,0,,,,F554
+t485_capacity,1,0,t130_133.zl_lines,,,F555
+t485_graph,1,0,,,,F555
+t485_inside,1,1,t130_133.zl_lines,112,,F555
+t486_low_j,1,1,t130_133.zl_lines,,,F564
+t486_plot,1,0,,,,F564
+t486_walk_unfitted,1,1,t130_133.zl_lines,,,F564
+t487_sheet_revision,1,1,t130_133.zl_lines,,,F559
+t487_sweep,1,1,t130_133.zl_lines,,,F559
+t488_diag,1,0,,,,F571
+t488_graph,1,0,,,,F571
+t488_repeat_bands,1,0,repeat_screen.voynich_by_language,100,,F571
+t489_fusion,1,1,t130_133.zl_lines,164,,F558
+t489_graph,1,0,,27,,F558
+t490_graph,1,0,,,,F567
+t490_table_mix,1,1,t130_133.zl_lines,,,F567
+t491_graph,1,0,,,,F587
+t491_tironian,1,0,t130_133.zl_lines,,,F587
+t492_graph,1,0,,,,F619
+t492_swaps,1,1,t130_133.zl_lines,59,,F619
+t493_word_cycle,1,0,,,,F595
+t494_split_tolerance,1,0,t130_133.zl_lines,203,,F793
+t495_decan_arcs,1,0,,,,F584
+t496_hands_in_B,1,1,t130_133.zl_lines,,,F585
+t497_fusion_deck,1,1,t130_133.zl_lines,,,F568
+t497_graph,1,0,,27,,F568
+t498_graph,1,0,,,,F566
+t498_sheet_mutate,1,1,t130_133.zl_lines,22,,F566
+t500_graph,1,0,,28,,F565
+t500_walk_bj,1,1,t130_133.zl_lines,,,F565
+t501_finger,1,1,t130_133.zl_lines,,,F569
+t501_graph,1,0,,25,,F569
+t502_shared_heads,1,1,t130_133.zl_lines,,,F622
+t503_graph,1,0,,,,F570
+t503_quires,1,1,t130_133.zl_lines,18,,F570
+t503_sheet_common,1,1,t130_133.zl_lines,,,F570
+t504_deck_fusion,1,1,t130_133.zl_lines,,,F572
+t504_plot,1,0,,,,F572
+t505_diag,1,0,,,,F573
+t505_graph,1,0,,26,,F573
+t505_word_chart,1,1,t130_133.zl_lines,,,F573
+t506_graph,1,0,,,,F577
+t506_quire_stock,1,1,t130_133.zl_lines,18 24,,F577
+t507_coined,1,1,t130_133.zl_lines,,,F578
+t507_graph,1,0,,,,F578
+t508_graph,1,0,,,,F735
+t508_screen,1,0,repeat_screen.voynich_by_language,120,,F735
+t509_deck_fresh,1,1,t130_133.zl_lines,,,F575
+t509_graph,1,0,,,,F575
+t510_graph,1,0,,29,,F576
+t510_suffix_chart,1,1,t130_133.zl_lines,,,F576
+t511_graph,1,0,,,,F579
+t511_one_scribe,1,1,t130_133.zl_lines,,,F579
+t512_explore,1,1,t130_133.zl_lines,,,F586
+t512_graph,1,0,,,,F586
+t512_report,1,0,,,,F586
+t512_revised_tables,1,1,t130_133.zl_lines,,,F586
+t513_core_chart,1,1,t130_133.zl_lines,,,F618
+t513_graph,1,0,,25,,F618
+t514_beyond,1,1,t130_133.zl_lines,,,F580
+t514_diag,1,1,t130_133.zl_lines,,,F580
+t514_graph,1,0,,,,F580
+t514_pen_slips,1,1,t130_133.zl_lines,,,F580
+t515_graph,1,0,,,,F588
+t515_split_scan,1,1,t130_133.zl_lines,,,F588
+t516_abugida_groups,1,1,t130_133.zl_lines t328_gap_junction.lines,64,,F673
+t517_ring_origin,1,0,,,,F592
+t517b_rerun,1,0,,,,F592
+t518_graph,1,0,,,,F590
+t518_slot_target,1,1,t130_133.zl_lines,,,F590
+t519_one_key_per_quire,1,1,t130_133.zl_lines,,,F593
+t520_line_hands,1,1,t130_133.zl_lines,155,,F594
+t520_power,1,1,t130_133.zl_lines,,,F594
+t521_graph,1,0,,23,,F589
+t521_nearest_spelling,1,0,t130_133.zl_lines,23 118,,F589
+t521_report,1,0,,,,F589
+t522_graph,1,0,,,,F597
+t522_report,1,0,,,,F597
+t522_strict_tables,1,0,t130_133.zl_lines,,,F597
+t523_graph,1,0,,,,F599
+t523_signs_vs_generators,1,1,t130_133.zl_lines,,,F599
+t524_graph,1,0,,,,F591
+t524_one_cipher,1,1,t130_133.zl_lines,,,F591
+t525_graph,1,0,,30,,F598
+t525_report,1,0,,,,F598
+t525_table_nearest,1,0,t130_133.zl_lines,,,F598
+t526_fusion_types,1,1,t130_133.zl_lines,,,F596
+t526_graph,1,0,,29,,F596
+t527_ring_label_order,1,0,,,26,F609
+t528_hands_10pct,1,1,t130_133.zl_lines,,,F610
+t529_irregular_splits,1,1,t130_133.zl_lines,,,F608
+t530_edge_revisions,1,0,t130_133.zl_lines,,,F600
+t530_graph,1,0,,,,F600
+t530_report,1,0,,,,F600
+t531_combined,1,1,t130_133.zl_lines,,,F601
+t531_graph,1,0,,,,F601
+t531_report,1,0,,,,F601
+t532_graph,1,0,,58,,F605
+t532_multi_spelling,1,0,t130_133.zl_lines,25 45 59 60,,F605
+t532_report,1,0,,,,F605
+t533_edge_card,1,0,t130_133.zl_lines,,,F602
+t533_graph,1,0,,,,F602
+t533_report,1,0,,,,F602
+t534_report,1,0,,,,F624
+t534_spelling_change,1,0,t130_133.zl_lines,,,F624
+t535_combined_edge,1,1,t130_133.zl_lines,,,F606
+t535_report,1,0,,,,F606
+t536_diag,1,0,t130_133.zl_lines,,,F611
+t536_graph,1,0,,,,F611
+t536_other_plaintexts,1,0,t130_133.zl_lines,46,,F611
+t536_report,1,0,,,,F611
+t539_no_fusion,1,0,t130_133.zl_lines,,,F607
+t539_report,1,0,,,,F607
+t540_split_slots,1,1,t130_133.zl_lines,,,F621
+t541_regular_joins,1,0,t130_133.zl_lines,,,F613
+t541_report,1,0,,78,,F613
+t541_voynich_pairs,1,1,t130_133.zl_lines,21,,F613
+t542_ring_angle,1,0,,,,F623
+t543_graph,1,0,,,,F614
+t543_own_model,1,0,t130_133.zl_lines,,,F614
+t543_report,1,0,,,,F614
+t544_report,1,0,,,,F616
+t544_unit_spaces,1,0,t130_133.zl_lines,174,,F616
+t545_a_habit,1,0,t130_133.zl_lines,,,F615
+t545_graph,1,0,,27,,F615
+t545_report,1,0,,,,F615
+t546_final_pen_lift,1,0,t130_133.zl_lines,,,F620
+t546_report,1,0,,,,F620
+t547_report,1,0,,,,F625
+t547_unit_cap,1,0,t130_133.zl_lines,,,F625
+t549_glance_habits,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F656
+t549_report,1,0,,,,F656
+t550_budget,1,0,t130_133.zl_lines,,,F634
+t550_report,1,0,,,,F634
+t551_a_same_deck,1,0,t130_133.zl_lines,,,F628
+t551_graph,1,0,,40,,F628
+t551_report,1,0,,,,F628
+t552_quire_jackknife,1,1,t130_133.zl_lines,,,F632
+t552_report,1,1,t130_133.zl_lines,,,F632
+t553_explore,1,0,t130_133.zl_lines,,,F630
+t553_h2_revisions,1,0,t130_133.zl_lines,28 75,,F630
+t553_report,1,0,,,,F630
+t554_graph,1,0,,,,F636
+t554_report,1,0,,,,F636
+t554_sheet_revisions,1,1,t130_133.zl_lines,,,F636
+t555_graph,1,0,,25,,F682
+t555_null,1,1,t130_133.zl_lines,,,F682
+t555_two_way,1,1,t130_133.zl_lines,,,F682
+t556_swaps4,1,1,t130_133.zl_lines,29 32,,F644
+t557_lift_boundary,1,0,t130_133.zl_lines,,,F627
+t557_report,1,0,,,,F627
+t558_it2a_split,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F631
+t559_ring_angle_registered,1,0,,,,F638
+t560_nonring_labels,1,0,,,,F633
+t561_report,1,0,,108,,F626
+t561_soft_cap,1,0,t130_133.zl_lines,,,F626
+t562_inner_lift_dose,1,0,t130_133.zl_lines,,,F629 F641
+t562_report,1,0,,102,,F629
+t563_inner_lift_rerun,1,0,t130_133.zl_lines,,,F641
+t563_report,1,0,,,,F641
+t564_h2_sources,1,0,t130_133.zl_lines,,,F637
+t564_report,1,0,,,,F637
+t565_fewer_tables,1,0,t130_133.zl_lines,,,F635
+t565_report,1,0,,108,,F635
+t566_redrawn_chart,1,0,t130_133.zl_lines,,,F639
+t566_report,1,0,,,,F639
+t567_report,1,0,,,,F646
+t567_sheet_memory,1,1,t130_133.zl_lines,,,F646
+t568_h2_parts,1,0,t130_133.zl_lines,20,,F643
+t568_report,1,0,,,,F643
+t569_ring_order_transcriber,1,0,,,,F651
+t570_ending_chart,1,0,t130_133.zl_lines,,,F640
+t570_report,1,0,,,,F640
+t571_report,1,0,,,,F645
+t571_y_to_q,1,0,t130_133.zl_lines,,,F645
+t572_report,1,0,,109,,F647
+t572_tables_lift,1,0,t130_133.zl_lines,,,F647
+t573_report,1,0,,83 85,,F654
+t573_yn_r_inside,1,0,t130_133.zl_lines,102,,F654
+t574_junction_order,1,0,t476_key_order.read_zl,,,F652
+t575_topic,1,1,t130_133.zl_lines,,,F653
+t576_open_concentration,1,0,t130_133.zl_lines,,,F655
+t576_report,1,0,,,,F655
+t577_report,1,0,,,,F659
+t577_sheet_copy,1,0,t130_133.zl_lines,,,F659
+t578_report,1,0,,,,F648
+t578_tables_lift_joins,1,0,t130_133.zl_lines,,,F648
+t579_report,1,0,t130_133.zl_lines,,,F649
+t579_tables_lift_cap,1,0,t130_133.zl_lines,,,F649
+t580_report,1,0,t130_133.zl_lines,133,,F650
+t580_soft_cap_run_on,1,0,t130_133.zl_lines,,,F650
+t581_report,1,0,t130_133.zl_lines,,,F658
+t581_runon_less_lift,1,0,t130_133.zl_lines,,,F658
+t582_vocab,1,1,t130_133.zl_lines,,,F672
+t583_interior_y_origin,1,0,t130_133.zl_lines,,,F678 F679
+t584_hands_coupling,1,1,t130_133.zl_lines,36,,F680
+t584_permute,1,1,t130_133.zl_lines,,,F680
+t584_report,1,0,,,,F680
+t585_predict_mi,1,0,t130_133.zl_lines,,,F661
+t585_report,1,0,,,,F661
+t586_graph,1,0,,,,F685
+t586_openings,1,0,t130_133.zl_lines,,,F685
+t586_report,1,0,,,,F685
+t587_adapter,1,0,,,,F666
+t587_gen,1,0,t130_133.zl_lines,,,F666
+t587_solve,1,0,,,,F666
+t588_section_habits,1,0,t130_133.zl_lines,,,F660
+t589_report,1,0,,115,,F671
+t589_slip,1,0,t130_133.zl_lines,,,F671
+t590_report,1,0,,110,,F662
+t590_section_leaves,1,0,t130_133.zl_lines,,,F662
+t591_keep_gamma2,1,0,t130_133.zl_lines,,,F663
+t591_report,1,0,,,,F663
+t592_split_size,1,0,t130_133.zl_lines,77 97,,F664
+t593_a_chart_less,1,0,t130_133.zl_lines,,,F665
+t593_report,1,0,,93,,F665
+t594_dropped_spaces,1,0,t130_133.zl_lines,39 94,,F667
+t595_report,1,0,,,,F668
+t595_two_scribes,1,0,,,,F668
+t596_cut_coupling,1,0,t130_133.zl_lines,34 56 68,,F669
+t596_plot,1,0,,,,F669
+t597_loop,1,0,,,,F675
+t598_dropped_space,1,0,,,,F670
+t598_report,1,0,,200,,F670
+t599_name_syllables,1,0,,,,F674
+t600_practice_hand,1,1,t130_133.zl_lines,,,F683
+t602_joins,1,0,t130_133.zl_lines,,,F676
+t602_report,1,0,,214,,F676
+t603_reader,1,0,t130_133.zl_lines,,,F677
+t603_sheet_spelling,1,0,t130_133.zl_lines,,,F677
+t604_diag,1,0,,,,F684
+t604_diag2,1,0,,,,F684
+t604_explore,1,0,,,,F684
+t604_label_oneoffs,1,0,,,,F684
+t606_pair_scorecard,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F687
+t607_gen,1,0,t130_133.zl_lines,,,F719
+t607_graph,1,0,,,,F719
+t607_loop,1,0,,,,F719
+t608_reach,1,0,t130_133.zl_lines,,,F681
+t608_report,1,0,,233,,F681
+t608_short_joins,1,0,,,,F681
+t609_report,1,0,,,,F686
+t609_topical,1,1,t130_133.zl_lines,,,F686
+t610_report,1,0,,,,F711
+t610_solve,1,0,,,,F711
+t611_openings,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F692
+t612_alternation,1,0,t130_133.zl_lines,,,F699
+t613_diag,1,0,,,,F694
+t613_label_o,1,0,,,,F694
+t614_graph,1,0,,,,F712
+t614_practice_perm,1,1,t130_133.zl_lines,21 22,,F712
+t615_local_vocab,1,0,t130_133.zl_lines,,,F693
+t616_line_start,1,0,,,,F700
+t616_report,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F700
+t617_report,1,0,,107,,F702
+t617_spelling,1,1,t130_133.zl_lines,,,F702
+t618_check,1,0,,,,F759
+t618_solve,1,0,,,,F759
+t619_plume,1,0,t328_gap_junction.lines,,,F689
+t620_drift,1,0,t328_gap_junction.lines,,,F690
+t621_forms,1,0,t328_gap_junction.lines t621_forms.read,,35,F691
+t622_pages,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F695
+t623_labels,1,0,t385_common.paragraphs,,,F696
+t624_variants,1,0,t328_gap_junction.lines,,,F697
+t625_cycle,1,0,t385_common.paragraphs,,,F698
+t626_calibration,1,0,nulls_hapax_confirm.lines_from,,,F705
+t626_openings,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,,,F705
+t627_label_o_strict,1,0,,,,F703
+t628_local_parts,1,0,t130_133.zl_lines,,,F704
+t629_controls,1,0,,,56,F706
+t629_share,1,1,t130_133.zl_lines,,,F706
+t630_alternation,1,0,t130_133.zl_lines,,,F713
+t630_graph,1,0,,,,F713
+t630_sections,1,0,t130_133.zl_lines,,,F713
+t631_diagnose,1,0,t328_gap_junction.lines,,,F707
+t631_forms,1,0,t328_gap_junction.lines,,,F707
+t632_shares,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F708
+t633_variants,1,0,nulls_hapax_confirm.lines_from t130_133.zl_lines,,,F709
+t634_codebook,1,1,t130_133.zl_lines,,,F791
+t634_report,1,0,,152,,F791
+t635_adjacent,1,0,nulls_hapax_confirm.lines_from,37,,F710
+t635_boundaries,1,0,t130_133.zl_lines,,,F710
+t636_roles,1,0,nulls_hapax_confirm.lines_from,,,F714
+t637_openings,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,64,F715
+t638_marks,1,0,nulls_hapax_confirm.lines_from t638_marks.parse,,59,F717
+t638_recompute,1,0,nulls_hapax_confirm.lines_from t638_marks.parse,,,F717
+t639_direction,1,0,nulls_hapax_confirm.lines_from,,,F716
+t640_line_copy,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t640_line_copy.lire_ivtff,,94,F792
+t641_ordinary,1,0,nulls_hapax_confirm.lines_from,262,,F721
+t641_sources,1,0,,,,F721
+t642,1,0,,,,F722
+t642_diag,1,0,,,,F722
+t642_report,1,0,,,,F722
+t643_check,1,0,nulls_hapax_confirm.lines_from,,,F718
+t643_exact,1,0,,14,,F718
+t643_order,1,0,nulls_hapax_confirm.lines_from,,,F718
+t644_audit,1,0,nulls_hapax_confirm.lines_from,,,F727
+t644_position,1,0,nulls_hapax_confirm.lines_from,,,F727
+t645_graph,1,0,,,,F728
+t645_solve,1,0,,,,F728
+t646_check,1,0,,,,F790
+t646_explore,1,1,t130_133.zl_lines t442_ivtff.read,,40,F790
+t646_run,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t409_label_closers.words t434_load.vlines t442_ivtff.read vx.lines,,,F790
+t646_score,1,0,,,,F790
+t648_control,1,0,,,,F730
+t648_numbers,1,0,,,,F730
+t649_openers,1,0,,,,F742
+t649_report,1,0,nulls_hapax_confirm.lines_from,,,F742
+t650,1,0,,,,F731
+t650_check,1,0,,,,F731
+t650_report,1,0,,,,F731
+t651_openings,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read t651_openings.keyed,151,34,F729
+t652_power,1,0,nulls_hapax_confirm.lines_from,,,F736
+t652_sources,1,0,,,,F736
+t652_verify,1,0,,,,F736
+t653_agreement,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,20,F732
+t654_endpoints,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,,F734
+t655_build,1,0,,,,F746 F747 F748
+t655_rerun,1,0,,,,F746 F747 F748
+t656_controls,1,0,t656_vocab.ivtff,,,F745
+t656_counts,1,0,t656_vocab.ivtff,,,F745
+t656_falsepos,1,0,t656_vocab.ivtff,,,F745
+t656_graph,1,0,,,,F745
+t656_texts,1,0,t656_vocab.ivtff,,,F745
+t656_vocab,1,0,t656_vocab.ivtff,,35,F745
+t657_rate,1,1,t130_133.zl_lines,82 86,,F737
+t658_pairs,1,1,nulls_hapax_confirm.lines_from vx.lines,31,,F740
+t658_screen,1,0,nulls_hapax_confirm.lines_from,36 55,,F740
+t659_final,1,0,t328_gap_junction.lines t442_ivtff.read t621_forms.read,,,F738
+t660_gallows,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,,F739
+t660_graph,1,0,,,,F739
+t661_check,1,0,nulls_hapax_confirm.lines_from,,,F757
+t661_graph,1,0,,,,F757
+t661_load,1,0,nulls_hapax_confirm.lines_from,,,F757
+t661_mass,1,0,,,,F757
+t661_runs,1,0,nulls_hapax_confirm.lines_from,,,F757
+t661_sampler,1,0,,11 12 13 17 87 94 106,,F757
+t662_graph,1,0,,24,,F743
+t662_turn,1,0,nulls_hapax_confirm.lines_from,61,,F743
+t663_graph,1,0,,,,F744
+t663_length,1,0,t442_ivtff.read,,,F744
+t663_lines,1,0,t442_ivtff.read,,,F744
+t665_graph,1,0,,,,F774
+t665_load,1,0,nulls_hapax_confirm.lines_from,,,F774
+t665_pairs,1,1,nulls_hapax_confirm.lines_from vx.lines,,,F774
+t666_glance,1,0,,88,,F764
+t666_report,1,0,,74,,F764
+t667_graph,1,0,,,,F758
+t667_length,1,0,t442_ivtff.read,,,F758
+t668_graph,1,0,,,,F760
+t668_hands,1,0,nulls_hapax_confirm.lines_from,64 68 86 93,,F760
+t669_controls,1,0,t656_vocab.ivtff,,,F761
+t669_describe,1,0,t656_vocab.ivtff,,,F761
+t669_graph,1,0,,,,F761
+t669_score,1,0,t656_vocab.ivtff,,,F761
+t670_graph,1,0,,,,F762
+t670_match,1,0,t442_ivtff.read,,,F762
+t677_gate,1,1,nulls_hapax_confirm.lines_from vx.lines,,,F767
+t677_prep,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F767
+t677_score,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,51,,F767
+t678_graph,1,0,,,,F779
+t678_hands,1,0,t328_gap_junction.lines,,,F779
+t679_pairs,1,0,nulls_hapax_confirm.lines_from,,,F763
+t680_center,1,0,t442_ivtff.read,,,F765
+t680_graph,1,0,,,,F765
+t680_spaces,1,0,t442_ivtff.read,50 52,,F765
+t681_gaps,1,0,t442_ivtff.read,,,F766
+t683_glance,1,0,,22,,F777
+t683_jobs,1,0,,,,F777
+t683_report,1,1,t130_133.zl_lines t328_gap_junction.lines,,,F777
+t685_check,1,0,nulls_hapax_confirm.lines_from,,,F770
+t685_graph,1,0,,,,F770
+t685_shares,1,0,nulls_hapax_confirm.lines_from,,,F770
+t686_run,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,,,F773
+t687_graph,1,0,,,,F768
+t687_slope,1,0,t442_ivtff.read,,,F768
+t688_graph,1,0,,,,F771
+t688_slope,1,0,t442_ivtff.read,,,F771
+t689_graph,1,0,,,,F798
+t689_hands,1,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F798
+t690_graph,1,0,,,,F799
+t690_hands,1,1,t130_133.zl_lines t414_load.lines_any vx.lines,108 127 145,,F799
+t691_hands,1,1,t130_133.zl_lines t328_gap_junction.lines t414_load.lines_any vx.lines,,,F808 F809
+t691_report,1,0,,,,F808 F809
+t692_common,1,0,t328_gap_junction.lines,,,F804
+t692_gate,1,0,t328_gap_junction.lines,,,F804
+t692_graph,1,0,,,,F804
+t692_report,1,0,,,,F804
+t692_score,1,0,t328_gap_junction.lines,,,F804
+t693_graph,1,0,,,,F775
+t693_hands,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,,F775
+t694_batch,1,0,,,,F785
+t694_classes,1,0,,,,F785
+t694_echo,1,0,t328_gap_junction.lines,,,F785
+t694_graph,1,0,,,,F785
+t694_match,1,0,,,,F785
+t694_summary,1,0,,,,F785
+t695_graph,1,0,,,,F776
+t695_run,1,0,t442_ivtff.read,,,F776
+t697_graph,1,0,,,,F778
+t697_second,1,0,t442_ivtff.read,,,F778
+t698_graph,1,0,,,,F787
+t698_pairs,1,1,nulls_hapax_confirm.lines_from vx.lines,,,F787
+t699_controls,1,0,t442_ivtff.read,,,F781
+t699_report,1,0,,,,F781
+t699_run,1,0,,,,F781
+t700_graph,1,0,,,,F784
+t700_hands,1,0,t328_gap_junction.lines t434_load.toks t434_load.vlines,,,F784
+t700_report,1,0,,,,F784
+t701_sections,1,0,nulls_hapax_confirm.lines_from,,,F780
+t702_rho,1,0,nulls_hapax_confirm.lines_from,68 97 164 237,,F783
+t703_controls,1,0,t442_ivtff.read,,,F782
+t703_report,1,0,,,,F782
+t703_run,1,0,,,,F782
+t704_first,1,0,t442_ivtff.read,,,F786
+t704_graph,1,0,,,,F786
+t705_break,1,0,nulls_hapax_confirm.lines_from,43,,F788
+t706_controls,1,0,t442_ivtff.read,,,F789
+t706_report,1,0,,,,F789
+t706_run,1,0,,,,F789
+t707_graph,1,0,,,,F795
+t707_position,1,0,nulls_hapax_confirm.lines_from,256,,F795
+t708_glance,1,0,nulls_hapax_confirm.lines_from t328_gap_junction.lines,318,,F796
+t709_boot,1,0,,,,F797
+t709_graph,1,0,,,,F797
+t709_spaces,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,171,,F797
+t710_controls,1,0,t442_ivtff.read,,,F802
+t710_cut,1,0,,,,F802
+t710_pour,1,1,t130_133.zl_lines,,,F802
+t710_report,1,0,,,,F802
+t710_run,1,0,,,,F802
+t711_gaps,1,0,t442_ivtff.read,,,F801
+t711_graph,1,0,,,,F801
+t712_quires,1,0,nulls_hapax_confirm.lines_from,,,F800
+t713_graph,1,0,,,,F803
+t713_splits,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,35 55,,F803
+t714_finals,1,0,,,,F810
+t714_glyphs,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,,,F810
+t714_graph,1,0,,,,F810
+t715_graph,1,0,,,,F807
+t715_parts,1,0,t442_ivtff.read,,,F807
+t716_gate,1,0,t442_ivtff.read,,,F806
+t716_observed,1,0,t442_ivtff.read,,,F806
+t716_permute,1,0,t442_ivtff.read,,,F806
+t716_room,1,0,t442_ivtff.read,,,F806
+t717_final,1,0,nulls_hapax_confirm.lines_from t442_ivtff.read,,,F805
+t718_calib,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F873
+t718_common,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,96 108 134 153,,F873
+t718_expected,0,0,,,,F873
+t718_explore,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F873
+t718_gate,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F873
+t718_report,0,0,,,,F873
+t718_score,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F873
+t718_xgate,0,1,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any vx.lines,,,F873
+t719_expect,1,0,,,,F831
+t719_graph,1,0,,,,F831
+t719_halves,1,1,t130_133.zl_lines t414_load.lines_any vx.lines,,,F831
+t720_ctrl10,1,0,,,,F826 F827
+t720_diag6,1,0,t328_gap_junction.lines,,,F826 F827
+t720_gate,1,0,t328_gap_junction.lines,,,F826 F827
+t720_graph,1,0,,,,F826 F827
+t720_lib,1,0,,22,,F826 F827
+t720_real,1,0,t328_gap_junction.lines,,,F826 F827
+t720_report,1,0,,13,,F826 F827
+t721_post,1,0,t328_gap_junction.lines,,,F811
+t722_edits,1,1,vx.lines,25 42,,F813
+t722_graph,1,0,,,,F813
+t722_kinds,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,,,F813
+t723_clean,1,0,t442_ivtff.read,,,F812
+t723_graph,1,0,,,,F812
+t724_partners,1,0,t328_gap_junction.lines,,,F814
+t725_graph,1,0,,,,F817
+t725_units,1,1,t442_ivtff.read vx.lines,,,F817
+t726_labels,1,0,t328_gap_junction.lines,255 312,40,F821
+t727_graph,1,0,,16,,F816
+t727_joins,1,0,t442_ivtff.read,58,,F816
+t728_gaps,1,1,vx.lines,25,,F819
+t728_graph,1,0,,,,F819
+t728_thirds,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,,,F819
+t729_marks,1,0,,,,F818
+t730_nosplit,1,0,t328_gap_junction.lines,,,F840
+t731_graph,1,0,,,,F820
+t731_match,1,0,t442_ivtff.read,,,F820
+t732_rows,1,0,t328_gap_junction.lines t442_ivtff.read t732_transfer.zl_records,,,F822
+t732_transfer,1,0,t328_gap_junction.lines t442_ivtff.read t732_transfer.zl_records,,30,F822
+t733_after,1,1,t442_ivtff.read vx.lines,,,F823
+t733_graph,1,0,,,,F823
+t733_strata,1,1,t442_ivtff.read vx.lines,,,F823
+t734_graph,1,0,,,,F833
+t734_joined,1,1,t130_133.zl_lines t442_ivtff.read vx.lines,59,49,F833
+t734_panel,1,0,,,,F833
+t734_rows,1,1,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t409_label_closers.words t434_load.vlines t442_ivtff.read vx.lines,,,F833
+t735_graph,1,0,,,,F830
+t735_lines,1,0,t442_ivtff.read,,,F830
+t736_groups,1,0,t328_gap_junction.lines,,,F824
+t737_rings,1,0,t328_gap_junction.lines,57 65 77,,F825
+t738_after,1,0,,,33,F828
+t738_gaps,1,0,nulls_hapax_confirm.lines_from t328_gap_junction.lines t442_ivtff.read,,73,F828
+t738_graph,1,0,,,,F828
+t739_gate,1,0,t328_gap_junction.lines t442_ivtff.read t732_transfer.zl_records,101,,F829
+t739_graph,1,0,,24,,F829
+t740_final,1,0,t442_ivtff.read,,,F832
+t740_graph,1,0,,,,F832
+t741_after,1,0,t442_ivtff.read,,30,F834
+t741_edges,1,0,t442_ivtff.read,,,F834
+t741_graph,1,0,,,,F834
+t742_graph,1,0,,,,F837
+t742_pairs,1,0,t328_gap_junction.lines,,41,F837
+t743_gate,1,0,nulls_hapax_confirm.lines_from t328_gap_junction.lines t442_ivtff.read t732_transfer.zl_records,,,F847
+t743_report,1,0,,100,,F847
+t743_units,1,0,,,,F847
+t744_graph,1,0,,,,F838
+t744_shared,1,1,t442_ivtff.read vx.lines,,,F838
+t744_source,1,1,t442_ivtff.read vx.lines,,,F838
+t745_exchange,1,0,,,,F835
+t745_gaps,1,0,t442_ivtff.read,37,,F835
+t745_graph,1,0,,,,F835
+t746_graph,1,0,,,,F836
+t746_long,1,0,t442_ivtff.read,,,F836
+t747_final,1,0,t442_ivtff.read,,29,F839
+t747_graph,1,0,,,,F839
+t748_graph,1,0,,,,F844
+t748_marks,1,1,t442_ivtff.read vx.lines,220,,F844
+t748_verify,1,0,,,,F844
+t749_gaps,1,1,t442_ivtff.read vx.lines,29,,F842
+t749_graph,1,0,,,,F842
+t749_odds,1,1,vx.lines,,,F842
+t750_after,1,0,t442_ivtff.read,,,F843
+t750_graph,1,0,,,,F843
+t750_length,1,0,t442_ivtff.read,,,F843
+t751_graph,1,0,,,,F841
+t751_join,1,1,t442_ivtff.read vx.lines,,,F841
+t752_graph,0,0,,,,F856
+t752_pairs,0,0,nulls_hapax_confirm.lines_from t328_gap_junction.lines,52 56 126,,F856
+t753_gaps,1,1,t442_ivtff.read vx.lines,,,F845
+t753_graph,1,0,,,,F845
+t754_graph,1,0,,,,F850
+t754_join,1,1,t130_133.zl_lines t414_load.lines_any t442_ivtff.read vx.lines,,,F850
+t755_graph,1,0,,,,F846
+t755_old,1,1,t442_ivtff.read vx.lines,,,F846
+t755_power,1,1,vx.lines,,,F846
+t756_graph,1,0,,,,F848
+t756_section,1,1,t442_ivtff.read vx.lines,87,,F848
+t757_coverage,0,1,vx.lines,,,F855
+t757_edits,0,1,vx.lines,,,F855
+t757_end,0,1,t130_133.zl_lines t442_ivtff.read vx.lines,,,F855
+t757_graph,0,1,vx.lines,,,F855
+t757_input,0,1,t130_133.zl_lines t442_ivtff.read vx.lines,,,F855
+t757_panel,0,1,vx.lines,,,F855
+t757_rows,0,1,t442_ivtff.read vx.lines,,,F855
+t757_split,0,1,t434_load.toks t434_load.vlines vx.lines,,,F855
+t758_graph,1,0,,,,F849
+t758_odds,1,1,t442_ivtff.read vx.lines,,,F849
+t759_ends,1,0,t328_gap_junction.lines,,,F851
+t759_graph,1,0,,,,F851
+t760_graph,1,0,,,,F852
+t760_heads,1,0,,88 395,,F852
+t761_graph,0,0,,,,F854
+t761_trend,0,0,t328_gap_junction.lines,,,F854
+t762_compare,0,0,,,,F853
+t762_rerun,0,0,t328_gap_junction.lines t762_rerun.loader,,45,F853
+t763_index,0,0,,,62,F876
+t763_report,0,0,t328_gap_junction.lines t621_forms.read,,,F876
+t763_units,0,0,t328_gap_junction.lines t621_forms.read,130 175 192 193 221 298 319,124,F876
+t764_graph,0,0,,,,F875
+t764_groups,0,1,t409_label_closers.words t442_ivtff.read vx.lines,,,F875
+t765_graph,0,0,,,,F857
+t765_len,0,0,t328_gap_junction.lines t762_rerun.loader,35,,F857
+t766_graph,0,0,,,,F858
+t766_starts,0,0,,,46,F858
+t767_graph,0,0,,,,F859
+t767_head,0,0,nulls_hapax_confirm.lines_from t762_rerun.loader,,,F859
+t768_echo,0,0,t328_gap_junction.lines,,,F860
+t768_graph,0,0,,,,F860
+t769_gap,0,0,t328_gap_junction.lines,,,F861
+t769_graph,0,0,,,,F861
+t770_graph,0,0,,,,F862
+t770_second,0,0,t762_rerun.loader,46,,F862
+t771_graph,0,0,,,,F863
+t771_reuse,0,0,t328_gap_junction.lines,,,F863
+t772_graph,0,0,,,,F864
+t772_restart,0,0,t328_gap_junction.lines t762_rerun.loader,41,,F864
+t773_distance,0,0,t328_gap_junction.lines,,,F866
+t773_graph,0,0,,,,F866
+t774_graph,0,0,,,,F865
+t774_jump,0,0,t762_rerun.loader,43 70,,F865
+t775_graph,0,0,,,,F867
+t775_q,0,0,nulls_hapax_confirm.lines_from t762_rerun.loader,55,,F867
+t776_graph,0,0,,,,F868
+t776_prefix,0,0,t328_gap_junction.lines,,71,F868
+t777_graph,0,0,,,,F869
+t777_junction,0,0,t762_rerun.loader,38,,F869
+t777_premise,0,0,t762_rerun.loader,28 29,,F869
+t778_graph,0,0,,,,F870
+t778_restart,0,0,t328_gap_junction.lines,,69,F870
+t779_graph,0,0,,,,F871
+t779_lead,0,0,t328_gap_junction.lines,,78 110,F871
+t781_graph,0,0,,,,F872
+t781_stars,0,0,,128,,F872
+t782_graph,0,0,,,,F874
+t782_plant,0,0,t328_gap_junction.lines,,,F874
+t783_comments,0,0,,,,F878
+t784_pairsize,0,0,,59,,F877
+t784_report,0,0,,,,F877
+t785_heads,0,0,t130_133.zl_lines,,,F882
+t785_planet_posthoc,0,0,,,,F882
+t785_rerun,0,0,,,,F882
+t786_findings,0,0,t328_gap_junction.lines t442_ivtff.read vx.lines,,,F883
+t786_tags,0,0,t328_gap_junction.lines t442_ivtff.read vx.lines,,158,F883
+t787_report,0,0,,,,F879
+t787_sheet,0,0,,,,F879
+t788_forms,0,0,,57,,F881
+t788_graph,0,0,,,,F881
+t789_pairs,0,0,t328_gap_junction.lines,,,F880
+t790_phrase,0,0,t790_phrase.load,46 67 84 182 193,128 24,F884
+t790_report,0,0,,,,F884
+t791_graph,0,0,,,,F889
+t791_linec,0,0,,,,F889
+t791_shapes,0,0,,49,,F889
+t792_audit,0,0,t328_gap_junction.lines,,,F885
+t792_findings,0,0,,,,F885
+t793_gaps,0,0,t328_gap_junction.lines t434_load.toks t434_load.vlines t442_ivtff.read t732_transfer.zl_records t762_rerun.loader,187 216 218,,F888
+t794_paragraphs,0,0,nulls_hapax_confirm.lines_from t328_gap_junction.lines t442_ivtff.read t732_transfer.zl_records t762_rerun.loader,89 179 308 319 322 337,,F891
+t795_report,0,0,,,,F886
+t795_timm,0,0,t790_phrase.load,,,F886
+t796_rerun,0,0,,,,F887
+t796_tables,0,0,,,,F887
+t797_source,0,0,t328_gap_junction.lines,,35,F890
+t798_controls,0,0,,,,F892
+t798_spans,0,0,,,,F892
+t799_quire,0,0,t790_phrase.load,54 148 155,,F893
+t799_report,0,0,,,,F893
+t800_after,0,0,,,,F894
+t800_graph,0,0,,,,F894
+t800_padding,0,0,,,,F894
+tab_chords,1,0,repeat_screen.voynich_by_language sonify.lines_of,94,,F025
+tablature_test,1,0,repeat_screen.voynich_by_language,,,F009
+two_hymns,1,0,repeat_screen.voynich_by_language,,,F035
+variants,1,0,repeat_screen.voynich_by_language sonify.lines_of,,,F014
+voces,1,0,,,,F008
+vx,1,0,vx.lines,,38,F152
+water_test,1,0,chant_match.voynich_lines,,,F039
+word_numbers,1,0,,30,,F754
+wordsum,1,0,,,,F002 F723 F724 F725 F756
