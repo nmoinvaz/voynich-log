@@ -44,7 +44,7 @@ The code gets the known tie back mid-line, at about T806's level. The drop is at
 ## Read it with these
 
 - **Power is about 70%** (500 runs: carries 67%, resets 74%). No verdict was a likely outcome even with a real effect. The bars were filed at 160 right calls, and lowered to 120 after a trial on exchanged words, before any real score.
-- **W this low is not just bad luck with a .07 tie.** The gate's W was called in 176 and 178 of 200.
+- **A .07 tie would seldom read this low.** ZL's +.011 is about 2.4 standard errors under .07, taking the standard error as about .024 on 1,693 pairs.
 - **The opener rows read "resets" in both readings.** They are beside and carry no verdict. They do not rescue the filed test.
 - **The room left is a likely cause, not a tested one.** The last word is sized to it (F495), which would loosen its tie to the word before.
 - **No placebo on real text in this gate.** The mid-line rows above are a positive control, seen after the score.
@@ -54,7 +54,7 @@ The code gets the known tie back mid-line, at about T806's level. The drop is at
 | File | What |
 |---|---|
 | plan.md | amended rule, fills and unit counts |
-| counts.json, fixture.json, gate.json, score.json | outputs, fixture, gate and score rerun byte-identical |
+| counts.json, fixture.json, gate.json, score.json | unit counts, fixture, gate and score, each rerun byte-identical |
 | where.json | the check after the score |
 | ../../scripts/t823_reset.py, t823_run.sh | `t823_run.sh count\|fixture\|gate\|score [OUTDIR]` |
 | ../../scripts/t823_where.py, t823_graph.py | check after the score, graph |
