@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 361, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 350, in fixture
+    raise ValueError("gate threshold differs")
+ValueError: gate threshold differs
