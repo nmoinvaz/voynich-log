@@ -190,7 +190,7 @@ Searches: S14, S15, S19, S26, S28, S30.
 | Layfield & Davis, [*Digital Medievalist* 19](https://journals.openedition.org/digitalmedievalist/2331), July 10, 2026, Tables 8 and 11, ¶38–45 | Pages joined on the inner side of a sheet are more alike than facing pages in 8 of 9 quires. Quire 2 goes the other way. p 0.000 as printed. |
 | Timm, [voynich.ninja 5911](https://www.voynich.ninja/archive/index.php/thread-5911.html), July 12, 2026 | A critical review of that paper that accepts the likeness inside sheets as real. |
 | lets_crack_voynich, fact H5, in the repository since October 3, 2026 | Herbal A word endings: distance 1.65 inside a sheet, 2.15 to the neighboring leaf of another sheet (p ≤ .0005). |
-| MisterQokedy, project-voynich README, November 2026 | Pages of one sheet share vocabulary beyond controls. p .0008, .047 and .19 by method. |
+| MisterQokedy, [project-voynich](https://github.com/MisterQokedy/project-voynich) README, November 2026 | Pages of one sheet share vocabulary beyond controls. p .0008, .047 and .19 by method. |
 
 A contrary result is *not read*. A search snippet for academia.edu document 180128705 says conjugate leaves are "not more similar (ZL3b, p = 0.60)". The page returned an error. Its author and method are unknown to us.
 
