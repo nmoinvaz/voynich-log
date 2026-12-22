@@ -1,0 +1,62 @@
+{
+ "cases": [
+  {
+   "case": "t/c",
+   "S": 1001.404,
+   "p": 0.0001,
+   "null_mean": -0.022,
+   "null_sd": 11.98,
+   "null_99": 28.508,
+   "informative": 12223,
+   "types": 175,
+   "covered": 5529,
+   "share": 0.265,
+   "called": true,
+   "expected_call": true
+  },
+  {
+   "case": "i/b",
+   "S": 66.52,
+   "p": 0.0001,
+   "null_mean": -0.048,
+   "null_sd": 4.241,
+   "null_99": 9.995,
+   "informative": 9451,
+   "types": 126,
+   "covered": 4001,
+   "share": 0.105,
+   "called": true,
+   "expected_call": true
+  },
+  {
+   "case": "e/o",
+   "S": 773.465,
+   "p": 0.0001,
+   "null_mean": 0.218,
+   "null_sd": 12.873,
+   "null_99": 30.449,
+   "informative": 15182,
+   "types": 239,
+   "covered": 6583,
+   "share": 0.298,
+   "called": true,
+   "expected_call": true
+  },
+  {
+   "case": "long s by place",
+   "S": 0.0,
+   "p": 1.0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "null_99": 0.0,
+   "informative": 8514,
+   "types": 146,
+   "covered": 3897,
+   "share": 0.394,
+   "called": false,
+   "expected_call": false
+  }
+ ],
+ "passed": true,
+ "latin_sha256": "5bba9f75c06858a28ebe7b2fcc19cc32b3fbf587d6bc237ceac6fe7addd3df31"
+}
