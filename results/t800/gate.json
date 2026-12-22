@@ -1,0 +1,324 @@
+{
+ "inputs": {
+  "ZL": {
+   "file": "ZL3b-n.txt",
+   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "paragraphs": 414,
+   "last_lines": 414,
+   "last_lines_in_B_test": 331,
+   "other_lines_in_B_test": 1475,
+   "words_last": 2243,
+   "words_other": 13657,
+   "last_words_in_unfitted_cells": 0
+  },
+  "IT": {
+   "file": "IT2a-n.txt",
+   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+   "paragraphs": 407,
+   "last_lines": 407,
+   "last_lines_in_B_test": 327,
+   "other_lines_in_B_test": 1459,
+   "words_last": 2248,
+   "words_other": 13280,
+   "last_words_in_unfitted_cells": 0
+  },
+  "Timm": {
+   "file": "timm_generated_text.txt",
+   "sha256": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+   "paragraphs": 214,
+   "last_lines": 214,
+   "last_lines_in_B_test": 124,
+   "other_lines_in_B_test": 736,
+   "words_last": 934,
+   "words_other": 6489,
+   "last_words_in_unfitted_cells": 0
+  }
+ },
+ "files": {
+  "ZL": {
+   "arms": [
+    {
+     "arm": "end plant .10 over echo .10",
+     "A": 172,
+     "B": 175,
+     "AB": 151,
+     "mean_effect": {
+      "A": 0.02471,
+      "B": 0.06674
+     },
+     "counted": "B",
+     "bar": ">= 150",
+     "passed": true
+    },
+    {
+     "arm": "short lines, linear",
+     "A": 162,
+     "B": 3,
+     "AB": 2,
+     "mean_effect": {
+      "A": 0.02272,
+      "B": -0.02313
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "short lines, 7 words or fewer",
+     "A": 160,
+     "B": 2,
+     "AB": 2,
+     "mean_effect": {
+      "A": 0.02238,
+      "B": -0.01518
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "pages with many last lines",
+     "A": 32,
+     "B": 12,
+     "AB": 2,
+     "mean_effect": {
+      "A": 0.00675,
+      "B": -0.00227
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "short paragraphs",
+     "A": 76,
+     "B": 20,
+     "AB": 11,
+     "mean_effect": {
+      "A": 0.01207,
+      "B": -0.00099
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "deeper lines",
+     "A": 4,
+     "B": 9,
+     "AB": 0,
+     "mean_effect": {
+      "A": -0.00327,
+      "B": -0.00105
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "later positions",
+     "A": 10,
+     "B": 13,
+     "AB": 1,
+     "mean_effect": {
+      "A": -0.00096,
+      "B": -0.00195
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "every line's last two words",
+     "A": 12,
+     "B": 14,
+     "AB": 2,
+     "mean_effect": {
+      "A": 0.00066,
+      "B": -0.00031
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "every line's second half",
+     "A": 15,
+     "B": 12,
+     "AB": 0,
+     "mean_effect": {
+      "A": -0.00048,
+      "B": -0.00305
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "no copying",
+     "A": 6,
+     "B": 15,
+     "AB": 0,
+     "mean_effect": {
+      "A": -0.0009,
+      "B": -0.00114
+     }
+    },
+    {
+     "arm": "whole-line plant .05",
+     "A": 196,
+     "B": 17,
+     "AB": 17,
+     "mean_effect": {
+      "A": 0.02967,
+      "B": 0.00318
+     }
+    }
+   ],
+   "passed": true
+  },
+  "IT": {
+   "arms": [
+    {
+     "arm": "end plant .10 over echo .10",
+     "A": 170,
+     "B": 187,
+     "AB": 162,
+     "mean_effect": {
+      "A": 0.02551,
+      "B": 0.07016
+     },
+     "counted": "B",
+     "bar": ">= 150",
+     "passed": true
+    },
+    {
+     "arm": "short lines, linear",
+     "A": 146,
+     "B": 0,
+     "AB": 0,
+     "mean_effect": {
+      "A": 0.01948,
+      "B": -0.02466
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "short lines, 7 words or fewer",
+     "A": 160,
+     "B": 5,
+     "AB": 4,
+     "mean_effect": {
+      "A": 0.02183,
+      "B": -0.01336
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "pages with many last lines",
+     "A": 34,
+     "B": 12,
+     "AB": 3,
+     "mean_effect": {
+      "A": 0.00697,
+      "B": -0.00131
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "short paragraphs",
+     "A": 65,
+     "B": 12,
+     "AB": 4,
+     "mean_effect": {
+      "A": 0.0119,
+      "B": -0.00054
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "deeper lines",
+     "A": 4,
+     "B": 23,
+     "AB": 1,
+     "mean_effect": {
+      "A": -0.00284,
+      "B": 0.00151
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "later positions",
+     "A": 6,
+     "B": 23,
+     "AB": 0,
+     "mean_effect": {
+      "A": -0.0003,
+      "B": -5e-05
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "every line's last two words",
+     "A": 16,
+     "B": 12,
+     "AB": 1,
+     "mean_effect": {
+      "A": 0.00126,
+      "B": 0.001
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "every line's second half",
+     "A": 4,
+     "B": 16,
+     "AB": 0,
+     "mean_effect": {
+      "A": -0.00016,
+      "B": 0.00049
+     },
+     "counted": "AB",
+     "bar": "<= 20",
+     "passed": true
+    },
+    {
+     "arm": "no copying",
+     "A": 12,
+     "B": 13,
+     "AB": 2,
+     "mean_effect": {
+      "A": -9e-05,
+      "B": 0.00071
+     }
+    },
+    {
+     "arm": "whole-line plant .05",
+     "A": 199,
+     "B": 14,
+     "AB": 14,
+     "mean_effect": {
+      "A": 0.02968,
+      "B": 0.00098
+     }
+    }
+   ],
+   "passed": true
+  }
+ },
+ "passed": true
+}
