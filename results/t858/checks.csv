@@ -1,0 +1,33 @@
+check,what,reading,recount,T842,result,note
+C0,sha256 matches,ZL,1,1,pass,
+C1,B words,ZL,23128,23128,pass,
+C2,once-only words,ZL,2913,2913,pass,
+C3,movable once-only words,ZL,1847,1847,pass,
+C4,once-only words not splitting into two 5+ types,ZL,1465,1465,pass,split subset 1448 of 2913 (49.7%)
+C5,X,ZL,1667,1667,pass,
+C6,Xu,ZL,551,551,pass,
+C7,X1,ZL,5,5,pass,
+C8,exact E under within-cell exchange vs 999-shuffle E (tol 3 SE),ZL,1622.7143,1621.1021,pass,diff +1.61 = +2.1 SE
+C8,exact Eu vs shuffle Eu (tol 3 SE),ZL,530.5063,530.2232,pass,SE of Xu approximated from X's SD scaled
+C8,exact E1 vs shuffle E1 (tol .3),ZL,3.7105,3.6376,pass,"one-edit pairs, sd about 1.9"
+C8b,exact E vs mean of E over 200 unplanted gate copies (tol 3 SE),ZL,1622.7143,1622.7328,pass,SE of an arm mean taken as SD/sqrt(999*200)
+C9,R from exact E within .003 of score R,ZL,0.0273,0.0283,pass,
+C10,edge sets by hash and by DP agree (once-only pairs at one edit),ZL,1,1,pass,2542 pairs
+C10,"retyped T842 near() vs edit distance, all once-only pairs",ZL,0,0,pass,2110472 pairs
+C0,sha256 matches,IT,1,1,pass,
+C1,B words,IT,22797,22797,pass,
+C2,once-only words,IT,2855,2855,pass,
+C3,movable once-only words,IT,1844,1844,pass,
+C4,once-only words not splitting into two 5+ types,IT,1585,1585,pass,split subset 1270 of 2855 (44.5%)
+C5,X,IT,1594,1594,pass,
+C6,Xu,IT,656,656,pass,
+C7,X1,IT,5,5,pass,
+C8,exact E under within-cell exchange vs 999-shuffle E (tol 3 SE),IT,1578.0539,1577.0771,pass,diff +0.98 = +1.2 SE
+C8,exact Eu vs shuffle Eu (tol 3 SE),IT,624.0029,624.2422,pass,SE of Xu approximated from X's SD scaled
+C8,exact E1 vs shuffle E1 (tol .3),IT,3.6267,3.5976,pass,"one-edit pairs, sd about 1.9"
+C8b,exact E vs mean of E over 200 unplanted gate copies (tol 3 SE),IT,1578.0539,1578.0411,pass,SE of an arm mean taken as SD/sqrt(999*200)
+C9,R from exact E within .003 of score R,IT,0.0101,0.0107,pass,
+C10,edge sets by hash and by DP agree (once-only pairs at one edit),IT,1,1,pass,2455 pairs
+C10,"retyped T842 near() vs edit distance, all once-only pairs",IT,0,0,pass,2102159 pairs
+C12,verdict refuted from recounted R (<+3% in both),both,1,1,pass,placebo not recomputed; score.json says quiet
+C11,"cell counts: ZL cells 6644 (2188 with once-only), IT cells 6580 (2119)",both,,,info,"no T842 output lists cell counts; tested through C8, C8b"
