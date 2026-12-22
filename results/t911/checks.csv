@@ -1,0 +1,58 @@
+check,result,detail
+sha256 ZL3b-n.txt,pass,bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+ZL3b P loci,pass,4130
+sha256 IT2a-n.txt,pass,7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+IT2a P loci,pass,4118
+ZL3b all words,pass,here 66 t900 66
+ZL3b all first,pass,here 16 t900 16
+ZL3b all inside,pass,here 31 t900 31
+ZL3b all last,pass,here 19 t900 19
+ZL3b all edges,pass,here 35 t900 35
+ZL3b all expected,pass,here 28.938961 t900 28.938961
+ZL3b all upper_p,pass,here 0.07663340974 t900 0.07663340974
+ZL3b all expected exact,pass,here 28.938961 t900 28.938961
+ZL3b all upper_p exact,pass,here 0.07663340974 t900 0.07663340974
+ZL3b numeric words,pass,here 64 t900 64
+ZL3b numeric first,pass,here 15 t900 15
+ZL3b numeric inside,pass,here 30 t900 30
+ZL3b numeric last,pass,here 19 t900 19
+ZL3b numeric edges,pass,here 34 t900 34
+ZL3b numeric expected,pass,here 28.138961 t900 28.138961
+ZL3b numeric upper_p,pass,here 0.08084249342 t900 0.08084249342
+ZL3b numeric expected exact,pass,here 28.138961 t900 28.138961
+ZL3b numeric upper_p exact,pass,here 0.08084249342 t900 0.08084249342
+IT2a all words,pass,here 44 t900 44
+IT2a all first,pass,here 17 t900 17
+IT2a all inside,pass,here 20 t900 20
+IT2a all last,pass,here 7 t900 7
+IT2a all edges,pass,here 24 t900 24
+IT2a all expected,pass,here 20.523810 t900 20.523810
+IT2a all upper_p,pass,here 0.1771902572 t900 0.1771902572
+IT2a all expected exact,pass,here 20.523810 t900 20.523810
+IT2a all upper_p exact,pass,here 0.1771902572 t900 0.1771902572
+IT2a numeric words,pass,here 44 t900 44
+IT2a numeric first,pass,here 17 t900 17
+IT2a numeric inside,pass,here 20 t900 20
+IT2a numeric last,pass,here 7 t900 7
+IT2a numeric edges,pass,here 24 t900 24
+IT2a numeric expected,pass,here 20.523810 t900 20.523810
+IT2a numeric upper_p,pass,here 0.1771902572 t900 0.1771902572
+IT2a numeric expected exact,pass,here 20.523810 t900 20.523810
+IT2a numeric upper_p exact,pass,here 0.1771902572 t900 0.1771902572
+length histogram vs lengths.csv,pass,0 lengths differ
+gate ZL3b odds 1 words,pass,here 66 t900 66
+gate ZL3b odds 1 cutoff,pass,here 36 t900 36
+gate ZL3b odds 1 exact,pass,here 0.0461490755 t900 0.0461490755
+gate ZL3b odds 3 words,pass,here 66 t900 66
+gate ZL3b odds 3 cutoff,pass,here 36 t900 36
+gate ZL3b odds 3 exact,pass,here 0.9952442144 t900 0.9952442144
+gate IT2a odds 1 words,pass,here 44 t900 44
+gate IT2a odds 1 cutoff,pass,here 27 t900 27
+gate IT2a odds 1 exact,pass,here 0.0315407187 t900 0.0315407187
+gate IT2a odds 3 words,pass,here 44 t900 44
+gate IT2a odds 3 cutoff,pass,here 27 t900 27
+gate IT2a odds 3 exact,pass,here 0.9479950349 t900 0.9479950349
+toy tail x=0,pass,60/60
+toy tail x=1,pass,54/60
+toy tail x=2,pass,32/60
+toy tail x=3,pass,8/60
