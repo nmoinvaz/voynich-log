@@ -19,7 +19,7 @@ Scoring per round, as T587: split match = share of word tokens whose split equal
 - whole: one unit (W, whole word).
 - cut k: a prefix (P, glyphs[:k]) and a suffix (S, glyphs[k:]) for each glyph cut k, kept only if both units are in the current inventory.
 
-Inventory = the unit types that have a letter in K at the start of the sweep (seen 5+ times under the splits that were solved). It does not change during a sweep. It is rebuilt after every solve from the new splits: units that lose tokens drop out when they fall below 5, units that gain tokens enter when they reach 5. Starts: the true start's `U` role is read as `W`. Types whose current split is not among their candidates (a unit fell out of the inventory) are re-split too and count as re-split.
+Inventory = the unit types that have a letter in K at the start of the sweep (seen 5+ times under the splits that were solved). It does not change during a sweep. It is rebuilt after every solve from the new splits: units that lose tokens drop out when they fall below 5, units that gain tokens enter when they reach 5. Starts: the true start takes each word type's commonest true split by glyph string (roles ignored): one part is `W`, two parts are `P` + `S`, and a type whose true split has three or more parts (350 `PSP`, 33 `SPS` tokens, 1.7% of T580 B's words) is `W`, since a candidate has at most one cut. T580 B also has 4.6% lone `S`, 2.3% lone `P` and 1.7% `UP`/`SP`/`SU` words; all are read by glyph string, as T587 scored them. Types whose current split is not among their candidates (a unit fell out of the inventory) are re-split too and count as re-split.
 
 ## Likelihood used to choose a split
 
@@ -29,7 +29,9 @@ score(candidate) = LM + UNIT.
 
 - LM: for every token of the type, the order-5 log probability of the candidate's letters and of the next 4 letters after them, each given its 4 preceding letters, taken from the current decoding of the neighbors. A term is skipped when a letter in its window is unknown (a unit outside K).
 - UNIT: for each unit u with letter l, the Dirichlet-multinomial log probability of writing u f times (f = tokens of the type), `sum_{j<f} log((n_u + .5 + j) / (n_l + .5 (h_l + 1) + j))`. n_u and n_l are unit and letter counts with this type's tokens left out; h_l is the number of keyed units with letter l. This charges for the extra unit of a cut and for a whole-word unit that is new.
-- A whole-word unit not in K has no letter. It gets the letter that maximizes LM + UNIT, with n_u = 0. If chosen it joins the key for the rest of the sweep.
+- A whole-word unit not in K has no letter. It gets the letter that maximizes LM + UNIT, with n_u = 0, and pays LEX: a new unit's glyph string must be written once, `(len(string) + 1) ln(V + 1) + ln 2` nats with V the number of distinct glyphs (T423's `seg_mdl` lexicon cost in nats). Units of a cut are in the inventory and pay no LEX. If chosen it joins the key for the rest of the sweep.
+
+Amendment before any solve: LEX was added after a sweep-only smoke test (no solver run), which used a key built from the true letters. Without LEX the free whole-word letter beat the keyed cut for 1,117 of 2,839 true-split types, mostly rare ones. With LEX the sweep from the true splits changed 538 of 3,672 types, almost all rare types whose units are not in the inventory.
 
 Highest score wins; ties go to the current split, then to whole.
 
