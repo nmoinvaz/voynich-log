@@ -46,3 +46,21 @@ one-glyph, duplicate, changed-stream, unreadable, empty, comma, marker and
 alternative fixtures. Check a deliberately broken case. Commit the gate
 before comparison. Stop on any discrepancy including failure of the real
 totals to reconcile. Require byte-identical replay.
+
+## Locator clarification before comparison
+
+The initial inventory check stopped at `ValueError: unparsed L locus`.
+Inspection of identifiers found two locator forms T409 omits.
+
+| Reading | Key | Locator | Eligible in T409 |
+|---|---|---|---:|
+| ZL3b | fRos.110 | /L0 | 0 |
+| IT2a | f89v2.26 | !Lf | 0 |
+
+As agreed on #443 before any decomposition, record raw pieces and losses
+at the locator step before applying word filters. Use only admitted records
+for the main partition and D. An excluded side is missing when the other
+reading admits that key. List both exclusions even when neither side has
+an admitted record. Show a separate descriptive sensitivity admitting both
+locators with the original cleaning and word filters. Stop if the exclusion
+list differs. This preserves the original inventories and decision rule.
