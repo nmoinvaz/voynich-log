@@ -32,7 +32,7 @@ Pass only if:
 
 1. The three blind accuracies round to T618's .107, .116 and .137, giving median .116.
 2. The pinned state scores higher on all three seeds, with gaps within 2 nats of 870, 1,660 and 3,712.
-3. Python recomputation of each returned state's objective agrees with the solver to 1e-8.
+3. Python recomputation of each returned state's letter-model score agrees with the solver's printed score to 1e-8. The total objective used for the gap is computed from the returned key and splits.
 
 Commit the raw results and gate before editing the search. A failed gate stops the task; no new method runs. After the search changes, the new binary with the new option off must also match the original binary byte for byte on the same input.
 
