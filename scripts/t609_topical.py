@@ -144,6 +144,7 @@ def pair(out, L, arms):
     U.SK[L], U.UNITS["Latin"] = pages, latin
 
     voy = V.voynich(L)
+    (out / f"voy_{L}.json").write_text(json.dumps(voy, indent=1) + "\n")
     for arm in arms:
         (out / arm).mkdir(exist_ok=True)
         if arm == "chapter":
