@@ -1,0 +1,58 @@
+task,class,number,stored,rerun,moved
+t848,call,natural-called-supported calls,190,190,no
+t848,call,natural-called-supported result,pass,pass,no
+t848,call,permuted-supported calls,0,0,no
+t848,call,permuted-supported result,pass,pass,no
+t848,call,permuted-reversed calls,0,0,no
+t848,call,permuted-reversed result,pass,pass,no
+t848,call,permuted-plus-reverse-plant calls,997,997,no
+t848,call,permuted-plus-reverse-plant result,pass,pass,no
+t848,beside,bible-A rho_all min,-0.492,-0.492,no
+t848,beside,bible-A rho_all mean,-0.379,-0.379,no
+t848,beside,bible-A rho_all max,-0.262,-0.262,no
+t848,beside,bible-A rho_content min,-0.390,-0.390,no
+t848,beside,bible-A rho_content mean,-0.273,-0.273,no
+t848,beside,bible-A rho_content max,-0.180,-0.180,no
+t848,beside,bible-B rho_all min,-0.451,-0.451,no
+t848,beside,bible-B rho_all mean,-0.349,-0.349,no
+t848,beside,bible-B rho_all max,-0.240,-0.240,no
+t848,beside,bible-B rho_content min,-0.364,-0.364,no
+t848,beside,bible-B rho_content mean,-0.280,-0.280,no
+t848,beside,bible-B rho_content max,-0.190,-0.190,no
+t859,call,natural-called-supported calls,0,0,no
+t859,call,natural-called-supported result,FAIL,FAIL,no
+t859,call,permuted-supported calls,4,5,yes
+t859,call,permuted-supported result,pass,pass,no
+t859,call,permuted-reversed calls,4,5,yes
+t859,call,permuted-reversed result,pass,pass,no
+t859,call,permuted-plus-reverse-plant calls,979,979,no
+t859,call,permuted-plus-reverse-plant result,pass,pass,no
+t859,median,bible median rho_c,-0.090,-0.090,no
+t859,median,A median rho_c,-0.106,-0.106,no
+t859,beside,A min,-0.338,-0.338,no
+t859,beside,A max,0.104,0.104,no
+t859,beside,A rho_c > 0,9,9,no
+t859,call,A natural called reversed,29,29,no
+t859,median,B median rho_c,-0.072,-0.072,no
+t859,beside,B min,-0.233,-0.233,no
+t859,beside,B max,0.091,0.091,no
+t859,beside,B rho_c > 0,22,22,no
+t859,call,B natural called reversed,19,19,no
+t859,beside,lowest language mean,-0.18 Spanish,-0.18 Spanish,no
+t859,beside,highest language mean,0.00 Albanian,0.00 Albanian,no
+t859,beside,language means above 0,1,1,no
+t865,call,natural-called-supported calls,182,182,no
+t865,call,natural-called-supported result,pass,pass,no
+t865,call,shuffled-false-supported calls,0,0,no
+t865,call,shuffled-false-supported result,pass,pass,no
+t865,call,shuffled-false-reversed calls,5,5,no
+t865,call,shuffled-false-reversed result,pass,pass,no
+t865,call,plant-on-shuffled-found calls,960,963,yes
+t865,call,plant-on-shuffled-found result,pass,pass,no
+t865,median,bible median delta,-0.155,-0.155,no
+t865,median,A median delta,-0.136,-0.136,no
+t865,median,B median delta,-0.164,-0.164,no
+t865,beside,largest delta,0.006,0.006,no
+t865,beside,Finnish min,-0.109,-0.109,no
+t865,beside,Finnish max,0.006,0.006,no
+t865,call,natural not supported by language,Finnish 7 German 1,Finnish 7 German 1,no
