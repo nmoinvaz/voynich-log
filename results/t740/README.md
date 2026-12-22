@@ -2,7 +2,7 @@
 
 [Plan](plan.md) · [Tables](tables.md) · [Gate](gate_ZL.json), [GC](gate_GC.json)
 
-**Mixed by the fixed rule, with the opposite sign to the hypothesis.** Neither reading's interval lies below 1. Both lie above it: final lines carry 11% (ZL) and 15% (GC) more marks per usable gap than the within-page exchange predicts. So final lines do not get fewer marks per gap, and room does not explain their lower odds of a mark (T735).
+**Mixed by the fixed rule, with the opposite sign to the hypothesis.** Neither reading's interval lies below 1. Both lie above it: final lines carry 11% (ZL) and 15% (GC) more marks per usable gap than the within-page exchange predicts. Final lines do not get fewer marks per gap. Their lower odds of a mark per line (T735) come from having fewer gaps.
 
 The gate passed first: thinning final-line marks to .8 was detected in 20 of 20 ZL copies and 19 of 20 GC copies (unthinned: 0 and 2 of 20).
 
