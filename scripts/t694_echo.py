@@ -132,7 +132,7 @@ def initials(lines):
     return [w[0] for line in lines for w in line[2]]
 
 
-def trials(lines, slots, central, rng):
+def trials(lines, slots, central, rng, states=None):
     letters = initials(lines)
     strata = []
     for pairs in central.values():
@@ -146,6 +146,8 @@ def trials(lines, slots, central, rng):
                 letters[j] = letter
         base = [(a, p, [(letters[w[0]],) + w[1:] for w in words], gaps, start, end)
                 for a, p, words, gaps, start, end in slots]
+        if states is not None:
+            states.append(rng.getstate())
         yield base, injection.inject(base, RATE, 0., rng)
 
 
