@@ -1,0 +1,16 @@
+t580 true seed 0 pinned: free 0/368, score -1.7263 found -1.7262, reads 0.991, 3s
+t580 mdl seed 0 open: free 781/781, score -3.1303 found -3.1303, reads 0.126, 108s
+t580 mdl seed 0 pinned: free 373/781, score -3.4463 found -3.1303, reads 0.562, 60s
+t580 a seed 0 pinned: free 235/579, score -3.2046 found -3.1762, reads 0.545, 51s
+t580 b3 seed 0 pinned: free 286/673, score -3.3469 found -3.1450, reads 0.549, 53s
+t580 b10 seed 0 pinned: free 214/517, score -3.2756 found -3.1788, reads 0.537, 56s
+t580 c3 seed 0 pinned: free 291/673, score -3.2304 found -3.1395, reads 0.549, 46s
+t580 c10 seed 0 pinned: free 216/517, score -3.1769 found -3.1853, reads 0.537, 49s
+pass | true splits pinned, within .1% of T642's best key, reads >= .98 | t580 true 0 | gap 0.0000%, reads 0.9905
+pass | nothing pinned returns the stored solve_score to 1e-9 | t580 mdl 0 | -3.1303017563 against -3.1303017563
+pass | pinned key not below T642's fallback key | t580 mdl 0 | pinned -3.446325, fallback -3.929238
+pass | pinned key not below T642's fallback key | t580 a 0 | pinned -3.204645, fallback -3.661471
+pass | pinned key not below T642's fallback key | t580 b3 0 | pinned -3.346892, fallback -3.834766
+pass | pinned key not below T642's fallback key | t580 b10 0 | pinned -3.275599, fallback -3.716378
+pass | pinned key not below T642's fallback key | t580 c3 0 | pinned -3.230427, fallback -3.721979
+pass | pinned key not below T642's fallback key | t580 c10 0 | pinned -3.176905, fallback -3.653455
