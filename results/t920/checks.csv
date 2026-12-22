@@ -1,0 +1,87 @@
+check,result,detail
+sha256 ZL3b-n.txt,pass,bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+sha256 IT2a-n.txt,pass,7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+reader ZL3b pages,pass,here 196 t895 196
+reader ZL3b lines,pass,here 4023 t895 4023
+reader ZL3b tokens,pass,here 34196 t895 34196
+reader ZL3b in_line_pairs,pass,here 30173 t895 30173
+reader ZL3b strata,pass,here 4376 t895 4376
+reader ZL3b strata_of_one,pass,here 918 t895 918
+reader IT2a pages,pass,here 196 t895 196
+reader IT2a lines,pass,here 4023 t895 4023
+reader IT2a tokens,pass,here 33878 t895 33878
+reader IT2a in_line_pairs,pass,here 29855 t895 29855
+reader IT2a strata,pass,here 4369 t895 4369
+reader IT2a strata_of_one,pass,here 922 t895 922
+ZL3b length pairs,pass,here 28663 t895 28663
+ZL3b length pairs_dropped,pass,here 1510 t895 1510
+ZL3b length observed,pass,here 0.10350 t895 0.10350
+ZL3b length null_mean,pass,here 0.01440 t895 0.01449 tol 0.00072
+ZL3b length excess,pass,here 0.08910 t895 +0.0890 tol 0.00072
+ZL3b length upper,pass,here 0.09753 t895 +0.0976 tol 0.00072
+ZL3b length null_sd,pass,here 0.0051 t895 0.0052
+ZL3b length p,pass,here 0.00010 t895 0.00010 tol 0.00062
+ZL3b length call,pass,here supported t895 supported
+ZL3b first pairs,pass,here 28663 t895 28663
+ZL3b first pairs_dropped,pass,here 1510 t895 1510
+ZL3b first observed,pass,here 0.13373 t895 0.13373
+ZL3b first null_mean,pass,here 0.13009 t895 0.13014 tol 0.00109
+ZL3b first excess,pass,here 0.02796 t895 +0.0275 tol 0.00109
+ZL3b first upper,pass,here 0.05104 t895 +0.0505 tol 0.00109
+ZL3b first null_sd,pass,here 0.0140 t895 0.0140
+ZL3b first p,pass,here 0.02380 t895 0.02470 tol 0.00678
+ZL3b first call,pass,here undecided t895 undecided
+ZL3b last pairs,pass,here 28663 t895 28663
+ZL3b last pairs_dropped,pass,here 1510 t895 1510
+ZL3b last observed,pass,here 0.25402 t895 0.25402
+ZL3b last null_mean,pass,here 0.24794 t895 0.24799 tol 0.00086
+ZL3b last excess,pass,here 0.02452 t895 +0.0243 tol 0.00086
+ZL3b last upper,pass,here 0.03863 t895 +0.0385 tol 0.00086
+ZL3b last null_sd,pass,here 0.0086 t895 0.0086
+ZL3b last p,pass,here 0.00190 t895 0.00240 tol 0.00228
+ZL3b last call,pass,here refuted t895 refuted
+ZL3b gallows pairs,pass,here 28663 t895 28663
+ZL3b gallows pairs_dropped,pass,here 1510 t895 1510
+ZL3b gallows observed,pass,here 0.14848 t895 0.14848
+ZL3b gallows null_mean,pass,here 0.12503 t895 0.12505 tol 0.00102
+ZL3b gallows excess,pass,here 0.18757 t895 +0.1874 tol 0.00102
+ZL3b gallows upper,pass,here 0.20778 t895 +0.2076 tol 0.00102
+ZL3b gallows null_sd,pass,here 0.0123 t895 0.0123
+ZL3b gallows p,pass,here 0.00010 t895 0.00010 tol 0.00062
+ZL3b gallows call,pass,here supported t895 supported
+IT2a length pairs,pass,here 28404 t895 28404
+IT2a length pairs_dropped,pass,here 1451 t895 1451
+IT2a length observed,pass,here 0.10878 t895 0.10878
+IT2a length null_mean,pass,here 0.02050 t895 0.02058 tol 0.00072
+IT2a length excess,pass,here 0.08828 t895 +0.0882 tol 0.00072
+IT2a length upper,pass,here 0.09689 t895 +0.0968 tol 0.00072
+IT2a length null_sd,pass,here 0.0052 t895 0.0052
+IT2a length p,pass,here 0.00010 t895 0.00010 tol 0.00062
+IT2a length call,pass,here supported t895 supported
+IT2a first pairs,pass,here 28404 t895 28404
+IT2a first pairs_dropped,pass,here 1451 t895 1451
+IT2a first observed,pass,here 0.13635 t895 0.13635
+IT2a first null_mean,pass,here 0.13213 t895 0.13214 tol 0.00109
+IT2a first excess,pass,here 0.03198 t895 +0.0319 tol 0.00109
+IT2a first upper,pass,here 0.05476 t895 +0.0546 tol 0.00109
+IT2a first null_sd,pass,here 0.0138 t895 0.0138
+IT2a first p,pass,here 0.00960 t895 0.01010 tol 0.00444
+IT2a first call,pass,here undecided t895 undecided
+IT2a last pairs,pass,here 28404 t895 28404
+IT2a last pairs_dropped,pass,here 1451 t895 1451
+IT2a last observed,pass,here 0.25806 t895 0.25806
+IT2a last null_mean,pass,here 0.25243 t895 0.25243 tol 0.00086
+IT2a last excess,pass,here 0.02231 t895 +0.0223 tol 0.00086
+IT2a last upper,pass,here 0.03636 t895 +0.0363 tol 0.00086
+IT2a last null_sd,pass,here 0.0085 t895 0.0085
+IT2a last p,pass,here 0.00490 t895 0.00430 tol 0.00298
+IT2a last call,pass,here refuted t895 refuted
+IT2a gallows pairs,pass,here 28404 t895 28404
+IT2a gallows pairs_dropped,pass,here 1451 t895 1451
+IT2a gallows observed,pass,here 0.15353 t895 0.15353
+IT2a gallows null_mean,pass,here 0.12922 t895 0.12924 tol 0.00101
+IT2a gallows excess,pass,here 0.18821 t895 +0.1880 tol 0.00101
+IT2a gallows upper,pass,here 0.20791 t895 +0.2078 tol 0.00101
+IT2a gallows null_sd,pass,here 0.0120 t895 0.0120
+IT2a gallows p,pass,here 0.00010 t895 0.00010 tol 0.00062
+IT2a gallows call,pass,here supported t895 supported
