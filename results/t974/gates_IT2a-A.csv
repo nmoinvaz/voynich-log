@@ -1,0 +1,9 @@
+IT2a-A,natural texts (bootstrapped) called outside their leave-one-text-out range,1,32,2,pass
+IT2a-A,word-shuffled natural copies called outside their leave-one-text-out range,1,32,2,pass
+IT2a-A,flatten plant (ranks 1-10 x (r/10)^+1; ranks 11-300 x (300/r)^0.25) called below natural,721,1000,827,info-FAIL
+IT2a-A,flatten plant called natural-like,95,1000,100,pass
+IT2a-A,steepen plant (ranks 1-10 x (r/10)^-1; ranks 11-300 x (300/r)^0) called above natural,1000,1000,900,pass
+IT2a-A,steepen plant called natural-like,0,1000,100,pass
+IT2a-A,info: natural min / max / tokens / block,-0.6736/0.2358/10534/92,32,,info
+IT2a-A,info: flatten plant C mean / min / max,-0.8541/-1.1756/-0.5067,1000,,info
+IT2a-A,info: steepen plant C mean / min / max,1.3123/0.3656/1.9166,1000,,info
