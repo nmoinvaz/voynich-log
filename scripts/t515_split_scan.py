@@ -1,5 +1,5 @@
 """T515: scan of deck exponent and run-together rate for the split share. Plan: results/t515/plan.md.
-Usage: t515_split_scan.py REPO BIBLES WORK DL OUTDIR controls|A|B0|B1|report"""
+Usage: t515_split_scan.py REPO BIBLES WORK DL OUTDIR controls|A|B0|B1|B2|report"""
 import collections, json, multiprocessing, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -12,7 +12,7 @@ F, U, N, SC = R.F, R.U, R.N, R.SC
 S_GRID = [i / 8 for i in range(17)]
 FS = [round(.03 * i, 2) for i in range(9)]
 SEEDS = (520, 521)
-PARTS = {"A": ("A", S_GRID), "B0": ("B", S_GRID[::2]), "B1": ("B", S_GRID[1::2])}
+PARTS = {"A": ("A", S_GRID), "B0": ("B", S_GRID[::3]), "B1": ("B", S_GRID[1::3]), "B2": ("B", S_GRID[2::3])}
 KEYS = ("split", "single", "h2c", "h2g", "edge", "read")
 
 
