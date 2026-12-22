@@ -155,3 +155,32 @@ Expected detection with the scaled bar, ZL3b (`t718_expected.py`, `expected.md`)
 
 Item 3 is expected to pass the gate in all three hands. Item 1 has no plant, so no expected detection. IT2a calibrations finish after
 this addendum; their q and expected detection go in Addendum 2, before the IT2a gates. The ZL3b gates run after this addendum.
+
+## Addendum 2 (IT2a calibration, written on dh170 before any IT2a gate run)
+
+Continued on dh170 after the sprite stopped. Check before this addendum: plan.sha256 matched plan.md (addendum 1), and the ZL3b gate cell
+3/B item 3 rerun from `calib_ZL3b_3_B.json` with `t718_gate.py` gave a byte-identical `gate_ZL3b_3_3.json` (bar 1.207, 17 of 20 detected).
+IT2a calibration, same protocol, run unchanged (`calib_IT2a_*.json`):
+
+| Item | Language | Logged | q | Checks | Result |
+|---|---|---:|---:|---:|---|
+| 3 | A | 5.76 | 0.518 | 1 | passed |
+| 3 | B | 11.12 | 0.257 | 1 | passed |
+| 1 | A | .65 | 0.198 | 3 | **no calibrated plant** |
+| 1 | B | .43 | 0.042 | 1 | passed (plant 0.161 against target 0.165) |
+
+Item 1 in IT2a A is stopped as in ZL3b: no half plant, no gate, untestable for hand 1. Item 1 in IT2a B has a plant, so hands 2 and 3 are
+gated for it.
+
+Expected detection with the scaled bar, IT2a (`t718_expected.py`, `expected.md`):
+
+| Item | Cell | q | Pooled share above bar | Cell share | Chance of 16 of 20 | Design can pass |
+|---|---|---:|---:|---:|---:|---|
+| 3 | 1/A | 0.518 | 0.88 | 0.84 | 0.78 | yes |
+| 3 | 2/B | 0.257 | 1.00 | 0.98 | 1.00 | yes |
+| 3 | 3/B | 0.257 | 1.00 | 0.98 | 1.00 | yes |
+| 1 | 2/B | 0.042 | 0.22 | 0.22 | 0.00 | no |
+| 1 | 3/B | 0.042 | 0.22 | 0.22 | 0.00 | no |
+
+IT2a item 1 in hands 2 and 3 is predicted untestable. The gate runs for it anyway, since it is the rule. The IT2a gates run after this addendum.
+The ZL3b gates (sprite, after addendum 1) are unchanged.
