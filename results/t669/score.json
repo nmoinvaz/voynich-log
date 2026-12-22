@@ -1,0 +1,107 @@
+{
+ "controls": {
+  "1 T457 reproduced": true,
+  "2 planted section words, 20 of 20 at p < .01": true,
+  "3 labels shuffled, S-H: 11 of 200 at p < .05, at most 16": true,
+  "3 labels shuffled, S-X: 6 of 200 at p < .05, at most 16": true
+ },
+ "ZL": {
+  "means": {
+   "S": 0.129647,
+   "H": 0.131972,
+   "X": 0.0654877,
+   "U": 0.095858
+  },
+  "pairs": {
+   "S": 3839,
+   "H": 2611,
+   "X": 2936,
+   "U": 12807
+  },
+  "S-H": {
+   "observed": -0.00232461,
+   "pairs": [
+    3839,
+    2611
+   ],
+   "null mean": -0.0148935,
+   "null q99": -0.00478841,
+   "p": 0.00209979,
+   "undefined draws": 0
+  },
+  "S-X": {
+   "observed": 0.0641595,
+   "pairs": [
+    3839,
+    2936
+   ],
+   "null mean": 0.0635732,
+   "null q99": 0.0649159,
+   "p": 0.147785,
+   "undefined draws": 0
+  },
+  "H-U": {
+   "observed": 0.0361138,
+   "pairs": [
+    2611,
+    12807
+   ],
+   "null mean": 0.0369305,
+   "null q99": 0.0408512,
+   "p": 0.682332,
+   "undefined draws": 0,
+   "note": "untestable by the rule; shown, not interpreted"
+  },
+  "verdict": "mixed"
+ },
+ "IT2a": {
+  "means": {
+   "S": 0.127831,
+   "H": 0.130361,
+   "X": 0.066424,
+   "U": 0.0940981
+  },
+  "pairs": {
+   "S": 3839,
+   "H": 2611,
+   "X": 2936,
+   "U": 12807
+  },
+  "S-H": {
+   "observed": -0.00252963,
+   "pairs": [
+    3839,
+    2611
+   ],
+   "null mean": -0.0131996,
+   "null q99": -0.00321586,
+   "p": 0.00679932,
+   "undefined draws": 0
+  },
+  "S-X": {
+   "observed": 0.0614072,
+   "pairs": [
+    3839,
+    2936
+   ],
+   "null mean": 0.0610216,
+   "null q99": 0.0623561,
+   "p": 0.244576,
+   "undefined draws": 0
+  },
+  "H-U": {
+   "observed": 0.0362627,
+   "pairs": [
+    2611,
+    12807
+   ],
+   "null mean": 0.0366954,
+   "null q99": 0.0405177,
+   "p": 0.60434,
+   "undefined draws": 0,
+   "note": "untestable by the rule; shown, not interpreted"
+  },
+  "verdict": "mixed"
+ },
+ "verdict": "mixed"
+}
