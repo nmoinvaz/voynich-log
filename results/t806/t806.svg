@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="494" viewBox="0 0 760 494" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="760" height="494" fill="#fcfcfb"/>
+<text x="18.0" y="26.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="bold">Touching words in B are alike in length, words further apart are not</text>
+<text x="18.0" y="48.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Lengths against the page mean and the same position in the line. 0 is words exchanged within page and first glyph.</text>
+<text x="18.0" y="66.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">A drift would hold up at 2 and 3 words apart. Words cut in two would make the same shape as the real text.</text>
+<line x1="153.8" y1="110.0" x2="153.8" y2="410.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="153.8" y="425.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="400.0" y1="110.0" x2="400.0" y2="410.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="400.0" y="425.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="646.2" y1="110.0" x2="646.2" y2="410.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="646.2" y="425.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="80.0" y1="367.1" x2="720.0" y2="367.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="371.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.00</text>
+<line x1="80.0" y1="260.0" x2="720.0" y2="260.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="264.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.05</text>
+<line x1="80.0" y1="152.9" x2="720.0" y2="152.9" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="156.9" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.10</text>
+<line x1="80.0" y1="410.0" x2="720.0" y2="410.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="110.0" x2="80.0" y2="410.0" stroke="#52514e" stroke-width="1"/>
+<text x="400.0" y="444.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">words apart on the line</text>
+<text x="36.5" y="260.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 36.5 260.0)">correlation of length (higher is more alike)</text>
+<line x1="80.0" y1="367.1" x2="720.0" y2="367.1" stroke="#52514e" stroke-width="1"/>
+<polyline points="153.8,164.2 400.0,348.5 646.2,393.8" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<polyline points="153.8,162.1 400.0,349.0 646.2,375.7" fill="none" stroke="#eb6834" stroke-width="2"/>
+<polyline points="153.8,230.2 400.0,390.7 646.2,378.8" fill="none" stroke="#1baf7a" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="153.8,214.6 400.0,229.9 646.2,246.4" fill="none" stroke="#7a7668" stroke-width="2" stroke-dasharray="5 4"/>
+<g><circle cx="147.8" cy="164.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>ZL, real, 1 apart: +0.095</title></g>
+<g><circle cx="394.0" cy="348.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>ZL, real, 2 apart: +0.009</title></g>
+<g><circle cx="646.2" cy="393.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>ZL, real, 3 apart: -0.012</title></g>
+<g><rect x="154.3" y="156.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>IT2a, real, 1 apart: +0.096</title></g>
+<g><rect x="400.5" y="343.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>IT2a, real, 2 apart: +0.008</title></g>
+<g><rect x="634.7" y="370.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>IT2a, real, 3 apart: -0.004</title></g>
+<g><polygon points="153.8,223.7 160.3,235.7 147.3,235.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>planted: 6% of words cut in two, 1 apart: +0.064</title></g>
+<g><polygon points="400.0,384.2 406.5,396.2 393.5,396.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>planted: 6% of words cut in two, 2 apart: -0.011</title></g>
+<g><polygon points="652.2,372.3 658.7,384.3 645.7,384.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>planted: 6% of words cut in two, 3 apart: -0.005</title></g>
+<g><polygon points="153.8,208.1 160.3,214.6 153.8,221.1 147.3,214.6" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>planted: length drifting over 10 words, 1 apart: +0.071</title></g>
+<g><polygon points="400.0,223.4 406.5,229.9 400.0,236.4 393.5,229.9" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>planted: length drifting over 10 words, 2 apart: +0.064</title></g>
+<g><polygon points="646.2,239.9 652.7,246.4 646.2,252.9 639.7,246.4" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>planted: length drifting over 10 words, 3 apart: +0.056</title></g>
+<circle cx="153.8" cy="164.2" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="163.3" y1="161.1" x2="213.8" y2="144.2" stroke="#0b0b0b" stroke-width="1"/>
+<text x="217.8" y="148.2" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">ZL +0.095, IT2a +0.096, p = .001</text>
+<g opacity="0.35"><line x1="706.0" y1="200.0" x2="706.0" y2="136.0" stroke="#52514e" stroke-width="2"/><polygon points="706.0,130.0 710.0,139.0 702.0,139.0" fill="#52514e"/><text x="706.0" y="158.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 706.0 165.0)">more alike</text></g>
+<text x="720.0" y="92" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">ZL, real</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">IT2a, real</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">planted: 6% of words cut in two</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">planted: length drifting over 10 words</tspan></text>
+<text x="16.0" y="482.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">ZL3b-n, IT2a-n, Currier B (planted lines: ZL)  ·  t806_tie.py · Random(806)  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<text x="16.0" y="466.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="466.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">The long-word check did not rule out split words.</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="744" y="482" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
