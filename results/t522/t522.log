@@ -1,0 +1,70 @@
+| B | byte-identical | byte-identical |
+| A | byte-identical | byte-identical |
+wrote ('B', 0.05, 540) {'recovered': 0.997531659154325, 'shared': 0, 'quires': 9, 'tried': 168, 'fallback': 82, 'stuck': 2}
+wrote ('B', 0.05, 541) {'recovered': 0.9969878708011726, 'shared': 0, 'quires': 9, 'tried': 168, 'fallback': 95, 'stuck': 2}
+wrote ('B', 0.05, 543) {'recovered': 0.9962613827542928, 'shared': 0, 'quires': 9, 'tried': 168, 'fallback': 90}
+wrote ('B', 0.05, 542) {'recovered': 0.9966461860427679, 'shared': 0, 'quires': 9, 'tried': 168, 'fallback': 92}
+wrote ('A', 0.05, 540) {'recovered': 0.9964900734890864, 'shared': 0, 'quires': 11, 'tried': 210, 'fallback': 106, 'stuck': 2}
+wrote ('B', 0.05, 544) {'recovered': 0.9976988735183153, 'shared': 0, 'quires': 9, 'tried': 168, 'fallback': 87}
+wrote ('A', 0.05, 542) {'recovered': 0.9968196523551023, 'shared': 0, 'quires': 11, 'tried': 210, 'fallback': 114}
+wrote ('A', 0.05, 541) {'recovered': 0.9962567433667291, 'shared': 0, 'quires': 11, 'tried': 210, 'fallback': 120, 'stuck': 2}
+wrote ('A', 0.05, 544) {'recovered': 0.9964424497838104, 'shared': 0, 'quires': 11, 'tried': 210, 'fallback': 114}
+wrote ('A', 0.05, 543) {'recovered': 0.9960144136274296, 'shared': 0, 'quires': 11, 'tried': 210, 'fallback': 114}
+wrote ('B', 0, 540) {'recovered': 0.9950096587250483, 'shared': 0, 'quires': 9}
+wrote ('B', 0, 541) {'recovered': 0.9952666541161284, 'shared': 0, 'quires': 9}
+wrote ('B', 0, 542) {'recovered': 0.9951436773899278, 'shared': 0, 'quires': 9}
+wrote ('B', 0, 543) {'recovered': 0.9948460490827036, 'shared': 0, 'quires': 9}
+wrote ('A', 0, 540) {'recovered': 0.9949544806405616, 'shared': 0, 'quires': 11}
+wrote ('B', 0, 544) {'recovered': 0.9952372033286062, 'shared': 0, 'quires': 9}
+wrote ('A', 0, 541) {'recovered': 0.9951557855334141, 'shared': 0, 'quires': 11}
+wrote ('A', 0, 542) {'recovered': 0.9953939792729067, 'shared': 0, 'quires': 11}
+wrote ('A', 0, 543) {'recovered': 0.9956322341122515, 'shared': 0, 'quires': 11}
+wrote ('A', 0, 544) {'recovered': 0.9957309397405725, 'shared': 0, 'quires': 11}
+
+### 2. Plaintext letters recovered (bar 99%), and spellings shared between letters on any table
+
+| Layout | r | Seed | Recovered | Shared | Table sets |
+|---|---:|---:|---:|---:|---:|
+| B | 0.05 | 540 | 99.75% | 0 | 9 |
+| B | 0.05 | 541 | 99.70% | 0 | 9 |
+| B | 0.05 | 542 | 99.66% | 0 | 9 |
+| B | 0.05 | 543 | 99.63% | 0 | 9 |
+| B | 0.05 | 544 | 99.77% | 0 | 9 |
+| A | 0.05 | 540 | 99.65% | 0 | 11 |
+| A | 0.05 | 541 | 99.63% | 0 | 11 |
+| A | 0.05 | 542 | 99.68% | 0 | 11 |
+| A | 0.05 | 543 | 99.60% | 0 | 11 |
+| A | 0.05 | 544 | 99.64% | 0 | 11 |
+| B | 0 | 540 | 99.50% | 0 | 9 |
+| B | 0 | 541 | 99.53% | 0 | 9 |
+| B | 0 | 542 | 99.51% | 0 | 9 |
+| B | 0 | 543 | 99.48% | 0 | 9 |
+| B | 0 | 544 | 99.52% | 0 | 9 |
+| A | 0 | 540 | 99.50% | 0 | 11 |
+| A | 0 | 541 | 99.52% | 0 | 11 |
+| A | 0 | 542 | 99.54% | 0 | 11 |
+| A | 0 | 543 | 99.56% | 0 | 11 |
+| A | 0 | 544 | 99.57% | 0 | 11 |
+
+All r = 0.05 texts at 99% or more: True
+scored ('B', 0.05, 540) 0.376 0.004975124378109453
+scored ('B', 0.05, 541) 0.372 0.004975124378109453
+scored ('B', 0.05, 542) 0.222 0.004975124378109453
+scored ('B', 0.05, 543) 0.214 0.004975124378109453
+scored ('A', 0.05, 540) 0.217 0.004975124378109453
+scored ('B', 0.05, 544) 0.444 0.004975124378109453
+scored ('A', 0.05, 541) 0.401 0.004975124378109453
+scored ('A', 0.05, 542) 0.2 0.004975124378109453
+scored ('A', 0.05, 543) 0.25 0.004975124378109453
+scored ('A', 0.05, 544) 0.3 0.004975124378109453
+scored ('B', 0, 540) -0.048 0.9402985074626866
+scored ('B', 0, 541) -0.05 0.9303482587064676
+scored ('B', 0, 542) -0.017 0.6865671641791045
+scored ('B', 0, 543) 0.004 0.48756218905472637
+scored ('A', 0, 540) 0.012 0.42786069651741293
+scored ('B', 0, 544) 0.004 0.3781094527363184
+scored ('A', 0, 541) -0.009 0.5920398009950248
+scored ('A', 0, 542) -0.056 0.9651741293532339
+scored ('A', 0, 543) 0.009 0.4527363184079602
+scored ('A', 0, 544) -0.033 0.8109452736318408
+verdict: favored
