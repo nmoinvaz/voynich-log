@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T562. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T563. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -394,6 +394,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T561: a soft cap on T546's lifts overshoots split share at every setting; word types match, but R, word-pair MI and the halves trait miss on every text (F626). Across the pen-lift line (T544, T546, T547, T561), edge, R and word-pair MI never come into range.
 - 2026-12-22: T557: neither boundary alone fixes coupling; exploratory: lifting the pen between a prefix half and its suffix half is what raises coupling and R, and the same lifts supply the split share (F627).
 - 2026-12-22: T551: on B's deck, Currier A's word types, edge and R come into range, so A's earlier misses came from its deck setup; the echo habit fitted on Latin overshoots on Italian, so the registered rule refutes it (F628).
+- 2026-12-22: T562 (control failed by one text's reader at 98.93%; exploratory): on the same seeds, edge coupling, R and split share all rise together with the pen lift between prefix and suffix halves; split share reaches the Voynich only where coupling is far too high, so the split one-off words need another source (F629).
 - 2026-12-22: T539: without run-together words the combined scribe matches B's type count but loses the one-off words (F607). T529: in the Voynich, one-off words split into two common words regardless of slot regularity (ratio .95/1.09), while the cipher's run-together words split only when irregular (ratio 4-9) (F608, corrected by F613). T541: joins allowed only into well-formed words are too rare to matter (1.2% of cipher pairs vs 6.8-8.2% of Voynich pairs) (F613).
 - 2026-12-22: T527: ring labels lengthen clockwise (rho +.165, p .003) (F609). T528: hands in herbal B differ by no o-to-a habit of 10% or more (F610). T537 (blind read of a T533 cipher) is blocked.
 - 2026-12-21: T532: several spellings per letter make near-repeats but cost coupling and split share; one spelling per table with the card habit (T525, T533) stays better (F602 caveat, F605). T447: shorter, more restarts solve more order-5 cases, all three Naibbe seeds at .90 (F603). T499 step 1: long-and-short signs read at .97-.99 in Latin and Italian at order 3 (F604); the 16-language Voynich run is under way.
