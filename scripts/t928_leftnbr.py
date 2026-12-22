@@ -233,7 +233,7 @@ def cmd_beside(P, dl, repo, out):
         texts.append(("dante", [w for l in (Path(dl) / "verse/dante.txt").read_text(errors="ignore").split("\n")[400:] for w in re.findall(r"[a-zà-ÿ]+", l.lower())]))
         for nm, ws in texts:
             if len(ws) < t.n: continue
-            x = Txt(ws[:t.n]).fit(nrng(f"beside:{nm}:ex"), 100); d = x.dist(x.r); L = x.L(d, 0); p = x.p_low(L, x.nulls(nrng(f"beside:{nm}"), 300))
+            x = Txt(ws[:t.n]).fit(nrng(f"beside:{nm}:ex"), 100); d = x.dist(x.r); L = x.L(d, 0); p = x.p_low(L, x.nulls(nrng(f"beside:{nm}"), SHUF))
             rows.append(["generated" if nm != "dante" else "verse", nm, x.n, f"{L:.4f}", f"{x.L(d, 1):.4f}", f"{p:.4f}", call(L, p, mn, q05)])
     with (out / "beside.csv").open("w", newline="") as f: csv.writer(f).writerows(rows)
     for r in rows: print(",".join(map(str, r)))
