@@ -1,0 +1,9 @@
+ZL3b-A,natural texts (bootstrapped) called outside their leave-one-text-out range,1,31,2,pass
+ZL3b-A,word-shuffled natural copies called outside their leave-one-text-out range,1,31,2,pass
+ZL3b-A,flatten plant (ranks 1-10 x (r/10)^+1; ranks 11-300 x (300/r)^0.25) called below natural,708,1000,827,info-FAIL
+ZL3b-A,flatten plant called natural-like,100,1000,100,pass
+ZL3b-A,steepen plant (ranks 1-10 x (r/10)^-1; ranks 11-300 x (300/r)^0) called above natural,1000,1000,900,pass
+ZL3b-A,steepen plant called natural-like,0,1000,100,pass
+ZL3b-A,info: natural min / max / tokens / block,-0.6759/0.2323/10672/94,31,,info
+ZL3b-A,info: flatten plant C mean / min / max,-0.8550/-1.1538/-0.5331,1000,,info
+ZL3b-A,info: steepen plant C mean / min / max,1.2997/0.3910/1.9229,1000,,info
