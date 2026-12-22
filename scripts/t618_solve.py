@@ -13,6 +13,7 @@ import t420_naibbe_oracle as O  # noqa: E402
 import t423_halves_solve as H  # noqa: E402
 import t587_solve as T  # noqa: E402
 import t610_solve as P  # noqa: E402
+import data_graphs as G  # noqa: E402
 
 S, bible_letters = C.S, C.bible_letters
 TEXTS, SEEDS, ARMS = ("t580", "t535"), (0, 1, 2), ("L", "La")
@@ -168,8 +169,37 @@ def control_job(spec):
     return rows
 
 
+def graph(od, cells, posthoc):
+    """cells: (column, text, seed, accuracy)."""
+    x, y, w, h = 70, 62, 600, 300
+    cols = ["mdl splits fixed (T587)", "L", "L+a", "true letters pinned"]
+    svg = G.Svg(720)
+    G.caption(svg, 16, 22, "T618: moving the splits inside the anneal reads no better", "one mark per seed; circles T580 B (decides), squares T535 B; the pinned state uses the truth and is post-hoc")
+    xmap, ymap = G.axes(svg, x, y, w, h, (0.0, 4.0), (0.0, 1.0), "arm", "letters read right (share of all true letters)", xfmt=lambda v: "", yfmt=lambda v: f"{v:.1f}")
+    for bar, label in ((FAVOR, "favored at .60"), (REFUTE, "refuted at .199 and below")):
+        svg.line(x, ymap(bar), x + w, ymap(bar), G.INK_SOFT)
+        svg.text(x + 6, ymap(bar) - 5, label, size=11, fill=G.INK_SOFT)
+    for i, col in enumerate(cols):
+        svg.text(xmap(i + .5), y + h + 16, col, size=11, fill=G.INK, anchor="middle")
+        color = G.SERIES[-1] if i == 0 else G.SERIES[2] if i == 3 else G.SERIES[0 if i == 1 else 1]
+        for c, text, seed, acc in cells:
+            if c == i:
+                k = TEXTS.index(text)
+                G.marker(svg, G.SHAPES[k], xmap(i + .34 + .32 * k + .07 * (seed - 1)), ymap(acc), color, f"{NAME[text]}, {col}, seed {seed}: {acc:.3f}")
+    mid = lambda i: statistics.median(a for c, t, _, a in cells if (c, t) == (i, "t580"))
+    G.callout(svg, xmap(1.34), ymap(mid(1)), f"blind median {mid(1):.3f}", dx=14, dy=-40)
+    if posthoc: G.callout(svg, xmap(3.34), ymap(mid(3)), f"a state the anneal missed: {mid(3):.3f}", dx=-30, dy=-30)
+    G.better_hint(svg, x, y, w, h, "right", label="better")
+    height = G.footnote(svg, ["scripts/t618_solve.py, t618_check.py (solver/ lattice, 1M moves x 128 restarts, order 5)", "mdl splits fixed: results/t587"], G.host_specs(), [], y + h + 56,
+                        "https://github.com/nmoinvaz/voynich-log")
+    (od / "t618.svg").write_text(svg.finish(height))
+
+
 def report(od):
     rows = S.load(od / "arms.jsonl"); ctl = json.loads((od / "control.json").read_text())
+    stored = {(r["text"], r["seed"]): r["acc"] for r in S.load(T.RES / "solve.jsonl") if r["arm"] == "mdl"}
+    posthoc = json.loads((od / "posthoc.json").read_text()) if (od / "posthoc.json").exists() else []
+    pinned = [r for r in posthoc if r["restarts"] == PROBE]
     med = {(t, a): statistics.median(r["acc"] for r in rows if (r["text"], r["arm"]) == (t, a)) for t in TEXTS for a in ARMS}
     decide = [med["t580", a] for a in ARMS]
     verdict = "favored" if max(decide) >= FAVOR else "refuted" if max(decide) <= REFUTE else "undecided"
@@ -177,6 +207,8 @@ def report(od):
           f"{rows[0]['restarts']} restarts x {rows[0]['moves']:,} moves, order {rows[0]['order']}, split-move share {RATE}. Plan: plan.md.\n",
           f"## Verdict: {verdict}\n", "| Arm | T580 B median | Favored at | Refuted at or below |", "|---|---:|---:|---:|"]
     md += [f"| {ARM[a]} | {med['t580', a]:.3f} | {FAVOR:.3f} | {REFUTE:.3f} |" for a in ARMS]
+    md += ["\nBaseline, not an arm: T587's runs with mdl's splits fixed read a median " + ", ".join(f"{statistics.median(stored[t, k] for k in SEEDS):.3f} on {NAME[t]}" for t in TEXTS) + ".",
+           "\n![accuracy per arm](t618.svg)"]
     md += ["\n## Every cell\n", "Accuracy: letters right over all true letters; a letter counts only where its word's final split is the true one. Split match: share of word tokens split as the cipher did.\n",
            "| Text | Arm | Seed | Accuracy | Split match, start | Split match, end | Tokens moved | Units, end / true | Score | Seconds |",
            "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
@@ -192,7 +224,18 @@ def report(od):
     worst = max(abs(r["score"] - r["score_recomputed"]) for r in rows)
     md += [f"\nScore recomputed from the key and splits of all {len(rows)} arm solves: largest difference {worst:.1e}.\n",
            f"Binaries (sha256): main `{ctl['binaries']['main'][:16]}`, new `{ctl['binaries']['new'][:16]}`.\n"]
-    (od / "t618.md").write_text("\n".join(md)); print("\n".join(md))
+    if posthoc:
+        md += ["## Post-hoc: did the anneal miss a better state?\n",
+               "Not in the plan, decides nothing, uses the truth (scripts/t618_check.py). T580 B, the same lattice with every unit that has a true letter pinned to it, 4 restarts, against arm L's own state.",
+               "The objective is the total the anneal maximizes; higher is better.\n",
+               "| Seed | State | Units pinned | Accuracy | Split match | Words split in two that started whole | Objective |", "|---:|---|---:|---:|---:|---:|---:|"]
+        md += [f"| {r['seed']} | {r['state']} | {r['pinned']} of {r['keyed']} | {r['acc']:.3f} | {r['split_match']:.3f} | {r['whole_to_two']} | {r['objective']:,.0f} |" for r in posthoc]
+        gain = [b["objective"] - a["objective"] for a, b in zip(posthoc[::2], posthoc[1::2])]
+        md += [f"\nThe pinned state outranks the blind one in {sum(g > 0 for g in gain)} of {len(gain)} seeds, by " + ", ".join(f"{g:,.0f}" for g in gain) + " nats.",
+               "So the objective does not prefer the blind reading; the search never reaches the better one. It does not show that no wrong state scores higher still.\n"]
+    (od / "t618.md").write_text("\n".join(md)); print("\n".join(md[:12]))
+    cells = [(0, t, k, stored[t, k]) for t in TEXTS for k in SEEDS] + [(1 + ARMS.index(r["arm"]), r["text"], r["seed"], r["acc"]) for r in rows]
+    graph(od, cells + [(3, "t580", r["seed"], r["acc"]) for r in pinned], posthoc)
 
 
 if __name__ == "__main__":
