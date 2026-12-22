@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T514. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T520. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -342,5 +342,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T509 (supported by its rule, post hoc): a real, decryptable cipher of Latin (Naibbe tables picked by the last glyph through a chart drawn up in advance, a few cards heavily favored, 6% of words run together) reproduces Currier B's one-off words, their splits into common words and its coupling, missing 3 of 12 traits (word-pair MI too high, near-repeats, drift). A mechanism, not a reading (F575).
 - 2026-12-21: T511: fitted on A alone, the same cipher gives held-out B its one-off words (64.7%) with 3 misses, but not its splits into common words, its low h2 or its smaller word stock; B needs its own deck, so one shared cipher scribe is not shown (F579).
 - 2026-12-21: T514: pen slips that change one glyph mostly land on existing words, so they add too few one-off words (F580). T480: no simple abugida: the Voynich's best 'vowel mark' class starts 6-8% of words, which marks never do (F581).
+- 2026-12-21: T463: Zattera's slot grammar holds on token shares in single transcriptions (82-84% regular) but word-type shares move up to 9 points; B is more regular than A in every file (F582). T477: no new glyph key per sheet (F583).
+- 2026-12-21: T495: the ten-label zodiac rings do not start at decan boundaries; every ring on the 12 zodiac pages starts at the upper left (exploratory), a drawing habit (F584). T496: hands within B untestable at page level (F585).
 - 2026-12-21: T506/T507: T503's drift comes with the sheet narrowing quire by quire, which the Voynich does not show (F577); coining new forms on the sheet buys one-off words only by swelling the stock (F578). T510: an ending-to-core chart gives A too little word-to-word information (F576).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
