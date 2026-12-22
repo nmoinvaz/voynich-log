@@ -1,0 +1,79 @@
+# T587: can a T580-kind text be read blind?
+
+Solver: T347 Rust, 128 restarts x 1,000,000 moves, units seen 5+ times, letter model order 5, Latin Bible model, init noise 0.001.
+
+Accuracy: letters right over letters scored; a letter counts only where its word's blind split equals the true split. Given letters are left out.
+
+## Accuracy per arm, text and seed
+
+| Text | Arm | Seed 0 | Seed 1 | Seed 2 | Median | Letters given | Words split as the cipher did (seed 0) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| T580 B seed 900 | true | 0.990 | 0.990 | 0.990 | 0.990 | 0.000 | 1.000 |
+| T580 B seed 900 | mdl | 0.126 | 0.138 | 0.132 | 0.132 | 0.000 | 0.690 |
+| T580 B seed 900 | closer | 0.018 | 0.015 | 0.014 | 0.015 | 0.000 | 0.269 |
+| T580 B seed 900 | crib10 (mdl) | 0.072 | 0.097 | 0.054 | 0.072 | 0.131 | 0.690 |
+| T580 B seed 900 | crib50 (mdl) | 0.339 | 0.352 | 0.421 | 0.352 | 0.266 | 0.690 |
+| T580 B seed 900 | crib100 (mdl) | 0.343 | 0.359 | 0.414 | 0.359 | 0.289 | 0.690 |
+| T535 B seed 610 | true | 0.986 | 0.986 | 0.986 | 0.986 | 0.000 | 1.000 |
+| T535 B seed 610 | mdl | 0.073 | 0.095 | 0.068 | 0.073 | 0.000 | 0.724 |
+| T535 B seed 610 | closer | 0.004 | 0.006 | 0.008 | 0.006 | 0.000 | 0.227 |
+| T535 B seed 610 | crib10 (mdl) | 0.100 | 0.133 | 0.116 | 0.116 | 0.086 | 0.724 |
+| T535 B seed 610 | crib50 (mdl) | 0.483 | 0.462 | 0.451 | 0.462 | 0.224 | 0.724 |
+| T535 B seed 610 | crib100 (mdl) | 0.474 | 0.451 | 0.447 | 0.451 | 0.243 | 0.724 |
+
+## Verdict (T580 B, the rule fixed in plan.md)
+
+| Quantity | Value |
+|---|---:|
+| T580 blind median, better segmenter (mdl) | 0.132 |
+| T580 true-units median | 0.990 |
+| T580 crib100 median | 0.359 |
+
+Verdict: **Undecided**.
+
+T535 is reported beside it and does not decide.
+
+Better blind segmenter per text: T580 B seed 900 mdl, T535 B seed 610 mdl.
+
+## First 400 solved letters of the best and worst run of each text
+
+### T580 B seed 900, best: true seed 0, accuracy 0.990
+
+Solved (`.` unknown):
+```
+inprincipiocreavitdeuscaelu.etterramterraautemeratinaniset.acuaettenebraesuperfaciemabyssietspiritusqeifere.atursuperaquas.ixitquedeusfiatlu.etfactaestluxetviqitdeusluce.quodessetbonaetdivisit.ucemactenebrasappellavit.uelucemdiemettenebrasnoctemfactumqueestvespereetmanediesunus.ixitquoquedeusfiatfirmamentuminmed.oaquarumetdiiidataquasaba.uisetfecitdeusfirmamentumdi.isitqueaquasquaeerantsu.fir.amen
+```
+True letters at the same positions (`.` where the blind split differs):
+```
+inprincipiocreavitdeuscaelumetterramterraautemeratinanisetvacuaettenebraesuperfaciemabyssietspiritusdeiferebatursuperaquasdixitquedeusfiatluxetfactaestluxetviditdeuslucemquodessetbonaetdivisitlucemactenebrasappellavitquelucemdiemettenebrasnoctemfactumqueestvespereetmanediesunusdixitquoquedeusfiatfirmamentuminmedioaquarumetdividataquasabaquisetfecitdeusfirmamentumdivisitqueaquasquaeerantsubfirmamen
+```
+### T580 B seed 900, worst: closer seed 2, accuracy 0.014
+
+Solved (`.` unknown):
+```
+ti.enimeti.emesmetere.hesaniviretenerimetime.es.meniameneresessitite.eteta.etiti.erireti.sisitetemesse.itememi.etebili.eremeremetussteretetenutere.etimetinerere..essi.usisivedeansi.tetime.e.e.si.smutinause.atitessi.eteretemereretedesitiadisime.esti.aniterete.e.vetetimereretirede.peseterisibinememe.itetatiuscetete.pefinetatetitiamereatet.isetinipe.inereretereremetetite.tereticetiterisitinastigenere
+```
+True letters at the same positions (`.` where the blind split differs):
+```
+in..in........a..it.....ae............ra......a.....era......a..isetva......tten......................ys....ts....itus............a.........aqua........tq.........a............a....et...........uc......o..ss....o........................act......a...e........................................oc......ac.......e......v......ee....ane....e........................................nt..in..........a....et..
+```
+### T535 B seed 610, best: true seed 0, accuracy 0.986
+
+Solved (`.` unknown):
+```
+inprincipiocrea.itdeuscaelumetteframterfaautemeratinanisetvacuaettene.raesuperfaciemab.ssietspiiitusdeiferebatuisuperaqua.dixitquedeusfiatluxetfactaestluxetvidit.euslucemquodessetb.naetdi.isitlucemactenebrasappellavitquelucemdiemettenebrasnoctemfactumqueestvespereetmanedie.unusdixitquoquedeusfiatfirsamentumidmedioaquarumetdividataquasabaquisetfecitdeusfirmamentu.divisitqueaquas.uaeerantsubfirmamen
+```
+True letters at the same positions (`.` where the blind split differs):
+```
+inprincipiocreavitdeuscaelumetterramterraautemeratinanisetvacuaettenebraesuperfaciemabyssietspiritusdeiferebatursuperaquasdixitquedeusfiatluxetfactaestluxetviditdeuslucemquodessetbonaetdivisitlucemactenebrasappellavitquelucemdiemettenebrasnoctemfactumqueestvespereetmanediesunusdixitquoquedeusfiatfirmamentuminmedioaquarumetdividataquasabaquisetfecitdeusfirmamentumdivisitqueaquasquaeerantsubfirmamen
+```
+### T535 B seed 610, worst: closer seed 0, accuracy 0.004
+
+Solved (`.` unknown):
+```
+mamicase.erecetiserata..asta.ametiti.itumisin.retime.deri.itanitebisetusinesu.e.enidissuntiliti.ise.i.emerasi.eme.edeti.eretemanasi.etasera.ederendoseri.me.notintimi.tetesese..i.etetitusme.ape.tasitisseseseseti.emerasemere.enli.e.etidereteretine.etime.edeteri.etisateretituti.eretivesiperititinatinerime.encetanetera.ineretusererintasetidere.eri.e.itimuntede.uma.onenatunisedesederisedinememete.ereri
+```
+True letters at the same positions (`.` where the blind split differs):
+```
+inprin............it.....e..................a............na..isetva......tt..........erfa....ma..........itus..................aqua......tq.......fi........ac..aes...et.................o......o.....................mact......asa..............................as..................................an...............it..oq..............a......................a..........ataq..as..................it........
+```
