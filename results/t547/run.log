@@ -1,0 +1,44 @@
+## T547 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. k unbounded against T544 B seed 660: lines byte-identical, layout byte-identical; reader 99.30% (T544 reported 99.30%).
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+3. T529 ratio on the Voynich: A 0.95, B 1.09 (pass)
+4. Adjacent pairs joining regular, Voynich: A 8.2%, B 6.8% (pass)
+5. Reader on the control text, k 2: 99.59% (pass); words over the cap: 0.
+5. Reader on the control text, k 3: 99.54% (pass); words over the cap: 0.
+   T544's ten verdict texts regenerated to count half-units, identical: True.
+wrote ('grid', 'B', 2, 481) (0.9942, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1234, 'no space': 10355, 'forced': 3158, 'forced before a whole word': 91, 'tokens': 23018, 'half units': {'1': 2294, '2': 20724}, 'pieces': {'1': 12663, '2': 10355}})
+wrote ('grid', 'B', 2, 480) (0.995, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1209, 'no space': 10386, 'forced': 3218, 'forced before a whole word': 91, 'tokens': 23010, 'half units': {'1': 2252, '2': 20758}, 'pieces': {'1': 12624, '2': 10386}})
+wrote ('grid', 'B', 2, 482) (0.9951, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1263, 'no space': 10367, 'forced': 3269, 'forced before a whole word': 91, 'tokens': 23024, 'half units': {'1': 2286, '2': 20738}, 'pieces': {'1': 12657, '2': 10367}})
+wrote ('grid', 'B', 3, 480) (0.9942, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2550, 'no space': 11206, 'forced before a whole word': 1387, 'forced': 1447, 'tokens': 23058, 'half units': {'1': 3139, '2': 17992, '3': 1927}, 'pieces': {'1': 12776, '2': 9358, '3': 924}})
+wrote ('grid', 'B', 3, 481) (0.9934, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2608, 'no space': 11160, 'forced': 1474, 'forced before a whole word': 1341, 'tokens': 23049, 'half units': {'1': 3220, '2': 17879, '3': 1950}, 'pieces': {'1': 12822, '2': 9294, '3': 933}})
+wrote ('grid', 'B', 3, 482) (0.9949, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2594, 'no space': 11173, 'forced before a whole word': 1414, 'forced': 1475, 'tokens': 23049, 'half units': {'1': 3202, '2': 17893, '3': 1954}, 'pieces': {'1': 12812, '2': 9301, '3': 936}})
+
+| Arm | Section | k | Seed | Recovered | Lines read with skips | Over cap | Shared | Edges changed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| grid | B | 2 | 480 | 99.50% | 0 | 0 | 0 | 0 |
+| grid | B | 2 | 481 | 99.42% | 0 | 0 | 0 | 0 |
+| grid | B | 2 | 482 | 99.51% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 480 | 99.42% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 481 | 99.34% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 482 | 99.49% | 0 | 0 | 0 | 0 |
+scored ('grid', 'B', 2, 481) 3 ['edge', 'R', 'wordmi'] 0.494 0.523 2344 0.357
+scored ('grid', 'B', 2, 480) 3 ['edge', 'R', 'wordmi'] 0.489 0.524 2528 0.362
+scored ('grid', 'B', 2, 482) 3 ['edge', 'R', 'wordmi'] 0.48 0.529 2560 0.352
+scored ('grid', 'B', 3, 480) 5 ['edge', 'R', 'wordmi', 'near', 'types'] 0.587 0.644 2988 0.394
+scored ('grid', 'B', 3, 481) 4 ['edge', 'R', 'wordmi', 'near'] 0.6 0.639 2872 0.393
+scored ('grid', 'B', 3, 482) 4 ['edge', 'R', 'near', 'types'] 0.545 0.639 3064 0.384
+
+Caps with all three readings at 99% or more: [2, 3]. Eligible (split share within 25%): [2]. With types per 10k within 25%: [2].
+chosen k 2 {'2': {'split': 0.4885110294117647, 'types': 2528.0}, '3': {'split': 0.5866394399066511, 'types': 2988.0}}
