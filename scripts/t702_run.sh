@@ -6,6 +6,7 @@ for ph in "$@"; do
   case $ph in
     controls)
       for c in a b; do (run controls "$c" > "$OUT/controls_$c.log" 2>&1; echo "controls_$c exit $? $(date +%T)" >> "$OUT/done.txt") & done; wait;;
+    controls_a) (run controls a > "$OUT/controls_a.log" 2>&1; echo "controls_a exit $? $(date +%T)" >> "$OUT/done.txt");;
     score)
       for n in ZL3b IT2a; do (run score "$n" > "$OUT/score_$n.log" 2>&1; echo "score_$n exit $? $(date +%T)" >> "$OUT/done.txt") & done; wait;;
     report) run report > "$OUT/report.log" 2>&1; echo "report exit $? $(date +%T)" >> "$OUT/done.txt";;

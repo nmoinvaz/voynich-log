@@ -54,11 +54,11 @@ The seven pairs' horizontal raw p: one-sided upper tail of the observed horizont
 Both run on ZL3b, 20 trials each, same pairs and horizontal table as the real test.
 
 (a) Synthetic text with the horizontal tie. Per paragraph, the first line keeps its real opener.
-Each later opener is drawn from the opener above: with weight lambda from the manuscript's
-horizontal first-glyph transition table (row of the previous class), otherwise from the marginal
-of later openers. Lambda is fitted by bisection (14 steps, mean of 3 draws) so the opening MI
-(adjacent opener pairs) equals the manuscript's. The synthetic vertical table is scored with the
-real horizontal table. Pass: the interval's lower bound is above .3 in at least 16 of 20.
+Each later opener is drawn from the opener above with weight (marginal of later openers) times
+(O/E of the horizontal first-glyph table, each count plus .5) raised to the exponent s. s is fitted
+by bisection on 0 to 8 (14 steps, mean of 3 draws) so the opening MI (adjacent opener pairs)
+equals the manuscript's. The synthetic vertical table is scored with the real horizontal table.
+Pass: the interval's lower bound is above .3 in at least 16 of 20.
 
 (b) Real openers with middle lines shuffled within paragraphs (first, second and last fixed),
 scored with the real horizontal table. Vertical expectation is the real one (it does not change
@@ -93,3 +93,14 @@ the same-class correction) must fail it. Both do.
 
 `scripts/t702_run.sh`: eligible, then controls a and b in parallel, then score ZL3b and IT2a in
 parallel, then report. Up to 4 processes at nice 10.
+
+## Amendment (before any manuscript rho)
+
+The first form of control (a) mixed the horizontal transition table with the marginal by a weight
+lambda in 0 to 1. Lambda saturated at 1 and the synthetic opening MI stopped at 0.0595 nats
+against the manuscript's 0.1098, so the control could not reach the target MI and passed 0 of 20
+(rho .35 to .56, lower bounds .11 to .26). That run is kept as `controls_a_v1.json` and
+`controls_a_v1.log`. The horizontal table alone is weaker than the vertical one. The amended
+control sharpens the horizontal O/E by an exponent so the synthetic text reaches the target MI.
+Control (b) is unchanged and passed 20 of 20. No manuscript rho, interval or verdict has been
+computed.

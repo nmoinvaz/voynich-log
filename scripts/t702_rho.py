@@ -243,24 +243,31 @@ def opening_mi(strings):
     return sum(c / n * math.log(c * n / (a[x] * b[y])) for (x, y), c in pairs.items())
 
 
-def synthetic(strings, trans, marg, lam, rng):
+def sharpen(oh, eh, marg, s):
+    """Row pools: marginal weight times (O/E of the horizontal table) to the power s."""
+    pools = {}
+    for a in CODES:
+        row = {b: marg[b] * (((oh[a, b] + .5) / (eh[a, b] + .5)) ** s) for b in CODES if marg[b]}
+        pools[a] = row
+    return pools
+
+
+def synthetic(strings, pools, rng):
     out = []
     for s in strings:
         t = [s[0]]
         for _ in s[1:]:
-            row = trans.get(t[-1])
-            pool = row if row and rng.random() < lam else marg
-            codes, weights = zip(*pool.items())
+            codes, weights = zip(*pools[t[-1]].items())
             t.append(rng.choices(codes, weights)[0])
         out.append("".join(t))
     return out
 
 
-def fit_lambda(strings, trans, marg, target):
-    lo, hi = 0.0, 1.0
-    mi = lambda lam: sum(opening_mi(synthetic(strings, trans, marg, lam, Random(SEED + i))) for i in range(3)) / 3
-    if mi(1.0) <= target:
-        return 1.0, mi(1.0)
+def fit_exponent(strings, oh, eh, marg, target):
+    lo, hi = 0.0, 8.0
+    mi = lambda e: sum(opening_mi(synthetic(strings, sharpen(oh, eh, marg, e), Random(SEED + i))) for i in range(3)) / 3
+    if mi(hi) < target:
+        return hi, mi(hi)
     for _ in range(14):
         mid = (lo + hi) / 2
         lo, hi = (mid, hi) if mi(mid) < target else (lo, mid)
@@ -281,19 +288,18 @@ def run_controls(dl, out, which):
     rng = np.random.default_rng(SEED)
     res = dict(control=which, pairs=len(both), trials=[])
     if which == "a":
-        oh = Counter()
-        for p in paras:
-            for line in p["lines"]:
-                oh.update(line_tables(line)[0])
-        trans = {a: {b: oh[a, b] for b in CODES if oh[a, b]} for a in CODES if sum(oh[a, b] for b in CODES)}
+        tot = horizontal(paras).sum(0)
+        oh = {(a, b): tot[0, CI[a] * 12 + CI[b]] for a in CODES for b in CODES}
+        eh = {(a, b): tot[1, CI[a] * 12 + CI[b]] for a in CODES for b in CODES}
         marg = Counter(c for s in real for c in s[1:])
         target = opening_mi(real)
-        lam, mi = fit_lambda(real, trans, marg, target)
-        res.update(target_mi=target, lam=lam, fitted_mi=mi)
+        expo, mi = fit_exponent(real, oh, eh, marg, target)
+        pools = sharpen(oh, eh, marg, expo)
+        res.update(target_mi=target, exponent=expo, fitted_mi=mi)
     for trial in range(TRIALS):
         r = Random(SEED * 1000 + trial)
         if which == "a":
-            strings = synthetic(real, trans, marg, lam, r)
+            strings = synthetic(real, pools, r)
         else:
             strings = S.pos.study.shuffled(real, r)
         ov, ev = vertical(strings, vert, expected=which == "a")
@@ -397,7 +403,7 @@ def run_report(out):
                   f"{z['seven_hits']} of the seven pairs have horizontal O/E above 1 at p < .05.\n")
     md.append("## Controls\n")
     ca, cb = (json.loads((out / f"controls_{c}.json").read_text()) for c in "ab")
-    md.append(f"(a) Synthetic openers from the horizontal table at the manuscript's opening MI ({ca['target_mi']:.4f} nats; fitted mixture weight {ca['lam']:.3f}, fitted MI {ca['fitted_mi']:.4f}): "
+    md.append(f"(a) Synthetic openers from the horizontal table at the manuscript's opening MI ({ca['target_mi']:.4f} nats; fitted exponent {ca['exponent']:.3f}, fitted MI {ca['fitted_mi']:.4f}): "
               f"interval lower bound above .3 in **{ca['passed']} of {TRIALS}** (needs {HIT_A}). (b) Lines shuffled within paragraphs: interval includes 0 in **{cb['passed']} of {TRIALS}** (needs {HIT_B}).\n")
     for c, r in (("a", ca), ("b", cb)):
         md += table(["Trial", "rho", "Lower", "Upper", "Share of draws above .3", "Opening MI", "Passes"],
