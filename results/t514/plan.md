@@ -66,3 +66,13 @@ count of each line.
 ## Determinism
 
 `PYTHONHASHSEED=0`, `python3 -P -s -B`.
+
+## Amendment after the first run
+
+The first run failed control 3 (`failed_run.md`, `diag.txt`): a slip cut the word with `t455.parts`, which puts a word
+with no core glyph wholly in the suffix column, where it need not be legal. An edit of another, empty part then left that
+illegal piece in place (103 of 2,229 slips at v 0.2, A seed 455; every intended word was legal).
+
+Fix: keep the `parts` cut when all three pieces are legal in their columns, else take the first cut that is. The v grid,
+seeds, controls, choice and rule are unchanged. The grid's singleton shares and type counts of the failed run were seen
+on the progress log before this fix.

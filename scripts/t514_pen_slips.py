@@ -31,9 +31,17 @@ def grammatical(w, grammar):
     return any(ok(w[:i], 0) and ok(w[i:j], 1) and ok(w[j:], 2) for i in range(len(w) + 1) for j in range(i, len(w) + 1))
 
 
+def split(w, grammar):
+    """The word's parts as parts() cuts them, or the first cut legal under the columns when that one is not."""
+    ok = lambda cut: all(T8.pairs(p) <= g for p, g in zip(cut, grammar))
+    cut = TW.parts(w)
+    if ok(cut): return cut
+    return next(c for i in range(len(w) + 1) for j in range(i, len(w) + 1) if ok(c := (w[:i], w[i:j], w[j:])))
+
+
 def slip(w, grammar, rnd):
     """w with one glyph of one part wrong, or None when no part has a legal edit."""
-    parts = TW.parts(w); found = []
+    parts = split(w, grammar); found = []
     for k, part in enumerate(parts):
         rest = sum(len(p) for p in parts) - len(part)
         new = [e for e in T8.edits(part, grammar[k]) if e or rest]
