@@ -139,6 +139,90 @@ def anchor(repo, dl, fault):
     return sample
 
 
+def witnesses(path):
+    if path.suffix != ".gz":
+        # Include named folios such as fRos in the uniqueness search.
+        stream = []
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            tag, _, body = raw.partition(">")
+            if tag.startswith("<f") and "." in tag:
+                stream.append((tag[1:].split(",")[0], *record(*iv.tokens(body)[:2])))
+        check(len(stream) == 5389, "IVTFF inventory "+path.name)
+        yield "", stream
+        return
+    streams = defaultdict(list)
+    with gzip.open(path, "rt", encoding="latin1") as fh:
+        for raw in fh:
+            if raw.startswith("<f"):
+                item = interlinear(raw)
+                if item:
+                    streams[item[0]].append(item[1])
+    yield from sorted(streams.items())
+
+
+def union(states):
+    return next(code for code in "CPJAM" if code in states)
+
+
+def summarize(name, vals, shared):
+    joint = Counter(v for v, s in zip(vals, shared, strict=True) if s)
+    all_sites = Counter(vals)
+    known = sum(all_sites[k] for k in "CPJ")
+    check(len(vals) == 379 and sum(joint.values()) == 261, "denominators")
+    row(name, joint["C"], sum(joint[k] for k in "CPJ"), f'{joint["C"]/261:.4f}',
+        all_sites["C"], known, f'{all_sites["C"]/379:.4f}', *(all_sites[k] for k in "PJAM"))
+
+
+def save(name, cols, records):
+    with (OUT / name).open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(cols)
+        w.writerows(records)
+
+
+def score(files, sample):
+    sites = [(name, p, int(value)) for name, (_, marks) in sample.items() for p, value in marks.items()]
+    shared = [b for _, _, b in sites]
+    results, editions, trace = {}, {}, []
+    for code, path in files.items():
+        states = []
+        for suffix, stream in witnesses(path):
+            label = code+"-"+suffix if suffix else code
+            vals = []
+            for name, (seq, marks) in sample.items():
+                refs, flags = identify(stream, seq, marks)
+                status = {"A": "ambiguous", "M": "missing"}.get(flags[0], "unique")
+                trace.append((name, label, status, refs))
+                vals.extend(flags)
+            results[label] = vals
+            states.append(vals)
+        editions[code] = [union(group) for group in zip(*states, strict=True)]
+    save("loci.csv", ("ZL3b", "witness", "status", "source_at_start"), trace)
+    columns = {k: v for k, v in editions.items() if k.startswith("E")} | results
+    save("marks.csv", ("ZL3b", "native_offset", "shared", *columns),
+         [(*site, *(values[i] for values in columns.values())) for i, site in enumerate(sites)])
+    early = [union(g) for g in zip(*(v for k, v in editions.items() if k.startswith("E")), strict=True)]
+    count = sum(s and state == "C" for s, state in zip(shared, early, strict=True))
+    # The original LZ lines are unpublished. No early ZL absences can be certified.
+    print("# T748 · Exact native matches\n")
+    print(f"Decision — {call(count, 0, len([s for s in shared if s]))}.")
+    headers = "Witness Shared-C Shared-known Shared-share All-C All-known All-share Period Joined Ambiguous Missing"
+    table("Editions", headers)
+    summarize("Pre-GC", early, shared)
+    for k, vals in editions.items():
+        summarize(k, vals, shared)
+    table("Interlinear contributors", headers)
+    for k, vals in results.items():
+        if "-" in k:
+            summarize(k, vals, shared)
+    table("ZL revisions on comparable sites", "From To Jointly-known Added-comma Removed-comma Retained-comma")
+    history = [(k, v) for k, v in editions.items() if not k.startswith("E")] + [("3b", ["C"]*len(sites))]
+    for (prev, a), (curr, b) in zip(history, history[1:]):
+        known = [(u, v) for u, v in zip(a, b, strict=True) if u in "CPJ" and v in "CPJ"]
+        row(prev, curr, len(known), sum(u != "C" and v == "C" for u, v in known),
+            sum(u == "C" and v != "C" for u, v in known), known.count(("C", "C")))
+
+
 def run():
     p = argparse.ArgumentParser()
     p.add_argument("mode", choices=("gate", "score"))
