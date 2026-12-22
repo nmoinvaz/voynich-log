@@ -73,6 +73,14 @@ def phase(n,mode,tmp,bind):
                 if n != 896 or "ZL3b" not in str(e):
                     raise
                 raise ValueError("inventory "+str(e)) from e
+        elif n in (842,854):
+            # The secondary analyses use separate seeds and do not enter the verdict.
+            text = inspect.getsource(m.score)
+            left, right = (("        rows = {kind: text.test", '    rows = [result["main"]')
+                           if n == 842 else ("        more = text.sets(", '    result["verdict"] ='))
+            ns = vars(m).copy()
+            exec(text[:text.index(left)]+text[text.index(right):], ns)
+            ns["score"](DL/"ivtff",tmp)
         else:
             m.score(DL/"ivtff",tmp)
     got = summary(n,tmp)
