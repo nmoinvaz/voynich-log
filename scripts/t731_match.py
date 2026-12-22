@@ -118,6 +118,77 @@ def control(repo, dl, fault):
     return data
 
 
+def verify(marked, controls, pairs):
+    chosen = {x.key: (dist, {d.key for d in pool}) for x, dist, pool in pairs}
+    check(len(chosen) == len(pairs), "duplicate marked lines")
+    for line in marked:
+        options = sorted((abs(d.count-line.count), d.key) for d in controls if d.page == line.page)
+        if not options:
+            check(line.key not in chosen, "cross-page match")
+            continue
+        n = options[0][0]
+        check(chosen[line.key] == (n, {k for distance, k in options if distance == n}), "nearest donors")
+
+
+def report(repo, dl, cells, labels, common, uncertain):
+    by_reader = {}
+    for name in prev.lines.READINGS:
+        path = dl / "ivtff/GC2a-n.txt" if name == "GC2a" else repo / f"voynich_20261028/data/{name}-n.txt"
+        _, loci = prev.iv.read(path)
+        by_reader[name] = {(r["page"], r["num"]) for r in loci
+                           if r["ltype"].startswith("P") and adjacent(r["seps"])}
+    inward = set.union(*by_reader.values())
+    check(inward <= uncertain, "adjacent locus unmarked")
+    inventory, scores, decisions = [], [], []
+    print("# T731 · Paragraph ends in the T723 complement")
+    print("\nT727 reproduced. Counts refer to lines except where indicated.")
+    for text in ("ZL3b-B", "GC2a-B", "ZL3b-A", "GC2a-A"):
+        reader = text.split("-")[0]
+        marked, controls = [], []
+        for k, words, _, value in cells[text, "Final"][2]:
+            if labels.get(k) == "Clean":
+                continue
+            check(k in common, "missing reader")
+            kind = "Adjacent" if k in inward else "Elsewhere" if k in uncertain else "Plain"
+            line = Line(k, sum(map(bool, words)), value, kind)
+            (controls if kind == "Plain" else marked).append(line)
+        pairs = match(marked, controls)
+        verify(marked, controls, pairs)
+        estimates = {}
+        for group in GROUPS:
+            targets = [x for x in marked if group == "All" or x.group == group]
+            all_pairs = [p for p in pairs if group == "All" or p[0].group == group]
+            exact = [p for p in all_pairs if p[1] == 0]
+            donors = {d.key for _, _, pool in all_pairs for d in pool}
+            distances = [d for _, d, _ in all_pairs]
+            own = sum(x.key in by_reader[reader] for x in targets)
+            inventory.append((text, group, len(targets), own, len(exact), len(all_pairs)-len(exact),
+                              len(targets)-len(all_pairs), len(donors), len(controls)-len(donors),
+                              sum(len(pool) > 1 for _, _, pool in all_pairs),
+                              f"{fmean(distances):.3f}" if distances else "—", max(distances, default="—")))
+            for mode, subset in (("Nearest", all_pairs), ("Exact", exact)):
+                stats = estimate(subset)
+                estimates[group, mode] = len(subset), stats
+                values = prev.fmt(stats) if stats is not None else ["—"]*5
+                scores.append((text, group, mode, len(subset), len({x.page for x, _, _ in subset}), *values))
+        for mode in ("Nearest", "Exact"):
+            total, *pieces = [estimates[g, mode] for g in GROUPS]
+            check(total[0] == sum(n for n, s in pieces), "subgroup counts")
+            if total[0]:
+                check(isclose(total[0]*total[1][2], sum(n*s[2] for n, s in pieces if n), abs_tol=1e-10),
+                      "subgroup reconstruction")
+        decisions.append((text, "deciding" if text == "ZL3b-B" else "beside",
+                          call(*(estimates[g, "Nearest"][1] for g in GROUPS))))
+    for heading, fields, rows in [
+        ("Matching inventory", "Group Marked Own-adjacent Exact Fallback Unmatched Donors Unused Ties Mean-distance Max-distance", inventory),
+        ("Matched estimates", "Group Mode Lines Pages Marked-D Control-D Difference Low High", scores),
+        ("Exploratory decision", "Role Result", decisions)
+    ]:
+        table(heading, "Reading "+fields)
+        for item in rows:
+            row(*item)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("fixture", "control", "score"))
