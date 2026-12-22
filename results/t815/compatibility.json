@@ -1,0 +1,240 @@
+{
+ "baseline_t580_B_seed900": {
+  "layout": true,
+  "lines": true
+ },
+ "cells": [
+  {
+   "generated_h2": 2.2805438892003247,
+   "h2_difference": 0.055416738976553415,
+   "length_tv": 0.17131078132795494,
+   "length_w1": 0.6832813601523234,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.335960628176878,
+   "section": "A",
+   "seed": 8150
+  },
+  {
+   "generated_h2": 2.2805438892003247,
+   "h2_difference": 0.051289464293725384,
+   "length_tv": 0.1545311089415109,
+   "length_w1": 0.6059936355329046,
+   "pass": false,
+   "reference": "IT2a",
+   "reference_h2": 2.33183335349405,
+   "section": "A",
+   "seed": 8150
+  },
+  {
+   "generated_h2": 2.290423524041529,
+   "h2_difference": 0.2136280077368955,
+   "length_tv": 0.05674056608981135,
+   "length_w1": 0.3050803130707424,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.0767955163046334,
+   "section": "B",
+   "seed": 8150
+  },
+  {
+   "generated_h2": 2.290423524041529,
+   "h2_difference": 0.20565609694759202,
+   "length_tv": 0.05512953702222966,
+   "length_w1": 0.2539261643946892,
+   "pass": false,
+   "reference": "IT2a",
+   "reference_h2": 2.084767427093937,
+   "section": "B",
+   "seed": 8150
+  },
+  {
+   "generated_h2": 2.3563605161084693,
+   "h2_difference": 0.0203998879315912,
+   "length_tv": 0.19817303792536803,
+   "length_w1": 0.7635613066988967,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.335960628176878,
+   "section": "A",
+   "seed": 8151
+  },
+  {
+   "generated_h2": 2.3563605161084693,
+   "h2_difference": 0.02452716261441923,
+   "length_tv": 0.18139464795106885,
+   "length_w1": 0.6862761469037673,
+   "pass": false,
+   "reference": "IT2a",
+   "reference_h2": 2.33183335349405,
+   "section": "A",
+   "seed": 8151
+  },
+  {
+   "generated_h2": 2.3716214152503357,
+   "h2_difference": 0.2948258989457022,
+   "length_tv": 0.10049740172736697,
+   "length_w1": 0.37813628725716353,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.0767955163046334,
+   "section": "B",
+   "seed": 8151
+  },
+  {
+   "generated_h2": 2.3716214152503357,
+   "h2_difference": 0.28685398815639873,
+   "length_tv": 0.09274129622579666,
+   "length_w1": 0.3256978829208721,
+   "pass": false,
+   "reference": "IT2a",
+   "reference_h2": 2.084767427093937,
+   "section": "B",
+   "seed": 8151
+  },
+  {
+   "generated_h2": 2.2650581213985013,
+   "h2_difference": 0.07090250677837684,
+   "length_tv": 0.19670243413698885,
+   "length_w1": 0.8549422856453264,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.335960628176878,
+   "section": "A",
+   "seed": 8152
+  },
+  {
+   "generated_h2": 2.2650581213985013,
+   "h2_difference": 0.06677523209554881,
+   "length_tv": 0.18831792488652255,
+   "length_w1": 0.7776545610259075,
+   "pass": false,
+   "reference": "IT2a",
+   "reference_h2": 2.33183335349405,
+   "section": "A",
+   "seed": 8152
+  },
+  {
+   "generated_h2": 2.2847042879695434,
+   "h2_difference": 0.20790877166490995,
+   "length_tv": 0.09123232796939078,
+   "length_w1": 0.4110508572388232,
+   "pass": false,
+   "reference": "ZL3b",
+   "reference_h2": 2.0767955163046334,
+   "section": "B",
+   "seed": 8152
+  },
+  {
+   "generated_h2": 2.2847042879695434,
+   "h2_difference": 0.19993686087560647,
+   "length_tv": 0.09371640796936166,
+   "length_w1": 0.3604128232080015,
+   "pass": true,
+   "reference": "IT2a",
+   "reference_h2": 2.084767427093937,
+   "section": "B",
+   "seed": 8152
+  }
+ ],
+ "gates": {
+  "h2_difference": 0.2,
+  "length_tv": 0.1,
+  "length_w1": 0.5
+ },
+ "generated": {
+  "A|8150": {
+   "glyphs": 54208,
+   "h2": 2.2805438892003247,
+   "lines_sha256": "55890b55f7281ce1f11c3692baa00f79202be55809d12f2ff622ccac67800f08",
+   "mean_length": 4.833957553058677,
+   "truth_sha256": "173698e63c25e12f44c26747ef9d543fd3fbbfccc0a916041de99c0190db7be0",
+   "words": 11214
+  },
+  "A|8151": {
+   "glyphs": 55071,
+   "h2": 2.3563605161084693,
+   "lines_sha256": "1eaed176dda5fcb3de23817b9219c80d6baa8d87a298d1896b64b4cc72ba0a95",
+   "mean_length": 4.913982332470777,
+   "truth_sha256": "b8417ed804328c748a0acef478f17446858cfbba7a71dd9181657c39b5a4f312",
+   "words": 11207
+  },
+  "A|8152": {
+   "glyphs": 56128,
+   "h2": 2.2650581213985013,
+   "lines_sha256": "75fb1cc16e81cc0974e673597c0b504cb9e8974dcba1899c0d3cd5ed95289d4a",
+   "mean_length": 5.005618478551681,
+   "truth_sha256": "279d8b62570c69041f7a2f08f3972286ed3c28a5b4cf1c04b3b4891783473efe",
+   "words": 11213
+  },
+  "B|8150": {
+   "glyphs": 113158,
+   "h2": 2.290423524041529,
+   "lines_sha256": "15e21e2940fc653011450466cf611d63c5872aefc1e05ffea819bd8eb93993a6",
+   "mean_length": 4.912650863940263,
+   "truth_sha256": "c5d0541696162530dc49b60599877abf7827ebacbbd7c9913084aeced3ecb640",
+   "words": 23034
+  },
+  "B|8151": {
+   "glyphs": 114761,
+   "h2": 2.3716214152503357,
+   "lines_sha256": "dcc73cc4d0aea9dbcbb41846f4a7e027b2483d5915c5be650ddff0b3aaa94eaf",
+   "mean_length": 4.985706838126683,
+   "truth_sha256": "8b90730564175ede7062fb1ad324247fca29371022b6d32b0ac6d5245514696b",
+   "words": 23018
+  },
+  "B|8152": {
+   "glyphs": 115619,
+   "h2": 2.2847042879695434,
+   "lines_sha256": "9360cff163b597ba23b1b5c0853fdfff27be4a6890e0919c5f97f236f2aebb31",
+   "mean_length": 5.018621408108343,
+   "truth_sha256": "f40a722a14c1209742c3d0df462e15ed217e49242384ee7ade488eea03c1e711",
+   "words": 23038
+  }
+ },
+ "holdout_structure_caveat": "T580 groups and chart used the whole Voynich text; the chart was selected on A (F639).",
+ "references": {
+  "IT2a": {
+   "A": {
+    "glyphs": 32809,
+    "h2": 2.33183335349405,
+    "mean_length": 4.2279639175257735,
+    "words": 7760
+   },
+   "B": {
+    "glyphs": 88959,
+    "h2": 2.084767427093937,
+    "mean_length": 4.666334452370961,
+    "words": 19064
+   }
+  },
+  "ZL3b": {
+   "A": {
+    "glyphs": 32533,
+    "h2": 2.335960628176878,
+    "mean_length": 4.150676192906354,
+    "words": 7838
+   },
+   "B": {
+    "glyphs": 88493,
+    "h2": 2.0767955163046334,
+    "mean_length": 4.60757055086952,
+    "words": 19206
+   }
+  }
+ },
+ "settings": {
+  "letters": 56000,
+  "p_h": 0.05,
+  "plaintext": "Pliny NH 20-27",
+  "seeds": [
+   8150,
+   8151,
+   8152
+  ],
+  "tables": "seeded permutations within table and role",
+  "unitizer_seed": 461,
+  "x": 0.25
+ },
+ "verdict": "system-incompatible"
+}
