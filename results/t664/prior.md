@@ -7,7 +7,7 @@ Most parts were reported before us, many with a measure. The parts not found are
 | Claim | Grade | Earliest source opened | Earliest measure opened |
 |---|---|---|---|
 | 1a word in start, middle and end fields | reported with a measure | Tiltman 1951 | Stolfi 2000 |
-| 1b end glyphs adapt to the neighbors | reported with a measure | lobsterflo, December 6, 2026 | lobsterflo, December 6, 2026 |
+| 1b end glyphs adapt to the neighbors | reported with a measure | Currier 1976 (the junction) | Rozanova & Temerev, August 2026 |
 | 1b the core carries the links | reported with a measure, mixed | lobsterflo, December 7, 2026 | lobsterflo, December 7, 2026 |
 | 1c slot choices tied; ends nearly independent | reported with a measure | Stolfi 2000 | Stolfi 2000 |
 | 1d which neighbor sets which choice inside the word | reported with a measure for `q` and `l`/`r`; not found for the inner choices | Currier 1976 | Smith & Ponzi, July 2018 |
@@ -28,7 +28,7 @@ Most parts were reported before us, many with a measure. The parts not found are
 | 5 opening glyph is no key to its line | noted, contrary (a proposal); test not found | voynich.ninja 5644, April 19, 2026 | |
 | 6 vertical echo of the word above | reported with a measure (whole words) | Timm 2014 | Timm 2014 |
 | 6 echo of the first glyph alone; not from a draft | not found | | |
-| 7 neighbors link ending to start, not ending to ending | reported with a measure | lobsterflo, December 7, 2026 | lobsterflo, December 7, 2026 |
+| 7 neighbors link ending to start, not ending to ending | reported with a measure | Zhang & Sheng, October 25, 2026 | Zhang & Sheng, October 25, 2026 |
 | 7 a word couples like a natural word, not a letter pair | not found in this form | | |
 | 7 Sukhotin's vowel-like glyphs | reported with a measure | Guy 1991 (*not read*) | Bowern & Lindemann 2021 |
 | 9 `sh` plume and `k`/`t` loop act as letters | noted, contrary | Bowern & Lindemann 2021 | |
@@ -38,12 +38,12 @@ Most parts were reported before us, many with a measure. The parts not found are
 | 11 lines composed while writing | noted | Currier 1976 | |
 | 11 line-final and pre-drawing words shorter | reported with a measure | Timm 2014 | Steckley & Steckley, April 2024 |
 | 11 break independent of the next word; last word sized to the room; no lone last word | not found | | |
-| R1 Naibbe tested on the text | reported with a measure | Bouchard, December 8, 2026 | Bouchard, December 8, 2026 |
+| R1 Naibbe tested on the text | reported with a measure | Timm, December 7, 2025 (critique) | Rozanova & Temerev, August 2026 |
 | R2 self-citation tested on the text | reported with a measure | Feaster 2022 (argued) | Rozanova & Temerev, August 2026 |
 | R2 near-repeats differ at an end no more than any edit | not found | | |
-| R3 table ciphers | reported with a measure, in part | Bouchard, December 9, 2026 (wheels) | Bouchard, December 9, 2026 |
-| R4 Rugg's grille | reported with a measure | lobsterflo, December 7, 2026 | lobsterflo, December 7, 2026 |
-| R5 syllable codes and one word per unit | reported with a measure | Stolfi 2000 (proposal) | lobsterflo, December 7, 2026 |
+| R3 table ciphers | reported with a measure, in part | Zandbergen 2021 | Zhang & Sheng, October 25, 2026 (two letters per word) |
+| R4 Rugg's grille | reported with a measure | Zandbergen 2021 | Zhang & Sheng, October 25, 2026 |
+| R5 syllable codes and one word per unit | reported with a measure | Stolfi 2000 (proposal) | Rozanova & Temerev, August 2026 |
 
 **Grades.** *Reported with a measure*: a count, share or test for that pattern. *Noted*: described without one. *Contrary*: a source holds the opposite. *Not found*: not found with the searches listed here, which is a limit of the search.
 
@@ -62,14 +62,14 @@ Most parts were reported before us, many with a measure. The parts not found are
 | Timm 2016 | [arXiv 1601.07435](https://arxiv.org/abs/1601.07435) | January 2016 |
 | Smith & Ponzi 2018 | [preprint](https://agnosticvoynich.wordpress.com/wp-content/uploads/2019/06/glyph-combinations-across-word-breaks-in-the-voynich-manuscript-preprint.pdf) of *Cryptologia* 43(6), 2019 | July 2018 |
 | Bowern & Lindemann 2021 | [author copy](https://alumniacademy.yale.edu/sites/default/files/2021-07/The%20Linguistics%20of%20the%20Voynich%20Manuscript.pdf) | 2021 |
-| Zandbergen 2021 | ["The Cardan grille approach to the Voynich MS taken to the next level"](https://www.voynich.nu/papers/Grilles_RZ_2021.pdf) | 2021 |
+| Zandbergen 2021 | ["The Cardan grille approach to the Voynich MS taken to the next level"](https://www.voynich.nu/papers/Grilles_RZ_2021.pdf): "it was already pointed out in the past that the table-and-grille method fails to explain a number of these properties" | 2021 |
 | Feaster 2022 | [CEUR 3313, paper 12](https://ceur-ws.org/Vol-3313/paper12.pdf) | 2022 |
 | Zattera 2022 | [CEUR 3313, paper 10](https://ceur-ws.org/Vol-3313/paper10.pdf) | 2022 |
 | Steckley & Steckley 2024 | [arXiv 2404.13069](https://arxiv.org/abs/2404.13069) | April 14, 2024 |
 | Timm on Naibbe | [voynich.ninja 5081, p. 2](https://www.voynich.ninja/archive/index.php/thread-5081-2.html), Torsten's post and magnesium's replies | December 7–8, 2025 |
 | voynich.ninja 5644 | ["The first glyph of every line – a hint at a cipher?"](https://www.voynich.ninja/archive/index.php/thread-5644.html), JoJo_Jost's opening post (replies need a login) | April 19, 2026 |
 | Rozanova & Temerev 2026 | [arXiv 2608.17096](https://arxiv.org/abs/2608.17096) | August 17, 2026 |
-| Zhang & Sheng 2026 | [arXiv 2610.34499](https://arxiv.org/abs/2610.34499) v2 | v1 October 25, 2026; v2 November 4, 2026 |
+| Zhang & Sheng 2026 | [arXiv 2610.34499](https://arxiv.org/abs/2610.34499) v2; v1 checked for the parts dated October | v1 October 25, 2026; v2 November 4, 2026 |
 | lobsterflo | [overlap_coding](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/overlap_coding/REPORT.md), [word_order_ablation](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/word_order_ablation/REPORT.md), [currier_edge](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/currier_edge/REPORT.md) (first committed December 6, 2026); [diagnostics](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/diagnostics/REPORT.md), [letter_stream](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/letter_stream/REPORT.md), [key_structure](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/key_structure/REPORT.md), [transliteration](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/transliteration/REPORT.md), [line_openings](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/line_openings/REPORT.md) (December 7, 2026); [line-openings addendum](https://github.com/lobsterflo/voynich-manuscript/blob/13d48e134e3fa612fa26759aa351624cc126bb9b/research/line_openings/ADDENDUM_REPORT.md) | as given |
 | Bouchard | the research archive's [message-ou-generateur](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-08-message-ou-generateur/RAPPORT.md) (December 8), [roues-combinatoires](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-17-roues-combinatoires/RAPPORT.md) (first committed December 9), [autour-des-tiges](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-14-autour-des-tiges/RAPPORT.md) (study 92, December 14), [racines-et-table](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-15-racines-et-table/RAPPORT.md) (study 132, December 15), [fins-de-ligne](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-15-fins-de-ligne/RAPPORT.md) (study 155, December 15) | 2026, first commits |
 | Kummervold 2026 | [arXiv 2612.17262](https://arxiv.org/abs/2612.17262), manuscript v2.0 | December 10, 2026; v2.0 December 14 |
@@ -145,9 +145,9 @@ Searches: W1–W4, W17, W18.
 
 Feaster 2022 (§5) argued that line position could produce part of Smith and Ponzi's `y.q` and `n.q` excesses. Rozanova and Temerev's shuffles inside lines answer that for the pooled link.
 
-**Same glyph avoided across the space: reported with a measure.** Smith & Ponzi 2018, Tables 5.1–5.4, pp. 11–12, actual over expected: `o.o` 45%, `y.y` 73%, `s.s` 58%, `d.d` 50%, `r.r` 24%, `l.l` 90%. "Combinations with glyphs from the same group tend to have lower ratios."
+**Same glyph avoided across the space: reported with a measure.** Smith & Ponzi 2018, the count charts and Tables 5.1–5.4 (p. 11), actual over expected: `o.o` 45%, `y.y` 73%, `s.s` 58%, `d.d` 50%, `r.r` 24%, `l.l` 90%. "Combinations with glyphs from the same group tend to have lower ratios."
 
-**Ours** (T327, F325, F466). z 33.3 in A and 102.2 in B; .10 and .21 bits; same glyph O/E .73 and .80.
+**Ours** (T327, F325, F466, Measurements table). z 33.3 in A and 102.2 in B; .10 and .21 bits; same glyph O/E .73 and .80.
 
 **What the search leaves to us.** The size given the rest of the word (2–4% of a first glyph's freedom, F396), and the cleaned calibration panel (T481).
 
@@ -159,7 +159,7 @@ Searches: W5, W6.
 
 Parisel 2025 ([arXiv 2509.10573](https://arxiv.org/abs/2509.10573), September 11, 2025) finds glyph sequences inside words optimized right to left by n-gram perplexity. That bears on the order of choice inside the word, not on the junction.
 
-**Ours** (T333–T335, F467). z 6.0 / 11.8 against 3.0 / 5.1 (A / B); in bits both directions are equal.
+**Ours** (T333–T335, F467). z 6.0 / 11.8 against 3.0 / 5.1 (A / B); in bits both directions are about equal (.016 against .014).
 
 **Common remainders bend like rare ones (T384b): not found.** Zhang & Sheng (§4.5) test three habits that could make the junction (HABIT, SPACE, STRING). None splits it by word frequency.
 
@@ -167,7 +167,7 @@ Searches: W5, W7.
 
 ## 4. The junction stops wherever the pen jumps (parts T647 did not cover)
 
-**Across drawing gaps inside a line, all pairs: reported with a measure, undecided there.** lobsterflo diagnostics D1 (December 7, 2026): over 755 drawing interruptions, .023 bits real minus null, interval −.004 to .049; "the sample is too small to decide". T647 credited only Kummervold's single `y`–`qo-` pair. Our T328 (z 1.31 against 9.1 for in-line pairs on the same pages) is the first all-pairs result opened that reads as a stop.
+**Across drawing gaps inside a line, all pairs: reported with a measure, undecided there.** lobsterflo diagnostics D1 (December 7, 2026): over 755 drawing interruptions, .023 bits real minus null, interval −.004 to .049; "the sample is too small to decide". T647 credited only Kummervold's single `y`–`qo-` pair. Our T328 (z 1.31, IT2a 1.18, against 9.1 for in-line pairs on the same pages) is the first all-pairs result opened that reads as a stop.
 
 **No word split around drawings: reported with a measure.** Bouchard study 92 (December 14, 2026) scores the glyph pair at both edges of a drawing: 15 of 255 isolated interruptions class as word interiors, against 224 of 3,937 ordinary spaces; the upper limit for split words is 38.35%. Kummervold 2026 (PDF p. 9): 16 of 18 stubs before drawing outlines "never rejoin the following word to form an attested compound". Ours (T410) was undecided.
 
@@ -209,7 +209,7 @@ Searches: W12, W13.
 
 ## 7. Each word acts like one unit
 
-**Links run ending to start, not ending to ending: reported with a measure.** lobsterflo D2 (December 7, 2026): last→last .008 / .011 bits against last→first .102 / .220. Zhang & Sheng 2026 (Table 4): information between the last glyphs of neighbors is .027 bits in ZL, below all 29 plaintexts (.032–.198). Bouchard study 155 (December 15, 2026), replicating a contribution by marceloadryao, finds shared two-glyph endings across B's line breaks at 1.21 (ZL) and 1.16 (IT) times mixes over the whole corpus. Its null is not held to the page, which T369 shows matters.
+**Links run ending to start, not ending to ending: reported with a measure.** Zhang & Sheng 2026 (Table 4, in v1 of October 25): information between the last glyphs of neighbors is .027 bits in ZL, below all 29 plaintexts (.032–.198), against .204 for the link across the space. lobsterflo D2 (December 7, 2026): last→last .008 / .011 bits against last→first .102 / .220. Bouchard study 155 (December 15, 2026), replicating a contribution by marceloadryao, finds shared two-glyph endings across B's line breaks at 1.21 (ZL) and 1.16 (IT) times mixes over the whole corpus. Its null is not held to the page, which T369 shows matters.
 
 **The beginning–ending split couples like natural words, not like letter pairs (T362, T367): not found in this form.** Ours: ending-to-next-start is .18 of the within-word link, natural Latin, Italian and German .08–.24, letter-pair codes .25–.92. Rozanova & Temerev 2026 (§3.2) measure an edge-to-identity ratio of 2.9 in the Voynich against .10–.24 in prose, the reverse of every control. Their statistic is not ours and the two should not be read as agreeing.
 
@@ -234,7 +234,7 @@ Searches: W16, W17.
 | Tiltman 1951, point (e) | Suffix series `an ain aiin aiiin`, `ar air aiir aiiir`, `al ail aiil aiiil`, `or ol`. |
 | Currier 1976, "Further Details" §1 | Finals "in two series, one preceded by <a> and the other by <o>", sixteen in all. |
 | Stolfi 2000, "Initial and final groups", "About m and g", "Abnormal words" | `IN` clusters "consist of one or more i letters, usually followed by n, r, or (more rarely) by l, m, or s". `m` follows `a` or `o` in 862 of 950 (91%). 68 tokens have `i` outside an `IN` group. Under 0.4% of `q` are not word-initial. |
-| Zattera 2022, §2.1–2.2 | `a`, `i` and the closers each hold fixed slots at the end. |
+| Zattera 2022, §2.1–2.2 | Closers sit in the last slots; "the characters e and i only appear in slots 6 and 9 respectively, in a sequence of 1, 2 or 3". |
 
 **Glyphs locked to word ends, against other scripts: reported with a measure.**
 
@@ -276,7 +276,7 @@ Searches: W19, W20, W22.
 
 Greshko 2025 itself was not opened. Its author, posting as magnesium, replied on December 8, 2025 that it is "a feasibility demonstration" and not a historical reconstruction.
 
-**Ours** (T423–T446). 13 of 16 languages excluded at order 5. Zhang & Sheng reported 15 of 16 in October 2026.
+**Ours** (T423–T446). 13 of 16 languages excluded for ciphers whose words split cleanly into one or two units. Zhang & Sheng reported 15 of 16 in October 2026.
 
 ### R2. Timm and Schinner's self-citation
 
@@ -293,7 +293,7 @@ Greshko 2025 itself was not opened. Its author, posting as magnesium, replied on
 
 ### R3. Table ciphers
 
-**Reported with a measure, in part.** Bouchard, roues-combinatoires (first committed December 9, 2026), tests Llull-style wheels of word starts and endings turned step by step: the same transitions should recur, but of 9,500–20,500 neighbor pairs only 10–33 recur five times, with no preferred direction. Zandbergen 2021 recasts Rugg's table as a three-wheel slot alphabet and lists properties it must still meet. Zhang & Sheng 2026 (§6.4) test 28 one-word-one-unit schemes, two letters per word among them, in 16 languages.
+**Reported with a measure, in part.** Bouchard, roues-combinatoires (first committed December 9, 2026), tests a Llull-style wheel of word endings turned notch by notch: the same transitions should recur, always in one direction, but of 9,500–20,500 neighbor pairs only 10–33 recur at least five times, with no preferred direction. Zandbergen 2021 recasts Rugg's table as a three-wheel slot alphabet and lists properties it must still meet. Zhang & Sheng 2026 (§6.4) test 28 one-word-one-unit schemes, two letters per word among them, in 16 languages.
 
 **Not found.** Stacked strips restarted at a new index per letter (T345), the square table of a row part and a column part (T362, T366–T372), and columns chosen one by one tested by slot dependence (T395).
 
@@ -306,7 +306,7 @@ Greshko 2025 itself was not opened. Its author, posting as magnesium, replied on
 | lobsterflo, diagnostics D2, December 7, 2026 | "Table-and-grille (H13) predicted first→first and last→last coupling; both are near zero, which weakens it." |
 | Zhang & Sheng 2026, §4.4, Table 4 | A grille program fitted to the text overshoots the junction (.490–.596 bits against .204) "and repeats words a few positions back far too often". |
 | Parisel 2026 (*not read*; via Zhang & Sheng §2) | Prefix–suffix pools and grilles: "no setting of either generator reproduces four statistics at once". |
-| Rugg 2004, Rugg & Taylor 2017 (*not read*) | The proposal and the follow-up; known through Zandbergen 2021 and Bowern & Gaskell 2022. |
+| Rugg 2004, Rugg & Taylor 2017 (*not read*) | The proposal and the follow-up; known through Zandbergen 2021. |
 
 No ruled-out row of STRUCTURE.md names Rugg. The nearest are the columns-chosen-one-by-one row (T395) and the sheet walks in the changelog (T455, T467).
 
@@ -316,7 +316,7 @@ No ruled-out row of STRUCTURE.md names Rugg. The nearest are the columns-chosen-
 
 | Source | What it reports |
 |---|---|
-| Stolfi 2000, "Discussion and conjectures" | The proposal: the layers suggest "the 'words' are single syllables", which needs several spellings per syllable or a language with many syllables. |
+| Stolfi 2000, "Discussion and conjectures" | The proposal: if the text is not encrypted, the layers suggest "the 'words' are single syllables". That needs several spellings per syllable or a language with a large syllable inventory. |
 | lobsterflo, diagnostics D5, December 7, 2026 | "Closed syllable inventory (H2): rejected." 7,028 types, 782 first seen in the last 5,000 tokens. |
 | Rozanova & Temerev 2026, §3.10, pp. 18–19 | Against pinyin herbal and narrative text: syllable streams carry 5.2–6.4% adjacent order with 335–749 types; Currier A has 3,343 types, 72% singletons. "A token is not a syllable." |
 | Zhang & Sheng 2026, §6.4, Table 10 | 28 schemes in 16 languages and abbreviated Latin: 596 of 1,144 decisions excluded, 429 undecided. One syllable per word: 4 excluded, 24 undecided. One or two letters per word: 3 and 31. Two letters per word: 20 and 14. |
@@ -328,15 +328,15 @@ No ruled-out row of STRUCTURE.md names Rugg. The nearest are the columns-chosen-
 
 | Where | Says | What this search found |
 |---|---|---|
-| Prior work, item 1 | "Tiltman 1967"; "ours adds which part carries the links" | Tiltman's split dates from his 1951 report, reprised in 1967. lobsterflo (December 6–7, 2026) measured which parts of neighbors couple. Ours adds the core link after cutting the edges and the slot dependence against syllable scripts. |
+| Prior work, item 1 | "Tiltman 1967"; "ours adds which part carries the links" | Tiltman's split dates from his 1951 report, reprised in 1967. Rozanova & Temerev (August 2026) found the last glyph carries the link; lobsterflo (December 6–7, 2026) measured which parts of neighbors couple. Ours adds the core link after cutting the edges and the slot dependence against syllable scripts. |
 | Prior work, item 2 | Smith & Ponzi 2019 *not read* | Their July 2018 preprint is open and now read. It measures the junction inside lines and the same-glyph avoidance. |
 | T389 panel, item 2 row | the junction is "specific only by its same-glyph avoidance" | The avoidance was measured by Smith & Ponzi 2018. "Specific" can stay; it should not read as a new trait. |
 | Prior work, stems | only Kummervold's single pair (T647) | lobsterflo D1 tested all pairs across drawing gaps (undecided, 755 events). Bouchard study 92 and Kummervold tested split words at drawings. |
 | Prior work, item 6 | Timm 2014 only | Also Timm 2016 and lobsterflo D4. All three measure whole words. The first-glyph echo is ours. |
 | Item 10 | no credit | Tiltman 1951, Currier 1976 and Stolfi 2000 described the closing cluster. Reddy & Knight 2011 and Bowern & Lindemann 2021 compared the end restriction with other scripts. |
 | Item 11 | no credit | Currier 1976 saw line-end fillers; Timm 2014 (p. 34) said the layout "was made during writing". |
-| Ruled out, Naibbe row | no credit | Bouchard (December 8, 2026) and Zhang & Sheng (October 2026, 15 of 16 languages) ran Naibbe-unit solvers on the text first. |
-| Ruled out, one word one letter, syllables | no credit | Zhang & Sheng §6.4, Rozanova & Temerev §3.10, lobsterflo D5. |
+| Ruled out, Naibbe row | no credit | Rozanova & Temerev (August 2026) measured Naibbe text against the manuscript. Zhang & Sheng (October 2026, 15 of 16 languages) and Bouchard (December 8, 2026) ran Naibbe-unit solvers on it first. |
+| Ruled out, one word one letter, syllables | no credit | Rozanova & Temerev §3.10 (August 2026), Zhang & Sheng §6.4 (October 2026), lobsterflo D5 (December 2026). |
 
 ## Other leads
 
