@@ -28,6 +28,15 @@ if __name__ == "__main__":
     for role in M.ROLES:
         M.GRAMMAR[role] = set().union(*(M.T8.pairs(M.glyphs(s)) for c, s in M.BASE.items() if M.column(c) == role))
     for L in "AB": M.QUIRES[L] = M.quires(L); M.TV[L] = M.R.measure(M.U.V[L])
+    if os.environ.get("T512_STAGE") == "verdict":
+        # strict tables at the r the registered choice rule picks among them, fresh seeds and held-out A
+        M.STRICT, out = True, {}
+        with multiprocessing.get_context("fork").Pool(2) as pool:
+            for j, x in pool.imap_unordered(M.run, [(L, .05, i) for L in "BA" for i in M.SEEDS], 1):
+                out["|".join(map(str, j))] = {k: v for k, v in x.items() if k != "t448"} | ({"traits": x["t448"]} if "t448" in x else {})
+                (M.OUT / "strict_verdict.json").write_text(json.dumps(out, indent=1) + "\n")
+                print(j, x.get("undecodable") or (round(x["recovered"], 4), round(x["t448"]["drift"][0], 3), round(x["near"], 3), x["misses"]), flush=True)
+        sys.exit()
     jobs = [("B", r, i) for r in R_GRID for i in M.FIT_SEEDS]
     res = {"stuck_pairs_registered": {}}
     with multiprocessing.get_context("fork").Pool(2) as pool:
