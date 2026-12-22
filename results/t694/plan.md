@@ -1,0 +1,77 @@
+# T694 · Vertical echo on ordinary manuscripts in their own lines
+
+Register before scoring [#297](https://github.com/nmoinvaz/voynich-log/issues/297).
+Keep T652's full admitted list. Reproduce the ZL control and commit
+the gate results before any observed comparison manuscript echo.
+
+## Reference and measurement
+
+Use T389's unmodified item6 and its T358/T357 core. At each noninitial
+word in the lower of two consecutive lines in the same paragraph or
+block, locate the covering upper word by cumulative letter or glyph
+lengths plus one unit per space. Use T348's cover convention, including
+its treatment of starts beyond the upper line's final word. Omit line
+pairs with drawing breaks. Compare initials at offsets −2 through +2
+upper words. Use Random(358) and 1,000 permutations of lower initials
+within page, lower line fifth and line parity at each offset. O/E is
+the observed number of matches divided by the permutation mean. The
+peak is O/E at zero minus the average O/E at −2 and +2. Positive
+requires peak ≥ .05 and z at zero ≥ 4, exactly as in T389.
+
+Require the pooled Voynich through T389's loader and item6 to reproduce
+19,984 central pairs, a peak rounding to .053 and z rounding to 7.1.
+[T358](../t358_ZL3b-n.md) and T389 had no injected plant.
+Use [T371's ZL perseveration plant](../t371/t371_ZL3b-n.md), inject
+with mix zero. Recompute T371's pooled calibration on the same lines
+with Random(371) and T371's 1,000 permutations. Require 3,574 matches
+and excess rounding to 319. Divide excess by pair count minus expected
+matches and require .0191 to four decimals. Use that published .0191
+per eligible word. The original F381 entry said .0177, inconsistent
+with T371's ZL file. The coordinator confirmed .0191 before this plan.
+
+## Ordinary manuscripts
+
+Use T652's unchanged loaders and split policies. Recover the retained
+word lengths and physical page IDs through T663's adapter. Check the
+source hashes, blocks, first flags, initials and retained line inventories
+against T652. At each split remove only the leading fragment as in T652.
+Keep first lines as possible upper lines and split at pilcrows. Never
+compare across distinct blocks, even when the blocks share an image.
+Keep a page's blocks together for permutations and intervals. These
+offsets measure textual alignment. They are proxies for ink coordinates.
+
+## Power before observation
+
+For each manuscript start with fixed word widths, block and page
+assignments. For the noninitial lower words in the distance-zero
+pairs, sort the initials inside each T357 stratum before uniformly
+permuting them. Preserve words ineligible for that exchange. Generate
+20 fresh bases with Random(694) reset per manuscript, using that same
+generator for the T371 injection after each base. Count detections
+on the plants and report unplanted calls beside them. Keep a manuscript
+only if at least 16 of 20 plants are positive. No unplanted cutoff
+is specified. Keep every trial, including failures.
+
+The gate may batch trials sharing identical geometry and the exact
+T389 permutation stream. Use T357's pair collection and stratum order.
+Require agreement of all five O/E ratios, peak, z and call with original
+item6 on a toy and the first F1 plant. Check deliberate failures before
+trusting the gate. The observed scores always call item6 directly.
+Commit the frozen gate list before observed manuscript values.
+
+## Decision and uncertainty
+
+Show all 21 manuscripts, marking unpowered ones descriptive. Of the
+passing manuscripts, none positive gives Voynich-specific against
+this panel, at least a quarter positive gives ordinary, otherwise
+mixed. No passing manuscript leaves the comparison untestable.
+
+For both central O/E and peak, report descriptive 95% whole-page
+bootstrap percentile intervals. Resample the original pages with
+replacement 2,000 times, Random(1694) reset per text. Sum page-level
+observed and exact permutation-expected matches at each offset with
+page multiplicity before forming ratios. The exact expectation in
+each stratum is the initial count dot product divided by the number
+of pairs. These intervals isolate page variation and do not replace
+the seeded T389 point estimates or their decision threshold. Show the
+Voynich beside this panel and retain F464's quire-level caution.
