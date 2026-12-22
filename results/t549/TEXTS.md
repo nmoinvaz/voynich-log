@@ -1,0 +1,1 @@
+Main keeps the ten T549 verdict texts (a .40, v .05, seeds 700-704). T535 on the same seeds (results/t549/base/) and the fit texts (results/t549/fit/) are on branch agent/t549-unchosen-traits at 0b5c2e2.

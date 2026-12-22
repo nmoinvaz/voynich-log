@@ -1,0 +1,93 @@
+## T549 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+### 1. The logged Voynich values
+
+| Text | Echo d = 0 | z | Peak | Same opening | MI z | Same word |
+|---|---:|---:|---:|---:|---:|---:|
+| Voynich A+B | 1.10 | 7.1 | +0.053 | - | - | - |
+| Voynich A | 1.07 | 2.6 | +0.031 | 0.48 | 15.3 | 0.94 |
+| Voynich B | 1.11 | 6.3 | +0.059 | 0.77 | 11.6 | 0.89 |
+
+Equal to the logged values: yes
+
+### 2. a = v = 0 against T535 B seed 610
+
+Lines byte-identical, layout byte-identical.
+
+### 3. Planted habits on T535 B seed 610
+
+| Text | Echo d = 0 | Peak | Same opening |
+|---|---:|---:|---:|
+| as saved | 0.98 | -0.032 | 1.04 |
+| planted | 1.52 | +0.488 | 0.77 |
+
+Both found: True
+
+### 4. Habits at full strength, B seed 610
+
+Same opening 0.05, echo d = 0 1.58, peak +0.584; line starts redirected 298, mid-line words 1777; reader 99.26%. Found: True
+
+### 5. Shuffled texts, mean of 3
+
+| Text | Echo d = 0, lines shuffled | Same opening, lines shuffled | Same word, words shuffled | Pass |
+|---|---:|---:|---:|---|
+| Voynich A | 1.01 | 0.95 | 0.98 | yes |
+| Voynich B | 1.05 | 1.03 | 1.03 | yes |
+| T535 A seed 610 | 1.02 | 1.00 | 0.99 | yes |
+| T535 B seed 610 | 1.00 | 0.97 | 1.08 | yes |
+
+Controls pass: True
+('old', 'A', 612, 0, 0) (1, {'peak': 0.015, 'open': 1.111, 'word': 0.589}, 1, ['near'])
+('old', 'A', 613, 0, 0) (1, {'peak': -0.001, 'open': 0.977, 'word': 0.589}, 2, ['near', 'halves'])
+('old', 'A', 614, 0, 0) (1, {'peak': -0.044, 'open': 0.936, 'word': 0.751}, 2, ['near', 'halves'])
+('fit', 'B', 481, 0.1, 0.05) (0.9947, {'peak': 0.042, 'open': 0.965, 'word': 0.643}, 1, ['types'])
+('fit', 'B', 480, 0.1, 0.05) (0.9949, {'peak': -0.021, 'open': 0.973, 'word': 0.677}, 1, ['types'])
+('fit', 'B', 482, 0.1, 0.05) (0.9948, {'peak': 0.042, 'open': 0.948, 'word': 0.693}, 1, ['types'])
+('fit', 'B', 480, 0.1, 0.1) (0.9947, {'peak': 0.035, 'open': 0.966, 'word': 0.633}, 1, ['types'])
+('fit', 'B', 481, 0.1, 0.1) (0.9951, {'peak': 0.036, 'open': 0.99, 'word': 0.566}, 3, ['wordmi', 'near', 'types'])
+('fit', 'B', 482, 0.1, 0.1) (0.9954, {'peak': 0.051, 'open': 0.959, 'word': 0.805}, 1, ['types'])
+('fit', 'B', 480, 0.1, 0.2) (0.9943, {'peak': 0.113, 'open': 0.979, 'word': 0.75}, 1, ['types'])
+('fit', 'B', 481, 0.1, 0.2) (0.9946, {'peak': 0.11, 'open': 0.936, 'word': 0.714}, 1, ['types'])
+('fit', 'B', 482, 0.1, 0.2) (0.9955, {'peak': 0.079, 'open': 1.004, 'word': 0.69}, 1, ['types'])
+('fit', 'B', 480, 0.25, 0.05) (0.9947, {'peak': 0.016, 'open': 0.917, 'word': 0.721}, 1, ['types'])
+('fit', 'B', 481, 0.25, 0.05) (0.9945, {'peak': 0.032, 'open': 0.892, 'word': 0.677}, 2, ['near', 'types'])
+('fit', 'B', 482, 0.25, 0.05) (0.9952, {'peak': 0.079, 'open': 0.898, 'word': 0.797}, 1, ['types'])
+('fit', 'B', 480, 0.25, 0.1) (0.9949, {'peak': 0.095, 'open': 0.877, 'word': 0.67}, 1, ['types'])
+('fit', 'B', 481, 0.25, 0.1) (0.9947, {'peak': -0.027, 'open': 0.855, 'word': 0.686}, 2, ['wordmi', 'types'])
+('fit', 'B', 482, 0.25, 0.1) (0.9954, {'peak': 0.073, 'open': 0.883, 'word': 0.732}, 1, ['types'])
+('fit', 'B', 480, 0.25, 0.2) (0.9951, {'peak': 0.114, 'open': 0.888, 'word': 0.679}, 1, ['types'])
+('fit', 'B', 481, 0.25, 0.2) (0.9942, {'peak': 0.121, 'open': 0.89, 'word': 0.744}, 2, ['near', 'types'])
+('fit', 'B', 482, 0.25, 0.2) (0.9954, {'peak': 0.156, 'open': 0.886, 'word': 0.686}, 1, ['types'])
+('fit', 'B', 480, 0.4, 0.05) (0.9944, {'peak': 0.06, 'open': 0.792, 'word': 0.568}, 1, ['types'])
+('fit', 'B', 481, 0.4, 0.05) (0.9945, {'peak': 0.021, 'open': 0.815, 'word': 0.659}, 3, ['wordmi', 'near', 'types'])
+('fit', 'B', 482, 0.4, 0.05) (0.9947, {'peak': 0.047, 'open': 0.739, 'word': 0.747}, 1, ['types'])
+('fit', 'B', 480, 0.4, 0.1) (0.9944, {'peak': 0.008, 'open': 0.844, 'word': 0.666}, 1, ['types'])
+('fit', 'B', 481, 0.4, 0.1) (0.994, {'peak': 0.031, 'open': 0.717, 'word': 0.656}, 1, ['types'])
+('fit', 'B', 482, 0.4, 0.1) (0.9951, {'peak': 0.094, 'open': 0.736, 'word': 0.728}, 1, ['types'])
+('fit', 'B', 480, 0.4, 0.2) (0.9943, {'peak': 0.129, 'open': 0.839, 'word': 0.7}, 1, ['types'])
+('fit', 'B', 481, 0.4, 0.2) (0.9943, {'peak': 0.141, 'open': 0.794, 'word': 0.644}, 3, ['wordmi', 'near', 'types'])
+('fit', 'B', 482, 0.4, 0.2) (0.9956, {'peak': 0.087, 'open': 0.827, 'word': 0.762}, 1, ['types'])
+chosen a 0.4 v 0.05
+('verdict', 'B', 701, 0.4, 0.05) (0.9948, {'peak': 0.064, 'open': 0.803, 'word': 0.712}, 1, ['types'])
+('verdict', 'B', 700, 0.4, 0.05) (0.994, {'peak': 0.049, 'open': 0.795, 'word': 0.667}, 1, ['types'])
+('verdict', 'B', 702, 0.4, 0.05) (0.9944, {'peak': -0.013, 'open': 0.801, 'word': 0.738}, 1, ['types'])
+('verdict', 'B', 703, 0.4, 0.05) (0.9951, {'peak': 0.028, 'open': 0.777, 'word': 0.613}, 1, ['types'])
+('verdict', 'A', 700, 0.4, 0.05) (0.994, {'peak': 0.04, 'open': 0.745, 'word': 0.696}, 3, ['near', 'halves', 'Rlast'])
+('verdict', 'B', 704, 0.4, 0.05) (0.9945, {'peak': 0.084, 'open': 0.71, 'word': 0.729}, 1, ['types'])
+('verdict', 'A', 701, 0.4, 0.05) (0.9938, {'peak': 0.072, 'open': 0.794, 'word': 0.786}, 1, ['reset'])
+('verdict', 'A', 702, 0.4, 0.05) (0.9948, {'peak': 0.074, 'open': 0.75, 'word': 0.713}, 2, ['near', 'halves'])
+('verdict', 'A', 703, 0.4, 0.05) (0.9942, {'peak': 0.013, 'open': 0.714, 'word': 0.553}, 2, ['reset', 'halves'])
+('verdict', 'A', 704, 0.4, 0.05) (0.9933, {'peak': 0.038, 'open': 0.693, 'word': 0.745}, 1, ['near'])
+('base', 'B', 701, 0, 0) (0.9945, {'peak': 0.033, 'open': 0.968, 'word': 0.547}, 1, ['types'])
+('base', 'B', 700, 0, 0) (0.9943, {'peak': 0.021, 'open': 0.99, 'word': 0.662}, 1, ['types'])
+('base', 'B', 702, 0, 0) (0.9945, {'peak': 0.02, 'open': 0.956, 'word': 0.673}, 1, ['types'])
+('base', 'B', 703, 0, 0) (0.9953, {'peak': 0.011, 'open': 1.051, 'word': 0.584}, 1, ['types'])
+('base', 'A', 700, 0, 0) (0.9936, {'peak': -0.027, 'open': 1.01, 'word': 0.742}, 3, ['near', 'halves', 'Rlast'])
+('base', 'B', 704, 0, 0) (0.9946, {'peak': -0.048, 'open': 0.955, 'word': 0.714}, 1, ['types'])
+('base', 'A', 701, 0, 0) (0.9949, {'peak': -0.054, 'open': 0.987, 'word': 0.762}, 2, ['near', 'halves'])
+('base', 'A', 702, 0, 0) (0.9931, {'peak': 0.028, 'open': 1.065, 'word': 0.533}, 2, ['wordmi', 'halves'])
+('base', 'A', 703, 0, 0) (0.9941, {'peak': 0.01, 'open': 1.042, 'word': 0.654}, 2, ['near', 'halves'])
+('base', 'A', 704, 0, 0) (0.994, {'peak': 0.002, 'open': 0.981, 'word': 0.644}, 1, ['halves'])
+verdict: refuted
