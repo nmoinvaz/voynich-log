@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T579. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T580. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -403,6 +403,7 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T571: the coupling hangs on where the chart sends y-final words: only gamma1 (r2's choice) reaches the Voynich's B edge; q openings explain part of it (rho .64), and gamma2, which opens with o, couples as much as q-heavy alpha (F645).
 - 2026-12-22: T567: a card habit that remembers the whole open sheet does not make partner leaves alike (-0.75 against -12.12) and removes near-repeats; changing only the cipher scribe's spelling choice or tables has not moved partner likeness past about -2, while whole-word reuse (T303) reaches -10.9 (F646).
 - 2026-12-22: **T572: four tables plus an inner pen lift one time in ten reaches B's coupling (+.248 against +.250), R, split share (37.5%) and near-repeats (+29.1%) together for the first time; word types are 51% high and word lengths too variable (F647).** T578: restoring run-together words makes types worse (3,975), since each join packs more entries into a word; T565's lower count came from having no lift joins, so the vocabulary needs fewer joins, not more (F648, correcting F647's reading).
+- 2026-12-22: T579: capping the same scribe at one prefix-suffix pair per written word brings B's word types (2,113) and length spread (CV .344) into range and A's coupling into band, but loses one-off words (B singletons 47.6%) and some B coupling; cap 3 keeps one-off words but overshoots coupling (F649).
 - 2026-12-22: T539: without run-together words the combined scribe matches B's type count but loses the one-off words (F607). T529: in the Voynich, one-off words split into two common words regardless of slot regularity (ratio .95/1.09), while the cipher's run-together words split only when irregular (ratio 4-9) (F608, corrected by F613). T541: joins allowed only into well-formed words are too rare to matter (1.2% of cipher pairs vs 6.8-8.2% of Voynich pairs) (F613).
 - 2026-12-22: T527: ring labels lengthen clockwise (rho +.165, p .003) (F609). T528: hands in herbal B differ by no o-to-a habit of 10% or more (F610). T537 (blind read of a T533 cipher) is blocked.
 - 2026-12-21: T532: several spellings per letter make near-repeats but cost coupling and split share; one spelling per table with the card habit (T525, T533) stays better (F602 caveat, F605). T447: shorter, more restarts solve more order-5 cases, all three Naibbe seeds at .90 (F603). T499 step 1: long-and-short signs read at .97-.99 in Latin and Italian at order 3 (F604); the 16-language Voynich run is under way.
