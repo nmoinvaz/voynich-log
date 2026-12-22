@@ -83,3 +83,35 @@ control 1 fails, the result is control-failed and no manuscript is scored.
   such pairs at all.
 - Classes differ between scripts. Letters are not Voynich glyph classes, and the
   comparison is of counts of directed pairs, not of particular pairs.
+
+## Gate results
+
+Appended after the gates ran on shuffles and before any observed pair was counted.
+Clean counts unplanted shuffles without a BH call. Powered counts pairs detected in
+at least 16 of 20 single plants. Per-manuscript tables are in [gate](gate/).
+
+| ID | Language | Blocks | Lines | Eligible | Clean | Powered | Gate |
+|---|---|---:|---:|---:|---:|---:|---|
+| F1 | French | 131 | 5951 | 132 | 20/20 | 96 | pass |
+| B2 | French | 20 | 1039 | 75 | 19/20 | 2 | set aside |
+| B3 | Latin | 37 | 1735 | 105 | 19/20 | 13 | set aside |
+| V06 | Latin | 70 | 1464 | 94 | 20/20 | 14 | set aside |
+| VA | Latin | 32 | 1189 | 80 | 19/20 | 11 | set aside |
+| VC | Latin | 57 | 1573 | 116 | 19/20 | 13 | set aside |
+| D1 | German | 21 | 1544 | 86 | 20/20 | 11 | set aside |
+| D2 | German | 27 | 1368 | 82 | 20/20 | 9 | set aside |
+| D3 | German | 36 | 2252 | 114 | 19/20 | 27 | pass |
+| D4 | German | 26 | 1382 | 87 | 19/20 | 12 | set aside |
+| P1 | Latin | 30 | 1652 | 87 | 19/20 | 15 | set aside |
+| H1 | Middle Dutch | 244 | 11626 | 132 | 20/20 | 115 | pass |
+| H2 | Middle Dutch | 62 | 1403 | 90 | 20/20 | 11 | set aside |
+| H3 | Middle Dutch | 152 | 2912 | 127 | 19/20 | 37 | pass |
+| H4 | Middle Dutch | 283 | 6722 | 132 | 19/20 | 83 | pass |
+| H5 | Middle Dutch | 186 | 5773 | 132 | 19/20 | 78 | pass |
+| H7 | Middle Dutch | 454 | 9982 | 132 | 19/20 | 116 | pass |
+| H9 | Middle Dutch | 88 | 1669 | 88 | 20/20 | 13 | set aside |
+| H11 | Middle Dutch | 240 | 5445 | 132 | 20/20 | 67 | pass |
+| H12 | Middle Dutch | 613 | 10076 | 132 | 20/20 | 101 | pass |
+| H13 | Middle Dutch | 367 | 11165 | 132 | 20/20 | 116 | pass |
+
+Passing manuscripts: F1, D3, H1, H3, H4, H5, H7, H11, H12, H13.
