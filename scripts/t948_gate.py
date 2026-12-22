@@ -7,6 +7,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+OPTIONS = tuple(sys.argv[5:])
 import t748_marks as old
 from t824_gate import require, table
 
@@ -19,7 +20,7 @@ EDITIONS = ("E3", "E4", "E5", "E6")
 def save(name, header, rows, verify=False):
     path = OUT / (name + ".csv")
     data = table(header, rows)
-    if verify or "--verify" in sys.argv:
+    if verify or "--verify" in OPTIONS:
         require(data == path.read_bytes(), "replay " + name)
     else:
         path.write_bytes(data)
@@ -117,7 +118,7 @@ def fixture(shift):
 
 
 def gate(verify=False):
-    fixture("--mutate=shift" in sys.argv)
+    fixture("--mutate=shift" in OPTIONS)
     try:
         fixture(True)
     except ValueError as exc:
