@@ -1,0 +1,1111 @@
+script,links,literal_lines,readers,calls,finding_candidates
+absence_test.py,literal-review,44,,,
+anomaly_map.py,call,,t130_133.zl_lines,36 t130_133.zl_lines,
+b_control.py,call,,sonify.lines_of,37 sonify.lines_of | 55 sonify.lines_of,F026
+chant_key.py,call,,chant_match.voynich_lines,126 chant_match.voynich_lines,F029
+chant_lib.py,call,,chant_match.voynich_lines,51 chant_match.voynich_lines,F033
+chant_match.py,rule,36,chant_match.voynich_lines,,F028
+chord_order.py,call,,repeat_screen.voynich_by_language,55 repeat_screen.voynich_by_language,F024
+cipher_demo.py,call,,t130_133.zl_lines,33 scorecard.structure,F338
+classical.py,call,,sonify.lines_of,51 sonify.lines_of,F014
+codebook_fit.py,call,,repeat_screen.voynich_by_language,115 repeat_screen.voynich_by_language,F006
+codebook_fit2.py,call,,repeat_screen.voynich_by_language,75 repeat_screen.voynich_by_language,F006
+codebook_models.py,call,,t130_133.zl_lines,97 scorecard.structure,F208 F209 F210 F211
+common.py,,,,,
+compare8.py,call,,repeat_screen.voynich_by_language,43 repeat_screen.voynich_by_language,
+coords.py,,,,,
+cycles.py,call,,chant_match.voynich_lines,30 chant_match.voynich_lines,F037
+data_graphs.py,,,,,
+datatypes_screen.py,call literal-review,119 130 139,repeat_screen.voynich_by_language,189 repeat_screen.voynich_by_language,F003
+diagrams.py,,,,,
+families.py,,,,,
+fingerprint.py,,,,,
+fold.py,literal-review,40,,,
+frame_strip.py,call,,repeat_screen.voynich_by_language,45 repeat_screen.voynich_by_language,F020
+gates.py,,,,,
+glyph_chart.py,,,,,
+glyph_dist.py,call,,repeat_screen.voynich_by_language,8 repeat_screen.voynich_by_language,F019
+group_songs.py,call,,sonify.lines_of,140 sonify.lines_of,F022
+guido_songs.py,call literal-review,42,sonify.lines_of,137 sonify.lines_of,F015
+lm.py,,,,,
+magic_test.py,call,,repeat_screen.voynich_by_language,64 repeat_screen.voynich_by_language,F008
+marks_bound.py,,,,,
+match_duet.py,call,,chant_match.voynich_lines,70 chant_match.voynich_lines,F034
+modifier_test.py,call,,repeat_screen.voynich_by_language,86 repeat_screen.voynich_by_language,F017
+music_feel.py,call,,sonify.lines_of,33 sonify.lines_of,F027
+mx.py,call,,vx.lines,144 vx.lines,
+neume_test.py,call,,repeat_screen.voynich_by_language,91 repeat_screen.voynich_by_language,F021
+noise.py,,,,,
+noise_sur.py,,,,,
+normalize_test.py,call,,repeat_screen.voynich_by_language,54 repeat_screen.voynich_by_language,F011
+nulls_affix.py,call,,t130_133.zl_lines,87 t130_133.zl_lines,
+nulls_class.py,call,,t130_133.zl_lines,53 t130_133.zl_lines,
+nulls_class2.py,call,,t130_133.zl_lines,49 t130_133.zl_lines,
+nulls_freq_bands.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,15 nulls_hapax_confirm.lines_from | 15 t130_133.zl_lines,
+nulls_gen.py,call,,t130_133.zl_lines,61 scorecard.structure,
+nulls_hapax_confirm.py,rule call,25,nulls_hapax_confirm.lines_from t130_133.zl_lines,40 t130_133.zl_lines,
+nulls_hapax_explore.py,call,,t130_133.zl_lines,39 t130_133.zl_lines,
+nulls_hapax_firstline.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,30 nulls_hapax_confirm.lines_from | 30 t130_133.zl_lines,
+nulls_hapax_where.py,call,,t130_133.zl_lines,14 t130_133.zl_lines,
+nulls_mix.py,call,,t130_133.zl_lines,68 t130_133.zl_lines,
+nulls_n1c.py,call,,t130_133.zl_lines,35 t130_133.zl_lines,
+nulls_screen.py,call,,t130_133.zl_lines,104 t130_133.zl_lines,F331 F332 F333 F334 F335
+numeral_tables.py,call,,repeat_screen.voynich_by_language,108 repeat_screen.voynich_by_language,F040 F041
+period_test.py,call,,repeat_screen.voynich_by_language,92 repeat_screen.voynich_by_language,F007
+piano.py,call,,sonify.lines_of,51 sonify.lines_of,F014
+prep.py,,,,,
+prep2.py,,,,,
+prep3.py,,,,,
+repeat_screen.py,rule,78,repeat_screen.voynich_by_language,,F001 F544
+roles.py,call,,sonify.lines_of,65 sonify.lines_of,F018
+round2.py,,,,,
+scale_direction.py,call,,repeat_screen.voynich_by_language,21 repeat_screen.voynich_by_language,F004
+scale_test.py,call,,repeat_screen.voynich_by_language,82 repeat_screen.voynich_by_language,F005
+scan.py,,,,,
+scorecard.py,call,,t130_133.zl_lines,212 t130_133.zl_lines | 26 t130_133.zl_lines,F208 F209 F210 F211
+sing_b.py,call,,sonify.lines_of,47 sonify.lines_of,F031
+sing_key.py,call,,sonify.lines_of,24 sonify.lines_of,F030
+slot_types.py,call,,repeat_screen.voynich_by_language,88 repeat_screen.voynich_by_language,F032
+soggetto.py,call,,chant_match.voynich_lines,57 chant_match.voynich_lines,F038
+song_check.py,call,,repeat_screen.voynich_by_language,77 repeat_screen.voynich_by_language,F004
+sonify.py,rule,46,sonify.lines_of,,F013
+stage1.py,,,,,
+strict.py,,,,,
+structure_diagram.py,,,,,
+sukhotin.py,call,,repeat_screen.voynich_by_language,28 repeat_screen.voynich_by_language,F016
+survivor.py,call,,repeat_screen.voynich_by_language,27 repeat_screen.voynich_by_language,F036
+syllable_test.py,call,,repeat_screen.voynich_by_language,28 repeat_screen.voynich_by_language,F012
+t042_syllables.py,call,,repeat_screen.voynich_by_language,30 compare8.setup,F042
+t043_tallies.py,call,,chant_match.voynich_lines,31 chant_match.voynich_lines,F043
+t044_ab_spectra.py,call,,repeat_screen.voynich_by_language,32 repeat_screen.voynich_by_language,F044
+t045_separators.py,call,,vx.lines,28 vx.voynich_pages,F049
+t046_047_mono.py,call,,repeat_screen.voynich_by_language,11 compare8.setup,F052 F053
+t048_055_genres.py,call,,repeat_screen.voynich_by_language,19 compare8.setup,F057 F058
+t049_change_types.py,call,,vx.lines,32 vx.voynich_pages,F080
+t050_ab_spectra_matched.py,call,,repeat_screen.voynich_by_language,10 repeat_screen.voynich_by_language,F045
+t051_uniformity.py,call,,chant_match.voynich_lines,35 chant_match.voynich_lines,F046
+t052_respell.py,call,,vx.lines,39 vx.voynich,F081
+t053_chunks.py,call,,chant_match.voynich_lines,21 chant_match.voynich_lines,F047
+t054_selfcite.py,call,,vx.lines,30 vx.voynich_pages,F048
+t056_edge_lines.py,call,,vx.lines,31 vx.lines,F050
+t057_edge_cells.py,call,,vx.lines,11 vx.lines,F061
+t058_edge_verses.py,,,,,
+t059_line_edges.py,call,,vx.lines,20 vx.lines,F072
+t060_edge_pos.py,call,,vx.lines,14 vx.lines,F071
+t061_repeat_sources.py,call,,vx.lines,14 vx.voynich_pages | 25 vx.lines,F054
+t062_burst.py,call,,vx.lines,25 vx.voynich_pages,F055
+t063_two_processes.py,call,,vx.lines,30 vx.voynich_pages,F056
+t064_wordlen.py,call,,vx.lines,13 vx.voynich,F059
+t065_scribes.py,call,,vx.lines,19 vx.lines,F060
+t066_stream.py,call,,vx.lines,28 vx.lines,F062
+t067_space_pred.py,call,,vx.lines,33 vx.lines,F068
+t068_naibbe.py,call,,repeat_screen.voynich_by_language vx.lines,18 compare8.setup | 21 vx.lines,F063
+t069_gen.py,,,,,
+t069_naibbe_sr.py,,,,,
+t070_unit_cipher.py,call,,repeat_screen.voynich_by_language vx.lines,11 compare8.setup | 12 vx.voynich,F065
+t071_stream_cut.py,call,,vx.lines,21 vx.voynich_pages,F066
+t072_uncertain.py,literal-review,31 28 28,,,
+t073_syll_spaces.py,call,,vx.lines,11 vx.lines,F069
+t074_two_syll.py,call,,repeat_screen.voynich_by_language,9 compare8.setup,F070
+t075_s_d.py,call,,vx.lines,25 vx.lines,F073
+t076_m_n.py,call,,vx.lines,25 vx.lines,F074
+t077_surplus.py,call,,vx.lines,32 vx.lines,F075
+t078_first_line.py,call,,vx.lines,32 vx.lines | 35 vx.lines,F078
+t079_len_rhythm.py,call,,vx.lines,13 vx.lines,F076
+t080_len_local.py,call,,vx.lines,25 vx.lines,F077
+t081_first_line_macer.py,call literal-review,13,vx.lines,16 vx.lines,F079
+t082_herbal_ab.py,call,,vx.lines,12 vx.lines,F089
+t083_ab_bimodal.py,call,,vx.lines,20 vx.lines,F090
+t084_085_zipf_heaps.py,call,,vx.lines,25 vx.voynich,F082 F083
+t086_087_line_shape.py,rule,22,t086_087_line_shape.rows,,F084 F085
+t088_labels.py,call literal-review,16,vx.lines,18 vx.lines | 22 vx.lines,F091
+t089_end_forms.py,call,,vx.lines,20 vx.lines,F086
+t090_m_short.py,call,,vx.lines,16 vx.lines,F087
+t091_page_tradeoff.py,call,,vx.lines,16 vx.lines,F088
+t093_094_145_146_148.py,call literal-review,144 68,t130_133.zl_lines vx.lines,122 mx.voynich_text | 128 t130_133.zl_lines | 162 t130_133.zl_lines | 54 vx.lines | 92 vx.lines,F153 F154 F155 F156 F157
+t095_100_battery.py,call,,vx.lines,21 mx.voynich_text,F092 F093 F094 F095 F096 F097
+t101_104.py,call,,repeat_screen.voynich_by_language vx.lines,40 compare8.setup | 69 mx.voynich_text,F098 F099 F100 F101
+t105_chords.py,call,,vx.lines,12 vx.voynich,F104
+t106_verse.py,call,,vx.lines,33 mx.voynich_text,F102
+t107_rhythm.py,call,,vx.lines,53 vx.voynich,F105
+t108_recitation.py,call,,repeat_screen.voynich_by_language,27 repeat_screen.voynich_by_language,F103
+t109_112.py,call,,repeat_screen.voynich_by_language vx.lines,105 repeat_screen.voynich_by_language | 74 mx.voynich_text,F106 F107 F108 F109
+t113_116.py,call,,repeat_screen.voynich_by_language vx.lines,14 compare8.setup | 15 mx.voynich_text,F110 F111 F112 F113
+t117_122.py,call literal-review,19 64,vx.lines,83 mx.voynich_text | 89 mx.voynich_text,F114 F115 F116 F118 F119
+t123_126.py,call literal-review,16 57,vx.lines,59 mx.voynich_text | 72 mx.voynich_text,F120 F121 F122 F123
+t127_129_092.py,rule call,43,t127_129_092.para_lines vx.lines,55 mx.voynich_text | 66 vx.voynich,F124 F125 F126 F127
+t130_133.py,rule,20,t130_133.zl_lines,,F128 F129 F130 F131 F152
+t134_verse_piano.py,call,,sonify.lines_of,18 sonify.lines_of,F132
+t135_137.py,call,,t130_133.zl_lines vx.lines,28 t130_133.zl_lines | 48 mx.voynich_text,F133 F134 F135
+t138_141.py,call literal-review,68,t130_133.zl_lines vx.lines,56 t130_133.zl_lines | 75 mx.voynich_text,F136 F137 F138 F139
+t142_143.py,call,,t130_133.zl_lines vx.lines,10 t130_133.zl_lines | 19 mx.voynich_text,F140 F141
+t144_b_piano.py,rule,19,t144_b_piano.page_lines,,F142
+t147_lord.py,call literal-review,38 46,t130_133.zl_lines,72 t130_133.zl_lines,F143
+t149_lord_match.py,call literal-review,15,t130_133.zl_lines,60 t130_133.zl_lines,F144
+t150_read.py,call literal-review,15,t130_133.zl_lines,33 t130_133.zl_lines,F145
+t151_bigram_noise.py,call,,t130_133.zl_lines,31 t130_133.zl_lines,F146
+t152_shift.py,call,,vx.lines,32 vx.lines,F147
+t153_odd.py,literal-review,23,,,
+t154_initials.py,call,,t130_133.zl_lines,28 t130_133.zl_lines,F150 F151
+t156_161.py,call literal-review,34,t130_133.zl_lines,15 t130_133.zl_lines,F158 F159 F160 F161 F162 F163
+t162_169.py,call literal-review,27,t130_133.zl_lines,182 t156_161.voy_paras | 195 t156_161.voy_paras | 200 t156_161.voy_paras | 40 t156_161.voy_paras | 61 t156_161.voy_paras,F164 F165 F166 F167 F168 F169 F170 F171
+t170_176.py,call,,t130_133.zl_lines,15 t156_161.voy_paras | 162 t130_133.zl_lines | 59 t130_133.zl_lines,F172 F173 F174 F175 F176 F177 F178
+t177_183.py,call literal-review,48,t130_133.zl_lines,16 t130_133.zl_lines | 52 t156_161.voy_paras | 62 t156_161.voy_paras,F179 F180 F181 F182 F183 F184 F185
+t184_192.py,call,,t130_133.zl_lines,142 t156_161.voy_paras | 157 t156_161.voy_paras | 16 t130_133.zl_lines | 23 t177_183.voy_pages | 33 t177_183.voy_pages | 51 t130_133.zl_lines | 71 t130_133.zl_lines | 90 t156_161.voy_paras | 94 t130_133.zl_lines,F186 F187 F188 F189 F190 F191 F192 F193 F194
+t193_200.py,call,,t130_133.zl_lines vx.lines,110 vx.lines | 142 t156_161.voy_paras | 18 t130_133.zl_lines | 41 t156_161.voy_paras | 68 t184_192.paras_with_page,F195 F196 F197 F198 F199 F200 F201 F202
+t201_205.py,rule call,70 172,t130_133.zl_lines t201_205.zl_fixed_by_language vx.lines,119 vx.lines | 153 t156_161.voy_paras | 181 mx.voynich_text | 188 vx.voynich_pages | 30 t156_161.voy_paras | 87 t184_192.paras_with_page,F203 F204 F205 F206 F207
+t206_208.py,call,,t130_133.zl_lines,105 t184_192.paras_with_page | 128 t156_161.voy_paras | 41 t156_161.voy_paras,F357 F358 F359
+t213_model3.py,call,,t130_133.zl_lines,56 scorecard.structure,F213
+t214_chol.py,call,,vx.lines,29 vx.lines,F212
+t215_217_218.py,call,,t130_133.zl_lines,95 scorecard.structure,F215 F216 F218
+t216_junction.py,call,,t130_133.zl_lines,46 scorecard.structure,F214
+t219_core.py,call,,t130_133.zl_lines,21 scorecard.structure,F217
+t220_solver.py,call,,t130_133.zl_lines,62 scorecard.structure,F220
+t221_solver2.py,call literal-review,16,t130_133.zl_lines,67 scorecard.structure,F219
+t223_solver3.py,call literal-review,20,t130_133.zl_lines,82 scorecard.structure,F224
+t224_ends.py,call,,t130_133.zl_lines,42 scorecard.structure,F222
+t225_grid.py,call,,t130_133.zl_lines,23 scorecard.structure,F223
+t226_langs.py,call,,t130_133.zl_lines,32 scorecard.structure,F225 F226
+t227_228.py,call,,t130_133.zl_lines,54 scorecard.structure,F227 F228
+t229_period.py,call,,t130_133.zl_lines,76 scorecard.structure,F229
+t230_lowent.py,call,,t130_133.zl_lines,11 scorecard.structure,F230
+t231_naibbe_hybrid.py,call,,t130_133.zl_lines,101 scorecard.structure,F231
+t233_window.py,call,,t130_133.zl_lines,23 t177_183.voy_pages,F232
+t234_window_hybrid.py,call,,t130_133.zl_lines,65 scorecard.structure,F233
+t235_fine.py,call,,t130_133.zl_lines,38 scorecard.structure,F235
+t236_intro.py,call,,t130_133.zl_lines,71 scorecard.structure,F234
+t237_bursts.py,call,,t130_133.zl_lines,62 scorecard.structure,F365
+t238_reverse.py,call,,t130_133.zl_lines,60 scorecard.structure,F236
+t239_chain.py,call,,t130_133.zl_lines,68 scorecard.structure,F237
+t240_langs.py,call,,t130_133.zl_lines,19 scorecard.structure,F238
+t241_contest.py,call,,t130_133.zl_lines,104 scorecard.structure,F241 F247
+t241_summary.py,,,,,
+t242_wordedge.py,call,,t130_133.zl_lines,12 scorecard.structure,F239
+t243_delta.py,call,,t130_133.zl_lines,34 scorecard.structure,F240
+t244_seeds.py,call,,t130_133.zl_lines,18 scorecard.structure,F242 F243
+t245_sorted.py,call,,t130_133.zl_lines,25 scorecard.structure,F244
+t246_fixA.py,call,,t130_133.zl_lines,59 scorecard.structure,F246
+t247_huffman.py,call,,t130_133.zl_lines,48 scorecard.structure,F245
+t248_packing.py,call,,t130_133.zl_lines,26 scorecard.structure,F248
+t249_extra.py,call,,t130_133.zl_lines,22 scorecard.structure,F249
+t250_layout.py,call,,t130_133.zl_lines,61 scorecard.structure,F251
+t251_norm.py,call,,t130_133.zl_lines,41 t130_133.zl_lines | 54 scorecard.structure,F250
+t252_joins.py,call,,t130_133.zl_lines,20 scorecard.structure,F252
+t253_control.py,call,,t130_133.zl_lines,26 scorecard.structure | 26 t177_183.voy_pages,F253 F254
+t253_pages.py,call,,t130_133.zl_lines,71 t177_183.voy_pages | 86 scorecard.structure,F253 F254
+t254_page_offset.py,call,,t130_133.zl_lines,64 scorecard.structure,F255
+t255_e_habit.py,call,,t130_133.zl_lines,63 scorecard.structure,F256
+t256_gear.py,call,,t130_133.zl_lines,72 scorecard.structure,F257
+t257_where.py,call,,t130_133.zl_lines,101 scorecard.structure,F258 F259
+t259_plot.py,,,,,
+t259_separation.py,call,,t130_133.zl_lines,125 scorecard.structure,F260
+t260_steps.py,call,,t130_133.zl_lines,147 scorecard.structure,F261 F262
+t262_263.py,call,,t130_133.zl_lines,45 scorecard.structure,F263 F264
+t264_window_wander.py,call,,t130_133.zl_lines,63 scorecard.structure,F265
+t265_dials.py,call,,t130_133.zl_lines,66 scorecard.structure,F268 F269
+t266_join_habit.py,call,,t130_133.zl_lines,41 scorecard.structure,F266
+t267_splits.py,call,,t130_133.zl_lines,23 scorecard.structure,F267
+t268_crosspage.py,call,,t130_133.zl_lines,81 scorecard.structure | 84 t130_133.zl_lines,F270
+t269_quire.py,call,,t130_133.zl_lines,77 scorecard.structure | 80 t130_133.zl_lines,F271
+t270_axes.py,call,,t130_133.zl_lines,52 scorecard.structure,F272
+t271_axes2.py,call,,t130_133.zl_lines,19 scorecard.structure,F273
+t272_memory.py,call,,t130_133.zl_lines,72 scorecard.structure,F274
+t273_memory2.py,call,,t130_133.zl_lines,72 scorecard.structure,F275
+t274_decompose.py,call,,t130_133.zl_lines,23 scorecard.structure | 26 t130_133.zl_lines,F276
+t275_scalefree.py,call,,t130_133.zl_lines,109 scorecard.structure,F277
+t276_topic_code.py,call,,t130_133.zl_lines,21 scorecard.structure,F278
+t277_memory2scale.py,call,,t130_133.zl_lines,68 scorecard.structure,F279
+t278_free_variants.py,call,,t130_133.zl_lines,78 scorecard.structure,F280
+t279_breadth.py,call,,t130_133.zl_lines,22 scorecard.structure,F281
+t280_s79_pages.py,,,,,
+t281_lineage.py,call,,t130_133.zl_lines,59 scorecard.structure,F283
+t282_sheets.py,call,,t130_133.zl_lines,17 t130_133.zl_lines,F284
+t283_in_view.py,,,,,
+t284_local.py,,,,,
+t285_mix.py,,,,,
+t286_near_pen.py,,,,,
+t286_plot.py,,,,,
+t287_retune.py,,,,,
+t288_grammar.py,,,,,
+t289_fuse.py,,,,,
+t290_favorites.py,,,,,
+t291_quire_reset.py,call,,t130_133.zl_lines,87 t282_sheets.load,F292
+t292_singulion.py,call,,t130_133.zl_lines,38 t282_sheets.load,F294
+t293_matched.py,call,,t130_133.zl_lines,40 t282_sheets.load,F295
+t294_catchwords.py,rule,15,t294_catchwords.loci,,F296
+t295_common.py,call,,t130_133.zl_lines,11 t130_133.zl_lines,F297
+t295_hidden.py,call,,t130_133.zl_lines,72 t295_common.voynich_pages,F297
+t296_indicator.py,call,,t130_133.zl_lines,50 t295_common.voynich_pages,F298
+t297_indicator2.py,call,,t130_133.zl_lines,50 t295_common.voynich_pages,F299
+t298_indicator3.py,call,,t130_133.zl_lines,54 t295_common.voynich_pages,F300
+t299_nest.py,call,,t130_133.zl_lines,74 t282_sheets.load,F301
+t300_nest2.py,call,,t130_133.zl_lines,74 t282_sheets.load,F302
+t301_partner_d2.py,call,,t130_133.zl_lines,42 t282_sheets.load,F303
+t302_key_consistency.py,call,,t130_133.zl_lines,52 t295_common.voynich_pages,F304
+t303_plot.py,,,,,
+t303_sheet_map.py,call,,t130_133.zl_lines,18 t282_sheets.load,F305
+t304_parallel.py,call,,t130_133.zl_lines,96 t282_sheets.load | 98 t130_133.zl_lines,F306
+t305_seriate.py,call,,t130_133.zl_lines,117 t282_sheets.load | 20 t130_133.zl_lines,F307
+t306_aligned.py,call,,t130_133.zl_lines,17 t282_sheets.load | 17 t305_seriate.line_lengths,
+t306b_gradient.py,call,,t130_133.zl_lines,16 t282_sheets.load | 16 t305_seriate.line_lengths,F308
+t307_cylinder.py,call,,t130_133.zl_lines,16 t130_133.zl_lines | 86 t130_133.zl_lines,F309 F310
+t308_cylinder2.py,call,,t130_133.zl_lines,16 t130_133.zl_lines,F311
+t309_reset.py,call,,t130_133.zl_lines,38 t307_cylinder.voynich,F312
+t310_known_forms.py,,,,,
+t311_fresh_message.py,,,,,
+t312_biliteral.py,,,,,
+t313_leak.py,,,,,
+t314_biliteral_page.py,,,,,
+t315_biliteral_all.py,,,,,
+t316_acrostic.py,call,,t130_133.zl_lines,79 t130_133.zl_lines,F319
+t317_acrostic_order.py,call,,t130_133.zl_lines,58 t130_133.zl_lines,F320
+t318_acrostic_position.py,call,,t130_133.zl_lines,56 t130_133.zl_lines,F321
+t319_acrostic_order2.py,call,,t130_133.zl_lines,65 t130_133.zl_lines,F322
+t322_stacked_margin.py,rule,23,t322_stacked_margin.lines,,F355
+t323_grammar_copier.py,call,,vx.lines,28 vx.voynich_pages,F366
+t324_fresh_classes.py,,,,,
+t325_oddity_screen.py,call,,t130_133.zl_lines,212 t130_133.zl_lines,F323
+t326_opening_key.py,call,,t130_133.zl_lines,80 t130_133.zl_lines,F324
+t327_oddity_screen2.py,call,,t130_133.zl_lines,74 t130_133.zl_lines,F325
+t328_gap_junction.py,rule,26,t328_gap_junction.lines,,F337
+t329_strip_margin.py,call,,t130_133.zl_lines,64 t130_133.zl_lines,F326
+t330_margin_word.py,call,,t130_133.zl_lines,98 t130_133.zl_lines,F339
+t331_edge_chained.py,call,,t130_133.zl_lines,135 scorecard.structure | 141 t130_133.zl_lines,F327
+t332_strip_margin_pooled.py,call,,t130_133.zl_lines,16 t130_133.zl_lines,F356
+t333_separable_edge.py,call,,t130_133.zl_lines,86 scorecard.structure | 92 t130_133.zl_lines,F328
+t334_family_tables.py,call,,t130_133.zl_lines,101 scorecard.structure | 107 t130_133.zl_lines,F329
+t335_left_to_right.py,call,,t130_133.zl_lines,100 scorecard.structure | 107 t130_133.zl_lines,F330
+t336_family_homophones.py,call,,t130_133.zl_lines,58 scorecard.structure | 65 t130_133.zl_lines,F336
+t338_339.py,call literal-review,33,t130_133.zl_lines,96 t130_133.zl_lines,F360 F361
+t340_verbose_latin.py,call,,t130_133.zl_lines,27 t130_133.zl_lines,F369
+t342_near_repeats.py,call,,t130_133.zl_lines,83 t130_133.zl_lines,F341
+t343_stem_columns.py,import call,,t328_gap_junction.lines,65 t328_gap_junction.lines,F343
+t345_rotated_tables.py,call,,t130_133.zl_lines,53 scorecard.structure | 55 t130_133.zl_lines,F340
+t346_decode.py,call,,t130_133.zl_lines,146 scorecard.structure | 154 t130_133.zl_lines,F342
+t347_design_sweep.py,call,,t130_133.zl_lines,230 scorecard.structure | 233 t130_133.zl_lines,F344 F346 F347 F574
+t348_vertical_avoid.py,import call,,t328_gap_junction.lines,62 t328_gap_junction.lines,F350
+t350_chunk_premise.py,call,,t130_133.zl_lines,88 t130_133.zl_lines,F345
+t351_chunk_solve.py,call,,t130_133.zl_lines,28 t130_133.zl_lines,F362 F424 F425 F436 F456 F469
+t353_restarts.py,call,,t130_133.zl_lines,21 scorecard.structure,F349
+t354_crib.py,call,,t130_133.zl_lines,13 t353_restarts.init,F348
+t355_vertical_repeat.py,import call,,t328_gap_junction.lines,42 t328_gap_junction.lines,F351
+t356_vertical_word.py,import call,,t328_gap_junction.lines,53 t328_gap_junction.lines,F352
+t357_null_audit.py,import call,,t328_gap_junction.lines,77 t328_gap_junction.lines,F353
+t358_vertical_echo.py,import call,,t328_gap_junction.lines,34 t328_gap_junction.lines,F354
+t359_arabic_check.py,call,,t130_133.zl_lines,26 t351_chunk_solve.layout_pages,F363
+t360_arabic_read.py,,,,,
+t361_mixed_length.py,call,,t130_133.zl_lines,78 scorecard.structure | 81 t130_133.zl_lines,F368
+t362_square.py,call,,t130_133.zl_lines,26 t130_133.zl_lines,F370 F372
+t363_cribs.py,call,,t130_133.zl_lines,154 t362_square.layout_units | 48 t362_square.layout_units,F371 F374
+t364_square_check.py,call,,t130_133.zl_lines,21 t362_square.layout_units,
+t365_paragraph_formulas.py,call,,t130_133.zl_lines,16 t362_square.layout_units,F373
+t366_square_latin.py,call,,t130_133.zl_lines,22 t362_square.layout_units,F378
+t367_word_profile.py,call,,t130_133.zl_lines,39 t362_square.layout_units,F375
+t368_agreement.py,call,,t130_133.zl_lines,54 t362_square.layout_units,F376 F377
+t370_square_latin_tables.py,call,,t130_133.zl_lines,22 t362_square.layout_units,F379 F386
+t371_echo_direction.py,import call,,t328_gap_junction.lines,104 t328_gap_junction.lines,F381
+t373_herbal_names.py,call literal-review,43,t130_133.zl_lines,25 t362_square.layout_units,F380
+t374_end_knows.py,import call,,t328_gap_junction.lines,99 t328_gap_junction.lines,F382
+t375_final_forms.py,import call,,t328_gap_junction.lines,94 t328_gap_junction.lines,F383 F388 F391
+t376_display_forms.py,import call,,t328_gap_junction.lines,42 t328_gap_junction.lines,F384 F390
+t377_paragraph_end_forms.py,import call,,t328_gap_junction.lines,59 t328_gap_junction.lines,F385
+t378_allographs.py,import call,,t328_gap_junction.lines,59 t328_gap_junction.lines,F387
+t379_lead_in.py,import call,,t328_gap_junction.lines,55 t328_gap_junction.lines,F392
+t380_reset_without_forms.py,import call,,t328_gap_junction.lines,47 t328_gap_junction.lines,F389
+t381_clean_decode.py,call,,t130_133.zl_lines,27 t130_133.zl_lines,F393
+t382_f116v_cribs.py,literal-review,54,,,
+t383_abbrev.py,import call,,t328_gap_junction.lines,96 t328_gap_junction.lines,F398 F399 F400 F401
+t383_context.py,import call,,t328_gap_junction.lines,187 t328_gap_junction.lines,F398 F399 F400 F401
+t383_explore.py,import call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F398 F399 F400 F401
+t383_fingerprint.py,import call,,t328_gap_junction.lines,82 t328_gap_junction.lines,F398 F399 F400 F401
+t383_hands.py,import call,,t328_gap_junction.lines,80 t328_gap_junction.lines,F398 F399 F400 F401
+t383_hands2.py,import call,,t328_gap_junction.lines,56 t328_gap_junction.lines,F398 F399 F400 F401
+t383_natural.py,import call,,t328_gap_junction.lines,19 t328_gap_junction.lines,F398 F399 F400 F401
+t383_profile.py,import call,,t328_gap_junction.lines,61 t328_gap_junction.lines,F398 F399 F400 F401
+t383_rare.py,,,,,
+t384_fold_side.py,import call,,t328_gap_junction.lines,87 t328_gap_junction.lines,F395 F396 F397
+t384_memorized.py,import call,,t328_gap_junction.lines,91 t328_gap_junction.lines,F395 F396 F397
+t384_ring_junction.py,literal-review,29,,,
+t385_a1p_lists.py,call,,t385_common.paragraphs,28 t385_common.paragraphs,F403 F404 F405
+t385_a_lists.py,call,,t385_common.paragraphs,162 t385_common.paragraphs,F403 F404 F405
+t385_ax_minims.py,rule,15,t385_ax_minims.lines,,F403 F404 F405
+t385_b_jars.py,call,,t385_common.paragraphs,73 t385_common.paragraphs,F403 F404 F405
+t385_bp_jars.py,call,,t385_common.paragraphs,18 t385_common.paragraphs,F403 F404 F405
+t385_bx_list.py,call,,t385_common.paragraphs,9 t385_common.paragraphs,F403 F404 F405
+t385_bx_otherlabels.py,call,,t385_common.paragraphs,14 t385_common.paragraphs,F403 F404 F405
+t385_c_codenames.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,81 nulls_hapax_confirm.lines_from | 81 t130_133.zl_lines,F403 F404 F405
+t385_common.py,rule,47 31,t385_common.paragraphs,,F403 F404 F405
+t385_cp_codenames.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,47 nulls_hapax_confirm.lines_from | 47 t130_133.zl_lines,F403 F404 F405
+t385_cx_explore.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,16 nulls_hapax_confirm.lines_from | 16 t130_133.zl_lines,F403 F404 F405
+t386_ab_ends.py,call,,t328_gap_junction.lines,28 t386_common.load,F414 F415 F416 F417
+t386_abab.py,call,,t328_gap_junction.lines,52 t386_common.load,F414 F415 F416 F417
+t386_common.py,import call literal-review,38,t328_gap_junction.lines,24 t328_gap_junction.lines,F414 F415 F416 F417
+t386_copy_runs.py,call,,t328_gap_junction.lines,102 t386_common.load,F414 F415 F416 F417
+t386_galen_slot.py,call,,t328_gap_junction.lines,115 t386_common.load,F414 F415 F416 F417
+t386_planet_cycle.py,call,,t328_gap_junction.lines,96 t386_common.load,F414 F415 F416 F417
+t386_two_keys.py,call,,t328_gap_junction.lines,99 t386_common.load,F414 F415 F416 F417
+t387_runon_rhyme.py,import call,,t328_gap_junction.lines,28 t328_gap_junction.lines,F394
+t389_explore.py,call,,t130_133.zl_lines t328_gap_junction.lines,11 t389_panel.voynich,F454 F455
+t389_panel.py,import call,,t130_133.zl_lines t328_gap_junction.lines,62 t130_133.zl_lines | 63 scorecard.structure | 64 t328_gap_junction.lines | 64 t362_square.layout_units,F454 F455
+t389_report.py,,,,,
+t390_star_labels.py,literal-review,56,,,
+t391_vowel_placement.py,import call,,t328_gap_junction.lines,97 t328_gap_junction.lines,F402
+t392_cv_language.py,import call,,t328_gap_junction.lines,77 t328_gap_junction.lines,F408
+t392_explore.py,,,,,
+t394_vowels_fixed.py,import call,,t328_gap_junction.lines,60 t328_gap_junction.lines,F412 F413
+t395_slot_columns.py,import call,,t328_gap_junction.lines,126 t328_gap_junction.lines,F418
+t396_slot_carry.py,import call,,t328_gap_junction.lines,68 t328_gap_junction.lines,F419
+t397_slot_topic.py,import call,,t328_gap_junction.lines,68 t328_gap_junction.lines,F420
+t398_backwards_vowels.py,import call,,t328_gap_junction.lines,35 t328_gap_junction.lines,F421
+t401_final_forms.py,import call,,t328_gap_junction.lines,69 t328_gap_junction.lines,F423
+t402_end_lock.py,import call,,t328_gap_junction.lines,71 t328_gap_junction.lines,F426
+t403_dyslexic.py,import call,,t328_gap_junction.lines,50 t328_gap_junction.lines,F427
+t404_split_words.py,import call,,t328_gap_junction.lines,59 t328_gap_junction.lines | 64 t328_gap_junction.lines,F428
+t405_last_lines.py,import call,,t328_gap_junction.lines,59 t328_gap_junction.lines | 65 t328_gap_junction.lines,F429
+t406_fragments.py,import call,,t328_gap_junction.lines,56 t328_gap_junction.lines | 59 t328_gap_junction.lines,F430
+t407_line_unit.py,import call,,t328_gap_junction.lines,94 t328_gap_junction.lines | 97 t328_gap_junction.lines,F431
+t408_last_lines_sized.py,import call,,t328_gap_junction.lines,45 t328_gap_junction.lines | 51 t328_gap_junction.lines,F432
+t409_label_closers.py,rule,28,t409_label_closers.words,,F433
+t410_gap_split.py,import call,,t328_gap_junction.lines,57 t328_gap_junction.lines | 60 t328_gap_junction.lines,F434
+t411_phonetic.py,import call,,t328_gap_junction.lines,90 t328_gap_junction.lines,F435
+t412a2_line_start_y.py,call,,t328_gap_junction.lines,13 t412a_line_start_y.main,F443
+t412a_line_start_y.py,import call,,t328_gap_junction.lines,110 t328_gap_junction.lines | 132 t328_gap_junction.lines,F443
+t412b2_run_lengths_common.py,import call,,t328_gap_junction.lines,25 t328_gap_junction.lines | 40 t328_gap_junction.lines,F444
+t412b_run_lengths.py,import call,,t328_gap_junction.lines,151 t328_gap_junction.lines | 178 t328_gap_junction.lines | 196 t328_gap_junction.lines,F444
+t412c_bench_gallows.py,import call,,t328_gap_junction.lines,115 t328_gap_junction.lines,F445
+t412d2_switch_context_page.py,import call,,t328_gap_junction.lines,48 t328_gap_junction.lines | 57 t328_gap_junction.lines,F446
+t412d_switch_map.py,import call,,t328_gap_junction.lines,136 t328_gap_junction.lines | 160 t328_gap_junction.lines,F446
+t412e_stroke_hands.py,import call,,t328_gap_junction.lines,43 t328_gap_junction.lines,F447
+t413a2_label_power.py,call,,t409_label_closers.words,44 t409_label_closers.words,F437
+t413a_label_own_page.py,call,,t409_label_closers.words,139 t409_label_closers.words | 153 t409_label_closers.words,F437
+t413b_last_word_junction.py,import call,,t328_gap_junction.lines,101 t328_gap_junction.lines | 103 t328_gap_junction.lines,F438
+t413c_page_session.py,import call,,t328_gap_junction.lines,89 t328_gap_junction.lines | 91 t328_gap_junction.lines,F439
+t413d2_page_head_parts.py,import call,,t328_gap_junction.lines,22 t328_gap_junction.lines,F440
+t413d_page_head.py,import call,,t328_gap_junction.lines,69 t328_gap_junction.lines | 71 t328_gap_junction.lines,F440
+t413e_ink_dip.py,,,,,
+t413f_head_decline.py,import call,,t328_gap_junction.lines,63 t328_gap_junction.lines | 65 t328_gap_junction.lines,F442
+t414_bh.py,import call,,t328_gap_junction.lines,54 t328_gap_junction.lines,F462 F463 F464 F465 F466 F467
+t414_boot.py,import call,,t130_133.zl_lines t328_gap_junction.lines t414_load.lines_any t414_load.vx_lines_any,217 t414_load.use | 42 t130_133.zl_lines | 49 t328_gap_junction.lines,F462 F463 F464 F465 F466 F467
+t414_load.py,rule,31 54,t414_load.lines_any t414_load.vx_lines_any,,F462 F463 F464 F465 F466 F467
+t414_p12.py,call,,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any,109 t362_square.layout_units | 128 scorecard.structure | 128 t414_load.use,F462 F463 F464 F465 F466 F467
+t414_p1b.py,call,,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any,49 t130_133.zl_lines | 49 t414_load.use,F462 F463 F464 F465 F466 F467
+t414_report.py,,,,,
+t414_t219_seeds.py,call,,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any,18 t414_boot.paras_by_quire | 18 t414_load.use,F462 F463 F464 F465 F466 F467
+t418a_recto_head.py,import call,,t328_gap_junction.lines,90 t328_gap_junction.lines,F448
+t418b_head_by_section.py,import call,,t328_gap_junction.lines,67 t328_gap_junction.lines,F449
+t418c2_line_end_groups.py,,,,,
+t418c_short_line_end.py,literal-review,49,,,
+t418d2_margin_squeeze_page.py,,,,,
+t418d3_last_space_groups.py,,,,,
+t418d_margin_squeeze.py,,,,,
+t418e_vertical_close.py,import call,,t328_gap_junction.lines,79 t328_gap_junction.lines,F453
+t418f_recto_later_heads.py,import call,,t328_gap_junction.lines,52 t328_gap_junction.lines,F450
+t419a_rare_glyphs.py,import call,,t328_gap_junction.lines,127 t328_gap_junction.lines,F457
+t419b2_paradigm_checks.py,import call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F458
+t419b_paradigms.py,import call,,t328_gap_junction.lines,171 t328_gap_junction.lines,F458
+t419c_stroke_sessions.py,import call,,t130_133.zl_lines t328_gap_junction.lines,104 t282_sheets.load | 111 t328_gap_junction.lines,F459
+t419d2_budget_checks.py,import call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F460
+t419d_length_budget.py,import call,,t328_gap_junction.lines,93 t328_gap_junction.lines,F460
+t419e_stroke_hands_power.py,import call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F461
+t420_naibbe_oracle.py,,,,,
+t421a_g_as_m.py,import call,,t328_gap_junction.lines,153 t328_gap_junction.lines,F470
+t421b_b_after_e.py,import call,,t328_gap_junction.lines,50 t328_gap_junction.lines,F471
+t421c2_power_check.py,import call,,t130_133.zl_lines t328_gap_junction.lines,18 t282_sheets.load | 22 t328_gap_junction.lines,F472
+t421c_stroke_halves.py,import call,,t130_133.zl_lines t328_gap_junction.lines,113 t282_sheets.load | 119 t328_gap_junction.lines,F472
+t421d2_rare_contexts_bar.py,import call,,t328_gap_junction.lines,33 t328_gap_junction.lines,F473
+t421d_rare_contexts.py,import call,,t328_gap_junction.lines,55 t328_gap_junction.lines,F473
+t422a_close_echo_peak.py,import call,,t328_gap_junction.lines,185 t328_gap_junction.lines,F479
+t422b_stem_squeeze.py,,,,,
+t422c_recto_untouched.py,import call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F480
+t422d_recipe_entry_heads.py,import call,,t328_gap_junction.lines,119 t328_gap_junction.lines,F481
+t422e_last_space_word.py,,,,,
+t422f_gap_line_shrink.py,,,,,
+t422g_last_space_side.py,,,,,
+t423_halves_solve.py,call,,t130_133.zl_lines,104 t351_chunk_solve.layout_pages,F482 F483 F484 F490 F510 F531 F532 F536 F537
+t424a_castle_placement.py,import call,,t328_gap_junction.lines,151 t328_gap_junction.lines,F474
+t424a_cv_sources.py,import call,,t328_gap_junction.lines,19 t328_gap_junction.lines,F474
+t424b_castled_pairs.py,import call,,t328_gap_junction.lines,85 t328_gap_junction.lines,F475
+t424c_castle_cipher.py,import call,,t328_gap_junction.lines,74 t328_gap_junction.lines,F476
+t426_anagram_pairs.py,import call,,t328_gap_junction.lines,32 t328_gap_junction.lines,F477
+t430_stroke_junction.py,import call,,t328_gap_junction.lines,139 t328_gap_junction.lines,F485
+t431_width_budget.py,import call,,t328_gap_junction.lines,32 t328_gap_junction.lines,F486 F487
+t432_zodiac_count.py,,,,,
+t432b_zodiac_checks.py,,,,,
+t433_hebrew22.py,call,,t130_133.zl_lines,36 t423_halves_solve.job,F489
+t434_load.py,rule,33 51,t434_load.vlines,,
+t434a2_lookahead_checks.py,call,,t434_load.vlines,39 t434_load.vlines,F494
+t434a_lookahead.py,call,,t434_load.vlines,159 t434_load.vlines,F494
+t434b2_fill_checks.py,call,,t434_load.vlines,58 t434_load.vlines,F495
+t434b_last_word_fill.py,call,,t434_load.vlines,122 t434_load.vlines,F495
+t434c_restart_after_stem.py,call,,t434_load.vlines,157 t434_load.vlines,F496
+t434d_fit_part.py,call,,t434_load.vlines,93 t434_load.vlines,F497
+t434e_stem_asymmetry.py,call,,t434_load.vlines,144 t434_load.vlines,F498
+t434f_unsteered_starts.py,call literal-review,57 115,t434_load.vlines,108 t434_load.vlines,F499
+t434g_split_words.py,call,,t434_load.vlines,143 t434_load.vlines,F500
+t434h_hands.py,call,,t434_load.vlines,29 t434_load.vlines,
+t434i_page_end.py,call,,t434_load.vlines,104 t434_load.vlines,F501
+t434j_two_word_fit.py,call,,t434_load.vlines,80 t434_load.vlines,F502
+t434k_narrow_lines.py,call,,t434_load.vlines,104 t434_load.vlines,F503
+t434l_widows.py,call,,t434_load.vlines,105 t434_load.vlines,F504
+t434m_paragraph_end_words.py,call,,t434_load.vlines,87 t434_load.vlines,F505
+t434n_final_line_hapax.py,call,,t434_load.vlines,79 t434_load.vlines,F506
+t434o_q_after_stem.py,call,,t434_load.vlines,95 t434_load.vlines,F507
+t434p_final_line_filler.py,call,,t434_load.vlines,78 t434_load.vlines,F508
+t434r_robustness.py,call,,t434_load.vlines,107 t434_load.vlines | 41 t434_load.vlines | 49 t434_load.vlines | 61 t434_load.vlines | 84 t434_load.vlines | 92 t434_load.vlines,
+t434t_timm_own_lines.py,,,,,
+t435_zodiac_room.py,literal-review,81,,,
+t436_order5_diag.py,call,,t130_133.zl_lines,51 t351_chunk_solve.layout_pages,F509 F534 F535 F549 F603
+t437_entry_side.py,import call,,t328_gap_junction.lines,35 t328_gap_junction.lines | 57 t328_gap_junction.lines,F492
+t438_vowel_length.py,call,,t328_gap_junction.lines,49 t328_gap_junction.lines,F493
+t439a_entry_given_rest.py,import call,,t328_gap_junction.lines,61 t328_gap_junction.lines,F511
+t439b2_last_line_counts.py,call,,t434_load.vlines,30 t434_load.vlines,F512 F517
+t439b3_timm_last_lines.py,,,,,
+t439b_paragraph_end_mass.py,call,,t434_load.vlines,120 t434_load.vlines,F512 F517
+t439c2_pre_stem_checks.py,call,,t434_load.vlines,84 t434_load.vlines,F513 F516 F518
+t439c3_curve_ban.py,call,,t434_load.vlines,63 t434_load.vlines,F513 F516 F518
+t439c4_length_check.py,call,,t434_load.vlines,58 t434_load.vlines,F513 F516 F518
+t439c_stem_neighbors.py,call,,t434_load.vlines,177 t434_load.vlines,F513 F516 F518
+t439d_fit_before_stem.py,call,,t434_load.vlines,72 t434_load.vlines,F514
+t439e_half_line_holdout.py,call,,t434_load.vlines,88 t434_load.vlines,F515
+t441a_designed_scripts.py,import call,,t328_gap_junction.lines,102 t328_gap_junction.lines,F525
+t441a_plot.py,,,,,
+t441b2_code_bunching.py,import call,,t328_gap_junction.lines,66 t328_gap_junction.lines,F526 F527
+t441b3_class_pooled.py,import call,,t328_gap_junction.lines,78 t328_gap_junction.lines,F526 F527
+t441b_taxonomy.py,import call,,t328_gap_junction.lines,199 t328_gap_junction.lines,F526 F527
+t441c2_coiner_types.py,import call,,t328_gap_junction.lines,61 t328_gap_junction.lines,F528
+t441c_invented_roots.py,import call,,t328_gap_junction.lines,154 t328_gap_junction.lines,F528
+t441d_brevity.py,import call,,t328_gap_junction.lines,125 t328_gap_junction.lines,F529
+t441e_enochian.py,,,,,
+t442_ivtff.py,,,,,
+t442_load.py,,,,,
+t442a_survey.py,,,,,
+t442b_map.py,literal-review,53,,,
+t442c_t430.py,import call,,t328_gap_junction.lines,28 t328_gap_junction.lines,F521
+t442d_t439a.py,call,,t328_gap_junction.lines,28 t439a_entry_given_rest.vpairs | 55 t439a_entry_given_rest.vpairs,F523
+t442e_t437.py,import call,,t328_gap_junction.lines,24 t442c_t430.pairs_of | 40 t328_gap_junction.lines,F522
+t442f_t439e.py,call,,t434_load.vlines,43 t434_load.vlines | 49 t434_load.vlines,F524
+t442g_t439a_spacing.py,call,,t328_gap_junction.lines,38 t439a_entry_given_rest.vpairs,
+t443_duration_budget.py,import call,,t328_gap_junction.lines,117 t328_gap_junction.lines,F519
+t448_abbreviated_latin.py,call,,t130_133.zl_lines,120 scorecard.structure,F538
+t449_formula_copy.py,call,,t130_133.zl_lines,79 scorecard.structure,F545
+t450_lull.py,call,,t130_133.zl_lines,103 scorecard.structure,F546
+t451_label_names.py,call,,t130_133.zl_lines,141 scorecard.structure | 195 scorecard.structure,F547
+t452_mix.py,call,,t130_133.zl_lines,155 scorecard.structure,F548
+t452_score.py,,,,,
+t453_disk.py,call,,t130_133.zl_lines,22 t130_133.zl_lines | 69 scorecard.structure,F556
+t453_graph.py,,,,,
+t454_search.py,call,,t130_133.zl_lines,11 t130_133.zl_lines,F557
+t454_tironian.py,call,,t130_133.zl_lines,110 t130_133.zl_lines,F557
+t455_plot.py,,,,,
+t455_table_walk.py,call,,t130_133.zl_lines,100 scorecard.structure,F541
+t456_gates.py,call,,t130_133.zl_lines t456_replicate.loci,112 t456_replicate.loci | 31 t130_133.zl_lines | 37 t130_133.zl_lines,F542
+t456_replicate.py,rule,21,t456_replicate.loci,,F542
+t457_batches.py,literal-review,158,,,
+t457_controls.py,,,,,
+t457_diagnose.py,,,,,
+t457_graph.py,,,,,
+t457_score.py,,,,,
+t457_topics.py,,,,,
+t458_classifier.py,call,,t434_load.vlines,198 t434_load.vlines,F741
+t458_features.py,,,,,
+t458_report.py,,,,,
+t458_selfcite.py,,,,,
+t458_signatures.py,,,,,
+t459_graph.py,call,,t130_133.zl_lines,18 t130_133.zl_lines,F539
+t459_hands.py,call,,t130_133.zl_lines,77 t130_133.zl_lines,F539
+t460_graph.py,,,,,
+t460_h2.py,call,,t130_133.zl_lines t456_replicate.loci,50 t456_gates.panel | 87 t456_gates.voynich,F543
+t461_graph.py,,,,,
+t461_naibbe_state.py,call,,t130_133.zl_lines,164 scorecard.structure,F540
+t461_seeds.py,call,,t130_133.zl_lines,15 scorecard.structure,F540
+t463_slots.py,literal-review,56,,,
+t463b_agree.py,,,,,
+t464_calib.py,,,,,
+t464_controls.py,,,,,
+t464_labels.py,,,,,
+t464_lib.py,,,,,
+t464_premise.py,,,,,
+t464_report.py,,,,,
+t465_bifolio.py,call,,t130_133.zl_lines,215 t459_hands.load,F562
+t466_b_all.py,call,,t130_133.zl_lines,15 t466_unfitted.setup,F550
+t466_graph.py,,,,,
+t466_unfitted.py,call,,t130_133.zl_lines,96 scorecard.structure,F550
+t467_plot.py,,,,,
+t467_walk_junction.py,call,,t130_133.zl_lines,122 scorecard.structure,F552
+t468_clean.py,literal-review,25,,,
+t468_graph.py,,,,,
+t468_spellbook.py,call,,repeat_screen.voynich_by_language t130_133.zl_lines,100 repeat_screen.voynich_by_language | 130 scorecard.structure | 184 scorecard.structure,F551
+t470_long_signs.py,call,,t130_133.zl_lines,77 t351_chunk_solve.layout_pages,F563 F604 F657
+t471_diag.py,call,,repeat_screen.voynich_by_language,9 repeat_screen.voynich_by_language,F553
+t471_plot.py,,,,,
+t471_repeat_habit.py,call,,repeat_screen.voynich_by_language,94 repeat_screen.voynich_by_language,F553
+t472_cycle_tables.py,call,,t130_133.zl_lines,34 t130_133.zl_lines,F560
+t476_f76r_exact.py,call,,t476_key_order.read_zl,8 t476_key_order.read_zl,F642
+t476_key_order.py,rule,38,t476_key_order.read_zl,,F642
+t477_one_key_per_sheet.py,call,,t130_133.zl_lines,51 t130_133.zl_lines,F583
+t478_boot.py,,,,,
+t478_look.py,,,,,
+t478_score.py,call,,t130_133.zl_lines t328_gap_junction.lines,113 t554_sheet_revisions.setup | 114 t606_pair_scorecard.voynich | 129 t554_sheet_revisions.setup | 141 t554_sheet_revisions.setup | 144 scorecard.structure | 96 scorecard.structure,F794
+t479_check.py,call,,t130_133.zl_lines,17 t479_word_sum.voynich,F701
+t479_report.py,,,,,
+t479_word_sum.py,call,,t130_133.zl_lines,40 scorecard.structure,F701
+t480_abugida.py,import call,,t130_133.zl_lines t328_gap_junction.lines,132 t130_133.zl_lines | 145 t328_gap_junction.lines,F581
+t480_graph.py,,,,,
+t481_sworn.py,call,,t130_133.zl_lines t328_gap_junction.lines,124 t389_panel.poured,F688
+t482_tetractys.py,,,,,
+t482b_decan_check.py,,,,,
+t483_apply.py,,,,,
+t483_apply_test.py,,,,,
+t483_bible_cap.py,,,,,
+t483_corrections.py,,,,,
+t483_early_inline.py,call,,repeat_screen.voynich_by_language,17 repeat_screen.voynich_by_language,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t483_hash_seed.py,call,,t130_133.zl_lines,40 scorecard.structure | 46 t177_183.voy_pages,F002 F013 F014 F015 F016 F018 F020 F021 F022 F023 F024 F025 F026 F027 F029 F030 F031 F034 F035 F036 F037 F038 F039 F041 F723 F724 F726
+t484_b_follow.py,call,,t130_133.zl_lines,33 t466_unfitted.setup,F554
+t484_graph.py,,,,,
+t485_capacity.py,call,,t130_133.zl_lines,11 t466_unfitted.setup,F555
+t485_graph.py,,,,,
+t485_inside.py,call,,t130_133.zl_lines,122 t466_unfitted.setup,F555
+t486_low_j.py,call,,t130_133.zl_lines,19 scorecard.structure,F564
+t486_plot.py,,,,,
+t486_walk_unfitted.py,call,,t130_133.zl_lines,55 scorecard.structure,F564
+t487_sheet_revision.py,call,,t130_133.zl_lines,133 scorecard.structure | 25 t130_133.zl_lines,F559
+t487_sweep.py,call,,t130_133.zl_lines,56 scorecard.structure | 57 t487_sheet_revision.bounds,F559
+t488_diag.py,,,,,
+t488_graph.py,,,,,
+t488_repeat_bands.py,call,,repeat_screen.voynich_by_language,40 repeat_screen.voynich_by_language,F571
+t489_fusion.py,call,,t130_133.zl_lines,153 t466_unfitted.setup,F558
+t489_graph.py,,,,,
+t490_graph.py,,,,,
+t490_table_mix.py,call,,t130_133.zl_lines,56 t466_unfitted.setup,F567
+t491_graph.py,,,,,
+t491_tironian.py,call,,t130_133.zl_lines,41 t130_133.zl_lines | 60 t130_133.zl_lines,F587
+t492_graph.py,,,,,
+t492_swaps.py,call,,t130_133.zl_lines,90 scorecard.structure | 94 t453_disk.latin_layout,F619
+t493_word_cycle.py,,,,,
+t494_split_tolerance.py,call,,t130_133.zl_lines,152 t351_chunk_solve.layout_pages | 26 t472_cycle_tables.init,F793
+t495_decan_arcs.py,,,,,
+t496_hands_in_B.py,call,,t130_133.zl_lines,173 t459_hands.load,F585
+t497_fusion_deck.py,call,,t130_133.zl_lines,42 t489_fusion.setup,F568
+t497_graph.py,,,,,
+t498_graph.py,,,,,
+t498_sheet_mutate.py,call,,t130_133.zl_lines,102 scorecard.structure | 103 t487_sheet_revision.bounds,F566
+t500_graph.py,,,,,
+t500_walk_bj.py,call,,t130_133.zl_lines,31 scorecard.structure,F565
+t501_finger.py,call,,t130_133.zl_lines,83 scorecard.structure,F569
+t501_graph.py,,,,,
+t502_shared_heads.py,call,,t130_133.zl_lines,67 scorecard.structure,F622
+t503_graph.py,,,,,
+t503_quires.py,call,,t130_133.zl_lines,22 scorecard.structure | 22 t487_sheet_revision.bounds,F570
+t503_sheet_common.py,call,,t130_133.zl_lines,71 scorecard.structure | 72 t487_sheet_revision.bounds,F570
+t504_deck_fusion.py,call,,t130_133.zl_lines,114 t489_fusion.setup,F572
+t504_plot.py,,,,,
+t505_diag.py,,,,,
+t505_graph.py,,,,,
+t505_word_chart.py,call,,t130_133.zl_lines,85 scorecard.structure,F573
+t506_graph.py,,,,,
+t506_quire_stock.py,call,,t130_133.zl_lines,71 scorecard.structure | 71 t487_sheet_revision.bounds,F577
+t507_coined.py,call,,t130_133.zl_lines,75 scorecard.structure | 76 t487_sheet_revision.bounds,F578
+t507_graph.py,,,,,
+t508_graph.py,,,,,
+t508_screen.py,call,,repeat_screen.voynich_by_language,95 repeat_screen.voynich_by_language,F735
+t509_deck_fresh.py,call,,t130_133.zl_lines,29 t504_deck_fusion.setup,F575
+t509_graph.py,,,,,
+t510_graph.py,,,,,
+t510_suffix_chart.py,call,,t130_133.zl_lines,91 scorecard.structure,F576
+t511_graph.py,,,,,
+t511_one_scribe.py,call,,t130_133.zl_lines,39 t504_deck_fusion.setup,F579
+t512_explore.py,call,,t130_133.zl_lines,40 t504_deck_fusion.setup | 44 t512_revised_tables.quires,F586
+t512_graph.py,,,,,
+t512_report.py,,,,,
+t512_revised_tables.py,call,,t130_133.zl_lines,188 t504_deck_fusion.setup | 30 t130_133.zl_lines,F586
+t513_core_chart.py,call,,t130_133.zl_lines,110 scorecard.structure,F618
+t513_graph.py,,,,,
+t514_beyond.py,call,,t130_133.zl_lines,21 scorecard.structure | 22 t487_sheet_revision.bounds,F580
+t514_diag.py,call,,t130_133.zl_lines,13 scorecard.structure,F580
+t514_graph.py,,,,,
+t514_pen_slips.py,call,,t130_133.zl_lines,102 scorecard.structure | 103 t487_sheet_revision.bounds,F580
+t515_graph.py,,,,,
+t515_split_scan.py,call,,t130_133.zl_lines,194 t504_deck_fusion.setup,F588
+t516_abugida_groups.py,import call,,t130_133.zl_lines t328_gap_junction.lines,114 t130_133.zl_lines | 126 t328_gap_junction.lines | 127 t130_133.zl_lines,F673
+t517_ring_origin.py,,,,,
+t517b_rerun.py,,,,,
+t518_graph.py,,,,,
+t518_slot_target.py,call,,t130_133.zl_lines,111 scorecard.structure | 92 scorecard.structure,F590
+t519_one_key_per_quire.py,call,,t130_133.zl_lines,44 t130_133.zl_lines,F593
+t520_line_hands.py,call,,t130_133.zl_lines,17 t130_133.zl_lines,F594
+t520_power.py,call,,t130_133.zl_lines,15 t520_line_hands.load_pages,F594
+t521_graph.py,,,,,
+t521_nearest_spelling.py,call,,t130_133.zl_lines,123 t504_deck_fusion.setup,F589
+t521_report.py,,,,,
+t522_graph.py,,,,,
+t522_report.py,,,,,
+t522_strict_tables.py,call,,t130_133.zl_lines,47 t504_deck_fusion.setup | 51 t512_revised_tables.quires,F597
+t523_graph.py,,,,,
+t523_signs_vs_generators.py,call,,t130_133.zl_lines,105 t130_133.zl_lines | 154 t491_tironian.Data | 50 scorecard.structure,F599
+t524_graph.py,,,,,
+t524_one_cipher.py,call,,t130_133.zl_lines,42 t504_deck_fusion.setup,F591
+t525_graph.py,,,,,
+t525_report.py,,,,,
+t525_table_nearest.py,call,,t130_133.zl_lines,67 t504_deck_fusion.setup,F598
+t526_fusion_types.py,call,,t130_133.zl_lines,55 t504_deck_fusion.setup | 57 scorecard.structure,F596
+t526_graph.py,,,,,
+t527_ring_label_order.py,literal-review,26,,,
+t528_hands_10pct.py,call,,t130_133.zl_lines,136 t520_line_hands.load_pages,F610
+t529_irregular_splits.py,call,,t130_133.zl_lines,71 t504_deck_fusion.setup | 73 scorecard.structure,F608
+t530_edge_revisions.py,call,,t130_133.zl_lines,73 t504_deck_fusion.setup | 77 t512_revised_tables.quires,F600
+t530_graph.py,,,,,
+t530_report.py,,,,,
+t531_combined.py,call,,t130_133.zl_lines,102 scorecard.structure | 22 t504_deck_fusion.setup | 26 t512_revised_tables.quires,F601
+t531_graph.py,,,,,
+t531_report.py,,,,,
+t532_graph.py,,,,,
+t532_multi_spelling.py,call,,t130_133.zl_lines,160 t504_deck_fusion.setup,F605
+t532_report.py,,,,,
+t533_edge_card.py,call,,t130_133.zl_lines,113 scorecard.structure | 79 t504_deck_fusion.setup | 84 t512_revised_tables.quires,F602
+t533_graph.py,,,,,
+t533_report.py,,,,,
+t534_report.py,,,,,
+t534_spelling_change.py,call,,t130_133.zl_lines,130 t504_deck_fusion.setup | 134 t512_revised_tables.quires,F624
+t535_combined_edge.py,call,,t130_133.zl_lines,64 t531_combined.setup | 98 scorecard.structure,F606
+t535_report.py,,,,,
+t536_diag.py,call,,t130_133.zl_lines,30 t504_deck_fusion.setup | 35 t512_revised_tables.quires,F611
+t536_graph.py,,,,,
+t536_other_plaintexts.py,call,,t130_133.zl_lines,158 scorecard.structure | 92 t504_deck_fusion.setup | 97 t512_revised_tables.quires,F611
+t536_report.py,,,,,
+t539_no_fusion.py,call,,t130_133.zl_lines,46 t531_combined.setup | 66 scorecard.structure,F607
+t539_report.py,,,,,
+t540_split_slots.py,call,,t130_133.zl_lines,122 t504_deck_fusion.setup | 124 scorecard.structure,F621
+t541_regular_joins.py,call,,t130_133.zl_lines,110 t531_combined.setup | 127 scorecard.structure | 133 scorecard.structure,F613
+t541_report.py,,,,,
+t541_voynich_pairs.py,call,,t130_133.zl_lines,28 scorecard.structure,F613
+t542_ring_angle.py,,,,,
+t543_graph.py,,,,,
+t543_own_model.py,call,,t130_133.zl_lines,26 t504_deck_fusion.setup | 31 t512_revised_tables.quires | 96 scorecard.structure,F614
+t543_report.py,,,,,
+t544_report.py,,,,,
+t544_unit_spaces.py,call,,t130_133.zl_lines,215 t531_combined.setup | 232 scorecard.structure | 233 scorecard.structure | 234 scorecard.structure | 242 scorecard.structure | 249 scorecard.structure,F616
+t545_a_habit.py,call,,t130_133.zl_lines,43 t504_deck_fusion.setup | 48 t512_revised_tables.quires,F615
+t545_graph.py,,,,,
+t545_report.py,,,,,
+t546_final_pen_lift.py,call,,t130_133.zl_lines,181 t531_combined.setup | 193 scorecard.structure | 226 scorecard.structure | 227 scorecard.structure | 228 scorecard.structure | 236 scorecard.structure,F620
+t546_report.py,,,,,
+t547_report.py,,,,,
+t547_unit_cap.py,call,,t130_133.zl_lines,132 t531_combined.setup | 151 scorecard.structure | 152 scorecard.structure | 168 scorecard.structure,F625
+t549_glance_habits.py,import call,,t130_133.zl_lines t328_gap_junction.lines,107 t531_combined.setup | 251 t130_133.zl_lines | 251 t328_gap_junction.lines | 333 scorecard.structure,F656
+t549_report.py,,,,,
+t550_budget.py,call,,t130_133.zl_lines,20 t531_combined.setup | 40 scorecard.structure | 55 scorecard.structure,F634
+t550_report.py,,,,,
+t551_a_same_deck.py,call,,t130_133.zl_lines,62 t531_combined.setup,F628
+t551_graph.py,,,,,
+t551_report.py,,,,,
+t552_quire_jackknife.py,call,,t130_133.zl_lines,28 t130_133.zl_lines,F632
+t552_report.py,call,,t130_133.zl_lines,12 t552_quire_jackknife.setup,F632
+t553_explore.py,call,,t130_133.zl_lines,20 t531_combined.setup,F630
+t553_h2_revisions.py,call,,t130_133.zl_lines,108 t531_combined.setup | 152 scorecard.structure,F630
+t553_report.py,,,,,
+t554_graph.py,,,,,
+t554_report.py,,,,,
+t554_sheet_revisions.py,call,,t130_133.zl_lines,214 scorecard.structure | 25 t531_combined.setup | 28 t130_133.zl_lines | 31 t282_sheets.load,F636
+t555_graph.py,,,,,
+t555_null.py,call,,t130_133.zl_lines,20 scorecard.structure,F682
+t555_two_way.py,call,,t130_133.zl_lines,114 scorecard.structure,F682
+t556_swaps4.py,call,,t130_133.zl_lines,125 scorecard.structure | 77 t453_disk.latin_layout,F644
+t557_lift_boundary.py,call,,t130_133.zl_lines,111 scorecard.structure | 112 scorecard.structure | 120 scorecard.structure | 74 t531_combined.setup | 85 scorecard.structure,F627
+t557_report.py,,,,,
+t558_it2a_split.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,107 t540_split_slots.main | 29 nulls_hapax_confirm.lines_from,F631
+t559_ring_angle_registered.py,,,,,
+t560_nonring_labels.py,,,,,
+t561_report.py,,,,,
+t561_soft_cap.py,call,,t130_133.zl_lines,170 t531_combined.setup | 185 scorecard.structure | 230 scorecard.structure | 231 scorecard.structure | 248 scorecard.structure,F626
+t562_inner_lift_dose.py,call,,t130_133.zl_lines,130 scorecard.structure | 131 scorecard.structure | 133 scorecard.structure | 26 t531_combined.setup | 88 t531_combined.setup | 99 scorecard.structure,F629 F641
+t562_report.py,,,,,
+t563_inner_lift_rerun.py,call,,t130_133.zl_lines,101 scorecard.structure | 132 scorecard.structure | 133 scorecard.structure | 135 scorecard.structure | 28 t531_combined.setup | 90 t531_combined.setup,F641
+t563_report.py,,,,,
+t564_h2_sources.py,call,,t130_133.zl_lines,64 t531_combined.setup | 93 scorecard.structure,F637
+t564_report.py,,,,,
+t565_fewer_tables.py,call,,t130_133.zl_lines,162 t550_budget.voynich | 30 t531_combined.setup | 71 scorecard.structure,F635
+t565_report.py,,,,,
+t566_redrawn_chart.py,call,,t130_133.zl_lines,39 t565_fewer_tables.setup | 77 t550_budget.voynich,F639
+t566_report.py,,,,,
+t567_report.py,,,,,
+t567_sheet_memory.py,call,,t130_133.zl_lines,105 scorecard.structure | 67 t554_sheet_revisions.setup,F646
+t568_h2_parts.py,call,,t130_133.zl_lines,47 scorecard.structure,F643
+t568_report.py,,,,,
+t569_ring_order_transcriber.py,,,,,
+t570_ending_chart.py,call,,t130_133.zl_lines,48 t565_fewer_tables.setup | 87 t550_budget.voynich,F640
+t570_report.py,,,,,
+t571_report.py,,,,,
+t571_y_to_q.py,call,,t130_133.zl_lines,69 t550_budget.setup | 98 t550_budget.voynich,F645
+t572_report.py,,,,,
+t572_tables_lift.py,call,,t130_133.zl_lines,134 scorecard.structure | 168 t550_budget.voynich | 23 t565_fewer_tables.setup,F647
+t573_report.py,,,,,
+t573_yn_r_inside.py,call,,t130_133.zl_lines,66 scorecard.structure | 92 scorecard.structure,F654
+t574_junction_order.py,call,,t476_key_order.read_zl,45 t476_key_order.read_zl,F652
+t575_topic.py,call,,t130_133.zl_lines,117 t130_133.zl_lines | 50 scorecard.structure,F653
+t576_open_concentration.py,call,,t130_133.zl_lines,44 t550_budget.setup | 77 t550_budget.voynich,F655
+t576_report.py,,,,,
+t577_report.py,,,,,
+t577_sheet_copy.py,call,,t130_133.zl_lines,116 t554_sheet_revisions.setup | 174 scorecard.structure,F659
+t578_report.py,,,,,
+t578_tables_lift_joins.py,call,,t130_133.zl_lines,24 t572_tables_lift.setup | 66 t550_budget.voynich,F648
+t579_report.py,call,,t130_133.zl_lines,44 scorecard.structure,F649
+t579_tables_lift_cap.py,call,,t130_133.zl_lines,155 t572_tables_lift.setup | 212 t550_budget.voynich,F649
+t580_report.py,call,,t130_133.zl_lines,33 scorecard.structure,F650
+t580_soft_cap_run_on.py,call,,t130_133.zl_lines,123 t579_tables_lift_cap.setup | 202 t550_budget.voynich,F650
+t581_report.py,call,,t130_133.zl_lines,32 scorecard.structure,F658
+t581_runon_less_lift.py,call,,t130_133.zl_lines,44 t580_soft_cap_run_on.setup | 45 t550_budget.voynich,F658
+t582_vocab.py,call,,t130_133.zl_lines,118 scorecard.structure | 129 scorecard.structure | 70 t575_topic.pagenames | 85 t575_topic.Ctx | 88 scorecard.structure,F672
+t583_interior_y_origin.py,call,,t130_133.zl_lines,126 t531_combined.setup | 184 scorecard.structure,F678 F679
+t584_hands_coupling.py,call,,t130_133.zl_lines,104 t130_133.zl_lines,F680
+t584_permute.py,call,,t130_133.zl_lines,28 t584_hands_coupling.load,F680
+t584_report.py,,,,,
+t585_predict_mi.py,call,,t130_133.zl_lines,122 t550_budget.setup | 90 t550_budget.voynich,F661
+t585_report.py,,,,,
+t586_graph.py,,,,,
+t586_openings.py,call,,t130_133.zl_lines,156 t130_133.zl_lines | 167 t130_133.zl_lines,F685
+t586_report.py,,,,,
+t587_adapter.py,,,,,
+t587_gen.py,call,,t130_133.zl_lines,107 t531_combined.setup,F666
+t587_solve.py,,,,,
+t588_section_habits.py,call,,t130_133.zl_lines,160 t580_soft_cap_run_on.setup | 29 t130_133.zl_lines | 84 t580_soft_cap_run_on.setup,F660
+t589_report.py,,,,,
+t589_slip.py,call,,t130_133.zl_lines,131 t554_sheet_revisions.setup | 169 scorecard.structure,F671
+t590_report.py,,,,,
+t590_section_leaves.py,call,,t130_133.zl_lines,17 t588_section_habits.pages | 33 t580_soft_cap_run_on.setup,F662
+t591_keep_gamma2.py,call,,t130_133.zl_lines,54 t580_soft_cap_run_on.setup | 55 t550_budget.voynich,F663
+t591_report.py,,,,,
+t592_split_size.py,call,,t130_133.zl_lines,113 t580_soft_cap_run_on.setup,F664
+t593_a_chart_less.py,call,,t130_133.zl_lines,101 t580_soft_cap_run_on.setup | 102 t550_budget.voynich,F665
+t593_report.py,,,,,
+t594_dropped_spaces.py,call,,t130_133.zl_lines,78 t580_soft_cap_run_on.setup,F667
+t595_report.py,,,,,
+t595_two_scribes.py,,,,,
+t596_cut_coupling.py,call,,t130_133.zl_lines,169 t594_dropped_spaces.load,F669
+t596_plot.py,,,,,
+t597_loop.py,,,,,
+t598_dropped_space.py,,,,,
+t598_report.py,,,,,
+t599_name_syllables.py,,,,,
+t600_practice_hand.py,call,,t130_133.zl_lines,40 t130_133.zl_lines,F683
+t602_joins.py,call,,t130_133.zl_lines,18 t565_fewer_tables.setup,F676
+t602_report.py,,,,,
+t603_reader.py,call,,t130_133.zl_lines,34 t554_sheet_revisions.setup,F677
+t603_sheet_spelling.py,call,,t130_133.zl_lines,144 t554_sheet_revisions.setup | 180 scorecard.structure,F677
+t604_diag.py,,,,,
+t604_diag2.py,,,,,
+t604_explore.py,,,,,
+t604_label_oneoffs.py,,,,,
+t606_pair_scorecard.py,call,,t130_133.zl_lines t328_gap_junction.lines,201 t554_sheet_revisions.setup | 77 t328_gap_junction.lines | 78 t130_133.zl_lines | 84 scorecard.structure,F687
+t607_gen.py,call,,t130_133.zl_lines,58 t572_tables_lift.setup,F719
+t607_graph.py,,,,,
+t607_loop.py,,,,,
+t608_reach.py,call,,t130_133.zl_lines,16 scorecard.structure,F681
+t608_report.py,,,,,
+t608_short_joins.py,,,,,
+t609_report.py,,,,,
+t609_topical.py,call,,t130_133.zl_lines,111 t554_sheet_revisions.setup | 188 t554_sheet_revisions.setup | 85 t554_sheet_revisions.setup | 96 t554_sheet_revisions.setup,F686
+t610_report.py,,,,,
+t610_solve.py,,,,,
+t611_openings.py,import call,,t130_133.zl_lines t328_gap_junction.lines,169 t328_gap_junction.lines | 42 t130_133.zl_lines | 45 scorecard.structure,F692
+t612_alternation.py,call,,t130_133.zl_lines,125 t586_openings.load | 154 t586_openings.load | 258 t586_openings.load | 275 t586_openings.load,F699
+t613_diag.py,,,,,
+t613_label_o.py,,,,,
+t614_graph.py,,,,,
+t614_practice_perm.py,call,,t130_133.zl_lines,160 t600_practice_hand.load,F712
+t615_local_vocab.py,call,,t130_133.zl_lines,75 t580_soft_cap_run_on.setup,F693
+t616_line_start.py,,,,,
+t616_report.py,call,,t130_133.zl_lines t328_gap_junction.lines,109 t554_sheet_revisions.setup | 40 t328_gap_junction.lines | 41 t130_133.zl_lines | 42 scorecard.structure,F700
+t617_report.py,,,,,
+t617_spelling.py,call,,t130_133.zl_lines,120 t554_sheet_revisions.setup | 153 t554_sheet_revisions.setup | 64 t609_topical.make_plan,F702
+t618_check.py,,,,,
+t618_solve.py,,,,,
+t619_plume.py,call,,t328_gap_junction.lines,53 t328_gap_junction.lines,F689
+t620_drift.py,call,,t328_gap_junction.lines,15 t328_gap_junction.lines,F690
+t621_forms.py,import call literal-review,35,t328_gap_junction.lines,90 t328_gap_junction.lines,F691
+t622_pages.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,117 t130_133.zl_lines | 118 nulls_hapax_confirm.lines_from,F695
+t623_labels.py,call,,t385_common.paragraphs,93 t385_common.paragraphs,F696
+t624_variants.py,call,,t328_gap_junction.lines,112 t386_common.load,F697
+t625_cycle.py,call,,t385_common.paragraphs,81 t385_common.paragraphs,F698
+t626_calibration.py,call,,nulls_hapax_confirm.lines_from,35 nulls_hapax_confirm.lines_from,F705
+t626_openings.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,103 nulls_hapax_confirm.lines_from | 105 t611_openings.sample | 28 t619_plume.sample,F705
+t627_label_o_strict.py,,,,,
+t628_local_parts.py,call,,t130_133.zl_lines,108 t580_soft_cap_run_on.setup,F704
+t629_controls.py,literal-review,56,,,
+t629_share.py,call,,t130_133.zl_lines,138 t282_sheets.load,F706
+t630_alternation.py,call,,t130_133.zl_lines,30 t612_alternation.run | 31 t612_alternation.ctl | 31 t612_alternation.power,F713
+t630_graph.py,,,,,
+t630_sections.py,call,,t130_133.zl_lines,10 t586_openings.load,F713
+t631_diagnose.py,call,,t328_gap_junction.lines,27 t631_forms.read,F707
+t631_forms.py,call,,t328_gap_junction.lines,42 t328_gap_junction.lines,F707
+t632_shares.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,23 nulls_hapax_confirm.lines_from | 69 t611_openings.sample,F708
+t633_variants.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines,116 t130_133.zl_lines | 117 nulls_hapax_confirm.lines_from,F709
+t634_codebook.py,call,,t130_133.zl_lines,212 t609_topical.make_plan | 229 scorecard.structure | 237 t554_sheet_revisions.setup | 270 t617_spelling.poured | 275 t554_sheet_revisions.setup,F791
+t634_report.py,,,,,
+t635_adjacent.py,call,,nulls_hapax_confirm.lines_from,90 nulls_hapax_confirm.lines_from,F710
+t635_boundaries.py,call,,t130_133.zl_lines,13 t586_openings.load,F710
+t636_roles.py,call,,nulls_hapax_confirm.lines_from,249 nulls_hapax_confirm.lines_from,F714
+t637_openings.py,call literal-review,64,nulls_hapax_confirm.lines_from,108 t632_shares.load | 164 nulls_hapax_confirm.lines_from | 49 t632_shares.load,F715
+t638_marks.py,rule call,59,nulls_hapax_confirm.lines_from t638_marks.parse,62 nulls_hapax_confirm.lines_from,F717
+t638_recompute.py,call,,nulls_hapax_confirm.lines_from t638_marks.parse,113 nulls_hapax_confirm.lines_from | 28 t638_marks.parse,F717
+t639_direction.py,call,,nulls_hapax_confirm.lines_from,254 nulls_hapax_confirm.lines_from,F716
+t640_line_copy.py,rule call,94,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t640_line_copy.lire_ivtff,168 t554_sheet_revisions.setup | 173 t606_pair_scorecard.voynich | 175 t632_shares.load | 73 t130_133.zl_lines,F792
+t641_ordinary.py,call,,nulls_hapax_confirm.lines_from,200 t632_shares.load,F721
+t641_sources.py,,,,,
+t642.py,,,,,
+t642_diag.py,,,,,
+t642_report.py,,,,,
+t643_check.py,call,,nulls_hapax_confirm.lines_from,65 t643_order.load,F718
+t643_exact.py,,,,,
+t643_order.py,call,,nulls_hapax_confirm.lines_from,14 nulls_hapax_confirm.lines_from,F718
+t644_audit.py,call,,nulls_hapax_confirm.lines_from,41 t643_order.load,F727
+t644_position.py,call,,nulls_hapax_confirm.lines_from,26 t643_order.load | 27 nulls_hapax_confirm.lines_from,F727
+t645_graph.py,,,,,
+t645_solve.py,,,,,
+t646_check.py,,,,,
+t646_explore.py,call literal-review,40,t130_133.zl_lines,52 t362_square.layout_units | 64 scorecard.structure | 64 t362_square.layout_units,F790
+t646_run.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t409_label_closers.words t434_load.vlines,52 t130_133.zl_lines | 62 t130_133.zl_lines | 92 t636_roles.main | dispatch t219_core | dispatch t225_grid | dispatch t327_oddity_screen2 | dispatch t330_margin_word | dispatch t332_strip_margin_pooled | dispatch t358_vertical_echo | dispatch t367_word_profile | dispatch t368_agreement | dispatch t375_final_forms | dispatch t377_paragraph_end_forms | dispatch t380_reset_without_forms | dispatch t383_context | dispatch t384_memorized | dispatch t386_copy_runs | dispatch t391_vowel_placement | dispatch t395_slot_columns | dispatch t402_end_lock | dispatch t403_dyslexic | dispatch t404_split_words | dispatch t407_line_unit | dispatch t409_label_closers | dispatch t412b_run_lengths | dispatch t412c_bench_gallows | dispatch t412d_switch_map | dispatch t419b_paradigms | dispatch t419d_length_budget | dispatch t434a_lookahead | dispatch t434b_last_word_fill | dispatch t434g_split_words | dispatch t434i_page_end | dispatch t434k_narrow_lines | dispatch t434l_widows | dispatch t643_order | dispatch t646_run,F790
+t646_score.py,,,,,
+t648_control.py,,,,,
+t648_numbers.py,,,,,
+t649_openers.py,,,,,
+t649_report.py,call,,nulls_hapax_confirm.lines_from,125 t643_order.load | 30 t632_shares.load,F742
+t650.py,,,,,
+t650_check.py,,,,,
+t650_report.py,,,,,
+t651_openings.py,rule call,34,nulls_hapax_confirm.lines_from t651_openings.keyed,138 t637_openings.gc_lines | 23 t644_position.load,F729
+t652_power.py,call,,nulls_hapax_confirm.lines_from,42 t641_ordinary.checks,F736
+t652_sources.py,,,,,
+t652_verify.py,,,,,
+t653_agreement.py,call literal-review,20,nulls_hapax_confirm.lines_from,133 t632_shares.load,F732
+t654_endpoints.py,call,,nulls_hapax_confirm.lines_from,115 t653_agreement.baseline,F734
+t655_build.py,,,,,
+t655_rerun.py,,,,,
+t656_controls.py,call,,t656_vocab.ivtff,79 t656_vocab.Pages,F745
+t656_counts.py,call,,t656_vocab.ivtff,25 t656_vocab.Pages,F745
+t656_falsepos.py,call,,t656_vocab.ivtff,13 t656_vocab.Pages,F745
+t656_graph.py,,,,,
+t656_texts.py,call,,t656_vocab.ivtff,12 t656_vocab.Pages,F745
+t656_vocab.py,rule,35,t656_vocab.ivtff,,F745
+t657_rate.py,call,,t130_133.zl_lines,137 t130_133.zl_lines,F737
+t658_pairs.py,call,,nulls_hapax_confirm.lines_from,325 t658_screen.load | 331 t658_screen.load | 335 t658_screen.load | 357 t658_screen.load,F740
+t658_screen.py,call,,nulls_hapax_confirm.lines_from,25 t644_position.load,F740
+t659_final.py,call,,t328_gap_junction.lines,164 t328_gap_junction.lines,F738
+t660_gallows.py,call,,nulls_hapax_confirm.lines_from,30 nulls_hapax_confirm.lines_from | 96 t637_openings.controls,F739
+t660_graph.py,,,,,
+t661_check.py,call,,nulls_hapax_confirm.lines_from,55 t661_load.load,F757
+t661_graph.py,,,,,
+t661_load.py,call,,nulls_hapax_confirm.lines_from,17 t644_position.load,F757
+t661_mass.py,,,,,
+t661_runs.py,call,,nulls_hapax_confirm.lines_from,125 t661_load.load,F757
+t661_sampler.py,,,,,
+t662_graph.py,,,,,
+t662_turn.py,call,,nulls_hapax_confirm.lines_from,46 nulls_hapax_confirm.lines_from,F743
+t663_graph.py,,,,,
+t663_length.py,,,,,
+t663_lines.py,,,,,
+t665_graph.py,,,,,
+t665_load.py,call,,nulls_hapax_confirm.lines_from,22 t652_power.screen,F774
+t665_pairs.py,call,,nulls_hapax_confirm.lines_from,171 t658_screen.load | 177 t658_screen.load | 181 t658_screen.load | 188 t658_screen.load,F774
+t666_glance.py,,,,,
+t666_report.py,,,,,
+t667_graph.py,,,,,
+t667_length.py,,,,,
+t668_graph.py,,,,,
+t668_hands.py,call,,nulls_hapax_confirm.lines_from,43 t644_position.load,F760
+t669_controls.py,call,,t656_vocab.ivtff,16 t656_vocab.Pages,F761
+t669_describe.py,call,,t656_vocab.ivtff,10 t656_vocab.Pages,F761
+t669_graph.py,,,,,
+t669_score.py,call,,t656_vocab.ivtff,34 t656_vocab.Pages,F761
+t670_graph.py,,,,,
+t670_match.py,,,,,
+t677_gate.py,call,,nulls_hapax_confirm.lines_from,36 t658_screen.load | 37 t658_screen.load | 40 t644_position.load,F767
+t677_prep.py,call,,t130_133.zl_lines t328_gap_junction.lines,30 t389_panel.text,F767
+t677_score.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,60 t389_panel.text | 60 t389_panel.voynich | 96 t677_gate.voynich,F767
+t678_graph.py,,,,,
+t678_hands.py,import call,,t328_gap_junction.lines,103 t328_gap_junction.lines | 180 t328_gap_junction.lines,F779
+t679_pairs.py,call,,nulls_hapax_confirm.lines_from,36 nulls_hapax_confirm.lines_from | 58 t658_screen.load,F763
+t680_center.py,,,,,
+t680_graph.py,,,,,
+t680_spaces.py,,,,,
+t681_gaps.py,,,,,
+t683_glance.py,,,,,
+t683_jobs.py,,,,,
+t683_report.py,call,,t130_133.zl_lines t328_gap_junction.lines,40 t389_panel.voynich,F777
+t685_check.py,call,,nulls_hapax_confirm.lines_from,30 t632_shares.load,F770
+t685_graph.py,,,,,
+t685_shares.py,call,,nulls_hapax_confirm.lines_from,35 t668_hands.paragraphs | 36 t632_shares.load,F770
+t686_run.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines,112 t677_gate.voynich | 142 t389_panel.voynich | 147 t586_openings.load | 166 t677_gate.voynich,F773
+t687_graph.py,,,,,
+t687_slope.py,,,,,
+t688_graph.py,,,,,
+t688_slope.py,,,,,
+t689_graph.py,,,,,
+t689_hands.py,call,,t130_133.zl_lines t414_load.lines_any t414_load.vx_lines_any,47 t414_load.use | 48 t130_133.zl_lines | 51 scorecard.structure,F798
+t690_graph.py,,,,,
+t690_hands.py,call,,t130_133.zl_lines t414_load.lines_any,170 t362_square.layout_units | 40 t130_133.zl_lines | 41 t414_load.lines_any,F799
+t691_hands.py,import call,,t130_133.zl_lines t328_gap_junction.lines t414_load.lines_any,170 t389_panel.voynich | 37 t328_gap_junction.lines | 38 t414_load.lines_any,F808 F809
+t691_report.py,,,,,
+t692_common.py,import call,,t328_gap_junction.lines,23 t328_gap_junction.lines,F804
+t692_gate.py,call,,t328_gap_junction.lines,81 t692_common.by_hand | 98 t692_common.by_hand,F804
+t692_graph.py,,,,,
+t692_report.py,,,,,
+t692_score.py,call,,t328_gap_junction.lines,49 t692_common.by_hand,F804
+t693_graph.py,,,,,
+t693_hands.py,call,,nulls_hapax_confirm.lines_from,86 t668_hands.paragraphs,F775
+t694_batch.py,,,,,
+t694_classes.py,,,,,
+t694_echo.py,call,,t328_gap_junction.lines,73 t328_gap_junction.lines,F785
+t694_graph.py,,,,,
+t694_match.py,,,,,
+t694_summary.py,,,,,
+t695_graph.py,,,,,
+t695_run.py,,,,,
+t697_graph.py,,,,,
+t697_second.py,,,,,
+t698_graph.py,,,,,
+t698_pairs.py,call,,nulls_hapax_confirm.lines_from,61 t658_screen.load | 70 t665_load.main,F787
+t699_controls.py,,,,,
+t699_report.py,,,,,
+t699_run.py,,,,,
+t700_graph.py,,,,,
+t700_hands.py,call,,t328_gap_junction.lines t434_load.vlines,142 t434_load.vlines | 278 t328_gap_junction.lines | 387 t434_load.vlines | 433 t434_load.vlines | 59 t328_gap_junction.lines | 61 t619_plume.sample | 97 t328_gap_junction.lines,F784
+t700_report.py,,,,,
+t701_sections.py,call,,nulls_hapax_confirm.lines_from,105 t668_hands.pooled_ratio | 96 t668_hands.paragraphs,F780
+t702_rho.py,call,,nulls_hapax_confirm.lines_from,43 nulls_hapax_confirm.lines_from | 48 t658_screen.load,F783
+t703_controls.py,,,,,
+t703_report.py,,,,,
+t703_run.py,,,,,
+t704_first.py,,,,,
+t704_graph.py,,,,,
+t705_break.py,call,,nulls_hapax_confirm.lines_from,162 t668_hands.pooled_ratio | 31 nulls_hapax_confirm.lines_from,F788
+t706_controls.py,,,,,
+t706_report.py,,,,,
+t706_run.py,,,,,
+t707_graph.py,,,,,
+t707_position.py,call,,nulls_hapax_confirm.lines_from,34 nulls_hapax_confirm.lines_from | 40 t658_screen.load,F795
+t708_glance.py,import call,,nulls_hapax_confirm.lines_from t328_gap_junction.lines,131 t328_gap_junction.lines | 132 t702_rho.prep | 147 t658_screen.load,F796
+t709_boot.py,,,,,
+t709_graph.py,,,,,
+t709_spaces.py,call,,t130_133.zl_lines,44 t362_square.layout_units | 61 t646_explore.spacing,F797
+t710_controls.py,,,,,
+t710_cut.py,,,,,
+t710_pour.py,call,,t130_133.zl_lines,80 scorecard.structure,F802
+t710_report.py,,,,,
+t710_run.py,,,,,
+t711_gaps.py,,,,,
+t711_graph.py,,,,,
+t712_quires.py,call,,nulls_hapax_confirm.lines_from,183 t668_hands.paragraphs | 197 t668_hands.pooled_ratio,F800
+t713_graph.py,,,,,
+t713_splits.py,call,,t130_133.zl_lines,179 t709_spaces.controls | 181 t709_spaces.select,F803
+t714_finals.py,,,,,
+t714_glyphs.py,call,,t130_133.zl_lines,81 t713_splits.baseline,F810
+t714_graph.py,,,,,
+t715_graph.py,,,,,
+t715_parts.py,,,,,
+t716_gate.py,,,,,
+t716_observed.py,,,,,
+t716_permute.py,,,,,
+t716_room.py,,,,,
+t717_final.py,call,,nulls_hapax_confirm.lines_from,91 t668_hands.paragraphs,F805
+t719_expect.py,,,,,
+t719_graph.py,,,,,
+t719_halves.py,call,,t130_133.zl_lines t414_load.lines_any,186 t690_hands.load | 227 t690_hands.load | 53 t690_hands.load | 72 t690_hands.load | 80 t690_hands.load,F831
+t720_ctrl10.py,,,,,
+t720_diag6.py,call,,t328_gap_junction.lines,11 t692_common.by_hand,F826 F827
+t720_gate.py,call,,t328_gap_junction.lines,16 t692_common.by_hand | 28 t692_common.by_hand | 48 t692_common.by_hand | 69 t692_common.by_hand | 80 t692_common.by_hand,F826 F827
+t720_graph.py,,,,,
+t720_lib.py,,,,,
+t720_real.py,call,,t328_gap_junction.lines,23 t692_common.by_hand | 32 t692_common.by_hand,F826 F827
+t720_report.py,,,,,
+t721_post.py,import call,,t328_gap_junction.lines,141 t328_gap_junction.lines,F811
+t722_edits.py,,,,,
+t722_graph.py,,,,,
+t722_kinds.py,call,,t130_133.zl_lines,80 t709_spaces.units | 83 t709_spaces.select,F813
+t723_clean.py,,,,,
+t723_graph.py,,,,,
+t724_partners.py,import call,,t328_gap_junction.lines,103 t328_gap_junction.lines | 110 t721_post.reading_rows,F814
+t725_graph.py,,,,,
+t725_units.py,,,,,
+t726_labels.py,call literal-review,40,t328_gap_junction.lines,158 t328_gap_junction.lines | 180 t328_gap_junction.lines | 214 t721_post.run_gate | 226 t328_gap_junction.lines,F821
+t727_graph.py,,,,,
+t727_joins.py,,,,,
+t728_gaps.py,,,,,
+t728_graph.py,,,,,
+t728_thirds.py,call,,t130_133.zl_lines,62 t722_kinds.load,F819
+t729_marks.py,,,,,
+t730_nosplit.py,import call,,t328_gap_junction.lines,101 t328_gap_junction.lines,F840
+t731_graph.py,,,,,
+t731_match.py,,,,,
+t732_rows.py,call,,t328_gap_junction.lines t732_transfer.zl_records,8 t732_transfer.sets,F822
+t732_transfer.py,import rule call,30,t328_gap_junction.lines t732_transfer.zl_records,131 t328_gap_junction.lines,F822
+t733_after.py,,,,,
+t733_graph.py,,,,,
+t733_strata.py,,,,,
+t734_graph.py,,,,,
+t734_joined.py,call literal-review,49,t130_133.zl_lines,108 t722_kinds.load | 163 t709_spaces.units | 252 t709_spaces.units,F833
+t734_panel.py,,,,,
+t734_rows.py,call,,nulls_hapax_confirm.lines_from t130_133.zl_lines t328_gap_junction.lines t409_label_closers.words t434_load.vlines,dispatch t219_core | dispatch t225_grid | dispatch t327_oddity_screen2 | dispatch t330_margin_word | dispatch t332_strip_margin_pooled | dispatch t358_vertical_echo | dispatch t367_word_profile | dispatch t368_agreement | dispatch t375_final_forms | dispatch t377_paragraph_end_forms | dispatch t380_reset_without_forms | dispatch t383_context | dispatch t384_memorized | dispatch t386_copy_runs | dispatch t391_vowel_placement | dispatch t395_slot_columns | dispatch t402_end_lock | dispatch t403_dyslexic | dispatch t404_split_words | dispatch t407_line_unit | dispatch t409_label_closers | dispatch t412b_run_lengths | dispatch t412c_bench_gallows | dispatch t412d_switch_map | dispatch t419b_paradigms | dispatch t419d_length_budget | dispatch t434a_lookahead | dispatch t434b_last_word_fill | dispatch t434g_split_words | dispatch t434i_page_end | dispatch t434k_narrow_lines | dispatch t434l_widows | dispatch t643_order | dispatch t646_run,F833
+t735_graph.py,,,,,
+t735_lines.py,,,,,
+t736_groups.py,call,,t328_gap_junction.lines,91 t721_post.reading_rows,F824
+t737_rings.py,call,,t328_gap_junction.lines,184 t328_gap_junction.lines | 226 t328_gap_junction.lines | 237 t328_gap_junction.lines | 240 t721_post.run_gate | 251 t328_gap_junction.lines | 254 t328_gap_junction.lines,F825
+t738_after.py,literal-review,33,,,
+t738_gaps.py,import call literal-review,73,nulls_hapax_confirm.lines_from t328_gap_junction.lines,205 t328_gap_junction.lines | 238 t668_hands.paragraphs,F828
+t738_graph.py,,,,,
+t739_gate.py,import call,,t328_gap_junction.lines t732_transfer.zl_records,120 t328_gap_junction.lines | 165 t721_post.reading_rows | 178 t732_transfer.sets | 185 t736_groups.reading_groups,F829
+t739_graph.py,,,,,
+t740_final.py,,,,,
+t740_graph.py,,,,,
+t741_after.py,literal-review,30,,,
+t741_edges.py,,,,,
+t741_graph.py,,,,,
+t742_graph.py,,,,,
+t742_pairs.py,import call literal-review,41,t328_gap_junction.lines,125 t328_gap_junction.lines | 304 t721_post.reading_rows | 309 t721_post.reading_rows,F837
+t743_gate.py,call,,nulls_hapax_confirm.lines_from t328_gap_junction.lines t732_transfer.zl_records,224 t739_gate.run_regate | 87 t705_break.paragraphs | 91 t721_post.reading_rows,F847
+t743_report.py,,,,,
+t743_units.py,,,,,
+t744_graph.py,,,,,
+t744_shared.py,,,,,
+t744_source.py,,,,,
+t745_exchange.py,,,,,
+t745_gaps.py,,,,,
+t745_graph.py,,,,,
+t746_graph.py,,,,,
+t746_long.py,,,,,
+t747_final.py,literal-review,29,,,
+t747_graph.py,,,,,
+t748_graph.py,,,,,
+t748_marks.py,,,,,
+t748_verify.py,,,,,
+t749_gaps.py,,,,,
+t749_graph.py,,,,,
+t749_odds.py,,,,,
+t750_after.py,,,,,
+t750_graph.py,,,,,
+t750_length.py,,,,,
+t751_graph.py,,,,,
+t751_join.py,,,,,
+t753_gaps.py,,,,,
+t753_graph.py,,,,,
+t754_graph.py,,,,,
+t754_join.py,call,,t130_133.zl_lines t414_load.lines_any,152 t690_hands.load,F850
+t755_graph.py,,,,,
+t755_old.py,,,,,
+t755_power.py,,,,,
+t756_graph.py,,,,,
+t756_section.py,,,,,
+t758_graph.py,,,,,
+t758_odds.py,,,,,
+t759_ends.py,import call,,t328_gap_junction.lines,100 t328_gap_junction.lines,F851
+t759_graph.py,,,,,
+t760_graph.py,,,,,
+t760_heads.py,,,,,
+tab_chords.py,call,,repeat_screen.voynich_by_language sonify.lines_of,32 repeat_screen.voynich_by_language | 93 sonify.lines_of,F025
+tablature_test.py,call,,repeat_screen.voynich_by_language,17 repeat_screen.voynich_by_language,F009
+two_hymns.py,call,,repeat_screen.voynich_by_language,37 repeat_screen.voynich_by_language,F035
+variants.py,call,,repeat_screen.voynich_by_language sonify.lines_of,150 sonify.lines_of | 77 repeat_screen.voynich_by_language,F014
+voces.py,,,,,
+vx.py,rule,38,vx.lines,,F152
+water_test.py,call,,chant_match.voynich_lines,27 chant_match.voynich_lines,F039
+word_numbers.py,,,,,
+wordsum.py,,,,,
