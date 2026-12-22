@@ -1,0 +1,64 @@
+## T434b: is a line's last word chosen to fill the room left?
+
+F = -beta(start position of the last word) in a within-page OLS of the last word's length on its start and on the mean length of the neighboring full lines. Threshold breaking gives F near 0; fitting the last word to the room gives F well above greedy. G is T434a's lookahead statistic on the same pour. 95% CIs from 1,000 page-cluster bootstraps.
+
+### ZL: 1255 lines with a full neighbor
+
+| Text | Break rule | Lines | F (95% CI) | Line-final shortening | G (T434a) |
+|---|---|---:|---|---:|---|
+| Latin poured | greedy | 1244 | +0.096 (+0.069 to +0.129) | +1.9% | +0.198 (+0.022 to +0.397) |
+| Latin poured | threshold | 1240 | +0.045 (+0.030 to +0.063) | +25.0% | -0.074 (-0.359 to +0.215) |
+| Latin poured | fit | 1254 | +0.104 (+0.077 to +0.147) | -6.4% | -0.046 (-0.254 to +0.172) |
+| Italian poured | greedy | 1234 | +0.113 (+0.085 to +0.144) | -3.0% | +0.439 (+0.239 to +0.646) |
+| Italian poured | threshold | 1242 | +0.060 (+0.035 to +0.092) | +32.1% | -0.025 (-0.227 to +0.169) |
+| Italian poured | fit | 1253 | +0.128 (+0.097 to +0.170) | -9.2% | +0.328 (+0.139 to +0.510) |
+| German poured | greedy | 1237 | +0.096 (+0.068 to +0.135) | +3.7% | +0.596 (+0.367 to +0.803) |
+| German poured | threshold | 1244 | +0.029 (+0.013 to +0.049) | +19.9% | -0.353 (-0.668 to -0.002) |
+| German poured | fit | 1246 | +0.100 (+0.077 to +0.132) | -2.3% | +0.169 (-0.061 to +0.406) |
+| Naibbe poured | greedy | 1241 | +0.045 (+0.033 to +0.063) | +1.4% | +0.233 (-0.181 to +0.624) |
+| Naibbe poured | threshold | 1242 | +0.015 (+0.005 to +0.029) | +8.2% | +0.005 (-0.429 to +0.420) |
+| Naibbe poured | fit | 1251 | +0.045 (+0.031 to +0.067) | -5.9% | +0.091 (-0.290 to +0.468) |
+| Timm poured | greedy | 1244 | +0.037 (+0.024 to +0.058) | +1.9% | +0.373 (+0.027 to +0.768) |
+| Timm poured | threshold | 1250 | +0.022 (+0.011 to +0.033) | +9.8% | +0.017 (-0.328 to +0.352) |
+| Timm poured | fit | 1252 | +0.058 (+0.044 to +0.078) | -7.7% | +0.035 (-0.312 to +0.379) |
+
+Controls (ZL, Naibbe and Timm): fit CI lower bounds +0.031, +0.044 vs threshold CI upper bounds +0.029, +0.033: FAIL. Mean F: greedy +0.041, threshold +0.019, fit +0.051; bar M +0.035.
+
+### IT2a: 2465 lines with a full neighbor
+
+| Text | Break rule | Lines | F (95% CI) | Line-final shortening | G (T434a) |
+|---|---|---:|---|---:|---|
+| Latin poured | greedy | 2450 | +0.196 (+0.171 to +0.223) | +1.3% | +0.487 (+0.351 to +0.609) |
+| Latin poured | threshold | 2451 | +0.074 (+0.053 to +0.097) | +22.6% | +0.010 (-0.140 to +0.147) |
+| Latin poured | fit | 2460 | +0.208 (+0.169 to +0.252) | -5.7% | +0.173 (+0.048 to +0.310) |
+| Italian poured | greedy | 2446 | +0.183 (+0.159 to +0.208) | -1.8% | +0.432 (+0.313 to +0.554) |
+| Italian poured | threshold | 2443 | +0.088 (+0.064 to +0.114) | +26.4% | -0.011 (-0.136 to +0.122) |
+| Italian poured | fit | 2461 | +0.226 (+0.188 to +0.268) | -9.3% | +0.112 (-0.004 to +0.232) |
+| German poured | greedy | 2441 | +0.137 (+0.113 to +0.162) | -0.3% | +0.440 (+0.310 to +0.582) |
+| German poured | threshold | 2447 | +0.069 (+0.052 to +0.088) | +20.4% | -0.151 (-0.329 to +0.050) |
+| German poured | fit | 2462 | +0.164 (+0.128 to +0.203) | -3.6% | +0.107 (-0.027 to +0.230) |
+| Naibbe poured | greedy | 2454 | +0.079 (+0.064 to +0.098) | +0.3% | +0.469 (+0.277 to +0.661) |
+| Naibbe poured | threshold | 2453 | +0.021 (+0.013 to +0.031) | +9.0% | -0.160 (-0.384 to +0.063) |
+| Naibbe poured | fit | 2458 | +0.113 (+0.093 to +0.137) | -8.1% | +0.272 (+0.043 to +0.514) |
+| Timm poured | greedy | 2454 | +0.088 (+0.073 to +0.105) | +1.9% | +0.614 (+0.411 to +0.809) |
+| Timm poured | threshold | 2451 | +0.032 (+0.022 to +0.042) | +10.8% | +0.001 (-0.264 to +0.269) |
+| Timm poured | fit | 2464 | +0.117 (+0.098 to +0.142) | -5.3% | +0.088 (-0.101 to +0.261) |
+
+Controls (IT2a, Naibbe and Timm): fit CI lower bounds +0.093, +0.098 vs threshold CI upper bounds +0.031, +0.042: pass. Mean F: greedy +0.084, threshold +0.027, fit +0.115; bar M +0.071.
+
+| Voynich | Subset | Lines | F (95% CI) | Line-final shortening | |
+|---|---|---:|---|---:|---|
+| Voynich IT2a | all | 2465 | +0.179 (+0.131 to +0.242) | -12.0% | |
+| Voynich IT2a | A | 821 | +0.169 (+0.117 to +0.258) | -6.6% | |
+| Voynich IT2a | B | 1624 | +0.188 (+0.124 to +0.264) | -13.9% | |
+| Voynich IT2a | quire T | 724 | +0.162 (+0.093 to +0.277) | -14.1% | |
+
+### Texts in their own lines (descriptive)
+
+| Text | Lines | F (95% CI) | Line-final shortening |
+|---|---:|---|---:|
+| Timm, own 29-line pages | 1189 | +0.018 (+0.011 to +0.025) | -13.6% |
+| Human handwritten gibberish | 1494 | +0.019 (+0.008 to +0.108) | +11.0% |
+
+- Verdict by the fixed rule: **control-failed**
+

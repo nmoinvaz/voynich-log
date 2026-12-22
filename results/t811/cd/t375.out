@@ -1,0 +1,53 @@
+## T375: line-end letter forms (voynich_20261028/data/ZL3b-n.txt)
+
+Excess = observed minus expected from in-line use given the rest of the word, share of the position's tokens; z against shuffling positions within each head (500 draws). Paragraph edges left out.
+
+### End glyph (1476 line-edge tokens, 208 at stems; replication: gap vs line excess r +0.89, z 2.3)
+
+| Glyph | Line edge excess | z | At stems excess | z |
+|---|---:|---:|---:|---:|
+| `r` | -0.092 | -10.8 | -0.062 | -3.2 |
+| `m` | +0.088 | 17.9 | +0.025 | 2.5 |
+| `l` | -0.022 | -2.7 | -0.010 | -0.5 |
+| `o` | -0.014 | -4.1 | -0.034 | -3.3 |
+| `n` | +0.014 | 4.3 | +0.010 | 1.1 |
+| `d` | +0.012 | 3.9 | +0.057 | 6.4 |
+| `g` | +0.011 | 7.2 | -0.001 | -0.4 |
+| `y` | +0.007 | 1.1 | +0.001 | 0.1 |
+| `k` | -0.003 | -2.4 | +0.005 | 1.2 |
+| `sh` | -0.003 | -2.3 | +0.003 | 0.8 |
+| `f` | +0.002 | 2.8 | -0.000 | -0.2 |
+| `cth` | +0.001 | 3.8 | +0.009 | 3.2 |
+
+`m` at the line end replaces (in-line endings of the same words, line-edge 167 vs in-line 107 tokens): `r` +0.05, `y` +0.01, `sh` +0.01
+Undo `m` -> `r` on 196 line-edge words: used mid-line 60% as written, 78% after the swap (best other partner `l` 78%; non-form glyphs swapped to `r` 27%).
+
+### Start glyph (1620 line-edge tokens, 212 at stems; replication: gap vs line excess r +0.44, z 0.3)
+
+| Glyph | Line edge excess | z | At stems excess | z |
+|---|---:|---:|---:|---:|
+| `s` | +0.074 | 13.8 | +0.015 | 1.2 |
+| `ch` | -0.066 | -8.5 | +0.033 | 1.6 |
+| `y` | +0.059 | 11.3 | +0.043 | 2.6 |
+| `k` | -0.044 | -9.0 | -0.027 | -2.6 |
+| `l` | -0.037 | -7.1 | -0.023 | -2.1 |
+| `t` | +0.026 | 5.3 | -0.020 | -2.2 |
+| `cth` | -0.016 | -5.0 | -0.013 | -1.3 |
+| `d` | +0.016 | 2.1 | +0.051 | 2.6 |
+| `p` | +0.014 | 4.1 | -0.004 | -0.9 |
+| `r` | -0.012 | -4.0 | -0.008 | -1.4 |
+| `q` | -0.012 | -2.1 | -0.035 | -3.5 |
+| `o` | +0.010 | 1.8 | -0.025 | -1.2 |
+
+`s` at the line start replaces (in-line starts of the same words, line-edge 181 vs in-line 250 tokens): `q` +0.15, `ch` +0.03, `l` +0.01
+Undo `s` -> `q` on 208 line-edge words: used mid-line 62% as written, 48% after the swap (best other partner `d` 62%; non-form glyphs swapped to `q` 31%).
+
+`t` at the line start replaces (in-line starts of the same words, line-edge 100 vs in-line 230 tokens): `q` +0.07, `l` +0.06, `p` +0.03
+Undo `t` -> `q` on 123 line-edge words: used mid-line 46% as written, 34% after the swap (best other partner `k` 57%; non-form glyphs swapped to `q` 31%).
+
+`y` at the line start replaces (in-line starts of the same words, line-edge 168 vs in-line 384 tokens): `l` +0.09, `k` +0.08, `d` +0.08
+Undo `y` -> `l` on 238 line-edge words: used mid-line 44% as written, 41% after the swap (best other partner `o` 49%; non-form glyphs swapped to `l` 39%).
+
+- Rule, fixed before the run: a line-end form is a glyph with line-end excess >= 0.02 of tokens at z >= 5.0 (end side). Supported if at least one exists and each form's own excess before stems has z >= 3.0; refuted if none exists; else undecided. Corrected after a code review: the first run tested the whole stem vector's correlation, which other glyphs drive (F383). Pairings, the undo check and the start side are exploratory.
+- Verdict: undecided: line-end forms do not recur before stems
+
