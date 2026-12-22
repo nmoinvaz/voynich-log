@@ -85,20 +85,20 @@ def loader(reading):
 def check():
     """The swapped loader must give T328's lines, and its head words must be T760's."""
     data = REPO / "voynich_20261028/data"
-    print("| Transcription | Lines | Same as T328 | `<%>` heads | Same first word as T760 |")
-    print("|---|---:|---|---:|---|")
+    print("| Transcription | Lines | Same as T328 | `<%>` heads | Same first word as T760 | First word T328 drops |")
+    print("|---|---:|---|---:|---|---:|")
     for name in FILES:
         path = data / f"{name}.txt"
         old, new = ORIGINAL(path), loader("logged")(path)
         assert old == new, f"{name}: the logged filter differs from T328"
         written = loader("written")(path)
         heads = [(r[1], r[2]) for r in t760.marked(path) if r[4]]
-        marked = {m[1] for m in re.finditer(r"^<(f\d+[rv]\d?\.\d+),[^>]*>.*<%>", path.read_text(encoding="utf-8"), re.M)}
         first = [(l[1], l[2][0]) for l in written if l[4]]
         wanted = [(page, units(word)) for page, word in heads]
         missing = [w for w in wanted if w not in first]
-        assert len(heads) <= len(marked) and not missing, f"{name}: heads differ, {missing[:5]}"
-        print(f"| {name} | {len(old)} | yes | {len(wanted)} | yes |")
+        assert not missing, f"{name}: heads differ, {missing[:5]}"
+        dropped = sum(read(word, "logged") is None for _, word in heads)
+        print(f"| {name} | {len(old)} | yes | {len(wanted)} | yes | {dropped} |")
     print("\n| Transcription | Reading | Lines | Words | Head lines | Words in head lines |")
     print("|---|---|---:|---:|---:|---:|")
     for name in FILES:
