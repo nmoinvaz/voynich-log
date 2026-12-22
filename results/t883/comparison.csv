@@ -1,0 +1,41 @@
+id,task,scope,measure,original,expanded,old_call,new_call,changed,ledger,evidence
+F001,T001,direct,"B lag 1 / lag 2, passing rows","1.243727 / 1.569727, 2 of 540","1.237785 / 1.562228, 2 of 540",refuted,refuted,0,refuted,t001_paired.csv
+F043,T043,direct,B step pairs / shuffled mean,71 / 66,71 / 65,refuted,refuted,0,refuted,t043_paired.csv
+F060,T065,direct,"hand 4 words, edge excess, reuse excess","502, .127, 1.4%","539, .130, 2.0%",refuted,refuted,0,refuted,t065_paired.csv
+F067,T072,direct,B uncertain / clear R,2.6,2.5,refuted,refuted,0,refuted,t072_paired.csv
+F084,T086,direct,B gallows at starts / other line starts,87% of 467 / 10% of 2000,87% of 467 / 10% of 2011,exploratory,exploratory,0,exploratory,t086_paired.csv
+F085,T087,direct,B lines and mean final gap,"2439, +.17","2449, +.17",refuted,refuted,0,refuted,t086_paired.csv
+F091,T088,direct,label count and off-page recurrence,"1013, 60.6%","1162, 60.3%",exploratory,exploratory,0,exploratory,t088_paired.csv
+F127,T092,direct,B paragraph-final vs other m ratio,.41,.40,refuted,refuted,0,refuted,t092_paired.csv
+F128,T130,direct,B non-initial pairs and opening ratio,"1379, .66","1381, .66",supported,supported,0,supported,t130_paired.csv
+F129,T131,direct,B m ratios by increasing length bin,.84 / .51 / .69,.86 / .51 / .69,refuted,refuted,0,refuted,t130_paired.csv
+F130,T132,direct,"B odd/even line ratio, percentile",".62, 7%",".60, 4%",refuted,refuted,0,refuted,t130_paired.csv
+F131,T133,direct,"B odd/even word ratio, percentile","2.55, 100%","2.50, 100%",supported,supported,0,supported,t130_paired.csv
+F166,T164,direct,comma sites and r,"2420, .27","2423, .28",undecided,undecided,0,undecided,t164_paired.csv
+F167,T165,direct,disputed sites and r,"796, .27","796, .27",undecided,undecided,0,undecided,t164_paired.csv
+F168,T166,direct,hand / section p,.006 / .002,.006 / .002,supported,supported,0,supported,t164_paired.csv
+F169,T167,direct,"hand 4 ligature share, position p","1.20%, .014","1.11%, .016",supported,supported,0,supported,t164_paired.csv
+F207,T205,direct,"fixed B lag 1 / lag 2, passing rows","1.24 / 1.54, 2 of 540","1.25 / 1.57, 2 of 540",supported,supported,0,supported,t205_paired.csv
+F296,T294,direct,"page hits exact / one edit, quire hits","5 / 25 of 225, 0","6 / 26 of 226, 0",exploratory,exploratory,0,exploratory,t294.md
+F337,T328,direct,gap pairs and junction z,"732, 1.3074","732, 1.3074",refuted,refuted,0,refuted,t328_paired.csv
+F360,T338,direct,B excess and p,"-1.13, .9400","-1.09, .9328",refuted,refuted,0,refuted,t338_paired.csv
+F361,T339,direct,any flag ratio and p,".93, .9162",".92, .9214",refuted,refuted,0,refuted,t338_paired.csv
+F414,T386,direct,"triples, copy-run K","2600, -.005789","2603, -.005763",refuted,refuted,0,refuted,t386_paired.csv
+F441,T413,direct,ZL events and upper p,"695, .8064","700, .8743",refuted,refuted,0,refuted,t413_paired.csv
+F506,T434,direct,B H and interval,"+.022 [.005,.037]","+.022 [.006,.037]",refuted,refuted,0,refuted,t434_paired.csv
+F542,T456,reference,32747-token reference MI / singleton share,.18615 / .676840,.185852 / .676444,supported,supported,0,supported,t456_paired.csv
+F691,T621,direct,rare final z / ch z,2.68 / 4.56,2.60 / 4.64,refuted,refuted,0,refuted,t621_paired.csv
+F717,T638,direct,"ZL difference, p",".075, .0788",".075, .0788",undecided,undecided,0,undecided,t638_paired.csv
+F750,T672,direct,mirror lower percentiles,-.005278 / -.002124 / -.000187,-.005479 / -.002055 / -.000181,refuted,refuted,0,refuted,t672_paired.csv
+F821,T726,descriptive,"labels, hits / pairs and O/E","39 / 643, 1.229","45 / 759, 1.213",labels carry it,guard stop,0,supported,t726_paired.csv
+F850,T754,direct,ZL joined minus read MI z / same z,-14.157 / +2.540,-19.962 / +2.771,mixed,mixed,0,undecided,t754_paired.csv
+F852,T760,direct,B pairs and O/E,"393, 1.044","396, 1.040",independent,independent,0,refuted,t760_paired.csv
+F853,T762,inventory,written ZL head lines / words,712 / 6740,716 / 6753,inventory only,inventory only,0,supported,t762_paired.csv
+F871,T779,direct,"labels, D","61, .027432","64, .027330",lexical,lexical,0,exploratory,t779_paired.csv
+F877,T784,direct,ZL equal / adjacent pairs,43 / 251,44 / 254,page scale,untestable,1,exploratory,t784_paired.csv
+F916,T828,direct,ZL3b D / p,7 / 0.15248,8 / 0.12219,refuted,refuted,0,refuted,t828_scores.csv
+F919,T831,direct,ZL3b tokens / Q,37336 / 0.29251,37857 / 0.29280,undecided,undecided,0,undecided,t831_scores.csv
+F931,T843,direct,ZL3b n / rho,236 / -0.3176,238 / -0.3094,supported,supported,0,supported,t843_scores.csv
+F936,T848,direct,ZL3b-B tokens / rho,22782 / -0.2453,22819 / -0.2476,supported,supported,0,supported,t848_scores.csv
+F950,T856,direct,C1 short / scored paragraphs,452 / 258,456 / 258,supported,refuted,1,supported,t856_paired.csv
+F959,T865,direct,ZL3b-B tokens / pairs / delta,23002 / 20536 / 0.0506,23039 / 20562 / 0.0504,refuted,refuted,0,refuted,t865_scores.csv

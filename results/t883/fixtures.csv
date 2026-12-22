@@ -1,0 +1,237 @@
+module,line,pattern,result,numeric,fRos,expanded
+absence_test,35,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+absence_test,38,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+anomaly_map,16,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+chant_key,124,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+chant_lib,49,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+chant_match,31,"<(f\d+[rv]\d?\.\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+fold,29,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+nulls_hapax_confirm,18,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+nulls_hapax_confirm,20,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+prep,55,<(f\w+)\.,accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+prep3,7,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+prep3,10,<(f\w+)\.,accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+repeat_screen,70,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+repeat_screen,73,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+soggetto,55,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t043_tallies,29,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t051_uniformity,32,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t065_scribes,13,<(f\d+[rv]\d?)>\s.*,drops,header,,header
+t072_uncertain,18,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t072_uncertain,20,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t086_087_line_shape,15,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t086_087_line_shape,17,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t088_labels,12,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?L\w?>\s*(.*)",drops,L0 +L0,,L0 +L0
+t093_094_145_146_148,64,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?L\w?>\s*(.*)",drops,L0 +L0,,L0 +L0
+t127_129_092,36,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t127_129_092,38,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t130_133,13,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t130_133,15,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t153_odd,10,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t162_169,12,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t201_205,166,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t201_205,168,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t294_catchwords,10,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t294_catchwords,12,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t322_stacked_margin,19,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P(\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t328_gap_junction,16,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t328_gap_junction,18,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t338_339,22,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t338_339,24,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t382_f116v_cribs,37,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t383_hands,24,<(f\d+[rv]\d?)>\s.*<!(.*)>,drops,header,,header
+t383_rare,36,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w)\w*>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t384_ring_junction,20,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t384_ring_junction,22,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)([A-Z])(\w?)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t385_ax_minims,13,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t385_common,15,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t385_common,28,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t385_common,43,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?(L\w?)>\s*(.*)",drops,L0 +L0,,L0 +L0
+t386_common,16,<(f\d+[rv]\d?)>\s.*\$I=(\w),drops,header,,header
+t390_star_labels,24,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?(L\w?)>\s*(.*)",drops,L0 +L0,,L0 +L0
+t409_label_closers,17,"<(f\w+?)\.(\d+),[@+=*&~]?([A-Z])\w*>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t413e_ink_dip,22,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t414_load,24,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t414_load,26,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t414_load,39,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t414_load,48,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t414_load,50,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t418c_short_line_end,29,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t418c_short_line_end,37,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t432_zodiac_count,25,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)Lz>\s*(.*)",other filter,,,
+t432b_zodiac_checks,20,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(L\w?)>\s*(.*)",drops,L0 +L0,,L0 +L0
+t434_load,13,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t434_load,14,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t434_load,47,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)(L\w?)>\s*(.*)",drops,L0 +L0,,L0 +L0
+t434f_unsteered_starts,43,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)([RC]\w?)>\s*(.*)",drops,Cc,,Cc
+t435_zodiac_room,29,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)Lz>\s*(.*)",other filter,,,
+t435_zodiac_room,78,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)Lz>\s*(.*)",other filter,,,
+t442_ivtff,17,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t442_ivtff,18,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)([A-Z]\w?)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t451_label_names,20,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?(L\w?)>\s*(.*)",drops,L0 +L0,,L0 +L0
+t456_gates,69,"<f\d+[rv]\d?\.\d+,[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t456_replicate,17,"<f\d+[rv]\d?\.\d+,[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t456_replicate,17,"<f\d+[rv]\d?\.\d+,[@+*=~&]?[A-Z]\w?>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t458_signatures,30,^<(f\d+[rv]\d?)[\.\w]*>,drops,header,,header
+t458_signatures,36,(f\d+[rv]),drops,atom,,atom
+t459_hands,13,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t463_slots,26,"<(f\w+)\.(\w+),([@+*=~&/!]?)([A-Z]\w?)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t463_slots,27,<(f\w+)>\s*<!(.*)>,accepts,header,header,header
+t464_lib,9,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&-]?)([A-Z]\w?)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t476_key_order,28,<(f\d+[rv]\d?)>\s+<!(.*)>,drops,header,,header
+t476_key_order,33,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t477_one_key_per_sheet,26,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t482_tetractys,10,"<(f\w+?)\.(\d+),([@+=*&~]?)([A-Z]\w*)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t482_tetractys,25,<(f\w+)>\s+<!,accepts,header,header,header
+t495_decan_arcs,8,"<(f\w+?)\.(\d+),([@+=*&~]?)([A-Z]\w*)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t495_decan_arcs,10,<(f\w+)>\s+<!,accepts,header,header,header
+t519_one_key_per_quire,18,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t558_it2a_split,199,"<f\d+[rv]\d?\.\d+,",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t621_forms,22,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t621_forms,25,"<(f\d+[rv]\d?)\.\d+,([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t629_controls,47,<f\w+>\s+<!,accepts,header,header,header
+t629_controls,51,"<f\w+\.\d+\w*,.P",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t638_marks,24,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t638_marks,45,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t640_line_copy,87,<(f\d+[rv]\d?)>\s.*\$,drops,header,,header
+t640_line_copy,90,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t646_explore,36,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t648_numbers,85,\b[TF]\d{3}\w*|\bf\d+[rv]?\b|https?://\S+|\]\([^)]*\),drops,atom,,atom
+t656_vocab,26,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t656_vocab,30,"<(f\d+[rv]\d?)\.\d+,[@+*=~&/!]?[A-Z]\w?>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t657_rate,31,^<(f\d+[rv]\d?)[\.\w]*>,drops,header,,header
+t657_rate,37,(f\d+[rv]),drops,atom,,atom
+t726_labels,31,<(f\d+[rv]\d?)>,drops,header,,header
+t726_labels,32,"<(f\d+[rv]\d?)\.(\d+[a-z]?),([@+*=~&]?)([A-Z])(\w)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t729_marks,8,"<(f\d+[rv]\d?\.\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t732_transfer,37,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t732_transfer,41,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t734_joined,206,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t734_joined,210,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t734_rows,18,"^<[^>]+\.\d+,[^>]+>",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t734_rows,22,"<[^>]*>|,",accepts,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc
+t738_after,21,<(f\w+)>.*\$L=([AB]),accepts,header,header,header
+t738_after,24,"<(f\w+)\.\d+,[@+*=~&]?P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t738_gaps,59,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t738_gaps,63,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t741_after,22,"<(f\w+)\.\d+,[@+*=~&]?P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t741_edges,26,f\d+[rv],drops,atom,,atom
+t742_pairs,39,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t742_pairs,40,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t754_join,54,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t754_join,58,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t757_coverage,21,^<f\d+[rv]\d?\.,drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t757_edits,13,"^<([^>]+)\.(\d+),([^>]+)>",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t757_edits,55,"<[^>]*>|,",accepts,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc
+t760_heads,56,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t760_heads,60,"<(f\d+[rv]\d?)\.\d+,[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t762_rerun,58,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t762_rerun,62,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t763_units,34,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t763_units,36,<(f\d+[rv]\d?)>,drops,header,,header
+t763_units,43,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t763_units,114,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t763_units,118,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t763_units,379,<(f\d+[rv]\d?)>,drops,header,,header
+t776_prefix,66,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t778_restart,64,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t779_lead,41,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t779_lead,100,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t781_stars,26,"<(f[\w.]+),[@+*=&~/!]P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t781_stars,38,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t782_plant,52,<(f\d+[rv]\d?)>\s.*\$I=(\w),drops,header,,header
+t783_comments,17,"^<(f\w+\.\d+),[@+*=&~/!]?P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t783_comments,18,^<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t784_pairsize,16,<(f[0-9a-z]+)>\s+<!(.*)>,drops,header,,header
+t784_pairsize,21,"<(f[0-9a-z]+)\.(\d+),[@+*=&-]([A-Za-z]\w)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t785_rerun,32,"<f\d+[rv]\d?\.\d+,",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t786_tags,66,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t786_tags,153,"<(f\w+)\.\d+,[@+*=~&]?(R|C|L)\w*>\s*(.*)",accepts,L0 +L0 Cc,L0 +L0 Cc,L0 +L0 Cc
+t787_sheet,17,<(f[0-9a-z]+)>\s+<!(.*)>,drops,header,,header
+t787_sheet,22,"<(f[0-9a-z]+)\.(\d+),[@+*=&-](P\w?)>",drops,Pb +Pb,,Pb +Pb
+t788_forms,22,<(f\w+)>\s+<!.*?\$Q=(\w),accepts,header,header,header
+t788_forms,23,"<(f[\w.]+),[@+*=&~/!]P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t790_phrase,17,<(f[0-9a-z]+)>\s+<!(.*)>,drops,header,,header
+t790_phrase,20,"<(f[0-9a-z]+)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t791_shapes,27,<(f\w+)>\s+<!(.*?)>,accepts,header,header,header
+t791_shapes,28,"<(f[\w.]+),[@+*=&~/!]P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t792_audit,161,<(f\d+[rv]\d?)>,drops,header,,header
+t793_gaps,16,"^<(f\w+)\.(\d+),([^>]+)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t794_paragraphs,14,"^<(f\w+)\.(\d+),([@+*=~&/!-]?)P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t794_paragraphs,35,"^<f\w+\.\d+,.?P",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t797_source,26,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t797_source,30,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t799_quire,21,<(f[0-9a-z]+)>\s+<!(.*)>,drops,header,,header
+t800_padding,19,<(f\w+)>\s+<!(.*?)>,accepts,header,header,header
+t800_padding,20,"<(f\w+)\.\w+,[@+*=&~/!]P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t801_audit,47,"^<(f\w+)\.(\d+),([@+*=~&/!-]?)P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t801_audit,103,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t801_audit,116,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t801_audit,135,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t801_audit,161,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t801_audit,165,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t802_audit,129,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t802_audit,133,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t802_audit,146,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t806_tie,21,<(f\w+)>\s+<!(.*?)>,accepts,header,header,header
+t806_tie,22,"<(f\w+)\.\w+,[@+*=&~/!]P\w?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t807_branches,18,"^<(f\w+)\.(\d+),([^>]+)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t807_findings,48,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t807_findings,49,"<(f[0-9a-z]+)\.(\d+),[@+*=~&]?(P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t807_findings,139,<(f\d+[rv]\d?)>,drops,header,,header
+t807_units,143,<(f\d+[rv]\d?)>,drops,header,,header
+t807_units,144,<(f\d+[rv]\d?)>,drops,header,,header
+t808_order,131,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t808_order,135,"<(f\d+[rv]\d?)\.\d+,([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t808_order,238,f\d+[rv],drops,atom,,atom
+t808_order,398,^\| [^|]+ \| (f\d+[rv](?: f\d+[rv])+?) \| \d,other filter,,,
+t809_independent,85,f[0-9a-z]+,drops,atom,,atom
+t809_independent,87,f\d+[rv]\d?,drops,atom,,atom
+t809_slots,52,<(f\d+[rv]\d?)>\s,drops,header,,header
+t809_slots,55,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t809_slots,57,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t810_register,35,<(f[0-9a-z]+)>\s+<!(.*)>,drops,header,,header
+t810_register,37,"<(f[0-9a-z]+)\.(\d+),([^>]*)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t813_variants,19,"<(f[0-9a-z]+)\.(\d+),([@+*=~&]?P\w?)>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t813_variants,20,"<f\w+\.\d+,[^>]+>",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t815_gate,24,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+t815_gate,25,<(f\d+[rv]\d?)>\s,drops,header,,header
+t815_gate,26,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t824_gate,21,"<(f[0-9a-z]+)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+t825_above,24,"<f\w+\.\w+,[@+*=&~/!](P\w?)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t827_direction,29,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t827_direction,31,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t828_direction,29,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t828_direction,31,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t830_turnkind,30,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t830_turnkind,32,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t831_squares,26,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t831_squares,28,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t834_menzerath,30,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t834_menzerath,32,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t837_audit,15,\bf\d+[rv]?(?:\.\d+)?\b,drops,atom,,atom
+t840_check,28,"<[^>]*>|[.,{}]",accepts,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc,header Pb L0 +Pb +L0 Cc
+t840_gate,58,"^<f\w+\.\d+,[^A-Z]?L\w*>",accepts,L0 +L0,L0 +L0,L0 +L0
+t843_menzerath,32,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t843_menzerath,34,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t848_brevity,41,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t848_brevity,43,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t855_recount,8,"<(f\w+)\.(\d+),([@+*=~&]?)(P\w*)>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t855_recount,9,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t855_recount,32,f\d+[rv]\d?,drops,atom,,atom
+t856_recount,18,^<(f[0-9]+[rv][0-9]*)>\s+<!(.*)>,drops,header,,header
+t856_recount,19,"^<(f[0-9]+[rv][0-9]*)\.([0-9]+),(.)P(.)>\s*(.*)$",drops,Pb +Pb,,Pb +Pb
+t857_recount,50,<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t857_recount,52,f\d+[rv]\d?,drops,atom,,atom
+t857_recount,54,"<(f\w+)\.(\d+),([@*+=&])(\w)(\w)>\s*(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+t858_recount,18,^<(f\w+)>\s+<!(.*)>,accepts,header,header,header
+t858_recount,19,"^<(f\w+)\.[^,>]+,.P.?>\s*(.*)",accepts,Pb +Pb,Pb +Pb,Pb +Pb
+t859_surprisal,41,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t859_surprisal,43,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t865_alternation,34,<(f\d+[rv]\d?)>\s*<!(.*)>,drops,header,,header
+t865_alternation,36,"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(\w+)>\s*(.*)",drops,Pb L0 +Pb +L0 Cc,,Pb L0 +Pb +L0 Cc
+t877_recount,30,"<([^.,>]+)>\s*<!(.*)>",accepts,header,header,header
+t877_recount,35,"<([^.,>]+)\.[^,>]+,[^A-Za-z]*([A-Za-z]\w*)>(.*)",accepts,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc,Pb L0 +Pb +L0 Cc
+vx,30,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
+vx,33,"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)",drops,Pb +Pb,,Pb +Pb
+water_test,24,<(f\d+[rv]\d?)>\s.*\$L=([AB]),drops,header,,header
