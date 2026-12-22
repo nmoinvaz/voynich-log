@@ -2,7 +2,7 @@
 
 Their Java source is copied to a temporary folder, one expression is replaced so a page can have its own line count, and it is
 built there with the driver below. The driver runs one batch after another in one process.
-Usage: python3 -I -B t457_batches.py SCRIPTS DL OUTDIR WORKDIR [--java DIR]   (needs scikit-learn only through t457_topics)"""
+Usage: python -I -B t457_batches.py SCRIPTS DL OUTDIR WORKDIR [ARM ...] [--java DIR]   C2 runs first each time; WORKDIR must be new."""
 import argparse, hashlib, json, math, random, re, shutil, subprocess, sys
 from pathlib import Path
 
@@ -182,6 +182,7 @@ def main():
     ap = argparse.ArgumentParser()
     for a in ("scripts", "dl", "out", "work"):
         ap.add_argument(a, type=Path)
+    ap.add_argument("arms", nargs="*", default=ARMS)
     ap.add_argument("--java", type=Path, default=Path("/opt/homebrew/opt/openjdk/bin"))
     a = ap.parse_args()
     sys.path.insert(0, str(a.scripts))
@@ -196,7 +197,7 @@ def main():
     log = {"C2": {"lines": len(ship), "alone": alone == ship, "after_another_job": after == ship, "pass": alone == ship == after}}
     print(json.dumps(log), flush=True)
     if log["C2"]["pass"]:
-        for arm in ARMS:
+        for arm in a.arms:
             per = [jobs(P, arm, s) for s in SEEDS]
             rows = iter(run(sum(per, []), a.work, a.java, arm))
             log[arm] = {"batches": len(per[0]), "restarts_after_error": 0, "sha256": []}
@@ -212,7 +213,7 @@ def main():
                 if s < (3 if arm == "D" else 1):
                     (a.out / f"{arm}_seed{s}.lines.jsonl").write_text(body)
             print(arm, {k: v for k, v in log[arm].items() if k in ("batches", "restarts_after_error")}, flush=True)
-    (a.out / "generated.json").write_text(json.dumps(log, indent=1) + "\n")
+            (a.out / f"generated_{arm}.json").write_text(json.dumps({"C2": log["C2"], **log[arm]}, indent=1) + "\n")
 
 
 main()
