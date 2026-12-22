@@ -1,0 +1,9 @@
+ZL3b {'pages': 197, 'margins': {'strata': 406, 'lines': 1870, 'top_words': 8749, 'E': 965.69514, 'sd': 20.09086}, 'arms': {'plant': {'supported': 197, 'refuted': 0, 'mean_R': 0.90011, 'R_range': [0.85831, 0.94707]}, 'no plant': {'supported': 1, 'refuted': 180, 'mean_R': 0.99875, 'R_range': [0.9444, 1.05727]}}, 'checks': {'plant supported >= 160': True, 'no plant supported <= 5': True, 'no plant refuted >= 140': True}}
+IT2a {'pages': 196, 'margins': {'strata': 398, 'lines': 1869, 'top_words': 8507, 'E': 937.53601, 'sd': 19.59612}, 'arms': {'plant': {'supported': 198, 'refuted': 0, 'mean_R': 0.89944, 'R_range': [0.8479, 0.94699]}, 'no plant': {'supported': 1, 'refuted': 186, 'mean_R': 0.99942, 'R_range': [0.94183, 1.06876]}}, 'checks': {'plant supported >= 160': True, 'no plant supported <= 5': True, 'no plant refuted >= 140': True}}
+Latin {'mean_R': 0.99638, 'calls': 1, 'p_below_01': 1}
+Italian {'mean_R': 0.99809, 'calls': 1, 'p_below_01': 1}
+German {'mean_R': 1.00299, 'calls': 0, 'p_below_01': 0}
+English {'mean_R': 0.97771, 'calls': 0, 'p_below_01': 0}
+Pliny {'mean_R': 0.99958, 'calls': 0, 'p_below_01': 0}
+timm supported 19 of 20 median R 0.90833
+gate and controls pass True
