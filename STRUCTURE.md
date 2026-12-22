@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T505. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T509. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -339,4 +339,5 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T501: the sheet walk's excess of near-identical neighbors comes from fingers that keep their row; a scribe who almost always moves (stay .05) matches near-repeats in A and B, but then the walk loses its word-to-word information (word-pair MI +.010 vs +.060) (F569).
 - 2026-12-21: T503 (supported by its rule): a sheet copied quire to quire with a fifth of its rows revised toward parts already common gives vocabulary drift at the Voynich's size without swelling the word stock; misses 3 of 12 on A and 1 on held-out B, the best match yet. Still fails one-off words (B .393 vs .679), uses a fitted chart, and part of its drift is the sheet narrowing (F570).
 - 2026-12-21: T504: a cipher scribe who favors a few cards and runs 12% of words together reaches the Voynich's share of one-off words in held-out B (68.6% vs 67.9%), with coupling kept and a reader at 99.3%+; too few of the one-off words split into two common words, and h2 rises out of B's band (F572).
+- 2026-12-21: T509 (supported by its rule, post hoc): a real, decryptable cipher of Latin (Naibbe tables picked by the last glyph through a chart drawn up in advance, a few cards heavily favored, 6% of words run together) reproduces Currier B's one-off words, their splits into common words and its coupling, missing 3 of 12 traits (word-pair MI too high, near-repeats, drift). A mechanism, not a reading (F575).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
