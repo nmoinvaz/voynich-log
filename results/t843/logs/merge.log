@@ -1,0 +1,9 @@
+control,units,calls_or_rho,bar_or_p,result
+latin-supported,1000,0,30,pass
+latin-reversed,1000,0,30,pass
+timm-supported,1000,0,30,pass
+timm-reversed,1000,1,30,pass
+latin-plant,1000,1000,900,pass
+dios,1944,-0.6514,0.0001,info
+apicius,185,-0.0306,0.3450,info
+positive-control,,,one of dios or apicius rho <= -.15 and p <= .05,pass
