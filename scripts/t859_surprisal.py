@@ -154,11 +154,11 @@ def calibrate(cell, y, sign, target, label):
     rng = nrng(f"cal:{label}:{sign}:{target:.4f}"); au, ai = cell.point(); zs = [(rng.permutation(y), rng.standard_normal(cell.n)) for _ in range(CALCOPIES)]
     def mean_rho(m): return float(np.mean([partial(unit(plant(cell, yp, sign, z, m)), au, ai) for yp, z in zs]))
     far = mean_rho(1.0)
-    if (far < target) if target > 0 else (far > target): return 1.0, far
+    if (far < target) if sign > 0 else (far > target): return 1.0, far
     lo, hi = 0.0, 1.0
     for _ in range(24):
         m = (lo + hi) / 2; r = mean_rho(m)
-        if (r < target) if target > 0 else (r > target): lo = m
+        if (r < target) if sign > 0 else (r > target): lo = m
         else: hi = m
     m = (lo + hi) / 2; return m, mean_rho(m)
 
@@ -190,9 +190,10 @@ NUNITS = {"law": COPIES, "rev": COPIES, "scr": COPIES, "ref": REFCOPIES}
 
 
 def cmd_gates(P, out, repo, dl, arg):
-    k = int(arg or 0); name = sorted(cells(P))[k]; w, s = cells(P)[name]; c = Cell(w, s, glyphs); T = targets(out)[name]
+    only = arg.split(":")[1] if ":" in arg else None; k = int(arg.split(":")[0] or 0)
+    name = sorted(cells(P))[k]; w, s = cells(P)[name]; c = Cell(w, s, glyphs); T = targets(out)[name]
     bs = c.bootstrap(nrng(f"boot:{name}"), GBOOT); rows = []; cal = {}
-    for g in GATES:
+    for g in (GATES if not only else (only,)):
         for i in range(NUNITS[g]):
             rnd = nrng(f"{name}:{g}:{i}"); yp = rnd.permutation(c.y); m = ""
             if g != "scr":
@@ -202,6 +203,7 @@ def cmd_gates(P, out, repo, dl, arg):
             t = test(c, yp, rnd, DRAWS, bs if g == "ref" else None)
             rows.append([name, g, i, f"{t['rho']:.6f}", f"{t['p_pos']:.6f}", f"{t['p_neg']:.6f}", f"{t['hi']:.6f}", m if m == "" else f"{m:.5f}"])
         print("done", name, g, len(rows), flush=True)
+    if only: rows = [r for r in csv.reader(open(out / f"gates_{name}.csv")) if r[1] != only] + rows
     with open(out / f"gates_{name}.csv", "w", newline="") as f: csv.writer(f).writerows(rows)
 
 
