@@ -75,3 +75,34 @@ each stratum is the initial count dot product divided by the number
 of pairs. These intervals isolate page variation and do not replace
 the seeded T389 point estimates or their decision threshold. Show the
 Voynich beside this panel and retain F464's quire-level caution.
+
+## Post-observation sensitivity check requested on #297
+
+The original power list was frozen at `436cef2` before scoring. The mean
+planted peaks at a common copying probability were much larger than ZL's
+observed peak. When the coordinator asked for a matched-peak gate, observed
+values had printed and I had seen the first eight rows, F1 through D2. This
+addition is post-observation. Keep the registered verdict and give a second
+verdict under the following fixed rule. Do not rescore or change the observations.
+
+Use twenty separate calibration bases from Random(2694), under the same
+shuffling rule as before. Give each eligible lower slot one uniform draw
+per base, held fixed across rates. Ignore the mix draw since mix is zero.
+For each rate, copy the current upper initial when the uniform is below the
+rate, in T371 order. Use the same 1,000 seeded permutations for the peak.
+For fitting only, total the matches over those permutations using the number
+of times each upper and lower slot were paired. Check against the original
+batch on a toy. Check copying against T371 with the same uniforms.
+
+Start at rates 0 and .0191. Evaluate nine successive midpoints, updating
+the lower bound if the calibration mean peak is below .053 and the upper
+bound otherwise. Choose the evaluated rate with mean peak nearest .053,
+breaking ties toward the lower rate. Keep all evaluated means. The means
+are discrete, so exact equality is not required. Flag unbracketed targets.
+
+At the chosen rate rerun the gate on exactly the original twenty seed-694
+bases. Reproduce the original random stream through the .0191 injections,
+saving the state before each injection for the matched-rate copy. Verify
+every unplanted result against the original. Report attained mean peaks
+and both pass lists. Apply the same detection and verdict rules. Never
+choose rates using detection counts or observed comparison scores.
