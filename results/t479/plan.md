@@ -43,3 +43,9 @@ Diagnosis on the Latin B control: the beam reports the rank of the true key at e
 - **Kicks.** After the beam's coordinate descent, reset 1-4 values at random, descend, keep what improves, stop after 200 tries without gain.
 
 The gain stays the mean trigram log-probability, real minus shuffled. The fitness gain is reported beside it. All controls are rerun with this solver.
+
+## Run notes
+- The 14 further languages (German onward) ran without the annealer (`T479_RESTARTS=0`), the same for their controls and Voynich runs.
+- Layouts A and B of those languages ran as separate processes. Some jobs ran longer than 20 minutes under machine load above 150.
+- N = 26 variants are not counted as separate languages in the rule.
+- `check.json` is exploratory, chosen after seeing the Czech A share.
