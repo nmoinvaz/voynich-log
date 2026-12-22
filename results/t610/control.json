@@ -1,0 +1,61 @@
+{
+ "binaries": {
+  "new": "236cb018ca926b46184fe3a9dce61e47d9ad3fe736e7d93bae0f71b29963171a",
+  "base": "ea5f8183d63c64ca12c931a6eb3b6437a0c80383e2ff6960c4bc944f673c05a8"
+ },
+ "moves": 1000000,
+ "restarts": 128,
+ "controls": [
+  {
+   "control": "unknown id semantics (score mode)",
+   "unknown": 10,
+   "tokens": 60,
+   "expected": [
+    -99.00263945563321,
+    -113.40688049396829
+   ],
+   "got": {
+    "new id -1": [
+     "-99.0026394556",
+     "-113.4068804940"
+    ],
+    "base id -1": [
+     "-99.0026394556",
+     "-113.4068804940"
+    ],
+    "new id -2": [
+     "-99.0026394556",
+     "-113.4068804940"
+    ],
+    "base id -2": [
+     "-99.0026394556",
+     "-113.4068804940"
+    ]
+   },
+   "passed": true
+  },
+  {
+   "control": "byte-identical stdout, T587 mdl seed 0 input",
+   "input_bytes": 189132,
+   "tokens": 28959,
+   "ids_minus1": 955,
+   "ids_minus2": 0,
+   "stdout_bytes": 1939,
+   "sha256_new": "6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2",
+   "sha256_base": "6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2",
+   "passed": true
+  },
+  {
+   "control": "mdl blind, T580 seed 0, new binary",
+   "acc": 0.12582492659243538,
+   "t587": 0.12582492659243538,
+   "passed": true
+  },
+  {
+   "control": "true splits, T580 seed 0, new binary",
+   "acc": 0.9902317062534524,
+   "bar": 0.98,
+   "passed": true
+  }
+ ]
+}

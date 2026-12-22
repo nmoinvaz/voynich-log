@@ -1,0 +1,4 @@
+pass {'control': 'unknown id semantics (score mode)', 'unknown': 10, 'tokens': 60, 'expected': [-99.00263945563321, -113.40688049396829], 'passed': True}
+pass {'control': 'byte-identical stdout, T587 mdl seed 0 input', 'input_bytes': 189132, 'tokens': 28959, 'ids_minus1': 955, 'ids_minus2': 0, 'stdout_bytes': 1939, 'sha256_new': '6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2', 'sha256_base': '6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2', 'passed': True}
+pass {'control': 'mdl blind, T580 seed 0, new binary', 'acc': 0.12582492659243538, 't587': 0.12582492659243538, 'passed': True}
+pass {'control': 'true splits, T580 seed 0, new binary', 'acc': 0.9902317062534524, 'bar': 0.98, 'passed': True}
