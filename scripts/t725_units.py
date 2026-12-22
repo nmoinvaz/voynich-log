@@ -198,7 +198,9 @@ def fixture(fault):
 
 def load(repo, dl):
     data = parts.baseline(repo, dl, "")
-    cells = {(key, s): Cell(data[key][s]) for key in data for s in SAMPLES}
+    # Cell tests the word in slot 0, so final lines are reversed to put the last word there.
+    cells = {(key, s): Cell([(p, w[::-1] if s == "Final" else w) for p, w in data[key][s]])
+             for key in data for s in SAMPLES}
     later = {}
     for key, blocks in lines.voynich(repo, dl):
         rows = list(later_rows(blocks))
