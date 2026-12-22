@@ -1,0 +1,34 @@
+## T581 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. x 0.25, p_h 0.05, B seed 900, against `results/t580/B_seed900`: lines byte-identical, layout byte-identical; reader 99.2185%, recorded 99.2185%; shared 0, edges changed 0, over limit 0 (pass).
+2. The reader bar of 98.5% is checked on every later text (`grid.json`, `verdict.json`).
+stage controls exit 0
+1 / 12 x050_h025_B_seed480 (0.9927, 0.413, 2480, 0.593, 0.244, 0.355, ['wordmi'])
+2 / 12 x050_h025_B_seed481 (0.9949, 0.389, 2685, 0.604, 0.262, 0.37, ['halves'])
+3 / 12 x050_h025_B_seed482 (0.9937, 0.415, 2426, 0.596, 0.253, 0.38, ['wordmi', 'halves'])
+4 / 12 x050_h038_B_seed480 (0.9918, 0.476, 2496, 0.6, 0.253, 0.359, ['wordmi'])
+5 / 12 x050_h038_B_seed482 (0.9939, 0.442, 2508, 0.599, 0.258, 0.385, ['wordmi', 'halves'])
+6 / 12 x050_h038_B_seed481 (0.9949, 0.458, 2683, 0.605, 0.258, 0.374, ['halves'])
+7 / 12 x075_h025_B_seed480 (0.9923, 0.39, 2616, 0.635, 0.277, 0.364, ['wordmi'])
+8 / 12 x075_h025_B_seed481 (0.9943, 0.392, 2842, 0.641, 0.292, 0.379, ['R', 'halves'])
+9 / 12 x075_h025_B_seed482 (0.9923, 0.37, 2662, 0.642, 0.284, 0.389, ['R'])
+10 / 12 x075_h038_B_seed480 (0.9923, 0.505, 2634, 0.636, 0.278, 0.368, ['wordmi'])
+11 / 12 x075_h038_B_seed481 (0.9953, 0.435, 2863, 0.645, 0.295, 0.386, ['R', 'halves'])
+12 / 12 x075_h038_B_seed482 (0.9924, 0.447, 2623, 0.633, 0.283, 0.393, ['R'])
+unsound: []
+stage grid exit 0
+chosen 0.5|0.025 eligible 
+1 / 10 x050_h025_B_seed910 (0.9929, 0.457, 2453, 0.589, 0.244, 0.36, ['wordmi'])
+2 / 10 x050_h025_B_seed911 (0.9939, 0.422, 2600, 0.615, 0.256, 0.371, ['near', 'halves'])
+3 / 10 x050_h025_B_seed912 (0.991, 0.419, 2496, 0.601, 0.256, 0.357, ['wordmi', 'halves'])
+4 / 10 x050_h025_B_seed913 (0.9939, 0.404, 2569, 0.616, 0.258, 0.352, ['wordmi', 'halves'])
+5 / 10 x050_h025_A_seed910 (0.9919, 0.276, 2613, 0.653, 0.218, 0.356, ['edge', 'R', 'wordmi', 'halves'])
+6 / 10 x050_h025_B_seed914 (0.9928, 0.403, 2439, 0.603, 0.252, 0.356, ['wordmi', 'halves'])
+7 / 10 x050_h025_A_seed911 (0.9918, 0.253, 2598, 0.619, 0.197, 0.364, ['edge', 'R', 'halves'])
+8 / 10 x050_h025_A_seed912 (0.9912, 0.209, 2547, 0.633, 0.206, 0.353, ['edge', 'R', 'wordmi', 'halves'])
+9 / 10 x050_h025_A_seed913 (0.9928, 0.277, 2592, 0.626, 0.21, 0.346, ['edge', 'R', 'wordmi', 'halves'])
+10 / 10 x050_h025_A_seed914 (0.9899, 0.238, 2622, 0.643, 0.202, 0.356, ['edge', 'R', 'wordmi', 'halves'])
+verdict: undecided {'B': {'edge_trait': 5, 'R_trait': 5, 'types': 2496.0, 'singletons': 0.6033397870280736, 'split': 0.41875, 'edge': 0.2556054417175436, 'misses': 2, 'reader': 0.9910023136907652, 'holds': {'edge': True, 'R': True, 'types': True, 'singletons': False, 'split': True, 'misses': False}}, 'A': {'edge_trait': 0, 'R_trait': 0, 'types': 2598.0, 'singletons': 0.6329022988505747, 'split': 0.25257731958762886, 'edge': 0.2056829986053378, 'misses': 4, 'reader': 0.9898607307266476, 'holds': {'edge': False, 'R': False, 'types': False, 'singletons': True, 'split': True, 'misses': False}}}
+stage verdict exit 0
