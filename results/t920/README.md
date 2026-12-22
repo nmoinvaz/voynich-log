@@ -53,9 +53,9 @@ Changed after the first run:
 
 Judgments:
 
-* U8 and U10 do not change a number. U3 and U4 change only the count of strata of one (917 or 919 against 918).
+* U8 and U10 do not change a number. U3 and U4 fail 2 checks each, the first at ZL3b's count of strata of one (917 or 919 against 918).
 * U1, U2, U5, U6, U7 and U9 matter.
-* The number of tokens that the band counts over (U7) matters only through the strata count.
+* U7 fails 4 checks, the first at ZL3b's strata count (4382 against 4376).
 
 ## Beside, not decisive
 
