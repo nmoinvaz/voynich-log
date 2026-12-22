@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 430, in <module>
+    main()
+    ~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 421, in main
+    passed = gate(ready, args.mutate)
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 277, in gate
+    weight, hits, mean = detections(data, null, fault, name, lg)
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 308, in detections
+    weight, copies = plant(data, fault)
+                     ~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 209, in plant
+    check(abs(tilted_mean(tables, weight) - PLANT * e) < 1e-6 * e, "tilt misses its target")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 29, in check
+    raise ValueError(label)
+ValueError: tilt misses its target

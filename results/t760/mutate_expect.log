@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 430, in <module>
+    main()
+    ~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 418, in main
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 226, in fixture
+    check(abs(expected(known, links, fault) - sum(every) / len(every)) < 1e-12, "expectation")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t760_heads.py", line 29, in check
+    raise ValueError(label)
+ValueError: expectation

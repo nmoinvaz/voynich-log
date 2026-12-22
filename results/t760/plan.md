@@ -43,6 +43,20 @@ number of same-class pairs, with λ set so that expected O over all pages is
 1.3 E. This keeps every page's heads. 20 copies, Random(7601). A copy is
 detected if O/E > 1 and p < .05. Fewer than 16 detections is untestable.
 
+## Gate, amended before any observed count
+
+An exchange within a page can reach only so many same-class pairs. If 1.3 E
+is above that ceiling the plant cannot be made, and the group is untestable.
+ZL A's ceiling is 1.29 E: 50 of its 82 pages with a pair have two
+paragraphs, where the exchange changes nothing.
+
+As a check, the gate also runs on only the pages where the exchange can
+change the count. There 1.3 can be planted in ZL A, and it is detected 7
+times in 20. ZL A is untestable either way. The statistic keeps all pages,
+as the issue fixes it.
+
+An untestable group's numbers are still listed, as description with no call.
+
 ## Decision
 
 Per language, from ZL, in this order.
