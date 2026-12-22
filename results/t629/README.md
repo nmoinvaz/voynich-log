@@ -28,3 +28,15 @@ It does not test words confined to labels or other non-paragraph loci. T303 gene
 eligible pages. Its control therefore cannot check how excluded short pages affect exclusivity.
 The shuffled count comparison holds the original binding-distance curve fixed. Quire and section
 groups with only one complete sheet cannot change partners.
+
+## Reading and discrepancy
+
+The manuscript gives a mixed result. Its rare bands cleared the share threshold, but exclusive
+types did not clear the residual test. The common band also fell below its threshold. Four of five
+positive controls passed both tests. Seed 24 missed the rare-share threshold.
+
+The first attempt to label baseline scores by hand stopped after the main table. The sheet map
+contains four sheets without any same-quire, same-section comparison pair outside the sheet.
+T292 omits them from every score. The hand table now matches that exclusion and was run separately
+with `--baseline-groups`. Both section means agree with [T554](../t554/t554.md).
+An independent count using sets of folio numbers for each type also gave 18 exclusive types.

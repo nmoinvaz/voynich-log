@@ -141,6 +141,8 @@ def main():
     sh = sheets(words, info, pos, langs)
     ctx = keep, langs, pos, sh
     real = baseline(words, ctx, -12.12)
+    if "--baseline-groups" in sys.argv:
+        return by_hand(real, info, *ctx)
     print("# T629 · Words on partner leaves\n")
     print(f"Whole-vocabulary check on {len(real)} sheets passed at {mean(r['x'] for r in real):+.2f}.")
     print("Band entries give mean excess and eligible sheet count. Negative means closer. "
@@ -158,10 +160,19 @@ def main():
               "The manuscript band and exclusive-type tests were withheld.")
         raise SystemExit("Self-copying control failed")
     report("Voynich", words, ctx, real)
-    if len(sh) != len(real):
+    by_hand(real, info, *ctx)
+
+
+def by_hand(real, info, keep, langs, pos, sh):
+    # T292 skips any quire and language with no comparison pair outside a sheet.
+    pages = Counter((pos[k][0], langs[k]) for k in keep)
+    eligible = [row for row in sh if pages[pos[row[2]][0], row[1]] > 4]
+    if len(eligible) != len(real):
         raise ValueError("Some sheets lack comparison pairs")
     groups = defaultdict(list)
-    for (_, lang, *pages), row in zip(sh, real):
+    for (_, lang, *pages), row in zip(eligible, real):
+        if lang != row["L"]:
+            raise ValueError("Section mismatch")
         groups[f"Section {lang}"].append(row["x"])
         hands = sorted({info[k].get("H", "?") for k in pages})
         groups["Hand " + "/".join(hands)].append(row["x"])
