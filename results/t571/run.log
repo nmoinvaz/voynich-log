@@ -1,0 +1,86 @@
+## T571 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. gamma1 arm (r2) against T535 B seed 610: lines byte-identical, layout byte-identical.
+2. Reader on that text: 99.30% (pass).
+wrote alpha_B_seed841 {'recovered': 0.9940235910878112}
+wrote alpha_B_seed840 {'recovered': 0.9944816403389476}
+wrote alpha_B_seed843 {'recovered': 0.9951279566230977}
+wrote alpha_B_seed842 {'recovered': 0.9927152664954667}
+wrote beta1_B_seed840 {'recovered': 0.9949785542420755}
+wrote alpha_B_seed844 {'recovered': 0.9935662726226593}
+wrote beta1_B_seed842 {'recovered': 0.993396572506682}
+wrote beta1_B_seed841 {'recovered': 0.9936566186107471}
+wrote beta1_B_seed843 {'recovered': 0.995573250910234}
+wrote beta1_B_seed844 {'recovered': 0.9941416466157548}
+wrote beta2_B_seed840 {'recovered': 0.9953185479652683}
+wrote beta2_B_seed841 {'recovered': 0.9943643512450852}
+wrote beta2_B_seed842 {'recovered': 0.9935275928934543}
+wrote beta2_B_seed843 {'recovered': 0.9952851193126752}
+wrote beta2_B_seed844 {'recovered': 0.9940370331624647}
+wrote beta3_B_seed840 {'recovered': 0.9946647138822052}
+wrote beta3_B_seed841 {'recovered': 0.9947051114023591}
+wrote beta3_B_seed842 {'recovered': 0.9940254703631886}
+wrote beta3_B_seed844 {'recovered': 0.9935662726226593}
+wrote beta3_B_seed843 {'recovered': 0.9954946695654452}
+wrote gamma1_B_seed841 {'recovered': 0.9943905635648755}
+wrote gamma1_B_seed840 {'recovered': 0.9943770268856575}
+wrote gamma1_B_seed842 {'recovered': 0.9938682458990619}
+wrote gamma1_B_seed843 {'recovered': 0.9954946695654452}
+wrote gamma1_B_seed844 {'recovered': 0.9936447327126269}
+wrote gamma2_B_seed840 {'recovered': 0.995004707605398}
+wrote gamma2_B_seed841 {'recovered': 0.9951769331585846}
+wrote gamma2_B_seed842 {'recovered': 0.9944447356008594}
+wrote gamma2_B_seed843 {'recovered': 0.9953375068758676}
+wrote gamma2_B_seed844 {'recovered': 0.9943770268856575}
+wrote alpha_A_seed840 {'recovered': 0.9939872228485531}
+wrote alpha_A_seed841 {'recovered': 0.9932385296485109}
+wrote alpha_A_seed842 {'recovered': 0.9923573735199139}
+wrote alpha_A_seed843 {'recovered': 0.9941031414173904}
+wrote alpha_A_seed844 {'recovered': 0.9916970216413113}
+wrote beta1_A_seed840 {'recovered': 0.9925377140709722}
+wrote beta1_A_seed841 {'recovered': 0.9931848671854038}
+wrote beta1_A_seed842 {'recovered': 0.993702906350915}
+wrote beta1_A_seed843 {'recovered': 0.9946392194703548}
+wrote beta1_A_seed844 {'recovered': 0.9931433469037926}
+wrote beta2_A_seed840 {'recovered': 0.9931282546840607}
+wrote beta2_A_seed841 {'recovered': 0.993345854574725}
+wrote beta2_A_seed842 {'recovered': 0.9923573735199139}
+wrote beta2_A_seed843 {'recovered': 0.9949072584968371}
+wrote beta2_A_seed844 {'recovered': 0.9930362116991643}
+wrote beta3_A_seed840 {'recovered': 0.9931282546840607}
+wrote beta3_A_seed841 {'recovered': 0.9932921921116179}
+wrote beta3_A_seed842 {'recovered': 0.9930570505920344}
+wrote beta3_A_seed843 {'recovered': 0.9933526321432401}
+wrote beta3_A_seed844 {'recovered': 0.9932504821084208}
+wrote gamma1_A_seed840 {'recovered': 0.9944167069307994}
+wrote gamma1_A_seed841 {'recovered': 0.9946337536892943}
+wrote gamma1_A_seed842 {'recovered': 0.9940258342303552}
+wrote gamma1_A_seed843 {'recovered': 0.99501447410743}
+wrote gamma1_A_seed844 {'recovered': 0.9939468609385044}
+wrote gamma2_A_seed840 {'recovered': 0.9941482793793955}
+wrote gamma2_A_seed841 {'recovered': 0.9929702173329756}
+wrote gamma2_A_seed842 {'recovered': 0.9939181916038752}
+wrote gamma2_A_seed843 {'recovered': 0.9944247882491691}
+wrote gamma2_A_seed844 {'recovered': 0.9918041568459396}
+
+Reader on the 60 arm texts: lowest 99.17%; under 99% or undecodable: none.
+scored alpha_B_seed841 0.158 ['edge', 'R', 'wordmi']
+scored alpha_B_seed840 0.17 ['edge', 'R', 'wordmi']
+scored alpha_B_seed842 0.149 ['edge', 'R', 'wordmi']
+scored alpha_B_seed843 0.169 ['edge', 'R', 'wordmi', 'types']
+scored beta1_B_seed840 0.127 ['edge', 'R']
+scored alpha_B_seed844 0.166 ['edge', 'R', 'wordmi']
+scored beta1_B_seed841 0.121 ['edge', 'R', 'types']
+scored beta1_B_seed842 0.117 ['edge', 'R', 'wordmi']
+scored beta1_B_seed843 0.124 ['edge', 'R', 'near', 'types']
+scored beta1_B_seed844 0.126 ['edge', 'R', 'near', 'types']
+scored beta2_B_seed840 0.142 ['edge', 'R', 'types']
+scored beta2_B_seed841 0.147 ['edge', 'R', 'types']
+scored beta2_B_seed842 0.141 ['edge', 'R', 'near', 'types']
+scored beta2_B_seed843 0.141 ['edge', 'R', 'types']
+scored beta2_B_seed844 0.146 ['edge', 'R', 'types']
+scored beta3_B_seed840 0.128 ['edge', 'R', 'types']
+scored beta3_B_seed841 0.132 ['edge', 'R', 'types']
+scored beta3_B_seed842 0.128 ['edge', 'R', 'wordmi']
