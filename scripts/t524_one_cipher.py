@@ -118,7 +118,6 @@ if __name__ == "__main__":
     md += [f"- {L}: median misses {MED[L]['misses']}; split share {MED[L]['split']:.1%} against half of Voynich's {.5 * V[L]['split']:.1%}" for L in "AB"]
     md += [f"- lowest recovery over the ten seeds: {min(ctl.values()):.2%}", f"- Verdict: {verdict}"]
     (OUT / "t524.md").write_text("\n".join(md) + "\n"); say(md)
-    drop = lambda r: {k: v for k, v in r.items() if k != "t448"}
     (OUT / "t524.json").write_text(json.dumps({
         "voynich": V, "median": MED, "checks": C, "seeds": {f"{L}|{i}": {**scored[L, i], "misses": miss[L, i]} for L, i in jobs},
         "control": cj, "verdict": verdict}, indent=1) + "\n")
