@@ -70,3 +70,16 @@ exchange, plant calibration, page multiplicity and threshold endpoints
 on toys before scoring. Require prior separator inventories, T711
 grouping and independently counted overlaps to agree. Keep deliberate
 errors runnable.
+
+## Source audit requested after scoring
+
+Keep the descriptive sample fixed. Search the archive's unmodified
+`voyn_101.txt` for each selected GC2a locus as a contiguous sequence
+of native symbols. Expand IVTFF high codes to the original single bytes.
+Ignore gaps in both strings during matching. Allow a substring of a
+source line because the conversion split and renumbered loci. Search
+the entire file, even across page names, and require a unique match.
+Report duplicates and failures separately. Check the original comma
+at each shared mark's native offset. Audit every GC gap on matched
+lines alongside. Report any discrepancies by locus. This only tests
+whether the marks predate IVTFF conversion.
