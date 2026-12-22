@@ -33,7 +33,7 @@ The p floor is 1/10,001. The null sd of delta is .0099 (A) and .0067 (B).
 | shuffled false supported / reversed (1,900) | <= 57 each | 0 / 5 |
 | plant on shuffled stretch found (1,000) | >= 900 | 960 |
 
-The eight natural stretches not called supported are Finnish (7 of 10) and German (1 of 10). Finnish deltas run -.046 to +.006, still below every Voynich cell.
+The eight natural stretches not called supported are Finnish (7 of 10) and German (1 of 10). Finnish deltas run -.109 to +.006, still below every Voynich cell.
 
 ## Beside, no verdict
 
@@ -44,7 +44,7 @@ The eight natural stretches not called supported are Finnish (7 of 10) and Germa
 
 - Length does not explain it: ranking inside length classes leaves delta positive in every cell, a little larger.
 - The line opening is not the source: the first-second pairs sit near +.01 to +.02 with intervals reaching -.03 to +.07, so the positive link is in the line's middle.
-- Timm's 20 texts range -.009 to +.029 (median +.011), 7 of 20 reversed at 400-word pseudo-pages. The Naibbe ciphertext is -.014, the only text near the natural side, and still above the supported bar.
+- Timm's 20 texts range -.009 to +.029 (median +.011), 6 of 20 called reversed at 400-word pseudo-pages. The Naibbe ciphertext is -.014, the only text near the natural side, and still above the supported bar.
 
 ## What this does and does not say
 
@@ -55,7 +55,7 @@ The eight natural stretches not called supported are Finnish (7 of 10) and Germa
 ## Deviations
 
 1. After the null sd print the refuted bound moved from the lower bound above -.02 to above -.05, since a scramble would clear -.02 in only about 52% (A) of copies; accepted by the coordinator before any gate.
-2. The tokenizer reads `<->` and `<~>` as spaces (769 and 742 gap marks in IT2a and ZL3b A), unlike T848's parser.
+2. The tokenizer reads `<->` and `<~>` as spaces (769 gap marks in the IT2a P-lines and 742 in ZL3b), unlike T848's parser.
 
 ## Files
 
