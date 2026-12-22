@@ -12,7 +12,8 @@ import vx  # noqa: E402
 from scorecard import structure  # noqa: E402
 from t346_decode import LANGS, bible_letters  # noqa: E402
 
-LAMBDA, RESTARTS, MOVES, WIDTH, BEAMTOK, SOLVABLE, SEED = 1.0, 4, 300_000, 20_000, 8000, .60, 479
+LAMBDA, RESTARTS, MOVES, WIDTH, BEAMTOK, SOLVABLE, SEED = 1.0, int(os.environ.get("T479_RESTARTS", "4")), 300_000, 20_000, 8000, .60, 479
+LAYOUTS = os.environ.get("T479_LAYOUTS", "BA")
 AZ = "abcdefghijklmnopqrstuvwxyz"
 BIN = os.environ.get("T479_BIN", "/private/tmp/t479/sum")
 
@@ -74,7 +75,7 @@ def solve(pages, lm, truth=None, seed=SEED):
     res = {}
     for line in p.stdout.split("\n"):
         if line: f = line.split(); res[f[0]] = dict(fit=float(f[1]), score=float(f[2]), v=[int(x) for x in f[3:]])
-    res["best"] = max(("beam", "anneal"), key=lambda k: res[k]["fit"]); v = res[res["best"]]["v"]
+    res["best"] = max([k for k in ("beam", "anneal") if k in res], key=lambda k: res[k]["fit"]); v = res[res["best"]]["v"]
     res["letters"] = [(sum(v[ix[g]] for g in w) + v[-1]) % lm.A for w in stream]
     res["signs"] = signs; res["words"], res["types"] = len(stream), ntype
     return res
@@ -93,14 +94,14 @@ def job(spec, lm, repo, od):
         pages, truth = control(lm, layout, rnd)
         (od / f"control_{lang}_{layout}.lines.jsonl").write_text("".join(json.dumps([list(w) for w in ln]) + "\n" for pg in pages for ln in pg))
     else: pages = timm(repo) if kind == "negative" else voynich(layout)
-    row = dict(kind=kind, lang=lang, layout=layout, N=lm.A)
+    row = dict(kind=kind, lang=lang, layout=layout, N=lm.A, anneal_restarts=RESTARTS)
     for order, pg in (("real", pages), ("shuffled", shuffled(pages, rnd))):
         r = solve(pg, lm, truth if order == "real" else None)
         letters = r.pop("letters"); r["start"] = "".join(lm.al[x] for x in letters[:200])
         row[order] = r
         if truth is not None and order == "real":
             row["acc"] = sum(x == y for x, y in zip(letters, lm.plain)) / len(letters)
-            for k in ("beam", "anneal"):
+            for k in [k for k in ("beam", "anneal") if k in r]:
                 v = r[k]["v"]; ix = {g: i for i, g in enumerate(r["signs"])}
                 row[f"acc_{k}"] = sum((sum(v[ix[g]] for g in w) + v[-1]) % lm.A == y for w, y in zip((w for p in pages for ln in p for w in ln), lm.plain)) / len(letters)
     row["gain"] = row["real"][row["real"]["best"]]["score"] - row["shuffled"][row["shuffled"]["best"]]["score"]
@@ -115,9 +116,9 @@ def main():
     mx.setup(str(repo), str(dl)); od.mkdir(parents=True, exist_ok=True)
     langs = sys.argv[7:] or ["Latin", "Italian", "Latin26", "Italian26"]
     ctl = {(r["lang"], r["layout"]): r for r in load(od / "control.jsonl")}
-    if phase == "control": specs = [("control", l, L) for L in "BA" for l in langs]
+    if phase == "control": specs = [("control", l, L) for L in LAYOUTS for l in langs]
     elif phase == "negative": specs = [("negative", l, "B") for l in langs]
-    else: specs = [("voynich", l, L) for L in "BA" for l in langs if ctl.get((l, L), {}).get("acc", 0) >= SOLVABLE]
+    else: specs = [("voynich", l, L) for L in LAYOUTS for l in langs if ctl.get((l, L), {}).get("acc", 0) >= SOLVABLE]
     path = od / f"{phase}.jsonl"; done = {(r["kind"], r["lang"], r["layout"]) for r in load(path)}
     specs = [s for s in specs if s not in done]; lms = {l: LM(bib, l) for l in {s[1] for s in specs}}
     with ThreadPoolExecutor(2) as ex, open(path, "a") as f:
