@@ -1,0 +1,6 @@
+Original check failed before reading manuscript data.
+ValueError: toy weights
+Ordered interior lists are [b, cm], [b, c], [bm, cm, dm].
+Expected labeled last-slot weights [0, 6, 6].
+Observed hypergeometric weights [0, 1, 1].
+Replay with --mutate=raw. The old equality compared unnormalized counts.
