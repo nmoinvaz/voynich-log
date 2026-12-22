@@ -68,8 +68,14 @@ for n in NAMES:
             + f" | {sum(k not in x['misses'] for x in get(n, H, SEEDS))}/5 |")
     md += ["", "\\* = missed.", ""]
 md += [f"Saved texts: every text, `<plaintext>_A_h<100h>_seed<seed>.lines.jsonl` with its layout. Graph: `t551.svg` (`scripts/t551_graph.py`)."]
-reading = out / "reading.md"
-if reading.exists(): md += ["", reading.read_text().rstrip()]
+md += ["", "## Reading", "", "Written after seeing the results. It changes nothing above.", "",
+       "- On B's deck A's word types fall into band on all ten verdict seeds (medians 3,195 and 3,104 against 2,966). Median misses are 2 on both plaintexts, against 4 on the unconcentrated deck (T545).",
+       "- Near-repeats depend on the plaintext at the same h. Latin is in band on 4 of 5 seeds (median +20.2%). Italian is in band on none (+33.2%), which refutes the rule. h was fitted on Latin only; a lower h for Italian is untested.",
+       "- Neither plaintext reaches the favored bar of one miss.",
+       "- Halves MI / entropy is now missed on 9 of 10 verdict seeds (too high). T535's A arm missed it on 4 of 5 (F606).",
+       "- Edge MI excess and R, missed on 7 of 10 seeds in T545, are missed on 1 of 10.",
+       "- Split share is 16.2% and 18.0% against the Voynich's 33.2%.",
+       "- The planted h .25 came back as .2, inside the .1 allowance. Seeds spread widely (at h .4: +25% to +45%), so three fit seeds place h only roughly."]
 (out / "t551.md").write_text("\n".join(md) + "\n"); print("\n".join(md[:30]))
 for n in NAMES:
     xs = get(n, H, SEEDS)

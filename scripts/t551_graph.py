@@ -19,7 +19,7 @@ SETS = [("s 0, Latin (T545; h .4 from T533)",
          + pick(older["verdict_runs"], "A|{}|{}", (.4,), range(600, 605)), D.SERIES[1], "square", -.008),
         ("s 2, Latin (T551)", pick(R, "bible|{}|{}", (.1, .2, .3, .4), (*range(480, 483), *range(720, 725))), D.SERIES[0], "circle", 0),
         ("s 2, Italian verdict seeds (T551)", pick(R, "italian|{}|{}", (.1, .2, .3, .4), range(720, 725)), D.SERIES[2], "triangle", .008)]
-PANELS = [("near-repeat excess", near, (-.05, .65), lambda v: f"{v:+.0%}", max(.25 * V["near"], .05), f"Voynich A {V['near']:+.1%}"),
+PANELS = [("near-repeat excess", near, (-.1, .65), lambda v: f"{v:+.0%}", max(.25 * V["near"], .05), f"Voynich A {V['near']:+.1%}"),
           ("word types per 10k tokens", types, (2500, 4200), lambda v: f"{v:,.0f}", .1 * types(V), f"Voynich A {types(V):,.0f}")]
 X0, W, H_, TOP, GAP = 70, 620, 250, 110, 70
 svg = D.Svg(780)
@@ -44,6 +44,6 @@ for p, (label, f, rng, fmt, tol, note) in enumerate(PANELS):
             D.marker(svg, shape, X0 + 20, y0 + 18 + 18 * i, color, name); svg.text(X0 + 32, y0 + 22 + 18 * i, name, size=11)
     at = statistics.median(f(x) for g, x in SETS[1][1] if g == H)
     D.callout(svg, X(H), Y(at), f"chosen h {H}", dx=30, dy=40)
-height = D.footnote(svg, ["s 0: scripts/t545_a_habit.py, t533_edge_card.py (f .06)", "s 2: scripts/t551_a_same_deck.py (T535's settings, f .08)"],
+height = D.footnote(svg, ["t545, t533 (f .06)", "t551 (f .08)"],
                     D.host_specs(), [], TOP + 2 * H_ + GAP + 60, repo_url="github.com/nmoinvaz/voynich-log")
 (RES / "t551/t551.svg").write_text(svg.finish(height))

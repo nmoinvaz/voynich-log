@@ -34,3 +34,20 @@
 Planted target near-repeat excess +15.2%: fitted h 0.2 (planted 0.25; pass within .1).
 
 Fit against Voynich A +24.9%: medians h 0.1 -1.1%, h 0.2 +17.6%, h 0.3 +23.2%, h 0.4 +43.8%. Chosen h 0.3.
+
+### 4. Reader and tables, verdict texts
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed | Near-repeat excess |
+|---|---:|---:|---:|---:|---:|---:|
+| Latin Bible | 0.3 | 720 | 99.49% | 0 | 0 | +26.6% |
+| Latin Bible | 0.3 | 721 | 99.43% | 0 | 0 | +20.2% |
+| Latin Bible | 0.3 | 722 | 99.47% | 0 | 0 | +18.1% |
+| Latin Bible | 0.3 | 723 | 99.55% | 0 | 0 | +19.3% |
+| Latin Bible | 0.3 | 724 | 99.45% | 0 | 0 | +27.9% |
+| Italian Bible | 0.3 | 720 | 99.25% | 0 | 0 | +32.5% |
+| Italian Bible | 0.3 | 721 | 99.25% | 0 | 0 | +42.8% |
+| Italian Bible | 0.3 | 722 | 99.40% | 0 | 0 | +33.2% |
+| Italian Bible | 0.3 | 723 | 99.38% | 0 | 0 | +32.9% |
+| Italian Bible | 0.3 | 724 | 99.28% | 0 | 0 | +36.5% |
+
+Verdict texts failing: none

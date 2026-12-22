@@ -51,3 +51,49 @@ read_job ('bible', 0.3, 721) {'recovered': 0.9943285179240235, 'near': 0.2021105
 read_job ('bible', 0.3, 720) {'recovered': 0.9948889008446764, 'near': 0.26605296056370054, 'shared': 0, 'edges_changed': 0}
 read_job ('bible', 0.3, 723) {'recovered': 0.9954785229841748, 'near': 0.19341563786008242, 'shared': 0, 'edges_changed': 0}
 read_job ('bible', 0.3, 722) {'recovered': 0.994738819992484, 'near': 0.18087418497947372, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 724) {'recovered': 0.9944571763577253, 'near': 0.27931769722814503, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 720) {'recovered': 0.9925216549201055, 'near': 0.3250245982289275, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 721) {'recovered': 0.9925093632958801, 'near': 0.4282407407407407, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 722) {'recovered': 0.994040908358834, 'near': 0.33220502901353965, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 723) {'recovered': 0.9937560555495748, 'near': 0.3287104350743766, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 724) {'recovered': 0.9928049885412781, 'near': 0.36539589442815235, 'shared': 0, 'edges_changed': 0}
+
+### 4. Reader and tables, verdict texts
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed | Near-repeat excess |
+|---|---:|---:|---:|---:|---:|---:|
+| Latin Bible | 0.3 | 720 | 99.49% | 0 | 0 | +26.6% |
+| Latin Bible | 0.3 | 721 | 99.43% | 0 | 0 | +20.2% |
+| Latin Bible | 0.3 | 722 | 99.47% | 0 | 0 | +18.1% |
+| Latin Bible | 0.3 | 723 | 99.55% | 0 | 0 | +19.3% |
+| Latin Bible | 0.3 | 724 | 99.45% | 0 | 0 | +27.9% |
+| Italian Bible | 0.3 | 720 | 99.25% | 0 | 0 | +32.5% |
+| Italian Bible | 0.3 | 721 | 99.25% | 0 | 0 | +42.8% |
+| Italian Bible | 0.3 | 722 | 99.40% | 0 | 0 | +33.2% |
+| Italian Bible | 0.3 | 723 | 99.38% | 0 | 0 | +32.9% |
+| Italian Bible | 0.3 | 724 | 99.28% | 0 | 0 | +36.5% |
+
+Verdict texts failing: none
+score_job ('bible', 0.1, 480) {'near': -0.005141962888441709, 'misses': ['wordmi', 'near', 'halves', 'Rlast']}
+score_job ('bible', 0.1, 481) {'near': -0.07118911457306265, 'misses': ['wordmi', 'near', 'halves', 'Rlast']}
+score_job ('bible', 0.1, 482) {'near': -0.010727056019070202, 'misses': ['near', 'halves']}
+score_job ('bible', 0.2, 480) {'near': 0.20207927225471067, 'misses': ['wordmi', 'halves', 'Rlast']}
+score_job ('bible', 0.2, 481) {'near': 0.11930498030104064, 'misses': ['R', 'wordmi', 'near', 'halves', 'Rlast']}
+score_job ('bible', 0.2, 482) {'near': 0.17647058823529393, 'misses': ['wordmi', 'near', 'halves']}
+score_job ('bible', 0.3, 480) {'near': 0.23193239937736254, 'misses': ['R', 'reset', 'wordmi', 'halves', 'Rlast']}
+score_job ('bible', 0.3, 481) {'near': 0.19591035836001236, 'misses': ['R', 'halves', 'Rlast']}
+score_job ('bible', 0.3, 482) {'near': 0.2659768715763846, 'misses': ['halves']}
+score_job ('bible', 0.4, 480) {'near': 0.450287129827722, 'misses': ['near', 'halves', 'Rlast']}
+score_job ('bible', 0.4, 481) {'near': 0.2524871714315635, 'misses': ['halves', 'Rlast']}
+score_job ('bible', 0.4, 482) {'near': 0.4379414732593341, 'misses': ['near', 'halves']}
+score_job ('bible', 0.3, 720) {'near': 0.26605296056370054, 'misses': ['reset']}
+score_job ('bible', 0.3, 721) {'near': 0.20211057582014225, 'misses': ['halves', 'Rlast']}
+score_job ('bible', 0.3, 722) {'near': 0.18087418497947372, 'misses': ['reset', 'near', 'halves']}
+score_job ('bible', 0.3, 723) {'near': 0.19341563786008242, 'misses': ['halves']}
+score_job ('bible', 0.3, 724) {'near': 0.27931769722814503, 'misses': ['edge', 'R', 'halves']}
+score_job ('italian', 0.3, 720) {'near': 0.3250245982289275, 'misses': ['near', 'halves']}
+score_job ('italian', 0.3, 721) {'near': 0.4282407407407407, 'misses': ['near', 'halves', 'Rlast']}
+score_job ('italian', 0.3, 722) {'near': 0.33220502901353965, 'misses': ['reset', 'near', 'halves']}
+score_job ('italian', 0.3, 723) {'near': 0.3287104350743766, 'misses': ['near', 'halves']}
+score_job ('italian', 0.3, 724) {'near': 0.36539589442815235, 'misses': ['near', 'halves']}
+verdict: refuted
