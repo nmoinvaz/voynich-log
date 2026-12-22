@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T537. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T538. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -355,5 +355,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T530 (registered): revising tables per quire only inside each spelling keeps the junction coupling and still gives drift in A and B; B now misses only 2-3 of 12 traits (word-pair MI, near-repeats, halves), the closest model in B (F600).
 - 2026-12-21: T531: the combined cipher scribe (deck s 2, strict revisions, nearest-card habit, run-together words) matches word-pair MI and drift on every text for the first time, near-repeats on most; coupling is lost to the revisions and B has too many types: B misses 3, A 4 (F601).
 - 2026-12-21: **T533 (registered): a Latin cipher scribe who revises his tables per quire only inside each spelling and often picks the table whose spelling echoes a word he just wrote matches 11 of 12 traits in B (median) and 10 in held-out A, readable at 99.4%: the best model so far. Still off: word types per 10k, A's near-repeats, split share and h2 (F602).** Next: other plaintexts (T536), blind-read control (T537).
+- 2026-12-21: T532: several spellings per letter make near-repeats but cost coupling and split share; one spelling per table with the card habit (T525, T533) stays better (F602 caveat, F605). T447: shorter, more restarts solve more order-5 cases, all three Naibbe seeds at .90 (F603). T499 step 1: long-and-short signs read at .97-.99 in Latin and Italian at order 3 (F604); the 16-language Voynich run is under way.
 - 2026-12-21: T506/T507: T503's drift comes with the sheet narrowing quire by quire, which the Voynich does not show (F577); coining new forms on the sheet buys one-off words only by swelling the stock (F578). T510: an ending-to-core chart gives A too little word-to-word information (F576).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
