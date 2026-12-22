@@ -12,7 +12,8 @@ import t423_halves_solve as H  # noqa: E402
 import t346_decode as D  # noqa: E402
 
 C, O, S, mx = H.C, H.O, H.S, H.mx
-SEG, NLONG, GATE = "mdl", 10, ("Latin", "Italian")
+SEG, GATE = "mdl", ("Latin", "Italian")
+NLONG = int(os.environ.get("T470_NLONG", "10"))  # 0: letters only, an exploratory baseline
 
 
 def words_of(bib, lang):
@@ -92,6 +93,7 @@ def job(spec):
             out["acc"] = sum(lcs(x, y) for x, y in known) / sum(max(len(x), len(y)) for x, y in known)
             out["sym_acc"] = sum(x == y for x, y in known) / len(known)
             out["truth_score"] = model_score(seq, truth, lm)
+            out["solved_check"] = model_score(seq, L, lm)  # must equal the solver's score
             out["long_share"] = sum(len(y) > 1 for y in truth) / len(truth)
     if hasattr(lm, "lpf"): os.unlink(lm.lpf)
     gain = out["real"]["score"] - out["shuffled"]["score"] if "shuffled" in out else None
@@ -114,6 +116,15 @@ def report(od):
                f"{r['real']['wall']:.0f} | {r['real']['cpu']:.0f} |" for r in rs]
         md += [""] + [f"- {r['lang']} endings {' '.join(r['ends'])}; pairs {' '.join(r['pairs'])}" for r in rs]
         md += [f"- {r['lang']} decode: `{r['real']['text'][:100]}`" for r in rs] + [""]
+    gates = [r for f in od.glob("gate*.jsonl") for r in S.load(f)]
+    if len({(r["moves"], r["restarts"]) for r in gates}) == 2 and max(r["acc"] for r in gates) < H.SOLVABLE:
+        md.append(f"Verdict: control-failed (best {max(r['acc'] for r in gates):.3f} < {H.SOLVABLE} at both settings). "
+                  "The other languages, the Voynich and Timm's text were not run.\n")
+    base = [(f, r) for f in sorted(od.glob("exploratory_*/gate*.jsonl")) for r in S.load(f)]
+    if base:
+        md += ["### Exploratory, run after the gate failed: the same control with letters only (no long signs)\n",
+               "| Language | Restarts x moves | Letters read | Solved score | Truth score |", "|---|---|---:|---:|---:|"]
+        md += [f"| {r['lang']} | {r['restarts']} x {r['moves']:,} | {r['acc']:.3f} | {r['real']['score']:.3f} | {r['truth_score']:.3f} |" for _, r in base] + [""]
     ctl = {r["lang"]: r for r in S.load(od / "control.jsonl")}
     if ctl:
         md += ["### Controls, 16 languages\n", "| Language | Letters read | Gain |", "|---|---:|---:|"]
