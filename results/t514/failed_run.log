@@ -1,0 +1,18 @@
+## T514: once-only slips at the pen, never written on the sheet
+
+T503 at r = 0.2; each word slips by one glyph with probability v.
+
+### Controls
+
+1. Harness: Timm misses 7 in A and 4 in B: pass
+A 0 [0.54, 0.518, 0.494, 0.522, 0.512] [2861, 2660, 2482, 2621, 2476] [3, 3, 3, 3, 2]
+B 0 [0.393, 0.429, 0.416, 0.369, 0.407] [2567, 2692, 2461, 2563, 2679] [1, 2, 2, 1, 1]
+2. v = 0 against T503: 10 of 10 saved texts byte-identical: pass
+A 0.03 [0.553, 0.533, 0.52, 0.545, 0.534] [2962, 2768, 2609, 2742, 2604] [3, 3, 3, 3, 2]
+A 0.06 [0.573, 0.548, 0.543, 0.569, 0.554] [3074, 2884, 2737, 2870, 2727] [3, 3, 3, 3, 2]
+A 0.1 [0.589, 0.565, 0.563, 0.584, 0.575] [3214, 3037, 2894, 3017, 2876] [3, 3, 3, 3, 2]
+A 0.15 [0.606, 0.591, 0.582, 0.596, 0.589] [3393, 3225, 3064, 3158, 3081] [4, 4, 4, 4, 2]
+A 0.2 [0.616, 0.604, 0.599, 0.603, 0.606] [3557, 3389, 3270, 3337, 3246] [4, 4, 4, 4, 5]
+3. Every slipped word differs and is legal under the column grammar, A grid: FAIL
+
+Verdict: control-failed
