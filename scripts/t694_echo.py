@@ -200,7 +200,6 @@ def gate(dl, library, mutation):
             b, p = base["res"], plant["res"]
             row(i, f"{b['z0']:.6f}", f"{b['peak']:.6f}", int(base["positive"]),
                 f"{p['oe'][0]:.6f}", f"{p['z0']:.6f}", f"{p['peak']:.6f}", int(plant["positive"]))
-        print(flush=True)
         print(name, sum(r["positive"] for r in results[1::2]), file=sys.stderr, flush=True)
 
 
