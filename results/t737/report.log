@@ -1,0 +1,186 @@
+# T737: do the starts of ring and circle texts carry the opening pairs?
+
+ZL's locus order is the transcriber's order, not a measured position on the page. A pair is two ring or circle loci listed one after another; the tables make no claim that one ring stands inside, outside or above another.
+
+Reproduction:
+
+```
+T721 ZL3b post-stem through t737 code: total 49, expected 31.3649, pairs 452; prior 49 / 31.3649; identical
+T726 ZL3b labels through t737 code: total 39, expected 31.7336, pairs 643; prior 39 / 31.7336; identical
+```
+
+## Units (before the gate)
+
+| Reading | Loci | Ring and circle loci | Pages | Unreadable first word | Radius loci | Chains | Chains with 2+ units | Pairs | Pages with pairs | Adjacent-only pairs | Same-type pairs | Starts-only pairs | Opener pairs on those pages |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | 5225 | 214 | 28 | 5 | 0 | 32 | 28 | 177 | 26 | 151 | 159 | 168 | 22 |
+| IT2a | 5214 | 214 | 28 | 2 | 0 | 28 | 27 | 184 | 27 | 156 | 165 | 175 | 20 |
+
+ZL3b loci by type: Cc 72, Ri 75, Ro 67. Unreadable by type: Cc 3, Ri 1, Ro 1. Markers: {'+': 9, '@': 205}. Pairs by type: Cc>Cc 38, Cc>Ri 6, Cc>Ro 3, Ri>Cc 3, Ri>Ri 65, Ri>Ro 2, Ro>Cc 1, Ro>Ri 3, Ro>Ro 56.
+
+IT2a loci by type: Cc 72, Ri 75, Ro 67. Unreadable by type: Cc 1, Ri 1. Markers: {'+': 9, '@': 205}. Pairs by type: Cc>Cc 42, Cc>Ri 6, Cc>Ro 3, Ri>Cc 3, Ri>Ri 65, Ri>Ro 3, Ro>Cc 1, Ro>Ri 3, Ro>Ro 58.
+
+### Loci and pairs by page (ZL3b)
+
+| Page | Ring and circle loci by type | Pairs |
+|---|---|---|
+| f57v | Cc 4, Ro 4 | 5 |
+| f67r1 | Cc 3, Ri 12 | 14 |
+| f67v1 | Ro 17 | 16 |
+| f67v2 | Ro 4, Ri 4 | 5 |
+| f68r1 | Cc 1 | 0 |
+| f68r2 | Cc 2 | 1 |
+| f68r3 | Cc 2, Ri 8 | 9 |
+| f68v1 | Cc 2, Ro 8 | 9 |
+| f68v2 | Cc 1, Ro 12 | 12 |
+| f68v3 | Cc 2, Ri 8 | 9 |
+| f69r | Ro 22, Cc 1 | 22 |
+| f69v | Cc 3, Ri 28 | 28 |
+| f70r1 | Cc 4, Ri 15 | 17 |
+| f70r2 | Cc 5 | 4 |
+| f70v1 | Cc 2 | 1 |
+| f70v2 | Cc 3 | 0 |
+| f71r | Cc 3 | 2 |
+| f71v | Cc 3 | 2 |
+| f72r1 | Cc 3 | 2 |
+| f72r2 | Cc 3 | 2 |
+| f72r3 | Cc 4 | 3 |
+| f72v1 | Cc 3 | 2 |
+| f72v2 | Cc 3 | 2 |
+| f72v3 | Cc 3 | 2 |
+| f73r | Cc 3 | 2 |
+| f73v | Cc 3 | 2 |
+| f85r2 | Cc 2 | 1 |
+| f86v4 | Cc 4 | 3 |
+
+ZL3b verdict: **rings do not**. Ring and circle pairs: 18 of the seven pairs in 177 pairs on 26 pages against 17.1 expected (O/E 1.05, interval 0.88 to 1.25, exchange p 0.4330). Chain null: total 18 against mean 17.1 (sd 2.46), p 0.4402.
+
+## Power gate (exchanged data only)
+
+| Reading | Pairs | Pages | Exact E | Null sd | Cut (p < .05) | Planted total | Completed | Detected of 20 | False of 20 | Gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | 177 | 26 | 17.08 | 2.39 | 22 | 23 | 20 | 20 | 0 | testable |
+| IT2a | 184 | 27 | 17.91 | 2.39 | 23 | 25 | 20 | 20 | 0 | testable |
+
+## ZL3b: observed (verdict **rings do not**; gate passed)
+
+| Units | Pairs | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| Ring and circle loci, consecutive (primary, exchange null) | 177 | 26 | 18 | 17.1 | 1.05 | 0.88 to 1.25 | 0.4330 |
+| Line openers, pages with ring pairs (reference) | 22 | 2 | 4 | 3.7 | 1.09 | 0.00 to 1.26 | 0.5505 |
+| Line openers, all pages | 3311 | 196 | 647 | 380.3 | 1.70 | 1.61 to 1.79 | 0.0001 |
+| Post-stem words, T721 | 452 | 87 | 49 | 31.4 | 1.56 | 1.27 to 1.88 | 0.0001 |
+| Labels, T726 | 643 | 46 | 39 | 31.7 | 1.23 | 1.06 to 1.38 | 0.0238 |
+
+### ZL3b: chain null (order permuted within each page's chain)
+
+| Units | Total O | Null mean E | Null sd | p |
+|---|---|---|---|---|
+| Primary, pooled over a page's chains | 18 | 17.1 | 2.46 | 0.4402 |
+| Primary, strictly inside each chain | 18 | 17.1 | 2.45 | 0.4371 |
+| Variant adjacent, pooled | 17 | 16.4 | 2.40 | 0.4743 |
+| Variant same_type, pooled | 16 | 15.4 | 2.44 | 0.4776 |
+| Variant starts_only, pooled | 18 | 16.9 | 2.47 | 0.4155 |
+
+### ZL3b: variants of the units, exchange null (beside)
+
+| Units | Pairs | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| Adjacent only (L or P between breaks the chain) | 151 | 13 | 17 | 16.0 | 1.06 | 0.88 to 1.28 | 0.4180 |
+| Same type only | 159 | 25 | 16 | 15.9 | 1.01 | 0.88 to 1.20 | 0.5566 |
+| Starts only (no + continuation loci) | 168 | 26 | 18 | 16.9 | 1.06 | 0.88 to 1.27 | 0.4101 |
+
+### ZL3b: O/E per pair (descriptive)
+
+| Units | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| Rings | 14/13.4 = 1.05 | 2/1.9 = 1.05 | 1/1.2 = 0.87 | 1/0.5 = 1.88 | 0/0 | 0/0 | 0/0.1 = 0.00 |
+| Openers, ring pages | 1/1.2 = 0.86 | 0/0.8 = 0.00 | 2/1.2 = 1.71 | 0/0.3 = 0.00 | 1/0.2 = 6.00 | 0/0 | 0/0 |
+| Post-stem | 21/12.2 = 1.71 | 7/6.2 = 1.13 | 7/5.8 = 1.22 | 5/3.0 = 1.69 | 2/1.5 = 1.36 | 3/1.2 = 2.55 | 4/1.6 = 2.54 |
+| Labels | 26/22.0 = 1.18 | 9/5.2 = 1.73 | 1/2.1 = 0.48 | 2/1.5 = 1.32 | 1/0.6 = 1.69 | 0/0.1 = 0.00 | 0/0.2 = 0.00 |
+
+### ZL3b: same-glyph pairs
+
+| Class | Ring O | Ring E | Ring O/E | Opener O | Opener E | Opener O/E (ring pages) | Opener O/E (all pages) |
+|---|---|---|---|---|---|---|---|
+| q | 0 | 0.4 | - | 0 | 0.5 | - | 0.21 |
+| C | 0 | 1.3 | 0.00 | 0 | 0.0 | - | 0.00 |
+| H | 0 | 0.2 | - | 0 | 0.0 | - | 0.33 |
+| o | 60 | 60.7 | 0.99 | 2 | 2.7 | 0.73 | 0.22 |
+| d | 2 | 4.1 | 0.48 | 1 | 0.7 | - | 0.47 |
+| y | 3 | 5.8 | 0.52 | 1 | 0.8 | - | 0.54 |
+| s | 1 | 1.4 | 0.74 | 0 | 0.1 | - | 0.87 |
+| t | 1 | 0.8 | - | 0 | 0.2 | - | 0.36 |
+| k | 0 | 0.2 | - | 0 | 0.0 | - | 0.33 |
+| p | 0 | 0.2 | - | 0 | 0.0 | - | 0.59 |
+| f | 0 | 0.0 | - | 0 | 0.0 | - | - |
+| X | 0 | 0.5 | - | 0 | 0.1 | - | 0.13 |
+
+## IT2a: observed (verdict **rings do not**; gate passed)
+
+| Units | Pairs | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| Ring and circle loci, consecutive (primary, exchange null) | 184 | 27 | 19 | 17.9 | 1.06 | 0.91 to 1.24 | 0.4030 |
+| Line openers, pages with ring pairs (reference) | 20 | 2 | 4 | 2.9 | 1.38 | 1.38 to 1.38 | 0.3084 |
+| Line openers, all pages | 3277 | 196 | 648 | 375.6 | 1.73 | 1.64 to 1.81 | 0.0001 |
+| Post-stem words, T721 | 465 | 90 | 50 | 33.9 | 1.47 | 1.23 to 1.73 | 0.0002 |
+| Labels, T726 | 663 | 46 | 41 | 34.8 | 1.18 | 1.03 to 1.29 | 0.0448 |
+
+### IT2a: chain null (order permuted within each page's chain)
+
+| Units | Total O | Null mean E | Null sd | p |
+|---|---|---|---|---|
+| Primary, pooled over a page's chains | 19 | 17.9 | 2.48 | 0.3994 |
+| Primary, strictly inside each chain | 19 | 17.9 | 2.48 | 0.3994 |
+| Variant adjacent, pooled | 18 | 17.1 | 2.46 | 0.4441 |
+| Variant same_type, pooled | 17 | 15.9 | 2.48 | 0.4074 |
+| Variant starts_only, pooled | 19 | 17.7 | 2.47 | 0.3850 |
+
+### IT2a: variants of the units, exchange null (beside)
+
+| Units | Pairs | Pages | Total O | Total E | O/E | Interval | p |
+|---|---|---|---|---|---|---|---|
+| Adjacent only (L or P between breaks the chain) | 156 | 13 | 18 | 16.8 | 1.07 | 0.91 to 1.26 | 0.3958 |
+| Same type only | 165 | 26 | 17 | 16.5 | 1.03 | 0.92 to 1.20 | 0.4980 |
+| Starts only (no + continuation loci) | 175 | 27 | 19 | 17.7 | 1.07 | 0.91 to 1.26 | 0.3698 |
+
+### IT2a: O/E per pair (descriptive)
+
+| Units | y>o | y>d | o>q | d>q | s>q | q>ch | q>sh |
+|---|---|---|---|---|---|---|---|
+| Rings | 14/13.8 = 1.01 | 3/2.1 = 1.43 | 1/1.4 = 0.72 | 1/0.5 = 2.00 | 0/0 | 0/0 | 0/0.1 = 0.00 |
+| Openers, ring pages | 1/0.7 = 1.50 | 0/0.2 = 0.00 | 1/1.3 = 0.75 | 1/0.4 = 2.25 | 1/0.2 = 4.50 | 0/0 | 0/0 |
+| Post-stem | 21/12.7 = 1.66 | 7/6.0 = 1.16 | 6/5.8 = 1.03 | 6/4.5 = 1.35 | 2/1.6 = 1.26 | 4/1.8 = 2.17 | 4/1.5 = 2.67 |
+| Labels | 29/25.4 = 1.14 | 9/5.2 = 1.73 | 1/2.1 = 0.48 | 2/1.5 = 1.34 | 0/0.4 = 0.00 | 0/0.1 = 0.00 | 0/0.2 = 0.00 |
+
+### IT2a: same-glyph pairs
+
+| Class | Ring O | Ring E | Ring O/E | Opener O | Opener E | Opener O/E (ring pages) | Opener O/E (all pages) |
+|---|---|---|---|---|---|---|---|
+| q | 0 | 0.2 | - | 0 | 0.9 | - | 0.17 |
+| C | 0 | 1.3 | 0.00 | 0 | 0.0 | - | 0.00 |
+| H | 0 | 0.2 | - | 0 | 0.0 | - | 0.32 |
+| o | 61 | 61.1 | 1.00 | 2 | 2.0 | 1.00 | 0.19 |
+| d | 2 | 4.6 | 0.43 | 0 | 0.2 | - | 0.44 |
+| y | 3 | 6.1 | 0.49 | 1 | 0.7 | - | 0.56 |
+| s | 1 | 1.3 | 0.75 | 0 | 0.1 | - | 0.89 |
+| t | 1 | 0.5 | - | 0 | 0.0 | - | 0.34 |
+| k | 0 | 0.5 | - | 0 | 0.0 | - | 0.35 |
+| p | 0 | 0.2 | - | 0 | 0.0 | - | 0.82 |
+| f | 0 | 0.0 | - | 0 | 0.0 | - | - |
+| X | 0 | 1.1 | 0.00 | 0 | 0.2 | - | 0.34 |
+
+## Notes
+
+- The reproductions match T721 (49 against 31.4, 452 pairs) and T726 (39 against 31.7, 643 pairs) exactly through this code.
+- Verdict by the fixed rule: rings do not carry the pairs. Exchange p .433 and chain-null p .440 (ZL3b); .403 and .399 (IT2a). Gate passed 20 of 20 on both readings, with 0 of 20 false positives.
+- Each ring is the lower word of one pair and the upper word of the next, so the exchange null runs a little liberal on chains (T726's calibration). Here the chain null agrees with it (expected 17.1 under both), so the verdict does not depend on which null is used.
+- The count rests on one pair. Of the 18 hits, 14 are y>o (13.4 expected) and 2 are y>d (1.9). The other five pairs (o>q, d>q, s>q, q>ch, q>sh) have a combined expectation of 1.8, because only 3 of 209 readable ring and circle loci open with q. The statistic is in practice a y>o test and says almost nothing about q>ch or q>sh among rings.
+- The reference of line openers on pages that have ring pairs holds only 22 pairs on 2 pages (O/E 1.09, interval 0.00 to 1.26). It cannot stand in for the opener rate. The all-pages opener O/E is 1.70.
+- Unit mix: Ri 75 and Ro 67 loci are mostly one or two words each, and 205 of the 214 loci begin a text (marker @). Ring pages are 28, with 26 holding a pair. Four pages (f67v1, f69r, f69v, f70r1) hold 83 of the 177 pairs (f67v1 16, f69r 22, f69v 28, f70r1 17). No page-level interval was added beyond the bootstrap.
+- First-glyph mix of the 209 readable units: o 120, y 26, d 21, s 13, C 9, X 5, t 4, H 3, q 3, p 3, k 2.
+- Radius loci: none in ZL3b or IT2a (R subtypes are i and o only).
+- Same-glyph table: o>o 60 against 60.7 expected (O/E .99), y>y 3 against 5.8, d>d 2 against 4.1. Line openers avoid repeating the first glyph (o>o .22 on all pages); rings do not (o>o .99). That matches labels (T726), not paragraph openers.
+- The gate covers the exchange null only. The chain null was not gated; its sd (2.46) is close to the exchange null's (2.39), so its power at a 1.37 plant is about the same.
+- ZL's locus order is the transcriber's order. Nothing here says that one ring stands inside, outside or above another.
+
