@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 115, in <module>
+    fixtures(mutation)
+    ~~~~~~~~^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 39, in fixtures
+    exact([[3, 1, 2, 6], [2, 2, 2, 1, 4]], 1.5, mutation)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 29, in exact
+    raise ValueError("exact null SD mismatch")
+ValueError: exact null SD mismatch

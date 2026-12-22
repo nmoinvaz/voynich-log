@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 117, in <module>
+    data, scales = screen(Path(sys.argv[1]), Path(sys.argv[4]), mutation)
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 61, in screen
+    for key, main, last, c in old.lines.texts(repo, dl, mutation):
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t663_lines.py", line 163, in texts
+    selected = frozen(dl, mutation)
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t663_lines.py", line 28, in frozen
+    raise ValueError("T652 panel changed")
+ValueError: T652 panel changed

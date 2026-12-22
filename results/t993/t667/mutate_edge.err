@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 115, in <module>
+    fixtures(mutation)
+    ~~~~~~~~^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t667_length.py", line 38, in fixtures
+    old.fixture(mutation)
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t993/scripts/t663_length.py", line 56, in fixture
+    raise ValueError("word contrast fixture failed")
+ValueError: word contrast fixture failed
