@@ -1,0 +1,11 @@
+{
+  "binary": "solver_t844/target/release/anneal_t844",
+  "binary_sha256": "d5bc1f2037bac00d1cd4f5c62b652a9199e0c5877959149f2300d29d09f14e51",
+  "reference_main_sha256": "d8fc1fab54e88bfd7429f541286727ac1ae4538044e3634479df275f75956154",
+  "frozen_config": {"temper": [8, 10000, 1.5], "joint": null},
+  "budget_move_attempts": 512000000,
+  "restarts": 128,
+  "moves": 500000,
+  "replicas": 8,
+  "model": {"order": 5, "lambda": 1.0, "t0": 2.0, "t1": 0.01, "init_noise": 0.001, "split_rate": 0.1}
+}
