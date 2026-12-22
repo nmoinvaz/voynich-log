@@ -1,0 +1,1 @@
+Main keeps the strict-table texts at r .05 for seeds 500-504 (A and B), the verdict set of the exploratory arm. All other texts (controls, registered run, other r, no-check arm) are on branch agent/t512-cipher-revised at f6ac9b7.
