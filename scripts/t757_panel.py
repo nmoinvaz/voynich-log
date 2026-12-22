@@ -29,7 +29,18 @@ def inspect(folder, mutate=False):
         token = folder / job / "done"
         verify(token.is_file() and token.read_text() == "ok\n", "incomplete "+job)
     reader = prior.Jobs(folder)
-    scores = {k: prior.score(reader, k) for k in panel.ROWS}
+    scores = {}
+    for k in panel.ROWS:
+        if k == "11d" and not panel.pass434(reader, "t434g.md"):
+            # T434g deliberately withholds its measured row after a failed control.
+            block = panel.block(reader, "t434g.md")
+            verify("Controls (ZL): FAIL" in block and panel.row434(reader, "t434g.md", 5) is None,
+                   "unexpected withheld result")
+            result = panel.out("withheld", False, False, control=False)
+            result["call"] = panel.call(result)
+            scores[k] = result
+        else:
+            scores[k] = prior.score(reader, k)
     if mutate:
         scores["7b"]["control"] = not scores["7b"]["control"]
     for key, result in scores.items():
