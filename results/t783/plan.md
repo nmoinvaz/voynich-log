@@ -48,3 +48,18 @@ these cached editions. It does not establish authorship or independent
 agreement. Verify reference counts, label ambiguity, missing entries,
 the exact threshold, unsupported names and alignment with deliberate
 faults before trusting the tables.
+
+## Alignment amendment before comparisons
+
+The first gate failed on 3b. Taking the next P locus after a comment
+gave 242 records against T781's 233. Nineteen comments preceded a
+continuation. Discarding them immediately left only 223 records.
+For example, f103r.42 ends the previous paragraph and the star above
+that line belongs to the next marked start, f103r.43, under T781.
+
+With the change approved on #386, use the latest star before a marked
+start in marked editions. In 1b use the next paragraph start inferred
+from the previous paragraph end or start of page. Require this second
+method to reproduce T781's 3b comments and keys exactly before comparison.
+Record delayed, superseded and unused comments separately. Preserve
+both original failed checks in the alignment report.
