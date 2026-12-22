@@ -1,0 +1,86 @@
+
+### 1. h = 0
+
+B against T509 seeds 480-484: 5/5 byte-identical.
+A against T489 f .06 seeds 1-5: 5/5 byte-identical.
+
+### 2. Planted near-repeats (rate .2), B
+
+| Seed | Near-repeat excess |
+|---:|---:|
+| 480 | +405.4% |
+| 481 | +387.6% |
+| 482 | +386.2% |
+| 483 | +387.7% |
+| 484 | +392.5% |
+
+All above 0: True
+fit ('B', 0, 481) 0.9952 -0.134 ['wordmi', 'near', 'drift']
+fit ('B', 0, 480) 0.9944 -0.124 ['wordmi', 'near', 'drift']
+fit ('B', 0, 482) 0.995 -0.125 ['wordmi', 'near', 'drift']
+fit ('B', 0.1, 480) 0.9936 0.135 ['edge', 'R', 'wordmi', 'near', 'drift']
+fit ('B', 0.1, 481) 0.9947 0.147 ['edge', 'R', 'wordmi', 'near', 'drift']
+fit ('B', 0.1, 482) 0.9933 0.131 ['edge', 'R', 'wordmi', 'near', 'drift']
+fit ('B', 0.25, 480) 0.9923 0.504 ['edge', 'R', 'near', 'drift']
+fit ('B', 0.25, 481) 0.9922 0.486 ['edge', 'R', 'near', 'drift']
+fit ('B', 0.25, 482) 0.9918 0.494 ['edge', 'R', 'near', 'drift']
+fit ('B', 0.5, 480) 0.9886 1.061 ['edge', 'R', 'reset', 'near', 'drift', 'types']
+fit ('B', 0.5, 481) 0.988 1.053 ['edge', 'R', 'reset', 'near', 'drift']
+fit ('B', 0.5, 482) 0.9876 1.106 ['edge', 'R', 'near', 'drift', 'types']
+fit ('B', 0.75, 480) 0.9849 1.415 ['edge', 'R', 'reset', 'near', 'drift']
+fit ('B', 0.75, 481) 0.9855 1.412 ['edge', 'R', 'reset', 'near', 'drift']
+fit ('B', 0.75, 482) 0.9848 1.396 ['edge', 'R', 'reset', 'near', 'drift', 'types']
+fit ('B', 1.0, 480) 0.982 1.3 ['edge', 'R', 'reset', 'wordmi', 'near', 'drift']
+fit ('B', 1.0, 481) 0.9817 1.32 ['edge', 'R', 'reset', 'wordmi', 'near', 'drift']
+fit ('B', 1.0, 482) 0.9821 1.232 ['edge', 'R', 'reset', 'wordmi', 'near', 'drift']
+
+### Fit on B, seeds 480-482
+
+| h | Near-repeat excess, median | Reader, lowest | T448 missed, median |
+|---:|---:|---:|---:|
+| 0 | -12.5% | 99.44% | 3 |
+| 0.1 | +13.5% | 99.33% | 5 |
+| 0.25 | +49.4% | 99.18% | 4 |
+| 0.5 | +106.1% | 98.76% | 5 |
+| 0.75 | +141.2% | 98.48% | 5 |
+| 1.0 | +130.0% | 98.17% | 6 |
+
+Eligible h: [0.1, 0.25]. Chosen: 0.1.
+verdict_runs ('B', 0.1, 530) 0.9939 0.11 ['edge', 'R', 'wordmi', 'near', 'drift']
+verdict_runs ('B', 0.1, 531) 0.9939 0.146 ['edge', 'R', 'wordmi', 'near', 'drift']
+verdict_runs ('B', 0.1, 532) 0.9939 0.064 ['edge', 'R', 'wordmi', 'near', 'drift']
+verdict_runs ('B', 0.1, 533) 0.9937 0.126 ['edge', 'R', 'wordmi', 'near', 'drift']
+verdict_runs ('A', 0.1, 530) 0.9957 0.267 ['edge', 'R', 'drift', 'Rlast']
+verdict_runs ('B', 0.1, 534) 0.9938 0.096 ['edge', 'R', 'wordmi', 'near', 'drift']
+verdict_runs ('A', 0.1, 531) 0.9946 0.252 ['edge', 'R', 'wordmi', 'drift', 'Rlast']
+verdict_runs ('A', 0.1, 532) 0.9936 0.154 ['edge', 'R', 'near', 'drift', 'Rlast']
+verdict_runs ('A', 0.1, 533) 0.9952 0.181 ['edge', 'R', 'wordmi', 'near', 'drift', 'Rlast']
+verdict_runs ('A', 0.1, 534) 0.9958 0.251 ['edge', 'R', 'wordmi', 'drift', 'Rlast']
+verdict_runs ('B', 0, 530) 0.995 -0.105 ['wordmi', 'near', 'drift']
+verdict_runs ('B', 0, 531) 0.9953 -0.108 ['wordmi', 'near', 'drift']
+verdict_runs ('B', 0, 532) 0.9951 -0.097 ['wordmi', 'near', 'drift']
+verdict_runs ('B', 0, 533) 0.9949 -0.095 ['wordmi', 'near', 'drift']
+verdict_runs ('B', 0, 534) 0.9952 -0.123 ['wordmi', 'near', 'drift']
+verdict_runs ('A', 0, 530) 0.9961 -0.174 ['near', 'drift', 'Rlast']
+verdict_runs ('A', 0, 532) 0.995 -0.114 ['edge', 'R', 'reset', 'near', 'drift', 'Rlast']
+verdict_runs ('A', 0, 531) 0.996 -0.096 ['R', 'near', 'drift', 'Rlast']
+verdict_runs ('A', 0, 533) 0.9946 -0.056 ['R', 'near', 'drift', 'Rlast']
+verdict_runs ('A', 0, 534) 0.9957 -0.09 ['edge', 'R', 'near', 'drift', 'Rlast']
+
+### 3. Reader on the verdict seeds, h = 0.1
+
+| Layout | Seed | Recovered |
+|---|---:|---:|
+| B | 530 | 99.39% |
+| B | 531 | 99.39% |
+| B | 532 | 99.39% |
+| B | 533 | 99.37% |
+| B | 534 | 99.38% |
+| A | 530 | 99.57% |
+| A | 531 | 99.46% |
+| A | 532 | 99.36% |
+| A | 533 | 99.52% |
+| A | 534 | 99.58% |
+
+All at 99% or more: True
+verdict: undecided
