@@ -463,6 +463,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-22: T662: whether the opening tie crosses a page turn cannot be tested (F743). T663: the last-word test's shuffle check was set too tight and failed (F744), redone as T667.
 - 2026-12-22: T655: 47 empty control cells filled, five unlogged STRUCTURE numbers traced and logged (F746-F748), and six early ideas logged as tasks T671-T676 (F749-F756). T656: the hand-or-topic vocabulary test failed its shuffle control (F745).
 - 2026-12-22: T661: the seven opening pairs do not join into longer runs (F757).
+- 2026-12-22: T667: B's continuing lines end on a shorter word, beyond 20 of 21 ordinary scribes; A does not (F758). T618: a moving split lattice does not let the solver read our own cipher text (F759).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
