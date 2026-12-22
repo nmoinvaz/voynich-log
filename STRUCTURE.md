@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-21, through task T524. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-21, through task T525. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -346,5 +346,6 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-21: T495: the ten-label zodiac rings do not start at decan boundaries; every ring on the 12 zodiac pages starts at the upper left (exploratory), a drawing habit (F584). T496: hands within B untestable at page level (F585).
 - 2026-12-21: T512: revising the cipher's tables quire by quire breaks decodability under the registered rule; strict tables (exploratory) give drift in A and B at 99.6% read-back but cost coupling; near-repeats stay negative in every cipher (F586).
 - 2026-12-21: T515: with a heavily favored deck (s 2) and 15% of words run together, the cipher reaches A's share of one-off words that split into common words (28.7% vs 33.2%) and B's (38.1% vs 41.2%) with the same deck, only the chart-following differing; a registered confirmation is T524 (F588). T491: the Tironian word-sign matcher fails specificity (F587).
+- 2026-12-21: T521: a cipher scribe who, one time in ten, picks the spelling nearest a word he just wrote gives the first positive near-repeat excess in a readable cipher (A +25.1% vs +24.9%, B +11.0% vs +29.4%), at the cost of junction coupling; T525 keeps the habit inside the chart's table (F589).
 - 2026-12-21: T506/T507: T503's drift comes with the sheet narrowing quire by quire, which the Voynich does not show (F577); coining new forms on the sheet buys one-off words only by swelling the stock (F578). T510: an ending-to-core chart gives A too little word-to-word information (F576).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
