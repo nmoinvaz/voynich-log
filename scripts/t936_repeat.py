@@ -251,7 +251,7 @@ def cmd_score(P, dl, out):
     for i, name in enumerate(sorted(cell_tokens(P))):
         n, t, ref, th = cell_setup(P, dl, i); t.fit(nrng(f"score:{name}:ex")); R, Rt = t.R(); D, Dt = R - t.m[0], Rt - t.m[1]
         nul = t.nulls(nrng(f"score:{name}"), SHUF); pl, ph = t.p_low(D, nul), t.p_high(D, nul); c = call(D, pl, ph, th); calls[name] = c
-        rows.append([name, t.n, t.nt, f"{R:.4f}", f"{t.m[0]:.4f}", f"{D:.4f}", f"{Dt:.4f}", f"{pl:.4f}", f"{ph:.4f}"] + [f"{x:.4f}" for x in th] + [c]); print(",".join(rows[-1]), flush=True)
+        rows.append([name, t.n, t.nt, f"{R:.4f}", f"{t.m[0]:.4f}", f"{D:.4f}", f"{Dt:.4f}", f"{pl:.4f}", f"{ph:.4f}"] + [f"{x:.4f}" for x in th] + [c]); print(",".join(map(str, rows[-1])), flush=True)
     with (out / "scores.csv").open("w", newline="") as f: csv.writer(f).writerows(rows)
     b = [calls[f"{r}-B"] for r in READINGS]
     v = "supported" if (all(x == "below natural" for x in b) or all(x == "above natural" for x in b)) else ("refuted" if all(x == "natural-like" for x in b) else "undecided")
