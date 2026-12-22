@@ -1,0 +1,81 @@
+## T505: a second chart from the last suffix row to the next core row
+
+### Controls
+
+A 0 [4, 2, 2, 3, 3] [0.003, 0.01, 0.005, 0.018, 0.01] [0.295, 0.26, 0.282, 0.317, 0.365]
+B 0 [4, 4, 4, 4, 4] [0.011, 0.008, 0.014, 0.009, 0.009] [0.252, 0.303, 0.259, 0.266, 0.273]
+1A. k 0, layout A: 5 of 5 texts byte-identical to T501's: pass
+1B. k 0, layout B: 5 of 5 texts byte-identical to T501's: pass
+2. Legality, 10 control runs: pass
+A 0.25 [4, 2, 3, 2, 3] [0.006, 0.014, 0.01, 0.014, 0.011] [0.297, 0.248, 0.263, 0.247, 0.343]
+A 0.5 [2, 2, 2, 4, 2] [0.007, 0.015, 0.016, 0.009, 0.017] [0.292, 0.215, 0.295, 0.316, 0.251]
+A 0.75 [4, 4, 4, 4, 5] [0.026, 0.028, 0.011, 0.022, 0.03] [0.26, 0.201, 0.258, 0.257, 0.317]
+A 1 [5, 4, 4, 4, 3] [0.038, 0.035, 0.03, 0.033, 0.046] [0.318, 0.237, 0.271, 0.243, 0.268]
+2. Legality, 25 grid runs on A: pass
+
+### Grid on A, medians of seeds 455-459
+
+Voynich A: word-pair MI excess +0.060, near-repeat excess +24.9%.
+
+| k | Misses per seed | Median | Word-pair MI excess | Off Voynich | Near-repeat excess | Off Voynich |
+|---:|---|---:|---:|---:|---:|---:|
+| 0 | 4 2 2 3 3 | 3 | +0.010 ✗ | -83.7% | +29.5% ✓ | +18.4% |
+| 0.25 | 4 2 3 2 3 | 3 | +0.011 ✗ | -80.9% | +26.3% ✓ | +5.7% |
+| 0.5 | 2 2 2 4 2 | 2 | +0.015 ✗ | -75.5% | +29.2% ✓ | +17.1% |
+| 0.75 | 4 4 4 4 5 | 4 | +0.026 ✗ | -57.0% | +25.8% ✓ | +3.7% |
+| 1 | 5 4 4 4 3 | 4 | +0.035 ✗ | -42.2% | +26.8% ✓ | +7.4% |
+B 1 [5, 4, 6, 4, 5] [0.027, 0.031, 0.025, 0.027, 0.025] [0.234, 0.266, 0.172, 0.239, 0.229]
+
+No k within 25% on both; closest word-pair MI on A (outside the rule): k = 1. Legality, B runs: pass.
+
+### Chosen setting, medians of seeds 455-459
+
+| Layout | Misses per seed | Median | Word-pair MI excess | Off Voynich | Near-repeat excess | Off Voynich |
+|---|---|---:|---:|---:|---:|---:|
+| A | 5 4 4 4 3 | 4 | +0.035 ✗ | -42.2% | +26.8% ✓ | +7.4% |
+| B (held out) | 5 4 6 4 5 | 5 | +0.027 ✗ | -67.1% | +23.4% ✓ | -20.2% |
+
+### Gates, medians of seeds 455-459 (pass marks of T461)
+
+| Text | Tokens | Edge MI excess | Singletons | h2 chars / glyphs | Line reset |
+|---|---:|---:|---:|---:|---:|
+| Voynich A | 11,194 | +0.138 | 68.8% | 2.143 / 2.324 | -0.00 |
+| Walk A | 11,194 | +0.296 ✗ | 59.5% ✓ | 2.202 / 2.378 ✓ | -0.02 ✓ |
+| Voynich B | 22,996 | +0.250 | 67.9% | 1.996 / 2.090 | 0.01 |
+| Walk B | 22,996 | +0.313 ✗ | 50.1% ✗ | 2.131 / 2.204 ✓ | -0.01 ✓ |
+
+### T448 traits, layout A, medians of seeds 455-459
+
+| Trait | Voynich A | Walk | Seeds matching |
+|---|---:|---:|---:|
+| Edge MI excess | +0.119 | +0.217 | 0/5 |
+| R (edge / within-word) | 0.08 | 0.16 | 0/5 |
+| Line reset (across / within) | 0.00 | -0.02 | 5/5 |
+| Word-pair MI excess | +0.060 | +0.035 | 1/5 |
+| Near-repeat excess | +24.9% | +26.8% | 4/5 |
+| Types with a one-edit neighbor | 99.9% | 99.9% | 5/5 |
+| Halves MI / entropy | +0.189 | +0.168 | 5/5 |
+| Vocabulary drift (rho, p) | +0.27, p 0.005 | -0.02, p 0.647 | 0/5 |
+| Types per 10k tokens | 2,966 | 2,852 | 5/5 |
+| End lock MF | 0.775 | 0.806 | 5/5 |
+| Word-length CV (signs) | 0.390 | 0.459 | 5/5 |
+| Last-sign share R_last | 0.491 | 0.392 | 5/5 |
+
+### T448 traits, layout B, medians of seeds 455-459
+
+| Trait | Voynich B | Walk | Seeds matching |
+|---|---:|---:|---:|
+| Edge MI excess | +0.225 | +0.251 | 5/5 |
+| R (edge / within-word) | 0.14 | 0.18 | 0/5 |
+| Line reset (across / within) | 0.01 | -0.01 | 5/5 |
+| Word-pair MI excess | +0.082 | +0.027 | 0/5 |
+| Near-repeat excess | +29.4% | +23.4% | 4/5 |
+| Types with a one-edit neighbor | 99.7% | 100.0% | 5/5 |
+| Halves MI / entropy | +0.259 | +0.186 | 0/5 |
+| Vocabulary drift (rho, p) | +0.25, p 0.005 | +0.03, p 0.129 | 0/5 |
+| Types per 10k tokens | 2,307 | 2,901 | 2/5 |
+| End lock MF | 0.814 | 0.837 | 5/5 |
+| Word-length CV (signs) | 0.354 | 0.399 | 5/5 |
+| Last-sign share R_last | 0.615 | 0.516 | 5/5 |
+
+Verdict: refuted
