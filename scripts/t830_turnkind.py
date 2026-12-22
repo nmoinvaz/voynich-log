@@ -1,6 +1,6 @@
 """T830: is the page-turn echo carried by the leaf flip or by the spread? Plan: results/t830/plan.md.
 Usage: t830_turnkind.py REPO DL OUTDIR STEP
-STEP: reader | gates | controls | score
+STEP: reader | gates | gatesnull | controls | score
 reader prints transition counts by kind and the forward counts checked against T294; no split by kind.
 gates and controls never print a manuscript Delta. score refuses unless plan.sha256 matches plan.md,
 the gate and control files exist, and every gate and control passed."""
@@ -133,6 +133,21 @@ def cmd_gates(C, out):
         w = csv.writer(f); w.writerow(["reading", "gate", "units", "alpha", "calls", "copies", "bar", "result"]); w.writerows(rows)
 
 
+def cmd_gates_null(C, out):
+    """Post-hoc diagnostic, not a gate: the same plants on randomly relabeled units, so the real kind difference cannot help or hide a plant."""
+    rows = []
+    for r in READINGS:
+        c = C[r]; ks, F, flip, elig = unit_arrays(c); n = len(ks)
+        for kind in ("flip", "spread"):
+            rnd, rng = prand(f"nullplant:{kind}:{r}"), nrng(f"nullplantnull:{kind}:{r}"); calls = 0
+            for _ in range(COPIES):
+                lab = list(flip); rnd.shuffle(lab); t = test(plant_F(F, lab, elig, rnd, kind), lab, rng)
+                calls += (t["delta"] > 0 if kind == "flip" else t["delta"] < 0) and t["p"] <= ALPHA
+            rows.append((r, f"null-plant-{kind}", n, ALPHA, calls, COPIES, 800, "info")); print(*rows[-1])
+    with open(out / "gates_null.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["reading", "gate", "units", "alpha", "calls", "copies", "bar", "result"]); w.writerows(rows)
+
+
 def pages_of(words): return [words[i:i + 200] for i in range(0, len(words) - 199, 200)]
 
 
@@ -235,5 +250,5 @@ def cmd_score(C, out):
 if __name__ == "__main__":
     repo, dl, out, step = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]), sys.argv[4]
     out.mkdir(parents=True, exist_ok=True); C = load(repo)
-    {"reader": lambda: cmd_reader(C, out), "gates": lambda: cmd_gates(C, out), "controls": lambda: cmd_controls(C, out, repo, dl),
+    {"reader": lambda: cmd_reader(C, out), "gates": lambda: cmd_gates(C, out), "gatesnull": lambda: cmd_gates_null(C, out), "controls": lambda: cmd_controls(C, out, repo, dl),
      "score": lambda: cmd_score(C, out)}[step]()
