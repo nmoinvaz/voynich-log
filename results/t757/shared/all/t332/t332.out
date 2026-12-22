@@ -1,0 +1,16 @@
+## T332: T329 strip-margin test, A and B pooled
+
+Rule, stripping, statistic and null as T329; A and B pairs pooled, strata kept within a language.
+
+| Text | Pairs | z stripped | z whole word |
+|---|---:|---:|---:|
+| planted (junction under a glued glyph) | 565 | 6.28 | 0.56 |
+| negative, seed 1 | 565 | 0.01 | - |
+| negative, seed 2 | 565 | -0.45 | - |
+| negative, seed 3 | 565 | 0.94 | - |
+| negative, seed 4 | 565 | -1.54 | - |
+| negative, seed 5 | 565 | 0.32 | - |
+| Voynich A+B | 565 | -0.34 | -0.30 |
+
+- Controls: planted 6.28 (needs >= 3.0); negatives >= 3.0: 0/5 (allowed 1) -> pass
+- Verdict: refuted: no junction under the stripped margin glyph
