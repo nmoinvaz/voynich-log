@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="442" viewBox="0 0 720 442" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="720" height="442" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="bold">T487: page-order drift from a sheet revised at each quire</text>
+<text x="16.0" y="44.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">exploratory (control 4 failed): generator text, A layout; line = median of 5 seeds, dots = seeds</text>
+<line x1="88.2" y1="70.0" x2="88.2" y2="370.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="88.2" y="385.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="370.0" y1="70.0" x2="370.0" y2="370.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="370.0" y="385.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="651.8" y1="70.0" x2="651.8" y2="370.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="651.8" y="385.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1</text>
+<line x1="60.0" y1="327.1" x2="680.0" y2="327.1" stroke="#e7e6e2" stroke-width="1"/>
+<text x="54.0" y="331.1" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.00</text>
+<line x1="60.0" y1="241.4" x2="680.0" y2="241.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="54.0" y="245.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.10</text>
+<line x1="60.0" y1="155.7" x2="680.0" y2="155.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="54.0" y="159.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.20</text>
+<line x1="60.0" y1="70.0" x2="680.0" y2="70.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="54.0" y="74.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.30</text>
+<line x1="60.0" y1="370.0" x2="680.0" y2="370.0" stroke="#52514e" stroke-width="1"/>
+<line x1="60.0" y1="70.0" x2="60.0" y2="370.0" stroke="#52514e" stroke-width="1"/>
+<text x="370.0" y="404.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">r, share of sheet rows rewritten at each new quire</text>
+<text x="10.1" y="220.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 10.1 220.0)">drift rho (vocabulary distance vs page distance)</text>
+<line x1="60" x2="680" y1="97.9" y2="97.9" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210.0" y="93.9" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Voynich A +0.267</text>
+<line x1="60" x2="680" y1="109.0" y2="109.0" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210.0" y="121.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Voynich B +0.254</text>
+<line x1="60" x2="680" y1="241.4" y2="241.4" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="341.8" y="237.4" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">drift trait needs rho of at least 0.10 (and p &lt; 0.01)</text>
+<polyline points="88.2,319.6 116.4,301.6 144.5,337.9 200.9,262.4 313.6,285.6 482.7,295.3 651.8,290.7" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<g><circle cx="88.2" cy="293.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0, seed 455: rho +0.039, p 0.139</title></g>
+<g><circle cx="88.2" cy="326.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0, seed 456: rho +0.001, p 0.408</title></g>
+<g><circle cx="88.2" cy="309.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0, seed 457: rho +0.021, p 0.284</title></g>
+<g><circle cx="88.2" cy="319.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0, seed 458: rho +0.009, p 0.413</title></g>
+<g><circle cx="88.2" cy="345.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0, seed 459: rho -0.022, p 0.756</title></g>
+<g><circle cx="116.4" cy="285.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.05, seed 455: rho +0.048, p 0.075</title></g>
+<g><circle cx="116.4" cy="283.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.05, seed 456: rho +0.051, p 0.080</title></g>
+<g><circle cx="116.4" cy="333.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.05, seed 457: rho -0.007, p 0.567</title></g>
+<g><circle cx="116.4" cy="319.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.05, seed 458: rho +0.010, p 0.373</title></g>
+<g><circle cx="116.4" cy="301.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.05, seed 459: rho +0.030, p 0.224</title></g>
+<g><circle cx="144.5" cy="340.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.1, seed 455: rho -0.015, p 0.657</title></g>
+<g><circle cx="144.5" cy="337.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.1, seed 456: rho -0.013, p 0.542</title></g>
+<g><circle cx="144.5" cy="228.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.1, seed 457: rho +0.115, p 0.005</title></g>
+<g><circle cx="144.5" cy="240.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.1, seed 458: rho +0.101, p 0.010</title></g>
+<g><circle cx="144.5" cy="359.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.1, seed 459: rho -0.038, p 0.866</title></g>
+<g><circle cx="200.9" cy="271.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.2, seed 455: rho +0.064, p 0.040</title></g>
+<g><circle cx="200.9" cy="262.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.2, seed 456: rho +0.076, p 0.025</title></g>
+<g><circle cx="200.9" cy="240.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.2, seed 457: rho +0.101, p 0.005</title></g>
+<g><circle cx="200.9" cy="327.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.2, seed 458: rho -0.001, p 0.443</title></g>
+<g><circle cx="200.9" cy="250.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.2, seed 459: rho +0.090, p 0.030</title></g>
+<g><circle cx="313.6" cy="302.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.4, seed 455: rho +0.029, p 0.269</title></g>
+<g><circle cx="313.6" cy="255.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.4, seed 456: rho +0.084, p 0.015</title></g>
+<g><circle cx="313.6" cy="288.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.4, seed 457: rho +0.045, p 0.095</title></g>
+<g><circle cx="313.6" cy="252.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.4, seed 458: rho +0.088, p 0.025</title></g>
+<g><circle cx="313.6" cy="285.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.4, seed 459: rho +0.048, p 0.090</title></g>
+<g><circle cx="482.7" cy="303.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.7, seed 455: rho +0.027, p 0.134</title></g>
+<g><circle cx="482.7" cy="295.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.7, seed 456: rho +0.037, p 0.159</title></g>
+<g><circle cx="482.7" cy="242.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.7, seed 457: rho +0.099, p 0.015</title></g>
+<g><circle cx="482.7" cy="294.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.7, seed 458: rho +0.038, p 0.164</title></g>
+<g><circle cx="482.7" cy="304.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 0.7, seed 459: rho +0.027, p 0.229</title></g>
+<g><circle cx="651.8" cy="200.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 1.0, seed 455: rho +0.148, p 0.005</title></g>
+<g><circle cx="651.8" cy="290.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 1.0, seed 456: rho +0.043, p 0.154</title></g>
+<g><circle cx="651.8" cy="290.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 1.0, seed 457: rho +0.043, p 0.159</title></g>
+<g><circle cx="651.8" cy="334.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 1.0, seed 458: rho -0.009, p 0.647</title></g>
+<g><circle cx="651.8" cy="356.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>r 1.0, seed 459: rho -0.034, p 0.861</title></g>
+<circle cx="200.9" cy="262.4" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="207.2" y1="254.6" x2="260.9" y2="187.4" stroke="#0b0b0b" stroke-width="1"/>
+<text x="264.9" y="191.4" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">highest median +0.076 at r = 0.2</text>
+<g opacity="0.35"><line x1="698.0" y1="162.0" x2="698.0" y2="106.0" stroke="#52514e" stroke-width="2"/><polygon points="698.0,100.0 702.0,109.0 694.0,109.0" fill="#52514e"/><text x="698.0" y="124.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 698.0 131.0)">more drift</text></g>
+<text x="16.0" y="430.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t487_sweep.py  ·  drift as in scripts/t177_183.py</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="704" y="430" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
