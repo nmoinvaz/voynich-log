@@ -170,6 +170,11 @@ def report(od):
            f"| Refuted | no variant's loop median exceeds {REFUTED:.2f} |", "| Undecided | otherwise |", "",
            "Loop medians: " + ", ".join(f"{SHORT[v]} {a:.3f}" for v, a in m.items()) + f". Verdict: **{verd}**.\n"]
     if cp.exists() and "ctl_naibbe" in L.finals(cp): md.append(f"Naibbe reference (control, seed 0): {L.finals(cp)['ctl_naibbe'][-1]['acc']:.3f}.\n")
+    capped = sum(1 for r in loops.values() if r[-1]["stop"] == "cap")
+    cs = sorted(ceil[v, s][0]["acc"] for (v, s) in ceil if v == "no_cap")
+    md += ["## Notes\n", f"- {capped} of {len(loops)} loops ended at the round-8 cap, {len(loops) - capped} by the stop rule.",
+           f"- The no-cap ceiling is solver-limited: the same start gave {', '.join(f'{a:.3f}' for a in cs)} on its three seeds, and its type-level start splits only {ceil['no_cap', 0][0]['split_match']:.3f} of the word tokens as the cipher did"
+           f" (token-level true arm {med(true['no_cap', s]['acc'] for s in SEEDS):.3f}). Its share of ceiling is not a measure of the loop.", ""] if "no_cap" in {v for v, _ in ceil} else []
     (od / "t607.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
     (od / "summary.json").write_text(json.dumps(dict(verdict=verd, loop_medians=m, controls_ok=ok), indent=1) + "\n")
 

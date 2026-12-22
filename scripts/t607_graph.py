@@ -25,7 +25,7 @@ asis, naibbe = statistics.median(loop["t580"]), ctl["ctl_naibbe"]["acc"]
 W, X0, Y0, PW, PH = 1080, 80, 120, 680, 320
 svg = dg.Svg(W)
 dg.caption(svg, 60, 24, "Removing one habit of the scribe does not make T580 readable blind",
-           "Final accuracy of the re-splitting loop from the mdl start, Genesis Latin, B layout, seed 900. One dot per seed, bar is the median.")
+           "Final accuracy of the re-splitting loop from the mdl start, Genesis Latin, B layout, seed 900. One dot per seed, bar is the median. The no-cap ceiling is solver-limited (t607.md).")
 dg.legend(svg, W - 40, 80, [("loop final, one seed", dg.SERIES[0]), ("true-start ceiling, median", dg.SERIES[9])])
 X, Y = dg.axes(svg, X0, Y0, PW, PH, (.5, 7.5), (0, 1), "scribe variant", "accuracy after the loop (share of letters)",
                xfmt=lambda v: "", yfmt=lambda v: f"{v:.1f}")
