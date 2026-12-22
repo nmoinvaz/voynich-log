@@ -69,8 +69,9 @@ rows that fail under the variant.
 Steps read from the plan alone: the exclusion order, offsets counted in letters, interior offsets on GC unit
 boundaries only, dot definite and comma doubtful, RF joined when it has no separator at the offset.
 Steps I filled in: the GC unit definition and the type-P filter. The plan says "the reader" for T442's text rules; I
-rebuilt them from its one-line description. The numeric folio pattern is the one default that is
-decisive: the optional digit is needed (f89v2 has one).
+rebuilt them from its one-line description. Four defaults change real counts when varied: the numeric folio
+pattern (optional digit needed; f89v2 has one), tag removal, the alternative taken and brace contents. All four
+follow the plan's wording ("first alternative, keep brace contents, remove comments and tags").
 
 ## Differences from T954
 
