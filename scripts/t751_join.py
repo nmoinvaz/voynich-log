@@ -160,6 +160,23 @@ def run_gate(repo, dl, out, chunk):
         low_zl=zt/w.sum(), low_join=jt/w.sum()), indent=1))
 
 
+def run_gate_report(out):
+    parts = [json.loads((out / f"gate_{c}.json").read_text()) for c in range(4)]
+    rows = [r for x in parts for r in x["rows"]]
+    a = parts[0]
+    hits = sum(r["detected"] for r in rows)
+    text = ["# T751 · Planted glyph-pair effects", "", "| Frame | Readable in both | Matched glyph string | ZL gaps | ZL doubtful | IT2a joins |",
+            "|---|---|---|---|---|---|",
+            f"| {a['audit']['Frame']} | {a['audit']['Readable']} | {a['audit']['Matched']} | {a['gaps']} | {a['zl_total']} | {a['join_total']} |",
+            "", f"Planted low probabilities: doubtful {a['low_zl']:.6f}, join {a['low_join']:.6f}; high is twice each.", "",
+            "| Trial | ZL-marks | IT-joins | Pairs | Spearman | Null-mean | Upper-p | Detected |", "|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        text.append(f"| {r['copy']} | {r['zl']} | {r['join']} | {r['kept']} | {r['rho']:+.6f} | {r['null']:+.6f} | {r['p']:.6f} | {'yes' if r['detected'] else 'no'} |")
+    text += ["", f"Gate — {'pass' if hits >= NEED else 'untestable'}, {hits}/20 detections."]
+    (out / "gate.md").write_text("\n".join(text)+"\n")
+    print("\n".join(text))
+
+
 def run_score(repo, dl, out, name):
     lines, audit = build(repo, dl)
     s = sample(lines, name)
@@ -201,5 +218,7 @@ if __name__ == "__main__":
         print("fixture ok")
     elif phase == "gate":
         run_gate(repo, dl, out, int(POS[1]))
+    elif phase == "gate_report":
+        run_gate_report(out)
     elif phase == "score":
         run_score(repo, dl, out, POS[1])
