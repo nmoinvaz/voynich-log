@@ -23,7 +23,7 @@ def nrng(label): return np.random.default_rng(prand(label).getrandbits(64))
 def units(w, tok="eva"): return UNITS[tok].findall(w) if w.isascii() else list(w)
 
 
-def measure(lines, label, tok="eva"):
+def measure(lines, label, tok="eva", strict=True):
     """z of the two forms: Pearson residuals, and plain differences."""
     ws = [w for l in lines for w in l]; n = len(ws)
     sizes = [len(l) for l in lines]
@@ -35,6 +35,7 @@ def measure(lines, label, tok="eva"):
     u = [units(w, tok) for w in top]; codes = {}
     g1 = np.array([codes.setdefault(x[0], len(codes)) for x in u]); g2 = np.array([codes.setdefault(x[-1], len(codes)) for x in u])
     el = (g1[:, None] != g1[None, :]) & (g2[:, None] != g2[None, :])
+    if not strict: el = ~np.eye(k, dtype=bool)
     assert el.sum(1).min() >= NEAR
 
     def resid(a, c, p):
@@ -240,4 +241,4 @@ def main():
     else: beside(dl, repo, out)
 
 
-main()
+if __name__ == "__main__": main()
