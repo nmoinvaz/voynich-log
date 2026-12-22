@@ -360,12 +360,90 @@ def read799():
             if l.startswith(("| ZL3b |", "| IT2a |")) and l.rstrip().endswith(("main |", "beside |"))]
 
 
+
+def other_frames(f, books, leaves, nested):
+    """Page cuts from the archived eligibility rules, without the statistics."""
+    z = books["ZL3b"]
+    a = z.arranged(leaves)
+    for L in "AB":
+        f["191", "within-page "+L] = unit((p, i) for p in a if z.h[p].get("L") == L
+            for i in range(sum(sum(x) >= 20 for x in z.paras.get(p, []))-1))
+    for name in READINGS[:2]:
+        book = books[name]
+        order = book.arranged(leaves)
+        h = book.h
+        key = lambda p: (int(re.match(r"f(\d+)", p)[1]), p[len(re.match(r"f\d+", p)[0]):])
+        rank = dict(zip(faces(leaves), range(20)))
+        def folio(p):
+            return (75, rank[p]) if p in rank else (key(p)[0], key(p)[1])
+        hand = sorted((p for p in order if p in book.paras and h[p].get("H") == "2"
+                       and h[p].get("L") == "B"), key=folio)
+        check(len(hand) == 46, "T620 page set")
+        f["400", name+" hand 2 halves"] = {p: i < len(hand)//2 for i, p in enumerate(hand)}
+        folios = list(dict.fromkeys(key(p)[0] for p in hand))
+        check(len(folios) == 22, "T620 leaf set")
+        f["690", name+" eligible gaps"] = unit((folios[j-1], folios[j]) for j in range(4, len(folios)-3))
+        f["690", name+" split membership"] = {j: frozenset(folios[:j]) for j in range(4, len(folios)-3)}
+        herbal = [p for p in order if h[p].get("I") == "H" and h[p].get("L") in ("A", "B")
+                  and book.lengths.get(p, 0) >= 40]
+        check(herbal == [p for p in book.order if p in set(herbal)], "herbal order")
+        groups = re.findall(r"^\| [^|]+ \| (f\d+[rv](?: f\d+[rv])+?) \| \d", (RESULTS/"t782/plan.md").read_text(), re.M)
+        f["874", name+" herbal pairs"] = unit((x, y) for g in groups for x, y in combinations(g.split(), 2)
+                                    if abs(herbal.index(x)-herbal.index(y)) >= 4)
+        for n in "123":
+            order_h = sorted((p for p in order if h[p].get("H") == n and p in book.paras
+                              and (n != "1" or z.h[p].get("I") == "H")), key=folio)
+            f["800", name+" H"+n+" quire"] = {p: z.h[p]["Q"] for p in order_h}
+            if name == "ZL3b":
+                pages = sorted((p for p in order if h[p].get("H") == n and p in book.paras),
+                               key=lambda p: (h[p]["Q"], folio(p)))
+                # The positions in a block are identified by page and local index.
+                for size, ids in ((1000, "683"), (500, "712")):
+                    stream = [(p, i) for p in pages for i in range(z.lengths[p])]
+                    f[ids, f"H{n} planned blocks"] = {i: tuple(stream[i*size:(i+1)*size])
+                                                       for i in range(len(stream)//size)}
+    ordering = list(leaves[:5] if nested else leaves[::2])
+    f["301 302 307", "M reference path"] = unit(tuple(sorted(pair)) for pair in pairwise(ordering))
+    # The alternative is a change inside M. These published units are outside M
+    # or depend on invariant physical sets. Load only inventory counts.
+    check([p for p in z.order if z.h[p].get("Q") != "M"] == [p for p in a if z.h[p].get("Q") != "M"],
+          "outside M")
+    for ids, name, count in [
+            ("185 187", "herbal A pages", 51), ("307 308", "herbal A sheets", 23),
+            ("306", "same-sheet A", 28), ("306", "same-sheet B", 20),
+            ("562", "mixed-quire bifolia", 20), ("881", "alternate quire types", 117),
+            ("745 761", "cross-quire S", 3839), ("745 761", "cross-quire H", 2611),
+            ("745 761", "cross-quire X", 2936), ("745 761", "cross-quire U", 12807)]:
+        f[ids, name] = unit(range(count))
+    # Project the published common partner reference onto its own identities.
+    for (ids, label), rows in list(f.items()):
+        if ids == "294 303 305 706" and label == "partner":
+            f["636 646 659 671 677 686 702 791", "partner reference only"] = rows
+
+
+def extra_checks(f):
+    expected = {"within-page A": 119, "within-page B": 350, "H1 planned blocks": 20,
+                "H2 planned blocks": 21, "H3 planned blocks": 23}
+    for key, values in f.items():
+        labels, frame = key
+        if labels in ("712", "191"):
+            check(len(values) == expected[frame], f"{key} {len(values)}")
+        if labels == "874":
+            check(len(values) == 14, "herbal pairs")
+        if labels == "690" and frame.endswith("gaps"):
+            gaps = [(int(a), int(b)) for a, b in re.findall(
+                r"^\| \d+ \| f(\d+)[rv]\d? / f(\d+)[rv]", (RESULTS/"t620/t620.md").read_text(), re.M)]
+            check(gaps == list(values)*2, "hand 2 gaps")
+    return csvtext("findings frame units", ((ids, name, len(v)) for (ids, name), v in sorted(f.items())))
+
+
 def frames(books, leaves, nested):
     f = {}
     turns(f, books, leaves)
     layouts(f, books["ZL3b"], leaves, nested)
     lags(f, books["ZL3b"], leaves)
     membership(f, books, leaves)
+    other_frames(f, books, leaves, nested)
     return f
 
 
@@ -438,7 +516,7 @@ def run():
                                 (DL, "dl", [p.relative_to(DL) for p in FILES.values()])]:
         for path in paths:
             sums.append((prefix, str(path), hashlib.sha256((root/path).read_bytes()).hexdigest()))
-    files = {"sources.csv": csvtext("study path line label members scope", src),
+    files = {"inputs.csv": extra_checks(initial), "sources.csv": csvtext("study path line label members scope", src),
              "digests.csv": csvtext("root file sha256", sums),
              "gate.csv": csvtext("frame reproduced expected", checks)}
     if args.mode != "gate":
