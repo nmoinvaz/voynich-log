@@ -186,7 +186,7 @@ def run_score(repo, dl, out, name, variant):
     for g, gg in gate["groups"].items():
         ex, z, k = side(tokens(by[g], "end"))
         row = dict(testable=gg["testable"], lines=gg["lines"], line_tokens=k, excess=ex, z=z,
-                   p=1 - NormalDist().cdf(z))
+                   p=math.erfc(z / math.sqrt(2)) / 2)
         if gg["lines"] >= MIN_LINES:
             row["ci"] = bootstrap(by[g])
         rows[g] = row
@@ -220,7 +220,7 @@ def run_report(out):
             md += table("Hand|Gate|Line tokens|Excess|Page-bootstrap 95%|z|p".split("|"),
                         [(g, "testable" if v["testable"] else "untestable", v["line_tokens"], f"{v['excess']:+.3f}",
                           f"{v['ci'][0]:+.3f} to {v['ci'][1]:+.3f}" if "ci" in v else "—", f"{v['z']:.1f}",
-                          f"{v['p']:.2g}") for g, v in s["groups"].items()])
+                          f"{v['p']:.1e}") for g, v in s["groups"].items()])
         md.append("")
     md += ["## Notes\n",
            f"- Statistic: T389's item 8 core, `t375_final_forms.side` on the hand's tokens, Random(375), {500} shuffles. p is one-sided from z (normal): p < .01 is z >= {ZCUT:.3f}, p > .05 is z <= {ZLOW:.3f}.",
