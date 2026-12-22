@@ -1,0 +1,27 @@
+id,check,expected,observed,status,case
+C1,comparable positions,3866,3866,pass,
+C2,discordant pairs,71,71,pass,
+C2,unsigned rate rounded,.018,.018,pass,
+C3,ZL longer,52,52,pass,
+C3,IT2a longer,19,19,pass,
+C3,D,33,33,pass,
+C4,pooled exact p (6 d.p.),0.000707,0.000707,pass,
+C5,section A row,"(1182, 13, 7, '0.148438')","(1182, 13, 7, '0.148438')",pass,
+C5,section B row,"(2684, 39, 12, '0.003598')","(2684, 39, 12, '0.003598')",pass,
+C6,page table rows (T412b sample) equal,0,0,pass,
+C6,differences.csv rows (T412b sample) symmetric difference,0,0,pass,
+C6,pages ZL/IT2a/equal among pages with disagreements,"(28, 8, 7)","(28, 8, 7)",pass,
+C6,unsigned.csv rows equal,0,0,pass,
+C7,numeric pooled,"(4182, 55, 23, '0.002461')","(4182, 55, 23, '0.002461')",pass,
+C7,numeric A,"(1286, 13, 7)","(1286, 13, 7)",pass,
+C7,numeric B,"(2896, 42, 16)","(2896, 42, 16)",pass,
+C7,numeric differences.csv symmetric difference,0,0,pass,
+C8,"integer DP equals brute force (40 random 14-page subsets, small tie cases)",True,True,pass,
+C8,exact fraction string vs score.csv pooled,6068999/8589934592,6068999/8589934592,pass,
+C8,Monte Carlo p within 4 s.e. of exact,True,True,pass,mc 0.000668 exact 0.000707 se 0.000042
+C9,self-copy ZL: discordances,0,0,pass,comparable 6494
+C9,self-copy IT: discordances,0,0,pass,comparable 6520
+C10,hand cases for cap and frame,"[(4, 4), (1, 2), None, None, (4, 4), (1, 4)]","[(4, 4), (1, 2), None, None, (4, 4), (1, 4)]",pass,
+C10,discordances hidden by the cap (uncapped minus capped); informational,info,0 extra without cap; capped set subset of uncapped: True,info,
+C10,"raw run lengths in comparable pairs (ZL, IT2a); informational",info,max 4; runs >= 5: 0,info,
+C11,words joined across <~> or <-> in stated parse,0,6,FAIL,ZL3b-n.txt:1416 (f34r.4); ZL3b-n.txt:1418 (f34r.5); ZL3b-n.txt:1419 (f34r.6); ZL3b-n.txt:1420 (f34r.7); ZL3b-n.txt:1421 (f34r.8); ZL3b-n.txt:1422 (f34r.9)
