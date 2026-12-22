@@ -1,0 +1,49 @@
+## T567 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. Memory of five words, binding order, against T535 B seed 610: lines byte-identical, layout byte-identical (reader 99.30%).
+2. Voynich through T554's partner-excess code: -12.12 (bootstrap -16.59 to -7.72, 30 sheets), nesting slope +1.689: matches.
+wrote ('B', 821) {'recovered': 0.997125385459677, 'shared': 0, 'sets': 9, 'edges_changed': 0, 'codes_changed': 106, 'tried': 168, 'stuck': 41, 'habit': 10914, 'sheets': 20, 'on_sheet_median': 1437.0, 'on_sheet_max': 2447}
+wrote ('B', 820) {'recovered': 0.9963810872472662, 'shared': 0, 'sets': 9, 'edges_changed': 0, 'codes_changed': 109, 'tried': 168, 'stuck': 23, 'habit': 10654, 'sheets': 20, 'on_sheet_median': 1440.5, 'on_sheet_max': 2444}
+wrote ('B', 823) {'recovered': 0.9960051512523325, 'shared': 0, 'sets': 9, 'edges_changed': 0, 'codes_changed': 108, 'tried': 168, 'stuck': 36, 'habit': 10690, 'sheets': 20, 'on_sheet_median': 1438.0, 'on_sheet_max': 2449}
+wrote ('B', 822) {'recovered': 0.9949237250438286, 'shared': 0, 'sets': 9, 'edges_changed': 0, 'codes_changed': 102, 'tried': 168, 'stuck': 35, 'habit': 10953, 'sheets': 20, 'on_sheet_median': 1434.5, 'on_sheet_max': 2463}
+wrote ('A', 820) {'recovered': 0.9950101942268483, 'shared': 0, 'sets': 11, 'edges_changed': 0, 'codes_changed': 128, 'tried': 210, 'stuck': 33, 'habit': 5296, 'sheets': 28, 'on_sheet_median': 364.0, 'on_sheet_max': 988}
+wrote ('A', 821) {'recovered': 0.9956067506027324, 'shared': 0, 'sets': 11, 'edges_changed': 0, 'codes_changed': 122, 'tried': 210, 'stuck': 54, 'habit': 5422, 'sheets': 28, 'on_sheet_median': 372.5, 'on_sheet_max': 972}
+wrote ('A', 822) {'recovered': 0.9948586118251928, 'shared': 0, 'sets': 11, 'edges_changed': 0, 'codes_changed': 122, 'tried': 210, 'stuck': 45, 'habit': 5496, 'sheets': 28, 'on_sheet_median': 375.0, 'on_sheet_max': 994}
+wrote ('B', 824) {'recovered': 0.9957811435459357, 'shared': 0, 'sets': 9, 'edges_changed': 0, 'codes_changed': 107, 'tried': 168, 'stuck': 37, 'habit': 10752, 'sheets': 20, 'on_sheet_median': 1438.0, 'on_sheet_max': 2433}
+wrote ('A', 823) {'recovered': 0.9954775492624098, 'shared': 0, 'sets': 11, 'edges_changed': 0, 'codes_changed': 131, 'tried': 210, 'stuck': 44, 'habit': 5261, 'sheets': 28, 'on_sheet_median': 368.5, 'on_sheet_max': 979}
+wrote ('A', 824) {'recovered': 0.9959884467265725, 'shared': 0, 'sets': 11, 'edges_changed': 0, 'codes_changed': 129, 'tried': 210, 'stuck': 40, 'habit': 5470, 'sheets': 28, 'on_sheet_median': 368.0, 'on_sheet_max': 990}
+
+3. Tables and reader:
+
+| Section | Seed | Recovered | Shared | Edges changed | Sheets | Spellings on a sheet, median / max | Habit draws |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B | 820 | 99.64% | 0 | 0 | 20 | 1440.5 / 2444 | 10654 |
+| B | 821 | 99.71% | 0 | 0 | 20 | 1437 / 2447 | 10914 |
+| B | 822 | 99.49% | 0 | 0 | 20 | 1434.5 / 2463 | 10953 |
+| B | 823 | 99.60% | 0 | 0 | 20 | 1438 / 2449 | 10690 |
+| B | 824 | 99.58% | 0 | 0 | 20 | 1438 / 2433 | 10752 |
+| A | 820 | 99.50% | 0 | 0 | 28 | 364 / 988 | 5296 |
+| A | 821 | 99.56% | 0 | 0 | 28 | 372.5 / 972 | 5422 |
+| A | 822 | 99.49% | 0 | 0 | 28 | 375 / 994 | 5496 |
+| A | 823 | 99.55% | 0 | 0 | 28 | 368.5 / 979 | 5261 |
+| A | 824 | 99.60% | 0 | 0 | 28 | 368 / 990 | 5470 |
+
+Controls pass on the verdict texts: True
+scored ('B', 820) 3 ['near', 'halves', 'types'] 0.247
+scored ('B', 821) 2 ['wordmi', 'near'] 0.243
+scored ('B', 822) 2 ['wordmi', 'near'] 0.243
+scored ('B', 823) 2 ['wordmi', 'near'] 0.238
+scored ('A', 820) 2 ['near', 'halves'] 0.128
+scored ('B', 824) 2 ['wordmi', 'near'] 0.237
+scored ('A', 821) 3 ['reset', 'near', 'halves'] 0.131
+scored ('A', 822) 3 ['wordmi', 'near', 'halves'] 0.128
+scored ('A', 823) 6 ['edge', 'R', 'wordmi', 'near', 'halves', 'Rlast'] 0.122
+scored ('A', 824) 4 ['wordmi', 'near', 'halves', 'Rlast'] 0.133
+book 820 partner -1.42 slope -0.042
+book 821 partner -0.22 slope -0.514
+book 822 partner -0.57 slope -0.188
+book 823 partner -2.03 slope -0.391
+book 824 partner -0.75 slope -0.519
+verdict: refuted
