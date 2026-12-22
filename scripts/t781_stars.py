@@ -256,8 +256,8 @@ def table(head, rows):
 def report(data, out):
     gate_, score_ = (json.loads((out / f"{n}.json").read_text()) for n in ("gate", "score"))
     designs = load(data)
-    parts = ["# T781 tables", "## Units", table(["Comparison", "Paragraphs", "Pages", "Words (ZL)"], [
-        (n, len(designs[n]), len(by_page(designs[n])), gate_[n]["words"]) for n in DESIGNS])]
+    parts = ["# T781 tables", "## Units (points pages are those with both classes)", table(["Comparison", "Paragraphs", "Pages", "Words (ZL)"], [
+        (n, len(designs[n]), UNITS[n]["pages"], gate_[n]["words"]) for n in DESIGNS])]
     parts += [f"## Gate: calls at p <= {ALPHA} on {COPIES} random labellings",
               table(["Comparison", "Plant", "Word test", "Bigram test"], [
                   (n, k, c["words"], c["bigrams"]) for n in DESIGNS for k, c in gate_[n]["calls"].items()])]
