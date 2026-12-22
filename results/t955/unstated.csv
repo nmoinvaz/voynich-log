@@ -1,0 +1,32 @@
+step,value,kind,failing_checks,first_failures,reading:loci/words/X/p
+numeric,rv1,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+numeric,rv,variant,41,ZL-loci ZL-pages ZL-variable ZL-words ZL-X ZL-E,ZL:11/267/1/0.829973 IT:15/376/1/0.882723
+numeric,notRos,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+kind,Cc,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+kind,C,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+comment,strip,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+comment,keep,variant,n/a,no cut reaches .05,
+alt,first,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+alt,second,variant,19,ZL-loci ZL-pages ZL-variable ZL-words ZL-X ZL-E,ZL:35/848/4/0.771999 IT:49/1281/7/0.488309
+brace,keep,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+brace,drop,variant,19,ZL-loci ZL-pages ZL-variable ZL-words ZL-X ZL-E,ZL:45/1237/7/0.514088 IT:49/1281/7/0.488309
+tags,keep,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+tags,strip,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+empty,drop,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+empty,keep,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+glyph,greedy,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+glyph,letters,variant,21,ZL-variable ZL-E ZL-upper-p ZL-cut ZL-size ZL-power,ZL:40/1050/6/0.423226 IT:49/1281/7/0.303390
+short,le2,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+short,lt2,variant,29,ZL-variable ZL-X ZL-E ZL-upper-p ZL-cut ZL-size,ZL:40/1050/1/0.844400 IT:49/1281/1/0.699756
+final,last,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+final,first,variant,8,ZL-X ZL-upper-p IT-X IT-upper-p ZL-sampled-null-calls ZL-sampled-plant-calls,ZL:40/1050/1/0.998773 IT:49/1281/1/0.999344
+hash,list,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+hash,tuple,variant,6,ZL-margins-sha256 IT-margins-sha256 ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+hash,locusstr,variant,6,ZL-margins-sha256 IT-margins-sha256 ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+draw,randrange,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+draw,randint,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+draw,float,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+call,ge,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+call,gt,variant,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+weights,rotation,default,4,ZL-sampled-null-calls ZL-sampled-plant-calls IT-sampled-null-calls IT-sampled-plant-calls,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309
+weights,hyper,variant,0,,ZL:40/1050/6/0.566934 IT:49/1281/7/0.488309

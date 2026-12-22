@@ -1,0 +1,62 @@
+check,result,detail
+ZL-loci,pass,got 40 expect 40
+ZL-pages,pass,got 23 expect 23
+ZL-variable,pass,got 36 expect 36
+ZL-words,pass,got 1050 expect 1050
+ZL-X,pass,got 6 expect 6
+ZL-E,pass,got 5.97 expect 5.97
+ZL-upper-p,pass,got 0.5669 expect 0.5669
+ZL-cut,pass,got 11 expect 11
+ZL-size,pass,got 0.02470 expect 0.02470
+ZL-size<=.05,pass,exact 0.024696
+ZL-power,pass,got 0.95373 expect 0.95373
+ZL-power>=.80,pass,exact 0.953726
+ZL-observed-p<=.05,info,no: observed p 0.566934
+ZL-cc-records,pass,got 72 expect 72 (not decisive)
+ZL-under-five,pass,got 1 expect 1 (not decisive)
+ZL-nonplain,pass,got 31 expect 31 (not decisive)
+ZL-margins-sha256,pass,7afc0f15ced03859 (not decisive)
+ZL-margins-sha256-tuple,info,differs 029ed3225121d4ab
+ZL-margins-sha256-locusstr,info,differs 20a08ff1b75e1286
+ZL-first-slot-short,pass,got 1 expect 1 at f57v.2
+ZL-short-endings-by-page,info,f70r1:1 f70r2:2 f71r:1 f72v1:1 f72v2:1
+IT-loci,pass,got 49 expect 49
+IT-pages,pass,got 24 expect 24
+IT-variable,pass,got 43 expect 43
+IT-words,pass,got 1281 expect 1281
+IT-X,pass,got 7 expect 7
+IT-E,pass,got 6.54 expect 6.54
+IT-upper-p,pass,got 0.4883 expect 0.4883
+IT-cut,pass,got 11 expect 11
+IT-size,pass,got 0.04841 expect 0.04841
+IT-size<=.05,pass,exact 0.048413
+IT-power,pass,got 0.98487 expect 0.98487
+IT-power>=.80,pass,exact 0.984874
+IT-observed-p<=.05,info,no: observed p 0.488309
+IT-cc-records,pass,got 72 expect 72 (not decisive)
+IT-under-five,pass,got 1 expect 1 (not decisive)
+IT-nonplain,pass,got 22 expect 22 (not decisive)
+IT-margins-sha256,pass,fff11478e7982845 (not decisive)
+IT-margins-sha256-tuple,info,differs 2ebecbbdb842e568
+IT-margins-sha256-locusstr,info,differs f8b419abbe00ba54
+IT-first-slot-short,pass,got 1 expect 1 at f57v.2
+IT-short-endings-by-page,info,f70r1:1 f70r2:1 f71r:1 f72r2:1 f72v1:1 f85r2:1 f86v4:1
+ZL-shared-subset,pass,got loci 34 last 4 E 5.15 first 1; expect 34 4 5.15 1 (not decisive)
+IT-shared-subset,pass,got loci 34 last 5 E 4.56 first 1; expect 34 5 4.56 1 (not decisive)
+f70r2-two-of-ZL-short-endings,pass,got 2 expect 2 (not decisive)
+IT-short-endings-on-separate-pages,pass,7 endings on 7 pages (not decisive)
+toy-rotations-vs-convolution,pass,"0 mismatches of 900 pairs (ties, constant lists)"
+toy-swap-mutant-fails,pass,first-token count differs from last-token count on 14 of 30 lists
+toy-multiplier-one,pass,mult=1 leaves the null unchanged
+ZL-sampled-null-calls,FAIL,"got 6 expect 5 (not decisive; draw weight scale, see unstated.csv)"
+ZL-sampled-plant-calls,FAIL,"got 192 expect 186 (not decisive; draw weight scale, see unstated.csv)"
+ZL-gate-null<=16,pass,got 6
+ZL-gate-plant>=160,pass,got 192
+ZL-binomial-miss-4x-3x,info,"P(plant calls<160) at 4x 0.0000%, at 3x 32.8%"
+IT-sampled-null-calls,FAIL,"got 11 expect 6 (not decisive; draw weight scale, see unstated.csv)"
+IT-sampled-plant-calls,FAIL,"got 195 expect 197 (not decisive; draw weight scale, see unstated.csv)"
+IT-gate-null<=16,pass,got 11
+IT-gate-plant>=160,pass,got 195
+IT-binomial-miss-4x-3x,info,"P(plant calls<160) at 4x 0.0000%, at 3x 0.0%"
+ZL-3x-miss-chance,pass,got 0.3279 expect .328 (not decisive)
+both-4x-miss-below-1pct,pass,ZL 0.00000 IT 0.00000 (not decisive)
