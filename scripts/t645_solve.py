@@ -113,10 +113,10 @@ def report(od):
           "Every word type starts at its true split; a share of the types mdl splits differently takes mdl's split. One solve, no re-splitting. Accuracy: letters right in correctly split words over all true letters. Split match: word tokens split as the cipher did.\n",
           "## Controls\n"] + [f"- {ln}" for ln in clines] + [""]
     bp = {}
-    md += ["## Medians by share of wrong types given mdl's split\n", "| Text | Share | Cells | Median split match | Median accuracy |", "|---|---:|---:|---:|---:|"]
+    md += ["## Medians by share of wrong types given mdl's split\n", "| Text | Share | Cells | Median split match | Median accuracy | Cells reading .60 or more |", "|---|---:|---:|---:|---:|---:|"]
     for text in TEXTS:
         pts = curve(by, text); bp[text] = break_point(pts)
-        for sh, sm, a in pts: md.append(f"| {LABEL[text]} | {sh}% | {sum(1 for k in by if k[0] == text and k[1] == sh)} | {sm:.3f} | {a:.3f} |")
+        for sh, sm, a in pts: n = [r["acc"] for k, r in by.items() if k[0] == text and k[1] == sh]; md.append(f"| {LABEL[text]} | {sh}% | {len(n)} | {sm:.3f} | {a:.3f} | {sum(x >= BREAK_AT for x in n)} |")
     md += ["\n## Break point\n", "Lowest median token split match whose median accuracy is at least .60, interpolated linearly between neighboring shares.\n", "| Text | Break point (split match) |", "|---|---:|"]
     for text in TEXTS: md.append(f"| {LABEL[text]} | {'none: no share reads .60' if bp[text] is None else f'{bp[text]:.3f}'} |")
     b = bp["t580"]
