@@ -1,0 +1,49 @@
+{
+ "binaries": {
+  "new": "d8fc1fab54e88bfd7429f541286727ac1ae4538044e3634479df275f75956154",
+  "main": "236cb018ca926b46184fe3a9dce61e47d9ad3fe736e7d93bae0f71b29963171a"
+ },
+ "moves": 1000000,
+ "restarts": 128,
+ "controls": [
+  {
+   "control": "byte-identical stdout, new, option off against main",
+   "stdout_bytes": 1939,
+   "sha256": "6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2",
+   "passed": true
+  },
+  {
+   "control": "byte-identical stdout, new, one split per type against main",
+   "stdout_bytes": 1939,
+   "sha256": "6060bf238daa127f40defcedf87e83370a9239f2188723586fa926ff83766af2",
+   "passed": true
+  },
+  {
+   "control": "T587 mdl cell, T580 seed 0, through the lattice path",
+   "acc": 0.12582492659243538,
+   "t587": 0.12582492659243538,
+   "passed": true
+  },
+  {
+   "control": "score recomputed from key and splits, lattice at 4 restarts",
+   "score": -3.1693236727,
+   "recomputed": -3.1693236726680643,
+   "types_moved": 101,
+   "passed": true
+  },
+  {
+   "control": "lattice time over main's, same cell (stop above 10)",
+   "main_seconds": 31.899849891662598,
+   "one_split_seconds": 87.71911382675171,
+   "lattice_seconds_scaled": 127.48662567138672,
+   "ratio": 3.996464751538121,
+   "passed": true
+  },
+  {
+   "control": "true splits through the lattice path, T580 seed 0",
+   "acc": 0.9902317062534524,
+   "bar": 0.98,
+   "passed": true
+  }
+ ]
+}
