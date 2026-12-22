@@ -227,7 +227,8 @@ def c383(R):
 
 
 def z383(R, cls, key):
-    z = float(t383(R, cls)[key]); return out(f"z {z}", z >= 5, z <= -Z, c383(R), abs(z) < 2)
+    """The script compares unrounded z with 5, so read it from the JSON."""
+    z = json.loads(R.text("t383a.json"))["voynich_AB"][cls]["vars"][key]["z"]; return out(f"z {z:.2f}", z >= 5, z <= -Z, c383(R), abs(z) < 2)
 
 
 def r9a(R): return z383(R, "plume", "next")
@@ -274,6 +275,8 @@ def pass434(R, f, need=1): return len(re.findall(r"^Controls \(ZL.*?pass", block
 
 
 def r11a(R):
+    if not pass434(R, "t434a.md"):
+        return out(re.search(r"greedy CI lower > 0 in \d/\d", block(R, "t434a.md"))[0] + " (needs 5/5)", 0, 0, False)
     v = row434(R, "t434a.md", 3); b = float(re.search(r"bar ([-+][\d.]*\d)", block(R, "t434a.md"))[1]); return out(ci(v) + f", bar {b:+.3f}", v[2] < b, v[0] >= b and v[1] > 0, pass434(R, "t434a.md"))
 
 
