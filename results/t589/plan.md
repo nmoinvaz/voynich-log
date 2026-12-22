@@ -39,6 +39,15 @@ same position (single letter, first of a pair, second of a pair). This is chosen
   revisions, h .4, f .08, m .25, q .70 B and .50 A). T577's code is imported and not edited: the slip is applied where
   its queue hands the scribe the next copied word.
 
+## Addition: a copied word with a changed final glyph
+
+Added after the first run stopped at its first slip, before any slipped text was written or anything scored. T577's
+scribe changes the final glyph of some words (m .25), so a copied word need not be a table spelling as it stands. Its
+columns are those of the code that differs from it only in the last glyph. If the slipped part holds the final glyph (a
+single letter, or the second of a pair), the new code is written as the table has it. If the first of a pair slips, the
+changed final glyph is kept when the reader can still undo it, else the table's own glyph is written. "Reads as its
+letter" means the reader on the desk, which undoes the changed glyph, offers that letter for the word.
+
 ## Cell rule, fixed
 
 s in {.1, .25, .5}. Fit on B, seeds 940-942. Eligible: reader at least 99% on all three. Chosen: lowest median T448

@@ -16,32 +16,47 @@ md = []
 
 
 def readings(g):
-    """Every reading the desk's reader tables give one cipher word."""
-    out = {a for _, a in F.UNI.get(g, ())}
-    return out | {a + b for i in range(1, len(g)) for _, a in F.PRE.get(g[:i], ()) for _, b in F.SUF.get(g[i:], ())}
+    """The letters the reader on the desk can take one cipher word for, the changed final glyph undone."""
+    return {a for a, _, _ in M.R.candidates(g)[0]}
+
+
+def columns(unit, given):
+    """The columns a written word came from, and its glyphs as the table spells it."""
+    if len(unit) == 1: codes = [((t,), N.glyphs(N.G[f"unigram_{t}_{unit}"])) for t in N.TABLES]
+    else: codes = [((a, b), N.glyphs(N.G[f"prefix_{a}_{unit[0]}"] + N.G[f"suffix_{b}_{unit[1]}"])) for a in N.TABLES for b in N.TABLES]
+    for c in codes:
+        if c[1] == given: return c
+    hits = [c for c in codes if len(c[1]) == len(given) and c[1][:-1] == given[:-1]]  # the scribe had changed its last glyph
+    assert hits, (unit, given)
+    return hits[0]
 
 
 def respell(unit, given):
     """The copied word with one letter's spelling taken from another column of the tables, or None."""
-    old, w, rnd = "".join(given), N.cipher.CARD_WEIGHTS[False], SLIP["rnd"]
+    w, rnd = N.cipher.CARD_WEIGHTS[False], SLIP["rnd"]
+    own, base = columns(unit, given)
+    old = "".join(base)
     if len(unit) == 1:
-        choices = [[(w[t], N.G[f"unigram_{t}_{unit}"]) for t in N.TABLES]]
+        choices = [(0, [(w[t], N.G[f"unigram_{t}_{unit}"]) for t in N.TABLES if t != own[0]])]
     else:
-        t1, t2 = next((a, b) for a in N.TABLES for b in N.TABLES if N.G[f"prefix_{a}_{unit[0]}"] + N.G[f"suffix_{b}_{unit[1]}"] == old)
-
         def half(h):
             out = []
             for t in N.TABLES:
-                p, q = f"prefix_{t if h == 0 else t1}_{unit[0]}", f"suffix_{t if h == 1 else t2}_{unit[1]}"
+                if t == own[h]: continue
+                p, q = f"prefix_{t if h == 0 else own[0]}_{unit[0]}", f"suffix_{t if h == 1 else own[1]}_{unit[1]}"
                 g = N.G[p] + N.G[q]
                 if g not in N.cipher.unigram_glyphs and not any(x != (p, q) for x in N.cipher.bigram_catalog.get(g, ())):
                     out.append((w[t], g))
             return out
 
-        h = rnd.randrange(2); choices = [half(h), half(1 - h)]
-    for c in choices:
-        c = [(k, g) for k, g in c if g != old and k > 0]
-        if c: return rnd.choices([g for _, g in c], [k for k, _ in c])[0]
+        h = rnd.randrange(2); choices = [(h, half(h)), (1 - h, half(1 - h))]
+    for h, c in choices:
+        c = [(k, g) for k, g in c if g != old and N.glyphs(g) != given and k > 0]
+        if not c: continue
+        new = N.glyphs(rnd.choices([g for _, g in c], [k for k, _ in c])[0])
+        # a changed final glyph stays when the other half slips and the reader can still undo it
+        if len(unit) == 2 and h == 0 and given != base and given[-1] in U.undoable(new): new = new[:-1] + (given[-1],)
+        return new
 
 
 class Queue(collections.deque):
@@ -54,9 +69,9 @@ class Queue(collections.deque):
             new = respell(unit, given)
             if new is None: SC_["failed"] += 1
             else:
-                SC_["slipped"] += 1; SC_["misread"] += readings(new) != {unit}
-                assert N.glyphs(new) != given
-                given = N.glyphs(new)
+                SC_["slipped"] += 1; SC_["misread"] += unit not in readings(new)
+                assert new != given
+                given = new
         return unit, given
 
 
