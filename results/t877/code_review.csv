@@ -1,0 +1,6 @@
+check,case,finding,bar,result,where
+set iteration,T865 script,"the one ordered use of a set is sorted; the other set is only tested for membership",no order dependence,pass,scripts/t865_alternation.py:64 and :219
+gap parse,T865 script,"<-> and <~> become dots before other marks are deleted",spaces before deletion,pass,scripts/t865_alternation.py:38-39
+shuffle unit,T865 script,"sort key is page index plus a uniform draw; pairs are fixed positions inside lines",within page and line slots kept,pass,scripts/t865_alternation.py:60 and :88-89
+page filter,ZL3b-B fRos,"header and locus patterns need f<number><r|v>, so the 11 P loci of fRos ($L=B) are dropped",stated reading: every P line of an A or B page,cause,scripts/t865_alternation.py:34 and :36; dl/ivtff/ZL3b-n.txt:5253
+rerun,recount CSVs,"cells.csv, bible20.csv, bible190.csv and noros.csv match byte for byte with python -I and without it (PYTHONHASHSEED=4242)",byte-identical,pass,scripts/t877_recount.py
