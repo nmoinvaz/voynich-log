@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T605. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T621. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -48,6 +48,8 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 
 9. **The marks are letters, not ornaments.** Given the rest of the word, the `sh` plume (the stroke that turns `ch` into `sh`) ties to the next word (z 7.4 / 7.3; after `sh` the next word starts with `q` 11 points more than after `ch`) and to nearby plumes (+10%). The `k`/`t` loop ties to nearby loops (+10%). Real Latin and German letter contrasts tie the same way. The plume is not an abbreviation (it falls where space is tight: last word .70) and not a hand's habit; inside hand 2 the loop drifts with the section (z 7.3 / 7.4). It rises on a paragraph's first line (+17%) and a line's first words, which is layout, not letter (T383, F398–F401).
 
+Line starts favor some first glyphs and avoid others, on later lines of a paragraph only: a third of y-words and of t-words open a line (A 32.8%, 38.6% against 14.6% by chance; B 36.5%), while ch avoids line starts (A 3.7%, z -16) and paragraph first lines almost never open with y (3-5%). The excess is not a few formula words: the ten commonest y-words hold a third of it (T611). The opening above ties to the one below through a few directed pairs (o>q, q>ch, d>q), and a gallows-initial line is rarely followed by another (O/E .30 A, .55 B; T586). No scribe model has these (T606).
+
 10. **Every word closes with a closing unit.** 92–96% of words end in `y`, `n`, `r`, `l`, `m`, `s` or `g`. The glyphs `a` and `i` live only inside the closing cluster (`a` or `o`, then `i`s, then `n`, `r`, `l`, `m` or `s`): about 99% of what follows `i` is `i`, `n`, `r`, `m` or `l`, so `n` is not the final shape of a free letter `i`. Uncertain spaces follow a word ending in `o` 5x as often as one ending in a closer (35% vs 6.5%), so most of the few words without a closer may not be word ends. No natural alphabet, human gibberish or dyslexic errors lock glyphs to word ends this hard (end lock .78 A, .81 B; best of 79 languages .58, Greek and Hebrew with final letters .52, best gibberish .54); only texts built from the Voynich's own word tables come near (Naibbe .74, Timm .71) (T402, F426; the cluster counts are descriptive). Each glyph keeps its own place: `n` ends 99% of the words it is in and `y` 81–91%, while `a` and `e` sit mid-word 84–99%; in Italian every vowel ends 9–49% of its words. A word-first `y` is followed by `k`/`t` like `o-`/`qo-`, and 36–38% of `y`-first words open a line, against 11–14% of all words (descriptive, T401 data). No dyslexic writing: swapped neighbors are .008 of one-edit variants, below plain Bible text (T403, F427). Labels close too: 92% of label words end in a closer, as matched running text does, so the closing unit belongs to the word, not to the next word or a sentence (T409, F433).
 
 11. **Lines are composed at the pen, not copied from a finished text.** Where a line breaks does not depend on the next word (G −.12 / −.07; a finished stream poured greedily gives +.36 to +.64), yet the line's last word is sized to the room left (F .22 / .18; poured streams .12). A narrow line beside a drawing holds fewer words, not shorter ones. No word is ever split across a break. A paragraph never ends on a lone word (0 of 398; finished streams 7–10%), with no squeeze or carried-down words to show for it. A page holds whole paragraphs. Timm's generator also composes line by line and shares the break, fit and lone-word traits, so these separate the Voynich from copying, not from a generator (T434a, b, g, i, k, l; F494, F495, F500, F501, F503, F504).
@@ -57,7 +59,7 @@ Solid arrows are measured. Dashed arrows are the best current model's assumption
 | Item | Panel texts positive | Verdict |
 |---|---|---|
 | 1 Three parts | 0/14 | Voynich-specific |
-| 2 Junction | 1/14 (Sworn Book) | specific only by its same-glyph avoidance; the junction alone is in every text |
+| 2 Junction | 0/14 (the Sworn Book's 1/14 came from web-page and editorial text; cleaned, it fails, T481) | specific only by its same-glyph avoidance; the junction alone is in every text |
 | 3 First glyph first | 0/14 | Voynich-specific |
 | 4 Stops at pen jumps | 1/19 (hymns) | Voynich-specific |
 | 5 Openings carry no message | 13/18 | generic (it claims an absence) |
@@ -417,6 +419,20 @@ T335 is the first to get the order of choices right. It misses vocabulary traits
 - 2026-12-22: T597: letting the letter model re-choose the splits reads Naibbe (.903 to .974) but not our own cipher (.132 to .122, splits get worse): our scribe's written words are not always one or two table units, and that is what a blind solver relies on (F675, exploratory).
 - 2026-12-22: T602: fewer tables with dropped spaces lift the joined one-offs only to about half the manuscript's share before types break, and A loses its coupling at four tables (F676).
 - 2026-12-22: T603: reusing the sheet's last spelling per letter overrides the chart and collapses coupling and near-repeats; partner leaves stay no more alike than under copying (-4.3 against -12.1), so neither copying nor reuse explains the partner-leaf sharing (F677).
+- 2026-12-22: T583: interior y in the cipher model's words comes from run-together joins (51.5%), and its y-words open lines at half the general rate where the manuscript's do at 3.4x (F678, F679).
+- 2026-12-22: T584: Davis hands 2 and 3 in B are alike in coupling; the gap is between languages A and B, not B's hands (F680, control failed as registered).
+- 2026-12-22: T608: joining only after a few short frequent words drops under one space in ten and cannot make the joined one-offs (F681).
+- 2026-12-22: T555: a two-way chart brings A's word-pair MI into band, but four fifths of the lift comes from squeezing cores per first glyph (F682).
+- 2026-12-22: T600: the practice test's control could not pass with 10 blocks, a rule error; redo filed as T614 (F683).
+- 2026-12-22: T604: label one-offs are longer than running-text one-offs, half begin with o, and few occur in running text (F684, exploratory).
+- 2026-12-22: T586: the line-opening tie sits in a few directed pairs plus class-wide gallows avoidance, inside paragraphs (F685).
+- 2026-12-22: T609: even identical plaintext on both leaves gives partner excess -3.8 against -12.1, because the spellings differ; no plaintext read straight closes the gap (F686, control failed).
+- 2026-12-22: T606: the best two-scribe pair meets 2 of 27 traits it was never fitted to, both null bands (F687).
+- 2026-12-22: T481: the Sworn Book control cleaned; the junction with same-glyph avoidance is now in 0/14 panel texts (F688).
+- 2026-12-22: T619: the sh plume's pull on the next word's q is a word-pair link, not a line register (F689).
+- 2026-12-22: T620: hand 2's k/t change peaks at f75v/f76r but cannot be tied to a boundary (F690).
+- 2026-12-22: T621: m is the only line-end form; @175; and sh-to-ch fail the screen; F401 corrected (F691).
+- 2026-12-22: T611: y-words and t-words open later lines of a paragraph; the excess is spread over many words (F692).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
