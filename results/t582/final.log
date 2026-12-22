@@ -1,0 +1,36 @@
+## T582: vocabulary change at paragraph starts, Latin in B's layout
+
+Parse: 1189 chapters; first 60,000 words equal vx.bible: True.
+
+### Drop distributions (20 seeds; drop = Jaccard within minus Jaccard across, windows of 40 tokens)
+
+| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| (a) running text | +0.0033 | -0.0086 | +0.0033 | +0.0179 | -0.0106 | +0.0212 | 2/20 | 1/20 |
+| (b) new chapter per paragraph | +0.0447 | +0.0295 | +0.0431 | +0.0580 | +0.0269 | +0.0663 | 20/20 | 20/20 |
+
+Control (a) clean (p < .05 on at most 2 of 20): True (2/20 with p < .05)
+Control (b) shows a drop (p < .05 on at least 10 of 20): True (20/20)
+
+### Voynich (ZL)
+
+| Text | Across pairs | Within pairs | Jaccard across | Jaccard within | Drop (within - across) | p |
+|---|---:|---:|---:|---:|---:|---:|
+| Voynich B | 58 | 180 | 0.1131 | 0.1192 | +0.0061 | 0.6342 |
+| Voynich A | 13 | 48 | 0.0990 | 0.0604 | -0.0386 | 0.8716 |
+
+Voynich B drop +0.0061; chapter arm P5-P95 [+0.0295, +0.0580] (inside: False); running arm P5-P95 [-0.0086, +0.0179] (inside: True).
+Verdict: **running-like**
+
+### By section (descriptive)
+
+| Layout | Section | Pages | Across pairs | Within pairs | Drop | p |
+|---|---|---:|---:|---:|---:|---:|
+| B | herbal (H) | 32 | 7 | 0 | n/a | n/a |
+| B | biological (B) | 19 | 32 | 85 | +0.0064 | 0.8096 |
+| B | stars (S) | 23 | 6 | 61 | +0.0183 | 0.1464 |
+| B | text (T) | 5 | 11 | 34 | +0.0011 | 0.7546 |
+| B | other (C) (C) | 3 | 2 | 0 | n/a | n/a |
+| A | herbal (H) | 95 | 4 | 26 | -0.0422 | 1.0000 |
+| A | stars (S) | 2 | 3 | 22 | -0.0139 | 0.8716 |
+| A | text (T) | 1 | 1 | 0 | n/a | n/a |
