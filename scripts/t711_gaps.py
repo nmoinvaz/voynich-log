@@ -193,10 +193,84 @@ def gate(data):
     return result
 
 
+def interval(rows):
+    rng = Random(2711)
+    draws = []
+    for _ in range(2000):
+        sample = rng.choices(rows, k=len(rows))
+        if not any((a+b)*(a+c)*(b+d)*(c+d) for a, b, c, d in sample):
+            continue
+        draws.append(gaps.mh(sample))
+    if not draws:
+        return float("nan"), float("nan"), 2000
+    draws.sort()
+    return draws[ceil(.025*len(draws))-1], draws[ceil(.975*len(draws))-1], 2000-len(draws)
+
+
+def verdict(testable):
+    if not testable:
+        return "untestable"
+    if len(testable) == 2 and all(v > 1 and p < .05 for v, p, lo, hi in testable):
+        return "gap"
+    if all(v < 1.5 and lo <= 1 <= hi for v, p, lo, hi in testable):
+        return "no gap"
+    return "mixed"
+
+
+def check_ci(fault):
+    known = [(3, 1, 2, 4)]
+    lo, hi, omitted = interval(known)
+    check(isclose(lo, 6., rel_tol=1e-14) and lo == hi and omitted == 0, "constant pages")
+    check(interval([(0, 1, 0, 3)])[2] == 2000, "uninformative pages")
+    a = (2., .01, 1.1, 2.7)
+    b = (1.1, .4, 1., 1.4)
+    check([verdict(x) for x in ([], [a], [a, a], [b, b], [b, a])] ==
+          ["untestable", "mixed", "gap", "no gap", "mixed"], "decision rule")
+    if fault == "ci":
+        known[0] = (3, 1, 1, 4)
+    check(isclose(interval(known)[0], 6., rel_tol=1e-14), "page endpoint")
+
+
+def fmt(v):
+    return "—" if isnan(v) else f"{v:.6f}"
+
+
+def score(data, controls):
+    print("# Uncertain joins by initial and position")
+    table("Page-stratified odds", "Reading Initial After Pages Informative First-marked First-total First-rate "
+          "Internal-marked Internal-total Internal-rate OR Low High Omitted Upper-p")
+    deciding = []
+    for name, records in data.items():
+        for after in (1, 2):
+            for label in CLASSES:
+                groups = pools(records, label, after)
+                sizes = margins(groups)
+                primary = label == "y+t" and after == 1
+                draws = controls[name][1] if primary else null(sizes)
+                hits = [sum(a and b for a, b in v) for v in groups.values()]
+                values = cells(sizes, hits)
+                direct = []
+                for v in groups.values():
+                    tally = Counter(v)
+                    direct.append(tuple(tally[t, m] for t in (True, False) for m in (True, False)))
+                check(values == direct and values, "page cell mismatch")
+                a, b, c, d = map(sum, zip(*values))
+                odds = gaps.mh(values) if draws else float("nan")
+                p = gaps.tail(draws, odds) if draws else float("nan")
+                lo, hi, lost = interval(values)
+                if primary and controls[name][0]:
+                    deciding.append((odds, p, lo, hi))
+                row(name, label, after, len(sizes), len(mobile(sizes)), a, a+b, f"{a/(a+b):.3%}" if a+b else "—",
+                    c, c+d, f"{c/(c+d):.3%}" if c+d else "—", fmt(odds), fmt(lo), fmt(hi), lost, fmt(p))
+                sys.stdout.flush()
+    print(f"\n**Decision · {verdict(deciding)}**")
+
+
 if __name__ == "__main__":
     fault = next((arg[9:] for arg in sys.argv if arg.startswith("--mutate=")), "")
     mode = sys.argv[5]
     fixture(fault)
+    check_ci(fault)
     if mode == "fixture":
         sys.exit(0)
     data = samples(Path(sys.argv[1]), Path(sys.argv[4]))
