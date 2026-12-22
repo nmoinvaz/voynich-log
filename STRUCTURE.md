@@ -1,6 +1,6 @@
 # Voynich word system: what holds so far
 
-Updated 2026-12-22, through task T688. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
+Updated 2026-12-22, through task T693. Source: the private `voynich-log` repo (`findings.csv`, `results/`), archive revision 816e49d8.
 
 **Nothing here is a reading.** These are measured regularities of the transcribed text (ZL, checked on IT2a where stated). The model is one way a scribe could produce them. The same habits could also produce meaningless text, so this structure is not proof of a cipher.
 
@@ -105,7 +105,7 @@ Page-level facts that any model must also meet:
 - the space before a line's last word is squeezed at the margin: on held-out lines it is marked uncertain 2.6x as often as matched mid-line spaces (ZL only, since IT2a marks no uncertain spaces; T422b, F478); GC2a's own marks lean the same way, short of the registered bar (odds ratio 1.33, T680);
 - a page's first line is a stronger display line than later paragraph heads: 1.4–1.5x their share of `p`/`f` gallows (A .064 vs .044, B .058–.061 vs .041–.042; body lines .003), in the words after the big initial (exploratory); in B later heads stay level down the page, a step rather than a fade; A could not be scored (T413d, F440; T413f exploratory, F442);
 - paragraph last lines are short;
-- B shortens line-final words by 7%, A does not (T169); on continuing lines B's last word is shorter than 20 of 21 ordinary scribes' (T667), with no steady decline inside the line before it (T688);
+- B shortens line-final words by 7%, A does not (T169); on continuing lines B's last word is shorter than 20 of 21 ordinary scribes' (T667), in hands 2 and 3 alike (T693), with no steady decline inside the line before it (T688);
 - vocabulary drifts through the herbal A pages (T183);
 - about 42% of the transcribers' uncertain spaces behave as joins (T171).
 
@@ -471,7 +471,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-22: T666: a cipher scribe who glances at the opener above still makes almost none of the opening tie (F764).
 - 2026-12-22: T680, T681: the space before a line's last word is marked uncertain more often in GC2a too (OR 1.33, p .0001) and the readers disagree about it a little more (1.48, p .05), both short of their bars (F765, F766).
 - 2026-12-22: T664: most word-level items were reported before us; Prior work credits Tiltman 1951, Smith & Ponzi 2018, Zhang & Sheng 2026 and others (F769). T677: the opening pairs appear in none of 15 panel texts (F767). T678: line-final m is shared by hands 1-3 (pending).
-- 2026-12-22: T685: the y, t and ch line-start shares hold in hands 1, 2 and 3 (F770). T665: no ordinary prose scribe of 10 with enough lines has directed opening pairs (F774). T686: nor does Timm's generator in its own lines (F773). T688: no steady shortening inside the line in A or B (F771). T538: at T447's budget the blind word-halves pipeline passes its Naibbe control and finds no language in the Voynich (best share .10, F772).
+- 2026-12-22: T685: the y, t and ch line-start shares hold in hands 1, 2 and 3 (F770). T665: no ordinary prose scribe of 10 with enough lines has directed opening pairs (F774). T686: nor does Timm's generator in its own lines (F773). T688: no steady shortening inside the line in A or B (F771). T538: at T447's budget the blind word-halves pipeline passes its Naibbe control and finds no language in the Voynich (best share .10, F772). T693: B's short last word is shared by hands 2 and 3 (F775).
 - 2026-12-22: T594: testing dropped spaces by whether a joined word's parts recur side by side cannot work (planted joins score 1.06); T596 uses the coupling at the cut instead (F667).
 - 2026-12-22: **T595: two scribes fit best: hand 1 writing A at a six-table desk without pen habits and hands 2-3 writing B with the lift, cap and run-on put coupling in band in both sections and types within 8%; they still build too few one-off words from two common words (split share at 4,000 words 7% against about 20%) (F668).**
 - 2026-12-22: T596: the coupling at a joined word's cut cannot detect planted dropped spaces either (1.7 SE against 2); the generative test T598 decides (F669).
