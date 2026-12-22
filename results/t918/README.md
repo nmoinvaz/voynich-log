@@ -33,7 +33,7 @@ clumping bar by only 3 copies (173 against 170).
 | 20 Timm texts, mean (lowest) | .221 (.114) | .220 (.125) |
 | 9 Naibbe stretches, mean (highest) | -.002 (.081) | -.001 (.063) |
 
-Halves by quire put ZL3b above the .08 line, still below every Bible stretch and Timm text.
+Halves by quire put ZL3b at .11, above the .08 line. The controls were not split by quire.
 
 The most and least clumped types are in `types.csv`.
 
@@ -50,8 +50,8 @@ The regression removes spelling, which could also remove a real habit that goes 
 | Timm texts | .378 / .383 | .277 / .275 | .549 / .463 |
 | Naibbe | -.008 / -.008 | -.085 / -.072 | .075 / .069 |
 
-Some clumping does repeat, and part of it goes with spelling. It stays far below the lowest Bible stretch
-and the lowest Timm text.
+Shuffles reach the Voynich value in .5% of draws in ZL3b and 4.5% in IT2a. So a small repeating part is
+likely, and it goes with spelling. It stays far below the lowest Bible stretch and the lowest Timm text.
 
 ## Reading
 
