@@ -8,7 +8,7 @@ Beyond their word counts, Voynich lines hold a glyph width (fill a margin) more 
 ## Data
 ZL3b-n and IT2a-n running text, A and B by page language, P lines (T942 parse: a-z words, bracket alternatives read as the first choice, labels excluded). A paragraph starts at @ or * or at the first P line of a page. Cells: IT2a-A, IT2a-B, ZL3b-A, ZL3b-B (B decides).
 
-Unit = a paragraph of 4 or more lines. Interior lines = every line but the first and the last of the unit, kept when clean (every token between spaces is a plain a-z word, so no word was dropped from the line's width). A unit with fewer than 2 clean interior lines is skipped. Line total = glyph count of its words (letters) plus one space between words. Interior lines: IT2a-B and ZL3b-B about 2,100 to 2,200 in 100 to 110 units.
+Unit = a paragraph of 4 or more lines. Interior lines = every line but the first and the last of the unit, kept when clean (every token between spaces is a plain a-z word, so no word was dropped from the line's width). A unit with fewer than 2 clean interior lines is skipped. Line total = glyph count of its words (letters) plus one space between words. Interior lines (units): IT2a-A 1,237 (138), IT2a-B 2,227 (104), ZL3b-A 1,175 (138), ZL3b-B 2,131 (104).
 
 Medieval witnesses (T652 sources, 202 file hashes equal `results/t652/SHA256SUMS`, copy in `medieval_hashes.txt`): a block is the unit; the first and last lines of a block are not interior; a line is also set aside when T942's reader flags it (continues the line above, or its last word was cut). 17 witnesses have 600 or more interior lines: D1 to D4, H1, H11 to H13, H2 to H5, H7, H9, P1, V06, VA (`natural.csv`).
 
