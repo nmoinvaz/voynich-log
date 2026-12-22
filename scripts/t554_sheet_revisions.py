@@ -1,5 +1,5 @@
 """T554: T535's scribe revising his tables before each bifolio he takes from a shuffled stack. Plan: results/t554/plan.md.
-Usage: PYTHONHASHSEED=0 python3 -P -s -B t554_sheet_revisions.py REPO BIBLES WORK DL OUTDIR SLOTDL [controls]"""
+Usage: PYTHONHASHSEED=0 python3 -P -s -B t554_sheet_revisions.py REPO BIBLES WORK DL OUTDIR SLOTDL [controls|score]"""
 import collections, json, multiprocessing, os, random, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -117,8 +117,9 @@ def write(job):
 
 def read(p):
     lines = iter([[tuple(w) for w in json.loads(x)] for x in Path(f"{p}.lines.jsonl").read_text().splitlines()])
-    T = [[[next(lines) for _ in range(n)] for n in page] for page in json.loads(Path(f"{p}.layout.json").read_text())]
-    assert next(lines, None) is None
+    layout_text = Path(f"{p}.layout.json").read_text()
+    T = [[[next(lines) for _ in para] for para in page] for page in json.loads(layout_text)]
+    assert next(lines, None) is None and S22.layout(T) == layout_text
     return T
 
 
@@ -160,49 +161,53 @@ if __name__ == "__main__":
     def stop(verdict):
         res["verdict"] = verdict; dump(); print("verdict:", verdict, flush=True); sys.exit()
 
-    say("## T554 controls", "", "Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.", "")
+    if sys.argv[7:] == ["score"]:  # score the texts already written and checked
+        res = json.loads((OUT / "t554.json").read_text())
+        assert all("recovered" in x for x in res["runs"].values()) and len(res["runs"]) == len(JOBS)
+    else:
+        say("## T554 controls", "", "Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.", "")
 
-    rows = lambda p: [x for x in p.read_text().splitlines() if x.startswith("|")]
-    old, new = rows(RES / "t303.md"), rows(OUT / "t303_rerun.md")
-    res["t303 rerun"] = {"rows": len(old) - 2, "identical": sum(a == b for a, b in zip(old[2:], new[2:])), "same": old == new}
-    say(f"1. T303 rerun: {res['t303 rerun']['identical']}/{res['t303 rerun']['rows']} rows identical to `results/t303.md`.")
+        rows = lambda p: [x for x in p.read_text().splitlines() if x.startswith("|")]
+        old, new = rows(RES / "t303.md"), rows(OUT / "t303_rerun.md")
+        res["t303 rerun"] = {"rows": len(old) - 2, "identical": sum(a == b for a, b in zip(old[2:], new[2:])), "same": old == new}
+        say(f"1. T303 rerun: {res['t303 rerun']['identical']}/{res['t303 rerun']['rows']} rows identical to `results/t303.md`.")
 
-    v = sheet_stats({L: U.V[L] for L in "AB"}); res["voynich sheet"] = v
-    m, lo, hi = v["boot"]
-    ok = (f"{m:+.2f} {v['slope']:+.3f} {lo:.2f} {hi:.2f}" == f"-12.12 +1.689 {VCI[0]:.2f} {VCI[1]:.2f}")
-    say(f"2. Voynich through this mapping: partner excess {m:+.2f} (bootstrap {lo:+.2f} to {hi:+.2f}, {v['sheets']} sheets), "
-        f"nesting slope {v['slope']:+.3f}: {'matches T303 and T301' if ok else 'DIFFERS'}.")
+        v = sheet_stats({L: U.V[L] for L in "AB"}); res["voynich sheet"] = v
+        m, lo, hi = v["boot"]
+        ok = (f"{m:+.2f} {v['slope']:+.3f} {lo:.2f} {hi:.2f}" == f"-12.12 +1.689 {VCI[0]:.2f} {VCI[1]:.2f}")
+        say(f"2. Voynich through this mapping: partner excess {m:+.2f} (bootstrap {lo:+.2f} to {hi:+.2f}, {v['sheets']} sheets), "
+            f"nesting slope {v['slope']:+.3f}: {'matches T303 and T301' if ok else 'DIFFERS'}.")
 
-    T, info = generate("binding", "B", 610)
-    same = [C.F.dump(T) == (RES / "t535/B_seed610.lines.jsonl").read_text(), S22.layout(T) == (RES / "t535/B_seed610.layout.json").read_text()]
-    res["reproduced"] = same
-    say(f"3. Per-quire revisions in binding order against T535 B seed 610: lines {'byte-identical' if same[0] else 'DIFFER'}, "
-        f"layout {'byte-identical' if same[1] else 'DIFFERS'} (reader {info['recovered']:.2%}).")
-    if not (res["t303 rerun"]["same"] and ok and all(same)): stop("control-failed")
+        T, info = generate("binding", "B", 610)
+        same = [C.F.dump(T) == (RES / "t535/B_seed610.lines.jsonl").read_text(), S22.layout(T) == (RES / "t535/B_seed610.layout.json").read_text()]
+        res["reproduced"] = same
+        say(f"3. Per-quire revisions in binding order against T535 B seed 610: lines {'byte-identical' if same[0] else 'DIFFER'}, "
+            f"layout {'byte-identical' if same[1] else 'DIFFERS'} (reader {info['recovered']:.2%}).")
+        if not (res["t303 rerun"]["same"] and ok and all(same)): stop("control-failed")
 
-    res["design"] = {}
-    for L in "AB":
-        n = len(set(plan("sheet", L, SEEDS[0])[1])); d = draws("sheet", L, n, 138)
-        res["design"][L] = {"pages": len(PAGES[L]), "quire sets": QUIRE[L][-1] + 1, "sheet sets": n,
-                            "draws per column, per quire": sum(draws("binding", L, QUIRE[L][-1] + 1, 138)),
-                            "draws per column, per sheet": sum(d), "r per sheet": sum(d) / (n - 1) / 138}
-    say("", "Design: " + json.dumps(res["design"]))
-    if sys.argv[7:] == ["controls"]: stop("controls-only")
+        res["design"] = {}
+        for L in "AB":
+            n = len(set(plan("sheet", L, SEEDS[0])[1])); d = draws("sheet", L, n, 138)
+            res["design"][L] = {"pages": len(PAGES[L]), "quire sets": QUIRE[L][-1] + 1, "sheet sets": n,
+                                "draws per column, per quire": sum(draws("binding", L, QUIRE[L][-1] + 1, 138)),
+                                "draws per column, per sheet": sum(d), "r per sheet": sum(d) / (n - 1) / 138}
+        say("", "Design: " + json.dumps(res["design"]))
+        if sys.argv[7:] == ["controls"]: stop("controls-only")
 
-    pool = multiprocessing.get_context("fork").Pool(2)
-    for j, x in pool.imap_unordered(write, JOBS, 1):
-        res["runs"]["|".join(map(str, j))] = x; dump(); print("wrote", j, x, flush=True)
-    pool.close(); pool.join()
-    run = lambda j: res["runs"]["|".join(map(str, j))]
-    say("", "4. Tables and reader:", "",
-        "| Arm | Section | Seed | Recovered | Shared | Edges changed | Table sets | Draws | Stuck | Entries changed, last set |",
-        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",
-        *(f"| {a} | {L} | {s} | " + ("undecodable | - | - | - | - | - | - |" if "undecodable" in (x := run((a, L, s))) else
-          f"{x['recovered']:.2%} | {x['shared']} | {x['edges_changed']} | {x['sets']} | {x['tried']} | {x['stuck']} | {x['codes_changed']} |")
-          for a, L, s in JOBS))
-    bad = [j for j in JOBS if j[0] == "sheet" and ("undecodable" in run(j) or run(j)["recovered"] < .99 or run(j)["shared"] or run(j)["edges_changed"])]
-    say("", f"Controls pass on the verdict texts: {not bad}")
-    if bad: stop("control-failed")
+        pool = multiprocessing.get_context("fork").Pool(2)
+        for j, x in pool.imap_unordered(write, JOBS, 1):
+            res["runs"]["|".join(map(str, j))] = x; dump(); print("wrote", j, x, flush=True)
+        pool.close(); pool.join()
+        run = lambda j: res["runs"]["|".join(map(str, j))]
+        say("", "4. Tables and reader:", "",
+            "| Arm | Section | Seed | Recovered | Shared | Edges changed | Table sets | Draws | Stuck | Entries changed, last set |",
+            "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+            *(f"| {a} | {L} | {s} | " + ("undecodable | - | - | - | - | - | - |" if "undecodable" in (x := run((a, L, s))) else
+              f"{x['recovered']:.2%} | {x['shared']} | {x['edges_changed']} | {x['sets']} | {x['tried']} | {x['stuck']} | {x['codes_changed']} |")
+              for a, L, s in JOBS))
+        bad = [j for j in JOBS if j[0] == "sheet" and ("undecodable" in run(j) or run(j)["recovered"] < .99 or run(j)["shared"] or run(j)["edges_changed"])]
+        say("", f"Controls pass on the verdict texts: {not bad}")
+        if bad: stop("control-failed")
 
     for L in "AB":
         B.VOY[L] = {"words": SC.words(SC.structure(L))}
