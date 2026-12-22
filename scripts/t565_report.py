@@ -1,4 +1,4 @@
-"""T565 tables and graph. Usage: t565_report.py results/t565"""
+"""T565 tables and graph. Usage: t565_report.py results/t565 REPO BIBLES DL"""
 import json, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -61,10 +61,23 @@ md += ["", "### gates.py", ""]
 md += table([t[1] for t in GATES], [(k, cell(lambda x, k=k: x["gates"][k], f), k, f) for k, _, f in GATES], lambda v, c: c[3].format(v["gates"][c[2]]))
 if voy:
     md += ["", "### Traits missed (of 12), per seed", "", "| Text | Misses, median | Per seed |", "|---|---:|---|"]
+    argv, sys.argv = sys.argv, ["", sys.argv[2], sys.argv[3], ".", sys.argv[4]]
     import t448_abbreviated_latin as T448
+    sys.argv = argv
     for label, L, _, _, xs in groups:
         miss = [T448.misses(x["t448"], voy[L]["t448"]) for x in xs]
         md.append(f"| {label} | {med(map(len, miss)):g} | " + "; ".join(", ".join(m) or "none" for m in miss) + " |")
+if voy:
+    m = RES["medians"]
+    md += ["", "## Verdict", "", *(f"- {L}: types {m[L]['types']:,.0f} ({m[L]['types'] / voy[L]['t448']['types'] - 1:+.1%}), singletons {m[L]['singletons']:.1%}, "
+                                   f"split share {m[L]['split']:.1%}, median misses {m[L]['misses']:g}; within band: {', '.join(m[L]['holds'])}." for L in "BA"),
+           f"- **{RES['verdict']}**: B types are past 10% and B misses past 2; A split share is past 25% and A misses past 3.",
+           "- k 2 is undecodable: every seed finds no unambiguous spelling for the pair ee.",
+           "", "## Reading (exploratory, decides nothing)", "",
+           "- Fewer tables do lower word types, and split share rises with the same joins.",
+           "- Edge coupling halves at k 4 and k 3, and Edge MI and R miss on every verdict text.",
+           "- The likely cause, not tested: r2 names gamma1 after y, and that table is put away, so the commonest final glyph no "
+           "longer steers the next word. A chart rewritten for the kept tables would be a new registration."]
 (out / "t565.md").write_text("\n".join(md) + "\n")
 print("\n".join(md))
 
@@ -74,7 +87,7 @@ dg.caption(svg, 16, 24, "Fewer tables on the desk: word types and one-off words 
 BLUE, ORANGE = dg.SERIES[0], dg.SERIES[1]
 COL = {"B": BLUE, "A": ORANGE}
 dg.legend(svg, 880, 62, [("section B", BLUE), ("section A", ORANGE)])
-svg.text(16, 66, "circle: T565   diamond: T535 (k 6, seeds 610-614)   square: verdict seeds 800-804", size=11, fill=dg.INK_SOFT)
+svg.text(16, 66, "circle: T565; diamond: T535 (k 6, seeds 610-614); square: verdict seeds 800-804; k 2: no unambiguous spelling, no text", size=11, fill=dg.INK_SOFT)
 for i, (title, key, get, ylab, fmt) in enumerate((("Word types per 10k tokens", "types", types, "types per 10k (count)", "{:,.0f}"),
                                                    ("Singletons", "single", single, "one-off types (share of types)", "{:.1%}"))):
     x, y, w, h = 70 + i * 440, 100, 340, 300
