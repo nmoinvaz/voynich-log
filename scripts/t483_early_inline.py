@@ -3,9 +3,9 @@
 T013  which glyph an i or e stroke lengthens if it counts forward, and how often that glyph ends the word
 T023  word types needed to cover 50, 80 and 90% of the first 20,000 words
 T041  whole positions (sign, degree, minute) in Greek numerals as words, on numeral_tables.py's 8 measures
-T002  where the true parsing ranks under stage 1's rule, from stage1.json
+T002  the mod idea: where the true parsing ranks under stage 1's rule, and held-out bits per letter in rounds 1, 2 and 4
 
-Written for T483. The original inline code is not in the repo.
+T013, T023 and T041 are new code, since the original inline code is not in the repo. T002 only reads the saved JSON files.
 Usage: t483_early_inline.py REPO BIBLES WORK DL OUTDIR"""
 import json, sys, unicodedata
 from collections import Counter
@@ -78,6 +78,25 @@ def stage1():
     save("t002_stage1", md)
 
 
+def mod_rounds():
+    """Rule in PROTOCOL.md: the Voynich must sit at least 0.3 held-out bits below its surrogate."""
+    here = Path(__file__).resolve().parent; load = lambda n: json.load(open(here / f"{n}.json")); best = {}
+    def low(k, bits):
+        if bits is not None: best[k] = min(best.get(k, 9e9), bits)
+    names = {"voynich": "voynich", "surrogate": "surrogate"}
+    for r in load("strict_summary"): low(("1", r["lang"], r["m"], names.get(r["text"], "control")), r["best_test"]["test_bits"])
+    for r in load("round2_summary"):
+        if r["text"] in names: low((f"2 ({r['test']})", r["lang"], r["m"], r["text"]), (r.get("best") or {}).get("test"))
+    for r in load("families_summary"):
+        if r["text"] in names: low(("4", r["lang"], r["m"], r["text"]), r["heldout"])
+    md = ["Held-out bits per letter, best key. Gain = surrogate minus Voynich; the rule needs at least 0.3.", "",
+          "| Round | Target | m | Voynich | Surrogate | Gain | Known-key text |", "|---|---|---:|---:|---:|---:|---:|"]
+    for k in sorted({k[:3] for k in best}):
+        v, u, c = (best.get(k + (t,)) for t in ("voynich", "surrogate", "control"))
+        if v and u: md.append(f"| {k[0]} | {k[1]} | {k[2]} | {v:.3f} | {u:.3f} | {u - v:+.3f} | " + (f"{c:.3f} |" if c else "|"))
+    save("t002_rounds", md)
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    t013(); t023(); t041(); stage1()
+    t013(); t023(); t041(); stage1(); mod_rounds()
