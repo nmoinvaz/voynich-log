@@ -338,6 +338,35 @@ def call(r):
     return "replicates" if r["met"] else "contradicts" if r["contra"] else "weaker" + (", at chance" if r["chance"] else "")
 
 
+def verdict(calls):
+    c = Counter(x.split(",")[0] for x in calls); n = c["replicates"] + c["weaker"] + c["contradicts"]; share = c["replicates"] / n if n else 0
+    return c, n, share, "in doubt" if c["contradicts"] else "stands" if share >= .8 else "partial"
+
+
+def merge(calls):
+    """One call for a group of rows: any contradiction, else all testable rows replicate, else weaker."""
+    t = [x.split(",")[0] for x in calls if x not in ("not testable", "not run")]
+    return "not testable" if not t else "contradicts" if "contradicts" in t else "replicates" if set(t) == {"replicates"} else "weaker"
+
+
+def report(res, plan):
+    P = {}
+    for l in plan.read_text(encoding="utf-8").splitlines():
+        c = [x.strip() for x in l.strip().strip("|").split("|")]
+        if l.startswith("| ") and len(c) == 6 and c[0] in ROWS: P[c[0]] = c
+    L = ["| Row | Claim | ZL value | GC2a value | Bar | Call |", "|---|---|---|---|---|---|"]
+    for k in ROWS: L.append(f"| {k} | {P[k][1]} | {res[k]['ZL'].get('value', '-')} | {res[k]['GC'].get('value', '-')} | {P[k][4]} | {res[k]['GC']['call']} |")
+    call_of = {k: res[k]["GC"]["call"] for k in ROWS}
+    task, item = {}, {}
+    for k in ROWS:
+        task.setdefault(re.search(r"\((F\d+)\)", P[k][3 - 1])[1], []).append(call_of[k])
+        item.setdefault(re.match(r"\d+|L", k)[0], []).append(call_of[k])
+    L += ["", "| Counted by | Testable | Replicates | Weaker | Contradicts | Not testable | Share | Verdict |", "|---|---:|---:|---:|---:|---:|---:|---|"]
+    for n, calls in (("row (the verdict)", list(call_of.values())), ("finding", [merge(v) for v in task.values()]), ("numbered item", [merge(v) for v in item.values()])):
+        c, t, s, v = verdict(calls); L.append(f"| {n} | {t} | {c['replicates']} | {c['weaker']} | {c['contradicts']} | {c['not testable']} | {s:.0%} | {v} |")
+    return "\n".join(L) + "\n"
+
+
 def main():
     z, g, md, js = sys.argv[1:5]; res = {}
     for name, d in (("ZL", z), ("GC", g)):
@@ -352,6 +381,7 @@ def main():
     for k in ROWS: L.append(f"| {k} | " + " | ".join(f"{res[k][n].get('value', res[k][n].get('error'))} | {res[k][n]['call']}" for n in names) + " |")
     for n in names: L.append(f"\n{n}: " + ", ".join(f"{v} {k}" for k, v in Counter(res[k][n]["call"] for k in ROWS).most_common()))
     Path(md).write_text("\n".join(L) + "\n", encoding="utf-8"); Path(js).write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"); print("\n".join(L))
+    if len(names) == 2: Path(md).with_name("table.md").write_text(report(res, Path(__file__).resolve().parent.parent / "results/t646/plan.md"), encoding="utf-8")
 
 
 if __name__ == "__main__":
