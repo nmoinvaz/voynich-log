@@ -1,0 +1,54 @@
+file,id,column,old,new,evidence
+findings.csv,F008,controls,,"Latin with 15% of words copied nearby (positive): meets the repeat bar, lag 1 1.82, near-repeat .51; Latin and English Bibles, as comparisons: miss it, near-repeat .36 and .40",scripts/magic_test_result.md:8-10; scripts/magic_test.py:9
+findings.csv,F009,controls,,"chant pitch letters A-G with the octave dropped: balance .91, above the .7 it needed: pass",scripts/tablature_test_result.md:5; scripts/tablature_test.py:5
+findings.csv,F010,controls,,"Cantus chant phrases: marked share 90%, runs S1 1.00, edges S2 1.04, so chant shows no clustering of unmarked words, and the bar computed from it is S1 >= 1.00",scripts/absence_test_result.md:1-2; scripts/absence_test.py:15
+findings.csv,F011,controls,,none recorded; chant was scored under both versions against Voynich A and B,scripts/normalize_test_result.md:3; scripts/normalize_test_result.md:10-13
+findings.csv,F012,controls,,none recorded,scripts/syllable_test_result.md:1-8; scripts/syllable_test.py:1-3
+findings.csv,F014,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f014.txt:1-11
+findings.csv,F018,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f018.txt:1-3
+findings.csv,F019,controls,,none recorded,scripts/glyph_dist.py:1-2
+findings.csv,F022,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f022.txt:1-7
+findings.csv,F025,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f025_f026.txt:1-5
+findings.csv,F026,controls,,"the same page with its glyphs shuffled: .21, identical to the page; Macer's herbal through the same map: .23",results/t483/recovered/f025_f026.txt:9-11; scripts/b_control.py:1-3
+findings.csv,F030,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f030.txt:1-4
+findings.csv,F031,controls,,"none recorded; a rendering, not a test",results/t483/recovered/f031.txt:1
+findings.csv,F034,controls,,"none recorded; a rendering beside the antiphon it matches, not a test",results/t483/recovered/f034.txt:1-5
+findings.csv,F038,controls,,"Macer set to music by Guido's method (positive): 11% of vowels recovered, score -1.540, against the 80% the rule needed: fail",results/t483/recovered/f038.txt:1; scripts/soggetto.py:4-6
+findings.csv,F061,controls,,none recorded,results/t057.md:2-32; scripts/t057_edge_cells.py:1
+findings.csv,F084,controls,,none recorded; other line starts and mid-line words of the same text are the comparison,results/t086_087.md:1-4
+findings.csv,F090,controls,,none recorded,results/t083.md:1-18; scripts/t083_ab_bimodal.py:1
+findings.csv,F099,controls,,none recorded,results/t101_104.md:12-17
+findings.csv,F109,controls,,none recorded,results/t109_112.md:33-50
+findings.csv,F110,controls,,none recorded,results/t113_116.md:1-10
+findings.csv,F111,controls,,none recorded,results/t113_116.md:12-19
+findings.csv,F113,controls,,none recorded,results/t113_116.md:30-37
+findings.csv,F114,controls,,"none recorded; staff breaks in the same chants are the comparison (lyrics 83%, melody 82%)",results/t117_122.md:5-8
+findings.csv,F117,controls,,none recorded; nothing was scored,tasks.csv:121
+findings.csv,F118,controls,,"Latin hymns, 30 lines a page (positive): 22 pairs against 1.7 shuffled, 13.17x, p .010, the floor of 100 shuffles: pass",results/t117_122.md:31; scripts/t117_122.py:48; scripts/t117_122.py:82
+findings.csv,F119,controls,,none recorded,results/t117_122.md:35-40
+findings.csv,F120,controls,,none recorded,results/t123_126.md:1-7
+findings.csv,F122,controls,,"Macer hexameters (positive): lowest bin 71% of the line mean, above the 60% or less it needed: fail",results/t123_126.md:26
+findings.csv,F123,controls,,"Latin hymns (positive): 2.1% against 1.4% shuffled, 1.48x, p .159, short of 1.5x with p < .01: fail; Dante .62x",results/t123_126.md:33-34
+findings.csv,F124,controls,,none recorded,results/t127_129_092.md:1-6
+findings.csv,F125,controls,,none recorded,results/t127_129_092.md:8-15
+findings.csv,F127,controls,,none recorded,results/t127_129_092.md:32-37
+findings.csv,F128,controls,,none recorded,results/t130_133.md:1-6
+findings.csv,F129,controls,,none recorded,results/t130_133.md:8-14
+findings.csv,F130,controls,,none recorded,results/t130_133.md:16-22
+findings.csv,F131,controls,,none recorded; the follow-up T135 added a block split and verse controls (F133),results/t130_133.md:16-23
+findings.csv,F132,controls,,"none recorded; a rendering, not a test",scripts/t134_verse_piano.py:1-4
+findings.csv,F133,controls,,"block split (gradient control): A 1.70, B 2.33, both above parity; Latin Bible verses: parity 1.20 at the 74th percentile, below the rule's 95th: pass; Dante verse: 3.29 at the 100th: fail",results/t135_137.md:3-8
+findings.csv,F134,controls,,none recorded,results/t135_137.md:10-16
+findings.csv,F135,controls,,none recorded,results/t135_137.md:18-29
+findings.csv,F136,controls,,none recorded,results/t138_141.md:1-12
+findings.csv,F137,controls,,"none beyond the texts tested, which the result file calls controls",results/t138_141.md:14-21
+findings.csv,F138,controls,,"same words in 8-word cuts: Latin 164%, Hebrew 71% kept",results/t138_141.md:25-30
+findings.csv,F140,controls,,none recorded,results/t142_143.md:1-14
+findings.csv,F141,controls,,none recorded,results/t142_143.md:16-30
+findings.csv,F142,controls,,"none recorded; a rendering, not a test",scripts/t144_b_piano.py:1-2
+findings.csv,F396,caveats,The junction explains only 2-4% of first-glyph freedom given the rest. A: ZL and IT2a disagree (more vs alike),"The junction explains only 2-4% of first-glyph freedom given the rest. A: ZL and IT2a disagree (more vs alike); the classes are rests (a word minus its first glyph), so 'the commonest words' means words whose rest is among the commonest, such as aiin or edy after any first glyph (T648)",results/t384/memorized.md:6; results/t384/memorized.md:14-17
+findings.csv,F402,caveats,"Letter-like is not language-like: no meaningless generator (Timm, T331, T335) was in the panel, so this separates glyph-per-letter writing from one kind of verbose cipher only (T389 calibration panel covers generators). Verbose design is one (100 pair merges); 3-runs sit at the top of the natural range (Polish .116, Turkish .113). Homophonic texts' position shares move because homophones split classes","Letter-like is not language-like: no meaningless generator (Timm, T331, T335) was in the panel, so this separates glyph-per-letter writing from one kind of verbose cipher only (T389 calibration panel covers generators). Verbose design is one (100 pair merges); 3-runs: A (.094 / .095) sits inside the natural range, B (.136 / .140) above its top (Polish .116, Turkish .113) (T648). Homophonic texts' position shares move because homophones split classes",results/t391/t391.md:30; results/t391/t391.md:33; results/t391/t391.md:43-46
+findings.csv,F346,key_numbers,"word2 Latin .070-.101; rest2 .069; core2 Latin .090, Italian .070-.091; ak_rest Latin .054-.137, ak_word Italian .053-.117 at shift rates .0005-.2","word2 Latin .070-.101; rest2 .069; core2 Latin .090, Italian .070-.091; ak_rest Latin .054-.137, ak_word Italian .053-.117 at shift rates .0005-.2; order 4 / 5 models, 2 restarts: word2 Latin .069 / .098, core2 Italian .078 / .119, ak_rest Latin .122 / .097; word German, .94 at order 3, gives .153 / .168",results/t352_notes.md:10-13
+findings.csv,F346,caveats,Trigram model only; one key per control,"The 7-10% is the trigram model. The result file also has order 4 and 5 runs, at .069-.122 on the pair and shifted-table controls, but they read word German, which order 3 reads at .94, at only .153 / .168, so those runs failed their own control (T648); one key per control",results/t352_notes.md:5-7; results/t352_notes.md:10-13
+findings.csv,F086,caveats,long and short lines may come from different pages,"long and short lines may come from different pages; Correction (F196): lines ending in -m are not fuller than the other lines of their paragraph (glyphs before the last word: A +2.4%, p .065; B -0.5%, p .37), against the space-saving reading here; the rise of -m with words per line stands",results/t193_200.md:15-20; results/t089.md:1-9
+findings.csv,F196,caveats,,"F086 (T089) found B's line-final -m rising from 7.7% in lines of 3-6 words to 23.5% in lines of 10+; it bins lines by words, this test counts glyphs against the same paragraph, so the two measure crowding differently",results/t089.md:1-9; results/t193_200.md:15-20
