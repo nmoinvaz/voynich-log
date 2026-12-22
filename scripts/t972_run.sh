@@ -7,6 +7,7 @@ run() { # name script args...
   local n=$1 s=$2; shift 2; local t=$SECONDS
   nice -n 10 gtimeout 7200 uv run -q --no-project --with numpy python -I -B "scripts/$s" "$@" > "$OD/logs/$n.log" 2> "$OD/logs/$n.err"
   echo "$n $s ${*//$HOME/~} exit=$? secs=$((SECONDS - t))" | tee -a "$OD/logs/exit.txt"
+  git add results/t972/replay && git commit -qm "Add T972 replay output of step $n" && git push -q origin runs/i575-t972
 }
 A=("$R" "$DL/bible" "$K" "$DL")
 run p12   t414_p12.py  "${A[@]}" $OD/raw
