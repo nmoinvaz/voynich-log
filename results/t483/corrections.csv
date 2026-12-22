@@ -1,0 +1,204 @@
+file,id,column,old,new,evidence
+findings.csv,F001,result_file,,scripts/repeat_screen_result.md,scripts/repeat_screen_result.md:9
+findings.csv,F002,result_file,,"results/t483/rerun/t002_rounds.md, results/t483/rerun/t002_stage1.md",results/t483/rerun/t002_rounds.md:7
+findings.csv,F003,result_file,,scripts/datatypes_screen_result.md,scripts/datatypes_screen_result.md:16
+findings.csv,F004,result_file,,scripts/scale_direction_result.md,scripts/scale_direction_result.md:5
+findings.csv,F005,result_file,,scripts/scale_test_result.md,scripts/scale_test_result.md:4
+findings.csv,F006,result_file,,scripts/codebook_fit2_result.md,scripts/codebook_fit2_result.md:10
+findings.csv,F007,result_file,,scripts/period_test_result.md,scripts/period_test_result.md:13
+findings.csv,F008,result_file,,scripts/magic_test_result.md,scripts/magic_test_result.md:5
+findings.csv,F009,result_file,,scripts/tablature_test_result.md,scripts/tablature_test_result.md:5
+findings.csv,F010,result_file,,scripts/absence_test_result.md,scripts/absence_test_result.md:1
+findings.csv,F011,result_file,,scripts/normalize_test_result.md,scripts/normalize_test_result.md:3
+findings.csv,F012,result_file,,scripts/syllable_test_result.md,scripts/syllable_test_result.md:7
+findings.csv,F013,result_file,,results/t483/rerun/t013.md,results/t483/rerun/t013.md:3
+findings.csv,F014,result_file,,results/t483/recovered/f014.txt,results/t483/recovered/f014.txt:4
+findings.csv,F015,result_file,,results/t483/recovered/f015.txt,results/t483/recovered/f015.txt:10
+findings.csv,F016,result_file,,results/t483/rerun/sukhotin.md,results/t483/rerun/sukhotin.md:4
+findings.csv,F017,result_file,,scripts/modifier_test_result.md,scripts/modifier_test_result.md:1
+findings.csv,F018,result_file,,results/t483/recovered/f018.txt,results/t483/recovered/f018.txt:3
+findings.csv,F019,result_file,,scripts/glyph_dist.json,scripts/glyph_dist.json:1
+findings.csv,F020,result_file,,results/t483/rerun/frame_strip.md,results/t483/rerun/frame_strip.md:6
+findings.csv,F021,result_file,,results/t483/rerun/neume_test.md,results/t483/rerun/neume_test.md:6
+findings.csv,F022,result_file,,results/t483/recovered/f022.txt,results/t483/recovered/f022.txt:4
+findings.csv,F023,result_file,,results/t483/rerun/t023.md,results/t483/rerun/t023.md:3
+findings.csv,F024,result_file,,results/t483/rerun/chord_order.md,results/t483/rerun/chord_order.md:6
+findings.csv,F025,result_file,,results/t483/recovered/f025_f026.txt,results/t483/recovered/f025_f026.txt:2
+findings.csv,F026,result_file,,results/t483/recovered/f025_f026.txt,results/t483/recovered/f025_f026.txt:11
+findings.csv,F027,result_file,,results/t483/recovered/f027.txt,results/t483/recovered/f027.txt:3
+findings.csv,F028,result_file,,scripts/chant_match_result.md,scripts/chant_match_result.md:5
+findings.csv,F029,result_file,,results/t483/recovered/f029.txt,results/t483/recovered/f029.txt:2
+findings.csv,F030,result_file,,results/t483/recovered/f030.txt,results/t483/recovered/f030.txt:1
+findings.csv,F031,result_file,,results/t483/recovered/f031.txt,results/t483/recovered/f031.txt:1
+findings.csv,F032,result_file,,scripts/slot_types_result.md,scripts/slot_types_result.md:6
+findings.csv,F033,result_file,,"scripts/chant_lib_result.md, scripts/chant_lib_surrogate.md",scripts/chant_lib_result.md:3
+findings.csv,F034,result_file,,results/t483/recovered/f034.txt,results/t483/recovered/f034.txt:2
+findings.csv,F035,result_file,,results/t483/rerun/two_hymns.md,results/t483/rerun/two_hymns.md:5
+findings.csv,F036,result_file,,results/t483/rerun/survivor.md,results/t483/rerun/survivor.md:9
+findings.csv,F037,result_file,,results/t483/rerun/cycles.md,results/t483/rerun/cycles.md:4
+findings.csv,F038,result_file,,results/t483/recovered/f038.txt,results/t483/recovered/f038.txt:1
+findings.csv,F039,result_file,,results/t483/rerun/water_test.md,results/t483/rerun/water_test.md:6
+findings.csv,F040,result_file,,scripts/numeral_tables_result.md,scripts/numeral_tables_result.md:6
+findings.csv,F041,result_file,,results/t483/rerun/t041.md,results/t483/rerun/t041.md:3
+findings.csv,F001,caveats,Bible texts only; seg regex fixed later (<=0.01 change),Bible texts only; seg regex fixed later (<=0.01 change); Correction (F544): the exclusion holds only for schemes without a spelling habit; homophones that reuse the last variant pass the bar,F544
+tasks.csv,T002,script,(earlier session),"stage1.py, strict.py, round2.py, scan.py, families.py, wordsum.py; plan in scripts/PROTOCOL.md",scripts/PROTOCOL.md:47
+findings.csv,F002,key_numbers,,"held-out bits per letter, Voynich / surrogate, round 1: Latin m6 7.063 / 7.093, m7 7.430 / 7.189; Greek m6 8.234 / 8.249, m7 7.518 / 7.513; Greek numerals m9 8.512 / 8.603; known-key texts 3.45-3.89; bar .3; best gain with one row tag per word .265 (Latin m7), with glyph families .250 (Greek m6)",results/t483/rerun/t002_rounds.md:7
+findings.csv,F002,controls,surrogate text,"surrogate text (order-3 Markov chain of the Voynich); known-key texts recovered in round 1: Latin and Greek m6 and m7 in full, Greek numerals 8 of 9 base signs",scripts/strict_raw.json (best key per control)
+findings.csv,F002,caveats,,"Note (T483): three parts failed their positive control, so they say nothing about the Voynich. Choosing the parsing by highest H2 ranked the true one 42 of 912 (Latin m6), 80 of 2,442 (Greek numerals) and 24 of 912 (Greek m6). Word sum (one letter per word) read the Greek control at 7.75 bits by greedy search and 7.69 by annealing, against 3.83 under the true key. Hebrew in alphabetical order (m6, m7): 581 and 166 wrong keys beat the true one in round 2. T479 (F701) later tested word sum",scripts/PROTOCOL.md:36; scripts/PROTOCOL.md:43; results/t483/rerun/t002_stage1.md:3; results/t483/recovered/f002_wordsum.txt:4; scripts/PROTOCOL.md:78; scripts/round2_summary.json (better_than_truth); F701
+tasks.csv,T013,script,(sonify timed modes),"sonify.py (timed-next); the 57-73% count was inline, recomputed by scripts/t483_early_inline.py",scripts/sonify.py:7; results/t483/rerun/t013.md:3
+tasks.csv,T013,rule,Exploratory,Exploratory; no decision rule was recorded,tasks.csv T013
+findings.csv,F013,controls,,none recorded,findings.csv F013
+tasks.csv,T023,script,(inline),"(inline, not saved); recomputed by scripts/t483_early_inline.py",results/t483/rerun/t023.md:3
+findings.csv,F023,controls,,none recorded; Latin and chant notes were counted for comparison only,results/t483/rerun/t023.md:5
+tasks.csv,T041,script,"(inline, numeral_tables.py)","(inline on numeral_tables.py, not saved); recomputed by scripts/t483_early_inline.py",results/t483/rerun/t041.md:3
+findings.csv,F041,controls,,none recorded,findings.csv F041
+tasks.csv,T265,script,,t265_dials.py,scripts/t265_dials.py:1
+tasks.csv,T352,script,,"t347_design_sweep.py (designs word2, rest2, core2)","scripts/t347_design_sweep.py:25; commits 50d4fcd, 0e5973c"
+findings.csv,F319,caveats,Not yet separated from local style drift or vertical copying with edits (T317),"Not yet separated from local style drift or vertical copying with edits (T317); Correction (F324, F325, F339): read this as a habit at the left margin, not as an acrostic or a key. An opening glyph does not change the rest of its line, openings avoid repeating the glyph just above, and the column holds too little for an acrostic. Refined by F685 and F710: a few directed pairs carry the link, and in B the gallows avoidance holds only across paragraph breaks",F324; F325; F339; F685; F710; STRUCTURE.md:43; STRUCTURE.md:203
+findings.csv,F320,caveats,Position-in-paragraph effects not controlled; MI on sparse tables (about 15 symbols),"Position-in-paragraph effects not controlled; MI on sparse tables (about 15 symbols); Correction (F324, F325, F339): read this as a habit at the left margin, not as an acrostic or a key. An opening glyph does not change the rest of its line, openings avoid repeating the glyph just above, and the column holds too little for an acrostic. Refined by F685 and F710: a few directed pairs carry the link, and in B the gallows avoidance holds only across paragraph breaks",F324; F325; F339; F685; F710; STRUCTURE.md:43; STRUCTURE.md:203
+findings.csv,F321,caveats,Cannot yet tell an acrostic or line index from a scribe reacting to the glyph just above at the left margin (T319 tests second-order structure),"Cannot yet tell an acrostic or line index from a scribe reacting to the glyph just above at the left margin (T319 tests second-order structure); Correction (F324, F325, F339): read this as a habit at the left margin, not as an acrostic or a key. An opening glyph does not change the rest of its line, openings avoid repeating the glyph just above, and the column holds too little for an acrostic. Refined by F685 and F710: a few directed pairs carry the link, and in B the gallows avoidance holds only across paragraph breaks",F324; F325; F339; F685; F710; STRUCTURE.md:43; STRUCTURE.md:203
+findings.csv,F393,caveats,"One transcription (ZL); one decode design (glyph groups as letters). Gallows step moved into kt after a code review, before any Voynich run","One transcription (ZL); one decode design (glyph groups as letters). Gallows step moved into kt after a code review, before any Voynich run; Note (F436, F456, F468): this uses T351's segmenter, which cannot read the Naibbe cipher (Latin share .12 against a bar of .5) because it does not find its units. So this refutes only ciphers that write one letter per glyph group, not verbose ciphers like Naibbe",F436; F456; F468
+findings.csv,F424,caveats,"Chunks are learned forward, then their order within each word reversed","Chunks are learned forward, then their order within each word reversed; Note (F436, F456, F468): this uses T351's segmenter, which cannot read the Naibbe cipher (Latin share .12 against a bar of .5) because it does not find its units. So this refutes only ciphers that write one letter per glyph group, not verbose ciphers like Naibbe",F436; F456; F468
+findings.csv,F425,caveats,Shares are relative to forward-cipher controls,"Shares are relative to forward-cipher controls; Note (F436, F456, F468): this uses T351's segmenter, which cannot read the Naibbe cipher (Latin share .12 against a bar of .5) because it does not find its units. So this refutes only ciphers that write one letter per glyph group, not verbose ciphers like Naibbe",F436; F456; F468
+findings.csv,F362,caveats,The share rule has no floor on the control's gain; a small denominator can pass it,"The share rule has no floor on the control's gain; a small denominator can pass it; Note (F436, F456, F468): the segmenter cannot read the Naibbe cipher, so reading like no language does not exclude verbose ciphers",F436; F456; F468
+findings.csv,F455,caveats,Timm run with the archive's stored output only; fresh seeds need approval to run the downloaded code,"Timm run with the archive's stored output only; fresh seeds need approval to run the downloaded code; Correction (F688): with the Sworn Book control cleaned, it no longer passes item 2 (z -3.99 in A, -3.68 in B, against -4)",F688
+findings.csv,F538,caveats,one abbreviation scheme of my own from Cappelli's categories; real scribes vary density by word and page,"one abbreviation scheme of my own from Cappelli's categories; real scribes vary density by word and page; Note (T483): ""Bible"" is the first 60,000 of 534,301 words (Genesis 1 to Numbers 2:18); B's text starts at the same word as A's, because the 30,000-word offset applies only to texts of over 200,000 words",scripts/t448_abbreviated_latin.py:125; scripts/slot_types.py:43
+findings.csv,F548,caveats,verdict depends on baseline order; f=1 texts collapse types; whole-word swaps only,"verdict depends on baseline order; f=1 texts collapse types; whole-word swaps only; Note (T483): the Latin, Italian and German are the verses of the first 60,000 Latin words (Genesis 1 to Numbers 2:18), not the whole Bible",scripts/t452_mix.py:18; scripts/slot_types.py:43
+findings.csv,F540,caveats,"charts built from the Voynich A junction table, so the A edge match is fitted; the 25% singleton band is loose at A length (plain Naibbe 57% passes); T448's edge measure scores .079 vs .119","charts built from the Voynich A junction table, so the A edge match is fitted; the 25% singleton band is loose at A length (plain Naibbe 57% passes); T448's edge measure scores .079 vs .119; Note (T483): each plaintext is the first 56,000 letters of that Bible (Genesis, Latin to about 24:53)",scripts/t461_naibbe_state.py:36; scripts/slot_types.py:43
+findings.csv,F550,caveats,modifier limited to changes the reader can undo (13-15% of words at m=1); B needs about twice the coupling; one plaintext per language,"modifier limited to changes the reader can undo (13-15% of words at m=1); B needs about twice the coupling; one plaintext per language; Note (T483): each plaintext is the first 56,000 letters of that Bible (Genesis, Latin to about 24:53)",scripts/t466_unfitted.py:98; scripts/slot_types.py:43
+findings.csv,F554,caveats,the h2 failure is by .004 bit and h2 passes at q .65/.75 on one seed; B had been glimpsed in T466's exploratory scan,"the h2 failure is by .004 bit and h2 passes at q .65/.75 on one seed; B had been glimpsed in T466's exploratory scan; Note (T483): the plaintext is the first 56,000 letters of that Bible (Genesis, Latin to about 24:53)",scripts/t484_b_follow.py:33; scripts/slot_types.py:43
+findings.csv,F555,caveats,one variant family (stroke counts); readable-only rule,"one variant family (stroke counts); readable-only rule; Note (T483): the plaintext is the first 56,000 letters of that Bible (Genesis, Latin to about 24:53)",scripts/t485_inside.py:122; scripts/slot_types.py:43
+findings.csv,F542,caveats,"within-line shuffle null (.188) differs from gates.edge_excess pair shuffle (.197); 25% bands fixed, not from the manuscript's own spread","within-line shuffle null (.188) differs from gates.edge_excess pair shuffle (.197); 25% bands fixed, not from the manuscript's own spread; Note (T483): ""Bible"" is at most the first 60,000 words (Latin to Numbers 2:18, Italian to Exodus 39:10)",scripts/t456_gates.py:115; scripts/slot_types.py:43
+findings.csv,F543,caveats,"IT2a is a second EVA transcription, not a second alphabet (plan corrected before scoring); band .15 fixed, not from manuscript spread","IT2a is a second EVA transcription, not a second alphabet (plan corrected before scoring); band .15 fixed, not from manuscript spread; Note (T483): ""Bible"" is at most the first 60,000 Latin words (Genesis 1 to Numbers 2:18)",scripts/t460_h2.py:50; scripts/t456_gates.py:115; scripts/slot_types.py:43
+findings.csv,F278,caveats,rank-matched codebook; a code whose word assignments change over time is a different model,"rank-matched codebook; a code whose word assignments change over time is a different model; Note (T483): the Latin Bible text is its start, as many words as Voynich B has (about Genesis 1 to 46)",scripts/t276_topic_code.py:24; scripts/slot_types.py:43
+findings.csv,F281,caveats,Timm and Latin texts cut to Voynich page sizes; no layout,"Timm and Latin texts cut to Voynich page sizes; no layout; Note (T483): the Latin Bible text is its start, cut to B's page sizes (about Genesis 1 to 46)",scripts/t279_breadth.py:23; scripts/slot_types.py:43
+findings.csv,F048,caveats,Bible prose only; a list or paradigm genre could also cluster relatives,"Bible prose only; a list or paradigm genre could also cluster relatives; Note (T483): each Bible is its first 30,000 words (Latin: Genesis 1 to Exodus 10:20)",scripts/t054_selfcite.py:32; scripts/slot_types.py:43
+findings.csv,F055,caveats,"Bible narrative only; list genres untested (T055); corrected by F527: across five stretches per Bible, natural B-size ratios reach 1.97, so B is inside the natural spread; only A exceeds it","Bible narrative only; list genres untested (T055); corrected by F527: across five stretches per Bible, natural B-size ratios reach 1.97, so B is inside the natural spread; only A exceeds it; Note (T483): each Bible is its first 30,000 words (Latin: Genesis 1 to Exodus 10:20)",scripts/t062_burst.py:26; scripts/slot_types.py:43
+findings.csv,F602,caveats,"one plaintext (Latin Bible); quire boundaries given to the scribe; both mechanisms were chosen knowing which traits they fix; h at the grid's top; split share and h2 not matched; Note (F617): A used the unconcentrated deck (s 0, T489), B s 2","one plaintext (Latin Bible); quire boundaries given to the scribe; both mechanisms were chosen knowing which traits they fix; h at the grid's top; split share and h2 not matched; Note (F617): A used the unconcentrated deck (s 0, T489), B s 2; Note (T483): the plaintext is the first 56,000 letters of Genesis (to about 24:53)",results/t533/t533.md:3; scripts/slot_types.py:43
+findings.csv,F606,caveats,"not a blind design: every part was chosen on the same Latin Bible, Voynich targets and quire boundaries; matches are within the T448 bands only","not a blind design: every part was chosen on the same Latin Bible, Voynich targets and quire boundaries; matches are within the T448 bands only; Note (T483): the plaintext is the first 56,000 letters of Genesis (to about 24:53)",results/t535/t535.md:3; scripts/slot_types.py:43
+findings.csv,F611,caveats,"Pliny's first 56,000 letters are mostly contents lists; the held-out model was chosen after the failure","Pliny's first 56,000 letters are mostly contents lists; the held-out model was chosen after the failure; Note (T483): each Bible plaintext is its first 56,000 letters (Genesis); the Latin letter model is words 20,000-60,000 (Genesis 41 to Numbers 2)",scripts/t536_other_plaintexts.py:120; scripts/slot_types.py:43
+findings.csv,F614,caveats,"no margin: both A medians and Pliny's B median sit on the bar; the held-out Pliny reader model is much larger than the Bible ones; Note (F617): A used the unconcentrated deck (s 0), B s 2; A's excess types may be a deck effect","no margin: both A medians and Pliny's B median sit on the bar; the held-out Pliny reader model is much larger than the Bible ones; Note (F617): A used the unconcentrated deck (s 0), B s 2; A's excess types may be a deck effect; Note (T483): each Bible plaintext is its first 56,000 letters (Genesis)",scripts/t543_own_model.py:44; scripts/slot_types.py:43
+findings.csv,F632,caveats,quire deletion understates the variation between parts of one text,"quire deletion understates the variation between parts of one text; Note (T483): the halves are the first 60,000 words cut in two (Genesis 1 to Exodus 10:20, then to Numbers 2:18), not halves of the whole Bible",results/t552/t552.md:35; scripts/slot_types.py:43
+tasks.csv,T468,script,,scripts/t468*.py,scripts/t468_clean.py:1
+tasks.csv,T470,script,,scripts/t470*.py,scripts/t470_long_signs.py:1
+tasks.csv,T471,script,,scripts/t471*.py,scripts/t471_diag.py:1
+tasks.csv,T472,script,,scripts/t472*.py,scripts/t472_cycle_tables.py:1
+tasks.csv,T476,script,,scripts/t476*.py,scripts/t476_f76r_exact.py:1
+tasks.csv,T477,script,,scripts/t477*.py,scripts/t477_one_key_per_sheet.py:1
+tasks.csv,T479,script,,scripts/t479*.py,scripts/t479_check.py:1
+tasks.csv,T480,script,,scripts/t480*.py,scripts/t480_abugida.py:1
+tasks.csv,T481,script,,scripts/t481*.py,scripts/t481_sworn.py:1
+tasks.csv,T482,script,,scripts/t482*.py,scripts/t482_tetractys.py:1
+tasks.csv,T533,script,scripts/tNNN*.py,scripts/t533*.py,scripts/t533_edge_card.py:1
+tasks.csv,T534,script,scripts/tNNN*.py,scripts/t534*.py,scripts/t534_report.py:1
+tasks.csv,T535,script,scripts/tNNN*.py,scripts/t535*.py,scripts/t535_combined_edge.py:1
+tasks.csv,T536,script,scripts/tNNN*.py,scripts/t536*.py,scripts/t536_diag.py:2
+tasks.csv,T539,script,scripts/tNNN*.py,scripts/t539*.py,scripts/t539_no_fusion.py:1
+tasks.csv,T540,script,scripts/tNNN*.py,scripts/t540*.py,scripts/t540_split_slots.py:1
+tasks.csv,T541,script,scripts/tNNN*.py,scripts/t541*.py,scripts/t541_regular_joins.py:1
+tasks.csv,T542,script,scripts/tNNN*.py,scripts/t542*.py,scripts/t542_ring_angle.py:1
+tasks.csv,T543,script,scripts/tNNN*.py,scripts/t543*.py,scripts/t543_graph.py:1
+tasks.csv,T544,script,scripts/tNNN*.py,scripts/t544*.py,scripts/t544_report.py:1
+tasks.csv,T545,script,scripts/tNNN*.py,scripts/t545*.py,scripts/t545_a_habit.py:1
+tasks.csv,T546,script,scripts/tNNN*.py,scripts/t546*.py,scripts/t546_final_pen_lift.py:1
+tasks.csv,T547,script,scripts/tNNN*.py,scripts/t547*.py,scripts/t547_report.py:1
+tasks.csv,T549,script,scripts/tNNN*.py,scripts/t549*.py,scripts/t549_glance_habits.py:1
+tasks.csv,T550,script,scripts/tNNN*.py,scripts/t550*.py,scripts/t550_budget.py:1
+tasks.csv,T551,script,scripts/tNNN*.py,scripts/t551*.py,scripts/t551_a_same_deck.py:1
+tasks.csv,T552,script,scripts/tNNN*.py,scripts/t552*.py,scripts/t552_quire_jackknife.py:1
+tasks.csv,T553,script,scripts/tNNN*.py,scripts/t553*.py,scripts/t553_explore.py:1
+tasks.csv,T554,script,scripts/tNNN*.py,scripts/t554*.py,scripts/t554_graph.py:1
+tasks.csv,T555,script,scripts/tNNN*.py,scripts/t555*.py,scripts/t555_graph.py:1
+tasks.csv,T556,script,scripts/tNNN*.py,scripts/t556*.py,scripts/t556_swaps4.py:1
+tasks.csv,T557,script,scripts/tNNN*.py,scripts/t557*.py,scripts/t557_lift_boundary.py:1
+tasks.csv,T558,script,scripts/tNNN*.py,scripts/t558*.py,scripts/t558_it2a_split.py:1
+tasks.csv,T559,script,scripts/tNNN*.py,scripts/t559*.py,scripts/t559_ring_angle_registered.py:1
+tasks.csv,T560,script,scripts/tNNN*.py,scripts/t560*.py,scripts/t560_nonring_labels.py:1
+tasks.csv,T561,script,scripts/tNNN*.py,scripts/t561*.py,scripts/t561_report.py:1
+tasks.csv,T562,script,scripts/tNNN*.py,scripts/t562*.py,scripts/t562_inner_lift_dose.py:1
+tasks.csv,T564,script,scripts/tNNN*.py,scripts/t564*.py,scripts/t564_h2_sources.py:1
+tasks.csv,T565,script,scripts/tNNN*.py,scripts/t565*.py,scripts/t565_fewer_tables.py:1
+tasks.csv,T566,script,scripts/tNNN*.py,scripts/t566*.py,scripts/t566_redrawn_chart.py:1
+tasks.csv,T567,script,scripts/tNNN*.py,scripts/t567*.py,scripts/t567_report.py:1
+tasks.csv,T568,script,scripts/tNNN*.py,scripts/t568*.py,scripts/t568_h2_parts.py:1
+tasks.csv,T569,script,scripts/tNNN*.py,scripts/t569*.py,scripts/t569_ring_order_transcriber.py:1
+tasks.csv,T570,script,scripts/tNNN*.py,scripts/t570*.py,scripts/t570_ending_chart.py:1
+tasks.csv,T571,script,scripts/tNNN*.py,scripts/t571*.py,scripts/t571_report.py:1
+tasks.csv,T572,script,scripts/tNNN*.py,scripts/t572*.py,scripts/t572_report.py:1
+tasks.csv,T573,script,scripts/tNNN*.py,scripts/t573*.py,scripts/t573_report.py:1
+tasks.csv,T574,script,scripts/tNNN*.py,scripts/t574*.py,scripts/t574_junction_order.py:1
+tasks.csv,T575,script,scripts/tNNN*.py,scripts/t575*.py,scripts/t575_topic.py:1
+tasks.csv,T576,script,scripts/tNNN*.py,scripts/t576*.py,scripts/t576_open_concentration.py:1
+tasks.csv,T577,script,scripts/tNNN*.py,scripts/t577*.py,scripts/t577_report.py:1
+tasks.csv,T578,script,scripts/tNNN*.py,scripts/t578*.py,scripts/t578_report.py:1
+tasks.csv,T579,script,scripts/tNNN*.py,scripts/t579*.py,scripts/t579_report.py:1
+tasks.csv,T580,script,scripts/tNNN*.py,scripts/t580*.py,scripts/t580_report.py:1
+tasks.csv,T581,script,scripts/tNNN*.py,scripts/t581*.py,scripts/t581_report.py:1
+tasks.csv,T582,script,scripts/tNNN*.py,scripts/t582*.py,scripts/t582_vocab.py:1
+tasks.csv,T583,script,scripts/tNNN*.py,scripts/t583*.py,scripts/t583_interior_y_origin.py:1
+tasks.csv,T584,script,scripts/tNNN*.py,scripts/t584*.py,scripts/t584_hands_coupling.py:1
+tasks.csv,T585,script,scripts/tNNN*.py,scripts/t585*.py,scripts/t585_predict_mi.py:1
+tasks.csv,T586,script,scripts/tNNN*.py,scripts/t586*.py,scripts/t586_graph.py:1
+tasks.csv,T588,script,scripts/tNNN*.py,scripts/t588*.py,scripts/t588_section_habits.py:1
+tasks.csv,T589,script,scripts/tNNN*.py,scripts/t589*.py,scripts/t589_report.py:1
+tasks.csv,T590,script,scripts/tNNN*.py,scripts/t590*.py,scripts/t590_report.py:1
+tasks.csv,T591,script,scripts/tNNN*.py,scripts/t591*.py,scripts/t591_keep_gamma2.py:1
+tasks.csv,T592,script,scripts/tNNN*.py,scripts/t592*.py,scripts/t592_split_size.py:1
+tasks.csv,T593,script,scripts/tNNN*.py,scripts/t593*.py,scripts/t593_a_chart_less.py:1
+tasks.csv,T594,script,scripts/tNNN*.py,scripts/t594*.py,scripts/t594_dropped_spaces.py:1
+tasks.csv,T595,script,scripts/tNNN*.py,scripts/t595*.py,scripts/t595_report.py:1
+tasks.csv,T596,script,scripts/tNNN*.py,scripts/t596*.py,scripts/t596_cut_coupling.py:1
+tasks.csv,T597,script,scripts/tNNN*.py,scripts/t597*.py,scripts/t597_loop.py:1
+tasks.csv,T598,script,scripts/tNNN*.py,scripts/t598*.py,scripts/t598_dropped_space.py:1
+tasks.csv,T599,script,scripts/tNNN*.py,scripts/t599*.py,scripts/t599_name_syllables.py:1
+tasks.csv,T600,script,scripts/tNNN*.py,scripts/t600*.py,scripts/t600_practice_hand.py:1
+tasks.csv,T602,script,scripts/tNNN*.py,scripts/t602*.py,scripts/t602_joins.py:1
+tasks.csv,T603,script,scripts/tNNN*.py,scripts/t603*.py,scripts/t603_reader.py:1
+tasks.csv,T604,script,scripts/tNNN*.py,scripts/t604*.py,scripts/t604_diag.py:1
+tasks.csv,T606,script,scripts/tNNN*.py,scripts/t606*.py,scripts/t606_pair_scorecard.py:1
+tasks.csv,T607,script,scripts/tNNN*.py,scripts/t607*.py,scripts/t607_gen.py:1
+tasks.csv,T608,script,scripts/tNNN*.py,scripts/t608*.py,scripts/t608_reach.py:1
+tasks.csv,T609,script,scripts/tNNN*.py,scripts/t609*.py,scripts/t609_report.py:1
+tasks.csv,T610,script,scripts/tNNN*.py,scripts/t610*.py,scripts/t610_report.py:1
+tasks.csv,T611,script,scripts/tNNN*.py,scripts/t611*.py,scripts/t611_openings.py:1
+tasks.csv,T612,script,scripts/tNNN*.py,scripts/t612*.py,scripts/t612_alternation.py:1
+tasks.csv,T613,script,scripts/tNNN*.py,scripts/t613*.py,scripts/t613_diag.py:1
+tasks.csv,T614,script,scripts/tNNN*.py,scripts/t614*.py,scripts/t614_graph.py:1
+tasks.csv,T615,script,scripts/tNNN*.py,scripts/t615*.py,scripts/t615_local_vocab.py:1
+tasks.csv,T616,script,scripts/tNNN*.py,scripts/t616*.py,scripts/t616_line_start.py:1
+tasks.csv,T617,script,scripts/tNNN*.py,scripts/t617*.py,scripts/t617_report.py:1
+tasks.csv,T626,script,scripts/tNNN*.py,scripts/t626*.py,scripts/t626_calibration.py:43
+tasks.csv,T627,script,scripts/tNNN*.py,scripts/t627*.py,scripts/t627_label_o_strict.py:1
+tasks.csv,T628,script,scripts/tNNN*.py,scripts/t628*.py,scripts/t628_local_parts.py:1
+tasks.csv,T629,script,scripts/tNNN*.py,scripts/t629*.py,scripts/t629_share.py:1
+tasks.csv,T630,script,scripts/tNNN*.py,scripts/t630*.py,scripts/t630_alternation.py:1
+tasks.csv,T631,script,scripts/tNNN*.py,scripts/t631*.py,scripts/t631_diagnose.py:1
+tasks.csv,T632,script,scripts/tNNN*.py,scripts/t632*.py,scripts/t632_shares.py:1
+tasks.csv,T633,script,scripts/tNNN*.py,scripts/t633*.py,scripts/t633_variants.py:1
+tasks.csv,T635,script,scripts/tNNN*.py,scripts/t635*.py,scripts/t635_adjacent.py:1
+tasks.csv,T636,script,scripts/tNNN*.py,scripts/t636*.py,scripts/t636_roles.py:1
+tasks.csv,T637,script,scripts/tNNN*.py,scripts/t637*.py,scripts/t637_openings.py:1
+tasks.csv,T638,script,scripts/tNNN*.py,scripts/t638*.py,scripts/t638_marks.py:1
+tasks.csv,T639,script,scripts/tNNN*.py,scripts/t639*.py,scripts/t639_direction.py:1
+tasks.csv,T641,script,scripts/tNNN*.py,scripts/t641*.py,scripts/t641_ordinary.py:16
+tasks.csv,T643,script,scripts/tNNN*.py,scripts/t643*.py,scripts/t643_check.py:9
+tasks.csv,T474,script,,scripts/t347_design_sweep.py,results/t474/run.sh:3
+tasks.csv,T499,script,scripts/t499*.py,scripts/t470_long_signs.py,issue #115 (run commands); results/t499/o3_16000000_32_n0.log:3
+tasks.csv,T563,script,scripts/t562*.py (rerun),scripts/t563*.py; reruns scripts/t562_inner_lift_dose.py,scripts/t563_inner_lift_rerun.py:1
+findings.csv,F683,result_file,results/t600/t600.md,results/t600/controls.md,results/t600/controls.md:7
+findings.csv,F693,result_file,results/t615/t615.md,results/t615/controls.md,results/t615/controls.md:5
+findings.csv,F562,result_file,results/t465/plan.md,results/t465/run.log,results/t465/run.log:7
+findings.csv,F585,result_file,results/t496/plan.md,results/t496/control.log,results/t496/control.log:7
+findings.csv,F594,result_file,results/t520/plan.md,"results/t520/control_v2.log, results/t520/power.log",results/t520/power.log:4
+findings.csv,F610,result_file,results/t528/plan.md,"results/t528/score.log, results/t528/control.log",results/t528/score.log:3
+tasks.csv,T245,completed,,2026-12-19,"commit ad89c98, the first with status done"
+tasks.csv,T344,completed,,2026-12-19,"commit 980c5e8, the first with status done"
+tasks.csv,T346,completed,,2026-12-20,"commit 3d4b995, the first with status done"
+tasks.csv,T352,completed,,2026-12-20,"commit 50d4fcd, the first with status done"
+tasks.csv,T354,completed,,2026-12-20,"commit 4ba479b, the first with status done"
+tasks.csv,T435,completed,,2026-12-21,"commit 8568261, the first with status done"
+tasks.csv,T437,completed,,2026-12-21,"commit 6c5bd2c, the first with status done"
+tasks.csv,T445,completed,,2026-12-21,"commit dd68ed1, the first with status done"
+tasks.csv,T552,completed,,2026-12-21,"commit 21e2c21, the first with status done"
+tasks.csv,T558,completed,,2026-12-21,"commit 21e2c21, the first with status done"
+tasks.csv,T560,completed,,2026-12-21,"commit 21e2c21, the first with status done"
