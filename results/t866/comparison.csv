@@ -1,0 +1,23 @@
+id,task,scope,measures,original,corrected,old_verdict,new_verdict
+F296,T294,page -> next page,n exact within_one_edit,225 5 25,225 5 25,exploratory,exploratory
+F296,T294,quire end -> next quire start,n exact within_one_edit,17 0 0,17 0 0,exploratory,exploratory
+F296,T294,page -> random other page (chance),n exact within_one_edit,4457 45 286,4457 50 298,exploratory,exploratory
+F355,T322,ZL3b Stacked (both lines P0),n same expected ratio,3184 228 415.7 0.55,3184 227 415.1 0.55,undecided,undecided
+F355,T322,ZL3b Displaced (lower line P1),n same expected ratio,65 7 12.8 0.55,65 7 12.8 0.55,undecided,undecided
+F355,T322,ZL3b All pairs,n same expected ratio,3378 251 447.2 0.56,3378 250 446.6 0.56,undecided,undecided
+F355,T322,IT2a Stacked (both lines P0),n same expected ratio,3174 216 413.1 0.52,3174 216 413.1 0.52,undecided,undecided
+F355,T322,IT2a Displaced (lower line P1),n same expected ratio,66 8 14.1 0.57,66 8 14.1 0.57,undecided,undecided
+F355,T322,IT2a All pairs,n same expected ratio,3343 239 442.7 0.54,3343 239 442.7 0.54,undecided,undecided
+F916,T828,ZL3b,F R D p,25 18 7 0.15248475152484753,25 18 7 0.15248475152484753,refuted,refuted
+F916,T828,IT2a,F R D p,24 18 6 0.20367963203679632,23 17 6 0.1974802519748025,refuted,refuted
+F919,T831,ZL3b,tokens S S0 Q,37336 0.00745 0.02546 0.29251,38096 0.00696 0.02434 0.28579,undecided,undecided
+F919,T831,IT2a,tokens S S0 Q,36907 0.00764 0.02600 0.29386,37759 0.00710 0.02484 0.28571,undecided,undecided
+F931,T843,ZL3b,rho p_neg rho_restricted,-0.3176 0.0001 -0.3180,-0.2062 0.0015 -0.2377,supported,supported
+F931,T843,IT2a,rho p_neg rho_restricted,-0.3032 0.0001 -0.3271,-0.1965 0.0023 -0.2479,supported,supported
+F936,T848,IT2a-A,tokens types rho p_neg,10534 567 -0.2353 0.0001,11081 616 -0.2498 0.0001,supported,supported
+F936,T848,IT2a-B,tokens types rho p_neg,22584 1001 -0.2393 0.0001,22797 1017 -0.2408 0.0001,supported,supported
+F936,T848,ZL3b-A,tokens types rho p_neg,10672 569 -0.2280 0.0001,11194 606 -0.2477 0.0001,supported,supported
+F936,T848,ZL3b-B,tokens types rho p_neg,22782 983 -0.2453 0.0001,23002 1003 -0.2345 0.0001,supported,supported
+F876,T763,affected frames,rows equal to archive,4,4,supported,supported
+F897,T807,affected frames,rows equal to archive,12,12,supported,supported
+F896,T808,affected frames,rows equal to archive,480,480,supported,supported
