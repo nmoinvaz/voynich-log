@@ -1,0 +1,16 @@
+step,source,T956 convention,plan default,on f115r (ZL/IT/GC),effect
+"missing, malformed or incompatible page header",t956_gate.assign,flag every locus of the page,no flag,$H=@ headers 1/1/1,none
+label for unset and for flagged,t956_gate.assign,"@ unset, ? flagged",one blank value,tags 2/2/2,label only
+form of a malformed tag,t956_gate.setting,"any <@H not closed as <@H=v>, v in 1-5 or @",same,tags 2/2/2,none
+state after a flagged locus,t956_gate.assign,unknown until a valid tag,same,flags 0/0/0,none
+flags in the census call,t956_gate.verdict,any flag blocks supported,not considered,flags 0/0/0,none
+first P locus without <%>,t956_gate.assign,opens paragraph 1,same,cases 0/0/0,none
+non-P loci in paragraphs and runs,t956_score.score,skipped,same,non-P loci 0/0/0,none
+switch locator,t956_score.score (events),tag locus with its prior and new value,first P locus of the new known hand,tags 2/2/2,both give f115r.13
+wrapped or unparsed locus line,t956_score.page_records,stop the run,flag the line,wraps 0/0/0,none
+comma as a word break,t442_ivtff.tokens,cut,same,commas 29/0/37,tokens 461/444/497; 432/444/460 if not cut
+unreadable tokens,t442_ivtff.tokens,counted,same,? signs 0/0/1,tokens 461/444/497; 461/444/496 if dropped
+alternative readings,t442_ivtff.clean_text,first alternative,same,brackets 5/0/0,count unchanged
+ligature braces,t442_ivtff.clean_text,"braces dropped, contents kept",same,braces 3/0/0,count unchanged
+drawing gaps <-> and <~>,t442_ivtff.tokens,word break,same,gaps 0/0/0,as T956
+comments inside a locus,t956_gate.assign,removed before tags and marks,same,comments 0/0/0,as T956
