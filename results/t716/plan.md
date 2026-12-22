@@ -56,3 +56,9 @@ Not in the verdict.
 - T with room before the last word, with its own θ = 0 value. Its pull goes the other way: a line whose other
   words are short has more room and a lower mean to beat.
 - IT2a-n, and T652's 21 manuscripts through the same code, descriptive. No gate for the manuscripts.
+
+## Added after the gate, before any observed D by room
+
+The gate left both ZL sections untestable, and θ = 0 gives T well below 0. Beside the θ = 0 mean, report the 2.5 to
+97.5 percentiles of T over its 200 draws, for both room measures, and where the observed T falls among them.
+Descriptive only.
