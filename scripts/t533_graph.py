@@ -1,5 +1,5 @@
 """Seeds missing each T448 trait, by section: T509's setting, T530, T525 card and T533.
-Usage: t533_graph.py RESULTS_DIR (results/t533)"""
+Usage: t533_graph.py REPO BIBLES WORK DL OUTDIR (results/t533)"""
 import json, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -8,7 +8,7 @@ import data_graphs as D  # noqa: E402
 import scorecard as SC  # noqa: E402
 import t448_abbreviated_latin as T448  # noqa: E402
 
-out = Path(sys.argv[1]); RES = out.parent
+out = Path(sys.argv[5]); RES = out.parent
 load = lambda p: json.loads((RES / p).read_text())
 res, t530, t525 = load("t533/t533.json"), load("t530/t530.json"), load("t525/t525.json")
 unmatched = lambda x: [k for k in T448.KEYS if not x["match"][k]]
@@ -28,7 +28,7 @@ for i, (label, color, _) in enumerate(ARMS):
 print("section | trait | " + " | ".join(a[0] for a in ARMS))
 for p, L in enumerate("BA"):
     x0 = 205 + p * (W + 80)
-    X, _ = D.axes(svg, x0, Y0, W, H, (0, 5), (0, 1), f"section {L}: seeds missing the trait (of 5)", "" if p else "T448 trait",
+    X, _ = D.axes(svg, x0, Y0, W, H, (0, 5), (0, 1), f"section {L}: seeds missing the trait (of 5)", "\u200b",
                   xfmt=lambda v: f"{v:g}", yfmt=lambda v: "")
     runs = [get(L) for _, _, get in ARMS]
     for j, k in enumerate(T448.KEYS):
@@ -39,7 +39,8 @@ for p, L in enumerate("BA"):
         for i, ((label, color, _), n) in enumerate(zip(ARMS, counts)):
             if n: D.segment(svg, x0, X(n), top + 5 + i * BAR, BAR - 1, color, f"{label}, section {L}, {SC.LABEL[k]}: {n} of 5 seeds miss")
         print(L, SC.LABEL[k], *counts, sep=" | ")
-    D.better_hint(svg, x0, Y0, W, H, "below", label="better", reverse=True)
+    D.better_arrow(svg, x0 + W, Y0 - 10, x0 + W - 70, Y0 - 10, "better")
+    if not p: svg.text(x0 - 8, Y0 - 8, "T448 trait", size=11, fill=D.INK, anchor="end")
 height = D.footnote(svg, ["scripts/t533_edge_card.py; results/t530, t525", "Latin Bible, first 60,000 words; seeds differ between models"],
                     D.host_specs(), [], Y0 + H + 75, repo_url="github.com/nmoinvaz/voynich-log")
 (out / "t533.svg").write_text(svg.finish(height))

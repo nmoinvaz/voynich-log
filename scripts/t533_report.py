@@ -44,5 +44,13 @@ for L in "BA":
 md += ["", "## Verdict", "",
        f"- Median T448 misses: B {R['median_misses']['B']:g} (favored needs <= 2, refuted at >= 5), A {R['median_misses']['A']:g} (favored needs <= 4).",
        f"- Lowest recovery over the ten verdict texts: {min(x['recovered'] for r in runs.values() for x in r):.2%}.",
-       f"- Verdict: **{R['verdict']}**", "", "Graph: `t533.svg` (`scripts/t533_graph.py`)."]
+       f"- Verdict: **{R['verdict']}**", "", "Graph: `t533.svg` (`scripts/t533_graph.py`).", "", "## Reading", "",
+       "- The two changes add up: B misses fall to a median of 1, against 3 for T530 and T525 card, and held-out A to 2.",
+       "- Near-repeats: B median +31.4% against +29.4%, matched 4/5. A median +45.7% against +24.9%, matched 0/5.",
+       "- Word types are too many: missed in 4/5 B seeds and 5/5 A seeds. T530's B matched this trait on all five seeds.",
+       "- Split share is further from the Voynich than before: B 24.6% against 41.2%, A 9.3% against 33.2%.",
+       "- h2 stays high (B 2.229 against 1.996 on chars), and A's slot-regular type share is 59.8% against 50.4%.",
+       "- h .4 is the top of the grid and was chosen at a fit near-repeat of +21.8%; the verdict seeds came out higher.",
+       "- Limits: one plaintext, the scribe is given the manuscript's quire boundaries, both parts were picked knowing what",
+       "  they fixed, and the models in the graph ran on different seeds."]
 (out / "t533.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
