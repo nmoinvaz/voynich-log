@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t771_reuse.py", line 494, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t771_reuse.py", line 463, in fixture
+    raise ValueError(f"stat differs: {s} {lo_} {hi_}")
+ValueError: stat differs: {'off': {'o': 4.0, 'e': 2.0, 'oe': 2.0}, 'idx': {'o': 2.0, 'e': 2.0, 'oe': 1.0}, 'd': -1.0} -1.0 -1.0

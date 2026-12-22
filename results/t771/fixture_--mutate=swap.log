@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t771_reuse.py", line 494, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t771_reuse.py", line 420, in fixture
+    raise ValueError(f"rows differ: {got}")
+ValueError: rows differ: [(('p1', 0, 1), 'tol', 'ka', None, 'ka'), (('p1', 3, 1), 'dal', 'da', 'ka', 'da')]
