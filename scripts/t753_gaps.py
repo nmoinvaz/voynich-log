@@ -169,6 +169,44 @@ def gate(repo, dl, records):
     return passed
 
 
+def report(repo, dl, records, passed):
+    from unittest.mock import patch
+
+    print("# T753 · Doubtful marks with length and dictionary checks")
+    print("\nOnly passing variants have observed estimates.")
+    table("Observed", "Variant Sample Reader Common-marks Common-gaps Common-rate Never-marks Never-gaps Never-rate MH Low High Empty")
+    estimates, details = {}, []
+    for variant, ok in passed.items():
+        if not ok:
+            continue
+        if variant == "IT":
+            # Replace only the dictionary in the original pooled pipeline.
+            _, words = old.joins.lines.read(repo / "voynich_20261028/data/IT2a-n.txt", None)
+            with patch.object(base, "dictionary", return_value=base.dictionary(words)):
+                refs = {name: (frame, audit) for name, frame, audit in base.material(repo, dl, True)}
+        for sample in SAMPLES:
+            for name, gaps in records:
+                frame, audit = material(gaps, variant, True, sample)
+                if variant == "IT" and sample == "All":
+                    check((frame, audit) == refs[name], "unmodified strata with IT dictionary")
+                margins = {key: list(stats.margins(cell)) for key, cell in frame.items()}
+                check((margins, audit) == material(gaps, variant, False, sample), "observed margins")
+                ratio = stats.estimate(frame)
+                if sample == "All":
+                    estimates[variant, name] = ratio
+                row(variant, sample, name, *old.shares(frame.values())[:6], *old.show(ratio))
+                n = audit[0]+audit[1]+audit[None]
+                details.append((variant, sample, name, n, audit[None], old.fmt(audit["score"]/n),
+                                *support(margins), old.fmt(stats.null_counts(frame))))
+    print(f"\nOverall decision — {decision(passed, estimates)}.")
+    table("Support", "Variant Sample Reader Gaps Omitted Mean-score Strata Both-counts Informative Info-pages Null-expected")
+    for values in details:
+        row(*values)
+    print("\nOmitted counts joined forms found one to four times off the page. Mean score includes them.")
+    print("Both-counts requires both groups. Informative also requires both mark states.")
+    print("Null-expected counts marks among common joins at unit odds. Empty counts undefined draws.")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("mode", choices=("gate", "score"))
