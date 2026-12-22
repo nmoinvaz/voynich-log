@@ -1,0 +1,51 @@
+# T678 · Is line-final m shared by every hand?
+
+ZL3b verdict: **shared**.
+
+## ZL3b: lines per hand and power gate (+0.071 planted)
+
+| Hand | Lines | Line tokens | Planted | Completed | Detected | False | Median z | Gate |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1477 | 893 | 63 | 20 | 20 | 0 | 7.6 | testable |
+| 2 | 1227 | 830 | 59 | 20 | 20 | 0 | 7.8 | testable |
+| 3 | 1180 | 631 | 45 | 20 | 20 | 0 | 5.4 | testable |
+| 5 | 94 | 39 | 3 | 20 | 5 | 1 | 1.5 | untestable |
+| A-1 | 80 | 39 | 3 | 20 | 5 | 0 | 1.3 | untestable |
+
+### ZL3b: m excess at line ends (verdict **shared**)
+
+| Hand | Gate | Line tokens | Excess | Page-bootstrap 95% | z | p |
+|---|---|---|---|---|---|---|
+| 1 | testable | 893 | +0.076 | +0.059 to +0.100 | 9.9 | 1.7e-23 |
+| 2 | testable | 830 | +0.126 | +0.092 to +0.164 | 19.7 | 1.3e-86 |
+| 3 | testable | 631 | +0.241 | +0.209 to +0.270 | 23.3 | 6.7e-120 |
+| 5 | untestable | 39 | +0.149 | +0.022 to +0.424 | 4.4 | 5.1e-06 |
+| A-1 | untestable | 39 | +0.231 | +0.203 to +0.248 | 4.8 | 8.7e-07 |
+
+## IT2a: lines per hand and power gate (+0.071 planted)
+
+| Hand | Lines | Line tokens | Planted | Completed | Detected | False | Median z | Gate |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1477 | 891 | 63 | 20 | 20 | 0 | 7.5 | testable |
+| 2 | 1228 | 838 | 59 | 20 | 20 | 0 | 7.2 | testable |
+| 3 | 1179 | 642 | 46 | 20 | 20 | 0 | 5.4 | testable |
+| 5 | 94 | 36 | 3 | 20 | 3 | 0 | 1.3 | untestable |
+| A-1 | 80 | 37 | 3 | 20 | 1 | 0 | 1.4 | untestable |
+
+### IT2a: m excess at line ends (verdict **shared**)
+
+| Hand | Gate | Line tokens | Excess | Page-bootstrap 95% | z | p |
+|---|---|---|---|---|---|---|
+| 1 | testable | 891 | +0.081 | +0.064 to +0.106 | 11.1 | 3.9e-29 |
+| 2 | testable | 838 | +0.139 | +0.103 to +0.181 | 20.0 | 3.7e-89 |
+| 3 | testable | 642 | +0.242 | +0.206 to +0.272 | 22.2 | 2.1e-109 |
+| 5 | untestable | 36 | +0.186 | +0.044 to +0.415 | 4.3 | 9.1e-06 |
+| A-1 | untestable | 37 | +0.245 | +0.230 to +0.248 | 5.0 | 3.0e-07 |
+
+## Notes
+
+- Statistic: T389's item 8 core, `t375_final_forms.side` on the hand's tokens, Random(375), 500 shuffles. p is one-sided from z (normal): p < .01 is z >= 2.326, p > .05 is z <= 1.645.
+- Pooled ZL3b reproduces +.142 and z 36.2, and the panel's own `item8` returns the same m excess.
+- The bootstrap resamples pages 200 times and centers each resample on a 20-draw shuffle mean. It is descriptive.
+- Currier A without hand 1 (`A-1`) is the A pages whose hand is not 1.
+
