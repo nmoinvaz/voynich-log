@@ -73,3 +73,11 @@ the Voynich's, then smaller k, then smaller h.
 
 ## Limits
 One draw of the new spellings. Three seeds. Anything chosen after seeing results is labeled exploratory.
+
+## Amendment, 2026-12-21, before any cell was scored against the Voynich
+Made after drawing the tables and reading test texts (B, seed 480, h 0: recovery and glyphs per word only).
+Under the order above (table grammar at every length, then role grammar), 198 of 414 second spellings and
+305 of 414 third spellings came out longer than the archive's code, which would change word length as much
+as the choice. The order is now length first, with one more source: for the archive's length the table
+grammar, then the role grammar, then the grammar of all the archive's codes; only then the next nearest
+length, in the same order. Glyphs per word is added to the measures.
