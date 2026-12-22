@@ -58,6 +58,7 @@ F811 (last word before the stem) and F814 (line n's opener, own opener) keep the
 | plan.md, units.md, units.json | units, verdicts, fixed-gate calls and design, committed first |
 | run_t*.json, task_t*.log | binomial detections per task |
 | regate.log | comparison with T739 |
+| exits.txt | exit code of every run |
 | calls.json | one record per unit with its call |
 | t743.svg | detection against E |
 
