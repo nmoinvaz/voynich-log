@@ -243,6 +243,49 @@ def merge_controls(out):
     for r in ck: print(",".join(map(str, r)))
 
 
+def analyze(c, label, D, Bn):
+    rng = nrng(label); nls = np.sort(c.nulls(rng, D)); Xp = c.cross(c.z); d = c.delta_from(Xp); bs = c.boot(rng, Xp, Bn); lo, hi = float(np.quantile(bs, .025)), float(np.quantile(bs, .975))
+    pneg = (1 + np.searchsorted(nls, d, "right")) / (1 + D); ppos = (1 + D - np.searchsorted(nls, d, "left")) / (1 + D)
+    return dict(delta=d, pneg=pneg, ppos=ppos, lo=lo, hi=hi, call=call(d, nls, lo), sd=float(nls.std(ddof=1)))
+
+
+def lenclass(c, t):
+    lens = np.array([B.glyphs(w) for w in c.ws]); r = np.empty(c.n)
+    for L in np.unique(lens): idx = lens == L; r[idx] = B.mid(c.count[idx]) / idx.sum()
+    return r
+
+
+def cmd_score(P, out, repo):
+    keep = out
+    if (keep / "plan.sha256").read_text().split()[0] != hashlib.sha256((keep / "plan.md").read_bytes()).hexdigest(): sys.exit("plan changed")
+    for f in ("gates.csv", "controls.csv", "determinism.csv"):
+        if not (keep / f).exists(): sys.exit(f"missing {f}")
+    bad = [r for f in ("gates.csv", "controls.csv", "determinism.csv") for r in csv.DictReader(open(keep / f)) if r["result"] not in ("pass", "info")]
+    if bad: sys.exit(f"gates or controls failed, no manuscript delta computed: {bad}")
+    med = float([r for r in csv.DictReader(open(keep / "controls.csv")) if r["control"] == "bible-median-delta"][0]["calls"]); refuted_ok = med <= -BAR
+    rows = [["cell", "tokens", "pairs", "pages", "delta", "p_neg", "p_pos", "lower_2.5", "upper_97.5", "call"]]; calls = {}
+    pages = {r: P[r][0] for r in READINGS}
+    for name, c in cells(P).items():
+        a = analyze(c, f"score:{name}", DRAWS, BOOT); calls[name] = a["call"]
+        rows.append([name, c.n, int(c.npairs), c.P, f"{a['delta']:.4f}", f"{a['pneg']:.5f}", f"{a['ppos']:.5f}", f"{a['lo']:.4f}", f"{a['hi']:.4f}", a["call"]])
+    v = list(calls.values())
+    finding = "supported" if all(x == "supported" for x in v) else ("refuted" if all(x in ("reversed", "refuted") for x in v) else "undecided")
+    if finding == "refuted" and not refuted_ok: finding = "undecided"
+    rows.append(["FINDING", "", "", "", "", "", "", "", "", f"{finding} (Bible median delta {med:.4f}, refuted available: {refuted_ok})"])
+    with (keep / "scores.csv").open("w", newline="") as f: csv.writer(f).writerows(rows)
+    for r in rows: print(",".join(map(str, r)), flush=True)
+    be = [["variant", "text", "delta", "p_neg", "p_pos", "lower_2.5", "upper_97.5", "call"]]
+    for r in READINGS:
+        for L in ("A", "B"):
+            for var, c in (("length-class rank", Cell(pages[r][L], lenclass)), ("first and second word of line", Cell(pages[r][L], first_only=True))):
+                a = analyze(c, f"beside:{var}:{r}-{L}", DRAWS, BOOT); be.append([var, f"{r}-{L}", f"{a['delta']:.4f}", f"{a['pneg']:.5f}", f"{a['ppos']:.5f}", f"{a['lo']:.4f}", f"{a['hi']:.4f}", a["call"]])
+    texts = [(f"timm-{k:02d}", [l for l in t if l]) for k, t in enumerate(B.timm())] + [("naibbe", [l for l in B.naibbe(repo) if l])]
+    for name, lines in texts:
+        a = analyze(Cell(pagify(lines)), f"beside:{name}", CTRL_D, 1000); be.append(["all pairs", name, f"{a['delta']:.4f}", f"{a['pneg']:.5f}", f"{a['ppos']:.5f}", f"{a['lo']:.4f}", f"{a['hi']:.4f}", a["call"]])
+    with (keep / "beside.csv").open("w", newline="") as f: csv.writer(f).writerows(be)
+    for r in be: print(",".join(r), flush=True)
+
+
 if __name__ == "__main__":
     repo, DL, out, step = sys.argv[1:5]; out = OUTDIR = Path(out); out.mkdir(parents=True, exist_ok=True)
     if step == "controls": cmd_controls(sys.argv[5]); sys.exit()
@@ -251,3 +294,4 @@ if __name__ == "__main__":
     if step == "reader": cmd_reader(P, out)
     elif step == "nullsd": nullsd_rows(P, out)
     elif step == "gates": cmd_gates(P, out, sys.argv[5])
+    elif step == "score": cmd_score(P, out, repo)
