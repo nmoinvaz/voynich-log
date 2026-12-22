@@ -26,14 +26,20 @@ def catalog():
     def earlier(f, producer, kinds="pair", role="input"):
         add(f, producer, kinds, parser="braceless", role=role)
 
+    earlier(43, "t043_tallies")
     earlier(49, "t045_separators", "pair break-page")
     earlier(50, "t056_edge_lines", "pair break-page")
     earlier(54, "t061_repeat_sources", "pair break-page")
     earlier(56, "t063_two_processes", "pair break-page", "parent")
+    earlier(62, "t066_stream")
     earlier(67, "t072_uncertain", "literal-clear literal-doubtful", "parent")
     earlier(71, "t060_edge_pos", "pos-first pos-2 pos-3 pos-4 pos-5 pos-6 pos-last")
     earlier(76, "t079_len_rhythm")
     earlier(77, "t080_len_local", "pair far2")
+    earlier(95, "t095_100_battery", "pair break-page")
+    add(119, "t117_122", "pair break-page break-trim", "B", "braceless")
+    earlier(125, "t127_129_092", "break-longpage")
+    add(190, "t184_192", "pair break-page")
     add(178, "t170_176", scopes="A1 B2 B3", role="parent")
     add(212, "t214_chol", "triple four", "AB", role="parent")
     add(214, "t216_junction", "long-right break-start", role="parent")
@@ -47,7 +53,15 @@ def catalog():
     for f, mod in [(331, "nulls_screen"), (332, "nulls_screen"), (333, "nulls_affix"),
                    (334, "nulls_class"), (335, "nulls_hapax_explore")]:
         add(f, mod, "pair triple", role="parent")
-    add(337, "t328_gap_junction", "space gap break-para", "AB A B")
+    add(337, "t328_gap_junction", "gap", "AB A B", both=True)
+    for f, mod in [(337, "t328_gap_junction"), (389, "t380_reset_without_forms"), (454, "t389_panel")]:
+        add(f, mod, "space", "AB", selection="gap-pages", both=f != 454)
+        if f != 389:
+            add(f, mod, "break-para", "AB", selection="gap-pages", both=f != 454)
+        if f != 337:
+            add(f, mod, "space", "AB", selection="break-para-pages", both=f != 454)
+    for kind in ("gap-unmarked", "break-unmarked"):
+        add(389, "t380_reset_without_forms", "space-unmarked", "AB", selection=kind+"-pages", both=True)
     add(370, "t362_square")
     add(375, "t367_word_profile")
     for f in (376, 377):
@@ -62,23 +76,30 @@ def catalog():
     add(405, "t385_cx_explore", "one-off rare-word", "B", selection="later", both=True)
     add(414, "t386_abab", "four break-four", "AB", both=True)
     add(419, "t396_slot_carry", role="parent")
+    add(428, "t404_split_words", "break-para", "AB", both=True)
+    add(430, "t406_fragments", "space", "AB", both=True)
     add(434, "t410_gap_split", "space gap", both=True)
     add(438, "t413b_last_word_junction", "junction-mid junction-last junction-plast", both=True)
     add(454, "t389_panel", "pair")
-    add(454, "t389_panel", "space gap break-para", "AB")
+    add(454, "t389_panel", "gap break-para", "AB")
     for f, mod, kinds in [(458, "t419b_paradigms", "pair"), (462, "t414_p12", "pair"),
                           (463, "t414_p12", "pair"), (465, "t367_word_profile", "pair"),
-                          (466, "t414_p12", "pair"), (500, "t434g_split_words", "pair break-para"),
-                          (511, "t439a_entry_given_rest", "space"), (513, "t439c_stem_neighbors", "space"),
+                          (466, "t414_p12", "pair"),
+                          (513, "t439c_stem_neighbors", "space"),
                           (518, "t439c2_pre_stem_checks", "space")]:
         add(f, mod, kinds, role="parent", both=True)
+    for f, mod in [(485, "t430_stroke_junction"), (492, "t437_entry_side"), (511, "t439a_entry_given_rest")]:
+        add(f, mod, "stroke", "AB", both=True)
+    add(494, "t434a_lookahead", "break-clean", "all-P A B", "layout", both=True)
+    add(500, "t434g_split_words", "break-clean2", "all-P A B", "layout", both=True)
+    add(500, "t434g_split_words", "clean-mid", "all-P", "layout", both=True)
     add(551, "t468_spellbook", role="parent")
     add(557, "t454_tironian", "top30")
     add(613, "t541_voynich_pairs", role="parent")
     add(667, "t594_dropped_spaces", "pair common", role="parent")
     add(669, "t596_cut_coupling", "common", role="parent")
     add(680, "t584_hands_coupling", scopes="A1 B2 B3 B5", role="parent")
-    add(689, "t619_plume", "plume", "AB", role="parent", both=True)
+    add(689, "t619_plume", "plume-all plume-lang plume-q plume-page", "AB", selection="matched", both=True)
     add(695, "t622_pages", "one-off rare-word", "B", selection="later", role="parent", both=True)
     add(712, "t614_practice_perm", scopes="A1", role="parent")
     add(783, "t702_rho", "no-open", "AB", both=True)
@@ -92,7 +113,7 @@ def catalog():
     add(884, "t790_phrase", "pair triple", "A B AB", selection="phrase", both=True)
     add(893, "t799_quire", "triple", "B", selection="phrase", both=True)
     add(0, "T806 rule", "touch", "A B", role="rule only", both=True)
-    return jobs
+    return sorted(jobs)
 
 
 def loaders():
@@ -106,6 +127,8 @@ def loaders():
             mode = "fused-gap"
         elif seed.startswith(("t442_", "t434_load.toks")):
             mode = "written"
+        elif seed == "t434_load.vlines":
+            mode = "layout"
         elif seed.startswith("t621_"):
             mode = "rare"
         if seed.startswith("t762_"):
@@ -129,12 +152,31 @@ SITES = re.compile(
     r"\[\w+:\w+\s*\+\s*[23]\]")
 
 
-def inventory(out, jobs):
+# Parent windows used by shared functions. An import or function call cannot identify
+# which sample, if any, contributed to a reported value.
+HELPERS = {
+    "mx.retention": "pair break-page", "mx.coupling": "pair break-page",
+    "scorecard.edge": "pair break-page", "scorecard.reset": "pair break-start",
+    "scorecard.word_mi": "pair", "t045_separators.coupling": "pair break-page",
+    "t056_edge_lines.split_pairs": "pair break-page",
+    "t215_217_218.pairs_in_lines": "pair",
+    "t325_oddity_screen.pairings": "pair break-start",
+    "t327_oddity_screen2.pairings": "pair break-start",
+    "t328_gap_junction.pairs": "space gap break-para",
+    "t367_word_profile.profile": "pair",
+    "t389_panel.item2": "pair", "t389_panel.item4": "space gap break-para",
+    "t414_p12.pairs_pg": "pair", "t414_p12.profile_page": "pair",
+    "t439a_entry_given_rest.vpairs": "stroke",
+}
+
+
+def inventory(out, jobs, data):
     sources = {p.stem: p.read_text() for p in sorted(HERE.rglob("*.py"))
                if not p.name.startswith("t809_")}
     prev = {r["script"][:-3]: r for r in idx.read("results/t763/scripts.csv")}
     prefix = {r["script"][:-3]: r for r in idx.read("results/t792/scripts.csv")}
-    readers, _, literals, _ = idx.index(sources, [s for s, _ in loaders()])
+    reached, _, literals, _ = idx.index(sources, [s for s, _ in loaders()] + list(HELPERS))
+    readers = {m: refs - HELPERS.keys() for m, refs in reached.items()}
     sites = {m: [str(i) for i, line in enumerate(s.splitlines(), 1) if SITES.search(line)]
              for m, s in sources.items()}
     prior = {r["id"]: r["script_candidates"].split() for r in idx.read("results/t763/finding_audit.csv")}
@@ -145,7 +187,7 @@ def inventory(out, jobs):
         require(mod in sources or not fid, "unknown script " + mod)
     tasks = {r["id"]: r for r in idx.read("tasks.csv")}
     findings = idx.read("findings.csv")
-    attached, ledger = defaultdict(set), []
+    attached, ledger, pools = defaultdict(set), [], []
     for row in findings:
         fid, tid = row["id"], row["task_id"]
         names = idx.producers(sources, tasks.get(tid, {"id": tid, "script": ""}), row["result_file"])
@@ -154,9 +196,28 @@ def inventory(out, jobs):
         names.update(manual[fid])
         for m in names:
             attached[m].add(fid)
-        status = "mapped" if manual[fid] else "static candidate" if any(sites.get(m) for m in names) else "no direct site assigned"
+        helpers = set()
+        for m in sorted(names):
+            roots = readers.get(m, set())
+            hits = sorted(reached.get(m, set()) & HELPERS.keys())
+            if not hits or not roots or m in manual[fid]:
+                continue
+            helpers.add(m)
+            kinds = sorted({k for h in hits for k in HELPERS[h].split()})
+            parser = "braceless" if int(fid[1:]) < 152 else "plain"
+            for reading in ("ZL3b", "IT2a"):
+                for kind in kinds:
+                    key = (reading, parser, "AB", "all", kind)
+                    if key not in data:
+                        continue
+                    row = data[key]
+                    pools.append([fid, tid, m, " ".join(hits), *list(row.values())[:-1]])
+        status = ("mapped" if manual[fid] else "helper candidate" if helpers else
+                  "static candidate" if any(sites.get(m) for m in names) else "no direct site assigned")
         ledger.append([fid, tid, status, " ".join(sorted(manual[fid])), " ".join(sorted(names))])
     write(out/"inventory.csv", "finding task status measured_scripts candidate_scripts".split(), ledger)
+    write(out/"helper_screens.csv", ["finding", "task", "candidate", "helpers",
+                                     *list(next(iter(data.values())))[:-1]], pools)
     records = []
     for m in sorted(set(sources) | set(prev) | set(prefix)):
         roots = readers.get(m, set()) | set(prev.get(m, {}).get("readers", "").split())
@@ -174,7 +235,7 @@ def main(out):
     with (out/"units.csv").open() as f:
         rows = list(csv.DictReader(f))
     data = {tuple(list(row.values())[:5]): row for row in rows}
-    names, scripts = inventory(out, jobs)
+    names, scripts = inventory(out, jobs, data)
     header = list(rows[0])[:-1]
     output, flags = [], []
     for fid, mod, status, *key in jobs:
@@ -189,10 +250,13 @@ def main(out):
     base = []
     for seed, mode in loaders():
         for row in rows:
-            if row["selection"] != "all" or row["parser"] != mode or row["scope"] not in ("AB", "A", "B"):
+            selection = "phrase" if seed == "t790_phrase.load" else "all"
+            if row["selection"] != selection or row["parser"] != mode or row["scope"] not in ("AB", "A", "B", "all-P"):
                 continue
             kinds = ("literal-clear", "literal-doubtful") if seed.startswith("t072") else (
                 "pair", "space", "gap", "break-page", "break-para")
+            if seed == "t790_phrase.load":
+                kinds = ("pair", "triple")
             if row["unit"] in kinds:
                 base.append([seed, *[row[k] for k in header]])
     write(out/"loader_screens.csv", ["loader", *header], base)

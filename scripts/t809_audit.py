@@ -1,9 +1,8 @@
 """T809. Count links without running a score. See results/t809/README.md."""
 import csv
-from collections import Counter, defaultdict
+from collections import Counter
 from hashlib import sha256
 from pathlib import Path
-import re
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -12,11 +11,10 @@ from t809_slots import Text, REASONS, compare, fixtures, require
 
 FIELDS = ("native emitted false lost lost_excluded lost_retained false_unreadable false_numeric "
           "false_mixed false_other lost_unreadable lost_numeric lost_mixed lost_other "
-          "multiple apostrophe blocked_unknown unknown_kept unknown_false all_kept").split()
+          "new_selection multiple apostrophe blocked_unknown unknown_kept unknown_false all_kept").split()
 SHORT = "emitted native false lost lost_retained blocked_unknown".split()
 INDEPENDENT = {"space": "space", "gap": "gap", "break": "break-para", "T806": "touch",
                "T790-pairs": "pair", "T790-triples": "triple"}
-ROOT = HERE.parent
 
 
 def write(path, fields, records):
@@ -38,7 +36,7 @@ def rates(c):
 
 
 def frame(rows, scope):
-    if scope == "AB":
+    if scope in ("AB", "all-P"):
         return rows
     if scope == "A-1":
         return [r for r in rows if r.language == "A" and r.hand and r.hand != "1"]
@@ -56,6 +54,17 @@ def sample(text, scope, selection):
         for r, ids, _ in text.lines(rows, False):
             lengths[r.page] += len(ids)
         rows = [r for r in rows if r.quire != "T" and lengths[r.page] >= 40]
+    elif selection.endswith("-pages"):
+        kind = selection[:-6]
+        keep = set()
+        for row, ids, gaps in text.lines(rows, False):
+            if kind == "gap" and gaps:
+                keep.add(row.page)
+        if kind != "gap":
+            from t809_slots import units
+            pages = {i: row.page for row in rows for i in row.slots}
+            keep = {pages[a] for a, b in units(text, rows, False, kind)}
+        rows = [row for row in rows if row.page in keep]
     elif selection == "later":
         rows = [r for i, r in enumerate(rows) if i and rows[i-1].page == r.page and not r.start]
     return rows
@@ -71,15 +80,23 @@ def sets():
             if mode in ("plain", "braceless"):
                 kinds += ["triple", "four"]
             if mode == "plain":
-                kinds += ["touch", "no-open", "space-long", "long-right", "far1",
+                kinds += ["stroke", "touch", "no-open", "space-long", "long-right", "far1",
                           "junction-mid", "junction-last", "junction-plast", "plume",
                           "triple-space", "common", "top30", "break-four", "break-unmarked", "gap-unmarked"]
             elif mode == "braceless":
-                kinds += ["far2", "literal-clear", "literal-doubtful"]
+                kinds += ["break-trim", "break-longpage", "far2", "literal-clear", "literal-doubtful"]
                 kinds += ["pos-" + g for g in ("first", "2", "3", "4", "5", "6", "last")]
             elif mode == "written":
                 kinds += ["marked-first", "marked-later"]
             yield mode, scope, "all", kinds
+    for scope in standard:
+        yield "plain", scope, "gap-pages", ["space", "break-para"]
+    yield "plain", "AB", "break-para-pages", ["space"]
+    for kind in ("gap-unmarked", "break-unmarked"):
+        yield "plain", "AB", kind+"-pages", ["space-unmarked"]
+    for scope in ["A", "B", "all-P"]:
+        yield "layout", scope, "all", ["break-clean", "break-clean2", "clean-mid", "pair", "break-page", "break-para"]
+    yield "plain", "AB", "matched", ["plume-all", "plume-lang", "plume-q", "plume-page"]
     for scope in standard:
         yield "plain", scope, "phrase", ["pair", "triple"]
     for scope in ["A1", "A-1", "B2", "B3", "B5", "A3", "A5"]:
@@ -107,6 +124,24 @@ def verify(counts, records):
         for lang, count in zip(("A", "B", "AB"), slots):
             anchor((reading, "plain", lang, "phrase", "triple"), count)
         anchor((reading, "plain", "B", "later", "one-off"), hapax)
+    for reading, space, brk in (("ZL3b", 9476, 1348), ("IT2a", 9521, 1279)):
+        anchor((reading, "plain", "AB", "gap-pages", "space"), space)
+        anchor((reading, "plain", "AB", "gap-pages", "break-para"), brk)
+    for lang, positions in [("A", (1550, 1425, 1271, 1087, 897, 1931, 1514)),
+                            ("B", (2452, 2405, 2325, 2206, 2061, 6684, 2439))]:
+        for label, n in zip("first 2 3 4 5 6 last".split(), positions):
+            anchor(("ZL3b", "braceless", lang, "all", "pos-"+label), n)
+    anchor(("ZL3b", "braceless", "B", "all", "break-trim"), 1681)
+    for reading, layout, stroke, plume, marked in [
+            ("ZL3b", (2273, 2266, 17336), 29183, (9691, 9056, 5623, 1218), (5745, 22908)),
+            ("IT2a", (2487, 2481, 17732), 28868, (9661, 8970, 5668, 1295), (5881, 22785))]:
+        for kind, n in zip(("break-clean", "break-clean2", "clean-mid"), layout):
+            anchor((reading, "layout", "all-P", "all", kind), n)
+        anchor((reading, "plain", "AB", "all", "stroke"), stroke)
+        for label, n in zip(("all", "lang", "q", "page"), plume):
+            anchor((reading, "plain", "AB", "matched", "plume-"+label), n)
+        for label, n in zip(("first", "later"), marked):
+            anchor((reading, "written", "AB", "all", "marked-"+label), n)
     for lang, pair, page, cell in (("A", 9675, 1443, 9637), ("B", 20572, 2385, 20530)):
         anchor(("ZL3b", "braceless", lang, "all", "pair"), pair)
         anchor(("ZL3b", "braceless", lang, "all", "break-page"), page)
@@ -115,7 +150,7 @@ def verify(counts, records):
 
 def run(repo, out, independent):
     counts = {}
-    examples, denominators, digests = {}, [], []
+    examples, denominators, digests = {}, {}, []
     for name in ("ZL3b", "IT2a"):
         file = repo/"voynich_20261028/data"/(name+"-n.txt")
         digests.append([name, sha256(file.read_bytes()).hexdigest()])
@@ -127,8 +162,9 @@ def run(repo, out, independent):
             text = cache[mode]
             rows = sample(text, scope, selection)
             n = Counter(text.excluded.get(w, "kept") for r in rows for w in r.slots)
-            denominators.append([name, mode, scope, selection, len({r.page for r in rows}),
-                                 len(rows), n.total(), n["kept"], *[n[s] for s in REASONS]])
+            denominators[name, mode, scope, selection] = [
+                name, mode, scope, selection, len({r.page for r in rows}),
+                len(rows), n.total(), n["kept"], *[n[s] for s in REASONS]]
             for kind in kinds:
                 key = name, mode, scope, selection, kind
                 counts[key], examples[key] = compare(text, rows, kind)
@@ -137,7 +173,7 @@ def run(repo, out, independent):
         verify(counts, list(csv.DictReader(f)))
     write(out/"sources.csv", ["reading", "sha256"], digests)
     head = "reading parser scope selection".split()
-    write(out/"slots.csv", head + ["pages", "lines", "native", "retained", *REASONS], denominators)
+    write(out/"slots.csv", head + ["pages", "lines", "native", "retained", *REASONS], denominators.values())
     head += ["unit", "boundary"]
     rates_header = "false_pct lost_pct loss_native_pct above5".split()
     rows = []
