@@ -174,6 +174,49 @@ def gate(records):
     return hits
 
 
+def report(records, hits):
+    print("# T756 · Older joins and word lengths by section")
+    table("Pooled estimates", "Family Reader Exposed-yes Exposed Rate Reference-yes Reference Rate MH Low High Empty Infinite")
+    details = []
+    for family, (readers, _) in FAMILIES.items():
+        passed = min(hits[name] for name in readers) >= 16
+        if family == "Length" and not passed:
+            continue
+        intervals = []
+        for name in readers:
+            data, margins, sec = records[name]
+            if family == "Older":
+                observed = early.frame_for(data, observed=True)
+            else:
+                observed, _ = length.material(data, "Length", True)
+            check({key: list(stats.margins(v)) for key, v in observed.items()} == margins, "source margins")
+            groups = strata(observed, sec)
+            pages = {p: j for j, p in enumerate(dict.fromkeys(p for p, _ in observed))}
+            ratio = estimate(groups, pages)
+            intervals.append(ratio)
+            cells = pool(groups)
+            crude = stats.old.shares(cells.values())[:6]
+            check(crude == stats.old.shares(observed.values())[:6], "raw counts preserved")
+            if family == "Older":
+                prefix = "| " + " | ".join(map(str, (name, "Both", *crude))) + " |"
+                check(prefix in (early.ROOT / "tables.md").read_text(), "older raw counts")
+            row(family, name, *crude, *show(ratio), ratio[-1])
+            ad = sum(a*d > 0 for a, b, c, d in cells.values())
+            bc = sum(b*c > 0 for a, b, c, d in cells.values())
+            details.append((family, name, len(pages), len(cells), ad, bc, fmt(stats.null_counts(cells))))
+        if family == "Older":
+            verdict = early.power.call([hits[r] for r in readers], intervals)
+    print(f"\nPrimary decision — {verdict}.")
+    table("Contributions", "Family Reader Pages Strata Positive-ad Positive-bc Expected")
+    for result in details:
+        row(*result)
+    print("\nOlder compares joins at two commas with joins at two periods.")
+    print("Length compares doubtful marks at common joins with marks at unseen joins.")
+    print("Positive-ad and Positive-bc count strata contributing to numerator and denominator.")
+    print("Expected is the exposed outcome count at unit conditional odds.")
+    print("Empty counts undefined draws. Infinite counts draws with only a positive numerator.")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("gate", "score", "fixture"))
