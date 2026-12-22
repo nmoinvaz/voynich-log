@@ -1,0 +1,38 @@
+a0 eligible slots rederived ZL B pass 15363 slots
+b0 pairs rederived ZL B pass E1, E2, E3 pair sets from the pages
+a1 held draws keep page, first, paragraph-first, last ZL B pass 20 draws, 0.710 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a2 held draws keep page, first, paragraph-first, last and last two ZL B pass 20 draws, 0.570 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a-control checker sees a leak (T806 free draws) ZL B pass 175804 last-glyph and 175804 junction changes found
+b2 free statistic by a second loop ZL B pass max diff 1.19e-15; E1 +0.0988 E2 +0.0128 E3 -0.0116 D +0.0982
+b1 t806 brute equals t806 test ZL B pass 4 draws, max diff 1.18e-15
+b2 held statistic by a second loop ZL B pass max diff 1.26e-15; E1 +0.0439 E2 +0.0030 E3 -0.0044 D +0.0447
+b4 held_test is t.test on the recelled layout ZL B pass D +0.04467 against +0.04467
+a0 eligible slots rederived IT B pass 15066 slots
+b0 pairs rederived IT B pass E1, E2, E3 pair sets from the pages
+a1 held draws keep page, first, paragraph-first, last IT B pass 20 draws, 0.712 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a2 held draws keep page, first, paragraph-first, last and last two IT B pass 20 draws, 0.572 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a-control checker sees a leak (T806 free draws) IT B pass 171580 last-glyph and 171580 junction changes found
+b2 free statistic by a second loop IT B pass max diff 1.25e-16; E1 +0.0927 E2 +0.0100 E3 -0.0036 D +0.0894
+b1 t806 brute equals t806 test IT B pass 4 draws, max diff 1.39e-16
+b2 held statistic by a second loop IT B pass max diff 1.53e-16; E1 +0.0458 E2 +0.0040 E3 +0.0043 D +0.0417
+b4 held_test is t.test on the recelled layout IT B pass D +0.04169 against +0.04169
+a0 eligible slots rederived ZL A pass 5839 slots
+b0 pairs rederived ZL A pass E1, E2, E3 pair sets from the pages
+a1 held draws keep page, first, paragraph-first, last ZL A pass 20 draws, 0.421 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a2 held draws keep page, first, paragraph-first, last and last two ZL A pass 20 draws, 0.297 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a-control checker sees a leak (T806 free draws) ZL A pass 58909 last-glyph and 58909 junction changes found
+a0 eligible slots rederived IT A pass 5576 slots
+b0 pairs rederived IT A pass E1, E2, E3 pair sets from the pages
+a1 held draws keep page, first, paragraph-first, last IT A pass 20 draws, 0.415 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a2 held draws keep page, first, paragraph-first, last and last two IT A pass 20 draws, 0.289 of slots moved, violations {'not a permutation': 0, 'page': 0, 'first glyph': 0, 'paragraph first': 0, 'last glyph': 0, 'tail': 0, 'length': 0, 'junction': 0, 'ineligible word moved': 0}
+a-control checker sees a leak (T806 free draws) IT A pass 56275 last-glyph and 56275 junction changes found
+c0 odds tables are constant within a glyph ZL B pass 27 last glyphs, 24 first glyphs
+c0 odds tables match a second computation ZL B pass last and first glyph residual means
+c1 plant equals a glyph-keyed re-implementation ZL B pass 3 of 3 seeds identical at tilt 0.6299
+c3 descriptive: what else the plant moves ZL B pass first-glyph TVD 0.079; last-glyph TVD 0.014; length mean 4.603 -> 4.655; mean page-mean shift 0.167; planted slots with the real word kept 0.013
+c0 odds tables are constant within a glyph IT B pass 20 last glyphs, 23 first glyphs
+c0 odds tables match a second computation IT B pass last and first glyph residual means
+c1 plant equals a glyph-keyed re-implementation IT B pass 3 of 3 seeds identical at tilt 0.6631
+c3 descriptive: what else the plant moves IT B pass first-glyph TVD 0.086; last-glyph TVD 0.013; length mean 4.690 -> 4.736; mean page-mean shift 0.130; planted slots with the real word kept 0.014
+all pass
+nice -n 10 uv run -q --python python3.13 --with numpy python -I -B  dl/ivtff   63.75s user 0.63s system 98% cpu 1:05.21 total
