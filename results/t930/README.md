@@ -43,8 +43,8 @@ above the rare shapes (.02).
 
 ## Gate
 
-Passed on stand-in labels, and committed before any real label was joined to a word. 200 runs per
-arm. A run is called at p <= .01.
+Passed on stand-in labels, and committed before the real score. The stand-ins take only each
+stratum's share from the real labels. 200 runs per arm. A run is called at p <= .01.
 
 | Plant | SD (logit) | Bar | Called, sh | Called, rare |
 |---|---:|---|---:|---:|
