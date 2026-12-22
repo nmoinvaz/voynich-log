@@ -41,7 +41,9 @@ def main(dl, out):
     first = {r["reading"]: r for r in read(os.path.join(out, "unstated.csv"))
              if r["variant"] == "first_recount"}
     exact = {r["reading"]: float(r["N"]) for r in read(os.path.join(out, "reference.csv"))}
-    pooled_line = line_of("scripts/t951_run.py", r"Q = np\.bincount\(p \* C")
+    order_line = line_of("scripts/t865_alternation.py", r"sorted\(v\)")
+    pooled_line = line_of("scripts/t951_run.py", r"Q = np\.bincount")
+    causes = [f"scripts/t865_alternation.py:{order_line}", f"scripts/t951_run.py:{pooled_line}"]
     header = ["variant", "reading", "check", "expected", "got", "pass", "expected_at", "case"]
     rows = []
     for variant, values in (("reviewed", judged), ("first_recount", first)):
@@ -66,8 +68,10 @@ def main(dl, out):
             for check, expected, value, ok, source in checks:
                 case = ""
                 if not ok:
-                    case = (f"dl/ivtff/{name}:{extras[0]}" if extras
-                            else f"scripts/t951_run.py:{pooled_line}")
+                    where = [f"dl/ivtff/{name}:{extras[0]}"] if extras else []
+                    if check not in ("tokens", "lines"):
+                        where += causes
+                    case = "; ".join(where)
                 rows.append([variant, reading, check, expected, value,
                              "yes" if ok else "no", source, case])
             if variant == "first_recount":
