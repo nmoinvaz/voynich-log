@@ -1,0 +1,22 @@
+## T219: which part of a word carries the links?
+
+Ratio = MI excess of the cut-down word pairs / MI excess of the whole word pairs.
+
+| Text | Whole words | first off | last off | both off | first two off |
+|---|---:|---:|---:|---:|---:|
+| Latin (reference) | +0.241 | 0.93 | 0.94 | 0.41 | 0.39 |
+| Model 3 (first glyph is the junction) | +0.084 | 2.26 | 0.98 | 1.77 | 1.18 |
+| Timm generator | +0.067 | 0.90 | 1.24 | 0.55 | 0.69 |
+| Voynich A | +0.054 | 1.92 | 1.50 | 2.18 | 2.17 |
+| Voynich B | +0.097 | 1.48 | 1.21 | 1.75 | 1.40 |
+
+## T219 check: the same with near-copy pairs (equal or one glyph apart) removed
+
+| Text | Whole words | first off | last off | both off | first two off |
+|---|---:|---:|---:|---:|---:|
+| Latin (reference) | +0.230 | 0.93 | 0.95 | 0.37 | 0.33 |
+| Model 3 | +0.086 | 2.18 | 0.98 | 1.71 | 1.06 |
+| Timm generator | +0.036 | 0.60 | 1.19 | -0.02 | 0.12 |
+| Voynich A | +0.051 | 1.29 | 1.13 | 1.09 | 1.46 |
+| Voynich B | +0.095 | 1.52 | 1.18 | 1.68 | 1.17 |
+

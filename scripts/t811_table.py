@@ -26,7 +26,7 @@ def claims():
 
 
 def value(cell):
-    return cell.get("value", cell.get("error", "-"))
+    return cell.get("value", "not run: a control of its job failed")
 
 
 def tally(calls):
@@ -59,7 +59,8 @@ def main():
         md.append(f"| {k} | {name[k][0]} | {value(old[k]['ZL'])} | {value(old[k]['GC'])} | {value(fg[k]['GC'])} | {value(cd[k]['GC'])} | "
                   f"{name[k][1]} | {old[k]['GC']['call']} | {fg[k]['GC']['call']} |")
     md += ["", "Rows L2-L4 were covered by T651 and T660 before T646 was scored and are not tallied. The claims that need a drawing "
-           "gap's place (items 4 and 8, listed in [T646's plan](../t646/plan.md)) are untestable in FG2a, not misses."]
+           "gap's place (items 4 and 8) and `g` as a line-end sign (T421a) were set aside before scoring ([T646's list](../t646/plan.md)); "
+           "FG2a marks no drawing gaps and has no `g`, so they are untestable here too, not misses."]
     (RES / "t811/t811.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 

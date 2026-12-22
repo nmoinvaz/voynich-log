@@ -1,0 +1,27 @@
+## T419b: paradigms: does the body fix the closer, and do bodies share closer classes?
+
+Bodies with >= 20 tokens. R = excess I(closer; body) / H(closer), within-page null. Q_k = excess I(k classes; closer) / excess I(body; closer). Natural texts poured into the same lines.
+
+| Text | Tokens | Bodies | Closers | H (bits) | R | Q3 | Q2 / Q4 / Q5 | Breadth (obs / shuffled) | Next first glyph, given body (bits, z) | Previous last glyph, given body | Page, given body |
+|---|---:|---:|---:|---:|---:|---:|---|---:|---|---|---|
+| Latin in ZL A lines | 3723 | 41 | 101 | 5.39 | 0.460 | 0.47 | 0.30 / 0.57 / 0.65 | 0.29 | +0.100 (15.5) | +0.161 (20.6) | +0.121 (14.0) |
+| Italian in ZL A lines | 4317 | 51 | 64 | 3.84 | 0.464 | 0.47 | 0.32 / 0.60 / 0.65 | 0.27 | +0.211 (31.2) | +0.071 (13.7) | +0.130 (17.3) |
+| German in ZL A lines | 4967 | 46 | 169 | 5.56 | 0.420 | 0.46 | 0.30 / 0.58 / 0.64 | 0.30 | +0.205 (32.9) | +0.167 (22.7) | +0.200 (25.4) |
+| Voynich ZL A | 4615 | 48 | 35 | 3.33 | 0.145 | 0.61 | 0.44 / 0.74 / 0.85 | 0.80 | +0.083 (13.2) | +0.039 (5.8) | +0.074 (9.8) |
+| Voynich IT A | 7360 | 72 | 41 | 3.38 | 0.155 | 0.58 | 0.40 / 0.73 / 0.82 | 0.73 | +0.076 (14.0) | +0.051 (11.8) | +0.096 (13.7) |
+| Latin in ZL B lines | 5035 | 55 | 112 | 5.53 | 0.467 | 0.43 | 0.30 / 0.54 / 0.62 | 0.27 | +0.111 (14.9) | +0.194 (31.3) | +0.160 (23.5) |
+| Italian in ZL B lines | 5760 | 62 | 66 | 3.82 | 0.471 | 0.47 | 0.30 / 0.61 / 0.64 | 0.26 | +0.239 (42.7) | +0.110 (27.2) | +0.149 (23.6) |
+| German in ZL B lines | 6654 | 56 | 192 | 5.63 | 0.427 | 0.46 | 0.29 / 0.53 / 0.64 | 0.28 | +0.231 (29.4) | +0.220 (40.1) | +0.225 (34.0) |
+| Voynich ZL B | 6061 | 69 | 34 | 2.84 | 0.243 | 0.83 | 0.67 / 0.90 / 0.92 | 0.64 | +0.093 (11.9) | +0.037 (5.8) | +0.106 (14.3) |
+| Voynich IT B | 16943 | 142 | 44 | 3.01 | 0.216 | 0.76 | 0.64 / 0.84 / 0.87 | 0.63 | +0.133 (45.5) | +0.046 (14.6) | +0.105 (22.1) |
+| Timm generator (descriptive) | 8117 | 79 | 25 | 3.58 | 0.231 | 0.75 | 0.46 / 0.80 / 0.86 | 0.69 | +0.015 (2.9) | +0.028 (7.5) | +0.158 (21.9) |
+| Naibbe cipher (descriptive) | 27785 | 268 | 33 | 3.25 | 0.270 | 0.57 | 0.46 / 0.63 / 0.69 | 0.78 | +0.023 (10.4) | +0.014 (7.8) | +0.001 (0.4) |
+
+### Controls (Latin in each layout's ZL lines)
+
+| Layout | Free plant R | Half plant R | Class plant Q3 | No-class plant Q3 (max of 3) | Lowest natural R | Lowest natural Q3 | Pass |
+|---|---:|---:|---:|---:|---:|---:|---|
+| A | -0.003 | 0.146 | 1.22 | 0.44 | 0.420 | 0.46 | pass |
+| B | 0.000 | 0.156 | 1.22 | 0.41 | 0.427 | 0.43 | pass |
+
+Verdict: A: undecided (ZL free of the body, n/a; IT2a partly set by the body, declension-like classes); B: partly set by the body; declension-like classes.
