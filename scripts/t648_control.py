@@ -3,7 +3,7 @@
 usage: t648_control.py REPO OUT_COPY OUT_KEY
 
 The pool holds every place in scope where a pattern below matches, outside the spans that
-corrections.csv already rewrites. Nothing about the draw is printed.
+control/corrections_used.csv, the first-pass corrections, already rewrites. Nothing about the draw is printed.
 """
 import csv
 import random
@@ -76,7 +76,7 @@ def main():
     text = open(f"{repo}/STRUCTURE.md", encoding="utf-8").read()
     end = text.index("\n## Changelog")
     blocked = []
-    for r in csv.DictReader(open(f"{repo}/results/t648/corrections.csv", encoding="utf-8")):
+    for r in csv.DictReader(open(f"{repo}/results/t648/control/corrections_used.csv", encoding="utf-8")):
         a = text.index(r["old text"])
         blocked.append((a, a + len(r["old text"])))
     known = [r["id"] for f in ("findings", "tasks") for r in csv.DictReader(open(f"{repo}/{f}.csv", encoding="utf-8")) if re.fullmatch(r"[TF]\d{3}", r["id"])]
