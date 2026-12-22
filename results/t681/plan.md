@@ -42,3 +42,12 @@ independent exchanges. For each, also move flags from elsewhere in the same line
 unmarked targets, in random eligible order until OR first reaches 2. A failure to reach counts
 as a miss. Require at least 18 planted crowding calls and at most one unplanted p < .01.
 Keep deliberate errors runnable and stop before observed scoring on any failed check.
+
+## Frozen line inventory
+
+| ZL section | T667 lines | Other | Paired | Fully readable | Same glyphs |
+|---|---:|---|---:|---:|---:|
+| A | 829 | GC2a | 829 | 642 | 470 |
+| A | 829 | IT2a | 829 | 760 | 491 |
+| B | 1432 | GC2a | 1432 | 1223 | 781 |
+| B | 1432 | IT2a | 1432 | 1359 | 829 |
