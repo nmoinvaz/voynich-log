@@ -30,6 +30,6 @@ checks every CSV byte and exits 2 for insufficient power. Omit --verify to regen
 command deliberately fails the fixture.
 
 ```sh
-nice -n 10 python3 -I -B scripts/t872_gate.py "$REPO" --verify
-nice -n 10 python3 -I -B scripts/t872_gate.py "$REPO" --mutate=gap
+nice -n 10 python3 -I -B scripts/t872_gate.py "$REPO" "$DATA/bible" scripts "$DATA" --verify
+nice -n 10 python3 -I -B scripts/t872_gate.py "$REPO" "$DATA/bible" scripts "$DATA" --mutate=gap
 ```
