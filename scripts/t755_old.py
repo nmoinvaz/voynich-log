@@ -6,6 +6,8 @@ from hashlib import sha256
 from io import StringIO
 from pathlib import Path
 from random import Random
+
+import numpy as np
 import sys
 
 ARGS = sys.argv[1:]
@@ -219,6 +221,56 @@ def gate(repo, dl):
     return lines, hits
 
 
+def separation(cells, ratio):
+    # A draw has positive cross-product sum iff it includes a page contributing that direction.
+    pages = {}
+    forward = reverse = 0
+    for (page, pair), (a, b, c, d) in cells.items():
+        both = pages.setdefault(page, [False, False])
+        both[0] |= bool(a*d)
+        both[1] |= bool(b*c)
+        forward += bool(a*d)
+        reverse += bool(b*c)
+    signs = np.asarray(list(pages.values()))[power.draws(len(pages))].any(axis=1)
+    check((~signs.any(axis=1)).sum() == ratio[-1], "empty comparison")
+    return forward, reverse, (signs[:, 0] & ~signs[:, 1]).sum()
+
+
+def report(lines, hits):
+    print("# T755 · Older joins at ZL and GC gaps")
+    print("\nAll estimates are descriptive." if min(hits) < 16 else "\nThe pooled comparison decides.")
+    table("Older joins", "Reader Marks Older-joins Marked Rate Control-joins Neither Control-rate MH Low High Empty")
+    rows = []
+    for label, exposure, gallows in [("Both", "Both", False), ("ZL-only", "ZL", False),
+                                     ("GC-only", "GC", False), ("o-gallows", "Both", True)]:
+        ratios = []
+        for name, data in lines.items():
+            cells = frame_for(data, exposure, gallows, True)
+            margins = {k: stats.margins(v) for k, v in cells.items()}
+            check(margins == {k: tuple(m) for k, m in frame_for(data, exposure, gallows).items()},
+                  "observed margins")
+            ratio = power.estimate(cells)
+            ratios.append(ratio)
+            raw = Counter((kind, offset in cuts) for _, common, cuts in data
+                          for offset, pair, kind in common
+                          if not gallows or (pairs.LEFT[pair//8], pairs.RIGHT[pair%8]) == ("o", "gallows"))
+            direct = [raw[kind, cut] for kind in (exposure, "Neither") for cut in (False, True)]
+            check([sum(c[i] for c in cells.values()) for i in range(4)] == direct, "group counts")
+            row(name, label, *pairs.old.shares(cells.values())[:6], *show(ratio))
+            rows.append((name, label, *support(margins), *separation(cells, ratio)))
+        if label == "Both":
+            verdict = power.call(hits, ratios)
+    print(f"\nDecision — {verdict}.")
+    table("Support", "Reader Marks Pages Strata Both-groups Informative Info-pages Positive-ad Positive-bc Infinite-draws")
+    for record in rows:
+        row(*record)
+    print("\nZL-only and GC-only require one comma and one period. The reference is two periods.")
+    print("The o-gallows rows compare both commas with two periods in that glyph pair alone.")
+    print("Both-groups counts strata with both exposure groups. Informative requires both older outcomes too.")
+    print("Positive-ad and Positive-bc count strata contributing to the MH numerator and denominator.")
+    print("Empty counts undefined bootstrap draws. Positive over zero is infinite. Zero over zero is undefined.")
+
+
 def main(args):
     fixture(args.mutate)
     if args.control:
@@ -228,6 +280,7 @@ def main(args):
         lines, hits = gate(args.repo, args.dl)
     frozen = (ROOT / "gate.md").read_bytes()
     check(frozen == buf.getvalue().encode()+b"x"*int(args.mutate == "freeze"), "gate changed")
+    report(lines, hits)
 
 
 if __name__ == "__main__":
