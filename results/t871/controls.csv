@@ -1,0 +1,16 @@
+control,status
+gap marks are word spaces,pass
+alternatives, ligatures, comments,pass
+start/end tags removed,pass
+glyph split ch, sh, cth,pass
+atoms: ? and @nnn;,pass
+space ignored: counts equal across . and gap,pass
+breaks at <$> and page change,pass
+breaks at <%> without a prior end,pass
+pages outside the map ignored,pass
+E equals mean over all permutations,pass
+reversal invariance,pass
+pooled E equals mean over product of permutations,pass
+sorted order beats expectation, alternating order does not,pass
+deliberate bridge across a paragraph changes S,pass
+deliberate loss of gap marks flips a label,pass
