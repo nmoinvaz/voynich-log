@@ -10,6 +10,9 @@ runs, V, a, v = R["runs"], R["voynich_four"], R["chosen"]["a"], R["chosen"]["v"]
 med = statistics.median
 SETS = {"old": ("T535 saved", range(610, 615), 0, 0), "base": ("T535", range(700, 705), 0, 0),
         "verdict": ("T549", range(700, 705), a, v)}
+T535 = json.load(open(out.parent / "t535/t535.json"))["runs"]
+for s in range(610, 615):
+    for L in "AB": runs[f"old|{L}|{s}|0|0"]["recovered"] = T535[f"full|{L}|{s}"]["recovered"]  # T535's own reader run
 get = lambda arm, L: [runs[f"{arm}|{L}|{s}|{SETS[arm][2]}|{SETS[arm][3]}"] for s in SETS[arm][1]]
 FOUR = (("echo", "Echo O/E, d = 0", ".2f"), ("peak", "Echo peak", "+.3f"), ("open", "Same opening O/E", ".2f"),
         ("mi_z", "Opening MI z", ".1f"), ("word", "Same word O/E", ".2f"))
@@ -79,6 +82,17 @@ for L in "BA":
               f"same word {m['word']:.2f} against {V[L]['word']:.2f}, T448 misses {m['misses']:g}. Failed: {', '.join(m['fails']) or 'none'}.")
 md += [f"- Lowest recovery over the verdict texts: {min(x['recovered'] for L in 'AB' for x in get('verdict', L)):.2%}.",
        f"- Verdict: **{R['verdict']}**"]
+md += ["", "## Reading (exploratory, decides nothing)", "",
+       "- T535 has no line-above behavior: same opening 0.94-1.11, opening MI z near 0, on all 20 saved and fresh texts.",
+       "- Same word twice already fails in T535 (B 0.66, A 0.65 against 0.89 and 0.94), on every fit cell and verdict seed. Neither habit aims at it.",
+       "- One a cannot serve both sections: 0.4 gives 0.80 in B and 0.75 in A, against 0.77 and 0.48. It is also the top of the grid.",
+       "- The habit moves the same-opening rate but not the tie: MI z 2.5 and 1.8 against 11.6 and 15.3. Avoiding one glyph is only part of the Voynich's line-opening link.",
+       "- The echo passes on weak evidence. T535 without habits reads +0.020 (B) and +0.002 (A) on the same seeds, seeds spread from -0.013 to +0.084, and O/E at d = 0 is 1.05 and 1.07 against 1.11 and 1.07.",
+       "- T448 misses, reader accuracy, split share and gates.py are unchanged by the habits.",
+       "- Saved texts' reader values are T535's own.", "",
+       "The screen counts only the two scored cells and keeps every pairing before them, so the numbers are those of the full screen "
+       "(checked bit for bit on saved T535 B seed 610). The run was stopped and resumed for this change.",
+       "", "Graph: `t549.svg`."]
 (out / "t549.md").write_text("\n".join(md) + "\n")
 print("\n".join(md))
 
@@ -91,7 +105,7 @@ PANELS = (("peak", "Vertical echo: peak", "echo peak (O/E excess)", "rule band +
 W, H = 330, 220
 svg = dg.Svg(900)
 dg.caption(svg, 16, 24, "Four line-above traits that never chose the model",
-           "Small marks are seeds, large marks the Voynich. Shaded: what the rule accepts.")
+           "Circles are the Voynich, squares and triangles are seeds. Shaded: what the rule accepts.")
 dg.legend(svg, 884, 24, [(n, c) for n, c, _ in SERIES])
 for n, (k, title, ylab, sub) in enumerate(PANELS):
     x, y = 80 + (n % 2) * 440, 110 + (n // 2) * 320
