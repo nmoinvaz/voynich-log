@@ -140,7 +140,7 @@ class Text:
                 keep = np.flatnonzero((lag >= lo) & (lag <= hi))
                 if paragraph:
                     start = self.word[i] - self.place[i]
-                    alike = self.paragraph[start + a[keep]] == self.paragraph[start + b[keep]]
+                    alike = self.paragraph[start[keep] + a[keep]] == self.paragraph[start[keep] + b[keep]]
                     keep = keep[alike if paragraph == "same" else ~alike]
                 got.append(keep.astype(np.int32))
         return [(np.concatenate(got), np.array([len(s) for s in got])) for got in out]
@@ -350,6 +350,11 @@ HAND = ["<f1r>      <! $L=A>",
         "<f1v.1,@P0>   <%>keeo.ok.she.?.deeal"]
 
 
+SPLIT = ["<f1r>      <! $L=A>",
+         "<f1r.1,@P0>   <%>keo.ok.deal",
+         "<f1r.2,@P0>   <%>ok.sheee"]  # deal and sheee are near across the paragraph break
+
+
 def made(rng, kind, pages=60, words=80):
     """Pages of words that differ by 3 edits or more, their e runs written as `kind` says."""
     stems = []
@@ -385,6 +390,8 @@ def fixture(ivtff, out):
     t.check((got["pairs"], got["mean"]) == (4, 0.) == brute(pages), f"hand near pairs {got} {brute(pages)}")
     t.check(text.prior.tolist() == [-1, -1, 1, -1, -1, 4], f"hand prior {text.prior}")
     t.check(int(sets[1][1][0]) == 2 and text.across.shape[1] == 4, f"hand next page {sets[1][1][0]} {text.across.shape}")
+    split = Text(read(SPLIT)).sets(stream("split"), [(*NEAR, "same", "same"), (*NEAR, "other", "same")], draws=5)
+    t.check([int(sizes[0]) for _, sizes in split] == [1, 1], f"paragraph split {split}")
     result = {"hand": got}
     for kind, want in (("carried", "supported"), ("unplanted", "refuted"), ("habit", "refuted"), ("layout", "undecided")):
         pages = read(made(Random(f"854:{kind}"), kind))
