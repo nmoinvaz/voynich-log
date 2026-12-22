@@ -1,0 +1,430 @@
+{
+ "voynich": {
+  "B": {
+   "t448": {
+    "edge": 0.22515945612678373,
+    "R": 0.13769470731126773,
+    "reset": 0.01359824275292117,
+    "wordmi": 0.08167558598277039,
+    "near": 0.293712521522294,
+    "oneedit": 0.9972260748959778,
+    "halves": 0.25885378112066715,
+    "drift": [
+     0.2545352028392144,
+     0.004975124378109453
+    ],
+    "types": 2307.0,
+    "MF": 0.8135866467386323,
+    "CV": 0.3541482890945738,
+    "Rlast": 0.6148364689316379
+   },
+   "near": 0.293712521522294,
+   "split": 0.4118922266955714,
+   "gates": {
+    "tokens": 22996,
+    "edge": 0.24951463221467907,
+    "single": 0.6787891528274123,
+    "h1c": 3.870364060738036,
+    "h1g": 3.8377985013175007,
+    "h2c": 1.9960669586554065,
+    "h2g": 2.0895196960069424
+   },
+   "tok_R": 84.95175438596492,
+   "typ_R": 49.64028776978417
+  },
+  "A": {
+   "t448": {
+    "edge": 0.1186888516347845,
+    "R": 0.08446725983068339,
+    "reset": 0.004943066178282847,
+    "wordmi": 0.060026772285273824,
+    "near": 0.24909707173417783,
+    "oneedit": 0.9989047097480832,
+    "halves": 0.18945267626447396,
+    "drift": [
+     0.26745781034443944,
+     0.004975124378109453
+    ],
+    "types": 2966.0,
+    "MF": 0.7751262347739727,
+    "CV": 0.39014043765119377,
+    "Rlast": 0.4909597797989336
+   },
+   "near": 0.24909707173417783,
+   "split": 0.3324238290131878,
+   "gates": {
+    "tokens": 11194,
+    "edge": 0.13839893616923085,
+    "single": 0.6876172607879925,
+    "h1c": 3.8338837890497164,
+    "h1g": 3.857442512923003,
+    "h2c": 2.1430353422120083,
+    "h2g": 2.3238785506143826
+   },
+   "tok_R": 80.80817294536168,
+   "typ_R": 50.36691127418279
+  }
+ },
+ "arms": {
+  "asis|B": {
+   "n": 5,
+   "edge_excess": 0.25006412902792785,
+   "edge_in": 5,
+   "R_in": 5,
+   "edge_mi": 0.21627279550971604,
+   "R": 0.153958049890632,
+   "types": 2517.0,
+   "singletons": 0.603259656173253,
+   "CV": 0.36532979796583376,
+   "split": 0.40333696046427275,
+   "h2c": 2.2375897703041234,
+   "h2g": 2.3106584743948395,
+   "near": 0.2854255558050751,
+   "misses": 1,
+   "reader": 0.9922212371664713
+  },
+  "asis|A": {
+   "n": 5,
+   "edge_excess": 0.20632853333169354,
+   "edge_in": 0,
+   "R_in": 0,
+   "edge_mi": 0.18079784869362162,
+   "R": 0.12742170397527205,
+   "types": 2659.0,
+   "singletons": 0.6413155190133607,
+   "CV": 0.3598654021077932,
+   "split": 0.2387820512820513,
+   "h2c": 2.212509035847672,
+   "h2g": 2.2913789040151316,
+   "near": 0.3274731823599524,
+   "misses": 5,
+   "reader": 0.9906509290639243
+  },
+  "beta3_rgamma2|B": {
+   "n": 5,
+   "edge_excess": 0.2271858698812097,
+   "edge_in": 5,
+   "R_in": 5,
+   "edge_mi": 0.1990923764996334,
+   "R": 0.14109305290930818,
+   "types": 2491.0,
+   "singletons": 0.5983451536643026,
+   "CV": 0.3625710327416998,
+   "split": 0.4044811320754717,
+   "h2c": 2.225598590280988,
+   "h2g": 2.304599864115226,
+   "near": 0.3193486061275186,
+   "misses": 1,
+   "reader": 0.9907100388749143
+  },
+  "beta3_rgamma2|A": {
+   "n": 5,
+   "edge_excess": 0.20396833246998083,
+   "edge_in": 0,
+   "R_in": 0,
+   "edge_mi": 0.1790360288553123,
+   "R": 0.12393602980220104,
+   "types": 2620.0,
+   "singletons": 0.6371929824561403,
+   "CV": 0.3587617852550086,
+   "split": 0.25662251655629137,
+   "h2c": 2.2043171685355203,
+   "h2g": 2.2946216711654586,
+   "near": 0.26167875028029,
+   "misses": 4,
+   "reader": 0.9919472486432864
+  },
+  "gamma2_r2|B": {
+   "n": 5,
+   "edge_excess": 0.2541417023878401,
+   "edge_in": 5,
+   "R_in": 5,
+   "edge_mi": 0.2236136528965103,
+   "R": 0.15284555375443867,
+   "types": 2401.0,
+   "singletons": 0.5938908362543815,
+   "CV": 0.3624753931532756,
+   "split": 0.4102263856362217,
+   "h2c": 2.195691747053944,
+   "h2g": 2.2628441073625516,
+   "near": 0.19497686715135498,
+   "misses": 2,
+   "reader": 0.9945745288406624
+  },
+  "gamma2_r2|A": {
+   "n": 5,
+   "edge_excess": 0.2264251251102678,
+   "edge_in": 0,
+   "R_in": 0,
+   "edge_mi": 0.1974878207397941,
+   "R": 0.13577151758942568,
+   "types": 2582.0,
+   "singletons": 0.6201179071481209,
+   "CV": 0.35445305223841217,
+   "split": 0.25182277061132924,
+   "h2c": 2.1724721757470276,
+   "h2g": 2.2486265317975396,
+   "near": 0.17667970138642008,
+   "misses": 5,
+   "reader": 0.9943921958058298
+  },
+  "registered|B": {
+   "n": 5,
+   "edge_excess": 0.2564930320420426,
+   "edge_in": 5,
+   "R_in": 5,
+   "edge_mi": 0.22345098142912584,
+   "R": 0.15673925508267122,
+   "types": 2489.0,
+   "singletons": 0.595753994309477,
+   "CV": 0.35664939765863984,
+   "split": 0.4001560062402496,
+   "h2c": 2.1975941901127554,
+   "h2g": 2.2787124478257526,
+   "near": 0.18573144964162913,
+   "misses": 2,
+   "reader": 0.9950514874141877
+  },
+  "registered|A": {
+   "n": 5,
+   "edge_excess": 0.2195339891214503,
+   "edge_in": 0,
+   "R_in": 0,
+   "edge_mi": 0.19109938668336357,
+   "R": 0.13246750651909528,
+   "types": 2610.0,
+   "singletons": 0.634016973125884,
+   "CV": 0.350524044110004,
+   "split": 0.2308979364194088,
+   "h2c": 2.1757330215523027,
+   "h2g": 2.2582597457105873,
+   "near": 0.17044623262618885,
+   "misses": 4,
+   "reader": 0.9946258543139203
+  }
+ },
+ "holds": {
+  "B": {
+   "all_seeds": true,
+   "edge": true,
+   "R": true,
+   "types": true,
+   "singletons": false,
+   "split": true,
+   "misses": false
+  },
+  "A": {
+   "all_seeds": true,
+   "edge": false,
+   "R": false,
+   "types": false,
+   "singletons": true,
+   "split": false,
+   "misses": false
+  }
+ },
+ "a_edge_missed": 5,
+ "b_types_off": 0.07889033376679677,
+ "verdict": "refuted",
+ "misses": {
+  "asis_A_seed960": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "asis_A_seed961": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "asis_A_seed962": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "asis_A_seed963": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "asis_A_seed964": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "asis_B_seed960": [],
+  "asis_B_seed961": [
+   "halves"
+  ],
+  "asis_B_seed962": [
+   "Rlast"
+  ],
+  "asis_B_seed963": [
+   "halves"
+  ],
+  "asis_B_seed964": [
+   "wordmi",
+   "halves"
+  ],
+  "beta3_rgamma2_A_seed960": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "beta3_rgamma2_A_seed961": [
+   "edge",
+   "R",
+   "halves"
+  ],
+  "beta3_rgamma2_A_seed962": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "beta3_rgamma2_A_seed963": [
+   "edge",
+   "R",
+   "halves"
+  ],
+  "beta3_rgamma2_A_seed964": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "beta3_rgamma2_B_seed960": [
+   "halves"
+  ],
+  "beta3_rgamma2_B_seed961": [
+   "halves"
+  ],
+  "beta3_rgamma2_B_seed962": [
+   "Rlast"
+  ],
+  "beta3_rgamma2_B_seed963": [
+   "halves"
+  ],
+  "beta3_rgamma2_B_seed964": [
+   "wordmi",
+   "halves"
+  ],
+  "gamma2_r2_A_seed960": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_A_seed961": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_A_seed962": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_A_seed963": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "gamma2_r2_A_seed964": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_B_seed960": [
+   "wordmi",
+   "halves"
+  ],
+  "gamma2_r2_B_seed961": [
+   "wordmi",
+   "halves"
+  ],
+  "gamma2_r2_B_seed962": [
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_B_seed963": [
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "gamma2_r2_B_seed964": [
+   "near",
+   "halves"
+  ],
+  "registered_A_seed960": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "registered_A_seed961": [
+   "edge",
+   "R",
+   "wordmi",
+   "halves"
+  ],
+  "registered_A_seed962": [
+   "edge",
+   "R",
+   "halves"
+  ],
+  "registered_A_seed963": [
+   "edge",
+   "R",
+   "near",
+   "halves"
+  ],
+  "registered_A_seed964": [
+   "edge",
+   "R",
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "registered_B_seed960": [
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "registered_B_seed961": [
+   "wordmi",
+   "halves"
+  ],
+  "registered_B_seed962": [
+   "near",
+   "halves"
+  ],
+  "registered_B_seed963": [
+   "wordmi",
+   "near",
+   "halves"
+  ],
+  "registered_B_seed964": [
+   "near",
+   "halves"
+  ]
+ }
+}
