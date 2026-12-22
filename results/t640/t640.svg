@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="656" viewBox="0 0 960 656" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="960" height="656" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Line traits: distance from the Voynich band, copying generators and the cipher pair</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Median beside the band, in band widths. 0 = inside the band. Negative = below it, positive = above. Clipped at 4.</text>
+<text x="944.0" y="56" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">Timm</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">T289</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">T595 pair</tspan></text>
+<text x="16.0" y="80.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">Section A</text>
+<line x1="230.0" y1="88.0" x2="230.0" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="230.0" y="312.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-4</text>
+<line x1="392.5" y1="88.0" x2="392.5" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="392.5" y="312.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-2</text>
+<line x1="555.0" y1="88.0" x2="555.0" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="555.0" y="312.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="717.5" y1="88.0" x2="717.5" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="717.5" y="312.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="880.0" y1="88.0" x2="880.0" y2="298.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="880.0" y="312.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="555.0" y1="88.0" x2="555.0" y2="298.0" stroke="#52514e" stroke-width="2"/>
+<text x="220.0" y="107.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">echo peak</text>
+<g><circle cx="555.6" cy="96.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A echo peak: median +0.088, missed, distance +0.01 band widths</title></g>
+<g><rect x="533.2" y="97.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A echo peak: median +0.016, missed, distance -0.20 band widths</title></g>
+<g><polygon points="502.8,103.5 509.3,110.0 502.8,116.5 496.3,110.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A echo peak: median -0.011, missed, distance -0.64 band widths</title></g>
+<text x="220.0" y="137.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">same-opening O/E</text>
+<g><circle cx="740.6" cy="126.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A same-opening O/E: median 1.04, missed, distance +2.28 band widths</title></g>
+<g><rect x="725.2" y="127.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A same-opening O/E: median 1.01, missed, distance +2.16 band widths</title></g>
+<g><polygon points="752.1,133.5 758.6,140.0 752.1,146.5 745.6,140.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A same-opening O/E: median 1.07, missed, distance +2.43 band widths</title></g>
+<text x="220.0" y="167.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">opening MI z</text>
+<g><circle cx="436.3" cy="156.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A opening MI z: median 0.3, missed, distance -1.46 band widths</title></g>
+<g><rect x="429.4" y="157.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A opening MI z: median 0.2, missed, distance -1.48 band widths</title></g>
+<g><polygon points="430.3,163.5 436.8,170.0 430.3,176.5 423.8,170.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A opening MI z: median -0.3, missed, distance -1.54 band widths</title></g>
+<text x="220.0" y="197.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">y-words opening a line</text>
+<g><circle cx="489.7" cy="186.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A y-words opening a line: median 11.4%, missed, distance -0.80 band widths</title></g>
+<g><rect x="503.6" y="187.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A y-words opening a line: median 15.3%, missed, distance -0.57 band widths</title></g>
+<g><polygon points="469.5,193.5 476.0,200.0 469.5,206.5 463.0,200.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A y-words opening a line: median 7.3%, missed, distance -1.05 band widths</title></g>
+<text x="220.0" y="227.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">sh lead-in difference</text>
+<g><circle cx="441.8" cy="216.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A sh lead-in difference: median +0.01, missed, distance -1.39 band widths</title></g>
+<g><polygon points="371.3,223.5 377.8,230.0 371.3,236.5 364.8,230.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A sh lead-in difference: median -0.06, missed, distance -2.26 band widths</title></g>
+<text x="220.0" y="257.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t-words opening a line</text>
+<g><circle cx="554.5" cy="246.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A t-words opening a line: median 28.8%, missed, distance -0.01 band widths</title></g>
+<g><rect x="549.5" y="247.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A t-words opening a line: median 29.3%, met, distance +0.00 band widths</title></g>
+<g><polygon points="508.0,253.5 514.5,260.0 508.0,266.5 501.5,260.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A t-words opening a line: median 17.8%, missed, distance -0.58 band widths</title></g>
+<text x="220.0" y="287.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">ch-words opening a line</text>
+<g><circle cx="807.3" cy="276.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm A ch-words opening a line: median 10.3%, missed, distance +3.11 band widths</title></g>
+<g><rect x="445.0" y="277.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 A ch-words opening a line: median 0.4%, missed, distance -1.29 band widths</title></g>
+<g><polygon points="880.0,283.5 886.5,290.0 880.0,296.5 873.5,290.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair A ch-words opening a line: median 13.3%, missed, distance +4.74 band widths</title></g>
+<text x="555.0" y="328.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">distance of the median from the Voynich band (band widths)</text>
+<text x="16.0" y="354.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">Section B</text>
+<line x1="230.0" y1="362.0" x2="230.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="230.0" y="586.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-4</text>
+<line x1="392.5" y1="362.0" x2="392.5" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="392.5" y="586.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-2</text>
+<line x1="555.0" y1="362.0" x2="555.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="555.0" y="586.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="717.5" y1="362.0" x2="717.5" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="717.5" y="586.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2</text>
+<line x1="880.0" y1="362.0" x2="880.0" y2="572.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="880.0" y="586.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="555.0" y1="362.0" x2="555.0" y2="572.0" stroke="#52514e" stroke-width="2"/>
+<text x="220.0" y="381.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">echo peak</text>
+<g><circle cx="555.6" cy="370.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B echo peak: median +0.088, missed, distance +0.01 band widths</title></g>
+<g><rect x="508.8" y="371.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B echo peak: median -0.002, missed, distance -0.50 band widths</title></g>
+<g><polygon points="530.8,377.5 537.3,384.0 530.8,390.5 524.3,384.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B echo peak: median +0.010, missed, distance -0.30 band widths</title></g>
+<text x="220.0" y="411.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">same-opening O/E</text>
+<g><circle cx="618.5" cy="400.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B same-opening O/E: median 1.03, missed, distance +0.78 band widths</title></g>
+<g><rect x="602.8" y="401.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B same-opening O/E: median 1.00, missed, distance +0.66 band widths</title></g>
+<g><polygon points="609.5,407.5 616.0,414.0 609.5,420.5 603.0,414.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B same-opening O/E: median 1.01, missed, distance +0.67 band widths</title></g>
+<text x="220.0" y="441.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">opening MI z</text>
+<g><circle cx="436.6" cy="430.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B opening MI z: median 0.3, missed, distance -1.46 band widths</title></g>
+<g><rect x="425.2" y="431.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B opening MI z: median -0.2, missed, distance -1.53 band widths</title></g>
+<g><polygon points="428.4,437.5 434.9,444.0 428.4,450.5 421.9,444.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B opening MI z: median -0.3, missed, distance -1.56 band widths</title></g>
+<text x="220.0" y="471.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">y-words opening a line</text>
+<g><circle cx="483.9" cy="460.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B y-words opening a line: median 11.4%, missed, distance -0.87 band widths</title></g>
+<g><rect x="475.9" y="461.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B y-words opening a line: median 10.9%, missed, distance -0.91 band widths</title></g>
+<g><polygon points="456.6,467.5 463.1,474.0 456.6,480.5 450.1,474.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B y-words opening a line: median 5.3%, missed, distance -1.21 band widths</title></g>
+<text x="220.0" y="501.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">sh lead-in difference</text>
+<g><circle cx="439.2" cy="490.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B sh lead-in difference: median +0.01, missed, distance -1.43 band widths</title></g>
+<g><polygon points="427.8,497.5 434.3,504.0 427.8,510.5 421.3,504.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B sh lead-in difference: median -0.01, missed, distance -1.57 band widths</title></g>
+<text x="220.0" y="531.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t-words opening a line</text>
+<g><circle cx="547.3" cy="520.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B t-words opening a line: median 28.8%, missed, distance -0.09 band widths</title></g>
+<g><rect x="543.8" y="521.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B t-words opening a line: median 29.3%, missed, distance -0.07 band widths</title></g>
+<g><polygon points="471.9,527.5 478.4,534.0 471.9,540.5 465.4,534.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B t-words opening a line: median 9.8%, missed, distance -1.02 band widths</title></g>
+<text x="220.0" y="561.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">ch-words opening a line</text>
+<g><circle cx="880.0" cy="550.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Timm B ch-words opening a line: median 10.3%, missed, distance +9.11 band widths</title></g>
+<g><rect x="455.5" y="551.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>T289 B ch-words opening a line: median 0.3%, missed, distance -1.16 band widths</title></g>
+<g><polygon points="880.0,557.5 886.5,564.0 880.0,570.5 873.5,564.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T595 pair B ch-words opening a line: median 13.1%, missed, distance +12.21 band widths</title></g>
+<text x="555.0" y="602.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">distance of the median from the Voynich band (band widths)</text>
+<text x="16.0" y="644.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t640_line_copy.py  ·  ZL3b; results/t606/t606.json bands  ·  AMD EPYC</text>
+<a href="github.com/nmoinvaz/voynich-log"><text x="944" y="644" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
