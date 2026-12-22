@@ -1,0 +1,93 @@
+cell,arm,gate,detail,count,of,bar,result
+IT2a-A,J,junction-plant-accounts,m=0.1975,497,500,450,pass
+IT2a-A,J,junction-plant-leaves-N-remains,,500,500,400,pass
+IT2a-A,J,swap-junction,,1,1,1,pass
+IT2a-A,J,natural-side-negative,m1=0.4 m=1.0000,500,500,450,pass
+IT2a-A,J,swap-natural,,1,1,1,pass
+IT2a-A,J,generic-plant-remains,m=0.0841,498,500,450,pass
+IT2a-A,J,swap-generic,,1,1,1,pass
+IT2a-A,J,scramble-false-remains,,1,500,15,pass
+IT2a-A,J,analytic-expectation-check,"max |z| of 3 scrambles, 200 draws",1.76,,3.5,pass
+IT2a-A,L,window-6-plant-reaches,m=0.0907 target=0.0327,964,1000,900,pass
+IT2a-A,L,swap-window6,,1,1,1,pass
+IT2a-A,L,window-2-plant-confined,m=0.0724 lag-1 target=0.0365,871,1000,800,pass
+IT2a-A,L,swap-window2,,1,1,1,pass
+IT2a-A,L,scramble-false-reaches,,0,1000,30,pass
+IT2a-A,L,confined-reachable,,177,200,160,pass
+IT2a-A,N,near-plant-accounts,q=0.2618,884,1000,900,FAIL
+IT2a-A,N,near-plant-leaves-J-remains,,882,1000,800,pass
+IT2a-A,N,swap-near,,1,1,1,pass
+IT2a-A,N,natural-side-negative,m=0.1662 q=0.4062,958,1000,900,pass
+IT2a-A,N,swap-natural,,1,1,1,pass
+IT2a-A,N,generic-plant-remains,m=0.0758,1000,1000,900,pass
+IT2a-A,N,swap-generic,,1,1,1,pass
+IT2a-A,N,scramble-false-remains,,0,1000,30,pass
+IT2a-B,J,junction-plant-accounts,m=0.2039,497,500,450,pass
+IT2a-B,J,junction-plant-leaves-N-remains,,500,500,400,pass
+IT2a-B,J,swap-junction,,1,1,1,pass
+IT2a-B,J,natural-side-negative,m1=0.4 m=0.2087,500,500,450,pass
+IT2a-B,J,swap-natural,,1,1,1,pass
+IT2a-B,J,generic-plant-remains,m=0.0728,500,500,450,pass
+IT2a-B,J,swap-generic,,1,1,1,pass
+IT2a-B,J,scramble-false-remains,,0,500,15,pass
+IT2a-B,J,analytic-expectation-check,"max |z| of 3 scrambles, 200 draws",1.42,,3.5,pass
+IT2a-B,L,window-6-plant-reaches,m=0.0769 target=0.0283,984,1000,900,pass
+IT2a-B,L,swap-window6,,1,1,1,pass
+IT2a-B,L,window-2-plant-confined,m=0.1410 lag-1 target=0.0590,997,1000,800,pass
+IT2a-B,L,swap-window2,,1,1,1,pass
+IT2a-B,L,scramble-false-reaches,,0,1000,30,pass
+IT2a-B,L,confined-reachable,,200,200,160,pass
+IT2a-B,N,near-plant-accounts,q=0.2376,988,1000,900,pass
+IT2a-B,N,near-plant-leaves-J-remains,,965,1000,800,pass
+IT2a-B,N,swap-near,,1,1,1,pass
+IT2a-B,N,natural-side-negative,m=0.1604 q=0.4037,999,1000,900,pass
+IT2a-B,N,swap-natural,,1,1,1,pass
+IT2a-B,N,generic-plant-remains,m=0.0710,1000,1000,900,pass
+IT2a-B,N,swap-generic,,1,1,1,pass
+IT2a-B,N,scramble-false-remains,,0,1000,30,pass
+ZL3b-A,J,junction-plant-accounts,m=0.2042,500,500,450,pass
+ZL3b-A,J,junction-plant-leaves-N-remains,,499,500,400,pass
+ZL3b-A,J,swap-junction,,1,1,1,pass
+ZL3b-A,J,natural-side-negative,m1=0.4 m=0.6797,500,500,450,pass
+ZL3b-A,J,swap-natural,,1,1,1,pass
+ZL3b-A,J,generic-plant-remains,m=0.0812,497,500,450,pass
+ZL3b-A,J,swap-generic,,1,1,1,pass
+ZL3b-A,J,scramble-false-remains,,1,500,15,pass
+ZL3b-A,J,analytic-expectation-check,"max |z| of 3 scrambles, 200 draws",1.42,,3.5,pass
+ZL3b-A,L,window-6-plant-reaches,m=0.0913 target=0.0322,966,1000,900,pass
+ZL3b-A,L,swap-window6,,1,1,1,pass
+ZL3b-A,L,window-2-plant-confined,m=0.0944 lag-1 target=0.0432,881,1000,800,pass
+ZL3b-A,L,swap-window2,,1,1,1,pass
+ZL3b-A,L,scramble-false-reaches,,0,1000,30,pass
+ZL3b-A,L,confined-reachable,,183,200,160,pass
+ZL3b-A,N,near-plant-accounts,q=0.2762,938,1000,900,pass
+ZL3b-A,N,near-plant-leaves-J-remains,,929,1000,800,pass
+ZL3b-A,N,swap-near,,1,1,1,pass
+ZL3b-A,N,natural-side-negative,m=0.1617 q=0.3990,927,1000,900,pass
+ZL3b-A,N,swap-natural,,1,1,1,pass
+ZL3b-A,N,generic-plant-remains,m=0.0836,1000,1000,900,pass
+ZL3b-A,N,swap-generic,,1,1,1,pass
+ZL3b-A,N,scramble-false-remains,,7,1000,30,pass
+ZL3b-B,J,junction-plant-accounts,m=0.2087,496,500,450,pass
+ZL3b-B,J,junction-plant-leaves-N-remains,,500,500,400,pass
+ZL3b-B,J,swap-junction,,1,1,1,pass
+ZL3b-B,J,natural-side-negative,m1=0.4 m=0.2076,500,500,450,pass
+ZL3b-B,J,swap-natural,,1,1,1,pass
+ZL3b-B,J,generic-plant-remains,m=0.0731,500,500,450,pass
+ZL3b-B,J,swap-generic,,1,1,1,pass
+ZL3b-B,J,scramble-false-remains,,0,500,15,pass
+ZL3b-B,J,analytic-expectation-check,"max |z| of 3 scrambles, 200 draws",2.27,,3.5,pass
+ZL3b-B,L,window-6-plant-reaches,m=0.0739 target=0.0282,970,1000,900,pass
+ZL3b-B,L,swap-window6,,1,1,1,pass
+ZL3b-B,L,window-2-plant-confined,m=0.1113 lag-1 target=0.0506,997,1000,800,pass
+ZL3b-B,L,swap-window2,,1,1,1,pass
+ZL3b-B,L,scramble-false-reaches,,0,1000,30,pass
+ZL3b-B,L,confined-reachable,,198,200,160,pass
+ZL3b-B,N,near-plant-accounts,q=0.2153,992,1000,900,pass
+ZL3b-B,N,near-plant-leaves-J-remains,,975,1000,800,pass
+ZL3b-B,N,swap-near,,1,1,1,pass
+ZL3b-B,N,natural-side-negative,m=0.1621 q=0.3941,999,1000,900,pass
+ZL3b-B,N,swap-natural,,1,1,1,pass
+ZL3b-B,N,generic-plant-remains,m=0.0686,1000,1000,900,pass
+ZL3b-B,N,swap-generic,,1,1,1,pass
+ZL3b-B,N,scramble-false-remains,,0,1000,30,pass

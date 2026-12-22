@@ -1,0 +1,9 @@
+IT2a-A,J,junction-plant-accounts,m=0.1975,497,500,450,pass
+IT2a-A,J,junction-plant-leaves-N-remains,,500,500,400,pass
+IT2a-A,J,swap-junction,,1,1,1,pass
+IT2a-A,J,natural-side-negative,m1=0.4 m=1.0000,500,500,450,pass
+IT2a-A,J,swap-natural,,1,1,1,pass
+IT2a-A,J,generic-plant-remains,m=0.0841,498,500,450,pass
+IT2a-A,J,swap-generic,,1,1,1,pass
+IT2a-A,J,scramble-false-remains,,1,500,15,pass
+IT2a-A,J,analytic-expectation-check,"max |z| of 3 scrambles, 200 draws",1.76,,3.5,pass
