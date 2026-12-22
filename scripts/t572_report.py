@@ -67,13 +67,22 @@ for L in "BA":
     c = m[L]
     md.append(f"| {L} | {c['edge_trait']}/5 | {c['R_trait']}/5 | {c['types']:,.0f} ({c['types'] / voy[L]['t448']['types'] - 1:+.1%}) | "
               f"{c['split']:.1%} ({c['split'] / voy[L]['split'] - 1:+.1%}) | {c['misses']:g} | {', '.join(k for k, v in c['holds'].items() if v) or 'none'} |")
+md += ["", "## Verdict", "",
+       "**undecided**: not refuted, since p_h .05 and .1 bring B edge excess and split share within 25% together; not favored, since "
+       "B types are 51.5% high and B misses 2 traits, and on A the edge and R traits are out of band on every seed.",
+       "", "## Reading (exploratory, decides nothing)", "",
+       "- On B at p_h .1, edge excess (+.248 against +.250) and split share (37.5% against 41.2%) are reached at once.",
+       "- The p_h chosen on B overshoots on A: edge excess +.212 against +.138.",
+       "- With the lift, four tables give 3,473 types per 10k at p_h .1; six tables gave 3,744 in T563. T565's run-together "
+       "spacing gave 2,699. The lift text lacks that spacing.",
+       "- Length CV (.56 against .35) misses on every verdict seed, and singletons are 77.6% against 67.9%."]
 (out / "t572.md").write_text("\n".join(md) + "\n")
 print("\n".join(md))
 
 T5, GREY, T3, T7, V = dg.SERIES[3], dg.SERIES[-1], dg.SERIES[0], dg.SERIES[1], dg.SERIES[2]
 svg = dg.Svg(960)
 dg.caption(svg, 16, 24, "Edge coupling against split share: four tables, the pen lift, and both",
-           "Medians of seeds. Box: within 25% of the Voynich on both. Lines join rising p_h.")
+           "Medians of seeds. Closer to the Voynich is better; box: within 25% on both. Lines join rising p_h.")
 dg.legend(svg, 944, 62, [("T535, six tables", GREY), ("T565, four tables", T5), ("T563, lift", T3), ("T572, four tables + lift", T7), ("Voynich", V)])
 split, edge = (lambda x: x["split"]), (lambda x: x["gates"]["edge"])
 point = lambda xs: (med(map(split, xs)), med(map(edge, xs)))
@@ -99,13 +108,12 @@ for i, L in enumerate("BA"):
         line = d[key]
         for (_, a), (_, b) in zip(line, line[1:]): svg.line(X(a[0]), Y(a[1]), X(b[0]), Y(b[1]), color, 2)
         for ph, p in line: dg.marker(svg, "circle", X(p[0]), Y(p[1]), color, f"{key} {L} p_h {ph}: split {p[0]:.1%}, edge {p[1]:+.3f}")
-        for ph, p in (line[0], line[-1]): svg.text(X(p[0]) + 8, Y(p[1]) + 12, f"{ph:g}", size=10, fill=dg.INK)
+        for ph, p in (line[0], line[-1]): svg.text(X(p[0]) + (-26 if key == "t572" and ph else 8), Y(p[1]) + (0 if key == "t572" and ph else 12), f"{ph:g}", size=10, fill=dg.INK)
     for key, color, shape in (("t535", GREY, "diamond"), ("t565", T5, "triangle"), ("ver", T7, "square"), ("voy", V, "diamond")):
         p = d[key]
         dg.marker(svg, shape, X(p[0]), Y(p[1]), color, f"{key} {L}: split {p[0]:.1%}, edge {p[1]:+.3f}")
-    dg.callout(svg, X(vx_), Y(vy), f"Voynich {L}", dx=26, dy=-34)
-    dg.callout(svg, X(d["ver"][0]), Y(d["ver"][1]), f"verdict seeds, p_h {T['chosen']:g}", dx=20, dy=36)
-dg.better_hint(svg, 70, 112, 370, 330, "corner", label="more of both")
+    dg.callout(svg, X(vx_), Y(vy), f"Voynich {L}", dx=26, dy=-34 if L == "B" else 34)
+    dg.callout(svg, X(d["ver"][0]), Y(d["ver"][1]), f"verdict seeds, p_h {T['chosen']:g}", dx=20 if L == "B" else -150, dy=36 if L == "B" else -30)
 svg.text(16, 488, "square: T572 verdict seeds 850-854; circles: medians per p_h (T563 seeds 780-784, T572 seeds 480-482)", size=11, fill=dg.INK_SOFT)
 height = dg.footnote(svg, ["scripts/t572_tables_lift.py on T565 and T557", "Latin Bible, first 56,000 letters"], dg.host_specs(),
                      ["not a blind design: both levers were known"], 500, "github.com/nmoinvaz/voynich-log")
