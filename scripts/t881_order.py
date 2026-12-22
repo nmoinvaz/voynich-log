@@ -1,13 +1,15 @@
 """T881. Do touching words have a preferred order once their edge glyphs are fixed?
 
 Plan: results/t881/plan.md.
-Usage: t881_order.py DL_DIR OUTDIR fixture|gate|score
+Usage: t881_order.py DL_DIR OUTDIR fixture|gate|score|after
 """
 import collections
+import copy
 import functools
 import hashlib
 import html
 import json
+import math
 import re
 import sys
 import unicodedata
@@ -25,6 +27,7 @@ SHUFFLED, PLANTS, WORKERS = 40, 20, 3
 SHARE, WEAKER = .5, .4  # plant weights 1 + share against 1 - share: 75/25 and 70/30
 MAX_FOUND, MIN_FOUND = 2, 18
 BAR_P, BAR_S, SKEW = .05, .04, 5
+FREE = .5
 NAMES = ("ZL", "IT")
 NAIBBE = Path(__file__).resolve().parent.parent / "results/naibbe/sr_0.004.txt"
 UNIT = re.compile(r"c[tkpf]h|ch|sh|.")
@@ -198,6 +201,8 @@ class Corpus:
                 keep = slice(None)
             elif part in ("A", "B"):
                 keep = lang == (part == "B")
+            elif part in ("free", "held"):
+                keep = (self.free[lo] & self.free[hi]) == (part == "free")
             else:
                 if near is None:
                     near = np.array([self.is_near(a, b) for a, b in zip(lo.tolist(), hi.tolist())], bool)
@@ -376,10 +381,97 @@ def score(dl, out):
     return result
 
 
+def recell(c, w, edge):
+    """c holding the words w, with exchange cells matched on that many glyphs at each end."""
+    out, cells = copy.copy(c), {}
+    keys = [("unreadable", i) if x < 0 else (p, c.words[x][:edge], c.words[x][-edge:])
+            for i, (x, p) in enumerate(zip(w.tolist(), c.page.tolist()))]
+    out.w, out.frame = w, np.array([cells.setdefault(key, len(cells)) for key in keys])
+    out.base = np.argsort(out.frame, kind="stable")
+    return out
+
+
+def change(c):
+    """Per word, the mean chance that an exchange puts another word in one of its slots."""
+    slots = [(cell, x) for cell, x in zip(c.frame.tolist(), c.w.tolist()) if x >= 0]
+    size = collections.Counter(cell for cell, _ in slots)
+    same = collections.Counter(slots)
+    chance = np.array([1 - same[cell, x] / size[cell] for cell, x in slots])
+    words = np.array([x for _, x in slots])
+    per_word = np.bincount(words, chance, c.size) / np.maximum(np.bincount(words, minlength=c.size), 1)
+    return float(chance.mean()), per_word
+
+
+def reach_set(job):
+    dl, name, share, i = job
+    c = manuscript(dl, name)
+    label = f"reach:{name}:{share}:{i}"
+    copy_ = recell(c, planted(c, generator(label), share), 2)
+    r = copy_.test(generator(f"{label}:null"))["all"]
+    return r["p"], r["S"] - r["S_null"]
+
+
+def recount(dl, name):
+    """T and S of the manuscript again, from the pages alone."""
+    pairs = [(lang, a, b) for lang, lines in layout(dl, name) for row in lines
+             for a, b in zip(row[1:-1], row[2:-1]) if not any("?" in u for u in a + b)]
+    seen = collections.Counter((lang, a[-1], b[0]) for lang, a, b in pairs)
+    lefts = collections.Counter((lang, a[-1]) for lang, a, _ in pairs)
+    rights = collections.Counter((lang, b[0]) for lang, _, b in pairs)
+    totals = collections.Counter(lang for lang, _, _ in pairs)
+    order = collections.Counter((lang, a, b) for lang, a, b in pairs if a != b)
+
+    def ratio(lang, a, b):
+        expected = lefts[lang, a[-1]] * rights[lang, b[0]] / totals[lang]
+        return (seen[lang, a[-1], b[0]] + .5) / (expected + .5)
+
+    over, most = [], []
+    for lang, a, b in sorted({(lang, *sorted((a, b))) for lang, a, b in order}):
+        k = order[lang, a, b]
+        n = k + order[lang, b, a]
+        if n < 2:
+            continue
+        p = ratio(lang, a, b) / (ratio(lang, a, b) + ratio(lang, b, a))
+        over.append((k - n * p) ** 2 - n * p * (1 - p))
+        most.append(n * (n - 1) / 4)
+    T = math.fsum(over)
+    return T, T / math.fsum(most)
+
+
+def after(dl, out):
+    """Added after the score: a second count of T, and what the two-glyph exchange can find."""
+    scored = json.loads((out / "score.json").read_text())["readings"]
+    result = {}
+    with ProcessPoolExecutor(WORKERS) as pool:
+        for name in NAMES:
+            T, S = recount(dl, name)
+            real = scored[name]["adjacent"]["all"]
+            check(abs(T - real["T"]) < 1e-6 and abs(S - real["S"]) < 1e-9, f"{name} recount {T} {S}")
+            c, strict = manuscript(dl, name), manuscript(dl, name, 2)
+            c, strict = manuscript(dl, name), manuscript(dl, name, 2)
+            row = {"recount_T": T, "recount_S": S}
+            row["changed_one_glyph"], _ = change(c)
+            row["changed_two_glyphs"], per_word = change(strict)
+            c.free = strict.free = per_word >= FREE
+            for key, corpus, label in (("one_glyph", c, "adj"), ("two_glyphs", strict, "two_glyph")):
+                r = corpus.test(generator(f"score:{name}:{label}"), parts=("free", "held"))
+                row[f"split_{key}"] = {part: r[part] for part in ("free", "held")}
+            for key, share in (("planted_75_25", SHARE), ("planted_70_30", WEAKER)):
+                sets = list(pool.map(reach_set, [(dl, name, share, i) for i in range(PLANTS)]))
+                row[key] = {"sets": PLANTS, "found": sum(p <= ALPHA for p, _ in sets),
+                            "S_minus_null": float(np.mean([d for _, d in sets]))}
+            result[name] = row
+            print(name, json.dumps(row), flush=True)
+    return result
+
+
 def main():
     dl, out, step = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
     out.mkdir(parents=True, exist_ok=True)
-    result = {"fixture": fixture, "gate": gate}[step](dl) if step != "score" else score(dl, out)
+    if step in ("fixture", "gate"):
+        result = {"fixture": fixture, "gate": gate}[step](dl)
+    else:
+        result = {"score": score, "after": after}[step](dl, out)
     inputs = [dl / "ivtff" / t.FILES[name] for name in NAMES] + [dl / "bible/Latin.xml", NAIBBE]
     result["sha256"] = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs}
     (out / f"{step}.json").write_text(json.dumps(result, indent=1, sort_keys=True) + "\n")

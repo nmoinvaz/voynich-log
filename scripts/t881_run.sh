@@ -1,5 +1,5 @@
 #!/bin/bash
-# Usage: t881_run.sh fixture|gate|score [OUTDIR]
+# Usage: t881_run.sh fixture|gate|score|after [OUTDIR]
 # T881_PY_FLAGS replaces -I -B, to run without isolated mode.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
