@@ -1,5 +1,5 @@
 """T609: T595's two scribes writing sheet by sheet from topical Latin. Plan: results/t609/plan.md.
-Usage: PYTHONHASHSEED=0 python3 -P -s -B t609_topical.py REPO BIBLES WORK DL OUTDIR SLOTDL plan|t554 L|pair L ARM...|score ARM..."""
+Usage: PYTHONHASHSEED=0 python3 -P -s -B t609_topical.py REPO BIBLES WORK DL OUTDIR SLOTDL plan|t554 L|pair L ARM...|score ARM...|repro"""
 import html, json, os, random, re, statistics, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -105,6 +105,19 @@ def t554(out, L):
         print("t554", L, seed, info["recovered"], flush=True)
 
 
+def repro(out):
+    """After control 1 failed: does T554's code still give its registered seed 740 texts?"""
+    import t554_sheet_revisions as V
+    V.setup()
+    res = {}
+    for L in "AB":
+        T = V.generate("sheet", L, 740)[0]
+        res[L] = [V.C.F.dump(T) == (RES / f"t554/{L}_seed740.lines.jsonl").read_text(),
+                  V.S22.layout(T) == (RES / f"t554/{L}_seed740.layout.json").read_text()]
+    (out / "repro.json").write_text(json.dumps(res) + "\n")
+    print(res)
+
+
 def pair(out, L, arms):
     import t595_two_scribes as T95
     (out / "pair").mkdir(exist_ok=True)
@@ -144,7 +157,6 @@ def pair(out, L, arms):
     U.SK[L], U.UNITS["Latin"] = pages, latin
 
     voy = V.voynich(L)
-    (out / f"voy_{L}.json").write_text(json.dumps(voy, indent=1) + "\n")
     for arm in arms:
         (out / arm).mkdir(exist_ok=True)
         if arm == "chapter":
@@ -191,6 +203,7 @@ if __name__ == "__main__":
     out, stage, rest = Path(sys.argv[5]).resolve(), sys.argv[7], sys.argv[8:]
     out.mkdir(parents=True, exist_ok=True)
     if stage == "plan": make_plan(out)
+    elif stage == "repro": repro(out)
     elif stage == "t554": t554(out, rest[0])
     elif stage == "pair": pair(out, rest[0], rest[1:])
     else: score(out, rest)

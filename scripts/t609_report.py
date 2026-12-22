@@ -37,6 +37,11 @@ md = ["# T609: partner leaves and a topical exemplar", "",
       "T595's two scribes (T535's on A, T581's on B) writing sheet by sheet in T554's shuffled stack, seeds 1030-1034. "
       "Plan and rule: `plan.md`. Numbers: `score.json`, `runs_<arm>_<A|B>.json`.", "", f"Verdict: **{verdict}**.", "",
       "## Controls", "", "| Control | Held |", "|---|---|", *(f"| {k} | {'yes' if v else 'NO'} |" for k, v in controls.items())]
+repro = load("repro.json")
+md += ["", f"After control 1 failed (post hoc): T554's code gives its registered seed 740 texts byte for byte "
+           f"(A {all(repro['A'])}, B {all(repro['B'])}), so the miss is the new seeds, not the code."]
+if verdict == "control-failed":
+    md += ["", "Arms (b) Apicius and (c) Pliny were not written, as the plan says. They have no numbers and no verdict."]
 if unsound: md += ["", "Texts failing control 3: " + ", ".join(unsound)]
 md += ["", "## Partner-leaf excess and nesting slope", "",
        f"Voynich {voy['partner']:+.2f} (95% {VCI[0]} to {VCI[1]}), slope {voy['slope']:+.3f}. Cells are excess / slope.", "",
@@ -45,7 +50,7 @@ for a, name, *_ in ARMS:
     if a in books:
         md.append(f"| {name} | " + " | ".join(f"{x['partner']:+.2f} / {x['slope']:+.2f}" for x in books[a])
                   + f" | {medians[a]:+.2f} / {med(x['slope'] for x in books[a]):+.2f} | {inside[a]}/5 | {counting[a]}/5 |")
-voyL = {L: load(f"voy_{L}.json") for L in "AB"}
+voyL = json.loads((out.parent / "t581/t581.json").read_text())["voynich"]
 MEASURES = [("Misses of 12", lambda x: len(x["misses"]), "{:g}"), ("Edge excess", lambda x: x["gates"]["edge"], "{:+.3f}"),
             ("Types per 10k", lambda x: x["t448"]["types"], "{:,.0f}"), ("Singletons", lambda x: x["gates"]["single"], "{:.1%}")]
 md += ["", "## Measures, medians of five seeds (reader: lowest)", "",
@@ -64,6 +69,14 @@ if "apicius" in books:
            ", ".join(f"{L} {max(x['used']['letters'] for x in runs['apicius', L]):,}" for L in "AB") + "."]
 md += ["", "(d) leaf restarts of a chapter, median: " + ", ".join(f"{L} {med(x['used']['leaf rereads'] for x in runs['chapter', L]):g}" for L in "AB") + ".",
        "", "Traits missed per seed are the `misses` lists in the run files. Texts: `<arm>/<A|B>_seed<N>.lines.jsonl` and `.layout.json`."]
+if verdict == "control-failed":
+    d, a = medians["chapter"], medians["latin"]
+    md += ["", "## Reading (exploratory, decides nothing)", "",
+           f"- With the same chapter enciphered on both leaves, the pair reaches {d:+.2f} against (a)'s {a:+.2f} and the Voynich's "
+           f"{voy['partner']:+.2f}. (d) shares all the plaintext two leaves can share, so for these scribes a topical exemplar "
+           "read straight on has no route to the Voynich value: separate card draws spell the same Latin differently.",
+           f"- Control 1 asked for new seeds inside the old seeds' own range. The new median is {medians['t554']:+.2f}; the old one "
+           "was -1.11. Both are within 1.2 of zero, so sheet revisions add at most about one unit."]
 (out / "t609.md").write_text("\n".join(md) + "\n")
 (out / "t609.json").write_text(json.dumps({"verdict": verdict, "controls": controls, "medians": medians, "inside": inside,
                                            "counting": counting, "unsound": unsound}, indent=1) + "\n")
