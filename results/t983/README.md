@@ -15,8 +15,8 @@ From the worktree root (origin/main plus the `t983` scripts):
 | `nice -n 10 python3 -P -s -B scripts/t983_compare.py` | 0 |
 
 The replay took 7 min 52 s of wall time on a loaded machine, with the pool held to one worker by `scripts/t983_run.py`.
-No old script was changed or patched. Inputs: `~/Source/voynich-research`, `~/Source/voynich-log/dl`, the logged `results/t572`,
-`t579` and `t547`, and branch `origin/agent/t579-tables-lift-cap`. Python 3.14.5.
+No old script was changed or patched. Inputs: `~/Source/voynich-research`, `~/Source/voynich-log/dl`, the logged `results/t572` and
+`t579`, and branch `origin/agent/t579-tables-lift-cap`. Python 3.14.5.
 
 ## Files
 
