@@ -1,6 +1,6 @@
 """Independent recount of T979: one-off words in the top and bottom half of a page.
 
-usage: t991_recount.py IVTFF_DIR OUT_DIR
+usage: t991_recount.py IVTFF_DIR OUT_DIR SCORE_JSON
 """
 import ctypes
 import hashlib
@@ -25,7 +25,7 @@ CLAIMS = {
 PLACES = {"E": 1, "R": 3, "p": 3, "sd_over_E_pct": 2, "lower": 3}
 BESIDE = {"sd_over_E_pct", "lower"}
 
-PAGE = re.compile(r"^<(f[0-9A-Za-z]+)>\s*(.*)$")
+PAGE = re.compile(r"^<(f[0-9A-Za-z]+)>\s*(?:<!.*?>)?\s*$")
 LOCUS = re.compile(r"^<(f[0-9A-Za-z]+)\.[0-9A-Za-z]+,[@+*=&~/!](\w)\w*(?:;\w)?>\s*(.*)$")
 
 
@@ -50,6 +50,7 @@ def words_of(text):
 def read(path, problems):
     """P lines of the A and B pages, in file order."""
     language = {}
+    current = None
     lines = []
     for number, raw in enumerate(path.read_text(encoding="latin-1").splitlines(), 1):
         if not raw.strip() or raw.startswith("#"):
@@ -58,6 +59,8 @@ def read(path, problems):
         locus = LOCUS.match(raw)
         if locus:
             page, kind, text = locus.groups()
+            if page != current:
+                problems.append((where, f"locus of {page} under the header of {current}"))
             if kind != "P" or language.get(page) not in ("A", "B"):
                 continue
             words = words_of(text)
@@ -69,8 +72,11 @@ def read(path, problems):
             continue
         header = PAGE.match(raw)
         if header:
-            found = re.search(r"\$L=(\w)", header.group(2))
-            language[header.group(1)] = found.group(1) if found else None
+            current = header.group(1)
+            if current in language:
+                problems.append((where, f"second header for {current}"))
+            found = re.search(r"\$L=(\w)", raw)
+            language[current] = found.group(1) if found else None
             continue
         problems.append((where, "line is neither a page header nor a locus"))
     return lines
@@ -160,7 +166,7 @@ def shown(value, places):
 
 def main():
     below_normal()
-    data, out = Path(sys.argv[1]), Path(sys.argv[2])
+    data, out, score = map(Path, sys.argv[1:4])
     out.mkdir(parents=True, exist_ok=True)
     selftest()
     checks = [("check", "reading", "claimed", "recounted", "result", "counts_for_verdict", "case")]
@@ -183,9 +189,22 @@ def main():
             value = shown(got[key], PLACES[key]) if key in PLACES else str(got[key])
             checks.append((key, reading, claim, value, "pass" if value == claim else "fail",
                            "no" if key in BESIDE else "yes", ""))
+        compare(score, reading, got, checks)
     write(out / "recount.json", json.dumps(report, indent=1, sort_keys=True) + "\n")
     write(out / "checks.csv", "".join(",".join(row) + "\n" for row in checks))
     print((out / "checks.csv").read_text(), end="")
+
+
+def compare(score, reading, got, checks):
+    """Against the reviewed score.json: 3 decimals for the verdict, its 5 decimals beside."""
+    cell = json.loads(score.read_text(encoding="utf-8"))["cells"][reading]
+    for key, mine in (("E", got["E"]), ("R", got["R"]), ("p", got["p"]),
+                      ("sd", got["sd"]), ("low", got["lower"])):
+        for places, verdict in ((3, key in ("E", "R", "p")), (5, False)):
+            claim, value = shown(cell[key], places), shown(mine, places)
+            checks.append((f"{key}_{places}dp_score_json", reading, claim, value,
+                           "pass" if value == claim else "fail", "yes" if verdict else "no", ""))
+    return {k: cell[k] for k in ("E", "R", "p", "sd", "low")}
 
 
 def write(path, text):
