@@ -81,7 +81,33 @@ def build(variant, work):
     if variant == "V1":
         t658_counts(top)
     (top / "out").mkdir()
+    extras(top)
     return top
+
+
+SUBS = {
+    "t679_pairs.py": ("t679_pairs_x1000.py", [
+        ("for i in range(1, 21):", "for i in range(1, 1001):"),
+        ("{flags['single']}/20", "{flags['single']}/1000"),
+        ("clean {flags['clean']}/20, planted {flags['plant']}/20", "clean {flags['clean']}/1000, planted {flags['plant']}/1000"),
+        ('flags["clean"] > 1 or flags["plant"] < 18', 'flags["clean"] > 50 or flags["plant"] < 900')]),
+    "t789_pairs.py": ("t789_pairs_x1000.py", [
+        ("import t782_plant as old", "import t782_plant_x1000 as old"),
+        ('out = root/"t789"', 'out = root/"t789x"'),
+        ('if key == "a":\n                reproduce(name, gate, scores, fault)', 'if False:\n                reproduce(name, gate, scores, fault)')]),
+    "t782_plant.py": ("t782_plant_x1000.py", [("TRIALS = 20\n", "TRIALS = 1000\n")]),
+}
+
+
+def extras(top):
+    for src, (dst, subs) in SUBS.items():
+        text = (top / "tree/scripts" / src).read_text()
+        for old, new in subs:
+            assert text.count(old) == 1, (src, old)
+            text = text.replace(old, new)
+        (top / "tree/scripts" / dst).write_text(text)
+    for name in ("t782x", "t789x"):
+        (top / "tree/results" / name).mkdir(exist_ok=True)
 
 
 def t658_counts(top):
@@ -124,6 +150,9 @@ def cmd_for(finding, tree, repo, dl, reading):
         "f874-score": ([sc("t782_plant.py"), ".", str(dl / "bible"), s, str(dl), str(out), "score", reading], "stdout"),
         "f874-fa": ([sc("t782_plant.py"), ".", str(dl / "bible"), s, str(dl), str(out), "fa", reading], "stdout"),
         "f874-report": ([sc("t782_plant.py"), ".", str(dl / "bible"), s, str(dl), str(out), "report"], "stdout"),
+        "f763x": ([sc("t679_pairs_x1000.py"), ".", str(dl / "bible"), s, str(dl)], "stdout"),
+        "f874x-gate": ([sc("t782_plant_x1000.py"), ".", str(dl / "bible"), s, str(dl), str(tree / "results/t782x"), "gate", reading], "stdout"),
+        "f880x": ([sc("t789_pairs_x1000.py"), ".", str(dl / "bible"), s, str(dl)], "stdout"),
         "f880": ([sc("t789_pairs.py"), ".", str(dl / "bible"), s, str(dl)], "stdout"),
     }[finding]
 
@@ -176,5 +205,7 @@ if __name__ == "__main__":
         shim(a[1], a[2:])
     elif a[0] == "tree":
         print(build(a[1], a[2]))
+    elif a[0] == "extras":
+        extras(Path(a[2]) / a[1])
     elif a[0] == "step":
         sys.exit(step(a[1], a[2], a[3], a[4] if len(a) > 4 else ""))
