@@ -8,3 +8,4 @@ glyIT t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /priv
 seeds t414_t219_seeds.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/t219_seeds.md exit=0 secs=67
 bh t414_bh.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay exit=0 secs=192
 gly68 t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 6,8 ZL,IT2a 20 exit=0 secs=414
+report t414_report.py results/t972/replay exit=0 secs=0
