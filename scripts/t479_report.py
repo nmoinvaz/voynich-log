@@ -44,6 +44,14 @@ for L in "AB":
     verdicts[L] = "candidate " + sc[0][1] if cand else "undecided" if half or len(base) < 8 else "refuted"
     md.append(f"- Voynich {L}: {len(base)} solvable languages (N = 26 variants not counted), {len(sc)} scored; best {sc[0][1]} {sc[0][0]:+.2f}"
               + (f", next {sc[1][1]} {sc[1][0]:+.2f}" if len(sc) > 1 else "") + f". {verdicts[L].capitalize()}.")
+chk = od / "check.json"
+if chk.exists():
+    c = json.loads(chk.read_text()); other = c["voynich_gain_other_seeds"]
+    md += ["", "## Exploratory check of the Czech A share (chosen after seeing it)", "",
+           f"- The Czech A control only just passed, so its gain is {c['control_gain_found_key']:+.3f}. Under its true key the gain is {c['control_gain_true_key']:+.3f}, "
+           f"which puts the Voynich share at {c['voynich_gain_first'] / c['control_gain_true_key']:+.2f}.",
+           f"- Voynich A gain under Czech: {c['voynich_gain_first']:+.3f} with the first shuffle, {', '.join(f'{x:+.3f}' for x in other)} with three others.",
+           "- The decoded stream is not Czech. The share is not evidence of a decode."]
 (od / "t479.md").write_text("\n".join(md) + "\n"); print("\n".join(md))
 
 W, left, top, step = 760, 110, 92, 22
@@ -70,7 +78,7 @@ for i, l in enumerate(langs):
 best = max(((v, k, l) for (k, l), v in pts.items() if v is not None and k != "Timm"), default=None)
 if best:
     i = langs.index(best[2]); G.callout(svg, X(best[0]), top + step * (i + .5) + (-4 if best[1] == "A" else 4),
-                                        f"best Voynich: {best[2]} {best[1]}, {best[0]:.2f}", dx=60, dy=14 if i < 2 else -14)
+                                        f"{best[2]} {best[1]}, {best[0]:.2f}: weak control, not upheld", dx=60, dy=14 if i < 2 else -14)
 svg.text(left + pw / 2, top + h + 34, "share of the control's gain (higher means more like real text)", size=11, fill=G.INK, anchor="middle")
 G.better_hint(svg, left, top, pw, h, "axis", label="closer")
 height = G.footnote(svg, ["scripts/t479_word_sum.py + t479_sum.rs", "ZL3b paragraph text", "Bible trigram models"], "", [], top + h + 40)
