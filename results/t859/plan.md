@@ -61,3 +61,7 @@ A failed gate or control is reported before scoring and the Voynich is not score
 ## Files
 
 `scripts/t859_surprisal.py` (steps: reader, nullsd, gates [cell index], controls [k/n], merge, score), outputs in `results/t859/`.
+
+## Amendment 1 (coordinator, before any gate result and any Voynich number)
+
+After the controls, the refuted bound (+.20) is compared with the median rho_c of the 190 Bible stretches (`controls.csv`, row `bible-median-rho_c`). If that median is under .20, a refuted call would put natural text inside the refuted band, so refuted is not available and the finding can only be supported or undecided. The README states the Bible median beside the bound. `merge` writes the row and `score` applies it; the gates started before this edit and do not use it.

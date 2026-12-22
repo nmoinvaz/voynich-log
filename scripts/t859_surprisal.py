@@ -294,6 +294,7 @@ def merge_controls(out, dl):
     a = sum(float(r[5]) > 0 and float(r[6]) <= PS for r in scr); b = sum(float(r[5]) < 0 and float(r[7]) <= PS for r in scr)
     res.append(["permuted-supported", len(scr), a, CFBAR, "pass" if a <= CFBAR else "FAIL"]); res.append(["permuted-reversed", len(scr), b, CFBAR, "pass" if b <= CFBAR else "FAIL"])
     h = sum(float(r[5]) < 0 and float(r[7]) <= PS for r in rev); res.append(["permuted-plus-reverse-plant", len(rev), h, PBAR, "pass" if h >= PBAR else "FAIL"])
+    res.append(["bible-median-rho_c", len(nat), f"{float(np.median([float(r[5]) for r in nat])):.4f}" if nat else "", REFBOUND, "info"])
     with open(out / "controls.csv", "w", newline="") as f: csv.writer(f).writerows(res)
     print(*[",".join(map(str, r)) for r in res], sep="\n")
 
@@ -327,7 +328,7 @@ def cmd_score(P, out, repo, dl):
     for need in ("gates.csv", "controls.csv", "determinism.csv"):
         if not (out / need).exists(): raise SystemExit(f"{need} missing")
     if [r for r in csv.DictReader(open(out / "determinism.csv")) if r["result"] != "pass"]: raise SystemExit("determinism check failed")
-    bad = [r for r in csv.DictReader(open(out / "gates.csv")) if r["result"] not in ("pass", "info")] + [r for r in csv.DictReader(open(out / "controls.csv")) if r["result"] != "pass"]
+    bad = [r for r in csv.DictReader(open(out / "gates.csv")) if r["result"] not in ("pass", "info")] + [r for r in csv.DictReader(open(out / "controls.csv")) if r["result"] not in ("pass", "info")]
     if bad: raise SystemExit(f"gates or controls failed, no manuscript rho_c computed: {bad}")
     rows, beside, calls = [], [], []
     for name, (w, s) in sorted(cells(P).items()):
@@ -345,14 +346,16 @@ def cmd_score(P, out, repo, dl):
             r = np.array([rho_pair(a, b, ln, lf) for a, b, ln, lf in grp])
             for j, nm in enumerate(("rho_c_word", "rho_c_lastglyph")):
                 beside.append([f"{lbl}-{size}", nm, len(grp), f"{r[:, j].min():.4f}", f"{r[:, j].mean():.4f}", f"{r[:, j].max():.4f}", "", "", "", ""])
-    v = ("supported" if all(x == "supported" for x in calls) else "refuted" if all(x in ("reversed", "refuted") for x in calls) else "undecided")
+    med = float([r for r in csv.DictReader(open(out / "controls.csv")) if r["control"] == "bible-median-rho_c"][0]["calls"]); refuted_ok = med >= REFBOUND
+    v = ("supported" if all(x == "supported" for x in calls) else "refuted" if refuted_ok and all(x in ("reversed", "refuted") for x in calls) else "undecided")
+    print(f"Bible median rho_c {med:.4f} against the refuted bound {REFBOUND}: refuted {'available' if refuted_ok else 'not available'}")
     direction = "longer words carry less information" if all(x == "reversed" for x in calls) else ""
     with open(out / "scores.csv", "w", newline="") as f:
         w_ = csv.writer(f); w_.writerow(["cell", "tokens", "types", "rho_c", "p_pos", "p_neg", "ci_lo", "ci_hi", "call"]); w_.writerows(rows)
     with open(out / "beside.csv", "w", newline="") as f:
         w_ = csv.writer(f); w_.writerow(["set", "kind", "n", "a", "b", "c", "d", "e", "f", "g"]); w_.writerows(beside)
     with open(out / "verdicts.csv", "w", newline="") as f:
-        w_ = csv.writer(f); w_.writerow(["finding", "verdict", "direction"] + [r[0] for r in rows]); w_.writerow(["T859 length vs surprisal", v, direction, *[r[3] for r in rows]])
+        w_ = csv.writer(f); w_.writerow(["finding", "verdict", "direction"] + [r[0] for r in rows]); w_.writerow(["T859 length vs surprisal", v, direction if v == "refuted" else "", *[r[3] for r in rows]])
     print(v); [print(*r) for r in rows + beside]
 
 
