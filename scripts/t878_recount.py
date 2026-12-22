@@ -128,9 +128,8 @@ def main():
             add(task, "hash", reading, "all", "preflight_sha256", frozen, digest,
                 "info-match" if frozen == digest else "info-differ", where)
 
-    review = OUT / "code_review.csv"
-    if review.exists():
-        with review.open(newline="") as handle:
+    for extra in ("cases.csv", "code_review.csv"):
+        with (OUT / extra).open(newline="") as handle:
             out.extend(csv.DictReader(handle))
 
     with (OUT / "checks.csv").open("w", newline="") as handle:

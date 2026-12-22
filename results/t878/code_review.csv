@@ -1,0 +1,7 @@
+task,check,reading,sample,quantity,recorded,recount,result,where
+t874,3,,,set_iteration,no effect on output,no set is iterated,pass,scripts/t874_gate.py:37-51
+t876,3,,,set_iteration,no effect on output,one set only compared,pass,scripts/t876_gate.py:40-44
+t874,4,,,end_removal,first and last; minimum 4,words[1:-1],pass,scripts/t874_gate.py:32-34
+t876,4,,,end_removal,first and last two; minimum 5,words[1:-2],pass,scripts/t876_gate.py:19-21
+t874,5,,,gap_parse,both marks are spaces,both split words,pass,scripts/t442_ivtff.py:32-36
+t876,5,,,gap_parse,both marks are spaces,both split words,pass,scripts/t442_ivtff.py:32-36

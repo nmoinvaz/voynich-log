@@ -59,3 +59,13 @@ t876,1,IT2a,clean,interior_m,130,130,pass,results/t876/score.csv:5
 t876,2,IT2a,clean,expected_X,27.24885,27.2488456,pass,results/t876/score.csv:5
 t876,2,IT2a,clean,upper_p,0.1614603979,0.1614603979,pass,results/t876/score.csv:5
 t876,hash,IT2a,all,preflight_sha256,c2578623a07c298612579d912a7ed86e1d516a1469515a83eb34a6b6581ae589,8b6eb64ed3fdf626ac36b52a73baa1b4f3b36548146cbb642dcf76e9e1c4545c,info-differ,results/t876/plan.md:20
+t874,1,ZL3b,all,line fRos.139 (interior; m),absent,2; 0,fail,dl/ivtff/ZL3b-n.txt:5423
+t874,1,ZL3b,all,line fRos.141 (interior; m),absent,3; 0,fail,dl/ivtff/ZL3b-n.txt:5425
+t874,1,ZL3b,all,line fRos.144 (interior; m),absent,2; 0,fail,dl/ivtff/ZL3b-n.txt:5429
+t876,1,ZL3b,all,line fRos.141 (interior; m),absent,2; 0,fail,dl/ivtff/ZL3b-n.txt:5425
+t874,3,,,set_iteration,no effect on output,no set is iterated,pass,scripts/t874_gate.py:37-51
+t876,3,,,set_iteration,no effect on output,one set only compared,pass,scripts/t876_gate.py:40-44
+t874,4,,,end_removal,first and last; minimum 4,words[1:-1],pass,scripts/t874_gate.py:32-34
+t876,4,,,end_removal,first and last two; minimum 5,words[1:-2],pass,scripts/t876_gate.py:19-21
+t874,5,,,gap_parse,both marks are spaces,both split words,pass,scripts/t442_ivtff.py:32-36
+t876,5,,,gap_parse,both marks are spaces,both split words,pass,scripts/t442_ivtff.py:32-36
