@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 361, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 322, in fixture
+    raise ValueError(f"stat differs: {s}")
+ValueError: stat differs: {'o_off': np.float64(3.0), 'e_off': np.float64(3.0), 'o_idx': np.float64(4.0), 'e_idx': np.float64(3.0), 'oe_off': np.float64(1.0), 'oe_idx': np.float64(1.3333333333333333), 'd': np.float64(0.33333333333333326)}

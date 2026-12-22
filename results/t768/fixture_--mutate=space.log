@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 361, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t768_echo.py", line 298, in fixture
+    raise ValueError(f"units differ: {got}")
+ValueError: units differ: [('t', 'q', 'k'), ('d', 't', 'd'), ('t', 't', 'd'), ('o', 'q', 'k'), ('o', 'k', 't'), ('o', 'k', 'd'), ('o', 'q', 'k'), ('t', 'k', 't'), ('s', 'd', 't'), ('c', 'd', 'k')]
