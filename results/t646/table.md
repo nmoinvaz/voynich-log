@@ -44,6 +44,11 @@
 | 11f | pages hold whole paragraphs | +0.008 (-0.047 to +0.064), bar +0.091 | +0.014 (-0.049 to +0.072), bar +0.087 | upper bound under E1/4 | replicates |
 | L1 | the `y` excess at line starts is not a few formula words | 33.5% / 37.2% | 38.6% / 44.1% | under 50% in A and B | replicates |
 | L5 | no alternation beyond the line above | 1.178 vs 1.419 / 1.113 vs 1.135 | 1.139 vs 1.416 / 1.093 vs 1.171 | lag-2 O/E at or under the chain's 95th percentile in A and B | replicates |
+| L2 | in A a gallows line is rarely followed by another | 0.559, p 0.0025 | - | - | covered by T660 |
+| L3 | in B the paragraph roles explain it | 1.05 / 1.07 | - | - | covered by T660 |
+| L4 | `q` stands above `ch`, in that order | 63 vs 37.1, 23 reverse, p 1.6e-07 | - | - | covered by T651 |
+| - | the other directed pairs of line openings | - | - | - | covered by T658 |
+| - | the readings agree on line-final `m` | - | - | - | covered by T659 |
 
 | Counted by | Testable | Replicates | Weaker | Contradicts | Not testable | Share | Verdict |
 |---|---:|---:|---:|---:|---:|---:|---|

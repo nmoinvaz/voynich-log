@@ -360,6 +360,10 @@ def report(res, plan):
         if l.startswith("| ") and len(c) == 6 and c[0] in ROWS: P[c[0]] = c
     L = ["| Row | Claim | ZL value | GC2a value | Bar | Call |", "|---|---|---|---|---|---|"]
     for k in ROWS: L.append(f"| {k} | {P[k][1]} | {res[k]['ZL'].get('value', '-')} | {res[k]['GC'].get('value', '-')} | {P[k][4]} | {res[k]['GC']['call']} |")
+    for k, claim, by in (("L2", "in A a gallows line is rarely followed by another", "T660"), ("L3", "in B the paragraph roles explain it", "T660"),
+                         ("L4", "`q` stands above `ch`, in that order", "T651"), ("-", "the other directed pairs of line openings", "T658"),
+                         ("-", "the readings agree on line-final `m`", "T659")):
+        L.append(f"| {k} | {claim} | {res[k]['ZL'].get('value', '-') if k in res else '-'} | - | - | covered by {by} |")
     call_of = {k: res[k]["GC"]["call"] for k in ROWS}
     task, item = {}, {}
     for k in ROWS:
