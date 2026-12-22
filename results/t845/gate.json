@@ -1,0 +1,48 @@
+{
+ "passed": true,
+ "moves": 1000000,
+ "blind_restarts": 128,
+ "pinned_restarts": 4,
+ "binary_sha256": "142bca59e870e61cebc029aa9b366a25a95f87b9bb9251ba89478cfc084c3c7e",
+ "checks": [
+  {
+   "control": "blind accuracies reproduce T618",
+   "expected": [
+    0.107,
+    0.116,
+    0.137
+   ],
+   "got": [
+    0.1069570020641335,
+    0.116405500479693,
+    0.1368724016629357
+   ],
+   "passed": true
+  },
+  {
+   "control": "blind median",
+   "expected": 0.116,
+   "got": 0.116405500479693,
+   "passed": true
+  },
+  {
+   "control": "truth-pinned objective gaps",
+   "expected": [
+    869.5752449229,
+    1660.4089834037,
+    3712.4370567563
+   ],
+   "got": [
+    869.5752449229185,
+    1660.4089834037004,
+    3712.4370567562873
+   ],
+   "passed": true
+  },
+  {
+   "control": "letter-model score recomputation",
+   "got": 3.609956777950174e-11,
+   "passed": true
+  }
+ ]
+}
