@@ -1,0 +1,96 @@
+{
+ "reading": "ZL3b",
+ "units": 2027,
+ "pages": 196,
+ "dropped": {
+  "continuing line pairs": 2604,
+  "opener above starts no pair": 564,
+  "lower opener unreadable": 3,
+  "no second readable word above": 10
+ },
+ "second_after_gap": 4,
+ "third_units": 2021,
+ "expected": {
+  "page": 137.87464977407416,
+  "class": 129.7698676323676
+ },
+ "movable": {
+  "page": 2026,
+  "class": 1795
+ },
+ "control": {
+  "units": 2027,
+  "pages": 196,
+  "observed": 632,
+  "counts": [
+   92,
+   110,
+   128,
+   122,
+   73,
+   57,
+   50
+  ],
+  "page": {
+   "observed": 632,
+   "expected": 393.2046287036138,
+   "ratio": 1.6073055957751279,
+   "p": 9.999000099990002e-05,
+   "sd": 14.002057134578475,
+   "cut": 417,
+   "movable": 2026,
+   "strata": 196,
+   "counts_expected": [
+    57.51616999346502,
+    70.10277164996103,
+    70.56138222918105,
+    79.31348498247239,
+    55.18939851585125,
+    27.829812707197284,
+    32.69160862548583
+   ],
+   "interval": [
+    1.534967718359052,
+    1.6848587555584398
+   ]
+  },
+  "class": {
+   "observed": 632,
+   "expected": 632.0,
+   "ratio": 1.0,
+   "p": 1.0,
+   "sd": 0.0,
+   "cut": 633,
+   "movable": 1795,
+   "strata": 714,
+   "counts_expected": [
+    92.0,
+    110.0,
+    128.0,
+    122.0,
+    73.0,
+    57.0,
+    50.0
+   ],
+   "interval": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "control_ok": true,
+ "gate": {
+  "units": 2027,
+  "pages": 196,
+  "expected": 137.87464977407416,
+  "null_sd": 8.995961711234658,
+  "cut": 154,
+  "goal_mean": 179.55,
+  "planted_mean": 179.55,
+  "completed": 20,
+  "detected_page": 20,
+  "detected": 20,
+  "false": 1,
+  "testable": true
+ }
+}
