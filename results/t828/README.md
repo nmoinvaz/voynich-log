@@ -4,7 +4,7 @@ Issue 431. Verdict: **refuted**, both readings with p above .10, both gates and 
 
 ![D against the count needed for p .05](direction.svg)
 
-The carry-over pair (foot of p against first of p+1) matched 25 times in ZL3b and the swapped pair matched 18 times, over the same 208 page turns. D is +7 (p .15). IT2a gives +6 (p .20) and ZL3b V1 gives +6 (p .21). A 5% plant is called in 996 and 964 of 1,000 copies, so a direction that size would have shown. A smaller one, such as the 3 to 4% T808's orders hint at, is not excluded.
+The carry-over pair (foot of p against first of p+1) matched 25 times in ZL3b and the swapped pair matched 18 times, over the same 208 page turns. D is +7 (p .15). IT2a gives +6 (p .20) and ZL3b V1 gives +6 (p .21). A 5% plant is called in 996 and 964 of 1,000 copies, so a direction that size would have shown. A smaller one is not excluded: under T808's page orders D is +9 to +10 (p .06 to .09), beside the call and not a decision.
 
 | Reading | Turns | F | R | D | Discordant | D needed at p .05 | p |
 |---|---:|---:|---:|---:|---:|---:|---:|
