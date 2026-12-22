@@ -1,0 +1,152 @@
+id,task,verdict,result_file,task_scripts,audit_candidates,tier,reaching_scripts
+F001,T001,refuted,scripts/repeat_screen_result.md,repeat_screen,repeat_screen,-,
+F002,T002,refuted,"results/t483/rerun/t002_rounds.md, results/t483/rerun/t002_stage1.md",,t483_early_inline t483_hash_seed,B,t483_hash_seed
+F003,T003,supported,scripts/datatypes_screen_result.md,datatypes_screen,datatypes_screen,-,
+F004,T004,refuted,scripts/scale_direction_result.md,scale_direction,scale_direction song_check,-,
+F005,T005,refuted,scripts/scale_test_result.md,scale_test,scale_test,-,
+F006,T006,control-failed,"scripts/codebook_fit2_result.md, scripts/codebook_fit_result.md",codebook_fit2,codebook_fit codebook_fit2,-,
+F007,T007,refuted,scripts/period_test_result.md,period_test,period_test,-,
+F008,T008,refuted,scripts/magic_test_result.md,magic_test,magic_test,-,
+F009,T009,refuted,scripts/tablature_test_result.md,tablature_test,tablature_test,-,
+F010,T010,control-failed,scripts/absence_test_result.md,absence_test,,-,
+F011,T011,refuted,scripts/normalize_test_result.md,normalize_test,normalize_test,-,
+F012,T012,refuted,scripts/syllable_test_result.md,syllable_test,syllable_test,-,
+F013,T013,exploratory,results/t483/rerun/t013.md,scripts/t483_early_inline sonify,sonify t483_early_inline t483_hash_seed,B,t483_hash_seed
+F014,T014,made,results/t483/recovered/f014.txt,variants,classical piano t483_early_inline t483_hash_seed variants,B,t483_hash_seed
+F015,T015,made,results/t483/recovered/f015.txt,guido_songs,guido_songs t483_early_inline t483_hash_seed,B,t483_hash_seed
+F016,T016,exploratory,results/t483/rerun/sukhotin.md,sukhotin,sukhotin t483_early_inline t483_hash_seed,B,t483_hash_seed
+F017,T017,supported,scripts/modifier_test_result.md,modifier_test,modifier_test,-,
+F018,T018,made,results/t483/recovered/f018.txt,roles,roles t483_early_inline t483_hash_seed,B,t483_hash_seed
+F019,T019,exploratory,scripts/glyph_dist.json,glyph_chart,glyph_dist,-,
+F020,T020,refuted,results/t483/rerun/frame_strip.md,frame_strip,frame_strip t483_early_inline t483_hash_seed,B,t483_hash_seed
+F021,T021,refuted,results/t483/rerun/neume_test.md,neume_test,neume_test t483_early_inline t483_hash_seed,B,t483_hash_seed
+F022,T022,made,results/t483/recovered/f022.txt,group_songs,group_songs t483_early_inline t483_hash_seed,B,t483_hash_seed
+F023,T023,refuted,results/t483/rerun/t023.md,scripts/t483_early_inline,t483_early_inline t483_hash_seed,B,t483_hash_seed
+F024,T024,undecided,results/t483/rerun/chord_order.md,chord_order,chord_order t483_early_inline t483_hash_seed,B,t483_hash_seed
+F025,T025,made,results/t483/recovered/f025_f026.txt,tab_chords,t483_early_inline t483_hash_seed tab_chords,B,t483_hash_seed
+F026,T026,exploratory,results/t483/recovered/f025_f026.txt,b_control,b_control t483_early_inline t483_hash_seed,B,t483_hash_seed
+F027,T027,exploratory,results/t483/recovered/f027.txt,music_feel,music_feel t483_early_inline t483_hash_seed,B,t483_hash_seed
+F028,T028,refuted,scripts/chant_match_result.md,chant_match,chant_match,-,
+F029,T029,explained-by-control,results/t483/recovered/f029.txt,chant_key,chant_key t483_early_inline t483_hash_seed,B,t483_hash_seed
+F030,T030,made,results/t483/recovered/f030.txt,sing_key,sing_key t483_early_inline t483_hash_seed,B,t483_hash_seed
+F031,T031,made,results/t483/recovered/f031.txt,sing_b,sing_b t483_early_inline t483_hash_seed,B,t483_hash_seed
+F032,T032,refuted,scripts/slot_types_result.md,slot_types,slot_types,-,
+F033,T033,explained-by-control,"scripts/chant_lib_result.md, scripts/chant_lib_surrogate.md",chant_lib,chant_lib,-,
+F034,T034,made,results/t483/recovered/f034.txt,match_duet,match_duet t483_early_inline t483_hash_seed,B,t483_hash_seed
+F035,T035,refuted,results/t483/rerun/two_hymns.md,two_hymns,t483_early_inline t483_hash_seed two_hymns,B,t483_hash_seed
+F036,T036,refuted,results/t483/rerun/survivor.md,survivor,survivor t483_early_inline t483_hash_seed,B,t483_hash_seed
+F037,T037,refuted,results/t483/rerun/cycles.md,cycles,cycles t483_early_inline t483_hash_seed,B,t483_hash_seed
+F038,T038,control-failed,results/t483/recovered/f038.txt,soggetto,soggetto t483_early_inline t483_hash_seed,B,t483_hash_seed
+F039,T039,explained-by-control,results/t483/rerun/water_test.md,water_test,t483_early_inline t483_hash_seed water_test,B,t483_hash_seed
+F040,T040,refuted,scripts/numeral_tables_result.md,numeral_tables,numeral_tables,-,
+F041,T041,exploratory,results/t483/rerun/t041.md,scripts/t483_early_inline,numeral_tables t483_early_inline t483_hash_seed,B,t483_hash_seed
+F042,T042,refuted,results/t042.md,t042_syllables,t042_syllables,-,
+F043,T043,refuted,results/t043.md,t043_tallies,t043_tallies,-,
+F044,T044,control-failed,results/t044.md,t044_ab_spectra,t044_ab_spectra,-,
+F045,T050,control-failed,results/t050.md,t050_ab_spectra_matched,t050_ab_spectra_matched,-,
+F046,T051,refuted,results/t051.md,t051_uniformity,t051_uniformity,-,
+F047,T053,refuted,results/t053.md,t053_chunks,t053_chunks,-,
+F048,T054,supported,results/t054.md,t054_selfcite,t054_selfcite,A,t054_selfcite
+F049,T045,supported,results/t045.md,t045_separators,t045_separators,A,t045_separators
+F050,T056,supported,results/t056.md,t056_edge_lines,t056_edge_lines,A,t056_edge_lines
+F051,T058,refuted,results/t058.md,t058_edge_verses,,-,
+F052,T046,refuted,results/t046_047.md,t046_047_mono,t046_047_mono,-,
+F053,T047,refuted,results/t046_047.md,t046_047_mono,t046_047_mono,-,
+F054,T061,exploratory,results/t061.md,t061_repeat_sources,t061_repeat_sources,A,t061_repeat_sources
+F055,T062,supported,results/t062.md,t062_burst,t062_burst,A,t062_burst
+F056,T063,undecided,results/t063.md,t063_two_processes,t063_two_processes,A,t063_two_processes
+F057,T048,refuted,results/t048_055.md,t048_055_genres,t048_055_genres,-,
+F058,T055,refuted,results/t048_055.md,t048_055_genres,t048_055_genres,-,
+F059,T064,refuted,results/t064.md,t064_wordlen,t064_wordlen,A,t064_wordlen
+F060,T065,refuted,results/t065.md,t065_scribes,t065_scribes,A,t065_scribes
+F061,T057,exploratory,results/t057.md,t057_edge_cells,t057_edge_cells,A,t057_edge_cells
+F062,T066,supported,results/t066.md,t066_stream,t066_stream,A,t066_stream
+F063,T068,refuted,results/t068.md,t068_naibbe,t068_naibbe,A,t068_naibbe
+F064,T069,refuted,results/t069.md,t069_naibbe_sr,,-,
+F065,T070,refuted,results/t070.md,t070_unit_cipher,t070_unit_cipher,A,t070_unit_cipher
+F066,T071,refuted,results/t071.md,t071_stream_cut,t071_stream_cut,A,t071_stream_cut
+F067,T072,refuted,results/t072.md,t072_uncertain,,-,
+F068,T067,refuted,results/t067.md,t067_space_pred,t067_space_pred,A,t067_space_pred
+F069,T073,undecided,results/t073.md,t073_syll_spaces,t073_syll_spaces,A,t073_syll_spaces
+F070,T074,refuted,results/t074.md,t074_two_syll,t074_two_syll,-,
+F071,T060,supported,results/t060.md,t060_edge_pos,t060_edge_pos,A,t060_edge_pos
+F072,T059,exploratory,results/t059.md,t059_line_edges,t059_line_edges,A,t059_line_edges
+F073,T075,control-failed,results/t075.md,t075_s_d,t075_s_d,A,t075_s_d
+F074,T076,control-failed,results/t076.md,t076_m_n,t076_m_n,A,t076_m_n
+F075,T077,control-failed,results/t077.md,t077_surplus,t077_surplus,A,t077_surplus
+F076,T079,undecided,results/t079.md,t079_len_rhythm,t079_len_rhythm,A,t079_len_rhythm
+F077,T080,undecided,results/t080.md,t080_len_local,t080_len_local,A,t080_len_local
+F078,T078,control-failed,results/t078.md,t078_first_line,t078_first_line,A,t078_first_line
+F079,T081,control-failed,results/t081.md,t081_first_line_macer,t081_first_line_macer,A,t081_first_line_macer
+F080,T049,refuted,results/t049.md,t049_change_types,t049_change_types,A,t049_change_types
+F081,T052,refuted,results/t052.md,t052_respell,t052_respell,A,t052_respell
+F082,T084,supported,results/t084_085.md,t084_085_zipf_heaps,t084_085_zipf_heaps,A,t084_085_zipf_heaps
+F083,T085,supported,results/t084_085.md,t084_085_zipf_heaps,t084_085_zipf_heaps,A,t084_085_zipf_heaps
+F084,T086,exploratory,results/t086_087.md,t086_087_line_shape,t086_087_line_shape,-,
+F085,T087,refuted,results/t086_087.md,t086_087_line_shape,t086_087_line_shape,-,
+F086,T089,supported,results/t089.md,t089_end_forms,t089_end_forms,A,t089_end_forms
+F087,T090,refuted,results/t090.md,t090_m_short,t090_m_short,A,t090_m_short
+F088,T091,refuted,results/t091.md,t091_page_tradeoff,t091_page_tradeoff,A,t091_page_tradeoff
+F089,T082,refuted,results/t082.md,t082_herbal_ab,t082_herbal_ab,A,t082_herbal_ab
+F090,T083,supported,results/t083.md,t083_ab_bimodal,t083_ab_bimodal,A,t083_ab_bimodal
+F091,T088,exploratory,results/t088.md,t088_labels,t088_labels,A,t088_labels
+F092,T095,refuted,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F093,T096,refuted,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F094,T097,supported,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F095,T098,refuted,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F096,T099,refuted,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F097,T100,refuted,results/t095_100.md,t095_100_battery,t095_100_battery,A,t095_100_battery
+F098,T101,refuted,results/t101_104.md,t101_104,t101_104,A,t101_104
+F099,T102,refuted,results/t101_104.md,t101_104,t101_104,A,t101_104
+F100,T103,supported,results/t101_104.md,t101_104,t101_104,A,t101_104
+F101,T104,undecided,results/t101_104.md,t101_104,t101_104,A,t101_104
+F102,T106,supported,results/t106.md,t106_verse,t106_verse,A,t106_verse
+F103,T108,supported,results/t108.md,t108_recitation,t108_recitation,-,
+F104,T105,explained-by-control,results/t105.md,t105_chords,t105_chords,A,t105_chords
+F105,T107,undecided,results/t107.md,t107_rhythm,t107_rhythm,A,t107_rhythm
+F106,T109,undecided,results/t109_112.md,t109_112,t109_112,A,t109_112
+F107,T110,undecided,results/t109_112.md,t109_112,t109_112,A,t109_112
+F108,T111,supported,results/t109_112.md,t109_112,t109_112,A,t109_112
+F109,T112,undecided,results/t109_112.md,t109_112,t109_112,A,t109_112
+F110,T113,undecided,results/t113_116.md,t113_116,t113_116,A,t113_116
+F111,T114,refuted,results/t113_116.md,t113_116,t113_116,A,t113_116
+F112,T115,refuted,results/t113_116.md,t113_116,t113_116,A,t113_116
+F113,T116,supported,results/t113_116.md,t113_116,t113_116,A,t113_116
+F114,T117,refuted,results/t117_122.md,t117_122,t117_122,A,t117_122
+F115,T118,supported,results/t117_122.md,t117_122,t117_122,A,t117_122
+F116,T119,undecided,results/t117_122.md,t117_122,t117_122,A,t117_122
+F117,T120,blocked,dl/bassedanse/brussels.html,,,-,
+F118,T121,undecided,results/t117_122.md,t117_122,t117_122,A,t117_122
+F119,T122,refuted,results/t117_122.md,t117_122,t117_122,A,t117_122
+F120,T123,undecided,results/t123_126.md,t123_126,t123_126,A,t123_126
+F121,T124,refuted,results/t123_126.md,t123_126,t123_126,A,t123_126
+F122,T125,control-failed,results/t123_126.md,t123_126,t123_126,A,t123_126
+F123,T126,control-failed,results/t123_126.md,t123_126,t123_126,A,t123_126
+F124,T127,refuted,results/t127_129_092.md,t127_129_092,t127_129_092,A,t127_129_092
+F125,T128,undecided,results/t127_129_092.md,t127_129_092,t127_129_092,A,t127_129_092
+F126,T129,refuted,results/t127_129_092.md,t127_129_092,t127_129_092,A,t127_129_092
+F127,T092,refuted,results/t127_129_092.md,t127_129_092,t127_129_092,A,t127_129_092
+F128,T130,supported,results/t130_133.md,t130_133,t130_133,A,t130_133
+F129,T131,refuted,results/t130_133.md,t130_133,t130_133,A,t130_133
+F130,T132,refuted,results/t130_133.md,t130_133,t130_133,A,t130_133
+F131,T133,supported,results/t130_133.md,t130_133,t130_133,A,t130_133
+F132,T134,made,audio/f75r_verse_lines.m4a,t134_verse_piano,t134_verse_piano,-,
+F133,T135,refuted,results/t135_137.md,t135_137,t135_137,A,t135_137
+F134,T136,refuted,results/t135_137.md,t135_137,t135_137,A,t135_137
+F135,T137,refuted,results/t135_137.md,t135_137,t135_137,A,t135_137
+F136,T138,supported,results/t138_141.md,t138_141,t138_141,A,t138_141
+F137,T139,supported,results/t138_141.md,t138_141,t138_141,A,t138_141
+F138,T140,undecided,results/t138_141.md,t138_141,t138_141,A,t138_141
+F139,T141,undecided,results/t138_141.md,t138_141,t138_141,A,t138_141
+F140,T142,undecided,results/t142_143.md,t142_143,t142_143,A,t142_143
+F141,T143,exploratory,results/t142_143.md,t142_143,t142_143,A,t142_143
+F142,T144,made,audio/f103r_verse_cadences.m4a,t144_b_piano,t144_b_piano,-,
+F143,T147,control-failed,results/t147.md,t147_lord,t147_lord,A,t147_lord
+F144,T149,refuted,results/t149.md,t149_lord_match,t149_lord_match,A,t149_lord_match
+F145,T150,refuted,results/t150.md,t150_read,t150_read,A,t150_read
+F146,T151,refuted,results/t151.md,t151_bigram_noise,t151_bigram_noise,A,t151_bigram_noise
+F147,T152,refuted,results/t152.md,t152_shift,t152_shift,A,t152_shift
+F148,T153,supported,results/t153.md,t153_odd,,-,
+F149,T153,control-failed,results/t153.md,t153_odd,,-,
+F150,T154,refuted,results/t154.md,t154_initials,t154_initials,A,t154_initials
+F151,T154,supported,results/t154.md,t154_initials,t154_initials,A,t154_initials
