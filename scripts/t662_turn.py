@@ -231,6 +231,8 @@ def gate_one(name, pages):
         out["classes"][kind] = dict(
             pairs=len(rows), roles=dict(Counter(r[3] for r in rows)), pools=len(pools),
             gap=sum(1 for r in rows if int(re.match(r"f(\d+)", r[5])[1]) - int(re.match(r"f(\d+)", r[4])[1]) > 1),
+            lower_open=sum(v in {b for _, b in SEVEN} for v in lower),
+            upper_open=sum(u in {a for a, _ in SEVEN} for u in upper),
             expected=mean, sd=sd, cut=cut, sweep=sweep, target=target, completed=done, detected=found, false=false,
             testable=found >= GATE_HITS)
     return out
@@ -303,6 +305,10 @@ def report(out):
             rows.append((n, k, c["pairs"], f"{c['roles'].get('first', 0)}/{c['roles'].get('only', 0)}", f"{c['expected']:.2f}",
                          c["target"], c["completed"], c["detected"], c["false"], "testable" if c["testable"] else "untestable"))
     md += table("Reading Class Pairs First/only Null-mean Planted Completed Detected False Gate".split(), rows)
+    md.append("\n## Why the pairs have little to detect\n")
+    md.append("Pairs whose lower line opens with o, d, q, ch or sh (the second glyph of a pair), and pairs whose upper line opens with y, o, d, s or q (the first glyph). A page's first paragraph line mostly opens with a gallows, so few pairs can be hits.\n")
+    md += table("Reading Class Pairs Lower-opens-o/d/q/ch/sh Upper-opens-y/o/d/s/q".split(),
+                [(n, k, c["pairs"], c["lower_open"], c["upper_open"]) for n, g in gates.items() for k, c in g["classes"].items()])
     md.append("\n## Detections out of 20 by planted excess (descriptive)\n")
     extras = range(2, 13)
     md += table(["Reading", "Class", *map(str, extras)],
