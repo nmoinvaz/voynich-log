@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="428" viewBox="0 0 1000 428" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="1000" height="428" fill="#fcfcfb"/>
+<text x="20.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">T494: what split errors do to the table-cycle test</text>
+<text x="20.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Share of planted cycles found (z_G above 4 at the planted n) against the share of true units mis-split; 160 draws per point.</text>
+<line x1="70.0" y1="110.0" x2="70.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="132.5" y1="110.0" x2="132.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="132.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="195.0" y1="110.0" x2="195.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="195.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="257.5" y1="110.0" x2="257.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="257.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="320.0" y1="110.0" x2="320.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="320.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="70.0" y1="340.0" x2="320.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="344.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0%</text>
+<line x1="70.0" y1="294.0" x2="320.0" y2="294.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="298.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20%</text>
+<line x1="70.0" y1="248.0" x2="320.0" y2="248.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="252.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40%</text>
+<line x1="70.0" y1="202.0" x2="320.0" y2="202.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="206.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60%</text>
+<line x1="70.0" y1="156.0" x2="320.0" y2="156.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="160.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">80%</text>
+<line x1="70.0" y1="110.0" x2="320.0" y2="110.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="114.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100%</text>
+<line x1="70.0" y1="340.0" x2="320.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="110.0" x2="70.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<text x="195.0" y="374.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">units mis-split, k (%)</text>
+<text x="26.5" y="225.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 26.5 225.0)">planted cycles found</text>
+<text x="70.0" y="96.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">restart per line</text>
+<line x1="70.0" y1="133.0" x2="320.0" y2="133.0" stroke="#c98500" stroke-width="1"/>
+<text x="318.0" y="128.0" font-size="10" fill="#c98500" text-anchor="end" font-weight="normal">90%</text>
+<polyline points="70.0,110.0 95.0,110.0 132.5,110.0 195.0,110.0 320.0,110.0" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<g><circle cx="70.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per line, k 0%: 100%</title></g>
+<g><circle cx="95.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per line, k 2%: 100%</title></g>
+<g><circle cx="132.5" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per line, k 5%: 100%</title></g>
+<g><circle cx="195.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per line, k 10%: 100%</title></g>
+<g><circle cx="320.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per line, k 20%: 100%</title></g>
+<polyline points="70.0,110.0 95.0,110.0 132.5,110.0 195.0,110.0 320.0,110.0" fill="none" stroke="#eb6834" stroke-width="2"/>
+<g><rect x="64.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per line, k 0%: 100%</title></g>
+<g><rect x="89.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per line, k 2%: 100%</title></g>
+<g><rect x="127.0" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per line, k 5%: 100%</title></g>
+<g><rect x="189.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per line, k 10%: 100%</title></g>
+<g><rect x="314.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per line, k 20%: 100%</title></g>
+<polyline points="70.0,110.0 95.0,110.0 132.5,110.0 195.0,110.0 320.0,110.0" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<g><polygon points="70.0,103.5 76.5,110.0 70.0,116.5 63.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per line, k 0%: 100%</title></g>
+<g><polygon points="95.0,103.5 101.5,110.0 95.0,116.5 88.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per line, k 2%: 100%</title></g>
+<g><polygon points="132.5,103.5 139.0,110.0 132.5,116.5 126.0,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per line, k 5%: 100%</title></g>
+<g><polygon points="195.0,103.5 201.5,110.0 195.0,116.5 188.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per line, k 10%: 100%</title></g>
+<g><polygon points="320.0,103.5 326.5,110.0 320.0,116.5 313.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per line, k 20%: 100%</title></g>
+<line x1="139.5" y1="110" x2="139.5" y2="340" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout A: 5.6% of units</title></line>
+<text x="142.5" y="122.0" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">Naibbe A 5.6%</text>
+<line x1="170.8" y1="110" x2="170.8" y2="340" stroke="#52514e" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout B: 8.1% of units</title></line>
+<text x="173.8" y="136.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Naibbe B 8.1%</text>
+<line x1="141.1" y1="110" x2="141.1" y2="340" stroke="#4a3aa7" stroke-width="1.5" stroke-dasharray="2 3"><title>Timm: floor from seed disagreement 5.7%</title></line>
+<text x="144.1" y="332.0" font-size="10" fill="#4a3aa7" text-anchor="start" font-weight="normal">Timm floor 5.7%</text>
+<line x1="370.0" y1="110.0" x2="370.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="370.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="432.5" y1="110.0" x2="432.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="432.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="495.0" y1="110.0" x2="495.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="495.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="557.5" y1="110.0" x2="557.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="557.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="620.0" y1="110.0" x2="620.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="620.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="370.0" y1="340.0" x2="620.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="344.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0%</text>
+<line x1="370.0" y1="294.0" x2="620.0" y2="294.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="298.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20%</text>
+<line x1="370.0" y1="248.0" x2="620.0" y2="248.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="252.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40%</text>
+<line x1="370.0" y1="202.0" x2="620.0" y2="202.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="206.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60%</text>
+<line x1="370.0" y1="156.0" x2="620.0" y2="156.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="160.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">80%</text>
+<line x1="370.0" y1="110.0" x2="620.0" y2="110.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="364.0" y="114.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100%</text>
+<line x1="370.0" y1="340.0" x2="620.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<line x1="370.0" y1="110.0" x2="370.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<text x="495.0" y="374.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">units mis-split, k (%)</text>
+<text x="326.5" y="225.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 326.5 225.0)">found</text>
+<text x="370.0" y="96.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">restart per paragraph</text>
+<line x1="370.0" y1="133.0" x2="620.0" y2="133.0" stroke="#c98500" stroke-width="1"/>
+<text x="618.0" y="128.0" font-size="10" fill="#c98500" text-anchor="end" font-weight="normal">90%</text>
+<polyline points="370.0,110.0 395.0,110.0 432.5,110.0 495.0,115.8 620.0,164.6" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<g><circle cx="370.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per paragraph, k 0%: 100%</title></g>
+<g><circle cx="395.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per paragraph, k 2%: 100%</title></g>
+<g><circle cx="432.5" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per paragraph, k 5%: 100%</title></g>
+<g><circle cx="495.0" cy="115.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per paragraph, k 10%: 98%</title></g>
+<g><circle cx="620.0" cy="164.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per paragraph, k 20%: 76%</title></g>
+<polyline points="370.0,110.0 395.0,110.0 432.5,110.0 495.0,110.0 620.0,110.0" fill="none" stroke="#eb6834" stroke-width="2"/>
+<g><rect x="364.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per paragraph, k 0%: 100%</title></g>
+<g><rect x="389.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per paragraph, k 2%: 100%</title></g>
+<g><rect x="427.0" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per paragraph, k 5%: 100%</title></g>
+<g><rect x="489.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per paragraph, k 10%: 100%</title></g>
+<g><rect x="614.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per paragraph, k 20%: 100%</title></g>
+<polyline points="370.0,110.0 395.0,110.0 432.5,110.0 495.0,110.0 620.0,125.8" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<g><polygon points="370.0,103.5 376.5,110.0 370.0,116.5 363.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per paragraph, k 0%: 100%</title></g>
+<g><polygon points="395.0,103.5 401.5,110.0 395.0,116.5 388.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per paragraph, k 2%: 100%</title></g>
+<g><polygon points="432.5,103.5 439.0,110.0 432.5,116.5 426.0,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per paragraph, k 5%: 100%</title></g>
+<g><polygon points="495.0,103.5 501.5,110.0 495.0,116.5 488.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per paragraph, k 10%: 100%</title></g>
+<g><polygon points="620.0,119.3 626.5,125.8 620.0,132.3 613.5,125.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per paragraph, k 20%: 93%</title></g>
+<line x1="439.5" y1="110" x2="439.5" y2="340" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout A: 5.6% of units</title></line>
+<text x="442.5" y="122.0" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">Naibbe A 5.6%</text>
+<line x1="470.8" y1="110" x2="470.8" y2="340" stroke="#52514e" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout B: 8.1% of units</title></line>
+<text x="473.8" y="136.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Naibbe B 8.1%</text>
+<line x1="441.1" y1="110" x2="441.1" y2="340" stroke="#4a3aa7" stroke-width="1.5" stroke-dasharray="2 3"><title>Timm: floor from seed disagreement 5.7%</title></line>
+<text x="444.1" y="332.0" font-size="10" fill="#4a3aa7" text-anchor="start" font-weight="normal">Timm floor 5.7%</text>
+<line x1="670.0" y1="110.0" x2="670.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="670.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="732.5" y1="110.0" x2="732.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="732.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="795.0" y1="110.0" x2="795.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="795.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="857.5" y1="110.0" x2="857.5" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="857.5" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">15</text>
+<line x1="920.0" y1="110.0" x2="920.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="920.0" y="355.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="670.0" y1="340.0" x2="920.0" y2="340.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="344.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0%</text>
+<line x1="670.0" y1="294.0" x2="920.0" y2="294.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="298.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20%</text>
+<line x1="670.0" y1="248.0" x2="920.0" y2="248.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="252.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40%</text>
+<line x1="670.0" y1="202.0" x2="920.0" y2="202.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="206.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60%</text>
+<line x1="670.0" y1="156.0" x2="920.0" y2="156.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="160.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">80%</text>
+<line x1="670.0" y1="110.0" x2="920.0" y2="110.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="664.0" y="114.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100%</text>
+<line x1="670.0" y1="340.0" x2="920.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<line x1="670.0" y1="110.0" x2="670.0" y2="340.0" stroke="#52514e" stroke-width="1"/>
+<text x="795.0" y="374.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">units mis-split, k (%)</text>
+<text x="626.5" y="225.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 626.5 225.0)">found</text>
+<text x="670.0" y="96.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">restart per page</text>
+<line x1="670.0" y1="133.0" x2="920.0" y2="133.0" stroke="#c98500" stroke-width="1"/>
+<text x="918.0" y="128.0" font-size="10" fill="#c98500" text-anchor="end" font-weight="normal">90%</text>
+<polyline points="670.0,110.0 695.0,111.4 732.5,144.5 795.0,186.2 920.0,249.4" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<g><circle cx="670.0" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per page, k 0%: 100%</title></g>
+<g><circle cx="695.0" cy="111.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per page, k 2%: 99%</title></g>
+<g><circle cx="732.5" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per page, k 5%: 85%</title></g>
+<g><circle cx="795.0" cy="186.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per page, k 10%: 67%</title></g>
+<g><circle cx="920.0" cy="249.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>unit count changes, restart per page, k 20%: 39%</title></g>
+<polyline points="670.0,110.0 695.0,110.0 732.5,110.0 795.0,110.0 920.0,110.0" fill="none" stroke="#eb6834" stroke-width="2"/>
+<g><rect x="664.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per page, k 0%: 100%</title></g>
+<g><rect x="689.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per page, k 2%: 100%</title></g>
+<g><rect x="727.0" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per page, k 5%: 100%</title></g>
+<g><rect x="789.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per page, k 10%: 100%</title></g>
+<g><rect x="914.5" y="104.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>cut moves, count kept, restart per page, k 20%: 100%</title></g>
+<polyline points="670.0,110.0 695.0,112.9 732.5,133.0 795.0,163.2 920.0,232.2" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<g><polygon points="670.0,103.5 676.5,110.0 670.0,116.5 663.5,110.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per page, k 0%: 100%</title></g>
+<g><polygon points="695.0,106.4 701.5,112.9 695.0,119.4 688.5,112.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per page, k 2%: 99%</title></g>
+<g><polygon points="732.5,126.5 739.0,133.0 732.5,139.5 726.0,133.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per page, k 5%: 90%</title></g>
+<g><polygon points="795.0,156.7 801.5,163.2 795.0,169.7 788.5,163.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per page, k 10%: 77%</title></g>
+<g><polygon points="920.0,225.7 926.5,232.2 920.0,238.7 913.5,232.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Naibbe's mix, restart per page, k 20%: 47%</title></g>
+<line x1="739.5" y1="110" x2="739.5" y2="340" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout A: 5.6% of units</title></line>
+<text x="742.5" y="122.0" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">Naibbe A 5.6%</text>
+<line x1="770.8" y1="110" x2="770.8" y2="340" stroke="#52514e" stroke-width="1.5" stroke-dasharray="5 3"><title>mdl segmenter on Naibbe, layout B: 8.1% of units</title></line>
+<text x="773.8" y="136.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Naibbe B 8.1%</text>
+<line x1="741.1" y1="110" x2="741.1" y2="340" stroke="#4a3aa7" stroke-width="1.5" stroke-dasharray="2 3"><title>Timm: floor from seed disagreement 5.7%</title></line>
+<text x="744.1" y="332.0" font-size="10" fill="#4a3aa7" text-anchor="start" font-weight="normal">Timm floor 5.7%</text>
+<text x="980.0" y="70" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">unit count changes</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">cut moves, count kept</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">Naibbe's mix</tspan></text>
+<text x="16.0" y="416.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t494_split_tolerance.py, plant and z_G from scripts/t472_cycle_tables.py  ·  dashed: mdl segmenter's unit error on Naibbe (A, B); dotted: half the seed disagreement on Timm (a floor, not an error)</text>
+</svg>

@@ -1,0 +1,173 @@
+# T494: how much mis-splitting the table-cycle test tolerates
+
+## Controls (run first)
+
+- T472's path, true units, replicates 0..7: 192 of 192 runs give z values identical to `results/t472/control.jsonl`; 24 of 24 cells detected in all 8 replicates (z_G at the planted n above 4).
+- k = 0 on the 20 new draws per cell: lowest cell 20 of 20 detected; pass bar 18: pass.
+
+## Detection (z_G at the planted n, 20 draws per cell)
+
+Pooled over the 8 cells (4 n x 2 layouts) of a level, 160 draws per row.
+
+| Error kind | Restart | k=0 | k=2 | k=5 | k=10 | k=20 | tolerance k* | first failing k | linear 90% crossing (exploratory) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| count | line | 100% | 100% | 100% | 100% | 100% | 20 | >20 | - |
+| count | paragraph | 100% | 100% | 100% | 98% | 76% | 5 | 10 | 13.5 |
+| count | page | 100% | 99% | 85% | 67% | 39% | 2 | 5 | 4.0 |
+| shift | line | 100% | 100% | 100% | 100% | 100% | 20 | >20 | - |
+| shift | paragraph | 100% | 100% | 100% | 100% | 100% | 20 | >20 | - |
+| shift | page | 100% | 100% | 100% | 100% | 100% | 20 | >20 | - |
+| mix | line | 100% | 100% | 100% | 100% | 100% | 20 | >20 | - |
+| mix | paragraph | 100% | 100% | 100% | 100% | 93% | 10 | 20 | - |
+| mix | page | 100% | 99% | 90% | 77% | 47% | 2 | 5 | 5.0 |
+
+## Detection by cell (detected of 20)
+
+| Error kind | Restart | Layout | n | k=0 | k=2 | k=5 | k=10 | k=20 | realized k at k=20 (mean) |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| count | line | A | 2 | 20 | 20 | 20 | 20 | 20 | 19.3 |
+| count | line | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | line | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | line | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | line | B | 2 | 20 | 20 | 20 | 20 | 20 | 19.2 |
+| count | line | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.2 |
+| count | line | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | line | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | paragraph | A | 2 | 20 | 20 | 20 | 16 | 3 | 19.2 |
+| count | paragraph | A | 3 | 20 | 20 | 20 | 20 | 14 | 19.1 |
+| count | paragraph | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | paragraph | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | paragraph | B | 2 | 20 | 20 | 20 | 20 | 7 | 19.2 |
+| count | paragraph | B | 3 | 20 | 20 | 20 | 20 | 18 | 19.2 |
+| count | paragraph | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | paragraph | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| count | page | A | 2 | 20 | 20 | 14 | 6 | 0 | 19.2 |
+| count | page | A | 3 | 20 | 20 | 20 | 16 | 3 | 19.2 |
+| count | page | A | 6 | 20 | 20 | 20 | 20 | 15 | 19.1 |
+| count | page | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| count | page | B | 2 | 20 | 19 | 8 | 3 | 1 | 19.2 |
+| count | page | B | 3 | 20 | 20 | 14 | 4 | 0 | 19.2 |
+| count | page | B | 6 | 20 | 20 | 20 | 18 | 5 | 19.1 |
+| count | page | B | 13 | 20 | 20 | 20 | 20 | 19 | 19.1 |
+| shift | line | A | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | line | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | line | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | line | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | line | B | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | line | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | line | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | line | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | paragraph | A | 2 | 20 | 20 | 20 | 20 | 20 | 19.2 |
+| shift | paragraph | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | paragraph | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | paragraph | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | paragraph | B | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | paragraph | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | paragraph | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | paragraph | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | page | A | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | page | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | page | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | page | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | page | B | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | page | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| shift | page | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| shift | page | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | line | A | 2 | 20 | 20 | 20 | 20 | 20 | 19.2 |
+| mix | line | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | line | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | line | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | line | B | 2 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | line | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | line | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | line | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | paragraph | A | 2 | 20 | 20 | 20 | 20 | 14 | 19.1 |
+| mix | paragraph | A | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | paragraph | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | paragraph | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | paragraph | B | 2 | 20 | 20 | 20 | 20 | 15 | 19.1 |
+| mix | paragraph | B | 3 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | paragraph | B | 6 | 20 | 20 | 20 | 20 | 20 | 19.1 |
+| mix | paragraph | B | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | page | A | 2 | 20 | 20 | 20 | 14 | 3 | 19.2 |
+| mix | page | A | 3 | 20 | 20 | 20 | 20 | 8 | 19.1 |
+| mix | page | A | 6 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | page | A | 13 | 20 | 20 | 20 | 20 | 20 | 19.0 |
+| mix | page | B | 2 | 20 | 18 | 7 | 3 | 0 | 19.2 |
+| mix | page | B | 3 | 20 | 20 | 17 | 7 | 0 | 19.1 |
+| mix | page | B | 6 | 20 | 20 | 20 | 19 | 5 | 19.0 |
+| mix | page | B | 13 | 20 | 20 | 20 | 20 | 19 | 19.0 |
+
+## Segmenter error (mdl, unit error = true units not among the blind units, % of true units)
+
+| Text | Runs | Unit error % | by count errors | by shift errors | Word tokens wrong % | Count share m | e_sym % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Naibbe, T423's run (23,000 words, 10 seeds) | 10 | 8.1 | 6.8 | 1.4 | 6.5 | 0.83 | 6.8 |
+| Naibbe poured in layout A (T472's pipeline) | 12 | 5.6 | 3.4 | 2.1 | 5.2 | 0.62 | 5.7 |
+| Naibbe poured in layout B (T472's pipeline) | 12 | 8.1 | 7.1 | 1.0 | 6.4 | 0.88 | 6.6 |
+| planted n=2, layout A (T472's blind arm, all levels) | 24 | 61.4 | 60.9 | 0.5 | 46.4 | 0.99 | 46.2 |
+| planted n=2, layout B (T472's blind arm, all levels) | 24 | 66.2 | 66.1 | 0.1 | 50.0 | 1.00 | 49.7 |
+| planted n=3, layout A (T472's blind arm, all levels) | 24 | 57.1 | 56.2 | 1.0 | 43.3 | 0.98 | 43.1 |
+| planted n=3, layout B (T472's blind arm, all levels) | 24 | 64.7 | 64.4 | 0.3 | 48.9 | 0.99 | 48.6 |
+| planted n=6, layout A (T472's blind arm, all levels) | 24 | 45.4 | 42.1 | 3.3 | 34.5 | 0.93 | 35.0 |
+| planted n=6, layout B (T472's blind arm, all levels) | 24 | 59.7 | 58.3 | 1.3 | 45.2 | 0.98 | 45.1 |
+| planted n=13, layout A (T472's blind arm, all levels) | 24 | 17.4 | 15.4 | 2.0 | 13.1 | 0.89 | 13.5 |
+| planted n=13, layout B (T472's blind arm, all levels) | 24 | 37.7 | 36.4 | 1.3 | 28.5 | 0.97 | 28.6 |
+
+Planted text is the T472 re-spelling with 138 spellings per role; Naibbe's own spelling has 23 per letter and table. m is the share of the unit error that changes the unit count.
+
+## Seed disagreement (45 pairs of 10 seeds; not an error rate)
+
+| Text | d mean % | d min-max % | floor d/2 % | word tokens differing % | by count % | by shift % |
+|---|---:|---|---:|---:|---:|---:|
+| Naibbe (T423's run), true error above | 1.9 | 0.4-3.4 | 0.9 | 1.5 | 0.3 | 1.1 |
+| Timm's text (no true units) | 11.4 | 8.3-14.9 | 5.7 | 8.5 | 3.0 | 5.5 |
+| Voynich A (exploratory) | 12.6 | 8.1-19.3 | 6.3 | 9.7 | 2.0 | 7.8 |
+| Voynich B (exploratory) | 12.8 | 8.6-16.2 | 6.4 | 8.7 | 1.2 | 7.5 |
+
+## Does random injection match what the segmenter did in T472? (exploratory)
+
+Blind error on T472's planted texts, the mix-injection detection at the nearest grid k at or below that error (capped at 20; above 20 it is an upper bound), and T472's observed blind z_G detection (8 replicates).
+
+| Restart | n | Layout | Blind unit error % | Injected mix detection | T472 blind z_G observed |
+|---|---:|---|---:|---:|---:|
+| line | 2 | A | 61.9 | 100% (k=20) | 0% |
+| line | 2 | B | 66.1 | 100% (k=20) | 0% |
+| line | 3 | A | 57.7 | 100% (k=20) | 0% |
+| line | 3 | B | 64.7 | 100% (k=20) | 0% |
+| line | 6 | A | 45.1 | 100% (k=20) | 62% |
+| line | 6 | B | 60.1 | 100% (k=20) | 0% |
+| line | 13 | A | 19.6 | 100% (k=10) | 100% |
+| line | 13 | B | 38.1 | 100% (k=20) | 0% |
+| paragraph | 2 | A | 61.2 | 70% (k=20) | 0% |
+| paragraph | 2 | B | 66.3 | 75% (k=20) | 0% |
+| paragraph | 3 | A | 57.0 | 100% (k=20) | 0% |
+| paragraph | 3 | B | 64.6 | 100% (k=20) | 0% |
+| paragraph | 6 | A | 45.3 | 100% (k=20) | 0% |
+| paragraph | 6 | B | 59.8 | 100% (k=20) | 0% |
+| paragraph | 13 | A | 15.6 | 100% (k=10) | 100% |
+| paragraph | 13 | B | 37.7 | 100% (k=20) | 0% |
+| page | 2 | A | 61.1 | 15% (k=20) | 0% |
+| page | 2 | B | 66.2 | 0% (k=20) | 0% |
+| page | 3 | A | 56.7 | 40% (k=20) | 0% |
+| page | 3 | B | 64.8 | 0% (k=20) | 0% |
+| page | 6 | A | 45.8 | 100% (k=20) | 0% |
+| page | 6 | B | 59.1 | 25% (k=20) | 0% |
+| page | 13 | A | 17.0 | 100% (k=10) | 0% |
+| page | 13 | B | 37.4 | 95% (k=20) | 0% |
+
+Cells with blind error within the grid (20% or less): 3 of 24; of those, injection predicts 90% or more and T472's blind arm found under 50% in 1. The other cells lie beyond the grid, where injection is an upper bound.
+
+## Decision (unit error of the proxies against the tolerance k* of the mix, per restart level and layout)
+
+| Restart | Layout | Naibbe e % | Timm floor % | k* mix | k* count | k* shift | Naibbe under k*(mix)? | Timm floor under k*(mix)? | Rerun allowed |
+|---|---|---:|---:|---:|---:|---:|---|---|---|
+| line | A | 5.6 | 5.7 | 20 | 20 | 20 | yes | yes | yes |
+| line | B | 8.1 | 5.7 | 20 | 20 | 20 | yes | yes | yes |
+| paragraph | A | 5.6 | 5.7 | 10 | 5 | 20 | yes | yes | yes |
+| paragraph | B | 8.1 | 5.7 | 10 | 5 | 20 | yes | yes | yes |
+| page | A | 5.6 | 5.7 | 2 | 2 | 20 | no | no | no |
+| page | B | 8.1 | 5.7 | 2 | 2 | 20 | no | no | no |
+
+Verdict: undecided. by the written rule, rerun allowed at restart level(s) ['line', 'paragraph'], but the segmenter's error on T472's re-spelled planted texts (15-66%) is well above Naibbe's own and above the paragraph and page tolerance in most cells, random injection over-predicts T472's blind detection in 1 of the 3 in-grid cells, and the Timm and Voynich seed floors are loose (exploratory reading). The Voynich's own error is unmeasured.
+
