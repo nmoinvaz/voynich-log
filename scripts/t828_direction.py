@@ -246,7 +246,7 @@ def cmd_score(C, out):
          "refuted" if zl["p"] > .10 and it["p"] > .10 else "undecided")
     with open(out / "verdicts.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["finding", "verdict", "zl_D", "zl_p", "it_D", "it_p", "gates", "controls"])
-        w.writerow(["T827 direction", v, zl["D"], f"{zl['p']:.4f}", it["D"], f"{it['p']:.4f}", "pass" if gate_ok else "FAIL", "pass" if ctl_ok else "FAIL"])
+        w.writerow(["T828 direction", v, zl["D"], f"{zl['p']:.4f}", it["D"], f"{it['p']:.4f}", "pass" if gate_ok else "FAIL", "pass" if ctl_ok else "FAIL"])
     print(v); [print(r) for r in rows[:8]]
 
 
