@@ -1,0 +1,39 @@
+cell,check,reported,recount,status,failing_case_file_line
+IT2a-B,words,22797,22797,pass,
+IT2a-B,types_4plus,4470,4470,pass,
+IT2a-B,R_3dec,0.392,0.3919,pass,
+IT2a-B,null_mean,0.444,0.4438,pass,
+IT2a-B,D_slot_2dec,-0.05,-0.05,pass,
+IT2a-B,D_slot_within_.0025,-0.052,-0.0518,pass,
+IT2a-B,p_low,0.001,0.001,pass,
+IT2a-B,edges_membership_stable_across_summation_order,-,True,pass,
+ZL3b-B,words,23002,23002,pass,
+ZL3b-B,types_4plus,4402,4402,pass,
+ZL3b-B,R_3dec,0.397,0.3971,pass,
+ZL3b-B,null_mean,0.451,0.4513,pass,
+ZL3b-B,D_slot_2dec,-0.05,-0.05,pass,
+ZL3b-B,D_slot_within_.0025,-0.054,-0.0542,pass,
+ZL3b-B,p_low,0.001,0.001,pass,
+ZL3b-B,edges_membership_stable_across_summation_order,-,True,pass,
+IT2a-A,words,11081,11081,pass,
+IT2a-A,types_4plus,2926,2926,pass,
+IT2a-A,R_3dec,0.444,0.4440,pass,
+IT2a-A,null_mean,0.448,0.4476,pass,
+IT2a-A,D_slot_2dec,-0.00,-0.00,pass,
+IT2a-A,D_slot_within_.0025,-0.004,-0.0036,pass,
+IT2a-A,p_low,0.316,0.290,pass,
+IT2a-A,edges_membership_stable_across_summation_order,-,True,pass,
+ZL3b-A,words,11194,11194,pass,
+ZL3b-A,types_4plus,2887,2887,pass,
+ZL3b-A,R_3dec,0.437,0.4368,pass,
+ZL3b-A,null_mean,0.441,0.4415,pass,
+ZL3b-A,D_slot_2dec,-0.00,-0.00,pass,
+ZL3b-A,D_slot_within_.0025,-0.004,-0.0048,pass,
+ZL3b-A,p_low,0.248,0.266,pass,
+ZL3b-A,edges_membership_stable_across_summation_order,-,True,pass,
+IT2a-B,plain_reading_words_types_D,22797/4470/-0.052,22823/4440/-0.038,plan-defect (unstated steps; see README table),scripts/t865_alternation.py:40 drops non-[a-z] words; scripts/t859_surprisal.py:28 TOK is ch|sh|[a-z]; scripts/t940_slot.py:70 cut by cumulative count before the glyph
+ZL3b-B,plain_reading_words_types_D,23002/4402/-0.054,23188/4458/-0.038,plan-defect (unstated steps; see README table),scripts/t865_alternation.py:40 drops non-[a-z] words; scripts/t859_surprisal.py:28 TOK is ch|sh|[a-z]; scripts/t940_slot.py:70 cut by cumulative count before the glyph
+IT2a-A,plain_reading_words_types_D,11081/2926/-0.004,11133/2897/+0.013,plan-defect (unstated steps; see README table),scripts/t865_alternation.py:40 drops non-[a-z] words; scripts/t859_surprisal.py:28 TOK is ch|sh|[a-z]; scripts/t940_slot.py:70 cut by cumulative count before the glyph
+ZL3b-A,plain_reading_words_types_D,11194/2887/-0.004,11337/2907/+0.017,plan-defect (unstated steps; see README table),scripts/t865_alternation.py:40 drops non-[a-z] words; scripts/t859_surprisal.py:28 TOK is ch|sh|[a-z]; scripts/t940_slot.py:70 cut by cumulative count before the glyph
+IT2a-B,D_slot_2dec_if_cth_ckh_cph_cfh_are_units,-0.05,-0.04,plan-defect (call-moving at 2 decimals),scripts/t859_surprisal.py:28 (units); scripts/t940_slot.py:48 TOK.findall; :21 CORE/MANTLE name ckh cth cph cfh but are used only in the stolfi mode
+ZL3b-B,D_slot_2dec_if_cth_ckh_cph_cfh_are_units,-0.05,-0.04,plan-defect (call-moving at 2 decimals),scripts/t859_surprisal.py:28 (units); scripts/t940_slot.py:48 TOK.findall; :21 CORE/MANTLE name ckh cth cph cfh but are used only in the stolfi mode

@@ -1,0 +1,5 @@
+hand_toy | R=1/3, D=0, classes a1 b2 c3 d4 (hand) | R=0.3333 D=0.0000 cls=[1, 2, 3, 4] | pass
+plant_iid | mean D of 20 copies within .003 of 0 | mean D=-0.0003 min=-0.0091 max=+0.0068 | pass
+plant_forced_repeat | R=1.0 and D>0.05 | R=1.0000 D=+0.2014 | pass
+plant_deficit | deficit plant: D drops by more than .04 vs untouched | D untouched=+0.0078, planted=-0.1049 | pass
+controls ok: True
