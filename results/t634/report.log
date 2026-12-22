@@ -1,0 +1,196 @@
+# T634: he writes each word the same way every time
+
+T595's two scribes (T535's on A, T581's on B) write sheet by sheet in T554's shuffled stack, seeds 1060-1064. A codebook
+holds each Latin word's cipher; a word seen before is copied with chance m. Arms: T609 (a) running Bible, (d) the same
+chapter on both leaves. Plan and rule: `plan.md`. Numbers: `score*.json`, `m*/runs_<arm>_<A|B>.json`, `poured*`.
+
+Verdict: **refuted**.
+
+## Controls
+
+| Control | Result | Held |
+|---|---|---|
+| Wrapper reproduces T535 A seed 610 and T581 B seed 910 byte for byte, every cell | 8 of 8 | yes |
+| m 0, (a): median inside T609's -1.12 to +0.51 | -0.10 | yes |
+| m 0, (d): median inside T609's -4.09 to -2.42 | -3.34 | yes |
+| Reader at least 98.5% on every text | lowest 98.78% | yes |
+| T554's code on the Voynich gives -12.12 | -12.12 | yes |
+
+## Partner excess, A and B pooled
+
+Voynich -12.12 (95% -16.59 to -7.72); the rule's band is -16.59 to -7.72; the refuting line is -5.12.
+
+| Text | 1060 | 1061 | 1062 | 1063 | 1064 | Median | Inside band | At or below -7.72 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Poured Latin, (a) running Bible | -3.96 | -0.57 | -3.39 | -2.85 | -3.99 | -3.39 | 0/5 | 0/5 |
+| (a) running Bible, m 0 | -1.77 | +0.79 | +0.33 | -0.10 | -0.24 | -0.10 | 0/5 | 0/5 |
+| (a) running Bible, m 0.5 | +0.24 | -0.30 | +0.32 | +0.40 | +0.56 | +0.32 | 0/5 | 0/5 |
+| (a) running Bible, m 0.9 | -1.54 | +0.41 | -0.80 | -1.18 | +0.13 | -0.80 | 0/5 | 0/5 |
+| (a) running Bible, m 1 | -2.09 | +0.20 | -0.22 | -1.03 | +0.44 | -0.22 | 0/5 | 0/5 |
+| Poured Latin, (d) same chapter on both leaves | -14.09 | -14.09 | -14.09 | -14.09 | -14.09 | -14.09 | 5/5 | 5/5 |
+| (d) same chapter on both leaves, m 0 | -3.14 | -4.37 | -2.93 | -3.73 | -3.34 | -3.34 | 0/5 | 0/5 |
+| (d) same chapter on both leaves, m 0.5 | -6.53 | -6.50 | -4.94 | -4.66 | -3.80 | -4.94 | 0/5 | 0/5 |
+| (d) same chapter on both leaves, m 0.9 | -7.34 | -7.98 | -8.47 | -7.11 | -8.05 | -7.98 | 3/5 | 3/5 |
+| (d) same chapter on both leaves, m 1 | -8.76 | -8.16 | -7.42 | -6.96 | -9.88 | -8.16 | 3/5 | 3/5 |
+
+Poured Latin has no random draw; its seeds differ only in which sheet gets which stretch (running Bible) or not at all (same chapter).
+
+## Nesting slope, pooled
+
+Voynich +1.689.
+
+| Text | 1060 | 1061 | 1062 | 1063 | 1064 | Median |
+|---|---:|---:|---:|---:|---:|---:|
+| Poured Latin, (a) running Bible | +0.15 | +0.48 | -0.91 | -0.79 | +0.17 | +0.15 |
+| (a) running Bible, m 0 | -0.66 | -0.31 | +0.06 | +0.10 | +0.55 | +0.06 |
+| (a) running Bible, m 0.5 | -0.37 | +0.19 | -0.20 | -0.26 | -0.10 | -0.20 |
+| (a) running Bible, m 0.9 | -0.17 | -0.41 | +0.59 | +0.39 | -0.34 | -0.17 |
+| (a) running Bible, m 1 | -0.33 | +0.50 | +0.44 | -0.29 | +0.39 | +0.39 |
+| Poured Latin, (d) same chapter on both leaves | -0.36 | -0.36 | -0.36 | -0.36 | -0.36 | -0.36 |
+| (d) same chapter on both leaves, m 0 | -0.17 | +0.07 | -0.36 | +0.63 | +0.89 | +0.07 |
+| (d) same chapter on both leaves, m 0.5 | +0.29 | +0.08 | -0.22 | -0.10 | +0.03 | +0.03 |
+| (d) same chapter on both leaves, m 0.9 | -0.54 | +0.41 | +0.45 | -0.11 | -0.31 | -0.11 |
+| (d) same chapter on both leaves, m 1 | -0.00 | +0.52 | +0.65 | -0.15 | +0.52 | +0.52 |
+
+## Measures, medians of five seeds (reader: lowest)
+
+| Text | Section | Types per 10k | Types off | Singletons | Singletons off | Edge excess | Edge trait kept | Reader | Words seen before | Words copied | Pieces copied | Pieces refreshed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Voynich | A | 2,966 | - | 68.8% | - | +0.138 | - | - | - | - | - | - |
+| (a) running Bible, m 0 | A | 2,766 | -6.7% | 68.6% | -0.2% | +0.125 | 5/5 | 99.07% | 68.7% | 0.0% | 0.0% | 0.00% |
+| (a) running Bible, m 0.5 | A | 2,495 | -15.9% | 66.3% | -3.6% | +0.103 | 2/5 | 98.91% | 68.5% | 33.8% | 28.6% | 1.39% |
+| (a) running Bible, m 0.9 | A | 2,189 | -26.2% | 63.4% | -7.8% | +0.099 | 2/5 | 98.86% | 68.3% | 61.5% | 52.0% | 1.91% |
+| (a) running Bible, m 1 | A | 2,104 | -29.1% | 61.8% | -10.1% | +0.094 | 1/5 | 98.78% | 68.3% | 68.3% | 57.8% | 2.00% |
+| (d) same chapter on both leaves, m 0 | A | 2,802 | -5.5% | 67.7% | -1.5% | +0.127 | 5/5 | 99.39% | 68.9% | 0.0% | 0.0% | 0.00% |
+| (d) same chapter on both leaves, m 0.5 | A | 2,533 | -14.6% | 62.8% | -8.7% | +0.103 | 0/5 | 99.39% | 68.9% | 34.0% | 29.9% | 0.76% |
+| (d) same chapter on both leaves, m 0.9 | A | 2,278 | -23.2% | 56.9% | -17.2% | +0.097 | 2/5 | 99.35% | 68.8% | 61.9% | 54.3% | 1.03% |
+| (d) same chapter on both leaves, m 1 | A | 2,180 | -26.5% | 54.3% | -21.1% | +0.089 | 1/5 | 99.33% | 68.8% | 68.8% | 60.3% | 1.11% |
+| Voynich | B | 2,307 | - | 67.9% | - | +0.250 | - | - | - | - | - | - |
+| (a) running Bible, m 0 | B | 2,048 | -11.2% | 59.1% | -13.0% | +0.233 | 5/5 | 98.98% | 70.7% | 0.0% | 0.0% | 0.00% |
+| (a) running Bible, m 0.5 | B | 1,848 | -19.9% | 57.0% | -16.0% | +0.208 | 5/5 | 98.95% | 70.7% | 34.7% | 29.5% | 0.90% |
+| (a) running Bible, m 0.9 | B | 1,691 | -26.7% | 55.2% | -18.7% | +0.204 | 4/5 | 98.96% | 70.6% | 63.3% | 53.9% | 1.26% |
+| (a) running Bible, m 1 | B | 1,611 | -30.2% | 55.2% | -18.7% | +0.208 | 3/5 | 98.99% | 70.6% | 70.6% | 60.2% | 1.27% |
+| (d) same chapter on both leaves, m 0 | B | 2,055 | -10.9% | 58.7% | -13.5% | +0.229 | 5/5 | 99.48% | 76.7% | 0.0% | 0.0% | 0.00% |
+| (d) same chapter on both leaves, m 0.5 | B | 1,843 | -20.1% | 54.6% | -19.5% | +0.203 | 5/5 | 99.32% | 76.6% | 37.6% | 34.5% | 0.59% |
+| (d) same chapter on both leaves, m 0.9 | B | 1,615 | -30.0% | 50.2% | -26.0% | +0.181 | 3/5 | 99.38% | 76.6% | 68.7% | 63.1% | 0.74% |
+| (d) same chapter on both leaves, m 1 | B | 1,562 | -32.3% | 48.4% | -28.7% | +0.189 | 4/5 | 99.27% | 76.6% | 76.6% | 70.2% | 0.74% |
+
+## The 12 T448 traits, (a) running Bible, section A
+
+Median value over five seeds, with the seeds that miss the Voynich band in brackets. Voynich value in the first column.
+
+| Trait | Voynich | m 0 | m 0.5 | m 0.9 | m 1 |
+|---|---:|---:|---:|---:|---:|
+| edge | 0.119 | 0.0936 (0) | 0.0839 (3) | 0.0888 (3) | 0.0819 (4) |
+| R | 0.0845 | 0.0611 (4) | 0.0546 (5) | 0.0546 (5) | 0.05 (5) |
+| reset | 0.00494 | -0.012 (0) | 0.108 (1) | 0.288 (5) | 0.34 (5) |
+| wordmi | 0.06 | 0.13 (5) | 0.294 (5) | 0.534 (5) | 0.605 (5) |
+| near | 0.249 | 0.27 (1) | 0.205 (2) | 0.056 (5) | 0.0362 (5) |
+| oneedit | 0.999 | 0.978 (0) | 0.96 (0) | 0.937 (0) | 0.916 (0) |
+| halves | 0.189 | 0.279 (5) | 0.301 (5) | 0.334 (5) | 0.335 (5) |
+| drift | 0.267 | 0.317 (0) | 0.366 (0) | 0.42 (0) | 0.44 (0) |
+| types | 2.97e+03 | 2.77e+03 (0) | 2.5e+03 (0) | 2.19e+03 (4) | 2.1e+03 (5) |
+| MF | 0.775 | 0.742 (0) | 0.747 (0) | 0.744 (0) | 0.749 (0) |
+| CV | 0.39 | 0.418 (0) | 0.423 (0) | 0.42 (0) | 0.417 (0) |
+| Rlast | 0.491 | 0.622 (3) | 0.637 (5) | 0.658 (5) | 0.685 (5) |
+| traits missed, median | - | 4 | 5 | 7 | 8 |
+
+## The 12 T448 traits, (a) running Bible, section B
+
+Median value over five seeds, with the seeds that miss the Voynich band in brackets. Voynich value in the first column.
+
+| Trait | Voynich | m 0 | m 0.5 | m 0.9 | m 1 |
+|---|---:|---:|---:|---:|---:|
+| edge | 0.225 | 0.2 (0) | 0.183 (0) | 0.188 (1) | 0.192 (2) |
+| R | 0.138 | 0.131 (0) | 0.119 (0) | 0.122 (0) | 0.12 (0) |
+| reset | 0.0136 | 0.0235 (0) | 0.0685 (0) | 0.196 (5) | 0.254 (4) |
+| wordmi | 0.0817 | 0.183 (5) | 0.306 (5) | 0.493 (5) | 0.55 (5) |
+| near | 0.294 | 0.217 (3) | 0.139 (5) | 0.0675 (5) | 0.0456 (5) |
+| oneedit | 0.997 | 0.982 (0) | 0.978 (0) | 0.964 (0) | 0.96 (0) |
+| halves | 0.259 | 0.384 (5) | 0.398 (5) | 0.412 (5) | 0.42 (5) |
+| drift | 0.255 | 0.305 (1) | 0.309 (0) | 0.323 (0) | 0.326 (0) |
+| types | 2.31e+03 | 2.05e+03 (0) | 1.85e+03 (0) | 1.69e+03 (5) | 1.61e+03 (5) |
+| MF | 0.814 | 0.766 (0) | 0.767 (0) | 0.773 (0) | 0.776 (0) |
+| CV | 0.354 | 0.358 (0) | 0.36 (0) | 0.366 (0) | 0.362 (0) |
+| Rlast | 0.615 | 0.554 (0) | 0.576 (0) | 0.604 (0) | 0.615 (0) |
+| traits missed, median | - | 3 | 3 | 5 | 5 |
+
+## The 12 T448 traits, (d) same chapter on both leaves, section A
+
+Median value over five seeds, with the seeds that miss the Voynich band in brackets. Voynich value in the first column.
+
+| Trait | Voynich | m 0 | m 0.5 | m 0.9 | m 1 |
+|---|---:|---:|---:|---:|---:|
+| edge | 0.119 | 0.0972 (0) | 0.0851 (5) | 0.0875 (3) | 0.0825 (4) |
+| R | 0.0845 | 0.0628 (3) | 0.0555 (5) | 0.0564 (4) | 0.053 (4) |
+| reset | 0.00494 | 0.0574 (2) | 0.111 (2) | 0.346 (5) | 0.491 (5) |
+| wordmi | 0.06 | 0.123 (5) | 0.239 (5) | 0.458 (5) | 0.511 (5) |
+| near | 0.249 | 0.295 (2) | 0.227 (1) | 0.192 (1) | 0.299 (1) |
+| oneedit | 0.999 | 0.977 (0) | 0.946 (0) | 0.936 (0) | 0.92 (0) |
+| halves | 0.189 | 0.273 (5) | 0.296 (5) | 0.322 (5) | 0.319 (5) |
+| drift | 0.267 | 0.404 (0) | 0.406 (0) | 0.402 (0) | 0.439 (0) |
+| types | 2.97e+03 | 2.8e+03 (0) | 2.53e+03 (0) | 2.28e+03 (1) | 2.18e+03 (4) |
+| MF | 0.775 | 0.736 (0) | 0.739 (0) | 0.737 (0) | 0.738 (0) |
+| CV | 0.39 | 0.417 (0) | 0.424 (0) | 0.422 (0) | 0.422 (0) |
+| Rlast | 0.491 | 0.606 (2) | 0.622 (4) | 0.655 (5) | 0.648 (4) |
+| traits missed, median | - | 4 | 5 | 6 | 7 |
+
+## The 12 T448 traits, (d) same chapter on both leaves, section B
+
+Median value over five seeds, with the seeds that miss the Voynich band in brackets. Voynich value in the first column.
+
+| Trait | Voynich | m 0 | m 0.5 | m 0.9 | m 1 |
+|---|---:|---:|---:|---:|---:|
+| edge | 0.225 | 0.198 (0) | 0.18 (0) | 0.169 (2) | 0.175 (1) |
+| R | 0.138 | 0.128 (0) | 0.12 (0) | 0.112 (0) | 0.114 (0) |
+| reset | 0.0136 | 0.024 (0) | 0.0679 (0) | 0.204 (3) | 0.194 (5) |
+| wordmi | 0.0817 | 0.179 (5) | 0.281 (5) | 0.473 (5) | 0.528 (5) |
+| near | 0.294 | 0.216 (3) | 0.171 (5) | 0.132 (5) | 0.137 (5) |
+| oneedit | 0.997 | 0.981 (0) | 0.968 (0) | 0.946 (0) | 0.939 (0) |
+| halves | 0.259 | 0.377 (5) | 0.391 (5) | 0.414 (5) | 0.42 (5) |
+| drift | 0.255 | 0.314 (0) | 0.364 (0) | 0.339 (0) | 0.36 (0) |
+| types | 2.31e+03 | 2.06e+03 (0) | 1.84e+03 (0) | 1.62e+03 (4) | 1.56e+03 (5) |
+| MF | 0.814 | 0.756 (0) | 0.759 (0) | 0.767 (0) | 0.771 (0) |
+| CV | 0.354 | 0.357 (0) | 0.359 (0) | 0.349 (0) | 0.347 (0) |
+| Rlast | 0.615 | 0.552 (0) | 0.573 (0) | 0.593 (0) | 0.598 (0) |
+| traits missed, median | - | 3 | 3 | 5 | 5 |
+
+## Verdict rule, arm (a)
+
+| m | Median | Seeds at or below -7.72 | Types in 10% (A, B) | Singletons in 10% (A, B) | Edge in band (A, B) |
+|---:|---:|---:|---|---|---|
+| 0 | -0.10 | 0/5 | yes, no | yes, no | yes, yes |
+| 0.5 | +0.32 | 0/5 | no, no | yes, no | no, yes |
+| 0.9 | -0.80 | 0/5 | no, no | yes, no | no, yes |
+| 1 | -0.22 | 0/5 | no, no | no, no | no, no |
+
+- Poured Latin for arm (a) reaches -3.39; the favored bar is -7.72. The bar is out of reach for arm (a) even with every word identical.
+- Arm (d) at m 1 reaches -8.16 against poured Latin's -14.09.
+- Arm (a) medians run from -0.80 to +0.32; the refuting line is -5.12.
+- **refuted**.
+
+## Reading (exploratory, decides nothing beyond the rule)
+
+- **Arm (a) cannot show the effect.** Poured Latin, every word identical, gives -3.39 on the running Bible, so two
+  leaves reading consecutive Bible verses share too little vocabulary to reach -7.72 whatever the spelling. The
+  codebook gives nothing there (medians -0.80 to +0.32, no better than m 0). The rule's refuting line follows from
+  that, but it is not evidence against a codebook as such.
+- **Arm (d) is where the codebook works, and it is costly.** With the same chapter on both leaves, partner excess
+  falls with m (-3.34, -4.94, -7.98, -8.16) and enters the Voynich band at m .9 and 1 on 3 of 5 seeds, against poured
+  Latin's -14.09. At m .9 and 1 these cost types (-30% to -32% of the Voynich in B, -23% to -27% in A), singletons
+  (-26% to -29% in B, -17% to -21% in A), word-pair MI (0.47 to 0.53 against 0.08 in B; 0.46 to 0.51 against 0.06 in A),
+  near-repeats in B (0.13 against 0.29) and the `reset` trait. Copying a word writes runs of identical cipher words, as
+  in T577.
+- **Baseline shift.** At m 0 the word-by-word cut gives fewer types than T609's cut across word boundaries (B 2,048
+  against 2,530 per 10k; A 2,766 against 3,250) and B singletons 59.1% against T609's 60.4%. B types and singletons are
+  already 11% and 13% under the Voynich with no codebook, so the rule's 10% clause cannot be met in B at any m. The
+  partner-excess controls hold, and arm (a) does not move, so this does not change the verdict.
+- **Reader.** Lowest 98.78% (A, m 1, arm (a)); refreshed pieces (a stored spelling the revised tables no longer give)
+  are 0.6% to 2.0% of pieces.
+- **Junction.** A copied word keeps the first glyph it had when first written, so the previous word's last glyph no
+  longer steers it. The edge trait falls from 5/5 seeds kept at m 0 to 1/5 (A) and 3/5 (B) at m 1 in arm (a).
+- **Lead.** A scribe spelling each word the same way reaches the Voynich's partner level only when the leaves of a
+  sheet carry the same words, and then at the price of word types, one-offs and the word-pair statistics. Partner
+  likeness at the Voynich's level with the Voynich's type count therefore needs a source whose leaves share words
+  without a codebook (the same words in a different letter order? shared formulae?), or a partial codebook that spares
+  one-off words (copying only the commonest words, not tested).
