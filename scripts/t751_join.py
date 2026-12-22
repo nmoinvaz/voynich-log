@@ -209,6 +209,68 @@ def run_score(repo, dl, out, name):
     print(json.dumps(dict(sample=name, primary=res, beside=beside, splits=splits)))
 
 
+def run_report(out):
+    sc = {n: json.loads((out / f"score_{n}.json").read_text()) for n in SAMPLES}
+    po = {n: json.loads((out / f"post_{n}.json").read_text()) for n in SAMPLES}
+    gate = (out / "gate.md").read_text().strip().splitlines()[-1]
+    f = lambda v: f"{v:+.4f}"  # noqa: E731
+    t = ["# T751 · Tables", "", f"{gate} Every estimate below is descriptive; the call is untestable.", "",
+         "## Inventory", "", "| Sample | Lines | Pages | ZL gaps | ZL doubtful | IT2a joins | Inner positions | IT2a inner cuts |",
+         "|---|---|---|---|---|---|---|---|"]
+    for n, x in sc.items():
+        t.append(f"| {n} | {x['lines']} | {x['pages']} | {x['gaps']} | {x['zl_marks']} | {x['joins']} | {x['positions']} | {x['cuts']} |")
+    t += ["", "## Frame", "", "| Frame lines | Readable in both | Matched glyph string |", "|---|---|---|"]
+    a = sc["All"]["audit"]
+    t.append(f"| {a['Frame']} | {a['Readable']} | {a['Matched']} |")
+    t += ["", "## Correlations", "", "| Sample | Statistic | Pairs | Spearman | Null mean | Upper-p |", "|---|---|---|---|---|---|"]
+    for n, x in sc.items():
+        r = x["primary"]
+        t.append(f"| {n} | IT2a join vs ZL doubtful, matched gaps (decides) | {r['kept']} | {f(r['rho'])} | {f(r['null'])} | {r['p']:.4f} |")
+        for k, r in x["beside"].items():
+            t.append(f"| {n} | IT2a join vs {k} | {r['kept']} | {f(r['rho'])} | {f(r['null'])} | {r['p']:.4f} |")
+        r = x["splits"]
+        t.append(f"| {n} | IT2a inner-cut rate vs ZL doubtful | {r['kept']} | {f(r['rho'])} | {f(r['null'])} | {r['p']:.4f} |")
+        t.append(f"| {n} | ZL doubtful vs GC2a, matched ZL and T745 GC2a, no test | {x['primary']['kept']} | {f(x['zl_vs_gc'])} | | |")
+    t += ["", "## Post hoc: joins at ZL period gaps only", "",
+          "Not in the plan, and the gate did not cover it. IT2a joins among ZL gaps without a comma, exchanged within the line, against ZL's doubtful rate.", "",
+          "| Sample | Comma gaps | Joined | Period gaps | Joined | Pairs | Spearman | Null mean | Upper-p |", "|---|---|---|---|---|---|---|---|---|"]
+    for n, x in po.items():
+        t.append(f"| {n} | {x['comma_gaps']} | {x['comma_joins']} | {x['period_gaps']} | {x['period_joins']} | {x['kept']} | {f(x['rho'])} | {f(x['null'])} | {x['p']:.4f} |")
+    t += ["", "## All pairs", "", "Pairs with at least 30 ZL gaps on matched lines, sample All, in order of ZL doubtful rate.", "",
+          "| Left | Right | ZL gaps | ZL doubtful % | IT2a join % | Exchange join % | GC2a doubtful % | GC2a gaps | Inner positions | IT2a inner cut % |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    for x in sorted((x for x in sc["All"]["pairs"] if x["gaps"] >= MIN), key=lambda x: -x["doubtful"]):
+        t.append(f"| {x['left']} | {x['right']} | {x['gaps']} | {100*x['doubtful']:.1f} | {100*x['join']:.1f} | {100*x['expected']:.1f} | "
+                 f"{100*x['gc']:.1f} | {x['gc_gaps']} | {x['positions']} | {100*x['split']:.1f} |")
+    (out / "tables.md").write_text("\n".join(t)+"\n")
+    print("\n".join(t))
+
+
+def run_post(repo, dl, out, name):
+    """Post hoc: IT2a joins among ZL period gaps only, exchanged within the line, against ZL's doubtful rate."""
+    lines, _ = build(repo, dl)
+    s = sample(lines, name)
+    zl_rate, n = rates(s["pairs"], s["flags"])
+    period = ~s["flags"]
+    sizes, lo = [], 0
+    for size in s["sizes"]:
+        sizes.append(int((~s["flags"][lo:lo+size]).sum()))
+        lo += size
+    pairs, join = s["pairs"][period], s["join"][period]
+    pn = np.bincount(pairs, minlength=PAIRS)
+    keep = (n >= MIN) & (pn >= MIN)
+    sim = exchanged(pairs, [x for x in sizes], join, Random(SEED))
+    rho, null, p = correlate(sim, zl_rate, keep)
+    commas = s["flags"]
+    (out / f"post_{name}.json").write_text(json.dumps(dict(
+        sample=name, comma_gaps=int(commas.sum()), comma_joins=int(s["join"][commas].sum()),
+        period_gaps=int(period.sum()), period_joins=int(join.sum()), kept=int(keep.sum()),
+        rho=float(rho), null=float(null.mean()), p=float(p),
+        pairs=[dict(pair=k, gaps=int(pn[k]), join=float(sim[0, k]), expected=float(sim[1:, k].mean()),
+                    doubtful=float(zl_rate[k])) for k in range(PAIRS)]), indent=1))
+    print(name, rho, null.mean(), p, int(keep.sum()))
+
+
 if __name__ == "__main__":
     repo, dl, out = Path(ARGS[1]), Path(ARGS[4]), Path(ARGS[5])
     out.mkdir(parents=True, exist_ok=True)
@@ -220,5 +282,9 @@ if __name__ == "__main__":
         run_gate(repo, dl, out, int(POS[1]))
     elif phase == "gate_report":
         run_gate_report(out)
+    elif phase == "report":
+        run_report(out)
+    elif phase == "post":
+        run_post(repo, dl, out, POS[1])
     elif phase == "score":
         run_score(repo, dl, out, POS[1])
