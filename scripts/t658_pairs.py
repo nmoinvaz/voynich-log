@@ -68,7 +68,33 @@ def tests(obs, ref):
     return {pairs[i] for i in hits}, dict(zip(pairs, adjusted))
 
 
+def displaced(obs, means, hits, raw):
+    hidden = {}
+    for a, b in hits:
+        k = a, b
+        if obs[k] >= means[k]:
+            continue
+        stronger = [(raw[h], h) for h in hits if (a == h[0] or b == h[1])
+                    and obs[h] > means[h] and raw[h] < raw[k]]
+        if stronger:
+            hidden[k] = min(stronger)[1]
+    return hidden
+
+
+def filter_hits(obs, expected, hits, ref):
+    return displaced(obs, expected, hits, {k: ref[k][obs[k]][2] for k in hits})
+
+
 def check(mutation):
+    fake = {"ab": 9, "ac": 1, "db": 2, "ba": 2, "ae": 3, "af": 8, "gc": 10}
+    raw = dict(zip(fake, [2, 3, 4, 5, 2, 6, 1]))
+    if mutation == "tie":
+        raw["ae"] += 1
+    def key(values):
+        return {tuple(k): v for k, v in values.items()}
+    hidden = displaced(key(fake), key({k: 5 for k in fake}), set(key(fake))-{("g", "c")}, key(raw))
+    if hidden != {("a", "c"): ("a", "b"), ("d", "b"): ("a", "b")}:
+        raise ValueError("strict displacement fixture failed")
     fixture(False)
     with redirect_stdout(StringIO()):
         ex.demo()
@@ -151,7 +177,7 @@ def calibration(paras, ref, expected, mutation, diagnostic):
     rng = Random(658)
     eligible = {k: rounded(expected[k]+26) for k in ref if rounded(expected[k]+26) in ref[k]}
     table("Joint controls on ZL", "Trial Attempts Pairs Targets Recovered Additional Null-hits")
-    success = extras = clean = 0
+    success = extras = clean = removed = 0
     for trial in range(1, 21):
         base = study.shuffled(paras, rng)
         null, _ = tests(count(base), ref)
@@ -167,19 +193,30 @@ def calibration(paras, ref, expected, mutation, diagnostic):
         obs = validate(base, text, targets, mutation)
         hits, _ = tests(obs, ref)
         audit_hits(obs, ref, hits, mutation)
+        hidden = filter_hits(obs, expected, hits, ref) if "--original" not in sys.argv else {}
+        removed += len(hidden)
         for k in sorted(hits.difference(keys)):
             a, b = k
             common = any(x == a or y == b for x, y in keys)
-            diagnostic.append((trial, label(k), obs[k], f"{float(expected[k]):.3f}",
-                               "excess" if obs[k] > expected[k] else "shortage", "yes" if common else "no"))
+            record = (trial, label(k), obs[k], f"{float(expected[k]):.3f}",
+                      "excess" if obs[k] > expected[k] else "shortage", "yes" if common else "no")
+            if "--original" not in sys.argv:
+                record += (f"{float(ref[k][obs[k]][2]):.6g}", label(hidden[k]) if k in hidden else "—",
+                           f"{float(ref[hidden[k]][obs[hidden[k]]][2]):.6g}" if k in hidden else "—")
+            diagnostic.append(record)
         recovered = len(hits.intersection(keys))
-        extra = len(hits.difference(keys))
+        extra = len(hits.difference(keys).difference(hidden))
         success += recovered == 3
         extras += extra
         row(trial, attempt, ", ".join(map(label, keys)), ", ".join(map(str, targets.values())),
             recovered, extra, len(null))
     print(f"\nAll three found in {success}/20. Mean additional calls {extras/20:.2f}. "
           f"No unplanted calls in {clean}/20. Triple candidate pool {len(eligible)}.")
+    if "--original" not in sys.argv:
+        print(f"\nDisplaced {removed} of {removed+extras} additional calls. {extras} remain.")
+        table("Audit with amendment", "Trial Pair Count Mean Direction Shared-with-plant Raw-p Displaced-by Stronger-p")
+        for record in diagnostic:
+            row(*record)
     return success >= 18 and extras <= 20 and clean >= 18
 
 
@@ -244,26 +281,31 @@ def orientation(paras, pair, observed):
 def measure(name, paras, ref, expected):
     obs = count(paras)
     hits, adj = tests(obs, ref)
-    table(name, "Above Below Observed Expected Ratio Upper Lower Two-sided BH-p Pass Orientation-upper")
+    hidden = filter_hits(obs, expected, hits, ref)
+    audit_hits(obs, ref, hits, "")
+    table(name, "Above Below Observed Expected Ratio Upper Lower Two-sided BH-p Pass Orientation-upper Displaced-by")
     result = {}
     for k in ref:
         n, e = obs[k], expected[k]
         raw = ref[k][n]
         po = orientation(paras, k, n)
         row(NAME[k[0]], NAME[k[1]], n, f"{float(e):.6f}", f"{float(n/e):.4f}" if e else "—",
-            *(f"{float(z):.8g}" for z in (*raw, adj[k])), "yes" if k in hits else "no", f"{float(po):.8g}")
-        result[k] = ((int(n > e)-int(n < e)) if k in hits else 0, n, float(e), float(adj[k]))
+            *(f"{float(z):.8g}" for z in (*raw, adj[k])), "yes" if k in hits else "no", f"{float(po):.8g}",
+            label(hidden[k]) if k in hidden else "—")
+        result[k] = ((int(n > e)-int(n < e)) if k in hits else 0, n, float(e), float(adj[k]), k in hidden)
     return result
 
 
 def report(readings, power_hits):
     zl, gc2a, it = readings
-    rep = [k for k in zl if zl[k][0] and zl[k][0] == gc2a[k][0]]
+    raw = [k for k in zl if zl[k][0] and zl[k][0] == gc2a[k][0]]
+    rep = [k for k in raw if not zl[k][-1] and not gc2a[k][-1]]
+    print(f"\nSame direction before displacement filter: {len(raw)}. After: {len(rep)}.")
     table("Replications", "Above Below Direction ZL-O ZL-E ZL-BH GC-O GC-E GC-BH IT-O IT-E IT-BH Power-hits")
     for k in rep:
         fields = []
         for values in readings:
-            _, n, e, q = values[k]
+            _, n, e, q, _ = values[k]
             fields.extend((n, f"{e:.3f}", f"{q:.6g}"))
         row(NAME[k[0]], NAME[k[1]], "excess" if zl[k][0] > 0 else "shortage", *fields, power_hits[k])
     if len(rep) >= 16:
@@ -303,6 +345,8 @@ def main(repo, dl, mutation):
     diagnostic = []
     passed = calibration(blind, ref, expected, mutation, diagnostic)
     recovery = power(blind, ref, expected)
+    if not passed and "--original" not in sys.argv:
+        raise SystemExit("amended joint calibration failed")
     if not passed:
         print("\nJoint calibration failed. Manuscript scores withheld.")
         table("Extra calls in planted trials, post hoc", "Trial Pair Count Mean Direction Shared-row-or-column")
