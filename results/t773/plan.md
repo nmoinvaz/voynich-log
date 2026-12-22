@@ -37,3 +37,9 @@ Pairs by D bin and class, with expected reuse hits under exchange in parentheses
 - ZL3b B: 15,828 units, 139,888 pairs, 10,151 aligned. Bins in d1: 7-8, 9-10, 11-12 (two-above pairs exist only from D 7). Bins in d2: all five.
 - The two-above words exist only for early words of a line, so d1 rests on D 7 to 12 and the same-line words thin out past D 8.
 - Line-above and two-above words at one D come from different line lengths and positions. The inner-only variant and the aligned comparison are the checks on that.
+
+## Amendment 1 (before any observed reuse)
+
+The first gate run (output kept in `amend1/`) showed gate (b)'s plant was not neutral across classes. A unit took the word of one candidate drawn uniformly among its own pairs, so classes found in units with fewer pairs were planted more often: at line-above O/E 1.31 the same line stood at 1.43 and the line two above at 1.22 (ZL3b B; mean d2 -0.10 where the all-class plant should give 0). Distance-only clustering could not pass such a gate. The first run's calls (ZL3b B: line plant 15 line effect, all-class plant 12 distance) came from that plant.
+
+Both plants now draw a distance D uniformly from 3 to 12 for each unit and take the word D back with probability q when that pair exists, and, for the line plant, only when it stands in the line above, so every distance is planted at one rate whatever its class. The fixture checks the planted distances (uniform over 3 to 12) and that the all-class plant leaves the three classes' O/E within 0.12 of each other. Rule, calibration goal (line-above O/E 1.30), thresholds and calls are unchanged. No score has been computed.

@@ -87,8 +87,7 @@ def encode(us, voc, split_aligned=False):
              nU=np.bincount(uS, minlength=len(ust)).astype(float),
              P=np.array([sp[us[r[0]][0]] for r in rows], dtype=np.int64), npg=len(pg),
              cand=np.array([voc.id[r[1][0]] for r in rows], dtype=np.int64), Db=np.array([dbin(r[1][1]) for r in rows], dtype=np.int64),
-             Cl=np.array(cl, dtype=np.int64), ulow=np.array([voc.id[u[1]] for u in us], dtype=np.int64))
-    c["starts"] = np.flatnonzero(np.r_[True, unit[1:] != unit[:-1]]) if len(rows) else np.zeros(0, dtype=np.int64)
+             Cl=np.array(cl, dtype=np.int64), D=np.array([r[1][1] for r in rows], dtype=np.int64), ulow=np.array([voc.id[u[1]] for u in us], dtype=np.int64))
     return c
 
 
@@ -124,7 +123,8 @@ def included(N, a, b):
 
 def dmean(O, E, incl, a, b):
     """Mean over the included D bins of O/E(class a) minus O/E(class b); arrays (..., bins, classes)."""
-    r = O[..., incl, :] / E[..., incl, :]
+    with np.errstate(invalid="ignore", divide="ignore"):
+        r = O[..., incl, :] / E[..., incl, :]
     d = r[..., a].mean(-1) - r[..., b].mean(-1)
     return -d if MUTATE == "d1flip" else d
 
@@ -170,12 +170,11 @@ def exchange(c, rng):
 
 
 def plant(c, ulow, q, rng, which):
-    """With probability q a unit takes the word of one candidate chosen uniformly among its eligible pairs
-    (line: pairs in the line above; all: every pair)."""
+    """Each unit draws a distance D uniformly from 3..12; with probability q it takes the word D back when that pair exists
+    (line: only when the word is in the line above; all: whatever line it is in), so every distance is planted at one rate."""
+    d = rng.integers(DLO, DHI + 1, c["n_units"])
     elig = (c["Cl"] == 1) if (which == "line" and MUTATE != "plantall") else np.ones(len(c["Cl"]), dtype=bool)
-    rk = np.where(elig, rng.random(len(c["Cl"])), 2.0)
-    mn = np.minimum.reduceat(rk, c["starts"])
-    pick = (rk == np.repeat(mn, np.diff(np.r_[c["starts"], len(rk)]))) & elig
+    pick = elig & (c["D"] == d[c["unit"]]) if MUTATE != "plantrank" else elig & (c["D"] == d[c["unit"]] + 1)
     word = np.zeros(c["n_units"], dtype=np.int64)
     has = np.zeros(c["n_units"], dtype=bool)
     word[c["unit"][pick]] = c["cand"][pick]
@@ -470,13 +469,21 @@ def fixture():
         m = c["uS"] == s
         if sorted(ex[m]) != sorted(c["ulow"][m]):
             raise ValueError("exchange left its stratum")
+    ok = {u: set(c["cand"][(c["unit"] == u) & (c["Cl"] == 1)]) for u in range(300)}
     full = plant(c, c["ulow"], 1.0, np.random.default_rng(1), "line")
-    ok = {u: set(c["cand"][(c["unit"] == u) & (c["Cl"] == 1)]) for u in range(200)}
-    if any(full[u] not in ok[u] for u in range(200)):
+    ch = [u for u in range(300) if full[u] != c["ulow"][u]]
+    if len(ch) < 60 or any(full[u] not in ok[u] for u in ch):
         raise ValueError("line plant took a word outside the line above")
     allp = plant(c, c["ulow"], 1.0, np.random.default_rng(1), "all")
-    if sum(allp[u] in set(c["cand"][(c["unit"] == u) & (c["Cl"] != 1)]) and allp[u] not in ok[u] for u in range(200)) < 40:
+    if sum(allp[u] != c["ulow"][u] and allp[u] not in ok[u] for u in range(300)) < 60:
         raise ValueError("all-class plant skipped the other classes")
+    vz = R.Vocab([("z",)] + zipf)
+    dist = [(tuple(zipf[j]), d, 1, False) for u in range(2000) for d, j in zip(range(3, 13), np.random.default_rng(u).choice(len(zipf), 10, replace=False))]
+    dc = encode([(("p", 0, 0), ("z",), dist[10 * u:10 * u + 10]) for u in range(2000)], vz)
+    pw = plant(dc, dc["ulow"], 1.0, np.random.default_rng(2), "all")
+    got_d = [3 + [p[0] for p in dist[10 * u:10 * u + 10]].index(vz.words[pw[u]]) for u in range(2000) if pw[u] != dc["ulow"][u]]
+    if len(got_d) < 1950 or abs(np.mean(got_d) - 7.5) > .15 or sorted(set(got_d)) != list(range(3, 13)):
+        raise ValueError(f"plant distances differ: {len(got_d)} {np.mean(got_d)}")
     for which in ("line", "all"):
         q, got = calibrate(c, which)
         if abs(got - GOAL) > .03 or not 0 < q < 1:
@@ -486,7 +493,7 @@ def fixture():
         oe = [O[:, k].sum() / E[:, k].sum() for k in range(3)]
         if which == "line" and not (oe[1] > 1.2 and oe[0] < 1.1 and oe[2] < 1.1):
             raise ValueError(f"line plant shape differs: {oe}")
-        if which == "all" and not (oe[0] > 1.1 and oe[2] > 1.1):
+        if which == "all" and not (oe[0] > 1.1 and oe[2] > 1.1 and max(oe) - min(oe) < .12):
             raise ValueError(f"all-class plant shape differs: {oe}")
     v = R.Vocab([("a",), ("b",), ("c",)])
     h = encode([(("p", 0, 0), ("a",), [(("a",), 3, 0, False)]), (("p", 0, 0), ("b",), [(("c",), 3, 0, False)])], v)

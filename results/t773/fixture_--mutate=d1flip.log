@@ -1,7 +1,7 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 504, in <module>
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 511, in <module>
     fixture()
     ~~~~~~~^^
-  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 447, in fixture
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 446, in fixture
     raise ValueError(f"d differs: {d1} {want1} {d2} {want2}")
 ValueError: d differs: -2.0 2.0 -4.0 4.0
