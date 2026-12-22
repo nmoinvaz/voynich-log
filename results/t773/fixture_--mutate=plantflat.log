@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 505, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 491, in fixture
+    raise ValueError(f"all-class plant shape differs: {oe}")
+ValueError: all-class plant shape differs: [np.float64(1.332574058149107), np.float64(1.2957347501653318), np.float64(2.126696446110898)]

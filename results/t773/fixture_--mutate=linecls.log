@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 505, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t773_distance.py", line 425, in fixture
+    raise ValueError(f"pairs differ from the brute-force walk: {len(us)} {len(want)}")
+ValueError: pairs differ from the brute-force walk: 33 33
