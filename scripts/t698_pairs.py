@@ -100,7 +100,7 @@ def gate(repo, dl, keys):
 
 
 def data_rows(text):
-    return [[c.strip() for c in s.split("|")[1:-1]] for s in text.splitlines() if s.startswith("| ")][2:]
+    return [[c.strip() for c in s.split("|")[1:-1]] for s in text.splitlines() if s.startswith("|")][2:]
 
 
 def saved_gate(key):
@@ -188,6 +188,13 @@ if __name__ == "__main__":
     mode = sys.argv[5]
     fault = next((a[9:] for a in sys.argv if a.startswith("--mutate=")), "")
     fixtures(fault)
+    if mode != "gate":
+        sample = "| x |\n|---|\n| a |"
+        require(data_rows(sample) == data_rows(sample.replace("|---|", "| --- |")) == [["a"]],
+                "table header mismatch")
+        for counts, expected in (([7, 7], "Unpowered"), ([0, 1, 2], "Holds"),
+                                 ([0, 0, 7, 0], "Fails"), ([0, 0, 7, 0, 0], "Mixed")):
+            require(verdict(counts) == expected, "decision boundary")
     if mode == "gate":
         gate(Path(sys.argv[1]), Path(sys.argv[4]), sys.argv[6:] or ["ZL3b", *KEYS])
     elif mode == "freeze":
