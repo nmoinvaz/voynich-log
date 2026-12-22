@@ -1,0 +1,11 @@
+step,source,T965 convention,plan default,count (ZL/IT/GC/FG/CD),effect
+pages with no unit in the page table,t965_score.score,listed with zeros,not listed,4/3/3/0/0,rows only
+rate of an empty page or locator,t965_score.summarize,blank,not reported,0/1/0/3/2,rows only
+rate format,t965_score.summarize,"percent, 6 decimals",not reported,-,exact counts decide
+! target as well as ! predecessor,t965_score.summarize,both counted,both listed,0/1/1/0/0 ! loci,0 units
+found_other,t965_score.score,units with a missing target printed elsewhere,editions listed per failure,0/2/2/17/43,equals failures
+edition order in found_in,t962_gate.EXPECTED,ZL IT GC FG CD,FG CD ZL IT GC,-,string only
+target of number 1,t965_gate.links,look up number 0,same,0/0/0/0/0 loci numbered 0,none
+correct link,t965_gate.links,preceding record is the target record,preceding number is n-1,0/0/0/0/0 repeated keys,none
+page names,t965_gate.LOCUS,f followed by word characters,any name,0/0/0/0/0 other names,none
+empty locus text,t965_gate.LOCUS,counted,same,0/0/0/0/0,as T965
