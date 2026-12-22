@@ -1,0 +1,24 @@
+check,reading,t843_value,recount_plan_literal_V1,recount_T843_reading_V4V7,pass_plan_literal,pass_T843_reading,where
+paragraphs >=10 words,ZL3b,261,263,261,no,yes,scripts/t843_menzerath.py:32 and :34 (fRos page dropped)
+paragraphs >=10 words,IT2a,262,262,262,yes,yes,
+kept paragraphs / strata,ZL3b,236 / 6,238 / 6,236 / 6,no,yes,scripts/t843_menzerath.py:32 and :34
+kept paragraphs / strata,IT2a,236 / 6,236 / 6,236 / 6,yes,yes,
+strata sizes (B|B C|B H|A H|B P|A S|B),ZL3b,34 10 99 32 36 25,34 12 99 32 36 25,34 10 99 32 36 25,no,yes,scripts/t843_menzerath.py:32 and :34
+strata sizes,IT2a,34 10 99 32 36 25,34 10 99 32 36 25,34 10 99 32 36 25,yes,yes,
+combined rho,ZL3b,-0.3176,-0.2004,-0.3176,no,yes,scripts/t843_menzerath.py:36 (<-> removed so words join) and :32/:34 (fRos)
+combined rho,IT2a,-0.3032,-0.1965,-0.3032,no,yes,scripts/t843_menzerath.py:36 (<-> removed so words join)
+restricted rho,ZL3b,-0.3180,-0.2371,-0.3180,no,yes,scripts/t843_menzerath.py:36
+restricted rho,IT2a,-0.3271,-0.2479,-0.3271,no,yes,scripts/t843_menzerath.py:36
+n_restricted (as reported),ZL3b,250,250,250,yes,yes,scripts/t843_menzerath.py:308 (count before stratum filter; rho uses 228)
+n_restricted (as reported),IT2a,249,249,249,yes,yes,scripts/t843_menzerath.py:308 (rho uses 228)
+split: lines,ZL3b,-0.1403,-0.0320,-0.1403,no,yes,
+split: lines,IT2a,-0.1585,-0.0611,-0.1585,no,yes,
+split: words per line,ZL3b,-0.3006,-0.3217,-0.3006,no,yes,
+split: words per line,IT2a,-0.2487,-0.2630,-0.2487,no,yes,
+language A / B beside rho,ZL3b,-0.3237 / -0.3087,not run,-0.3237 / -0.3087,n/a,yes,
+language A / B beside rho,IT2a,-0.2900 / -0.3221,not run,-0.2900 / -0.3221,n/a,yes,
+p_neg (my 10000 draws),both,0.0001,0.0014 / 0.0016,0.0001 / 0.0001,yes,yes,
+95% interval,ZL3b,-0.4424 -0.1883,-0.328 -0.063,-0.4464 -0.1859,no,yes,bootstrap noise only
+95% interval,IT2a,-0.4233 -0.1723,-0.328 -0.068,-0.4233 -0.1757,no,yes,bootstrap noise only
+set iteration order,both,sorted everywhere,,,n/a,yes,scripts/t843_menzerath.py:82 :130 :137 :165 sorted(set(...)); no unsorted set or hash use
+stratum filter (>=8),both,applied in blocks(),,,n/a,yes,scripts/t843_menzerath.py:82 at scoring only; permute_within and rank_frac (:130 :137) keep small strata (gates only)
