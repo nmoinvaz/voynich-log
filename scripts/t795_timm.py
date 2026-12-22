@@ -150,7 +150,7 @@ if __name__ == "__main__":
         with ProcessPoolExecutor(4) as ex:
             for r, s, d in ex.map(gate_text, [(ivtff, out, r, s) for s in seeds()]): print(r, s, d, flush=True)
     elif phase == "score":
-        need(out); t790 = json.loads((out.parent / "t790/score.json").read_text()); cells = {}
+        need(out); t790 = json.loads((out.parent / "t790/score.json").read_text())["cells"]
         with ProcessPoolExecutor(4) as ex: runs = list(ex.map(observed, [(ivtff, out, r, s) for r in P.READINGS for s in seeds()]))
         voy = {r: {c: dict(X=t790[r][c]["X"], null_mean=t790[r][c]["null_mean"], rel=(t790[r][c]["X"] - t790[r][c]["null_mean"]) / t790[r][c]["null_mean"]) for c in P.CELLS} for r in P.READINGS}
         thresh = voy[VERDICT[0]][VERDICT[1]]["rel"]
