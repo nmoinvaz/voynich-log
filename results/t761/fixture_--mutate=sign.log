@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t761_trend.py", line 287, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t761_trend.py", line 154, in fixture
+    raise ValueError(f"verdict fixture differs: {got}")
+ValueError: verdict fixture differs: ['nearby-glance', 'mixed', 'no trend', 'mixed', 'no trend', 'nearby-glance', 'nearby-glance', 'mixed']

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t761_trend.py", line 287, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t761_trend.py", line 134, in fixture
+    raise ValueError(f"bin edges differ: {g} {w}")
+ValueError: bin edges differ: [0, 0, 0, 1, 2, 2, 3, 3, 4, 4] [0, 1, 2, 3, 4, 4]
