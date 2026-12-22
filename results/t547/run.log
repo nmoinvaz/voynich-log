@@ -1,0 +1,80 @@
+## T547 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. k unbounded against T544 B seed 660: lines byte-identical, layout byte-identical; reader 99.30% (T544 reported 99.30%).
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+3. T529 ratio on the Voynich: A 0.95, B 1.09 (pass)
+4. Adjacent pairs joining regular, Voynich: A 8.2%, B 6.8% (pass)
+5. Reader on the control text, k 2: 99.59% (pass); words over the cap: 0.
+5. Reader on the control text, k 3: 99.54% (pass); words over the cap: 0.
+   T544's ten verdict texts regenerated to count half-units, identical: True.
+wrote ('grid', 'B', 2, 481) (0.9942, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1234, 'no space': 10355, 'forced': 3158, 'forced before a whole word': 91, 'tokens': 23018, 'half units': {'1': 2294, '2': 20724}, 'pieces': {'1': 12663, '2': 10355}})
+wrote ('grid', 'B', 2, 480) (0.995, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1209, 'no space': 10386, 'forced': 3218, 'forced before a whole word': 91, 'tokens': 23010, 'half units': {'1': 2252, '2': 20758}, 'pieces': {'1': 12624, '2': 10386}})
+wrote ('grid', 'B', 2, 482) (0.9951, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1263, 'no space': 10367, 'forced': 3269, 'forced before a whole word': 91, 'tokens': 23024, 'half units': {'1': 2286, '2': 20738}, 'pieces': {'1': 12657, '2': 10367}})
+wrote ('grid', 'B', 3, 480) (0.9942, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2550, 'no space': 11206, 'forced before a whole word': 1387, 'forced': 1447, 'tokens': 23058, 'half units': {'1': 3139, '2': 17992, '3': 1927}, 'pieces': {'1': 12776, '2': 9358, '3': 924}})
+wrote ('grid', 'B', 3, 481) (0.9934, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2608, 'no space': 11160, 'forced': 1474, 'forced before a whole word': 1341, 'tokens': 23049, 'half units': {'1': 3220, '2': 17879, '3': 1950}, 'pieces': {'1': 12822, '2': 9294, '3': 933}})
+wrote ('grid', 'B', 3, 482) (0.9949, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 2594, 'no space': 11173, 'forced before a whole word': 1414, 'forced': 1475, 'tokens': 23049, 'half units': {'1': 3202, '2': 17893, '3': 1954}, 'pieces': {'1': 12812, '2': 9301, '3': 936}})
+
+| Arm | Section | k | Seed | Recovered | Lines read with skips | Over cap | Shared | Edges changed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| grid | B | 2 | 480 | 99.50% | 0 | 0 | 0 | 0 |
+| grid | B | 2 | 481 | 99.42% | 0 | 0 | 0 | 0 |
+| grid | B | 2 | 482 | 99.51% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 480 | 99.42% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 481 | 99.34% | 0 | 0 | 0 | 0 |
+| grid | B | 3 | 482 | 99.49% | 0 | 0 | 0 | 0 |
+scored ('grid', 'B', 2, 481) 3 ['edge', 'R', 'wordmi'] 0.494 0.523 2344 0.357
+scored ('grid', 'B', 2, 480) 3 ['edge', 'R', 'wordmi'] 0.489 0.524 2528 0.362
+scored ('grid', 'B', 2, 482) 3 ['edge', 'R', 'wordmi'] 0.48 0.529 2560 0.352
+scored ('grid', 'B', 3, 480) 5 ['edge', 'R', 'wordmi', 'near', 'types'] 0.587 0.644 2988 0.394
+scored ('grid', 'B', 3, 481) 4 ['edge', 'R', 'wordmi', 'near'] 0.6 0.639 2872 0.393
+scored ('grid', 'B', 3, 482) 4 ['edge', 'R', 'near', 'types'] 0.545 0.639 3064 0.384
+
+Caps with all three readings at 99% or more: [2, 3]. Eligible (split share within 25%): [2]. With types per 10k within 25%: [2].
+chosen k 2 {'2': {'split': 0.4885110294117647, 'types': 2528.0}, '3': {'split': 0.5866394399066511, 'types': 2988.0}}
+wrote ('verdict', 'B', 2, 690) (0.9938, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1183, 'no space': 10451, 'forced': 3205, 'forced before a whole word': 102, 'tokens': 23028, 'half units': {'1': 2182, '2': 20846}, 'pieces': {'1': 12577, '2': 10451}})
+wrote ('verdict', 'B', 2, 691) (0.9966, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1238, 'no space': 10375, 'forced': 3156, 'forced before a whole word': 83, 'tokens': 23019, 'half units': {'1': 2272, '2': 20747}, 'pieces': {'1': 12644, '2': 10375}})
+wrote ('verdict', 'B', 2, 692) (0.9935, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1246, 'no space': 10363, 'forced': 3266, 'forced before a whole word': 75, 'tokens': 23031, 'half units': {'1': 2296, '2': 20735}, 'pieces': {'1': 12668, '2': 10363}})
+wrote ('verdict', 'B', 2, 693) (0.9956, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1196, 'no space': 10444, 'forced': 3206, 'forced before a whole word': 79, 'tokens': 23026, 'half units': {'1': 2190, '2': 20836}, 'pieces': {'1': 12582, '2': 10444}})
+wrote ('verdict', 'A', 2, 690) (0.9937, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 616, 'no space': 5128, 'forced': 1546, 'forced before a whole word': 51, 'tokens': 11204, 'half units': {'1': 1126, '2': 10078}, 'pieces': {'1': 6076, '2': 5128}})
+wrote ('verdict', 'B', 2, 694) (0.9946, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 1203, 'no space': 10419, 'forced': 3188, 'forced before a whole word': 87, 'tokens': 23021, 'half units': {'1': 2216, '2': 20805}, 'pieces': {'1': 12602, '2': 10419}})
+wrote ('verdict', 'A', 2, 691) (0.9943, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 622, 'no space': 5127, 'forced': 1524, 'forced before a whole word': 39, 'tokens': 11207, 'half units': {'1': 1128, '2': 10079}, 'pieces': {'1': 6080, '2': 5127}})
+wrote ('verdict', 'A', 2, 692) (0.993, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 611, 'no space': 5129, 'forced': 1606, 'forced before a whole word': 35, 'tokens': 11209, 'half units': {'1': 1128, '2': 10081}, 'pieces': {'1': 6080, '2': 5129}})
+wrote ('verdict', 'A', 2, 693) (0.9943, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 576, 'no space': 5183, 'forced': 1607, 'forced before a whole word': 39, 'tokens': 11213, 'half units': {'1': 1052, '2': 10161}, 'pieces': {'1': 6030, '2': 5183}})
+wrote ('verdict', 'A', 2, 694) (0.9947, 0, {'several meeting points': 0, 'no meeting point': 0, 'pair split': 563, 'no space': 5185, 'forced': 1525, 'forced before a whole word': 47, 'tokens': 11208, 'half units': {'1': 1046, '2': 10162}, 'pieces': {'1': 6023, '2': 5185}})
+
+| Arm | Section | k | Seed | Recovered | Lines read with skips | Over cap | Shared | Edges changed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| verdict | B | 2 | 690 | 99.38% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 691 | 99.66% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 692 | 99.35% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 693 | 99.56% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 694 | 99.46% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 690 | 99.37% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 691 | 99.43% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 692 | 99.30% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 693 | 99.43% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 694 | 99.47% | 0 | 0 | 0 | 0 |
+
+Verdict texts all read at 99% or more: True
+scored ('verdict', 'B', 2, 691) 4 ['edge', 'R', 'wordmi', 'halves'] 0.455 0.544 2554 0.351
+scored ('verdict', 'B', 2, 690) 2 ['R', 'wordmi'] 0.497 0.493 2311 0.355
+scored ('verdict', 'B', 2, 692) 2 ['R', 'wordmi'] 0.5 0.517 2435 0.361
+scored ('verdict', 'B', 2, 693) 3 ['R', 'wordmi', 'near'] 0.465 0.526 2528 0.356
+scored ('verdict', 'A', 2, 690) 5 ['edge', 'R', 'wordmi', 'near', 'halves'] 0.4 0.571 2377 0.355
+scored ('verdict', 'B', 2, 694) 3 ['edge', 'R', 'wordmi'] 0.475 0.517 2401 0.351
+scored ('verdict', 'A', 2, 691) 5 ['edge', 'R', 'wordmi', 'near', 'halves'] 0.346 0.581 2595 0.351
+scored ('verdict', 'A', 2, 692) 5 ['edge', 'R', 'wordmi', 'near', 'halves'] 0.343 0.579 2424 0.361
+scored ('verdict', 'A', 2, 693) 4 ['edge', 'R', 'wordmi', 'halves'] 0.326 0.594 2625 0.355
+scored ('verdict', 'A', 2, 694) 5 ['edge', 'R', 'wordmi', 'near', 'halves'] 0.334 0.563 2479 0.351
+verdict: undecided
