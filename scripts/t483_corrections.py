@@ -68,9 +68,10 @@ edit("mod idea", "T002", "script", "stage1.py, strict.py, round2.py, scan.py, fa
 edit("mod idea", "F002", "key_numbers", "held-out bits per letter, Voynich / surrogate, round 1: Latin m6 7.063 / 7.093, m7 7.430 / 7.189; Greek m6 8.234 / 8.249, m7 7.518 / 7.513; "
      "Greek numerals m9 8.512 / 8.603; known-key texts 3.45-3.89; bar .3; best gain with one row tag per word .265 (Latin m7), with glyph families .250 (Greek m6)", at(R + "t002_rounds.md", r"\| 1 \| lat \| 6"))
 edit("mod idea", "F002", "controls", "surrogate text (order-3 Markov chain of the Voynich); known-key texts recovered in round 1: Latin and Greek m6 and m7 in full, Greek numerals 8 of 9 base signs", "scripts/strict_raw.json (best key per control)")
-note("mod idea", "F002", "Note (T483): two variants failed their positive control, so they say nothing about the Voynich. Choosing the parsing by highest H2 ranked the true one 42 of 912 (Latin m6), 80 of 2,442 "
-     "(Greek numerals) and 24 of 912 (Greek m6). Word sum (one letter per word) read the Greek control at 7.75 bits by greedy search and 7.69 by annealing, against 3.83 under the true key. T479 (F701) later tested word sum",
-     f"{stage1}; {wsum}; {at(R + 't002_stage1.md', 'latin_m6')}; {at(C + 'f002_wordsum.txt', '7.69')}; F701")
+note("mod idea", "F002", "Note (T483): three parts failed their positive control, so they say nothing about the Voynich. Choosing the parsing by highest H2 ranked the true one 42 of 912 (Latin m6), 80 of 2,442 "
+     "(Greek numerals) and 24 of 912 (Greek m6). Word sum (one letter per word) read the Greek control at 7.75 bits by greedy search and 7.69 by annealing, against 3.83 under the true key. "
+     "Hebrew in alphabetical order (m6, m7): 581 and 166 wrong keys beat the true one in round 2. T479 (F701) later tested word sum",
+     f"{stage1}; {wsum}; {at(R + 't002_stage1.md', 'latin_m6')}; {at(C + 'f002_wordsum.txt', '7.69')}; {at(P, 'Hebrew alphabetical controls failed')}; scripts/round2_summary.json (better_than_truth); F701")
 
 # 3. Missing scripts
 inline = "scripts/t483_early_inline.py"
