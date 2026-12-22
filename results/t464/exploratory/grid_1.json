@@ -1,0 +1,107 @@
+[
+ {
+  "M1": 0.8380242065681496,
+  "tok": 0.5915891472868217,
+  "word": 0.7825594854951426,
+  "N": 860,
+  "V": 607.0333333333333,
+  "M1_min": 0.8218487394957983,
+  "M1_max": 0.8566929133858268,
+  "M1_sd": 0.009424406845033454,
+  "name": "p_suggest=0",
+  "setting": {
+   "p_suggest": 0,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8579772655327674,
+  "tok": 0.39848837209302324,
+  "word": 0.8161220928231914,
+  "N": 860,
+  "V": 399.3333333333333,
+  "M1_min": 0.8134715025906736,
+  "M1_max": 0.8897058823529411,
+  "M1_sd": 0.017769911087532703,
+  "name": "p_suggest=0.8",
+  "setting": {
+   "p_suggest": 0.8,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8428115027703657,
+  "tok": 0.4811240310077519,
+  "word": 0.791971051733704,
+  "N": 860,
+  "V": 490.9,
+  "M1_min": 0.8127572016460906,
+  "M1_max": 0.8635477582846004,
+  "M1_sd": 0.011594938215945295,
+  "name": "mix=equal thirds",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "equal thirds",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.8417998773149382,
+  "tok": 0.487015503875969,
+  "word": 0.792985235608154,
+  "N": 860,
+  "V": 497.5,
+  "M1_min": 0.8176229508196722,
+  "M1_max": 0.8729838709677419,
+  "M1_sd": 0.01213058742048084,
+  "name": "max_repeat=0",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 0,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.7264465930229344,
+  "tok": 0.27771317829457365,
+  "word": 0.619620507122214,
+  "N": 860,
+  "V": 328.76666666666665,
+  "M1_min": 0.6871165644171779,
+  "M1_max": 0.7633136094674556,
+  "M1_sd": 0.01850805753249804,
+  "name": "force_len=False",
+  "setting": {
+   "p_suggest": 0.3,
+   "mix": "default",
+   "p_reuse_last": 0,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "page",
+   "force_len": false
+  },
+  "seeds": 30
+ }
+]

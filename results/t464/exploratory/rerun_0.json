@@ -1,0 +1,44 @@
+[
+ {
+  "M1": 0.8670524104888858,
+  "tok": 0.40131782945736433,
+  "word": 0.8282670374283967,
+  "N": 860,
+  "V": 398.03333333333336,
+  "M1_min": 0.8425,
+  "M1_max": 0.887468030690537,
+  "M1_sd": 0.011051075347195004,
+  "name": "prod243_rerun",
+  "setting": {
+   "p_suggest": 0.8,
+   "mix": "equal thirds",
+   "p_reuse_last": 0.1,
+   "max_repeat": 3,
+   "can_follow": "curveline",
+   "source": "text",
+   "force_len": true
+  },
+  "seeds": 30
+ },
+ {
+  "M1": 0.867917644684972,
+  "tok": 0.4022480620155039,
+  "word": 0.8275401060844745,
+  "N": 860,
+  "V": 398.6,
+  "M1_min": 0.8453865336658354,
+  "M1_max": 0.889168765743073,
+  "M1_sd": 0.011243636772711754,
+  "name": "prod59_rerun",
+  "setting": {
+   "p_suggest": 0.8,
+   "mix": "equal thirds",
+   "p_reuse_last": 0.1,
+   "max_repeat": 1,
+   "can_follow": null,
+   "source": "text",
+   "force_len": true
+  },
+  "seeds": 30
+ }
+]
