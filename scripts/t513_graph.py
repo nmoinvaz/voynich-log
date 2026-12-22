@@ -20,7 +20,7 @@ def panel(y, key, ylabel):
                    xfmt=lambda v: f"{v:g}", yfmt=lambda v: f"{v:g}")
     svg.add(f'<rect x="{x}" y="{Y(1.25 * V[key]):.1f}" width="{w}" height="{Y(.75 * V[key]) - Y(1.25 * V[key]):.1f}" fill="{dg.INK_SOFT}" fill-opacity="0.08"/>')
     svg.add(f'<line x1="{x}" y1="{Y(V[key]):.1f}" x2="{x + w}" y2="{Y(V[key]):.1f}" stroke="{dg.INK}"/>')
-    svg.text(X(-.05), Y(V[key]) - 5, f"Voynich A {V[key]:+.3f} (band: within 25%)", size=11)
+    svg.text(X(1.07), Y(V[key]) - 5, f"Voynich A {V[key]:+.3f} (band: within 25%)", size=11, anchor="end")
     for i, (name, cells, col) in enumerate(series):
         for a, b in zip(cells, cells[1:]): svg.line(X(a["k"]), Y(a[key]), X(b["k"]), Y(b[key]), col, 2)
         for c in cells:
@@ -34,7 +34,9 @@ dg.caption(svg, 70, 24, "Ending-to-core chart on Currier A, with and without wor
 chosen = next(c for c in series[1][1] if c["k"] == R["chosen"])
 X, Y = panel(78, "wordmi", "word-pair MI excess (bits)")
 dg.callout(svg, X(chosen["k"]), Y(chosen["wordmi"]), f"chosen k = {chosen['k']:g}", dx=-150, dy=-20)
-dg.legend(svg, 670, 68, [(n, c) for n, _, c in series])
+for i, (name, _, col) in enumerate(series):
+    dg.marker(svg, "circle" if i else "diamond", 90 + 240 * i, 66, col, name)
+    svg.text(102 + 240 * i, 70, name, size=11, fill=dg.INK)
 X, Y = panel(400, "edge", "edge excess (bits)")
 dg.callout(svg, X(chosen["k"]), Y(chosen["edge"]), f"edge at k = {chosen['k']:g}", dx=-150, dy=30)
 print("series k wordmi edge misses")
