@@ -1,6 +1,6 @@
 # T483: record repairs
 
-`corrections.csv` holds 202 cell changes for `tasks.csv` and `findings.csv`. No verdict changes. Its old values match the ledger at a6ccd68.
+`corrections.csv` holds 203 cell changes for `tasks.csv` and `findings.csv`. No verdict changes. Its old values match the ledger at a6ccd68.
 
 ## Apply
 
@@ -11,7 +11,7 @@ python3 -I -B scripts/t483_apply.py results/t483/corrections.csv .          # ch
 python3 -I -B scripts/t483_apply.py results/t483/corrections.csv . --write  # all cells or none
 ```
 
-If a listed cell has changed since, the script names it and writes nothing. Rebuild the list with `scripts/t483_corrections.py . results/t483/corrections.csv`. The script passes its 10 tests on temporary copies (`apply_test.md`).
+If a listed cell has changed since, the script names it and writes nothing. Rebuild the list with `python3 -I -B scripts/t483_corrections.py . results/t483/corrections.csv`, which also picks up tasks finished since. The script passes its 10 tests on temporary copies (`apply_test.md`).
 
 `new_findings.csv` proposes three control-failed findings under T002. They need new IDs, so they go in through `log.py finding add`.
 
@@ -42,7 +42,7 @@ If a listed cell has changed since, the script names it and writes nothing. Rebu
 
 | Defect | Outcome | Cells |
 |---|---|---:|
-| Script is the literal `scripts/tNNN*.py`, or empty, on done tasks | Corrected: 92 placeholders, 11 empty. Each task's own file was found on main and names the task | 103 |
+| Script is the literal `scripts/tNNN*.py`, or empty, on done tasks | Corrected: 93 placeholders, 11 empty. Each task's own file was found on main and names the task | 104 |
 | T499, T563 name a missing or wrong script | Corrected | 2 |
 | F683, F693 name result files that do not exist | Corrected to `controls.md`, which shows their numbers | 2 |
 | F562, F585, F594, F610 name the plan, which has no results | Corrected to the logs that show them | 4 |
@@ -75,7 +75,7 @@ No. The plan (`plan.md`) fixed the sample before it was drawn: 15 findings the a
 | F659 | script is the placeholder |
 | F049 F086 F126 F167 F277 F284 F323 F368 F376 F414 F593 F691 | none found |
 
-That is 3 of 15, or 20% (95% interval 4% to 48%). A mechanical count over all 653 findings the audit does not name gives 21%:
+That is 3 of 15, or 20% (95% interval 4% to 48%). A mechanical count over the 653 findings the audit does not name, up to F720, gives 21%:
 
 | Defect | Findings | Share |
 |---|---:|---:|

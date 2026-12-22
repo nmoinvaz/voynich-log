@@ -4,7 +4,7 @@ Record keeping only. No verdict is changed and nothing is decoded.
 
 ## Corrections
 
-- `corrections.csv` holds one row per changed cell. `old` is the value on main at 61819e4.
+- `corrections.csv` holds one row per changed cell. `old` is the value on main at a6ccd68.
 - A value is filled only from a file in the repo, a commit, another finding, or a run whose code and output are kept.
 - Where the record shows nothing, the cell says "not recorded" and no value is made up.
 - A finding's text and verdict stay as they are. Caveats are appended.
