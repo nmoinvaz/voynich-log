@@ -216,6 +216,38 @@ def gate(data, expected, reference):
     return results
 
 
+def score(data, results, ref, mutation):
+    print("# T685 · Observed later-line shares")
+    table("Hand comparisons", "Reading Hand Initial Lines Opens Tokens Share Expected Expected-share z Exact-tail Testable")
+    decisions = defaultdict(list)
+    for name, groups in data.items():
+        for g in GLYPHS:
+            total = sum(line[0] == g for lines in groups.values() for line in lines)
+            if total + int(mutation == "pooled") != sum(ref[name, lg, g][0] for lg in "AB"):
+                raise ValueError("pooled count differs from T632")
+        for h in HANDS:
+            for g in GLYPHS:
+                if not groups[h]:
+                    row(name, h, g, 0, "—", 0, "—", "—", "—", "—", "—", "no")
+                    continue
+                ok, tokens, mu, var, tails, n = results[name, h, g]
+                count = sum(line[0] == g for line in groups[h])
+                p = Fraction(tails[count], n)
+                direction = count < mu if g == "ch" else count > mu
+                if p < ALPHA and not direction:
+                    raise ValueError("wrong tail")
+                z = f"{float(count-mu)/sqrt(var):+.3f}" if var else "—"
+                row(name, h, g, len(groups[h]), count, tokens, f"{count/tokens:.4%}" if tokens else "—",
+                    f"{float(mu):.5f}", f"{float(mu/tokens):.4%}" if tokens else "—",
+                    z, f"{float(p):.7g}", "yes" if ok else "no")
+                decisions[name, g].append((h, ok, p))
+    table("Verdicts", "Reading Glyph Testable Predicted-at-.01 Result")
+    for (name, g), samples in decisions.items():
+        active = [h for h, ok, _ in samples if ok]
+        hits = [h for h, ok, p in samples if ok and p < ALPHA]
+        row(name, g, ", ".join(active) or "—", ", ".join(hits) or "—", call(samples))
+
+
 def main(repo, dl, mode, mutation):
     fixtures(mutation)
     shares.old.vx.setup(repo, dl)
@@ -236,7 +268,7 @@ def main(repo, dl, mode, mutation):
     elif mode == "score":
         if output.getvalue() != (ROOT / "t685/gate.md").read_text():
             raise ValueError("committed gate differs")
-        score(data, results, ref)
+        score(data, results, ref, mutation)
     else:
         raise ValueError("expected gate or score")
 
