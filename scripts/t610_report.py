@@ -48,6 +48,7 @@ def graph(ours, stored):
     h = row * n
     xmap, ymap = G.axes(svg, x, y, w, h, (0.0, 1.0), (0.0, float(n)), "accuracy (share of letters read right, higher is better)", "arm",
                         xfmt=lambda v: f"{v:.1f}", yfmt=lambda v: "\u00a0" * 15)
+    for i in range(1, n): svg.line(x, y + row * i, x + w, y + row * i, G.GRID)
     for arm, label, anchor, dx in (("mdl", "mdl", "end", -4), ("crib100", "crib-100", "start", 4), ("true", "true splits", "end", -4)):
         v = statistics.median(acc(ours, stored, "t580", arm).values()); px = xmap(v)
         svg.add(f'<line x1="{px:.1f}" y1="{y - 16:.1f}" x2="{px:.1f}" y2="{y + h:.1f}" stroke="{G.INK_SOFT}" stroke-width="1.5" stroke-dasharray="4 3"/>')
