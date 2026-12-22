@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t766_starts.py", line 357, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t766_starts.py", line 190, in fixture
+    raise ValueError(f"ring against mid rows differ: {r}")
+ValueError: ring against mid rows differ: {'f1r': (1, 2, 1, 13), 'f1v': (0, 1, 2, 4), 'f2r': (0, 1, 0, 1)}
