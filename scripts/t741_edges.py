@@ -30,7 +30,7 @@ def ordinary(page, fault=""):
 
 def make_page(name, lines, top, bottom, fault=""):
     """lines holds (locus, doubtful flag per eligible gap); a line with one gap has no position."""
-    pos, line, last, marked, spans, role = [], [], [], [], [], []
+    pos, line, last, marked, spans, role, keys = [], [], [], [], [], [], []
     for key, flags in lines:
         k = len(flags)
         if k < 2 and fault != "drop":
@@ -44,6 +44,7 @@ def make_page(name, lines, top, bottom, fault=""):
             last.append(j == k-1)
             role.append((key == top, key == bottom))
         spans.append((start, len(pos)))
+        keys.append(key)
     if not pos:
         return None
     side = name[-1]
@@ -52,7 +53,7 @@ def make_page(name, lines, top, bottom, fault=""):
     share = len(spans)/len(pos)
     return dict(name=name, side=side, leaf=name[:-1], pos=np.array(pos)-.5, last=np.array(last)-share,
                 top=np.array([a for a, _ in role]), bottom=np.array([b for _, b in role]), line=line, spans=spans,
-                marked=marked)
+                keys=keys, marked=marked)
 
 
 def load(repo, dl):
