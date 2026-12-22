@@ -1,0 +1,14 @@
+control,got,expected,result
+"split on . <-> , <~>","['ab', 'cd', 'ef', 'gh', 'ij']","['ab', 'cd', 'ef', 'gh', 'ij']",pass
+gap flag,True,True,pass
+"no gap, markers dropped","(['ab', 'cd', 'ef', 'gm'], False)","(['ab', 'cd', 'ef', 'gm'], False)",pass
+three tokens excluded,False,False,pass
+four tokens ok,True,True,pass
+? excludes line,False,False,pass
+bracket excludes line,False,False,pass
+interior removes edges,"['bm', 'cm']","['bm', 'cm']",pass
+comments dropped,"['ab', 'cd', 'ef', 'gh']","['ab', 'cd', 'ef', 'gh']",pass
+"toy X, interior m, lines, earlier slots","(0, 4, 3, 6)","(0, 4, 3, 6)",pass
+toy X counts only the last interior word,"(1, 2)","(1, 2)",pass
+convolution == permutation enumeration (tail x=0..5),True,True,pass
+mutant (last word as target) differs from rule,"(1, 0)","(1, 0)",pass

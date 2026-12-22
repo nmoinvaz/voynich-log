@@ -1,0 +1,129 @@
+variant,reading,sample,check,recount,recorded,result
+strict,ZL3b,all,exact-fraction tail vs float,1.86066e-07,1.86066e-07,pass
+strict,ZL3b,all,X,56,68,FAIL
+strict,ZL3b,all,lines,2907,3580,FAIL
+strict,ZL3b,all,earlier_m,116,157,FAIL
+strict,ZL3b,all,earlier_slots,16647,20770,FAIL
+strict,ZL3b,all,penultimate_rate (4 s.f.),0.01926,0.01899,FAIL
+strict,ZL3b,all,earlier_rate (3 s.f.),0.00697,0.00756,FAIL
+strict,ZL3b,all,expected_X (3 s.f.),30.2,38.4,FAIL
+strict,ZL3b,all,upper_p (3 s.f.),1.86e-07,1.35e-07,FAIL
+strict,ZL3b,all,positive (p<=.05),1,1,pass
+strict,ZL3b,all,preflight lines,2907,3580,FAIL
+strict,ZL3b,all,preflight interior m,172,225,FAIL
+strict,ZL3b,all,preflight sha256,none of 16 variants,2625dc8238224c46,FAIL
+strict,ZL3b,clean,X,28,32,FAIL
+strict,ZL3b,clean,lines,1395,1689,FAIL
+strict,ZL3b,clean,earlier_m,50,61,FAIL
+strict,ZL3b,clean,earlier_slots,7001,8599,FAIL
+strict,ZL3b,clean,penultimate_rate (4 s.f.),0.02007,0.01895,FAIL
+strict,ZL3b,clean,earlier_rate (3 s.f.),0.00714,0.00709,FAIL
+strict,ZL3b,clean,expected_X (3 s.f.),16.7,20.1,FAIL
+strict,ZL3b,clean,upper_p (3 s.f.),0.00088,0.00129,FAIL
+strict,ZL3b,clean,positive (p<=.05),1,1,pass
+strict,IT2a,all,X,72,72,pass
+strict,IT2a,all,lines,3763,3763,pass
+strict,IT2a,all,earlier_m,176,176,pass
+strict,IT2a,all,earlier_slots,21443,21443,pass
+strict,IT2a,all,penultimate_rate (4 s.f.),0.01913,0.01913,pass
+strict,IT2a,all,earlier_rate (3 s.f.),0.00821,0.00821,pass
+strict,IT2a,all,expected_X (3 s.f.),42.3,42.3,pass
+strict,IT2a,all,upper_p (3 s.f.),2.76e-07,2.76e-07,pass
+strict,IT2a,all,positive (p<=.05),1,1,pass
+strict,IT2a,all,preflight lines,3763,3763,pass
+strict,IT2a,all,preflight interior m,248,248,pass
+strict,IT2a,all,preflight sha256,int/interior/repr;int/interior/str,ba1e7f304d05e6b4,pass
+strict,IT2a,clean,X,61,61,pass
+strict,IT2a,clean,lines,3162,3162,pass
+strict,IT2a,clean,earlier_m,130,130,pass
+strict,IT2a,clean,earlier_slots,18073,18073,pass
+strict,IT2a,clean,penultimate_rate (4 s.f.),0.01929,0.01929,pass
+strict,IT2a,clean,earlier_rate (3 s.f.),0.00719,0.00719,pass
+strict,IT2a,clean,expected_X (3 s.f.),34.1,34.1,pass
+strict,IT2a,clean,upper_p (3 s.f.),2.04e-07,2.04e-07,pass
+strict,IT2a,clean,positive (p<=.05),1,1,pass
+firstany,ZL3b,all,exact-fraction tail vs float,1.35144e-07,1.35144e-07,pass
+firstany,ZL3b,all,X,68,68,pass
+firstany,ZL3b,all,lines,3580,3580,pass
+firstany,ZL3b,all,earlier_m,157,157,pass
+firstany,ZL3b,all,earlier_slots,20770,20770,pass
+firstany,ZL3b,all,penultimate_rate (4 s.f.),0.01899,0.01899,pass
+firstany,ZL3b,all,earlier_rate (3 s.f.),0.00756,0.00756,pass
+firstany,ZL3b,all,expected_X (3 s.f.),38.4,38.4,pass
+firstany,ZL3b,all,upper_p (3 s.f.),1.35e-07,1.35e-07,pass
+firstany,ZL3b,all,positive (p<=.05),1,1,pass
+firstany,ZL3b,all,preflight lines,3580,3580,pass
+firstany,ZL3b,all,preflight interior m,225,225,pass
+firstany,ZL3b,all,preflight sha256,int/interior/repr;int/interior/str,2625dc8238224c46,pass
+firstany,ZL3b,clean,X,32,32,pass
+firstany,ZL3b,clean,lines,1689,1689,pass
+firstany,ZL3b,clean,earlier_m,61,61,pass
+firstany,ZL3b,clean,earlier_slots,8599,8599,pass
+firstany,ZL3b,clean,penultimate_rate (4 s.f.),0.01895,0.01895,pass
+firstany,ZL3b,clean,earlier_rate (3 s.f.),0.00709,0.00709,pass
+firstany,ZL3b,clean,expected_X (3 s.f.),20.1,20.1,pass
+firstany,ZL3b,clean,upper_p (3 s.f.),0.00129,0.00129,pass
+firstany,ZL3b,clean,positive (p<=.05),1,1,pass
+firstany,IT2a,all,X,72,72,pass
+firstany,IT2a,all,lines,3763,3763,pass
+firstany,IT2a,all,earlier_m,176,176,pass
+firstany,IT2a,all,earlier_slots,21443,21443,pass
+firstany,IT2a,all,penultimate_rate (4 s.f.),0.01913,0.01913,pass
+firstany,IT2a,all,earlier_rate (3 s.f.),0.00821,0.00821,pass
+firstany,IT2a,all,expected_X (3 s.f.),42.3,42.3,pass
+firstany,IT2a,all,upper_p (3 s.f.),2.76e-07,2.76e-07,pass
+firstany,IT2a,all,positive (p<=.05),1,1,pass
+firstany,IT2a,all,preflight lines,3763,3763,pass
+firstany,IT2a,all,preflight interior m,248,248,pass
+firstany,IT2a,all,preflight sha256,int/interior/repr;int/interior/str,ba1e7f304d05e6b4,pass
+firstany,IT2a,clean,X,61,61,pass
+firstany,IT2a,clean,lines,3162,3162,pass
+firstany,IT2a,clean,earlier_m,130,130,pass
+firstany,IT2a,clean,earlier_slots,18073,18073,pass
+firstany,IT2a,clean,penultimate_rate (4 s.f.),0.01929,0.01929,pass
+firstany,IT2a,clean,earlier_rate (3 s.f.),0.00719,0.00719,pass
+firstany,IT2a,clean,expected_X (3 s.f.),34.1,34.1,pass
+firstany,IT2a,clean,upper_p (3 s.f.),2.04e-07,2.04e-07,pass
+firstany,IT2a,clean,positive (p<=.05),1,1,pass
+fros_firstany,ZL3b,all,X,68,68,pass
+fros_firstany,ZL3b,all,lines,3583,3580,FAIL
+fros_firstany,ZL3b,all,earlier_m,157,157,pass
+fros_firstany,ZL3b,all,earlier_slots,20774,20770,FAIL
+fros_firstany,ZL3b,all,penultimate_rate (4 s.f.),0.01898,0.01899,FAIL
+fros_firstany,ZL3b,all,earlier_rate (3 s.f.),0.00756,0.00756,pass
+fros_firstany,ZL3b,all,expected_X (3 s.f.),38.4,38.4,pass
+fros_firstany,ZL3b,all,upper_p (3 s.f.),1.35e-07,1.35e-07,pass
+fros_firstany,ZL3b,all,positive (p<=.05),1,1,pass
+fros_firstany,ZL3b,all,preflight lines,3583,3580,FAIL
+fros_firstany,ZL3b,all,preflight interior m,225,225,pass
+fros_firstany,ZL3b,all,preflight sha256,none of 16 variants,2625dc8238224c46,FAIL
+fros_firstany,ZL3b,clean,X,32,32,pass
+fros_firstany,ZL3b,clean,lines,1691,1689,FAIL
+fros_firstany,ZL3b,clean,earlier_m,61,61,pass
+fros_firstany,ZL3b,clean,earlier_slots,8601,8599,FAIL
+fros_firstany,ZL3b,clean,penultimate_rate (4 s.f.),0.01892,0.01895,FAIL
+fros_firstany,ZL3b,clean,earlier_rate (3 s.f.),0.00709,0.00709,pass
+fros_firstany,ZL3b,clean,expected_X (3 s.f.),20.1,20.1,pass
+fros_firstany,ZL3b,clean,upper_p (3 s.f.),0.00129,0.00129,pass
+fros_firstany,ZL3b,clean,positive (p<=.05),1,1,pass
+fros_firstany,IT2a,all,X,72,72,pass
+fros_firstany,IT2a,all,lines,3763,3763,pass
+fros_firstany,IT2a,all,earlier_m,176,176,pass
+fros_firstany,IT2a,all,earlier_slots,21443,21443,pass
+fros_firstany,IT2a,all,penultimate_rate (4 s.f.),0.01913,0.01913,pass
+fros_firstany,IT2a,all,earlier_rate (3 s.f.),0.00821,0.00821,pass
+fros_firstany,IT2a,all,expected_X (3 s.f.),42.3,42.3,pass
+fros_firstany,IT2a,all,upper_p (3 s.f.),2.76e-07,2.76e-07,pass
+fros_firstany,IT2a,all,positive (p<=.05),1,1,pass
+fros_firstany,IT2a,all,preflight lines,3763,3763,pass
+fros_firstany,IT2a,all,preflight interior m,248,248,pass
+fros_firstany,IT2a,all,preflight sha256,int/interior/repr;int/interior/str,ba1e7f304d05e6b4,pass
+fros_firstany,IT2a,clean,X,61,61,pass
+fros_firstany,IT2a,clean,lines,3162,3162,pass
+fros_firstany,IT2a,clean,earlier_m,130,130,pass
+fros_firstany,IT2a,clean,earlier_slots,18073,18073,pass
+fros_firstany,IT2a,clean,penultimate_rate (4 s.f.),0.01929,0.01929,pass
+fros_firstany,IT2a,clean,earlier_rate (3 s.f.),0.00719,0.00719,pass
+fros_firstany,IT2a,clean,expected_X (3 s.f.),34.1,34.1,pass
+fros_firstany,IT2a,clean,upper_p (3 s.f.),2.04e-07,2.04e-07,pass
+fros_firstany,IT2a,clean,positive (p<=.05),1,1,pass
