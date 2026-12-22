@@ -1,0 +1,15 @@
+0 already done, 4 to run
+ctl_r0_s0 r0: acc 0.126 split 0.690 resplit None types 3672 solve 123.4s resplit 0.0s FINAL cap
+ctl_r0_s1 r0: acc 0.138 split 0.695 resplit None types 3672 solve 124.4s resplit 0.0s FINAL cap
+ctl_r0_s2 r0: acc 0.132 split 0.715 resplit None types 3672 solve 127.9s resplit 0.0s FINAL cap
+ctl_naibbe r0: acc 0.903 split 0.931 resplit None types 4686 solve 235.6s resplit 0.0s
+ctl_naibbe r1: acc 0.969 split 0.982 resplit 305 types 4686 solve 217.5s resplit 0.8s
+ctl_naibbe r2: acc 0.973 split 0.984 resplit 61 types 4686 solve 161.2s resplit 0.7s
+ctl_naibbe r3: acc 0.974 split 0.985 resplit 7 types 4686 solve 150.2s resplit 0.7s FINAL rule
+as is regenerates results/t580/B_seed900 (lines, layout): pass
+as is unit records equal results/t587/t580_B_units.jsonl byte for byte: pass
+no cap, no run-on equals T572's own make((4, B, .05, 900)) (lines, layout): pass
+as is round 0, seed 0: accuracy 0.126 and split match 0.690; T587 mdl arm 0.126 and 0.690: pass
+as is round 0, seed 1: accuracy 0.138 and split match 0.695; T587 mdl arm 0.138 and 0.695: pass
+as is round 0, seed 2: accuracy 0.132 and split match 0.715; T587 mdl arm 0.132 and 0.715: pass
+Naibbe loop control (seed 0): 0.903 at round 0 to 0.974 at round 3, stop rule (bar 0.85): pass
