@@ -1,7 +1,7 @@
 """T700: are STRUCTURE items 9 and 11 shared by every hand? Plan: results/t700/plan.md.
 
 Usage: t700_hands.py REPO BIBLES SCRIPTS DL OUTDIR PHASE [READING [STATS]]
-PHASE repro | calibrate | gate | score; READING ZL3b or IT2a; STATS a comma list of next,prime_plume,prime_loop,G,F.
+PHASE repro | calibrate | gate | score | greedy; READING ZL3b or IT2a; STATS a comma list of next,prime_plume,prime_loop,G,F.
 """
 import collections
 import json
@@ -411,6 +411,18 @@ def run(phase, reading, stats):
         (OUT / f"{phase}_{reading}_{stat}.json").write_text(json.dumps(rows, indent=1))
 
 
+def greedy_f():
+    """Exploratory: F of the five greedy pours per hand, beside the observed F."""
+    out = {}
+    for reading in READINGS:
+        lay = Layout(reading)
+        for group in ("pooled", "1", "2", "3"):
+            tg = lay.target_idx(group)
+            out.setdefault(reading, {})[group] = dict(observed=lay.f_point(lay.words, tg),
+                                                      **{n: lay.f_point(w, tg) for n, w in lay.greedy.items()})
+    (OUT / "explore_greedy_f.json").write_text(json.dumps(out, indent=1))
+
+
 def fixture():
     hands = {"a": ("1", "A"), "b": ("5", "A"), "c": (None, "B"), "d": ("2", "B")}
     got = {g: [p for p in hands if in_group(hands, p, g)] for g in ("1", "2", "A-1", "pooled")}
@@ -433,6 +445,8 @@ if __name__ == "__main__":
     phase = ARGS[6]
     if phase == "repro":
         repro()
+    elif phase == "greedy":
+        greedy_f()
     elif phase == "calibrate":
         calibrate()
     else:
