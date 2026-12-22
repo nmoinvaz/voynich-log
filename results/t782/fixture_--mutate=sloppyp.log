@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 425, in <module>
+    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "report": lambda: run_report(OUT, names)}[phase]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 425, in <lambda>
+    {"fixture": lambda: fixture(), "gate": lambda: run_gate(DL, OUT, names), "score": lambda: run_score(DL, OUT, names),
+                        ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t782_plant.py", line 403, in fixture
+    assert pval(10, srt) == 2 / 11, f"p differs: {pval(10, srt)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: p differs: 0.1
