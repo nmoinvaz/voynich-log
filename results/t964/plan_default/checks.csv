@@ -1,0 +1,53 @@
+check,result,detail
+ZL3b-loader-notes,pass,"page mismatches 0, duplicate keys 0"
+ZL3b-pairs,FAIL,got 13183 expect 12831 (first pair ZL3b-n.txt:73)
+ZL3b-D,FAIL,got +.0014154 (4 decimals +.0014) expect +.0012
+ZL3b-D-5dp,info,got +.00142 expect +.00123 (not decisive: the rule is 4 decimals)
+ZL3b-next-page-pairs,FAIL,got 9758 expect 9455
+ZL3b-Dprime,FAIL,got +.0005504 (4 decimals +.0006) expect +.0005
+ZL3b-Dprime-5dp,info,got +.00055 expect +.00050 (not decisive)
+ZL3b-page-habit,FAIL,got +.0055759 (4 decimals +.0056) expect +.0057
+ZL3b-page-habit-5dp,info,got +.00558 expect +.00574 (not decisive)
+ZL3b-null-sd-D,pass,got 0.00181 expect .00172 (within 15%: 4.98%)
+ZL3b-null-sd-Dprime,pass,got 0.00096 expect .00100 (within 15%: -4.09%)
+ZL3b-null-sd-page-habit,pass,got 0.00106 expect .00101 (within 15%: 5.30%)
+ZL3b-two-routes,pass,D 2.862e-17 Dprime 3.795e-18 habit 9.541e-18
+ZL3b-arm-ch/sh,info,"got 2831 pairs +.00238 expect (2758, '+.00173') (beside, not decisive)"
+ZL3b-arm-k/t,info,"got 3262 pairs +.00319 expect (3153, '+.00280') (beside, not decisive)"
+ZL3b-arm-a/o,info,"got 7090 pairs +.00021 expect (6920, '+.00031') (beside, not decisive)"
+ZL3b-arm-A,info,"got 2710 pairs +.00658 expect (2618, '+.00576') (beside, not decisive)"
+ZL3b-arm-B,info,"got 10473 pairs +.00008 expect (10213, '+.00007') (beside, not decisive)"
+ZL3b-arm-edges-both-differ,info,"got 6402 pairs -.00242 expect (6383, '-.00242') (beside, not decisive)"
+ZL3b-arm-edges-either-differs,info,"got 12051 pairs +.00104 expect (11774, '+.00078') (beside, not decisive)"
+IT2a-loader-notes,pass,"page mismatches 0, duplicate keys 0"
+IT2a-pairs,FAIL,got 13047 expect 12678 (first pair IT2a-n.txt:41)
+IT2a-D,FAIL,got +.0022463 (4 decimals +.0022) expect +.0020
+IT2a-D-5dp,info,got +.00225 expect +.00205 (not decisive: the rule is 4 decimals)
+IT2a-next-page-pairs,FAIL,got 9653 expect 9336
+IT2a-Dprime,pass,got +.0004822 (4 decimals +.0005) expect +.0005
+IT2a-Dprime-5dp,info,got +.00048 expect +.00047 (not decisive)
+IT2a-page-habit,FAIL,got +.0059954 (4 decimals +.0060) expect +.0062
+IT2a-page-habit-5dp,info,got +.00600 expect +.00619 (not decisive)
+IT2a-null-sd-D,pass,got 0.00183 expect .00175 (within 15%: 4.46%)
+IT2a-null-sd-Dprime,pass,got 0.00101 expect .00103 (within 15%: -2.18%)
+IT2a-null-sd-page-habit,pass,got 0.00101 expect .00102 (within 15%: -0.70%)
+IT2a-two-routes,pass,D 6.765e-17 Dprime 1.735e-18 habit 7.806e-18
+IT2a-arm-ch/sh,info,"got 2821 pairs +.00096 expect (2746, '-.00007') (beside, not decisive)"
+IT2a-arm-k/t,info,"got 3233 pairs +.00491 expect (3123, '+.00500') (beside, not decisive)"
+IT2a-arm-a/o,info,"got 6993 pairs +.00153 expect (6809, '+.00154') (beside, not decisive)"
+IT2a-arm-A,info,"got 2690 pairs +.00957 expect (2584, '+.00861') (beside, not decisive)"
+IT2a-arm-B,info,"got 10357 pairs +.00034 expect (10094, '+.00036') (beside, not decisive)"
+IT2a-arm-edges-both-differ,info,"got 6265 pairs -.00168 expect (6213, '-.00134') (beside, not decisive)"
+IT2a-arm-edges-either-differs,info,"got 11888 pairs +.00186 expect (11593, '+.00155') (beside, not decisive)"
+fixture-unit-bench,pass,"[('a/o', 0, 'cth#l')]"
+fixture-unit-chsh,pass,"[('ch/sh', 1, '#edy')]"
+fixture-unit-kt-ao,pass,"[('k/t', 1, '#chsh'), ('ch/sh', 1, 'k#sh'), ('ch/sh', 0, 'kch#')]"
+fixture-unit-ssh,pass,"[('ch/sh', 0, 's#')]"
+fixture-brute-plain,pass,pairs 4947 vs 4947
+fixture-null-D-near-zero,pass,D -.00174
+fixture-route2-plain,pass,-0.0017435443380269652 vs -0.0017435443380269943
+fixture-brute-planted,pass,pairs 4907 vs 4907
+fixture-plant-raises-D,pass,D +.08728
+fixture-mutant-j-fails,pass,mutant -.00291 true +.08728
+fixture-pass-rule-boundaries,pass,7 of 7
+verdict,FAIL,see checks
