@@ -1,0 +1,76 @@
+### 1. T533's Latin Bible A seed 600 (h .4) reproduced
+
+| Lines | Layout | Reader |
+|---|---|---:|
+| byte-identical | byte-identical | 99.55% |
+read_job ('bible', 0.1, 480) {'recovered': 0.9962249699091804, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.1, 481) {'recovered': 0.9952087234276903, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.1, 482) {'recovered': 0.9961779961779962, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 480) {'recovered': 0.996006127585075, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 481) {'recovered': 0.9948782905606345, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.2, 482) {'recovered': 0.9967239967239967, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 480) {'recovered': 0.9968814968814969, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 481) {'recovered': 0.9962000220288578, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 482) {'recovered': 0.9964509964509964, 'shared': 0, 'edges_changed': 0}
+
+### 2. Reader and tables, fit texts
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed |
+|---|---:|---:|---:|---:|---:|
+| Latin Bible | 0.1 | 480 | 99.62% | 0 | 0 |
+| Latin Bible | 0.1 | 481 | 99.52% | 0 | 0 |
+| Latin Bible | 0.1 | 482 | 99.62% | 0 | 0 |
+| Latin Bible | 0.2 | 480 | 99.60% | 0 | 0 |
+| Latin Bible | 0.2 | 481 | 99.49% | 0 | 0 |
+| Latin Bible | 0.2 | 482 | 99.67% | 0 | 0 |
+| Latin Bible | 0.3 | 480 | 99.69% | 0 | 0 |
+| Latin Bible | 0.3 | 481 | 99.62% | 0 | 0 |
+| Latin Bible | 0.3 | 482 | 99.65% | 0 | 0 |
+score_job ('bible', 0.1, 480) {'near': 0.026737967914438387, 'misses': ['near', 'types', 'Rlast']}
+score_job ('bible', 0.1, 481) {'near': 0.07716049382716061, 'misses': ['edge', 'R', 'near', 'types', 'Rlast']}
+score_job ('bible', 0.1, 482) {'near': 0.01615858737298015, 'misses': ['wordmi', 'near', 'types']}
+score_job ('bible', 0.2, 480) {'near': 0.21041728321988762, 'misses': ['types', 'Rlast']}
+score_job ('bible', 0.2, 481) {'near': 0.17629931576648716, 'misses': ['R', 'near', 'types']}
+score_job ('bible', 0.2, 482) {'near': 0.14486728493764, 'misses': ['wordmi', 'near', 'types']}
+score_job ('bible', 0.3, 480) {'near': 0.23714131023280993, 'misses': ['types']}
+score_job ('bible', 0.3, 481) {'near': 0.284655503705737, 'misses': ['edge', 'R', 'types']}
+score_job ('bible', 0.3, 482) {'near': 0.39332365747460085, 'misses': ['wordmi', 'near', 'types']}
+fit {0.1: 0.026737967914438387, 0.2: 0.17629931576648716, 0.3: 0.284655503705737} chosen 0.3 within 50% [0.2, 0.3]
+read_job ('bible', 0.3, 671) {'recovered': 0.9965033054690488, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 670) {'recovered': 0.9964438122332859, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 672) {'recovered': 0.996378998189499, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 673) {'recovered': 0.9963833634719711, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 670) {'recovered': 0.9958419958419958, 'shared': 0, 'edges_changed': 0}
+read_job ('bible', 0.3, 674) {'recovered': 0.9961029694275207, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 672) {'recovered': 0.9952817249135897, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 671) {'recovered': 0.9957930393924493, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 674) {'recovered': 0.9945112245458039, 'shared': 0, 'edges_changed': 0}
+read_job ('italian', 0.3, 673) {'recovered': 0.994136665022741, 'shared': 0, 'edges_changed': 0}
+
+### 3. Reader and tables, verdict texts
+
+| Plaintext | h | Seed | Recovered | Shared spellings | Entries with an edge changed |
+|---|---:|---:|---:|---:|---:|
+| Latin Bible | 0.3 | 670 | 99.64% | 0 | 0 |
+| Latin Bible | 0.3 | 671 | 99.65% | 0 | 0 |
+| Latin Bible | 0.3 | 672 | 99.64% | 0 | 0 |
+| Latin Bible | 0.3 | 673 | 99.64% | 0 | 0 |
+| Latin Bible | 0.3 | 674 | 99.61% | 0 | 0 |
+| Italian Bible | 0.3 | 670 | 99.58% | 0 | 0 |
+| Italian Bible | 0.3 | 671 | 99.58% | 0 | 0 |
+| Italian Bible | 0.3 | 672 | 99.53% | 0 | 0 |
+| Italian Bible | 0.3 | 673 | 99.41% | 0 | 0 |
+| Italian Bible | 0.3 | 674 | 99.45% | 0 | 0 |
+
+Verdict texts failing: none
+score_job ('bible', 0.3, 671) {'near': 0.38608225416251596, 'misses': ['wordmi', 'near', 'types']}
+score_job ('bible', 0.3, 670) {'near': 0.23280132085855798, 'misses': ['edge', 'R', 'wordmi', 'types']}
+score_job ('bible', 0.3, 672) {'near': 0.31963536391260305, 'misses': ['edge', 'R', 'near', 'types']}
+score_job ('bible', 0.3, 673) {'near': 0.27474505098980195, 'misses': ['edge', 'R', 'types', 'Rlast']}
+score_job ('bible', 0.3, 674) {'near': 0.38244915374768906, 'misses': ['edge', 'R', 'wordmi', 'near', 'types']}
+score_job ('italian', 0.3, 670) {'near': 0.48821827201322887, 'misses': ['edge', 'R', 'near', 'types']}
+score_job ('italian', 0.3, 671) {'near': 0.49484536082474206, 'misses': ['wordmi', 'near', 'types']}
+score_job ('italian', 0.3, 672) {'near': 0.4367227505486466, 'misses': ['edge', 'R', 'near', 'drift', 'types']}
+score_job ('italian', 0.3, 673) {'near': 0.32891323147881235, 'misses': ['edge', 'R', 'wordmi', 'near', 'types']}
+score_job ('italian', 0.3, 674) {'near': 0.34025075659316917, 'misses': ['wordmi', 'near', 'types']}
+verdict: undecided
