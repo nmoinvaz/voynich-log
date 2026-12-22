@@ -1,0 +1,19 @@
+all selftest   1 1 1 pass
+ZL3b null S0 0.02546 sd 0.00080 tokens 37336 target count 1188
+ZL3b plant 37336 1.25 1000 1000 800 pass
+ZL3b scramble 37336 1.25 0 1000 20 pass
+ZL3b reversal-sim 37336  1 1 1 pass
+ZL3b reversal-ms 37336  1 1 1 pass
+ZL3b plant-add25-info 37336 1.25 520 1000  info
+ZL3b tail-only-info 37336  11 1000  info
+ZL3b null-S0 37336  0.025455 1000  info
+ZL3b null-sd 37336  0.000800 1000  info
+IT2a null S0 0.02600 sd 0.00086 tokens 36907 target count 1200
+IT2a plant 36907 1.25 1000 1000 800 pass
+IT2a scramble 36907 1.25 0 1000 20 pass
+IT2a reversal-sim 36907  1 1 1 pass
+IT2a reversal-ms 36907  1 1 1 pass
+IT2a plant-add25-info 36907 1.25 507 1000  info
+IT2a tail-only-info 36907  11 1000  info
+IT2a null-S0 36907  0.026001 1000  info
+IT2a null-sd 36907  0.000855 1000  info
