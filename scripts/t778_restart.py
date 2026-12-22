@@ -482,6 +482,15 @@ def run_report(dl, out, names):
             b = r[sec]
             call = r["call"] if sec == "AB" else "post hoc"
             md.append(f"| {n} | {sec} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] | {fmt(b['d01'])} | [{fmt(b['lo01'])}, {fmt(b['hi01'])}] | {call} |")
+    bs = {n: json.loads((out / f"beside_{n}.json").read_text()) for n in names if (out / f"beside_{n}.json").exists()}
+    if bs:
+        md += ["", "## Beside (run after the gates; same statistic and strata)\n",
+               "| Reading | Units | Word set | Units (in included strata) | D | 95% interval |", "|---|---|---|---:|---:|---|"]
+        for n, r in bs.items():
+            md.append(f"| {n} | restart (scored) | first word after a gap | {ss[n]['AB']['units']} ({ss[n]['AB']['ls_included']}) | {fmt(ss[n]['AB']['d'])} | [{fmt(ss[n]['AB']['lo'])}, {fmt(ss[n]['AB']['hi'])}] |")
+            for k, lab in (("before", "last word before a gap"), ("linestart_same_pages", "line starts on pages with a restart (T776 rule)")):
+                b = r[k]
+                md.append(f"| {n} | {k} | {lab} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] |")
     md += ["", "## Post hoc: D within parts of the strata (seen after the call; no gate)\n",
            "| Reading | Section | Part | Restart units | D | 95% interval |", "|---|---|---|---:|---:|---|"]
     for n, r in ss.items():

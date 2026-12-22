@@ -2,7 +2,7 @@
 
 ## Units, mid-line pool and strata with both classes (before any observed D)
 
-| Reading | Section | Line-start units | Mid-line pool | Pages | Strata included | Line-start units in included strata |
+| Reading | Section | Restart units | Mid-line pool | Pages | Strata included | Line-start units in included strata |
 |---|---|---:|---:|---:|---:|---:|
 | ZL3b | AB | 181 | 7160 | 196 | 26 | 171 |
 | ZL3b | A | 147 | 2425 | 114 | 23 | 139 |
@@ -11,7 +11,7 @@
 | IT2a | A | 161 | 2393 | 114 | 26 | 152 |
 | IT2a | B | 29 | 4723 | 82 | 7 | 21 |
 
-## Line-start / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)
+## Restart / mid-line units per prefix, length and f(chR) bin, A+B pooled (before any observed D)
 
 **ZL3b**
 
@@ -42,3 +42,128 @@
 | sh | 4 | 3 / 42 | 0 / 25 | 1 / 31 | 3 / 141 | 5 / 762 |
 | sh | 5 | 2 / 72 | 0 / 38 | 1 / 50 | 0 / 77 | 1 / 118 |
 | sh | 6+ | 2 / 146 | 0 / 34 | 1 / 42 | 2 / 37 | 0 / 0 |
+
+## Gates: 20 copies each, A+B pooled
+
+| Reading | Prefix plant called prefix (need 16) | lexical | below | Lexical plant called lexical (need 16) | prefix (limit 4) | below | Mean D prefix plant | Mean D lexical plant | Testable |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| ZL3b | 20 | 0 | 0 | 20 | 0 | 0 | +2.050 | -0.067 | yes |
+| IT2a | 20 | 0 | 0 | 20 | 0 | 0 | +2.091 | -0.081 | yes |
+
+## D: restart chR minus mid-line chR, mean of log(1 + f(R)) within strata
+
+| Reading | Section | Units (in included strata) | D | 95% interval | Old 0/1 rest-is-a-word, same strata | 95% interval | Call |
+|---|---|---:|---:|---|---:|---|---|
+| ZL3b | AB | 181 (171) | +0.718 | [+0.407, +0.966] | +0.101 | [+0.032, +0.154] | prefix |
+| ZL3b | A | 147 (139) | +0.480 | [+0.140, +0.724] | +0.071 | [+0.001, +0.117] | post hoc |
+| ZL3b | B | 34 (26) | +0.087 | [-0.636, +0.518] | +0.087 | [-0.177, +0.264] | post hoc |
+| IT2a | AB | 190 (181) | +0.732 | [+0.465, +1.006] | +0.147 | [+0.078, +0.210] | prefix |
+| IT2a | A | 161 (152) | +0.430 | [+0.185, +0.683] | +0.091 | [+0.023, +0.153] | post hoc |
+| IT2a | B | 29 (21) | +0.144 | [-0.732, +0.495] | +0.028 | [-0.249, +0.264] | post hoc |
+
+## Beside (run after the gates; same statistic and strata)
+
+| Reading | Units | Word set | Units (in included strata) | D | 95% interval |
+|---|---|---|---:|---:|---|
+| ZL3b | restart (scored) | first word after a gap | 181 (171) | +0.718 | [+0.407, +0.966] |
+| ZL3b | before | last word before a gap | 144 (132) | +0.255 | [+0.020, +0.501] |
+| ZL3b | linestart_same_pages | line starts on pages with a restart (T776 rule) | 108 (99) | +1.326 | [+1.001, +1.582] |
+| IT2a | restart (scored) | first word after a gap | 190 (181) | +0.732 | [+0.465, +1.006] |
+| IT2a | before | last word before a gap | 160 (147) | +0.234 | [-0.001, +0.496] |
+| IT2a | linestart_same_pages | line starts on pages with a restart (T776 rule) | 102 (89) | +1.440 | [+1.089, +1.726] |
+
+## Post hoc: D within parts of the strata (seen after the call; no gate)
+
+| Reading | Section | Part | Restart units | D | 95% interval |
+|---|---|---|---:|---:|---|
+| ZL3b | AB | f(chR) 20+ | 103 | +0.897 | [+0.425, +1.272] |
+| ZL3b | AB | f(chR) under 20 | 68 | +0.447 | [+0.063, +0.809] |
+| ZL3b | AB | ch | 115 | +0.724 | [+0.351, +1.057] |
+| ZL3b | AB | sh | 56 | +0.707 | [+0.252, +1.046] |
+| ZL3b | A | f(chR) 20+ | 87 | +0.476 | [+0.048, +0.844] |
+| ZL3b | A | f(chR) under 20 | 52 | +0.487 | [+0.025, +0.761] |
+| ZL3b | A | ch | 97 | +0.447 | [+0.025, +0.761] |
+| ZL3b | A | sh | 42 | +0.556 | [+0.095, +0.962] |
+| ZL3b | B | f(chR) 20+ | 15 | -0.053 | [-1.042, +1.291] |
+| ZL3b | B | f(chR) under 20 | 11 | +0.279 | [-0.830, +1.797] |
+| ZL3b | B | ch | 14 | +0.359 | [-0.418, +0.794] |
+| ZL3b | B | sh | 12 | -0.229 | [-1.294, +0.581] |
+| IT2a | AB | f(chR) 20+ | 104 | +1.026 | [+0.625, +1.377] |
+| IT2a | AB | f(chR) under 20 | 77 | +0.335 | [+0.036, +0.671] |
+| IT2a | AB | ch | 126 | +0.670 | [+0.362, +0.977] |
+| IT2a | AB | sh | 55 | +0.874 | [+0.416, +1.336] |
+| IT2a | A | f(chR) 20+ | 91 | +0.515 | [+0.211, +0.822] |
+| IT2a | A | f(chR) under 20 | 61 | +0.304 | [-0.059, +0.666] |
+| IT2a | A | ch | 111 | +0.323 | [+0.004, +0.601] |
+| IT2a | A | sh | 41 | +0.720 | [+0.294, +1.175] |
+| IT2a | B | f(chR) 20+ | 12 | -0.141 | [-1.637, +1.361] |
+| IT2a | B | f(chR) under 20 | 9 | +0.523 | [-0.973, +1.559] |
+| IT2a | B | ch | 11 | +0.198 | [-0.582, +0.708] |
+| IT2a | B | sh | 10 | +0.084 | [-1.169, +0.814] |
+
+## Mean s by included stratum, A+B pooled
+
+**ZL3b**
+
+| Prefix | Length | f(chR) | Restart n | mean s | Mid-line n | mean s |
+|---|---|---|---:|---:|---:|---:|
+| ch | 2 | 5-19 | 2 | 5.511 | 19 | 5.266 |
+| ch | 2 | 20+ | 14 | 4.983 | 202 | 4.975 |
+| ch | 3 | 0 | 4 | 1.089 | 20 | 0.789 |
+| ch | 3 | 2-4 | 2 | 2.996 | 19 | 1.130 |
+| ch | 3 | 20+ | 33 | 5.157 | 1346 | 3.867 |
+| ch | 4 | 0 | 2 | 0.000 | 67 | 0.923 |
+| ch | 4 | 1 | 2 | 0.693 | 56 | 0.920 |
+| ch | 4 | 2-4 | 6 | 1.505 | 67 | 1.725 |
+| ch | 4 | 5-19 | 2 | 3.034 | 190 | 2.840 |
+| ch | 4 | 20+ | 7 | 1.284 | 1240 | 0.706 |
+| ch | 5 | 0 | 4 | 0.815 | 110 | 0.680 |
+| ch | 5 | 5-19 | 8 | 3.175 | 198 | 2.022 |
+| ch | 5 | 20+ | 3 | 4.555 | 213 | 1.382 |
+| ch | 6+ | 0 | 13 | 0.404 | 257 | 0.561 |
+| ch | 6+ | 1 | 3 | 1.635 | 68 | 1.069 |
+| ch | 6+ | 2-4 | 2 | 2.850 | 101 | 1.527 |
+| ch | 6+ | 5-19 | 5 | 3.937 | 122 | 2.480 |
+| ch | 6+ | 20+ | 3 | 3.864 | 62 | 2.055 |
+| sh | 2 | 20+ | 15 | 4.674 | 170 | 4.426 |
+| sh | 3 | 2-4 | 2 | 1.386 | 15 | 1.020 |
+| sh | 3 | 5-19 | 4 | 2.511 | 71 | 1.856 |
+| sh | 3 | 20+ | 21 | 4.181 | 632 | 3.253 |
+| sh | 4 | 0 | 3 | 1.059 | 41 | 1.379 |
+| sh | 4 | 20+ | 7 | 1.522 | 779 | 0.443 |
+| sh | 5 | 2-4 | 2 | 3.910 | 61 | 1.135 |
+| sh | 6+ | 5-19 | 2 | 1.936 | 31 | 1.496 |
+
+**IT2a**
+
+| Prefix | Length | f(chR) | Restart n | mean s | Mid-line n | mean s |
+|---|---|---|---:|---:|---:|---:|
+| ch | 2 | 5-19 | 2 | 5.142 | 20 | 4.767 |
+| ch | 2 | 20+ | 13 | 4.046 | 181 | 3.985 |
+| ch | 3 | 0 | 3 | 0.000 | 23 | 0.758 |
+| ch | 3 | 2-4 | 2 | 2.708 | 16 | 0.471 |
+| ch | 3 | 5-19 | 3 | 2.310 | 92 | 1.745 |
+| ch | 3 | 20+ | 32 | 5.381 | 1337 | 3.737 |
+| ch | 4 | 0 | 2 | 1.498 | 78 | 0.915 |
+| ch | 4 | 1 | 3 | 0.366 | 44 | 0.761 |
+| ch | 4 | 2-4 | 5 | 1.268 | 59 | 1.795 |
+| ch | 4 | 5-19 | 2 | 4.108 | 182 | 2.820 |
+| ch | 4 | 20+ | 13 | 0.858 | 1231 | 0.690 |
+| ch | 5 | 0 | 5 | 0.879 | 118 | 0.699 |
+| ch | 5 | 2-4 | 3 | 2.673 | 122 | 1.783 |
+| ch | 5 | 5-19 | 7 | 3.169 | 201 | 1.988 |
+| ch | 5 | 20+ | 2 | 2.987 | 198 | 1.513 |
+| ch | 6+ | 0 | 13 | 0.298 | 261 | 0.550 |
+| ch | 6+ | 1 | 3 | 1.647 | 66 | 1.157 |
+| ch | 6+ | 2-4 | 2 | 2.930 | 94 | 1.451 |
+| ch | 6+ | 5-19 | 7 | 2.864 | 117 | 2.604 |
+| ch | 6+ | 20+ | 4 | 3.845 | 54 | 2.203 |
+| sh | 2 | 20+ | 14 | 3.937 | 178 | 3.419 |
+| sh | 3 | 5-19 | 3 | 1.461 | 67 | 1.667 |
+| sh | 3 | 20+ | 21 | 4.233 | 641 | 2.982 |
+| sh | 4 | 0 | 3 | 0.999 | 42 | 1.416 |
+| sh | 4 | 5-19 | 3 | 1.500 | 141 | 1.383 |
+| sh | 4 | 20+ | 5 | 1.970 | 762 | 0.347 |
+| sh | 5 | 0 | 2 | 2.203 | 72 | 0.754 |
+| sh | 6+ | 0 | 2 | 2.406 | 146 | 0.561 |
+| sh | 6+ | 5-19 | 2 | 1.925 | 37 | 1.246 |
