@@ -109,7 +109,7 @@ for p, (title, label, f, lim, fm) in enumerate((
             for j, y in enumerate(d.get(L, [])):
                 dg.marker(svg, "circle" if L == "B" else "square", X(i + shift + (j - (len(d[L]) - 1) / 2) * .03), Y(f(y)),
                           col, f"{NAMES[i]}, {L}: {fm.format(f(y))}")
-    dg.callout(svg, X(1.9), Y(med(new["B"], f)), f"B median {fm.format(med(new['B'], f))}", dx=-70, dy=-34 if p != 1 else 34)
+    dg.callout(svg, X(1.9), Y(med(new["B"], f)), f"B median {fm.format(med(new['B'], f))}", dx=-60, dy=(-100, 40, 80)[p])
 height = dg.footnote(svg, ["scripts/t547_unit_cap.py; results/t544", "Latin Bible, first 56,000 letters",
                            "seeds: fit 480-482, verdict 690-694, T544 660-664"], dg.host_specs(),
                      ["not a blind design: the cap was proposed after T544's word lengths were seen"], 100 + 3 * PH + 2 * 80 + 40,

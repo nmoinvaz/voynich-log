@@ -23,3 +23,18 @@ Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 
 | grid | B | 3 | 482 | 99.49% | 0 | 0 | 0 | 0 |
 
 Caps with all three readings at 99% or more: [2, 3]. Eligible (split share within 25%): [2]. With types per 10k within 25%: [2].
+
+| Arm | Section | k | Seed | Recovered | Lines read with skips | Over cap | Shared | Edges changed |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| verdict | B | 2 | 690 | 99.38% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 691 | 99.66% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 692 | 99.35% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 693 | 99.56% | 0 | 0 | 0 | 0 |
+| verdict | B | 2 | 694 | 99.46% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 690 | 99.37% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 691 | 99.43% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 692 | 99.30% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 693 | 99.43% | 0 | 0 | 0 | 0 |
+| verdict | A | 2 | 694 | 99.47% | 0 | 0 | 0 | 0 |
+
+Verdict texts all read at 99% or more: True
