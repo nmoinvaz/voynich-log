@@ -1,0 +1,469 @@
+{
+ "ZL": {
+  "pages": 218,
+  "words": 37807,
+  "cross-quire pairs": 22193,
+  "dropped": {
+   "under 50 words": [
+    "f5v",
+    "f11v",
+    "f25r",
+    "f38r",
+    "f65r",
+    "f65v",
+    "f90r2",
+    "f116v"
+   ],
+   "no hand in the map": []
+  },
+  "pages by hand x section": {
+   "1 C": 1,
+   "1 H": 90,
+   "1 P": 16,
+   "1 T": 1,
+   "2 B": 19,
+   "2 C": 2,
+   "2 H": 20,
+   "2 S": 1,
+   "2 T": 4,
+   "3 H": 6,
+   "3 S": 24,
+   "4 A": 8,
+   "4 C": 7,
+   "4 Z": 12,
+   "5 H": 6,
+   "5 T": 1
+  },
+  "pages by language": {
+   "-": 27,
+   "A": 109,
+   "B": 82
+  },
+  "tercile cuts (words)": [
+   90,
+   151
+  ],
+  "kinds": {
+   "S": {
+    "pairs": 3839,
+    "pages": 179,
+    "pairs by hand": {
+     "1": 3590,
+     "2": 147,
+     "3": 44,
+     "4": 50,
+     "5": 8
+    },
+    "pairs by section": {
+     "C": 14,
+     "H": 3682,
+     "P": 60,
+     "S": 44,
+     "T": 3,
+     "Z": 36
+    }
+   },
+   "H": {
+    "pairs": 2611,
+    "pages": 216,
+    "pairs by hand": {
+     "1": 1609,
+     "2": 642,
+     "3": 144,
+     "4": 212,
+     "5": 4
+    },
+    "pairs by section": {
+     "A/C": 40,
+     "A/Z": 96,
+     "B/C": 38,
+     "B/H": 380,
+     "B/S": 19,
+     "B/T": 57,
+     "C/H": 130,
+     "C/P": 16,
+     "C/S": 2,
+     "C/T": 3,
+     "C/Z": 76,
+     "H/P": 1410,
+     "H/S": 164,
+     "H/T": 160,
+     "P/T": 16,
+     "S/T": 4
+    }
+   },
+   "X": {
+    "pairs": 2936,
+    "pages": 141,
+    "pairs by hand": {
+     "1/2": 1626,
+     "1/3": 516,
+     "1/4": 7,
+     "1/5": 509,
+     "2/3": 122,
+     "2/4": 12,
+     "2/5": 108,
+     "3/5": 36
+    },
+    "pairs by section": {
+     "C": 21,
+     "H": 2904,
+     "S": 2,
+     "T": 9
+    }
+   },
+   "U": {
+    "pairs": 12807,
+    "pages": 218,
+    "pairs by hand": {
+     "1/2": 3162,
+     "1/3": 2698,
+     "1/4": 2909,
+     "1/5": 212,
+     "2/3": 1236,
+     "2/4": 1225,
+     "2/5": 198,
+     "3/4": 810,
+     "3/5": 168,
+     "4/5": 189
+    },
+    "pairs by section": {
+     "A/B": 152,
+     "A/C": 24,
+     "A/H": 976,
+     "A/P": 128,
+     "A/S": 200,
+     "A/T": 48,
+     "B/C": 152,
+     "B/H": 1938,
+     "B/P": 304,
+     "B/S": 456,
+     "B/T": 38,
+     "B/Z": 228,
+     "C/H": 1088,
+     "C/P": 144,
+     "C/S": 246,
+     "C/T": 47,
+     "C/Z": 36,
+     "H/P": 512,
+     "H/S": 2882,
+     "H/T": 556,
+     "H/Z": 1464,
+     "P/S": 400,
+     "P/T": 80,
+     "P/Z": 192,
+     "S/T": 144,
+     "S/Z": 300,
+     "T/Z": 72
+    }
+   }
+  },
+  "testable": {
+   "S-H": true,
+   "S-X": true,
+   "H-U": true
+  },
+  "strata where the shuffled label varies": {
+   "section shuffled": {
+    "pages in these strata": 103,
+    "strata": {
+     "hand 1, language A, tercile 1": {
+      "H": 30,
+      "P": 8
+     },
+     "hand 1, language A, tercile 2": {
+      "H": 1,
+      "P": 8,
+      "T": 1
+     },
+     "hand 2, language B, tercile 2": {
+      "B": 19,
+      "C": 2,
+      "H": 3,
+      "S": 1,
+      "T": 4
+     },
+     "hand 4, language -, tercile 0": {
+      "A": 3,
+      "C": 1,
+      "Z": 2
+     },
+     "hand 4, language -, tercile 1": {
+      "A": 3,
+      "C": 2,
+      "Z": 9
+     },
+     "hand 4, language -, tercile 2": {
+      "A": 2,
+      "C": 3,
+      "Z": 1
+     }
+    }
+   },
+   "hand shuffled": {
+    "pages in these strata": 64,
+    "strata": {
+     "section C, language -, tercile 2": {
+      "1": 1,
+      "4": 3
+     },
+     "section C, language B, tercile 2": {
+      "2": 2,
+      "4": 1
+     },
+     "section H, language B, tercile 0": {
+      "2": 2,
+      "3": 3,
+      "5": 3
+     },
+     "section H, language B, tercile 1": {
+      "2": 15,
+      "3": 3,
+      "5": 3
+     },
+     "section S, language B, tercile 2": {
+      "2": 1,
+      "3": 22
+     },
+     "section T, language B, tercile 2": {
+      "2": 4,
+      "5": 1
+     }
+    }
+   }
+  }
+ },
+ "IT2a": {
+  "pages": 218,
+  "words": 37482,
+  "cross-quire pairs": 22193,
+  "dropped": {
+   "under 50 words": [
+    "f5v",
+    "f11v",
+    "f25r",
+    "f38r",
+    "f65r",
+    "f65v",
+    "f90r2"
+   ],
+   "no hand in the map": []
+  },
+  "pages by hand x section": {
+   "1 C": 1,
+   "1 H": 90,
+   "1 P": 16,
+   "1 T": 1,
+   "2 B": 19,
+   "2 C": 2,
+   "2 H": 20,
+   "2 S": 1,
+   "2 T": 4,
+   "3 H": 6,
+   "3 S": 24,
+   "4 A": 8,
+   "4 C": 7,
+   "4 Z": 12,
+   "5 H": 6,
+   "5 T": 1
+  },
+  "pages by language": {
+   "-": 27,
+   "A": 109,
+   "B": 82
+  },
+  "tercile cuts (words)": [
+   89,
+   152
+  ],
+  "kinds": {
+   "S": {
+    "pairs": 3839,
+    "pages": 179,
+    "pairs by hand": {
+     "1": 3590,
+     "2": 147,
+     "3": 44,
+     "4": 50,
+     "5": 8
+    },
+    "pairs by section": {
+     "C": 14,
+     "H": 3682,
+     "P": 60,
+     "S": 44,
+     "T": 3,
+     "Z": 36
+    }
+   },
+   "H": {
+    "pairs": 2611,
+    "pages": 216,
+    "pairs by hand": {
+     "1": 1609,
+     "2": 642,
+     "3": 144,
+     "4": 212,
+     "5": 4
+    },
+    "pairs by section": {
+     "A/C": 40,
+     "A/Z": 96,
+     "B/C": 38,
+     "B/H": 380,
+     "B/S": 19,
+     "B/T": 57,
+     "C/H": 130,
+     "C/P": 16,
+     "C/S": 2,
+     "C/T": 3,
+     "C/Z": 76,
+     "H/P": 1410,
+     "H/S": 164,
+     "H/T": 160,
+     "P/T": 16,
+     "S/T": 4
+    }
+   },
+   "X": {
+    "pairs": 2936,
+    "pages": 141,
+    "pairs by hand": {
+     "1/2": 1626,
+     "1/3": 516,
+     "1/4": 7,
+     "1/5": 509,
+     "2/3": 122,
+     "2/4": 12,
+     "2/5": 108,
+     "3/5": 36
+    },
+    "pairs by section": {
+     "C": 21,
+     "H": 2904,
+     "S": 2,
+     "T": 9
+    }
+   },
+   "U": {
+    "pairs": 12807,
+    "pages": 218,
+    "pairs by hand": {
+     "1/2": 3162,
+     "1/3": 2698,
+     "1/4": 2909,
+     "1/5": 212,
+     "2/3": 1236,
+     "2/4": 1225,
+     "2/5": 198,
+     "3/4": 810,
+     "3/5": 168,
+     "4/5": 189
+    },
+    "pairs by section": {
+     "A/B": 152,
+     "A/C": 24,
+     "A/H": 976,
+     "A/P": 128,
+     "A/S": 200,
+     "A/T": 48,
+     "B/C": 152,
+     "B/H": 1938,
+     "B/P": 304,
+     "B/S": 456,
+     "B/T": 38,
+     "B/Z": 228,
+     "C/H": 1088,
+     "C/P": 144,
+     "C/S": 246,
+     "C/T": 47,
+     "C/Z": 36,
+     "H/P": 512,
+     "H/S": 2882,
+     "H/T": 556,
+     "H/Z": 1464,
+     "P/S": 400,
+     "P/T": 80,
+     "P/Z": 192,
+     "S/T": 144,
+     "S/Z": 300,
+     "T/Z": 72
+    }
+   }
+  },
+  "testable": {
+   "S-H": true,
+   "S-X": true,
+   "H-U": true
+  },
+  "strata where the shuffled label varies": {
+   "section shuffled": {
+    "pages in these strata": 101,
+    "strata": {
+     "hand 1, language A, tercile 1": {
+      "H": 28,
+      "P": 8
+     },
+     "hand 1, language A, tercile 2": {
+      "H": 1,
+      "P": 8,
+      "T": 1
+     },
+     "hand 2, language B, tercile 2": {
+      "B": 19,
+      "C": 2,
+      "H": 3,
+      "S": 1,
+      "T": 4
+     },
+     "hand 4, language -, tercile 0": {
+      "A": 3,
+      "C": 1,
+      "Z": 1
+     },
+     "hand 4, language -, tercile 1": {
+      "A": 3,
+      "C": 2,
+      "Z": 10
+     },
+     "hand 4, language -, tercile 2": {
+      "A": 2,
+      "C": 3,
+      "Z": 1
+     }
+    }
+   },
+   "hand shuffled": {
+    "pages in these strata": 64,
+    "strata": {
+     "section C, language -, tercile 2": {
+      "1": 1,
+      "4": 3
+     },
+     "section C, language B, tercile 2": {
+      "2": 2,
+      "4": 1
+     },
+     "section H, language B, tercile 0": {
+      "2": 2,
+      "3": 3,
+      "5": 2
+     },
+     "section H, language B, tercile 1": {
+      "2": 15,
+      "3": 3,
+      "5": 4
+     },
+     "section S, language B, tercile 2": {
+      "2": 1,
+      "3": 22
+     },
+     "section T, language B, tercile 2": {
+      "2": 4,
+      "5": 1
+     }
+    }
+   }
+  }
+ }
+}
