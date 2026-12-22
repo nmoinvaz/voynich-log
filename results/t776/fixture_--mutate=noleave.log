@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t776_prefix.py", line 447, in <module>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "report": run_report}[phase](dl, out, names)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t776_prefix.py", line 447, in <lambda>
+    {"fixture": lambda *a: fixture(), "count": run_count, "gate": run_gate, "score": run_score, "report": run_report}[phase](dl, out, names)
+                           ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t776_prefix.py", line 246, in fixture
+    raise ValueError("frequency is not leave-page-out")
+ValueError: frequency is not leave-page-out
