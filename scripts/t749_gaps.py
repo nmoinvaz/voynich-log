@@ -143,6 +143,38 @@ def gate(repo, dl):
     return hits
 
 
+def report(repo, dl, hits):
+    print("# T749 · Doubtful marks and off-page word counts")
+    table("Doubtful marks", "Sample Reader Common-marks Common-gaps Common-rate Never-marks Never-gaps Never-rate MH Low High Empty")
+    details = []
+    for sample in ("All", "A", "B", "Gallows", "Pieces"):
+        ratios = []
+        for name, frame, audit in material(repo, dl, True, sample):
+            a, b, c, d = map(sum, zip(*frame.values()))
+            check((a+b, c+d) == (audit[1], audit[0]), "comparison counts")
+            margins = {key: stats.margins(cell) for key, cell in frame.items()}
+            both = sum(0 < h < n for n, h, m in margins.values())
+            info = {k for k, (n, h, m) in margins.items() if 0 < h < n and 0 < m < n}
+            total = audit[0]+audit[1]+audit[None]
+            details.append((sample, name, total, audit[None], old.fmt(audit["score"]/total),
+                            len({k[0] for k in frame}), len(frame), both, len(info),
+                            len({k[0] for k in info}), old.fmt(stats.null_counts(frame))))
+            ratio = stats.estimate(frame)
+            ratios.append(ratio)
+            row(sample, name, *old.shares(frame.values())[:6], *old.show(ratio))
+        if sample == "All":
+            verdict = stats.call(hits, ratios)
+    print(f"\nPooled decision — {verdict}.")
+    table("Support", "Sample Reader Gaps Omitted Mean-score Pages Strata Both-counts Informative Info-pages Null-expected")
+    for values in details:
+        row(*values)
+    print("\nGallows is o before gallows. Pieces requires both separate pieces on other pages.")
+    print("Omitted counts joined spellings seen one through four times elsewhere.")
+    print("Mean-score includes those omitted gaps. Null-expected counts marks among common joins under unit odds.")
+    print("Both-counts requires both comparison groups. Informative also requires both mark states.")
+    print("Info-pages counts pages with an informative stratum. Empty counts undefined bootstrap ratios.")
+
+
 def main(args):
     fixture(args.mutate)
     if args.control:
@@ -152,6 +184,7 @@ def main(args):
         hits = gate(args.repo, args.dl)
     check((ROOT / "control.md").read_bytes() == output.getvalue().encode(), "gate changed")
     check(min(hits) >= 16, "untestable")
+    report(args.repo, args.dl, hits)
 
 
 if __name__ == "__main__":
