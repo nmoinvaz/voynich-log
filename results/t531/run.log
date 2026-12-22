@@ -1,0 +1,81 @@
+## T531 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+| Control | Result | Pass |
+|---|---|---|
+| h 0, r 0, f .06: T509 B seed 480 | lines identical, layout identical | yes |
+| r .05, h 0: T522 B seed 540 | lines identical, layout identical | yes |
+| h .5, r 0: T525 card B seed 560 | lines identical, layout identical | yes |
+| h 0, r 0, f .15: T524 A seed 550 | lines identical, layout identical | yes |
+| Planted near-repeats (rate .2) | excess +405.4% | yes |
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+| T518 classifier controls | 1. Zattera's concordance, eight cells equal to the published counts: True (pass); 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass); 3. Shuffled floor: 28.5% against 86.6% (pass) | yes |
+fit ('B', 0.25, 0.06, 480, False) (0.997, 0.084, 4, ['edge', 'R', 'wordmi', 'near'])
+fit ('B', 0.25, 0.06, 481, False) (0.9969, 0.126, 4, ['edge', 'R', 'wordmi', 'near'])
+fit ('B', 0.33, 0.06, 480, False) (0.9969, 0.205, 3, ['edge', 'R', 'near'])
+fit ('B', 0.25, 0.06, 482, False) (0.9953, 0.181, 3, ['edge', 'wordmi', 'near'])
+fit ('B', 0.33, 0.06, 481, False) (0.9963, 0.142, 5, ['edge', 'R', 'wordmi', 'near', 'types'])
+fit ('B', 0.33, 0.06, 482, False) (0.9957, 0.247, 3, ['edge', 'wordmi', 'types'])
+fit ('B', 0.4, 0.06, 480, False) (0.996, 0.303, 2, ['edge', 'types'])
+fit ('B', 0.4, 0.06, 481, False) (0.9963, 0.235, 3, ['edge', 'R', 'types'])
+fit ('B', 0.25, 0.08, 480, False) (0.9972, 0.155, 3, ['edge', 'near', 'types'])
+fit ('B', 0.4, 0.06, 482, False) (0.9948, 0.409, 4, ['edge', 'wordmi', 'near', 'types'])
+fit ('B', 0.25, 0.08, 481, False) (0.9966, 0.016, 4, ['edge', 'R', 'near', 'types'])
+fit ('B', 0.25, 0.08, 482, False) (0.995, 0.178, 2, ['near', 'types'])
+fit ('B', 0.33, 0.08, 480, False) (0.9966, 0.207, 4, ['edge', 'R', 'near', 'types'])
+fit ('B', 0.33, 0.08, 481, False) (0.9963, 0.276, 3, ['edge', 'R', 'types'])
+fit ('B', 0.33, 0.08, 482, False) (0.9955, 0.269, 3, ['edge', 'wordmi', 'types'])
+fit ('B', 0.4, 0.08, 480, False) (0.9965, 0.317, 2, ['edge', 'types'])
+fit ('B', 0.4, 0.08, 481, False) (0.9959, 0.25, 3, ['edge', 'R', 'types'])
+fit ('B', 0.4, 0.08, 482, False) (0.9956, 0.279, 2, ['edge', 'types'])
+fit ('B', 0.25, 0.1, 480, False) (0.9964, 0.115, 3, ['edge', 'near', 'types'])
+fit ('B', 0.25, 0.1, 481, False) (0.9968, 0.04, 4, ['edge', 'R', 'near', 'types'])
+fit ('B', 0.25, 0.1, 482, False) (0.9956, 0.108, 3, ['edge', 'near', 'types'])
+fit ('B', 0.33, 0.1, 480, False) (0.9962, 0.236, 2, ['edge', 'types'])
+fit ('B', 0.33, 0.1, 481, False) (0.9961, 0.194, 4, ['edge', 'R', 'near', 'types'])
+fit ('B', 0.33, 0.1, 482, False) (0.9954, 0.262, 1, ['types'])
+fit ('B', 0.4, 0.1, 480, False) (0.9965, 0.264, 2, ['edge', 'types'])
+fit ('B', 0.4, 0.1, 481, False) (0.9962, 0.263, 3, ['edge', 'R', 'types'])
+fit ('B', 0.4, 0.1, 482, False) (0.9952, 0.429, 3, ['edge', 'near', 'types'])
+fit ('B', 0.25, 0.12, 480, False) (0.9963, 0.111, 5, ['edge', 'R', 'near', 'types', 'CV'])
+fit ('B', 0.25, 0.12, 481, False) (0.9959, 0.111, 5, ['edge', 'R', 'near', 'types', 'CV'])
+fit ('B', 0.25, 0.12, 482, False) (0.996, 0.177, 4, ['edge', 'near', 'types', 'CV'])
+fit ('B', 0.33, 0.12, 480, False) (0.9959, 0.215, 4, ['edge', 'near', 'types', 'CV'])
+fit ('B', 0.33, 0.12, 481, False) (0.9963, 0.184, 5, ['edge', 'R', 'near', 'types', 'CV'])
+fit ('B', 0.33, 0.12, 482, False) (0.9955, 0.27, 1, ['types'])
+fit ('B', 0.4, 0.12, 480, False) (0.9964, 0.303, 3, ['edge', 'types', 'CV'])
+fit ('B', 0.4, 0.12, 481, False) (0.996, 0.276, 4, ['edge', 'R', 'types', 'CV'])
+fit ('B', 0.4, 0.12, 482, False) (0.9951, 0.369, 4, ['edge', 'near', 'types', 'CV'])
+chosen f 0.08 h 0.4
+verdict_runs ('B', 0.4, 0.08, 581, True) (0.9955, 0.26, 4, ['edge', 'R', 'reset', 'types'])
+verdict_runs ('B', 0.4, 0.08, 580, True) (0.9952, 0.244, 3, ['edge', 'R', 'types'])
+verdict_runs ('B', 0.4, 0.08, 583, True) (0.9969, 0.174, 4, ['edge', 'R', 'near', 'types'])
+verdict_runs ('B', 0.4, 0.08, 582, True) (0.9962, 0.294, 3, ['edge', 'R', 'types'])
+verdict_runs ('A', 0.4, 0.08, 580, True) (0.9934, 0.388, 3, ['edge', 'R', 'near'])
+verdict_runs ('B', 0.4, 0.08, 584, True) (0.9937, 0.301, 3, ['edge', 'R', 'types'])
+verdict_runs ('A', 0.4, 0.08, 581, True) (0.9942, 0.301, 3, ['edge', 'R', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 582, True) (0.9941, 0.271, 4, ['edge', 'R', 'reset', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 583, True) (0.9973, 0.327, 4, ['edge', 'R', 'near', 'halves'])
+verdict_runs ('A', 0.4, 0.08, 584, True) (0.993, 0.313, 4, ['edge', 'R', 'near', 'Rlast'])
+
+Reader and spellings shared between letters on any table, verdict texts:
+
+| Layout | Seed | Recovered | Shared |
+|---|---:|---:|---:|
+| B | 580 | 99.52% | 0 |
+| B | 581 | 99.55% | 0 |
+| B | 582 | 99.62% | 0 |
+| B | 583 | 99.69% | 0 |
+| B | 584 | 99.37% | 0 |
+| A | 580 | 99.34% | 0 |
+| A | 581 | 99.42% | 0 |
+| A | 582 | 99.41% | 0 |
+| A | 583 | 99.73% | 0 |
+| A | 584 | 99.30% | 0 |
+verdict: undecided
