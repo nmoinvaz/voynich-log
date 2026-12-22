@@ -220,7 +220,7 @@ for L in "AB":
     k, d = chosen[L]
     m = vs[L, k, d]["medians"]
     dg.callout(svg, X(m["types"]), Y(100 * m["split4000"]),
-               f"chosen k {k}, d {d:g}, verdict seeds: {m['types']:,.0f}, {m['split4000']:.1%}", dx=30, dy=44)
+               f"chosen k {k}, d {d:g}, verdict seeds: {m['types']:,.0f}, {m['split4000']:.1%}", dx=30, dy=130 if L == "A" else 150)
     dg.marker(svg, look[k][1], X(m["types"]), Y(100 * m["split4000"]), dg.INK,
               f"verdict seeds, k {k}, d {d:g}: {m['types']:,.0f} types, split {m['split4000']:.1%}")
     dg.better_hint(svg, X0, Y0, PW, PH, "inside", label="more split")
