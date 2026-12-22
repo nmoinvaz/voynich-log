@@ -1,0 +1,29 @@
+id,reading,check,mine,t854,bar,result,case or note
+C1,ZL,gap parse,"gaps read as word spaces; 616 loci with a gap, a join would change the word count in 616","runs 13460 with spaces, 13458 if joined",no join across <-> or <~>,pass,T854 runs equal the spaced count; its parse is scripts/t806_tie.py:30-37 via scripts/t854_carry.py:33
+C2,ZL,e runs,13460,13460,equal,pass,
+C3,ZL,near pairs,30814,30814,equal,pass,
+C4,ZL,mean residual product,0.005900427260371,0.005900427260371,within 1e-9,pass,
+C5,ZL,"r, exact shuffle mean",0.020528,0.020333,within 2 se of T854 (se 0.000164); diff +0.000195 = 1.19 se,pass,
+C5,ZL,"r, large sample (6000 draws, seed 2)",0.020571,0.020333,same bar,pass,draws are noisy: se 0.000066; 8000-draw run gave 0.020461
+C5,ZL,"r, exact null with control variate",0.020527,0.020333,"(exploratory, added after the first pass)",info,"se of the null term 2.9e-07; it equals the exact mean to 3e-7, so the exact mean is the reference"
+C5,ZL,r at 4 decimals,0.0205,0.0203,equal at 4 decimals,FAIL (not required by the bar above),
+C6,ZL,placebo pairs,26446,26446,equal,pass,
+C6,ZL,"placebo r, exact mean",-0.004797,-0.004793,within 2 se (se 0.000175); diff -0.000004 = -0.02 se,pass,
+C7,ZL,"p (one-sided, my shuffles)",0.0003 (6000 draws),0.001,<= .005,pass,
+C8,ZL,second count by plain loops,"30814, 0.005900427260371","30814, 0.005900427260371","equals C3, C4",pass,
+C9,ZL,hash seed 0 and 12345,"pairs, mean, scale, placebo pairs identical",,identical,pass,
+C10,ZL,verdict condition from my numbers,"r 0.020528, p 0.0003, placebo -0.004797",call true,"r >= .015, p <= .005, placebo < r/2",pass,
+C1,IT,gap parse,"gaps read as word spaces; 636 loci with a gap, a join would change the word count in 636","runs 13450 with spaces, 13446 if joined",no join across <-> or <~>,pass,T854 runs equal the spaced count; its parse is scripts/t806_tie.py:30-37 via scripts/t854_carry.py:33
+C2,IT,e runs,13450,13450,equal,pass,
+C3,IT,near pairs,31257,31257,equal,pass,
+C4,IT,mean residual product,0.005290889925074,0.005290889925074,within 1e-9,pass,
+C5,IT,"r, exact shuffle mean",0.014981,0.015334,within 2 se of T854 (se 0.000168); diff -0.000353 = -2.11 se,FAIL,results/t854/score.json:17 (r .01533; the exact null gives .014982); results/t854/README.md:17
+C5,IT,"r, large sample (6000 draws, seed 2)",0.014829,0.015334,same bar,FAIL,draws are noisy: se 0.000068; 8000-draw run gave 0.015038
+C5,IT,"r, exact null with control variate",0.014982,0.015334,"(exploratory, added after the first pass)",info,"se of the null term 2.9e-07; it equals the exact mean to 3e-7, so the exact mean is the reference"
+C5,IT,r at 4 decimals,0.0150,0.0153,equal at 4 decimals,FAIL (not required by the bar above),
+C6,IT,placebo pairs,26782,26782,equal,pass,
+C6,IT,"placebo r, exact mean",-0.007624,-0.007952,within 2 se (se 0.000182); diff +0.000328 = 1.81 se,pass,
+C7,IT,"p (one-sided, my shuffles)",0.0025 (6000 draws),0.003,<= .005,pass,
+C8,IT,second count by plain loops,"31257, 0.005290889925074","31257, 0.005290889925074","equals C3, C4",pass,
+C9,IT,hash seed 0 and 12345,"pairs, mean, scale, placebo pairs identical",,identical,pass,
+C10,IT,verdict condition from my numbers,"r 0.014981, p 0.0025, placebo -0.007624",call true,"r >= .015, p <= .005, placebo < r/2",FAIL,"results/t854/README.md:3 (""narrowly in IT2a""); scripts/t854_carry.py:228 (floor test) on r from line 163; exact IT2a r is .014982, .000018 under .015"

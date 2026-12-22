@@ -1,0 +1,36 @@
+{
+ "ZL": {
+  "loci with a gap": 616,
+  "loci where a naive join changes the word count": 616,
+  "gap inside brackets or braces at lines": [],
+  "first cases (file:line)": [
+   "ZL3b-n.txt:66 f1v 9 words, 8 if joined: <%>kchsy.chydaiin.ol<->o,l,tchey.char.cfhar,am",
+   "ZL3b-n.txt:67 f1v 8 words, 7 if joined: yteey.char.or.ochy<->dcho.lkody.okodar.chody",
+   "ZL3b-n.txt:68 f1v 8 words, 7 if joined: da,ckhy.ckhockhy.shy<->dksheey.cthy.kotchody.dal",
+   "ZL3b-n.txt:69 f1v 6 words, 5 if joined: dol.chokeo.dair.dam<->sochey.chokody<$>",
+   "ZL3b-n.txt:71 f1v 9 words, 8 if joined: <%>potoy.shol.dair.cphoal<->dar.chey.tody.otoaiin.shoshy",
+   "ZL3b-n.txt:72 f1v 11 words, 10 if joined: choky.chol.ctho,l,shol.okal<->dolchey.chodo.lol.chy.cthy",
+   "ZL3b-n.txt:73 f1v 12 words, 11 if joined: qo<!bar over o>.ol,choees.cheol.dol.cthey<->ykol.dol.dolo.ykol.do,lchiody<!corr?>",
+   "ZL3b-n.txt:74 f1v 10 words, 9 if joined: okolshol.kol,kechy.chol.ky<->chol.cthol.chody.chol.daiin"
+  ],
+  "distance mismatches, own DP vs library, of 20000 random frame pairs": 0,
+  "e runs": 13460
+ },
+ "IT": {
+  "loci with a gap": 636,
+  "loci where a naive join changes the word count": 636,
+  "gap inside brackets or braces at lines": [],
+  "first cases (file:line)": [
+   "IT2a-n.txt:35 f1v 7 words, 6 if joined: <%>kchsy.chadaiin.ol<->oltchey.char.cfhar.am",
+   "IT2a-n.txt:36 f1v 8 words, 7 if joined: yteeay.char.or.ochy<->dcho.lkody.okodar.chody",
+   "IT2a-n.txt:37 f1v 9 words, 8 if joined: do.ckhy.ckho.ckhy.shy<->dksheey.cthy.kotchody.dal",
+   "IT2a-n.txt:38 f1v 6 words, 5 if joined: dol.chokeo.dair.dam<->sochey.chokody<$>",
+   "IT2a-n.txt:39 f1v 9 words, 8 if joined: <%>potoy.shol.dair.cphoal<->dar.chey.tody.otoaiin.shoshy",
+   "IT2a-n.txt:40 f1v 10 words, 9 if joined: choky.chol.cthol.shol.okal<->dolchey.chodo.lol.chy.cthy",
+   "IT2a-n.txt:41 f1v 12 words, 11 if joined: qo.ol.choeee.cheol.dol.cthey<->ykol.dol.dolo.ykol.do.lchody",
+   "IT2a-n.txt:42 f1v 11 words, 10 if joined: okol.shol.kol.kechy.chol.ky<->chol.cthol.chody.chol.daiin"
+  ],
+  "distance mismatches, own DP vs library, of 20000 random frame pairs": 0,
+  "e runs": 13450
+ }
+}
