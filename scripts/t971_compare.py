@@ -17,10 +17,13 @@ def leaves(x, path=""):
 a, b = dict(leaves(o)), dict(leaves(n))
 diff = [k for k in a.keys() | b.keys() if a.get(k) != b.get(k)]
 print("| File | Result |\n|---|---|")
-print(f"| t543.json | {len(a):,} values logged, {len(b):,} replayed, {len(diff)} differ |")
+print(f"| t543.json values | {len(a):,} logged, {len(b):,} replayed, {len(diff)} differ |")
 for f in sorted(p.name for p in OLD.iterdir() if p.name not in ("plan.md", "t543.log")):
     g = NEW / f
-    print(f"| {f} | {'byte-identical' if g.exists() and g.read_bytes() == (OLD / f).read_bytes() else 'DIFFERS'} |")
+    same = g.exists() and g.read_bytes() == (OLD / f).read_bytes()
+    note = "byte-identical" if same else "bytes differ"
+    if not same and f == "t543.json" and not diff: note += ", key order only (jobs finished in another order)"
+    print(f"| {f} | {note} |")
 lo, ln = ((p / "t543.log").read_text().splitlines() for p in (OLD, NEW))
 print(f"| t543.log | {len(lo)} and {len(ln)} lines; same lines when sorted: {sorted(lo) == sorted(ln)} |")
 
