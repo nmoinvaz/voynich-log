@@ -1,0 +1,77 @@
+
+### 1 and 2. Earlier texts reproduced
+
+| Setting | Against | Lines | Layout | Reader |
+|---|---|---|---|---:|
+| h 0, r 0.05 | t530/B_seed590 | byte-identical | byte-identical | 99.61% |
+| h 0.5, r 0 | t525/card_B_seed560 | byte-identical | byte-identical | 99.27% |
+
+### T518's own controls
+
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+fit ('B', 0.25, 480) {'recovered': 0.9960155100949325, 'near': 0.0378489467374552, 'misses': ['wordmi', 'near', 'types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.25, 481) {'recovered': 0.9955950686256076, 'near': 0.09884041965764756, 'misses': ['wordmi', 'near'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.25, 482) {'recovered': 0.9959274442033063, 'near': 0.16248677577945125, 'misses': ['near', 'types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.33, 480) {'recovered': 0.9952132638053216, 'near': 0.15282430403141967, 'misses': ['wordmi', 'near', 'types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.33, 481) {'recovered': 0.9946549918079021, 'near': 0.16798846431146353, 'misses': ['wordmi', 'near'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.33, 482) {'recovered': 0.9952308228170297, 'near': 0.35021097046413496, 'misses': ['types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.4, 480) {'recovered': 0.9952132638053216, 'near': 0.21815519765739388, 'misses': ['wordmi', 'near', 'types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.4, 481) {'recovered': 0.9950310225349843, 'near': 0.18571749382438796, 'misses': ['wordmi', 'near', 'types'], 'shared': 0, 'edges_changed': 0}
+fit ('B', 0.4, 482) {'recovered': 0.9954987541194438, 'near': 0.29112817631266785, 'misses': ['types'], 'shared': 0, 'edges_changed': 0}
+
+### Fit on B, seeds 480-482
+
+| h | Near-repeat excess, median | Reader, lowest | T448 missed, median |
+|---:|---:|---:|---:|
+| 0.25 | +9.9% | 99.56% | 2 |
+| 0.33 | +16.8% | 99.47% | 2 |
+| 0.4 | +21.8% | 99.50% | 3 |
+
+Eligible h: [0.25, 0.33, 0.4]. Chosen: 0.4 (Voynich B +29.4%).
+verdict_runs ('B', 0.4, 600) {'recovered': 0.9951655789219241, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('B', 0.4, 601) {'recovered': 0.9955537699209857, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('B', 0.4, 602) {'recovered': 0.9943737441393168, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('B', 0.4, 603) {'recovered': 0.994328973062622, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('B', 0.4, 604) {'recovered': 0.9947951600354143, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('A', 0.4, 600) {'recovered': 0.9955445544554455, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('A', 0.4, 601) {'recovered': 0.9963837597939839, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('A', 0.4, 602) {'recovered': 0.9959358523725835, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('A', 0.4, 603) {'recovered': 0.9953592487442673, 'shared': 0, 'edges_changed': 0}
+verdict_runs ('A', 0.4, 604) {'recovered': 0.995769695637842, 'shared': 0, 'edges_changed': 0}
+
+### 3. Verdict seeds, h = 0.4: reader and tables
+
+| Section | Seed | Recovered | Shared spellings | Entries with an edge changed | Entries changed, last quire | Habit occasions | No choice |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B | 600 | 99.52% | 0 | 0 | 103 | 10,656 | 30.2% |
+| B | 601 | 99.56% | 0 | 0 | 109 | 10,457 | 30.0% |
+| B | 602 | 99.44% | 0 | 0 | 110 | 10,499 | 30.5% |
+| B | 603 | 99.43% | 0 | 0 | 102 | 10,531 | 30.6% |
+| B | 604 | 99.48% | 0 | 0 | 103 | 10,471 | 30.1% |
+| A | 600 | 99.55% | 0 | 0 | 123 | 5,296 | 20.9% |
+| A | 601 | 99.64% | 0 | 0 | 135 | 5,245 | 20.5% |
+| A | 602 | 99.59% | 0 | 0 | 126 | 5,137 | 21.3% |
+| A | 603 | 99.54% | 0 | 0 | 121 | 5,240 | 20.3% |
+| A | 604 | 99.58% | 0 | 0 | 121 | 5,159 | 20.1% |
+
+All pass: True
+verdict_runs ('B', 0.4, 600) {'near': 0.3137626967295457, 'misses': ['wordmi']}
+verdict_runs ('B', 0.4, 601) {'near': 0.21354105657725175, 'misses': ['wordmi', 'near', 'types']}
+verdict_runs ('B', 0.4, 602) {'near': 0.32772431279893977, 'misses': ['types']}
+verdict_runs ('B', 0.4, 603) {'near': 0.31000291630212895, 'misses': ['types']}
+verdict_runs ('B', 0.4, 604) {'near': 0.34481448651386604, 'misses': ['types']}
+verdict_runs ('A', 0.4, 600) {'near': 0.5491235222176927, 'misses': ['edge', 'R', 'near', 'types']}
+verdict_runs ('A', 0.4, 601) {'near': 0.4285714285714288, 'misses': ['near', 'types']}
+verdict_runs ('A', 0.4, 602) {'near': 0.3896121693846788, 'misses': ['near', 'types']}
+verdict_runs ('A', 0.4, 603) {'near': 0.45697245100823647, 'misses': ['wordmi', 'near', 'types']}
+verdict_runs ('A', 0.4, 604) {'near': 0.5843925509902452, 'misses': ['near', 'types']}
+verdict: favored
