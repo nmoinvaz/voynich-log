@@ -1,0 +1,40 @@
+check,result,detail
+ZL-duplicate-keys,pass,0 duplicates
+GC-duplicate-keys,pass,0 duplicates
+RF-duplicate-keys,pass,0 duplicates
+coverage-missing,pass,got excluded 0 remaining 4119 expect 0 4119
+coverage-drawing,pass,got excluded 616 remaining 3503 expect 616 3503
+coverage-nonplain,pass,got excluded 572 remaining 2931 expect 572 2931
+coverage-different,pass,got excluded 1137 remaining 1794 expect 1137 1794
+sites-ZL-All,pass,"got sites/joined/comma/dot (131, 118, 13, 0) expect (131, 118, 13, 0)"
+sites-ZL-Definite,pass,"got sites/joined/comma/dot (12, 0, 12, 0) expect (12, 0, 12, 0)"
+sites-ZL-Doubtful,pass,"got sites/joined/comma/dot (119, 118, 1, 0) expect (119, 118, 1, 0)"
+sites-GC-All,pass,"got sites/joined/comma/dot (830, 635, 195, 0) expect (830, 635, 195, 0)"
+sites-GC-Definite,pass,"got sites/joined/comma/dot (195, 0, 195, 0) expect (195, 0, 195, 0)"
+sites-GC-Doubtful,pass,"got sites/joined/comma/dot (635, 635, 0, 0) expect (635, 635, 0, 0)"
+lines-with-disputed-site,pass,got 680 expect 680
+site-decisions,pass,got 961 expect 961
+inside-gc-unit,pass,got 0 expect 0
+two-counts-agree,pass,961 vs 961 sites
+definite-all-kept-as-comma,pass,"207 definite, 207 comma"
+doubtful-753-of-754-joined,pass,"754 doubtful, 753 joined"
+exception-f89v2.22-after-52,pass,"f89v2.22 after letter 52 (ZL3b-n.txt:5899), source ZL, RF ,"
+no-dot-in-RF,pass,0 RF dots
+join-share-ZL,pass,90.08%
+join-share-GC,pass,76.51%
+verdict-supported,pass,supported
+baseline-common-keys,pass,got 4119 expect 4119 (not decisive)
+baseline-equal-token-counts,pass,got 0.732 expect .732 (not decisive)
+baseline-compared-tokens,pass,got 24507 expect 24507 (not decisive)
+baseline-word-identity,pass,got 0.933 expect .933 (not decisive)
+fixture-follows-ZL,pass,"(1, 1, 0, 0, 1)"
+fixture-join-all,pass,"(2, 2, 2, 0, 0)"
+fixture-invert-must-fail,pass,"inverted joins (2, 2, 0, 0, 2)"
+fixture-gc-marks,pass,"((1, 1, 0, 1, 0), (1, 1, 1, 0, 0))"
+fixture-drawing-gap,pass,"('drawing', 2, 1)"
+fixture-high-code,pass,"('nonplain', 1, 0)"
+fixture-missing-key,pass,"('missing', 1, 1)"
+fixture-duplicate-key,pass,"[(('f1r', 1), 2)]"
+fixture-inside-gc-unit,pass,sites 1 inside 1
+fixture-two-counts-agree,pass,3 sites
+fixture-thresholds,pass,7 of 7 boundary cases
