@@ -1,0 +1,38 @@
+## T578 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. 4 tables, p_h 0.1, f 0, section B, seed 850, against `results/t572/B_seed850`: lines byte-identical, layout byte-identical; reader 99.2279%, recorded 99.2279%; shared 0, edges changed 0 (pass).
+1. 4 tables, p_h 0.1, f 0, section A, seed 850, against `results/t572/A_seed850`: lines byte-identical, layout byte-identical; reader 99.1667%, recorded 99.1667%; shared 0, edges changed 0 (pass).
+2. 4 tables, lift off, f 0.08, section B, seed 800, against `results/t565/B_seed800`: lines byte-identical, layout byte-identical; reader 99.5157%, recorded 99.5157%; shared 0, edges changed 0 (pass).
+1 / 9 h025_B_seed480 (0.9918, 0.303, 4129, 0.159, ['edge', 'R', 'wordmi', 'types', 'CV'])
+2 / 9 h025_B_seed481 (0.9941, 0.261, 4310, 0.159, ['edge', 'R', 'wordmi', 'near', 'types', 'MF', 'CV'])
+3 / 9 h025_B_seed482 (0.9928, 0.311, 4214, 0.158, ['edge', 'R', 'wordmi', 'types', 'CV'])
+4 / 9 h050_B_seed480 (0.9916, 0.33, 4127, 0.203, ['wordmi', 'types', 'CV'])
+5 / 9 h050_B_seed481 (0.9947, 0.294, 4302, 0.207, ['wordmi', 'near', 'types', 'MF', 'CV'])
+6 / 9 h050_B_seed482 (0.9923, 0.33, 4132, 0.2, ['wordmi', 'types', 'CV'])
+7 / 9 h100_B_seed480 (0.9914, 0.366, 4029, 0.25, ['wordmi', 'types', 'CV'])
+8 / 9 h100_B_seed481 (0.9949, 0.311, 4241, 0.259, ['wordmi', 'types', 'MF', 'CV'])
+9 / 9 h100_B_seed482 (0.9923, 0.364, 3958, 0.26, ['wordmi', 'types', 'MF', 'CV'])
+unsound: []
+chosen 0.1 eligible refuted on fit
+1 / 10 h100_B_seed880 (0.9917, 0.36, 3926, 0.242, ['wordmi', 'types', 'CV'])
+2 / 10 h100_B_seed881 (0.9919, 0.354, 3991, 0.258, ['wordmi', 'drift', 'types', 'CV'])
+3 / 10 h100_B_seed882 (0.994, 0.362, 3969, 0.251, ['wordmi', 'types', 'CV'])
+4 / 10 h100_B_seed883 (0.9932, 0.321, 4007, 0.255, ['wordmi', 'types', 'MF', 'CV'])
+5 / 10 h100_A_seed880 (0.9903, 0.273, 3963, 0.214, ['edge', 'R', 'types', 'CV'])
+6 / 10 h100_B_seed884 (0.9937, 0.351, 3975, 0.267, ['wordmi', 'near', 'types', 'MF', 'CV'])
+7 / 10 h100_A_seed881 (0.9903, 0.258, 4114, 0.205, ['edge', 'R', 'wordmi', 'near', 'types', 'CV'])
+8 / 10 h100_A_seed882 (0.9919, 0.273, 4015, 0.214, ['edge', 'R', 'wordmi', 'near', 'types', 'CV'])
+9 / 10 h100_A_seed883 (0.9915, 0.244, 4259, 0.209, ['edge', 'R', 'wordmi', 'types', 'CV'])
+10 / 10 h100_A_seed884 (0.9921, 0.27, 4128, 0.206, ['edge', 'R', 'wordmi', 'near', 'types', 'CV'])
+verdict: refuted {'B': {'edge_trait': 5, 'R_trait': 5, 'types': 3975.0, 'split': 0.35392475615420343, 'edge': 0.2548991129315318, 'misses': 4, 'reader': 0.9916651729700663, 'holds': {'edge': True, 'R': True, 'types': False, 'split': True, 'misses': False}}, 'A': {'edge_trait': 0, 'R_trait': 0, 'types': 4114.0, 'split': 0.2704248366013072, 'edge': 0.20908630874780074, 'misses': 6, 'reader': 0.990300104740653, 'holds': {'edge': False, 'R': False, 'types': False, 'split': True, 'misses': False}}}
+1 / 9 h025_A_seed480 (0.9908, 0.227, 4243, 0.111, ['wordmi', 'types', 'CV'])
+2 / 9 h025_A_seed481 (0.9924, 0.184, 4334, 0.114, ['wordmi', 'near', 'types', 'CV'])
+3 / 9 h025_A_seed482 (0.9913, 0.222, 4258, 0.099, ['edge', 'R', 'reset', 'wordmi', 'near', 'types', 'CV'])
+4 / 9 h050_A_seed480 (0.9907, 0.257, 4083, 0.153, ['reset', 'wordmi', 'near', 'types', 'CV'])
+5 / 9 h050_A_seed482 (0.9921, 0.24, 4159, 0.138, ['wordmi', 'near', 'types', 'CV'])
+6 / 9 h050_A_seed481 (0.9911, 0.206, 4284, 0.159, ['reset', 'wordmi', 'types', 'CV'])
+7 / 9 h100_A_seed480 (0.9895, 0.275, 4040, 0.21, ['edge', 'R', 'types', 'CV'])
+8 / 9 h100_A_seed481 (0.9918, 0.258, 4230, 0.217, ['edge', 'R', 'wordmi', 'near', 'types', 'CV'])
+9 / 9 h100_A_seed482 (0.9908, 0.297, 4054, 0.217, ['edge', 'R', 'wordmi', 'types', 'CV'])
