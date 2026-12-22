@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 286, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 169, in fixture
+    check(g["detected"] >= NEED and g["unraised_detected"] <= 3, f"gate separates a raise from none: {g}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: gate separates a raise from none: {'detected': 0, 'unraised_detected': 0, 'planted': 0.9973333333333333, 'unraised_ratio': 0.9936666666666667, 'long_final_gaps': 1500, 'movable_gaps': 1500}

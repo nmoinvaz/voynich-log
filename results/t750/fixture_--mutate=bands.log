@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 286, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t750_length.py", line 149, in fixture
+    check([band(n) for n in (1, 4, 5, 7, 8, 10, 11, 30)] == [0, 0, 1, 1, 2, 2, 3, 3], "bands")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/t610/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: bands
