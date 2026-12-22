@@ -1,0 +1,86 @@
+# T660 · Gallows below gallows in GC2a
+
+GC2a: **replicates**. The same rule gives ZL3b replicates and IT2a replicates.
+
+## Gallows-opening line below a gallows-opening line (type pool)
+
+| Section | Pairs | Reading | Line-pairs | O | E | O/E | p | Controls |
+|---|---|---|---|---|---|---|---|---|
+| A | within | ZL3b | 1323 | 10 | 17.883 | 0.559 | 0.00250 | pass |
+| A | within | IT2a | 1304 | 11 | 18.360 | 0.599 | 0.00500 | pass |
+| A | within | GC2a | 1323 | 10 | 18.562 | 0.539 | 0.00200 | pass |
+| B | within | ZL3b | 1988 | 52 | 49.657 | 1.047 | 0.73913 | pass |
+| B | within | IT2a | 1973 | 51 | 50.508 | 1.010 | 0.59270 | pass |
+| B | within | GC2a | 1948 | 51 | 46.818 | 1.089 | 0.85907 | pass |
+| A | across | ZL3b | 120 | - | 4.601 | - | - | withheld |
+| A | across | IT2a | 139 | - | 6.217 | - | - | withheld |
+| A | across | GC2a | 119 | - | 5.225 | - | - | withheld |
+| B | across | ZL3b | 396 | 31 | 28.955 | 1.071 | 0.80360 | pass |
+| B | across | IT2a | 411 | 33 | 32.344 | 1.020 | 0.65517 | pass |
+| B | across | GC2a | 435 | 29 | 29.171 | 0.994 | 0.54673 | pass |
+
+## Page pool (secondary)
+
+| Section | Pairs | Reading | O | E | O/E | p | Controls |
+|---|---|---|---|---|---|---|---|
+| A | within | ZL3b | 10 | 18.586 | 0.538 | 0.00450 | pass |
+| A | within | IT2a | 11 | 20.114 | 0.547 | 0.00100 | pass |
+| A | within | GC2a | 10 | 20.141 | 0.497 | 0.00050 | pass |
+| B | within | ZL3b | 52 | 51.725 | 1.005 | 0.56872 | pass |
+| B | within | IT2a | 51 | 51.620 | 0.988 | 0.49625 | pass |
+| B | within | GC2a | 51 | 50.063 | 1.019 | 0.63118 | pass |
+| A | across | ZL3b | - | 4.111 | - | - | withheld |
+| A | across | IT2a | - | 5.722 | - | - | withheld |
+| A | across | GC2a | - | 5.083 | - | - | withheld |
+| B | across | ZL3b | 31 | 30.166 | 1.028 | 0.67516 | pass |
+| B | across | IT2a | 33 | 32.294 | 1.022 | 0.66967 | pass |
+| B | across | GC2a | 29 | 29.821 | 0.972 | 0.45427 | pass |
+
+## Text size
+
+| Reading | Section | Lines | Paragraphs | Gallows-opening |
+|---|---|---|---|---|
+| ZL3b | A | 1557 | 234 | 301 |
+| ZL3b | B | 2466 | 478 | 598 |
+| IT2a | A | 1557 | 253 | 313 |
+| IT2a | B | 2466 | 493 | 608 |
+| GC2a | A | 1556 | 233 | 312 |
+| GC2a | B | 2465 | 517 | 598 |
+
+## Controls out of 20, same format as T636
+
+| Reading | Section | Pool | Pairs | Movable | E | Completed | Detected | False | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | A | type | within | 100.00% | 17.883 | 20 | 19 | 0 | pass |
+| ZL3b | A | type | across | 100.00% | 4.601 | 20 | 0 | 0 | fail |
+| ZL3b | A | page | within | 93.51% | 18.586 | 20 | 19 | 0 | pass |
+| ZL3b | A | page | across | 93.51% | 4.111 | 20 | 2 | 0 | fail |
+| ZL3b | B | type | within | 99.96% | 49.657 | 20 | 20 | 0 | pass |
+| ZL3b | B | type | across | 99.96% | 28.955 | 20 | 20 | 0 | pass |
+| ZL3b | B | page | within | 98.74% | 51.725 | 20 | 20 | 0 | pass |
+| ZL3b | B | page | across | 98.74% | 30.166 | 20 | 20 | 0 | pass |
+| IT2a | A | type | within | 99.94% | 18.360 | 20 | 19 | 0 | pass |
+| IT2a | A | type | across | 99.94% | 6.217 | 20 | 3 | 0 | fail |
+| IT2a | A | page | within | 93.19% | 20.114 | 20 | 19 | 0 | pass |
+| IT2a | A | page | across | 93.19% | 5.722 | 20 | 9 | 0 | fail |
+| IT2a | B | type | within | 100.00% | 50.508 | 20 | 20 | 0 | pass |
+| IT2a | B | type | across | 100.00% | 32.344 | 20 | 20 | 0 | pass |
+| IT2a | B | page | within | 98.42% | 51.620 | 20 | 20 | 0 | pass |
+| IT2a | B | page | across | 98.42% | 32.294 | 20 | 20 | 0 | pass |
+| GC2a | A | type | within | 100.00% | 18.562 | 20 | 20 | 0 | pass |
+| GC2a | A | type | across | 100.00% | 5.225 | 20 | 0 | 0 | fail |
+| GC2a | A | page | within | 93.32% | 20.141 | 20 | 20 | 0 | pass |
+| GC2a | A | page | across | 93.32% | 5.083 | 20 | 3 | 0 | fail |
+| GC2a | B | type | within | 99.92% | 46.818 | 20 | 20 | 0 | pass |
+| GC2a | B | type | across | 99.92% | 29.171 | 20 | 20 | 0 | pass |
+| GC2a | B | page | within | 98.62% | 50.063 | 20 | 20 | 0 | pass |
+| GC2a | B | page | across | 98.62% | 29.821 | 20 | 20 | 0 | pass |
+
+## Reproduction of T636 through this script
+
+| Reading | Path | Result |
+|---|---|---|
+| ZL3b | direct | all stored T636 rows identical |
+| ZL3b | adapter | all stored T636 rows identical |
+| IT2a | direct | all stored T636 rows identical |
+| IT2a | adapter | all stored T636 rows identical |

@@ -1,0 +1,330 @@
+{
+ "ZL3b|direct": {
+  "cells": {
+   "A|type|within": {
+    "passed": true,
+    "o": 10,
+    "e": 17.883414479892057,
+    "p": 0.0024987506246876563,
+    "pairs": 1323
+   },
+   "A|type|across": {
+    "passed": false,
+    "o": 5,
+    "e": 4.601165964785304,
+    "p": 0.7066466766616691,
+    "pairs": 120
+   },
+   "A|page|within": {
+    "passed": true,
+    "o": 10,
+    "e": 18.585622752294057,
+    "p": 0.004497751124437781,
+    "pairs": 1323
+   },
+   "A|page|across": {
+    "passed": false,
+    "o": 5,
+    "e": 4.111111111111111,
+    "p": 0.8310844577711144,
+    "pairs": 120
+   },
+   "B|type|within": {
+    "passed": true,
+    "o": 52,
+    "e": 49.656818016182136,
+    "p": 0.7391304347826086,
+    "pairs": 1988
+   },
+   "B|type|across": {
+    "passed": true,
+    "o": 31,
+    "e": 28.954551994587646,
+    "p": 0.8035982008995503,
+    "pairs": 396
+   },
+   "B|page|within": {
+    "passed": true,
+    "o": 52,
+    "e": 51.72485898382653,
+    "p": 0.5687156421789106,
+    "pairs": 1988
+   },
+   "B|page|across": {
+    "passed": true,
+    "o": 31,
+    "e": 30.165758135796274,
+    "p": 0.6751624187906047,
+    "pairs": 396
+   }
+  },
+  "shape": {
+   "A": {
+    "lines": 1557,
+    "paragraphs": 234,
+    "gallows": 301
+   },
+   "B": {
+    "lines": 2466,
+    "paragraphs": 478,
+    "gallows": 598
+   }
+  },
+  "controls": [
+   "| ZL3b | A | type | within | 100.00% | 17.883 | 20 | 19 | 0 | pass |",
+   "| ZL3b | A | type | across | 100.00% | 4.601 | 20 | 0 | 0 | fail |",
+   "| ZL3b | A | page | within | 93.51% | 18.586 | 20 | 19 | 0 | pass |",
+   "| ZL3b | A | page | across | 93.51% | 4.111 | 20 | 2 | 0 | fail |",
+   "| ZL3b | B | type | within | 99.96% | 49.657 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | type | across | 99.96% | 28.955 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | page | within | 98.74% | 51.725 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | page | across | 98.74% | 30.166 | 20 | 20 | 0 | pass |"
+  ]
+ },
+ "ZL3b|adapter": {
+  "cells": {
+   "A|type|within": {
+    "passed": true,
+    "o": 10,
+    "e": 17.883414479892057,
+    "p": 0.0024987506246876563,
+    "pairs": 1323
+   },
+   "A|type|across": {
+    "passed": false,
+    "o": 5,
+    "e": 4.601165964785304,
+    "p": 0.7066466766616691,
+    "pairs": 120
+   },
+   "A|page|within": {
+    "passed": true,
+    "o": 10,
+    "e": 18.585622752294057,
+    "p": 0.004497751124437781,
+    "pairs": 1323
+   },
+   "A|page|across": {
+    "passed": false,
+    "o": 5,
+    "e": 4.111111111111111,
+    "p": 0.8310844577711144,
+    "pairs": 120
+   },
+   "B|type|within": {
+    "passed": true,
+    "o": 52,
+    "e": 49.656818016182136,
+    "p": 0.7391304347826086,
+    "pairs": 1988
+   },
+   "B|type|across": {
+    "passed": true,
+    "o": 31,
+    "e": 28.954551994587646,
+    "p": 0.8035982008995503,
+    "pairs": 396
+   },
+   "B|page|within": {
+    "passed": true,
+    "o": 52,
+    "e": 51.72485898382653,
+    "p": 0.5687156421789106,
+    "pairs": 1988
+   },
+   "B|page|across": {
+    "passed": true,
+    "o": 31,
+    "e": 30.165758135796274,
+    "p": 0.6751624187906047,
+    "pairs": 396
+   }
+  },
+  "shape": {
+   "A": {
+    "lines": 1557,
+    "paragraphs": 234,
+    "gallows": 301
+   },
+   "B": {
+    "lines": 2466,
+    "paragraphs": 478,
+    "gallows": 598
+   }
+  },
+  "controls": [
+   "| ZL3b | A | type | within | 100.00% | 17.883 | 20 | 19 | 0 | pass |",
+   "| ZL3b | A | type | across | 100.00% | 4.601 | 20 | 0 | 0 | fail |",
+   "| ZL3b | A | page | within | 93.51% | 18.586 | 20 | 19 | 0 | pass |",
+   "| ZL3b | A | page | across | 93.51% | 4.111 | 20 | 2 | 0 | fail |",
+   "| ZL3b | B | type | within | 99.96% | 49.657 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | type | across | 99.96% | 28.955 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | page | within | 98.74% | 51.725 | 20 | 20 | 0 | pass |",
+   "| ZL3b | B | page | across | 98.74% | 30.166 | 20 | 20 | 0 | pass |"
+  ]
+ },
+ "IT2a|direct": {
+  "cells": {
+   "A|type|within": {
+    "passed": true,
+    "o": 11,
+    "e": 18.36007033153586,
+    "p": 0.004997501249375313,
+    "pairs": 1304
+   },
+   "A|type|across": {
+    "passed": false,
+    "o": 4,
+    "e": 6.216502166688086,
+    "p": 0.15142428785607195,
+    "pairs": 139
+   },
+   "A|page|within": {
+    "passed": true,
+    "o": 11,
+    "e": 20.113979950651256,
+    "p": 0.0009995002498750624,
+    "pairs": 1304
+   },
+   "A|page|across": {
+    "passed": false,
+    "o": 4,
+    "e": 5.722222222222222,
+    "p": 0.20389805097451275,
+    "pairs": 139
+   },
+   "B|type|within": {
+    "passed": true,
+    "o": 51,
+    "e": 50.50825732525089,
+    "p": 0.592703648175912,
+    "pairs": 1973
+   },
+   "B|type|across": {
+    "passed": true,
+    "o": 33,
+    "e": 32.34362373988266,
+    "p": 0.6551724137931034,
+    "pairs": 411
+   },
+   "B|page|within": {
+    "passed": true,
+    "o": 51,
+    "e": 51.62025866335951,
+    "p": 0.4962518740629685,
+    "pairs": 1973
+   },
+   "B|page|across": {
+    "passed": true,
+    "o": 33,
+    "e": 32.293621575871356,
+    "p": 0.6696651674162919,
+    "pairs": 411
+   }
+  },
+  "shape": {
+   "A": {
+    "lines": 1557,
+    "paragraphs": 253,
+    "gallows": 313
+   },
+   "B": {
+    "lines": 2466,
+    "paragraphs": 493,
+    "gallows": 608
+   }
+  },
+  "controls": [
+   "| IT2a | A | type | within | 99.94% | 18.360 | 20 | 19 | 0 | pass |",
+   "| IT2a | A | type | across | 99.94% | 6.217 | 20 | 3 | 0 | fail |",
+   "| IT2a | A | page | within | 93.19% | 20.114 | 20 | 19 | 0 | pass |",
+   "| IT2a | A | page | across | 93.19% | 5.722 | 20 | 9 | 0 | fail |",
+   "| IT2a | B | type | within | 100.00% | 50.508 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | type | across | 100.00% | 32.344 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | page | within | 98.42% | 51.620 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | page | across | 98.42% | 32.294 | 20 | 20 | 0 | pass |"
+  ]
+ },
+ "IT2a|adapter": {
+  "cells": {
+   "A|type|within": {
+    "passed": true,
+    "o": 11,
+    "e": 18.36007033153586,
+    "p": 0.004997501249375313,
+    "pairs": 1304
+   },
+   "A|type|across": {
+    "passed": false,
+    "o": 4,
+    "e": 6.216502166688086,
+    "p": 0.15142428785607195,
+    "pairs": 139
+   },
+   "A|page|within": {
+    "passed": true,
+    "o": 11,
+    "e": 20.113979950651256,
+    "p": 0.0009995002498750624,
+    "pairs": 1304
+   },
+   "A|page|across": {
+    "passed": false,
+    "o": 4,
+    "e": 5.722222222222222,
+    "p": 0.20389805097451275,
+    "pairs": 139
+   },
+   "B|type|within": {
+    "passed": true,
+    "o": 51,
+    "e": 50.50825732525089,
+    "p": 0.592703648175912,
+    "pairs": 1973
+   },
+   "B|type|across": {
+    "passed": true,
+    "o": 33,
+    "e": 32.34362373988266,
+    "p": 0.6551724137931034,
+    "pairs": 411
+   },
+   "B|page|within": {
+    "passed": true,
+    "o": 51,
+    "e": 51.62025866335951,
+    "p": 0.4962518740629685,
+    "pairs": 1973
+   },
+   "B|page|across": {
+    "passed": true,
+    "o": 33,
+    "e": 32.293621575871356,
+    "p": 0.6696651674162919,
+    "pairs": 411
+   }
+  },
+  "shape": {
+   "A": {
+    "lines": 1557,
+    "paragraphs": 253,
+    "gallows": 313
+   },
+   "B": {
+    "lines": 2466,
+    "paragraphs": 493,
+    "gallows": 608
+   }
+  },
+  "controls": [
+   "| IT2a | A | type | within | 99.94% | 18.360 | 20 | 19 | 0 | pass |",
+   "| IT2a | A | type | across | 99.94% | 6.217 | 20 | 3 | 0 | fail |",
+   "| IT2a | A | page | within | 93.19% | 20.114 | 20 | 19 | 0 | pass |",
+   "| IT2a | A | page | across | 93.19% | 5.722 | 20 | 9 | 0 | fail |",
+   "| IT2a | B | type | within | 100.00% | 50.508 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | type | across | 100.00% | 32.344 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | page | within | 98.42% | 51.620 | 20 | 20 | 0 | pass |",
+   "| IT2a | B | page | across | 98.42% | 32.294 | 20 | 20 | 0 | pass |"
+  ]
+ }
+}
