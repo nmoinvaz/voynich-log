@@ -29,3 +29,39 @@ relative coordinates for the two local thirds and 2,000-draw page intervals of T
 Decide independently for ZL A and B. A crowding gradient requires the 95% upper page
 endpoint strictly below both zero and the lowest kept manuscript mean. Flat if
 the interval includes zero. Otherwise between. Show all results and graph the panel.
+
+## Frozen recovery list
+
+| Text | Eligible | Trials | Passes | Status |
+| --- | --- | --- | --- | --- |
+| F1 | 3391 | 20 | 20 | Kept |
+| B2 | 588 | 20 | 19 | Kept |
+| B3 | 806 | 20 | 20 | Kept |
+| V06 | 583 | 20 | 18 | Kept |
+| VA | 1024 | 20 | 20 | Kept |
+| VC | 755 | 20 | 20 | Kept |
+| D1 | 1218 | 20 | 20 | Kept |
+| D2 | 340 | — | — | Below minimum |
+| D3 | 255 | — | — | Below minimum |
+| D4 | 11 | — | — | Below minimum |
+| P1 | 396 | — | — | Below minimum |
+| H1 | 7003 | 20 | 20 | Kept |
+| H2 | 674 | 20 | 20 | Kept |
+| H3 | 1762 | 20 | 20 | Kept |
+| H4 | 563 | 20 | 20 | Kept |
+| H5 | 1291 | 20 | 20 | Kept |
+| H7 | 5936 | 20 | 20 | Kept |
+| H9 | 935 | 20 | 20 | Kept |
+| H11 | 3786 | 20 | 20 | Kept |
+| H12 | 6552 | 20 | 20 | Kept |
+| H13 | 4392 | 20 | 20 | Kept |
+| ZL3b-A | 525 | 20 | 20 | Kept |
+| ZL3b-B | 1043 | 20 | 20 | Kept |
+| IT2a-A | 500 | 20 | 20 | Secondary |
+| IT2a-B | 1050 | 20 | 20 | Secondary |
+| GC2a-A | 486 | 20 | 20 | Secondary |
+| GC2a-B | 968 | 20 | 20 | Secondary |
+
+4600 draws. Mean -0.028215, variance 0.998569, maximum absolute text mean in SE 2.81165.
+
+Overall gate passed.
