@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 332, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 179, in fixture
+    check(h >= NEED and f <= 3, f"gate separates a raise from none: {h}, {f}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: gate separates a raise from none: 0, 1

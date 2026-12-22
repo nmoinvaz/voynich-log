@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 331, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 171, in fixture
+    check(low[3] == 0 and high[3] == 0, "pairing keeps pages together")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: pairing keeps pages together

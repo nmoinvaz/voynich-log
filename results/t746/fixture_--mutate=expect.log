@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 332, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log/scripts/t746_long.py", line 165, in fixture
+    check(isclose(avg, expected(n, m, nf)), "expectation by enumeration")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: expectation by enumeration
