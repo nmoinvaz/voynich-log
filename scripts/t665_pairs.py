@@ -1,13 +1,13 @@
 """Directed pairs of line openings in ordinary prose, through T658's exact tests. See results/t665/plan.md."""
 from collections import Counter
 from contextlib import redirect_stdout
-from fractions import Fraction
 from io import StringIO
 from itertools import permutations
 from pathlib import Path
 from random import Random
 from tempfile import TemporaryDirectory
 import json
+import pickle
 import subprocess
 import sys
 
@@ -73,10 +73,11 @@ def inventory(key, entry):
         raise ValueError(f"line inventory differs from T652 for {key}")
 
 
-def gate(key, entry, mutation):
+def gate(key, entry, mutation, store):
     inventory(key, entry)
     top, n, paras, expected, pairs = setup(entry, mutation)
     ref = tp.profile(paras, pairs, expected)
+    store.write_bytes(pickle.dumps(ref))
     print(f"# T665 · {key} power gate on shuffles\n")
     print(f"{language(key)}. {len(paras)} blocks, {sum(map(len, paras))} lines, "
           f"{sum(len(p) >= 5 for p in paras)} blocks with exchangeable middles. "
@@ -117,7 +118,7 @@ def committed(path):
         raise SystemExit(f"{rel} must be committed before observed counts")
 
 
-def observe(key, entry, hidden, mutation):
+def observe(key, entry, hidden, mutation, store):
     plan = ROOT / "plan.md"
     committed(plan)
     passing = next(r for r in plan.read_text().splitlines() if r.startswith("Passing manuscripts:"))
@@ -133,7 +134,10 @@ def observe(key, entry, hidden, mutation):
     text = encode(entry["blocks"], top)
     if ts.means(text) != expected:
         raise ValueError("observed means differ")
-    ref = tp.profile(paras, pairs, expected)
+    # The gate computed the same exact tables from the same blinded blocks.
+    ref = pickle.loads(store.read_bytes()) if store.exists() else tp.profile(paras, pairs, expected)
+    if list(ref) != pairs:
+        raise ValueError("stored exact tables differ from the eligible pairs")
     with redirect_stdout(StringIO()) as log:
         result = tp.measure(key, text, ref, expected)
     print(f"# T665 · {key} observed pairs\n")
@@ -273,7 +277,7 @@ def main(repo, dl, cache, mode, key, mutation):
         out = ROOT / "gate"
         out.mkdir(exist_ok=True)
         with redirect_stdout(StringIO()) as log:
-            result = gate(key, data[key], mutation)
+            result = gate(key, data[key], mutation, cache / f"ref_{key}.pkl")
         (out / f"{key}.md").write_text(log.getvalue())
         (out / f"{key}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
         print(f"{key}: clean {result['clean']}/20, powered {result['powered']}/{result['eligible']}, "
@@ -282,7 +286,7 @@ def main(repo, dl, cache, mode, key, mutation):
         data = json.loads((cache / "observed.json").read_text())
         hidden = json.loads((cache / "blind.json").read_text())
         with redirect_stdout(StringIO()) as log:
-            result = observe(key, data[key], hidden[key], mutation)
+            result = observe(key, data[key], hidden[key], mutation, cache / f"ref_{key}.pkl")
         out = ROOT / "observed"
         out.mkdir(exist_ok=True)
         (out / f"{key}.md").write_text(log.getvalue())
