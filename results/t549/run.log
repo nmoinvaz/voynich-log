@@ -34,3 +34,17 @@ Same opening 0.05, echo d = 0 1.58, peak +0.584; line starts redirected 298, mid
 | Text | Echo d = 0, lines shuffled | Same opening, lines shuffled | Same word, words shuffled | Pass |
 |---|---:|---:|---:|---|
 | Voynich A | 1.01 | 0.95 | 0.98 | yes |
+| Voynich B | 1.05 | 1.03 | 1.03 | yes |
+| T535 A seed 610 | 1.02 | 1.00 | 0.99 | yes |
+| T535 B seed 610 | 1.00 | 0.97 | 1.08 | yes |
+
+Controls pass: True
+('old', 'A', 612, 0, 0) (1, {'peak': 0.015, 'open': 1.111, 'word': 0.589}, 1, ['near'])
+('old', 'A', 613, 0, 0) (1, {'peak': -0.001, 'open': 0.977, 'word': 0.589}, 2, ['near', 'halves'])
+('old', 'A', 614, 0, 0) (1, {'peak': -0.044, 'open': 0.936, 'word': 0.751}, 2, ['near', 'halves'])
+('fit', 'B', 481, 0.1, 0.05) (0.9947, {'peak': 0.042, 'open': 0.965, 'word': 0.643}, 1, ['types'])
+('fit', 'B', 480, 0.1, 0.05) (0.9949, {'peak': -0.021, 'open': 0.973, 'word': 0.677}, 1, ['types'])
+('fit', 'B', 482, 0.1, 0.05) (0.9948, {'peak': 0.042, 'open': 0.948, 'word': 0.693}, 1, ['types'])
+('fit', 'B', 480, 0.1, 0.1) (0.9947, {'peak': 0.035, 'open': 0.966, 'word': 0.633}, 1, ['types'])
+('fit', 'B', 481, 0.1, 0.1) (0.9951, {'peak': 0.036, 'open': 0.99, 'word': 0.566}, 3, ['wordmi', 'near', 'types'])
+('fit', 'B', 482, 0.1, 0.1) (0.9954, {'peak': 0.051, 'open': 0.959, 'word': 0.805}, 1, ['types'])
