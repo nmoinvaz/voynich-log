@@ -48,7 +48,7 @@ Both series use the same kept lines. The first is T725's whole-line null, the se
 
 Opens over expected counts the opener in its own comparison group. That pulls the ratio toward 1, more so for a group
 of 3 words (held) than for a line of 10 (whole). Line-matched leaves the opener out. By the registered ratio the first
-glyph takes two thirds of the excess; line-matched it takes about half. The line-matched whole-line column was added
+glyph takes 61% to 69% of the excess; line-matched it takes 42% to 52%. The line-matched whole-line column was added
 after the result ([after.md](after.md)).
 
 ## The reverse: first glyph with the closing unit held
@@ -62,10 +62,10 @@ after the result ([after.md](after.md)).
 | `d` | 1.50 | 1.50 | 1.50 |
 | `q` | 0.91 | 0.89 | 0.93 |
 | `k` | 0.74 | 0.85 | 0.82 |
-| `sh` | 0.66 | 0.72 | 0.76 |
+| `sh` | 0.65 | 0.72 | 0.76 |
 | `o` | 0.59 | 0.56 | 0.58 |
 | `l` | 0.54 | 0.59 | 0.50 |
-| `ch` | 0.38 | 0.33 | 0.35 |
+| `ch` | 0.37 | 0.32 | 0.35 |
 
 `p`, `t`, `s`, `y` and `d` rise, and `sh`, `o`, `l` and `ch` fall, with intervals clear of 1 in all three readings.
 The first-glyph preference stands without help from the closing unit.

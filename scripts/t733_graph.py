@@ -25,7 +25,7 @@ def main():
     lo, hi = .8, 2.4
 
     svg = G.Svg(W)
-    svg.text(16, 26, "Holding the first glyph removes half or more of aiin's line-opening excess", size=16, weight="bold")
+    svg.text(16, 26, "Holding the first glyph shrinks aiin's line-opening excess", size=16, weight="bold")
     svg.text(16, 47, "How often aiin opens a continuing line, against the comparison word. Same lines in both series, "
                      "95% page intervals.")
     G.legend(svg, W - Ri, 68, [(name, G.SERIES[i]) for i, name in enumerate(SERIES)])
