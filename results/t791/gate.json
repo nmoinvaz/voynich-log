@@ -1,0 +1,131 @@
+{
+ "arms": [
+  {
+   "arm": "shape effect +8",
+   "A": 179,
+   "B": 184,
+   "C": 133,
+   "AB": 171,
+   "ABC": 127,
+   "runs": 200,
+   "counted": "AB",
+   "bar": ">= 150",
+   "passed": true
+  },
+  {
+   "arm": "none",
+   "A": 14,
+   "B": 11,
+   "C": 8,
+   "AB": 4,
+   "ABC": 1,
+   "runs": 200,
+   "counted": "AB",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "word clustering",
+   "A": 56,
+   "B": 10,
+   "C": 52,
+   "AB": 5,
+   "ABC": 2,
+   "runs": 200,
+   "counted": "AB",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "page clustering",
+   "A": 8,
+   "B": 36,
+   "C": 11,
+   "AB": 3,
+   "ABC": 1,
+   "runs": 200,
+   "counted": "AB",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "line clustering",
+   "A": 10,
+   "B": 13,
+   "C": 6,
+   "AB": 3,
+   "ABC": 1,
+   "runs": 200,
+   "counted": "AB",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "tied word",
+   "A": 191,
+   "B": 9,
+   "C": 181,
+   "AB": 8,
+   "ABC": 7,
+   "runs": 200,
+   "counted": "ABC",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "tied page",
+   "A": 8,
+   "B": 200,
+   "C": 14,
+   "AB": 8,
+   "ABC": 2,
+   "runs": 200,
+   "counted": "ABC",
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "tied line",
+   "A": 200,
+   "B": 200,
+   "C": 7,
+   "AB": 200,
+   "ABC": 7,
+   "runs": 200,
+   "counted": "ABC",
+   "bar": "<= 20",
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "glyphs": {
+  "2": 3152,
+  "!": 44,
+  "+": 87,
+  "3": 495,
+  "5": 378,
+  "%": 133
+ },
+ "units": {
+  "2": 2956,
+  "3": 459,
+  "5": 349,
+  "rare": 237
+ },
+ "informative": {
+  "A": [
+   2439,
+   797
+  ],
+  "B": [
+   2389,
+   729
+  ],
+  "C": [
+   1378,
+   601
+  ]
+ },
+ "ch_units": 8748,
+ "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f"
+}
