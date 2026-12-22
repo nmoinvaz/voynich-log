@@ -46,7 +46,7 @@ Glyphs are in EVA. Sources marked *not read* are known only through another sour
 
 **What the search leaves to us.** An exact within-line expectation, and agreement across three readings.
 
-Searches: S1, S2, S6, S7, S14, S16, S22.
+Searches: S1, S5–S7, S15, S16.
 
 ## 2. Paragraph first lines differ
 
@@ -64,9 +64,9 @@ Searches: S1, S2, S6, S7, S14, S16, S22.
 
 **Ours** (T632, T638). `y` opens 3–5% of first lines. `t` words are strongest there. The first-line `y` shortage sits at page and block tops and nearly vanishes under short lines (exploratory).
 
-**What the search leaves to us.** The split by whether the line above is short, for `y`. It is exploratory. Archive study 146 did a related split for tall glyphs.
+**What the search leaves to us.** The split by whether the line above is short, for `y`. It is exploratory. [Study 146](https://github.com/alxbouchard/voynich-research/blob/816e49d8/research/2026-12-15-blanc-au-dessus/RAPPORT.md) made the same split for `p` and `f` in the star section (30.9% of gallows in the clear, 13.7% under text).
 
-Searches: S1, S3, S7, S16.
+Searches: S1, S3, S5, S15.
 
 ## 3. Openings tied to the opening above, and which pairs
 
@@ -74,7 +74,7 @@ Searches: S1, S3, S7, S16.
 
 | Source | What it reports |
 |---|---|
-| Smith, August 15, 2021, agnosticvoynich blog | Mentions a proposed influence from the last word of the line before. A different tie; no measure. |
+| Smith, [August 15, 2021](https://agnosticvoynich.wordpress.com/2021/08/15/benches-in-first-line-position-some-progress/) | Mentions a proposed influence from the last word of the line before. A different tie; no measure. |
 | tavie, voynich.ninja 4343, August 8, 2024, "Vertical Impact Effect" | "Vertical pairs" of line openings. `o` over `o`: more than 40 expected, almost none in Herbal A, with a surplus of `o` over `q` of similar size. `q` over `q` disliked. `q` over `ch`, `q` over `sh`, `d` over `q` liked. `s` over `s` does well. |
 | dashstofsk, [voynich.ninja 4939, p. 2](https://www.voynich.ninja/archive/index.php/thread-4939-2.html), October 8–9, 2025 | GC reading, against lines shuffled at random. Ratios: `o`–`q` 2.01, `q`–`ch` 3.75, `q`–`sh` 2.18, `o`–`o` .25, `q`–`q` .30, `d`–`d` .52, `t`–`t` .59, `s`–`s` 1.42. |
 | dashstofsk, same thread, p. 3, October 31, 2025 | 1,000 simulations per section. Equal openings in neighboring lines fall far below chance everywhere (Herbal A 41 against 131). |
@@ -84,13 +84,13 @@ Searches: S1, S3, S7, S16.
 
 A contrary claim: Dickens, [solvedvoynich.com](https://solvedvoynich.com/) (January 15, 2026), says each line was generated without reference to the line before. The figure given is mutual information across line boundaries, which does not compare openings.
 
-**Ours** (T330, T357, T586, T635). Equal openings .53–.56 with the first glyph held. With equal pairs removed the tie stays (z 8.5 in A, 14.4 in B). Directed pairs: `o`–`q` 2.02 and `q`–`ch` 2.61 in A; `q`–`ch` 3.43, `q`–`sh` 3.02 and `d`–`q` 1.74 in B.
+**Ours** (T330, T357, T586, T635). Equal openings come .53–.56 times as often as chance. With equal pairs removed the tie stays (z 8.5 in A, 14.4 in B). Directed pairs: `o`–`q` 2.02 and `q`–`ch` 2.61 in A; `q`–`ch` 3.43, `q`–`sh` 3.02 and `d`–`q` 1.74 in B.
 
 The pairs are the ones tavie named in 2024.
 
 **What the search leaves to us.** The tie with every equal pair removed. Given the same first glyph, whole opening words are as alike as chance (T330); lobsterflo reports a weaker shortage in the second glyph (.75 in A, .90 in B).
 
-Searches: S2, S4, S5, S18, S20, S23–S26, S29.
+Searches: S2, S4, S17, S18, S20, S24, S25, S27–S31.
 
 ## 4. `q`-lines above `ch`-lines, in that order
 
@@ -113,7 +113,7 @@ The shape of the result is the same as lobsterflo's: high forward, chance in rev
 
 **What the search leaves to us.** The exact test for this pair, holding first, second and last lines in place, in two readings on all leaves.
 
-Searches: S4, S5, S18, S24, S25, S29.
+Searches: S2, S4, S18, S25, S27–S31.
 
 ## 5. Line-final `m` as a form of `r`
 
@@ -135,7 +135,7 @@ Smith found the same order of losses for `r` and `l` in 2016. Zandbergen's objec
 
 **What the search leaves to us.** The size with the rest of the word held fixed, and the failed undo test.
 
-Searches: S13, S14, S21.
+Searches: S11, S12, S22.
 
 ## 6. Coupling between words stops at the line break
 
@@ -158,7 +158,7 @@ Searches: S13, S14, S21.
 
 **What the search leaves to us.** The comparison at equal sample size, and T332's test for a link hidden under the opening glyph.
 
-Searches: S3, S6, S8, S16, S22, S28.
+Searches: S3, S5, S6, S16, S23.
 
 ## 7. Gallows at paragraph starts, and rare below one another
 
@@ -178,7 +178,7 @@ Searches: S3, S6, S8, S16, S22, S28.
 
 **Ours** (T586, T635, T636). In A, 10 pairs inside paragraphs against 17.9, O/E .56 in ZL and .60 in IT2a, with each line's role in the paragraph held. In B there is no shortage once the role is held (1.05 and 1.01).
 
-Searches: S10, S15, S18, S19, S26, S29.
+Searches: S14, S15, S19, S26, S28, S30.
 
 ## 8. Partner leaves alike
 
@@ -198,7 +198,7 @@ A contrary result is *not read*. A search snippet for academia.edu document 1801
 
 **What the search leaves to us.** The control for distance in the current binding, and the comparison with texts written sheet by sheet.
 
-Searches: S9–S12, S17, S27.
+Searches: S8–S10, S13, S21.
 
 ## Statements in STRUCTURE.md that need a change
 
@@ -236,7 +236,7 @@ Dozens of public Voynich repositories appeared in late 2026. Only those cited ab
 
 ## Search strings
 
-Run on December 22, 2026. Long strings are cut at "...".
+Run on December 22, 2026. S1–S26 went to a web search engine. S27–S30 had no hits.
 
 | No. | String |
 |---|---|
@@ -244,30 +244,32 @@ Run on December 22, 2026. Long strings are cut at "...".
 | S2 | Voynich "vertical" pairs first glyph of line above and below line-initial sequence correlation adjacent lines |
 | S3 | Patrick Feaster Griffonage Voynich "rightward and downward" line paragraph patterns |
 | S4 | Voynich ninja tavie "vertical pairs" line start o-q q-ch "Vertical Impact" Marco Ponzi line initial glyph below |
-| S5 | Voynich "vertical pairs" line-initial glyphs "Scribe 1" o-q q-ch surplus lines voynich.ninja 2023 OR 2024 OR 2025 |
-| S6 | Currier 1976 "Some Important New Statistical Findings" Voynich transcript ... |
-| S7 | Emma May Smith Voynich blog line start "y" "ch" ... agnosticvoynich |
-| S8 | Elmar Vogt "The Line as a Functional Unit in the Voynich Manuscript" ... |
-| S9 | Voynich conjugate leaves bifolio halves similar vocabulary ... |
-| S10 | Voynich Layfield Davis singulion structure topic modeling latent semantic analysis ... |
-| S11 | Torsten Timm "The Singulion and the Sequence" ... |
-| S12 | voynich.ninja BAAFU "bifolio as a functional unit" ... |
-| S13 | Emma May Smith Voynich "m" line final form of "r" ... |
-| S14 | agnosticvoynich wordpress Emma May Smith "line end" ... m final glyph equivalent r |
-| S15 | Voynich manuscript lines starting with gallows never follow each other consecutive lines ... |
-| S16 | D'Imperio ... Elegant Enigma full text ... |
-| S17 | Layfield Davis Digital Humanities Quarterly Voynich latent semantic analysis conjoint ... |
-| S18 | Voynich Manuscript Day 2025 presentation tavie line start "vertical impact" ... |
-| S19 | Hanging with the Voynich Gallows ... |
-| S20 | Marco Ponzi Voynich blog line-initial glyph first word of consecutive lines ... |
-| S21 | Voynich EVA m at end of line is r with flourish ... |
-| S22 | Voynich mailing list archive line-initial letters ... Philip Neal key John Grove Stolfi ... |
-| S23 | Voynich first letters of consecutive lines not repeated same initial glyph below another ... |
-| S24 | Voynich order of lines within a paragraph shuffled lines statistics line sequence initial glyph position in paragraph ... |
-| S25 | GitHub code search: voynich "q above ch" (no hits) |
-| S26 | Voynich line-initial gallows t p consecutive lines paragraph ... left margin statistics |
-| S27 | GitHub repository search: voynich |
-| S28 | OSF preregistration "line-bounded word-edge coupling" ... |
-| S29 | GitHub code search: voynich "line-initial" "line above" gallows; voynich "vertical pairs" line-initial; voynich consecutive lines gallows-initial shuffle within paragraph (no hits) |
+| S5 | Currier 1976 "Some Important New Statistical Findings" Voynich transcript "the line is a functional entity" line beginnings "initial" symbols occur first word of line |
+| S6 | Elmar Vogt "The Line as a Functional Unit in the Voynich Manuscript" word length first word line initial |
+| S7 | Emma May Smith Voynich blog line start "y" "ch" words beginning lines prefix added first word of line agnosticvoynich |
+| S8 | Voynich conjugate leaves bifolio halves similar vocabulary word frequency statistics "bifolio" text similarity between folios on same sheet |
+| S9 | Voynich Layfield Davis singulion structure topic modeling latent semantic analysis conjugate leaves bifolia similarity text |
+| S10 | Torsten Timm "The Singulion and the Sequence" Voynich conjugate leaves not more similar methodological critique |
+| S11 | Emma May Smith Voynich "m" line final form of "r" am ar line end variant 2016 blog |
+| S12 | agnosticvoynich wordpress Emma May Smith "line end" OR "end of line" m final glyph equivalent r Voynich |
+| S13 | voynich.ninja BAAFU "bifolio as a functional unit" vocabulary shared same bifolio pages conjoint |
+| S14 | Voynich manuscript lines starting with gallows never follow each other consecutive lines gallows-initial line avoids gallows line below |
+| S15 | D'Imperio "The Voynich Manuscript: An Elegant Enigma" full text "beginnings of lines" OR "first line" paragraph gallows symbols Currier "functional entity" Tiltman archive.org djvu txt |
+| S16 | Voynich mailing list archive line-initial letters "beginning of lines" Philip Neal key John Grove Stolfi first character of line different statistics 1998 2000 |
+| S17 | Voynich Manuscript Day 2025 presentation tavie line start "vertical impact" glyphs lines above below slides |
+| S18 | Voynich "vertical pairs" line-initial glyphs "Scribe 1" o-q q-ch surplus lines voynich.ninja 2023 OR 2024 OR 2025 |
+| S19 | "Voynich" gallows "Hanging with the Voynich Gallows" tavie 2025 line start gallows vertical pairs YouTube Voynich Manuscript Day |
+| S20 | Marco Ponzi Voynich blog line-initial glyph first word of consecutive lines same initial avoid repetition "consecutive lines" initials statistics |
+| S21 | Layfield Davis Digital Humanities Quarterly Voynich latent semantic analysis conjoint pages bifolium quire 13 quire 20 similarity higher than facing pages |
+| S22 | Voynich EVA m at end of line is r with flourish abbreviation variant "am" "ar" line-final Stolfi OR Grove OR Petersen OR Zandbergen earlier proposal |
+| S23 | OSF preregistration "line-bounded word-edge coupling" Voynich manuscript replication transcriptions scribes |
+| S24 | Voynich first letters of consecutive lines not repeated same initial glyph below another line start avoidance scribe acrostic column statistics |
+| S25 | Voynich order of lines within a paragraph shuffled lines statistics line sequence initial glyph position in paragraph q-initial lines middle of paragraph |
+| S26 | Voynich line-initial gallows t p consecutive lines paragraph "line-initial" gallows spacing repeated gallows below each other left margin statistics |
+| S27 | GitHub code: voynich "q above ch" |
+| S28 | GitHub code: voynich "line-initial" "line above" gallows |
+| S29 | GitHub code: voynich "vertical pairs" line-initial |
+| S30 | GitHub code: voynich consecutive lines gallows-initial shuffle within paragraph |
+| S31 | GitHub repositories: voynich |
 
-The research archive's `sources/`, `docs/` and `research/` folders were also searched on disk. The lets_crack_voynich and lobsterflo reports were reached through S24 and fact I589 on the former's site.
+The research archive's `sources/`, `docs/` and `research/` folders were also searched on disk. S25 led to the lets_crack_voynich site, and its fact I589 led to the lobsterflo report. S26 led to Kummervold.
