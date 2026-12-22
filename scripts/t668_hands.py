@@ -251,16 +251,22 @@ def run_report(out):
         if t in scores:
             s = scores[t]
             md.append(f"\n### {t}: observed (verdict **{s['verdict']}**)\n")
-            md += table("Hand Testable Total O Total E O/E p".split(),
+            md += table(["Hand", "Testable", "Total O", "Total E", "O/E", "p"],
                         [(g, "yes" if v["testable"] else "no", v["total"], f"{v['exp_total']:.1f}",
                           f"{v['total'] / v['exp_total']:.3f}", f"{v['p']:.5f}" if "p" in v else "—")
                          for g, v in s["groups"].items()])
             md.append(f"\n### {t}: O/E per pair and hand (descriptive)\n")
             names = [f"{a}>{b}" for a, b in SEVEN_NAMES]
             md += table(["Hand", *names],
-                        [(g, *(f"{o}/{e:.1f} = {o / e:.2f}" for o, e in zip(v["counts"], v["expected"])))
+                        [(g, *((f"{o}/{e:.1f} = {o / e:.2f}" if e else f"{o}/0") for o, e in zip(v["counts"], v["expected"])))
                          for g, v in s["groups"].items()])
         md.append("")
+    md += ["## Notes\n",
+           "- p = .0001 is the floor of 10,000 draws: no shuffled total reached the observed total.",
+           "- Hand 1 against Currier A without hand 1: the rest of A is 7 paragraphs and 80 lines in ZL3b, 9 and 80 in IT2a. It fails the gate (0 of 20), so no comparison is drawn.",
+           "- Hand 5 (94 lines) and hand 4 (f85r2 under Davis's map, 22 lines) are untestable.",
+           "- Per-pair counts in a hand are descriptive. Hand 3's y>o (1.00) and s>q (0.99) sit at expectation.",
+           "- The released Davis map is not on the Mac mini. The Davis reading moves only f85r2, the disagreement T656 recorded.\n"]
     (out / "t668.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
 
