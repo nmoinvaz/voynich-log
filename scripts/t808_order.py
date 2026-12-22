@@ -72,6 +72,11 @@ def archive(mut):
             p = {"d03": "d02", "d08": "d07"}[code]
             src.append(("S149", INK+"pairs.csv", n, "proposed" if code == row["top"] else "comparison",
                         seq([photos[row["top"]], photos[p]]), "trace comparison only"))
+        else:
+            check(row["version"] == "D", "unknown trace comparison")
+            bottom = {"f8v": "f7v", "f24v": "f23v"}[row["bottom"]]
+            src.append(("S149", INK+"pairs.csv", n, "second view", seq([row["top"], bottom]),
+                        "same material, secondary comparison"))
     for n, row in enumerate(read(ARC / MARKS), 2):
         src.append(("S151", MARKS, n, row["id"], seq([row["source"], row["target"]]), "transfer calibration"))
     edges = defaultdict(Counter)
@@ -310,7 +315,10 @@ def layouts(f, book, leaves, nested):
     eligible, positions = sheet_rows(book, leaves, nested)
     splits(f, "879", "eligible sheets", eligible)
     splits(f, "879", "eligible and bin", positions)
-    return ql
+    # Hold current eligibility fixed for a separate depth-only coverage check.
+    original, _ = sheet_rows(book, list(range(75, 85)), True)
+    f["879", "bin only"] = {k: min(3, leaves.index(74+int(k[1]))+1 if k[0] == "M" else int(k[1]))
+                           for k in original if nested or k[0] != "M"}
 
 
 def lags(f, z, leaves):
@@ -417,8 +425,12 @@ def other_frames(f, books, leaves, nested):
         f[ids, name] = unit(range(count))
     # Project the published common partner reference onto its own identities.
     for (ids, label), rows in list(f.items()):
-        if ids == "294 303 305 706" and label == "partner":
-            f["636 646 659 671 677 686 702 791", "partner reference only"] = rows
+        if ids == "743" and not label.endswith("increasing"):
+            f["847", label+" reference only"] = rows
+        if ids == "294 303 305 706" and label in ("partner", "partner B"):
+            f["636 646 659 671 677 686 702 791", label+" reference only"] = rows
+        if ids == "301 302 305" and label == "nest leaves":
+            f["636 646 659 671 677 686", "nest leaves reference only"] = rows
 
 
 def extra_checks(f):
@@ -498,6 +510,98 @@ def baseline(f, mut):
     return checks
 
 
+
+def inventory(initial):
+    # The earlier index omitted several producers. The finding text and its result take priority.
+    old = {r["id"]: r for r in read(RESULTS/"t763/finding_audit.csv")}
+    producers = {r["script"].removesuffix(".py") for r in read(RESULTS/"t763/scripts.csv")}
+    active = defaultdict(list)
+    for ids, name in initial:
+        for x in ids.split():
+            active[f"F{x}"].append(name)
+    by_task = {r["id"]:r for r in read(ROOT/"tasks.csv")}
+    rows = []
+    for r in read(ROOT/"findings.csv"):
+        number = r["id"]
+        if int(number[1:]) > 894:
+            continue
+        task = r["task_id"]
+        source = old.get(number, {}).get("script_candidates", "")
+        matching = [s for s in source.split() if s in producers]
+        why = "outside layout audit"
+        if number in active:
+            why = "audited"
+        elif number in {"F277", "F282", "F285", "F286", "F287", "F288"}:
+            why = "running word distances or synthetic previous-page inputs"
+        elif number in {"F463", "F464", "F465", "F466", "F632", "F660", "F662", "F873"}:
+            why = "whole quire omission or held-out group only"
+        elif number in {"F876", "F847"}:
+            why = "audit of other inputs"
+        elif number == "F200":
+            why = "labels per result file"
+        if active.get(number) or why != "outside layout audit":
+            rows.append((number, task, r["verdict"], r["result_file"].strip(), seq(matching),
+                         by_task.get(task, {}).get("script", ""), why, len(active.get(number, []))))
+    check(set(active) <= {r[0] for r in rows}, "unlinked finding")
+    return csvtext("finding task outcome result_file T763_candidates task_script scope frames", rows)
+
+
+def sweep(models, books, initial):
+    cases = []
+    examples = []
+    union = defaultdict(lambda: defaultdict(set))
+    ranges = defaultdict(list)
+    orders = []
+    for key, (_, leaves, label, openings) in sorted(models.items()):
+        nested = key[0] == "N"
+        changed = frames(books, leaves, nested)
+        check(initial.keys() == changed.keys(), "frame inventory")
+        if label == "current":
+            check(initial == changed, "identity")
+        active = defaultdict(set)
+        for ids, title in sorted(initial):
+            ref = initial[ids, title]
+            alt = changed[ids, title]
+            unavailable = set()
+            if (title.startswith("nest ") or title == "bin only") and not nested:
+                unavailable = {u for u in ref if u[0] == "M"}
+            out = delta(ref, alt, unavailable)
+            n, lost, moved, added, missing, hit, pct, flag = out
+            if ids in {"877", "893", "884", "884 893", "800", "191"} or title.endswith("turned"):
+                check(not (hit or added or missing), f"broken invariant {title}")
+            if label in ("Table14", "Table15") and title in ("next readable", "ZL3b facing", "quire transition",
+                                                              "partner", "eligible sheets", "ZL3b eligible gaps"):
+                for kind, keys in [("lost", ref.keys()-alt.keys()), ("new", alt.keys()-ref.keys()),
+                                   ("reclassified", [x for x in ref.keys() & alt.keys() if ref[x] != alt[x]])]:
+                    examples.extend((key, title, kind, seq(u)) for u in sorted(keys))
+            ranges[ids, title, key[0]].append((key, *out))
+            scope = ("reference" if title.endswith("only") else
+                     "unscored" if "planned blocks" in title else
+                     "diagnostic" if title.endswith("increasing") or title == "M reference path" else "physical")
+            cases.append((key, ids, title, scope, *out))
+            if flag == 1:
+                for i in ids.split():
+                    active[scope].add("F"+i)
+                    union["F"+i, scope][key[0]].add(key)
+        orders.append((key, label, seq(leaves), int("78v-81r" in openings),
+                       *(seq(sorted(active[k])) for k in ("physical", "diagnostic", "reference", "unscored"))))
+    bounds = []
+    for (ids, title, model), rows in sorted(ranges.items()):
+        nums = [r[6] for r in rows]
+        by_name = {r[0]: r[6] for r in rows}
+        bounds.append((ids, title, model, rows[0][1], min(nums), max(nums), max(r[5] for r in rows),
+                       sum(r[-1] == 1 for r in rows), by_name.get("S062", ""), by_name.get("S036", "")))
+    flags = [(number, scope, len(k["S"]), len(k["N"]), int("S062" in k["S"]), int("S036" in k["S"]))
+             for (number, scope), k in sorted(union.items())]
+    return {
+        "inventory.csv": inventory(initial),
+        "exposure.csv": csvtext("order findings frame scope original lost reclassified new unavailable changed pct flag", cases),
+        "ranges.csv": csvtext("findings frame model original min max unavailable flagged Table14 Table15", bounds),
+        "flags.csv": csvtext("finding scope sequential nested Table14 Table15", flags),
+        "orders.csv": csvtext("order name leaves pipe_facing flagged diagnostic reference unscored", orders),
+        "examples.csv": csvtext("order frame change unit", examples)}
+
+
 def run():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("mode", choices=("gate", "all", "verify"))
@@ -506,7 +610,6 @@ def run():
     tests(args.mutate)
     models, src = archive(args.mutate)
     books = {k: Pages(path) for k, path in FILES.items()}
-    z = books["ZL3b"]
     check((ARC/"voynich_20261028/data/ZL3b-n.txt").read_bytes() == FILES["ZL3b"].read_bytes(), "ZL archive")
     initial = frames(books, list(range(75, 85)), True)
     checks = baseline(initial, args.mutate)
