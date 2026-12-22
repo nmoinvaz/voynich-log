@@ -1,0 +1,112 @@
+## T541 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. Join test off, f .08, against T535 B seed 610: lines byte-identical, layout byte-identical.
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+2. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+3. T529 ratio on the Voynich: A 0.95, B 1.09 (pass)
+wrote ('regular', 'B', 0.08, 480) {'recovered': 0.9957871964931257, 'shared': 0, 'joins': {'drawn': 1918, 'eligible': 28, 'made': 28}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('regular', 'B', 0.08, 481) {'recovered': 0.9945887445887446, 'shared': 0, 'joins': {'drawn': 1767, 'eligible': 17, 'made': 17}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('regular', 'B', 0.08, 482) {'recovered': 0.995674198873015, 'shared': 0, 'joins': {'drawn': 1837, 'eligible': 32, 'made': 32}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+wrote ('regular', 'B', 0.15, 480) {'recovered': 0.9945112760572192, 'shared': 0, 'joins': {'drawn': 3531, 'eligible': 48, 'made': 48}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('regular', 'B', 0.15, 481) {'recovered': 0.9942798599846324, 'shared': 0, 'joins': {'drawn': 3342, 'eligible': 33, 'made': 33}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('regular', 'B', 0.15, 482) {'recovered': 0.9953641819060891, 'shared': 0, 'joins': {'drawn': 3468, 'eligible': 47, 'made': 47}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+wrote ('regular', 'B', 0.25, 480) {'recovered': 0.9950586431147588, 'shared': 0, 'joins': {'drawn': 5823, 'eligible': 78, 'made': 78}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('regular', 'B', 0.25, 481) {'recovered': 0.9941495555366221, 'shared': 0, 'joins': {'drawn': 5677, 'eligible': 77, 'made': 77}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('regular', 'B', 0.25, 482) {'recovered': 0.9951686702475346, 'shared': 0, 'joins': {'drawn': 5782, 'eligible': 63, 'made': 63}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+wrote ('free', 'B', 0.08, 480) {'recovered': 0.9947214382774119, 'shared': 0, 'joins': {'drawn': 2074, 'eligible': 27, 'made': 2074}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('free', 'B', 0.08, 481) {'recovered': 0.9947682519651918, 'shared': 0, 'joins': {'drawn': 1916, 'eligible': 23, 'made': 1916}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('free', 'B', 0.08, 482) {'recovered': 0.9951997481835113, 'shared': 0, 'joins': {'drawn': 1974, 'eligible': 26, 'made': 1974}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+wrote ('free', 'B', 0.15, 480) {'recovered': 0.9950278776761362, 'shared': 0, 'joins': {'drawn': 4141, 'eligible': 61, 'made': 4141}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('free', 'B', 0.15, 481) {'recovered': 0.994403348257738, 'shared': 0, 'joins': {'drawn': 3918, 'eligible': 48, 'made': 3918}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('free', 'B', 0.15, 482) {'recovered': 0.9952545819916229, 'shared': 0, 'joins': {'drawn': 4055, 'eligible': 43, 'made': 4055}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+wrote ('free', 'B', 0.25, 480) {'recovered': 0.9941018652584959, 'shared': 0, 'joins': {'drawn': 7763, 'eligible': 77, 'made': 7763}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 84, 'stuck': 36}
+wrote ('free', 'B', 0.25, 481) {'recovered': 0.993949017251738, 'shared': 0, 'joins': {'drawn': 7530, 'eligible': 80, 'made': 7530}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 35, 'fallback': 88}
+wrote ('free', 'B', 0.25, 482) {'recovered': 0.9948565818678504, 'shared': 0, 'joins': {'drawn': 7693, 'eligible': 65, 'made': 7693}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 31, 'fallback': 95}
+
+| Arm | Section | f | Seed | Recovered | Shared | Edges changed | Chances drawn | Eligible | Joined |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| regular | B | 0.08 | 480 | 99.58% | 0 | 0 | 1918 | 1.5% | 28 |
+| regular | B | 0.08 | 481 | 99.46% | 0 | 0 | 1767 | 1.0% | 17 |
+| regular | B | 0.08 | 482 | 99.57% | 0 | 0 | 1837 | 1.7% | 32 |
+| regular | B | 0.15 | 480 | 99.45% | 0 | 0 | 3531 | 1.4% | 48 |
+| regular | B | 0.15 | 481 | 99.43% | 0 | 0 | 3342 | 1.0% | 33 |
+| regular | B | 0.15 | 482 | 99.54% | 0 | 0 | 3468 | 1.4% | 47 |
+| regular | B | 0.25 | 480 | 99.51% | 0 | 0 | 5823 | 1.3% | 78 |
+| regular | B | 0.25 | 481 | 99.41% | 0 | 0 | 5677 | 1.4% | 77 |
+| regular | B | 0.25 | 482 | 99.52% | 0 | 0 | 5782 | 1.1% | 63 |
+| free | B | 0.08 | 480 | 99.47% | 0 | 0 | 2074 | 1.3% | 2074 |
+| free | B | 0.08 | 481 | 99.48% | 0 | 0 | 1916 | 1.2% | 1916 |
+| free | B | 0.08 | 482 | 99.52% | 0 | 0 | 1974 | 1.3% | 1974 |
+| free | B | 0.15 | 480 | 99.50% | 0 | 0 | 4141 | 1.5% | 4141 |
+| free | B | 0.15 | 481 | 99.44% | 0 | 0 | 3918 | 1.2% | 3918 |
+| free | B | 0.15 | 482 | 99.53% | 0 | 0 | 4055 | 1.1% | 4055 |
+| free | B | 0.25 | 480 | 99.41% | 0 | 0 | 7763 | 1.0% | 7763 |
+| free | B | 0.25 | 481 | 99.39% | 0 | 0 | 7530 | 1.1% | 7530 |
+| free | B | 0.25 | 482 | 99.49% | 0 | 0 | 7693 | 0.8% | 7693 |
+
+Grid rates with all three regular-join readings at 99% or more: [0.08, 0.15, 0.25]
+scored ('regular', 'B', 0.08, 480) 1 ['wordmi'] 0.083 0.514
+scored ('regular', 'B', 0.08, 481) 2 ['wordmi', 'near'] 0.114 0.535
+scored ('regular', 'B', 0.08, 482) 1 ['wordmi'] 0.095 0.523
+scored ('regular', 'B', 0.15, 480) 1 ['wordmi'] 0.096 0.514
+scored ('regular', 'B', 0.15, 481) 1 ['wordmi'] 0.085 0.524
+scored ('regular', 'B', 0.15, 482) 1 ['wordmi'] 0.073 0.522
+scored ('regular', 'B', 0.25, 480) 1 ['wordmi'] 0.102 0.528
+scored ('regular', 'B', 0.25, 481) 1 ['wordmi'] 0.07 0.531
+scored ('free', 'B', 0.08, 480) 2 ['wordmi', 'types'] 0.248 0.657
+scored ('regular', 'B', 0.25, 482) 1 ['wordmi'] 0.1 0.531
+scored ('free', 'B', 0.08, 482) 1 ['types'] 0.233 0.661
+scored ('free', 'B', 0.08, 481) 1 ['types'] 0.281 0.669
+scored ('free', 'B', 0.15, 480) 2 ['types', 'CV'] 0.253 0.728
+scored ('free', 'B', 0.15, 481) 2 ['types', 'CV'] 0.291 0.725
+scored ('free', 'B', 0.15, 482) 2 ['types', 'CV'] 0.254 0.732
+scored ('free', 'B', 0.25, 480) 4 ['wordmi', 'types', 'MF', 'CV'] 0.238 0.79
+scored ('free', 'B', 0.25, 482) 4 ['wordmi', 'types', 'MF', 'CV'] 0.234 0.789
+scored ('free', 'B', 0.25, 481) 5 ['wordmi', 'near', 'types', 'MF', 'CV'] 0.26 0.795
+chosen f 0.25 {0.08: 0.09521700620017715, 0.15: 0.08478682170542635, 0.25: 0.1000862812769629}
+wrote ('verdict', 'B', 0.25, 641) {'recovered': 0.9953115676412922, 'shared': 0, 'joins': {'drawn': 5823, 'eligible': 67, 'made': 67}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 88, 'stuck': 40}
+wrote ('verdict', 'B', 0.25, 640) {'recovered': 0.9949134721945952, 'shared': 0, 'joins': {'drawn': 5866, 'eligible': 66, 'made': 66}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 81, 'stuck': 44}
+wrote ('verdict', 'B', 0.25, 643) {'recovered': 0.9943445022309375, 'shared': 0, 'joins': {'drawn': 5767, 'eligible': 63, 'made': 63}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'stuck': 30, 'fallback': 87}
+wrote ('verdict', 'B', 0.25, 642) {'recovered': 0.9951159951159951, 'shared': 0, 'joins': {'drawn': 5757, 'eligible': 80, 'made': 80}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 91, 'stuck': 37}
+wrote ('verdict', 'A', 0.25, 640) {'recovered': 0.9942532071747837, 'shared': 0, 'joins': {'drawn': 2929, 'eligible': 36, 'made': 36}, 'tokens': 11194, 'edges_changed': 0, 'tried': 210, 'fallback': 103, 'stuck': 51}
+wrote ('verdict', 'B', 0.25, 644) {'recovered': 0.9945465390405317, 'shared': 0, 'joins': {'drawn': 5889, 'eligible': 75, 'made': 75}, 'tokens': 22996, 'edges_changed': 0, 'tried': 168, 'fallback': 83, 'stuck': 47}
+wrote ('verdict', 'A', 0.25, 641) {'recovered': 0.9942532071747837, 'shared': 0, 'joins': {'drawn': 2863, 'eligible': 36, 'made': 36}, 'tokens': 11194, 'edges_changed': 0, 'tried': 210, 'fallback': 116, 'stuck': 48}
+wrote ('verdict', 'A', 0.25, 642) {'recovered': 0.9938432944183074, 'shared': 0, 'joins': {'drawn': 2726, 'eligible': 29, 'made': 29}, 'tokens': 11194, 'edges_changed': 0, 'tried': 210, 'fallback': 115, 'stuck': 47}
+wrote ('verdict', 'A', 0.25, 643) {'recovered': 0.9928583870405853, 'shared': 0, 'joins': {'drawn': 2764, 'eligible': 33, 'made': 33}, 'tokens': 11194, 'edges_changed': 0, 'tried': 210, 'stuck': 36, 'fallback': 110}
+wrote ('verdict', 'A', 0.25, 644) {'recovered': 0.9930890295603694, 'shared': 0, 'joins': {'drawn': 2832, 'eligible': 31, 'made': 31}, 'tokens': 11194, 'edges_changed': 0, 'tried': 210, 'fallback': 105, 'stuck': 62}
+
+| Arm | Section | f | Seed | Recovered | Shared | Edges changed | Chances drawn | Eligible | Joined |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| verdict | B | 0.25 | 640 | 99.49% | 0 | 0 | 5866 | 1.1% | 66 |
+| verdict | B | 0.25 | 641 | 99.53% | 0 | 0 | 5823 | 1.2% | 67 |
+| verdict | B | 0.25 | 642 | 99.51% | 0 | 0 | 5757 | 1.4% | 80 |
+| verdict | B | 0.25 | 643 | 99.43% | 0 | 0 | 5767 | 1.1% | 63 |
+| verdict | B | 0.25 | 644 | 99.45% | 0 | 0 | 5889 | 1.3% | 75 |
+| verdict | A | 0.25 | 640 | 99.43% | 0 | 0 | 2929 | 1.2% | 36 |
+| verdict | A | 0.25 | 641 | 99.43% | 0 | 0 | 2863 | 1.3% | 36 |
+| verdict | A | 0.25 | 642 | 99.38% | 0 | 0 | 2726 | 1.1% | 29 |
+| verdict | A | 0.25 | 643 | 99.29% | 0 | 0 | 2764 | 1.2% | 33 |
+| verdict | A | 0.25 | 644 | 99.31% | 0 | 0 | 2832 | 1.1% | 31 |
+
+Verdict texts all read at 99% or more: True
+scored ('verdict', 'B', 0.25, 640) 1 ['wordmi'] 0.11 0.508
+scored ('verdict', 'B', 0.25, 641) 2 ['wordmi', 'near'] 0.088 0.518
+scored ('verdict', 'B', 0.25, 643) 2 ['wordmi', 'halves'] 0.075 0.537
+scored ('verdict', 'B', 0.25, 642) 1 ['wordmi'] 0.084 0.517
+scored ('verdict', 'A', 0.25, 640) 3 ['wordmi', 'near', 'halves'] 0.062 0.581
+scored ('verdict', 'B', 0.25, 644) 1 ['wordmi'] 0.114 0.515
+scored ('verdict', 'A', 0.25, 641) 3 ['wordmi', 'near', 'halves'] 0.06 0.592
+scored ('verdict', 'A', 0.25, 642) 4 ['reset', 'wordmi', 'near', 'halves'] 0.056 0.586
+scored ('verdict', 'A', 0.25, 643) 2 ['wordmi', 'halves'] 0.055 0.602
+scored ('verdict', 'A', 0.25, 644) 2 ['wordmi', 'halves'] 0.061 0.564
+verdict: refuted
