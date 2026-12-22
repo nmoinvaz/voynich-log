@@ -1,5 +1,7 @@
 """Agreement in uncertain gap rates across fixed glyph-pair classes."""
 import argparse
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 from random import Random
 import sys
@@ -116,14 +118,72 @@ def gate(repo, dl):
     return hits
 
 
+def labels(pair):
+    return LEFT[pair//8], RIGHT[pair%8]
+
+
+def verify(counts, rho):
+    # Independent direct midranks on exact fractions, sharing the counted totals.
+    from fractions import Fraction
+    from statistics import correlation
+
+    indices = [j for j in range(64) if min(int(n[j]) for _, n in counts) >= 30]
+    vectors = []
+    for marks, n in counts:
+        fractions = [Fraction(int(marks[i]), int(n[i])) for i in indices]
+        vectors.append([sum((v < u)+.5*(v == u) for v in fractions) for u in fractions])
+    check(abs(correlation(*vectors)-rho) < 1e-12, "direct Spearman differs")
+
+
+def report(repo, dl, hits):
+    print("# T745 · Doubtful rates by adjacent glyph classes")
+    table("Rank agreement", "Sample Pairs Spearman Null-mean Null-SD Null-2.5% Null-97.5% At-least Upper-p")
+    runs = {}
+    for group in ("All", "A", "B"):
+        samples = load(repo, dl, group, True)
+        counts, keep, rho, null, p = stats.test(samples)
+        verify(counts, rho)
+        runs[group] = counts, keep
+        row(group, keep.sum(), *(f"{v:+.6f}" for v in
+            (rho, null.mean(), null.std(), *np.percentile(null, [2.5, 97.5]))),
+            np.count_nonzero(null >= rho), f"{p:.6f}")
+        if group == "All":
+            verdict = decision(hits, p)
+    print(f"\nPooled decision — {verdict}.")
+    table("Highest and lowest eligible rates", "Sample Reader End Rank Left Right Marked Gaps Rate")
+    for group, (counts, keep) in runs.items():
+        for reader, (marked, n) in zip(old.READERS, counts):
+            for end, direction in (("highest", -1), ("lowest", 1)):
+                order = sorted(np.flatnonzero(keep), key=lambda i: (direction*marked[i]/n[i], i))
+                for k, i in enumerate(order[:5], 1):
+                    row(group, reader, end, k, *labels(i), marked[i], n[i], f"{marked[i]/n[i]:.6f}")
+    table("All pairs", "Sample Left Right Kept ZL-marked ZL-gaps ZL-rate GC-marked GC-gaps GC-rate")
+    for group, (counts, keep) in runs.items():
+        for i in range(stats.PAIRS):
+            values = []
+            for marked, n in counts:
+                values.extend([marked[i], n[i], f"{marked[i]/n[i]:.6f}" if n[i] else "—"])
+            row(group, *labels(i), "yes" if keep[i] else "no", *values)
+
+
+def main(args):
+    fixture(args.mutate)
+    if args.control:
+        gate(args.repo, args.dl)
+        return
+    with redirect_stdout(StringIO()) as output:
+        hits = gate(args.repo, args.dl)
+    check((ROOT / "control.md").read_bytes() == output.getvalue().encode(), "gate changed")
+    check(hits >= 16, "untestable")
+    report(args.repo, args.dl, hits)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("repo", type=Path)
     parser.add_argument("bibles", type=Path)
     parser.add_argument("work", type=Path)
     parser.add_argument("dl", type=Path)
-    parser.add_argument("--control", action="store_true", required=True)
+    parser.add_argument("--control", action="store_true")
     parser.add_argument("--mutate", choices=("rank", "line", "tail", "gap", "edge"))
-    args = parser.parse_args()
-    fixture(args.mutate)
-    gate(args.repo, args.dl)
+    main(parser.parse_args())
