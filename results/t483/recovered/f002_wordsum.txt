@@ -1,0 +1,4 @@
+ctrl_grc seed0 train pair bits 4.777 held-out 5-gram bits 7.753 windows 6000 plaintext bits 3.836
+
+truth train pair bits 3.565  truth held-out [np.float32(3.832), 6000]
+annealed seed0 train pair bits 4.435  held-out [np.float32(7.69), 6000]

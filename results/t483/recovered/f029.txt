@@ -1,0 +1,15 @@
+real held-out chant, true notes: score -1.428, trigram fit -1.427 nats/note
+positive control: 23 cipher symbols, 41,105 notes; best score -1.424, fit -1.416; notes decoded correctly 98% -> PASS
+restart scores: -1.424 -1.424 -1.431 -1.537 -1.550 -1.573 -1.603 -1.618 -1.628 -1.649 -1.651 -1.743 -1.771
+
+real held-out chant, true notes: score -1.428, trigram fit -1.427 nats/note
+commonest chant finals: g:28% h:15% d:15% f:12% k:9%
+| Text | Symbols | Glyphs | Best score | Trigram fit (nats/note) | Runner-up start |
+|---|---:|---:|---:|---:|---:|
+| Voynich B (lines, spaces ignored) | 30 | 106,043 | -1.750 | -1.299 | -1.752 |
+| Macer, Latin letters | 22 | 81,656 | -1.877 | -1.355 | -1.880 |
+| Voynich B, glyphs shuffled in line (seed 0) | 30 | 106,043 | -2.064 | -1.387 | -2.068 |
+| Voynich B, glyphs shuffled in line (seed 1) | 30 | 106,043 | -2.063 | -1.434 | -2.069 |
+| Voynich B, glyphs shuffled in line (seed 2) | 30 | 106,043 | -2.064 | -1.436 | -2.071 |
+verdict: fits chant better than the controls (Voynich -1.750 vs best control -1.877; real chant -1.428)
+key (glyph -> Volpiano pitch, note name if 9 = low G): e=h(A), o=h(A), y=f(F), a=h(A), d=g(G), i=k(C), k=g(G), l=g(G), ch=g(G), r=g(G), q=g(G), n=j(B), t=g(G), sh=g(G), s=g(G), p=e(E), m=k(C), ckh=g(G), cth=g(G), f=d(D), cph=g(G), g=l(D), cfh=g(G), x=g(G), j=d(D), h=c(C), b=l(D), u=m(E), c=f(F), z=f(F)
