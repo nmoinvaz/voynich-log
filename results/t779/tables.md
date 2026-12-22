@@ -201,3 +201,115 @@ Loci in the readings:
 | sh | 4 | 0 / 1 | 0 / 0 | 0 / 2 | 0 / 5 | 0 / 5 |
 | sh | 5 | 0 / 2 | 0 / 0 | 0 / 2 | 0 / 1 | 0 / 3 |
 | sh | 6+ | 2 / 3 | 0 / 1 | 0 / 3 | 0 / 1 | 0 / 0 |
+
+## Gates: 20 copies each
+
+| Reading | Unit set | Prefix plant called prefix (need 16) | lexical | below | Lexical plant called lexical (need 16) | prefix (limit 4) | below | Mean D prefix plant | Mean D lexical plant | Testable |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| ZL3b | label | 20 | 0 | 0 | 19 | 1 | 0 | +1.446 | -0.025 | yes |
+| ZL3b | ring | 9 | 11 | 0 | 19 | 1 | 0 | +1.235 | +0.587 | no |
+| IT2a | label | 20 | 0 | 0 | 20 | 0 | 0 | +1.474 | -0.138 | yes |
+| IT2a | ring | 8 | 12 | 0 | 20 | 0 | 0 | +1.033 | +0.236 | no |
+
+## D: unit minus mid-line, mean of log(1 + f(R)) within language, prefix, length and f(chR) strata
+
+| Reading | Unit set | Section | Units (in included strata) | D | 95% interval | Old 0/1 rest-is-a-word, same strata | 95% interval | Call |
+|---|---|---|---:|---:|---|---:|---|---|
+| ZL3b | label | AB | 61 (30) | +0.027 | [-0.654, +0.766] | -0.064 | [-0.292, +0.110] | lexical |
+| ZL3b | label | A | 22 (17) | -0.076 | [-1.046, +0.442] | -0.164 | [-0.406, +0.031] | post hoc |
+| ZL3b | label | B | 1 (0) | none in counted strata | | | | post hoc |
+| ZL3b | ring | AB | 12 (3) | -0.305 | [-1.148, +1.799] | +0.067 | [+0.000, +0.718] | untestable |
+| ZL3b | ring | A | 0 (0) | none in counted strata | | | | post hoc |
+| ZL3b | ring | B | 0 (0) | none in counted strata | | | | post hoc |
+| IT2a | label | AB | 59 (27) | -0.131 | [-0.841, +0.535] | -0.032 | [-0.283, +0.151] | lexical |
+| IT2a | label | A | 21 (16) | -0.233 | [-1.200, +0.514] | -0.109 | [-0.412, +0.161] | post hoc |
+| IT2a | label | B | 1 (0) | none in counted strata | | | | post hoc |
+| IT2a | ring | AB | 12 (2) | +1.126 | [-0.760, +2.237] | +0.176 | [-0.293, +0.713] | untestable |
+| IT2a | ring | A | 0 (0) | none in counted strata | | | | post hoc |
+| IT2a | ring | B | 0 (0) | none in counted strata | | | | post hoc |
+
+## Overall call per unit set (both readings; prefix = start, lexical = running text)
+
+| Unit set | ZL3b | IT2a | Overall |
+|---|---|---|---|
+| label | lexical | lexical | lexical |
+| ring | untestable | untestable | untestable |
+
+## Beside: T776 line starts and T778 restarts with the language stratum (no new gates; run after the gates)
+
+| Reading | Unit set | Section | Units (in included strata) | D | 95% interval |
+|---|---|---|---:|---:|---|
+| ZL3b | linestart | AB | 320 (305) | +0.653 | [+0.440, +0.842] |
+| ZL3b | linestart | A | 177 (169) | +0.769 | [+0.592, +0.928] |
+| ZL3b | linestart | B | 143 (136) | +0.508 | [+0.096, +0.869] |
+| ZL3b | restart | AB | 181 (165) | +0.418 | [+0.112, +0.628] |
+| ZL3b | restart | A | 147 (139) | +0.480 | [+0.143, +0.737] |
+| ZL3b | restart | B | 34 (26) | +0.087 | [-0.642, +0.492] |
+| IT2a | linestart | AB | 311 (300) | +0.692 | [+0.506, +0.898] |
+| IT2a | linestart | A | 171 (166) | +0.822 | [+0.633, +0.989] |
+| IT2a | linestart | B | 140 (134) | +0.530 | [+0.174, +0.899] |
+| IT2a | restart | AB | 190 (173) | +0.396 | [+0.123, +0.610] |
+| IT2a | restart | A | 161 (152) | +0.430 | [+0.184, +0.689] |
+| IT2a | restart | B | 29 (21) | +0.144 | [-0.763, +0.425] |
+
+## Post hoc: D within parts of the strata (seen after the call; no gate)
+
+| Reading | Unit set | Section | Part | Units | D | 95% interval |
+|---|---|---|---|---:|---:|---|
+| ZL3b | label | AB | f(chR) 20+ | 11 | +0.603 | [-0.897, +1.703] |
+| ZL3b | label | AB | f(chR) under 20 | 19 | -0.306 | [-0.974, +0.801] |
+| ZL3b | label | AB | ch | 28 | +0.049 | [-0.701, +0.581] |
+| ZL3b | label | AB | sh | 2 | -0.268 | [-1.609, +3.131] |
+| ZL3b | label | A | f(chR) 20+ | 6 | +0.562 | [-1.726, +1.765] |
+| ZL3b | label | A | f(chR) under 20 | 11 | -0.424 | [-1.180, +0.242] |
+| ZL3b | label | A | ch | 17 | -0.076 | [-1.060, +0.442] |
+| ZL3b | ring | AB | f(chR) 20+ | 3 | -0.305 | [-1.330, +1.327] |
+| ZL3b | ring | AB | ch | 3 | -0.305 | [-1.149, +2.529] |
+| IT2a | label | AB | f(chR) 20+ | 10 | +0.200 | [-1.423, +1.242] |
+| IT2a | label | AB | f(chR) under 20 | 17 | -0.327 | [-0.877, +0.738] |
+| IT2a | label | AB | ch | 27 | -0.131 | [-0.913, +0.408] |
+| IT2a | label | A | f(chR) 20+ | 5 | +0.502 | [-2.053, +1.871] |
+| IT2a | label | A | f(chR) under 20 | 11 | -0.568 | [-1.220, +0.353] |
+| IT2a | label | A | ch | 16 | -0.233 | [-1.217, +0.514] |
+| IT2a | ring | AB | f(chR) 20+ | 2 | +1.126 | [+0.018, +2.786] |
+| IT2a | ring | AB | ch | 2 | +1.126 | [-0.548, +2.268] |
+
+## Mean s by included stratum
+
+**ZL3b label**
+
+| Language | Prefix | Length | f(chR) | Unit n | mean s | Mid-line n | mean s |
+|---|---|---|---|---:|---:|---:|---:|
+| A | ch | 3 | 20+ | 4 | 5.161 | 599 | 4.736 |
+| A | ch | 4 | 2-4 | 2 | 2.831 | 35 | 1.756 |
+| A | ch | 4 | 20+ | 2 | 2.102 | 284 | 1.267 |
+| A | ch | 5 | 2-4 | 2 | 1.151 | 38 | 2.509 |
+| A | ch | 6+ | 0 | 7 | 0.000 | 91 | 0.586 |
+| none | ch | 3 | 20+ | 3 | 5.459 | 15 | 4.191 |
+| none | ch | 6+ | 0 | 6 | 0.414 | 7 | 0.000 |
+| none | ch | 6+ | 2-4 | 2 | 0.000 | 6 | 1.817 |
+| none | sh | 4 | 20+ | 2 | 0.805 | 6 | 1.073 |
+
+**ZL3b ring**
+
+| Language | Prefix | Length | f(chR) | Unit n | mean s | Mid-line n | mean s |
+|---|---|---|---|---:|---:|---:|---:|
+| none | ch | 3 | 20+ | 3 | 3.886 | 15 | 4.191 |
+
+**IT2a label**
+
+| Language | Prefix | Length | f(chR) | Unit n | mean s | Mid-line n | mean s |
+|---|---|---|---|---:|---:|---:|---:|
+| A | ch | 3 | 20+ | 3 | 4.925 | 597 | 4.694 |
+| A | ch | 4 | 20+ | 2 | 2.117 | 283 | 1.209 |
+| A | ch | 5 | 0 | 2 | 1.320 | 53 | 0.910 |
+| A | ch | 5 | 2-4 | 2 | 1.040 | 40 | 2.713 |
+| A | ch | 6+ | 0 | 7 | 0.000 | 95 | 0.531 |
+| none | ch | 3 | 20+ | 5 | 4.205 | 17 | 4.307 |
+| none | ch | 6+ | 0 | 6 | 0.116 | 7 | 0.000 |
+
+**IT2a ring**
+
+| Language | Prefix | Length | f(chR) | Unit n | mean s | Mid-line n | mean s |
+|---|---|---|---|---:|---:|---:|---:|
+| none | ch | 3 | 20+ | 2 | 5.432 | 17 | 4.307 |

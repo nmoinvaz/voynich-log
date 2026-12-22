@@ -585,6 +585,9 @@ def run_report(dl, out, names):
         for sec in ("AB", "A", "B"):
             b = r[sec]
             call = r["call"] if sec == "AB" else "post hoc"
+            if not b["ls_included"]:
+                md.append(f"| {n} | {k} | {sec} | {b['units']} (0) | none in counted strata | | | | {call} |")
+                continue
             md.append(f"| {n} | {k} | {sec} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] | {fmt(b['d01'])} | [{fmt(b['lo01'])}, {fmt(b['hi01'])}] | {call} |")
     md += ["", "## Overall call per unit set (both readings; prefix = start, lexical = running text)\n", "| Unit set | ZL3b | IT2a | Overall |", "|---|---|---|---|"]
     for k in MAIN:
@@ -598,12 +601,16 @@ def run_report(dl, out, names):
             for kind in BESIDE:
                 for sec in ("AB", "A", "B"):
                     b = r[kind][sec] if sec != "AB" else r[kind]
+                    if not b["ls_included"]:
+                        continue
                     md.append(f"| {n} | {kind} | {sec} | {b['units']} ({b['ls_included']}) | {fmt(b['d'])} | [{fmt(b['lo'])}, {fmt(b['hi'])}] |")
     md += ["", "## Post hoc: D within parts of the strata (seen after the call; no gate)\n",
            "| Reading | Unit set | Section | Part | Units | D | 95% interval |", "|---|---|---|---|---:|---:|---|"]
     for (n, k), r in ss.items():
         for sec in ("AB", "A", "B"):
             for part, v in r[sec]["splits"].items():
+                if not v["units"]:
+                    continue
                 md.append(f"| {n} | {k} | {sec} | {part} | {v['units']} | {fmt(v['d'])} | [{fmt(v['lo'])}, {fmt(v['hi'])}] |")
     md += ["", "## Mean s by included stratum\n"]
     for (n, k), r in ss.items():
