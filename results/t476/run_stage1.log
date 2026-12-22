@@ -1,0 +1,39 @@
+[     0s] order f57v ring 16 ['o', 'l', 'd', 'r', 'v', 'x', 'k', 'm', 'f', '@169;v', 't', '@170;', '@171;', 'y', 'I', '@172;']
+[     0s] order f49v column 12 ['f', 'o', 'r', 'y', 'e', '@140;', 'k', 's', 'p', '@192;', '@164;', 'd']
+[     0s] order f66r column 16 ['y', 'o', 's', 'sh', 'd', 'f', '@169;', 'x', 'air', 'c', '@172;', 't', '@195;', 'l', 'r', 'p']
+[     0s] order f76r column 7 ['s', 'd', 'q', 'o', 'l', 'k', 'r']
+[     0s] lines {'A': 1557, 'B': 2466} pages {'A': 114, 'B': 82}
+[     1s] control plant f57v ring A q=0.2: found 0/20; key order p<.05 0/20
+[     3s] control plant f57v ring A q=0.4: found 13/20; key order p<.05 0/20
+[     4s] control plant f57v ring A q=0.8: found 20/20; key order p<.05 0/20
+[     5s] control iid f57v ring A: share p<.05 = 0.00
+[     7s] control plant f57v ring B q=0.2: found 2/20; key order p<.05 0/20
+[    10s] control plant f57v ring B q=0.4: found 16/20; key order p<.05 0/20
+[    11s] control plant f57v ring B q=0.8: found 20/20; key order p<.05 0/20
+[    13s] control iid f57v ring B: share p<.05 = 0.00
+[    15s] control plant f49v column A q=0.2: found 0/20; key order p<.05 0/20
+[    16s] control plant f49v column A q=0.4: found 17/20; key order p<.05 1/20
+[    17s] control plant f49v column A q=0.8: found 20/20; key order p<.05 0/20
+[    18s] control iid f49v column A: share p<.05 = 0.00
+[    20s] control plant f49v column B q=0.2: found 3/20; key order p<.05 0/20
+[    22s] control plant f49v column B q=0.4: found 18/20; key order p<.05 1/20
+[    23s] control plant f49v column B q=0.8: found 20/20; key order p<.05 0/20
+[    25s] control iid f49v column B: share p<.05 = 0.00
+[    26s] control plant f66r column A q=0.2: found 3/20; key order p<.05 5/20
+[    28s] control plant f66r column A q=0.4: found 20/20; key order p<.05 5/20
+[    29s] control plant f66r column A q=0.8: found 20/20; key order p<.05 0/20
+[    31s] control iid f66r column A: share p<.05 = 0.00
+[    33s] control plant f66r column B q=0.2: found 7/20; key order p<.05 5/20
+[    36s] control plant f66r column B q=0.4: found 20/20; key order p<.05 5/20
+[    38s] control plant f66r column B q=0.8: found 20/20; key order p<.05 0/20
+[    40s] control iid f66r column B: share p<.05 = 0.00
+[    41s] control plant f76r column A q=0.2: found 0/20; key order p<.05 1/20
+[    42s] control plant f76r column A q=0.4: found 0/20; key order p<.05 0/20
+[    43s] control plant f76r column A q=0.8: found 0/20; key order p<.05 1/20
+[    44s] control iid f76r column A: share p<.05 = 0.00
+[    45s] control plant f76r column B q=0.2: found 0/20; key order p<.05 3/20
+[    47s] control plant f76r column B q=0.4: found 0/20; key order p<.05 0/20
+[    48s] control plant f76r column B q=0.8: found 0/20; key order p<.05 1/20
+[    50s] control iid f76r column B: share p<.05 = 0.77
+[    50s] POSITIVE CONTROL FAIL | iid false-positive FAIL
+[    50s] control failed; Voynich not scored
