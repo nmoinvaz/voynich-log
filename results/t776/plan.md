@@ -47,7 +47,51 @@ swapplant each fail it (logs `fixture_--mutate=*.log`).
 
 Units: T379's counts reproduce here (ZL3b 320 line-start units, IT2a 311, GC2a 302). Strata inclusion keeps 316, 307 and 297 of them.
 
-Per stratum, line-start / mid-line units, A+B pooled (ZL3b and IT2a; GC2a in tables.md):
+## Units, mid-line pool and strata with both classes (before any observed D)
 
-Most line-start units sit in the f(chR) 20+ bin (short, common words), so the statistic leans on those strata and on the rarer
-f = 0 strata at lengths 5 and 6+. The gates show whether that is enough power.
+| Reading | Section | Line-start units | Mid-line pool | Pages | Strata included | Line-start units in included strata |
+|---|---|---:|---:|---:|---:|---:|
+| ZL3b | AB | 320 | 7160 | 196 | 35 | 316 |
+| ZL3b | A | 177 | 2425 | 114 | 28 | 169 |
+| ZL3b | B | 143 | 4735 | 82 | 21 | 136 |
+| IT2a | AB | 311 | 7116 | 196 | 34 | 307 |
+| IT2a | A | 171 | 2393 | 114 | 28 | 166 |
+| IT2a | B | 140 | 4723 | 82 | 23 | 134 |
+| GC2a | AB | 302 | 7576 | 196 | 31 | 297 |
+| GC2a | A | 165 | 2599 | 114 | 24 | 156 |
+| GC2a | B | 137 | 4977 | 82 | 17 | 125 |
+
+
+Per stratum, line-start / mid-line units, A+B pooled (ZL3b, then IT2a; GC2a in tables.md):
+
+**ZL3b**
+
+| Prefix | Length | f=0 | f=1 | f 2-4 | f 5-19 | f 20+ |
+|---|---|---|---|---|---|---|
+| ch | 2 | 0 / 3 | 0 / 5 | 0 / 3 | 0 / 19 | 5 / 202 |
+| ch | 3 | 0 / 20 | 0 / 14 | 2 / 19 | 1 / 80 | 42 / 1346 |
+| ch | 4 | 2 / 67 | 3 / 56 | 2 / 67 | 8 / 190 | 23 / 1240 |
+| ch | 5 | 5 / 110 | 2 / 48 | 3 / 123 | 6 / 198 | 3 / 213 |
+| ch | 6+ | 10 / 257 | 2 / 68 | 8 / 101 | 5 / 122 | 5 / 62 |
+| sh | 2 | 0 / 2 | 0 / 4 | 0 / 2 | 0 / 5 | 33 / 170 |
+| sh | 3 | 2 / 16 | 1 / 7 | 1 / 15 | 7 / 71 | 47 / 632 |
+| sh | 4 | 5 / 41 | 1 / 23 | 8 / 42 | 4 / 101 | 24 / 779 |
+| sh | 5 | 7 / 76 | 2 / 32 | 5 / 61 | 5 / 75 | 4 / 117 |
+| sh | 6+ | 13 / 148 | 3 / 30 | 5 / 47 | 6 / 31 | 0 / 0 |
+
+**IT2a**
+
+| Prefix | Length | f=0 | f=1 | f 2-4 | f 5-19 | f 20+ |
+|---|---|---|---|---|---|---|
+| ch | 2 | 0 / 2 | 0 / 3 | 0 / 6 | 0 / 20 | 3 / 181 |
+| ch | 3 | 0 / 23 | 0 / 9 | 2 / 16 | 0 / 92 | 39 / 1337 |
+| ch | 4 | 2 / 78 | 1 / 44 | 3 / 59 | 7 / 182 | 23 / 1231 |
+| ch | 5 | 5 / 118 | 3 / 53 | 2 / 122 | 7 / 201 | 3 / 198 |
+| ch | 6+ | 11 / 261 | 1 / 66 | 7 / 94 | 5 / 117 | 5 / 54 |
+| sh | 2 | 0 / 3 | 0 / 0 | 0 / 9 | 0 / 0 | 33 / 178 |
+| sh | 3 | 2 / 11 | 1 / 11 | 1 / 14 | 7 / 67 | 46 / 641 |
+| sh | 4 | 5 / 42 | 3 / 25 | 6 / 31 | 4 / 141 | 26 / 762 |
+| sh | 5 | 7 / 72 | 3 / 38 | 7 / 50 | 4 / 77 | 4 / 118 |
+| sh | 6+ | 9 / 146 | 3 / 34 | 5 / 42 | 6 / 37 | 0 / 0 |
+
+Most line-start units sit in the f(chR) 20+ bin (short, common words), so the statistic leans on those strata and on the rarer f = 0 strata at lengths 5 and 6+. The gates show whether that is enough power.
