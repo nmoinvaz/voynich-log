@@ -185,14 +185,14 @@ def report(out, repo):
 
 
 def graph(R, M, v, call, out):
-    svg = dg.Svg(980)
+    svg = dg.Svg(1100)
     dg.caption(svg, 16, 24, "Opening tie (MI z) against the glance weight w, T649's scribe, arm c",
                "Dots: seeds 980-984. Line: median. Dashed: the manuscript's MI z and 0.8 of it (the pass floor). Dotted: 5, the cannot line.")
-    dg.legend(svg, 964, 60, [("model text", dg.SERIES[0]), ("Voynich", dg.SERIES[9])])
+    dg.legend(svg, 1084, 60, [("model text", dg.SERIES[0]), ("Voynich", dg.SERIES[9])])
     top, W, H, hi = 100, 360, 260, 17
     lo = min(-2, min(r["mi_z"] for rows in R.values() for r in rows) - 1)
     for i, L in enumerate("AB"):
-        x0 = 80 + i * 470
+        x0 = 80 + i * 520
         svg.text(x0, top - 10, f"Section {L}", 12, dg.INK, weight="bold")
         X, Y = dg.axes(svg, x0, top, W, H, (-.25, 2.25), (lo, hi), "glance weight w", "opening tie (MI z)", xfmt=lambda t: f"{t:g}", yfmt=lambda t: f"{t:g}")
         for val, dash, label in ((v[L]["mi_z"], "6 4", f"Voynich {v[L]['mi_z']:.1f}"), (MI_FRAC * v[L]["mi_z"], "6 4", f"0.8 of it {MI_FRAC * v[L]['mi_z']:.1f}"),
@@ -203,11 +203,11 @@ def graph(R, M, v, call, out):
         svg.add(f'<polyline points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in pts)}" fill="none" stroke="{dg.SERIES[0]}" stroke-width="2"/>')
         for w in WEIGHTS:
             for k, r in enumerate(R[L, w]):
-                dg.marker(svg, "circle", X(w) - 12 + 6 * k, Y(r["mi_z"]), dg.SERIES[0], f"{L}, w {w:g}, seed {r['seed']}: MI z {r['mi_z']:.1f}")
-            svg.text(X(w) + 18, Y(M[L][w]["mi_z"]) + 4, f"{M[L][w]['mi_z']:.1f}", 11, tabular=True)
+                dg.marker(svg, "circle", X(w) - 10 + 5 * k, Y(r["mi_z"]), dg.SERIES[0], f"{L}, w {w:g}, seed {r['seed']}: MI z {r['mi_z']:.1f}")
+            svg.text(X(w) + 20, Y(M[L][w]["mi_z"]) + 4, f"{M[L][w]['mi_z']:.1f}", 11, tabular=True)
         best = max(WEIGHTS, key=lambda w: M[L][w]["mi_z"])
         dg.callout(svg, X(best), Y(M[L][best]["mi_z"]), f"highest median, w {best:g}", dx=-30, dy=-30)
-        dg.better_hint(svg, x0, top, W, H, "inside", label="tie")
+        dg.better_hint(svg, x0, top, W, H, "inside", label="stronger tie")
     height = dg.footnote(svg, ["scripts/t666_glance.py, t666_report.py", "T649 arm c scribe on the Latin Bible", "Voynich: T606 (ZL3b)", f"verdict {call}"],
                          dg.host_specs(), [], top + H + 50, "github.com/nmoinvaz/voynich-log")
     (out / "t666.svg").write_text(svg.finish(height))
