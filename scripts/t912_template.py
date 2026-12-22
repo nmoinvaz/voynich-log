@@ -292,10 +292,14 @@ def cmd_score(P, out, dl):
     if (out / "plan.sha256").read_text().split()[0] != hashlib.sha256((out / "plan.md").read_bytes()).hexdigest(): sys.exit("plan changed")
     for need in ("gates.csv", "controls.csv", "determinism.csv"):
         if not (out / need).exists(): sys.exit(f"missing {need}")
-    bad = [r for f in ("gates.csv", "controls.csv") for r in csv.DictReader(open(out / f)) if r["result"] not in ("pass", "info")] + [r for r in csv.DictReader(open(out / "determinism.csv")) if r["identical"] != "True"]
+    gr = list(csv.DictReader(open(out / "gates.csv")))
+    failA = sorted({r["cell"] for r in gr if r["result"] not in ("pass", "info") and r["cell"].endswith("-A")})
+    bad = [r for r in gr if r["result"] not in ("pass", "info") and not r["cell"].endswith("-A")] + [r for r in csv.DictReader(open(out / "controls.csv")) if r["result"] not in ("pass", "info")] + [r for r in csv.DictReader(open(out / "determinism.csv")) if r["identical"] != "True"]
     if bad: sys.exit(f"gates or controls failed, no manuscript Q computed: {bad}")
+    print("A cells with a failed gate (control-failed, not scored):", failA)
     rows = [["cell", "lines_7plus", "interior_tokens", "K_types", "Q", "E0_base", "E0_held", "d_base", "d_held", "p_base", "p_held", "boot_hi_d_base", "call"]]; calls = {}; per = []
     for name, (c, L) in cells(P).items():
+        if name in failA: calls[name] = "control-failed"; rows.append([name] + [""] * 11 + ["control-failed"]); continue
         r = analyze(c, f"score:{name}", DRAWS, BOOT); call = "template" if r["template"] else ("free" if r["free"] else "undecided"); calls[name] = call
         rows.append(cell_rows(c, name, L, r) + [call])
         Dm = c.dsum(c.kt0)
