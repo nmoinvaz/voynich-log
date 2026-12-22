@@ -1,0 +1,135 @@
+# T597: can the letter model choose where our own cipher's words split?
+
+Solver: T347 Rust, 128 restarts x 1,000,000 moves, units seen 5+ times, letter model order 5, Latin Bible model, init noise 0.001.
+Loop: solve, re-split every word type, solve again; stop when a round re-splits at most 1% of the word types, or at round 8. Plan: `plan.md`.
+
+Accuracy: letters right in correctly split words over all true letters. Split match: word tokens split as the cipher did.
+
+## Controls
+
+| Control | Final accuracy | Bar | Stop | Round | Verdict |
+|---|---:|---:|---|---:|---|
+| ctl_true (t580, true start) | 0.901 | 0.95 | rule | 3 | FAIL |
+| ctl_naibbe (naibbe, mdl start) | 0.974 | 0.85 | rule | 3 | pass |
+
+### ctl_true
+
+| Round | Types re-split | Split match | Accuracy | Word types | Units keyed |
+|---:|---:|---:|---:|---:|---:|
+| 0 | - | 0.977 | 0.913 | 3672 | 456 |
+| 1 | 448 | 0.957 | 0.902 | 3672 | 432 |
+| 2 | 75 | 0.953 | 0.901 | 3672 | 425 |
+| 3 | 29 | 0.952 | 0.901 | 3672 | 424 |
+
+### ctl_naibbe
+
+| Round | Types re-split | Split match | Accuracy | Word types | Units keyed |
+|---:|---:|---:|---:|---:|---:|
+| 0 | - | 0.931 | 0.903 | 4686 | 436 |
+| 1 | 305 | 0.982 | 0.969 | 4686 | 386 |
+| 2 | 61 | 0.984 | 0.973 | 4686 | 385 |
+| 3 | 7 | 0.985 | 0.974 | 4686 | 383 |
+
+Amended control (`amendment.md`, decided after seeing the true-start result; the main run is exploratory):
+
+- ctl_true: final accuracy 0.901, drift from round 0 -0.012 (bound 0.02), stop rule: pass (amended)
+- ctl_naibbe: final accuracy 0.974 (bar 0.85), stop rule at round 3: pass
+
+## Main run: T580 B seed 900, mdl start
+
+### Every seed and round
+
+| Seed | Round | Types re-split | Split match | Accuracy |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | - | 0.690 | 0.126 |
+| 0 | 1 | 996 | 0.660 | 0.113 |
+| 0 | 2 | 374 | 0.644 | 0.129 |
+| 0 | 3 | 308 | 0.635 | 0.113 |
+| 0 | 4 | 265 | 0.628 | 0.088 |
+| 0 | 5 | 260 | 0.623 | 0.139 |
+| 0 | 6 | 263 | 0.617 | 0.130 |
+| 0 | 7 | 257 | 0.612 | 0.154 |
+| 0 | 8 | 261 | 0.604 | 0.122 |
+| 1 | 0 | - | 0.695 | 0.138 |
+| 1 | 1 | 1016 | 0.663 | 0.137 |
+| 1 | 2 | 392 | 0.644 | 0.102 |
+| 1 | 3 | 310 | 0.636 | 0.108 |
+| 1 | 4 | 294 | 0.626 | 0.124 |
+| 1 | 5 | 233 | 0.623 | 0.147 |
+| 1 | 6 | 249 | 0.619 | 0.120 |
+| 1 | 7 | 240 | 0.616 | 0.114 |
+| 1 | 8 | 224 | 0.613 | 0.140 |
+| 2 | 0 | - | 0.715 | 0.132 |
+| 2 | 1 | 1004 | 0.686 | 0.106 |
+| 2 | 2 | 349 | 0.665 | 0.125 |
+| 2 | 3 | 270 | 0.646 | 0.108 |
+| 2 | 4 | 266 | 0.638 | 0.122 |
+| 2 | 5 | 269 | 0.631 | 0.151 |
+| 2 | 6 | 233 | 0.625 | 0.122 |
+| 2 | 7 | 247 | 0.621 | 0.118 |
+| 2 | 8 | 224 | 0.619 | 0.121 |
+
+### Medians over seeds
+
+| Quantity | Median |
+|---|---:|
+| Round 0 split match | 0.695 |
+| Round 0 accuracy | 0.132 |
+| Final split match | 0.613 |
+| Final accuracy | 0.122 |
+| Final round | 8 |
+
+### Round 0 against T587's mdl arm (same splits and random streams)
+
+| Seed | Round 0 accuracy | T587 accuracy | Round 0 split match | T587 split match |
+|---:|---:|---:|---:|---:|
+| 0 | 0.126 | 0.126 | 0.690 | 0.690 |
+| 1 | 0.138 | 0.138 | 0.695 | 0.695 |
+| 2 | 0.132 | 0.132 | 0.715 | 0.715 |
+
+| Round | Median split match | Median accuracy | Seeds still running the loop |
+|---:|---:|---:|---:|
+| 0 | 0.695 | 0.132 | 3 |
+| 1 | 0.663 | 0.113 | 3 |
+| 2 | 0.644 | 0.125 | 3 |
+| 3 | 0.636 | 0.108 | 3 |
+| 4 | 0.628 | 0.122 | 3 |
+| 5 | 0.623 | 0.147 | 3 |
+| 6 | 0.619 | 0.122 | 3 |
+| 7 | 0.616 | 0.118 | 3 |
+| 8 | 0.613 | 0.122 | 3 |
+
+## Verdict (the rule fixed in plan.md)
+
+| Verdict | Condition |
+|---|---|
+| Favored | median final accuracy >= 0.60 |
+| Refuted | median final accuracy <= 0.25 |
+| Undecided | otherwise |
+
+T580 median final accuracy 0.122 over 3 seeds. Verdict under the registered rule: **Refuted**, exploratory (control amended after seeing it; see `amendment.md`).
+
+Each seed's final accuracy as a share of the type-level ceiling 0.913: seed 0 0.122 = 13%, seed 1 0.140 = 15%, seed 2 0.121 = 13%; median 0.122 = 13%.
+
+## First 400 solved letters of the best and worst runs
+
+### best: seed 1, round 8, accuracy 0.140
+
+Solved (`.` unknown):
+```
+airaeiritaitai.miet.etscitebrieteseisitiiio.sueeosiiniet.eamaserumnaem.t.e.iaeaaliatosinores.netiieetieip.eamuteip.ome.anitom.uiisais.eeneaeetasesiamatete.eiarias.eba.t..uaetdietetaboutsits.aentutruiat.o.in.ttiedieas.snatheriieesneama.aeeas.ataeansait.ei.amead.gani.iseaaniieasae.atr...seadaeisiadieasimu.tiasidiau.ssiinimissolantsutesaest.eseadesa.tsuileusneeadt.uemet.ft.vs.oseteeaiane.oaeinusm.see
+```
+True letters at the same positions (`.` where the split differs):
+```
+.pr..pioc.av.d.cael.ett..m.rraau.me.tinan...cuaett.eb.es.erfac..byss...r...ife...a.r.peraq.s.xi..de..fia..etf.ta....vi...eu..ucemquo.ss.bonaet.visi..ucema.e.brasa.e.a.t..u..mdiemet..ebr.n.t.factum.eestve.er.tm.edies..ixit.oq.deusfia.i...ent.......quar..d.id.aq.saba.is.fec.deusfi.a.....sitquea.asq..ran.ubfirma.n...s..er..u......ntumetfact..t.avoca.tquedeusf....n.ca.u..a...t...ere.......ecu..usd.i.e
+```
+### worst: seed 2, round 8, accuracy 0.121
+
+Solved (`.` unknown):
+```
+aoseeaneseimae.sied.ettcitearioneteitinisis.tioserainaeaeni.ateen.eetast.a.isee.ietisisicaa.nevdee.esic.iabateicensme.osinor.e.tiit.ettutostimeai.nhiteoriairiisamena.t..u.ttietetamentasert.sortitsauet.eimisistteetieei.tn.haldeeiadeadi.iseareran.estiimarce.udaud.hati.iacsureieiaseiransar..ae.esitiacueissti.ci.igsio.ataimetipsassestitetsettaritaututa.tti.eiadasagn.eecin.fturat.omitiisaise.einoniac.t
+```
+True letters at the same positions (`.` where the split differs):
+```
+.....pioc.av.d.cael.ett..m.rraau.me.tinan...cuaett.eb.esupe.ac..b.s..pir...ife.ba.r.peraq.s.xi..de.fia..etf.ta..ux.vi...eusluc.quo.ss.bonaet.visi...emacte.brasappe.a.t..u.mdiemet..ebr.noct.factum.eestvespereetm.edies..ix..oq.deusfia.i...entum...oaquarum.d.id.aq.saba.is.fec.deusfirma..um..si.uea.asq..ran.ubfi.a.n...s..er..u......ntumetfactum.t.avoca.tqu.eusf....n.ca.u..a.um.t.spere.......ecu..usd.i
+```
