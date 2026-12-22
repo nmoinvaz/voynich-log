@@ -23,7 +23,9 @@ for k, g in old["grid"].items():
 top = max(m for v in vals.values() for _, m, _ in v) + 1
 bottom = min(m for v in vals.values() for _, m, _ in v) - 1
 xm, ym = axes(svg, X, Y, 840, H, (-.5, len(NAMES) - .5), (bottom, top), "junction chart", "traits missed (of 12)",
-              xfmt=lambda v: NAMES[int(v)] if v == int(v) and 0 <= v < len(NAMES) else "", yfmt=lambda v: f"{v:.0f}")
+              xfmt=lambda v: "", yfmt=lambda v: f"{v:.0f}")
+for i, n in enumerate(NAMES):
+    svg.text(xm(i), Y + H + 16, n, size=11, anchor="middle")
 svg.line(xm(5.5), Y, xm(5.5), Y + H, INK_SOFT)
 print("chart setting misses edge")
 for i, n in enumerate(NAMES):
