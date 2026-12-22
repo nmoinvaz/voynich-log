@@ -156,7 +156,8 @@ def fixtures(mutate=False):
     tests = [
         ("same pair",base,base,(2,2,2,2,2,2)),
         ("relocated partner",base,{1:one,2:[(1,"e.f.g"),(2,s)]},(2,2,2,1,0,0)),
-        ("duplicate copies",twice,base,(3,2,2,2,2,2)),
+        ("duplicate copies",twice,base,(3,2,2,2,2,0)),
+        ("equal stream duplicate",twice,{1:[(1,s+".a.bc.d")],2:one},(3,2,2,2,2,2)),
         ("multiple partners",{**base,3:one},{**base,3:one},(3,3,3,3,3,3)),
         ("word division",base,{1:one,2:[(1,"a.bc.d")]},(2,0,0,0,0,0)),
         ("missing line",base,{1:one,2:[]},(2,0,0,0,0,0)),
