@@ -1,0 +1,878 @@
+finding,task,role,tags,population,units,result_file,producers
+F001,T001,inventory-only,L,all,words,scripts/repeat_screen_result.md,repeat_screen
+F002,T002,inventory-only,L,all,pages,"results/t483/rerun/t002_rounds.md, results/t483/rerun/t002_stage1.md",t483_early_inline t483_hash_seed
+F003,T003,inventory-only,L,all,words,scripts/datatypes_screen_result.md,datatypes_screen
+F004,T004,inventory-only,L,all,words,scripts/scale_direction_result.md,scale_direction song_check
+F005,T005,inventory-only,L,all,lines,scripts/scale_test_result.md,scale_test
+F006,T006,inventory-only,L,all,pages,"scripts/codebook_fit2_result.md, scripts/codebook_fit_result.md",codebook_fit codebook_fit2
+F007,T007,language-screen,L,all,pages,scripts/period_test_result.md,period_test
+F008,T008,inventory-only,L,all,pages,scripts/magic_test_result.md,magic_test
+F009,T009,inventory-only,L,all,pages,scripts/tablature_test_result.md,tablature_test
+F010,T010,inventory-only,L,all,words,scripts/absence_test_result.md,
+F011,T011,inventory-only,L,all,pages,scripts/normalize_test_result.md,normalize_test
+F012,T012,inventory-only,L,all,words,scripts/syllable_test_result.md,syllable_test
+F013,T013,inventory-only,L,all,words,results/t483/rerun/t013.md,sonify t483_early_inline t483_hash_seed
+F014,T014,inventory-only,L,all,words,results/t483/recovered/f014.txt,classical piano t483_early_inline t483_hash_seed variants
+F015,T015,inventory-only,L,all,pages,results/t483/recovered/f015.txt,guido_songs t483_early_inline t483_hash_seed
+F016,T016,inventory-only,L,all,pages,results/t483/rerun/sukhotin.md,sukhotin t483_early_inline t483_hash_seed
+F017,T017,inventory-only,L,all,words,scripts/modifier_test_result.md,modifier_test
+F018,T018,inventory-only,L,all,words,results/t483/recovered/f018.txt,roles t483_early_inline t483_hash_seed
+F019,T019,language-screen,L,all,words,scripts/glyph_dist.json,glyph_dist
+F020,T020,inventory-only,L,all,words,results/t483/rerun/frame_strip.md,frame_strip t483_early_inline t483_hash_seed
+F021,T021,inventory-only,L,all,words,results/t483/rerun/neume_test.md,neume_test t483_early_inline t483_hash_seed
+F022,T022,inventory-only,L,all,pages,results/t483/recovered/f022.txt,group_songs t483_early_inline t483_hash_seed
+F023,T023,inventory-only,L,all,words,results/t483/rerun/t023.md,t483_early_inline t483_hash_seed
+F024,T024,inventory-only,L,all,words,results/t483/rerun/chord_order.md,chord_order t483_early_inline t483_hash_seed
+F025,T025,inventory-only,L,all,words,results/t483/recovered/f025_f026.txt,t483_early_inline t483_hash_seed tab_chords
+F026,T026,inventory-only,L,all,pages,results/t483/recovered/f025_f026.txt,b_control t483_early_inline t483_hash_seed
+F027,T027,inventory-only,L,all,words,results/t483/recovered/f027.txt,music_feel t483_early_inline t483_hash_seed
+F028,T028,inventory-only,L,all,lines,scripts/chant_match_result.md,chant_match
+F029,T029,inventory-only,L,all,pages,results/t483/recovered/f029.txt,chant_key t483_early_inline t483_hash_seed
+F030,T030,inventory-only,L,all,pages,results/t483/recovered/f030.txt,sing_key t483_early_inline t483_hash_seed
+F031,T031,inventory-only,L,all,pages,results/t483/recovered/f031.txt,sing_b t483_early_inline t483_hash_seed
+F032,T032,inventory-only,L,all,words,scripts/slot_types_result.md,slot_types
+F033,T033,inventory-only,L,all,pages,"scripts/chant_lib_result.md, scripts/chant_lib_surrogate.md",chant_lib
+F034,T034,inventory-only,L,all,pages,results/t483/recovered/f034.txt,match_duet t483_early_inline t483_hash_seed
+F035,T035,inventory-only,L,all,words,results/t483/rerun/two_hymns.md,t483_early_inline t483_hash_seed two_hymns
+F036,T036,inventory-only,L,all,words,results/t483/rerun/survivor.md,survivor t483_early_inline t483_hash_seed
+F037,T037,inventory-only,L,all,pages,results/t483/rerun/cycles.md,cycles t483_early_inline t483_hash_seed
+F038,T038,inventory-only,L,all,pages,results/t483/recovered/f038.txt,soggetto t483_early_inline t483_hash_seed
+F039,T039,inventory-only,L,all,words,results/t483/rerun/water_test.md,t483_early_inline t483_hash_seed water_test
+F040,T040,inventory-only,L,all,words,scripts/numeral_tables_result.md,numeral_tables
+F041,T041,inventory-only,L,all,words,results/t483/rerun/t041.md,numeral_tables t483_early_inline t483_hash_seed
+F042,T042,inventory-only,L,all,pages,results/t042.md,t042_syllables
+F043,T043,inventory-only,L,all,junctions,results/t043.md,t043_tallies
+F044,T044,language-screen,L,all,words,results/t044.md,t044_ab_spectra
+F045,T050,language-screen,L,all,words,results/t050.md,t050_ab_spectra_matched
+F046,T051,inventory-only,L,all,pages,results/t051.md,t051_uniformity
+F047,T053,inventory-only,L,all,words,results/t053.md,t053_chunks
+F048,T054,language-screen,L,all,words,results/t054.md,t054_selfcite
+F049,T045,language-screen,L,all,words,results/t045.md,t045_separators
+F050,T056,language-screen,L,all,lines,results/t056.md,t056_edge_lines
+F051,T058,inventory-only,L,all,lines,results/t058.md,t058_edge_verses
+F052,T046,inventory-only,L,all,words,results/t046_047.md,t046_047_mono
+F053,T047,inventory-only,L,all,words,results/t046_047.md,t046_047_mono
+F054,T061,inventory-only,L,all,lines,results/t061.md,t061_repeat_sources
+F055,T062,inventory-only,L,all,lines,results/t062.md,t062_burst
+F056,T063,language-screen,L,all,words,results/t063.md,t063_two_processes
+F057,T048,inventory-only,L,all,lines,results/t048_055.md,t048_055_genres
+F058,T055,inventory-only,L,all,lines,results/t048_055.md,t048_055_genres
+F059,T064,language-screen,L,all,words,results/t064.md,t064_wordlen
+F060,T065,input,H,all,allP,results/t065.md,t065_scribes
+F061,T057,language-screen,L,all,words,results/t057.md,t057_edge_cells
+F062,T066,inventory-only,L,all,junctions,results/t066.md,t066_stream
+F063,T068,inventory-only,L,all,words,results/t068.md,t068_naibbe
+F064,T069,inventory-only,L,all,pages,results/t069.md,t069_gen t069_naibbe_sr
+F065,T070,inventory-only,L,all,words,results/t070.md,t070_unit_cipher
+F066,T071,inventory-only,L,all,junctions,results/t071.md,t071_stream_cut
+F067,T072,inventory-only,L,all,words,results/t072.md,t072_uncertain
+F068,T067,language-screen,L,all,words,results/t067.md,t067_space_pred
+F069,T073,inventory-only,L,all,lines,results/t073.md,t073_syll_spaces
+F070,T074,inventory-only,L,all,words,results/t074.md,t074_two_syll
+F071,T060,language-screen,L,all,junctions,results/t060.md,t060_edge_pos
+F072,T059,language-screen,L,all,lines,results/t059.md,t059_line_edges
+F073,T075,inventory-only,L,all,lines,results/t075.md,t075_s_d
+F074,T076,inventory-only,L,all,lines,results/t076.md,t076_m_n
+F075,T077,inventory-only,L,all,lines,results/t077.md,t077_surplus
+F076,T079,language-screen,L,all,lines,results/t079.md,t079_len_rhythm
+F077,T080,language-screen,L,all,lines,results/t080.md,t080_len_local
+F078,T078,inventory-only,L,all,lines,results/t078.md,t078_first_line
+F079,T081,inventory-only,L,all,lines,results/t081.md,t081_first_line_macer
+F080,T049,inventory-only,L,all,words,results/t049.md,t049_change_types
+F081,T052,language-screen,L,all,words,results/t052.md,t052_respell
+F082,T084,inventory-only,L,all,words,results/t084_085.md,t084_085_zipf_heaps
+F083,T085,inventory-only,L,all,words,results/t084_085.md,t084_085_zipf_heaps
+F084,T086,language-screen,L,all,lines,results/t086_087.md,t086_087_line_shape
+F085,T087,language-screen,L,all,lines,results/t086_087.md,t086_087_line_shape
+F086,T089,language-screen,L,all,lines,results/t089.md,t089_end_forms
+F087,T090,language-screen,L,all,lines,results/t090.md,t090_m_short
+F088,T091,language-screen,L,all,lines,results/t091.md,t091_page_tradeoff
+F089,T082,language-screen,L,all,words,results/t082.md,t082_herbal_ab
+F090,T083,language-screen,L,all,words,results/t083.md,t083_ab_bimodal
+F091,T088,inventory-only,L,all,words,results/t088.md,t088_labels
+F092,T095,inventory-only,L,all,words,results/t095_100.md,t095_100_battery
+F093,T096,inventory-only,L,all,words,results/t095_100.md,t095_100_battery
+F094,T097,inventory-only,L,all,junctions,results/t095_100.md,t095_100_battery
+F095,T098,language-screen,L,all,lines,results/t095_100.md,t095_100_battery
+F096,T099,inventory-only,L,all,words,results/t095_100.md,t095_100_battery
+F097,T100,inventory-only,L,all,words,results/t095_100.md,t095_100_battery
+F098,T101,inventory-only,L,all,words,results/t101_104.md,t101_104
+F099,T102,inventory-only,L,all,words,results/t101_104.md,t101_104
+F100,T103,inventory-only,L,all,words,results/t101_104.md,t101_104
+F101,T104,language-screen,L,all,lines,results/t101_104.md,t101_104
+F102,T106,language-screen,L,all,lines,results/t106.md,t106_verse
+F103,T108,language-screen,L,all,words,results/t108.md,t108_recitation
+F104,T105,inventory-only,L,all,pages,results/t105.md,t105_chords
+F105,T107,inventory-only,L,all,words,results/t107.md,t107_rhythm
+F106,T109,language-screen,L,all,lines,results/t109_112.md,t109_112
+F107,T110,language-screen,L,all,lines,results/t109_112.md,t109_112
+F108,T111,inventory-only,L,all,lines,results/t109_112.md,t109_112
+F109,T112,inventory-only,L,all,words,results/t109_112.md,t109_112
+F110,T113,language-screen,L,all,lines,results/t113_116.md,t113_116
+F111,T114,inventory-only,L,all,words,results/t113_116.md,t113_116
+F112,T115,language-screen,L,all,lines,results/t113_116.md,t113_116
+F113,T116,language-screen,L,all,lines,results/t113_116.md,t113_116
+F114,T117,inventory-only,L,all,lines,results/t117_122.md,t117_122
+F115,T118,language-screen,L,all,lines,results/t117_122.md,t117_122
+F116,T119,language-screen,L,all,lines,results/t117_122.md,t117_122
+F117,T120,inventory-only,L,all,lines,dl/bassedanse/brussels.html,
+F118,T121,language-screen,L,all,lines,results/t117_122.md,t117_122
+F119,T122,language-screen,L,all,lines,results/t117_122.md,t117_122
+F120,T123,inventory-only,L,all,lines,results/t123_126.md,t123_126
+F121,T124,language-screen,L,all,lines,results/t123_126.md,t123_126
+F122,T125,language-screen,L,all,lines,results/t123_126.md,t123_126
+F123,T126,language-screen,L,all,lines,results/t123_126.md,t123_126
+F124,T127,language-screen,L,all,lines,results/t127_129_092.md,t127_129_092
+F125,T128,language-screen,L,all,lines,results/t127_129_092.md,t127_129_092
+F126,T129,inventory-only,L,all,words,results/t127_129_092.md,t127_129_092
+F127,T092,language-screen,L,all,lines,results/t127_129_092.md,t127_129_092
+F128,T130,language-screen,L,all,lines,results/t130_133.md,t130_133
+F129,T131,language-screen,L,all,lines,results/t130_133.md,t130_133
+F130,T132,language-screen,L,all,lines,results/t130_133.md,t130_133
+F131,T133,language-screen,L,all,lines,results/t130_133.md,t130_133
+F132,T134,inventory-only,L,all,lines,audio/f75r_verse_lines.m4a,t134_verse_piano
+F133,T135,language-screen,L,all,lines,results/t135_137.md,t135_137
+F134,T136,inventory-only,L,all,lines,results/t135_137.md,t135_137
+F135,T137,language-screen,L,all,lines,results/t135_137.md,t135_137
+F136,T138,language-screen,L,all,lines,results/t138_141.md,t138_141
+F137,T139,language-screen,L,all,lines,results/t138_141.md,t138_141
+F138,T140,language-screen,L,all,lines,results/t138_141.md,t138_141
+F139,T141,language-screen,L,all,lines,results/t138_141.md,t138_141
+F140,T142,language-screen,L,all,lines,results/t142_143.md,t142_143
+F141,T143,language-screen,L,all,lines,results/t142_143.md,t142_143
+F142,T144,inventory-only,L,all,lines,audio/f103r_verse_cadences.m4a,t144_b_piano
+F143,T147,language-screen,L,all,words,results/t147.md,t147_lord
+F144,T149,inventory-only,L,all,lines,results/t149.md,t149_lord_match
+F145,T150,inventory-only,L,all,words,results/t150.md,t150_read
+F146,T151,inventory-only,L,all,lines,results/t151.md,t151_bigram_noise
+F147,T152,inventory-only,L,all,lines,results/t152.md,t152_shift
+F148,T153,inventory-only,L,all,lines,results/t153.md,t153_odd
+F149,T153,inventory-only,L,all,lines,results/t153.md,t153_odd
+F150,T154,language-screen,L,all,lines,results/t154.md,t154_initials
+F151,T154,inventory-only,L,all,lines,results/t154.md,t154_initials
+F152,T155,inventory-only,L,all,words,results/t153.md,t130_133 vx
+F153,T093,language-screen,L,all,words,results/t093_094_145_146_148.md,t093_094_145_146_148
+F154,T094,inventory-only,L,all,words,results/t093_094_145_146_148.md,t093_094_145_146_148
+F155,T145,inventory-only,L,all,lines,results/t093_094_145_146_148.md,t093_094_145_146_148
+F156,T146,language-screen,L,all,lines,results/t093_094_145_146_148.md,t093_094_145_146_148
+F157,T148,inventory-only,L,all,words,results/t093_094_145_146_148.md,t093_094_145_146_148
+F158,T156,language-screen,L,all,lines,results/t156_161.md,t156_161
+F159,T157,language-screen,L,all,lines,results/t156_161.md,t156_161
+F160,T158,language-screen,L,all,lines,results/t156_161.md,t156_161
+F161,T159,inventory-only,L,all,lines,results/t156_161.md,t156_161
+F162,T160,language-screen,L,all,words,results/t156_161.md,t156_161
+F163,T161,language-screen,L,all,words,results/t156_161.md,t156_161
+F164,T162,language-screen,L,all,lines,results/t162_169.md,t162_169
+F165,T163,inventory-only,L,all,lines,results/t162_169.md,t162_169
+F166,T164,inventory-only,L,all,words,results/t162_169.md,t162_169
+F167,T165,inventory-only,L,all,lines,results/t162_169.md,t162_169
+F168,T166,input,H,all,aligned,results/t162_169.md,t162_169
+F169,T167,input,H,all,plain,results/t162_169.md,t162_169
+F170,T168,language-screen,L,all,lines,results/t162_169.md,t162_169
+F171,T169,language-screen,L,all,lines,results/t162_169.md,t162_169
+F172,T170,language-screen,L,all,lines,results/t170_176.md,t170_176
+F173,T171,inventory-only,L,all,lines,results/t170_176.md,t170_176
+F174,T172,language-screen,L,all,lines,results/t170_176.md,t170_176
+F175,T173,language-screen,L,all,junctions,results/t170_176.md,t170_176
+F176,T174,inventory-only,L,all,lines,results/t170_176.md,t170_176
+F177,T175,screen,H,all,pages,results/t175_rerun.md,t170_176
+F178,T176,input,HL,all,junctions,results/t170_176.md,t170_176
+F179,T177,inventory-only,L,all,words,results/t177_183.md,t177_183
+F180,T178,inventory-only,L,all,lines,results/t177_183.md,t177_183
+F181,T179,inventory-only,L,all,words,results/t177_183.md,t177_183
+F182,T180,inventory-only,L,all,words,results/t177_183.md,t177_183
+F183,T181,language-screen,L,all,words,results/t177_183.md,t177_183
+F184,T182,input,HL,B23,pages words,results/t177_183.md,t177_183
+F185,T183,inventory-only,L,all,words,results/t177_183.md,t177_183
+F186,T184,input,HL,herbal-B23,pages words,results/t184_192.md,t184_192
+F187,T185,inventory-only,L,all,pages,results/t184_192.md,t184_192
+F188,T186,language-screen,L,all,lines,results/t184_192.md,t184_192
+F189,T187,input,HL,B23,longend,results/t184_192.md,t184_192
+F190,T188,language-screen,L,all,lines,results/t184_192.md,t184_192
+F191,T189,inventory-only,L,all,words,results/t184_192.md,t184_192
+F192,T190,inventory-only,L,all,lines,results/t184_192.md,t184_192
+F193,T191,inventory-only,L,all,lines,results/t184_192.md,t184_192
+F194,T192,inventory-only,L,all,lines,results/t184_192.md,t184_192
+F195,T193,language-screen,L,all,lines,results/t193_200.md,t193_200
+F196,T194,language-screen,L,all,lines,results/t193_200.md,t193_200
+F197,T195,inventory-only,L,all,lines,results/t193_200.md,t193_200
+F198,T196,inventory-only,L,all,words,results/t193_200.md,t193_200
+F199,T200,inventory-only,L,all,lines,results/t193_200.md,t193_200
+F200,T197,inventory-only,L,all,words,results/t193_200.md,t193_200
+F201,T198,inventory-only,L,all,words,results/t193_200.md,t193_200
+F202,T199,inventory-only,L,all,words,results/t193_200.md,t193_200
+F203,T201,language-screen,L,all,lines,results/t201_205.md,t201_205
+F204,T202,screen,HL,all,pages,results/t201_205.md,t201_205
+F205,T203,inventory-only,L,all,words,results/t201_205.md,t201_205
+F206,T204,inventory-only,L,all,lines,results/t201_205.md,t201_205
+F207,T205,inventory-only,L,all,words,results/t201_205.md,t201_205
+F208,T209,language-screen,L,all,lines,results/t209_scorecard.md,codebook_models scorecard
+F209,T210,language-screen,L,all,words,results/t210_212.md,codebook_models scorecard
+F210,T211,inventory-only,L,all,lines,results/t210_212.md,codebook_models scorecard
+F211,T212,inventory-only,L,all,words,results/t210_212.md,codebook_models scorecard
+F212,T214,language-screen,L,all,lines,results/t214.md,t214_chol
+F213,T213,inventory-only,L,all,junctions,results/t213.md,t213_model3
+F214,T216,language-screen,L,all,junctions,results/t216.md,t216_junction
+F215,T217,inventory-only,L,all,junctions,results/t217_218.md,t215_217_218
+F216,T218,language-screen,L,all,junctions,results/t217_218.md,t215_217_218
+F217,T219,language-screen,L,all,words,results/t219.md,t219_core
+F218,T215,language-screen,L,all,junctions,results/t215.md,t215_217_218
+F219,T221,inventory-only,L,all,words,results/t221.md,t221_solver2
+F220,T220,inventory-only,L,all,lines,results/t220.md,t220_solver
+F221,T222,inventory-only,L,all,words,dl/pliny/SOURCE.md,
+F222,T224,language-screen,L,all,junctions,results/t224.md,t224_ends
+F223,T225,language-screen,L,all,lines,results/t225.md,t225_grid
+F224,T223,inventory-only,L,all,words,results/t223.md,t223_solver3
+F225,T226,inventory-only,L,all,words,results/t226.md,t226_langs
+F226,T226,inventory-only,L,all,words,results/t226.md,t226_langs
+F227,T227,inventory-only,L,all,words,results/t227.md,t227_228
+F228,T228,inventory-only,L,all,words,results/t228.md,t227_228
+F229,T229,inventory-only,L,all,words,results/t229.md,t229_period
+F230,T230,language-screen,L,all,words,results/t230.md,t230_lowent
+F231,T231,language-screen,L,all,lines,results/t231.md,t231_naibbe_hybrid
+F232,T233,screen,HL,all,pages,results/t233.md,t233_window
+F233,T234,language-screen,L,all,words,results/t234.md,t234_window_hybrid
+F234,T236,language-screen,L,all,lines,results/t236.md,t236_intro
+F235,T235,language-screen,L,all,words,results/t235.md,t235_fine
+F236,T238,language-screen,L,all,junctions,results/t238.md,t238_reverse
+F237,T239,language-screen,L,all,lines,results/t239.md,t239_chain
+F238,T240,inventory-only,L,all,junctions,results/t240.md,t240_langs
+F239,T242,inventory-only,L,all,junctions,results/t242.md,t242_wordedge
+F240,T243,language-screen,L,all,words,results/t243.md,t243_delta
+F241,T241,language-screen,L,all,words,results/t241.md,t241_contest
+F242,T244,inventory-only,L,all,words,results/t241.md,t244_seeds
+F243,T244,inventory-only,L,all,words,results/t244.md,t244_seeds
+F244,T245,inventory-only,L,all,words,results/t245.md,t245_sorted
+F245,T247,language-screen,L,all,words,results/t247.md,t247_huffman
+F246,T246,inventory-only,L,all,lines,results/t246_fit.md,t246_fixA
+F247,T232,inventory-only,L,all,words,results/t241.md,t241_contest
+F248,T248,inventory-only,L,all,words,results/t248.md,t248_packing
+F249,T249,language-screen,L,all,junctions,results/t249.md,t249_extra
+F250,T251,inventory-only,L,all,lines,results/t251.md,t251_norm
+F251,T250,inventory-only,L,all,lines,results/t250_B.md,t250_layout
+F252,T252,inventory-only,L,all,words,results/t252.md,t252_joins
+F253,T253,screen,HL,all,pages,results/t253.md,t253_control t253_pages
+F254,T253,screen,HL,all,pages,results/t253_control.md,t253_control t253_pages
+F255,T254,inventory-only,L,all,words,results/t254_B.md,t254_page_offset
+F256,T255,inventory-only,L,all,words,results/t255_B.md,t255_e_habit
+F257,T256,inventory-only,L,all,words,results/t256_B.md,t256_gear
+F258,T257,inventory-only,L,all,lines,results/t257.md,t257_where
+F259,T258,inventory-only,L,all,lines,results/t258.md,t257_where
+F260,T259,language-screen,L,all,lines,results/t259.md,t259_separation
+F261,T260,language-screen,L,all,lines,results/t260.md,t260_steps
+F262,T261,inventory-only,L,all,words,results/t260.md,t260_steps
+F263,T262,inventory-only,L,all,words,results/t262_263.md,t262_263
+F264,T263,inventory-only,L,all,words,results/t262_263.md,t262_263
+F265,T264,inventory-only,L,all,lines,results/t264_all.md,t264_window_wander
+F266,T266,inventory-only,L,all,lines,results/t266.md,t266_join_habit
+F267,T267,inventory-only,L,all,words,results/t267.md,t267_splits
+F268,T265,inventory-only,L,all,lines,results/t265_B.md,t265_dials
+F269,T265,inventory-only,L,all,lines,results/t265.md,t265_dials
+F270,T268,language-screen,L,all,lines,results/t268.md,t268_crosspage
+F271,T269,language-screen,L,all,words,results/t269.md,t269_quire
+F272,T270,inventory-only,L,all,words,results/t270.md,t270_axes
+F273,T271,inventory-only,L,all,words,results/t271.md,t271_axes2
+F274,T272,inventory-only,L,all,words,results/t272.md,t272_memory
+F275,T273,inventory-only,L,all,lines,results/t273.md,t273_memory2
+F276,T274,screen,HL,B,pages,results/t274.md,t274_decompose
+F277,T275,inventory-only,L,all,lines,results/t275.md,t275_scalefree
+F278,T276,language-screen,L,all,words,results/t276.md,t276_topic_code
+F279,T277,inventory-only,L,all,words,results/t277.md,t277_memory2scale
+F280,T278,inventory-only,L,all,words,results/t278.md,t278_free_variants
+F281,T279,language-screen,L,all,words,results/t279.md,t279_breadth
+F282,T280,inventory-only,L,all,words,results/t280.md,t280_s79_pages
+F283,T281,inventory-only,L,all,junctions,results/t281.md,t281_lineage
+F284,T282,language-screen,L,all,words,results/t282.md,t282_sheets
+F285,T283,inventory-only,L,all,lines,results/t283.md,t283_in_view
+F286,T284,inventory-only,L,all,words,results/t284.md,t284_local
+F287,T285,inventory-only,L,all,words,results/t285.md,t285_mix
+F288,T286,inventory-only,L,all,lines,results/t286.md,t286_near_pen t286_plot
+F289,T287,inventory-only,L,all,lines,results/t287.md,t287_retune
+F290,T288,inventory-only,L,all,lines,results/t288.md,t288_grammar
+F291,T289,inventory-only,L,all,lines,results/t289.md,t289_fuse
+F292,T291,language-screen,L,all,words,results/t291.md,t291_quire_reset
+F293,T290,inventory-only,L,all,junctions,results/t290.md,t290_favorites
+F294,T292,inventory-only,L,all,words,results/t292.md,t292_singulion
+F295,T293,screen,HL,all,pages,results/t293.md,t293_matched
+F296,T294,inventory-only,L,all,lines,results/t294.md,t294_catchwords
+F297,T295,language-screen,L,all,lines,results/t295.md,t295_common t295_hidden
+F298,T296,language-screen,L,all,lines,results/t296.md,t296_indicator
+F299,T297,language-screen,L,all,lines,results/t297.md,t297_indicator2
+F300,T298,language-screen,L,all,lines,results/t298.md,t298_indicator3
+F301,T299,inventory-only,L,all,words,results/t299.md,t299_nest
+F302,T300,inventory-only,L,all,pages,results/t300.md,t300_nest2
+F303,T301,inventory-only,L,all,pages,results/t301.md,t301_partner_d2
+F304,T302,inventory-only,L,all,lines,results/t302.md,t302_key_consistency
+F305,T303,inventory-only,L,all,pages,results/t303_sheet_map.svg,t303_sheet_map
+F306,T304,language-screen,L,all,lines,results/t304.md,t304_parallel
+F307,T305,screen,HL,herbal-A1,pages,results/t305_seriate.md,t305_seriate
+F308,T306,screen,HL,herbal-A1,pages,"results/t306_aligned.md, results/t306b_gradient.md",t306b_gradient
+F309,T307,language-screen,L,all,lines,results/t307_cylinder.md,t307_cylinder
+F310,T307,language-screen,L,all,lines,results/t307_cylinder.md,t307_cylinder
+F311,T308,inventory-only,L,all,lines,results/t308_cylinder2.md,t308_cylinder2
+F312,T309,inventory-only,L,all,lines,results/t309_reset.md,t309_reset
+F313,T310,inventory-only,L,all,junctions,results/t310.md,t310_known_forms
+F314,T311,inventory-only,L,all,junctions,results/t311.md,t311_fresh_message
+F315,T312,inventory-only,L,all,words,results/t312.md,t312_biliteral
+F316,T313,inventory-only,L,all,lines,results/t313_leak.md,t313_leak
+F317,T314,inventory-only,L,all,pages,results/t314.md,t314_biliteral_page
+F318,T315,inventory-only,L,all,lines,results/t315.md,t315_biliteral_all
+F319,T316,language-screen,L,all,lines,results/t316.md,t316_acrostic
+F320,T317,language-screen,L,all,lines,results/t317.md,t317_acrostic_order
+F321,T318,language-screen,L,all,lines,results/t318.md,t318_acrostic_position
+F322,T319,language-screen,L,all,lines,results/t319.md,t319_acrostic_order2
+F323,T325,language-screen,L,all,lines,results/t325.md,t325_oddity_screen
+F324,T326,language-screen,L,all,lines,results/t326.md,t326_opening_key
+F325,T327,language-screen,L,all,junctions,results/t327.md,t327_oddity_screen2
+F326,T329,language-screen,L,all,junctions,results/t329.md,t329_strip_margin
+F327,T331,inventory-only,L,all,junctions,results/t331.md,t331_edge_chained
+F328,T333,inventory-only,L,all,junctions,results/t333.md,t333_separable_edge
+F329,T334,inventory-only,L,all,junctions,results/t334.md,t334_family_tables
+F330,T335,language-screen,L,all,junctions,results/t335.md,t335_left_to_right
+F331,T337,language-screen,L,all,junctions,results/nulls/n1b.md,nulls_screen
+F332,T337,inventory-only,L,all,junctions,results/nulls/n1n2.md,nulls_screen
+F333,T337,inventory-only,L,all,junctions,results/nulls/n3_affix.md,nulls_screen
+F334,T337,inventory-only,L,all,junctions,results/nulls/n4b_class.md,nulls_screen
+F335,T337,inventory-only,L,all,junctions,results/nulls/e2_confirm.md,nulls_screen
+F336,T336,language-screen,L,all,junctions,results/t336.md,t336_family_homophones
+F337,T328,language-screen,L,all,junctions,results/t328.md,t328_gap_junction
+F338,T344,language-screen,L,all,lines,results/cipher_demo/demo_B.md,cipher_demo
+F339,T330,language-screen,L,all,lines,results/t330.md,t330_margin_word
+F340,T345,inventory-only,L,all,junctions,results/t345.md,t345_rotated_tables
+F341,T342,language-screen,L,all,words,results/t342.md,t342_near_repeats
+F342,T346,inventory-only,L,all,words,results/t346_controls.md,t346_decode
+F343,T343,language-screen,L,all,lines,results/t343.md,t343_stem_columns
+F344,T347,language-screen,L,all,junctions,results/t347/t347.md,t347_design_sweep
+F345,T350,inventory-only,L,all,words,results/t350.md,t350_chunk_premise
+F346,T352,inventory-only,L,all,junctions,results/t352_notes.md,t347_design_sweep
+F347,T349,inventory-only,L,all,words,results/t349_rust/t347.md,t347_design_sweep
+F348,T354,inventory-only,L,all,words,results/t354.md,t354_crib
+F349,T353,inventory-only,L,all,words,results/t353_s2.md,t353_restarts
+F350,T348,language-screen,L,all,lines,"results/t348_ZL3b-n.md, results/t348_IT2a-n.md",t348_vertical_avoid
+F351,T355,language-screen,L,all,lines,"results/t355_ZL3b-n.md, results/t355_IT2a-n.md",t355_vertical_repeat
+F352,T356,language-screen,L,all,lines,"results/t356_ZL3b-n.md, results/t356_IT2a-n.md",t356_vertical_word
+F353,T357,language-screen,L,all,lines,"results/t357_ZL3b-n.md, results/t357_IT2a-n.md",t357_null_audit
+F354,T358,language-screen,L,all,lines,"results/t358_ZL3b-n.md, results/t358_IT2a-n.md",t358_vertical_echo
+F355,T322,language-screen,L,all,lines,"results/t322_ZL3b-n.md, results/t322_IT2a-n.md",t322_stacked_margin
+F356,T332,language-screen,L,all,junctions,results/t332.md,t332_strip_margin_pooled
+F357,T206,language-screen,L,all,lines,results/t206.md,t206_208
+F358,T207,screen,HL,all,pages,results/t207_208.md,t206_208
+F359,T208,language-screen,L,all,lines,results/t207_208.md,t206_208
+F360,T338,inventory-only,L,all,lines,results/t338_339.md,t338_339
+F361,T339,inventory-only,L,all,words,results/t338_339.md,t338_339
+F362,T351,language-screen,L,all,words,results/t351/t351.md,t351_chunk_solve
+F363,T359,inventory-only,L,all,words,results/t359.md,t359_arabic_check
+F364,T360,inventory-only,L,all,words,results/t360.md,t360_arabic_read
+F365,T237,language-screen,L,all,words,results/t237.md,t237_bursts
+F366,T323,language-screen,L,all,words,results/t323.md,t323_grammar_copier
+F367,T324,inventory-only,L,all,lines,results/t324.md,t324_fresh_classes
+F368,T361,language-screen,L,all,words,results/t361/t361.md,t361_mixed_length
+F369,T340,language-screen,L,all,junctions,results/t340.md,t340_verbose_latin
+F370,T362,language-screen,L,all,words,results/t362_premise.md,t362_square
+F371,T363,language-screen,L,all,lines,results/t363_screen.md,t363_cribs
+F372,T362,inventory-only,L,all,words,results/t362/t362.md,t362_square
+F373,T365,language-screen,L,all,lines,results/t365.md,t365_paragraph_formulas
+F374,T363,inventory-only,L,all,words,results/t363/t363.md,t363_cribs
+F375,T367,language-screen,L,all,lines,results/t367.md,t367_word_profile
+F376,T368,inventory-only,L,all,words,results/t368.md,t368_agreement
+F377,T369,inventory-only,L,all,words,results/t369.md,t368_agreement
+F378,T366,inventory-only,L,all,words,results/t366/t366.md,t366_square_latin
+F379,T370,language-screen,L,all,pages,results/t370/t370.md,t370_square_latin_tables
+F380,T373,language-screen,L,all,words,results/t373/t373.md,t373_herbal_names
+F381,T371,language-screen,L,all,lines,results/t371/t371_ZL3b-n.md,t371_echo_direction
+F382,T374,language-screen,L,all,junctions,results/t374/t374_ZL3b-n.md,t374_end_knows
+F383,T375,language-screen,L,all,lines,results/t375/t375_ZL3b-n.md,t375_final_forms
+F384,T376,inventory-only,L,all,lines,results/t376/t376_ZL3b-n.md,t376_display_forms
+F385,T377,language-screen,L,all,lines,results/t377/t377_ZL3b-n.md,t377_paragraph_end_forms
+F386,T372,inventory-only,L,all,pages,results/t372/Polish/t372_Polish.md,t370_square_latin_tables
+F387,T378,inventory-only,L,all,junctions,results/t378/t378_ZL3b-n.md,t378_allographs
+F388,T375,language-screen,L,all,lines,scripts/t375_final_forms.py,t375_final_forms
+F389,T380,language-screen,L,all,junctions,results/t380/t380_ZL3b-n.md,t380_reset_without_forms
+F390,T376,inventory-only,L,all,lines,scripts/t376_display_forms.py,t376_display_forms
+F391,T375,language-screen,L,all,lines,results/t375/t375_ZL3b-n.corrected.md,t375_final_forms
+F392,T379,language-screen,L,all,lines,results/t379/t379_ZL3b-n.md,t379_lead_in
+F393,T381,inventory-only,L,all,lines,results/t381/t381.md,t381_clean_decode
+F394,T387,inventory-only,L,all,junctions,results/t387/t387.md,t387_runon_rhyme
+F395,T384,language-screen,L,all,lines,results/t384/fold_side.md,t384_fold_side t384_memorized
+F396,T384,language-screen,L,all,junctions,results/t384/memorized.md,t384_fold_side t384_memorized
+F397,T384,screen,H,all,rings,results/t384/ring_junction.md,t384_fold_side t384_memorized
+F398,T383,inventory-only,L,all,words,results/t383/t383a.md,t383_abbrev t383_context t383_explore t383_fingerprint t383_hands t383_hands2 t383_natural t383_profile
+F399,T383,inventory-only,L,all,lines,results/t383/t383a.md,t383_abbrev t383_context t383_explore t383_fingerprint t383_hands t383_hands2 t383_natural t383_profile
+F400,T383,screen,HL,B,words,results/t383/t383b.md,t383_abbrev t383_context t383_explore t383_fingerprint t383_hands t383_hands2 t383_natural t383_profile
+F401,T383,inventory-only,L,all,lines,results/t383/t383d.md,t383_abbrev t383_context t383_explore t383_fingerprint t383_hands t383_hands2 t383_natural t383_profile
+F402,T391,language-screen,L,all,words,results/t391/t391.md,t391_vowel_placement
+F403,T385,inventory-only,L,all,words,results/t385,t385_a1p_lists t385_a_lists t385_ax_minims t385_b_jars t385_bp_jars t385_bx_list t385_bx_otherlabels t385_c_codenames t385_common t385_cp_codenames t385_cx_explore
+F404,T385,inventory-only,L,all,words,results/t385,t385_a1p_lists t385_a_lists t385_ax_minims t385_b_jars t385_bp_jars t385_bx_list t385_bx_otherlabels t385_c_codenames t385_common t385_cp_codenames t385_cx_explore
+F405,T385,inventory-only,L,all,lines,results/t385,t385_a1p_lists t385_a_lists t385_ax_minims t385_b_jars t385_bp_jars t385_bx_list t385_bx_otherlabels t385_c_codenames t385_common t385_cp_codenames t385_cx_explore
+F406,T382,inventory-only,L,all,lines,results/t382/control.md,t382_f116v_cribs
+F407,T390,inventory-only,L,all,words,results/t390/t390.md,t390_star_labels
+F408,T392,inventory-only,L,all,lines,results/t392/t392.md,t392_cv_language
+F409,T388,inventory-only,L,all,junctions,results/t388/methods_review.md,
+F410,T388,inventory-only,L,all,lines,results/t388/checks/README.md,
+F411,T388,language-screen,L,all,junctions,results/t388/checks/README.md,
+F412,T394,inventory-only,L,all,lines,results/t394/t394.md,t394_vowels_fixed
+F413,T394,inventory-only,L,all,lines,results/t394/t394.md,t394_vowels_fixed
+F414,T386,language-screen,L,all,lines,results/t386/summary.md,t386_ab_ends t386_abab t386_common t386_copy_runs t386_galen_slot t386_planet_cycle t386_two_keys
+F415,T386,language-screen,L,all,words,results/t386/summary.md,t386_ab_ends t386_abab t386_common t386_copy_runs t386_galen_slot t386_planet_cycle t386_two_keys
+F416,T386,language-screen,L,all,words,results/t386/summary.md,t386_ab_ends t386_abab t386_common t386_copy_runs t386_galen_slot t386_planet_cycle t386_two_keys
+F417,T386,language-screen,L,all,lines,results/t386/summary.md,t386_ab_ends t386_abab t386_common t386_copy_runs t386_galen_slot t386_planet_cycle t386_two_keys
+F418,T395,language-screen,L,all,lines,results/t395/t395.md,t395_slot_columns
+F419,T396,language-screen,L,all,lines,results/t396/t396.md,t396_slot_carry
+F420,T397,language-screen,L,all,lines,results/t397/t397.md,t397_slot_topic
+F421,T398,inventory-only,L,all,words,results/t398/t398.md,t398_backwards_vowels
+F422,T393,inventory-only,L,all,lines,results/t393/t382.md,
+F423,T401,language-screen,L,all,words,results/t401/t401.md,t401_final_forms
+F424,T399,inventory-only,L,all,words,results/t399/t351.md,t351_chunk_solve
+F425,T400,inventory-only,L,all,words,results/t400/t351.md,t351_chunk_solve
+F426,T402,inventory-only,L,all,words,results/t402/t402.md,t402_end_lock
+F427,T403,language-screen,L,all,words,results/t403/t403.md,t403_dyslexic
+F428,T404,language-screen,L,all,lines,results/t404/t404.md,t404_split_words
+F429,T405,inventory-only,L,all,lines,results/t405/t405.md,t405_last_lines
+F430,T406,language-screen,L,all,junctions,results/t406/t406.md,t406_fragments
+F431,T407,language-screen,L,all,junctions,results/t407/t407.md,t407_line_unit
+F432,T408,inventory-only,L,all,lines,results/t408/t408.md,t408_last_lines_sized
+F433,T409,inventory-only,L,all,words,results/t409/t409.md,t409_label_closers
+F434,T410,language-screen,L,all,lines,results/t410/t410.md,t410_gap_split
+F435,T411,inventory-only,L,all,words,results/t411/t411.md,t411_phonetic
+F436,T415,inventory-only,L,all,words,results/t415/t351.md,t351_chunk_solve
+F437,T413,inventory-only,L,all,lines,results/t413a/t413a.md,t413a2_label_power t413a_label_own_page
+F438,T413,language-screen,L,all,junctions,results/t413b/t413b.md,t413b_last_word_junction
+F439,T413,inventory-only,L,all,lines,results/t413c/t413c.md,t413c_page_session
+F440,T413,language-screen,L,all,lines,results/t413d/t413d.md,t413d2_page_head_parts t413d_page_head
+F441,T413,inventory-only,L,all,lines,results/t413e/t413e.md,t413a2_label_power t413a_label_own_page t413b_last_word_junction t413c_page_session t413d2_page_head_parts t413d_page_head t413e_ink_dip t413f_head_decline
+F442,T413,language-screen,L,all,lines,results/t413f/t413f.md,t413f_head_decline
+F443,T412,language-screen,L,all,lines,results/t412a2/t412a2.md,t412a2_line_start_y t412a_line_start_y
+F444,T412,language-screen,L,all,words,results/t412b/t412b.md,t412b2_run_lengths_common t412b_run_lengths
+F445,T412,inventory-only,L,all,lines,results/t412c/t412c.md,t412c_bench_gallows
+F446,T412,language-screen,L,all,words,results/t412d/t412d.md,t412d2_switch_context_page t412d_switch_map
+F447,T412,screen,HL,B,pages,results/t412e/t412e.md,t412e_stroke_hands
+F448,T418,language-screen,L,all,pages,results/t418a/t418a.md,t418a_recto_head
+F449,T418,inventory-only,L,all,pages,results/t418b/t418b.md,t418b_head_by_section
+F450,T418,inventory-only,L,all,pages,results/t418f/t418f.md,t418f_recto_later_heads
+F451,T418,language-screen,L,all,lines,results/t418c2/t418c2.md,t418a_recto_head t418b_head_by_section t418c2_line_end_groups t418c_short_line_end t418d2_margin_squeeze_page t418d3_last_space_groups t418d_margin_squeeze t418e_vertical_close t418f_recto_later_heads
+F452,T418,inventory-only,L,all,lines,results/t418d2/t418d2.md,t418a_recto_head t418b_head_by_section t418c2_line_end_groups t418c_short_line_end t418d2_margin_squeeze_page t418d3_last_space_groups t418d_margin_squeeze t418e_vertical_close t418f_recto_later_heads
+F453,T418,language-screen,L,all,lines,results/t418e/t418e.md,t418e_vertical_close
+F454,T389,language-screen,L,all,junctions,results/t389/verdicts.md,t389_explore t389_panel
+F455,T389,language-screen,L,all,junctions,results/t389/SUMMARY.md,t389_explore t389_panel
+F456,T417,inventory-only,L,all,pages,results/t417/t351.md,t351_chunk_solve
+F457,T419,inventory-only,L,all,lines,results/t419a/t419a.md,t419a_rare_glyphs
+F458,T419,inventory-only,L,all,words,results/t419b/t419b.md,t419b2_paradigm_checks t419b_paradigms
+F459,T419,screen,HL,B,pages,results/t419c/t419c.md,t419c_stroke_sessions
+F460,T419,language-screen,L,all,words,results/t419d/t419d.md,t419d2_budget_checks t419d_length_budget
+F461,T419,screen,HL,B,pages,results/t419e/t419e.md,t419e_stroke_hands_power
+F462,T414,language-screen,L,all,pages,results/t414/SUMMARY.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F463,T414,language-screen,L,all,words,results/t414/part3_intervals.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F464,T414,language-screen,L,all,pages,results/t414/part3_intervals.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F465,T414,language-screen,L,all,words,results/t414/part3_intervals.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F466,T414,inventory-only,L,all,junctions,results/t414/part3_intervals.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F467,T414,language-screen,L,all,lines,results/t414/part4_bh.md,t414_bh t414_boot t414_load t414_p12 t414_p1b t414_t219_seeds
+F468,T420,inventory-only,L,all,words,results/t420/t420.md,t420_naibbe_oracle
+F469,T416,inventory-only,L,all,words,results/t416/t351.md,t351_chunk_solve
+F470,T421,language-screen,L,all,lines,results/t421a/t421a.md,t421a_g_as_m
+F471,T421,inventory-only,L,all,words,results/t421b/t421b.md,t421b_b_after_e
+F472,T421,language-screen,L,all,words,results/t421c/t421c.md,t421c2_power_check t421c_stroke_halves
+F473,T421,inventory-only,L,all,words,results/t421d2/t421d2.md,t421d2_rare_contexts_bar t421d_rare_contexts
+F474,T424,language-screen,L,all,words,results/t424a/t424a.md,t424a_castle_placement t424a_cv_sources
+F475,T424,language-screen,L,all,words,results/t424b/t424b.md,t424b_castled_pairs
+F476,T424,language-screen,L,all,words,results/t424c/t424c.md,t424c_castle_cipher
+F477,T426,language-screen,L,all,words,results/t426/t426.md,t426_anagram_pairs
+F478,T422,inventory-only,L,all,lines,results/t422b/t422b.md,t422a_close_echo_peak t422b_stem_squeeze t422c_recto_untouched t422d_recipe_entry_heads t422e_last_space_word t422f_gap_line_shrink t422g_last_space_side
+F479,T422,language-screen,L,all,words,results/t422a/t422a.md,t422a_close_echo_peak
+F480,T422,language-screen,L,all,pages,results/t422c/t422c.md,t422c_recto_untouched
+F481,T422,language-screen,L,all,lines,results/t422d/t422d.md,t422d_recipe_entry_heads
+F482,T423,language-screen,L,all,words,results/t423/t423.md,t423_halves_solve
+F483,T425,inventory-only,L,all,lines,results/t425/t423.md,t423_halves_solve
+F484,T427,inventory-only,L,all,words,results/t427/t423.md,t423_halves_solve
+F485,T430,inventory-only,L,all,junctions,results/t430/t430.md,t430_stroke_junction
+F486,T431,inventory-only,L,all,words,results/t431/t431.md,t431_width_budget
+F487,T431,inventory-only,L,all,words,results/t431/t431.md,t431_width_budget
+F488,T432,inventory-only,L,all,words,results/t432/t432.md,t432_zodiac_count t432b_zodiac_checks
+F489,T433,inventory-only,L,all,lines,results/t433/t433.md,t433_hebrew22
+F490,T429,inventory-only,L,all,words,results/t429/t423.md,t423_halves_solve
+F491,T435,inventory-only,L,all,words,results/t435/t435.md,t435_zodiac_room
+F492,T437,inventory-only,L,all,junctions,results/t437/t437.md,t437_entry_side
+F493,T438,language-screen,L,all,lines,results/t438/t438.md,t438_vowel_length
+F494,T434,inventory-only,L,all,lines,results/t434/t434a.md,t434a2_lookahead_checks t434a_lookahead
+F495,T434,secondary,HL,all,continuing,results/t434/t434b.md,t434b2_fill_checks t434b_last_word_fill
+F496,T434,inventory-only,L,all,lines,results/t434/t434c.md,t434c_restart_after_stem
+F497,T434,inventory-only,L,all,words,results/t434/t434d_controls.md,t434d_fit_part
+F498,T434,language-screen,L,all,words,results/t434/t434e.md,t434e_stem_asymmetry
+F499,T434,inventory-only,L,all,words,results/t434/t434f_controls.md,t434f_unsteered_starts
+F500,T434,inventory-only,L,all,lines,results/t434/t434g.md,t434g_split_words
+F501,T434,inventory-only,L,all,lines,results/t434/t434i.md,t434i_page_end
+F502,T434,inventory-only,L,all,words,results/t434/t434j_controls.md,t434j_two_word_fit
+F503,T434,inventory-only,L,all,lines,results/t434/t434k.md,t434k_narrow_lines
+F504,T434,language-screen,L,all,lines,results/t434/t434l.md,t434l_widows
+F505,T434,inventory-only,L,all,lines,results/t434/t434m.md,t434m_paragraph_end_words
+F506,T434,inventory-only,L,all,lines,results/t434/t434n.md,t434n_final_line_hapax
+F507,T434,inventory-only,L,all,words,results/t434/t434o_controls.md,t434o_q_after_stem
+F508,T434,inventory-only,L,all,lines,results/t434/t434p.md,t434p_final_line_filler
+F509,T436,inventory-only,L,all,words,results/t436/order5.jsonl,t436_order5_diag
+F510,T428,inventory-only,L,all,words,results/t428/t423.md,t423_halves_solve
+F511,T439,inventory-only,L,all,words,results/t439/t439a.md,t439a_entry_given_rest
+F512,T439,inventory-only,L,all,lines,results/t439/t439b.md,t439b2_last_line_counts t439b_paragraph_end_mass
+F513,T439,inventory-only,L,all,words,results/t439/t439c.md,t439c2_pre_stem_checks t439c3_curve_ban t439c4_length_check t439c_stem_neighbors
+F514,T439,inventory-only,L,all,words,results/t439/t439d.md,t439d_fit_before_stem
+F515,T439,inventory-only,L,all,lines,results/t439/t439e.md,t439e_half_line_holdout
+F516,T439,inventory-only,L,all,lines,results/t439/t439c3.md,t439c2_pre_stem_checks t439c3_curve_ban t439c4_length_check t439c_stem_neighbors
+F517,T439,inventory-only,L,all,lines,results/t439/t439b2.md,t439b2_last_line_counts t439b_paragraph_end_mass
+F518,T439,language-screen,L,all,lines,results/t439/t439c2.md,t439c2_pre_stem_checks t439c3_curve_ban t439c4_length_check t439c_stem_neighbors
+F519,T443,inventory-only,L,all,words,results/t443/t443.md,t443_duration_budget
+F520,T442,inventory-only,L,all,words,results/t442/t442a_survey.md,t442_ivtff t442_load t442a_survey t442b_map t442c_t430 t442d_t439a t442e_t437 t442f_t439e t442g_t439a_spacing
+F521,T442,inventory-only,L,all,junctions,results/t442/t442c_GC.md,t442c_t430
+F522,T442,inventory-only,L,all,words,results/t442/t442e_GC.md,t442e_t437
+F523,T442,inventory-only,L,all,junctions,results/t442/t442d_GC.md,t442d_t439a
+F524,T442,inventory-only,L,all,lines,results/t442/t442f_GC.md,t442f_t439e
+F525,T441,inventory-only,L,all,words,results/t441/t441a.md,t441a_designed_scripts
+F526,T441,inventory-only,L,all,words,results/t441/t441b_controls.md,t441b2_code_bunching t441b3_class_pooled t441b_taxonomy
+F527,T441,language-screen,L,all,words,results/t441/t441b2.md,t441b2_code_bunching t441b3_class_pooled t441b_taxonomy
+F528,T441,inventory-only,L,all,words,results/t441/t441c2.md,t441c2_coiner_types t441c_invented_roots
+F529,T441,inventory-only,L,all,words,results/t441/t441d_controls.md,t441d_brevity
+F530,T445,inventory-only,L,all,lines,solver/src/main.rs,
+F531,T444,inventory-only,L,all,lines,results/t444/t423.md,t423_halves_solve
+F532,T444,inventory-only,L,all,lines,results/t444/t423.md,t423_halves_solve
+F533,T445,inventory-only,L,all,lines,solver/src/main.rs,
+F534,T447,inventory-only,L,all,lines,results/t447/pilot/README.md,t436_order5_diag
+F535,T440,inventory-only,L,all,lines,results/t440/noise_3.jsonl,t436_order5_diag
+F536,T446,inventory-only,L,all,lines,results/t446/t423.md,t423_halves_solve
+F537,T446,inventory-only,L,all,lines,results/t446/t423.md,t423_halves_solve
+F538,T448,language-screen,L,all,lines,results/t448/t448.md,t448_abbreviated_latin
+F539,T459,screen,HL,all,pages,results/t459/t459.md,t459_graph t459_hands
+F540,T461,language-screen,L,all,junctions,results/t461/t461.md,t461_naibbe_state t461_seeds
+F541,T455,language-screen,L,all,words,results/t455/t455.md,t455_table_walk
+F542,T456,language-screen,L,all,words,results/t456/gates.md,t456_gates t456_replicate
+F543,T460,language-screen,L,all,words,results/t460/h2.md,t460_h2
+F544,T001,inventory-only,L,all,words,results/review_2026-12-21/x1_repeat_recency.md,repeat_screen
+F545,T449,inventory-only,L,all,lines,results/t449/REPORT.md,t449_formula_copy
+F546,T450,inventory-only,L,all,words,results/t450/REPORT.md,t450_lull
+F547,T451,inventory-only,L,all,words,results/t451/REPORT.md,t451_label_names
+F548,T452,language-screen,L,all,junctions,results/t452/REPORT.md,t452_mix
+F549,T440,inventory-only,L,all,lines,results/t440/step2/t423.md,t436_order5_diag
+F550,T466,language-screen,L,all,junctions,results/t466/t466.md,t466_b_all t466_unfitted
+F551,T468,language-screen,L,all,junctions,results/t468/t468.md,t468_spellbook
+F552,T467,inventory-only,L,all,junctions,results/t467/t467.md,t467_walk_junction
+F553,T471,language-screen,L,all,pages,results/t471/control.md,t471_diag t471_repeat_habit
+F554,T484,language-screen,L,all,lines,results/t484/t484.md,t484_b_follow
+F555,T485,inventory-only,L,all,words,results/t485/t485.md,t485_capacity t485_inside
+F556,T453,secondary,HL,all,lines,results/t453/t453.md,t453_disk
+F557,T454,language-screen,L,all,lines,results/t454/t454.md,t454_search t454_tironian
+F558,T489,inventory-only,L,all,words,results/t489/t489.md,t489_fusion
+F559,T487,language-screen,L,all,words,results/t487/t487.md,t487_sheet_revision t487_sweep
+F560,T472,language-screen,L,all,lines,results/t472/t472.md,t472_cycle_tables
+F561,T482,inventory-only,L,all,pages,results/t482/results.md,t482_tetractys t482b_decan_check
+F562,T465,screen,HL,all,pages,results/t465/run.log,t465_bifolio
+F563,T470,inventory-only,L,all,words,results/t470/t470.md,t470_long_signs
+F564,T486,inventory-only,L,all,junctions,results/t486/t486.md,t486_low_j t486_walk_unfitted
+F565,T500,inventory-only,L,all,words,results/t500/t500.md,t500_walk_bj
+F566,T498,language-screen,L,all,words,results/t498/t498.md,t498_sheet_mutate
+F567,T490,language-screen,L,all,lines,results/t490/t490.md,t490_table_mix
+F568,T497,language-screen,L,all,words,results/t497/t497.md,t497_fusion_deck
+F569,T501,language-screen,L,all,words,results/t501/t501.md,t501_finger
+F570,T503,language-screen,L,all,junctions,results/t503/t503.md,t503_quires t503_sheet_common
+F571,T488,inventory-only,L,all,pages,results/t488/control.md,t488_repeat_bands
+F572,T504,inventory-only,L,all,junctions,results/t504/t504.md,t504_deck_fusion
+F573,T505,language-screen,L,all,junctions,results/t505/t505.md,t505_word_chart
+F574,T474,inventory-only,L,all,junctions,results/t474/t347.md,t347_design_sweep
+F575,T509,language-screen,L,all,junctions,results/t509/t509.md,t509_deck_fresh
+F576,T510,language-screen,L,all,words,results/t510/t510.md,t510_suffix_chart
+F577,T506,language-screen,L,all,words,results/t506/t506.md,t506_quire_stock
+F578,T507,language-screen,L,all,words,results/t507/t507.md,t507_coined
+F579,T511,language-screen,L,all,words,results/t511/t511.md,t511_one_scribe
+F580,T514,inventory-only,L,all,words,results/t514/t514.md,t514_beyond t514_diag t514_pen_slips
+F581,T480,language-screen,L,all,lines,results/t480/t480.md,t480_abugida
+F582,T463,inventory-only,L,all,words,results/t463/t463_slots.md,t463_slots t463b_agree
+F583,T477,screen,HL,all,pages,results/t477/voynich.md,t477_one_key_per_sheet
+F584,T495,inventory-only,L,all,pages,results/t495/results.md,t495_decan_arcs
+F585,T496,screen,HL,B,pages,results/t496/control.log,t496_hands_in_B
+F586,T512,language-screen,L,all,words,results/t512/t512.md,t512_explore t512_revised_tables
+F587,T491,language-screen,L,all,lines,results/t491/t491.md,t491_tironian
+F588,T515,language-screen,L,all,junctions,results/t515/t515.md,t515_split_scan
+F589,T521,language-screen,L,all,junctions,results/t521/t521.md,t521_nearest_spelling
+F590,T518,language-screen,L,all,words,results/t518/t518.md,t518_slot_target
+F591,T524,language-screen,L,all,words,results/t524/t524.md,t524_one_cipher
+F592,T517,inventory-only,L,all,pages,results/t517/results_rerun.md,t517_ring_origin t517b_rerun
+F593,T519,screen,HL,all,pages,results/t519/count.md,t519_one_key_per_quire
+F594,T520,screen,HL,herbal-B,words,"results/t520/control_v2.log, results/t520/power.log",t520_line_hands t520_power
+F595,T493,language-screen,L,all,lines,results/t493/t493.md,t493_word_cycle
+F596,T526,language-screen,L,all,words,results/t526/t526.md,t526_fusion_types
+F597,T522,language-screen,L,all,junctions,results/t522/t522.md,t522_strict_tables
+F598,T525,language-screen,L,all,junctions,results/t525/t525.md,t525_table_nearest
+F599,T523,language-screen,L,all,words,results/t523/t523.md,t523_signs_vs_generators
+F600,T530,language-screen,L,all,junctions,results/t530/t530.md,t530_edge_revisions
+F601,T531,language-screen,L,all,junctions,results/t531/t531.md,t531_combined
+F602,T533,language-screen,L,all,words,results/t533/t533.md,t533_edge_card
+F603,T447,inventory-only,L,all,lines,results/t447/,t436_order5_diag
+F604,T499,inventory-only,L,all,words,results/t499/t499.md,t470_long_signs
+F605,T532,language-screen,L,all,junctions,results/t532/t532.md,t532_multi_spelling
+F606,T535,language-screen,L,all,words,results/t535/t535.md,t535_combined_edge
+F607,T539,language-screen,L,all,words,results/t539/t539.md,t539_no_fusion
+F608,T529,language-screen,L,all,words,results/t529/t529.md,t529_irregular_splits
+F609,T527,inventory-only,L,all,words,results/t527/results.md,t527_ring_label_order
+F610,T528,screen,HL,herbal-B,words,"results/t528/score.log, results/t528/control.log",t528_hands_10pct
+F611,T536,inventory-only,L,all,pages,results/t536/t536.md,t536_diag t536_other_plaintexts
+F612,T464,inventory-only,L,all,words,results/t464/premise.md,t464_calib t464_controls t464_labels t464_lib t464_premise t464_report
+F613,T541,inventory-only,L,all,words,results/t541/t541.md,t541_regular_joins t541_voynich_pairs
+F614,T543,language-screen,L,all,words,results/t543/t543.md,t543_own_model
+F615,T545,language-screen,L,all,words,results/t545/t545.md,t545_a_habit
+F616,T544,language-screen,L,all,words,results/t544/t544.md,t544_unit_spaces
+F617,T548,language-screen,L,all,words,results/review_2026-12-22/GRAPHS.md,
+F618,T513,inventory-only,L,all,junctions,results/t513/t513.md,t513_core_chart
+F619,T492,language-screen,L,all,lines,results/t492/t492.md,t492_swaps
+F620,T546,language-screen,L,all,words,results/t546/t546.md,t546_final_pen_lift
+F621,T540,language-screen,L,all,words,results/t540/t540.md,t540_split_slots
+F622,T502,inventory-only,L,all,junctions,results/t502/t502.md,t502_shared_heads
+F623,T542,inventory-only,L,all,words,results/t542/results.md,t542_ring_angle
+F624,T534,language-screen,L,all,words,results/t534/t534.md,t534_spelling_change
+F625,T547,language-screen,L,all,words,results/t547/t547.md,t547_unit_cap
+F626,T561,language-screen,L,all,words,results/t561/t561.md,t561_soft_cap
+F627,T557,inventory-only,L,all,words,results/t557/t557.md,t557_lift_boundary
+F628,T551,language-screen,L,all,words,results/t551/t551.md,t551_a_same_deck
+F629,T562,language-screen,L,all,words,results/t562/t562.md,t562_inner_lift_dose
+F630,T553,language-screen,L,all,words,results/t553/t553.md,t553_explore t553_h2_revisions
+F631,T558,language-screen,L,all,words,results/t558/t558.md,t558_it2a_split
+F632,T552,language-screen,L,all,words,results/t552/t552.md,t552_quire_jackknife t552_report
+F633,T560,inventory-only,L,all,words,results/t560/results.md,t560_nonring_labels
+F634,T550,inventory-only,L,all,words,results/t550/t550.md,t550_budget
+F635,T565,inventory-only,L,all,words,results/t565/t565.md,t565_fewer_tables
+F636,T554,inventory-only,L,all,pages,results/t554/t554.md,t554_sheet_revisions
+F637,T564,language-screen,L,all,words,results/t564/t564.md,t564_h2_sources
+F638,T559,inventory-only,L,all,pages,results/t559/results.md,t559_ring_angle_registered
+F639,T566,language-screen,L,all,lines,results/t566/t566.md,t566_redrawn_chart
+F640,T570,inventory-only,L,all,junctions,results/t570/t570.md,t570_ending_chart
+F641,T563,language-screen,L,all,pages,results/t563/t563.md,t562_inner_lift_dose t563_inner_lift_rerun
+F642,T476,language-screen,L,all,words,results/t476/t476.json,t476_f76r_exact t476_key_order
+F643,T568,inventory-only,L,all,lines,results/t568/t568.md,t568_h2_parts
+F644,T556,language-screen,L,all,lines,results/t556/t556.md,t556_swaps4
+F645,T571,inventory-only,L,all,words,results/t571/t571.md,t571_y_to_q
+F646,T567,language-screen,L,all,words,results/t567/t567.md,t567_sheet_memory
+F647,T572,inventory-only,L,all,junctions,results/t572/t572.md,t572_tables_lift
+F648,T578,language-screen,L,all,words,results/t578/t578.md,t578_tables_lift_joins
+F649,T579,inventory-only,L,all,words,results/t579/t579.md,t579_report t579_tables_lift_cap
+F650,T580,inventory-only,L,all,words,results/t580/t580.md,t580_report t580_soft_cap_run_on
+F651,T569,inventory-only,L,all,pages,results/t569/results.md,t569_ring_order_transcriber
+F652,T574,language-screen,L,all,junctions,results/t574/t574.json,t574_junction_order
+F653,T575,inventory-only,L,all,words,results/t575/t575.md,t575_topic
+F654,T573,inventory-only,L,all,words,results/t573/t573.md,t573_yn_r_inside
+F655,T576,inventory-only,L,all,junctions,results/t576/t576.md,t576_open_concentration
+F656,T549,inventory-only,L,all,lines,results/t549/t549.md,t549_glance_habits
+F657,T499,inventory-only,L,all,words,results/t499/step2_o3_16000000_32_n10/t470.md,t470_long_signs
+F658,T581,inventory-only,L,all,words,results/t581/t581.md,t581_report t581_runon_less_lift
+F659,T577,language-screen,L,all,words,results/t577/t577.md,t577_sheet_copy
+F660,T588,inventory-only,L,all,words,results/t588/t588.md,t588_section_habits
+F661,T585,language-screen,L,all,junctions,results/t585/t585.md,t585_predict_mi
+F662,T590,inventory-only,L,all,words,results/t590/t590.md,t590_section_leaves
+F663,T591,language-screen,L,all,pages,results/t591/t591.md,t591_keep_gamma2
+F664,T592,language-screen,L,all,words,results/t592/t592.md,t592_split_size
+F665,T593,language-screen,L,all,lines,results/t593/t593.md,t593_a_chart_less
+F666,T587,inventory-only,L,all,lines,results/t587/t587.md,t587_gen
+F667,T594,language-screen,L,all,junctions,results/t594/t594.md,t594_dropped_spaces
+F668,T595,inventory-only,L,all,words,results/t595/t595.md,t595_report t595_two_scribes
+F669,T596,inventory-only,L,all,words,results/t596/t596.md,t596_cut_coupling
+F670,T598,language-screen,L,all,words,results/t598/t598.md,t598_dropped_space t598_report
+F671,T589,language-screen,L,all,words,results/t589/t589.md,t589_slip
+F672,T582,inventory-only,L,all,lines,results/t582/t582.md,t582_vocab
+F673,T516,language-screen,L,all,lines,results/t516/t516.md,t516_abugida_groups
+F674,T599,inventory-only,L,all,words,results/t599/t599.md,t599_name_syllables
+F675,T597,inventory-only,L,all,words,results/t597/t597.md,t597_loop
+F676,T602,inventory-only,L,all,words,results/t602/t602.md,t602_joins
+F677,T603,language-screen,L,all,lines,results/t603/t603.md,t603_reader t603_sheet_spelling
+F678,T583,inventory-only,L,all,lines,results/t583/t583.md,t583_interior_y_origin
+F679,T583,language-screen,L,all,lines,results/t583/t583.md,t583_interior_y_origin
+F680,T584,secondary,HL,all,words,results/t584/t584.md,t584_hands_coupling t584_permute
+F681,T608,language-screen,L,all,lines,results/t608/t608.md,t608_reach
+F682,T555,inventory-only,L,all,words,results/t555/t555.md,t555_null t555_two_way
+F683,T600,screen,HL,hand1,words,results/t600/controls.md,t600_practice_hand
+F684,T604,inventory-only,L,all,words,results/t604/t604.md,t604_diag t604_diag2 t604_explore t604_label_oneoffs
+F685,T586,language-screen,L,all,lines,results/t586/t586.md,t586_openings
+F686,T609,language-screen,L,all,lines,results/t609/t609.md,t609_topical
+F687,T606,language-screen,L,all,lines,results/t606/t606.md,t606_pair_scorecard
+F688,T481,inventory-only,L,all,junctions,results/t481/t481.md,t481_sworn
+F689,T619,inventory-only,L,all,lines,results/t619/t619.md,t619_plume
+F690,T620,input,HL,B2,loops,results/t620/t620.md,t620_drift
+F691,T621,language-screen,L,all,lines,results/t621/t621.md,t621_forms
+F692,T611,secondary,HL,all,words,results/t611/t611.md,t611_openings
+F693,T615,language-screen,L,all,words,results/t615/controls.md,t615_local_vocab
+F694,T613,inventory-only,L,all,lines,results/t613/t613.md,t613_diag t613_label_o
+F695,T622,inventory-only,L,all,lines,results/t622/t622.md,t622_pages
+F696,T623,inventory-only,L,all,words,results/t623/t623.md,t623_labels
+F697,T624,language-screen,L,all,pages,results/t624/t624.md,t624_variants
+F698,T625,inventory-only,L,all,words,results/t625/t625.md,t625_cycle
+F699,T612,language-screen,L,all,lines,results/t612/controls.md,t612_alternation
+F700,T616,language-screen,L,all,junctions,results/t616/t616.md,t616_report
+F701,T479,language-screen,L,all,words,results/t479/t479.md,t479_check t479_word_sum
+F702,T617,inventory-only,L,all,words,results/t617/t617.md,t617_spelling
+F703,T627,inventory-only,L,all,lines,results/t627/t627.md,t627_label_o_strict
+F704,T628,language-screen,L,all,lines,results/t628/controls.md,t628_local_parts
+F705,T626,screen,L,all,later,results/t626/README.md,t626_calibration t626_openings
+F706,T629,secondary,HL,all,pages,results/t629/t629.md,t629_share
+F707,T631,language-screen,L,all,lines,results/t631/README.md,t631_diagnose t631_forms
+F708,T632,screen,L,all,later,results/t632/t632.md,t632_shares
+F709,T633,inventory-only,L,all,words,results/t633/README.md,t633_variants
+F710,T635,screen,L,all,later,results/t635/README.md,t635_adjacent t635_boundaries
+F711,T610,inventory-only,L,all,words,results/t610/t610.md,t610_report t610_solve
+F712,T614,screen,HL,hands123,words,results/t614/controls.md,t614_practice_perm
+F713,T630,screen,L,all,later,results/t630/t630.md,t630_alternation t630_sections
+F714,T636,screen,L,all,later,results/t636/README.md,t636_roles
+F715,T637,screen,L,all,later,results/t637/README.md,t637_openings
+F716,T639,screen,L,all,later,results/t639/README.md,t639_direction
+F717,T638,language-screen,L,all,lines,results/t638/README.md,t638_marks t638_recompute
+F718,T643,language-screen,L,all,lines,results/t643/README.md,t643_check t643_order
+F719,T607,inventory-only,L,all,words,results/t607/t607.md,t607_gen
+F720,T457,control,L,all,pages,results/t457/t457.md,t457_batches t457_controls t457_diagnose t457_graph t457_score t457_topics
+F721,T641,language-screen,L,all,lines,results/t641/README.md,t641_ordinary
+F722,T642,inventory-only,L,all,lines,results/t642/t642.md,t642 t642_diag t642_report
+F723,T002,inventory-only,L,all,pages,results/t483/rerun/t002_stage1.md,t483_early_inline t483_hash_seed
+F724,T002,inventory-only,L,all,words,results/t483/recovered/f002_wordsum.txt,t483_early_inline t483_hash_seed
+F725,T002,inventory-only,L,all,pages,scripts/round2_summary.json,
+F726,T483,inventory-only,L,all,words,results/t483/README.md,t483_early_inline t483_hash_seed
+F727,T644,language-screen,L,all,lines,results/t644/README.md,t644_audit t644_position
+F728,T645,inventory-only,L,all,junctions,results/t645/t645.md,t645_graph t645_solve
+F729,T651,language-screen,L,all,lines,results/t651/README.md,t651_openings
+F730,T648,inventory-only,L,all,lines,results/t648/README.md,t648_control t648_numbers
+F731,T650,inventory-only,L,all,lines,results/t650/t650.md,t650 t650_check t650_report
+F732,T653,screen,L,all,lines,results/t653/README.md,t653_agreement
+F733,T647,inventory-only,L,all,junctions,results/t647/prior.md,
+F734,T654,screen,L,all,lines,results/t654/README.md,t654_endpoints
+F735,T508,inventory-only,L,all,words,results/t508/t508.md,t508_screen
+F736,T652,language-screen,L,all,lines,results/t652/README.md,t652_power
+F737,T657,language-screen,L,all,junctions,results/t657/t657.md,t657_rate
+F738,T659,screen,L,all,lines,results/t659/README.md,t659_final
+F739,T660,screen,L,all,later,results/t660/t660.md,t660_gallows
+F740,T658,language-screen,L,all,lines,results/t658/README.md,t658_pairs t658_screen
+F741,T458,inventory-only,L,all,words,results/t458/t458.md,t458_classifier
+F742,T649,language-screen,L,all,lines,results/t649/t649.md,t649_report
+F743,T662,inventory-only,L,all,lines,results/t662/t662.md,t662_turn
+F744,T663,screen,L,all,main terminal,results/t663/README.md,t663_graph t663_length t663_lines
+F745,T656,external-hand,L,all,pages,results/t656/t656.md,t656_controls t656_counts t656_falsepos t656_texts t656_vocab
+F746,T655,inventory-only,L,all,lines,results/t655/rerun/yn_facts.txt,t655_build t655_rerun
+F747,T655,language-screen,L,all,lines,results/t655/rerun/cores.txt,t655_build t655_rerun
+F748,T655,inventory-only,L,all,lines,results/t655/rerun/margin_premise.txt,t655_build t655_rerun
+F749,T671,inventory-only,L,all,lines,scripts/coords_result.md,
+F750,T672,inventory-only,L,all,lines,scripts/fold_result.md,
+F751,T672,inventory-only,L,all,lines,scripts/fold_result.md,
+F752,T673,inventory-only,L,all,words,early/2026-12-18-scratchpad/base60_result.md,
+F753,T674,inventory-only,L,all,pages,scripts/marks_bound_result.md,
+F754,T675,inventory-only,L,all,words,scripts/word_numbers_result.md,
+F755,T676,inventory-only,L,all,words,scripts/fingerprint_result.md,
+F756,T002,inventory-only,L,all,pages,early/2026-12-18-scratchpad/modroll_result.md,
+F757,T661,language-screen,L,all,lines,results/t661/README.md,t661_check t661_load t661_runs
+F758,T667,screen,L,all,main terminal,results/t667/README.md,t667_graph t667_length
+F759,T618,inventory-only,L,all,words,results/t618/t618.md,t618_check t618_solve
+F760,T668,input,HL,all,later,results/t668/t668.md,t668_hands
+F761,T669,external-hand,L,all,pages,results/t669/t669.md,t669_controls t669_describe t669_score
+F762,T670,screen,L,all,main terminal,results/t670/README.md,t670_graph t670_match
+F763,T679,screen,L,all,later,results/t679/README.md,t679_pairs
+F764,T666,language-screen,L,all,lines,results/t666/t666.md,t666_glance t666_report
+F765,T680,screen,L,all,junctions,results/t680/README.md,t680_center t680_graph t680_spaces
+F766,T681,screen,L,all,junctions,results/t681/README.md,t681_gaps
+F767,T677,language-screen,L,all,lines,results/t677/report.md,t677_gate t677_prep t677_score
+F768,T687,screen,L,all,main terminal,results/t687/README.md,t687_graph t687_slope
+F769,T664,inventory-only,L,all,junctions,results/t664/prior.md,
+F770,T685,input,HL,all,later,results/t685/README.md,t685_check t685_shares
+F771,T688,screen,L,all,main terminal,results/t688/README.md,t688_graph t688_slope
+F772,T538,inventory-only,L,all,lines,results/t538/t423.md,
+F773,T686,language-screen,L,all,lines,results/t686/report.md,t686_run
+F774,T665,language-screen,L,all,lines,results/t665/t665.md,t665_load t665_pairs
+F775,T693,input,HL,length,main,results/t693/README.md,t693_hands
+F776,T695,language-screen,L,all,lines,results/t695/report.md,t695_graph t695_run
+F777,T683,language-screen,L,all,lines,results/t683/t683.md,t683_report
+F778,T697,screen,L,all,main terminal,results/t697/README.md,t697_graph t697_second
+F779,T678,input,HL,all,matchedend endtokens,results/t678/t678.md,t678_hands
+F780,T701,input,HL,all,later,results/t701/t701.md,t701_sections
+F781,T699,language-screen,L,all,lines,results/t699/report.md,t699_controls t699_report t699_run
+F782,T703,language-screen,L,all,lines,results/t703/report.md,t703_controls t703_report t703_run
+F783,T702,language-screen,L,all,junctions,results/t702/t702.md,t702_rho
+F784,T700,screen,HL,all,lines words,results/t700/README.md,t700_hands
+F785,T694,language-screen,L,all,lines,results/t694/README.md,t694_echo
+F786,T704,screen,L,all,main terminal,results/t704/README.md,t704_first t704_graph
+F787,T698,language-screen,L,all,pages,results/t698/README.md,t698_pairs
+F788,T705,screen,L,all,cross heads,results/t705/t705.md,t705_break
+F789,T706,inventory-only,L,all,lines,results/t706/report.md,t706_controls t706_report t706_run
+F790,T646,panel,L,all,lines words,results/t646/README.md,t646_explore t646_run
+F791,T634,inventory-only,L,all,words,results/t634/t634.md,t634_codebook
+F792,T640,language-screen,L,all,lines,results/t640/t640.md,t640_line_copy
+F793,T494,inventory-only,L,all,lines,results/t494/t494.md,t494_split_tolerance
+F794,T478,language-screen,L,all,junctions,results/t478/t478.md,t478_score
+F795,T707,screen,L,all,later,results/t707/README.md,t707_position
+F796,T708,screen,L,B,vertical,results/t708/t708.md,t708_glance
+F797,T709,screen,L,all,lines,results/t709/README.md,t709_spaces
+F798,T689,input,HL,all,words junctions,results/t689/t689.md,t689_hands
+F799,T690,input,HL,all,words junctions,results/t690/t690.md,t690_hands
+F800,T712,input,HL,quire,later,results/t712/t712.md,t712_quires
+F801,T711,screen,L,all,junctions,results/t711/README.md,t711_gaps t711_graph
+F802,T710,language-screen,L,all,lines,results/t710/report.md,t710_pour
+F803,T713,screen,L,all,lines,results/t713/README.md,t713_splits
+F804,T692,screen,HL,all,vertical longwords,results/t692/score_tables.md,t692_common t692_gate t692_score
+F805,T717,input,HL,all,terminal,results/t717/notes.md,t717_final
+F806,T716,screen,L,all,main terminal,results/t716/report.md,t716_gate t716_observed t716_permute t716_room
+F807,T715,screen,L,all,main terminal,results/t715/README.md,t715_graph t715_parts
+F808,T691,input,HL,all,six,results/t691/t691.md,t691_hands
+F809,T691,input,HL,all,later gaps,results/t691/t691.md,t691_hands
+F810,T714,screen,L,all,lines,results/t714/README.md,t714_glyphs
+F811,T721,language-screen,L,all,lines,results/t721/t721.md,t721_post
+F812,T723,screen,L,all,main terminal,results/t723/README.md,t723_clean t723_graph
+F813,T722,screen,L,all,lines,results/t722/README.md,t722_kinds
+F814,T724,language-screen,L,all,lines,results/t724/t724.md,t724_partners
+F815,T696,inventory-only,L,all,pages,results/t696/compare.md,
+F816,T727,screen,L,all,main terminal,results/t727/README.md,t727_graph t727_joins
+F817,T725,screen,L,all,main terminal,results/t725/README.md,t725_graph t725_units
+F818,T729,secondary,HL,all,gaps,results/t729/notes.md,t729_marks
+F819,T728,screen,L,all,lines,results/t728/README.md,t728_thirds
+F820,T731,screen,L,all,main terminal,results/t731/README.md,t731_graph t731_match
+F821,T726,language-screen,L,all,lines,results/t726/t726.md,t726_labels
+F822,T732,language-screen,L,all,words,results/t732/notes.md,t732_rows t732_transfer
+F823,T733,screen,L,all,main terminal,results/t733/README.md,t733_after t733_graph t733_strata
+F824,T736,input,HL,all,restart,results/t736/notes.md,t736_groups
+F825,T737,language-screen,L,all,words,results/t737/t737.md,t737_rings
+F826,T720,control,HL,all,vertical,results/t720/score_tables.md,t720_diag6 t720_gate t720_real
+F827,T720,input,HL,all,longwords,results/t720/score_tables.md,t720_diag6 t720_gate t720_real
+F828,T738,secondary,HL,all,gaps,results/t738/README.md,t738_gaps
+F829,T739,control,HL,all,restart,results/t739/t739.md,t739_gate
+F830,T735,secondary,HL,hands123,lines junctions,results/t735/README.md,t735_graph t735_lines
+F831,T719,input,HL,all,junctions,results/t719/t719.md,t719_halves
+F832,T740,screen,L,all,junctions,results/t740/README.md,t740_final t740_graph
+F833,T734,panel,L,all,lines words,results/t734/README.md,t734_joined t734_rows
+F834,T741,screen,L,all,junctions,results/t741/README.md,t741_after t741_edges t741_graph
+F835,T745,screen,L,all,junctions,results/t745/README.md,t745_exchange t745_gaps t745_graph
+F836,T746,screen,L,all,junctions,results/t746/README.md,t746_graph t746_long
+F837,T742,language-screen,L,all,lines,results/t742/t742.md,t742_pairs
+F838,T744,screen,L,all,junctions,results/t744/README.md,t744_graph t744_shared t744_source
+F839,T747,inventory-only,L,all,lines,results/t747/README.md,t747_final t747_graph
+F840,T730,language-screen,L,all,lines,results/t730/t730.md,t730_nosplit
+F841,T751,screen,L,all,junctions,results/t751/README.md,t751_graph t751_join
+F842,T749,screen,L,all,junctions,results/t749/README.md,t749_gaps t749_graph t749_odds
+F843,T750,screen,L,all,junctions,results/t750/README.md,t750_after t750_graph t750_length
+F844,T748,inventory-only,L,all,lines,results/t748/README.md,t748_graph t748_marks t748_verify
+F845,T753,screen,L,all,junctions,results/t753/README.md,t753_gaps t753_graph
+F846,T755,screen,L,all,junctions,results/t755/README.md,t755_graph t755_old t755_power
+F847,T743,language-screen,L,all,lines,results/t743/t743.md,t743_gate
+F848,T756,screen,L,all,junctions,results/t756/README.md,t756_graph t756_section
+F849,T758,screen,L,all,junctions,results/t758/README.md,t758_graph t758_odds
+F850,T754,screen,L,all,junctions,results/t754/README.md,t754_join
+F851,T759,language-screen,L,all,lines,results/t759/t759.md,t759_ends
+F852,T760,screen,L,all,cross heads,results/t760/README.md,t760_graph t760_heads
+F853,T762,screen,L,all,cross heads,results/t762/rows.md,t762_compare t762_rerun
+F854,T761,inventory-only,L,all,lines,results/t761/README.md,t761_graph t761_trend
+F855,T757,panel,L,all,lines words,results/t757/README.md,t757_coverage t757_edits t757_end t757_graph t757_input t757_panel t757_rows t757_split
+F856,T752,inventory-only,L,all,lines,results/t752/t752.md,t752_graph t752_pairs
+F857,T765,screen,L,all,later,results/t765/README.md,t765_graph t765_len
+F858,T766,inventory-only,L,all,lines,results/t766/README.md,t766_graph t766_starts
+F859,T767,screen,L,all,later,results/t767/README.md,t767_graph t767_head
+F860,T768,screen,L,B,vertical,results/t768/README.md,t768_echo t768_graph
+F861,T769,screen,L,B,vertical,results/t769/README.md,t769_gap t769_graph
+F862,T770,screen,L,all,later,results/t770/README.md,t770_graph t770_second
+F863,T771,screen,L,B,vertical,results/t771/README.md,t771_graph t771_reuse
+F864,T772,secondary,L,all,gaps,results/t772/README.md,t772_graph t772_restart
+F865,T774,screen,L,all,later,results/t774/README.md,t774_graph t774_jump
+F866,T773,screen,L,B,vertical,results/t773/README.md,t773_distance t773_graph
+F867,T775,screen,L,all,later,results/t775/README.md,t775_graph t775_q
+F868,T776,secondary,L,all,gaps,results/t776/README.md,t776_graph t776_prefix
+F869,T777,screen,L,all,junctions,results/t777/README.md,t777_graph t777_junction t777_premise
+F870,T778,secondary,L,all,gaps,results/t778/README.md,t778_graph t778_restart
+F871,T779,secondary,L,all,labels words,results/t779/README.md,t779_graph t779_lead
+F872,T781,fixed-section,L,stars,heads,results/t781/README.md,t781_graph t781_stars
+F873,T718,input,HL,all,words junctions,results/t718/REPORT.md,t718_calib t718_common t718_expected t718_explore t718_gate t718_report t718_score t718_xgate
+F874,T782,screen,L,plant,pages,results/t782/README.md,t782_graph t782_plant
+F875,T764,secondary,L,all,labels words,results/t764/README.md,t764_graph t764_groups
+F876,T763,language-screen,L,all,lines,results/t763/README.md,t763_index t763_report t763_units
+-,T784,task-only,HL,outside-T,cross,,
