@@ -41,7 +41,7 @@ Plant means for scale: prefix plant +2.05 and +2.09; lexical plant -0.07 and -0.
 
 * Pooled D (+0.72) is larger than A alone (+0.48) and B alone (+0.09 and +0.14). Restarts are 81% A (147 of 181 in ZL3b) while the mid-line pool is 34% A (2,425 of 7,160), so the pooled comparison also compares languages. The lexical plant cannot see this because it draws from the same pool. The A-only rows compare A restarts with A mid-line words and stay above 0 in both readings; they are post hoc and carry no gate.
 * Words before a gap show a smaller lift (+0.26 and +0.23; the IT2a interval just touches 0). Beside only; no gate.
-* Line starts on the same 114-page subset remain well above restarts. The pooled restart value is therefore not the line-start value: restarts carry less of the lead-in.
+* Line starts on the pages that hold a restart remain well above restarts. The pooled restart value is therefore not the line-start value: restarts carry less of the lead-in.
 * The old 0/1 rest-is-a-word measure on the same strata: +0.101 (ZL3b) and +0.147 (IT2a), intervals above 0.
 * Post hoc parts of the strata are in `tables.md`: `ch` +0.72 and +0.67, `sh` +0.71 and +0.87; f(chR) 20+ and under 20 both above 0 in A+B in both readings. B alone has 9 to 15 units in each part and holds 0 everywhere.
 
