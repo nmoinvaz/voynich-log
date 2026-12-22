@@ -21,8 +21,8 @@ by the counts of opening y-tokens in those strata. Report matched and unmatched 
 
 For a one-sided test condition on each length's number of openings and total hits among
 y-tokens. Compute the exact upper tail of the sum of opening hits by convolution of
-hypergeometric distributions. This tests the length-matched gap because its observed
-weighted in-line comparator changes with the same labels. Report raw and Bonferroni p
+hypergeometric distributions. The exact test uses opening hits. The descriptive
+weighted gap also has a separate sign requirement. Report raw and Bonferroni p
 over **all** candidate glyphs within each reading. Require a positive gap and corrected
 p < .01, y z ≥ 5 and g z ≤ −5, all in both readings for the same g. List every such
 candidate or report no form found. The readings are of the same manuscript.
