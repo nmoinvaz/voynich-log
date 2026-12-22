@@ -1,0 +1,23 @@
+pages 32 lines 377 final classes ['g', 'l', 'm', 'n', 'r', 's', 'y']
+control oa f=0.00: oa <.01 0/20 <.05 0/20 med 0.5401 | raw <.01 1/20 <.05 1/20 med 0.6393
+control oa f=0.01: oa <.01 0/20 <.05 0/20 med 0.5587 | raw <.01 1/20 <.05 1/20 med 0.5916
+control oa f=0.02: oa <.01 0/20 <.05 3/20 med 0.4228 | raw <.01 1/20 <.05 1/20 med 0.5476
+control oa f=0.05: oa <.01 4/20 <.05 10/20 med 0.0925 | raw <.01 1/20 <.05 2/20 med 0.3785
+control oa f=0.10: oa <.01 20/20 <.05 20/20 med 0.0006 | raw <.01 2/20 <.05 7/20 med 0.0945
+control oa f=0.20: oa <.01 20/20 <.05 20/20 med 0.0000 | raw <.01 17/20 <.05 20/20 med 0.0008
+control oa: positive False negative True
+control erun f=0.00: erun <.01 0/20 <.05 2/20 med 0.5725
+control erun f=0.01: erun <.01 0/20 <.05 1/20 med 0.7360
+control erun f=0.02: erun <.01 0/20 <.05 2/20 med 0.6232
+control erun f=0.05: erun <.01 2/20 <.05 5/20 med 0.2553
+control erun f=0.10: erun <.01 9/20 <.05 17/20 med 0.0160
+control erun f=0.20: erun <.01 19/20 <.05 20/20 med 0.0000
+control erun: positive False negative True
+control final f=0.00: final <.01 1/20 <.05 1/20 med 0.5578
+control final f=0.01: final <.01 1/20 <.05 1/20 med 0.5578
+control final f=0.02: final <.01 1/20 <.05 1/20 med 0.5578
+control final f=0.05: final <.01 1/20 <.05 1/20 med 0.5578
+control final f=0.10: final <.01 1/20 <.05 1/20 med 0.5521
+control final f=0.20: final <.01 1/20 <.05 2/20 med 0.5273
+control final: positive False negative True
+CONTROL FAILED; not scoring
