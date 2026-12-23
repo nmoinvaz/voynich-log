@@ -1,0 +1,16 @@
+step,code_convention,plan_reading,deciding_fails_if_reverted,effect_if_reverted
+word length,"words of one glyph are dropped, in labels and text",any length counts,18,"ZL n=1158 closer=0.8877 o=0.5380 matched=0.9286 [0.9085,0.9473] less; IT n=1023 closer=0.8866 o=0.5210 matched=0.9386 [0.9189,0.9560] less"
+apostrophes and capitals,a word with one is dropped,"apostrophe removed, word kept",2,"ZL n=1077 closer=0.9239 o=0.5673 matched=0.9395 [0.9192,0.9573] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+@nnn; codes,a word with one is dropped,"kept, never a closer",4,"ZL n=1077 closer=0.9229 o=0.5682 matched=0.9389 [0.9192,0.9573] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+<~>,joins the words on either side,breaks words,0,"ZL n=1072 closer=0.9235 o=0.5672 matched=0.9401 [0.9207,0.9580] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+fRos page header,anomaly_map.py:16 gives fRos no $I or $L,"$I=C, $L=B",2,"ZL n=1072 closer=0.9235 o=0.5672 matched=0.9419 [0.9235,0.9590] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+small type and no $L,text of pages without $L,all text,0,"ZL n=1072 closer=0.9235 o=0.5672 matched=0.9401 [0.9207,0.9580] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+locus position marks / and !,loci with either mark are skipped,counted,2,"ZL n=1073 closer=0.9236 o=0.5666 matched=0.9401 [0.9199,0.9590] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+per-closer and first-glyph matched shares,20 draws per label word,the 2000 draws,0,"ZL n=1072 closer=0.9235 o=0.5672 matched=0.9401 [0.9207,0.9580] as text; IT n=945 closer=0.9238 o=0.5503 matched=0.9433 [0.9238,0.9630] as text"
+comma,breaks words,same,0,none
+<->,breaks words,same,0,none
+words with ?,dropped,same,0,none
+[a:b],first reading,same,0,none
+braces,removed,same,0,none
+matched sampling,"with replacement, one word per label word",same,0,none
+interval ends,sorted draws 10 and 1989,same,0,none
