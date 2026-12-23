@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 446, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 394, in fixture
+    raise ValueError(f"word-excluded expectation differs: {Ew.sum()} {brute} {Ow.sum()}")
+ValueError: word-excluded expectation differs: 2.5 1.75 4.0

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 446, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 402, in fixture
+    raise ValueError(f"matched d differs: {matched_d(O3, E3, N3)} {want}")
+ValueError: matched d differs: -0.6000000000000001 -0.8000000000000003

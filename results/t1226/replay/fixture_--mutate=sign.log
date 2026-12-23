@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 446, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1226/scripts/t769_gap.py", line 380, in fixture
+    raise ValueError(f"stat differs: {s}")
+ValueError: stat differs: {'oe': [0.5, nan, 2.0], 'o': [1.0, 0.0, 2.0], 'e': [2.0, 0.0, 1.0], 'd': 1.5}
