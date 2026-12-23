@@ -1,0 +1,11 @@
+step,reviewed_convention,other_choice,n_all,n_cut,kept_all,kept_cut
+none (reviewed convention),,,2385,1681,6.41%,3.30%
+pages kept,"page names f<number> only, so fRos is left out",every $L=B page,2395,1689,6.75%,0.51%
+words with a non-letter,dropped whole,"non-letters deleted, word kept",2385,1676,7.78%,1.36%
+<~> marker,"removed, joining its neighbors",a word break,2385,1681,6.82%,3.76%
+symbol at a word edge,glyph: cth ckh cph cfh ch sh count as one,one EVA character,2385,1681,7.64%,3.31%
+1-2 glyph word,counted in glyphs,counted in EVA characters,2385,1695,6.41%,0.45%
+shuffles per excess,"5, seeds 0-4","200, seed 1",2385,1681,7.85%,1.63%
+within-line baseline,"random sample as large as the across set, seed 1",all within-line pairs,2385,1681,6.40%,3.61%
+what removing a line does,drop the pair below an adjusted line,"delete the lines, then pair the remaining neighbors",2385,1670,6.41%,3.15%
+what removing a line does,drop the pair below an adjusted line,drop a pair when either of its lines is adjusted,2385,1202,6.41%,4.98%

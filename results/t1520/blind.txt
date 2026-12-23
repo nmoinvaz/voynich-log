@@ -1,0 +1,12 @@
+loader=logged b_pages=83 b_lines=2478 within_pairs=20701 within_excess=0.239676
+  all: pairs=2395 excess=0.023251 kept=9.70% se=0.135pp sd_root=1.915pp
+  cut: pairs=1698 excess=0.006772 kept=2.83% se=0.152pp sd_root=2.155pp
+  cut_repaired: pairs=1687 excess=0.004469 kept=1.86% se=0.175pp sd_root=2.471pp
+  cut_either: pairs=1219 excess=0.007454 kept=3.11% se=0.203pp sd_root=2.873pp
+  cut_composite: pairs=1684 excess=0.007742 kept=3.23% se=0.160pp sd_root=2.260pp
+loader=braced b_pages=83 b_lines=2478 within_pairs=20704 within_excess=0.240125
+  all: pairs=2395 excess=0.023398 kept=9.74% se=0.134pp sd_root=1.897pp
+  cut: pairs=1703 excess=0.006077 kept=2.53% se=0.157pp sd_root=2.226pp
+  cut_repaired: pairs=1692 excess=0.005682 kept=2.37% se=0.157pp sd_root=2.218pp
+  cut_either: pairs=1230 excess=0.008820 kept=3.67% se=0.224pp sd_root=3.166pp
+  cut_composite: pairs=1690 excess=0.006840 kept=2.85% se=0.165pp sd_root=2.329pp

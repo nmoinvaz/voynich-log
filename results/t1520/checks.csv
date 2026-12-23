@@ -1,0 +1,13 @@
+name,T122,recount,tolerance,pass,decides
+n_all,2385,2385,exact,yes,yes
+n_cut,1681,1681,exact,yes,yes
+b_lines,2467,2467,exact,yes,no
+kept_all replay,6%,6.41%,printed digit,yes,yes
+kept_cut replay,3%,3.30%,printed digit,yes,yes
+kept_all own draws,6%,8.01%,3.80pp,yes,yes
+kept_cut own draws,3%,1.98%,4.63pp,yes,yes
+call: kept_cut <= 20%,yes,yes,exact,yes,yes
+n_all braced,2384,2384,exact,yes,no
+n_cut braced,1687,1687,exact,yes,no
+kept_all braced replay,7%,7.31%,printed digit,yes,no
+kept_cut braced replay,2%,1.62%,printed digit,yes,no
