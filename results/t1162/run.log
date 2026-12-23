@@ -1,0 +1,4 @@
+t628_local_parts.py controls exit 0, 2 s
+controls stdout vs controls.md cmp exit 0
+t628_local_parts.py explore exit 0, 2 s
+explore stdout vs explore.md cmp exit 0

@@ -1,0 +1,200 @@
+source,item,t628,replay,equal
+controls.json,ok,False,False,yes
+controls.json,c1,True,True,yes
+controls.json,c2,False,False,yes
+controls.json,c3,True,True,yes
+controls.json,planted_ratio.A,1.2402830311725577,1.2402830311725577,yes
+controls.json,planted_ratio.B,1.882858768673208,1.882858768673208,yes
+controls.json,flat_rel.A,-0.07835826494020916,-0.07835826494020916,yes
+controls.json,flat_rel.B,0.03867094272076379,0.03867094272076379,yes
+controls.json,A.model.share,0.11827956989247312,0.11827956989247312,yes
+controls.json,A.model.low,0.021505376344086023,0.021505376344086023,yes
+controls.json,A.model.high,0.22772277227722773,0.22772277227722773,yes
+controls.json,A.model.share_both,0.0,0.0,yes
+controls.json,A.model.empty_draws,0,0,yes
+controls.json,A.model.count_mismatch,0,0,yes
+controls.json,A.model.section_words,11194,11194,yes
+controls.json,A.model.words,4050.0,4050.0,yes
+controls.json,A.model.splits,91.0,91.0,yes
+controls.json,A.model.local,10.5,10.5,yes
+controls.json,A.model.oneoff,1231.0,1231.0,yes
+controls.json,A.planted.share,0.14670014347202295,0.14670014347202295,yes
+controls.json,A.planted.low,0.0,0.0,yes
+controls.json,A.planted.high,0.3055555555555556,0.3055555555555556,yes
+controls.json,A.planted.share_both,0.0,0.0,yes
+controls.json,A.planted.empty_draws,0,0,yes
+controls.json,A.planted.count_mismatch,0,0,yes
+controls.json,A.planted.section_words,11194,11194,yes
+controls.json,A.planted.words,4050.0,4050.0,yes
+controls.json,A.planted.splits,39.0,39.0,yes
+controls.json,A.planted.local,6.0,6.0,yes
+controls.json,A.planted.oneoff,525.5,525.5,yes
+controls.json,A.flat.share,0.10901138801782473,0.10901138801782473,yes
+controls.json,A.flat.low,0.03571428571428571,0.03571428571428571,yes
+controls.json,A.flat.high,0.24468085106382978,0.24468085106382978,yes
+controls.json,A.flat.share_both,0.0,0.0,yes
+controls.json,A.flat.empty_draws,0,0,yes
+controls.json,A.flat.count_mismatch,0,0,yes
+controls.json,A.flat.section_words,11194,11194,yes
+controls.json,A.flat.words,4050.0,4050.0,yes
+controls.json,A.flat.splits,89.0,89.0,yes
+controls.json,A.flat.local,10.0,10.0,yes
+controls.json,A.flat.oneoff,1243.0,1243.0,yes
+controls.json,B.model.share,0.3150375939849624,0.3150375939849624,yes
+controls.json,B.model.low,0.06666666666666667,0.06666666666666667,yes
+controls.json,B.model.high,0.6162790697674418,0.6162790697674418,yes
+controls.json,B.model.share_both,0.03333333333333333,0.03333333333333333,yes
+controls.json,B.model.empty_draws,0,0,yes
+controls.json,B.model.count_mismatch,0,0,yes
+controls.json,B.model.section_words,23034,23034,yes
+controls.json,B.model.words,4144.0,4144.0,yes
+controls.json,B.model.splits,70.5,70.5,yes
+controls.json,B.model.local,22.0,22.0,yes
+controls.json,B.model.oneoff,923.5,923.5,yes
+controls.json,B.planted.share,0.5931712962962963,0.5931712962962963,yes
+controls.json,B.planted.low,0.17142857142857143,0.17142857142857143,yes
+controls.json,B.planted.high,0.8478260869565217,0.8478260869565217,yes
+controls.json,B.planted.share_both,0.11696306429548564,0.11696306429548564,yes
+controls.json,B.planted.empty_draws,0,0,yes
+controls.json,B.planted.count_mismatch,0,0,yes
+controls.json,B.planted.section_words,23034,23034,yes
+controls.json,B.planted.words,4144.0,4144.0,yes
+controls.json,B.planted.splits,36.0,36.0,yes
+controls.json,B.planted.local,21.0,21.0,yes
+controls.json,B.planted.oneoff,406.5,406.5,yes
+controls.json,B.flat.share,0.3272203947368421,0.3272203947368421,yes
+controls.json,B.flat.low,0.045454545454545456,0.045454545454545456,yes
+controls.json,B.flat.high,0.6071428571428571,0.6071428571428571,yes
+controls.json,B.flat.share_both,0.03194743400928968,0.03194743400928968,yes
+controls.json,B.flat.empty_draws,0,0,yes
+controls.json,B.flat.count_mismatch,0,0,yes
+controls.json,B.flat.section_words,23034,23034,yes
+controls.json,B.flat.words,4144.0,4144.0,yes
+controls.json,B.flat.splits,74.0,74.0,yes
+controls.json,B.flat.local,24.5,24.5,yes
+controls.json,B.flat.oneoff,939.0,939.0,yes
+controls.md,line 1,## T628 controls,## T628 controls,yes
+controls.md,line 3,1. Split one-off counts equal T592's `point` in every draw of every text: pass.,1. Split one-off counts equal T592's `point` in every draw of every text: pass.,yes
+controls.md,line 4,"2. Planted page-local text: share >= 1.5 x the model's in both sections: FAIL (A 1.24x, B 1.88x).","2. Planted page-local text: share >= 1.5 x the model's in both sections: FAIL (A 1.24x, B 1.88x).",yes
+controls.md,line 5,"3. Words shuffled across the section: within 10% of the model's: pass (A -7.8%, B +3.9%).","3. Words shuffled across the section: within 10% of the model's: pass (A -7.8%, B +3.9%).",yes
+controls.md,line 7 cell 1,Text,Text,yes
+controls.md,line 7 cell 2,Section,Section,yes
+controls.md,line 7 cell 3,Share with a local part,Share with a local part,yes
+controls.md,line 7 cell 4,Lowest,Lowest,yes
+controls.md,line 7 cell 5,Highest,Highest,yes
+controls.md,line 7 cell 6,Split one-offs,Split one-offs,yes
+controls.md,line 7 cell 7,With local part,With local part,yes
+controls.md,line 7 cell 8,One-offs,One-offs,yes
+controls.md,line 7 cell 9,Empty draws,Empty draws,yes
+controls.md,line 9 cell 1,model,model,yes
+controls.md,line 9 cell 2,A,A,yes
+controls.md,line 9 cell 3,11.8%,11.8%,yes
+controls.md,line 9 cell 4,2.2%,2.2%,yes
+controls.md,line 9 cell 5,22.8%,22.8%,yes
+controls.md,line 9 cell 6,91,91,yes
+controls.md,line 9 cell 7,10,10,yes
+controls.md,line 9 cell 8,1231,1231,yes
+controls.md,line 9 cell 9,0,0,yes
+controls.md,line 10 cell 1,model,model,yes
+controls.md,line 10 cell 2,B,B,yes
+controls.md,line 10 cell 3,31.5%,31.5%,yes
+controls.md,line 10 cell 4,6.7%,6.7%,yes
+controls.md,line 10 cell 5,61.6%,61.6%,yes
+controls.md,line 10 cell 6,70,70,yes
+controls.md,line 10 cell 7,22,22,yes
+controls.md,line 10 cell 8,924,924,yes
+controls.md,line 10 cell 9,0,0,yes
+controls.md,line 11 cell 1,planted,planted,yes
+controls.md,line 11 cell 2,A,A,yes
+controls.md,line 11 cell 3,14.7%,14.7%,yes
+controls.md,line 11 cell 4,0.0%,0.0%,yes
+controls.md,line 11 cell 5,30.6%,30.6%,yes
+controls.md,line 11 cell 6,39,39,yes
+controls.md,line 11 cell 7,6,6,yes
+controls.md,line 11 cell 8,526,526,yes
+controls.md,line 11 cell 9,0,0,yes
+controls.md,line 12 cell 1,planted,planted,yes
+controls.md,line 12 cell 2,B,B,yes
+controls.md,line 12 cell 3,59.3%,59.3%,yes
+controls.md,line 12 cell 4,17.1%,17.1%,yes
+controls.md,line 12 cell 5,84.8%,84.8%,yes
+controls.md,line 12 cell 6,36,36,yes
+controls.md,line 12 cell 7,21,21,yes
+controls.md,line 12 cell 8,406,406,yes
+controls.md,line 12 cell 9,0,0,yes
+controls.md,line 13 cell 1,flat,flat,yes
+controls.md,line 13 cell 2,A,A,yes
+controls.md,line 13 cell 3,10.9%,10.9%,yes
+controls.md,line 13 cell 4,3.6%,3.6%,yes
+controls.md,line 13 cell 5,24.5%,24.5%,yes
+controls.md,line 13 cell 6,89,89,yes
+controls.md,line 13 cell 7,10,10,yes
+controls.md,line 13 cell 8,1243,1243,yes
+controls.md,line 13 cell 9,0,0,yes
+controls.md,line 14 cell 1,flat,flat,yes
+controls.md,line 14 cell 2,B,B,yes
+controls.md,line 14 cell 3,32.7%,32.7%,yes
+controls.md,line 14 cell 4,4.5%,4.5%,yes
+controls.md,line 14 cell 5,60.7%,60.7%,yes
+controls.md,line 14 cell 6,74,74,yes
+controls.md,line 14 cell 7,24,24,yes
+controls.md,line 14 cell 8,939,939,yes
+controls.md,line 14 cell 9,0,0,yes
+controls.md,line 16,"Controls: FAILED, the Voynich is not scored.","Controls: FAILED, the Voynich is not scored.",yes
+explore.md,line 1,## T628 exploratory (after the planted control failed; the Voynich is not scored),## T628 exploratory (after the planted control failed; the Voynich is not scored),yes
+explore.md,line 3 cell 1,Text,Text,yes
+explore.md,line 3 cell 2,Section,Section,yes
+explore.md,line 3 cell 3,Share with a local part,Share with a local part,yes
+explore.md,line 3 cell 4,Lowest,Lowest,yes
+explore.md,line 3 cell 5,Highest,Highest,yes
+explore.md,line 3 cell 6,Split one-offs,Split one-offs,yes
+explore.md,line 3 cell 7,With local part,With local part,yes
+explore.md,line 3 cell 8,Ratio to model,Ratio to model,yes
+explore.md,line 5 cell 1,model,model,yes
+explore.md,line 5 cell 2,A,A,yes
+explore.md,line 5 cell 3,11.8%,11.8%,yes
+explore.md,line 5 cell 4,2.2%,2.2%,yes
+explore.md,line 5 cell 5,22.8%,22.8%,yes
+explore.md,line 5 cell 6,91,91,yes
+explore.md,line 5 cell 7,10,10,yes
+explore.md,line 5 cell 8,1.00,1.00,yes
+explore.md,line 6 cell 1,strong plant k30,strong plant k30,yes
+explore.md,line 6 cell 2,A,A,yes
+explore.md,line 6 cell 3,0.0%,0.0%,yes
+explore.md,line 6 cell 4,0.0%,0.0%,yes
+explore.md,line 6 cell 5,50.0%,50.0%,yes
+explore.md,line 6 cell 6,3,3,yes
+explore.md,line 6 cell 7,0,0,yes
+explore.md,line 6 cell 8,0.00,0.00,yes
+explore.md,line 7 cell 1,model,model,yes
+explore.md,line 7 cell 2,B,B,yes
+explore.md,line 7 cell 3,31.5%,31.5%,yes
+explore.md,line 7 cell 4,6.7%,6.7%,yes
+explore.md,line 7 cell 5,61.6%,61.6%,yes
+explore.md,line 7 cell 6,70,70,yes
+explore.md,line 7 cell 7,22,22,yes
+explore.md,line 7 cell 8,1.00,1.00,yes
+explore.md,line 8 cell 1,strong plant k30,strong plant k30,yes
+explore.md,line 8 cell 2,B,B,yes
+explore.md,line 8 cell 3,0.0%,0.0%,yes
+explore.md,line 8 cell 4,0.0%,0.0%,yes
+explore.md,line 8 cell 5,100.0%,100.0%,yes
+explore.md,line 8 cell 6,2,2,yes
+explore.md,line 8 cell 7,0,0,yes
+explore.md,line 8 cell 8,0.00,0.00,yes
+F704,"planted reaches, A",1.24x,1.24x,yes
+F704,"planted reaches, B",1.88x,1.88x,yes
+F704,planted needed,1.5x,1.5x,yes
+F704,"model share range between draws, A",2-23%,2-23%,yes
+F704,"model share range between draws, B",7-62%,7-62%,yes
+F704,"split one-offs under the plant, A",91 to 39,91 to 39,yes
+F704,"model share, A",11.8%,11.8%,yes
+F704,"model share, B",31.5%,31.5%,yes
+F704,"planted share, A",14.7%,14.7%,yes
+F704,"planted share, B",59.3%,59.3%,yes
+F704,"words shuffled against model, A",-7.8%,-7.8%,yes
+F704,"words shuffled against model, B",+3.9%,+3.9%,yes
+F704,split counts equal T592's point in every draw,yes,yes,yes
+F704,Voynich not scored,yes,yes,yes
+F704,"model split one-offs, B and A",about 70-90,70.5 and 91.0,yes
+t628.svg,all lines but the host in the footnote,750e7ea978450112,750e7ea978450112,yes
