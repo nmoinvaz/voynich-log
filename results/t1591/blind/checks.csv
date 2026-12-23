@@ -1,0 +1,15 @@
+name,T614,recount,tolerance,pass
+control1_share_pct,6.0,4.50,8.97,pass
+control2_share_pct,49.5,12.00,16.92,FAIL
+permuted_rho_sd,0.23,0.2364,0.0259,pass
+permuted_rho_p95,0.38,0.3884,0.0841,pass
+plant_median_rho,0.4,0.2299,0.0542,FAIL
+plant_p05_rho,0.13,0.0428,0.1343,pass
+plant_p95_rho,0.58,0.4382,0.1355,FAIL
+t600_plant_median_rho,0.62,0.4364,0.1208,FAIL
+hand1_rho,-0.14,0.0091,0.1927,pass
+page_shuffles,200,200,0,pass
+plants,200,200,0,pass
+gate1_2_to_8_pct_passes,yes,yes,exact,pass
+gate2_80_pct_fails,yes,yes,exact,pass
+call_control_failed,yes,yes,exact,pass
