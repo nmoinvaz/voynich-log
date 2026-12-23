@@ -26,7 +26,7 @@ The extra `exit 0` line in the old `run.log` is not printed by the script.
 | Number (F432) | Logged | Replayed | Match |
 |---|---:|---:|---|
 | ZL A, last JS | .378 | .378 | yes |
-| ZL A, last null | .365 | .364 | NO |
+| ZL A, last null | .365 | .3645130243 | yes |
 | ZL A, last p | .036 | .036 | yes |
 | ZL A, first p | .002 | .002 | yes |
 | ZL B, last JS | .268 | .268 | yes |
@@ -101,3 +101,9 @@ The extra `exit 0` line in the old `run.log` is not printed by the script.
 The T1024 row in `tasks.csv` (and the issue) describes F432 as "a closing register in paragraph-last lines".
 F432 and `t408.md` say the opposite: status undecided in A and B, and "there is no matching closing register".
 The replay supports that the numbers reproduce, not that a closing register exists.
+
+## Extra digits
+
+The table prints the ZL A last-line null as 0.3645, which cannot be rounded to F432's three places either way.
+`scripts/t1024_t408_last_lines_sized.py` is a sed copy that changes one format field (`{ln_:.4f}` to `{ln_:.10f}`).
+Rerun with the same arguments and output `results/t1024/replay/t408_digits.md` (exit code 0), it gives 0.3645130243, so .365 is right.
