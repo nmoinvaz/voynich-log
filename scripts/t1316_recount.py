@@ -8,38 +8,70 @@ FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 SEED, DRAWS, BOOTS = 1316, 100, 500
 
 
-def words(text):
+# False is the blind first-pass reading, True the convention in the reviewed code.
+NAMES = ("letters_only", "glyph_units", "at_opens", "tilde_joins", "run_on", "no_rosettes",
+         "rank_bounds")
+GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
+
+
+def words(text, opt):
     text = re.sub(r"<![^>]*>", "", text)
-    text = re.sub(r"<[-~]>", ".", text)
+    text = re.sub(r"<->" if opt["tilde_joins"] else r"<[-~]>", ".", text)
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
     text = re.sub(r"@(\d+);", lambda m: chr(0xE000 + int(m[1])), text)
     text = re.sub(r"[{}\s]", "", text)
-    return [w for w in re.split(r"[.,]", text) if w]
+    out = [w for w in re.split(r"[.,]", text) if w]
+    if opt["letters_only"]:
+        out = [w for w in out if re.fullmatch(r"[a-z]+", w)]
+    if opt["glyph_units"]:
+        out = [tuple(GLYPH.findall(w)) if re.fullmatch(r"[a-z]+", w) else tuple(w) for w in out]
+    return out
 
 
-def paragraphs(path):
-    """(language, lines) per paragraph."""
-    out, lang, cur = [], None, None
+def paragraphs(path, group, opt):
+    """Paragraphs of at least two lines, built from the lines whose page language is in group."""
+    out, lang, cur = [], {}, []
+    page, inside = None, False
+
+    def close():
+        nonlocal cur
+        if len(cur) >= 2:
+            out.append(cur)
+        cur = []
+
     for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
         head = re.match(r"<(f\w+)>\s", raw)
         if head:
+            page = head[1]
             m = re.search(r"\$L=(\w)", raw)
-            lang, cur = (m[1] if m else None), None
+            lang[page] = m[1] if m else None
+            if opt["no_rosettes"] and not re.fullmatch(r"f\d+[rv]\d?", page):
+                lang[page] = None
+            if not opt["run_on"]:
+                close()
+                inside = False
             continue
-        m = re.match(r"<f\w+\.\w+,.(\w)\w*(?:;\w)?>\s+(.*)", raw)
-        if not m or m[1] != "P":
+        m = re.match(r"<f\w+\.\w+,(.)(\w)\w*(?:;\w)?>\s+(.*)", raw)
+        if not m or m[2] != "P" or lang.get(page) not in ("A", "B") or lang[page] not in group:
             continue
-        text = m[2]
-        if "<%>" in text:
-            cur = []
-            out.append((lang, cur))
-        if cur is None:
+        text = m[3]
+        ws = words(text, opt)
+        if opt["run_on"] and not ws:
             continue
-        cur.append(words(text))
+        opens = "<%>" in text or (opt["at_opens"] and m[1] == "@")
+        if opens:
+            close()
+        if not opt["run_on"]:
+            inside = inside or opens
+            if not inside:
+                continue
+        cur.append(ws)
         if "<$>" in text:
-            cur = None
-    return [(l, p) for l, p in out if len(p) >= 2]
+            close()
+            inside = False
+    close()
+    return out
 
 
 @lru_cache(maxsize=None)
@@ -123,7 +155,7 @@ def cov(x, y):
     return sum((a - mx) * (b - my) for a, b in zip(x, y)) / (len(x) - 1)
 
 
-def row(stat, rng):
+def row(stat, rng, opt):
     obs = [sum(s[0][c] for s in stat) for c in (0, 1)]
     totals = [[sum(s[1][k][c] for s in stat) for k in range(DRAWS)] for c in (0, 1)]
     exp = [mean(t) for t in totals]
@@ -147,21 +179,23 @@ def row(stat, rng):
     for name, q in (("lo", 0.025), ("hi", 0.975)):
         qs = [quantile(s, q) for s in again]
         res[name] = quantile(boots, q)
+        if opt["rank_bounds"]:
+            res[name] = boots[int(q * BOOTS) - (name == "hi")]
         res["se_" + name] = math.sqrt(cov(qs, qs) + se_D ** 2)
     return res
 
 
-def run():
+def run(opt, tags=("ZL", "IT"), groups=("A+B", "A", "B")):
     out = {}
-    for tag, name in FILES.items():
-        rng = random.Random(f"{SEED}-{tag}")
-        stat = [(l, stats(p, rng)) for l, p in paragraphs(DATA / name) if l in ("A", "B")]
-        for group in ("A+B", "A", "B"):
-            sel = [s for l, s in stat if l in group]
-            out[f"{tag} {group}"] = row(sel, random.Random(f"{SEED}-{tag}-{group}"))
+    for tag in tags:
+        for group in groups:
+            rng = random.Random(f"{SEED}-{tag}-{group}")
+            stat = [stats(p, rng) for p in paragraphs(DATA / FILES[tag], group, opt)]
+            out[f"{tag} {group}"] = row(stat, rng, opt)
     return out
 
 
 if __name__ == "__main__":
-    json.dump(run(), sys.stdout, indent=1, sort_keys=True)
+    opt = dict.fromkeys(NAMES, "--reviewed" in sys.argv)
+    json.dump(run(opt), sys.stdout, indent=1, sort_keys=True)
     print()
