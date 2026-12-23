@@ -1,0 +1,8 @@
+step,blind_reading,reviewed_convention,source,effect
+verse length,3 to 25 words (chosen from the reported counts),3 to 25 words,scripts/t138_141.py:36,none
+Hebrew source,dl/bible/Hebrew.xml (the OSHB text cannot give 2460 verses),dl/bible/Hebrew.xml,scripts/t138_141.py:30,OSHB gives 2527 verses and is not judged
+pages,none; all verses one stream,pages of 30 verses; no pair crosses a page,scripts/t106_verse.py:12,across pairs drop from 2509 and 2459 to one fewer per page
+first and last info,"I(edge letter; is first or is last) over the flag entropy, minus 200 shuffles","I(place first/middle/last; edge letter) over the letter entropy, no shuffles",scripts/t101_104.py:edge_info,"large: blind 3.4/3.2 and 1.7/2.4 percent; reviewed rule gives the logged values"
+within-pair sample,all within pairs,random sample of within pairs as large as the across set (seed 1),scripts/mx.py:retention,kept shares become draw-based with a wide spread
+coupling null,mean of 200 shuffles,mean of 5 shuffles (seeds 0 to 4) for each pair set,scripts/mx.py:pair_excess,adds draw noise to kept shares
+8-word cuts,"lines of 8, short tail dropped","lines of 8 in pages of 30 lines, tail kept; no pair crosses a page",scripts/mx.py:cut_text,small

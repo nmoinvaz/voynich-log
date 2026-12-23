@@ -1,0 +1,33 @@
+name,file_line,T140,recount,tolerance,deciding,pass
+Latin verses (report),results/t138_141.md:27,2510,2510,0,yes,pass
+Latin verses (F138),findings.csv:F138,2510,2510,0,yes,pass
+Latin first_info (report),results/t138_141.md:27,0.7,0.685,last digit,yes,pass
+Latin first_info (F138),findings.csv:F138,0.7,0.685,last digit,yes,pass
+Latin last_info (report),results/t138_141.md:27,0.6,0.567,last digit,yes,pass
+Latin last_info (F138),findings.csv:F138,0.6,0.567,last digit,yes,pass
+Latin kept (report),results/t138_141.md:27,22,15.60,65.35,yes,pass
+Latin kept (F138),findings.csv:F138,22,15.60,65.35,yes,pass
+Latin cuts_kept (report),results/t138_141.md:27,164,127.79,147.51,yes,pass
+Latin cuts_kept (F138),findings.csv:F138,164,127.79,147.51,yes,pass
+Hebrew verses (report),results/t138_141.md:28,2460,2460,0,yes,pass
+Hebrew verses (F138),findings.csv:F138,2460,2460,0,yes,pass
+Hebrew first_info (report),results/t138_141.md:28,0.6,0.554,last digit,yes,pass
+Hebrew first_info (F138),findings.csv:F138,0.6,0.554,last digit,yes,pass
+Hebrew last_info (report),results/t138_141.md:28,0.6,0.643,last digit,yes,pass
+Hebrew last_info (F138),findings.csv:F138,0.6,0.643,last digit,yes,pass
+Hebrew kept (report),results/t138_141.md:28,17,27.83,72.96,yes,pass
+Hebrew kept (F138),findings.csv:F138,17,27.83,72.96,yes,pass
+Hebrew cuts_kept (report),results/t138_141.md:28,71,50.15,1956.40,yes,pass
+Hebrew cuts_kept (F138),findings.csv:F138,71,50.15,1956.40,yes,pass
+"Latin kept (reviewed seeds, exploratory)",results/t138_141.md:27,22,21.93,last digit,no,pass
+"Latin kept (mean of 1000 draws, exploratory)",results/t138_141.md:27,22,26.54,last digit,no,-
+"Latin cuts_kept (reviewed seeds, exploratory)",results/t138_141.md:27,164,163.62,last digit,no,pass
+"Latin cuts_kept (mean of 1000 draws, exploratory)",results/t138_141.md:27,164,122.10,last digit,no,-
+"Hebrew kept (reviewed seeds, exploratory)",results/t138_141.md:28,17,16.97,last digit,no,pass
+"Hebrew kept (mean of 1000 draws, exploratory)",results/t138_141.md:28,17,26.41,last digit,no,-
+"Hebrew cuts_kept (reviewed seeds, exploratory)",results/t138_141.md:28,71,71.26,last digit,no,pass
+"Hebrew cuts_kept (mean of 1000 draws, exploratory)",results/t138_141.md:28,71,91.82,last digit,no,-
+kept <= 30% in either,results/t138_141.md:27,True,True,gate,yes,pass
+last info >= 1.0% in either,results/t138_141.md:27,False,False,gate,yes,pass
+kept >= 60% in both,results/t138_141.md:27,False,False,gate,yes,pass
+call,findings.csv:F138,undecided,undecided,0,yes,pass
