@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 278, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 130, in fixture
+    check(isclose(avg, expectation([2, 3, 1], m)+(fault == "exchange")), "exact expectation")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: exact expectation

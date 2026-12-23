@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 278, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 135, in fixture
+    check([decision(high, high, high), decision(high, high, touch), decision(touch, touch, high)]
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          == ["line-level", "mixed", "single gaps"], "decision boundaries")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: decision boundaries

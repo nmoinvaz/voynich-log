@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 278, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t735_lines.py", line 133, in fixture
+    check(isclose(mh([(4, 2, 1, 3), (1, 1, 1, 2 if fault != "odds" else 1)])[0], 4), "known MH")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1175/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: known MH
