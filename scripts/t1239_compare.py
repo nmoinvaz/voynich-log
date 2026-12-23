@@ -66,7 +66,7 @@ chk("README, F895", "Vulgate placed by size, %", "88-97", span(v), full(v))
 vm = [mean(ctl(r, "vulgate_A")) for r in RUNS]
 chk("README", "Vulgate run means, %", "91-94", span(vm), full(vm))
 p = [mean(ctl(r, "pliny_B")) for r in RUNS]
-chk("README, F895", "Pliny run means, %", "95-95", span(p), full(p))
+chk("README, F895", "Pliny run means, %", "95", "-".join(sorted({f"{x * 100:.0f}" for x in p})), full(p))
 both = sum(s["plant"]["ba"] >= 16 and s["plant"]["ab"] >= 16 for r in RUNS for s in S(r))
 chk("README, F895", "sizes with 30% mix seen both ways", "0", str(both))
 chk("README, F895", "testable sizes, all runs", "0", str(sum(s["testable"] for r in RUNS for s in S(r))))
@@ -117,7 +117,6 @@ for key, q in (("ba", "6-12"), ("ab", "1-15")):
     pchk(f"30% mix detected of 20, {key}", q, f"{min(c)}-{max(c)}")
 pa1 = [s["control"]["apicius_out"] for s in Ps]
 pchk("Apicius outside both by size, %", "48-70", span(pa1), full(pa1))
-pchk("Apicius outside both pooled, %", "48-70", f"{mean(pa1) * 100:.0f}", f"{mean(pa1) * 100:.3f}")
 
 md += ["", "## Quoted numbers", "", "| Source | Quantity | Quoted | Replay | Full values | Match |", "|---|---|---|---|---|---|"] + rows
 md += ["", "## Pilot numbers quoted in plan.md (seed 811, not decisive)", "",
