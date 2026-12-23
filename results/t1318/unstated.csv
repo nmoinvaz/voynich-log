@@ -1,0 +1,11 @@
+step,reviewed code's convention,blind reading,"effect on R within page (A, B)"
+ending,"hard-EM cut, 30 passes, add .1 to counts, ties to the shorter beginning; top 40 per side, rest OTHER","soft EM, 50 passes (also last 1 and last 2 letters)","reviewed .0492, .0492; soft .0763, .0901; last1 .0010, .0087; last2 .0317, .0434"
+glyphs,cth ckh cph cfh ch sh are one glyph each,each EVA letter,"letters: .0518, .0471; dropped 5.1%, 4.3%"
+one-glyph word,"all beginning, ending EMPTY",all ending,inside the split row; not varied alone
+unreadable word,"removed before pairing, so its neighbors pair",breaks the pair,"breaks: .0489, .0496"
+apostrophe,word dropped,apostrophe removed,"removed: .0488, .0495"
+loci,"paragraph loci only, Currier $L from the page header",same,none
+readings and spaces,first alternative; comma and <-> break words,same,none
+near-copy,"identical or one glyph edit, on compound glyphs",one EVA-letter edit,see glyphs row
+within-word link,MI of cut beginning and ending; endings shuffled among all words of the page,same,none
+draws,"20 shuffles per value, seed 368, one generator across all texts in order","200 shuffles, seed 1318","20 draws with seed 1318: .0487, .0489"
