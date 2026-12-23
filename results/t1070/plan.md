@@ -60,3 +60,10 @@ The full replay is about 130 scored runs and base texts, so about 3 min of one p
 - Decisive: the verdict, the controls, singletons, types, misses and legality per v on A and held-out B, the chosen v,
   the landing shares, the failed run's control result and illegal count, and the saved texts.
 - Not decisive: the graph's host footnote and drawing style from the shared `data_graphs.py`, which changed after T514.
+
+## Amendment after the first run
+
+The first run's `prefix_diag` imported the fixed `t514_pen_slips`: `mx` puts its own folder first on the path, so
+`PYTHONPATH=scripts` beat the pre-fix copy, and it reported 0 illegal slips. This is a wrapper error. All other outputs
+of that run had been compared. `scripts/t1070_prefix.sh` now takes the whole `scripts/` tree of b8495298 and runs both
+prefix steps from it, without `PYTHONPATH`. It replaces the two prefix rows above. No rule or comparison changes.
