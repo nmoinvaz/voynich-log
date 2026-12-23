@@ -1,4 +1,7 @@
-"""Recount of T619 from its stated rule. Usage: t1265_count.py IVTFF_DIR OUT_DIR"""
+"""Recount of T619. Usage: t1265_count.py IVTFF_DIR OUT_DIR [--blind]
+
+--blind uses the parse steps fixed in plan.md before any count. The default uses the conventions
+of the reviewed code for the steps the T619 plan leaves open."""
 import bisect
 import csv
 import math
@@ -16,50 +19,60 @@ CONTROL_DRAWS = 400
 SEED = 1265
 
 
-def parse(path):
-    """Yield (page, section, segments) per paragraph locus; segments are joined by '.' only."""
-    page, section = None, "?"
-    with open(path, encoding="utf-8", errors="replace") as f:
+BLIND = dict(comma="break", tilde="break", frame="one", nolang="keep", pages="all")
+CODE = dict(comma="space", tilde="join", frame="all", nolang="drop", pages="numbered")
+
+
+def parse(path, conv):
+    """Yield (page, section, [(word, linked to previous retained word)]) per paragraph locus."""
+    name = r"f\d+[rv]\d?" if conv["pages"] == "numbered" else r"f\w+"
+    languages = {}
+    with open(path, encoding="utf-8") as f:
         for raw in f:
-            head = re.match(r"<(f\w+)>\s+(.*)", raw)
+            head = re.match(rf"<({name})>\s+(.*)", raw)
             if head:
-                page = head.group(1)
-                lang = re.search(r"\$L=(\w)", head.group(2))
-                section = lang.group(1) if lang else "?"
+                lang = re.search(r"\$L=([AB])", head.group(2))
+                if lang:
+                    languages[head.group(1)] = lang.group(1)
                 continue
-            locus = re.match(r"<f\w+\.\w+,.(\w)\w*(?:;\w)?>\s*(.*)", raw)
-            if not locus or locus.group(1) != "P":
+            locus = re.match(rf"<({name})\.\w+,[^>]?P\w?(?:;\w)?>\s*(.*)", raw)
+            if not locus:
                 continue
-            text = locus.group(2).strip()
-            text = re.sub(r"<[-~]>", ",", text)
-            text = re.sub(r"<[^>]*>", "", text)
-            text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-            text = text.replace("{", "").replace("}", "")
-            yield page, section, [seg.split(",") for seg in text.split(".")]
-
-
-def slots(path):
-    records, lines = [], 0
-    for page, section, segments in parse(path):
-        # (word, linked to the previous retained word by ordinary spaces only)
-        words, linked = [], True
-        for i, segment in enumerate(segments):
-            for j, word in enumerate(segment):
-                if j:
+            page = locus.group(1)
+            if page not in languages and conv["nolang"] == "drop":
+                continue
+            text = re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]", r"\1", locus.group(2).strip())
+            text = text.replace("<->", "|")
+            if conv["tilde"] == "break":
+                text = text.replace("<~>", "|")
+            text = re.sub(r"<[^>]*>", "", text).replace("{", "").replace("}", "")
+            text = text.replace(",", "." if conv["comma"] == "space" else "|")
+            words, linked = [], True
+            for token in re.split(r"([.|])", text):
+                if token == "|":
                     linked = False
-                if re.fullmatch("[a-z]+", word):
-                    words.append((word, linked))
+                elif re.fullmatch("[a-z]+", token):
+                    words.append((token, linked))
                     linked = True
-        if not words:
-            continue
+            if words:
+                yield page, languages.get(page, "?"), words
+
+
+def slots(path, conv=CODE):
+    records, lines = [], 0
+    for page, section, words in parse(path, conv):
         lines += 1
         share = Fraction(sum(w.startswith("q") for w, _ in words), len(words))
         for (word, _), (following, ok) in zip(words, words[1:]):
             if not ok:
                 continue
             found = [m.start() for m in re.finditer("(?=[cs]h)", word)]
-            for at in found:
-                records.append((word[:at] + "*" + word[at + 1:], section, page, share,
+            for index, at in enumerate(found):
+                if conv["frame"] == "all":
+                    frame = (re.sub("[cs]h", "*h", word), index)
+                else:
+                    frame = word[:at] + "*" + word[at + 1:]
+                records.append((frame, section, page, share,
                                 word[at] == "s", following[0] == "q", len(found) == 1))
     return records, lines
 
@@ -143,17 +156,39 @@ def controls(records, rng):
     return passes
 
 
-def main(data, out):
-    rows, control_rows = [], []
+def controls_619(records, mutate=False):
+    """The 20 seeded draws as the reviewed code orders them: one shuffle, pair plant, register plant."""
+    marks = [r[4] for r in records]
+    rng = random.Random(619)
+    passes = [0, 0, 0]
+    for _ in range(20):
+        base = shuffle_within(records, marks, 1, rng)
+        passes[2] += abs(stat(tabulate(records, base, 2))[2]) < 3
+        pair = [m or (r[5] and rng.random() < .35) for r, m in zip(records, base)]
+        passes[0] += stat(tabulate(records, base if mutate else pair, 2))[2] >= 3
+        register = [m or (r[3] >= Fraction(1, 5) and rng.random() < .65)
+                    for r, m in zip(records, base)]
+        passes[1] += (stat(tabulate(records, register, 1))[2] >= 3
+                      and abs(stat(tabulate(records, register, 2))[2]) < 3)
+    return passes
+
+
+def rows_for(records, match):
+    single = [r for r in records if r[6]]
+    pools = (("all", records), ("single", single)) if match == 0 else (("single", single),)
+    for pool, subset in pools:
+        groups = tabulate(subset, [r[4] for r in subset], match)
+        yield pool, groups
+
+
+def main(data, out, conv):
+    rows, control_rows, seeded = [], [], []
     for name, filename in FILES:
-        records, lines = slots(os.path.join(data, filename))
+        records, lines = slots(os.path.join(data, filename), conv)
         single = [r for r in records if r[6]]
         print(name, "lines", lines, "slots", len(records), "single", len(single), flush=True)
         for match, label in enumerate(MATCHES):
-            for pool, subset in (("all", records), ("single", single)):
-                if pool == "all" and match:
-                    continue
-                groups = tabulate(subset, [r[4] for r in subset], match)
+            for pool, groups in rows_for(records, match):
                 gap, sd, z = stat(groups)
                 z_mc = monte_carlo(groups, random.Random(SEED))
                 rows.append([name, label, pool, sum(a + b for a, b, _, _ in groups), len(groups),
@@ -162,10 +197,14 @@ def main(data, out):
         passes = controls(single, random.Random(SEED))
         control_rows.append([name, CONTROL_DRAWS] + passes)
         print(name, "controls", passes, flush=True)
+        for mutate in (False, True):
+            seeded.append([name, "drop-pair" if mutate else "none"] + controls_619(single, mutate))
+            print(seeded[-1], flush=True)
     os.makedirs(out, exist_ok=True)
     for filename, header, body in (
             ("counts.csv", "reading match pool slots groups gap sd z z_mc", rows),
-            ("controls.csv", "reading draws pair register shuffled", control_rows)):
+            ("controls.csv", "reading draws pair register shuffled", control_rows),
+            ("controls_seed619.csv", "reading mutation pair register shuffled", seeded)):
         with open(os.path.join(out, filename), "w", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
             writer.writerow(header.split())
@@ -173,4 +212,4 @@ def main(data, out):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], BLIND if "--blind" in sys.argv else CODE)

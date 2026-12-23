@@ -1,0 +1,11 @@
+step,reviewed_convention,recount_blind_choice,code,effect
+comma (uncertain space),read as an ordinary space; the link holds,comma breaks the link,scripts/t328_gap_junction.py:20,"ZL3b Frame: slots 9691->9131, gap 11.496->11.409; ZL3b Frame + section: slots 9056->8511, gap 11.351->11.154; ZL3b Frame + section + q: slots 5623->5239, gap 8.192->7.930; ZL3b Frame + page + q: slots 1218->1113, gap 8.264->7.346"
+<~> mark,"deleted, so the two sides join into one word",a break between two words,scripts/t328_gap_junction.py:20,"ZL3b Frame: slots 9691->9693, gap 11.496->11.493; ZL3b Frame + section: slots 9056->9058, gap 11.351->11.348; ZL3b Frame + section + q: slots 5623->5629, gap 8.192->8.158"
+twin frame,"every ch/sh in the word masked, plus the slot index",only the slot itself masked,scripts/t383_context.py:63,"ZL3b Frame: slots 9691->9653, gap 11.496->11.504; IT2a Frame: slots 9661->9626, gap 11.235->11.220"
+lines without Currier $L,dropped,kept as their own section,scripts/t328_gap_junction.py:25,"ZL3b Frame: slots 9691->9833, gap 11.496->11.496; ZL3b Frame + section: slots 9056->9101, gap 11.351->11.409; ZL3b Frame + section + q: slots 5623->5641, gap 8.192->8.185; ZL3b Frame + page + q: slots 1218->1226, gap 8.264->8.329; IT2a Frame: slots 9661->9808, gap 11.235->11.227; IT2a Frame + section: slots 8970->9011, gap 10.863->10.905; IT2a Frame + section + q: slots 5668->5683, gap 7.969->7.969; IT2a Frame + page + q: slots 1295->1301, gap 6.652->6.735"
+page names,only f<number><r|v> names,every page name,scripts/t328_gap_junction.py:16,"ZL3b Frame: slots 9691->9696, gap 11.496->11.506; ZL3b Frame + section: slots 9056->9060, gap 11.351->11.359; ZL3b Frame + section + q: slots 5623->5625, gap 8.192->8.188"
+Currier section,"page variable $L, A or B",same,scripts/t328_gap_junction.py:18,none
+locus types,paragraph loci only,same,scripts/t328_gap_junction.py:19,none
+glyphs,"cth, ckh, cph, cfh, ch, sh are single glyphs",single letters; only changes how the slot index is counted,scripts/song_check.py:22,none
+line q share and sh/ch plants,share over retained words; plants are Bernoulli draws,same,scripts/t619_plume.py:67,none
+control draw order,"one shuffle per repeat, shared by both plants; 20 draws",shared shuffle; 400 draws from seed 1265,scripts/t619_plume.py:93,counts per 20 agree within tolerance; seed 619 gives T619's counts exactly
