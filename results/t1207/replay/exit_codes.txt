@@ -1,0 +1,9 @@
+screen exit=0 seconds=0 t658_screen.py 
+original exit=1 seconds=4 t658_pairs.py --original
+amended exit=0 seconds=4 t658_pairs.py 
+mutate-self exit=1 seconds=1 t658_screen.py --mutate=self
+mutate-bh exit=1 seconds=0 t658_pairs.py --mutate=bh
+mutate-reverse exit=1 seconds=0 t658_pairs.py --mutate=reverse
+mutate-target exit=1 seconds=1 t658_pairs.py --mutate=target
+mutate-cutoff exit=1 seconds=1 t658_pairs.py --mutate=cutoff
+mutate-tie exit=1 seconds=0 t658_pairs.py --mutate=tie

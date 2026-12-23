@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_screen.py", line 70, in <module>
+    fixture("--mutate=self" in sys.argv)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_screen.py", line 57, in fixture
+    raise ValueError("eligibility mean differs from enumeration")
+ValueError: eligibility mean differs from enumeration

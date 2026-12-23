@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 364, in <module>
+    main(Path(sys.argv[1]), Path(sys.argv[4]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         next((s.split("=")[1] for s in sys.argv if s.startswith("--mutate=")), ""))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 346, in main
+    passed = calibration(blind, ref, expected, mutation, diagnostic)
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 193, in calibration
+    obs = validate(base, text, targets, mutation)
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 160, in validate
+    raise ValueError("planted count differs")
+ValueError: planted count differs

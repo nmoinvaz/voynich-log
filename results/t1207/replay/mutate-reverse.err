@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 364, in <module>
+    main(Path(sys.argv[1]), Path(sys.argv[4]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         next((s.split("=")[1] for s in sys.argv if s.startswith("--mutate=")), ""))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1207/scripts/t658_pairs.py", line 343, in main
+    raise ValueError("q above ch baseline differs")
+ValueError: q above ch baseline differs
