@@ -23,7 +23,7 @@ process. Data: ZL3b-n.txt (primary) and IT2a-n.txt. Their sha256 go into the out
 1. Page header `<fN>` sets the page. Lines `<page.n,XTt>` are loci; X is the locator, Tt the type.
 2. Keep type P loci only. Other loci between them do not break a paragraph.
 3. A paragraph starts at a line with `<%>`, ends after a line with `<$>`, and ends at a page change.
-4. Remove `<!...>` comments, `<%>`, `<$>`. `<->` is a stem gap. `<~>` is a plain word break.
+4. Remove `<!...>` comments, `<@H=..>` hand tags, `<%>`, `<$>`. `<->` is a stem gap. `<~>` is a plain word break.
 5. `[a:b]` keeps the first reading. Braces are dropped, their content kept. `'` is dropped. `@nnn;`
    is one glyph.
 6. `.` and `,` both split words.
