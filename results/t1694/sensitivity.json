@@ -1,0 +1,94 @@
+{
+ "GC2a literal word type": {
+  "copies": 1000,
+  "counts": {
+   "strata": 1081,
+   "strata_that_can_vary": 126,
+   "units": 1815,
+   "units_in_those": 503
+  },
+  "excess_for_need": 0.05720762047934895,
+  "expected_excess": 0.04,
+  "largest_possible_expected_excess": 0.18775834413735043,
+  "need": 970,
+  "null_mean": 0.10414301235774365,
+  "null_q99_excess": 0.03239111081041798,
+  "null_sd": 0.013813337152541726,
+  "pass": false,
+  "passed": 713,
+  "planted_excess_max": 0.09442144059005542,
+  "planted_excess_median": 0.04172672549941053,
+  "planted_excess_min": -0.001019268401702772,
+  "target_excess": 0.04,
+  "theta": 0.5121326937981117
+ },
+ "GC2a no position third": {
+  "copies": 1000,
+  "counts": {
+   "strata": 674,
+   "strata_that_can_vary": 138,
+   "units": 1758,
+   "units_in_those": 816
+  },
+  "excess_for_need": 0.06934194174760211,
+  "expected_excess": 0.04,
+  "largest_possible_expected_excess": 0.28864287946969336,
+  "need": 970,
+  "null_mean": 0.10793342815155947,
+  "null_q99_excess": 0.039102126894651465,
+  "null_sd": 0.016525147485924745,
+  "pass": false,
+  "passed": 511,
+  "planted_excess_max": 0.09101145075541923,
+  "planted_excess_median": 0.03923092292857057,
+  "planted_excess_min": -0.005501975872222828,
+  "target_excess": 0.04,
+  "theta": 0.37059685877853255
+ },
+ "IT2a literal word type": {
+  "copies": 1000,
+  "counts": {
+   "strata": 1219,
+   "strata_that_can_vary": 131,
+   "units": 2027,
+   "units_in_those": 558
+  },
+  "excess_for_need": 0.052313596488908466,
+  "expected_excess": 0.04000000000000001,
+  "largest_possible_expected_excess": 0.18097676623189957,
+  "need": 970,
+  "null_mean": 0.12369213914771804,
+  "null_q99_excess": 0.02916566822248645,
+  "null_sd": 0.012659551578752306,
+  "pass": false,
+  "passed": 803,
+  "planted_excess_max": 0.07833876306756843,
+  "planted_excess_median": 0.04166343558556279,
+  "planted_excess_min": -0.001260775577981016,
+  "target_excess": 0.04,
+  "theta": 0.5421518805211069
+ },
+ "IT2a no position third": {
+  "copies": 1000,
+  "counts": {
+   "strata": 768,
+   "strata_that_can_vary": 150,
+   "units": 1967,
+   "units_in_those": 923
+  },
+  "excess_for_need": 0.06334423767174896,
+  "expected_excess": 0.04,
+  "largest_possible_expected_excess": 0.28828666389275975,
+  "need": 970,
+  "null_mean": 0.12538599761929883,
+  "null_q99_excess": 0.03547558561549377,
+  "null_sd": 0.015102536535667616,
+  "pass": false,
+  "passed": 625,
+  "planted_excess_max": 0.08888202886496635,
+  "planted_excess_median": 0.04002229627612894,
+  "planted_excess_min": -0.004290725652073085,
+  "target_excess": 0.04,
+  "theta": 0.3769716381361067
+ }
+}
