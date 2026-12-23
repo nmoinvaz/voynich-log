@@ -1,6 +1,7 @@
 """Recount the eight measures for T046 and T047 (issue #1139).
 
-Usage: t1536_recount.py DL CACHE OUTDIR
+Usage: t1536_recount.py DL CACHE OUTDIR [NORM]
+NORM is the normalization of the ten tested Bibles: NFD (the reviewed code, default) or NFC.
 """
 import csv
 import html
@@ -15,6 +16,7 @@ from collections import Counter
 from pathlib import Path
 
 DL, CACHE, OUT = map(Path, sys.argv[1:4])
+NORM = sys.argv[4] if len(sys.argv) > 4 else "NFD"
 CAP, PAGE = 20_000, 300
 KEYS = ["pair order", "place info", "two-way pairs", "next-symbol bits", "symbols per unit",
         "top-5 share", "next word repeats", "next word one-off"]
@@ -179,17 +181,20 @@ lo = {k: min(voy["A"][k], voy["B"][k]) - tol[k] for k in KEYS}
 hi = {k: max(voy["A"][k], voy["B"][k]) + tol[k] for k in KEYS}
 
 viet = bible("Vietnamese", "NFD")
-texts = {n: bible(n) for n in ["Thai-tok", "Burmese", "Paite", "Chinantec-NT", "Ewe-NT", "Maori", "Cherokee-NT"]}
+texts = {n: bible(n, NORM) for n in ["Thai-tok", "Burmese", "Paite", "Chinantec-NT", "Ewe-NT", "Maori", "Cherokee-NT"]}
 texts["Vietnamese-tok"] = bible("Vietnamese-tok", "NFD")
 texts["Vietnamese, tones dropped"] = without(viet, lambda c: c in TONES)
 texts["Vietnamese, all marks dropped"] = without(viet, lambda c: unicodedata.category(c)[0] == "M")
 texts["Vietnamese (reference)"] = viet
-texts["Chinese-tok (exploratory)"] = bible("Chinese-tok")
+texts["Chinese-tok (exploratory)"] = bible("Chinese-tok", NORM)
 for keep, tag in ((False, ""), (True, " braces kept")):
     for L, w in voynich(keep).items():
         texts[f"Voynich {L}{tag}"] = w
 texts["control Latin"] = bible("Latin")
 texts["control Hindi"] = bible("Hindi")
+
+plain = bible("Vietnamese-tok", "NFD")
+print("Vietnamese-tok words identical to Vietnamese:", plain == viet)
 
 rows = []
 for name, words in texts.items():
