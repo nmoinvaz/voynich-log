@@ -1,0 +1,16 @@
+test,target,actual,pass
+a.bb.aaa / a.aa,1,1,True
+"a.b,c / a.b",0,0,True
+a.b<->c / a.b,0,0,True
+a.b<~>c / a.b,0,0,True
+a.b.c<$> / a.b,0,0,True
+a.b.c / <%>a.b,0,0,True
+a.b.c / ?.b,0,0,True
+a.?.c / a.b,0,0,True
+a.b.c / a,0,0,True
+a<->b.c / a.b,1,1,True
+short roles,"['first', 'last']","['first', 'last']",True
+roles,"['first', 1, 'penult', 'last']","['first', 1, 'penult', 'last']",True
+residuals,"[0, -1, 0, 0, 1, 0]","[0.0, -1.0, 0.0, 0.0, 1.0, 0.0]",True
+positive W X,"(1.0, 1.0)","(1.0, 1.0)",True
+opposite X,"(1.0, -1.0)","(1.0, -1.0)",True
