@@ -1,0 +1,9 @@
+step,convention in the reviewed code,effect
+edit distance,"one insertion, deletion or substitution, identical words count; cth ckh cph cfh ch sh are one glyph each","counting EVA letters instead: A 12.48% to 9.74% (ratio 1.11), B 11.49% to 10.16% (1.11), Timm 16.66% to 14.64% (1.06)"
+which lines,paragraph loci only; all paragraphs of a page run on,sets the word counts
+page,"folio header carrying $L; the header pattern skips fRos",fRos is left out
+word cleaning,"[a:b] keeps a; {..} letters kept; <-> and commas split; a word with any character outside a-z is dropped","{..} letters deleted instead: A 10,285 words (ratio 1.10), B 22,263 (1.12); printed counts need them kept"
+Timm lines,"the file's own lines are ignored: the first 30,000 words are recut into 9 a line, 20 lines a page","own lines: ratio 1.14 at 20 lines a page and 1.14 at 29, against 1.05"
+Latin text and widths,"Vulgate (dl/bible/Latin.xml), first 30,000 words, 8 a line, 25 lines a page","10 a line in the first pass: ratio 1.08 against 1.03; control 2.44 against 2.12"
+planted copy,"word at the same index above, after its own replacements; no replacement where the line above is shorter; one position redrawn from aeiourstnlm, which may give the same letter","19.99% of words differ from the source, as stated"
+shuffle and p,"words shuffled within each line, mean of 50 draws; p = (1 + draws >= observed) / 51",p cannot fall below 0.0196

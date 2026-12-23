@@ -1,0 +1,42 @@
+name,T174,recount,tolerance,deciding,pass
+A words,10257,10257,0,yes,pass
+A match %,12.48,12.48,0,yes,pass
+A shuffled %,11.33,11.2893,0.1954,yes,pass
+A ratio,1.1,1.1054,0.0236,yes,pass
+A p,0.02,0.0196,0.0793,yes,pass
+F176 ratio A,1.1,1.1054,0.0236,yes,pass
+call A: ratio >= 1.2 and p < 0.01,False,False,0,yes,pass
+B words,22228,22228,0,yes,pass
+B match %,11.49,11.49,0,yes,pass
+B shuffled %,10.15,10.2243,0.108,yes,pass
+B ratio,1.13,1.1234,0.0163,yes,pass
+B p,0.02,0.0196,0.0793,yes,pass
+F176 ratio B,1.13,1.1234,0.0163,yes,pass
+call B: ratio >= 1.2 and p < 0.01,False,False,0,yes,pass
+Timm words,10283,10283,0,yes,pass
+Timm match %,16.66,16.66,0,yes,pass
+Timm shuffled %,15.92,15.8082,0.2253,yes,pass
+Timm ratio,1.05,1.0538,0.0197,yes,pass
+Timm p,0.02,0.0196,0.0793,yes,pass
+F176 ratio Timm,1.05,1.0538,0.0197,yes,pass
+call Timm: ratio >= 1.2 and p < 0.01,False,False,0,yes,pass
+Latin words,28800,28800,0,yes,pass
+Latin match %,5.27,5.27,0,yes,pass
+Latin shuffled %,5.14,5.1345,0.0905,yes,pass
+Latin ratio,1.02,1.0259,0.0221,yes,pass
+Latin p,0.176,0.1765,0.3053,yes,pass
+F176 ratio Latin,1.02,1.0259,0.0221,yes,pass
+call Latin: ratio >= 1.2 and p < 0.01,False,False,0,yes,pass
+Latin planted words,28800,28800,0,yes,pass
+Latin planted match %,24.31,24.0486,1.3708,yes,pass
+Latin planted shuffled %,11.33,11.3351,0.6009,yes,pass
+Latin planted ratio,2.14,2.1216,0.061,yes,pass
+Latin planted p,0.02,0.0196,0.0793,yes,pass
+F176 ratio Latin planted,2.14,2.1216,0.061,yes,pass
+call Latin planted: ratio >= 1.2 and p < 0.01,True,False,0,yes,FAIL
+call Latin planted: ratio >= 1.2 only,True,True,0,no,pass
+Naibbe words,33064,taken as printed,,no,not run
+Naibbe match %,5.41,taken as printed,,no,not run
+Naibbe shuffled %,5.31,taken as printed,,no,not run
+Naibbe ratio,1.02,taken as printed,,no,not run
+Naibbe p,0.275,taken as printed,,no,not run

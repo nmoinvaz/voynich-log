@@ -1,0 +1,11 @@
+## T174: are words copied from the line above?
+
+| Text | Words | Near match above | Shuffled | Ratio | p |
+|---|---:|---:|---:|---:|---:|
+| Voynich A | 10,257 | 12.48% | 11.33% | 1.10 | 0.020 |
+| Voynich B | 22,228 | 11.49% | 10.15% | 1.13 | 0.020 |
+| Timm generator | 10,283 | 16.66% | 15.92% | 1.05 | 0.020 |
+| Naibbe cipher | 33,064 | 5.41% | 5.31% | 1.02 | 0.275 |
+| Latin (negative control) | 28,800 | 5.27% | 5.14% | 1.02 | 0.176 |
+| Latin with copies from above (control) | 28,800 | 24.31% | 11.33% | 2.14 | 0.020 |
+
