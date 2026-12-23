@@ -1,0 +1,74 @@
+reading,boundary,check,recount,t885,status,where
+ZL3b,bracket,pages last,131,131,pass,
+ZL3b,bracket,short last,33,33,pass,
+ZL3b,bracket,expected last (1 dec),61.8,61.8,pass,
+ZL3b,bracket,expected last (2 dec),61.78,61.78,pass,
+ZL3b,bracket,share last (%),25.19,25.19,pass,
+ZL3b,bracket,expected share last (%),47.16,47.16,pass,
+ZL3b,bracket,upper p last (10 dec),0.9999999891,0.9999999891,pass,
+IT2a,bracket,pages last,136,136,pass,
+IT2a,bracket,short last,49,49,pass,
+IT2a,bracket,expected last (1 dec),64.6,64.6,pass,
+IT2a,bracket,expected last (2 dec),64.62,64.62,pass,
+IT2a,bracket,share last (%),36.03,36.03,pass,
+IT2a,bracket,expected share last (%),47.51,47.51,pass,
+IT2a,bracket,upper p last (10 dec),0.9985173624,0.9985173624,pass,
+ZL3b,bracket,pages first,131,131,pass,
+ZL3b,bracket,short first,69,69,pass,
+ZL3b,bracket,expected first (1 dec),61.8,61.8,pass,
+ZL3b,bracket,expected first (2 dec),61.78,61.78,pass,
+ZL3b,bracket,share first (%),52.67,52.67,pass,
+ZL3b,bracket,expected share first (%),47.16,47.16,pass,
+ZL3b,bracket,upper p first (7 dec),0.1026654,0.1026654,pass,
+IT2a,bracket,pages first,136,136,pass,
+IT2a,bracket,short first,64,64,pass,
+IT2a,bracket,expected first (1 dec),64.6,64.6,pass,
+IT2a,bracket,expected first (2 dec),64.62,64.62,pass,
+IT2a,bracket,share first (%),47.06,47.06,pass,
+IT2a,bracket,expected share first (%),47.51,47.51,pass,
+IT2a,bracket,upper p first (7 dec),0.5813470,0.5813470,pass,
+ZL3b,bracket,variable pages,119,119,pass,
+IT2a,bracket,variable pages,127,127,pass,
+both,bracket,pages compared with margins.csv,267,267,pass,
+ZL3b,marks,pages last,131,131,pass,
+ZL3b,marks,short last,34,33,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,expected last (1 dec),61.9,61.8,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,expected last (2 dec),61.88,61.78,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,share last (%),25.95,25.19,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,expected share last (%),47.24,47.16,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,upper p last (10 dec),0.9999999698,0.9999999891,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+IT2a,marks,pages last,136,136,pass,
+IT2a,marks,short last,49,49,pass,
+IT2a,marks,expected last (1 dec),64.6,64.6,pass,
+IT2a,marks,expected last (2 dec),64.62,64.62,pass,
+IT2a,marks,share last (%),36.03,36.03,pass,
+IT2a,marks,expected share last (%),47.51,47.51,pass,
+IT2a,marks,upper p last (10 dec),0.9985173624,0.9985173624,pass,
+ZL3b,marks,pages first,131,131,pass,
+ZL3b,marks,short first,69,69,pass,
+ZL3b,marks,expected first (1 dec),61.9,61.8,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,expected first (2 dec),61.88,61.78,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,share first (%),52.67,52.67,pass,
+ZL3b,marks,expected share first (%),47.24,47.16,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,upper p first (7 dec),0.1060456,0.1026654,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+IT2a,marks,pages first,136,136,pass,
+IT2a,marks,short first,64,64,pass,
+IT2a,marks,expected first (1 dec),64.6,64.6,pass,
+IT2a,marks,expected first (2 dec),64.62,64.62,pass,
+IT2a,marks,share first (%),47.06,47.06,pass,
+IT2a,marks,expected share first (%),47.51,47.51,pass,
+IT2a,marks,upper p first (7 dec),0.5813470,0.5813470,pass,
+ZL3b,marks,variable pages,119,119,pass,
+IT2a,marks,variable pages,127,127,pass,
+ZL3b,marks,margins f84v,"5 paragraphs, 3 below mean (lengths 2 4 14 21 10)","4 paragraphs, 2 below mean",FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+both,marks,pages compared with margins.csv,267,267,pass,
+ZL3b,bracket,pages added if numeric-folio filter dropped,0,0,pass,
+IT2a,bracket,pages added if numeric-folio filter dropped,0,0,pass,
+ZL3b,bracket,margin tuple sha256,a9d32d35cd289f89,a9d32d35cd289f89,pass,
+ZL3b,bracket,adjacent pairs,251,251,pass,
+IT2a,bracket,margin tuple sha256,c6789305a014b3a0,c6789305a014b3a0,pass,
+IT2a,bracket,adjacent pairs,282,282,pass,
+ZL3b,marks,margin tuple sha256,ab420a172c13edd7,a9d32d35cd289f89,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+ZL3b,marks,adjacent pairs,252,251,FAIL,dl/ivtff/ZL3b-n.txt:5096 ; dl/ivtff/ZL3b-n.txt:5148
+IT2a,marks,margin tuple sha256,c6789305a014b3a0,c6789305a014b3a0,pass,
+IT2a,marks,adjacent pairs,282,282,pass,
