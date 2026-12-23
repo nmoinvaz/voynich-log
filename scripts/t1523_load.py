@@ -17,6 +17,8 @@ LOCUS = re.compile(r"^<(f[0-9a-zA-Z]+)\.[^,>]*,([^>;]*)[^>]*>\s*(.*)$")
 # the plan's loader, then its switches
 DEFAULT = {"gap": " ", "comma": " ", "brace": "keep", "loci": "all", "fros": True, "odd": "drop"}
 SWITCHES = {"gap": "", "comma": "", "brace": "delete", "loci": "P", "fros": False, "odd": "strip"}
+# the reviewed code's loader: paragraph loci, <~> deleted without a split, no fRos
+REVIEWED = dict(DEFAULT, loci="P", fros=False, tilde="")
 
 
 def units(word):
@@ -24,7 +26,7 @@ def units(word):
 
 
 def clean(text, opt):
-    text = re.sub(r"<[-~]>", opt["gap"], text)
+    text = text.replace("<->", opt["gap"]).replace("<~>", opt.get("tilde", opt["gap"]))
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
     if opt["brace"] == "delete":
@@ -67,8 +69,9 @@ def voynich(name, opt):
     return [(lang.get(p), p, pages[p]) for p in order if lang.get(p) and pages[p]]
 
 
-def timm(per_page=29):
-    lines = [ln.split() for ln in TIMM.read_text().splitlines() if ln.split()]
+def timm(per_page=29, comments=True):
+    """comments=True counts the file's # property lines as text lines, as the plan did."""
+    lines = [ln.split() for ln in TIMM.read_text().splitlines() if ln.split() and (comments or not ln.startswith("#"))]
     pages = []
     for i in range(0, len(lines), per_page):
         words = [w for ln in lines[i:i + per_page] for w in ln if re.fullmatch(r"[a-z]+", w)]
@@ -89,6 +92,25 @@ def bible(language):
             order.append(key)
         chapters[key].extend(re.findall(r"[^\W\d_]+", "".join(seg.itertext()).lower()))
     return [(None, key, chapters[key]) for key in order]
+
+
+def bible_reviewed(language, limit=60000):
+    """(chapter, word): first chapters up to `limit` words, accents stripped to a-z."""
+    import unicodedata
+    import xml.etree.ElementTree as ET
+    out = []
+    for chapter in ET.parse(BIBLE / f"{language}.xml").getroot().iter():
+        if chapter.get("type") != "chapter":
+            continue
+        for seg in chapter.iter():
+            if seg.get("type") == "verse" and seg.text:
+                for word in seg.text.split():
+                    plain = re.sub(r"[^a-z]", "", unicodedata.normalize("NFD", word.lower()))
+                    if plain:
+                        out.append((chapter.get("id"), plain))
+        if len(out) > limit:
+            break
+    return out
 
 
 def slots(word):

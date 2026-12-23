@@ -10,6 +10,8 @@ import t1523_load as L
 OPT = dict(L.DEFAULT, loci="P", fros=False)  # picked by T395's counts, t1523_counts.py
 FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 DRAWS, SE_DRAWS, CONTROL_DRAWS = 20, 200, 40
+PLANT = "half"  # "coin": each non-empty core replaced with probability .5
+JOIN = "".join  # how two units become one value
 
 
 def ids(values):
@@ -67,7 +69,7 @@ def rng_for(*parts):
 
 
 def first_last(text, rows):
-    for quantity, part in (("first2", lambda u: "".join(u[:2])), ("last2", lambda u: "".join(u[-2:]))):
+    for quantity, part in (("first2", lambda u: JOIN(u[:2])), ("last2", lambda u: JOIN(u[-2:]))):
         values = [part(u) for u, _ in rows]
         value, se = ps(values, [p for _, p in rows], rng_for(text, quantity), se_draws=SE_DRAWS)
         emit(text, quantity, value, se)
@@ -119,7 +121,8 @@ def run_controls(text, good, labels):
         new = cores[:]
         for index in by_page.values():
             own = rng.choice(pool)
-            for i in rng.sample(index, len(index) // 2):
+            chosen = rng.sample(index, len(index) // 2) if PLANT == "half" else [i for i in index if rng.random() < 0.5]
+            for i in chosen:
                 new[i] = own
         core = ps(new, labels, rng)[0]
         prefix = ps([s[0] for s in good], labels, rng)[0]
