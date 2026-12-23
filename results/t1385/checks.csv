@@ -1,0 +1,46 @@
+check,text,file_line,logged,own,tolerance,result,deciding
+consecutive pairs,Latin,results/t184_192.md:47,1200,1200,0,pass,yes
+JS consecutive,Latin,results/t184_192.md:47,0.774,0.773869,3 decimals,pass,yes
+JS random,Latin,results/t184_192.md:47,0.866,0.866132,0.00142,pass,yes
+p,Latin,results/t184_192.md:47,0.005,0.004975,0.02043,pass,yes
+consecutive pairs,A,results/t184_192.md:48,119,119,0,pass,yes
+JS consecutive,A,results/t184_192.md:48,0.822,0.822332,3 decimals,pass,yes
+JS random,A,results/t184_192.md:48,0.870,0.869424,0.00176,pass,yes
+p,A,results/t184_192.md:48,0.005,0.004975,0.02043,pass,yes
+consecutive pairs,B,results/t184_192.md:49,350,350,0,pass,yes
+JS consecutive,B,results/t184_192.md:49,0.837,0.836506,3 decimals,pass,yes
+JS random,B,results/t184_192.md:49,0.889,0.889113,0.00172,pass,yes
+p,B,results/t184_192.md:49,0.005,0.004975,0.02043,pass,yes
+"call: lower than random, p < .01",Latin,results/t184_192.md:47,yes,yes,-,pass,yes
+"call: lower than random, p < .01",A,results/t184_192.md:48,yes,yes,-,pass,yes
+"call: lower than random, p < .01",B,results/t184_192.md:49,yes,yes,-,pass,yes
+F191 JS consecutive,Latin,findings.csv:192,0.774,0.773869,3 decimals,pass,yes
+F191 JS random,Latin,findings.csv:192,0.866,0.866132,0.00142,pass,yes
+F191 p,Latin,findings.csv:192,0.005,0.004975,0.02043,pass,yes
+F191 JS consecutive,A,findings.csv:192,0.822,0.822332,3 decimals,pass,yes
+F191 JS random,A,findings.csv:192,0.870,0.869424,0.00176,pass,yes
+F191 p,A,findings.csv:192,0.005,0.004975,0.02043,pass,yes
+F191 JS consecutive,B,findings.csv:192,0.837,0.836506,3 decimals,pass,yes
+F191 JS random,B,findings.csv:192,0.889,0.889113,0.00172,pass,yes
+F191 p,B,findings.csv:192,0.005,0.004975,0.02043,pass,yes
+50 draws: p,Latin,results/t184_192.md:47,0.005,0.019608,0.04026,pass,no
+50 draws: p,A,results/t184_192.md:48,0.005,0.019608,0.04026,pass,no
+50 draws: p,B,results/t184_192.md:49,0.005,0.019608,0.04026,pass,no
+"50 draws: call: lower than random, p < .01",Latin,results/t184_192.md:47,yes,no,-,FAIL,no
+"50 draws: call: lower than random, p < .01",A,results/t184_192.md:48,yes,no,-,FAIL,no
+"50 draws: call: lower than random, p < .01",B,results/t184_192.md:49,yes,no,-,FAIL,no
+first pass: consecutive pairs,B,results/t184_192.md:49,350,320,0,FAIL,no
+first pass: JS consecutive,B,results/t184_192.md:49,0.837,0.833830,3 decimals,FAIL,no
+pairs=adjacent: consecutive pairs,B,results/t184_192.md:49,350,319,-,FAIL,no
+pairs=adjacent: JS consecutive,B,results/t184_192.md:49,0.837,0.834416,-,FAIL,no
+gap=split: JS consecutive,B,results/t184_192.md:49,0.837,0.836393,-,FAIL,no
+gap=join: JS consecutive,A,results/t184_192.md:48,0.822,0.836948,-,FAIL,no
+gap=join: JS random,A,results/t184_192.md:48,0.870,0.884140,-,FAIL,no
+gap=join: consecutive pairs,B,results/t184_192.md:49,350,349,-,FAIL,no
+gap=join: JS consecutive,B,results/t184_192.md:49,0.837,0.837997,-,FAIL,no
+para=marks: JS consecutive,B,results/t184_192.md:49,0.837,0.836375,-,FAIL,no
+braces=delete: JS consecutive,A,results/t184_192.md:48,0.822,0.820213,-,FAIL,no
+braces=delete: JS random,A,results/t184_192.md:48,0.870,0.867050,-,FAIL,no
+braces=delete: consecutive pairs,B,results/t184_192.md:49,350,351,-,FAIL,no
+latin_page=4: consecutive pairs,Latin,results/t184_192.md:47,1200,1125,-,FAIL,no
+latin_page=4: JS consecutive,Latin,results/t184_192.md:47,0.774,0.775545,-,FAIL,no
