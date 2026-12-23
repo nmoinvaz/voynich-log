@@ -1,0 +1,8 @@
+step,t744_or_t748,stated_at,plan_choice,effect
+v101 to EVA glyph table,"T637's table, results/t442/t442b_tables.json","results/t744/README.md:44 names it, records no table","Derived from the two files, then #, R, Z unreadable and GC high-code lines dropped","Changes the sample: 16 sites differ each way and the 1998 union finds 6 of 243 shared, not 9 of 244. Derived table without the corrections: 245 lines, 282 shared, 409 commas"
+Fully readable word,Every word matches [a-z]+ after conversion,scripts/t653_agreement.py:20,No unreadable unit in either reading,None (effects.csv)
+Glyph comparison unit,"Atomic glyphs: cth, ckh, cph, cfh, ch, sh, else one letter","results/t744/plan.md:12 says atomic EVA glyphs, lists none",Single characters,None (effects.csv)
+Rosettes lines in the sample,Left out by the locus pattern,scripts/t442_ivtff.py:18,Admitted,None (effects.csv)
+1998 drawing breaks and % fillers,Block a match,results/t748/plan.md and scripts/t748_marks.py:58,A break is a cut a match may cross; % is dropped,None (effects.csv; replay equals marks.csv in every cell)
+Scope of a unique match,"One record, searched over the whole witness file","results/t748/plan.md, not in README, row or F844",Same,None; same folio and case folded also agree (variants.csv)
+Absence before Claston,"Only a documented earlier absence in a ZL-line file counts; none exists, so the count is fixed at 0",scripts/t748_marks.py:208,"Same reading, noted as not blind",Decides copied against undetermined. Counting any older cached file that lacks the mark gives 252 of 261 (96.6%); counting only compared sites gives 235 of 261 (90.04%). Both pass the 90% bar
