@@ -1,0 +1,8 @@
+step,unstated point,reviewed code (used here),blind reading,effect of reverting to the blind reading
+pages,which page names count,numbered pages only (f<number>r or v); fRos is dropped,any page with $L A or B,"ZL3b B lines 2466 to 2477, expected 10.890 to 11.015; target stays 22; R2 1 to 3"
+words,what a line opens with,first word made only of a-z; a line with none is dropped; tags other than <-> removed without splitting,first word as written,"expected 14.228/10.890/13.531/10.517 to 13.216/11.268/13.593/10.198; targets 28/22/27/21 to 26/23/27/20"
+starts,where a paragraph starts and ends,<%> or an @ locus or a new page; <$> ignored,<%> to <$>,"expected ZL3b B 10.890 to 10.853, IT2a B 10.517 to 10.545; targets unchanged"
+packing,how whole paragraphs fill the clustering budget,"budget rounded down; a paragraph that does not fit is skipped and later ones tried; none chosen means retry",stop at the first that does not fit; budget rounded,IT2a A clustering R2 1 to 0; all other counts unchanged
+stream,order of draws on the one stream,"all 20 base shuffles, then 20 plants, then 20 clusterings",one text at a time,"ordered R1 6/7/5/6 to 9/4/7/4; R2 3/1/2/3 to 2/2/5/3; both 2/1/1/0 to 0/1/0/1"
+null,what is shuffled to score a planted text,"the manuscript's lines, which have the same pool margins",the planted text's lines,"ordered R1 6/7/5/6 to 10/6/6/6; R2 3/1/2/3 to 4/6/4/3; both 2/1/1/0 to 3/2/2/0"
+plant,which swap the plant makes,"random eligible line after a q, then the first donor giving a net gain of one",same,none
