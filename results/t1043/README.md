@@ -19,6 +19,8 @@ The first runs T380's script, from ~/Source/voynich-research, with the commands 
 
 | Command | Exit code |
 |---|---:|
+| t1043_timing.py (first try, without the 4 arguments T380's imports read) | 1 |
+| t1043_timing.py | 0 |
 | t380_reset_without_forms.py, ZL3b-n | 0 |
 | t380_reset_without_forms.py, IT2a-n | 0 |
 | t1043_raw.py (IT2a-n again, z values logged) | 0 |
