@@ -256,7 +256,7 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 
 | Question | Task | State |
 |---|---|---|
-| Do B pages share an e-stroke and i-minim habit (one writing session)? r +.22 / +.20, z 3.07 / 2.96 (ZL / IT2a) at the bar of 3; across page halves +.19 / +.17 (exploratory: IT2a's control power .78, bar .80) | T419c, T421c | undecided |
+| Do B pages share an e-stroke and i-minim habit (one writing session)? r +.22 / +.20, z 3.07 / 2.96 (ZL / IT2a) at the bar of 3; across page halves +.19 / +.17 (exploratory: IT2a's control power .78, bar .80; that power follows Python's set order, and over hash seeds 0 to 9 it reaches .80 in 9, both gates pass in 8 and B reads held in all 8, T1472) | T419c, T421c, T1472 | undecided |
 | Do labels name words of their own page's text? Latin control failed; exploratory: no more than random section words (lift 1.09 / 1.08, ZL / IT2a) | T413a | control-failed |
 | Do B page heads carry more `p`/`f` on rectos (.064–.066) than versos (.052–.055)? Seen after the fact; A can't decide (recto .062 vs verso .063, CI too wide); the lead does not reach later paragraph heads, so if real it marks a leaf's start | T413f, T418a, T418f | undecidable: no untouched page heads left (T422c) |
 | Is the page-head excess an entry-heading habit? No difference between sections shown, but the test finds a real one only half the time; recipe pages show almost no excess | T418b | undecided |
@@ -525,3 +525,4 @@ These decoding ideas came from me. I also asked that tests be framed as a 15th-c
 - 2026-12-23: added the table of decoding ideas I proposed and what became of each.
 - 2026-12-23: T1286/T1294: partner leaves stay alike with hand and language matched, in and outside the herbal, replicating T292 and T301 (F1374, F1376; item 12). T1283: T328's line-break reference rests on resampling; without it the drawing gap keeps a little coupling (F1375, item 4).
 - 2026-12-23: T1347: on fresh draws the junction's same-glyph half shrinks by more than 2 SE when every doubtful space is joined, so T754's "under 2 SE" holds only for its own draws; that half partly rests on readers' division choices (F1503; item 2).
+- 2026-12-23: recounts T1402 and T1445: without the editor's footnotes the Dioscorides control of T153 passes (F149 becomes refuted) and several Dioscorides figures move (F057, F058, F078, F927, F931) though no other call changes. T1472: T421c's IT2a gate depends on the hash seed (item above). T1451/T1473: the reader census undercounts, more than ten readers still join (F1110).
