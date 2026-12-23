@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "scripts/t621_forms.py", line 140, in <module>
+    main(Path(sys.argv[1]) / "voynich_20261028/data/ZL3b-n.txt", "--mutate=no-plant" in sys.argv)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/t621_forms.py", line 115, in main
+    raise ValueError("plant missed")
+ValueError: plant missed
