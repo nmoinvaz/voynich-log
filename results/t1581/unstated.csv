@@ -1,0 +1,12 @@
+step,stated_in_reports,used,matches_reviewed_code,effect
+word break,T641 says split at whitespace and punctuation,break at every non-alphabetic character,yes,other reading: 20 gate misses; 3080 moves; H12 joins the witnesses above 5%
+interior words,no definition,all words but the first and last of a line,yes,dropping only the first: 47 gate misses; 2909 moves; H4 falls to 5% or less
+vocabulary lines,not in the reports (T929 plan states it),all alphabetic lines including first lines,yes,later lines only: 21 gate misses; 3116 moves; same six witnesses
+predecessor,not stated,previous line in the same block,yes,crossing blocks: 1 gate miss; 3105 moves; same six witnesses
+terminal punctuation,no definition,last character in a Unicode P class,yes,adding symbol and private-use classes: 26 gate misses; 3008 moves; same six witnesses
+Herne pool,pooled per new collection,all 13 screened witnesses,yes,admitted ten only: 12 gate misses; 3091 moves; same six witnesses
+pilcrow characters,T641 says initial pilcrows,U+00B6 and U+204B,yes,with U+00B6 alone the first-line counts of L1 L2 L4 L5 F2 miss
+split-mark characters,T641 says hyphen or equals sign,hyphen-minus and equals; not sign for Vienna,the code also takes U+2010 U+2011 U+2E17 and not sign,no changed row or total differs
+Berlin links,prev link or preceding hyphen marker,any prev link on the line; next link or hyphen marker on the preceding line,code reads prev on the first word and next on the last word,same marked lines on all 6546 Berlin lines
+marked column of the screen,not stated,first lines counted for Berlin only,yes,gate convention only; later-line decisions unaffected
+paragraph region cell,paragraph or unlabeled regions,paragraph or empty or none,code takes paragraph or a missing cell,no changed row or total differs
