@@ -1,0 +1,9 @@
+step,reviewed convention,where,blind reading,effect
+edge baseline,"mean of 20 pair shuffles, one random.Random(0) stream, rnd.sample",scripts/gates.py edge_excess,"pair shuffle, 100 draws assumed",draw noise only; exact values need this stream
+R numerator,"MI over word pairs within a page, across line breaks, minus the mean of 5 within-page word shuffles seeded 0-4; not the edge measure of the rule",scripts/scorecard.py edge and traits,same excess as the edge measure (within lines),changes R materially: see blind.json against recount.json
+R denominator,raw MI of adjacent glyphs inside words with no shuffled baseline subtracted,scripts/scorecard.py within,excess over a shuffled baseline,changes R materially
+R page grouping,pages come from the layout.json files; the lines.jsonl texts alone do not give R,scripts/scorecard.py page_words,no pages,the eight lines.jsonl texts are not enough to recompute R
+split cuts,"cut at glyph boundaries; word types, common means five or more",scripts/t252_joins.py joins,same,none
+Voynich drawing gaps,<-> splits a word,scripts/t130_133.py zl_lines,tag removed and the halves joined,"A 11,194 words against 10,772 blind; moves all three Voynich values"
+Voynich unreadable words,"a word with anything but a-z is dropped (@ codes, apostrophes, ?)",scripts/t130_133.py zl_lines,only words with ? dropped,small
+Voynich paragraph loci,"any P locus with an optional @ + * = ~ & mark; page language from the f-page header",scripts/t130_133.py zl_lines,@ + * = marks,none seen
