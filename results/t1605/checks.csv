@@ -1,0 +1,221 @@
+name,T673,recount,tolerance,pass,deciding,source
+Voynich types,"8,247","8,247",exact at printed digits,yes,yes,findings.csv:753
+Voynich top 10,12.2%,12.2%,exact at printed digits,yes,yes,findings.csv:753
+Voynich H2,1.86,1.86,exact at printed digits,yes,yes,findings.csv:753
+Voynich same word twice,0.79%,0.79%,exact at printed digits,yes,yes,findings.csv:753
+Latin types,"14,541","14,541",exact at printed digits,yes,yes,findings.csv:753
+Latin top 10,10.2%,10.2%,exact at printed digits,yes,yes,findings.csv:753
+Latin H2,3.25,3.25,exact at printed digits,yes,yes,findings.csv:753
+Latin same word twice,0.02%,0.02%,exact at printed digits,yes,yes,findings.csv:753
+tables top 10 range,0.2% to 38.5%,0.2% to 38.5%,exact at printed digits,yes,yes,findings.csv:753
+tables H2 range,0.00 to 5.90,0.00 to 5.90,exact at printed digits,yes,yes,findings.csv:753
+digit = word types,60 to 91,60 to 91,exact at printed digits,yes,yes,findings.csv:753
+whole number = word types,"8,621 to 22,579","8,621 to 22,579",exact at printed digits,yes,yes,findings.csv:753
+whole number = word seen once,84% to 100%,84% to 100%,exact at printed digits,yes,yes,findings.csv:753
+table versions,18,18,exact at printed digits,yes,yes,findings.csv:753
+sample size,"37,958","37,958",exact at printed digits,yes,yes,findings.csv:753
+"sine sample, digit = word","27,000","27,000",exact at printed digits,yes,yes,findings.csv:753
+"sine sample, whole number = word","10,800","10,800",exact at printed digits,yes,yes,findings.csv:753
+gate V: Voynich inside the table ranges,true,true,exact at printed digits,yes,yes,findings.csv:753
+gate L: Latin inside the table ranges,true,true,exact at printed digits,yes,yes,findings.csv:753
+call,control-failed,control-failed,exact at printed digits,yes,yes,findings.csv:753
+Voynich ZL: Words,"37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Word types,"8,247","8,247",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Types seen once,70%,70%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Top 10 words,12.2%,12.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Top 60 words,35.1%,35.1%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Glyphs per word,5.1,5.1,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Distinct glyphs,25,25,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: H1,3.86,3.86,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: H2,1.86,1.86,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Voynich ZL: Same word twice,0.79%,0.79%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:5
+Latin prose (Apuleius): Words,"37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Word types,"14,541","14,541",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Types seen once,69%,69%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Top 10 words,10.2%,10.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Top 60 words,21.9%,21.9%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Glyphs per word,6.2,6.2,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Distinct glyphs,24,24,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): H1,4.00,4.00,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): H2,3.25,3.25,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+Latin prose (Apuleius): Same word twice,0.02%,0.02%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:6
+"sun mean motion, one sign per digit, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Top 10 words",28.2%,28.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Glyphs per word",1.0,1.0,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Distinct glyphs",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: H1",5.82,5.82,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: H2",0.00,0.00,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, digit = word: Same word twice",2.20%,2.20%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:7
+"sun mean motion, one sign per digit, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Word types","22,579","22,579",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Types seen once",84%,84%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Top 10 words",0.2%,0.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Top 60 words",0.9%,0.9%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Glyphs per word",4.0,4.0,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Distinct glyphs",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: H1",5.83,5.83,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: H2",5.85,5.85,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, one sign per digit, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:8
+"sun mean motion, letter numerals, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Top 10 words",28.2%,28.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Glyphs per word",1.6,1.6,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Distinct glyphs",15,15,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: H1",3.85,3.85,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: H2",1.64,1.64,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, digit = word: Same word twice",2.20%,2.20%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:9
+"sun mean motion, letter numerals, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Word types","22,579","22,579",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Types seen once",84%,84%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Top 10 words",0.2%,0.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Top 60 words",0.9%,0.9%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Glyphs per word",6.6,6.6,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Distinct glyphs",15,15,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: H1",3.85,3.85,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: H2",3.26,3.26,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, letter numerals, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:10
+"sun mean motion, wedge tallies, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Top 10 words",28.2%,28.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Glyphs per word",6.4,6.4,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: H1",0.96,0.96,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: H2",0.34,0.34,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, digit = word: Same word twice",2.20%,2.20%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:11
+"sun mean motion, wedge tallies, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Word types","21,956","21,956",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Types seen once",86%,86%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Top 10 words",1.7%,1.7%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Top 60 words",7.4%,7.4%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Glyphs per word",25.8,25.8,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: H1",0.97,0.97,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: H2",0.71,0.71,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"sun mean motion, wedge tallies, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:12
+"moon mean motion, one sign per digit, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Top 10 words",38.5%,38.5%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Glyphs per word",1.0,1.0,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Distinct glyphs",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: H1",5.68,5.68,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: H2",0.00,0.00,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, digit = word: Same word twice",1.65%,1.65%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:13
+"moon mean motion, one sign per digit, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Word types","22,579","22,579",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Types seen once",84%,84%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Top 10 words",0.2%,0.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Top 60 words",0.9%,0.9%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Glyphs per word",4.0,4.0,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Distinct glyphs",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: H1",5.69,5.69,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: H2",5.51,5.51,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, one sign per digit, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:14
+"moon mean motion, letter numerals, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Top 10 words",38.5%,38.5%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Glyphs per word",1.6,1.6,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Distinct glyphs",15,15,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: H1",3.83,3.83,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: H2",1.54,1.54,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, digit = word: Same word twice",1.65%,1.65%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:15
+"moon mean motion, letter numerals, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Word types","22,579","22,579",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Types seen once",84%,84%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Top 10 words",0.2%,0.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Top 60 words",0.9%,0.9%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Glyphs per word",6.5,6.5,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Distinct glyphs",15,15,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: H1",3.83,3.83,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: H2",3.16,3.16,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, letter numerals, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:16
+"moon mean motion, wedge tallies, digit = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Word types",60,60,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Types seen once",0%,0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Top 10 words",38.5%,38.5%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Top 60 words",100.0%,100.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Glyphs per word",6.1,6.1,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: H1",1.01,1.01,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: H2",0.31,0.31,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, digit = word: Same word twice",1.65%,1.65%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:17
+"moon mean motion, wedge tallies, whole number = word: Words","37,958","37,958",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Word types","21,914","21,914",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Types seen once",86%,86%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Top 10 words",1.7%,1.7%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Top 60 words",7.4%,7.4%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Glyphs per word",24.4,24.4,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: H1",1.01,1.01,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: H2",0.73,0.73,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"moon mean motion, wedge tallies, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:18
+"sine table, one sign per digit, digit = word: Words","27,000","27,000",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Word types",91,91,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Types seen once",1%,1%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Top 10 words",20.2%,20.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Top 60 words",93.3%,93.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Glyphs per word",1.0,1.0,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Distinct glyphs",91,91,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: H1",6.17,6.17,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: H2",0.00,0.00,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, digit = word: Same word twice",1.78%,1.78%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:19
+"sine table, one sign per digit, whole number = word: Words","10,800","10,800",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Word types","10,773","10,773",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Types seen once",100%,100%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Top 10 words",0.3%,0.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Top 60 words",0.8%,0.8%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Glyphs per word",2.5,2.5,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Distinct glyphs",91,91,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: H1",6.17,6.17,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: H2",5.90,5.90,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, one sign per digit, whole number = word: Same word twice",0.00%,0.00%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:20
+"sine table, letter numerals, digit = word: Words","27,000","27,000",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Word types",91,91,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Types seen once",1%,1%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Top 10 words",20.2%,20.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Top 60 words",93.3%,93.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Glyphs per word",1.8,1.8,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Distinct glyphs",19,19,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: H1",3.95,3.95,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: H2",1.85,1.85,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, digit = word: Same word twice",1.78%,1.78%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:21
+"sine table, letter numerals, whole number = word: Words","10,800","10,800",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Word types","10,656","10,656",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Types seen once",99%,99%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Top 10 words",0.3%,0.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Top 60 words",1.3%,1.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Glyphs per word",4.4,4.4,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Distinct glyphs",19,19,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: H1",3.95,3.95,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: H2",3.19,3.19,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, letter numerals, whole number = word: Same word twice",0.01%,0.01%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:22
+"sine table, wedge tallies, digit = word: Words","27,000","27,000",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Word types",91,91,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Types seen once",1%,1%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Top 10 words",20.2%,20.2%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Top 60 words",93.3%,93.3%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Glyphs per word",7.6,7.6,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: H1",0.98,0.98,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: H2",0.37,0.37,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, digit = word: Same word twice",1.78%,1.78%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:23
+"sine table, wedge tallies, whole number = word: Words","10,800","10,800",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Word types","8,621","8,621",exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Types seen once",87%,87%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Top 10 words",1.4%,1.4%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Top 60 words",6.0%,6.0%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Glyphs per word",19.1,19.1,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Distinct glyphs",3,3,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: H1",0.98,0.98,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: H2",0.65,0.65,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24
+"sine table, wedge tallies, whole number = word: Same word twice",0.02%,0.02%,exact at printed digits,yes,no,early/2026-12-18-scratchpad/base60_result.md:24

@@ -1,0 +1,17 @@
+step,T673 code,blind choice,code line,report cells changed by blind choice,deciding values failing under blind choice,which
+{...} letters,deleted,kept,base60.py:28,36,7,Voynich types; Voynich top 10; Voynich H2; Latin types; tables top 10 range; whole number = word types; sample size
+<-> drawing gap,"removed, joining the words",word break,base60.py:28,41,8,Voynich types; Voynich top 10; Voynich H2; Voynich same word twice; Latin types; Latin top 10; whole number = word types; sample size
+words with other characters,dropped unless all a-z,"only ? words dropped, other characters stripped",base60.py:31,31,4,Voynich types; Latin types; whole number = word types; sample size
+Latin input file,command-line argument; latin.txt reproduces it,apuleius.xml body without notes,"base60.py:34-35,76",1,1,Latin types
+daily mean motion,"0;59,8,19,37 and 13;10,35,1,15",Ptolemy's rates,"base60.py:43,77",41,1,tables top 10 range
+mean-motion row,argument (2 digits) and value (6 digits),value only (4 digits),"base60.py:48,66,82",62,3,tables top 10 range; whole number = word types; whole number = word seen once
+sine rounding,"rounded to thirds, cut to seconds",rounded to seconds,base60.py:54-55,7,1,whole number = word types
+sin 90 = 60,"integer part mod 60, written 0",written 60,base60.py:38,3,0,
+word separators,". , space = - !",". , space",base60.py:30,0,0,
+H2 formula,H(pairs) - H1 of all glyphs,H(pairs) - H(first of pair),base60.py:14-15,14,2,Voynich H2; Latin H2
+same-word-twice denominator,words,words - 1,base60.py:19,0,0,
+locus types,every <f line,same,base60.py:26,0,0,
+alternate readings,first reading,same,base60.py:29,0,0,
+equal sample,first N words; sine all,same,"base60.py:34-35,68-69",0,0,
+sine arguments,0;1 to 90;0 in 1' steps,same,base60.py:50-55,0,0,
+glyph sets,tens and units letters; ten and unit wedges; zero sign,same,base60.py:57-61,0,0,
