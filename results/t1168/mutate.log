@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1168/scripts/t662_turn.py", line 330, in <module>
+    {"gate": lambda: gate(repo, dl, out, names), "score": lambda: score(repo, dl, out, names),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "report": lambda: report(out)}[ARGS[6]]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1168/scripts/t662_turn.py", line 330, in <lambda>
+    {"gate": lambda: gate(repo, dl, out, names), "score": lambda: score(repo, dl, out, names),
+                     ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1168/scripts/t662_turn.py", line 242, in gate
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1168/scripts/t662_turn.py", line 102, in fixture
+    raise ValueError(f"page pair fixture differs: {got}")
+ValueError: page pair fixture differs: [('turned', 'c', 'q', 'first', 'f1r', 'f1v'), ('facing', 'ch', 'o', 'first', 'f1v', 'f2r'), ('turned', 'ch', 'y', 'only', 'f2r', 'f2v'), ('facing', 't', 'd', 'only', 'f3v', 'f4r1'), ('turned', 'd', 'd', 'only', 'f4r1', 'f4v1'), ('facing', 'd', 's', 'only', 'f4v1', 'f5r'), ('turned', 's', 'k', 'only', 'f5r', 'f5v'), ('facing', 'd', 'y', 'only', 'f5v', 'f7r'), ('turned', 'y', 'y', 'only', 'f7r', 'f7v'), ('facing', 'y', 'y', 'only', 'f7v', 'f9r')]
