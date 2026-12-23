@@ -237,18 +237,15 @@ def plant(lines, p_move, k):
     rng = random.Random("%d:plant:%d" % (SEED, k))
     total = 0.0
     for c, pos in lines:
-        s = c[:]
-        rng.shuffle(s)
-        order = sorted(range(len(s)), key=s.__getitem__)
-        for j in range(len(s) // 2):
-            lo, hi = order[j], order[len(s) - 1 - j]
-            if s[lo] == s[hi]:
-                continue
-            if rng.random() < p_move:
-                left, right = min(lo, hi), max(lo, hi)
-                if s[left] > s[right]:
-                    s[left], s[right] = s[right], s[left]
-        total += dot(s, pos)
+        m = len(c)
+        # pair slots by identity in the sorted bag, so ties carry no position
+        at = list(range(m))
+        rng.shuffle(at)
+        for j in range(m // 2):
+            hi = m - 1 - j
+            if c[j] != c[hi] and rng.random() < p_move and at[j] > at[hi]:
+                at[j], at[hi] = at[hi], at[j]
+        total += dot(c, [pos[i] for i in at])
     return total
 
 
