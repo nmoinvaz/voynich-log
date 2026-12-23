@@ -338,6 +338,10 @@ def run_pooled(lines, reading, lang):
     return {"real": real, "bases": rows, "calibration": cal}
 
 
+def interval(v):
+    return percentile(v, 0.025), percentile(v, 0.975)
+
+
 def run_boot(lines_of):
     out = {}
     for reading in FILES:
@@ -366,8 +370,8 @@ def run_boot(lines_of):
                 diffs["3-1"].append(three - ratio(d["1"]))
                 diffs["3-2"].append(three - ratio(d["2"]))
                 diffs["3-12"].append(three - ratio(d["1"] + d["2"]))
-            seeds.append({k: [percentile(v, 0.025), percentile(v, 0.975),
-                              100 * sum(x > 0 for x in v) / len(v)] for k, v in diffs.items()})
+            seeds.append({k: [*interval(v), 100 * sum(x > 0 for x in v) / len(v)]
+                          for k, v in diffs.items()})
         obs = {"3-1": ratio(pages["3"]) - ratio(pages["1"]),
                "3-2": ratio(pages["3"]) - ratio(pages["2"]),
                "3-12": ratio(pages["3"]) - ratio(pages["1"] + pages["2"])}

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Compare results/t719/t719.md and F831 with a recount. Usage: t1264_check.py PHASEDIR OUT.csv"""
 import csv
+import hashlib
 import json
 import math
 import re
 import sys
+from pathlib import Path
 
-from t1264_recount import BASES, BLOCKS, CELLS, mean_sd
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from t1264_recount import BASES, BLOCKS, CELLS, mean_sd  # noqa: E402
 
 MD = "results/t719/t719.md"
 
@@ -58,6 +61,52 @@ def shared(present, testable):
     return "shared" if n == len(decided) else "one hand's" if n == 1 else "mixed"
 
 
+def read(path):
+    with open(path) as fh:
+        return json.load(fh)
+
+
+def files(checks, exact):
+    """Junction counts from T719's JSON, and F831's claims that files agree."""
+    keys = ("n", "mi_z", "same_oe", "same_z")
+    for reading in ("ZL3b", "IT2a"):
+        for cell in CELLS:
+            path = f"results/t719/score_{reading}_{cell}.json"
+            theirs, mine = read(path), exact[f"{reading}|{cell}"]
+            for name, a, b in (("junctions", theirs["value"]["n"], mine["junctions"]),
+                               ("words", theirs["words"], mine["words"])):
+                checks.exact(f"{reading} hand {cell} {name}", str(a), b, path)
+            gate = read(f"results/t719/gate_{reading}_{cell}.json")["fresh"]
+            old = read(f"results/t690/gate_{reading}_{cell}.json")["fresh"]
+            score = read(f"results/t690/score_{reading}_{cell}.json")["item2"]
+            same = sum(a["unplanted"][k] == b["unplanted"][k] for a, b in zip(gate, old) for k in keys)
+            same += sum(theirs["value"][k] == score[k] for k in keys)
+            checks.call(f"F831 {reading} hand {cell} values equal to T690's", "84", str(same),
+                        "findings.csv:832")
+        repro = read("results/t719/repro.json")[reading]
+        for lang in "AB":
+            checks.exact(f"{reading} pooled {lang} junctions", str(repro[lang]["n"]),
+                         exact[f"{reading}|pooled {lang}"]["junctions"], "results/t719/repro.json")
+    with open("results/t389/stage1_a.jsonl") as fh:
+        log = next(r for r in map(json.loads, fh) if r["item"] == "2" and r["group"] == "voynich")
+    repro = read("results/t719/repro.json")["ZL3b"]
+    for lang in "AB":
+        for k in keys:
+            checks.call(f"F831 ZL3b pooled {lang} {k} equals T389's log", str(log["res"][lang][k]),
+                        str(repro[lang][k]), "findings.csv:832")
+    for reading in ("ZL3b", "IT2a"):
+        for lang in "AB":
+            for half in ("mi", "same"):
+                c = read(f"results/t719/calib_{reading}_{lang}_{half}.json")
+                checks.bound(f"F831 {reading} {lang} {half} T719's own offset within 4%", "off target",
+                             c["planted_mean"] - c["target"], 0.04 * abs(c["target"]), "findings.csv:832")
+    with open("results/t719/order.txt") as fh:
+        first = fh.readline().split()[0]
+    with open("results/t719/plan.md", "rb") as fh:
+        checks.call("F831 plan.md matches the hash listed before the gates", first,
+                    hashlib.sha256(fh.read()).hexdigest(), "results/t719/order.txt:1")
+
+
 def main():
     phase, out = sys.argv[1], sys.argv[2]
     exact = load(phase, "exact")
@@ -71,6 +120,7 @@ def main():
         t["item"], p["item"] = t["mi"] and t["same"], p["mi"] and p["same"]
         calls[reading, cell] = (t, p)
     checks = Checks()
+    files(checks, exact)
     reading, half, table = None, None, None
     with open(MD) as fh:
         lines = fh.read().split("\n")
