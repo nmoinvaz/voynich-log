@@ -1,0 +1,25 @@
+step,reviewed (judged),blind choice,lang,lag-2 pairs,O/E,chain mean,chain p95,above
+none (judged reading),,,A,1089,1.17776,1.27594,1.42488,no
+none (judged reading),,,B,1511,1.11284,1.01842,1.12922,no
+Pages read,"only f<n>r/v names, so fRos is skipped",every page name with $L,A,1089,1.17776,1.27594,1.42488,no
+Pages read,"only f<n>r/v names, so fRos is skipped",every page name with $L,B,1514,1.11885,1.01930,1.12322,no
+Paragraph start,"<%>, the @ locus marker or a new page",<%> or a new page,A,1089,1.17776,1.27594,1.42488,no
+Paragraph start,"<%>, the @ locus marker or a new page",<%> or a new page,B,1516,1.10917,1.01811,1.12373,no
+Paragraph end,<$> is ignored,<$> closes the paragraph,A,1089,1.17776,1.27594,1.42488,no
+Paragraph end,<$> is ignored,<$> closes the paragraph,B,1511,1.11284,1.01842,1.12922,no
+<~> gap,"removed, so the two words join",splits words,A,1089,1.17776,1.27594,1.42488,no
+<~> gap,"removed, so the two words join",splits words,B,1511,1.11284,1.01842,1.12922,no
+Line opening,first glyph of the first word made only of a-z,first glyph of the first word,A,1081,1.22056,1.29298,1.44285,no
+Line opening,first glyph of the first word made only of a-z,first glyph of the first word,B,1507,1.10503,1.03705,1.14330,no
+Line with no such word,"line removed, with its paragraph mark","line kept, forms no pair",A,1089,1.17776,1.27594,1.42488,no
+Line with no such word,"line removed, with its paragraph mark","line kept, forms no pair",B,1511,1.11284,1.02026,1.12417,no
+[x] without a colon,brackets removed,left in place,A,1089,1.17776,1.27594,1.42488,no
+[x] without a colon,brackets removed,left in place,B,1511,1.11284,1.01842,1.12922,no
+O/E denominator,exact within-page shuffle expectation,"mean of the 2,000 shuffles",A,1089,1.17945,1.27594,1.42488,no
+O/E denominator,exact within-page shuffle expectation,"mean of the 2,000 shuffles",B,1511,1.11108,1.01842,1.12922,no
+Chain row never seen,group's openings of non-first lines,all the group's openings,A,1089,1.17776,1.27594,1.42488,no
+Chain row never seen,group's openings of non-first lines,all the group's openings,B,1511,1.11284,1.01837,1.12494,no
+95th percentile,linear interpolation (numpy default),order statistic floor(0.95 N),A,1089,1.17776,1.27594,1.42603,no
+95th percentile,linear interpolation (numpy default),order statistic floor(0.95 N),B,1511,1.11284,1.01842,1.13020,no
+all steps flipped,,,A,1079,1.22433,1.29304,1.44421,no
+all steps flipped,,,B,1510,1.11168,1.04101,1.14216,no
