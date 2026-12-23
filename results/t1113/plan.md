@@ -11,7 +11,7 @@ Committed before any replay run. The rule is the filed one (issue #716).
 | GC2a | ~/Source/voynich-log/dl/ivtff/GC2a-n.txt | `b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f` |
 | Bibles | ~/Source/voynich-log/dl/bible | not read by the gates |
 
-T819's 68 imported modules under scripts/ are unchanged since its results commit bd599506.
+T819's two Python scripts and the modules they import, 100 files under scripts/, are unchanged since its results commit bd599506.
 No script calls the Rust solver. For the record, `solver/` is at 73d38a1c and VOYNICH_APPROX is unset.
 
 ## Commands
