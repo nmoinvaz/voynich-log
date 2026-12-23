@@ -37,6 +37,12 @@ HERNE = {
 }
 
 END_PUNCT = ".!?;:·‧"
+SPLIT_MARKS = tuple("-‐‑⸗=¬")
+
+# Steps the T663 plan leaves open. Each follows the reviewed code unless named in --blind.
+STEPS = ("tokens", "empty-lines", "line-join", "herne-order", "berlin-marks", "punctuation",
+         "opener-test", "voynich-pages", "voynich-units", "voynich-unreadable-before", "plant-draws")
+BLIND = set()
 
 
 def local(tag):
@@ -55,6 +61,10 @@ def manifest(repo, dl):
 
 
 def tokens(text):
+    if "tokens" not in BLIND:
+        base = unicodedata.normalize("NFD", text.casefold())
+        return "".join(c if c.isalpha() else " " for c in base
+                       if not unicodedata.category(c).startswith("M")).split()
     out = []
     piece = []
     for ch in text + " ":
@@ -98,14 +108,13 @@ def read_alto(dl, paths, key):
                 if local(tl.tag) != "TextLine":
                     continue
                 kind = tags.get(tl.get("TAGREFS"), tl.get("TAGREFS"))
-                if kind is not None and kind.split(":")[0] not in ("DefaultLine", "default"):
+                if kind is not None and kind.split(":")[0] not in ("DefaultLine", "default", "Main"):
                     continue
-                text = ""
-                for el in tl:
-                    if local(el.tag) == "String":
-                        text += el.get("CONTENT", "")
-                    elif local(el.tag) == "SP":
-                        text += " "
+                if "line-join" in BLIND:
+                    text = "".join(el.get("CONTENT", "") if local(el.tag) == "String" else " "
+                                   for el in tl if local(el.tag) in ("String", "SP"))
+                else:
+                    text = " ".join(el.get("CONTENT", "") for el in tl if local(el.tag) == "String")
                 rows.append(line(text))
             blocks.append((path, rows))
     return blocks
@@ -157,6 +166,21 @@ def read_berlin(dl, key):
         for ln in surface.iter():
             if local(ln.tag) != "line":
                 continue
+            if "berlin-marks" not in BLIND:
+                got, prev, nxt = [], False, False
+                for w in (e for e in ln.iter() if local(e.tag) == "w"):
+                    part = tokens(tei_text(w, set()))
+                    if part:
+                        if not got:
+                            prev = bool(w.get("prev"))
+                        got.extend(part)
+                        nxt = bool(w.get("next"))
+                if got:
+                    marker = any(local(e.tag) == "metamark" and e.get("function") == "hyphen"
+                                 for e in ln.iter())
+                    rows.append(line(tei_text(ln, set()), got, inn=prev, out=nxt or marker,
+                                     hyphen=nxt or marker))
+                continue
             words = []
             flags = []
             hyphen_end = False
@@ -203,25 +227,27 @@ def xlsx_rows(data):
             if header is None:
                 header = cells
             else:
-                yield {name: cells.get(col, "") for col, name in header.items()}
+                yield {name: cells[col] for col, name in header.items() if col in cells}
 
 
 def read_herne(dl):
     archive = zipfile.ZipFile(dl / "t652_herne/spreadsheets.zip")
     rows = list(xlsx_rows(archive.read("spreadsheets/manuscript_data_metadata.xlsx")))
     out = {}
-    sigs = sorted({r["codex_sig"] for r in rows})
+    sigs = sorted({r.get("codex_sig", "") for r in rows})
     for key, (mark, contents) in HERNE.items():
         match = [s for s in sigs if mark in s]
         if len(match) != 1:
             sys.exit("Herne signature not unique: %s %s" % (key, match))
-        chosen = [r for r in rows if r["codex_sig"] == match[0]
-                  and r["content"] in contents.split()
-                  and r["region_type"] in ("paragraph", "", "None")
-                  and r["language"] == "middledutch"]
-        chosen.sort(key=lambda r: (float(r["transkribuspage"]), float(r["reading_order"] or 0)))
-        out[key] = [(r["transkribuspage"], [line(t) for t in r["text"].split("\n")])
-                    for r in chosen if r["text"].strip()]
+        chosen = [r for r in rows if r.get("codex_sig") == match[0]
+                  and r.get("content") in contents.split()
+                  and r.get("region_type", "paragraph") in (("paragraph", "", "None") if "herne-order" in BLIND
+                                           else ("paragraph",))
+                  and r.get("language") == "middledutch"]
+        if "herne-order" in BLIND:
+            chosen.sort(key=lambda r: (float(r.get("transkribuspage") or 0), float(r.get("reading_order") or 0)))
+        out[key] = [(r.get("transkribuspage"), [line(t) for t in r.get("text", "").splitlines()])
+                    for r in chosen if r.get("text", "").strip()]
     return out
 
 
@@ -235,7 +261,7 @@ def read_endp(dl):
                 continue
             rows = [line(tl.findtext("{*}TextEquiv/{*}Unicode") or "")
                     for tl in region if local(tl.tag) == "TextLine"]
-            if sum(bool(r["toks"]) for r in rows) >= 10:
+            if sum(bool(r["toks"]) for r in rows) >= 10 and "dummy" not in region.get("id", ""):
                 blocks.append((name, rows))
     return blocks
 
@@ -254,34 +280,53 @@ def manuscript_lines(blocks, method, vocab):
     tally = collections.Counter()
     kept = []
     for page, rows in blocks:
-        tally["Physical"] += len(rows)
-        tally["No-last"] += sum(not r["toks"] for r in rows)
+        if "empty-lines" in BLIND:
+            tally["Physical"] += len(rows)
+            tally["No-last"] += sum(not r["toks"] for r in rows)
         rows = [r for r in rows if r["toks"]]
-        first = [i == 0 or r["pilcrow"] for i, r in enumerate(rows)]
+        if "empty-lines" not in BLIND:
+            tally["Physical"] += len(rows)
+        first = [i == 0 or r["pilcrow"] or r["raw"].startswith("⁋") for i, r in enumerate(rows)]
         dropped = [False] * len(rows)
         for i, row in enumerate(rows):
             if method == "berlin":
-                dropped[i] = row["inn"] or (not first[i] and rows[i - 1]["hyphen"])
+                dropped[i] = row["inn"] or (i > 0 and (not first[i] or "berlin-marks" not in BLIND)
+                                            and rows[i - 1]["hyphen"])
+                continue
+            if method == "vienna":
+                marks = "¬" if "berlin-marks" not in BLIND else SPLIT_MARKS
+                dropped[i] = (i > 0 and (not first[i] or "berlin-marks" not in BLIND)
+                              and rows[i - 1]["raw"].endswith(marks))
                 continue
             if first[i]:
                 continue
             prev = rows[i - 1]
-            ends_split = prev["raw"].endswith(("-", "=", "¬", "⸗"))
-            if method == "vienna":
-                dropped[i] = ends_split
-                continue
             opener = row["toks"][0]
             joined = prev["toks"][-1] + opener
-            dropped[i] = (ends_split
-                          or (vocab[joined] > 0 and vocab[opener] < vocab[joined])
-                          or (vocab[opener] == 0 and prev["raw"][-1] not in END_PUNCT))
+            if "punctuation" in BLIND:
+                open_end = prev["raw"][-1] not in END_PUNCT
+            else:
+                open_end = not unicodedata.category(prev["raw"][-1]).startswith("P")
+            if "opener-test" in BLIND:
+                common = vocab[joined] > 0 and vocab[opener] < vocab[joined]
+            else:
+                common = vocab[joined] > vocab[opener]
+            dropped[i] = (prev["raw"].endswith(SPLIT_MARKS) or common
+                          or (vocab[opener] == 0 and open_end))
         for i, row in enumerate(rows):
             words = row["toks"][1:] if dropped[i] else row["toks"]
             follow = i + 1 < len(rows)
-            explicit = row["raw"].endswith(("-", "=", "¬", "⸗"))
             if method == "berlin":
                 explicit = row["out"]
-            if explicit or (follow and dropped[i + 1]):
+            elif method == "vienna" and "berlin-marks" not in BLIND:
+                explicit = row["raw"].endswith("¬")
+            else:
+                explicit = row["raw"].endswith(SPLIT_MARKS)
+            if not words and "empty-lines" not in BLIND:
+                tally["No-last"] += 1
+            elif explicit or (follow and not first[i + 1] and dropped[i + 1]):
+                tally["Split"] += 1
+            elif follow and first[i + 1] and dropped[i + 1] and "berlin-marks" in BLIND:
                 tally["Split"] += 1
             elif len(words) < 4:
                 tally["Short"] += 1
@@ -293,53 +338,48 @@ def manuscript_lines(blocks, method, vocab):
     return tally, kept
 
 
-GC_UNITS = None
-
-
 def ivtff(path, braces, convert=None):
-    """Yield (section, list of pages' paragraph units); unreadable words are None."""
+    """Return paragraph units as (page, section, lines); unreadable words are None."""
+    names = r"f\w+" if "voynich-pages" in BLIND else r"f\d+[rv]\d?"
     pages = {}
     units = []
     unit = None
-    last_page = None
-    for row in path.read_text(encoding="latin-1").splitlines():
-        head = re.match(r"<(f\w+)>\s*(<!.*>)?\s*$", row)
+    previous = None
+    for row in path.read_text(encoding="utf-8" if path.name != "GC2a-n.txt" else "latin-1").splitlines():
+        head = re.match(r"<(%s)>\s*(<!.*>)?\s*$" % names, row)
         if head:
             section = re.search(r"\$L=(\w)", head.group(2) or "")
             pages[head.group(1)] = section.group(1) if section else None
             continue
-        locus = re.match(r"<(f\w+)\.\w+,(.)(\w\w?)[^>]*>\s*(.*)$", row)
+        locus = re.match(r"<(%s)\.\d+,([@+*=~&/!]?)([A-Z]\w?)>\s*(.*)" % names, row)
         if not locus or not locus.group(3).startswith("P"):
             continue
         page, text = locus.group(1), locus.group(4)
-        start = "<%>" in text
+        start = "<%>" in text or (locus.group(2) == "@" and "voynich-units" not in BLIND)
         end = "<$>" in text
-        text = re.sub(r"<![^>]*>", "", text)
+        text = re.sub(r"<!.*?>", "", text)
         text = re.sub(r"<->|<~>", ".", text)
         text = re.sub(r"<[^>]*>", "", text)
-        text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+        text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
         if braces == "delete":
             text = re.sub(r"\{[^}]*\}", "", text)
         else:
             text = text.replace("{", "").replace("}", "")
         words = []
-        for word in re.split(r"[.,\s]+", text):
+        for word in re.split(r"[.,]", text):
+            word = "".join(word.split())
             if not word:
                 continue
             if convert is not None:
-                got = [convert.get(c, "?") for c in word]
-                word = None if "?" in got else "".join(got)
-            else:
-                word = word.lower().replace("'", "")
-                word = word if re.fullmatch("[a-z]+", word) else None
-            words.append(word)
+                word = "".join(convert.get(u, "?") for u in re.findall(r"@\d{3};|.", word))
+            words.append(word if re.fullmatch("[a-z]+", word) else None)
         if not words:
             words = [None]
-        if unit is None or start or page != last_page:
+        if unit is None or start or page != previous:
             unit = (page, pages.get(page), [])
             units.append(unit)
         unit[2].append(words)
-        last_page = page
+        previous = page
         if end:
             unit = None
     return units
@@ -361,17 +401,20 @@ def voynich_lines(units, section):
         dropped = [False] * len(rows)
         for i in range(1, len(rows)):
             opener, before = rows[i][0], rows[i - 1][-1]
-            if opener is None:
+            if opener is None or (before is None and "voynich-unreadable-before" not in BLIND):
                 continue
             joined = before + opener if before else None
-            dropped[i] = ((joined is not None and vocab[joined] > 0 and vocab[opener] < vocab[joined])
-                          or vocab[opener] == 0)
+            if "opener-test" in BLIND:
+                common = joined is not None and vocab[joined] > 0 and vocab[opener] < vocab[joined]
+            else:
+                common = joined is not None and vocab[joined] > vocab[opener]
+            dropped[i] = common or vocab[opener] == 0
         for i, words in enumerate(rows):
             tally["Physical"] += 1
             follow = i + 1 < len(rows)
             rest = words[1:] if dropped[i] else words
             readable = [w for w in rest if w]
-            if words[-1] is None:
+            if not rest or rest[-1] is None:
                 tally["No-last"] += 1
             elif follow and dropped[i + 1]:
                 tally["Split"] += 1
@@ -453,8 +496,10 @@ def measure(name, kept, plant, extra):
                 total += (pick - (sum(v) - pick) / (n - 1)) / sd
             values.append(total / len(lines))
             hits += abs(values[-1]) < 0.02
-        out["extra"] = dict(draws=extra, inside=hits / extra,
-                            sd=math.sqrt(pvariance(values)))
+        q = math.erf(0.02 / (null * math.sqrt(2)))  # chance one shuffle lands inside, normal model
+        out["extra"] = dict(draws=extra, inside=hits / extra, sd=math.sqrt(pvariance(values)),
+                            model_inside=q, gate_chance=sum(
+                                math.comb(20, k) * q ** k * (1 - q) ** (20 - k) for k in (18, 19, 20)))
     if not plant:
         return out
     unit = max(1, round(sd))
@@ -471,6 +516,8 @@ def measure(name, kept, plant, extra):
         feasible += 1
         planted = [v[:] for v in base]
         for i in rng.sample(able, want):
+            if "plant-draws" not in BLIND:
+                rng.choice(range(donors[base[i][-1] - unit]))  # which donor word
             planted[i][-1] -= unit
         values = [contrast(v, sd) for v in planted]
         drop = mean - sum(values) / len(values)
@@ -492,7 +539,11 @@ def main():
     ap.add_argument("out", type=Path)
     ap.add_argument("--braces", choices=("keep", "delete"), default="keep")
     ap.add_argument("--extra", type=int, default=0)
+    ap.add_argument("--blind", default="", help="comma list of steps to do the blind way, or all")
     args = ap.parse_args()
+    BLIND.update(STEPS if args.blind == "all" else filter(None, args.blind.split(",")))
+    if not BLIND <= set(STEPS):
+        sys.exit("unknown step")
     paths = manifest(args.repo, args.dl)
 
     texts = {k: read_alto(args.dl, paths, k) for k in ALTO}

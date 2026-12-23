@@ -1,0 +1,13 @@
+step,first pass,reviewed code (used for judging),effect if done the first-pass way (deciding rows failed of 480)
+tokens,split at white space and punctuation; drop other non-letters inside a word,every non-letter splits a word,88
+empty-lines,count lines with no letters as Physical and No-last,only lines with a letter are Physical; No-last is a line left with no word after the split filter,48
+line-join,join ALTO strings at SP elements only,join ALTO strings with a space,0
+herne-order,sort regions by page and reading order,spreadsheet row order,0
+berlin-marks,"hyphen-mark and Vienna drops only past a block's first line; all split marks in Vienna; a block's last line lost to the next block's drop","drops apply past any line's predecessor, first lines of a pilcrow too; Vienna uses the not sign only",19
+punctuation,end punctuation is . ! ? ; : and raised points,any Unicode punctuation ends the predecessor,15
+opener-test,joined form occurs and opener is rarer,joined form more frequent than opener (the same thing),0
+voynich-pages,every folio page including the rosettes,f<number><r|v> pages only; the rosettes page is left out,25
+voynich-units,"new unit at <%>, <$> and page change",also at a paragraph locator written with @,26
+voynich-unreadable-before,drop an unattested opener even after an unreadable last word,keep it,24
+plant-draws,one random draw per sampled line set,an extra donor draw per planted word,0
+bootstrap,Python Random(663),NumPy default_rng(663); not reproducible with the standard library,0 (9 Min-clearance values differ within tolerance)
