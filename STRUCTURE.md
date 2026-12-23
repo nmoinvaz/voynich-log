@@ -365,7 +365,7 @@ These decoding ideas came from me. I also asked that tests be framed as a 15th-c
 - 2026-12-21: T404–T411: whole words at line ends, labels close, lines not vocabulary units, no closing register, no language as sounds.
 - 2026-12-21: T415: the chunk solver is blind to the Naibbe verbose cipher; its negatives leave that family open.
 - 2026-12-21: T413 (agent): page head is a display line beyond paragraph heads; no page-long drift; no ink-dip rhythm.
-- 2026-12-21: T412 (agent): neighbors set q, a/o, l/r, ch/sh; e and i stroke counts are free like a tally; bench gallows carry the k/t choice.
+- 2026-12-21: T412 (agent): neighbors set q, a/o, l/r, ch/sh; e and i stroke counts are mostly partly free, between spelled and a tally (R .09 to .17 against the tally control's -.004; T1474); bench gallows carry the k/t choice.
 - 2026-12-21: T418 (agent): recto lead not in later heads; A recto/verso undecided; column echo of last glyphs and margin squeeze as leads.
 - 2026-12-21: T389 calibration panel: seven of nine items are the Voynich's own; items 6 and 8 also appear in Timm's copying generator.
 - 2026-12-21: T419 (agent): the body barely fixes its closer; longer bodies take shorter closers; g as a line-end glyph lead.
@@ -526,3 +526,4 @@ These decoding ideas came from me. I also asked that tests be framed as a 15th-c
 - 2026-12-23: T1286/T1294: partner leaves stay alike with hand and language matched, in and outside the herbal, replicating T292 and T301 (F1374, F1376; item 12). T1283: T328's line-break reference rests on resampling; without it the drawing gap keeps a little coupling (F1375, item 4).
 - 2026-12-23: T1347: on fresh draws the junction's same-glyph half shrinks by more than 2 SE when every doubtful space is joined, so T754's "under 2 SE" holds only for its own draws; that half partly rests on readers' division choices (F1503; item 2).
 - 2026-12-23: recounts T1402 and T1445: without the editor's footnotes the Dioscorides control of T153 passes (F149 becomes refuted) and several Dioscorides figures move (F057, F058, F078, F927, F931) though no other call changes. T1472: T421c's IT2a gate depends on the hash seed (item above). T1451/T1473: the reader census undercounts, more than ten readers still join (F1110).
+- 2026-12-23: recounts T1462 to T1520: T176's within-B hand difference rests on ranges that are not sampling intervals, so only the A to B gap stands (T1517); T247's P1 counts types that begin with another, not the reverse its rule names (T1513); T174's copy control cannot reach p < .01 with 50 draws (T1519); several reports skip fRos without saying so.
