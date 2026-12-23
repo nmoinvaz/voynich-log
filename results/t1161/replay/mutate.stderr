@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1161/scripts/t623_labels.py", line 140, in <module>
+    main(Path(sys.argv[1]), "--mutate=no-plant" in sys.argv)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1161/scripts/t623_labels.py", line 123, in main
+    controls(mutate)
+    ~~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1161/scripts/t623_labels.py", line 86, in controls
+    raise ValueError("within-group plant missed")
+ValueError: within-group plant missed
