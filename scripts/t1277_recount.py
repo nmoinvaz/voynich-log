@@ -1,4 +1,4 @@
-"""Recount of T829 from its plan and report. Usage: t1277_recount.py score|gate OUTDIR"""
+"""First pass: T829 recounted from its plan and report only. Usage: t1277_recount.py score|gate OUTDIR"""
 import hashlib
 import json
 import math
@@ -203,7 +203,7 @@ def score(outdir):
                 se = abs(ratio) * math.hypot(a['se_D'] / a['D'], b['se_D'] / b['D'])
                 res[label + '_over_free'] = {'ratio': ratio, 'se': se}
             out['%s_%s' % (name, lang)] = res
-    write(outdir, 'score.json', out)
+    write(outdir, 'first_score.json', out)
 
 
 def exchange_words(text, rng):
@@ -384,7 +384,7 @@ def gate(outdir, runs=200):
             print(name, arm, supported, res[arm]['held'], res[arm]['free'], res[arm]['two'],
                   free_calls, flush=True)
         out[name] = res
-    write(outdir, 'gate.json', out)
+    write(outdir, 'first_gate.json', out)
 
 
 def summary(values):
