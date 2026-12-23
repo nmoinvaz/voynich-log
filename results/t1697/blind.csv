@@ -1,0 +1,13 @@
+id,value,deciding,target,mine,tolerance,result,target_where,note
+L1,IT2a kept lines,yes,3833,3833,exact,pass,results/t1639/pairs.md:42,
+L2,IT2a mid-line tokens,yes,25726,25726,exact,pass,results/t1639/pairs.md:42,
+L3,pooled mid-line count of each of 41 twin words,yes,41 equal,0 unequal,exact,pass,results/t1639/pairs.md:44-72,
+D1,pages entered (V>=2 both classes),yes,47,47,exact,pass,results/t1690/README.md:4,
+D2,r of e and i page scores,yes,.301,0.301,exact,pass,results/t1690/README.md:24,
+D4a,"p of r, own 200000 draws (+/- 0.0005 MC SE)",yes,.0578 (SE 0.0023),0.0568 (11350 of 200000 at or above),0.0096,pass,results/t1690/README.md:18,
+D4b,"p of r, own 10000 draws (+/- 0.0023 MC SE)",yes,.0578 (SE 0.0023),0.0561 (560 of 10000 at or above),0.0132,pass,results/t1690/README.md:18,
+D5,call: p > .05 (refuted); mine 4 SE below,yes,> .05,0.0568; lower bound 0.0547,-,pass,results/t1690/README.md:18,
+D6,forecast copies with p<.01,yes,1000 of 1000,999 of 1000,0.0062 in share,pass,results/t1690/README.md:16,
+D6g,forecast gate (>= 970),yes,>= 970,999,-,pass,results/t1690/README.md:16,
+D7,positive control copies with p<.01,yes,20 of 20,20 of 20,0.2178 in share,pass,results/t1690/README.md:17,
+D7g,control gate (>= 18),yes,>= 18,20,-,pass,results/t1690/README.md:17,
