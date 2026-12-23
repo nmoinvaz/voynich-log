@@ -1,0 +1,26 @@
+fixture ok
+exit 0: fixture
+mutate quppers: failed
+mutate last: failed
+mutate strata: failed
+mutate rate: failed
+mutate level: failed
+mutate hits: failed
+mutate mark: failed
+mutate match: failed
+ZL3b paragraph and class (filed) line2 664 movable 62 detected 3 at .05 6 full-share calls 0 0 untestable
+ZL3b page and class line2 664 movable 191 detected 1 at .05 4 full-share calls 0 0 untestable
+ZL3b language and class line2 664 movable 649 detected 10 at .05 18 full-share calls 0 0 untestable
+exit 0: gate ZL3b
+IT2a paragraph and class (filed) line2 664 movable 66 detected 0 at .05 4 full-share calls 0 0 untestable
+IT2a page and class line2 664 movable 203 detected 0 at .05 1 full-share calls 0 0 untestable
+IT2a language and class line2 664 movable 664 detected 10 at .05 18 full-share calls 0 0 untestable
+exit 0: gate IT2a
+ZL3b main 35 95.54 0.366 0.045795420457954206 [0.225, 0.841]
+ZL3b raw 43 124.52 0.345 9.999000099990002e-05 [0.253, 0.454]
+exit 0: score ZL3b
+IT2a main 34 105.28 0.323 0.18818118188181182 [0.189, 0.716]
+IT2a raw 42 128.06 0.328 9.999000099990002e-05 [0.237, 0.43]
+exit 0: score IT2a
+exit 0: report
+exit 0: graph
