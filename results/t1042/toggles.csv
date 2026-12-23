@@ -1,0 +1,12 @@
+toggle,meaning,E6_F_plain_comparable_agree_per_page,witness_rows_changed,first_rows_changed
+base (blind pass),,"{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+il_high_unit=False,"interlinear `{&NNN}` is a comment, not a high-code unit (reviewed code removes every `{..}`)","{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",1,E6/U/f49v
+il_ws_removed=True,interlinear body whitespace removed before reading units,"{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+il_trail_all=True,"strip every trailing `-` and `=`, not one","{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+il_dot_unreadable=False,"internal `.` or `,` is a word break outside the sign (sign becomes multi-unit), not unreadable","{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+il_eq_unreadable=True,internal `=` is unreadable like `-`,"{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+zl_sep_concat=True,"ZL L0 words joined across `.` and `,`","{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+zl_lig_braces=True,"ZL `{..}` braces dropped, contents kept","{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+zl_tags=True,ZL `<@..>` tags removed,"{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",0,
+all reviewed conventions,every toggle above at once,"{'f49v': (20, 16, 14), 'f76r': (9, 9, 9)}",1,E6/U/f49v
+unmatched column locators,lines beginning <f49v.L or <f76r.L that the reader skips,,0,
