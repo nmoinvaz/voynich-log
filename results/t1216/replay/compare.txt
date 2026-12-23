@@ -1,0 +1,64 @@
+== files
+calls.json identical
+fixture.log identical
+hand2.log identical
+notes.md identical
+plan.md missing
+regate.log identical
+run_t662.json identical
+run_t668.json identical
+run_t701.json identical
+run_t705.json identical
+run_t707.json identical
+run_t708.json identical
+run_t712.json identical
+run_t721.json identical
+run_t724.json identical
+run_t726.json identical
+run_t730.json identical
+run_t737.json identical
+t743.md identical
+t743.svg DIFFERS
+task_t662.log identical
+task_t668.log identical
+task_t701.log identical
+task_t705.log identical
+task_t707.log identical
+task_t708.log identical
+task_t712.log identical
+task_t721.log identical
+task_t724.log identical
+task_t726.log identical
+task_t730.log identical
+task_t737.log identical
+units.json identical
+units.md identical
+exits.txt same phases and codes (clock times differ)
+only in replay: ['done.fixture.txt', 'done.hand2.txt', 'done.regate.txt', 'done.task_t662.txt', 'done.task_t668.txt', 'done.task_t701.txt', 'done.task_t705.txt', 'done.task_t707.txt', 'done.task_t708.txt', 'done.task_t712.txt', 'done.task_t721.txt', 'done.task_t724.txt', 'done.task_t726.txt', 'done.task_t730.txt', 'done.task_t737.txt', 'hand2', 'regate']
+regate/regate.json against results/t739/regate.json: identical
+== numbers (logged, replayed, match)
+| units | 104 | 104 | yes |
+| logged excess, stand | 65 | 65 | yes |
+| logged null | 18 | 18 | yes |
+| null keeping 80% | 6 | 6 | yes |
+| null weak | 12 | 12 | yes |
+| not read, weak | 21 | 21 | yes |
+| weak null by finding | {'F788': 1, 'F800': 3, 'F821': 2, 'F825': 2, 'F840': 4} | {'F788': 1, 'F800': 3, 'F821': 2, 'F825': 2, 'F840': 4} | yes |
+| F788 ZL3b cross-break % | 53.5 | 53.5 | yes |
+| F800 quire F ZL3b % | 46.5 | 46.5 | yes |
+| F800 quire F IT2a % | 35.5 | 35.5 | yes |
+| F800 quire A IT2a % | 79.5 | 79.5 | yes |
+| hand 1 quires at 80%, ZL3b | ['1|C'] | ['1|C'] | yes |
+| hand 1 quires at 80%, IT2a | ['1|C'] | ['1|C'] | yes |
+| quires at 80% of all F800, ZL3b and IT2a (F847 wording) | C only | ['ZL3b 1|C', 'ZL3b 2|M', 'IT2a 1|C', 'IT2a 2|M'] | see note |
+| hand 1 quires predicted 80%, per reading | [2, 2] | [2, 2] | yes |
+| F821 under line ZL3b % | 21 | 21.0 | yes |
+| F821 under line IT2a % | 22.5 | 22.5 | yes |
+| F825 ZL3b % | 64 | 64.0 | yes |
+| F825 IT2a % | 62 | 62.0 | yes |
+| F814 IT2a line n, of 200 | 160 | 160 | yes |
+| completed: F821 ZL3b, IT2a; F840 ZL3b line n | [66, 67, 17] | [66, 67, 17] | yes |
+| predicted %: same three | [92, 89, 83] | [92, 89, 83] | yes |
+| standard error near 80%, points | 3 | 3 | yes |
+== F847
+F847 / T743 / 2026-12-22 / supported / T743: of 18 logged null-side seven-pair units, 6 keep 80% power under T739's binomial plant and 12 are weak; three findings need a caveat: T705's ZL cross-break miss had 53.5% power, T712's quire F had 46.5% (ZL) and 35.5% (IT2a) and only quire C is testable in either reading, so T712's four-quire drift rule could not have run, and T726's label-under-line 'no tie' had 21% and 22.5% / F825 (T737) already carries the caveat and F840 (T730) is already untestable; units by finding in results/t743/t743.md / unit list and fixed-gate calls committed before any binomial run; T739's binomial detection for T736's hand 2 reproduced first; every unit builder reproduces its logged E; rerun here: T726 units identical / a power gate bears only on null-side calls; excess-side verdicts are unaffected / results/t743/t743.md
