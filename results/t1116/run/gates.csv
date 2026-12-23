@@ -1,0 +1,9 @@
+reading,gate,calls,bar,result,c,cal_mean_rho_or_neg_calls,copy_mean_rho_or_pos_calls,rho_bar_only
+ZL3b,swap,1000,1000,pass,,,,
+ZL3b,scramble,91,<= 70,FAIL,,44,47,91
+ZL3b,plant-short,772,>= 800,FAIL,0.31140,-0.20012,-0.21375,772
+ZL3b,plant-long,744,>= 800,FAIL,0.29016,0.20005,0.20640,744
+IT2a,swap,1000,1000,pass,,,,
+IT2a,scramble,80,<= 70,FAIL,,37,43,81
+IT2a,plant-short,562,>= 800,FAIL,0.23376,-0.19993,-0.16306,563
+IT2a,plant-long,675,>= 800,FAIL,0.27405,0.19997,0.18602,675
