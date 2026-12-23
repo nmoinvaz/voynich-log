@@ -8,9 +8,8 @@ from pathlib import Path
 out = Path(sys.argv[1])
 here = Path(__file__).resolve().parent
 real_argv = sys.argv
-with tempfile.TemporaryDirectory() as scratch:
-    sys.argv = [real_argv[0], scratch]
-    code = runpy.run_path(str(here / "t1420_code.py"))
+sys.argv = [real_argv[0], tempfile.mkdtemp()]
+code = runpy.run_path(str(here / "t1420_code.py"))
 shared = code["compare"].__globals__
 shared["DRAWS"] = 100_000
 r = code["compare"](code["CODE"])
