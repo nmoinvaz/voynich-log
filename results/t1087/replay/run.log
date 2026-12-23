@@ -1,0 +1,124 @@
+## T590 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. T581 B seed 910 (x .5, p_h .025): lines byte-identical, layout byte-identical; reader 99.2935%, recorded 99.2935%; shared 0, edges changed 0, over limit 0 (pass).
+
+2. Voynich halves. A trait differs when half 2 is outside the harness band around half 1. Whole-section values agree with T581's: yes.
+
+### Section A
+
+| Trait | Whole | Half 1 | Half 2 | Band around half 1 | Differs |
+|---|---:|---:|---:|---:|---|
+| Edge MI excess | +0.119 | +0.118 | +0.118 | 0.029 |  |
+| R (edge / within-word) | 0.08 | 0.08 | 0.08 | 0.021 |  |
+| Line reset (across / within) | 0.00 | -0.03 | 0.09 | 0.150 |  |
+| Word-pair MI excess | +0.060 | +0.053 | +0.073 | 0.013 | yes |
+| Near-repeat excess | +24.9% | +23.5% | +23.7% | 0.059 |  |
+| Types with a one-edit neighbor | 99.9% | 99.5% | 99.4% | 0.249 |  |
+| Halves MI / entropy | +0.189 | +0.173 | +0.167 | 0.043 |  |
+| Vocabulary drift (rho, p) | +0.27, p 0.005 | +0.14, p 0.005 | +0.38, p 0.005 | drifts or not |  |
+| Types per 10k tokens | 2,966 | 3,445 | 3,538 | 861 |  |
+| End lock MF | 0.775 | 0.777 | 0.773 | 0.194 |  |
+| Word-length CV (signs) | 0.390 | 0.386 | 0.396 | 0.096 |  |
+| Last-sign share R_last | 0.491 | 0.465 | 0.477 | 0.116 |  |
+| Edge excess (gates) | +0.138 | +0.138 | +0.140 | - | |
+| Singletons | 68.8% | 71.0% | 70.2% | - | |
+| Split share | 33.2% | 29.6% | 25.3% | - | |
+| h2 chars | 2.143 | 2.139 | 2.134 | - | |
+| h2 glyphs | 2.324 | 2.309 | 2.324 | - | |
+| Words | 11,194 | 6,352 | 4,842 | - | |
+
+Section A: 1 of 12 traits differ (wordmi); the other direction (half 1 around half 2) gives 1.
+
+### Section B
+
+| Trait | Whole | Half 1 | Half 2 | Band around half 1 | Differs |
+|---|---:|---:|---:|---:|---|
+| Edge MI excess | +0.225 | +0.226 | +0.226 | 0.057 |  |
+| R (edge / within-word) | 0.14 | 0.14 | 0.14 | 0.035 |  |
+| Line reset (across / within) | 0.01 | 0.10 | 0.01 | 0.150 |  |
+| Word-pair MI excess | +0.082 | +0.081 | +0.083 | 0.020 |  |
+| Near-repeat excess | +29.4% | +27.7% | +30.5% | 0.069 |  |
+| Types with a one-edit neighbor | 99.7% | 99.9% | 99.8% | 0.250 |  |
+| Halves MI / entropy | +0.259 | +0.232 | +0.243 | 0.058 |  |
+| Vocabulary drift (rho, p) | +0.25, p 0.005 | +0.34, p 0.005 | +0.13, p 0.015 | drifts or not | yes |
+| Types per 10k tokens | 2,307 | 2,688 | 2,612 | 672 |  |
+| End lock MF | 0.814 | 0.807 | 0.813 | 0.202 |  |
+| Word-length CV (signs) | 0.354 | 0.352 | 0.356 | 0.088 |  |
+| Last-sign share R_last | 0.615 | 0.601 | 0.610 | 0.150 |  |
+| Edge excess (gates) | +0.250 | +0.248 | +0.251 | - | |
+| Singletons | 67.9% | 69.9% | 67.9% | - | |
+| Split share | 41.2% | 30.3% | 30.3% | - | |
+| h2 chars | 1.996 | 1.997 | 1.990 | - | |
+| h2 glyphs | 2.090 | 2.094 | 2.079 | - | |
+| Words | 22,996 | 10,953 | 12,043 | - | |
+
+Section B: 1 of 12 traits differ (drift); the other direction (half 1 around half 2) gives 1.
+
+Halves agree (fewer than 3 traits differ in each section): pass.
+
+3. Reader 99.2935% against the 98.5% bar (pass).
+
+Controls pass: True.
+1 / 48 x000_h025_B_seed480 (0.9926, 0.278, 2093, 0.464, 0.16, ['edge', 'R', 'wordmi', 'halves'])
+2 / 48 x000_h025_B_seed481 (0.9955, 0.266, 2318, 0.48, 0.166, ['edge', 'R', 'wordmi', 'halves'])
+3 / 48 x000_h025_B_seed482 (0.9939, 0.295, 2070, 0.47, 0.167, ['edge', 'R', 'wordmi', 'near', 'halves'])
+4 / 48 x000_h050_B_seed480 (0.9925, 0.409, 2056, 0.471, 0.193, ['edge', 'wordmi', 'near', 'halves'])
+5 / 48 x000_h050_B_seed482 (0.9941, 0.412, 2044, 0.458, 0.197, ['edge', 'wordmi', 'near', 'halves'])
+6 / 48 x000_h050_B_seed481 (0.9956, 0.318, 2265, 0.48, 0.198, ['edge', 'wordmi', 'near', 'halves'])
+7 / 48 x010_h025_B_seed480 (0.9929, 0.342, 2178, 0.492, 0.182, ['edge', 'R', 'wordmi', 'halves'])
+8 / 48 x010_h025_B_seed481 (0.996, 0.344, 2354, 0.515, 0.186, ['edge', 'halves'])
+9 / 48 x010_h025_B_seed482 (0.9942, 0.344, 2163, 0.505, 0.184, ['edge', 'halves'])
+10 / 48 x010_h050_B_seed480 (0.9921, 0.447, 2138, 0.5, 0.211, ['wordmi', 'halves'])
+11 / 48 x010_h050_B_seed482 (0.9947, 0.469, 2188, 0.501, 0.213, ['halves'])
+12 / 48 x010_h050_B_seed481 (0.9958, 0.387, 2373, 0.508, 0.216, ['near', 'halves'])
+13 / 48 x025_h025_B_seed480 (0.9925, 0.395, 2255, 0.556, 0.207, ['wordmi', 'near', 'halves'])
+14 / 48 x025_h025_B_seed481 (0.9955, 0.334, 2529, 0.562, 0.225, ['wordmi', 'halves'])
+15 / 48 x025_h025_B_seed482 (0.994, 0.377, 2285, 0.547, 0.209, ['halves'])
+16 / 48 x025_h050_B_seed480 (0.9922, 0.489, 2329, 0.553, 0.239, ['wordmi', 'halves'])
+17 / 48 x025_h050_B_seed481 (0.9948, 0.469, 2488, 0.556, 0.245, ['halves'])
+18 / 48 x025_h050_B_seed482 (0.9932, 0.466, 2306, 0.548, 0.229, ['halves'])
+19 / 48 x050_h025_B_seed480 (0.9927, 0.413, 2480, 0.593, 0.244, ['wordmi', 'halves'])
+20 / 48 x050_h025_B_seed481 (0.9949, 0.389, 2685, 0.604, 0.262, ['near', 'halves'])
+21 / 48 x050_h025_B_seed482 (0.9937, 0.415, 2426, 0.596, 0.253, ['wordmi', 'halves'])
+22 / 48 x050_h050_B_seed480 (0.9922, 0.5, 2530, 0.604, 0.266, ['wordmi', 'halves'])
+23 / 48 x050_h050_B_seed481 (0.9953, 0.481, 2663, 0.61, 0.28, ['R', 'halves'])
+24 / 48 x050_h050_B_seed482 (0.9937, 0.501, 2445, 0.612, 0.266, ['halves'])
+25 / 48 x000_h025_A_seed480 (0.9926, 0.157, 2121, 0.525, 0.098, ['edge', 'R', 'wordmi', 'near', 'halves', 'types'])
+26 / 48 x000_h025_A_seed481 (0.9942, 0.153, 2318, 0.549, 0.099, ['edge', 'R', 'wordmi', 'near', 'halves', 'types'])
+27 / 48 x000_h025_A_seed482 (0.9937, 0.201, 2167, 0.537, 0.109, ['wordmi', 'near', 'halves', 'types'])
+28 / 48 x000_h050_A_seed480 (0.9915, 0.281, 2127, 0.52, 0.137, ['wordmi', 'near', 'halves', 'types'])
+29 / 48 x000_h050_A_seed482 (0.9945, 0.242, 2159, 0.523, 0.145, ['wordmi', 'near', 'halves', 'types'])
+30 / 48 x000_h050_A_seed481 (0.9941, 0.245, 2348, 0.554, 0.142, ['wordmi', 'halves', 'types'])
+31 / 48 x010_h025_A_seed480 (0.992, 0.186, 2235, 0.562, 0.123, ['reset', 'wordmi', 'near', 'halves', 'types'])
+32 / 48 x010_h025_A_seed481 (0.9936, 0.15, 2435, 0.571, 0.126, ['wordmi', 'halves', 'types'])
+33 / 48 x010_h025_A_seed482 (0.9935, 0.199, 2234, 0.543, 0.126, ['wordmi', 'near', 'halves', 'types'])
+34 / 48 x010_h050_A_seed480 (0.9917, 0.287, 2224, 0.569, 0.153, ['wordmi', 'halves', 'types'])
+35 / 48 x010_h050_A_seed482 (0.9949, 0.322, 2249, 0.542, 0.167, ['wordmi', 'near', 'halves', 'types'])
+36 / 48 x010_h050_A_seed481 (0.9937, 0.315, 2394, 0.568, 0.163, ['wordmi', 'near', 'halves', 'types'])
+37 / 48 x025_h025_A_seed480 (0.9925, 0.207, 2331, 0.592, 0.153, ['wordmi', 'halves', 'types'])
+38 / 48 x025_h025_A_seed481 (0.9931, 0.181, 2509, 0.589, 0.166, ['wordmi', 'halves', 'types'])
+39 / 48 x025_h025_A_seed482 (0.9928, 0.222, 2372, 0.589, 0.157, ['reset', 'wordmi', 'near', 'halves', 'types'])
+40 / 48 x025_h050_A_seed480 (0.9925, 0.277, 2334, 0.595, 0.189, ['edge', 'R', 'wordmi', 'halves', 'types'])
+41 / 48 x025_h050_A_seed481 (0.9934, 0.292, 2508, 0.594, 0.184, ['edge', 'R', 'wordmi', 'near', 'halves', 'types'])
+42 / 48 x025_h050_A_seed482 (0.9926, 0.321, 2343, 0.581, 0.189, ['edge', 'R', 'wordmi', 'near', 'halves', 'types'])
+43 / 48 x050_h025_A_seed480 (0.9931, 0.224, 2543, 0.63, 0.205, ['edge', 'R', 'wordmi', 'halves', 'types'])
+44 / 48 x050_h025_A_seed481 (0.9922, 0.187, 2765, 0.643, 0.211, ['edge', 'R', 'wordmi', 'near', 'halves'])
+45 / 48 x050_h025_A_seed482 (0.9933, 0.252, 2547, 0.63, 0.201, ['edge', 'R', 'wordmi', 'near', 'halves', 'types'])
+46 / 48 x050_h050_A_seed480 (0.9919, 0.346, 2563, 0.652, 0.225, ['edge', 'R', 'wordmi', 'halves', 'types'])
+47 / 48 x050_h050_A_seed481 (0.993, 0.314, 2675, 0.627, 0.221, ['edge', 'R', 'wordmi', 'halves'])
+48 / 48 x050_h050_A_seed482 (0.9928, 0.327, 2572, 0.629, 0.231, ['edge', 'R', 'wordmi', 'halves', 'types'])
+unsound: []
+chosen {'B': {'x': 0.5, 'ph': 0.05, 'tier': 'eligible'}, 'A': {'x': 0.25, 'ph': 0.05, 'tier': 'none'}}
+1 / 10 x050_h050_B_seed950 (0.9937, 0.485, 2565, 0.594, 0.276, ['halves', 'drift'])
+2 / 10 x050_h050_B_seed951 (0.9917, 0.496, 2531, 0.596, 0.265, ['halves', 'drift'])
+3 / 10 x050_h050_B_seed953 (0.9913, 0.512, 2482, 0.594, 0.271, ['wordmi', 'halves', 'drift'])
+4 / 10 x050_h050_B_seed952 (0.9942, 0.45, 2555, 0.617, 0.282, ['halves', 'drift'])
+5 / 10 x025_h050_A_seed950 (0.9942, 0.284, 2478, 0.606, 0.184, ['edge', 'wordmi', 'near', 'halves', 'types'])
+6 / 10 x050_h050_B_seed954 (0.9923, 0.464, 2508, 0.599, 0.268, ['halves', 'drift'])
+7 / 10 x025_h050_A_seed951 (0.992, 0.283, 2385, 0.593, 0.195, ['edge', 'R', 'near', 'halves', 'types'])
+8 / 10 x025_h050_A_seed952 (0.9945, 0.321, 2411, 0.595, 0.181, ['edge', 'halves', 'types'])
+9 / 10 x025_h050_A_seed953 (0.9918, 0.32, 2342, 0.586, 0.194, ['edge', 'R', 'halves', 'types'])
+10 / 10 x025_h050_A_seed954 (0.9912, 0.312, 2444, 0.593, 0.18, ['edge', 'halves', 'types'])
+verdict: refuted {'B': {'edge_trait': 5, 'R_trait': 5, 'types': 2586.0, 'singletons': 0.6171583587656833, 'split': 0.3313186813186813, 'edge': 0.26781347475851164, 'misses': 1, 'reader': 0.9913487325893243, 'holds': {'edge': True, 'R': True, 'types': True, 'singletons': True, 'split': True, 'misses': True}}, 'A': {'edge_trait': 1, 'R_trait': 2, 'types': 3197.938144329897, 'singletons': 0.6434558349451966, 'split': 0.14661274014155712, 'edge': 0.183398907167578, 'misses': 4, 'reader': 0.9911541201614819, 'holds': {'edge': False, 'R': False, 'types': True, 'singletons': True, 'split': False, 'misses': False}}}
