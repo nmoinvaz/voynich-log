@@ -25,8 +25,9 @@ D2 to D4 use independent stdlib draws. T630's O/E turns out to be against the ex
 so D2 is not draw-based. It also matches at all three printed decimals.
 
 `replay_checks.csv` rebuilds T630's numpy draw stream in stdlib (my own `PCG64` from T1010). It
-gives chain means 1.271 and 1.018 and p95 1.419 and 1.135. All 96 values that do not come from the
-shuffle draws equal T630's at the printed digit. The 18 that differ are shuffle means and band ends.
+gives chain means 1.271 and 1.018 and p95 1.419 and 1.135. All 90 decimal values that do not come
+from the shuffle draws equal T630's at the printed digit. The shuffle stream is not replayed, and 18
+of its 24 means and band ends differ in digits.
 
 ## How close B's call is
 
