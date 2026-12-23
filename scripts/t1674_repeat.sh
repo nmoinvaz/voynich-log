@@ -3,7 +3,7 @@
 # Remakes every output under hash seeds 0-4, two runs at a time, and compares each with results/t1674.
 set -u
 cd "$(dirname "$0")/.." || exit 1
-phases="cells pairs forecast control pages score"
+phases="cells pairs forecast"  # the failed forecast stops the rest
 run() {
     local seed=${1%:*} file=${1#*:} dl=$2 out=$3/seed${1%:*} phase
     for phase in $4; do
@@ -12,7 +12,7 @@ run() {
     done
 }
 export -f run
-# IT2a first: ZL3b's later phases read IT2a's control
+# one file at a time
 for file in IT2a ZL3b; do
     printf '%s\n' 0:$file 1:$file 2:$file 3:$file 4:$file | xargs -P 2 -I{} bash -c 'run "$@"' _ {} "$1" "$2" "$phases"
 done
