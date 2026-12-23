@@ -1,0 +1,13 @@
+step,reviewed code's convention,blind pass,effect
+which paragraphs are first and last,paragraphs under 20 words are dropped first; the first and last of those left are paired,the page's actual first and last paragraph; both 20 words or more,departs from the report's wording; Voynich turns 100 and 68 against 99 and 62 under the stated rule (exploratory); readings unchanged
+Voynich loader,ZL3b P loci; [a:b] takes a; {..} letters kept; <-> splits; comma splits; words of a-z only,same file; also splits at blanks,logged counts need braces kept; deleting them gives A 621/1752 and B 614/1605
+paragraph breaks,starts at <%> or an @ locus or a new page,ends at <$>,part of the turn counts
+word types and one edit,types are glyph tuples (cth ckh cph cfh ch sh are one glyph); Latin types are letter strings,EVA character strings,changes variant counts
+Voynich A and B,only that language's paragraphs; turn pages consecutive in the list of all page headers,$L of both pages,none on turns by itself
+stratum,"($I, $H); Latin: book; Timm: one","$I, $H of the second page; same for the controls",none for the controls
+null pairs,"each draw picks x from the stratum of a and y from the stratum of b, x != y and more than one page apart",keeps the real last paragraph and draws only the second page,changes null means
+turn eligibility,a turn needs 3 or more eligible null pairs,needs one eligible page,no logged count depends on it here; the blind pass also left turns with no eligible page in its observed sums (Latin 6, A 1, B 1), a slip of mine
+Latin pages,"40-word chunks per book, 5 to a page; books added until 400 pages: Genesis to Deuteronomy, 482 pages","chapter as page, verse as paragraph",blind 168 turns against 481; reading topical in both
+Timm pages,5 paragraphs of 40 words to a page (54 pages),29 lines to a page; p or f starts a paragraph,blind 41 turns against 53; blind reading unclear against topical; gate fails in both
+z and excess,population standard deviation over 200 draws,sample standard deviation,under 0.3% on z
+random stream,one stream seeded 207 shared by the four texts in order,seed 1500,draws only
