@@ -14,8 +14,11 @@ ALPHA = 0.01
 HEADER = re.compile(r"^<(f[0-9a-zA-Z]+)>\s*(?:<!(.*)>)?")
 LOCUS = re.compile(r"^<(f[0-9a-zA-Z]+)\.[0-9a-zA-Z]+,(.)(.)[^>]*>\s*(.*)$")
 
-# Choices T685's reports leave open. The first value is the blind one.
-BASE = {"tilde": "split", "arrow": "split", "nonalpha": "drop"}
+GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|.")
+# Choices T685's reports leave open. BASE is the blind one, CODE the one T685's code takes.
+BASE = {"tilde": "split", "arrow": "split", "nonalpha": "drop", "pages": "all", "lang": "AB",
+        "wordless": "break", "inventory": "words"}
+CODE = dict(BASE, tilde="join", pages="numbered", wordless="ignore", inventory="initials")
 
 
 def words(text, opt):
@@ -42,11 +45,15 @@ def read(path, opt):
         m = LOCUS.match(raw)
         if not m or m[3] != "P":
             continue
+        if opt["pages"] == "numbered" and not re.fullmatch(r"f\d+[rv]\d?", m[1]):
+            continue
         page, mark, text = m[1], m[2], m[4]
+        line = words(text, opt)
+        if not line and opt["wordless"] == "ignore":
+            continue
         if page != last or mark == "@" or "<%>" in text:
             current = None
         last = page
-        line = words(text, opt)
         if not line:
             continue
         if current is None:
@@ -91,10 +98,12 @@ def cell(lines, glyph, dist_total=None):
     return ks, opens, tokens, mean, var
 
 
-def gate(lines, glyph, delta, tokens, tail, dist, total):
+def gate(lines, glyph, delta, tokens, tail, dist, total, opt):
     size = floor(abs(delta) * tokens + 0.5)
     shift = size if delta > 0 else -size
     rng = random.Random(685)
+    if opt["inventory"] == "initials":
+        lines = [[GLYPH.match(w)[0] for w in ln] for ln in lines]
     inventories = [sorted(ln) for ln in lines]
     detected = false = completed = 0
     trials = []
@@ -154,8 +163,8 @@ def run(data, opt, with_gate=True):
     result = {"pooled": {}, "readings": {}}
     later = {}
     for reading, (pages, paragraphs) in loaded.items():
-        rows = [(p, pages[p]["L"], lines) for p, lines in paragraphs
-                if pages[p].get("L") in ("A", "B")]
+        rows = [(p, pages[p].get("L"), lines) for p, lines in paragraphs
+                if opt["lang"] == "any" or pages[p].get("L") in ("A", "B")]
         later[reading] = rows
     pooled_lines = [ln for _, _, lines in later["ZL3b"] for ln in lines[1:]]
     delta = {}
@@ -193,7 +202,7 @@ def run(data, opt, with_gate=True):
                              expected_share=mean / tokens, sd=sqrt(var),
                              z=(opens - mean) / sqrt(var), p=tail[opens])
                     if with_gate:
-                        c.update(gate(lines, g, delta[g], tokens, tail, dist, total))
+                        c.update(gate(lines, g, delta[g], tokens, tail, dist, total, opt))
                 out["cells"].append(c)
         if with_gate:
             out["verdicts"] = {g: verdict([c for c in out["cells"] if c["glyph"] == g])
@@ -204,6 +213,8 @@ def run(data, opt, with_gate=True):
 
 if __name__ == "__main__":
     data = Path(sys.argv[1]).expanduser()
-    opt = dict(BASE, **dict(a.split("=") for a in sys.argv[2:]))
+    args = sys.argv[2:]
+    start = CODE if "code" in args else BASE
+    opt = dict(start, **dict(a.split("=") for a in args if "=" in a))
     json.dump({"options": opt, **run(data, opt)}, sys.stdout, indent=1)
     print()

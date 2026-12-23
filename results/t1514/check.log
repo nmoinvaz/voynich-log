@@ -1,0 +1,92 @@
+deciding: 741 rows, 2 failing (88 blind)
+other: 1930 rows, 0 failing (619 blind)
+FAIL findings.csv:771 F770 hand 3 ch share T685 1.8% recount 0.017487046632124352
+FAIL findings.csv:771 F770 hand 3 later lines opened by y ('half') T685 50% recount 0.21621621621621623
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y tokens T685 442 blind 445
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y share T685 33.7104% blind 0.3348314606741573
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y mean T685 54.06852 blind 54.35109196359196
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y expected_share T685 12.2327% blind 0.1221372853114426
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y z T685 +15.010 blind 14.921788664603326
+blind-fail results/t685/tables.md:10 tables ZL3b 2 y p T685 1.386236e-38 blind 3.3343795064532604e-38
+blind-fail results/t685/tables.md:11 tables ZL3b 2 t mean T685 25.96397 blind 25.935005272505272
+blind-fail results/t685/tables.md:11 tables ZL3b 2 t expected_share T685 11.0957% blind 0.11083335586540714
+blind-fail results/t685/tables.md:11 tables ZL3b 2 t z T685 +12.633 blind 12.645333985502559
+blind-fail results/t685/tables.md:11 tables ZL3b 2 t p T685 6.06743e-26 blind 5.588341840597705e-26
+blind-fail results/t685/tables.md:12 tables ZL3b 2 ch mean T685 141.68488 blind 141.54007936507935
+blind-fail results/t685/tables.md:12 tables ZL3b 2 ch expected_share T685 11.2004% blind 0.11188939080243426
+blind-fail results/t685/tables.md:12 tables ZL3b 2 ch z T685 -11.330 blind -11.319152717929656
+blind-fail results/t685/tables.md:12 tables ZL3b 2 ch p T685 1.775148e-40 blind 2.105280223313317e-40
+blind-fail results/t685/tables.md:16 tables ZL3b 4 y later T685 0 blind 7
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t later T685 0 blind 7
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t opens T685 — blind 1
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t tokens T685 0 blind 3
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t share T685 — blind 0.3333333333333333
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t mean T685 — blind 0.65
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t expected_share T685 — blind 0.21666666666666667
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t z T685 — blind 0.5353033790313108
+blind-fail results/t685/tables.md:17 tables ZL3b 4 t p T685 — blind 0.55
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch later T685 0 blind 7
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch opens T685 — blind 1
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch tokens T685 0 blind 4
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch share T685 — blind 0.25
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch mean T685 — blind 1.1166666666666667
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch expected_share T685 — blind 0.2791666666666667
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch z T685 — blind -0.13109901581127673
+blind-fail results/t685/tables.md:18 tables ZL3b 4 ch p T685 — blind 0.6888888888888889
+blind-fail results/t685/gate.md:7 pooled y tokens T685 1459 blind 1462
+blind-fail results/t685/gate.md:7 pooled y mean T685 191.82328 blind 192.10585246452894
+blind-fail results/t685/gate.md:7 pooled y delta T685 +13.200025% blind 0.13163274539516795
+blind-fail results/t685/gate.md:8 pooled t tokens T685 661 blind 664
+blind-fail results/t685/gate.md:8 pooled t opens T685 217 blind 218
+blind-fail results/t685/gate.md:8 pooled t mean T685 81.08359 blind 81.70462138652542
+blind-fail results/t685/gate.md:8 pooled t delta T685 +10.281120% blind 0.10263206220894171
+blind-fail results/t685/gate.md:9 pooled ch tokens T685 4801 blind 4805
+blind-fail results/t685/gate.md:9 pooled ch opens T685 137 blind 138
+blind-fail results/t685/gate.md:9 pooled ch mean T685 586.03334 blind 587.0051970097326
+blind-fail results/t685/gate.md:9 pooled ch delta T685 -4.676456% blind -0.046722705203926386
+blind-fail results/t685/gate.md:25 gate ZL3b 2 y tokens T685 442 blind 445
+blind-fail results/t685/gate.md:25 gate ZL3b 2 y mean T685 54.06852 blind 54.35109196359196
+blind-fail results/t685/gate.md:25 gate ZL3b 2 y sd T685 6.32439 blind 6.343000170008382
+blind-fail results/t685/gate.md:25 gate ZL3b 2 y shift T685 58 blind 59
+blind-fail results/t685/gate.md:25 gate ZL3b 2 y exact_false T685 0.8862143% blind 0.006748170220458291
+blind-fail results/t685/gate.md:26 gate ZL3b 2 t mean T685 25.96397 blind 25.935005272505272
+blind-fail results/t685/gate.md:26 gate ZL3b 2 t sd T685 4.67323 blind 4.670892425238488
+blind-fail results/t685/gate.md:26 gate ZL3b 2 t exact_false T685 0.9046153% blind 0.008885281338770073
+blind-fail results/t685/gate.md:26 gate ZL3b 2 t exact_detection T685 99.7935539% blind 0.9978985228111937
+blind-fail results/t685/gate.md:27 gate ZL3b 2 ch mean T685 141.68488 blind 141.54007936507935
+blind-fail results/t685/gate.md:27 gate ZL3b 2 ch sd T685 10.29877 blind 10.295830639379805
+blind-fail results/t685/gate.md:27 gate ZL3b 2 ch exact_false T685 0.8383612% blind 0.008707829565429474
+blind-fail results/t685/gate.md:27 gate ZL3b 2 ch exact_detection T685 99.9515244% blind 0.9995391547091057
+blind-fail results/t685/gate.md:31 gate ZL3b 4 y lines T685 0 blind 7
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t lines T685 0 blind 7
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t tokens T685 0 blind 3
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t mean T685 — blind 0.65
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t sd T685 — blind 0.653834841531101
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t shift T685 — blind 0
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t completed T685 — blind 20
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t detected T685 — blind 0
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t false T685 — blind 0
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t exact_false T685 — blind 0.0
+blind-fail results/t685/gate.md:32 gate ZL3b 4 t exact_detection T685 — blind 0.0
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch lines T685 0 blind 7
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch tokens T685 0 blind 4
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch mean T685 — blind 1.1166666666666667
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch sd T685 — blind 0.8899126049474996
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch shift T685 — blind 0
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch completed T685 — blind 20
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch detected T685 — blind 0
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch false T685 — blind 0
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch exact_false T685 — blind 0.0
+blind-fail results/t685/gate.md:33 gate ZL3b 4 ch exact_detection T685 — blind 0.0
+blind-fail results/t685/gate.md:37 gate IT2a 1 y shift T685 72 blind 71
+blind-fail results/t685/README.md:24 readme hand 2 y share T685 33.71% blind 0.3348314606741573
+blind-fail results/t685/README.md:24 readme hand 2 y expected T685 12.23% blind 0.1221372853114426
+blind-fail results/t685/README.md:24 readme hand 2 t expected T685 11.10% blind 0.11083335586540714
+blind-fail results/t685/README.md:24 readme hand 2 ch expected T685 11.20% blind 0.11188939080243426
+blind-fail results/t685/README.md:26 readme hand 4 lines T685 0 blind 7
+blind-fail results/t685/README.md:26 readme hand 4 t T685 — blind 0.3333333333333333
+blind-fail results/t685/README.md:26 readme hand 4 ch T685 — blind 0.25
+blind-fail findings.csv:771 F770 hand 2 y share T685 33.7% blind 0.3348314606741573
+blind-fail findings.csv:771 F770 hand 3 ch share T685 1.8% blind 0.017487046632124352
+blind-fail findings.csv:771 F770 hand 4 later lines T685 0 blind 7
+blind-fail findings.csv:771 F770 hand 3 later lines opened by y ('half') T685 50% blind 0.21621621621621623
