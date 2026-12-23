@@ -301,4 +301,5 @@ def main():
         globals()[part](out, *args)
 
 
-main()
+if __name__ == "__main__":
+    main()
