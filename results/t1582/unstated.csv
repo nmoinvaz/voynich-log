@@ -1,0 +1,15 @@
+step,blind reading,reviewed code,effect
+glyph units,one EVA letter,"cth, ckh, cph, cfh, ch and sh are one glyph each","sets words of 2+ glyphs, item 10 values and bars; ZL 1A bar .2255 blind vs .2662"
+letters inside {...},deleted (the logged-era rule named in the issue),kept; the logged loader is the committed one,line and word counts
+which lines,paragraph loci with $L A or B; words with other characters or @ codes dropped,as blind but @ codes are stripped as tags only if in <>; a word holding @n; or ? or ' is dropped; <~> is removed without a split,word counts
+item 6 lines with a drawing gap,kept,left out of every pair,"pooled pairs 23,787 vs 19,984; peak .0359 vs .0529; z 6.00 vs 7.12"
+fifth of the line in the item 6 null,by word index,by character offset,item 6 O/E and z
+item 6 random stream,offsets -2 0 +2,"offsets -2..+2 in turn from Random(358), after one unused other-line draw per pair; population SD",exact item 6 digits
+calibration plant seeds (item 6),691000+i,"691500+i; the bisection keeps its closest step",frac and added peak
+design check seeds,base 692000+i,base 692000+i for half and full (T692),detection counts
+item 6 calibration halfway,logged .0529,the recomputed real peak,none at 4 decimals
+item 10 window start,randrange(n-149),randrange(n-150),item 10 values
+q calibration,restore seeds 721900+i; last bisection midpoint,"same seeds; closest step; target from the recomputed real value","q .7065/.7066 blind vs .7050/.7016"
+bootstraps,a new Random(692) per cell,one Random(692) shared over all hands in order,interval ends only
+window SD,SD over the 200 windows,population SD over windows stepped by 25,window SD only
+Bible parse,all verse text; letters only,verse ids b.X.n.n; HTML unescaped; NFD letters; no j or v folding,Bible values

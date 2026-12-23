@@ -56,7 +56,7 @@ def zse(z):
 
 for r in ('ZL3b', 'IT2a'):
     real6, real10 = tj(f'real_6_{r}.json'), tj(f'real_10_{r}.json')
-    own6 = R[f'real6_{r}_delete']
+    own6 = R[f'real6_{r}']
     for g, t in real6.items():
         o = own6[g]
         n = f'real6 {r} {g}'
@@ -67,24 +67,19 @@ for r in ('ZL3b', 'IT2a'):
             draw(f'{n} {key}', t[key], o[key], o[se], o[se], pooled and key == 'peak')
         draw(f'{n} z0', t['z0'], o['z0'], zse(t['z0']), zse(o['z0']), pooled)
         add(f'{n} exact-expectation peak', t['fast_peak'], o['fast_peak'], 5e-5, False)
-        boot = R.get(f'boot6_{r}', {}).get(g)
-        for i, key in enumerate(('boot_lo', 'boot_hi')):
-            se = R.get(f'boot6_se_{r}', {}).get(g, [None, None])[i]
-            if boot and se is None:
-                se = (t['boot_hi'] - t['boot_lo']) / 3.92 * math.sqrt(.025 * .975 / 1000) / .0584
-            draw(f'{n} {key}', t[key], boot[i] if boot else None, se or 0, se or 0, False)
+        for key, se in (('boot_lo', 'boot_se_lo'), ('boot_hi', 'boot_se_hi')):
+            draw(f'{n} {key}', t[key], o[key], o[se], o[se], False)
     for g, t in real10.items():
         for k, v in t['layouts'].items():
             o = R[f'real10_{r}'].get(g + k)
             n = f'real10 {r} {g}{k}'
-            add(f'{n} words', v['words'], R[f'counts_{r}_delete'][g][k], 0, True)
+            add(f'{n} words', v['words'], R[f'counts_{r}'][g][k], 0, True)
             dec = g in ('all', '1', '2', '3') and (r == 'ZL3b' or (g != 'all' and not (g == '3' and k == 'A'))) \
                 or (r == 'ZL3b' and g == '5')
             draw(f'{n} value', v['value'], o['value'], v['window_sd'] / math.sqrt(200), o['window_sd'] / math.sqrt(200), dec)
-            draw(f'{n} window SD', v['window_sd'], o['window_sd'], v['window_sd'] / math.sqrt(398), o['window_sd'] / math.sqrt(398), False)
-            for key in ('boot_lo', 'boot_hi'):
-                se = (v['boot_hi'] - v['boot_lo']) / 3.92 * math.sqrt(.025 * .975 / 200) / .0584
-                draw(f'{n} {key}', v[key], o[key], se, se, False)
+            add(f'{n} window SD (no draws)', v['window_sd'], o['window_sd'], 1e-9, False)
+            for key, se in (('boot_lo', 'boot_se_lo'), ('boot_hi', 'boot_se_hi')):
+                draw(f'{n} {key}', v[key], o[key], o[se], o[se], False)
 
 gate = tj('gate.json')
 for r in ('ZL3b', 'IT2a'):
@@ -139,7 +134,7 @@ for sec in md.split('## ')[1:]:
     add(f'item 10 verdict {r}', 'shared', verdicts[r], 0, True)
 
 c6, o6 = tj('calib6.json'), R['calib6']
-pooled = R['real6_ZL3b_delete']['all']
+pooled = R['real6_ZL3b']['all']
 ob, op = [x['base'] for x in o6['rows']], [x['planted'] for x in o6['rows']]
 diag = sum((tj(f'diag6_{a}.json') for a in ('0_5', '5_10', '10_15')), [])
 tb = [x['base'] for x in diag]
