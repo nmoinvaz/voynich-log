@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1213/scripts/t736_groups.py", line 221, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1213/scripts/t736_groups.py", line 78, in fixture
+    raise ValueError(f"grouping fixture differs: {s}")
+ValueError: grouping fixture differs: {'hand': {'1': [('f1r', 'y', 'o'), ('f2r', 'd', 'q'), ('f3r', 's', 'q'), ('f4r', 'q', 'o'), ('f1r', 'o', 'q')]}, 'section': {'H': [('f1r', 'y', 'o'), ('f3r', 's', 'q'), ('f1r', 'o', 'q')], 'B': [('f2r', 'd', 'q')], 'S': [('f4r', 'q', 'o')]}, 'currier': {'A': [('f1r', 'y', 'o'), ('f4r', 'q', 'o'), ('f1r', 'o', 'q')], 'B': [('f2r', 'd', 'q')]}}
