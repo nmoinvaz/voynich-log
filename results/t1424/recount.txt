@@ -1,0 +1,12 @@
+verdict: supported
+call: undecided
+A: 0 repeated exact relative excesses, 0 pages rank differently in exact and float arithmetic
+A: hits 269/2000, rho -0.481818, p 0.134933
+B: 0 repeated exact relative excesses, 0 pages rank differently in exact and float arithmetic
+B: hits 120/2000, rho -0.263212, p 0.060470
+own-seed replicates:
+A rho: target -0.48, mean -0.4945, sd 0.1541, range -0.8818 to -0.0364, prints as target 3/200, below target 111/200
+A p: target 0.135, mean 0.1701, sd 0.1571, range 0.0015 to 0.9205, prints as target 1/200, below target 108/200
+B rho: target -0.26, mean -0.2512, sd 0.0504, range -0.3756 to -0.1014, prints as target 14/200, below target 89/200
+B p: target 0.060, mean 0.0926, sd 0.0795, range 0.0060 to 0.4843, prints as target 0/200, below target 83/200
+calls: undecided 200/200

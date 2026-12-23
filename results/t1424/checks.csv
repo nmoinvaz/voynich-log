@@ -1,0 +1,43 @@
+check,target_at,target,recount,tolerance,match,deciding
+judged: A pages,results/t063.md:3,11,11,exact,yes,yes
+judged: A rho,results/t063.md:3,-0.48,-0.4818,0.005,yes,yes
+judged: A p,results/t063.md:3,0.135,0.1349,0.0437,yes,yes
+judged: B pages,results/t063.md:4,52,52,exact,yes,yes
+judged: B rho,results/t063.md:4,-0.26,-0.2632,0.005,yes,yes
+judged: B p,results/t063.md:4,0.060,0.0605,0.0305,yes,yes
+judged: call,findings.csv:57,undecided,undecided,exact,yes,yes
+"committed loader, brace letters kept: A pages",results/t063.md:3,11,10,exact,no,no
+"committed loader, brace letters kept: A rho",results/t063.md:3,-0.48,-0.1273,0.005,no,no
+"committed loader, brace letters kept: A p",results/t063.md:3,0.135,0.7261,0.0437,no,no
+"committed loader, brace letters kept: B pages",results/t063.md:4,52,52,exact,yes,no
+"committed loader, brace letters kept: B rho",results/t063.md:4,-0.26,-0.1979,0.005,no,no
+"committed loader, brace letters kept: B p",results/t063.md:4,0.060,0.1574,0.0305,no,no
+"committed loader, brace letters kept: call",findings.csv:57,undecided,undecided,exact,yes,no
+<-> joins words: A pages,results/t063.md:3,11,9,exact,no,no
+<-> joins words: A rho,results/t063.md:3,-0.48,-0.2667,0.005,no,no
+<-> joins words: A p,results/t063.md:3,0.135,0.4793,0.0437,no,no
+<-> joins words: B pages,results/t063.md:4,52,52,exact,yes,no
+<-> joins words: B rho,results/t063.md:4,-0.26,-0.2118,0.005,no,no
+<-> joins words: B p,results/t063.md:4,0.060,0.1349,0.0305,no,no
+<-> joins words: call,findings.csv:57,undecided,undecided,exact,yes,no
+edge unit is one EVA letter: A pages,results/t063.md:3,11,11,exact,yes,no
+edge unit is one EVA letter: A rho,results/t063.md:3,-0.48,-0.6000,0.005,no,no
+edge unit is one EVA letter: A p,results/t063.md:3,0.135,0.0505,0.0437,no,no
+edge unit is one EVA letter: B pages,results/t063.md:4,52,52,exact,yes,no
+edge unit is one EVA letter: B rho,results/t063.md:4,-0.26,-0.3186,0.005,no,no
+edge unit is one EVA letter: B p,results/t063.md:4,0.060,0.0235,0.0305,no,no
+edge unit is one EVA letter: call,findings.csv:57,undecided,undecided,exact,yes,no
+edge pairs within lines only: A pages,results/t063.md:3,11,11,exact,yes,no
+edge pairs within lines only: A rho,results/t063.md:3,-0.48,-0.5091,0.005,no,no
+edge pairs within lines only: A p,results/t063.md:3,0.135,0.1169,0.0437,yes,no
+edge pairs within lines only: B pages,results/t063.md:4,52,52,exact,yes,no
+edge pairs within lines only: B rho,results/t063.md:4,-0.26,-0.2714,0.005,no,no
+edge pairs within lines only: B p,results/t063.md:4,0.060,0.0610,0.0305,yes,no
+edge pairs within lines only: call,findings.csv:57,undecided,undecided,exact,yes,no
+average ranks for ties: A pages,results/t063.md:3,11,11,exact,yes,no
+average ranks for ties: A rho,results/t063.md:3,-0.48,-0.4818,0.005,yes,no
+average ranks for ties: A p,results/t063.md:3,0.135,0.1349,0.0437,yes,no
+average ranks for ties: B pages,results/t063.md:4,52,52,exact,yes,no
+average ranks for ties: B rho,results/t063.md:4,-0.26,-0.2632,0.005,yes,no
+average ranks for ties: B p,results/t063.md:4,0.060,0.0605,0.0305,yes,no
+average ranks for ties: call,findings.csv:57,undecided,undecided,exact,yes,no
