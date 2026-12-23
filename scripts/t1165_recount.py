@@ -92,7 +92,7 @@ def wrap_into(stream, skel, scale):
 def jsd(a, b, log="2"):
     na, nb, d = sum(a.values()), sum(b.values()), 0.0
     lg = math.log2 if log == "2" else math.log
-    for k in a.keys() | b.keys():
+    for k in sorted(a.keys() | b.keys()):
         p, q = a[k] / na, b[k] / nb; m = (p + q) / 2
         d += (p * lg(p / m) if p else 0) + (q * lg(q / m) if q else 0)
     return d / 2
