@@ -1,0 +1,12 @@
+p12 t414_p12.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/raw exit=0 secs=265
+p1b t414_p1b.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/raw exit=0 secs=347
+word1 t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 1 ZL 20 exit=0 secs=133
+word2 t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 1 IT2a 0 exit=0 secs=50
+word3 t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 7,5,3 ZL,IT2a 0 exit=0 secs=269
+glyZL t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 2,4,9,10 ZL 200 exit=0 secs=332
+glyIT t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 2,4,9,10 IT2a 20 exit=0 secs=53
+seeds t414_t219_seeds.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/t219_seeds.md exit=0 secs=67
+bh t414_bh.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay exit=0 secs=192
+gly68 t414_boot.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t972_work ~/Source/voynich-log/dl results/t972/replay/boot 6,8 ZL,IT2a 20 exit=0 secs=414
+report t414_report.py results/t972/replay exit=0 secs=0
+done
