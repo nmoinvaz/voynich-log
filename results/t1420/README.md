@@ -85,6 +85,8 @@ mentions the native replay's p of .9220.
 Earlier tasks had shown this runner t156_161.py, zl_lines, vx.py, t170_176.py, t162_169.py,
 t130_133.py, t184_192.py, t193_200.py, t082_herbal_ab.py and t083_ab_bimodal.py. vx.py is one of
 T203's imports. The blind pass did not follow it: it read every page and counted joined glyphs.
+The runner's handover notes, checked at the end, add t252_joins.py, scorecard.py, mx.py,
+t796_rerun.py lines and the t052_respell overlap. mx.py is also imported by T203.
 
 Read afterwards: t201_205.py, vx.py, the label reader in t093_094_145_146_148.py, setup in mx.py,
 the Bible loader in slot_types.py, and the READMEs of T904 and earlier recounts. Nothing was
