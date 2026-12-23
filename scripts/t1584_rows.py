@@ -195,18 +195,18 @@ def main():
             values = [spread(runs[v], key) for v in VARIANTS]
             if col == "p" or quantity.endswith("permutation p"):
                 assert p_match(num(lc[key]), num(values[0])), (finding, quantity)
-            crosses = "no"
+            moved = "no"
             if test and any(test(num(x[key])) != test(num(y[key]))
                             for x in runs["logged", "original"] for y in runs["logged", "average"]):
-                crosses = "yes"
+                moved = "yes"
             rows.append((finding, name, quantity, lc[key], values[0], values[1], bar, a, b,
-                         "yes" if a != b else crosses, values[2], values[3]))
+                         "yes" if a != b else "no", moved, values[2], values[3]))
         print(f"{finding}: " + "; ".join(f"{r} {k} {calls[r, k]}" for r, k in VARIANTS))
     write(OUT / "rows.csv", ["finding", "producer", "quantity", "logged", "reproduced", "average_rank", "bar",
-                             "call_as_logged", "call_average_rank", "crosses", "committed_original",
+                             "call_as_logged", "call_average_rank", "crosses", "value_changes_side", "committed_original",
                              "committed_average"], rows)
     write(OUT / "checks.csv", ["logged_file", "producer", "cell", "logged", "got"], checks)
-    print(f"{len(rows)} rows, {sum(r[9] == 'yes' for r in rows)} crossing, {len(checks)} reproduction failures")
+    print(f"{len(rows)} rows, {sum(r[9] == 'yes' for r in rows)} rows with a crossing call, {sum(r[10] == 'yes' for r in rows)} values changing side, {len(checks)} reproduction failures")
 
 
 def write(path, head, rows):

@@ -1,0 +1,67 @@
+finding,producer,quantity,logged,reproduced,average_rank,bar,call_as_logged,call_average_rank,crosses,value_changes_side,committed_original,committed_average
+F056,t063_two_processes,A rho,-0.48,-0.48,-0.48,> .3 one process; abs < .1 independent,undecided,undecided,no,no,-0.13,-0.13
+F056,t063_two_processes,B rho,-0.26,-0.26,-0.26,> .3 one process; abs < .1 independent,undecided,undecided,no,no,-0.20,-0.20
+F056,t063_two_processes,A p,0.135,0.135,0.135,< .01,undecided,undecided,no,no,0.726,0.726
+F056,t063_two_processes,B p,0.060,0.060,0.060,< .01,undecided,undecided,no,no,0.157,0.163
+F062,t066_stream,Latin rho,+0.09,+0.09,+0.09,sets the language maximum,supported,supported,no,no,+0.09,+0.09
+F062,t066_stream,Italian rho,-0.02,-0.02,+0.01,sets the language maximum,supported,supported,no,no,-0.02,+0.01
+F062,t066_stream,German rho,-0.04,-0.04,-0.03,sets the language maximum,supported,supported,no,no,-0.04,-0.03
+F062,t066_stream,Finnish rho,-0.02,-0.02,-0.02,sets the language maximum,supported,supported,no,no,-0.02,-0.02
+F062,t066_stream,Vietnamese rho,-0.18,-0.18,-0.06,sets the language maximum,supported,supported,no,no,-0.18,-0.06
+F062,t066_stream,Timm generator rho,+0.12,+0.12,+0.16,no bar,supported,supported,no,no,+0.12,+0.16
+F062,t066_stream,Voynich A rho,+0.46,+0.46,+0.47,>= language maximum + .2,supported,supported,no,no,+0.45,+0.47
+F062,t066_stream,Voynich B rho,+0.62,+0.62,+0.62,>= language maximum + .2,supported,supported,no,no,+0.62,+0.62
+F073,t075_s_d,"Latin, line-initial d written s (positive control) rho d",+0.03,+0.03,+0.24,enters the difference,control-failed,control-failed,no,no,+0.03,+0.24
+F073,t075_s_d,"Latin, line-initial d written s (positive control) rho s",+0.07,+0.07,+0.18,enters the difference,control-failed,control-failed,no,no,+0.07,+0.18
+F073,t075_s_d,"Latin, line-initial d written s (positive control) difference",-0.04,-0.04,+0.05,>= .2,control-failed,control-failed,no,no,-0.04,+0.05
+F073,t075_s_d,"Latin, plain (negative control) rho d",-0.75,-0.75,-0.04,enters the difference,control-failed,control-failed,no,no,-0.75,-0.04
+F073,t075_s_d,"Latin, plain (negative control) rho s",+0.79,+0.79,+0.85,enters the difference,control-failed,control-failed,no,no,+0.79,+0.85
+F073,t075_s_d,"Latin, plain (negative control) difference",-1.54,-1.54,-0.89,>= .2,control-failed,control-failed,no,no,-1.54,-0.89
+F073,t075_s_d,Voynich A rho d,+0.78,+0.78,+0.80,enters the difference,control-failed,control-failed,no,no,+0.79,+0.83
+F073,t075_s_d,Voynich A rho s,+0.81,+0.81,+0.86,enters the difference,control-failed,control-failed,no,no,+0.79,+0.85
+F073,t075_s_d,Voynich A difference,-0.03,-0.03,-0.06,>= .2,control-failed,control-failed,no,no,-0.00,-0.03
+F073,t075_s_d,Voynich B rho d,+0.61,+0.61,+0.74,enters the difference,control-failed,control-failed,no,no,+0.61,+0.74
+F073,t075_s_d,Voynich B rho s,+0.55,+0.55,+0.81,enters the difference,control-failed,control-failed,no,no,+0.55,+0.81
+F073,t075_s_d,Voynich B difference,+0.06,+0.06,-0.07,>= .2,control-failed,control-failed,no,no,+0.06,-0.07
+F074,t076_m_n,"Latin, line-final -n written -m (positive control) rho n",-0.35,-0.35,+0.26,enters the difference,control-failed,control-failed,no,no,-0.35,+0.26
+F074,t076_m_n,"Latin, line-final -n written -m (positive control) rho m",+0.25,+0.25,+0.29,enters the difference,control-failed,control-failed,no,no,+0.25,+0.29
+F074,t076_m_n,"Latin, line-final -n written -m (positive control) difference",-0.61,-0.61,-0.03,>= .2,control-failed,control-failed,no,no,-0.61,-0.03
+F074,t076_m_n,"Latin, plain (negative control) rho n",-0.94,-0.94,+nan,enters the difference,control-failed,control-failed,no,no,-0.94,+nan
+F074,t076_m_n,"Latin, plain (negative control) rho m",+0.69,+0.69,+0.68,enters the difference,control-failed,control-failed,no,no,+0.69,+0.68
+F074,t076_m_n,"Latin, plain (negative control) difference",-1.63,-1.63,+nan,>= .2,control-failed,control-failed,no,no,-1.63,+nan
+F074,t076_m_n,Voynich A rho n,+0.10,+0.10,+0.40,enters the difference,control-failed,control-failed,no,no,+0.10,+0.40
+F074,t076_m_n,Voynich A rho m,+0.34,+0.34,+0.49,enters the difference,control-failed,control-failed,no,no,+0.34,+0.49
+F074,t076_m_n,Voynich A difference,-0.24,-0.24,-0.09,>= .2,control-failed,control-failed,no,no,-0.24,-0.09
+F074,t076_m_n,Voynich B rho n,-0.18,-0.18,+0.29,enters the difference,control-failed,control-failed,no,no,-0.18,+0.29
+F074,t076_m_n,Voynich B rho m,+0.56,+0.56,+0.72,enters the difference,control-failed,control-failed,no,no,+0.56,+0.72
+F074,t076_m_n,Voynich B difference,-0.75,-0.75,-0.42,>= .2,control-failed,control-failed,no,no,-0.75,-0.42
+F075,t077_surplus,"Latin, 50% of line-initial d- written s- (positive control) rho",+nan,+nan,+nan,<= -.4,control-failed,control-failed,no,no,+nan,+nan
+F075,t077_surplus,"Latin, plain (negative control) rho",+nan,+nan,+nan,<= -.4,control-failed,control-failed,no,no,+nan,+nan
+F075,t077_surplus,Voynich A rho,+0.83,+0.83,+0.83,<= -.4,control-failed,control-failed,no,no,+0.60,+0.60
+F075,t077_surplus,Voynich B rho,+0.61,+0.61,+0.61,<= -.4,control-failed,control-failed,no,no,+0.61,+0.61
+F075,t077_surplus,"Latin, 50% of line-initial d- written s- (positive control) shared rests",2,2,2,>= 5 to compute rho,control-failed,control-failed,no,no,2,2
+F075,t077_surplus,"Latin, plain (negative control) shared rests",2,2,2,>= 5 to compute rho,control-failed,control-failed,no,no,2,2
+F085,t086_087_line_shape,A gap,-0.20,-0.20,-0.20,>= .3,refuted,refuted,no,no,-0.20,-0.20
+F085,t086_087_line_shape,A rho of gap against bin,+0.80,+0.80,+0.80,> .5,refuted,refuted,no,no,+0.80,+0.80
+F085,t086_087_line_shape,B gap,+0.17,+0.17,+0.17,>= .3,refuted,refuted,no,no,+0.17,+0.17
+F085,t086_087_line_shape,B rho of gap against bin,+1.00,+1.00,+1.00,> .5,refuted,refuted,no,no,+1.00,+1.00
+F088,t091_page_tradeoff,Partial rho (-m vs -in given line length),+0.13,+0.13,+0.14,<= -.3,refuted,refuted,no,no,+0.13,+0.14
+F088,t091_page_tradeoff,One-sided permutation p,0.854,0.854,0.868,< .05,refuted,refuted,no,no,0.854,0.868
+F088,t091_page_tradeoff,"Spearman (-m share, -in share)",+0.15,+0.15,+0.15,enters the partial rho,refuted,refuted,no,no,+0.14,+0.15
+F088,t091_page_tradeoff,"Spearman (-m share, words per line)",+0.42,+0.42,+0.43,enters the partial rho,refuted,refuted,no,no,+0.42,+0.43
+F088,t091_page_tradeoff,"Spearman (-in share, words per line)",+0.07,+0.07,+0.07,enters the partial rho,refuted,refuted,no,no,+0.06,+0.06
+F094,t095_100_battery,"Chant, word rho",+0.94,+0.94,+0.94,>= .30 shares; <= .10 does not,supported,supported,no,no,+0.94,+0.94
+F094,t095_100_battery,"Chant, syllable rho",+0.89,+0.89,+0.89,no bar,supported,supported,no,no,+0.89,+0.89
+F094,t095_100_battery,"Chant, neume rho",+0.86,+0.86,+0.87,no bar,supported,supported,no,no,+0.86,+0.87
+F094,t095_100_battery,Voynich A rho,+0.46,+0.46,+0.47,no bar,supported,supported,no,no,+0.45,+0.47
+F094,t095_100_battery,Voynich B rho,+0.62,+0.62,+0.62,no bar,supported,supported,no,no,+0.62,+0.62
+F094,t095_100_battery,Timm generator rho,+0.12,+0.12,+0.16,no bar,supported,supported,no,no,+0.12,+0.16
+F094,t095_100_battery,Latin rho,+0.09,+0.09,+0.09,no bar,supported,supported,no,no,+0.09,+0.09
+F094,t095_100_battery,Italian rho,-0.02,-0.02,+0.01,no bar,supported,supported,no,no,-0.02,+0.01
+F094,t095_100_battery,German rho,-0.04,-0.04,-0.03,no bar,supported,supported,no,no,-0.04,-0.03
+F094,t095_100_battery,Finnish rho,-0.02,-0.02,-0.02,no bar,supported,supported,no,no,-0.02,-0.02
+F094,t095_100_battery,Vietnamese rho,-0.18,-0.18,-0.06,no bar,supported,supported,no,no,-0.18,-0.06
+F100,t101_104,Latin re-cut at random rho,+0.99 (266 cells),+0.99 (266 cells),+0.99 (266 cells),>= .40,supported,supported,no,no,+0.99 (266 cells),+0.99 (266 cells)
+F100,t101_104,Latin syllables rho,+0.14 (252 cells),+0.14 (252 cells),+0.25 (252 cells),<= .15,supported,supported,no,yes,+0.14 (252 cells),+0.25 (252 cells)
+F100,t101_104,Latin 4-letter blocks rho,+0.99 (289 cells),+0.99 (289 cells),+0.99 (289 cells),<= .15,supported,supported,no,no,+0.99 (289 cells),+0.99 (289 cells)
+F100,t101_104,Latin words rho,+0.09 (193 cells),+0.09 (193 cells),+0.09 (193 cells),no bar,supported,supported,no,no,+0.09 (193 cells),+0.09 (193 cells)
