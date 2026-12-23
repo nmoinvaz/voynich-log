@@ -1,7 +1,7 @@
 """Count chants and units under candidate sample filters (counts only, no outcome measures)."""
 import collections, csv, os, re
 csv.field_size_limit(10**9)
-p = os.path.expanduser('~/Source/voynich-log/dl/cantus/csv/' + __import__('sys').argv[1])
+p = os.path.expanduser('~/Source/voynich-log/dl/cantus/csv/' + (__import__('sys').argv[1:] or ['chant.csv'])[0])
 NOTE = re.compile('[89a-hj-sA-HJ-S()]')
 def units(v, sep):
     return [u for u in (''.join(NOTE.findall(x)) for x in re.split(sep, v)) if u]

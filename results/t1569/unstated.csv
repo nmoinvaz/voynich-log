@@ -1,0 +1,12 @@
+step,blind pass,reviewed code,effect
+chant sample,"1,659 complete and word-aligned chants drawn with seed 0","all chants with Volpiano shuffled with seed 1; those with at least 8 word separators taken until 30,000 separators","decides every chant row: blind units 16,074 / 37,917 / 44,508 against 27,778 / 64,531 / 72,340"
+chant order before the shuffle,file order,"sorted by source, folio and sequence",changes which chants are drawn
+chant marks and other characters,note letters only,"barlines, line and page breaks and gaps end a word; other characters do not split a neume",a first run that split on other characters gave 7 / 1 / 1 extra units (checks_first.csv)
+unit symbols,EVA letters; language words as strings,"glyph tuples with ch, sh, cth, ckh, cph, cfh as one symbol; language words as character tuples","Voynich A excess 2.4 with letters, 2.8 with glyphs"
+Voynich brace letters,kept,"deleted by the reader of 2026-12-18 (inferred from T796; no commit of that date is in git); the committed reader keeps them","units 11,232 / 23,039 deleted against 11,194 / 22,996 kept"
+Voynich source file,dl/ivtff/ZL3b-n.txt,voynich-research copy of ZL3b-n.txt,none (files are identical)
+Voynich words with other characters,non-letters removed and words with ? dropped,only words of a-z letters kept,part of the unit count
+page size for Timm and languages,200 units,240 units (30 lines of 8),"moves excess and bunching; Timm bunching is 1.40 in T062 (300 units) and 1.28 here"
+language words,letter runs,"NFC, runs of letters and marks",small
+shuffle draws,200 with one generator at seed 1,"5 for the excess (seeds 0 to 4), 10 for bunching (seeds 0 to 9), one generator per draw",sets the tolerance; 200 further draws are in values.csv
+bunching window,"blocks of 8, repeats within a block","same; mid-frequency is 5 to 99 tokens over the whole text",none
