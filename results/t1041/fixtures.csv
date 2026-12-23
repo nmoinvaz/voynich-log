@@ -1,0 +1,11 @@
+fixture,boundary,expected,got,walk_one_moved,pass
+exact_tie,native,2 1 1 1 0 0,2 1 1 1 0 0,2 1,1
+off_grid_crossing,native,0 1 0 0 1 0,0 1 0 0 1 0,0 1,1
+repeated_word,native,2 1 1 1 0 0,2 1 1 1 0 0,2 1,1
+invariant,native,0 0 0 0 0 0,0 0 0 0 0 0,0 0,1
+past_end,native,3 1 1 0 1 1,3 1 1 0 1 1,3 1,1
+exact_tie,shifted,2 1 1 1 0 0,1 1 1 1 1 0,2 1,0
+off_grid_crossing,shifted,0 1 0 0 1 0,0 1 0 0 1 0,0 1,1
+repeated_word,shifted,2 1 1 1 0 0,1 1 1 1 1 0,2 1,0
+invariant,shifted,0 0 0 0 0 0,0 0 0 0 0 0,0 0,1
+past_end,shifted,3 1 1 0 1 1,2 1 1 0 1 1,3 1,0
