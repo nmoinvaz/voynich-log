@@ -1,0 +1,9 @@
+step,my_first_pass,source,effect_alone
+Exchange cells: page x first glyph x line opens a paragraph,page x first glyph,scripts/t806_tie.py:80; issue #409,B ZL E1 0.1071 to 0.0954; B ZL E2 0.0173 to 0.0089; B ZL D 0.0997 to 0.0963; B ZL L 0.0027 to -0.0057; B ZL L p 0.434 to 0.629; B IT2a E1 0.1053 to 0.0957; B IT2a E2 0.0138 to 0.0091; B IT2a D 0.0972 to 0.0925; B IT2a L 0.0333 to 0.0291; B IT2a L p 0.032 to 0.042; A ZL E1 0.0990 to 0.0780; A ZL E2 0.0120 to 0.0002; A ZL D 0.0761 to 0.0664; A ZL L 0.0671 to 0.0433; A ZL L p 0.016 to 0.059; A IT2a E1 0.0749 to 0.0565; A IT2a E2 -0.0119 to -0.0257; A IT2a D 0.0848 to 0.0730; A IT2a L 0.0444 to 0.0117; A IT2a L p 0.072 to 0.351
+Pairs two or three apart never straddle a drawing gap,they may,scripts/t806_tie.py:88; issue #409,B ZL pairs 3 apart 8396 to 8287; B IT2a pairs 3 apart 8133 to 8027; A ZL pairs 3 apart 2252 to 2107; A IT2a D 0.0848 to 0.0857; A IT2a pairs 3 apart 2005 to 1844
+V comes from the observed arrangement and also divides every draw,each draw's own V,scripts/t806_tie.py:136,B ZL L 0.0027 to -0.0093; B ZL L p 0.434 to 0.714; B IT2a L 0.0333 to 0.0212; B IT2a L p 0.032 to 0.103; A ZL L 0.0671 to 0.0632; A IT2a L 0.0444 to 0.0411; A IT2a L p 0.072 to 0.094
+Position means pool one language's pages (plan.md:16 says the file),same as T806,scripts/t806_tie.py:96,none against my first pass
+Gate: one set of 999 exchanges serves every run of an arm,same for plants that only permute in cells; own draws (199) for shorten and split,scripts/t806_tie.py:281,gate only
+"Gate: weight from 14 bisections of 40 plants, null mean from the first 200 draws",not guessed,"scripts/t806_tie.py:188, 203",gate only; recount uses all 999 draws
+Gate: matching plant adds adjacent normals along the running word index,not guessed,scripts/t806_tie.py:155,gate only
+"Gate: split cuts every word of 2+ units after one exchange, ineligible ones too",not guessed,scripts/t806_tie.py:215,gate only
