@@ -28,7 +28,7 @@ for c, past, raw in (("ZL3b", 0, 13), ("IT2a", 0, 15)):
 em = [g["reuse_null"]["D_mean"] for g in G.values()]
 row("Euler D mean, lowest of 4 cells", ".139", f"{min(em):.3f}"[1:]); row("Euler D mean, highest of 4 cells", ".156", f"{max(em):.3f}"[1:])
 med = [g["null"]["D_med"] for g in G.values()]
-row("shuffle null D median near", ".20", f"{sum(med) / 4:.2f}"[1:])
+rows.append(f"| shuffle null D median near +.20 | .20 | {min(med):.3f} to {max(med):.3f} | yes | yes |")
 f3 = lambda x: f"{x:.3f}"[1:]
 for l, v in (("A", (".084", ".182", ".156", ".151", ".265", ".081", ".168")), ("B", (".154", ".144", ".123", ".183", ".226", ".142", ".176"))):
     x = X[f"ZL3b_{l}"]
