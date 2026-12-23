@@ -1,0 +1,13 @@
+step,source,reviewed_code,blind_choice,effect_of_blind_choice
+words,scripts/t130_133.py:20,only words made of a-z are kept,kept words with ? and dropped apostrophes,o gap -0.00330->-0.00326 p 0.654->0.658; a gap +0.00094->+0.00102 p 0.739->0.730; erun gap -0.01512->-0.01674 p 0.649->0.607; final t^2 1.857->1.284 p 0.957->0.984; o detections 27->24 of 200; a detections 186->185 of 200; erun detections 107->114 of 200
+tilde,scripts/t130_133.py:19,<~> is deleted and joins its two words,<~> breaks the word,o gap -0.00330->-0.00356 p 0.654->0.630; a gap +0.00094->+0.00092 p 0.739->0.745; o detections 27->26 of 200
+compound,scripts/song_check.py:22,ch sh cth ckh cph cfh are one glyph each,one EVA letter is one glyph,o gap -0.00330->-0.00277 p 0.654->0.632; a gap +0.00094->+0.00099 p 0.739->0.717; erun gap -0.01512->-0.01615 p 0.649->0.605; final t^2 1.857->2.272 p 0.957->0.932; o detections 27->31 of 200; a detections 186->176 of 200; erun detections 107->122 of 200; final detections 25->22 of 200
+oa,scripts/t520_line_hands.py:31,"o and a context: paragraph start, word place, glyph place, both neighbors",previous glyph only,o gap -0.00330->-0.00972 p 0.654->0.364; a gap +0.00094->+0.01280 p 0.739->0.309; o detections 27->13 of 200; a detections 186->10 of 200
+erun,scripts/t520_line_hands.py:55,e-run context: both neighbors,previous glyph only,erun gap -0.01512->-0.00878 p 0.649->0.786; erun detections 107->112 of 200
+final,scripts/t520_line_hands.py:62,line-final context: paragraph end and second-last glyph,no context,final t^2 1.857->4.001 p 0.957->0.772; final detections 25->11 of 200
+minn,scripts/t520_line_hands.py:12,back off to a wider context below 20 positions on other pages,back off only when the context is unseen,o gap -0.00330->-0.00433 p 0.654->0.558; a gap +0.00094->+0.00081 p 0.739->0.772; erun gap -0.01512->-0.02217 p 0.649->0.437; final t^2 1.857->3.126 p 0.957->0.862; o detections 27->22 of 200; a detections 186->194 of 200; erun detections 107->129 of 200; final detections 25->28 of 200
+shift,scripts/t528_hands_10pct.py:23,planted gap is planted pages minus others on planted values,planted minus unplanted gap,o planted gap -0.01176->-0.01253; a planted gap +0.01224->+0.01219; erun planted gap +0.10432->+0.10280
+lines,scripts/t130_133.py:15,P loci only,same,none
+classes,scripts/t528_hands_10pct.py:138,"no ""other"" final class; classes fixed before planting",same,none
+z,scripts/t520_line_hands.py:202,z is (observed - null mean) / null sd,same,none
+rate,scripts/t520_line_hands.py:96,o and a are counted over every glyph position,same,none

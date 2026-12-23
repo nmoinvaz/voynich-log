@@ -1,0 +1,54 @@
+name,T528,recount,tolerance,pass,source
+herbal B pages,32,32,exact,yes,results/t528/plan.md:13
+paragraph lines,377,377,exact,yes,results/t528/plan.md:14
+hand 2 pages,20,20,exact,yes,results/t528/plan.md:14
+hand 3 pages,6,6,exact,yes,results/t528/plan.md:14
+hand 5 pages,6,6,exact,yes,results/t528/plan.md:14
+hand and quire pages,2 D 4;2 E 8;2 F 4;2 G 4;3 Q 6;5 F 4;5 H 2,2 D 4;2 E 8;2 F 4;2 G 4;3 Q 6;5 F 4;5 H 2,exact,yes,results/t528/plan.md:14
+F610 a gap (hand 2 minus 3+5),0.00094,0.000939288,5e-06,yes,findings.csv:611
+o gap,-0.00330453,-0.00330453,1e-12,yes,results/t528/score.log:15
+o mean page value hand 2,0.00590746,0.00590746,1e-12,yes,results/t528/score.json
+o mean page value hands 3+5,0.009212,0.009212,1e-12,yes,results/t528/score.json
+a gap,0.000939288,0.000939288,1e-12,yes,results/t528/score.log:15
+a mean page value hand 2,0.00359006,0.00359006,1e-12,yes,results/t528/score.json
+a mean page value hands 3+5,0.00265077,0.00265077,1e-12,yes,results/t528/score.json
+erun gap,-0.0151234,-0.0151234,1e-12,yes,results/t528/score.log:15
+erun mean page value hand 2,0.0181728,0.0181728,1e-12,yes,results/t528/score.json
+erun mean page value hands 3+5,0.0332962,0.0332962,1e-12,yes,results/t528/score.json
+o observed t^2,0.204,0.204,1e-09,yes,results/t528/score.log:2
+a observed t^2,0.126302,0.126302,1e-09,yes,results/t528/score.log:3
+erun observed t^2,0.216812,0.216812,1e-09,yes,results/t528/score.log:4
+final observed t^2,1.8567,1.8567,1e-09,yes,results/t528/score.log:5
+final classes,g l m n r s y,g l m n r s y,exact,yes,results/t528/score.log:1
+o p,0.655163,0.654143,0.00452,yes,results/t528/score.log:2
+o z,-0.541003,-0.540042,0.00879,yes,results/t528/score.log:2
+a p,0.738513,0.738623,0.00417,yes,results/t528/score.log:3
+a z,-0.636094,-0.63762,0.00969,yes,results/t528/score.log:3
+erun p,0.647774,0.648654,0.00453,yes,results/t528/score.log:4
+erun z,-0.54608,-0.551728,0.00627,yes,results/t528/score.log:4
+final p,0.95609,0.95658,0.00194,yes,results/t528/score.log:5
+final z,-1.19956,-1.20624,0.00905,yes,results/t528/score.log:5
+F610 a p,0.739,0.738623,0.00467,yes,findings.csv:611
+F610 a z,-0.64,-0.63762,0.0147,yes,findings.csv:611
+F610 planted a gap at 10%,0.012,0.0122373,0.00262,yes,findings.csv:611
+F610 gap as percent of o,0.8,0.767561,0.183,yes,findings.csv:611
+"o planted shift, T528's own draws",-0.0136177,-0.0136177,1e-12,yes,results/t528/score.log:15
+"a planted shift, T528's own draws",0.0120155,0.0120155,1e-12,yes,results/t528/score.log:15
+"erun planted shift, T528's own draws",0.0966637,0.0966637,1e-12,yes,results/t528/score.log:15
+o detections of 20 at f=0.00,0,0.348259,1.84,yes,results/t528/control.log:2
+a detections of 20 at f=0.00,0,0.149254,1.21,yes,results/t528/control.log:2
+o detections of 20 at f=0.10,5,2.73632,4.84,yes,results/t528/control.log:3
+a detections of 20 at f=0.10,20,18.5572,3.64,yes,results/t528/control.log:3
+erun detections of 20 at f=0.00,0,0.248756,1.56,yes,results/t528/control.log:4
+erun detections of 20 at f=0.10,9,10.6965,7.02,yes,results/t528/control.log:5
+final detections of 20 at f=0.00,1,0.348259,1.84,yes,results/t528/control.log:6
+final detections of 20 at f=0.10,1,2.53731,4.68,yes,results/t528/control.log:7
+erun detections of 20 at f=0.15,18,18.4577,3.75,yes,results/t528/control.log:8
+erun detections of 20 at f=0.20,19,19.8507,1.21,yes,results/t528/control.log:9
+final detections of 20 at f=0.15,8,6.91542,6.69,yes,results/t528/control.log:10
+final detections of 20 at f=0.20,14,13.5821,6.57,yes,results/t528/control.log:11
+F610 e-run needs about 15% (f=0.10),<18,10.7,7.02,yes,findings.csv:611
+F610 e-run needs about 15% (f=0.15),>=18,18.5,3.75,yes,findings.csv:611
+F610 line-final over 20% (f=0.20),<18,13.6,6.57,yes,findings.csv:611
+habits passing their control,a,a,exact,yes,results/t528/control.log:13
+F610 verdict under its decision rule,refuted,refuted,exact,yes,findings.csv:611
