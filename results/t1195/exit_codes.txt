@@ -1,0 +1,12 @@
+0  reader  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay reader
+0  nullsd  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay nullsd
+0  gates0  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 0
+0  gates1  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 1
+0  gates2  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 2
+0  gates3  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 3
+0  gates_ref0  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 0:ref
+0  gates_ref1  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 1:ref
+0  gates_ref2  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 2:ref
+0  gates_ref3  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 3:ref
+0  controls0  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 0/4
+0  controls1  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 1/4
