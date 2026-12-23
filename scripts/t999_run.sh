@@ -18,3 +18,6 @@ run t384_memorized.py IT2a memorized_IT2a.md
 run t384_ring_junction.py ZL3b ring_junction_ZL3b.md
 run t384_ring_junction.py ZL3b ring_junction_ZL3b_exploratory.md explore
 run t384_ring_junction.py IT2a ring_junction_IT2a.md
+timeout 900 nice -n 10 uv run -q --no-project --with numpy python -I -B scripts/t999_fold_linelevel.py "$R" "$B" \
+  voynich_20261028/data/ZL3b-n.txt "$OUT/fold_side_linelevel_ZL3b_failed.md"
+echo "t999_fold_linelevel.py ZL3b exit $?"
