@@ -1,0 +1,15 @@
+step,my blind reading (plan.md),reviewed code's reading,effect measured,where
+1998 files not in dl/,fetched from the URLs in results/t748/sources.md into dl/t1042_e/ and hashed,read from dl/t748_zl/ after a manifest check,all four SHA-256 equal the T748 manifest,checks.csv rows 1-4
+Frozen position,L0 record (any marker) whose next parsed record is =P0 on the same page; comments and blank lines skipped,previous parsed row is L0 and this row is =P0 on the same page,none (26 and 9 positions),checks.csv
+P ordinal,count records whose type starts with P (P0 and Pt) up to and including the following P record,startswith("P") counted before the test,none,positions.csv key column
+ZL sign,units of the L0 text after dropping <!..> and taking the first reading of [a:b]; @NNN; is one unit,same plus braces dropped with contents kept and <@..> removed; all words of the record joined,none (zl_sep_concat zl_lig_braces zl_tags),toggles.csv
+Interlinear {&NNN},kept as one high-code unit,removed with every other {..} comment,two E6 U rows on f49v (L.11 and L.18 'r{&192}': multi against plain); E6 F none,toggles.csv; vs_t948.csv
+Interlinear whitespace,leading blanks only dropped,all whitespace removed,none,toggles.csv
+Trailing - and =,one final character,every trailing - or = (rstrip),none,toggles.csv
+Internal . and ,,unreadable,word break kept out of the sign, so `o.y` reads as two units (multi),none,toggles.csv
+Internal =,not tested (other),internal = becomes # and is unreadable,none,toggles.csv
+Unreadable test,"?, %, *, internal - ,. or empty","?, %, *, # or empty",none,toggles.csv
+Case,upper case is "other",any non a-z single unit is "other",none,checks.csv
+Witness list,only witnesses with a column record on the two pages,every witness code in the edition (1575 all-missing rows),none on counts,vs_t948.csv
+Extra historical keys,F keys outside the frozen set,all witnesses and editions,0 found,checks.csv
+Literal count,single units plain high or other on both sides; high codes by number,same,23 of 27,checks.csv
