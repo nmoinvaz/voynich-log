@@ -121,8 +121,8 @@ def unit_distribution(counts):
     return {k: v / total for k, v in dist.items()}
 
 
-def exact_null(units, observed):
-    """exact mean and P(shuffled same pairs <= observed), tails under 1e-18 trimmed"""
+def exact_null(units, observed, floor=1e-18):
+    """exact mean and P(shuffled same pairs <= observed), tails under floor trimmed"""
     cache = {}
     low, probs = 0, [1.0]
     mean = 0.0
@@ -136,8 +136,8 @@ def exact_null(units, observed):
         for k, q in dist.items():
             for i, p in enumerate(probs):
                 new[i + k] += p * q
-        first = next(i for i, p in enumerate(new) if p > 1e-18)
-        last = next(i for i in range(len(new) - 1, -1, -1) if new[i] > 1e-18)
+        first = next(i for i, p in enumerate(new) if p > floor)
+        last = next(i for i in range(len(new) - 1, -1, -1) if new[i] > floor)
         low, probs = low + first, new[first:last + 1]
     return mean, sum(p for i, p in enumerate(probs) if low + i <= observed)
 

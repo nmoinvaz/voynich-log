@@ -1,0 +1,42 @@
+{
+ "readings": {
+  "committed": {
+   "failed": [],
+   "gates": {
+    "G1": true,
+    "G2": true
+   }
+  },
+  "stated_breaks": {
+   "failed": [
+    "D1"
+   ],
+   "gates": {
+    "G1": true,
+    "G2": true
+   }
+  },
+  "braces_deleted": {
+   "failed": [
+    "D5",
+    "D6"
+   ],
+   "gates": {
+    "G1": true,
+    "G2": true
+   }
+  }
+ },
+ "negative_control_all_fail": true,
+ "negative_controls": 15,
+ "replay_tuple_equal": [
+  true,
+  true,
+  true
+ ],
+ "replay_failed": [],
+ "braces_deleted_same_start_pairs": [
+  70,
+  193
+ ]
+}
