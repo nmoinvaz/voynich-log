@@ -277,4 +277,5 @@ def main():
     print("seconds", round(time.monotonic() - start), file=sys.stderr)
 
 
-main()
+if __name__ == "__main__":
+    main()
