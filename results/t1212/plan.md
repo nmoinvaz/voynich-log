@@ -37,7 +37,7 @@ python   -I -B scripts/t734_joined.py $A                > tables.md
 python   -I -B scripts/t734_joined.py $A --mutate={chain,mask,pair,edge}   # each must exit nonzero
 python3.14 -I -B scripts/t734_panel.py control --mutate=archive             # must exit nonzero
 # rows
-python   -I -B scripts/t734_rows.py $A all              # 37 historical jobs, one at a time
+python   -I -B scripts/t734_rows.py $A all              # 38 historical jobs, one at a time
 # after, once both are done
 python3.14 -I -B scripts/t734_panel.py all              > panel.md
 python3.14 -I -B scripts/t734_panel.py all --mutate={archive,control}      # each must exit nonzero
