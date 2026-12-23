@@ -21,6 +21,7 @@ From the worktree root, Python 3.14.7, standard library, `nice -n 10`, each with
     python3.14 -I -B scripts/t1399_blind.py ~/Source/voynich-log/dl > results/t1399/blind.csv
     python3.14 -I -B scripts/t1399_recount.py ~/Source/voynich-log/dl results/t1399/recount.csv
     python3.14 -I -B scripts/t1399_checks.py results/t1399/recount.csv results/t1399/checks.csv
+    python3.14 -I -B scripts/t1399_notes.py ~/Source/voynich-log/dl/dioscorides/dioscorides.xml
 
 The blind pass was run twice with identical output. The recount and checks were run twice
 and compared with `cmp`: byte-identical.
@@ -59,8 +60,6 @@ The full list with effects is in `unstated.csv`. Those that change a printed val
 3. `scripts/t177_183.py:31`: "random placement" is each token falling independently, not a
    reshuffle of the slots. `scripts/t177_183.py:32`: the median of an even count is the
    upper middle value. Neither changes a printed value.
-
-    python3.14 -I -B scripts/t1399_notes.py ~/Source/voynich-log/dl/dioscorides/dioscorides.xml
 
 The footnote effect was first seen as a difference between the blind pass and the reviewed
 code. The footnote share was counted afterwards and is exploratory.
