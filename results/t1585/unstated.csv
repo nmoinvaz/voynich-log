@@ -1,0 +1,9 @@
+step,stated_in_reports,reviewed_code,my_recount,effect
+bootstrap random calls,no,"one Random(bootstrap seed) per cell, choices of 1000, 2000 times (t816_summary.py bootstrap)",same,none: all 60 bootstrap ends exact
+constant long run,no,returns the value without resampling (t816_summary.py bootstrap),resamples,none: no long run is constant
+barrier file format,no,"every P line rewritten as <page.sequence,locus> words (t813_variants.py transform)","only cut lines rewritten, locator repeated",V2-V4 file digests differed; parsed pages equal in all 30 cells
+scope of second branch,"T813 plan: every alternative at a locus, comments left alone","whole locus line of any page name, comments included (t813_variants.py transform)","same after a fix; the first run missed page fRos (784 groups, not 817)",none: V1 file digests equal
+braces inside barrier split,no,deletes every brace (t813_variants.py runs),unwraps matched pairs as T790 does,none: parsed pages equal
+stream digest serialization,no,SHA-256 of compact JSON (t816_bar.py stream_digest),not specified,none: 30 of 30 digests match frozen.json
+original bar source,no,read from T813's score.json (t816_summary.py report),recomputed at seed 790,none: exact
+rounding in cells.csv,no,8 decimals,4 decimals,none
