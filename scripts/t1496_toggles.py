@@ -27,7 +27,8 @@ def curves(repo):
 def effect(res, ref, base):
     shared = [k for k in res if k in ref]
     off = [k for k in shared if any(f"{res[k]['h'][n]:.4f}" != ref[k][f"h{n}"] for n in range(7))]
-    moved = max(abs(a - b) for k in shared for a, b in zip(res[k]["h"], base[k]["h"]))
+    moved = max((abs(a - b) for k in shared for a, b in zip(res[k]["h"], base[k]["h"])),
+                default=0.0)
     return shared, off, moved
 
 
@@ -73,7 +74,12 @@ def main():
         else:
             res = rc.bible(dl, o)
         rows.append(row(toggle, "bible", res, ref, base_b))
+        save(out, rows)
         print("done", toggle, flush=True)
+    save(out, rows)
+
+
+def save(out, rows):
     with open(out, "w", encoding="utf-8", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
 

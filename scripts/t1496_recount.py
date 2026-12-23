@@ -14,7 +14,7 @@ from pathlib import Path
 ORDERS = 7
 READINGS = (("ZL3b", "ZL3b-n.txt"), ("IT2a", "IT2a-n.txt"))
 OPTS = {"gap": "join", "tag": "join", "comma": "split", "brace": "keep", "alt": "first",
-        "pages": "rv", "word": "whole", "start": "logged", "vocab": "stream", "line": "space",
+        "pages": "rv", "word": "whole", "start": "logged", "line": "space",
         "loo": "all", "k": "1", "glyph": "chsh",
         "latin": "fold", "stretch": "13", "markup": "keep"}
 LANGS = ("Afrikaans Albanian Bulgarian Croatian Czech Dutch English Finnish French German Hungarian "

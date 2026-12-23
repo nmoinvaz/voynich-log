@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """T1496: compare the recount with every printed T864 value.
-Usage: t1496_compare.py REPO RUNDIR
+Usage: t1496_compare.py REPO RUNDIR    (writes beside RUNDIR)
 """
 import ast
 import copy
@@ -225,7 +225,7 @@ def main():
     for name in ("voynich", "bible"):
         res.update(json.loads((rundir / f"{name}.json").read_text(encoding="utf-8")))
     checks = run(repo, res)
-    with open(rundir / "checks.csv", "w", encoding="utf-8", newline="") as f:
+    with open(rundir.parent / "checks.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["where", "item", "reported", "recount", "result"])
         w.writerows(checks.rows)
@@ -240,7 +240,7 @@ def main():
     out += [f"negative control (ZL3b-A h2 + .001): {caught} failures",
             f"closest value to a 4-decimal rounding edge: {edge:.2e}",
             f"smallest gap between the two lowest h_n: {gap:.6f}"]
-    (rundir / "compare.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+    (rundir.parent / "compare.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(out))
     for r in checks.failed()[:40]:
         print(",".join(r))
