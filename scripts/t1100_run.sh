@@ -2,18 +2,19 @@
 # Replay T719's committed scripts into results/t1100/replay/t719, two processes at most.
 cd "$(dirname "$0")/.." || exit 1
 W=${1:?usage: t1100_run.sh WORKDIR}
-B=$PWD/results/t1100/replay
+B=${B:-$PWD/results/t1100/replay}
+: "${PY:=python3.14 -I -B}"
 OUT=$B/t719
 mkdir -p "$OUT/logs" "$W"
 # t719_expect.py reads RESULTS_DIR/../t690
-[ -e "$B/t690" ] || ln -s ../../t690 "$B/t690"
-export OMP_NUM_THREADS=1 B W
+[ -e "$B/t690" ] || ln -s "$PWD/results/t690" "$B/t690"
+export OMP_NUM_THREADS=1 B W PY
 export R=$HOME/Source/voynich-research DL=$HOME/Source/voynich-log/dl OUT
 
 step() {  # step LOGNAME SCRIPT ARGS...
     name=$1; shift
     start=$(date +%s)
-    nice -n 10 python3.14 -I -B "$@" > "$OUT/logs/$name.log" 2> "$W/$name.err"
+    nice -n 10 $PY "$@" > "$OUT/logs/$name.log" 2> "$W/$name.err"
     e=$?
     echo "$name exit $e seconds $(($(date +%s) - start))" | tee -a "$B/steps.log"
     [ $e -eq 0 ] || { cat "$W/$name.err"; exit 1; }
