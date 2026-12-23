@@ -1,0 +1,55 @@
+reader,language,measure,mine,t074.md,result,case,raw
+reviewed conventions (judged),Latin,pair order,65% ✗,65% ✗,match,results/t074.md:5,0.648309
+reviewed conventions (judged),Latin,place info,5% ✗,5% ✗,match,results/t074.md:5,0.047272
+reviewed conventions (judged),Latin,two-way pairs,59% ✗,59% ✗,match,results/t074.md:5,0.590961
+reviewed conventions (judged),Latin,next-symbol bits,3.13 ✗,3.13 ✗,match,results/t074.md:5,3.133426
+reviewed conventions (judged),Latin,symbols per unit,4.02,4.02,match,results/t074.md:5,4.019350
+reviewed conventions (judged),Latin,top-5 share,50%,50%,match,results/t074.md:5,0.496025
+reviewed conventions (judged),Latin,next word repeats,0.06 ✗,0.06 ✗,match,results/t074.md:5,0.056098
+reviewed conventions (judged),Latin,next word one-off,0.43 ✗,0.43 ✗,match,results/t074.md:5,0.425985
+reviewed conventions (judged),Latin,score,2/8,2/8,match,results/t074.md:5,
+reviewed conventions (judged),Italian,pair order,69% ✗,69% ✗,match,results/t074.md:6,0.692368
+reviewed conventions (judged),Italian,place info,8% ✗,8% ✗,match,results/t074.md:6,0.078317
+reviewed conventions (judged),Italian,two-way pairs,54% ✗,54% ✗,match,results/t074.md:6,0.535318
+reviewed conventions (judged),Italian,next-symbol bits,3.02 ✗,3.02 ✗,match,results/t074.md:6,3.016284
+reviewed conventions (judged),Italian,symbols per unit,3.49,3.49,match,results/t074.md:6,3.491650
+reviewed conventions (judged),Italian,top-5 share,50%,50%,match,results/t074.md:6,0.498246
+reviewed conventions (judged),Italian,next word repeats,0.09 ✗,0.09 ✗,match,results/t074.md:6,0.085951
+reviewed conventions (judged),Italian,next word one-off,0.52 ✗,0.52 ✗,match,results/t074.md:6,0.520935
+reviewed conventions (judged),Italian,score,2/8,2/8,match,results/t074.md:6,
+reviewed conventions (judged),German,pair order,71% ✗,71% ✗,match,results/t074.md:7,0.708804
+reviewed conventions (judged),German,place info,6% ✗,6% ✗,match,results/t074.md:7,0.063839
+reviewed conventions (judged),German,two-way pairs,41% ✗,41% ✗,match,results/t074.md:7,0.411147
+reviewed conventions (judged),German,next-symbol bits,2.85 ✗,2.85 ✗,match,results/t074.md:7,2.850819
+reviewed conventions (judged),German,symbols per unit,4.15,4.15,match,results/t074.md:7,4.148700
+reviewed conventions (judged),German,top-5 share,48%,48%,match,results/t074.md:7,0.479837
+reviewed conventions (judged),German,next word repeats,0.07 ✗,0.07 ✗,match,results/t074.md:7,0.067969
+reviewed conventions (judged),German,next word one-off,0.42 ✗,0.42 ✗,match,results/t074.md:7,0.423280
+reviewed conventions (judged),German,score,2/8,2/8,match,results/t074.md:7,
+blind (own rule),Latin,pair order,65% ✗,65% ✗,match,results/t074.md:5,0.649318
+blind (own rule),Latin,place info,5% ✗,5% ✗,match,results/t074.md:5,0.047560
+blind (own rule),Latin,two-way pairs,59% ✗,59% ✗,match,results/t074.md:5,0.591096
+blind (own rule),Latin,next-symbol bits,3.13 ✗,3.13 ✗,match,results/t074.md:5,3.133663
+blind (own rule),Latin,symbols per unit,4.02,4.02,match,results/t074.md:5,4.019350
+blind (own rule),Latin,top-5 share,50%,50%,match,results/t074.md:5,0.496025
+blind (own rule),Latin,next word repeats,0.06 ✗,0.06 ✗,match,results/t074.md:5,0.056058
+blind (own rule),Latin,next word one-off,0.42 ✗,0.43 ✗,FAIL,results/t074.md:5; results/t1535/blind/units_latin.txt:1517 blind unit dedis vs reviewed unit dedi,0.422386
+blind (own rule),Latin,score,2/8,2/8,match,results/t074.md:5,
+blind (own rule),Italian,pair order,69% ✗,69% ✗,match,results/t074.md:6,0.692738
+blind (own rule),Italian,place info,8% ✗,8% ✗,match,results/t074.md:6,0.078544
+blind (own rule),Italian,two-way pairs,53% ✗,54% ✗,FAIL,results/t074.md:6; results/t1535/blind/units_italian.txt:899 blind unit campe vs reviewed unit campes,0.534849
+blind (own rule),Italian,next-symbol bits,3.02 ✗,3.02 ✗,match,results/t074.md:6,3.016342
+blind (own rule),Italian,symbols per unit,3.49,3.49,match,results/t074.md:6,3.491650
+blind (own rule),Italian,top-5 share,50%,50%,match,results/t074.md:6,0.498246
+blind (own rule),Italian,next word repeats,0.09 ✗,0.09 ✗,match,results/t074.md:6,0.085975
+blind (own rule),Italian,next word one-off,0.52 ✗,0.52 ✗,match,results/t074.md:6,0.520325
+blind (own rule),Italian,score,2/8,2/8,match,results/t074.md:6,
+blind (own rule),German,pair order,71% ✗,71% ✗,match,results/t074.md:7,0.707960
+blind (own rule),German,place info,6% ✗,6% ✗,match,results/t074.md:7,0.063931
+blind (own rule),German,two-way pairs,41% ✗,41% ✗,match,results/t074.md:7,0.411456
+blind (own rule),German,next-symbol bits,2.85 ✗,2.85 ✗,match,results/t074.md:7,2.851325
+blind (own rule),German,symbols per unit,4.15,4.15,match,results/t074.md:7,4.148700
+blind (own rule),German,top-5 share,48%,48%,match,results/t074.md:7,0.479837
+blind (own rule),German,next word repeats,0.07 ✗,0.07 ✗,match,results/t074.md:7,0.067937
+blind (own rule),German,next word one-off,0.42 ✗,0.42 ✗,match,results/t074.md:7,0.421053
+blind (own rule),German,score,2/8,2/8,match,results/t074.md:7,
