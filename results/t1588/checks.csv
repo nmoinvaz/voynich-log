@@ -1,0 +1,48 @@
+name,T830,recount,tolerance,pass,deciding
+ZL3b flips,92,92,exact,pass,yes
+ZL3b spreads,75,75,exact,pass,yes
+ZL3b units,167,167,exact,pass,yes
+ZL3b quire_joins,17,17,exact,pass,yes
+ZL3b panel_pairs,41,41,exact,pass,yes
+IT2a flips,91,91,exact,pass,yes
+IT2a spreads,75,75,exact,pass,yes
+IT2a units,166,166,exact,pass,yes
+IT2a quire_joins,17,17,exact,pass,yes
+IT2a panel_pairs,41,41,exact,pass,yes
+ZL3b plant-flip calls,1000,1000,4.5,pass,yes
+ZL3b plant-flip outcome,pass,pass,exact,pass,yes
+ZL3b plant-spread calls,0,0,4.5,pass,yes
+ZL3b plant-spread outcome,FAIL,FAIL,exact,pass,yes
+ZL3b scramble calls,34,35,33.1,pass,yes
+ZL3b scramble outcome,pass,pass,exact,pass,yes
+ZL3b swap,1,1,exact,pass,yes
+IT2a plant-flip calls,1000,1000,4.5,pass,yes
+IT2a plant-flip outcome,pass,pass,exact,pass,yes
+IT2a plant-spread calls,0,0,4.5,pass,yes
+IT2a plant-spread outcome,FAIL,FAIL,exact,pass,yes
+IT2a scramble calls,24,25,28.2,pass,yes
+IT2a scramble outcome,pass,pass,exact,pass,yes
+IT2a swap,1,1,exact,pass,yes
+ZL3b null-plant-flip calls,456,432,89.4,pass,yes
+ZL3b null-plant-spread calls,572,546,89.3,pass,yes
+IT2a null-plant-flip calls,559,491,89.6,pass,yes
+IT2a null-plant-spread calls,393,409,88.2,pass,yes
+random-label plants minimum,393,409,88.2,pass,yes
+random-label plants maximum,572,546,89.3,pass,yes
+timm-ZL3b pool,2692,2692,exact,pass,yes
+timm-ZL3b calls (code convention),40,51,37.8,pass,yes
+timm-ZL3b outcome,pass,pass,exact,pass,yes
+timm-ZL3b calls (plan convention),40,46,36.8,pass,no
+timm-IT2a pool,2692,2692,exact,pass,yes
+timm-IT2a calls (code convention),30,48,35.1,pass,yes
+timm-IT2a outcome,pass,pass,exact,pass,yes
+timm-IT2a calls (plan convention),30,61,37.7,pass,no
+latin pool,477,477,exact,pass,yes
+latin calls (code convention),11,15,20.8,pass,yes
+latin outcome,pass,pass,exact,pass,yes
+latin calls (plan convention),11,12,19.6,pass,no
+latin-flip-plant pool,477,477,exact,pass,yes
+latin-flip-plant calls (code convention),839,853,65.1,pass,yes
+latin-flip-plant outcome,pass,pass,exact,pass,yes
+latin-flip-plant calls (plan convention),839,853,65.1,pass,no
+"call: gate fails, no Delta, undecided",undecided,undecided,exact,pass,yes

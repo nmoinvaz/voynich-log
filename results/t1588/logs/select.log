@@ -1,0 +1,73 @@
+joins listed in t294.md: 17
+ZL3b keep keep space space split 226 209 17 6 23 23 17 0 1 3 pairs within exact one_edit F R
+ZL3b keep keep space space drop 226 209 17 6 26 26 18 0 1 1 pairs within exact one_edit F
+ZL3b keep keep space join split 226 209 17 5 21 21 16 0 0 5 pairs within one_edit F R joinR
+ZL3b keep keep space join drop 226 209 17 5 23 23 18 0 0 3 pairs within one_edit F joinR
+ZL3b keep keep join space split 226 209 17 6 23 23 17 0 1 2 pairs within exact one_edit F R
+ZL3b keep keep join space drop 226 209 17 6 26 26 18 0 1 0 pairs within exact one_edit F
+ZL3b keep keep join join split 226 209 17 5 21 21 16 0 0 5 pairs within one_edit F R joinR
+ZL3b keep keep join join drop 226 209 17 5 23 23 18 0 0 3 pairs within one_edit F joinR
+ZL3b keep delete space space split 226 209 17 6 24 24 17 0 1 3 pairs within exact one_edit F R
+ZL3b keep delete space space drop 226 209 17 6 26 26 18 0 1 3 pairs within exact one_edit F
+ZL3b keep delete space join split 226 209 17 5 22 22 16 0 0 5 pairs within one_edit F R joinR
+ZL3b keep delete space join drop 226 209 17 5 23 23 17 0 0 5 pairs within one_edit F R joinR
+ZL3b keep delete join space split 226 209 17 6 25 25 17 0 1 2 pairs within exact R
+ZL3b keep delete join space drop 226 209 17 6 27 27 18 0 1 2 pairs within exact one_edit F
+ZL3b keep delete join join split 226 209 17 5 23 23 16 0 0 5 pairs within one_edit F R joinR
+ZL3b keep delete join join drop 226 209 17 5 24 24 17 0 0 5 pairs within one_edit F R joinR
+ZL3b skip keep space space split 225 208 17 5 22 22 17 0 1 3 one_edit F R
+ZL3b skip keep space space drop 225 208 17 5 25 25 18 0 1 1 
+ZL3b skip keep space join split 225 208 17 4 20 20 16 0 0 5 exact one_edit F R joinR
+ZL3b skip keep space join drop 225 208 17 4 22 22 18 0 0 3 exact one_edit F joinR
+ZL3b skip keep join space split 225 208 17 5 22 22 17 0 1 2 one_edit F R
+ZL3b skip keep join space drop 225 208 17 5 25 25 18 0 1 0 
+ZL3b skip keep join join split 225 208 17 4 20 20 16 0 0 5 exact one_edit F R joinR
+ZL3b skip keep join join drop 225 208 17 4 22 22 18 0 0 3 exact one_edit F joinR
+ZL3b skip delete space space split 225 208 17 5 23 23 17 0 1 3 one_edit F R
+ZL3b skip delete space space drop 225 208 17 5 25 25 18 0 1 3 
+ZL3b skip delete space join split 225 208 17 4 21 21 16 0 0 5 exact one_edit F R joinR
+ZL3b skip delete space join drop 225 208 17 4 22 22 17 0 0 5 exact one_edit F R joinR
+ZL3b skip delete join space split 225 208 17 5 24 24 17 0 1 2 one_edit F R
+ZL3b skip delete join space drop 225 208 17 5 26 26 18 0 1 2 one_edit F
+ZL3b skip delete join join split 225 208 17 4 22 22 16 0 0 5 exact one_edit F R joinR
+ZL3b skip delete join join drop 225 208 17 4 23 23 17 0 0 5 exact one_edit F R joinR
+IT2a keep keep space space split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep keep space space drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep keep space join split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep keep space join drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep keep join space split 224 207 17 6 24 24 18 0 0 0 
+IT2a keep keep join space drop 224 207 17 6 24 24 18 0 0 0 
+IT2a keep keep join join split 224 207 17 6 24 24 18 0 0 0 
+IT2a keep keep join join drop 224 207 17 6 24 24 18 0 0 0 
+IT2a keep delete space space split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep delete space space drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep delete space join split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep delete space join drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a keep delete join space split 224 207 17 6 24 24 18 0 0 0 
+IT2a keep delete join space drop 224 207 17 6 24 24 18 0 0 0 
+IT2a keep delete join join split 224 207 17 6 24 24 18 0 0 0 
+IT2a keep delete join join drop 224 207 17 6 24 24 18 0 0 0 
+IT2a skip keep space space split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip keep space space drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip keep space join split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip keep space join drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip keep join space split 224 207 17 6 24 24 18 0 0 0 
+IT2a skip keep join space drop 224 207 17 6 24 24 18 0 0 0 
+IT2a skip keep join join split 224 207 17 6 24 24 18 0 0 0 
+IT2a skip keep join join drop 224 207 17 6 24 24 18 0 0 0 
+IT2a skip delete space space split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip delete space space drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip delete space join split 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip delete space join drop 224 207 17 6 23 23 17 0 0 0 F R
+IT2a skip delete join space split 224 207 17 6 24 24 18 0 0 0 
+IT2a skip delete join space drop 224 207 17 6 24 24 18 0 0 0 
+IT2a skip delete join join split 224 207 17 6 24 24 18 0 0 0 
+IT2a skip delete join join drop 224 207 17 6 24 24 18 0 0 0 
+books 66 words 534301
+strip book 5 477 12 12
+strip stream 478 477 13 9
+plain book 5 477 12 12
+plain stream 478 477 13 9
+keep book 5 477 12 12
+keep stream 478 477 13 9
+timm pairs, F, R 2692 652 357
