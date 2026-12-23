@@ -1,0 +1,218 @@
+name,T599,recount,tolerance,deciding,pass,source,blind
+labels tokens,964,964,exact,yes,pass,t599.md sets table; F674,1103
+labels one_off,623,623,exact,yes,pass,t599.md sets table; F674,707
+labels split,334,334,exact,yes,pass,t599.md sets table; F674,365
+labels J %,53.6,53.6116,exact,yes,pass,t599.md:25-26; F674,51.6266
+labels null median %,57.6,57.5758,0.351,yes,pass,t599.md:25-26,56.8047
+labels null lo %,53.1,53.0864,0.7643,yes,pass,t599.md:25-26,52.9851
+labels null hi %,61.9,61.8736,0.6195,yes,pass,t599.md:25-26,60.9145
+labels p,.963,0.963037,0.01862,yes,pass,t599.md:25-26,0.994006
+first tokens,116,116,exact,yes,pass,t599.md sets table; F674,116
+first one_off,109,109,exact,yes,pass,t599.md sets table; F674,109
+first split,8,8,exact,yes,pass,t599.md sets table; F674,8
+first J %,7.3,7.33945,exact,yes,pass,t599.md:25-26; F674,7.33945
+first null median %,49.5,49.4845,0.8137,yes,pass,t599.md:25-26,49.4382
+first null lo %,39.6,39.5604,1.513,yes,pass,t599.md:25-26,40.212
+first null hi %,59.1,59.0909,1.148,yes,pass,t599.md:25-26,58.8252
+first p,1.000,1,0.003496,yes,pass,t599.md:25-26,1
+F674 p,.96,0.963037,0.02312,yes,pass,F674,0.994006
+pool all words,32280,32280,exact,yes,pass,t599.md:20-21,32319
+pool all common,865,865,exact,yes,pass,t599.md:20-21,866
+pool H words,10542,10542,exact,yes,pass,t599.md:20-21,10548
+pool H common,352,352,exact,yes,pass,t599.md:20-21,352
+labels one-off tokens %,64.6,64.6266,exact,yes,pass,t599.md:97; F674,64.0979
+null one-off tokens median %,48.0,48.029,0.2661,yes,pass,t599.md:97; F674,46.3282
+labels split tokens %,34.6,34.6473,exact,no,pass,t599.md:95; F674,33.0916
+null split tokens median %,27.7,27.6971,0.2791,no,pass,t599.md:96,26.2013
+null split tokens lo %,24.9,24.8963,0.405,no,pass,t599.md:96,23.8441
+null split tokens hi %,30.4,30.3942,0.3475,no,pass,t599.md:96,28.7421
+control planted p < .01,pass,pass,exact,yes,pass,t599.md:14,
+control calibration label size in 4..16,pass,pass,exact,yes,pass,t599.md:15-16,
+control calibration first-word size in 4..16,pass,pass,exact,yes,pass,t599.md:15-16,
+planted replaced,311,311,exact,no,pass,t599.md:14,353
+planted J %,76.7,76.7255,3.272,no,pass,t599.md:14; F674,76.0962
+planted null lo %,53.1,53.0864,0.7643,no,pass,t599.md:14,52.9851
+planted null hi %,61.9,61.8736,0.6195,no,pass,t599.md:14,60.9145
+planted p,.001,0.000999001,0.003496,no,pass,t599.md:14; F674,0.000999001
+calibration labels count,16,16,12.28,no,pass,t599.md:15,11
+calibration labels %,8.0,8,5.939,no,pass,t599.md:15; F674,5.5
+calibration first count,10,10,10.13,no,pass,t599.md:16,12
+calibration first %,5.0,5,4.864,no,pass,t599.md:16; F674,6
+running whole tokens,32280,32280,exact,no,pass,t599.md:27,32319
+running whole one_off,5669,5669,exact,no,pass,t599.md:27,5668
+running whole split,2465,2465,exact,no,pass,t599.md:27,2466
+running whole J %,43.5,43.4821,exact,no,pass,t599.md:27,43.5074
+labels first_len,2.85,2.84731,exact,no,pass,t599.md:36,2.83562
+labels second_len,2.70,2.70359,exact,no,pass,t599.md:36,2.69041
+labels all_len,2.78,2.77545,exact,no,pass,t599.md:36,2.76301
+labels common_type_len,4.65,4.64855,exact,no,pass,t599.md:36,4.64781
+labels common_token_len,4.32,4.32421,exact,no,pass,t599.md:36,4.32414
+labels split_len,5.55,5.5509,exact,no,pass,t599.md:36,5.52603
+first first_len,3.00,3,exact,no,pass,t599.md:37,3
+first second_len,2.38,2.375,exact,no,pass,t599.md:37,2.375
+first all_len,2.69,2.6875,exact,no,pass,t599.md:37,2.6875
+first common_type_len,4.16,4.16477,exact,no,pass,t599.md:37,4.16477
+first common_token_len,3.79,3.79354,exact,no,pass,t599.md:37,3.7933
+first split_len,5.38,5.375,exact,no,pass,t599.md:37,5.375
+F674 label part length,2.8,2.77545,exact,no,pass,F674,2.76301
+F674 common length low,4.3,4.32421,exact,no,pass,F674,4.32414
+F674 common length high,4.6,4.64855,exact,no,pass,F674,4.64781
+first distinct parts,12,12,exact,no,pass,t599.md:66,12
+labels part 1,o,o,exact,no,pass,t599.md:50,o
+labels part o uses,46,46,exact,no,pass,t599.md:50,48
+labels part o as first,38,38,exact,no,pass,t599.md:50,37
+labels part o as second,8,8,exact,no,pass,t599.md:50,11
+labels part o count,40,40,exact,no,pass,t599.md:50,40
+labels part 2,y,y,exact,no,pass,t599.md:51,y
+labels part y uses,40,40,exact,no,pass,t599.md:51,42
+labels part y as first,16,16,exact,no,pass,t599.md:51,15
+labels part y as second,24,24,exact,no,pass,t599.md:51,27
+labels part y count,69,69,exact,no,pass,t599.md:51,69
+labels part 3,ol,ol,exact,no,pass,t599.md:52,al
+labels part ol uses,25,25,exact,no,pass,t599.md:52,25
+labels part ol as first,17,17,exact,no,pass,t599.md:52,17
+labels part ol as second,8,8,exact,no,pass,t599.md:52,8
+labels part ol count,362,362,exact,no,pass,t599.md:52,363
+labels part 4,al,al,exact,no,pass,t599.md:53,d
+labels part al uses,24,24,exact,no,pass,t599.md:53,26
+labels part al as first,6,6,exact,no,pass,t599.md:53,6
+labels part al as second,18,18,exact,no,pass,t599.md:53,20
+labels part al count,137,137,exact,no,pass,t599.md:53,137
+labels part 5,d,d,exact,no,pass,t599.md:54,ol
+labels part d uses,21,21,exact,no,pass,t599.md:54,26
+labels part d as first,12,12,exact,no,pass,t599.md:54,16
+labels part d as second,9,9,exact,no,pass,t599.md:54,10
+labels part d count,16,16,exact,no,pass,t599.md:54,16
+labels part 6,dy,dy,exact,no,pass,t599.md:55,dy
+labels part dy uses,17,17,exact,no,pass,t599.md:55,22
+labels part dy as first,0,0,exact,no,pass,t599.md:55,0
+labels part dy as second,17,17,exact,no,pass,t599.md:55,22
+labels part dy count,161,161,exact,no,pass,t599.md:55,161
+labels part 7,ar,ar,exact,no,pass,t599.md:56,ar
+labels part ar uses,16,16,exact,no,pass,t599.md:56,15
+labels part ar as first,6,6,exact,no,pass,t599.md:56,6
+labels part ar as second,10,10,exact,no,pass,t599.md:56,9
+labels part ar count,232,232,exact,no,pass,t599.md:56,233
+labels part 8,am,am,exact,no,pass,t599.md:57,am
+labels part am uses,14,14,exact,no,pass,t599.md:57,14
+labels part am as first,0,0,exact,no,pass,t599.md:57,0
+labels part am as second,14,14,exact,no,pass,t599.md:57,14
+labels part am count,48,48,exact,no,pass,t599.md:57,48
+labels part 9,s,s,exact,no,pass,t599.md:58,dar
+labels part s uses,14,14,exact,no,pass,t599.md:58,13
+labels part s as first,4,4,exact,no,pass,t599.md:58,4
+labels part s as second,10,10,exact,no,pass,t599.md:58,9
+labels part s count,174,174,exact,no,pass,t599.md:58,174
+labels part 10,aiin,aiin,exact,no,pass,t599.md:59,ot
+labels part aiin uses,10,10,exact,no,pass,t599.md:59,11
+labels part aiin as first,1,1,exact,no,pass,t599.md:59,1
+labels part aiin as second,9,9,exact,no,pass,t599.md:59,10
+labels part aiin count,285,285,exact,no,pass,t599.md:59,285
+labels part 11,dal,dal,exact,no,pass,t599.md:60,s
+labels part dal uses,10,10,exact,no,pass,t599.md:60,12
+labels part dal as first,6,6,exact,no,pass,t599.md:60,8
+labels part dal as second,4,4,exact,no,pass,t599.md:60,4
+labels part dal count,171,171,exact,no,pass,t599.md:60,171
+labels part 12,l,l,exact,no,pass,t599.md:61,dal
+labels part l uses,9,9,exact,no,pass,t599.md:61,10
+labels part l as first,5,5,exact,no,pass,t599.md:61,6
+labels part l as second,4,4,exact,no,pass,t599.md:61,4
+labels part l count,39,39,exact,no,pass,t599.md:61,39
+labels part 13,or,or,exact,no,pass,t599.md:62,aiin
+labels part or uses,9,9,exact,no,pass,t599.md:62,10
+labels part or as first,7,7,exact,no,pass,t599.md:62,7
+labels part or as second,2,2,exact,no,pass,t599.md:62,3
+labels part or count,252,252,exact,no,pass,t599.md:62,253
+labels part 14,ot,ot,exact,no,pass,t599.md:63,l
+labels part ot uses,9,9,exact,no,pass,t599.md:63,13
+labels part ot as first,9,9,exact,no,pass,t599.md:63,13
+labels part ot as second,0,0,exact,no,pass,t599.md:63,0
+labels part ot count,8,8,exact,no,pass,t599.md:63,8
+labels part 15,otal,otal,exact,no,pass,t599.md:64,or
+labels part otal uses,9,9,exact,no,pass,t599.md:64,
+labels part otal as first,9,9,exact,no,pass,t599.md:64,
+labels part otal as second,0,0,exact,no,pass,t599.md:64,
+labels part otal count,108,108,exact,no,pass,t599.md:64,
+first part 1,tol,tol,exact,no,pass,t599.md:70,tol
+first part tol uses,3,3,exact,no,pass,t599.md:70,3
+first part tol as first,3,3,exact,no,pass,t599.md:70,3
+first part tol as second,0,0,exact,no,pass,t599.md:70,0
+first part tol count,14,14,exact,no,pass,t599.md:70,14
+first part 2,ksho,ksho,exact,no,pass,t599.md:71,ksho
+first part ksho uses,2,2,exact,no,pass,t599.md:71,2
+first part ksho as first,2,2,exact,no,pass,t599.md:71,2
+first part ksho as second,0,0,exact,no,pass,t599.md:71,0
+first part ksho count,7,7,exact,no,pass,t599.md:71,7
+first part 3,tar,tar,exact,no,pass,t599.md:72,tar
+first part tar uses,2,2,exact,no,pass,t599.md:72,2
+first part tar as first,2,2,exact,no,pass,t599.md:72,2
+first part tar as second,0,0,exact,no,pass,t599.md:72,0
+first part tar count,10,10,exact,no,pass,t599.md:72,10
+first part 4,ar,ar,exact,no,pass,t599.md:73,ar
+first part ar uses,1,1,exact,no,pass,t599.md:73,1
+first part ar as first,0,0,exact,no,pass,t599.md:73,0
+first part ar as second,1,1,exact,no,pass,t599.md:73,1
+first part ar count,55,55,exact,no,pass,t599.md:73,56
+first part 5,d,d,exact,no,pass,t599.md:74,d
+first part d uses,1,1,exact,no,pass,t599.md:74,1
+first part d as first,0,0,exact,no,pass,t599.md:74,0
+first part d as second,1,1,exact,no,pass,t599.md:74,1
+first part d count,14,14,exact,no,pass,t599.md:74,14
+first part 6,dshy,dshy,exact,no,pass,t599.md:75,dshy
+first part dshy uses,1,1,exact,no,pass,t599.md:75,1
+first part dshy as first,0,0,exact,no,pass,t599.md:75,0
+first part dshy as second,1,1,exact,no,pass,t599.md:75,1
+first part dshy count,7,7,exact,no,pass,t599.md:75,7
+first part 7,l,l,exact,no,pass,t599.md:76,l
+first part l uses,1,1,exact,no,pass,t599.md:76,1
+first part l as first,0,0,exact,no,pass,t599.md:76,0
+first part l as second,1,1,exact,no,pass,t599.md:76,1
+first part l count,6,6,exact,no,pass,t599.md:76,6
+first part 8,odaiin,odaiin,exact,no,pass,t599.md:77,odaiin
+first part odaiin uses,1,1,exact,no,pass,t599.md:77,1
+first part odaiin as first,0,0,exact,no,pass,t599.md:77,0
+first part odaiin as second,1,1,exact,no,pass,t599.md:77,1
+first part odaiin count,24,24,exact,no,pass,t599.md:77,24
+first part 9,or,or,exact,no,pass,t599.md:78,or
+first part or uses,1,1,exact,no,pass,t599.md:78,1
+first part or as first,0,0,exact,no,pass,t599.md:78,0
+first part or as second,1,1,exact,no,pass,t599.md:78,1
+first part or count,101,101,exact,no,pass,t599.md:78,102
+first part 10,r,r,exact,no,pass,t599.md:79,r
+first part r uses,1,1,exact,no,pass,t599.md:79,1
+first part r as first,0,0,exact,no,pass,t599.md:79,0
+first part r as second,1,1,exact,no,pass,t599.md:79,1
+first part r count,26,26,exact,no,pass,t599.md:79,26
+first part 11,shor,shor,exact,no,pass,t599.md:80,shor
+first part shor uses,1,1,exact,no,pass,t599.md:80,1
+first part shor as first,0,0,exact,no,pass,t599.md:80,0
+first part shor as second,1,1,exact,no,pass,t599.md:80,1
+first part shor count,62,62,exact,no,pass,t599.md:80,62
+first part 12,tor,tor,exact,no,pass,t599.md:81,tor
+first part tor uses,1,1,exact,no,pass,t599.md:81,1
+first part tor as first,1,1,exact,no,pass,t599.md:81,1
+first part tor as second,0,0,exact,no,pass,t599.md:81,0
+first part tor count,11,11,exact,no,pass,t599.md:81,11
+F674 commonest label parts o y ol al d,5,5,exact,no,pass,F674,5
+labels length J %,53.6,53.6116,exact,no,pass,t599.md:87,51.6266
+labels length null median %,58.0,57.9827,0.3554,no,pass,t599.md:87,57.1284
+labels length p,.961,0.961039,0.01907,no,pass,t599.md:87,0.995005
+labels absent J %,40.6,40.617,exact,no,pass,t599.md:88,39.2857
+labels absent null median %,42.8,42.7709,0.4537,no,pass,t599.md:88,42.5692
+labels absent p,.729,0.729271,0.04269,no,pass,t599.md:88,0.829171
+labels comma J %,60.4,60.3618,exact,no,pass,t599.md:89,58.0552
+labels comma null median %,68.9,68.9095,0.2844,no,pass,t599.md:89,68.1723
+labels comma p,1.000,1,0.003496,no,pass,t599.md:89,1
+first length J %,7.3,7.33945,exact,no,pass,t599.md:87,7.33945
+first length null median %,45.3,45.2628,0.9829,no,pass,t599.md:87,46.1262
+first length p,1.000,1,0.003496,no,pass,t599.md:87,1
+first absent J %,6.8,6.81818,exact,no,pass,t599.md:88,6.81818
+first absent null median %,30.8,30.7692,1.214,no,pass,t599.md:88,30.3689
+first absent p,1.000,1,0.003496,no,pass,t599.md:88,1
+first comma J %,16.8,16.8224,exact,no,pass,t599.md:89,16.8224
+first comma null median %,54.7,54.6512,0.7608,no,pass,t599.md:89,54.5455
+first comma p,1.000,1,0.003496,no,pass,t599.md:89,1
+gallows first words %,96.6,96.5517,exact,no,pass,t599.md:100; F674,96.5517
+gallows section H %,8.0,8.04401,exact,no,pass,t599.md:101; F674,8.03944
+herbal pages dropped,12,12,exact,no,pass,t599.md:109,12
+herbal pages with paragraph text,128,128,exact,no,pass,t599.md:109,

@@ -1,0 +1,10 @@
+id,step,first_reading,reviewed_convention,effect
+U1,page names,every page header including fRos,"only f<number><r or v> pages (t464_lib.LOC), so fRos is skipped","labels 1102 to 964 tokens, one-offs 706 to 623, split 365 to 334, J 51.7% to 53.6%; running words 32314 to 32280; the plan cites the loader but neither file says the Rosettes are left out"
+U2,<~> drawing gap,splits words,"removed, so the two sides join","running words 32286 to 32280 and H words 10548 to 10542; no change to the labels or herbal first-word rows once fRos is skipped"
+U3,pool order,file order,"a page's first word is put after the rest of its line in the all-running pool","changes which tokens a draw picks, not the pool"
+U4,2.5 and 97.5 percentiles,linear interpolation,sorted values 25 and 975 of 1000,percentile rows pass under it; not tested separately
+U5,planted sampling,"sorted label one-off types, common words sorted as strings","one-off types in first-appearance order, common words sorted as glyph tuples",planted J changes by draw only; reviewed value matches exactly
+U6,calibration stream,Random(5991) restarted for each size,"one Random(5991) stream, labels then first words",first-word count 12 blind against 10 reviewed
+U7,length reweighting,exact glyph length with missing lengths dropped,"lengths binned to 2..9, an empty bin takes the all-draw rate",sensitivity row (a) only
+U8,null one-off share,median of one-off types per token,"same, as median count over tokens",none
+U9,p comparison,J >= set J,J >= set J - 1e-12,none
