@@ -173,4 +173,5 @@ def main():
     print("deciding", sum(r[4] == "yes" for r in rows), "failed", [r[0] for r in rows if r[5] != "pass"])
     print("\n".join(info))
 
-main()
+if __name__ == "__main__":
+    main()

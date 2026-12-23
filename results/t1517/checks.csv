@@ -1,0 +1,29 @@
+name,T176,recount,tolerance,deciding,pass,where
+A hand 1 pairs (report),8970,8970,exact,yes,pass,results/t170_176.md:80
+A hand 1 excess (report table and F178),0.137,0.136896,0.002378,yes,pass,findings.csv:179
+A hand 1 range low (report table),0.134,0.133479,0.006597,yes,pass,results/t170_176.md:80
+A hand 1 range high (report table),0.142,0.140991,0.006221,yes,pass,results/t170_176.md:80
+A hand 1 excess (report tuple),0.13735044418797687,0.136896,0.001878,no,pass,results/t170_176.md:84
+A hand 1 range low (report tuple),0.13400339336533432,0.133479,0.006097,no,pass,results/t170_176.md:84
+A hand 1 range high (report tuple),0.14165536025572367,0.140991,0.005721,no,pass,results/t170_176.md:84
+B hand 2 pairs (report),8970,8970,exact,yes,pass,results/t170_176.md:81
+B hand 2 excess (report table and F178),0.261,0.260521,0.003162,yes,pass,findings.csv:179
+B hand 2 range low (report table and F178),0.256,0.255505,0.006345,yes,pass,findings.csv:179
+B hand 2 range high (report table and F178),0.268,0.265474,0.004928,yes,pass,findings.csv:179
+B hand 2 excess (report tuple),0.2612673573461386,0.260521,0.002662,no,pass,results/t170_176.md:84
+B hand 2 range low (report tuple),0.2560702855829978,0.255505,0.005845,no,pass,results/t170_176.md:84
+B hand 2 range high (report tuple),0.2681517338305543,0.265474,0.004428,no,pass,results/t170_176.md:84
+B hand 3 pairs (report),8970,8970,exact,yes,pass,results/t170_176.md:82
+B hand 3 excess (report table and F178),0.246,0.247008,0.003196,yes,pass,findings.csv:179
+B hand 3 range low (report table and F178),0.241,0.241551,0.004284,yes,pass,findings.csv:179
+B hand 3 range high (report table and F178),0.252,0.252099,0.008173,yes,pass,findings.csv:179
+B hand 3 excess (report tuple),0.24629408007540116,0.247008,0.002696,no,pass,results/t170_176.md:84
+B hand 3 range low (report tuple),0.24063505056201653,0.241551,0.003784,no,pass,results/t170_176.md:84
+B hand 3 range high (report tuple),0.25221917536466726,0.252099,0.007673,no,pass,results/t170_176.md:84
+B hand 2 and B hand 3 ranges do not overlap,True,True,exact,yes,pass,findings.csv:179
+B hand 2 range entirely above A hand 1,True,True,exact,yes,pass,findings.csv:179
+B hand 3 range entirely above A hand 1,True,True,exact,yes,pass,findings.csv:179
+B hand 2 excess above B hand 3 (F178),True,True,exact,no,pass,findings.csv:179
+"draws (row, F178)",40,40,exact,no,pass,findings.csv:179
+A hands with 1500 pairs or more (F178),1,1,exact,no,pass,findings.csv:179
+groups listed (report),A1 B2 B3,A1 B2 B3,exact,no,pass,results/t170_176.md:78
