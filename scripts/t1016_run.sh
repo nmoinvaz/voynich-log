@@ -7,10 +7,11 @@ W=/private/tmp/claude-501/t1016/work
 O=results/t1016/replay
 mkdir -p "$W" "$O"
 export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-: > "$O/exits.txt"
+touch "$O/exits.txt"
 
 run() { # script stdout-log args...
   local s=$1 log=$2; shift 2
+  grep -q "^$s $log exit=0 " "$O/exits.txt" && return
   local t0=$SECONDS
   nice -n 10 uv run -q --no-project --with numpy python -I -B "scripts/$s.py" "$R" "$D/bible" "$W" "$D" "$@" > "$O/$log.log" 2>&1
   local rc=$?
