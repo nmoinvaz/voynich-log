@@ -1,0 +1,13 @@
+step,blind_reading,reviewed_convention,effect
+ring break at '@',position code does not break a run,L runs split at '@' (t517.parse),none: same 32 rings and labels
+run with an unclocked label,breaks the run; clocked sub-runs of 4+ kept,whole run dropped (t517.testable),none: same ring set
+where a ring starts,first locus in ZL order,same,none: start clocks 08:45 to 11:30
+pages read,every <fNN> page,pages with a header comment (t459.page_info),none
+tokenizer and unreadable rule,longest match of cth ckh cph cfh ch sh; any non a-z is unreadable,same (vx.glyphs),none
+constant ring or under 3 readable labels,rho 0 with its weight,under 3 readable skipped; constant rho 0,none: no such ring
+null sd,about the null mean,root mean square about zero,none at printed digits
+fifth assignment,integer 5*(i-1)//(n-1),int(float s*5),none: no label differs
+control shuffle,all labels permuted over all positions,readable labels over readable positions; unreadable stay,synthetic files differ; controls pass either way
+C3 planted glyph,x,rarest glyph of the other labels from a fixed non-gallows list,none on the pass
+exploratory draws,200000,100000,tolerance of the zodiac; other and word p uses 100000 draws
+random seeds,own,random.Random(527) and per-file strings,own seeds kept: tolerances are Monte Carlo
