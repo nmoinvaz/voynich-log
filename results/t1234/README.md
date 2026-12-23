@@ -36,7 +36,7 @@ exact null means are stored as fractions in `counts.json`.
 - The published counts were in the issue, so the recount was never blind to them.
 - The blind pass (commit 3769b659) was pushed before reading any T624 or T386 script. It matched
   every IT value. ZL gave 332 cores, 1,707 pairs, 313 ties and 448 reversals.
-- The ZL gap comes from `<~>`, found on six lines, `ZL3b-n.txt:1416-1421` (f34r.4 to .9). I split
+- The ZL gap comes from `<~>`, found on six lines, `ZL3b-n.txt:1416` and `:1418-1422` (f34r.4 to .9). I split
   words there. The reviewed loader removes the tag, which joins them.
 - The ZL match therefore rests on a fitted convention. It is not independent confirmation of that
   step. The IT match needed none.
