@@ -1,0 +1,13 @@
+step,reviewed convention (judged under),effect when done otherwise
+compare8's eight measures,"not defined in any report; taken from the reviewed code: definitions, first 20000 units, 0.5% symbol cut, bounds = Voynich A-B widened by 15% of the spread over 14 references","the report gives column names only, so T114 cannot be recomputed from the reports"
+next word one-off baseline,"5 random partners per position from the same 300-unit page, seed 0",draw-based; all cells match at the printed digit
+Voynich text,"ZL3b-n paragraph loci only; page header gives language; [a:b] takes a; <-> splits; {...} letters deleted; only words of a-z","blind reading (all loci): A 11039 units 1.31/1.29/1.29, B 23770 units 1.25/1.61/1.28; does not match"
+{...} letters,"deleted (the loader of the repeat screen, unchanged since)","kept: A 11194 units 1.25/1.38/1.29, B 22996 units 1.24/1.54/1.27; widened lag 2 becomes 1.18-1.77 and neume lag 2 1.80 falls outside it"
+repeat-ratio pages,full 300-unit pages only,"partial page kept: Voynich A 1.25/1.37/1.28, B 1.23/1.57/1.28; no effect on chant (600000 units)"
+chant order and sample,"sorted by source, folio, sequence; first 600000 units","file order: word q=.795 gives 0.86/1.23/1.29, neume q=.633 1.12/1.58/1.23"
+barlines and line or page breaks,end a word,"ignored: word q=.795 gives 1.31/1.68/1.50; neume almost unchanged"
+previous note,compared across units; reset at each chant,"carried across chants: word q=.795 1.23/1.67/1.46, neume q=.633 1.22/1.80/1.34"
+random merge,"one draw, seed 3","20 other seeds: matched q 0.792-0.808 (word), 0.633-0.636 (neume); both gates and both scores unchanged in 20 of 20"
+q search,"grid of 0.1 steps, then six halvings in the first bracket of lag 1 = 1.25",not varied; the logged q values are the midpoint of the sixth halving
+widened by 15%,"15% of each bound (stated in F109's caveats, done by hand, not in the script)","15% of the range width: 1.35-1.60 and 1.28-1.29; all four chant values fall outside by less than 25%, so still undecided"
+q passed to T114,rounded to .795 and .633,none seen
