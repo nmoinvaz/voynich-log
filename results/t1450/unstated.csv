@@ -1,0 +1,13 @@
+step,blind,reviewed_code,effect
+reference and k2s spaces,kept in the reference (the docstring excludes only margin; gap; first and last two words),left out of the reference,alone moves k1m OR 2.59 to 2.22 and k1s 1.40 to 1.27; reference n 15642 against 15166
+kp spaces,every space after the first word behind a gap,only those not already k1m; k1s or k2s,kp n 328 against 524; kp OR 1.22 against 1.34; no effect on k1m or k1s
+words with ? or @NNN or other non-letters,kept as words,spaces beside them are dropped,reference n 15336 to 15166; k1m n 482 to 477; k1s n 590 to 578; k1m OR 2.56 to 2.59
+<~> in the text,read as a certain space,removed with the other tags so the two words join,k1m OR 2.54 to 2.59; k1s 1.38 to 1.40
+paragraph-final line,holds <$>,holds <$> or comes before a new paragraph or page,reference n 15176 to 15166; k1 cells unchanged
+shuffle pool of the controls,reference + k1m + k1s (as the docstring says),also k2s and kp,control runs differ; outcomes unchanged
+bootstrap draws in the controls,1000 (as the docstring says),500,control CI ends only
+glyph units,ch sh cth ckh cph cfh single (same as the code),same,none
+braces,letters kept (same as the code),letters kept,dropping them gives k1m OR 2.62 and k1s 1.49 (reviewed_drop in recount.json)
+recto/verso pool (F478; rule in no allowed source),k1m over non-final lines with and without gaps,same,none
+5+ last words (F478; rule in no allowed source),same pool cut to 5+ glyph last words,same,none
+68 of 528 strata (F478; design check with no committed code),page x left glyph x right first glyph x length,no code,not reproduced: 141 of 521 (all reference) and 76 of 521 (lines without gaps only)
