@@ -214,15 +214,16 @@ def mean_sd(total, squares, n, ddof):
     return mean, math.sqrt(max(squares - n * mean * mean, 0.0) / (n - ddof))
 
 
-def screen(lines, rnd, draws=200, ddof=0):
+def screen(lines, rnd, draws=200, ddof=0, tok=GLYPH.findall, pair=pairings, perm=permute,
+           len_cap=10**9, nw_cap=10**9):
     words, nw, where = tokens_of(lines)
-    glyphs = [GLYPH.findall(w) for w in words]
+    glyphs = [tok(w) for w in words]
     raw = {
         "F": [g[0] for g in glyphs],
         "L": [g[-1] for g in glyphs],
-        "len": [len(g) for g in glyphs],
+        "len": [min(len(g), len_cap) for g in glyphs],
         "word": words,
-        "nw": nw,
+        "nw": [min(v, nw_cap) for v in nw],
     }
     names = {}
     codes = {}
@@ -236,7 +237,7 @@ def screen(lines, rnd, draws=200, ddof=0):
     clog = [0.0] + [c * math.log2(c) for c in range(1, len(words) + 1)]
 
     rows, cells = [], []
-    for p, (first, second, keys, own) in pairings(lines, where).items():
+    for p, (first, second, keys, own) in pair(lines, where).items():
         n = len(first)
         groups = collections.defaultdict(list)
         for i, key in enumerate(keys):
@@ -262,7 +263,7 @@ def screen(lines, rnd, draws=200, ddof=0):
 
         observed = [stats(s, second) for s in state]
         for _ in range(draws):
-            partner = permute(second, strata, own, rnd)
+            partner = perm(second, strata, own, rnd)
             for s in state:
                 same, mi, joint = stats(s, partner)
                 s["same"][0] += same

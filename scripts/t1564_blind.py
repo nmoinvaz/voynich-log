@@ -43,4 +43,5 @@ def main():
         print(item, f"{time.time() - start:.1f}s", file=sys.stderr)
 
 
-main()
+if __name__ == "__main__":
+    main()

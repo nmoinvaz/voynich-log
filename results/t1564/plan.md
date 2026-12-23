@@ -94,3 +94,14 @@ check cannot run. Blind-pass values are reported beside them and do not decide.
 
 python3.14 -I -B, one process, nice -n 10. One text is timed first. If a full run would pass 1
 hour, report the time before running it. The judged run is repeated and compared with cmp.
+
+### Amendment, 2026-12-23
+
+Made after the blind counts were pushed, after T325's code was read and after a replay with T325's
+seeds had printed its odd-cell counts. Made before the run with own draws under its conventions.
+
+- The z formula above holds the text fixed. Planted, neg1-3 and linestyle texts are drawn too, so
+  for their values SE is the larger of the formula and the SD over seeds 0-4, for both runs.
+- The judged run is the reviewed code's conventions with the recount's own draws, seed 0. Seeds
+  0-4 give the SDs. The replay with T325's seeds is reported beside it and does not decide.
+- O/E: both SEs use the recount's sd/expected, which the report does not print.
