@@ -81,4 +81,5 @@ def main():
               f"{hits},{draws},{(hits + 1) / (draws + 1):.6f}")
 
 
-main()
+if __name__ == "__main__":
+    main()

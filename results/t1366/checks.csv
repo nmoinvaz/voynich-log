@@ -1,0 +1,19 @@
+name,T191,recount,tolerance,pass,blind,blind_pass,source
+A paragraphs,207,207,exact,yes,207,yes,results/t184_192.md:61
+A line 2 mean,4.02,4.02,equal at 2 dp,yes,4.02,yes,results/t184_192.md:61
+A lines 3+ mean,4.02,4.02,equal at 2 dp,yes,4.02,yes,results/t184_192.md:61
+A difference,-0.00,-0.00,equal at 2 dp,yes,-0.00,yes,results/t184_192.md:61
+A p,0.689,0.689,0.0833,yes,0.709,yes,results/t184_192.md:61
+A F193 line 2 mean,4.02,4.02,equal at 2 dp,yes,4.02,yes,findings.csv:194
+A F193 lines 3+ mean,4.02,4.02,equal at 2 dp,yes,4.02,yes,findings.csv:194
+A F193 p,0.69,0.689,0.0878,yes,0.709,yes,findings.csv:194
+B paragraphs,285,285,exact,yes,284,no,results/t184_192.md:62
+B line 2 mean,4.45,4.45,equal at 2 dp,yes,4.46,no,results/t184_192.md:62
+B lines 3+ mean,4.46,4.46,equal at 2 dp,yes,4.46,yes,results/t184_192.md:62
+B difference,-0.01,-0.01,equal at 2 dp,yes,-0.00,no,results/t184_192.md:62
+B p,0.772,0.772,0.0755,yes,0.733,yes,results/t184_192.md:62
+B F193 line 2 mean,4.45,4.45,equal at 2 dp,yes,4.46,no,findings.csv:194
+B F193 lines 3+ mean,4.46,4.46,equal at 2 dp,yes,4.46,yes,findings.csv:194
+B F193 p,0.77,0.772,0.0800,yes,0.733,yes,findings.csv:194
+A call,no gradient,no gradient,same call,yes,no gradient,yes,findings.csv:194
+B call,no gradient,no gradient,same call,yes,no gradient,yes,findings.csv:194
