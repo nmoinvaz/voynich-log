@@ -1,0 +1,59 @@
+id,check,T575,mine,tolerance,result,file:line,note
+E-pages,exact: pages,82,82,0,pass,results/t1165/run1/layout.json:4,
+E-paragraphs,exact: paragraphs,478,478,0,pass,results/t1165/run1/layout.json:5,
+E-tokens,exact: tokens,22996,22996,0,pass,results/t1165/run1/layout.json:6,
+E-max,exact: max,368,368,0,pass,results/t1165/run1/layout.json:8,
+E-chapters,exact: chapters,1189,1189,0,pass,results/t1165/run1/layout.json:10,
+E-books,exact: books,66,66,0,pass,results/t1165/run1/layout.json:11,
+E-verses,exact: verses,31211,31211,0,pass,results/t1165/run1/layout.json:12,
+E-median,exact: paragraph median (reported as 38),38,37.5,0,pass,results/t1165/run1/layout.json:7,mean of the two middle sizes is 37.5; 38 is the upper middle
+E-parse,"exact: first 60,000 words equal file-order parse",True,True,0,pass,results/t1165/run1/layout.json:1,
+E-Vacross,exact: Voynich B across pairs,281,281,0,pass,results/t1165/run1/layout.json:17,
+E-Vwithin,exact: Voynich B within pairs,913,913,0,pass,results/t1165/run1/layout.json:17,
+E-Vm,exact: Voynich B JSD across,0.1988,0.1988,0,pass,results/t1165/run1/layout.json:17,
+E-Vo,exact: Voynich B JSD within,0.1857,0.1857,0,pass,results/t1165/run1/layout.json:17,
+E-Vdiff,exact: Voynich B effect,+0.0132,0.0132,0,pass,results/t1165/run1/layout.json:17,
+D-Vp,"Voynich B p (10,000 draws)",0.0023,0.0023,3 SE = 0.0014,pass,results/t1165/run1/layout.json:24,
+E-a0pairs,"exact: seed 0 of (a), across/within",303/1209,303/1209,0,pass,results/t1165/run1/judged.json:15,
+E-a0eff,"exact: seed 0 of (a), effect",+.0014,+0.0014,0,pass,results/t1165/run1/judged.json:15,
+D-a0p,"seed 0 of (a), p",0.3255,0.3255,3 SE = 0.0141,pass,results/t1165/run1/judged.json:15,
+D-a-mean,(a) mean effect,-0.0000,-0.0000,3 SE = 0.0023 (SE 0.0008); x sqrt2: 0.0033,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+D-a-p5,(a) p5 effect,-0.0048,-0.0048,3 SE = 0.0054 (SE 0.0018); x sqrt2: 0.0077,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+D-a-p50,(a) p50 effect,+0.0004,+0.0004,3 SE = 0.0041 (SE 0.0014); x sqrt2: 0.0057,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+D-a-p95,(a) p95 effect,+0.0051,+0.0051,3 SE = 0.0051 (SE 0.0017); x sqrt2: 0.0072,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+D-a-min,(a) min effect,-0.0063,-0.0063,3 SE = 0.0069 (SE 0.0023); x sqrt2: 0.0098,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+D-a-max,(a) max effect,+0.0055,+0.0055,3 SE = 0.0070 (SE 0.0023); x sqrt2: 0.0099,pass,results/t1165/run1/judged.json:15,within x sqrt2 reading: True
+R-a-mean,"(a) mean effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",-0.0000,-0.0010,3 SD = 0.0033 (SD 0.0011),pass,results/t1165/run1/reps.json:1,z = +0.90
+R-a-p5,"(a) p5 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",-0.0048,-0.0073,3 SD = 0.0054 (SD 0.0018),pass,results/t1165/run1/reps.json:1,z = +1.35
+R-a-p50,"(a) p50 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0004,-0.0011,3 SD = 0.0041 (SD 0.0014),pass,results/t1165/run1/reps.json:1,z = +1.09
+R-a-p95,"(a) p95 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0051,+0.0053,3 SD = 0.0051 (SD 0.0017),pass,results/t1165/run1/reps.json:1,z = -0.14
+D-a-n05,(a) count p < .05 of 20,1,1,3 SE = 3.46 (SE 1.15),pass,results/t1165/run1/judged.json:15,
+D-a-n01,(a) count p < .01 of 20,1,1,3 SE = 3.46 (SE 1.15),pass,results/t1165/run1/judged.json:15,
+D-b-mean,(b) mean effect,+0.0116,+0.0116,3 SE = 0.0034 (SE 0.0011); x sqrt2: 0.0049,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+D-b-p5,(b) p5 effect,+0.0043,+0.0043,3 SE = 0.0053 (SE 0.0018); x sqrt2: 0.0075,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+D-b-p50,(b) p50 effect,+0.0122,+0.0122,3 SE = 0.0034 (SE 0.0011); x sqrt2: 0.0049,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+D-b-p95,(b) p95 effect,+0.0175,+0.0175,3 SE = 0.0048 (SE 0.0016); x sqrt2: 0.0068,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+D-b-min,(b) min effect,+0.0041,+0.0041,3 SE = 0.0060 (SE 0.0020); x sqrt2: 0.0085,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+D-b-max,(b) max effect,+0.0184,+0.0184,3 SE = 0.0072 (SE 0.0024); x sqrt2: 0.0101,pass,results/t1165/run1/judged.json:257,within x sqrt2 reading: True
+R-b-mean,"(b) mean effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0116,+0.0111,3 SD = 0.0026 (SD 0.0009),pass,results/t1165/run1/reps.json:1,z = +0.57
+R-b-p5,"(b) p5 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0043,+0.0048,3 SD = 0.0053 (SD 0.0018),pass,results/t1165/run1/reps.json:1,z = -0.26
+R-b-p50,"(b) p50 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0122,+0.0109,3 SD = 0.0034 (SD 0.0011),pass,results/t1165/run1/reps.json:1,z = +1.15
+R-b-p95,"(b) p95 effect, T575 against my 40 reseeded 20-seed sets (extra, not in plan rule)",+0.0175,+0.0180,3 SD = 0.0048 (SD 0.0016),pass,results/t1165/run1/reps.json:1,z = -0.28
+D-b-n05,(b) count p < .05 of 20,12,12,3 SE = 6.59 (SE 2.20),pass,results/t1165/run1/judged.json:257,
+D-b-n01,(b) count p < .01 of 20,9,9,3 SE = 6.68 (SE 2.23),pass,results/t1165/run1/judged.json:257,
+C-a,control (a) clean: p < .05 on at most 2 of 20,True (19/20),True (19/20),,pass,results/t1165/run1/judged.json:1,
+C-b,control (b) jump: p < .05 on at least 10 of 20,True (12/20),True (12/20),,pass,results/t1165/run1/judged.json:1,
+V-verdict,"Voynich +.0132 inside (b) P5-P95 [+0.0043, +0.0175]",explained by topic,explained by topic,,pass,results/t1165/run1/judged.json:1,
+X-sec-H,"descriptive section H (pages/across/within, JSD, effect, p)",32/29/140 0.1995 0.1970 +0.0025 0.2907,32/29/140 0.1995 0.1970 +0.0025 0.2907,p 3 SE = 0.0136,pass,results/t1165/run1/layout.json:131,
+X-sec-B,"descriptive section B (pages/across/within, JSD, effect, p)",19/61/426 0.1930 0.1770 +0.0161 0.0996,19/61/426 0.1930 0.1770 +0.0161 0.0996,p 3 SE = 0.0090,pass,results/t1165/run1/layout.json:111,
+X-sec-S,"descriptive section S (pages/across/within, JSD, effect, p)",23/163/224 0.1945 0.1880 +0.0064 0.0856,23/163/224 0.1945 0.1880 +0.0064 0.0856,p 3 SE = 0.0084,pass,results/t1165/run1/layout.json:141,
+X-sec-T,"descriptive section T (pages/across/within, JSD, effect, p)",5/20/105 0.2219 0.1966 +0.0253 0.0241,5/20/105 0.2219 0.1966 +0.0253 0.0241,p 3 SE = 0.0046,pass,results/t1165/run1/layout.json:151,
+X-sec-C,"descriptive section C (pages/across/within, JSD, effect, p)",3/8/18 0.2729 0.2108 +0.0622 0.0448,3/8/18 0.2729 0.2108 +0.0622 0.0448,p 3 SE = 0.0062,pass,results/t1165/run1/layout.json:121,
+X-b2-mean,exploratory (b2) mean,0.0116,+0.0116,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-p5,exploratory (b2) p5,0.0034,+0.0034,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-p50,exploratory (b2) p50,0.0113,+0.0113,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-p95,exploratory (b2) p95,0.0212,+0.0212,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-min,exploratory (b2) min,0.0013,+0.0013,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-max,exploratory (b2) max,0.0239,+0.0239,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-n05,exploratory (b2) n05,13,13,no bar,pass,results/t1165/run1/explore.json:1,exploratory
+X-b2-n01,exploratory (b2) n01,10,10,no bar,pass,results/t1165/run1/explore.json:1,exploratory
