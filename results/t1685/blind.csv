@@ -1,0 +1,12 @@
+check,deciding,target,own,tolerance,result,failing_case
+it2a_recipe_pages,yes,23,23,exact,pass,
+it2a_recipe_full_lines,yes,794,794,exact,pass,
+it2a_recipe_D_last_glyphs,yes,-3.7175,-3.7175,exact,pass,
+it2a_recipe_p_hi_last_glyphs,yes,1.0000,1.0000,0.0004,pass,
+it2a_recipe_pages_D_neg,yes,19,20,exact,FAIL,results/t1630/README.md:17
+it2a_recipe_D_first_glyphs,yes,+2.35,2.35,exact,pass,
+it2a_recipe_p_hi_first_glyphs,yes,.0001,0.0001,0.0004,pass,
+control_planted_k_of_20,yes,20,20,0.218,pass,
+control_unplanted_k_of_20,yes,0,0,0.218,pass,
+control_gate_own,yes,pass,pass,gate,pass,
+call_refuted_D_le_0,yes,refuted,refuted,rule,pass,
