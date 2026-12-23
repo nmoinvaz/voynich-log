@@ -64,7 +64,7 @@ def report():
         src = f't759.md:{number}'
         m = re.match(r'## (\w+): observed \(verdict \*\*(.*)\*\*\)', line)
         if m:
-            reading, header = m.group(1), None
+            reading, header, section = m.group(1), None, line
             truth(f'{src} {reading} verdict', m.group(2), call(reading) == m.group(2), True)
             continue
         if line.startswith('#'):
@@ -75,6 +75,8 @@ def report():
         if m:
             for field, v in zip(('o', 'pairs', 'e', 'oe', 'low', 'high', 'p'), m.groups()):
                 score(src, 'ZL3b', 'primary', field, v)
+        if not line:
+            header = None
         if not line.startswith('|') or line.startswith('|-'):
             continue
         cells = [c.strip() for c in line.strip('|').split('|')]
@@ -175,7 +177,7 @@ def quoted():
         exact(f'README.md:{line} ZL3b {unit} same O/E', v, o / e)
     for r in ('ZL3b', 'IT2a'):
         e = {k: v[1] for k, v in got[r]['lastglyph']['pair'].items()}
-        truth(f'README.md:20 {r} only y>o y>d have expectation', 'so', [k for k in e if e[k]] == ['y>o', 'y>d'])
+        truth(f'README.md:20 {r} only y>o y>d have expectation', 'so', {k for k in e if e[k]} == {'y>o', 'y>d'})
         truth(f'README.md:18 {r} near interval above 1', 'so', got[r]['near']['interval']['low']['centre'] > 1)
         truth(f'README.md:18 {r} rest below expectation', 'so', got[r]['far']['o'] < got[r]['far']['e'])
 
