@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_reading,effect
+line sample,"paragraph-final lines left out; next line must start with a readable word; first and last kept word readable; four readable words (inherited through T704 ii, not written out by T711)",paragraph first and last lines left out; four readable pieces,"blind 2537/2470 lines, reviewed 1759/1631; one-at-a-time drops in ablate.tsv"
+paragraph boundaries and blocks,"block starts at a new page, <%> or an @ locator; its first line is the paragraph opener",lines holding <%> or <$> left out,part of the line-count gap above
+split-fragment removal,"on a continuing line the first word is dropped when joining it to the previous last word is more frequent mid-line, or when it is never seen mid-line; the next word takes the opening slot",none,"436 ZL and 358 GC lines; openers 20/382 to 20/248 (ZL), 21/343 to 21/227 (GC); see fragments.tsv"
+readable word,lowercase a-z only after conversion,ZL letters lowercased and apostrophes dropped,small; not isolated
+GC2a letters,T442 pooled GC table to EVA; a unit without an entry makes the word unreadable; glyphs counted on the EVA result,own first-character classes; one v101 character is one glyph,part of the blind-to-reviewed change in GC counts
+ZL braces,contents kept; this is the reader as it ran when T711 was logged,contents kept,"deleting them gives ZL 20/250 and 30/545, which does not match"
+exchange sampler,"rng.sample of the smaller of marked and opener counts on informative pages, in page order",sequential draw of marked openers,own sampler on the reviewed sample passes every tolerance (checks.csv own_sampler)
+ties in the upper tail,math.fsum ratios compared with >= and no tolerance,relative tolerance 1e-12,plain sums without tolerance give GC y p .274573 for .274973 and GC s p .562244 for .563844
+plant direction,swaps run down when the exchanged base ratio is already 2 or more,up only,no gate base reaches 2; none
+interval,nearest ranks over defined draws; a draw is omitted when it has no informative page; rng.choices,same ranks; omitted when 0/0,none on counts; own sampler passes
+gate and null draws,"10000 exchanges, 2000 page draws, one null per cell shared by gate and score for y+t",same counts,none
