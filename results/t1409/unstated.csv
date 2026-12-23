@@ -1,0 +1,11 @@
+step,reviewed convention,plan's primary reading,effect of the plan's choice alone
+brace letters,deleted with their braces (reader as logged; scripts/t796_rerun.py:22),kept,"A 4,085; B 2,802; A/B 28.2; A halves 66.7; weights 0.52/0.48; 6 histogram cells move"
+locus types,paragraph loci only (scripts/vx.py:33),all,"A 4,101; B 2,809; 218 pages; means -0.038 and 0.165; D 2.09"
+word filter,a-z only (scripts/vx.py:38),keep @ codes and drop ? words,"A 4,120; B 2,818; A halves 66.3"
+herbal pages,folios f1-f25 with L=A and f26-f57 with L=B (scripts/t082_herbal_ab.py:14),$I=H header,"A 7,961; B 3,456; A/B 28.7; A halves 50.6"
+A halves,first 2500 against last 2500 (scripts/t082_herbal_ab.py:18),first n//2 against next n//2,"53.7 in place of 66.8"
+A/B samples,first 2500 of each (scripts/t082_herbal_ab.py:19),same,none
+<~> mark,deleted so the two sides join (scripts/vx.py:37),breaks a word,"B 2,814; A/B 29.1; D 2.69"
+page names,fNNr/v only; fRos left out (scripts/vx.py:30),all folio headers,none on the reported values
+EM start and stop,means of the lower and upper halves; 500 passes; sd floor 0.001 (scripts/t083_ab_bimodal.py:8),three starts; run to 1e-12,"D 2.70 from all three starts"
+bin edges,floor of a float score over 0.05 (scripts/t083_ab_bimodal.py:31),exact fractions,"f53r (score 1/20) and f95v2 (score 3/20) move up a bin; 0.05-0.15 band becomes 12 A and 19 B"
