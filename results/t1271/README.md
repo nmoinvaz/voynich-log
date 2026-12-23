@@ -29,6 +29,7 @@ The plan froze "expected" as exact, equal at the printed decimal. The exact valu
 445.8, so under that wording this row fails. The reviewed code takes it as the mean of 10,000
 draws (scripts/t765_len.py:215), so it falls under the issue's draw rule: the gap of .074 is
 inside 3 SE plus half a digit (.38). O/E and p, the numbers the hypothesis names, match either way.
+Three beside rows pass the same way: IT2a A expected and O/E, and IT2a B expected.
 
 ## How independent
 
