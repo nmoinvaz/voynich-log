@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "./scripts/t1196_run.py", line 11, in <module>
+    if not g.gate():
+           ~~~~~~^^
+  File "./scripts/t899_gate.py", line 157, in gate
+    fixture()
+    ~~~~~~~^^
+  File "./scripts/t899_gate.py", line 121, in fixture
+    require(data[0] == [("f1r", "L", ("ckh?", "chsh")), ("f1r", "L", ("o", "a")),
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        ("f1r", "P", ("chsh", "cth?"))], "paired index")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: paired index
