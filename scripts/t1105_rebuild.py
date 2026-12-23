@@ -142,10 +142,57 @@ def emit(name, rows, verify):
         path.write_bytes(payload)
 
 
+EXPECTED = {
+    'sha256': '5b6212d037eae0536c0a74685d17e191ad9ee53c9e261965484f786cad0f5f14',
+    'gap_flags': 639,
+    'lines': 3919,
+    'first_token_skipped': 22,
+    'no_opener': 0,
+    'unreadable': 254,
+    'words': 33233,
+}
+
+
+def rebuild(inputs):
+    fg, zl, it, mapping = inputs
+    native, z, i = (data.decode('utf-8') for data in (fg, zl, it))
+    served, flags = construct(native, (z, i), json.loads(mapping)['FG'])
+    metrics = (sha256(served).hexdigest(), flags, *inventory(served))
+    return served, dict(zip(EXPECTED, metrics, strict=True))
+
+
+def run(verify):
+    folder = Path(os.environ.get('DATA', ROOT/'dl'))
+    filenames = ('FG2a-n.txt', 'ZL3b-n.txt', 'IT2a-n.txt')
+    table = Path('results/t442/t442b_tables.json')
+    sources = [('$DATA/ivtff/'+f, folder/'ivtff'/f) for f in filenames]
+    sources.append((str(table), ROOT/table))
+    inputs = [path.read_bytes() for _, path in sources]
+    hashes = [('path', 'sha256')] + [(name, sha256(raw).hexdigest())
+                                     for (name, _), raw in zip(sources, inputs, strict=True)]
+    a, first = rebuild(inputs)
+    b, second = rebuild(inputs)
+    checks = [('build', 'metric', 'target', 'recount', 'status')]
+    for number, result in enumerate((first, second), 1):
+        for field, target in EXPECTED.items():
+            found = result[field]
+            checks.append((number, field, target, found, 'pass' if found == target else 'fail'))
+    checks.append(('both', 'identical_bytes', True, a == b, 'pass' if a == b else 'fail'))
+    emit('inputs', hashes, verify)
+    emit('checks', checks, verify)
+    print(first, flush=True)
+    failures = [row[1] for row in checks[1:] if row[-1] != 'pass']
+    if failures:
+        raise SystemExit('Refuted. See checks.csv for '+str(failures))
+    print('Supported. Both constructions match.')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--toy', action='store_true')
     parser.add_argument('--mutate', action='store_true')
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
-    emit('toy', toy(args.mutate), args.verify)
+    emit('toy', toy(args.mutate), True)
+    if not args.toy:
+        run(args.verify)
