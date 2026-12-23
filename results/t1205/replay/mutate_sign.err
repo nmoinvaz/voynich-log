@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1205/scripts/t654_endpoints.py", line 143, in <module>
+    main(Path(sys.argv[1]), Path(sys.argv[4]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         next((s.split("=")[1] for s in sys.argv if s.startswith("--mutate=")), ""))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1205/scripts/t654_endpoints.py", line 124, in main
+    raise ValueError(f"included control failed ({len(inside)} lines, gap {sign:+.4f})")
+ValueError: included control failed (1876 lines, gap +0.8979)
