@@ -1,0 +1,7 @@
+step_taken,where,blind_alternative,share_cells_moved,deciding_fails_with_alternative,examples
+"A word counts only if it is all a-z (words with ?, @nnn; or apostrophes are dropped, so the line's last word is the last clean one)",scripts/vx.py:38,Every token is kept,8,7,T109 A lag 1 share 9.009 v 9.3; T109 A lag 2 share 9.481 v 9.7; T109 A lag 3 share 8.724 v 8.6
+"A glyph is cth, ckh, cph, cfh, ch, sh or one letter",scripts/song_check.py:22,One transliteration character,6,6,T109 A lag 1 share 9.633 v 9.3; T109 A lag 2 share 10.008 v 9.7; T109 A lag 3 share 8.889 v 8.6
+Pages with fewer than 4 lines are left out,scripts/t109_112.py:32,Every page,0,0,
+"A Dante page is 30 consecutive verses, across cantos",scripts/t106_verse.py:13,A canto,6,18,T109 Dante lag 1 shuffled 4.176 v 8.9; T109 Dante lag 1 ratio 0.639 v 0.30; T109 Dante lag 2 share 67.440 v 66.6
+"Dante verses are the two-space-indented lines from 'Nel mezzo', without 'Canto'; apostrophes split words",scripts/t106_verse.py:23,Non-title lines under canto headings,6,1,T115 Dante lag 1 share 27.144 v 27.2
+Letters inside {...} are deleted (the loader as logged),issue #974,Letters kept (present vx.py:37),5,3,T109 B lag 1 share 10.485 v 10.3; T109 B lag 3 share 11.670 v 11.6; T115 A lag 1 share 23.146 v 23.0
