@@ -1,0 +1,975 @@
+id,deciding,claim,T611,mine_exact,mine_draw611,tolerance,kind,result
+A.words,yes,A words,11194,11194,11194,0,exact,pass
+A.lines,yes,A lines,1557,1557,1557,0,exact,pass
+A.y_words.min1,yes,A y-words (min EVA len 1),704,704,704,0,exact,pass
+A.y_open.min1,yes,A y openings (min EVA len 1),231,231,231,0,exact,pass
+A.y_words.min2,no,A y-words (min EVA len 2),616,616,616,0,exact,pass
+A.y_open.min2,no,A y openings (min EVA len 2),219,219,219,0,exact,pass
+B.words,yes,B words,22996,22996,22996,0,exact,pass
+B.lines,yes,B lines,2466,2466,2466,0,exact,pass
+B.y_words.min1,yes,B y-words (min EVA len 1),972,972,972,0,exact,pass
+B.y_open.min1,yes,B y openings (min EVA len 1),355,355,355,0,exact,pass
+B.y_words.min2,no,B y-words (min EVA len 2),808,808,808,0,exact,pass
+B.y_open.min2,no,B y openings (min EVA len 2),305,305,305,0,exact,pass
+A|All|ch|words,yes,A|All|ch words,2143,2143,2143,0,exact,pass
+A|All|ch|open,yes,A|All|ch openings,79,79,79,0,exact,pass
+A|All|ch|null_share,yes,A|All|ch null share % (draws 1298: 14.152),14.12,14.132,14.116,0.04843,draw,pass
+A|All|ch|z,yes,A|All|ch z (draws 1298: -16.440),-16.15,-16.134,-16.145,0.77323,draw,pass
+A|All|d|words,no,A|All|d words,1678,1678,1678,0,exact,pass
+A|All|d|open,no,A|All|d openings,239,239,239,0,exact,pass
+A|All|d|null_share,no,A|All|d null share % (draws 1298: 13.991),14.02,13.998,14.025,0.05528,draw,pass
+A|All|d|z,no,A|All|d z (draws 1298: +0.354),0.3,0.328,0.295,0.07386,draw,pass
+A|All|o|words,no,A|All|o words,1874,1874,1874,0,exact,pass
+A|All|o|open,no,A|All|o openings,277,277,277,0,exact,pass
+A|All|o|null_share,no,A|All|o null share % (draws 1298: 13.475),13.46,13.474,13.463,0.05125,draw,pass
+A|All|o|z,no,A|All|o z (draws 1298: +1.903),1.91,1.896,1.908,0.11718,draw,pass
+A|All|q|words,no,A|All|q words,1104,1104,1104,0,exact,pass
+A|All|q|open,no,A|All|q openings,208,208,208,0,exact,pass
+A|All|q|null_share,no,A|All|q null share % (draws 1298: 13.626),13.64,13.637,13.639,0.06881,draw,pass
+A|All|q|z,no,A|All|q z (draws 1298: +5.456),5.5,5.471,5.502,0.27303,draw,pass
+A|All|s|words,no,A|All|s words,504,504,504,0,exact,pass
+A|All|s|open,no,A|All|s openings,102,102,102,0,exact,pass
+A|All|s|null_share,no,A|All|s null share % (draws 1298: 14.681),14.69,14.674,14.687,0.10373,draw,pass
+A|All|s|z,no,A|All|s z (draws 1298: +3.714),3.81,3.781,3.813,0.19647,draw,pass
+A|All|sh|words,no,A|All|sh words,995,995,995,0,exact,pass
+A|All|sh|open,no,A|All|sh openings,104,104,104,0,exact,pass
+A|All|sh|null_share,no,A|All|sh null share % (draws 1298: 13.764),13.78,13.768,13.783,0.07219,draw,pass
+A|All|sh|z,no,A|All|sh z (draws 1298: -3.263),-3.36,-3.31,-3.36,0.17575,draw,pass
+A|All|t|words,yes,A|All|t words,342,342,342,0,exact,pass
+A|All|t|open,yes,A|All|t openings,132,132,132,0,exact,pass
+A|All|t|null_share,yes,A|All|t null share % (draws 1298: 14.261),14.32,14.314,14.323,0.12806,draw,pass
+A|All|t|z,yes,A|All|t z (draws 1298: +13.139),12.69,13.237,12.686,0.63646,draw,pass
+A|All|y|words,yes,A|All|y words,704,704,704,0,exact,pass
+A|All|y|open,yes,A|All|y openings,231,231,231,0,exact,pass
+A|All|y|null_share,yes,A|All|y null share % (draws 1298: 14.618),14.62,14.624,14.616,0.08845,draw,pass
+A|All|y|z,yes,A|All|y z (draws 1298: +14.527),14.23,14.621,14.23,0.70177,draw,pass
+A|Hand 1|ch|words,no,A|Hand 1|ch words,2036,2036,2036,0,exact,pass
+A|Hand 1|ch|open,no,A|Hand 1|ch openings,79,79,79,0,exact,pass
+A|Hand 1|ch|null_share,no,A|Hand 1|ch null share % (draws 1298: 14.329),14.29,14.307,14.293,0.04968,draw,pass
+A|Hand 1|ch|z,no,A|Hand 1|ch z (draws 1298: -16.034),-15.79,-15.655,-15.785,0.7506,draw,pass
+A|Hand 1|d|words,no,A|Hand 1|d words,1609,1609,1609,0,exact,pass
+A|Hand 1|d|open,no,A|Hand 1|d openings,227,227,227,0,exact,pass
+A|Hand 1|d|null_share,no,A|Hand 1|d null share % (draws 1298: 14.133),14.16,14.138,14.16,0.05643,draw,pass
+A|Hand 1|d|z,no,A|Hand 1|d z (draws 1298: -0.034),-0.07,-0.038,-0.069,0.07211,draw,pass
+A|Hand 1|o|words,no,A|Hand 1|o words,1698,1698,1698,0,exact,pass
+A|Hand 1|o|open,no,A|Hand 1|o openings,265,265,265,0,exact,pass
+A|Hand 1|o|null_share,no,A|Hand 1|o null share % (draws 1298: 13.739),13.73,13.743,13.734,0.05406,draw,pass
+A|Hand 1|o|z,no,A|Hand 1|o z (draws 1298: +2.567),2.56,2.548,2.557,0.14324,draw,pass
+A|Hand 1|q|words,no,A|Hand 1|q words,1004,1004,1004,0,exact,pass
+A|Hand 1|q|open,no,A|Hand 1|q openings,199,199,199,0,exact,pass
+A|Hand 1|q|null_share,no,A|Hand 1|q null share % (draws 1298: 13.929),13.94,13.931,13.938,0.07258,draw,pass
+A|Hand 1|q|z,no,A|Hand 1|q z (draws 1298: +5.822),5.9,5.846,5.898,0.2903,draw,pass
+A|Hand 1|s|words,no,A|Hand 1|s words,485,485,485,0,exact,pass
+A|Hand 1|s|open,no,A|Hand 1|s openings,97,97,97,0,exact,pass
+A|Hand 1|s|null_share,no,A|Hand 1|s null share % (draws 1298: 14.820),14.83,14.811,14.827,0.10587,draw,pass
+A|Hand 1|s|z,no,A|Hand 1|s z (draws 1298: +3.374),3.48,3.451,3.479,0.1819,draw,pass
+A|Hand 1|sh|words,no,A|Hand 1|sh words,937,937,937,0,exact,pass
+A|Hand 1|sh|open,no,A|Hand 1|sh openings,99,99,99,0,exact,pass
+A|Hand 1|sh|null_share,no,A|Hand 1|sh null share % (draws 1298: 13.873),13.89,13.88,13.895,0.07447,draw,pass
+A|Hand 1|sh|z,no,A|Hand 1|sh z (draws 1298: -3.168),-3.26,-3.2,-3.259,0.17096,draw,pass
+A|Hand 1|t|words,no,A|Hand 1|t words,310,310,310,0,exact,pass
+A|Hand 1|t|open,no,A|Hand 1|t openings,116,116,116,0,exact,pass
+A|Hand 1|t|null_share,no,A|Hand 1|t null share % (draws 1298: 14.700),14.75,14.742,14.752,0.13569,draw,pass
+A|Hand 1|t|z,no,A|Hand 1|t z (draws 1298: +11.576),11.15,11.64,11.155,0.56119,draw,pass
+A|Hand 1|y|words,no,A|Hand 1|y words,646,646,646,0,exact,pass
+A|Hand 1|y|open,no,A|Hand 1|y openings,216,216,216,0,exact,pass
+A|Hand 1|y|null_share,no,A|Hand 1|y null share % (draws 1298: 14.995),14.99,15.011,14.987,0.09296,draw,pass
+A|Hand 1|y|z,no,A|Hand 1|y z (draws 1298: +13.965),13.8,14.052,13.801,0.67489,draw,pass
+A|Hand 3|ch|words,no,A|Hand 3|ch words,107,107,107,0,exact,pass
+A|Hand 3|ch|open,no,A|Hand 3|ch openings,0,0,0,0,exact,pass
+A|Hand 3|ch|null_share,no,A|Hand 3|ch null share % (draws 1298: 10.782),10.75,10.795,10.751,0.1888,draw,pass
+A|Hand 3|ch|z,no,A|Hand 3|ch z (draws 1298: -3.982),-3.93,-3.94,-3.934,0.20357,draw,pass
+A|Hand 3|d|words,no,A|Hand 3|d words,69,69,69,0,exact,pass
+A|Hand 3|d|open,no,A|Hand 3|d openings,12,12,12,0,exact,pass
+A|Hand 3|d|null_share,no,A|Hand 3|d null share % (draws 1298: 10.696),10.86,10.731,10.857,0.24385,draw,pass
+A|Hand 3|d|z,no,A|Hand 3|d z (draws 1298: +1.882),1.83,1.871,1.833,0.11624,draw,pass
+A|Hand 3|o|words,no,A|Hand 3|o words,176,176,176,0,exact,pass
+A|Hand 3|o|open,no,A|Hand 3|o openings,12,12,12,0,exact,pass
+A|Hand 3|o|null_share,no,A|Hand 3|o null share % (draws 1298: 10.922),10.85,10.882,10.852,0.14108,draw,pass
+A|Hand 3|o|z,no,A|Hand 3|o z (draws 1298: -1.988),-1.98,-2.003,-1.975,0.12132,draw,pass
+A|Hand 3|q|words,no,A|Hand 3|q words,100,100,100,0,exact,pass
+A|Hand 3|q|open,no,A|Hand 3|q openings,9,9,9,0,exact,pass
+A|Hand 3|q|null_share,no,A|Hand 3|q null share % (draws 1298: 10.584),10.63,10.679,10.634,0.19447,draw,pass
+A|Hand 3|q|z,no,A|Hand 3|q z (draws 1298: -0.567),-0.57,-0.594,-0.571,0.07777,draw,pass
+A|Hand 3|s|words,no,A|Hand 3|s words,19,19,19,0,exact,pass
+A|Hand 3|s|open,no,A|Hand 3|s openings,5,5,5,0,exact,pass
+A|Hand 3|s|null_share,no,A|Hand 3|s null share % (draws 1298: 11.153),11.09,11.176,11.092,0.48315,draw,pass
+A|Hand 3|s|z,no,A|Hand 3|s z (draws 1298: +2.092),2.13,2.124,2.133,0.12604,draw,pass
+A|Hand 3|sh|words,no,A|Hand 3|sh words,58,58,58,0,exact,pass
+A|Hand 3|sh|open,no,A|Hand 3|sh openings,5,5,5,0,exact,pass
+A|Hand 3|sh|null_share,no,A|Hand 3|sh null share % (draws 1298: 12.016),11.98,11.963,11.981,0.26795,draw,pass
+A|Hand 3|sh|z,no,A|Hand 3|sh z (draws 1298: -0.863),-0.85,-0.853,-0.846,0.08333,draw,pass
+A|Hand 3|t|words,no,A|Hand 3|t words,32,32,32,0,exact,pass
+A|Hand 3|t|open,no,A|Hand 3|t openings,16,16,16,0,exact,pass
+A|Hand 3|t|null_share,no,A|Hand 3|t null share % (draws 1298: 10.006),10.16,10.164,10.161,0.36113,draw,pass
+A|Hand 3|t|z,no,A|Hand 3|t z (draws 1298: +7.384),7.58,7.504,7.577,0.36719,draw,pass
+A|Hand 3|y|words,no,A|Hand 3|y words,58,58,58,0,exact,pass
+A|Hand 3|y|open,no,A|Hand 3|y openings,15,15,15,0,exact,pass
+A|Hand 3|y|null_share,no,A|Hand 3|y null share % (draws 1298: 10.424),10.49,10.316,10.486,0.26211,draw,pass
+A|Hand 3|y|z,no,A|Hand 3|y z (draws 1298: +4.125),3.91,4.056,3.905,0.20875,draw,pass
+A|Illustration H|ch|words,no,A|Illustration H|ch words,1581,1581,1581,0,exact,pass
+A|Illustration H|ch|open,no,A|Illustration H|ch openings,71,71,71,0,exact,pass
+A|Illustration H|ch|null_share,no,A|Illustration H|ch null share % (draws 1298: 15.557),15.51,15.532,15.51,0.05759,draw,pass
+A|Illustration H|ch|z,no,A|Illustration H|ch z (draws 1298: -14.336),-14.25,-14.084,-14.251,0.67641,draw,pass
+A|Illustration H|d|words,no,A|Illustration H|d words,1280,1280,1280,0,exact,pass
+A|Illustration H|d|open,no,A|Illustration H|d openings,171,171,171,0,exact,pass
+A|Illustration H|d|null_share,no,A|Illustration H|d null share % (draws 1298: 15.164),15.19,15.175,15.194,0.06422,draw,pass
+A|Illustration H|d|z,no,A|Illustration H|d z (draws 1298: -2.163),-2.11,-2.056,-2.108,0.12337,draw,pass
+A|Illustration H|o|words,no,A|Illustration H|o words,1167,1167,1167,0,exact,pass
+A|Illustration H|o|open,no,A|Illustration H|o openings,236,236,236,0,exact,pass
+A|Illustration H|o|null_share,no,A|Illustration H|o null share % (draws 1298: 15.468),15.47,15.477,15.473,0.06804,draw,pass
+A|Illustration H|o|z,no,A|Illustration H|o z (draws 1298: +5.170),5.05,5.05,5.047,0.25378,draw,pass
+A|Illustration H|q|words,no,A|Illustration H|q words,707,707,707,0,exact,pass
+A|Illustration H|q|open,no,A|Illustration H|q openings,174,174,174,0,exact,pass
+A|Illustration H|q|null_share,no,A|Illustration H|q null share % (draws 1298: 15.536),15.58,15.549,15.576,0.08957,draw,pass
+A|Illustration H|q|z,no,A|Illustration H|q z (draws 1298: +7.299),7.22,7.188,7.218,0.3525,draw,pass
+A|Illustration H|s|words,no,A|Illustration H|s words,362,362,362,0,exact,pass
+A|Illustration H|s|open,no,A|Illustration H|s openings,74,74,74,0,exact,pass
+A|Illustration H|s|null_share,no,A|Illustration H|s null share % (draws 1298: 16.514),16.51,16.479,16.511,0.12635,draw,pass
+A|Illustration H|s|z,no,A|Illustration H|s z (draws 1298: +2.108),2.19,2.191,2.19,0.12869,draw,pass
+A|Illustration H|sh|words,no,A|Illustration H|sh words,719,719,719,0,exact,pass
+A|Illustration H|sh|open,no,A|Illustration H|sh openings,90,90,90,0,exact,pass
+A|Illustration H|sh|null_share,no,A|Illustration H|sh null share % (draws 1298: 15.060),15.07,15.063,15.066,0.08694,draw,pass
+A|Illustration H|sh|z,no,A|Illustration H|sh z (draws 1298: -2.089),-2.09,-2.084,-2.09,0.12446,draw,pass
+A|Illustration H|t|words,no,A|Illustration H|t words,274,274,274,0,exact,pass
+A|Illustration H|t|open,no,A|Illustration H|t openings,92,92,92,0,exact,pass
+A|Illustration H|t|null_share,no,A|Illustration H|t null share % (draws 1298: 15.194),15.25,15.243,15.247,0.14586,draw,pass
+A|Illustration H|t|z,no,A|Illustration H|t z (draws 1298: +8.672),8.41,8.731,8.415,0.42455,draw,pass
+A|Illustration H|y|words,no,A|Illustration H|y words,518,518,518,0,exact,pass
+A|Illustration H|y|open,no,A|Illustration H|y openings,169,169,169,0,exact,pass
+A|Illustration H|y|null_share,no,A|Illustration H|y null share % (draws 1298: 15.927),15.91,15.946,15.905,0.1058,draw,pass
+A|Illustration H|y|z,no,A|Illustration H|y z (draws 1298: +11.210),10.81,11.1,10.813,0.53579,draw,pass
+A|Illustration P|ch|words,no,A|Illustration P|ch words,427,427,427,0,exact,pass
+A|Illustration P|ch|open,no,A|Illustration P|ch openings,6,6,6,0,exact,pass
+A|Illustration P|ch|null_share,no,A|Illustration P|ch null share % (draws 1298: 9.848),9.84,9.83,9.844,0.08847,draw,pass
+A|Illustration P|ch|z,no,A|Illustration P|ch z (draws 1298: -6.741),-6.76,-6.771,-6.757,0.3331,draw,pass
+A|Illustration P|d|words,no,A|Illustration P|d words,299,299,299,0,exact,pass
+A|Illustration P|d|open,no,A|Illustration P|d openings,49,49,49,0,exact,pass
+A|Illustration P|d|null_share,no,A|Illustration P|d null share % (draws 1298: 9.421),9.41,9.395,9.414,0.10867,draw,pass
+A|Illustration P|d|z,no,A|Illustration P|d z (draws 1298: +4.511),4.55,4.525,4.555,0.22987,draw,pass
+A|Illustration P|o|words,no,A|Illustration P|o words,501,501,501,0,exact,pass
+A|Illustration P|o|open,no,A|Illustration P|o openings,26,26,26,0,exact,pass
+A|Illustration P|o|null_share,no,A|Illustration P|o null share % (draws 1298: 9.715),9.69,9.705,9.693,0.07992,draw,pass
+A|Illustration P|o|z,no,A|Illustration P|o z (draws 1298: -3.946),-3.99,-4.043,-3.99,0.20818,draw,pass
+A|Illustration P|q|words,no,A|Illustration P|q words,297,297,297,0,exact,pass
+A|Illustration P|q|open,no,A|Illustration P|q openings,25,25,25,0,exact,pass
+A|Illustration P|q|null_share,no,A|Illustration P|q null share % (draws 1298: 10.105),10.04,10.08,10.04,0.11299,draw,pass
+A|Illustration P|q|z,no,A|Illustration P|q z (draws 1298: -1.060),-1.03,-1.033,-1.026,0.08807,draw,pass
+A|Illustration P|s|words,no,A|Illustration P|s words,116,116,116,0,exact,pass
+A|Illustration P|s|open,no,A|Illustration P|s openings,19,19,19,0,exact,pass
+A|Illustration P|s|null_share,no,A|Illustration P|s null share % (draws 1298: 9.696),9.75,9.776,9.75,0.18411,draw,pass
+A|Illustration P|s|z,no,A|Illustration P|s z (draws 1298: +2.557),2.46,2.473,2.456,0.14014,draw,pass
+A|Illustration P|sh|words,no,A|Illustration P|sh words,185,185,185,0,exact,pass
+A|Illustration P|sh|open,no,A|Illustration P|sh openings,6,6,6,0,exact,pass
+A|Illustration P|sh|null_share,no,A|Illustration P|sh null share % (draws 1298: 9.596),9.7,9.614,9.699,0.14119,draw,pass
+A|Illustration P|sh|z,no,A|Illustration P|sh z (draws 1298: -3.162),-3.15,-3.138,-3.151,0.16827,draw,pass
+A|Illustration P|t|words,no,A|Illustration P|t words,33,33,33,0,exact,pass
+A|Illustration P|t|open,no,A|Illustration P|t openings,24,24,24,0,exact,pass
+A|Illustration P|t|null_share,no,A|Illustration P|t null share % (draws 1298: 10.239),10.25,10.229,10.248,0.3543,draw,pass
+A|Illustration P|t|z,no,A|Illustration P|t z (draws 1298: +11.951),11.82,12.003,11.819,0.57827,draw,pass
+A|Illustration P|y|words,no,A|Illustration P|y words,115,115,115,0,exact,pass
+A|Illustration P|y|open,no,A|Illustration P|y openings,40,40,40,0,exact,pass
+A|Illustration P|y|null_share,no,A|Illustration P|y null share % (draws 1298: 10.384),10.44,10.409,10.437,0.18942,draw,pass
+A|Illustration P|y|z,no,A|Illustration P|y z (draws 1298: +8.797),8.9,8.865,8.9,0.43084,draw,pass
+A|Illustration S|ch|words,no,A|Illustration S|ch words,107,107,107,0,exact,pass
+A|Illustration S|ch|open,no,A|Illustration S|ch openings,0,0,0,0,exact,pass
+A|Illustration S|ch|null_share,no,A|Illustration S|ch null share % (draws 1298: 10.782),10.75,10.795,10.751,0.1888,draw,pass
+A|Illustration S|ch|z,no,A|Illustration S|ch z (draws 1298: -3.982),-3.93,-3.94,-3.934,0.20357,draw,pass
+A|Illustration S|d|words,no,A|Illustration S|d words,69,69,69,0,exact,pass
+A|Illustration S|d|open,no,A|Illustration S|d openings,12,12,12,0,exact,pass
+A|Illustration S|d|null_share,no,A|Illustration S|d null share % (draws 1298: 10.696),10.86,10.731,10.857,0.24385,draw,pass
+A|Illustration S|d|z,no,A|Illustration S|d z (draws 1298: +1.882),1.83,1.871,1.833,0.11624,draw,pass
+A|Illustration S|o|words,no,A|Illustration S|o words,176,176,176,0,exact,pass
+A|Illustration S|o|open,no,A|Illustration S|o openings,12,12,12,0,exact,pass
+A|Illustration S|o|null_share,no,A|Illustration S|o null share % (draws 1298: 10.922),10.85,10.882,10.852,0.14108,draw,pass
+A|Illustration S|o|z,no,A|Illustration S|o z (draws 1298: -1.988),-1.98,-2.003,-1.975,0.12132,draw,pass
+A|Illustration S|q|words,no,A|Illustration S|q words,100,100,100,0,exact,pass
+A|Illustration S|q|open,no,A|Illustration S|q openings,9,9,9,0,exact,pass
+A|Illustration S|q|null_share,no,A|Illustration S|q null share % (draws 1298: 10.584),10.63,10.679,10.634,0.19447,draw,pass
+A|Illustration S|q|z,no,A|Illustration S|q z (draws 1298: -0.567),-0.57,-0.594,-0.571,0.07777,draw,pass
+A|Illustration S|s|words,no,A|Illustration S|s words,19,19,19,0,exact,pass
+A|Illustration S|s|open,no,A|Illustration S|s openings,5,5,5,0,exact,pass
+A|Illustration S|s|null_share,no,A|Illustration S|s null share % (draws 1298: 11.153),11.09,11.176,11.092,0.48315,draw,pass
+A|Illustration S|s|z,no,A|Illustration S|s z (draws 1298: +2.092),2.13,2.124,2.133,0.12604,draw,pass
+A|Illustration S|sh|words,no,A|Illustration S|sh words,58,58,58,0,exact,pass
+A|Illustration S|sh|open,no,A|Illustration S|sh openings,5,5,5,0,exact,pass
+A|Illustration S|sh|null_share,no,A|Illustration S|sh null share % (draws 1298: 12.016),11.98,11.963,11.981,0.26795,draw,pass
+A|Illustration S|sh|z,no,A|Illustration S|sh z (draws 1298: -0.863),-0.85,-0.853,-0.846,0.08333,draw,pass
+A|Illustration S|t|words,no,A|Illustration S|t words,32,32,32,0,exact,pass
+A|Illustration S|t|open,no,A|Illustration S|t openings,16,16,16,0,exact,pass
+A|Illustration S|t|null_share,no,A|Illustration S|t null share % (draws 1298: 10.006),10.16,10.164,10.161,0.36113,draw,pass
+A|Illustration S|t|z,no,A|Illustration S|t z (draws 1298: +7.384),7.58,7.504,7.577,0.36719,draw,pass
+A|Illustration S|y|words,no,A|Illustration S|y words,58,58,58,0,exact,pass
+A|Illustration S|y|open,no,A|Illustration S|y openings,15,15,15,0,exact,pass
+A|Illustration S|y|null_share,no,A|Illustration S|y null share % (draws 1298: 10.424),10.49,10.316,10.486,0.26211,draw,pass
+A|Illustration S|y|z,no,A|Illustration S|y z (draws 1298: +4.125),3.91,4.056,3.905,0.20875,draw,pass
+A|Illustration T|ch|words,no,A|Illustration T|ch words,28,28,28,0,exact,pass
+A|Illustration T|ch|open,no,A|Illustration T|ch openings,2,2,2,0,exact,pass
+A|Illustration T|ch|null_share,no,A|Illustration T|ch null share % (draws 1298: 13.384),13.45,13.419,13.446,0.34737,draw,pass
+A|Illustration T|ch|z,no,A|Illustration T|ch z (draws 1298: -1.188),-1.25,-1.23,-1.249,0.0939,draw,pass
+A|Illustration T|d|words,no,A|Illustration T|d words,30,30,30,0,exact,pass
+A|Illustration T|d|open,no,A|Illustration T|d openings,7,7,7,0,exact,pass
+A|Illustration T|d|null_share,no,A|Illustration T|d null share % (draws 1298: 17.105),17.36,17.16,17.363,0.398,draw,pass
+A|Illustration T|d|z,no,A|Illustration T|d z (draws 1298: +1.047),1.01,1.054,1.014,0.08865,draw,pass
+A|Illustration T|o|words,no,A|Illustration T|o words,30,30,30,0,exact,pass
+A|Illustration T|o|open,no,A|Illustration T|o openings,3,3,3,0,exact,pass
+A|Illustration T|o|null_share,no,A|Illustration T|o null share % (draws 1298: 13.682),13.57,13.722,13.568,0.36838,draw,pass
+A|Illustration T|o|z,no,A|Illustration T|o z (draws 1298: -0.681),-0.66,-0.687,-0.656,0.07958,draw,pass
+A|Illustration T|s|words,no,A|Illustration T|s words,7,7,7,0,exact,pass
+A|Illustration T|s|open,no,A|Illustration T|s openings,4,4,4,0,exact,pass
+A|Illustration T|s|null_share,no,A|Illustration T|s null share % (draws 1298: 12.107),11.9,12.013,11.9,0.81356,draw,pass
+A|Illustration T|s|z,no,A|Illustration T|s z (draws 1298: +3.775),3.78,3.744,3.785,0.19485,draw,pass
+A|Illustration T|sh|words,no,A|Illustration T|sh words,33,33,33,0,exact,pass
+A|Illustration T|sh|open,no,A|Illustration T|sh openings,3,3,3,0,exact,pass
+A|Illustration T|sh|null_share,no,A|Illustration T|sh null share % (draws 1298: 11.976),11.9,12.022,11.903,0.35296,draw,pass
+A|Illustration T|sh|z,no,A|Illustration T|sh z (draws 1298: -0.550),-0.52,-0.565,-0.52,0.07724,draw,pass
+A|Illustration T|t|words,no,A|Illustration T|t words,3,3,3,0,exact,pass
+A|Illustration T|t|open,no,A|Illustration T|t openings,0,0,0,0,exact,pass
+A|Illustration T|t|null_share,no,A|Illustration T|t null share % (draws 1298: 18.667),19.13,18.611,19.133,1.45689,draw,pass
+A|Illustration T|t|z,no,A|Illustration T|t z (draws 1298: -0.857),-0.87,-0.86,-0.868,0.08351,draw,pass
+A|Illustration T|y|words,no,A|Illustration T|y words,13,13,13,0,exact,pass
+A|Illustration T|y|open,no,A|Illustration T|y openings,7,7,7,0,exact,pass
+A|Illustration T|y|null_share,no,A|Illustration T|y null share % (draws 1298: 18.623),18.63,18.444,18.631,0.56515,draw,pass
+A|Illustration T|y|z,no,A|Illustration T|y z (draws 1298: +4.200),4.11,4.24,4.108,0.217,draw,pass
+A|Length 1|ch|words,no,A|Length 1|ch words,2,2,2,0,exact,pass
+A|Length 1|ch|open,no,A|Length 1|ch openings,0,0,0,0,exact,pass
+A|Length 1|ch|null_share,no,A|Length 1|ch null share % (draws 1298: 12.850),13.58,13.393,13.575,1.61994,draw,pass
+A|Length 1|ch|z,no,A|Length 1|ch z (draws 1298: -0.552),-0.58,-0.556,-0.577,0.07709,draw,pass
+A|Length 1|d|words,no,A|Length 1|d words,37,37,37,0,exact,pass
+A|Length 1|d|open,no,A|Length 1|d openings,0,0,0,0,exact,pass
+A|Length 1|d|null_share,no,A|Length 1|d null share % (draws 1298: 12.450),12.34,12.233,12.336,0.36086,draw,pass
+A|Length 1|d|z,no,A|Length 1|d z (draws 1298: -2.308),-2.35,-2.306,-2.35,0.13332,draw,pass
+A|Length 1|o|words,no,A|Length 1|o words,65,65,65,0,exact,pass
+A|Length 1|o|open,no,A|Length 1|o openings,8,8,8,0,exact,pass
+A|Length 1|o|null_share,no,A|Length 1|o null share % (draws 1298: 10.901),10.92,10.912,10.921,0.25993,draw,pass
+A|Length 1|o|z,no,A|Length 1|o z (draws 1298: +0.367),0.36,0.367,0.361,0.07431,draw,pass
+A|Length 1|s|words,no,A|Length 1|s words,199,199,199,0,exact,pass
+A|Length 1|s|open,no,A|Length 1|s openings,5,5,5,0,exact,pass
+A|Length 1|s|null_share,no,A|Length 1|s null share % (draws 1298: 12.325),12.39,12.355,12.388,0.15872,draw,pass
+A|Length 1|s|z,no,A|Length 1|s z (draws 1298: -4.246),-4.26,-4.295,-4.257,0.2195,draw,pass
+A|Length 1|sh|words,no,A|Length 1|sh words,10,10,10,0,exact,pass
+A|Length 1|sh|open,no,A|Length 1|sh openings,1,1,1,0,exact,pass
+A|Length 1|sh|null_share,no,A|Length 1|sh null share % (draws 1298: 14.645),14.4,14.588,14.4,0.74432,draw,pass
+A|Length 1|sh|z,no,A|Length 1|sh z (draws 1298: -0.426),-0.4,-0.416,-0.405,0.07493,draw,pass
+A|Length 1|t|words,no,A|Length 1|t words,6,6,6,0,exact,pass
+A|Length 1|t|open,no,A|Length 1|t openings,0,0,0,0,exact,pass
+A|Length 1|t|null_share,no,A|Length 1|t null share % (draws 1298: 10.975),11.11,10.867,11.108,0.84178,draw,pass
+A|Length 1|t|z,no,A|Length 1|t z (draws 1298: -0.880),-0.88,-0.871,-0.876,0.08379,draw,pass
+A|Length 1|y|words,no,A|Length 1|y words,88,88,88,0,exact,pass
+A|Length 1|y|open,no,A|Length 1|y openings,12,12,12,0,exact,pass
+A|Length 1|y|null_share,no,A|Length 1|y null share % (draws 1298: 13.936),13.83,13.875,13.825,0.2481,draw,pass
+A|Length 1|y|z,no,A|Length 1|y z (draws 1298: -0.084),-0.05,-0.066,-0.052,0.07215,draw,pass
+A|Length 2|ch|words,no,A|Length 2|ch words,192,192,192,0,exact,pass
+A|Length 2|ch|open,no,A|Length 2|ch openings,5,5,5,0,exact,pass
+A|Length 2|ch|null_share,no,A|Length 2|ch null share % (draws 1298: 13.382),13.27,13.285,13.267,0.16539,draw,pass
+A|Length 2|ch|z,no,A|Length 2|ch z (draws 1298: -4.488),-4.61,-4.467,-4.607,0.22727,draw,pass
+A|Length 2|d|words,no,A|Length 2|d words,152,152,152,0,exact,pass
+A|Length 2|d|open,no,A|Length 2|d openings,3,3,3,0,exact,pass
+A|Length 2|d|null_share,no,A|Length 2|d null share % (draws 1298: 12.666),12.74,12.774,12.745,0.18257,draw,pass
+A|Length 2|d|z,no,A|Length 2|d z (draws 1298: -4.102),-4.11,-4.08,-4.106,0.20983,draw,pass
+A|Length 2|o|words,no,A|Length 2|o words,246,246,246,0,exact,pass
+A|Length 2|o|open,no,A|Length 2|o openings,38,38,38,0,exact,pass
+A|Length 2|o|null_share,no,A|Length 2|o null share % (draws 1298: 11.980),11.96,11.922,11.959,0.13865,draw,pass
+A|Length 2|o|z,no,A|Length 2|o z (draws 1298: +1.722),1.74,1.769,1.739,0.11244,draw,pass
+A|Length 2|q|words,no,A|Length 2|q words,18,18,18,0,exact,pass
+A|Length 2|q|open,no,A|Length 2|q openings,7,7,7,0,exact,pass
+A|Length 2|q|null_share,no,A|Length 2|q null share % (draws 1298: 14.558),14.07,14.242,14.067,0.5512,draw,pass
+A|Length 2|q|z,no,A|Length 2|q z (draws 1298: +3.003),3.09,3.027,3.09,0.16348,draw,pass
+A|Length 2|s|words,no,A|Length 2|s words,31,31,31,0,exact,pass
+A|Length 2|s|open,no,A|Length 2|s openings,0,0,0,0,exact,pass
+A|Length 2|s|null_share,no,A|Length 2|s null share % (draws 1298: 12.289),12.13,12.065,12.127,0.39218,draw,pass
+A|Length 2|s|z,no,A|Length 2|s z (draws 1298: -2.123),-2.1,-2.09,-2.098,0.12471,draw,pass
+A|Length 2|sh|words,no,A|Length 2|sh words,184,184,184,0,exact,pass
+A|Length 2|sh|open,no,A|Length 2|sh openings,31,31,31,0,exact,pass
+A|Length 2|sh|null_share,no,A|Length 2|sh null share % (draws 1298: 13.900),14.01,13.935,14.007,0.17252,draw,pass
+A|Length 2|sh|z,no,A|Length 2|sh z (draws 1298: +1.182),1.15,1.166,1.15,0.09196,draw,pass
+A|Length 2|t|words,no,A|Length 2|t words,18,18,18,0,exact,pass
+A|Length 2|t|open,no,A|Length 2|t openings,1,1,1,0,exact,pass
+A|Length 2|t|null_share,no,A|Length 2|t null share % (draws 1298: 12.275),12.15,12.083,12.153,0.51679,draw,pass
+A|Length 2|t|z,no,A|Length 2|t z (draws 1298: -0.878),-0.84,-0.856,-0.843,0.0834,draw,pass
+A|Length 2|y|words,no,A|Length 2|y words,7,7,7,0,exact,pass
+A|Length 2|y|open,no,A|Length 2|y openings,1,1,1,0,exact,pass
+A|Length 2|y|null_share,no,A|Length 2|y null share % (draws 1298: 13.429),13.51,13.283,13.514,0.85491,draw,pass
+A|Length 2|y|z,no,A|Length 2|y z (draws 1298: +0.066),0.06,0.079,0.06,0.07219,draw,pass
+A|Length 3–4|ch|words,no,A|Length 3–4|ch words,1298,1298,1298,0,exact,pass
+A|Length 3–4|ch|open,no,A|Length 3–4|ch openings,40,40,40,0,exact,pass
+A|Length 3–4|ch|null_share,no,A|Length 3–4|ch null share % (draws 1298: 13.682),13.7,13.681,13.695,0.0632,draw,pass
+A|Length 3–4|ch|z,no,A|Length 3–4|ch z (draws 1298: -12.388),-12.13,-12.218,-12.128,0.5884,draw,pass
+A|Length 3–4|d|words,no,A|Length 3–4|d words,721,721,721,0,exact,pass
+A|Length 3–4|d|open,no,A|Length 3–4|d openings,113,113,113,0,exact,pass
+A|Length 3–4|d|null_share,no,A|Length 3–4|d null share % (draws 1298: 13.494),13.51,13.505,13.512,0.08429,draw,pass
+A|Length 3–4|d|z,no,A|Length 3–4|d z (draws 1298: +1.877),1.84,1.834,1.845,0.11485,draw,pass
+A|Length 3–4|o|words,no,A|Length 3–4|o words,637,637,637,0,exact,pass
+A|Length 3–4|o|open,no,A|Length 3–4|o openings,97,97,97,0,exact,pass
+A|Length 3–4|o|null_share,no,A|Length 3–4|o null share % (draws 1298: 13.523),13.56,13.549,13.557,0.09116,draw,pass
+A|Length 3–4|o|z,no,A|Length 3–4|o z (draws 1298: +1.369),1.29,1.307,1.288,0.09635,draw,pass
+A|Length 3–4|q|words,no,A|Length 3–4|q words,163,163,163,0,exact,pass
+A|Length 3–4|q|open,no,A|Length 3–4|q openings,19,19,19,0,exact,pass
+A|Length 3–4|q|null_share,no,A|Length 3–4|q null share % (draws 1298: 13.175),13.24,13.269,13.236,0.17898,draw,pass
+A|Length 3–4|q|z,no,A|Length 3–4|q z (draws 1298: -0.580),-0.59,-0.622,-0.585,0.07828,draw,pass
+A|Length 3–4|s|words,no,A|Length 3–4|s words,142,142,142,0,exact,pass
+A|Length 3–4|s|open,no,A|Length 3–4|s openings,44,44,44,0,exact,pass
+A|Length 3–4|s|null_share,no,A|Length 3–4|s null share % (draws 1298: 14.892),14.83,14.816,14.832,0.19598,draw,pass
+A|Length 3–4|s|z,no,A|Length 3–4|s z (draws 1298: +5.644),5.78,5.68,5.784,0.28263,draw,pass
+A|Length 3–4|sh|words,no,A|Length 3–4|sh words,556,556,556,0,exact,pass
+A|Length 3–4|sh|open,no,A|Length 3–4|sh openings,46,46,46,0,exact,pass
+A|Length 3–4|sh|null_share,no,A|Length 3–4|sh null share % (draws 1298: 13.331),13.32,13.335,13.323,0.09681,draw,pass
+A|Length 3–4|sh|z,no,A|Length 3–4|sh z (draws 1298: -3.614),-3.67,-3.698,-3.674,0.19282,draw,pass
+A|Length 3–4|t|words,no,A|Length 3–4|t words,181,181,181,0,exact,pass
+A|Length 3–4|t|open,no,A|Length 3–4|t openings,62,62,62,0,exact,pass
+A|Length 3–4|t|null_share,no,A|Length 3–4|t null share % (draws 1298: 14.418),14.4,14.383,14.401,0.17542,draw,pass
+A|Length 3–4|t|z,no,A|Length 3–4|t z (draws 1298: +7.713),7.54,7.822,7.536,0.38204,draw,pass
+A|Length 3–4|y|words,no,A|Length 3–4|y words,242,242,242,0,exact,pass
+A|Length 3–4|y|open,no,A|Length 3–4|y openings,91,91,91,0,exact,pass
+A|Length 3–4|y|null_share,no,A|Length 3–4|y null share % (draws 1298: 14.525),14.56,14.544,14.558,0.15161,draw,pass
+A|Length 3–4|y|z,no,A|Length 3–4|y z (draws 1298: +10.539),10.35,10.551,10.347,0.50993,draw,pass
+A|Length 5+|ch|words,no,A|Length 5+|ch words,651,651,651,0,exact,pass
+A|Length 5+|ch|open,no,A|Length 5+|ch openings,34,34,34,0,exact,pass
+A|Length 5+|ch|null_share,no,A|Length 5+|ch null share % (draws 1298: 15.322),15.21,15.282,15.208,0.09437,draw,pass
+A|Length 5+|ch|z,no,A|Length 5+|ch z (draws 1298: -7.587),-7.5,-7.55,-7.505,0.36937,draw,pass
+A|Length 5+|d|words,no,A|Length 5+|d words,768,768,768,0,exact,pass
+A|Length 5+|d|open,no,A|Length 5+|d openings,123,123,123,0,exact,pass
+A|Length 5+|d|null_share,no,A|Length 5+|d null share % (draws 1298: 14.795),14.84,14.787,14.841,0.08575,draw,pass
+A|Length 5+|d|z,no,A|Length 5+|d z (draws 1298: +1.015),0.97,1.021,0.973,0.08773,draw,pass
+A|Length 5+|o|words,no,A|Length 5+|o words,926,926,926,0,exact,pass
+A|Length 5+|o|open,no,A|Length 5+|o openings,134,134,134,0,exact,pass
+A|Length 5+|o|null_share,no,A|Length 5+|o null share % (draws 1298: 14.020),13.98,14.015,13.977,0.07474,draw,pass
+A|Length 5+|o|z,no,A|Length 5+|o z (draws 1298: +0.424),0.48,0.438,0.475,0.07523,draw,pass
+A|Length 5+|q|words,no,A|Length 5+|q words,923,923,923,0,exact,pass
+A|Length 5+|q|open,no,A|Length 5+|q openings,182,182,182,0,exact,pass
+A|Length 5+|q|null_share,no,A|Length 5+|q null share % (draws 1298: 13.688),13.7,13.69,13.702,0.07565,draw,pass
+A|Length 5+|q|z,no,A|Length 5+|q z (draws 1298: +5.681),5.79,5.724,5.794,0.28469,draw,pass
+A|Length 5+|s|words,no,A|Length 5+|s words,132,132,132,0,exact,pass
+A|Length 5+|s|open,no,A|Length 5+|s openings,53,53,53,0,exact,pass
+A|Length 5+|s|null_share,no,A|Length 5+|s null share % (draws 1298: 18.570),18.6,18.629,18.597,0.21168,draw,pass
+A|Length 5+|s|z,no,A|Length 5+|s z (draws 1298: +7.109),7.09,6.986,7.087,0.34308,draw,pass
+A|Length 5+|sh|words,no,A|Length 5+|sh words,245,245,245,0,exact,pass
+A|Length 5+|sh|open,no,A|Length 5+|sh openings,26,26,26,0,exact,pass
+A|Length 5+|sh|null_share,no,A|Length 5+|sh null share % (draws 1298: 14.609),14.63,14.592,14.635,0.14987,draw,pass
+A|Length 5+|sh|z,no,A|Length 5+|sh z (draws 1298: -1.847),-1.83,-1.843,-1.828,0.11519,draw,pass
+A|Length 5+|t|words,no,A|Length 5+|t words,137,137,137,0,exact,pass
+A|Length 5+|t|open,no,A|Length 5+|t openings,69,69,69,0,exact,pass
+A|Length 5+|t|null_share,no,A|Length 5+|t null share % (draws 1298: 14.459),14.64,14.666,14.645,0.20344,draw,pass
+A|Length 5+|t|z,no,A|Length 5+|t z (draws 1298: +12.161),12.03,12.068,12.033,0.58134,draw,pass
+A|Length 5+|y|words,no,A|Length 5+|y words,367,367,367,0,exact,pass
+A|Length 5+|y|open,no,A|Length 5+|y openings,127,127,127,0,exact,pass
+A|Length 5+|y|null_share,no,A|Length 5+|y null share % (draws 1298: 14.866),14.86,14.882,14.865,0.12342,draw,pass
+A|Length 5+|y|z,no,A|Length 5+|y z (draws 1298: +11.377),11.24,11.173,11.238,0.5392,draw,pass
+A|Paragraph first|ch|words,no,A|Paragraph first|ch words,257,257,257,0,exact,pass
+A|Paragraph first|ch|open,no,A|Paragraph first|ch openings,0,0,0,0,exact,pass
+A|Paragraph first|ch|null_share,no,A|Paragraph first|ch null share % (draws 1298: 12.901),12.8,12.807,12.799,0.13155,draw,pass
+A|Paragraph first|ch|z,no,A|Paragraph first|ch z (draws 1298: -6.675),-7.04,-6.788,-7.035,0.33392,draw,pass
+A|Paragraph first|d|words,no,A|Paragraph first|d words,202,202,202,0,exact,pass
+A|Paragraph first|d|open,no,A|Paragraph first|d openings,4,4,4,0,exact,pass
+A|Paragraph first|d|null_share,no,A|Paragraph first|d null share % (draws 1298: 11.793),11.88,11.854,11.879,0.14733,draw,pass
+A|Paragraph first|d|z,no,A|Paragraph first|d z (draws 1298: -4.642),-4.82,-4.654,-4.823,0.23572,draw,pass
+A|Paragraph first|o|words,no,A|Paragraph first|o words,331,331,331,0,exact,pass
+A|Paragraph first|o|open,no,A|Paragraph first|o openings,10,10,10,0,exact,pass
+A|Paragraph first|o|null_share,no,A|Paragraph first|o null share % (draws 1298: 11.568),11.56,11.613,11.56,0.10858,draw,pass
+A|Paragraph first|o|z,no,A|Paragraph first|o z (draws 1298: -5.638),-5.58,-5.564,-5.579,0.27732,draw,pass
+A|Paragraph first|q|words,no,A|Paragraph first|q words,174,174,174,0,exact,pass
+A|Paragraph first|q|open,no,A|Paragraph first|q openings,12,12,12,0,exact,pass
+A|Paragraph first|q|null_share,no,A|Paragraph first|q null share % (draws 1298: 12.346),12.33,12.322,12.328,0.16165,draw,pass
+A|Paragraph first|q|z,no,A|Paragraph first|q z (draws 1298: -2.327),-2.27,-2.323,-2.271,0.13402,draw,pass
+A|Paragraph first|s|words,no,A|Paragraph first|s words,68,68,68,0,exact,pass
+A|Paragraph first|s|open,no,A|Paragraph first|s openings,4,4,4,0,exact,pass
+A|Paragraph first|s|null_share,no,A|Paragraph first|s null share % (draws 1298: 12.818),12.7,12.753,12.704,0.26677,draw,pass
+A|Paragraph first|s|z,no,A|Paragraph first|s z (draws 1298: -1.770),-1.74,-1.761,-1.736,0.11212,draw,pass
+A|Paragraph first|sh|words,no,A|Paragraph first|sh words,280,280,280,0,exact,pass
+A|Paragraph first|sh|open,no,A|Paragraph first|sh openings,5,5,5,0,exact,pass
+A|Paragraph first|sh|null_share,no,A|Paragraph first|sh null share % (draws 1298: 12.153),12.2,12.163,12.195,0.12302,draw,pass
+A|Paragraph first|sh|z,no,A|Paragraph first|sh z (draws 1298: -5.859),-5.88,-5.898,-5.882,0.29272,draw,pass
+A|Paragraph first|t|words,no,A|Paragraph first|t words,88,88,88,0,exact,pass
+A|Paragraph first|t|open,no,A|Paragraph first|t openings,53,53,53,0,exact,pass
+A|Paragraph first|t|null_share,no,A|Paragraph first|t null share % (draws 1298: 14.185),14.4,14.43,14.403,0.24791,draw,pass
+A|Paragraph first|t|z,no,A|Paragraph first|t z (draws 1298: +12.687),12.48,12.647,12.478,0.60866,draw,pass
+A|Paragraph first|y|words,yes,A|Paragraph first|y words,89,89,89,0,exact,pass
+A|Paragraph first|y|open,yes,A|Paragraph first|y openings,3,3,3,0,exact,pass
+A|Paragraph first|y|null_share,yes,A|Paragraph first|y null share % (draws 1298: 11.307),11.2,11.208,11.198,0.21926,draw,pass
+A|Paragraph first|y|z,yes,A|Paragraph first|y z (draws 1298: -2.444),-2.43,-2.454,-2.428,0.13933,draw,pass
+A|Paragraph later|ch|words,no,A|Paragraph later|ch words,1886,1886,1886,0,exact,pass
+A|Paragraph later|ch|open,no,A|Paragraph later|ch openings,79,79,79,0,exact,pass
+A|Paragraph later|ch|null_share,no,A|Paragraph later|ch null share % (draws 1298: 14.323),14.3,14.312,14.296,0.05124,draw,pass
+A|Paragraph later|ch|z,no,A|Paragraph later|ch z (draws 1298: -14.997),-14.53,-14.688,-14.526,0.70492,draw,pass
+A|Paragraph later|d|words,no,A|Paragraph later|d words,1476,1476,1476,0,exact,pass
+A|Paragraph later|d|open,no,A|Paragraph later|d openings,235,235,235,0,exact,pass
+A|Paragraph later|d|null_share,no,A|Paragraph later|d null share % (draws 1298: 14.292),14.32,14.291,14.318,0.05874,draw,pass
+A|Paragraph later|d|z,no,A|Paragraph later|d z (draws 1298: +2.093),2.04,2.035,2.041,0.12256,draw,pass
+A|Paragraph later|o|words,no,A|Paragraph later|o words,1543,1543,1543,0,exact,pass
+A|Paragraph later|o|open,no,A|Paragraph later|o openings,267,267,267,0,exact,pass
+A|Paragraph later|o|null_share,no,A|Paragraph later|o null share % (draws 1298: 13.884),13.87,13.874,13.872,0.0566,draw,pass
+A|Paragraph later|o|z,no,A|Paragraph later|o z (draws 1298: +4.473),4.44,4.46,4.435,0.22694,draw,pass
+A|Paragraph later|q|words,no,A|Paragraph later|q words,930,930,930,0,exact,pass
+A|Paragraph later|q|open,no,A|Paragraph later|q openings,196,196,196,0,exact,pass
+A|Paragraph later|q|null_share,no,A|Paragraph later|q null share % (draws 1298: 13.866),13.88,13.883,13.885,0.07485,draw,pass
+A|Paragraph later|q|z,no,A|Paragraph later|q z (draws 1298: +6.908),6.96,6.908,6.964,0.33946,draw,pass
+A|Paragraph later|s|words,no,A|Paragraph later|s words,436,436,436,0,exact,pass
+A|Paragraph later|s|open,no,A|Paragraph later|s openings,98,98,98,0,exact,pass
+A|Paragraph later|s|null_share,no,A|Paragraph later|s null share % (draws 1298: 14.972),15.0,14.974,14.996,0.11157,draw,pass
+A|Paragraph later|s|z,no,A|Paragraph later|s z (draws 1298: +4.663),4.78,4.723,4.776,0.23886,draw,pass
+A|Paragraph later|sh|words,no,A|Paragraph later|sh words,715,715,715,0,exact,pass
+A|Paragraph later|sh|open,no,A|Paragraph later|sh openings,99,99,99,0,exact,pass
+A|Paragraph later|sh|null_share,no,A|Paragraph later|sh null share % (draws 1298: 14.395),14.41,14.397,14.405,0.08629,draw,pass
+A|Paragraph later|sh|z,no,A|Paragraph later|sh z (draws 1298: -0.455),-0.47,-0.454,-0.466,0.07546,draw,pass
+A|Paragraph later|t|words,no,A|Paragraph later|t words,254,254,254,0,exact,pass
+A|Paragraph later|t|open,no,A|Paragraph later|t openings,79,79,79,0,exact,pass
+A|Paragraph later|t|null_share,no,A|Paragraph later|t null share % (draws 1298: 14.288),14.3,14.273,14.295,0.14773,draw,pass
+A|Paragraph later|t|z,no,A|Paragraph later|t z (draws 1298: +7.960),7.77,7.909,7.77,0.38613,draw,pass
+A|Paragraph later|y|words,yes,A|Paragraph later|y words,615,615,615,0,exact,pass
+A|Paragraph later|y|open,yes,A|Paragraph later|y openings,228,228,228,0,exact,pass
+A|Paragraph later|y|null_share,yes,A|Paragraph later|y null share % (draws 1298: 15.097),15.11,15.119,15.11,0.09535,draw,pass
+A|Paragraph later|y|z,yes,A|Paragraph later|y z (draws 1298: +16.282),15.92,16.3,15.924,0.78108,draw,pass
+B|All|ch|words,no,B|All|ch words,3370,3370,3370,0,exact,pass
+B|All|ch|open,no,B|All|ch openings,60,60,60,0,exact,pass
+B|All|ch|null_share,no,B|All|ch null share % (draws 1298: 10.713),10.72,10.713,10.719,0.03735,draw,pass
+B|All|ch|z,no,B|All|ch z (draws 1298: -19.055),-18.44,-18.52,-18.442,0.88603,draw,pass
+B|All|d|words,no,B|All|d words,1531,1531,1531,0,exact,pass
+B|All|d|open,no,B|All|d openings,381,381,381,0,exact,pass
+B|All|d|null_share,no,B|All|d null share % (draws 1298: 11.067),11.02,11.05,11.019,0.05553,draw,pass
+B|All|d|z,no,B|All|d z (draws 1298: +18.255),18.45,18.368,18.449,0.87883,draw,pass
+B|All|o|words,no,B|All|o words,5167,5167,5167,0,exact,pass
+B|All|o|open,no,B|All|o openings,268,268,268,0,exact,pass
+B|All|o|null_share,no,B|All|o null share % (draws 1298: 10.720),10.73,10.734,10.726,0.0297,draw,pass
+B|All|o|z,no,B|All|o z (draws 1298: -14.817),-15.2,-15.067,-15.196,0.72284,draw,pass
+B|All|q|words,no,B|All|q words,4152,4152,4152,0,exact,pass
+B|All|q|open,no,B|All|q openings,320,320,320,0,exact,pass
+B|All|q|null_share,no,B|All|q null share % (draws 1298: 10.807),10.82,10.807,10.821,0.03345,draw,pass
+B|All|q|z,no,B|All|q z (draws 1298: -7.318),-7.23,-7.308,-7.229,0.35807,draw,pass
+B|All|s|words,no,B|All|s words,644,644,644,0,exact,pass
+B|All|s|open,no,B|All|s openings,312,312,312,0,exact,pass
+B|All|s|null_share,no,B|All|s null share % (draws 1298: 12.125),12.07,12.099,12.07,0.08733,draw,pass
+B|All|s|z,no,B|All|s z (draws 1298: +30.271),29.72,29.615,29.722,1.41134,draw,pass
+B|All|sh|words,no,B|All|sh words,1996,1996,1996,0,exact,pass
+B|All|sh|open,no,B|All|sh openings,87,87,87,0,exact,pass
+B|All|sh|null_share,no,B|All|sh null share % (draws 1298: 10.778),10.76,10.776,10.761,0.04861,draw,pass
+B|All|sh|z,no,B|All|sh z (draws 1298: -9.844),-9.82,-9.871,-9.821,0.47802,draw,pass
+B|All|t|words,no,B|All|t words,595,595,595,0,exact,pass
+B|All|t|open,no,B|All|t openings,244,244,244,0,exact,pass
+B|All|t|null_share,no,B|All|t null share % (draws 1298: 10.775),10.7,10.742,10.704,0.08778,draw,pass
+B|All|t|z,no,B|All|t z (draws 1298: +24.272),25.45,24.526,25.452,1.17031,draw,pass
+B|All|y|words,yes,B|All|y words,972,972,972,0,exact,pass
+B|All|y|open,yes,B|All|y openings,355,355,355,0,exact,pass
+B|All|y|null_share,yes,B|All|y null share % (draws 1298: 11.459),11.49,11.454,11.492,0.06934,draw,pass
+B|All|y|z,yes,B|All|y z (draws 1298: +25.800),26.1,26.135,26.099,1.24651,draw,pass
+B|Hand 2|ch|words,no,B|Hand 2|ch words,1372,1372,1372,0,exact,pass
+B|Hand 2|ch|open,no,B|Hand 2|ch openings,26,26,26,0,exact,pass
+B|Hand 2|ch|null_share,no,B|Hand 2|ch null share % (draws 1298: 11.178),11.19,11.187,11.19,0.05754,draw,pass
+B|Hand 2|ch|z,no,B|Hand 2|ch z (draws 1298: -11.746),-11.83,-11.864,-11.827,0.57173,draw,pass
+B|Hand 2|d|words,no,B|Hand 2|d words,907,907,907,0,exact,pass
+B|Hand 2|d|open,no,B|Hand 2|d openings,175,175,175,0,exact,pass
+B|Hand 2|d|null_share,no,B|Hand 2|d null share % (draws 1298: 11.431),11.4,11.424,11.4,0.0711,draw,pass
+B|Hand 2|d|z,no,B|Hand 2|d z (draws 1298: +7.838),8.09,7.988,8.092,0.3898,draw,pass
+B|Hand 2|o|words,no,B|Hand 2|o words,2403,2403,2403,0,exact,pass
+B|Hand 2|o|open,no,B|Hand 2|o openings,115,115,115,0,exact,pass
+B|Hand 2|o|null_share,no,B|Hand 2|o null share % (draws 1298: 11.405),11.41,11.415,11.405,0.04218,draw,pass
+B|Hand 2|o|z,no,B|Hand 2|o z (draws 1298: -11.650),-11.98,-11.963,-11.978,0.57639,draw,pass
+B|Hand 2|q|words,no,B|Hand 2|q words,2111,2111,2111,0,exact,pass
+B|Hand 2|q|open,no,B|Hand 2|q openings,238,238,238,0,exact,pass
+B|Hand 2|q|null_share,no,B|Hand 2|q null share % (draws 1298: 11.501),11.52,11.501,11.521,0.04546,draw,pass
+B|Hand 2|q|z,no,B|Hand 2|q z (draws 1298: -0.372),-0.4,-0.376,-0.402,0.07442,draw,pass
+B|Hand 2|s|words,no,B|Hand 2|s words,404,404,404,0,exact,pass
+B|Hand 2|s|open,no,B|Hand 2|s openings,176,176,176,0,exact,pass
+B|Hand 2|s|null_share,no,B|Hand 2|s null share % (draws 1298: 12.992),12.99,12.979,12.988,0.11032,draw,pass
+B|Hand 2|s|z,no,B|Hand 2|s z (draws 1298: +19.900),19.85,19.481,19.855,0.93148,draw,pass
+B|Hand 2|sh|words,no,B|Hand 2|sh words,1067,1067,1067,0,exact,pass
+B|Hand 2|sh|open,no,B|Hand 2|sh openings,36,36,36,0,exact,pass
+B|Hand 2|sh|null_share,no,B|Hand 2|sh null share % (draws 1298: 11.189),11.12,11.165,11.12,0.0658,draw,pass
+B|Hand 2|sh|z,no,B|Hand 2|sh z (draws 1298: -8.670),-8.52,-8.596,-8.524,0.41823,draw,pass
+B|Hand 2|t|words,no,B|Hand 2|t words,283,283,283,0,exact,pass
+B|Hand 2|t|open,no,B|Hand 2|t openings,118,118,118,0,exact,pass
+B|Hand 2|t|null_share,no,B|Hand 2|t null share % (draws 1298: 11.260),11.23,11.194,11.227,0.12756,draw,pass
+B|Hand 2|t|z,no,B|Hand 2|t z (draws 1298: +16.141),16.74,16.695,16.736,0.79973,draw,pass
+B|Hand 2|y|words,no,B|Hand 2|y words,503,503,503,0,exact,pass
+B|Hand 2|y|open,no,B|Hand 2|y openings,149,149,149,0,exact,pass
+B|Hand 2|y|null_share,no,B|Hand 2|y null share % (draws 1298: 11.966),12.0,11.953,12.002,0.09451,draw,pass
+B|Hand 2|y|z,no,B|Hand 2|y z (draws 1298: +13.252),12.98,13.243,12.977,0.63673,draw,pass
+B|Hand 3|ch|words,no,B|Hand 3|ch words,1747,1747,1747,0,exact,pass
+B|Hand 3|ch|open,no,B|Hand 3|ch openings,28,28,28,0,exact,pass
+B|Hand 3|ch|null_share,no,B|Hand 3|ch null share % (draws 1298: 10.392),10.41,10.387,10.408,0.04889,draw,pass
+B|Hand 3|ch|z,no,B|Hand 3|ch z (draws 1298: -14.052),-13.14,-13.426,-13.136,0.64537,draw,pass
+B|Hand 3|d|words,no,B|Hand 3|d words,482,482,482,0,exact,pass
+B|Hand 3|d|open,no,B|Hand 3|d openings,173,173,173,0,exact,pass
+B|Hand 3|d|null_share,no,B|Hand 3|d null share % (draws 1298: 10.448),10.39,10.44,10.394,0.09458,draw,pass
+B|Hand 3|d|z,no,B|Hand 3|d z (draws 1298: +19.146),19.27,19.059,19.267,0.91153,draw,pass
+B|Hand 3|o|words,no,B|Hand 3|o words,2555,2555,2555,0,exact,pass
+B|Hand 3|o|open,no,B|Hand 3|o openings,149,149,149,0,exact,pass
+B|Hand 3|o|null_share,no,B|Hand 3|o null share % (draws 1298: 10.102),10.11,10.116,10.11,0.03919,draw,pass
+B|Hand 3|o|z,no,B|Hand 3|o z (draws 1298: -8.319),-8.44,-8.407,-8.443,0.4094,draw,pass
+B|Hand 3|q|words,no,B|Hand 3|q words,1826,1826,1826,0,exact,pass
+B|Hand 3|q|open,no,B|Hand 3|q openings,66,66,66,0,exact,pass
+B|Hand 3|q|null_share,no,B|Hand 3|q null share % (draws 1298: 10.061),10.06,10.054,10.06,0.04728,draw,pass
+B|Hand 3|q|z,no,B|Hand 3|q z (draws 1298: -10.155),-10.28,-10.216,-10.281,0.49419,draw,pass
+B|Hand 3|s|words,no,B|Hand 3|s words,215,215,215,0,exact,pass
+B|Hand 3|s|open,no,B|Hand 3|s openings,129,129,129,0,exact,pass
+B|Hand 3|s|null_share,no,B|Hand 3|s null share % (draws 1298: 10.698),10.53,10.647,10.53,0.14429,draw,pass
+B|Hand 3|s|z,no,B|Hand 3|s z (draws 1298: +24.129),23.44,23.768,23.438,1.13442,draw,pass
+B|Hand 3|sh|words,no,B|Hand 3|sh words,813,813,813,0,exact,pass
+B|Hand 3|sh|open,no,B|Hand 3|sh openings,41,41,41,0,exact,pass
+B|Hand 3|sh|null_share,no,B|Hand 3|sh null share % (draws 1298: 10.228),10.25,10.232,10.252,0.07161,draw,pass
+B|Hand 3|sh|z,no,B|Hand 3|sh z (draws 1298: -5.153),-5.3,-5.226,-5.296,0.26181,draw,pass
+B|Hand 3|t|words,no,B|Hand 3|t words,274,274,274,0,exact,pass
+B|Hand 3|t|open,no,B|Hand 3|t openings,110,110,110,0,exact,pass
+B|Hand 3|t|null_share,no,B|Hand 3|t null share % (draws 1298: 10.442),10.29,10.414,10.288,0.12481,draw,pass
+B|Hand 3|t|z,no,B|Hand 3|t z (draws 1298: +16.683),17.26,16.647,17.263,0.79748,draw,pass
+B|Hand 3|y|words,no,B|Hand 3|y words,384,384,384,0,exact,pass
+B|Hand 3|y|open,no,B|Hand 3|y openings,183,183,183,0,exact,pass
+B|Hand 3|y|null_share,no,B|Hand 3|y null share % (draws 1298: 10.906),10.95,10.932,10.953,0.10757,draw,pass
+B|Hand 3|y|z,no,B|Hand 3|y z (draws 1298: +23.957),24.31,24.017,24.308,1.14621,draw,pass
+B|Hand 5|ch|words,no,B|Hand 5|ch words,138,138,138,0,exact,pass
+B|Hand 5|ch|open,no,B|Hand 5|ch openings,2,2,2,0,exact,pass
+B|Hand 5|ch|null_share,no,B|Hand 5|ch null share % (draws 1298: 10.771),10.63,10.776,10.63,0.1631,draw,pass
+B|Hand 5|ch|z,no,B|Hand 5|ch z (draws 1298: -3.873),-3.9,-3.958,-3.905,0.20435,draw,pass
+B|Hand 5|d|words,no,B|Hand 5|d words,105,105,105,0,exact,pass
+B|Hand 5|d|open,no,B|Hand 5|d openings,18,18,18,0,exact,pass
+B|Hand 5|d|null_share,no,B|Hand 5|d null share % (draws 1298: 11.214),11.06,11.067,11.063,0.19309,draw,pass
+B|Hand 5|d|z,no,B|Hand 5|d z (draws 1298: +2.132),2.17,2.167,2.174,0.12775,draw,pass
+B|Hand 5|o|words,no,B|Hand 5|o words,158,158,158,0,exact,pass
+B|Hand 5|o|open,no,B|Hand 5|o openings,4,4,4,0,exact,pass
+B|Hand 5|o|null_share,no,B|Hand 5|o null share % (draws 1298: 10.470),10.53,10.531,10.525,0.14704,draw,pass
+B|Hand 5|o|z,no,B|Hand 5|o z (draws 1298: -3.760),-3.68,-3.778,-3.679,0.19635,draw,pass
+B|Hand 5|q|words,no,B|Hand 5|q words,101,101,101,0,exact,pass
+B|Hand 5|q|open,no,B|Hand 5|q openings,13,13,13,0,exact,pass
+B|Hand 5|q|null_share,no,B|Hand 5|q null share % (draws 1298: 11.094),11.22,11.167,11.221,0.19368,draw,pass
+B|Hand 5|q|z,no,B|Hand 5|q z (draws 1298: +0.627),0.58,0.606,0.58,0.07798,draw,pass
+B|Hand 5|s|words,no,B|Hand 5|s words,18,18,18,0,exact,pass
+B|Hand 5|s|open,no,B|Hand 5|s openings,5,5,5,0,exact,pass
+B|Hand 5|s|null_share,no,B|Hand 5|s null share % (draws 1298: 10.858),10.96,10.767,10.964,0.49449,draw,pass
+B|Hand 5|s|z,no,B|Hand 5|s z (draws 1298: +2.333),2.26,2.331,2.257,0.13434,draw,pass
+B|Hand 5|sh|words,no,B|Hand 5|sh words,98,98,98,0,exact,pass
+B|Hand 5|sh|open,no,B|Hand 5|sh openings,9,9,9,0,exact,pass
+B|Hand 5|sh|null_share,no,B|Hand 5|sh null share % (draws 1298: 11.157),11.36,11.318,11.365,0.20064,draw,pass
+B|Hand 5|sh|z,no,B|Hand 5|sh z (draws 1298: -0.666),-0.74,-0.732,-0.737,0.08053,draw,pass
+B|Hand 5|t|words,no,B|Hand 5|t words,32,32,32,0,exact,pass
+B|Hand 5|t|open,no,B|Hand 5|t openings,13,13,13,0,exact,pass
+B|Hand 5|t|null_share,no,B|Hand 5|t null share % (draws 1298: 9.569),9.76,9.757,9.764,0.34998,draw,pass
+B|Hand 5|t|z,no,B|Hand 5|t z (draws 1298: +6.443),6.02,6.002,6.02,0.29752,draw,pass
+B|Hand 5|y|words,no,B|Hand 5|y words,73,73,73,0,exact,pass
+B|Hand 5|y|open,no,B|Hand 5|y openings,14,14,14,0,exact,pass
+B|Hand 5|y|null_share,no,B|Hand 5|y null share % (draws 1298: 10.892),10.79,10.756,10.788,0.23388,draw,pass
+B|Hand 5|y|z,no,B|Hand 5|y z (draws 1298: +2.384),2.45,2.469,2.451,0.13995,draw,pass
+B|Hand @|ch|words,no,B|Hand @|ch words,113,113,113,0,exact,pass
+B|Hand @|ch|open,no,B|Hand @|ch openings,4,4,4,0,exact,pass
+B|Hand @|ch|null_share,no,B|Hand @|ch null share % (draws 1298: 9.958),9.92,9.897,9.922,0.16712,draw,pass
+B|Hand @|ch|z,no,B|Hand @|ch z (draws 1298: -2.657),-2.61,-2.631,-2.606,0.14667,draw,pass
+B|Hand @|d|words,no,B|Hand @|d words,37,37,37,0,exact,pass
+B|Hand @|d|open,no,B|Hand @|d openings,15,15,15,0,exact,pass
+B|Hand @|d|null_share,no,B|Hand @|d null share % (draws 1298: 9.786),9.7,9.807,9.703,0.32022,draw,pass
+B|Hand @|d|z,no,B|Hand @|d z (draws 1298: +6.497),6.6,6.54,6.595,0.32241,draw,pass
+B|Hand @|o|words,no,B|Hand @|o words,51,51,51,0,exact,pass
+B|Hand @|o|open,no,B|Hand @|o openings,0,0,0,0,exact,pass
+B|Hand @|o|null_share,no,B|Hand @|o null share % (draws 1298: 10.152),10.19,10.171,10.187,0.25963,draw,pass
+B|Hand @|o|z,no,B|Hand @|o z (draws 1298: -2.738),-2.73,-2.68,-2.729,0.14872,draw,pass
+B|Hand @|q|words,no,B|Hand @|q words,114,114,114,0,exact,pass
+B|Hand @|q|open,no,B|Hand @|q openings,3,3,3,0,exact,pass
+B|Hand @|q|null_share,no,B|Hand @|q null share % (draws 1298: 9.636),9.68,9.687,9.682,0.16619,draw,pass
+B|Hand @|q|z,no,B|Hand @|q z (draws 1298: -3.002),-3.03,-2.936,-3.032,0.15959,draw,pass
+B|Hand @|s|words,no,B|Hand @|s words,7,7,7,0,exact,pass
+B|Hand @|s|open,no,B|Hand @|s openings,2,2,2,0,exact,pass
+B|Hand @|s|null_share,no,B|Hand @|s null share % (draws 1298: 9.207),9.24,9.347,9.243,0.74102,draw,pass
+B|Hand @|s|z,no,B|Hand @|s z (draws 1298: +1.795),1.8,1.752,1.796,0.11181,draw,pass
+B|Hand @|sh|words,no,B|Hand @|sh words,18,18,18,0,exact,pass
+B|Hand @|sh|open,no,B|Hand @|sh openings,1,1,1,0,exact,pass
+B|Hand @|sh|null_share,no,B|Hand @|sh null share % (draws 1298: 9.172),9.22,9.269,9.217,0.45878,draw,pass
+B|Hand @|sh|z,no,B|Hand @|sh z (draws 1298: -0.541),-0.52,-0.549,-0.524,0.07696,draw,pass
+B|Hand @|t|words,no,B|Hand @|t words,6,6,6,0,exact,pass
+B|Hand @|t|open,no,B|Hand @|t openings,3,3,3,0,exact,pass
+B|Hand @|t|null_share,no,B|Hand @|t null share % (draws 1298: 9.542),9.98,9.649,9.975,0.8131,draw,pass
+B|Hand @|t|z,no,B|Hand @|t z (draws 1298: +3.400),3.33,3.35,3.326,0.17747,draw,pass
+B|Hand @|y|words,no,B|Hand @|y words,12,12,12,0,exact,pass
+B|Hand @|y|open,no,B|Hand @|y openings,9,9,9,0,exact,pass
+B|Hand @|y|null_share,no,B|Hand @|y null share % (draws 1298: 11.367),11.62,11.505,11.625,0.61781,draw,pass
+B|Hand @|y|z,no,B|Hand @|y z (draws 1298: +7.094),6.85,6.951,6.846,0.34145,draw,pass
+B|Illustration B|ch|words,no,B|Illustration B|ch words,723,723,723,0,exact,pass
+B|Illustration B|ch|open,no,B|Illustration B|ch openings,18,18,18,0,exact,pass
+B|Illustration B|ch|null_share,no,B|Illustration B|ch null share % (draws 1298: 11.475),11.5,11.514,11.496,0.07935,draw,pass
+B|Illustration B|ch|z,no,B|Illustration B|ch z (draws 1298: -8.085),-8.22,-8.143,-8.217,0.39704,draw,pass
+B|Illustration B|d|words,no,B|Illustration B|d words,509,509,509,0,exact,pass
+B|Illustration B|d|open,no,B|Illustration B|d openings,100,100,100,0,exact,pass
+B|Illustration B|d|null_share,no,B|Illustration B|d null share % (draws 1298: 12.211),12.19,12.203,12.19,0.09491,draw,pass
+B|Illustration B|d|z,no,B|Illustration B|d z (draws 1298: +5.438),5.53,5.553,5.531,0.27681,draw,pass
+B|Illustration B|o|words,no,B|Illustration B|o words,1324,1324,1324,0,exact,pass
+B|Illustration B|o|open,no,B|Illustration B|o openings,64,64,64,0,exact,pass
+B|Illustration B|o|null_share,no,B|Illustration B|o null share % (draws 1298: 11.981),11.96,11.985,11.956,0.05603,draw,pass
+B|Illustration B|o|z,no,B|Illustration B|o z (draws 1298: -9.342),-9.58,-9.401,-9.575,0.45594,draw,pass
+B|Illustration B|q|words,no,B|Illustration B|q words,1548,1548,1548,0,exact,pass
+B|Illustration B|q|open,no,B|Illustration B|q openings,190,190,190,0,exact,pass
+B|Illustration B|q|null_share,no,B|Illustration B|q null share % (draws 1298: 11.872),11.92,11.88,11.921,0.05199,draw,pass
+B|Illustration B|q|z,no,B|Illustration B|q z (draws 1298: +0.572),0.5,0.563,0.5,0.0772,draw,pass
+B|Illustration B|s|words,no,B|Illustration B|s words,277,277,277,0,exact,pass
+B|Illustration B|s|open,no,B|Illustration B|s openings,136,136,136,0,exact,pass
+B|Illustration B|s|null_share,no,B|Illustration B|s null share % (draws 1298: 13.897),13.87,13.895,13.874,0.1339,draw,pass
+B|Illustration B|s|z,no,B|Illustration B|s z (draws 1298: +18.473),18.6,18.32,18.6,0.87658,draw,pass
+B|Illustration B|sh|words,no,B|Illustration B|sh words,682,682,682,0,exact,pass
+B|Illustration B|sh|open,no,B|Illustration B|sh openings,19,19,19,0,exact,pass
+B|Illustration B|sh|null_share,no,B|Illustration B|sh null share % (draws 1298: 11.741),11.62,11.68,11.617,0.08258,draw,pass
+B|Illustration B|sh|z,no,B|Illustration B|sh z (draws 1298: -7.783),-7.64,-7.691,-7.644,0.37595,draw,pass
+B|Illustration B|t|words,no,B|Illustration B|t words,142,142,142,0,exact,pass
+B|Illustration B|t|open,no,B|Illustration B|t openings,49,49,49,0,exact,pass
+B|Illustration B|t|null_share,no,B|Illustration B|t null share % (draws 1298: 11.212),11.25,11.145,11.252,0.17859,draw,pass
+B|Illustration B|t|z,no,B|Illustration B|t z (draws 1298: +8.928),8.82,9.028,8.823,0.43846,draw,pass
+B|Illustration B|y|words,no,B|Illustration B|y words,151,151,151,0,exact,pass
+B|Illustration B|y|open,no,B|Illustration B|y openings,62,62,62,0,exact,pass
+B|Illustration B|y|null_share,no,B|Illustration B|y null share % (draws 1298: 13.673),13.74,13.637,13.735,0.17373,draw,pass
+B|Illustration B|y|z,no,B|Illustration B|y z (draws 1298: +10.960),10.61,10.903,10.61,0.52649,draw,pass
+B|Illustration C|ch|words,no,B|Illustration C|ch words,44,44,44,0,exact,pass
+B|Illustration C|ch|open,no,B|Illustration C|ch openings,0,0,0,0,exact,pass
+B|Illustration C|ch|null_share,no,B|Illustration C|ch null share % (draws 1298: 14.906),14.96,14.842,14.961,0.34742,draw,pass
+B|Illustration C|ch|z,no,B|Illustration C|ch z (draws 1298: -2.906),-2.96,-2.908,-2.964,0.15837,draw,pass
+B|Illustration C|d|words,no,B|Illustration C|d words,32,32,32,0,exact,pass
+B|Illustration C|d|open,no,B|Illustration C|d openings,12,12,12,0,exact,pass
+B|Illustration C|d|null_share,no,B|Illustration C|d null share % (draws 1298: 14.452),14.31,14.578,14.314,0.40629,draw,pass
+B|Illustration C|d|z,no,B|Illustration C|d z (draws 1298: +3.858),3.85,3.832,3.85,0.19874,draw,pass
+B|Illustration C|o|words,no,B|Illustration C|o words,99,99,99,0,exact,pass
+B|Illustration C|o|open,no,B|Illustration C|o openings,11,11,11,0,exact,pass
+B|Illustration C|o|null_share,no,B|Illustration C|o null share % (draws 1298: 15.020),15.09,15.036,15.085,0.21147,draw,pass
+B|Illustration C|o|z,no,B|Illustration C|o z (draws 1298: -1.283),-1.27,-1.275,-1.268,0.09532,draw,pass
+B|Illustration C|q|words,no,B|Illustration C|q words,69,69,69,0,exact,pass
+B|Illustration C|q|open,no,B|Illustration C|q openings,5,5,5,0,exact,pass
+B|Illustration C|q|null_share,no,B|Illustration C|q null share % (draws 1298: 14.141),13.95,13.995,13.954,0.24705,draw,pass
+B|Illustration C|q|z,no,B|Illustration C|q z (draws 1298: -1.825),-1.86,-1.87,-1.858,0.11623,draw,pass
+B|Illustration C|s|words,no,B|Illustration C|s words,14,14,14,0,exact,pass
+B|Illustration C|s|open,no,B|Illustration C|s openings,4,4,4,0,exact,pass
+B|Illustration C|s|null_share,no,B|Illustration C|s null share % (draws 1298: 17.518),17.6,17.304,17.596,0.66944,draw,pass
+B|Illustration C|s|z,no,B|Illustration C|s z (draws 1298: +1.109),1.11,1.138,1.107,0.09109,draw,pass
+B|Illustration C|sh|words,no,B|Illustration C|sh words,36,36,36,0,exact,pass
+B|Illustration C|sh|open,no,B|Illustration C|sh openings,1,1,1,0,exact,pass
+B|Illustration C|sh|null_share,no,B|Illustration C|sh null share % (draws 1298: 14.897),14.87,14.905,14.871,0.37993,draw,pass
+B|Illustration C|sh|z,no,B|Illustration C|sh z (draws 1298: -2.170),-2.14,-2.17,-2.145,0.12785,draw,pass
+B|Illustration C|t|words,no,B|Illustration C|t words,18,18,18,0,exact,pass
+B|Illustration C|t|open,no,B|Illustration C|t openings,9,9,9,0,exact,pass
+B|Illustration C|t|null_share,no,B|Illustration C|t null share % (draws 1298: 13.147),13.14,13.29,13.144,0.52845,draw,pass
+B|Illustration C|t|z,no,B|Illustration C|t z (draws 1298: +4.815),4.8,4.705,4.8,0.23802,draw,pass
+B|Illustration C|y|words,no,B|Illustration C|y words,49,49,49,0,exact,pass
+B|Illustration C|y|open,no,B|Illustration C|y openings,13,13,13,0,exact,pass
+B|Illustration C|y|null_share,no,B|Illustration C|y null share % (draws 1298: 14.103),14.23,14.121,14.23,0.31568,draw,pass
+B|Illustration C|y|z,no,B|Illustration C|y z (draws 1298: +2.754),2.62,2.679,2.618,0.14871,draw,pass
+B|Illustration H|ch|words,no,B|Illustration H|ch words,579,579,579,0,exact,pass
+B|Illustration H|ch|open,no,B|Illustration H|ch openings,5,5,5,0,exact,pass
+B|Illustration H|ch|null_share,no,B|Illustration H|ch null share % (draws 1298: 11.232),11.2,11.213,11.198,0.08336,draw,pass
+B|Illustration H|ch|z,no,B|Illustration H|ch z (draws 1298: -8.761),-8.92,-8.86,-8.924,0.43058,draw,pass
+B|Illustration H|d|words,no,B|Illustration H|d words,345,345,345,0,exact,pass
+B|Illustration H|d|open,no,B|Illustration H|d openings,59,59,59,0,exact,pass
+B|Illustration H|d|null_share,no,B|Illustration H|d null share % (draws 1298: 10.935),10.91,10.913,10.912,0.11084,draw,pass
+B|Illustration H|d|z,no,B|Illustration H|d z (draws 1298: +3.953),4.0,3.922,4.003,0.20278,draw,pass
+B|Illustration H|o|words,no,B|Illustration H|o words,818,818,818,0,exact,pass
+B|Illustration H|o|open,no,B|Illustration H|o openings,34,34,34,0,exact,pass
+B|Illustration H|o|null_share,no,B|Illustration H|o null share % (draws 1298: 10.903),10.92,10.917,10.924,0.06755,draw,pass
+B|Illustration H|o|z,no,B|Illustration H|o z (draws 1298: -7.190),-7.24,-7.25,-7.236,0.35537,draw,pass
+B|Illustration H|q|words,no,B|Illustration H|q words,339,339,339,0,exact,pass
+B|Illustration H|q|open,no,B|Illustration H|q openings,28,28,28,0,exact,pass
+B|Illustration H|q|null_share,no,B|Illustration H|q null share % (draws 1298: 11.119),11.1,11.111,11.1,0.11279,draw,pass
+B|Illustration H|q|z,no,B|Illustration H|q z (draws 1298: -1.749),-1.77,-1.774,-1.769,0.11263,draw,pass
+B|Illustration H|s|words,no,B|Illustration H|s words,88,88,88,0,exact,pass
+B|Illustration H|s|open,no,B|Illustration H|s openings,22,22,22,0,exact,pass
+B|Illustration H|s|null_share,no,B|Illustration H|s null share % (draws 1298: 10.799),10.84,10.727,10.84,0.22362,draw,pass
+B|Illustration H|s|z,no,B|Illustration H|s z (draws 1298: +4.380),4.36,4.379,4.357,0.2233,draw,pass
+B|Illustration H|sh|words,no,B|Illustration H|sh words,264,264,264,0,exact,pass
+B|Illustration H|sh|open,no,B|Illustration H|sh openings,15,15,15,0,exact,pass
+B|Illustration H|sh|null_share,no,B|Illustration H|sh null share % (draws 1298: 10.708),10.81,10.788,10.808,0.12599,draw,pass
+B|Illustration H|sh|z,no,B|Illustration H|sh z (draws 1298: -2.831),-2.92,-2.831,-2.916,0.15511,draw,pass
+B|Illustration H|t|words,no,B|Illustration H|t words,137,137,137,0,exact,pass
+B|Illustration H|t|open,no,B|Illustration H|t openings,78,78,78,0,exact,pass
+B|Illustration H|t|null_share,no,B|Illustration H|t null share % (draws 1298: 11.459),11.34,11.453,11.338,0.18236,draw,pass
+B|Illustration H|t|z,no,B|Illustration H|t z (draws 1298: +17.328),17.19,17.203,17.187,0.82374,draw,pass
+B|Illustration H|y|words,no,B|Illustration H|y words,262,262,262,0,exact,pass
+B|Illustration H|y|open,no,B|Illustration H|y openings,69,69,69,0,exact,pass
+B|Illustration H|y|null_share,no,B|Illustration H|y null share % (draws 1298: 11.065),11.08,11.073,11.085,0.12782,draw,pass
+B|Illustration H|y|z,no,B|Illustration H|y z (draws 1298: +8.438),8.21,8.336,8.211,0.40606,draw,pass
+B|Illustration S|ch|words,no,B|Illustration S|ch words,1764,1764,1764,0,exact,pass
+B|Illustration S|ch|open,no,B|Illustration S|ch openings,32,32,32,0,exact,pass
+B|Illustration S|ch|null_share,no,B|Illustration S|ch null share % (draws 1298: 10.294),10.31,10.284,10.305,0.04842,draw,pass
+B|Illustration S|ch|z,no,B|Illustration S|ch z (draws 1298: -13.596),-12.91,-13.086,-12.912,0.62935,draw,pass
+B|Illustration S|d|words,no,B|Illustration S|d words,478,478,478,0,exact,pass
+B|Illustration S|d|open,no,B|Illustration S|d openings,176,176,176,0,exact,pass
+B|Illustration S|d|null_share,no,B|Illustration S|d null share % (draws 1298: 10.244),10.19,10.247,10.193,0.09429,draw,pass
+B|Illustration S|d|z,no,B|Illustration S|d z (draws 1298: +20.081),19.83,19.963,19.834,0.95432,draw,pass
+B|Illustration S|o|words,no,B|Illustration S|o words,2453,2453,2453,0,exact,pass
+B|Illustration S|o|open,no,B|Illustration S|o openings,141,141,141,0,exact,pass
+B|Illustration S|o|null_share,no,B|Illustration S|o null share % (draws 1298: 10.023),10.03,10.037,10.03,0.03984,draw,pass
+B|Illustration S|o|z,no,B|Illustration S|o z (draws 1298: -8.149),-8.26,-8.258,-8.257,0.4024,draw,pass
+B|Illustration S|q|words,no,B|Illustration S|q words,1869,1869,1869,0,exact,pass
+B|Illustration S|q|open,no,B|Illustration S|q openings,68,68,68,0,exact,pass
+B|Illustration S|q|null_share,no,B|Illustration S|q null share % (draws 1298: 9.988),9.99,9.984,9.989,0.0465,draw,pass
+B|Illustration S|q|z,no,B|Illustration S|q z (draws 1298: -10.152),-10.25,-10.257,-10.251,0.49612,draw,pass
+B|Illustration S|s|words,no,B|Illustration S|s words,214,214,214,0,exact,pass
+B|Illustration S|s|open,no,B|Illustration S|s openings,128,128,128,0,exact,pass
+B|Illustration S|s|null_share,no,B|Illustration S|s null share % (draws 1298: 10.658),10.5,10.613,10.496,0.14439,draw,pass
+B|Illustration S|s|z,no,B|Illustration S|s z (draws 1298: +24.034),23.3,23.677,23.296,1.13011,draw,pass
+B|Illustration S|sh|words,no,B|Illustration S|sh words,796,796,796,0,exact,pass
+B|Illustration S|sh|open,no,B|Illustration S|sh openings,40,40,40,0,exact,pass
+B|Illustration S|sh|null_share,no,B|Illustration S|sh null share % (draws 1298: 10.123),10.14,10.125,10.141,0.07194,draw,pass
+B|Illustration S|sh|z,no,B|Illustration S|sh z (draws 1298: -5.024),-5.19,-5.111,-5.194,0.25653,draw,pass
+B|Illustration S|t|words,no,B|Illustration S|t words,246,246,246,0,exact,pass
+B|Illustration S|t|open,no,B|Illustration S|t openings,95,95,95,0,exact,pass
+B|Illustration S|t|null_share,no,B|Illustration S|t null share % (draws 1298: 10.228),10.1,10.195,10.1,0.1304,draw,pass
+B|Illustration S|t|z,no,B|Illustration S|t z (draws 1298: +14.952),15.82,15.205,15.82,0.72933,draw,pass
+B|Illustration S|y|words,no,B|Illustration S|y words,369,369,369,0,exact,pass
+B|Illustration S|y|open,no,B|Illustration S|y openings,184,184,184,0,exact,pass
+B|Illustration S|y|null_share,no,B|Illustration S|y null share % (draws 1298: 10.930),10.98,10.952,10.981,0.10982,draw,pass
+B|Illustration S|y|z,no,B|Illustration S|y z (draws 1298: +24.759),25.2,24.904,25.196,1.18819,draw,pass
+B|Illustration T|ch|words,no,B|Illustration T|ch words,260,260,260,0,exact,pass
+B|Illustration T|ch|open,no,B|Illustration T|ch openings,5,5,5,0,exact,pass
+B|Illustration T|ch|null_share,no,B|Illustration T|ch null share % (draws 1298: 9.566),9.58,9.574,9.581,0.11692,draw,pass
+B|Illustration T|ch|z,no,B|Illustration T|ch z (draws 1298: -4.590),-4.61,-4.586,-4.613,0.23263,draw,pass
+B|Illustration T|d|words,no,B|Illustration T|d words,167,167,167,0,exact,pass
+B|Illustration T|d|open,no,B|Illustration T|d openings,34,34,34,0,exact,pass
+B|Illustration T|d|null_share,no,B|Illustration T|d null share % (draws 1298: 9.558),9.4,9.444,9.403,0.14796,draw,pass
+B|Illustration T|d|z,no,B|Illustration T|d z (draws 1298: +5.085),5.08,5.122,5.08,0.25703,draw,pass
+B|Illustration T|o|words,no,B|Illustration T|o words,473,473,473,0,exact,pass
+B|Illustration T|o|open,no,B|Illustration T|o openings,18,18,18,0,exact,pass
+B|Illustration T|o|null_share,no,B|Illustration T|o null share % (draws 1298: 9.590),9.64,9.627,9.637,0.08347,draw,pass
+B|Illustration T|o|z,no,B|Illustration T|o z (draws 1298: -4.989),-4.99,-4.977,-4.988,0.25041,draw,pass
+B|Illustration T|q|words,no,B|Illustration T|q words,327,327,327,0,exact,pass
+B|Illustration T|q|open,no,B|Illustration T|q openings,29,29,29,0,exact,pass
+B|Illustration T|q|null_share,no,B|Illustration T|q null share % (draws 1298: 9.415),9.42,9.441,9.418,0.10331,draw,pass
+B|Illustration T|q|z,no,B|Illustration T|q z (draws 1298: -0.379),-0.38,-0.391,-0.377,0.0746,draw,pass
+B|Illustration T|s|words,no,B|Illustration T|s words,51,51,51,0,exact,pass
+B|Illustration T|s|open,no,B|Illustration T|s openings,22,22,22,0,exact,pass
+B|Illustration T|s|null_share,no,B|Illustration T|s null share % (draws 1298: 9.467),9.48,9.522,9.481,0.27534,draw,pass
+B|Illustration T|s|z,no,B|Illustration T|s z (draws 1298: +8.275),8.66,8.341,8.662,0.40631,draw,pass
+B|Illustration T|sh|words,no,B|Illustration T|sh words,218,218,218,0,exact,pass
+B|Illustration T|sh|open,no,B|Illustration T|sh openings,12,12,12,0,exact,pass
+B|Illustration T|sh|null_share,no,B|Illustration T|sh null share % (draws 1298: 9.562),9.62,9.623,9.617,0.12932,draw,pass
+B|Illustration T|sh|z,no,B|Illustration T|sh z (draws 1298: -2.138),-2.19,-2.222,-2.187,0.12994,draw,pass
+B|Illustration T|t|words,no,B|Illustration T|t words,52,52,52,0,exact,pass
+B|Illustration T|t|open,no,B|Illustration T|t openings,13,13,13,0,exact,pass
+B|Illustration T|t|null_share,no,B|Illustration T|t null share % (draws 1298: 9.543),9.54,9.474,9.543,0.26846,draw,pass
+B|Illustration T|t|z,no,B|Illustration T|t z (draws 1298: +3.978),3.97,3.953,3.971,0.20415,draw,pass
+B|Illustration T|y|words,no,B|Illustration T|y words,141,141,141,0,exact,pass
+B|Illustration T|y|open,no,B|Illustration T|y openings,27,27,27,0,exact,pass
+B|Illustration T|y|null_share,no,B|Illustration T|y null share % (draws 1298: 10.287),10.23,10.212,10.23,0.16347,draw,pass
+B|Illustration T|y|z,no,B|Illustration T|y z (draws 1298: +3.763),3.75,3.783,3.746,0.19658,draw,pass
+B|Length 1|ch|words,no,B|Length 1|ch words,6,6,6,0,exact,pass
+B|Length 1|ch|open,no,B|Length 1|ch openings,0,0,0,0,exact,pass
+B|Length 1|ch|null_share,no,B|Length 1|ch null share % (draws 1298: 10.942),11.05,11.225,11.05,0.86191,draw,pass
+B|Length 1|ch|z,no,B|Length 1|ch z (draws 1298: -0.880),-0.89,-0.879,-0.89,0.08398,draw,pass
+B|Length 1|d|words,no,B|Length 1|d words,9,9,9,0,exact,pass
+B|Length 1|d|open,no,B|Length 1|d openings,2,2,2,0,exact,pass
+B|Length 1|d|null_share,no,B|Length 1|d null share % (draws 1298: 10.800),10.41,10.552,10.411,0.68704,draw,pass
+B|Length 1|d|z,no,B|Length 1|d z (draws 1298: +1.098),1.19,1.148,1.192,0.0914,draw,pass
+B|Length 1|o|words,no,B|Length 1|o words,77,77,77,0,exact,pass
+B|Length 1|o|open,no,B|Length 1|o openings,11,11,11,0,exact,pass
+B|Length 1|o|null_share,no,B|Length 1|o null share % (draws 1298: 9.881),9.86,9.887,9.856,0.23149,draw,pass
+B|Length 1|o|z,no,B|Length 1|o z (draws 1298: +1.286),1.32,1.303,1.316,0.09621,draw,pass
+B|Length 1|s|words,no,B|Length 1|s words,102,102,102,0,exact,pass
+B|Length 1|s|open,no,B|Length 1|s openings,11,11,11,0,exact,pass
+B|Length 1|s|null_share,no,B|Length 1|s null share % (draws 1298: 10.542),10.46,10.455,10.465,0.20621,draw,pass
+B|Length 1|s|z,no,B|Length 1|s z (draws 1298: +0.079),0.11,0.11,0.105,0.07228,draw,pass
+B|Length 1|sh|words,no,B|Length 1|sh words,7,7,7,0,exact,pass
+B|Length 1|sh|open,no,B|Length 1|sh openings,0,0,0,0,exact,pass
+B|Length 1|sh|null_share,no,B|Length 1|sh null share % (draws 1298: 9.436),9.85,9.253,9.85,0.73908,draw,pass
+B|Length 1|sh|z,no,B|Length 1|sh z (draws 1298: -0.842),-0.86,-0.846,-0.858,0.08316,draw,pass
+B|Length 1|t|words,no,B|Length 1|t words,1,1,1,0,exact,pass
+B|Length 1|t|open,no,B|Length 1|t openings,0,0,0,0,exact,pass
+B|Length 1|t|null_share,no,B|Length 1|t null share % (draws 1298: 7.550),8.1,7.692,8.1,1.79253,draw,pass
+B|Length 1|t|z,no,B|Length 1|t z (draws 1298: -0.286),-0.3,-0.289,-0.297,0.07347,draw,pass
+B|Length 1|y|words,no,B|Length 1|y words,164,164,164,0,exact,pass
+B|Length 1|y|open,no,B|Length 1|y openings,50,50,50,0,exact,pass
+B|Length 1|y|null_share,no,B|Length 1|y null share % (draws 1298: 10.124),10.19,10.125,10.193,0.16099,draw,pass
+B|Length 1|y|z,no,B|Length 1|y z (draws 1298: +8.394),8.5,8.757,8.498,0.42575,draw,pass
+B|Length 2|ch|words,no,B|Length 2|ch words,92,92,92,0,exact,pass
+B|Length 2|ch|open,no,B|Length 2|ch openings,0,0,0,0,exact,pass
+B|Length 2|ch|null_share,no,B|Length 2|ch null share % (draws 1298: 10.152),9.99,10.095,9.992,0.21417,draw,pass
+B|Length 2|ch|z,no,B|Length 2|ch z (draws 1298: -3.216),-3.29,-3.237,-3.289,0.17258,draw,pass
+B|Length 2|d|words,no,B|Length 2|d words,133,133,133,0,exact,pass
+B|Length 2|d|open,no,B|Length 2|d openings,1,1,1,0,exact,pass
+B|Length 2|d|null_share,no,B|Length 2|d null share % (draws 1298: 9.806),9.75,9.772,9.753,0.17509,draw,pass
+B|Length 2|d|z,no,B|Length 2|d z (draws 1298: -3.520),-3.62,-3.558,-3.622,0.1866,draw,pass
+B|Length 2|o|words,no,B|Length 2|o words,721,721,721,0,exact,pass
+B|Length 2|o|open,no,B|Length 2|o openings,32,32,32,0,exact,pass
+B|Length 2|o|null_share,no,B|Length 2|o null share % (draws 1298: 10.186),10.18,10.201,10.182,0.07837,draw,pass
+B|Length 2|o|z,no,B|Length 2|o z (draws 1298: -5.220),-5.25,-5.269,-5.248,0.26377,draw,pass
+B|Length 2|q|words,no,B|Length 2|q words,34,34,34,0,exact,pass
+B|Length 2|q|open,no,B|Length 2|q openings,4,4,4,0,exact,pass
+B|Length 2|q|null_share,no,B|Length 2|q null share % (draws 1298: 9.132),9.06,9.136,9.063,0.33512,draw,pass
+B|Length 2|q|z,no,B|Length 2|q z (draws 1298: +0.548),0.54,0.534,0.545,0.07671,draw,pass
+B|Length 2|s|words,no,B|Length 2|s words,14,14,14,0,exact,pass
+B|Length 2|s|open,no,B|Length 2|s openings,3,3,3,0,exact,pass
+B|Length 2|s|null_share,no,B|Length 2|s null share % (draws 1298: 10.582),10.64,10.675,10.636,0.5567,draw,pass
+B|Length 2|s|z,no,B|Length 2|s z (draws 1298: +1.316),1.31,1.308,1.313,0.09636,draw,pass
+B|Length 2|sh|words,no,B|Length 2|sh words,66,66,66,0,exact,pass
+B|Length 2|sh|open,no,B|Length 2|sh openings,2,2,2,0,exact,pass
+B|Length 2|sh|null_share,no,B|Length 2|sh null share % (draws 1298: 9.467),9.18,9.331,9.18,0.24388,draw,pass
+B|Length 2|sh|z,no,B|Length 2|sh z (draws 1298: -1.771),-1.77,-1.769,-1.77,0.11244,draw,pass
+B|Length 2|t|words,no,B|Length 2|t words,8,8,8,0,exact,pass
+B|Length 2|t|open,no,B|Length 2|t openings,0,0,0,0,exact,pass
+B|Length 2|t|null_share,no,B|Length 2|t null share % (draws 1298: 8.006),8.29,8.084,8.287,0.65117,draw,pass
+B|Length 2|t|z,no,B|Length 2|t z (draws 1298: -0.832),-0.86,-0.839,-0.863,0.083,draw,pass
+B|Length 2|y|words,no,B|Length 2|y words,9,9,9,0,exact,pass
+B|Length 2|y|open,no,B|Length 2|y openings,2,2,2,0,exact,pass
+B|Length 2|y|null_share,no,B|Length 2|y null share % (draws 1298: 14.011),13.08,13.302,13.078,0.75762,draw,pass
+B|Length 2|y|z,no,B|Length 2|y z (draws 1298: +0.723),0.84,0.795,0.838,0.08196,draw,pass
+B|Length 3–4|ch|words,no,B|Length 3–4|ch words,2257,2257,2257,0,exact,pass
+B|Length 3–4|ch|open,no,B|Length 3–4|ch openings,45,45,45,0,exact,pass
+B|Length 3–4|ch|null_share,no,B|Length 3–4|ch null share % (draws 1298: 10.536),10.55,10.553,10.554,0.04576,draw,pass
+B|Length 3–4|ch|z,no,B|Length 3–4|ch z (draws 1298: -14.479),-14.03,-14.088,-14.03,0.67663,draw,pass
+B|Length 3–4|d|words,no,B|Length 3–4|d words,701,701,701,0,exact,pass
+B|Length 3–4|d|open,no,B|Length 3–4|d openings,135,135,135,0,exact,pass
+B|Length 3–4|d|null_share,no,B|Length 3–4|d null share % (draws 1298: 10.637),10.62,10.647,10.616,0.08068,draw,pass
+B|Length 3–4|d|z,no,B|Length 3–4|d z (draws 1298: +7.598),7.64,7.633,7.643,0.37322,draw,pass
+B|Length 3–4|o|words,no,B|Length 3–4|o words,1249,1249,1249,0,exact,pass
+B|Length 3–4|o|open,no,B|Length 3–4|o openings,41,41,41,0,exact,pass
+B|Length 3–4|o|null_share,no,B|Length 3–4|o null share % (draws 1298: 10.540),10.57,10.559,10.566,0.06043,draw,pass
+B|Length 3–4|o|z,no,B|Length 3–4|o z (draws 1298: -9.070),-8.8,-8.805,-8.8,0.42802,draw,pass
+B|Length 3–4|q|words,no,B|Length 3–4|q words,436,436,436,0,exact,pass
+B|Length 3–4|q|open,no,B|Length 3–4|q openings,33,33,33,0,exact,pass
+B|Length 3–4|q|null_share,no,B|Length 3–4|q null share % (draws 1298: 10.505),10.49,10.483,10.49,0.10149,draw,pass
+B|Length 3–4|q|z,no,B|Length 3–4|q z (draws 1298: -2.010),-2.03,-2.026,-2.033,0.12219,draw,pass
+B|Length 3–4|s|words,no,B|Length 3–4|s words,269,269,269,0,exact,pass
+B|Length 3–4|s|open,no,B|Length 3–4|s openings,139,139,139,0,exact,pass
+B|Length 3–4|s|null_share,no,B|Length 3–4|s null share % (draws 1298: 11.531),11.47,11.512,11.472,0.13284,draw,pass
+B|Length 3–4|s|z,no,B|Length 3–4|s z (draws 1298: +21.338),20.96,21.075,20.959,1.0069,draw,pass
+B|Length 3–4|sh|words,no,B|Length 3–4|sh words,1422,1422,1422,0,exact,pass
+B|Length 3–4|sh|open,no,B|Length 3–4|sh openings,57,57,57,0,exact,pass
+B|Length 3–4|sh|null_share,no,B|Length 3–4|sh null share % (draws 1298: 10.658),10.65,10.658,10.648,0.05733,draw,pass
+B|Length 3–4|sh|z,no,B|Length 3–4|sh z (draws 1298: -8.639),-8.41,-8.523,-8.407,0.41481,draw,pass
+B|Length 3–4|t|words,no,B|Length 3–4|t words,279,279,279,0,exact,pass
+B|Length 3–4|t|open,no,B|Length 3–4|t openings,81,81,81,0,exact,pass
+B|Length 3–4|t|null_share,no,B|Length 3–4|t null share % (draws 1298: 10.528),10.43,10.481,10.432,0.12563,draw,pass
+B|Length 3–4|t|z,no,B|Length 3–4|t z (draws 1298: +9.973),10.63,10.316,10.632,0.49891,draw,pass
+B|Length 3–4|y|words,no,B|Length 3–4|y words,171,171,171,0,exact,pass
+B|Length 3–4|y|open,no,B|Length 3–4|y openings,60,60,60,0,exact,pass
+B|Length 3–4|y|null_share,no,B|Length 3–4|y null share % (draws 1298: 11.810),11.74,11.809,11.742,0.15957,draw,pass
+B|Length 3–4|y|z,no,B|Length 3–4|y z (draws 1298: +9.881),10.32,10.103,10.321,0.4889,draw,pass
+B|Length 5+|ch|words,no,B|Length 5+|ch words,1015,1015,1015,0,exact,pass
+B|Length 5+|ch|open,no,B|Length 5+|ch openings,15,15,15,0,exact,pass
+B|Length 5+|ch|null_share,no,B|Length 5+|ch null share % (draws 1298: 11.156),11.15,11.12,11.15,0.06822,draw,pass
+B|Length 5+|ch|z,no,B|Length 5+|ch z (draws 1298: -10.293),-10.45,-10.232,-10.454,0.49494,draw,pass
+B|Length 5+|d|words,no,B|Length 5+|d words,688,688,688,0,exact,pass
+B|Length 5+|d|open,no,B|Length 5+|d openings,243,243,243,0,exact,pass
+B|Length 5+|d|null_share,no,B|Length 5+|d null share % (draws 1298: 11.752),11.68,11.715,11.682,0.0834,draw,pass
+B|Length 5+|d|z,no,B|Length 5+|d z (draws 1298: +19.842),20.39,20.197,20.389,0.96537,draw,pass
+B|Length 5+|o|words,no,B|Length 5+|o words,3120,3120,3120,0,exact,pass
+B|Length 5+|o|open,no,B|Length 5+|o openings,184,184,184,0,exact,pass
+B|Length 5+|o|null_share,no,B|Length 5+|o null share % (draws 1298: 10.936),10.94,10.948,10.937,0.03902,draw,pass
+B|Length 5+|o|z,no,B|Length 5+|o z (draws 1298: -9.884),-9.95,-9.958,-9.952,0.48211,draw,pass
+B|Length 5+|q|words,no,B|Length 5+|q words,3682,3682,3682,0,exact,pass
+B|Length 5+|q|open,no,B|Length 5+|q openings,283,283,283,0,exact,pass
+B|Length 5+|q|null_share,no,B|Length 5+|q null share % (draws 1298: 10.858),10.88,10.86,10.876,0.0357,draw,pass
+B|Length 5+|q|z,no,B|Length 5+|q z (draws 1298: -6.934),-6.91,-6.936,-6.911,0.34079,draw,pass
+B|Length 5+|s|words,no,B|Length 5+|s words,259,259,259,0,exact,pass
+B|Length 5+|s|open,no,B|Length 5+|s openings,159,159,159,0,exact,pass
+B|Length 5+|s|null_share,no,B|Length 5+|s null share % (draws 1298: 13.449),13.4,13.434,13.401,0.13933,draw,pass
+B|Length 5+|s|z,no,B|Length 5+|s z (draws 1298: +23.880),23.99,23.948,23.994,1.14293,draw,pass
+B|Length 5+|sh|words,no,B|Length 5+|sh words,501,501,501,0,exact,pass
+B|Length 5+|sh|open,no,B|Length 5+|sh openings,28,28,28,0,exact,pass
+B|Length 5+|sh|null_share,no,B|Length 5+|sh null share % (draws 1298: 11.309),11.3,11.322,11.305,0.09735,draw,pass
+B|Length 5+|sh|z,no,B|Length 5+|sh z (draws 1298: -4.122),-4.18,-4.165,-4.178,0.21362,draw,pass
+B|Length 5+|t|words,no,B|Length 5+|t words,307,307,307,0,exact,pass
+B|Length 5+|t|open,no,B|Length 5+|t openings,163,163,163,0,exact,pass
+B|Length 5+|t|null_share,no,B|Length 5+|t null share % (draws 1298: 11.081),11.02,11.059,11.022,0.12291,draw,pass
+B|Length 5+|t|z,no,B|Length 5+|t z (draws 1298: +23.788),24.36,23.915,24.36,1.14135,draw,pass
+B|Length 5+|y|words,no,B|Length 5+|y words,628,628,628,0,exact,pass
+B|Length 5+|y|open,no,B|Length 5+|y openings,243,243,243,0,exact,pass
+B|Length 5+|y|null_share,no,B|Length 5+|y null share % (draws 1298: 11.675),11.74,11.678,11.74,0.08674,draw,pass
+B|Length 5+|y|z,no,B|Length 5+|y z (draws 1298: +22.189),22.29,22.17,22.288,1.05877,draw,pass
+B|Paragraph first|ch|words,no,B|Paragraph first|ch words,455,455,455,0,exact,pass
+B|Paragraph first|ch|open,no,B|Paragraph first|ch openings,2,2,2,0,exact,pass
+B|Paragraph first|ch|null_share,no,B|Paragraph first|ch null share % (draws 1298: 9.922),9.9,9.871,9.903,0.09289,draw,pass
+B|Paragraph first|ch|z,no,B|Paragraph first|ch z (draws 1298: -7.285),-7.22,-7.199,-7.218,0.35301,draw,pass
+B|Paragraph first|d|words,no,B|Paragraph first|d words,250,250,250,0,exact,pass
+B|Paragraph first|d|open,no,B|Paragraph first|d openings,10,10,10,0,exact,pass
+B|Paragraph first|d|null_share,no,B|Paragraph first|d null share % (draws 1298: 9.772),9.8,9.824,9.805,0.12589,draw,pass
+B|Paragraph first|d|z,no,B|Paragraph first|d z (draws 1298: -3.250),-3.3,-3.232,-3.302,0.17234,draw,pass
+B|Paragraph first|o|words,no,B|Paragraph first|o words,1054,1054,1054,0,exact,pass
+B|Paragraph first|o|open,no,B|Paragraph first|o openings,20,20,20,0,exact,pass
+B|Paragraph first|o|null_share,no,B|Paragraph first|o null share % (draws 1298: 10.394),10.42,10.411,10.419,0.05892,draw,pass
+B|Paragraph first|o|z,no,B|Paragraph first|o z (draws 1298: -10.527),-10.61,-10.591,-10.608,0.51185,draw,pass
+B|Paragraph first|q|words,no,B|Paragraph first|q words,889,889,889,0,exact,pass
+B|Paragraph first|q|open,no,B|Paragraph first|q openings,20,20,20,0,exact,pass
+B|Paragraph first|q|null_share,no,B|Paragraph first|q null share % (draws 1298: 10.255),10.27,10.278,10.274,0.0655,draw,pass
+B|Paragraph first|q|z,no,B|Paragraph first|q z (draws 1298: -8.876),-8.63,-8.901,-8.631,0.43251,draw,pass
+B|Paragraph first|s|words,no,B|Paragraph first|s words,61,61,61,0,exact,pass
+B|Paragraph first|s|open,no,B|Paragraph first|s openings,8,8,8,0,exact,pass
+B|Paragraph first|s|null_share,no,B|Paragraph first|s null share % (draws 1298: 11.263),11.3,11.426,11.297,0.26925,draw,pass
+B|Paragraph first|s|z,no,B|Paragraph first|s z (draws 1298: +0.476),0.47,0.429,0.473,0.0751,draw,pass
+B|Paragraph first|sh|words,no,B|Paragraph first|sh words,477,477,477,0,exact,pass
+B|Paragraph first|sh|open,no,B|Paragraph first|sh openings,2,2,2,0,exact,pass
+B|Paragraph first|sh|null_share,no,B|Paragraph first|sh null share % (draws 1298: 9.989),9.99,10.007,9.99,0.09125,draw,pass
+B|Paragraph first|sh|z,no,B|Paragraph first|sh z (draws 1298: -7.527),-7.4,-7.457,-7.398,0.36504,draw,pass
+B|Paragraph first|t|words,no,B|Paragraph first|t words,188,188,188,0,exact,pass
+B|Paragraph first|t|open,no,B|Paragraph first|t openings,106,106,106,0,exact,pass
+B|Paragraph first|t|null_share,no,B|Paragraph first|t null share % (draws 1298: 10.210),10.07,10.152,10.068,0.15021,draw,pass
+B|Paragraph first|t|z,no,B|Paragraph first|t z (draws 1298: +21.404),21.71,21.357,21.709,1.02028,draw,pass
+B|Paragraph first|y|words,yes,B|Paragraph first|y words,128,128,128,0,exact,pass
+B|Paragraph first|y|open,yes,B|Paragraph first|y openings,6,6,6,0,exact,pass
+B|Paragraph first|y|null_share,yes,B|Paragraph first|y null share % (draws 1298: 9.823),9.82,9.759,9.818,0.1752,draw,pass
+B|Paragraph first|y|z,yes,B|Paragraph first|y z (draws 1298: -1.996),-1.98,-1.999,-1.984,0.12115,draw,pass
+B|Paragraph later|ch|words,no,B|Paragraph later|ch words,2915,2915,2915,0,exact,pass
+B|Paragraph later|ch|open,no,B|Paragraph later|ch openings,58,58,58,0,exact,pass
+B|Paragraph later|ch|null_share,no,B|Paragraph later|ch null share % (draws 1298: 10.836),10.85,10.844,10.847,0.0398,draw,pass
+B|Paragraph later|ch|z,no,B|Paragraph later|ch z (draws 1298: -17.545),-16.95,-17.069,-16.95,0.81743,draw,pass
+B|Paragraph later|d|words,no,B|Paragraph later|d words,1281,1281,1281,0,exact,pass
+B|Paragraph later|d|open,no,B|Paragraph later|d openings,371,371,371,0,exact,pass
+B|Paragraph later|d|null_share,no,B|Paragraph later|d null share % (draws 1298: 11.319),11.26,11.29,11.256,0.06059,draw,pass
+B|Paragraph later|d|z,no,B|Paragraph later|d z (draws 1298: +21.064),21.3,21.325,21.297,1.01875,draw,pass
+B|Paragraph later|o|words,no,B|Paragraph later|o words,4113,4113,4113,0,exact,pass
+B|Paragraph later|o|open,no,B|Paragraph later|o openings,248,248,248,0,exact,pass
+B|Paragraph later|o|null_share,no,B|Paragraph later|o null share % (draws 1298: 10.804),10.8,10.816,10.804,0.03278,draw,pass
+B|Paragraph later|o|z,no,B|Paragraph later|o z (draws 1298: -11.547),-11.57,-11.56,-11.566,0.55741,draw,pass
+B|Paragraph later|q|words,no,B|Paragraph later|q words,3263,3263,3263,0,exact,pass
+B|Paragraph later|q|open,no,B|Paragraph later|q openings,300,300,300,0,exact,pass
+B|Paragraph later|q|null_share,no,B|Paragraph later|q null share % (draws 1298: 10.957),10.97,10.951,10.97,0.03723,draw,pass
+B|Paragraph later|q|z,no,B|Paragraph later|q z (draws 1298: -3.684),-3.67,-3.656,-3.665,0.19094,draw,pass
+B|Paragraph later|s|words,no,B|Paragraph later|s words,583,583,583,0,exact,pass
+B|Paragraph later|s|open,no,B|Paragraph later|s openings,304,304,304,0,exact,pass
+B|Paragraph later|s|null_share,no,B|Paragraph later|s null share % (draws 1298: 12.215),12.15,12.17,12.151,0.09164,draw,pass
+B|Paragraph later|s|z,no,B|Paragraph later|s z (draws 1298: +31.704),30.84,30.949,30.845,1.47457,draw,pass
+B|Paragraph later|sh|words,no,B|Paragraph later|sh words,1519,1519,1519,0,exact,pass
+B|Paragraph later|sh|open,no,B|Paragraph later|sh openings,85,85,85,0,exact,pass
+B|Paragraph later|sh|null_share,no,B|Paragraph later|sh null share % (draws 1298: 11.026),11.0,11.017,11.004,0.05549,draw,pass
+B|Paragraph later|sh|z,no,B|Paragraph later|sh z (draws 1298: -7.104),-7.15,-7.202,-7.146,0.35313,draw,pass
+B|Paragraph later|t|words,no,B|Paragraph later|t words,407,407,407,0,exact,pass
+B|Paragraph later|t|open,no,B|Paragraph later|t openings,138,138,138,0,exact,pass
+B|Paragraph later|t|null_share,no,B|Paragraph later|t null share % (draws 1298: 11.036),11.0,11.015,10.997,0.10573,draw,pass
+B|Paragraph later|t|z,no,B|Paragraph later|t z (draws 1298: +14.892),15.5,15.245,15.502,0.73123,draw,pass
+B|Paragraph later|y|words,yes,B|Paragraph later|y words,844,844,844,0,exact,pass
+B|Paragraph later|y|open,yes,B|Paragraph later|y openings,349,349,349,0,exact,pass
+B|Paragraph later|y|null_share,yes,B|Paragraph later|y null share % (draws 1298: 11.707),11.75,11.711,11.746,0.07446,draw,pass
+B|Paragraph later|y|z,yes,B|Paragraph later|y z (draws 1298: +28.763),28.81,28.624,28.81,1.36441,draw,pass
+gate.A,no,"within two SDs of 200 (A), T611 192",192,,192,8.8,draw,pass
+gate.B,no,"within two SDs of 200 (B), T611 187",187,,187,8.8,draw,pass
+gate.Pooled,no,"within two SDs of 200 (Pooled), T611 194",194,,194,8.8,draw,pass
+A.lead.ychor,no,A type ychor start/mid/last/expected,13/0/0/2.44,13/0/0/2.436,,0.15,draw,pass
+A.lead.y,no,A type y start/mid/last/expected,12/64/12/12.166,12/64/12/12.21,,0.15,draw,pass
+A.lead.ycheor,no,A type ycheor start/mid/last/expected,7/1/0/1.315,7/1/0/1.289,,0.15,draw,pass
+A.lead.ychol,no,A type ychol start/mid/last/expected,7/1/0/1.85,7/1/0/1.792,,0.15,draw,pass
+A.lead.ycheey,no,A type ycheey start/mid/last/expected,6/0/0/1.127,6/0/0/1.114,,0.15,draw,pass
+A.lead.ykeey,no,A type ykeey start/mid/last/expected,6/16/0/2.757,6/16/0/2.721,,0.15,draw,pass
+A.lead.ychey,no,A type ychey start/mid/last/expected,5/3/0/1.152,5/3/0/1.139,,0.15,draw,pass
+A.lead.ydaiin,no,A type ydaiin start/mid/last/expected,5/3/3/1.752,5/3/3/1.776,,0.15,draw,pass
+A.lead.ycheol,no,A type ycheol start/mid/last/expected,4/1/0/0.87,4/1/0/0.872,,0.15,draw,pass
+A.lead.ycho,no,A type ycho start/mid/last/expected,4/0/0/0.643,4/0/0/0.675,,0.15,draw,pass
+A.lead.ysho,no,A type ysho start/mid/last/expected,4/0/0/0.565,4/0/0/0.554,,0.15,draw,pass
+A.lead.ytchy,no,A type ytchy start/mid/last/expected,4/8/0/2.022,4/8/0/2.029,,0.15,draw,pass
+A.lead.ychos,no,A type ychos start/mid/last/expected,3/0/0/0.58,3/0/0/0.567,,0.15,draw,pass
+A.lead.ykchy,no,A type ykchy start/mid/last/expected,3/13/2/2.431,3/13/2/2.363,,0.15,draw,pass
+A.lead.ytchor,no,A type ytchor start/mid/last/expected,3/5/1/1.657,3/5/1/1.647,,0.15,draw,pass
+A.lead.ytol,no,A type ytol start/mid/last/expected,3/10/0/1.784,3/10/0/1.802,,0.15,draw,pass
+A.lead.yaiin,no,A type yaiin start/mid/last/expected,2/0/0/0.133,2/0/0/0.145,,0.15,draw,pass
+A.lead.ychain,no,A type ychain start/mid/last/expected,2/0/0/0.318,2/0/0/0.311,,0.15,draw,pass
+A.lead.ycheeo,no,A type ycheeo start/mid/last/expected,2/0/0/0.144,2/0/0/0.15,,0.15,draw,pass
+A.lead.ycheoky,no,A type ycheoky start/mid/last/expected,2/0/0/0.4,2/0/0/0.375,,0.15,draw,pass
+B.lead.y,no,B type y start/mid/last/expected,50/92/22/16.717,50/92/22/16.605,,0.15,draw,pass
+B.lead.ycheey,no,B type ycheey start/mid/last/expected,11/1/1/1.417,11/1/1/1.424,,0.15,draw,pass
+B.lead.ykaiin,no,B type ykaiin start/mid/last/expected,11/21/3/4.019,11/21/3/3.993,,0.15,draw,pass
+B.lead.yshey,no,B type yshey start/mid/last/expected,10/1/0/1.067,10/1/0/1.093,,0.15,draw,pass
+B.lead.ycheo,no,B type ycheo start/mid/last/expected,8/0/0/0.755,8/0/0/0.787,,0.15,draw,pass
+B.lead.yteedy,no,B type yteedy start/mid/last/expected,8/17/2/2.787,8/17/2/2.82,,0.15,draw,pass
+B.lead.ychedy,no,B type ychedy start/mid/last/expected,7/4/0/1.509,7/4/0/1.493,,0.15,draw,pass
+B.lead.yshedy,no,B type yshedy start/mid/last/expected,7/0/0/0.907,7/0/0/0.888,,0.15,draw,pass
+B.lead.ycheol,no,B type ycheol start/mid/last/expected,6/0/0/0.736,6/0/0/0.751,,0.15,draw,pass
+B.lead.ykeedy,no,B type ykeedy start/mid/last/expected,6/22/1/3.503,6/22/1/3.558,,0.15,draw,pass
+B.lead.ysheey,no,B type ysheey start/mid/last/expected,6/1/0/1.017,6/1/0/1.01,,0.15,draw,pass
+B.lead.ytchedy,no,B type ytchedy start/mid/last/expected,6/4/0/1.021,6/4/0/0.98,,0.15,draw,pass
+B.lead.ycheeo,no,B type ycheeo start/mid/last/expected,5/0/0/0.899,5/0/0/0.897,,0.15,draw,pass
+B.lead.ykar,no,B type ykar start/mid/last/expected,5/21/0/2.772,5/21/0/2.771,,0.15,draw,pass
+B.lead.ykeey,no,B type ykeey start/mid/last/expected,5/24/1/3.221,5/24/1/3.157,,0.15,draw,pass
+B.lead.ytaiin,no,B type ytaiin start/mid/last/expected,5/20/2/3.034,5/20/2/3.056,,0.15,draw,pass
+B.lead.ychey,no,B type ychey start/mid/last/expected,4/1/1/1.044,4/1/1/1.073,,0.15,draw,pass
+B.lead.ysheedy,no,B type ysheedy start/mid/last/expected,4/1/0/0.513,4/1/0/0.519,,0.15,draw,pass
+B.lead.ytar,no,B type ytar start/mid/last/expected,4/11/1/1.701,4/11/1/1.705,,0.15,draw,pass
+B.lead.ytchey,no,B type ytchey start/mid/last/expected,4/1/0/0.608,4/1/0/0.625,,0.15,draw,pass
+A.top10,yes,A top-ten excess share % (batch SE 0.078 pts),33.511,33.563,33.569,0.28303,draw,pass
+B.top10,yes,B top-ten excess share % (batch SE 0.033 pts),37.231,37.177,37.188,0.14974,draw,pass
+top10.reading,no,reading,mixed,mixed,,0,exact,pass
