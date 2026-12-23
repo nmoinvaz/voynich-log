@@ -1,0 +1,11 @@
+step,reviewed convention,blind reading,effect
+page names,only names of the form f<number><r|v><panel>; fRos is left out,every page header with $L,"ZL B 73 pages -> 72; with fRos kept ZL B m1 p is .0086, over the .005 bar (sensitivity.csv)"
+page head,the page's first paragraph must have 2+ lines,first paragraph of 2+ lines,none on page counts or p with the other conventions
+paragraph start,"<%>, a locus marker @, or a new page; end at <$>",<%> only,"with <%> only ZL B m1 p .0040 -> .0050"
+words,a token with any character other than a-z is dropped,other characters stripped and the word kept,"ZL A m1 head .0628 -> .0641; ZL A m2 p .50 -> .37"
+braces,letters inside {...} kept (same code now as when logged),deleted tried first,"ZL A m1 head .0627 -> .0641; ZL B m2 p .036 -> .058"
+level columns,page head is the mean over pages; later heads and body are means over lines,pooled over units,"ZL A blind .062/.041 against .064/.044; the columns do not difference to D"
+Latin text,"Latin.xml cleaned (marks removed, j to i, k to c, w to uu), one unit per letter",raw a-z words with ch and sh as one unit,Latin and planted rows match only with the reviewed cleaning
+Latin pour,paragraph lines of pages with $L in file order,all paragraph lines,as above
+planting,"each word of a page's first line with p .25, from the distinct words of 9+ letters, seed 4134","round(.25 n) words, from all tokens","planted D m2 1.20 (blind) against 1.50"
+null,"add-one p over 5,000 draws of one kept first line per page, one random stream seeded 413",same draw and p with seed 1453,none beyond draw noise
