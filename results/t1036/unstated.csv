@@ -1,0 +1,19 @@
+step,blind choice (frozen in plan.md),reviewed code's convention (read after the blind pass),same,measured effect of the alternative on the four cells,status
+Paragraph-text locus,type starting P; key page + integer line,"ltype.startswith('P'); duplicate keys raise (none exist: 4,119 / 4,118 / 4,119 keys, max 1)",yes,not varied,"blind, confirmed"
+Section,ZL page header $L=A or B; pages without $L out,"same, from the ZL3b header",yes,not varied,"blind, confirmed"
+Alternative readings [a:b],first reading,first reading,yes,last reading: eligible 1221/1162/1251/1179 become 1189/1114/1219/1131; different spans 14/31 become 11/28,"blind, confirmed; decisive"
+Ligature {xy},"braces dropped, content kept","braces dropped, content kept",yes,word unreadable: eligible 1178/1135/1206/1152; different spans 14/28 (GC 31 becomes 28),"blind, confirmed; decisive"
+Apostrophe in a word,makes the word unreadable,"unit kept, not a-z, unreadable",yes,allowed: no change in any cell,"blind, confirmed; no effect"
+Gap marks <-> and <~>,word breaks,word breaks (separator kind '-'),yes,removed without a break: parent lines 1876 become 1577; eligible 1030/990/1058/1007; GC different spans 51,"blind, confirmed; decisive"
+Comma,word break like '.',word break like '.',yes,not a break: parent lines 1862 and 2078; eligible 1118/887/1192/904; different spans 0 and 3,"blind, confirmed; decisive"
+Whitespace inside a line,kept in the word (would make it unreadable),"ignored, not a break",no,dropped: no change in any cell (no interior whitespace in paragraph lines),moot
+"Tags <!..>, <%>, <$>, <@H=n>",removed,removed (<@..> and any other <..> after separators),yes,<@H=n> left in: no change (f115r.1 and .13 are unreadable either way in ZL and GC),"blind, confirmed; no effect"
+GC conversion,"T442 pooled table, key GC of results/t442/t442b_tables.json, per character; any unmapped or ? unit makes the word unreadable","same table, per unit with @NNN; as one unit",yes (equal result),not varied; a @NNN; word is unreadable in both,"blind, confirmed"
+Readable word,entirely a-z after conversion,fullmatch [a-z]+,yes,not varied,"blind, confirmed"
+T709 sample,"same positive word count in all three before unreadables are dropped, section A or B",same,yes,not varied,"blind, confirmed; sizes 850 and 1,110 reproduce"
+T653 sample,T709 plus first word readable in all three and a later word readable in all three,same,yes,"without the readable first word: T653 vs IT2a parent lines 1937, eligible 1233, slots 9194; the other three cells unchanged","blind, confirmed; sizes 808 and 1,068 reproduce"
+Glyph tokenizer,cth|ckh|cph|cfh|ch|sh|[a-z],"song_check.TOK, the same pattern",yes,ch|sh|[a-z] or one glyph per letter: no change in any cell,"blind, confirmed; no effect"
+Order of exclusions,"unreadable first (ZL only, other only, both), then stream",same,yes,not varied,"blind, confirmed"
+Different span,either half-open offset differs,same (tuple pair compared),yes,rule states it,stated
+Shift vs balanced,"partition at shared cuts, unequal token count in an interval means balanced",a shared cut with a different token index means balanced,yes (equal result on every line),all 9 affected lines balanced under both,"blind, confirmed"
+Input copies,dl/ivtff for all three,"ZL and IT from voynich-research/voynich_20261028/data, GC from dl/ivtff",yes,SHA-256 of ZL3b-n and IT2a-n identical in both places,confirmed
