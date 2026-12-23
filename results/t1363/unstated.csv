@@ -1,0 +1,11 @@
+step,plan reading,reviewed code,pages/bursts/per100/maxz with only this step at the plan reading,A call,B call,verdict
+Voynich tokens with ? @ or apostrophe,kept,dropped,A voynich 109/5/4.6/4.4 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.6; B voynich 81/3/3.7/3.3 f31v f48r f66v; B pliny 81/2/2.5/3.7,bursts,undecided,supported
+<~> inside a ZL line,separates words,joins them,A voynich 109/5/4.6/4.2 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.9; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/3/3.7/3.3,bursts,smooth,supported
+Pages under 50 tokens,outside first-use history,inside it,A voynich 109/5/4.6/4.1 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.8; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/3/3.7/3.7,bursts,smooth,supported
+MAD of residuals,median |r - median r|,median |r|,A voynich 109/6/5.5/4.3 f1r f17r f58r f87r f87v f96v; A pliny 109/0/0.0/2.9; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/3/3.7/3.5,bursts,smooth,supported
+Latin j and v,kept,folded to i and u,A voynich 109/5/4.6/4.2 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.9; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/3/3.7/3.6,bursts,smooth,supported
+Latin word,run of letters,run of a-z,A voynich 109/5/4.6/4.2 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.9; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/3/3.7/3.2,bursts,smooth,supported
+Pliny XML tags,XML parse; tags add no space,regex; a tag is a space,A voynich 109/5/4.6/4.2 f1r f17r f58r f87v f96v; A pliny 109/0/0.0/2.8; B voynich 81/2/2.5/3.2 f48r f66v; B pliny 81/0/0.0/2.6,bursts,undecided,supported
+Loci counted,paragraph loci,paragraph loci,same reading,,,
+Pliny selection,books 20-27,books 20-27,same reading,,,
+Pliny start for each layout,first word,first word,same reading,,,
