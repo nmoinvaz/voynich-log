@@ -1,0 +1,9 @@
+name,T369,recount,tolerance,deciding,pass
+pairs dropped A (%) [results/t369.md:5],6.3,6.2571,rounds to .1,yes,yes
+R A within page [results/t369.md:5],0.049,0.04918,0.00183,yes,yes
+R A global (F377) [findings.csv:378],0.069,0.06771,0.00160,yes,yes
+pairs dropped B (%) [results/t369.md:18],4.8,4.8271,rounds to .1,yes,yes
+R B within page [results/t369.md:18],0.048,0.04922,0.00089,yes,no
+R B global (F377) [findings.csv:378],0.057,0.05744,0.00088,yes,yes
+label A (filed minima and maxima),undecided,undecided,exact,no,yes
+label B (filed minima and maxima),copy-driven,copy-driven,exact,no,yes
