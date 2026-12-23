@@ -167,36 +167,55 @@ def enumerate_pmf(cls):
     return {k: Fraction(v, tot) for k, v in pm.items()}
 
 
+def roles():
+    """Group classes with identical predecessor and successor sets under PAIRS (o with d, ch with sh)."""
+    sig = {c: (tuple(f(c, x) for x in CLASSES), tuple(f(x, c) for x in CLASSES)) for c in CLASSES}
+    groups = {}
+    for c in CLASSES:
+        groups.setdefault(sig[c], []).append(c)
+    rep = {}
+    for g in groups.values():
+        for c in g:
+            rep[c] = g[0]
+    return rep
+
+
 def dp_pmf(cls):
-    """Exact pmf of the count (floats) by DP over the merged class multiset."""
+    """Exact pmf of the count by DP over the multiset of role-merged classes."""
     head, mid, tail = split(cls)
     L = len(cls)
-    cl = [merge(c) for c in cls]
+    rep = roles()
+    cl = [rep[merge(c)] for c in cls]
     if not mid:
         return {sum(f(cl[i], cl[i + 1]) for i in range(L - 1)): 1.0}
-    h = [merge(c) for c in head]
-    t = merge(tail[0])
-    idx = {c: i for i, c in enumerate(CLASSES)}
-    counts = [0] * len(CLASSES)
+    h = [rep[merge(c)] for c in head]
+    t = rep[merge(tail[0])]
+    names = sorted(set(rep.values()), key=CLASSES.index)
+    idx = {c: i for i, c in enumerate(names)}
+    counts = [0] * len(names)
     for c in mid:
-        counts[idx[merge(c)]] += 1
+        counts[idx[rep[merge(c)]]] += 1
     memo = {}
     base = f(h[0], h[1])
+    K = len(names)
+    fm = [[f(names[a], names[b]) for b in range(K)] for a in range(K)]
+    ft = [f(names[a], t) for a in range(K)]
 
     def rec(cs, last):
         key = (cs, last)
-        if key in memo:
-            return memo[key]
+        r = memo.get(key)
+        if r is not None:
+            return r
         if sum(cs) == 0:
-            res = {f(CLASSES[last], t): 1}
+            res = {ft[last]: 1}
         else:
             res = {}
-            for k in range(len(CLASSES)):
-                if cs[k]:
-                    nxt = cs[:k] + (cs[k] - 1,) + cs[k + 1:]
-                    add = f(CLASSES[last], CLASSES[k])
-                    for v, w in rec(nxt, k).items():
-                        res[v + add] = res.get(v + add, 0) + w * cs[k]
+            for k in range(K):
+                ck = cs[k]
+                if ck:
+                    add = fm[last][k]
+                    for v, w in rec(cs[:k] + (ck - 1,) + cs[k + 1:], k).items():
+                        res[v + add] = res.get(v + add, 0) + w * ck
         memo[key] = res
         return res
 
