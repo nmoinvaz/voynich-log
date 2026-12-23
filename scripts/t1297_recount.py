@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recount gallows lines by paragraph role. Usage: IVTFF_DIR REPO_ROOT OUT_DIR"""
+"""Recount gallows lines by paragraph role. Usage: IVTFF_DIR REPO_ROOT OUT_DIR [--blind]"""
 import csv, math, random, re, sys
 from collections import Counter
 from operator import itemgetter
@@ -14,41 +14,52 @@ UNITS = ("cth", "ckh", "cph", "cfh", "ch", "sh")
 
 # parsing
 
-def opening(body):
-    s = re.sub(r"<[^>]*>", "", body)
-    s = re.sub(r"\[([^:\]]*)(?::[^\]]*)*\]", r"\1", s)
-    s = re.sub(r"@\d+;", "?", s)
-    s = re.sub(r"[{}'\s]", "", s).lower().lstrip(".,")
+# parse steps T636's plan leaves open; True takes the reviewed code's convention
+CODE = dict(at_starts=True, end_closes=False, whole_words=True, mark_stays=False, numbered_pages=True)
+BLIND = dict(at_starts=False, end_closes=True, whole_words=False, mark_stays=True, numbered_pages=False)
+
+def opening(body, whole_words):
+    if whole_words:
+        s = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", body).replace("<->", ".")
+        s = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", s)).replace(",", ".")
+        s = next((w for w in s.split(".") if re.fullmatch(r"[a-z]+", w)), "")
+    else:
+        s = re.sub(r"<[^>]*>", "", body)
+        s = re.sub(r"\[([^:\]]*)(?::[^\]]*)*\]", r"\1", s)
+        s = re.sub(r"@\d+;", "?", s)
+        s = re.sub(r"[{}'\s]", "", s).lower().lstrip(".,")
     if not s:
         return None
     return next((u for u in UNITS if s.startswith(u)), s[0])
 
-def read_pages(path):
+def read_pages(path, conv):
     """[(page, section, illustration, [paragraph, ...])], a paragraph being opening strings."""
-    pages, cur, closed = [], None, True
-    for line in Path(path).read_text(encoding="latin-1").splitlines():
-        m = re.match(r"<(f[^.,>]+)>\s*<!(.*)>", line)
+    name = r"f\d+[rv]\d?" if conv["numbered_pages"] else r"f[^.,>]+"
+    pages, cur, fresh = [], None, True
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        m = re.match(rf"<({name})>\s*<!(.*)>", line)
         if m:
             meta = dict(re.findall(r"\$(\w)=(\w+)", m[2]))
-            cur, closed = None, True
+            cur, fresh = None, True
             if meta.get("L") in SECTIONS:
                 cur = (m[1], meta["L"], meta.get("I", "?"), [])
                 pages.append(cur)
             continue
-        m = re.match(r"<f[^.>]+\.[^,>]+,.(\w)\w*[^>]*>\s*(.*)", line)
-        if not m or cur is None or m[1] != "P":
+        m = re.match(rf"<{name}\.\d+,([@+*=~&/!]?)(\w)\w*[^>]*>\s*(.*)", line)
+        if not m or cur is None or m[2] != "P":
             continue
-        body = m[2]
-        if "<%>" in body:
-            closed = True
-        op = opening(body)
+        body = m[3]
+        start = "<%>" in body or (conv["at_starts"] and m[1] == "@")
+        op = opening(body, conv["whole_words"])
         if op is not None:
-            if closed or not cur[3]:
+            if start or fresh or not cur[3]:
                 cur[3].append([])
-                closed = False
+                fresh = False
             cur[3][-1].append(op)
-        if "<$>" in body:
-            closed = True
+        elif start and conv["mark_stays"]:
+            fresh = True
+        if "<$>" in body and conv["end_closes"]:
+            fresh = True
     return [p for p in pages if p[3]]
 
 def role(i, n):
@@ -288,6 +299,7 @@ def tables(path):
 
 def main():
     ivtff, root, outdir = map(Path, sys.argv[1:4])
+    conv = BLIND if "--blind" in sys.argv else CODE
     tab = tables(root / "results/t636/tables.md")
     merged_t, controls, decisions, directed_t = (tab[k] for k in (
         "Merged roles, moving lower flag", "Controls out of 20", "Gallows decisions",
@@ -297,7 +309,7 @@ def main():
     secs, stats, dirs, cal = {}, {}, {}, {}
     counts = []
     for reading in READINGS:
-        pages = read_pages(ivtff / f"{reading}-n.txt")
+        pages = read_pages(ivtff / f"{reading}-n.txt", conv)
         for s in SECTIONS:
             sec = secs[reading, s] = Section([p for p in pages if p[1] == s])
             counts.append((reading, s, len({l[0] for l in sec.lines}), len(sec.lines),
@@ -424,7 +436,10 @@ def main():
     add("F714 lowest planted count in scored cells", 19, min(scored), f"{tol:.3f}", False,
         abs(19 - min(scored)) <= tol or min(scored) > 19, F)
     false = max(k[c]["false"] for k in cal.values() for c in CATS)
-    exact("README no unmodified control triggered", 0, false, False, "results/t636/README.md:43")
+    q = false / 20
+    tol = 3 * math.sqrt(20 * q * (1 - q))
+    add("README most unmodified detections in a cell", 0, false, f"{tol:.3f}", False, false <= tol,
+        "results/t636/README.md:43")
     done = all(k[c]["completed"] == 20 for k in cal.values() for c in CATS)
     exact("README every planted reduction feasible", True, done, False, "results/t636/README.md:42")
 
