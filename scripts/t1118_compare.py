@@ -18,6 +18,10 @@ def unhosted(text):
     return [ln for ln in text.splitlines() if not re.search(r"Apple|Intel|AMD|Linux|macOS|GHz|cores", ln)]
 
 
+def rounded(text):
+    return [re.sub(r"-?\d+\.\d{9,}", lambda m: f"{float(m[0]):.10g}", ln) for ln in untimed(text)]
+
+
 def leaves(x, key=""):
     if isinstance(x, dict):
         for k, v in x.items():
@@ -33,6 +37,12 @@ def same(a, b):
     return type(a) is type(b) and (a == b or (isinstance(a, float) and math.isnan(a) and math.isnan(b)))
 
 
+def rel_diff(a, b):
+    if type(a) is float and type(b) is float:
+        return abs(a - b) / max(abs(a), abs(b))
+    return math.inf
+
+
 files, rows = [], []
 for old in sorted(p for p in OLD.rglob("*") if p.is_file()):
     rel = old.relative_to(OLD).as_posix()
@@ -40,28 +50,32 @@ for old in sorted(p for p in OLD.rglob("*") if p.is_file()):
         continue
     new = NEW / rel
     if not new.exists():
-        files.append((rel, "missing", "", ""))
+        files.append((rel, "missing", "", "", ""))
         continue
     identical = old.read_bytes() == new.read_bytes()
-    n = equal = ""
+    n = equal = worst = ""
     if rel.endswith(".json"):
         a, b = dict(leaves(json.loads(old.read_text()))), dict(leaves(json.loads(new.read_text())))
         keys = list(a) + [k for k in b if k not in a]
-        n = equal = 0
+        n = equal = worst = 0
         for k in keys:
             ok = k in a and k in b and same(a[k], b[k])
             rows.append((rel, k, a.get(k), b.get(k), int(ok)))
             n += 1
             equal += ok
+            if not ok:
+                worst = max(worst, rel_diff(a.get(k), b.get(k)))
     note = "input copy" if rel in INPUTS else "identical" if identical else "differs"
     if not identical and rel.endswith(".log") and untimed(old.read_text()) == untimed(new.read_text()):
         note = "identical but for run times"
+    elif not identical and rel.endswith(".log") and rounded(old.read_text()) == rounded(new.read_text()):
+        note = "equal to 10 significant digits"
     if not identical and rel.endswith(".svg") and unhosted(old.read_text()) == unhosted(new.read_text()):
         note = "identical but for the host line"
-    files.append((rel, note, n, equal))
+    files.append((rel, note, n, equal, f"{worst:.0e}" if worst else ""))
 
-(OUT / "files.md").write_text("\n".join(["| File under results/t718 | Bytes | JSON values | Equal |", "|---|---|---:|---:|"]
-                                        + [f"| {f} | {s} | {n} | {e} |" for f, s, n, e in files]) + "\n")
+(OUT / "files.md").write_text("\n".join(["| File under results/t718 | Bytes | JSON values | Bit equal | Largest relative difference |", "|---|---|---:|---:|---:|"]
+                                        + [f"| {f} | {s} | {n} | {e} | {d} |" for f, s, n, e, d in files]) + "\n")
 with open(OUT / "compare.csv", "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(("file", "key", "t718", "replay", "equal"))
@@ -116,10 +130,10 @@ q("plan addendum 2", "IT2a 1 B planted / target", "0.161 / 0.165", f"{last['plan
 
 a = [c["base_mean"] for c in j("calib_ZL3b_1_A.json")["checks"]]
 q("plan addendum 1", "pooled A item 1 base means, range", "1.1 to 1.4", f"{min(a):.1f} to {max(a):.1f}")
-pool = [v for c in j("calib_ZL3b_1_A.json")["checks"] for v in c["base"]]
-q("plan addendum 1", "pooled A item 1 base median / sd (all check bases)", "0.9 / 1.7", f"{statistics.median(pool):.1f} / {statistics.stdev(pool):.1f}")
-poolb = [v for c in j("calib_ZL3b_1_B.json")["checks"] for v in c["base"]]
-q("plan addendum 1", "pooled B item 1 base sd (all check bases)", "0.6", f"{statistics.stdev(poolb):.1f}")
+pool = j("calib_ZL3b_1_A.json")["checks"][-1]["base"]
+q("plan addendum 1", "pooled A item 1 base median / sd (last check's 100 bases)", "0.9 / 1.7", f"{statistics.median(pool):.1f} / {statistics.stdev(pool):.1f}")
+poolb = j("calib_ZL3b_1_B.json")["checks"][-1]["base"]
+q("plan addendum 1", "pooled B item 1 base sd (last check's 100 bases)", "0.6", f"{statistics.stdev(poolb):.1f}")
 curve = j("calib_ZL3b_1_B.json")["search"]["curve"]
 q("plan addendum 1", "pooled B item 1 mean at q .125 / .25", "1.2 / 4.4", f"{curve['0.125']:.1f} / {curve['0.25']:.1f}")
 
@@ -153,9 +167,12 @@ q("REPORT", "table lines of the calibration, cell and quire M sections found in 
 
 (OUT / "quoted.md").write_text("\n".join(["| Source | Number | Logged | Replay | Equal |", "|---|---|---|---|---|"]
                                          + ["| " + " | ".join(r) + " |" for r in quoted]) + "\n")
-tally = collections.Counter(s for _, s, _, _ in files)
+tally = collections.Counter(f[1] for f in files)
 print("files", dict(tally))
 print("json values", len(rows), "equal", sum(r[4] for r in rows))
+exact = [r for r in rows if type(r[2]) is not float]
+print("counts, calls, flags and names", len(exact), "equal", sum(r[4] for r in exact))
+print("largest relative float difference", max((rel_diff(r[2], r[3]) for r in rows if not r[4]), default=0))
 print("quoted", len(quoted), "equal", sum(r[4] == "yes" for r in quoted))
 for r in quoted:
     if r[4] != "yes":
