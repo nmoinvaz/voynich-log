@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.." || exit 1
 run() {
     local seed=$1 dl=$2 research=$3 out=$4/seed$1 phase
     for phase in texts pairs control score; do
-        env PYTHONHASHSEED="$seed" nice -n 10 python3.14 -B -s scripts/t1601.py "$phase" "$dl" "$research" --out "$out"
+        env PYTHONHASHSEED="$seed" nice -n 10 python3.14 -B -s scripts/t1601_run.py "$phase" "$dl" "$research" --out "$out"
         echo "seed $seed $phase exit $?"
     done
 }

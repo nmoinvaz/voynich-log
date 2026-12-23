@@ -1,6 +1,6 @@
 """T1601: T1607's glyph drift test on generated and gibberish texts. Method: results/t1601/plan.md.
 
-Usage: t1601.py check | texts|pairs|control|score DL RESEARCH  [--out DIR]
+Usage: t1601_run.py check | texts|pairs|control|score DL RESEARCH  [--out DIR]
 DL is the download folder, RESEARCH the voynich-research checkout.
 """
 import hashlib
