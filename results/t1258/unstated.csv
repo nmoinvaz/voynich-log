@@ -1,0 +1,15 @@
+convention in reviewed code,natural alternative,effect
+Only pages with $L are read; A paragraphs then B,read every page in file order,30 of 150 exact values change; e.g. IT2a *|H observed 282 -> 283
+A line with no word made only of a-z is dropped,keep every line,2 of 138 exact values change; e.g. ZL3b *|B lines 744 -> 745
+A line's class comes from its first all a-z word,use the first glyph of the raw line,45 of 138 exact values change; e.g. IT2a *|B observed 160 -> 161
+<~> is removed and joins the words around it,treat <~> as a space,0 of 138 exact values change
+A comma splits words,comma does not split,39 of 138 exact values change; e.g. ZL3b *|B observed 158 -> 165
+"A paragraph starts at <%>, an @ locus or a new page; <$> does not close it",<$> also closes,0 of 138 exact values change
+An @ locus starts a paragraph,only <%> or a new page starts one,12 of 138 exact values change; e.g. IT2a *|B expected 106.6 -> 105.8
+"Folio names must be f<number><r|v>, so fRos is left out",include fRos,4 of 140 exact values change; e.g. ZL3b *|C lines 63 -> 74
+Planted target uses the unrounded ratio 647 / pooled expectation,use 1.3701,no planted target changes (checks.csv planted rows)
+"Plant: from the 20 false-positive shuffles, one swap at a time, uniform over all gaining swaps that do not overshoot; stops when none is left",random swaps until the target is reached (first pass),affects Completed and Detected only; first.json has 20 of 20 in every gated group
+Shuffles: Random(701) per group for gate and score; paragraphs under 5 lines untouched,own seed 1258,"draw-based values only, judged within tolerance"
+"Gallows benches cth, ckh, cph, cfh count as t, k, p, f",first character c,none: neither form is in the seven pairs
+A plant counts as detected only if it reached the target and has p < .01,count any plant with p < .01,IT2a 1|P and *|P Detected would exceed Completed (20 v 17 here); no gate label changes
+Cut is the smallest total with p < .01 against the null,same as first pass,none

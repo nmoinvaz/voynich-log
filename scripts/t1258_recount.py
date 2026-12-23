@@ -60,6 +60,38 @@ def load(name):
     return pages, paragraphs
 
 
+def load_reviewed(name):
+    """The reviewed code's convention, found after the first pass; see unstated.csv."""
+    pages, lang, rows = {}, {}, []
+    for raw in (DATA / FILES[name]).read_text(encoding='utf-8').splitlines():
+        head = re.match(r'<(f\d+[rv]\d?)>\s*<!(.*)>', raw)
+        if head:
+            pages[head.group(1)] = dict(re.findall(r'\$(\w)=(\w+)', head.group(2)))
+            lang[head.group(1)] = pages[head.group(1)].get('L')
+            continue
+        locus = re.match(r'<(f\d+[rv]\d?)\.\d+,([@+*=~&]?)P\w?>\s*(.*)', raw)
+        if not locus:
+            continue
+        page, mark = locus.group(1), locus.group(2)
+        text = re.sub(r'\[([^:\]]*)(:[^\]]*)?\]', r'\1', locus.group(3)).replace('<->', '.')
+        start = '<%>' in text or mark == '@'
+        text = re.sub(r'\{([^}]*)\}', r'\1', re.sub(r'<[^>]*>', '', text)).replace(',', '.')
+        words = [w for w in text.split('.') if re.fullmatch('[a-z]+', w)]
+        if words:
+            rows.append((lang.get(page), page, first_class(words[0]), start))
+    paragraphs = []
+    for wanted in 'AB':
+        current = None
+        for language, page, code, start in rows:
+            if language != wanted:
+                continue
+            if start or current is None or current[0] != page:
+                current = (page, [])
+                paragraphs.append(current)
+            current[1].append(code)
+    return pages, paragraphs
+
+
 def total(paragraphs):
     return sum(HIT[a][b] for p in paragraphs for a, b in zip(p, p[1:]))
 
@@ -150,12 +182,43 @@ def plant(shuffler, target, rng):
     return t
 
 
-def gate(paragraphs):
+def greedy_swaps(q):
+    out = []
+    for i in range(2, len(q) - 2):
+        for j in range(i + 1, len(q) - 1):
+            if q[i] != q[j]:
+                before = around(q, i, j)
+                q[i], q[j] = q[j], q[i]
+                gain = around(q, i, j) - before
+                q[i], q[j] = q[j], q[i]
+                if gain > 0:
+                    out.append((i, j, gain))
+    return out
+
+
+def plant_reviewed(shuffler, target, rng):
+    """Apply one swap at a time, uniform over all gaining swaps that do not overshoot."""
+    t, paragraphs = shuffler.draw(rng)
+    cache = [greedy_swaps(q) for q in paragraphs]
+    while t < target:
+        room = target - t
+        choices = [(n, i, j, g) for n, c in enumerate(cache) for i, j, g in c if g <= room]
+        if not choices:
+            break
+        n, i, j, gain = choices[rng.randrange(len(choices))]
+        q = paragraphs[n]
+        q[i], q[j] = q[j], q[i]
+        cache[n] = greedy_swaps(q)
+        t += gain
+    return t
+
+
+def gate(paragraphs, ratio, planter):
     shuffler = Shuffler(paragraphs)
     rng = random.Random(SEED)
     null = sorted(shuffler.draw(rng)[0] for _ in range(DRAWS))
     exact = expectation(paragraphs)
-    target = round(RATIO * sum(exact))
+    target = int(ratio * sum(exact) + .5)
 
     def p_value(t):
         return (1 + sum(x >= t for x in null)) / (DRAWS + 1)
@@ -165,9 +228,9 @@ def gate(paragraphs):
     low, high = (null[int((.99 + s * spread) * DRAWS)] for s in (-1, 1))
 
     def plants(rng, n):
-        totals = [plant(shuffler, target, rng) for _ in range(n)]
+        totals = [planter(shuffler, target, rng) for _ in range(n)]
         completed = sum(t >= target for t in totals)
-        return completed, sum(p_value(t) < .01 for t in totals)
+        return completed, sum(t >= target and p_value(t) < .01 for t in totals)
 
     completed, detected = plants(random.Random(SEED + 1), 20)
     completed_r, detected_r = plants(random.Random(SEED + 2), REPLICATES)
@@ -182,8 +245,8 @@ def gate(paragraphs):
         'null_mean': sum(null) / DRAWS, 'testable': detected >= 16}
 
 
-def run(name, sections):
-    pages, paragraphs = load(name)
+def run(name, sections, loader, ratio, planter):
+    pages, paragraphs = loader(name)
     members = {}
     for page, p in paragraphs:
         hand = pages[page].get('H')
@@ -200,7 +263,7 @@ def run(name, sections):
         groups[key] = g
         if len(ps) < 30 or g['lines'] < 50:
             continue
-        null, result = gate(ps)
+        null, result = gate(ps, ratio, planter)
         g.update(result)
         g['observed'] = total(ps)
         g['observed_pairs'] = per_pair(ps)
@@ -221,18 +284,32 @@ def run(name, sections):
         else:
             verdicts[hand] = 'mixed'
     everything = [p for _, p in paragraphs]
-    return {'groups': groups, 'verdicts': verdicts,
+    hands = {}
+    for key, g in groups.items():
+        if g['kind'] == 'hand':
+            h = hands.setdefault(key.split('|')[0], [0, 0, 0])
+            h[0] += g['paragraphs']
+            h[1] += g['lines']
+    for page, p in paragraphs:
+        if pages[page].get('H') is not None:
+            hands[pages[page]['H']][2] += total([p])
+    return {'hand_sums': hands, 'groups': groups, 'verdicts': verdicts,
             'all': {'paragraphs': len(everything), 'lines': sum(map(len, everything)),
-                    'observed': total(everything), 'exact': sum(expectation(everything))}}
+                    'observed': total(everything), 'pairs': per_pair(everything), 'exact': sum(expectation(everything))}}
 
 
 def main():
-    zl_pages, _ = load('ZL3b')
+    reviewed = sys.argv[2:] == ['reviewed']
+    loader, planter = (load_reviewed, plant_reviewed) if reviewed else (load, plant)
+    zl_pages, zl = loader('ZL3b')
+    ratio = RATIO
+    if reviewed:
+        ratio = 647 / sum(expectation([p for _, p in zl]))
     sections = {page: h.get('I') for page, h in zl_pages.items()}
     out = {'sha256': {f: hashlib.sha256((DATA / f).read_bytes()).hexdigest()
-                      for f in FILES.values()}}
+                      for f in FILES.values()}, 'ratio': ratio}
     for name in FILES:
-        out[name] = run(name, sections)
+        out[name] = run(name, sections, loader, ratio, planter)
     Path(sys.argv[1]).write_text(json.dumps(out, indent=1, sort_keys=True) + '\n')
 
 
