@@ -1,0 +1,70 @@
+{
+ "conv": {
+  "at_start": "1",
+  "at_words": "drop",
+  "braces": "keep",
+  "draws": 1000,
+  "gap": "gap",
+  "glyph": "token",
+  "latin": "letters",
+  "latin_filter": "az",
+  "latin_rule": "exclusive",
+  "latin_words": 60000,
+  "minlines": "2",
+  "null": "any",
+  "pages": "strict",
+  "rng": "own",
+  "seed": "",
+  "words": "az"
+ },
+ "rows": [
+  {
+   "diff": 1.018226436672067,
+   "diff_2dp": "1.02",
+   "first_mean": 6.450490803392738,
+   "first_mean_2dp": "6.45",
+   "first_n": 10493,
+   "hits": 0,
+   "null_mean": -0.0003914514438196752,
+   "null_sd": 0.027951865252445782,
+   "p": 0.000999000999000999,
+   "paragraphs": 1499,
+   "rest_mean": 5.432264366720671,
+   "rest_mean_2dp": "5.43",
+   "rest_n": 41972,
+   "row": "Latin, first line padded (control)"
+  },
+  {
+   "diff": 0.2722907878433502,
+   "diff_2dp": "0.27",
+   "first_mean": 4.290458937198068,
+   "first_mean_2dp": "4.29",
+   "first_n": 1656,
+   "hits": 0,
+   "null_mean": 0.012763305959336287,
+   "null_sd": 0.044259732492613085,
+   "p": 0.000999000999000999,
+   "paragraphs": 234,
+   "rest_mean": 4.018168149354717,
+   "rest_mean_2dp": "4.02",
+   "rest_n": 7981,
+   "row": "Voynich A"
+  },
+  {
+   "diff": 0.3828238611166195,
+   "diff_2dp": "0.38",
+   "first_mean": 4.866885399578158,
+   "first_mean_2dp": "4.87",
+   "first_n": 4267,
+   "hits": 0,
+   "null_mean": 0.0799580467316179,
+   "null_sd": 0.03023542987508794,
+   "p": 0.000999000999000999,
+   "paragraphs": 477,
+   "rest_mean": 4.484061538461538,
+   "rest_mean_2dp": "4.48",
+   "rest_n": 16250,
+   "row": "Voynich B"
+  }
+ ]
+}

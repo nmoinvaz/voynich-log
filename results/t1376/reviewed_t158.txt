@@ -1,0 +1,9 @@
+## T158: are first-line words longer?
+
+| Text | First-line words | Mean glyphs | Lines 2+ | Mean glyphs | Difference | p |
+|---|---:|---:|---:|---:|---:|---:|
+| Latin, first line padded (control) | 10,493 | 6.45 | 41,972 | 5.43 | +1.02 | 0.001 |
+| Voynich A | 1,656 | 4.29 | 7,981 | 4.02 | +0.27 | 0.001 |
+| Voynich B | 4,267 | 4.87 | 16,250 | 4.48 | +0.38 | 0.001 |
+
+{'Latin, first line padded (control)': (1.0182264366720677, 0.000999000999000999), 'Voynich A': (0.2722907878433505, 0.000999000999000999), 'Voynich B': (0.3828238611166199, 0.000999000999000999)}

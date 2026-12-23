@@ -11,10 +11,18 @@ CONV = {
     "glyph": "token",     # token | char
     "pages": "strict",    # strict | all
     "words": "az",        # az | loose
-    "latin_words": 59999,  # words read from the Latin text before filtering to whole paragraphs
+    "latin_words": 60000,  # words read from the Latin text before filtering to whole paragraphs
     "latin_filter": "az",
     "null": "any",        # any | later  (later: pseudo-first line drawn among lines 2+)
     "draws": 1000,
+    "seed": "",
+    "minlines": "2",      # 1 | 2: drop one-line paragraphs
+    "at_start": "1",      # 1: a locus marker @ also starts a paragraph
+    "at_words": "drop",   # keep | drop: words holding @NNN; units
+    "gap": "gap",        # join | gap: <-> between words
+    "latin_rule": "exclusive",  # floor | exclusive: paragraphs = len(range(0, n - 40, 40))
+    "latin": "letters",        # ws | letters: Latin words split at every non-letter, NFC
+    "rng": "own",         # own | randrange9: replay of random.Random(9).randrange
 }
 
 HDR = re.compile(r"^<(f[^>.,\s]*)>\s*<!(.*)>")
@@ -40,6 +48,8 @@ def clean(text, conv):
     start = "<%>" in text
     text = re.sub(r"<!.*?>", "", text)
     text = text.replace("<%>", "").replace("<$>", "")
+    if conv["gap"] == "gap":
+        text = text.replace("<->", ".")
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]", r"\1", text)
     if conv["braces"] == "delete":
@@ -55,6 +65,8 @@ def words_of(text, conv):
         if not w:
             continue
         if conv["words"] == "az" and not GOOD.match(w):
+            continue
+        if conv["at_words"] == "drop" and "@" in w:
             continue
         out.append(w)
     return out
@@ -90,7 +102,7 @@ def read_zl(path, conv):
                 continue
             p_loci += 1
             start, text = clean(m.group(4), conv)
-            if start or page_new:
+            if start or page_new or (conv["at_start"] == "1" and marker_type[0] == "@"):
                 pending = True
             page_new = False
             ws = words_of(text, conv)
@@ -130,7 +142,7 @@ def pad_first(st, pad):
 
 
 def null(st, row, conv):
-    rng = random.Random("t1376:" + row)
+    rng = random.Random(9 if conv["rng"] == "randrange9" else "t1376:" + row + conv["seed"])
     tn = sum(n for lines in st for n, s in lines)
     ts = sum(s for lines in st for n, s in lines)
     ob = observed(st)
@@ -141,7 +153,9 @@ def null(st, row, conv):
         nf = sf = 0
         for lines in st:
             L = len(lines)
-            if conv["null"] == "later" and L > 1:
+            if conv["rng"] == "randrange9":
+                k = rng.randrange(L)
+            elif conv["null"] == "later" and L > 1:
                 k = 1 + int(rng.random() * (L - 1))
             else:
                 k = int(rng.random() * L)
@@ -160,14 +174,25 @@ def null(st, row, conv):
 def read_latin(path, conv):
     import html
     text = open(path, encoding="utf-8").read()
-    segs = re.findall(r"<seg[^>]*>(.*?)</seg>", text, flags=re.S)
+    segs = re.findall(r"<seg(?:\s[^>]*)?>(.*?)</seg>", text, flags=re.S)
     words = []
     for s in segs:
-        words.extend(html.unescape(s).lower().split())
+        if conv["latin"] == "letters":
+            import unicodedata
+            cur = []
+            for ch in unicodedata.normalize("NFC", html.unescape(s).lower()):
+                if unicodedata.category(ch)[0] in "LM":
+                    cur.append(ch)
+                elif cur:
+                    words.append("".join(cur)); cur = []
+            if cur:
+                words.append("".join(cur))
+        else:
+            words.extend(html.unescape(s).lower().split())
     words = words[: conv["latin_words"]]
     if conv["latin_filter"] == "az":
         words = [w for w in words if re.match(r"^[a-z]+$", w)]
-    npara = len(words) // 40
+    npara = len(words) // 40 if conv["latin_rule"] == "floor" else len(range(0, len(words) - 40, 40))
     paras = []
     for i in range(npara):
         chunk = words[i * 40:(i + 1) * 40]
@@ -192,7 +217,8 @@ def run(dl, conv):
     rows = []
     zl = read_zl(os.path.join(dl, "ivtff", "ZL3b-n.txt"), conv)
     for lang, label in (("A", "Voynich A"), ("B", "Voynich B")):
-        rows.append(row(label, stats(zl[lang]), conv))
+        paras = [p for p in zl[lang] if len(p) >= int(conv["minlines"])]
+        rows.append(row(label, stats(paras), conv))
     lat, nw = read_latin(os.path.join(dl, "bible", "Latin.xml"), conv)
     rows.insert(0, row("Latin, first line padded (control)", stats(lat), conv, pad=1))
     return rows

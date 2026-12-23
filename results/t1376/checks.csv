@@ -1,0 +1,74 @@
+set,row,item,target,own,pass,case
+adopted,"Latin, first line padded (control)",first-line words,10493,10493,yes,
+adopted,"Latin, first line padded (control)",first-line mean,6.45,6.45,yes,
+adopted,"Latin, first line padded (control)",lines 2+ words,41972,41972,yes,
+adopted,"Latin, first line padded (control)",lines 2+ mean,5.43,5.43,yes,
+adopted,"Latin, first line padded (control)",difference,1.02,1.02,yes,
+adopted,"Latin, first line padded (control)","difference, full float",1.018226436672068,1.018226436672067,yes,
+adopted,"Latin, first line padded (control)",p (tolerance 0.0045),0.000999,0.000999,yes,
+adopted,Voynich A,first-line words,1656,1656,yes,
+adopted,Voynich A,first-line mean,4.29,4.29,yes,
+adopted,Voynich A,lines 2+ words,7981,7981,yes,
+adopted,Voynich A,lines 2+ mean,4.02,4.02,yes,
+adopted,Voynich A,difference,0.27,0.27,yes,
+adopted,Voynich A,"difference, full float",0.2722907878433505,0.2722907878433502,yes,
+adopted,Voynich A,p (tolerance 0.0045),0.000999,0.000999,yes,
+adopted,Voynich B,first-line words,4267,4267,yes,
+adopted,Voynich B,first-line mean,4.87,4.87,yes,
+adopted,Voynich B,lines 2+ words,16250,16250,yes,
+adopted,Voynich B,lines 2+ mean,4.48,4.48,yes,
+adopted,Voynich B,difference,0.38,0.38,yes,
+adopted,Voynich B,"difference, full float",0.3828238611166199,0.3828238611166195,yes,
+adopted,Voynich B,p (tolerance 0.0045),0.000999,0.000999,yes,
+adopted,"Latin, first line padded (control)",display-like call (diff >= 0.3 and p < .01),True,True,yes,
+adopted,Voynich A,display-like call (diff >= 0.3 and p < .01),False,False,yes,
+adopted,Voynich B,display-like call (diff >= 0.3 and p < .01),True,True,yes,
+blind pass (plan conventions),"Latin, first line padded (control)",first-line words,10493,10493,yes,
+blind pass (plan conventions),"Latin, first line padded (control)",first-line mean,6.45,6.43,no,results/t156_161.md:31
+blind pass (plan conventions),"Latin, first line padded (control)",lines 2+ words,41972,41972,yes,
+blind pass (plan conventions),"Latin, first line padded (control)",lines 2+ mean,5.43,5.42,no,results/t156_161.md:31
+blind pass (plan conventions),"Latin, first line padded (control)",difference,1.02,1.01,no,results/t156_161.md:31
+blind pass (plan conventions),"Latin, first line padded (control)","difference, full float",1.018226436672068,1.011888878299819,no,results/t156_161.md:31
+blind pass (plan conventions),"Latin, first line padded (control)",p (tolerance 0.0045),0.000999,0.000999,yes,
+blind pass (plan conventions),Voynich A,first-line words,1656,1593,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,first-line mean,4.29,4.55,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,lines 2+ words,7981,7589,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,lines 2+ mean,4.02,4.24,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,difference,0.27,0.31,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,"difference, full float",0.2722907878433505,0.3064503361119114,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich A,p (tolerance 0.0045),0.000999,0.000999,yes,
+blind pass (plan conventions),Voynich B,first-line words,4267,4257,no,results/t156_161.md:33
+blind pass (plan conventions),Voynich B,first-line mean,4.87,4.91,no,results/t156_161.md:33
+blind pass (plan conventions),Voynich B,lines 2+ words,16250,16103,no,results/t156_161.md:33
+blind pass (plan conventions),Voynich B,lines 2+ mean,4.48,4.53,no,results/t156_161.md:33
+blind pass (plan conventions),Voynich B,difference,0.38,0.38,yes,
+blind pass (plan conventions),Voynich B,"difference, full float",0.3828238611166199,0.3759874239230245,no,results/t156_161.md:33
+blind pass (plan conventions),Voynich B,p (tolerance 0.0045),0.000999,0.000999,yes,
+blind pass (plan conventions),"Latin, first line padded (control)",display-like call (diff >= 0.3 and p < .01),True,True,yes,
+blind pass (plan conventions),Voynich A,display-like call (diff >= 0.3 and p < .01),False,True,no,results/t156_161.md:32
+blind pass (plan conventions),Voynich B,display-like call (diff >= 0.3 and p < .01),True,True,yes,
+negative control (gap=join),"Latin, first line padded (control)",first-line words,10493,10493,yes,
+negative control (gap=join),"Latin, first line padded (control)",first-line mean,6.45,6.45,yes,
+negative control (gap=join),"Latin, first line padded (control)",lines 2+ words,41972,41972,yes,
+negative control (gap=join),"Latin, first line padded (control)",lines 2+ mean,5.43,5.43,yes,
+negative control (gap=join),"Latin, first line padded (control)",difference,1.02,1.02,yes,
+negative control (gap=join),"Latin, first line padded (control)","difference, full float",1.018226436672068,1.018226436672067,yes,
+negative control (gap=join),"Latin, first line padded (control)",p (tolerance 0.0045),0.000999,0.000999,yes,
+negative control (gap=join),Voynich A,first-line words,1656,1561,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,first-line mean,4.29,4.54,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,lines 2+ words,7981,7554,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,lines 2+ mean,4.02,4.24,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,difference,0.27,0.30,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,"difference, full float",0.2722907878433505,0.296983732924778,no,results/t156_161.md:32
+negative control (gap=join),Voynich A,p (tolerance 0.0045),0.000999,0.000999,yes,
+negative control (gap=join),Voynich B,first-line words,4267,4232,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,first-line mean,4.87,4.91,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,lines 2+ words,16250,16071,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,lines 2+ mean,4.48,4.53,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,difference,0.38,0.37,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,"difference, full float",0.3828238611166199,0.3730070861120884,no,results/t156_161.md:33
+negative control (gap=join),Voynich B,p (tolerance 0.0045),0.000999,0.000999,yes,
+negative control (gap=join),"Latin, first line padded (control)",display-like call (diff >= 0.3 and p < .01),True,True,yes,
+negative control (gap=join),Voynich A,display-like call (diff >= 0.3 and p < .01),False,False,yes,
+negative control (gap=join),Voynich B,display-like call (diff >= 0.3 and p < .01),True,True,yes,
+negative control,all,gap=join must fail some check,>=1 failing,12 failing,yes,
