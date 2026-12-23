@@ -1,0 +1,9 @@
+## T202: page-turn continuity vs pairs of pages with the same section and hand
+
+| Text | Stratum | Turns | JS across the turn | Matched null (mean) | p |
+|---|---|---:|---:|---:|---:|
+| Latin Bible pages (control, must pass) | book | 481 | 0.777 | 0.859 | 0.005 |
+| Timm generator pages (competing mechanism) | one | 53 | 0.728 | 0.862 | 0.005 |
+| Voynich A | section + hand | 100 | 0.824 | 0.853 | 0.005 |
+| Voynich B | section + hand | 68 | 0.805 | 0.820 | 0.055 |
+

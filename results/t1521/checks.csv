@@ -1,0 +1,33 @@
+name,T202,recount,tolerance,deciding,pass
+report latin turns,481,481,exact,yes,yes
+report latin observed,0.777,0.777126,3 decimals,yes,yes
+report latin null mean,0.859,0.858660,0.001569,yes,yes
+report latin p,0.005,0.004975,0.020425,yes,yes
+report timm turns,53,53,exact,yes,yes
+report timm observed,0.728,0.728479,3 decimals,yes,yes
+report timm null mean,0.862,0.862371,0.004623,yes,yes
+report timm p,0.005,0.004975,0.020425,yes,yes
+report voynich_a turns,100,100,exact,yes,yes
+report voynich_a observed,0.824,0.823550,3 decimals,yes,yes
+report voynich_a null mean,0.853,0.852495,0.003175,yes,yes
+report voynich_a p,0.005,0.004975,0.020425,yes,yes
+report voynich_b turns,68,68,exact,yes,yes
+report voynich_b observed,0.805,0.805114,3 decimals,yes,yes
+report voynich_b null mean,0.820,0.820456,0.004048,yes,yes
+report voynich_b p,0.055,0.059701,0.093500,yes,yes
+F204 latin observed,0.777,0.777126,3 decimals,yes,yes
+F204 latin null mean,0.859,0.858660,0.001569,yes,yes
+F204 latin p,0.005,0.004975,0.020425,yes,yes
+F204 timm observed,0.728,0.728479,3 decimals,yes,yes
+F204 timm null mean,0.862,0.862371,0.004623,yes,yes
+F204 timm p,0.005,0.004975,0.020425,yes,yes
+F204 voynich_a observed,0.824,0.823550,3 decimals,yes,yes
+F204 voynich_a null mean,0.853,0.852495,0.003175,yes,yes
+F204 voynich_a p,0.005,0.004975,0.020425,yes,yes
+F204 voynich_b observed,0.805,0.805114,3 decimals,yes,yes
+F204 voynich_b null mean,0.820,0.820456,0.004048,yes,yes
+F204 voynich_b p,0.055,0.059701,0.093500,yes,yes
+gate latin p < .01,pass,pass,same call,yes,yes
+gate timm p < .01,pass,pass,same call,yes,yes
+gate voynich_a p < .01,pass,pass,same call,yes,yes
+gate voynich_b p < .01,fail,fail,same call,yes,yes
