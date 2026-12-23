@@ -1,0 +1,13 @@
+step,blind first reading,reviewed code's convention,code,effect of taking the blind reading instead
+"<~> drawing intrusion",word break,"deleted, so the two sides join",scripts/t130_133.py:17-19,8 observed counts fail; no deciding flip
+paragraph start,"<%> or new page; <$> ends","<%>, @ locus or new page; <$> ignored",scripts/t130_133.py:18,88 values move; no flip; all counts same
+"Rosettes page (fRos, $L=B, 11 paragraph loci)",included,left out by the page-id pattern,scripts/t130_133.py:13-15,"21 counts fail; deciding 167/176 (y->q, r->a, o->l, n->o counts and B subsample maximum)"
+same-rank pairs,from the first word; rank uncapped,from the second word; rank capped at 5 in the null,scripts/t327_oddity_screen2.py:27,23 values move; none deciding
+null sd,n-1,n,scripts/t325_oddity_screen.py,295 values move slightly; no flip
+self-pair repair,redraw the group,swap the offending item,scripts/t325_oddity_screen.py:90,"other random stream: odd calls near |z| = 4 and A subsample maximum flip (deciding 173/176)"
+self pair in line pairs,same line,same word (end -> next start may draw its own line),scripts/t325_oddity_screen.py:90,"B line-break MI z 0.32, not 0.86: fails against 0.8 (deciding 170/176)"
+words-per-line cap,none,14,scripts/t327_oddity_screen2.py,5 values move; none deciding
+"comma, [a:b], words with other marks, glyph units, length cap 7, last before second",as in plan.md,same,scripts/t130_133.py:19-20,none; all counts match
+"subsample draws, null and range",10 draws; nulls are the full shuffles read at the drawn positions,no committed code,,A maximum 10.3 against 17.0 (fails)
+conditional MI (F325 exploratory),MI within strata of the conditioning glyph; same shuffles,no committed code,,3 non-deciding values fail
+second number after the slash in F325 openings,compared with the null mean,no committed code,,4 non-deciding values fail
