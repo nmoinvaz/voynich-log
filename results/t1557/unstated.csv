@@ -1,0 +1,12 @@
+step,plan_guess,T343_code,code_line,effect
+pages kept,all pages,"only pages with $L=A or B (the T328 row says A and B pooled, so the plan missed it)","t328_gap_junction.py:16,27","guess gives ZL 456 pairs on 88 pages (not 452 on 87), IT2a 469 on 91; ZL gate passes, call undecided"
+apostrophe,removed,"kept, so the word fails [a-z]+ and is dropped","t328_gap_junction.py:22,26","guess gives ZL post z -1.69 (not -1.20), gate passes, call undecided; counts unchanged; IT2a unchanged"
+braces,run both kept and deleted,letters kept,t328_gap_junction.py:22,"deleted gives ZL 453 pairs, gate passes; IT2a unchanged"
+post-gap word,first gap must have a kept word before it,first gap that has a kept word before it,t328_gap_junction.py:24-26; t343_stem_columns.py:21,guess gives ZL 450 pairs (not 452); IT2a unchanged
+same-position index,upper index i and lower index j,lower index j for both lines,"t343_stem_columns.py:22,57-59","guess gives same-position median/95th -0.48/1.67 (not 0.77/2.66) on ZL, -0.71/0.77 (not 0.72/2.42) on IT2a; ZL gate passes"
+paragraph bound,<%> to <$>,"lower line has <%> or an @ locus, or upper line has <$>",t328_gap_junction.py:21; t343_stem_columns.py:19,no effect on ZL; IT2a margin 5th/median 3.33/4.87 by the guess (not 3.52/4.95)
+<~> and other tags,<~> breaks words,"tags removed, joining the words",t328_gap_junction.py:22,no effect
+lines with no kept word,stay in the sequence,"left out, so neighbors pair",t328_gap_junction.py:27,no effect
+margin draw,"without replacement, with it only if the page is short","without replacement up to pool size, rest with",t343_stem_columns.py:48,no effect (a page's margin pool is never smaller than its post-gap pairs)
+glyph unit,ch sh cth ckh cph cfh as one glyph,same (vx.glyphs),vx.py:74,none
+"O/E, sd, percentile, draw counts",mean of permuted counts; population sd; sorted[int(q*n)]; 200 and 200,same,t343_stem_columns.py:38-39; t328_gap_junction.py:85,none

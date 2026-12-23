@@ -1,0 +1,21 @@
+transcription,step_flipped,T343_convention,pairs,pages,post_z,post_OE,post_same_z,margin_z5,margin_z50,position_z50,position_z95,position_pairs,call
+ZL3b,none,T343's conventions,452,87,-1.20,0.605,-5.1,2.62,4.11,0.77,2.66,130,control-failed
+ZL3b,ab_pages,only pages whose header has $L=A or $L=B,456,88,-1.54,0.597,-5.3,2.76,3.85,0.77,2.66,130,undecided
+ZL3b,tag_join,"<~> and other tags are removed, which joins the words around them",452,87,-1.20,0.605,-5.1,2.62,4.11,0.77,2.66,130,control-failed
+ZL3b,apostrophe,"apostrophes stay, so a word holding one is dropped",452,87,-1.69,0.601,-5.1,2.73,4.21,0.59,2.53,130,undecided
+ZL3b,bridge,"a line with no kept word leaves the sequence, so its neighbors pair",452,87,-1.20,0.605,-5.1,2.62,4.11,0.77,2.66,130,control-failed
+ZL3b,locus_bounds,"paragraph bound: lower line has <%> or an @ locus, or upper line has <$>",452,87,-1.20,0.605,-5.1,2.62,4.11,0.77,2.66,130,control-failed
+ZL3b,any_gap,the post-gap word follows the first gap that has a kept word before it,450,87,-1.41,0.600,-5.5,2.50,3.79,0.77,2.66,130,control-failed
+ZL3b,lower_index,same-position takes the lower line's post-gap index in both lines,452,87,-1.20,0.605,-5.1,2.62,4.11,-0.48,1.67,125,undecided
+ZL3b,fill_draw,"margin draws without replacement up to the pool size, then with replacement",452,87,-1.20,0.605,-5.1,2.62,4.11,0.77,2.66,130,control-failed
+ZL3b,brace_delete,letters inside {...} are deleted (off in T343's code),453,87,-1.67,0.597,-5.9,2.60,3.85,0.39,2.30,130,undecided
+IT2a,none,T343's conventions,465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,ab_pages,only pages whose header has $L=A or $L=B,469,91,-2.73,0.606,-5.6,3.36,4.76,0.72,2.42,133,undecided
+IT2a,tag_join,"<~> and other tags are removed, which joins the words around them",465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,apostrophe,"apostrophes stay, so a word holding one is dropped",465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,bridge,"a line with no kept word leaves the sequence, so its neighbors pair",465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,locus_bounds,"paragraph bound: lower line has <%> or an @ locus, or upper line has <$>",465,90,-2.70,0.614,-5.1,3.33,4.87,0.72,2.42,133,undecided
+IT2a,any_gap,the post-gap word follows the first gap that has a kept word before it,465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,lower_index,same-position takes the lower line's post-gap index in both lines,465,90,-2.70,0.614,-5.1,3.52,4.95,-0.71,0.77,130,undecided
+IT2a,fill_draw,"margin draws without replacement up to the pool size, then with replacement",465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
+IT2a,brace_delete,letters inside {...} are deleted (off in T343's code),465,90,-2.70,0.614,-5.1,3.52,4.95,0.72,2.42,133,undecided
