@@ -21,12 +21,12 @@ This one was drawn on an M5 Pro with 48 GB and macOS 27.2.1.
 
 ## Numbers in the README and F848
 
-| Comparison | Reader | Detections (of 20, 16 needed) | Odds ratio | 95% interval | T756 | Replay |
-|---|---|---:|---:|---|---|---|
-| Older joins | FG2a | 12 | 42.176572 | 19.635762 to 146.317000 | matches | equal |
-| Older joins | CD2a | 4 | 86.398332 | 33.965254 to 499.273357 | matches | equal |
-| Length | ZL | 20 | 1.852730 | 1.486960 to 2.373011 | matches | equal |
-| Length | GC2a | 18 | 2.295347 | 1.873255 to 2.863413 | matches | equal |
+| Comparison | Reader | Detections (of 20, 16 needed) | Odds ratio | 95% interval | Matches T756 and F848 |
+|---|---|---:|---:|---|---|
+| Older joins | FG2a | 12 | 42.176572 | 19.635762 to 146.317000 | yes |
+| Older joins | CD2a | 4 | 86.398332 | 33.965254 to 499.273357 | yes |
+| Length | ZL | 20 | 1.852730 | 1.486960 to 2.373011 | yes |
+| Length | GC2a | 18 | 2.295347 | 1.873255 to 2.863413 | yes |
 
 | Other number | T756 | Replay |
 |---|---|---|
