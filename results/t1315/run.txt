@@ -1,0 +1,11 @@
+first-pass readings: 20 of 39 deciding checks fail: ZL A+B breaks; ZL A+B joined; ZL A+B null; ZL A breaks; ZL A joined; ZL A null; ZL A excess; ZL A z; ZL B breaks; ZL B joined; ZL B null; IT A+B breaks; IT A breaks; IT A null; IT A excess; IT A z; IT B breaks; F428 ZL joined; F428 ZL null; F428 A and B z, highest
+row     breaks count joined null   sd      excess  z     exact_null
+ZL A+B    3311    26 0.0079 0.0082 0.00140 -0.0003 -0.23 0.00809
+ZL A      1323     6 0.0045 0.0051 0.00191 -0.0006 -0.31 0.00512
+ZL B      1988    11 0.0055 0.0065 0.00169 -0.0010 -0.56 0.00648
+IT A+B    3277    19 0.0058 0.0062 0.00125 -0.0004 -0.33 0.00622
+IT A      1304     4 0.0031 0.0051 0.00179 -0.0020 -1.14 0.00520
+IT B      1973     5 0.0025 0.0046 0.00144 -0.0021 -1.44 0.00455
+deciding checks: 39/39 pass
+exploratory, fail without the rounding allowance: ZL A+B z; F428 ZL z
+exploratory, ZL A+B z with the exact null mean: -0.170

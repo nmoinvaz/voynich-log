@@ -1,0 +1,13 @@
+step,unstated,reviewed code,other reading,largest change,rows with breaks changed,values failing
+1,"Words with ?, @NNN; or an apostrophe","dropped from the line, so the next legible word becomes the line end",word kept; break not counted,breaks 50; joined 0.0004; null 0.0005; z 0.23,6,25
+2,Paragraph line with no legible word,"removed, so the lines around it form a break",kept; no break across it,breaks 1; joined 0.0000; null 0.0001; z 0.09,2,2
+3,What starts a paragraph,<%> or an @ locus marker,<%> only,breaks 2; joined 0.0000; null 0.0001; z 0.06,4,6
+4,Lines the null draws from,every non-paragraph-first line of the page but the true next one,only second lines of counted breaks,breaks 0; joined 0.0000; null 0.0000; z 0.00,0,0
+5,Whether the true next line can be drawn,"no, unless it is the only one",yes,breaks 0; joined 0.0000; null 0.0001; z 0.12,0,0
+6,Unit of a word,glyphs (cth ckh cph cfh ch sh single),EVA letters,breaks 0; joined 0.0000; null 0.0001; z 0.04,0,0
+7,Pages the mid-line vocabulary comes from,the row's own section,all A and B pages,breaks 0; joined 0.0035; null 0.0025; z 1.35,0,18
+8,Standard deviation of the draws,population,sample,breaks 0; joined 0.0000; null 0.0000; z 0.00,0,0
+9,Page names read,f<number><r|v>[digit] only,any f page,breaks 7; joined 0.0000; null 0.0001; z 0.08,2,4
+10,Comma (uncertain space),separates words,ignored,breaks 0; joined 0.0045; null 0.0046; z 0.98,0,15
+11,Alternative readings [a:b],first,second,breaks 0; joined 0.0008; null 0.0003; z 0.27,0,7
+12,Drawing gap <->,separates words,ignored,breaks 0; joined 0.0024; null 0.0027; z 0.72,0,30

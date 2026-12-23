@@ -1,0 +1,42 @@
+name,t404,recount,tolerance,deciding,pass,where,exploratory_within_3se_without_rounding
+ZL A+B breaks,3311,3311,0,yes,pass,results/t404/t404.md:9,
+ZL A+B joined,0.0079,0.00785261,0,yes,pass,results/t404/t404.md:9,
+ZL A+B null,0.0081,0.00817185,0.00018317,yes,pass,results/t404/t404.md:9,yes
+ZL A+B excess,-0.0002,-0.000319239,0.00018317,yes,pass,results/t404/t404.md:9,yes
+ZL A+B z,-0.1,-0.227421,0.146087,yes,pass,results/t404/t404.md:9,no
+ZL A breaks,1323,1323,0,yes,pass,results/t404/t404.md:10,
+ZL A joined,0.0045,0.00453515,0,yes,pass,results/t404/t404.md:10,
+ZL A null,0.0051,0.00513454,0.000230812,yes,pass,results/t404/t404.md:10,yes
+ZL A excess,-0.0006,-0.000599395,0.000230812,yes,pass,results/t404/t404.md:10,yes
+ZL A z,-0.3,-0.314491,0.147186,yes,pass,results/t404/t404.md:10,yes
+ZL B breaks,1988,1988,0,yes,pass,results/t404/t404.md:11,
+ZL B joined,0.0055,0.0055332,0,yes,pass,results/t404/t404.md:11,
+ZL B null,0.0065,0.00648742,0.000210786,yes,pass,results/t404/t404.md:11,yes
+ZL B excess,-0.001,-0.000954225,0.000210786,yes,pass,results/t404/t404.md:11,yes
+ZL B z,-0.6,-0.56302,0.15211,yes,pass,results/t404/t404.md:11,yes
+IT A+B breaks,3277,3277,0,yes,pass,results/t404/t404.md:12,
+IT A+B joined,0.0058,0.00579799,0,yes,pass,results/t404/t404.md:12,
+IT A+B null,0.0063,0.00620659,0.000168156,yes,pass,results/t404/t404.md:12,yes
+IT A+B excess,-0.0005,-0.000408605,0.000168156,yes,pass,results/t404/t404.md:12,yes
+IT A+B z,-0.4,-0.328071,0.147388,yes,pass,results/t404/t404.md:12,yes
+IT A breaks,1304,1304,0,yes,pass,results/t404/t404.md:13,
+IT A joined,0.0031,0.00306748,0,yes,pass,results/t404/t404.md:13,
+IT A null,0.0052,0.00511426,0.000219738,yes,pass,results/t404/t404.md:13,yes
+IT A excess,-0.0022,-0.00204678,0.000219738,yes,pass,results/t404/t404.md:13,yes
+IT A z,-1.2,-1.14396,0.17202,yes,pass,results/t404/t404.md:13,yes
+IT B breaks,1973,1973,0,yes,pass,results/t404/t404.md:14,
+IT B joined,0.0025,0.00253421,0,yes,pass,results/t404/t404.md:14,
+IT B null,0.0046,0.00460162,0.000186448,yes,pass,results/t404/t404.md:14,yes
+IT B excess,-0.0021,-0.00206741,0.000186448,yes,pass,results/t404/t404.md:14,yes
+IT B z,-1.5,-1.43741,0.185269,yes,pass,results/t404/t404.md:14,yes
+F428 ZL z,-0.1,-0.227421,0.146087,yes,pass,findings.csv:429,no
+F428 IT z,-0.4,-0.328071,0.147388,yes,pass,findings.csv:429,yes
+F428 ZL joined,0.0079,0.00785261,0,yes,pass,findings.csv:429,
+F428 ZL null,0.0081,0.00817185,0.00018317,yes,pass,findings.csv:429,yes
+F428 IT joined,0.0058,0.00579799,0,yes,pass,findings.csv:429,
+F428 IT null,0.0063,0.00620659,0.000168156,yes,pass,findings.csv:429,yes
+"F428 A and B z, highest",-0.3,-0.314491,0.147186,yes,pass,findings.csv:429,yes
+"F428 A and B z, lowest",-1.5,-1.43741,0.185269,yes,pass,findings.csv:429,yes
+verdict: no split words (z < 2 in ZL and IT2a),yes,yes,0,yes,pass,results/t404/t404.md:16,
+Latin plain row,,,,no,not run (out of scope),results/t404/t404.md:7,
+Latin 10% split row,,,,no,not run (out of scope),results/t404/t404.md:8,
