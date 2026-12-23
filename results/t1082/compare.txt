@@ -1,0 +1,36 @@
+| Number | Logged | Replayed | Match |
+|---|---|---|---|
+| t551.json values differing | 0 of 668 | 0 of 668 | yes |
+| t551.md | committed | committed | yes |
+| controls.md | committed | committed | yes |
+| t551.svg lines differing beyond the host line | 0 | 0 | yes |
+| t551.log lines, order aside | 99 lines, sha256 99cf89c27698 | 99 lines, sha256 99cf89c27698 | yes |
+| text and layout files on main | 4 files | 4 files | yes |
+| text and layout files at acc3afc | 50 files | 50 files | yes |
+| set of text file names at acc3afc | 50 | 50 | yes |
+| F628 verdict | refuted | refuted | yes |
+| F628 chosen h | 0.3 | 0.3 | yes |
+| F628 types per 10k, Latin / Italian / Voynich | 3,195 / 3,104 / 2,966 | 3,195 / 3,104 / 2,966 | yes |
+| F628 types in band, verdict seeds | 10/10 | 10/10 | yes |
+| F628 edge / R missed, seeds of 10 | 1 / 1 | 1 / 1 | yes |
+| F628 Italian near median / Voynich | +33.2% / +24.9% | +33.2% / +24.9% | yes |
+| F628 near in band, Latin / Italian | 4/5 / 0/5 | 4/5 / 0/5 | yes |
+| F628 median misses, Latin / Italian | 2 / 2 | 2 / 2 | yes |
+| F628 halves missed | 9/10 | 9/10 | yes |
+| F628 split share, medians / Voynich | 16-18% vs 33.2% | 16-18% vs 33.2% | yes |
+| F628 A fit h .1-.4, near | -1.1% / +17.6% / +23.2% / +43.8% | -1.1% / +17.6% / +23.2% / +43.8% | yes |
+| F628 A fit h .1-.4, types | 3,023 / 3,157 / 3,257 / 3,364 | 3,023 / 3,157 / 3,257 / 3,364 | yes |
+| F628 misses per seed 720-724, Latin | 1,2,3,1,3 | 1,2,3,1,3 | yes |
+| F628 misses per seed 720-724, Italian | 2,3,3,2,2 | 2,3,3,2,2 | yes |
+| F628 lowest reader | >= 99.25% | >= 99.25% | yes |
+| F628 h .4 = T535 A seed 610 (lines, layout) | [True, True] | [True, True] | yes |
+| F628 planted h .25 recovered | 0.2 | 0.2 | yes |
+| F628 Latin seed 720 misses | ['reset'] | ['reset'] | yes |
+| F628 T545 types / edge / R missed, of 10 (committed t545.json) | 10 / 7 / 7 | 10 / 7 / 7 | yes |
+| Reading: T545 median misses, Latin / Italian | 4 / 4 | 4 / 4 | yes |
+| Reading: T535 A arm halves missed (committed t535.json) | 4/5 | 4/5 | yes |
+| Reading: Latin near median | +20.2% | +20.2% | yes |
+| Reading: split share medians, Latin / Italian | 16.2% / 18.0% | 16.2% / 18.0% | yes |
+| Reading: h .4 near range over fit seeds | +25% to +45% | +25% to +45% | yes |
+| F628 run-together rate, T551 | 0.08 | 0.08 | yes |
+differ: none
