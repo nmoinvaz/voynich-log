@@ -50,7 +50,7 @@ A rerun matched `blind.json` byte for byte.
 * `results/t330.md:14`: "100% of same-glyph pairs within two edits swapped apart" is not all of them.
   Pairs with no donor stay, and swaps make new close pairs. Over 20 plant seeds, 20 to 27 close
   pairs remain, against 88 before (`plant_left.csv`, exploratory).
-* `results/t330.md:16` ("full planted guard") and `findings.csv:340` ("A full look-alike guard would
+* `results/t330.md:22` ("full planted guard") and `findings.csv:340` ("A full look-alike guard would
   have shown") carry the same overstatement. A truly complete guard was not planted. The verdict
   does not change: the partial plant already gives z above 3.
 * `results/t330.md:13`: the 50% plant's z 1.5 is one plant draw. The mean of 20 is 2.26 (sd 0.42),
