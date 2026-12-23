@@ -1,0 +1,12 @@
+check,mutation,result,cases
+units_fg_compounds,none,pass,0
+paragraph_boundaries,none,pass,0
+expectation_literal,none,pass,0
+expectation_enumeration,none,pass,0
+swaps,none,pass,0
+swaps,first,fails as required,1
+swaps,second,fails as required,1
+swaps,last,fails as required,1
+units_fg_compounds,compound,fails as required,4
+paragraph_boundaries,flag,fails as required,1
+expectation_literal,pair,fails as required,3
