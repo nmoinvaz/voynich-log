@@ -1,0 +1,24 @@
+hand 1 | Herbal A: 19 pages, 6 quires | Pharmaceutical: 15 pages, 2 quires | UNDECIDED
+hand 2 | Herbal B: 16 pages, 4 quires | Biological: 19 pages, 1 quires | UNDECIDED
+
+hand 1, non-deciding (the whole-contrast reading of the 3-quire condition)
+  Herbal A recall 15 of 19 0.7895
+  Pharmaceutical recall 12 of 15 0.8000
+  balanced accuracy 0.7947 (bar 0.70)
+  p 0.0010 (bar .01), 0 of 1000 shuffles at or above
+  shuffles: mean 0.4917, median 0.4965, 95th 0.6614, 99th 0.7281, max 0.7684
+
+five sections, all hands, non-deciding
+  Biological recall 0 of 19 0.0000
+  Herbal A recall 13 of 19 0.6842
+  Herbal B recall 8 of 20 0.4000
+  Pharmaceutical recall 13 of 15 0.8667
+  Recipes recall 0 of 25 0.0000
+  Herbal A predicted as {'Herbal A': 13, 'Herbal B': 2, 'Pharmaceutical': 4}
+  Herbal B predicted as {'Biological': 1, 'Herbal B': 8, 'Pharmaceutical': 1, 'Recipes': 10}
+  Recipes predicted as {'Biological': 2, 'Herbal B': 23}
+  Biological predicted as {'Herbal B': 3, 'Recipes': 16}
+  Pharmaceutical predicted as {'Herbal A': 1, 'Pharmaceutical': 13, 'Recipes': 1}
+  accuracy 34 of 98 0.3469, balanced 0.3902
+  reachable at most 79 of 98 0.8061
+  largest section alone 25 of 98 0.2551
