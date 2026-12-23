@@ -200,6 +200,61 @@ def toy(mutate):
     return checks
 
 
+def run(verify):
+    path = Path(os.environ['DATA']) / 'ivtff/ZL3b-n.txt'
+    pages = read(path.read_text(encoding='latin1').splitlines())
+    x, var, cells, pairs = prepare(pages)
+    real = [contrast(lo, up, x) for lo, up, _ in pairs]
+    indices = [i for _, used in real for i in used]
+    earlier = [i for i in indices if x[i-1] is not None]
+    rows = [('check', 'target', 'actual', 'tolerance', 'pass')]
+
+    def compare(name, goal, value, tolerance):
+        rows.append((name, goal, value, tolerance, abs(value-goal) <= tolerance))
+
+    compare('lower words', 10237, len(indices), 0)
+    draws = uniforms('neighbor')
+    controls = []
+    for _ in range(DRAWS):
+        jitter = [next(draws) if v is not None else None for v in x]
+        shuffled = x[:]
+        for cell in cells:
+            for target, source in zip(sorted(cell, key=jitter.__getitem__), cell):
+                shuffled[target] = x[source]
+        controls.append(left(earlier, shuffled))
+    observed = left(earlier, x)
+    tie, p = excess(observed, controls, var)
+    compare('left', .124, tie, .0005)
+    compare('left p', .001, p, .0005)
+    ok = tie >= .06 and p <= .05
+    compare('left prerequisite', True, ok, 0)
+    if not ok:
+        emit('checks', rows, verify)
+        return
+    pool = []
+    for lo, _, others in pairs:
+        pool.append([(s, len(words)) for s, words in
+                     (contrast(lo, alt, x) for alt in others)])
+    draws = uniforms('exchange')
+    nulls = []
+    for _ in range(DRAWS):
+        score, n = 0., 0
+        for choices in pool:
+            add, count = choices[int(next(draws)*len(choices))]
+            score += add
+            n += count
+        nulls.append(score/n/var)
+    raw = sum(s for s, _ in real)/len(indices)/var
+    w, tail = excess(raw, nulls, 1.)
+    compare('W', -.005, w, .0005)
+    compare('W p', .68, tail, .005)
+    compare('refuted by original rule', True, w < .025 and tail > .05, 0)
+    print('pages lines left pairs variance', len(pages), len(pairs), len(earlier), var)
+    print('raw and null means', observed/var, fmean(controls)/var, raw, fmean(nulls))
+    emit('checks', rows, verify)
+    print('supported')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--toy', action='store_true')
@@ -207,3 +262,5 @@ if __name__ == '__main__':
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
     emit('toy', toy(args.mutate), args.verify or not args.toy)
+    if not args.toy:
+        run(args.verify)
