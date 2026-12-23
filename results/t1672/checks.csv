@@ -1,0 +1,106 @@
+name,T1663,recount,tolerance,pass,deciding,where
+headline mean z2,3.54,3.54,exact,yes,yes,results/t1663/README.md:5
+forecast above q99,1000 of 1000,1000 of 1000,4.497 copies,yes,yes,results/t1663/README.md:16
+control above q99,20 of 20,20 of 20,4.357 copies,yes,yes,results/t1663/README.md:17
+p of mean z2,.0001,0.00010,0.00045,yes,yes,results/t1663/README.md:18
+permutations at or above observed,0,0,exact,yes,no,results/t1663/README.md:18
+cells,311,311,exact,yes,yes,results/t1663/README.md:22
+pages,148,148,exact,yes,yes,results/t1663/README.md:22
+mean z2,3.544,3.544,exact,yes,yes,results/t1663/README.md:22
+null median,0.998,0.9992,0.00608,yes,yes,results/t1663/README.md:23
+null q99,1.192,1.1925,0.02164,yes,yes,results/t1663/README.md:23
+null largest,1.312,1.3254,0.13030,yes,yes,results/t1663/README.md:23
+forecast lowest,1.805,1.7865,0.28266,yes,yes,results/t1663/README.md:24
+forecast median,2.257,2.2714,0.03332,yes,yes,results/t1663/README.md:24
+forecast highest,2.827,2.8316,0.35897,yes,yes,results/t1663/README.md:24
+control lowest,2.001,2.0667,0.43696,yes,yes,results/t1663/README.md:25
+control highest,2.464,2.5192,0.47874,yes,yes,results/t1663/README.md:25
+manuscript above every planted copy,true,true,exact,yes,no,results/t1663/README.md:27
+all IT2a cells,311,311,exact,yes,no,results/t1663/README.md:36
+all IT2a mean z2,3.54,3.54,exact,yes,no,results/t1663/README.md:36
+all IT2a null q99,1.19,1.193,0.02614,yes,no,results/t1663/README.md:36
+all GC2a mean z2,3.57,3.57,exact,yes,no,results/t1663/README.md:36
+all IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+all GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+ch/sh IT2a cells,132,132,exact,yes,no,results/t1663/README.md:37
+ch/sh IT2a mean z2,2.42,2.42,exact,yes,no,results/t1663/README.md:37
+ch/sh IT2a null q99,1.31,1.297,0.03549,yes,no,results/t1663/README.md:37
+ch/sh GC2a mean z2,2.56,2.56,exact,yes,no,results/t1663/README.md:37
+ch/sh IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+ch/sh GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+o/qo IT2a cells,89,89,exact,yes,no,results/t1663/README.md:38
+o/qo IT2a mean z2,5.48,5.48,exact,yes,no,results/t1663/README.md:38
+o/qo IT2a null q99,1.38,1.384,0.04080,yes,no,results/t1663/README.md:38
+o/qo GC2a mean z2,5.25,5.25,exact,yes,no,results/t1663/README.md:38
+o/qo IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+o/qo GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+t/k IT2a cells,90,90,exact,yes,no,results/t1663/README.md:39
+t/k IT2a mean z2,3.28,3.28,exact,yes,no,results/t1663/README.md:39
+t/k IT2a null q99,1.39,1.377,0.04326,yes,no,results/t1663/README.md:39
+t/k GC2a mean z2,3.34,3.34,exact,yes,no,results/t1663/README.md:39
+t/k IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+t/k GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+Currier A IT2a cells,88,88,exact,yes,no,results/t1663/README.md:40
+Currier A IT2a mean z2,1.84,1.84,exact,yes,no,results/t1663/README.md:40
+Currier A IT2a null q99,1.37,1.375,0.04550,yes,no,results/t1663/README.md:40
+Currier A GC2a mean z2,1.77,1.77,exact,yes,no,results/t1663/README.md:40
+Currier A IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+Currier A GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+Currier B IT2a cells,223,223,exact,yes,no,results/t1663/README.md:41
+Currier B IT2a mean z2,4.22,4.22,exact,yes,no,results/t1663/README.md:41
+Currier B IT2a null q99,1.23,1.233,0.02816,yes,no,results/t1663/README.md:41
+Currier B GC2a mean z2,4.33,4.33,exact,yes,no,results/t1663/README.md:41
+Currier B IT2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+Currier B GC2a p,.0001,0.00010,0.00045,yes,no,results/t1663/README.md:32
+GC2a cells,321,321,exact,yes,no,results/t1663/README.md:43
+GC2a forecast above q99,1000 of 1000,1000 of 1000,4.497 copies,yes,no,results/t1663/README.md:43
+GC2a control above q99,20 of 20,20 of 20,4.357 copies,yes,no,results/t1663/README.md:43
+"section and hand, all IT2a cells",233,233,exact,yes,no,results/t1663/README.md:51
+"section and hand, all IT2a mean z2",2.85,2.85,exact,yes,yes,results/t1663/README.md:51
+"section and hand, all GC2a mean z2",2.94,2.94,exact,yes,no,results/t1663/README.md:51
+"section and hand, all IT2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:51
+"section and hand, all GC2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:51
+"section and hand, ch/sh IT2a cells",116,116,exact,yes,no,results/t1663/README.md:52
+"section and hand, ch/sh IT2a mean z2",2.02,2.02,exact,yes,no,results/t1663/README.md:52
+"section and hand, ch/sh GC2a mean z2",2.17,2.17,exact,yes,no,results/t1663/README.md:52
+"section and hand, ch/sh IT2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:52
+"section and hand, ch/sh GC2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:52
+"section and hand, o/qo IT2a cells",59,59,exact,yes,no,results/t1663/README.md:53
+"section and hand, o/qo IT2a mean z2",4.33,4.33,exact,yes,no,results/t1663/README.md:53
+"section and hand, o/qo GC2a mean z2",4.47,4.47,exact,yes,no,results/t1663/README.md:53
+"section and hand, o/qo IT2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:53
+"section and hand, o/qo GC2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:53
+"section and hand, t/k IT2a cells",58,58,exact,yes,no,results/t1663/README.md:54
+"section and hand, t/k IT2a mean z2",3.00,3.00,exact,yes,no,results/t1663/README.md:54
+"section and hand, t/k GC2a mean z2",2.78,2.78,exact,yes,no,results/t1663/README.md:54
+"section and hand, t/k IT2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:54
+"section and hand, t/k GC2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:54
+"section and hand, Currier A IT2a cells",73,73,exact,yes,no,results/t1663/README.md:55
+"section and hand, Currier A IT2a mean z2",1.56,1.56,exact,yes,no,results/t1663/README.md:55
+"section and hand, Currier A GC2a mean z2",1.67,1.67,exact,yes,no,results/t1663/README.md:55
+"section and hand, Currier A IT2a p",.001,0.00110,0.00224,yes,no,results/t1663/README.md:55
+"section and hand, Currier A GC2a p",.0004,0.00010,0.00085,yes,no,results/t1663/README.md:55
+"section and hand, Currier B IT2a cells",160,160,exact,yes,no,results/t1663/README.md:56
+"section and hand, Currier B IT2a mean z2",3.44,3.44,exact,yes,no,results/t1663/README.md:56
+"section and hand, Currier B GC2a mean z2",3.48,3.48,exact,yes,no,results/t1663/README.md:56
+"section and hand, Currier B IT2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:56
+"section and hand, Currier B GC2a p",.0001,0.00010,0.00045,yes,no,results/t1663/README.md:56
+T1632 vowel pages (plan and script),182,182,exact,yes,no,results/t1663/README.md:65
+"Spearman pages, IT2a",126,126,exact,yes,no,results/t1663/README.md:69
+"Spearman z against e share, IT2a",0.12,0.12,exact,yes,no,results/t1663/README.md:69
+"Spearman abs z against distance, IT2a",-0.22,-0.22,exact,yes,no,results/t1663/README.md:69
+"Spearman pages, GC2a",129,129,exact,yes,no,results/t1663/README.md:70
+"Spearman z against e share, GC2a",0.08,0.08,exact,yes,no,results/t1663/README.md:70
+"Spearman abs z against distance, GC2a",-0.24,-0.24,exact,yes,no,results/t1663/README.md:70
+IT2a mid-line twin tokens,9642,9642,exact,yes,no,results/t1663/README.md:83
+IT2a tokens in two pairs,4450,4450,exact,yes,no,results/t1663/README.md:83
+tokens shared between per-pair values,0,4450,exact,no,no,results/t1663/README.md:84
+each pair above its largest permutation,true,true,exact,yes,no,results/t1663/README.md:85
+IT2a cell keys (score JSON),311,311,exact,yes,yes,results/t1663/README.md:22
+IT2a largest cell z difference (score JSON),0,0.0e+00,1e-12,yes,yes,results/t1663/README.md:22
+IT2a cell token counts and V (cells JSON),311,311,exact,yes,yes,results/t1663/README.md:22
+GC2a cell keys (score JSON),321,321,exact,yes,no,results/t1663/README.md:22
+GC2a largest cell z difference (score JSON),0,0.0e+00,1e-12,yes,no,results/t1663/README.md:22
+GC2a cell token counts and V (cells JSON),321,321,exact,yes,no,results/t1663/README.md:22
+both IT2a gates pass,true,true,exact,yes,yes,results/t1663/README.md:16
+call,supported,supported,exact,yes,yes,results/t1663/README.md:18
