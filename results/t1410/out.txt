@@ -1,0 +1,26 @@
+name,T084/T085,recount,tolerance,deciding,pass,committed_loader,committed_pass,source
+report tokens A,11232,11232,exact,yes,yes,11194,no,results/t084_085.md:3
+report zipf A,-1.037,-1.037169,rounds to 3 places,yes,yes,-1.034235,no,results/t084_085.md:3
+F082 zipf A,-1.04,-1.037169,rounds to 2 places,yes,yes,-1.034235,no,findings.csv:83
+report heaps A,0.725,0.724842,rounds to 3 places,yes,yes,0.733272,no,results/t084_085.md:3
+F083 heaps A,0.73,0.724842,rounds to 2 places,yes,no,0.733272,yes,findings.csv:84
+report tokens B,23039,23039,exact,yes,yes,22996,no,results/t084_085.md:4
+report zipf B,-1.216,-1.216224,rounds to 3 places,yes,yes,-1.218628,no,results/t084_085.md:4
+F082 zipf B,-1.22,-1.216224,rounds to 2 places,yes,yes,-1.218628,yes,findings.csv:83
+report heaps B,0.677,0.677238,rounds to 3 places,yes,yes,0.678893,no,results/t084_085.md:4
+F083 heaps B,0.68,0.677238,rounds to 2 places,yes,yes,0.678893,yes,findings.csv:84
+call zipf A,language=True generator=False,language=True generator=False,exact,yes,yes,language=True generator=False,yes,results/t084_085.md:11
+call zipf B,language=True generator=False,language=True generator=False,exact,yes,yes,language=True generator=False,yes,results/t084_085.md:12
+call heaps A,language=True generator=False,language=True generator=False,exact,yes,yes,language=True generator=False,yes,results/t084_085.md:13
+call heaps B,language=True generator=False,language=True generator=False,exact,yes,yes,language=True generator=False,yes,results/t084_085.md:14
+Timm tokens,10832,,out of scope,no,not checked,,,results/t084_085.md
+Timm zipf,-0.990,,out of scope,no,not checked,,,results/t084_085.md
+Timm heaps,0.803,,out of scope,no,not checked,,,results/t084_085.md
+language zipf range,-1.329 to -0.888,,out of scope,no,not checked,,,results/t084_085.md
+language heaps range,0.582 to 0.814,,out of scope,no,not checked,,,results/t084_085.md
+language rows tokens,30000,,out of scope,no,not checked,,,results/t084_085.md
+Latin zipf / heaps,-0.909 / 0.814,,out of scope,no,not checked,,,results/t084_085.md
+Italian zipf / heaps,-1.165 / 0.752,,out of scope,no,not checked,,,results/t084_085.md
+German zipf / heaps,-1.166 / 0.714,,out of scope,no,not checked,,,results/t084_085.md
+Finnish zipf / heaps,-0.888 / 0.808,,out of scope,no,not checked,,,results/t084_085.md
+Vietnamese zipf / heaps,-1.329 / 0.582,,out of scope,no,not checked,,,results/t084_085.md

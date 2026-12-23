@@ -1,0 +1,10 @@
+step,reviewed_code_convention,blind_first_pass,effect_of_blind_choice_alone_logged_loader
+brace letters,"logged-era reading deletes {...} with letters; committed vx.py:37 keeps them",keeps them; deletion as a variant,"A 11,194 tokens, -1.034235, .733272; B 22,996, -1.218628, .678893"
+locus types,paragraph loci only (vx.py:33),all loci,"A 11,500, -1.031444, .734500; B 23,412, -1.205380, .679838"
+page names,"only f<number><r|v> pages (vx.py:33), so Rosettes text is dropped",all pages with $L,"B 23,076, -1.216224, .677588; A unchanged"
+word filter,only words of a-z (vx.py:38),drops words holding ?,"A 11,285, -1.036160, .726672; B 23,082, -1.214676, .678230"
+<~>,removed so both sides join (vx.py:37),splits words,"B 23,045, -1.215360, .678606; A unchanged"
+Heaps sample points,"every 500 tokens from 1,000 (t084_085_zipf_heaps.py:20)","every 1,000","A .724143; B .678232"
+Heaps end point,"last multiple of 500 up to the stream length, at most 20,000 (t084_085_zipf_heaps.py:18-20)",same rule with step 1000,"A ends at 11,000, not 20,000"
+10k sample,"first 10,000 tokens in file order (t084_085_zipf_heaps.py:13)",same,none
+Zipf ranks,"10 to 1,000 inclusive (t084_085_zipf_heaps.py:13-15)",same,none
