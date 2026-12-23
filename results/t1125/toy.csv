@@ -1,0 +1,14 @@
+case,expected,actual,pass
+diagram frame,"['f1r', 'fRos', 'f2v', 'f3v']","['f1r', 'fRos', 'f2v', 'f3v']",True
+"restart, non-L break, ignored locator","[2, 1, 2]","[2, 1, 2]",True
+unlabeled,[],[],True
+ten,"(1, 0)","(1, 0)",True
+four sizes in any order,"(0, 1)","(0, 1)",True
+exhaustive n through 12,[],[],True
+two tens,"{0: 18, 2: 1}","{0: 18, 2: 1}",True
+convolution,"{0: 64, 1: 32, 2: 4}","{2: 4, 1: 32, 0: 64}",True
+moments and tail,"(Fraction(2, 5), Fraction(8, 25), Fraction(9, 25))","(Fraction(2, 5), Fraction(8, 25), Fraction(9, 25))",True
+zero threshold,1,1,True
+binomial,"(1, 9)","(1, 9)",True
+certain,"(10000, 10000)","(10000, 10000)",True
+plus one,"['0.0001', '0.0002', '1.0000']","['0.0001', '0.0002', '1.0000']",True
