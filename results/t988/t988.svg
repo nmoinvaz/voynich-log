@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="416" viewBox="0 0 820 416" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="820" height="416" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">No entry-like order of common words inside Voynich paragraphs</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">R is the mean squared lean of each common word. A tick marks the value a planted lean rarely falls below.</text>
+<line x1="199.6" y1="84.0" x2="199.6" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="199.6" y="337.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="323.6" y1="84.0" x2="323.6" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="323.6" y="337.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.5</text>
+<line x1="447.7" y1="84.0" x2="447.7" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="447.7" y="337.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2.0</text>
+<line x1="571.7" y1="84.0" x2="571.7" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="571.7" y="337.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">2.5</text>
+<line x1="695.7" y1="84.0" x2="695.7" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="695.7" y="337.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3.0</text>
+<line x1="150.0" y1="322.0" x2="750.0" y2="322.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="326.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="274.4" x2="750.0" y2="274.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="278.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="226.8" x2="750.0" y2="226.8" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="230.8" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="179.2" x2="750.0" y2="179.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="183.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="131.6" x2="750.0" y2="131.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="135.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="84.0" x2="750.0" y2="84.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="144.0" y="88.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="150.0" y1="322.0" x2="750.0" y2="322.0" stroke="#52514e" stroke-width="1"/>
+<line x1="150.0" y1="84.0" x2="150.0" y2="322.0" stroke="#52514e" stroke-width="1"/>
+<text x="450.0" y="356.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">R (lean within the paragraph; 1 is chance)</text>
+<g opacity="0.35"><line x1="150.0" y1="366.0" x2="208.0" y2="366.0" stroke="#52514e" stroke-width="2"/><polygon points="214.0,366.0 205.0,370.0 205.0,362.0" fill="#52514e"/><text x="182.0" y="359.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(0.0 182.0 366.0)">stronger lean</text></g>
+<line x1="199.6" y1="84" x2="199.6" y2="322" stroke="#52514e"/>
+<text x="202.6" y="80.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">chance</text>
+<text x="140.0" y="105.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">Voynich ZL3b</text>
+<circle cx="229.7" cy="101.0" r="5.5" fill="#2a78d6" opacity="1"><title>Voynich ZL3b: R 1.1213</title></circle>
+<text x="229.7" y="92.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.121</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="112.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="140.0" y="139.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">ZL3b with plant</text>
+<circle cx="336.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5502</title></circle>
+<circle cx="290.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3648</title></circle>
+<circle cx="344.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5836</title></circle>
+<circle cx="358.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6384</title></circle>
+<circle cx="337.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5569</title></circle>
+<circle cx="322.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4947</title></circle>
+<circle cx="313.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4596</title></circle>
+<circle cx="301.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4107</title></circle>
+<circle cx="281.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3308</title></circle>
+<circle cx="335.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5488</title></circle>
+<circle cx="303.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4190</title></circle>
+<circle cx="249.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2001</title></circle>
+<circle cx="249.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2017</title></circle>
+<circle cx="304.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4209</title></circle>
+<circle cx="330.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5277</title></circle>
+<circle cx="349.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6035</title></circle>
+<circle cx="321.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4921</title></circle>
+<circle cx="363.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6585</title></circle>
+<circle cx="274.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3022</title></circle>
+<circle cx="311.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4493</title></circle>
+<circle cx="292.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3745</title></circle>
+<circle cx="295.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3853</title></circle>
+<circle cx="261.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2513</title></circle>
+<circle cx="349.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6060</title></circle>
+<circle cx="304.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4216</title></circle>
+<circle cx="288.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3581</title></circle>
+<circle cx="338.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5600</title></circle>
+<circle cx="284.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3413</title></circle>
+<circle cx="334.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5437</title></circle>
+<circle cx="315.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4667</title></circle>
+<circle cx="230.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1247</title></circle>
+<circle cx="293.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3789</title></circle>
+<circle cx="289.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3608</title></circle>
+<circle cx="356.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6305</title></circle>
+<circle cx="314.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4643</title></circle>
+<circle cx="254.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2215</title></circle>
+<circle cx="303.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4201</title></circle>
+<circle cx="329.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5253</title></circle>
+<circle cx="274.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3007</title></circle>
+<circle cx="355.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6270</title></circle>
+<circle cx="319.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4840</title></circle>
+<circle cx="299.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4043</title></circle>
+<circle cx="298.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3988</title></circle>
+<circle cx="313.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4585</title></circle>
+<circle cx="324.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5027</title></circle>
+<circle cx="308.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4374</title></circle>
+<circle cx="328.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5192</title></circle>
+<circle cx="288.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3575</title></circle>
+<circle cx="276.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3114</title></circle>
+<circle cx="312.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4530</title></circle>
+<circle cx="278.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3192</title></circle>
+<circle cx="270.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2860</title></circle>
+<circle cx="275.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3069</title></circle>
+<circle cx="320.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4883</title></circle>
+<circle cx="306.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4319</title></circle>
+<circle cx="290.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3668</title></circle>
+<circle cx="268.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2765</title></circle>
+<circle cx="290.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3656</title></circle>
+<circle cx="342.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5778</title></circle>
+<circle cx="324.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5046</title></circle>
+<circle cx="302.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4155</title></circle>
+<circle cx="245.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1857</title></circle>
+<circle cx="350.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6075</title></circle>
+<circle cx="309.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4434</title></circle>
+<circle cx="379.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.7254</title></circle>
+<circle cx="276.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3103</title></circle>
+<circle cx="273.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2960</title></circle>
+<circle cx="322.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4942</title></circle>
+<circle cx="311.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4506</title></circle>
+<circle cx="269.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2811</title></circle>
+<circle cx="311.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4495</title></circle>
+<circle cx="305.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4263</title></circle>
+<circle cx="318.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4792</title></circle>
+<circle cx="302.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4139</title></circle>
+<circle cx="273.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2972</title></circle>
+<circle cx="280.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3243</title></circle>
+<circle cx="307.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4331</title></circle>
+<circle cx="241.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1695</title></circle>
+<circle cx="304.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4211</title></circle>
+<circle cx="305.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4257</title></circle>
+<circle cx="301.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4105</title></circle>
+<circle cx="313.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4584</title></circle>
+<circle cx="344.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5845</title></circle>
+<circle cx="315.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4672</title></circle>
+<circle cx="224.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1003</title></circle>
+<circle cx="287.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3548</title></circle>
+<circle cx="289.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3633</title></circle>
+<circle cx="293.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3791</title></circle>
+<circle cx="294.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3810</title></circle>
+<circle cx="291.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3696</title></circle>
+<circle cx="333.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5407</title></circle>
+<circle cx="288.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3563</title></circle>
+<circle cx="308.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4404</title></circle>
+<circle cx="258.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2387</title></circle>
+<circle cx="319.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4840</title></circle>
+<circle cx="283.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3394</title></circle>
+<circle cx="270.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2873</title></circle>
+<circle cx="322.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4952</title></circle>
+<circle cx="283.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3368</title></circle>
+<circle cx="251.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2099</title></circle>
+<circle cx="324.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5021</title></circle>
+<circle cx="325.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5073</title></circle>
+<circle cx="337.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5541</title></circle>
+<circle cx="364.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6665</title></circle>
+<circle cx="315.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4675</title></circle>
+<circle cx="362.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6567</title></circle>
+<circle cx="250.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2031</title></circle>
+<circle cx="236.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1502</title></circle>
+<circle cx="290.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3663</title></circle>
+<circle cx="275.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3041</title></circle>
+<circle cx="303.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4198</title></circle>
+<circle cx="290.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3675</title></circle>
+<circle cx="373.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.7020</title></circle>
+<circle cx="284.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3436</title></circle>
+<circle cx="347.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5953</title></circle>
+<circle cx="316.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4698</title></circle>
+<circle cx="283.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3389</title></circle>
+<circle cx="300.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4084</title></circle>
+<circle cx="310.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4449</title></circle>
+<circle cx="263.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2590</title></circle>
+<circle cx="249.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2012</title></circle>
+<circle cx="289.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3622</title></circle>
+<circle cx="277.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3125</title></circle>
+<circle cx="314.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4625</title></circle>
+<circle cx="271.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2911</title></circle>
+<circle cx="345.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5878</title></circle>
+<circle cx="317.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4765</title></circle>
+<circle cx="280.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3264</title></circle>
+<circle cx="283.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3386</title></circle>
+<circle cx="289.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3626</title></circle>
+<circle cx="297.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3945</title></circle>
+<circle cx="272.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2946</title></circle>
+<circle cx="304.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4227</title></circle>
+<circle cx="365.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6676</title></circle>
+<circle cx="253.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2162</title></circle>
+<circle cx="259.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2416</title></circle>
+<circle cx="254.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2227</title></circle>
+<circle cx="332.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5349</title></circle>
+<circle cx="275.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3039</title></circle>
+<circle cx="304.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4220</title></circle>
+<circle cx="358.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6384</title></circle>
+<circle cx="289.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3620</title></circle>
+<circle cx="369.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6861</title></circle>
+<circle cx="296.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3907</title></circle>
+<circle cx="340.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5681</title></circle>
+<circle cx="278.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3163</title></circle>
+<circle cx="306.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4297</title></circle>
+<circle cx="261.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2510</title></circle>
+<circle cx="321.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4904</title></circle>
+<circle cx="277.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3119</title></circle>
+<circle cx="286.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3489</title></circle>
+<circle cx="298.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3992</title></circle>
+<circle cx="322.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4953</title></circle>
+<circle cx="289.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3631</title></circle>
+<circle cx="316.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4691</title></circle>
+<circle cx="260.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2458</title></circle>
+<circle cx="305.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4265</title></circle>
+<circle cx="301.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4106</title></circle>
+<circle cx="278.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3171</title></circle>
+<circle cx="311.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4515</title></circle>
+<circle cx="279.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3199</title></circle>
+<circle cx="285.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3466</title></circle>
+<circle cx="280.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3270</title></circle>
+<circle cx="285.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3476</title></circle>
+<circle cx="297.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3955</title></circle>
+<circle cx="304.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4244</title></circle>
+<circle cx="267.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2747</title></circle>
+<circle cx="263.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2576</title></circle>
+<circle cx="280.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3242</title></circle>
+<circle cx="276.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3116</title></circle>
+<circle cx="321.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4927</title></circle>
+<circle cx="357.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6358</title></circle>
+<circle cx="278.5" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3179</title></circle>
+<circle cx="262.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2530</title></circle>
+<circle cx="263.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2585</title></circle>
+<circle cx="291.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3708</title></circle>
+<circle cx="356.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6330</title></circle>
+<circle cx="277.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3119</title></circle>
+<circle cx="321.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4896</title></circle>
+<circle cx="240.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1644</title></circle>
+<circle cx="236.1" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.1472</title></circle>
+<circle cx="276.7" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3108</title></circle>
+<circle cx="271.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.2911</title></circle>
+<circle cx="321.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4900</title></circle>
+<circle cx="288.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3570</title></circle>
+<circle cx="302.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4160</title></circle>
+<circle cx="312.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4548</title></circle>
+<circle cx="275.0" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3039</title></circle>
+<circle cx="344.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5857</title></circle>
+<circle cx="381.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.7335</title></circle>
+<circle cx="331.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5313</title></circle>
+<circle cx="287.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3559</title></circle>
+<circle cx="319.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4846</title></circle>
+<circle cx="313.3" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4583</title></circle>
+<circle cx="303.6" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.4193</title></circle>
+<circle cx="294.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3838</title></circle>
+<circle cx="331.9" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.5331</title></circle>
+<circle cx="297.8" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3960</title></circle>
+<circle cx="279.2" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.3207</title></circle>
+<circle cx="353.4" cy="135.0" r="3" fill="#1baf7a" opacity="0.45"><title>ZL3b with plant: R 1.6200</title></circle>
+<text x="140.0" y="173.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">Voynich IT2a</text>
+<circle cx="224.6" cy="169.0" r="5.5" fill="#2a78d6" opacity="1"><title>Voynich IT2a: R 1.1007</title></circle>
+<text x="224.6" y="160.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">1.101</text>
+<line x1="250.3" y1="158.0" x2="250.3" y2="180.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="140.0" y="207.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">IT2a with plant</text>
+<circle cx="332.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5353</title></circle>
+<circle cx="285.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3461</title></circle>
+<circle cx="266.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2696</title></circle>
+<circle cx="342.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5764</title></circle>
+<circle cx="331.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5305</title></circle>
+<circle cx="269.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2809</title></circle>
+<circle cx="279.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3199</title></circle>
+<circle cx="253.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2188</title></circle>
+<circle cx="283.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3371</title></circle>
+<circle cx="304.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4208</title></circle>
+<circle cx="292.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3722</title></circle>
+<circle cx="296.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3885</title></circle>
+<circle cx="326.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5101</title></circle>
+<circle cx="341.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5732</title></circle>
+<circle cx="341.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5712</title></circle>
+<circle cx="308.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4381</title></circle>
+<circle cx="268.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2761</title></circle>
+<circle cx="305.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4271</title></circle>
+<circle cx="301.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4090</title></circle>
+<circle cx="291.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3686</title></circle>
+<circle cx="304.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4230</title></circle>
+<circle cx="276.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3101</title></circle>
+<circle cx="341.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5730</title></circle>
+<circle cx="266.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2698</title></circle>
+<circle cx="345.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5862</title></circle>
+<circle cx="321.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4901</title></circle>
+<circle cx="338.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5604</title></circle>
+<circle cx="292.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3753</title></circle>
+<circle cx="267.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2717</title></circle>
+<circle cx="291.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3715</title></circle>
+<circle cx="308.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4378</title></circle>
+<circle cx="291.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3722</title></circle>
+<circle cx="333.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5386</title></circle>
+<circle cx="279.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3199</title></circle>
+<circle cx="265.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2646</title></circle>
+<circle cx="247.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1920</title></circle>
+<circle cx="270.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2870</title></circle>
+<circle cx="292.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3736</title></circle>
+<circle cx="244.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1802</title></circle>
+<circle cx="267.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2717</title></circle>
+<circle cx="299.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4005</title></circle>
+<circle cx="311.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4509</title></circle>
+<circle cx="288.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3567</title></circle>
+<circle cx="301.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4120</title></circle>
+<circle cx="249.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2023</title></circle>
+<circle cx="285.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3470</title></circle>
+<circle cx="276.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3101</title></circle>
+<circle cx="319.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4832</title></circle>
+<circle cx="300.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4050</title></circle>
+<circle cx="371.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6917</title></circle>
+<circle cx="319.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4848</title></circle>
+<circle cx="299.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4030</title></circle>
+<circle cx="296.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3905</title></circle>
+<circle cx="343.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5812</title></circle>
+<circle cx="236.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1487</title></circle>
+<circle cx="282.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3330</title></circle>
+<circle cx="258.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2386</title></circle>
+<circle cx="302.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4136</title></circle>
+<circle cx="318.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4775</title></circle>
+<circle cx="319.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4839</title></circle>
+<circle cx="313.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4591</title></circle>
+<circle cx="263.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2591</title></circle>
+<circle cx="257.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2349</title></circle>
+<circle cx="305.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4250</title></circle>
+<circle cx="316.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4703</title></circle>
+<circle cx="281.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3304</title></circle>
+<circle cx="360.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6473</title></circle>
+<circle cx="287.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3534</title></circle>
+<circle cx="338.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5605</title></circle>
+<circle cx="340.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5664</title></circle>
+<circle cx="332.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5367</title></circle>
+<circle cx="330.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5277</title></circle>
+<circle cx="315.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4669</title></circle>
+<circle cx="317.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4745</title></circle>
+<circle cx="277.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3122</title></circle>
+<circle cx="328.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5211</title></circle>
+<circle cx="258.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2373</title></circle>
+<circle cx="301.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4125</title></circle>
+<circle cx="223.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.0946</title></circle>
+<circle cx="296.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3924</title></circle>
+<circle cx="249.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2007</title></circle>
+<circle cx="301.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4119</title></circle>
+<circle cx="269.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2834</title></circle>
+<circle cx="290.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3680</title></circle>
+<circle cx="311.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4509</title></circle>
+<circle cx="287.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3531</title></circle>
+<circle cx="262.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2528</title></circle>
+<circle cx="324.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5036</title></circle>
+<circle cx="254.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2199</title></circle>
+<circle cx="293.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3794</title></circle>
+<circle cx="306.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4323</title></circle>
+<circle cx="287.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3533</title></circle>
+<circle cx="364.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6662</title></circle>
+<circle cx="358.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6385</title></circle>
+<circle cx="303.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4185</title></circle>
+<circle cx="322.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4969</title></circle>
+<circle cx="276.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3109</title></circle>
+<circle cx="316.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4694</title></circle>
+<circle cx="287.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3543</title></circle>
+<circle cx="316.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4718</title></circle>
+<circle cx="262.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2543</title></circle>
+<circle cx="247.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1935</title></circle>
+<circle cx="243.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1756</title></circle>
+<circle cx="274.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3034</title></circle>
+<circle cx="241.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1679</title></circle>
+<circle cx="274.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2997</title></circle>
+<circle cx="309.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4441</title></circle>
+<circle cx="345.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5890</title></circle>
+<circle cx="288.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3596</title></circle>
+<circle cx="294.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3818</title></circle>
+<circle cx="338.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5609</title></circle>
+<circle cx="295.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3860</title></circle>
+<circle cx="289.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3640</title></circle>
+<circle cx="345.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5899</title></circle>
+<circle cx="308.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4399</title></circle>
+<circle cx="295.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3856</title></circle>
+<circle cx="268.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2789</title></circle>
+<circle cx="308.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4403</title></circle>
+<circle cx="311.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4517</title></circle>
+<circle cx="279.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3213</title></circle>
+<circle cx="300.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4072</title></circle>
+<circle cx="295.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3870</title></circle>
+<circle cx="316.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4728</title></circle>
+<circle cx="316.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4722</title></circle>
+<circle cx="297.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3925</title></circle>
+<circle cx="331.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5326</title></circle>
+<circle cx="302.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4163</title></circle>
+<circle cx="297.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3936</title></circle>
+<circle cx="284.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3420</title></circle>
+<circle cx="294.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3827</title></circle>
+<circle cx="324.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5030</title></circle>
+<circle cx="300.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4066</title></circle>
+<circle cx="302.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4130</title></circle>
+<circle cx="273.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2967</title></circle>
+<circle cx="313.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4601</title></circle>
+<circle cx="329.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5248</title></circle>
+<circle cx="346.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5917</title></circle>
+<circle cx="345.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5880</title></circle>
+<circle cx="327.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5148</title></circle>
+<circle cx="330.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5281</title></circle>
+<circle cx="324.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5016</title></circle>
+<circle cx="292.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3738</title></circle>
+<circle cx="314.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4610</title></circle>
+<circle cx="277.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3147</title></circle>
+<circle cx="268.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2792</title></circle>
+<circle cx="311.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4490</title></circle>
+<circle cx="359.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6448</title></circle>
+<circle cx="309.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4411</title></circle>
+<circle cx="268.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2769</title></circle>
+<circle cx="320.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4860</title></circle>
+<circle cx="294.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3804</title></circle>
+<circle cx="264.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2608</title></circle>
+<circle cx="362.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6569</title></circle>
+<circle cx="273.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2957</title></circle>
+<circle cx="309.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4412</title></circle>
+<circle cx="269.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2825</title></circle>
+<circle cx="331.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5331</title></circle>
+<circle cx="270.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2841</title></circle>
+<circle cx="320.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4860</title></circle>
+<circle cx="289.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3638</title></circle>
+<circle cx="328.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5185</title></circle>
+<circle cx="250.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2046</title></circle>
+<circle cx="300.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4071</title></circle>
+<circle cx="272.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2953</title></circle>
+<circle cx="296.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3909</title></circle>
+<circle cx="328.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5212</title></circle>
+<circle cx="313.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4595</title></circle>
+<circle cx="312.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4567</title></circle>
+<circle cx="281.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3317</title></circle>
+<circle cx="271.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2884</title></circle>
+<circle cx="350.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6093</title></circle>
+<circle cx="315.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4683</title></circle>
+<circle cx="328.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5174</title></circle>
+<circle cx="304.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4233</title></circle>
+<circle cx="263.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2559</title></circle>
+<circle cx="302.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4148</title></circle>
+<circle cx="336.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.5513</title></circle>
+<circle cx="285.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3466</title></circle>
+<circle cx="276.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3082</title></circle>
+<circle cx="274.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3030</title></circle>
+<circle cx="303.5" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4186</title></circle>
+<circle cx="313.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4580</title></circle>
+<circle cx="261.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2486</title></circle>
+<circle cx="319.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4837</title></circle>
+<circle cx="296.4" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3902</title></circle>
+<circle cx="323.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4987</title></circle>
+<circle cx="277.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3152</title></circle>
+<circle cx="311.9" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4527</title></circle>
+<circle cx="320.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4880</title></circle>
+<circle cx="308.3" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4381</title></circle>
+<circle cx="303.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4176</title></circle>
+<circle cx="306.7" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4317</title></circle>
+<circle cx="232.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.1306</title></circle>
+<circle cx="373.0" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.6989</title></circle>
+<circle cx="301.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4118</title></circle>
+<circle cx="303.1" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.4171</title></circle>
+<circle cx="251.6" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.2098</title></circle>
+<circle cx="295.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3877</title></circle>
+<circle cx="378.2" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.7200</title></circle>
+<circle cx="298.8" cy="203.0" r="3" fill="#1baf7a" opacity="0.45"><title>IT2a with plant: R 1.3997</title></circle>
+<text x="140.0" y="241.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">Dioscorides entries</text>
+<circle cx="380.7" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.7300</title></circle>
+<circle cx="331.9" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.5333</title></circle>
+<circle cx="299.4" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.4021</title></circle>
+<circle cx="321.2" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.4902</title></circle>
+<circle cx="730.2" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 3.1388</title></circle>
+<circle cx="330.3" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.5269</title></circle>
+<circle cx="526.2" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 2.3167</title></circle>
+<circle cx="388.6" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.7620</title></circle>
+<circle cx="317.2" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.4741</title></circle>
+<circle cx="263.3" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.2568</title></circle>
+<circle cx="442.4" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.9788</title></circle>
+<circle cx="300.6" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.4070</title></circle>
+<circle cx="274.5" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.3019</title></circle>
+<circle cx="396.3" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.7930</title></circle>
+<circle cx="560.1" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 2.4532</title></circle>
+<circle cx="293.3" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.3776</title></circle>
+<circle cx="376.4" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.7127</title></circle>
+<circle cx="322.8" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.4965</title></circle>
+<circle cx="556.5" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 2.4387</title></circle>
+<circle cx="357.5" cy="237.0" r="3" fill="#eb6834" opacity="0.45"><title>Dioscorides entries: R 1.6365</title></circle>
+<text x="140.0" y="275.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">running Bibles</text>
+<circle cx="179.8" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9200</title></circle>
+<circle cx="173.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.8942</title></circle>
+<circle cx="191.6" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9676</title></circle>
+<circle cx="208.6" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0363</title></circle>
+<circle cx="203.7" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0167</title></circle>
+<circle cx="211.5" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0479</title></circle>
+<circle cx="199.6" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9998</title></circle>
+<circle cx="217.0" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0703</title></circle>
+<circle cx="242.3" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1722</title></circle>
+<circle cx="204.2" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0185</title></circle>
+<circle cx="200.9" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0050</title></circle>
+<circle cx="187.5" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9510</title></circle>
+<circle cx="181.2" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9258</title></circle>
+<circle cx="196.1" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9858</title></circle>
+<circle cx="253.1" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.2157</title></circle>
+<circle cx="218.7" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0768</title></circle>
+<circle cx="223.1" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0946</title></circle>
+<circle cx="181.3" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9260</title></circle>
+<circle cx="207.1" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0302</title></circle>
+<circle cx="215.8" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0654</title></circle>
+<circle cx="179.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9186</title></circle>
+<circle cx="230.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1243</title></circle>
+<circle cx="190.2" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9622</title></circle>
+<circle cx="233.3" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1357</title></circle>
+<circle cx="195.9" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9850</title></circle>
+<circle cx="248.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1967</title></circle>
+<circle cx="228.8" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1178</title></circle>
+<circle cx="234.9" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1423</title></circle>
+<circle cx="171.8" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.8877</title></circle>
+<circle cx="222.5" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0921</title></circle>
+<circle cx="212.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0514</title></circle>
+<circle cx="206.2" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0265</title></circle>
+<circle cx="216.6" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0683</title></circle>
+<circle cx="176.0" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 0.9047</title></circle>
+<circle cx="210.3" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0431</title></circle>
+<circle cx="201.0" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0057</title></circle>
+<circle cx="208.7" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0367</title></circle>
+<circle cx="213.5" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0560</title></circle>
+<circle cx="242.7" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.1738</title></circle>
+<circle cx="214.4" cy="271.0" r="3" fill="#7a7668" opacity="0.45"><title>running Bibles: R 1.0597</title></circle>
+<text x="140.0" y="309.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="normal">Timm generator</text>
+<circle cx="212.8" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0532</title></circle>
+<circle cx="205.4" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0233</title></circle>
+<circle cx="210.4" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0434</title></circle>
+<circle cx="221.9" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0897</title></circle>
+<circle cx="194.5" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9793</title></circle>
+<circle cx="211.8" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0492</title></circle>
+<circle cx="210.8" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0452</title></circle>
+<circle cx="193.0" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9732</title></circle>
+<circle cx="204.4" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0194</title></circle>
+<circle cx="222.6" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0928</title></circle>
+<circle cx="189.1" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9576</title></circle>
+<circle cx="233.1" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.1350</title></circle>
+<circle cx="193.0" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9732</title></circle>
+<circle cx="164.7" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.8592</title></circle>
+<circle cx="211.4" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 1.0473</title></circle>
+<circle cx="182.9" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9325</title></circle>
+<circle cx="179.3" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9183</title></circle>
+<circle cx="177.9" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9126</title></circle>
+<circle cx="175.4" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9024</title></circle>
+<circle cx="180.9" cy="305.0" r="3" fill="#7a7668" opacity="0.45"><title>Timm generator: R 0.9244</title></circle>
+<text x="750.0" y="66" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">Voynich</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">planted copies</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">Dioscorides</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">no entry order</tspan></text>
+<text x="16.0" y="404.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t988_run.py  ·  ZL3b-n and IT2a-n paragraph lines, A and B  ·  controls in the ZL3b paragraph shapes</text>
+</svg>
