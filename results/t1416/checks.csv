@@ -1,0 +1,33 @@
+name,target,recount,tolerance,deciding,pass,committed_loader
+raw A (T079 report; T080 report; F076),+0.112,+0.112304,exact,yes,pass,+0.112651
+raw B (T079 report; T080 report; F076),+0.139,+0.139110,exact,yes,pass,+0.140394
+excess A (T080 report; F077),+0.054,+0.051091,0.009052,yes,pass,+0.054333
+excess B (T080 report; F077),+0.082,+0.077058,0.007335,yes,pass,+0.081288
+near A (T080 report; F077),+0.048,+0.045620,0.010653,yes,pass,+0.047344
+near B (T080 report; F077),+0.073,+0.068163,0.007315,yes,pass,+0.073195
+T079 call A language-like,False,False,same call,yes,pass,False
+T079 call A generator-like,False,False,same call,yes,pass,False
+T079 call B language-like,False,False,same call,yes,pass,False
+T079 call B generator-like,False,False,same call,yes,pass,False
+T080 call A near excess >= 0.05,False,False,same call,yes,pass,False
+T080 call B near excess >= 0.05,True,True,same call,yes,pass,True
+F077 share of raw removed by shuffle A,about half,0.545,text,no,reported,0.518
+F077 share of raw removed by shuffle B,about half,0.446,text,no,reported,0.421
+Latin raw,-0.103,as printed,out of scope,no,not checked,
+Italian raw,-0.199,as printed,out of scope,no,not checked,
+German raw,-0.086,as printed,out of scope,no,not checked,
+Finnish raw,-0.016,as printed,out of scope,no,not checked,
+Vietnamese raw,+0.074,as printed,out of scope,no,not checked,
+Timm raw,-0.008,as printed,out of scope,no,not checked,
+Timm excess,-0.015,as printed,out of scope,no,not checked,
+Timm near,-0.018,as printed,out of scope,no,not checked,
+Latin excess,-0.084,as printed,out of scope,no,not checked,
+Latin near,-0.057,as printed,out of scope,no,not checked,
+Vietnamese excess,+0.030,as printed,out of scope,no,not checked,
+Vietnamese near,+0.012,as printed,out of scope,no,not checked,
+diagnostic code seeds raw A,+0.112,+0.112304,last digit,no,pass,+0.112651
+diagnostic code seeds raw B,+0.139,+0.139110,last digit,no,pass,+0.140394
+diagnostic code seeds excess A,+0.054,+0.054438,last digit,no,pass,+0.052831
+diagnostic code seeds excess B,+0.082,+0.081527,last digit,no,pass,+0.078809
+diagnostic code seeds near A,+0.048,+0.048196,last digit,no,pass,+0.046160
+diagnostic code seeds near B,+0.073,+0.072565,last digit,no,pass,+0.070095
