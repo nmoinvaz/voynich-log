@@ -234,4 +234,5 @@ def main():
         csv.writer(f, lineterminator='\n').writerows(rows)
 
 
-main()
+if __name__ == '__main__':
+    main()
