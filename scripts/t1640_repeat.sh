@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # usage: t1640_repeat.sh DL OUT PYTHON
-# Remakes pairs, control and score under PYTHONHASHSEED=4, and score under 1 to 3, and compares with results/t1640.
+# Remakes pairs, control, score and posthoc under PYTHONHASHSEED=4, and score under 1 to 3, and compares with results/t1640.
 export PATH="/usr/bin:$PATH"
 cd "$(dirname "$0")/.." || exit 1
 mkdir -p "$2"
@@ -22,6 +22,12 @@ mkdir -p "$2"
       cmp "results/t1640/score.$ext" "$2/score.$ext"
       echo "cmp score.$ext seed $seed exit $?"
     done
+  done
+  PYTHONHASHSEED=4 "$3" -B -s scripts/t1640_posthoc.py "$1" "$2"
+  echo "posthoc seed 4 exit $?"
+  for ext in json md; do
+    cmp "results/t1640/posthoc.$ext" "$2/posthoc.$ext"
+    echo "cmp posthoc.$ext seed 4 exit $?"
   done
   echo done
 } > "$2.log" 2>&1
