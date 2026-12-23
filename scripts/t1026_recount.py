@@ -13,7 +13,9 @@ DEFAULT = dict(
     comma_splits=True,
     first_last_words=True,
     first_last_glyphs=True,
-    parity_before_excl=True,
+    page_re=r'f\d+[rv]\d?',      # reviewed readers keep numbered folios only (fRos out)
+    digraphs=True,
+    parity_src='ordinal',        # ordinal | locus
     strip_at=True,               # drop <@H=n> style tags
     fifth_width='glyph_space',   # glyph_space | glyph_only
 )
@@ -82,13 +84,13 @@ def clean(raw, cfg):
     return words, has_start, has_end
 
 
-def glyphs(w):
+def glyphs(w, digraphs=True):
     out = []
     i = 0
     while i < len(w):
         if w[i:i + 3] in BENCH:
             out.append(w[i:i + 3]); i += 3
-        elif w[i:i + 2] in ('ch', 'sh'):
+        elif digraphs and w[i:i + 2] in ('ch', 'sh'):
             out.append(w[i:i + 2]); i += 2
         else:
             out.append(w[i]); i += 1
@@ -101,7 +103,7 @@ def line_offsets(words, cfg):
     d = {}
     n = len(words)
     for wi, w in enumerate(words):
-        g = glyphs(w)
+        g = glyphs(w, cfg['digraphs'])
         eligible_word = (not cfg['first_last_words']) or (0 < wi < n - 1)
         for gi, x in enumerate(g):
             interior = (not cfg['first_last_glyphs']) or (0 < gi < len(g) - 1)
@@ -110,7 +112,7 @@ def line_offsets(words, cfg):
             pos += 1
         pos += 1
     width_gs = pos - 1
-    width_g = sum(len(glyphs(w)) for w in words)
+    width_g = sum(len(glyphs(w, cfg['digraphs'])) for w in words)
     return d, (width_gs if cfg['fifth_width'] == 'glyph_space' else width_g)
 
 
@@ -123,7 +125,7 @@ def build(path, lmap, cfg, mutate=None):
     slots = []
     for page, ls in pages.items():
         sec = lmap.get(page)
-        if sec is None:
+        if sec is None or not re.fullmatch(cfg['page_re'], page):
             continue
         pl = [L for L in ls if L[3].startswith('P')]
         # paragraph ids
@@ -146,7 +148,7 @@ def build(path, lmap, cfg, mutate=None):
                 lw = mutate(lw)
             ud, _ = line_offsets(uw, cfg)
             ld, wid = line_offsets(lw, cfg)
-            ordinal = idx if cfg['parity_before_excl'] else idx
+            ordinal = idx if cfg['parity_src'] == 'ordinal' else Lo[1]
             par = ordinal % 2
             for o in sorted(set(ud) & set(ld)):
                 fifth = (5 * o) // wid
