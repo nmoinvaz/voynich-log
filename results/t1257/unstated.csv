@@ -1,0 +1,13 @@
+convention_taken,taken_from,alternative,exact_failing,exact_total,A_within_O/OE_ZL3b,A_within_O/OE_IT2a,A_within_O/OE_GC2a
+All conventions as taken,-,-,0,108,10/0.559,11/0.599,10/0.539
+"Only f<n>r/v pages are read, so fRos is skipped",nulls_hapax_confirm.py lines_from,pages=all,32,108,10/0.559,11/0.599,10/0.539
+"A paragraph starts at <%>, an @ locator or a page change","lines_from, t325 build",start=pct,38,108,10/0.559,11/0.599,10/0.539
+A line with no readable word is dropped with its paragraph start,lines_from,carry=1,0,108,10/0.559,11/0.599,10/0.539
+<-> splits words,lines_from,gaps=join,4,108,10/0.559,11/0.599,10/0.539
+"<~> is removed as a tag, joining two words",lines_from,tilde=split,0,108,10/0.559,11/0.599,10/0.539
+A word with an apostrophe is unreadable,lines_from,apos=drop,14,108,10/0.559,11/0.599,10/0.539
+ZL and IT2a words must be [a-z]+,lines_from,zl_word=noq,18,108,10/0.556,11/0.599,10/0.539
+Whitespace inside a GC word is removed before conversion,t442_ivtff render,gc_space=keep,0,108,10/0.559,11/0.599,10/0.539
+"Roles are taken in the order only, first, last, second, middle",T636 plan; t636_roles role (T660's plan does not say),roles=only-first-second-last,38,108,10/0.562,11/0.605,10/0.541
+Kept lines are consecutive even across a dropped line,t586 pairs,adjacent=file,10,108,10/0.559,11/0.599,10/0.539
+Benched gallows (ckh cth cph cfh) count as gallows,t586 GAL,benched=no,59,108,9/0.524,9/0.517,9/0.508

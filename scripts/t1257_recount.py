@@ -14,6 +14,9 @@ CONV = {
     'zl_word': 'az',      # az | noq (readable unless it holds '?')
     'roles': 'only-first-last-second',  # or only-first-second-last
     'draw_p': 'le',       # le | lt
+    'gc_space': 'remove', # remove | keep  (whitespace inside a GC word)
+    'adjacent': 'kept',   # kept | file  (file: no pair over a dropped line)
+    'benched': 'yes',     # yes | no  (no: only k t p f count as gallows)
 }
 GLYPH = re.compile(r'cth|ckh|cph|cfh|ch|sh|.')
 UNIT = re.compile(r'@\d+;|.')
@@ -67,24 +70,29 @@ def plain(token):
 
 
 def render(token, table):
+    if CONV['gc_space'] == 'remove':
+        token = re.sub(r'\s+', '', token)
     return ''.join(table.get(u, '?') for u in UNIT.findall(token))
 
 
 def paragraphs(lines, word):
     """Runs of kept lines; each kept line gets its first readable word's gallows flag."""
-    paras, pending, page, last = [], False, None, None
+    paras, pending, dropped, page, last = [], False, False, None, None
     for ln in lines:
         if ln['page'] != page:
-            page, pending = ln['page'], False
+            page, pending, dropped = ln['page'], False, False
         first = next((w for w in map(word, ln['tokens']) if w), None)
         if first is None:
-            pending = pending or (ln['start'] and CONV['carry'] == '1')
+            pending, dropped = pending or (ln['start'] and CONV['carry'] == '1'), True
             continue
-        entry = dict(ln, word=first, gallows=GLYPH.match(first)[0] in GALLOWS)
+        opening = GLYPH.match(first)[0]
+        if CONV['benched'] == 'no' and len(opening) > 1:
+            opening = ''
+        entry = dict(ln, word=first, gallows=opening in GALLOWS, after_drop=dropped)
         if ln['start'] or pending or last != ln['page']:
             paras.append([])
         paras[-1].append(entry)
-        pending, last = False, ln['page']
+        pending, dropped, last = False, False, ln['page']
     return paras
 
 
@@ -108,7 +116,7 @@ def section_lines(paras, sec):
         out += [dict(ln, role=role(i, len(para)), head=i == 0) for i, ln in enumerate(para)]
     pairs = {'within': [], 'across': []}
     for i in range(len(out) - 1):
-        if out[i]['page'] == out[i + 1]['page']:
+        if out[i]['page'] == out[i + 1]['page'] and not (CONV['adjacent'] == 'file' and out[i + 1]['after_drop']):
             pairs['across' if out[i + 1]['head'] else 'within'].append((i, i + 1))
     return out, pairs
 
