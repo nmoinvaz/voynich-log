@@ -1,0 +1,204 @@
+# T478: the lookahead scribe
+
+Plan: plan.md. Texts: `p025`, `p050`, `p100` here; `p000` is T595's own (control 1).
+
+## Controls
+
+### 1. p 0 against T595, byte for byte
+
+| Section | Seed | Lines | Layout |
+|---|---:|---|---|
+| A | 980 | identical | identical |
+| A | 981 | identical | identical |
+| A | 982 | identical | identical |
+| A | 983 | identical | identical |
+| A | 984 | identical | identical |
+| B | 980 | identical | identical |
+| B | 981 | identical | identical |
+| B | 982 | identical | identical |
+| B | 983 | identical | identical |
+| B | 984 | identical | identical |
+
+All ten identical: True
+
+### 2. Reader and table checks, every text
+
+| Arm | Section | Lowest reader recovery | Shared spellings | Edges changed | Over limit | Sound |
+|---|---|---:|---:|---:|---:|---|
+| the pair (p 0) | A | 99.26% | 0 | 0 | 0 | True |
+| the pair (p 0) | B | 99.06% | 0 | 0 | 0 | True |
+| p .25 | A | 99.16% | 0 | 0 | 0 | True |
+| p .25 | B | 99.17% | 0 | 0 | 0 | True |
+| p .5 | A | 99.12% | 0 | 0 | 0 | True |
+| p .5 | B | 99.11% | 0 | 0 | 0 | True |
+| p 1 | A | 98.82% | 0 | 0 | 0 | True |
+| p 1 | B | 99.17% | 0 | 0 | 0 | True |
+
+Every text reads at >= 98.5% and is sound: True
+
+### 4. T606's scorers on T595's texts reproduce T606
+
+Voynich values differing from T606's reported values: 0. Rows whose status or median differs from `results/t606/t606.json`: 0. Pass: True
+
+### 3. L calibration in Latin
+
+| Section | Latin as is z | Latin planted z | Voynich z |
+|---|---:|---:|---:|
+| A | 45.7 | 49.7 | 6.0 |
+| B | 65.9 | 81.4 | 9.2 |
+
+Latin as is under z 2 and planted at z 5 or more, both sections: False. L is uncalibrated.
+
+## Results
+
+Unfitted rows scored: 27. Pair (p 0) meets 2.
+
+### Unfitted rows met, fitted traits kept, L
+
+| Arm | Unfitted rows met | Gain over the pair | Fitted cells kept / slip / lost (of 24) | Strict: cells met on >= 4 of 5 seeds (of 24) | Verdict arm |
+|---|---:|---:|---|---:|---|
+| the pair (p 0) | 2 | 0 | baseline | 20 | baseline |
+| p .25 | 2 | +0 | 23 / 0 / 1 | 22 | loses a cell or no gain |
+| p .5 | 3 | +1 | 20 / 1 / 3 | 17 | loses a cell or no gain |
+| p 1 | 2 | +0 | 12 / 1 / 11 | 12 | loses a cell or no gain |
+
+## Verdict: refuted
+
+### Arm x section x seed
+
+| Arm | Section | Seed | Fitted traits met (of 12) | Missed | L (bits) | L z |
+|---|---|---:|---:|---|---:|---:|
+| the pair (p 0) | A | 980 | 12 | - | 1.1373 | 35.0 |
+| the pair (p 0) | A | 981 | 10 | near, halves | 1.1397 | 36.7 |
+| the pair (p 0) | A | 982 | 10 | R, halves | 1.1610 | 37.0 |
+| the pair (p 0) | A | 983 | 10 | reset, near | 1.1503 | 35.8 |
+| the pair (p 0) | A | 984 | 10 | near, halves | 1.1850 | 35.0 |
+| the pair (p 0) | B | 980 | 10 | wordmi, halves | 0.8931 | 67.0 |
+| the pair (p 0) | B | 981 | 10 | wordmi, halves | 0.9251 | 70.3 |
+| the pair (p 0) | B | 982 | 12 | - | 0.9038 | 64.2 |
+| the pair (p 0) | B | 983 | 11 | halves | 0.8973 | 53.8 |
+| the pair (p 0) | B | 984 | 10 | wordmi, halves | 0.8911 | 68.7 |
+| p .25 | A | 980 | 11 | reset | 1.1638 | 35.0 |
+| p .25 | A | 981 | 12 | - | 1.1620 | 33.0 |
+| p .25 | A | 982 | 11 | halves | 1.1858 | 33.4 |
+| p .25 | A | 983 | 12 | - | 1.1944 | 34.3 |
+| p .25 | A | 984 | 12 | - | 1.2119 | 32.1 |
+| p .25 | B | 980 | 10 | near, halves | 0.9572 | 72.4 |
+| p .25 | B | 981 | 11 | halves | 0.9837 | 72.3 |
+| p .25 | B | 982 | 11 | near | 0.9863 | 64.3 |
+| p .25 | B | 983 | 10 | near, halves | 0.9640 | 66.6 |
+| p .25 | B | 984 | 9 | wordmi, near, halves | 0.9531 | 63.0 |
+| p .5 | A | 980 | 10 | reset, near | 1.2113 | 32.5 |
+| p .5 | A | 981 | 11 | reset | 1.1677 | 28.8 |
+| p .5 | A | 982 | 10 | near, halves | 1.1765 | 35.3 |
+| p .5 | A | 983 | 9 | reset, near, halves | 1.1819 | 41.2 |
+| p .5 | A | 984 | 10 | reset, near | 1.2141 | 36.5 |
+| p .5 | B | 980 | 10 | near, halves | 1.0156 | 77.6 |
+| p .5 | B | 981 | 9 | R, wordmi, near | 1.0611 | 74.0 |
+| p .5 | B | 982 | 9 | R, wordmi, near | 1.0111 | 73.4 |
+| p .5 | B | 983 | 9 | R, near, halves | 1.0158 | 71.3 |
+| p .5 | B | 984 | 9 | wordmi, near, halves | 1.0036 | 77.1 |
+| p 1 | A | 980 | 6 | edge, R, reset, wordmi, near, halves | 1.2177 | 54.9 |
+| p 1 | A | 981 | 6 | edge, R, reset, wordmi, near, halves | 1.1987 | 54.5 |
+| p 1 | A | 982 | 6 | edge, R, reset, wordmi, near, halves | 1.2032 | 57.2 |
+| p 1 | A | 983 | 6 | edge, R, reset, wordmi, near, halves | 1.1906 | 61.0 |
+| p 1 | A | 984 | 6 | edge, R, reset, wordmi, near, halves | 1.2207 | 51.1 |
+| p 1 | B | 980 | 6 | edge, R, reset, wordmi, near, halves | 1.0940 | 126.1 |
+| p 1 | B | 981 | 6 | edge, R, reset, wordmi, near, halves | 1.0961 | 109.5 |
+| p 1 | B | 982 | 6 | edge, R, reset, wordmi, near, halves | 1.0753 | 107.2 |
+| p 1 | B | 983 | 6 | edge, R, reset, wordmi, near, halves | 1.0745 | 96.4 |
+| p 1 | B | 984 | 6 | edge, R, reset, wordmi, near, halves | 1.0785 | 117.6 |
+
+### Unfitted rows met, by section
+
+| Arm | A | B | A+B |
+|---|---:|---:|---:|
+| the pair (p 0) | 0 of 11 | 1 of 13 | 1 of 3 |
+| p .25 | 0 of 11 | 1 of 13 | 1 of 3 |
+| p .5 | 1 of 11 | 1 of 13 | 1 of 3 |
+| p 1 | 0 of 11 | 1 of 13 | 1 of 3 |
+
+### Unfitted rows by arm (median over seeds; * = met)
+
+| Section | Trait | Voynich | the pair (p 0) | p .25 | p .5 | p 1 |
+|---|---|---:|---:|---:|---:|---:|
+| A | echo peak | +0.031 | -0.011 | -0.007 | +0.036* | -0.009 |
+| B | echo peak | +0.059 | +0.010 | -0.004 | -0.003 | -0.011 |
+| A | same-opening O/E | 0.48 | 1.07 | 0.98 | 1.01 | 1.03 |
+| B | same-opening O/E | 0.77 | 1.01 | 1.01 | 1.00 | 1.01 |
+| A | opening MI z | 15.3 | -0.3 | 0.4 | -0.3 | 0.4 |
+| B | opening MI z | 11.6 | -0.3 | -0.2 | 0.8 | -0.5 |
+| A | same word twice O/E | 0.94 | 0.61 | 0.52 | 0.53 | 0.57 |
+| B | same word twice O/E | 0.89 | 0.67 | 0.65 | 0.59 | 0.53 |
+| A | partner excess | -14.66 | -1.12 | -0.86 | -0.99 | -0.17 |
+| B | partner excess | -8.31 | -0.58 | -0.62 | -0.45 | +0.21 |
+| AB | partner excess | -12.12 | -0.91 | -0.75 | -0.69 | -0.04 |
+| A | nesting slope | +2.92 | +1.26 | -0.58 | -0.67 | -0.95 |
+| B | nesting slope | +1.39 | +0.02 | -0.06 | -0.07 | -0.04 |
+| AB | nesting slope | +1.69 | +0.07* | -0.17* | -0.13* | -0.34* |
+| A | split share at 1,000 words | 8.2% | 2.1% | 2.0% | 1.8% | 2.3% |
+| B | split share at 1,000 words | 8.1% | 2.4% | 1.8% | 1.6% | 1.6% |
+| A | split share at 4,000 words | 23.7% | 7.4% | 6.9% | 6.7% | 7.9% |
+| B | split share at 4,000 words | 19.3% | 7.2% | 8.2% | 8.0% | 8.5% |
+| A | split share at 8,000 words | 31.3% | 11.6% | 11.1% | 12.1% | 15.2% |
+| B | split share at 8,000 words | 25.9% | 17.8% | 17.8% | 18.4% | 18.5% |
+| A | y-initial words opening a line | 32.8% | 7.3% | 6.7% | 6.9% | 4.6% |
+| B | y-initial words opening a line | 36.5% | 5.3% | 4.2% | 3.7% | 2.2% |
+| A | sh lead-in difference | +0.15 | -0.06 | -0.02 | -0.02 | -0.02 |
+| B | sh lead-in difference | +0.21 | -0.01 | +0.02 | -0.02 | +0.02 |
+| AB | sh lead-in difference | +0.22 | -0.02 | +0.01 | -0.05 | -0.00 |
+| A | paragraph vocabulary drop (descriptive) | -0.0386 | -0.0026 | +0.0032 | -0.0080 | +0.0027 |
+| B | paragraph vocabulary drop | +0.0061 | +0.0012* | -0.0030* | +0.0004* | -0.0031* |
+| A | paragraph glyph-mix jump (descriptive) | -0.0068 | +0.0058 | +0.0006 | -0.0050 | +0.0019 |
+| B | paragraph glyph-mix jump | +0.0132 | -0.0039 | -0.0013 | -0.0041 | -0.0006 |
+
+### Fitted trait cells: seeds met (of 5), pair then each arm
+
+| Section | Trait | the pair (p 0) | p .25 | p .5 | p 1 | State at p .25 / .5 / 1 |
+|---|---|---:|---:|---:|---:|---|
+| A | edge | 5 | 5 | 5 | 0 | keeps / keeps / loses |
+| A | R | 4 | 5 | 5 | 0 | keeps / keeps / loses |
+| A | reset | 4 | 4 | 1 | 0 | keeps / loses / loses |
+| A | wordmi | 5 | 5 | 5 | 0 | keeps / keeps / loses |
+| A | near | 2 | 5 | 1 | 0 | keeps / slips / loses |
+| A | oneedit | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| A | halves | 2 | 4 | 3 | 0 | keeps / keeps / loses |
+| A | drift | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| A | types | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| A | MF | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| A | CV | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| A | Rlast | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | edge | 5 | 5 | 5 | 0 | keeps / keeps / loses |
+| B | R | 5 | 5 | 2 | 0 | keeps / loses / loses |
+| B | reset | 5 | 5 | 5 | 0 | keeps / keeps / loses |
+| B | wordmi | 2 | 4 | 2 | 0 | keeps / keeps / loses |
+| B | near | 5 | 1 | 0 | 0 | loses / loses / loses |
+| B | oneedit | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | halves | 1 | 1 | 2 | 0 | keeps / keeps / slips |
+| B | drift | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | types | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | MF | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | CV | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+| B | Rlast | 5 | 5 | 5 | 5 | keeps / keeps / keeps |
+
+### L by arm (median over seeds)
+
+| Text | A: L bits | A: z | B: L bits | B: z |
+|---|---:|---:|---:|---:|
+| Voynich | 0.9147 | 6.0 | 0.5602 | 9.2 |
+| the pair (p 0) | 1.1503 | 35.8 | 0.8973 | 67.0 |
+| p .25 | 1.1858 | 33.4 | 0.9640 | 66.6 |
+| p .5 | 1.1819 | 35.3 | 1.0156 | 74.0 |
+| p 1 | 1.2032 | 54.9 | 1.0785 | 109.5 |
+
+### How much the tables let the habit change (share of tokens, mean over the five seeds)
+
+| Text | Section | Tokens | More than one spelling | More than one ending glyph | Ending pair counts differ | Habit would change the spelling |
+|---|---|---:|---:|---:|---:|---:|
+| the pair (p 0) | A | 12157 | 79.8% | 78.6% | 78.6% | 49.6% |
+| the pair (p 0) | B | 22948 | 83.3% | 78.5% | 78.5% | 54.2% |
+| p 1 | A | 12157 | 79.6% | 78.3% | 78.3% | 49.0% |
+| p 1 | B | 23056 | 75.2% | 71.7% | 71.7% | 47.4% |
+
+![Unfitted rows met per arm](t478.svg)
+
