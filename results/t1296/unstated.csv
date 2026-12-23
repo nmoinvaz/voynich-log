@@ -1,0 +1,10 @@
+step,left unstated by,convention taken (reviewed code),effect
+word breaks,T590 plan,". , and <-> split; <~> joins; a word with any character outside a-z is dropped",needed for the page table; first pass matched it
+pages counted,T590 plan,only pages named f<number>: fRos is left out,37 B words; 82 B pages rather than 83
+band calls on edge,T590 and F662 text,"the T448 edge trait (all adjacent words on a page, 5 page shuffles), not the gates edge excess printed beside it",counts unchanged: 1/5 and 5/5 either way
+R,plans,T448 edge trait divided by the unshuffled within-word glyph MI,"B half 2 .137; first pass .153 (ratio of two excesses). A seeds in band 2/5, first pass 3/5"
+types,T590 plan,types in the first 10000 words scaled per 10000; a shorter half is scaled up linearly,"B half 2 2612; raw count 3014. A half 2 3538 is 1713 types from 4842 words"
+reset; word MI; near; one-edit; halves; drift; end lock; CV; R-last,plans,T448 and scorecard definitions with their seeded samples,not computed in the first pass; needed for the miss counts
+edge excess draws,plans,"pair shuffle, 20 draws, random.Random(0)",first pass (2000 draws) within tolerance: A .1399 and .1403; B .2503 and .2510
+drift sum order,T590 code,keys sorted before the sum (the code iterates a set under PYTHONHASHSEED=0),none at printed places
+paragraph breaks,T590 plan,a new paragraph at <%> or at an @ locus,used by the reset trait only
