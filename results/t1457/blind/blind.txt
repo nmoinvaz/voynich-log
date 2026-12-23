@@ -1,0 +1,28 @@
+ZL A+B n=86 [s -10.08 d -10.24 y -10.81 o -11.06] LL_m -12.17 win s (0.72) feat s d d y
+    plant 1.00 bar -7.67 (se 0.026) other 0.00 (true 0.77) own 0.00 pass True
+ZL A   n=50 [d -10.17 s -10.25 y -10.38 r -11.90] LL_m -12.14 win d (0.31) feat s r d n
+    plant 0.81 bar -8.07 (se 0.041) other 0.10 (true 0.61) own 0.11 pass True
+ZL B   n=36 [s -9.45 d -9.80 r -9.83 l -10.59] LL_m -10.85 win s (0.53) feat s s s m
+    plant 0.99 bar -7.59 (se 0.056) other 0.01 (true 0.65) own 0.00 pass True
+  layout {'A': {'g': 67, 'g_final': 50, 'm': 341, 'm_final': 171}, 'B': {'g': 47, 'g_final': 36, 'm': 570, 'm_final': 444}}
+  before g 86 e 0.17 l 0.14 a 0.14 o 0.12 d 0.10 # 0.10
+  before m 615 a 0.79 o 0.15 i 0.05 # 0.01 y 0.00 l 0.00
+  before r 345 a 0.53 o 0.34 i 0.05 # 0.02 l 0.02 y 0.02
+  before y 1582 d 0.41 e 0.10 l 0.09 r 0.08 k 0.08 t 0.05
+  before s 136 l 0.26 # 0.25 o 0.18 e 0.07 a 0.06 y 0.06
+  before l 443 a 0.52 o 0.42 d 0.02 ch 0.01 y 0.01 n 0.00
+  before d 105 o 0.29 l 0.19 y 0.14 # 0.10 e 0.10 ch 0.07
+IT A+B n=53 [d -9.51 s -9.79 y -10.60 o -11.00] LL_m -11.92 win d (0.77) feat s d d l
+    plant 0.98 bar -7.87 (se 0.041) other 0.01 (true 0.83) own 0.02 pass True
+IT A   n=31 [d -9.71 s -9.92 y -10.37 m -11.25] LL_m -11.25 win d (0.41) feat s d d m
+    plant 0.51 bar -8.60 (se 0.046) other 0.12 (true 0.63) own 0.66 pass False
+IT B   n=22 [d -9.10 s -9.18 y -10.78 r -10.85] LL_m -11.31 win d (0.56) feat s d s m
+    plant 0.97 bar -7.63 (se 0.047) other 0.01 (true 0.87) own 0.00 pass True
+  layout {'A': {'g': 41, 'g_final': 31, 'm': 371, 'm_final': 189}, 'B': {'g': 29, 'g_final': 22, 'm': 599, 'm_final': 467}}
+  before g 53 e 0.26 l 0.15 # 0.15 o 0.11 d 0.09 r 0.06
+  before m 656 a 0.73 o 0.16 i 0.06 # 0.01 l 0.01 d 0.01
+  before r 336 a 0.54 o 0.33 i 0.04 l 0.03 # 0.02 y 0.01
+  before y 1575 d 0.41 e 0.10 l 0.10 r 0.08 k 0.08 t 0.05
+  before s 145 # 0.24 l 0.23 o 0.21 e 0.07 a 0.06 y 0.06
+  before l 441 a 0.51 o 0.43 d 0.02 y 0.01 ch 0.01 r 0.01
+  before d 112 o 0.28 l 0.18 # 0.13 y 0.12 e 0.12 ch 0.06
