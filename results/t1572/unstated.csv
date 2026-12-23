@@ -1,0 +1,15 @@
+step,blind choice,reviewed convention,effect of the blind choice alone
+chant order before the draw,file order,"sorted by source, folio, sequence","1,639 chants; chant rho +0.93 / +0.90 / +0.88"
+size of the chant draw,"count non-empty words (8 per chant, 30,000 total)",count runs of 3 or more hyphens,"1,735 chants; chant rho +0.93 / +0.89 / +0.86"
+seed,1,1,none; seeds 0 2 3 (exploratory) give 1624 to 1696 chants and chant word rho +0.93 to +0.95
+Voynich glyphs,EVA letters,"ch sh cth ckh cph cfh as one glyph","A +0.57, B +0.63, Timm +0.18"
+ligature braces (loader as logged),letters kept,"contents of {..} deleted","A 11,194 units +0.45; B 22,996 units +0.62"
+Voynich words kept,drop words with ?,keep words of a-z only,"A +0.45, B +0.62; 4 rows fail (unit counts and A rho)"
+page language,$L of the page header,same,none
+expected >= 20,across and within tables,across table only,"both tables: A +0.75, B +0.68, Timm +0.18, Italian +0.02"
+cells never seen across a break,included,omitted,"included: chant +0.95 / +0.92 / +0.90, A +0.47, Vietnamese -0.12"
+tied ranks,average rank,ties broken by first-seen order,"average: Timm +0.16, Italian +0.01, Vietnamese -0.06, A +0.47"
+pairs across bar or staff break,excluded,excluded,"included (exploratory): chant +0.93 / +0.90 / +0.87"
+accidentals i w x y z,split a hyphen run,removed before splitting,no value changes at 2 decimals
+Timm file,dl/timm_gen copy,voynich_phase6/data/timm_generated_text.txt,no value changes at 2 decimals
+language lines,8 words,8 words,none

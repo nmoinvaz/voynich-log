@@ -7,7 +7,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 csv.field_size_limit(10**9)
-DL = sys.argv[1]
+DL = sys.argv[1] if __name__ == "__main__" else None
 PITCH = set("9abcdefghjklmnopqrs")
 MARKS = ("77", "3", "4", "5", "6", "7")
 
@@ -142,4 +142,5 @@ def main():
         print(f"{name}\t{u}\t{c}\t{r:+.4f}")
 
 
-main()
+if __name__ == "__main__":
+    main()
