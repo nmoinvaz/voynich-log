@@ -1,0 +1,48 @@
+name,source,deciding,T600,recount,tolerance,pass,blind,blind_pass
+hand 1 pages,findings.csv:684,yes,112,112,exact,yes,112,yes
+hand 1 words,findings.csv:684,yes,10447,10447,exact,yes,10447,yes
+hand 1 blocks,findings.csv:684,yes,10,10,exact,yes,10,yes
+hand 2 pages,results/t600/controls.log:1,yes,46,46,exact,yes,46,yes
+hand 2 words,results/t600/controls.log:1,yes,10773,10773,exact,yes,10773,yes
+hand 2 blocks,results/t600/controls.log:1,yes,10,10,exact,yes,10,yes
+hand 3 pages,results/t600/controls.log:1,yes,31,31,exact,yes,31,yes
+hand 3 words,results/t600/controls.log:1,yes,11685,11685,exact,yes,11685,yes
+hand 3 blocks,results/t600/controls.log:1,yes,11,11,exact,yes,11,yes
+"SD of rho on 10 blocks, 2 digits",findings.csv:684,yes,0.33,0.33,exact,yes,0.33,yes
+null P(|rho| < .3),findings.csv:684,yes,0.61,0.613094,0.00936257,yes,0.613094,yes
+"null P(|rho| < .3), 200,000 draws",findings.csv:684,yes,0.615,0.613094,0.00485224,yes,0.613094,yes
+null P(rho >= .6),results/t600/plan.md:59,no,0.036,0.0367132,0.00216623,yes,0.0367132,yes
+null 95th percentile of rho,results/t600/plan.md:60,no,0.55,0.551515,0.0110606,yes,0.551515,yes
+"control 1 share |rho| < .3, F683",findings.csv:684,yes,0.64,0.64,0.1925,yes,0.63,yes
+control 1 median rho,results/t600/controls.md:7,yes,0.01,0.00606061,0.187958,yes,-0.00606061,yes
+control 1 SD,results/t600/controls.md:7,yes,0.33,0.32961,0.0904914,yes,0.325754,yes
+control 1 5%,results/t600/controls.md:7,yes,-0.52,-0.515152,0.23385,yes,-0.515152,yes
+control 1 95%,results/t600/controls.md:7,yes,0.6,0.6,0.257793,yes,0.587879,yes
+control 1 share |rho| < .3,results/t600/controls.md:7,yes,0.64,0.64,0.1925,yes,0.63,yes
+control 1 block edge excess,results/t600/controls.md:7,yes,0.139,0.139291,0.00601065,yes,0.139373,yes
+control 1 block edge SD,results/t600/controls.md:7,yes,0.029,0.0285018,0.00311061,yes,0.0283906,yes
+"control 2 median rho, F683",findings.csv:684,yes,0.62,0.624242,0.101892,yes,0.387879,no
+control 2 median rho,results/t600/controls.md:8,yes,0.62,0.624242,0.101892,yes,0.387879,no
+control 2 5%,results/t600/controls.md:8,yes,0.27,0.272727,0.177683,yes,0.0424242,no
+control 2 95%,results/t600/controls.md:8,yes,0.85,0.854545,0.138203,yes,0.733333,yes
+control 2 share rho >= .6,results/t600/controls.md:8,yes,0.555,0.555,0.199286,yes,0.175,no
+2b median rho,results/t600/controls.md:9,yes,-0.92,-0.915152,0.0334586,yes,-0.927273,yes
+2b 5%,results/t600/controls.md:9,yes,-0.98,-0.975758,0.0271781,yes,-0.975758,yes
+2b 95%,results/t600/controls.md:9,yes,-0.81,-0.806061,0.104773,yes,-0.830303,yes
+2b share rho >= .6,results/t600/controls.md:9,yes,0,0,0.0204254,yes,0,yes
+1b share |rho| < .65,results/t600/controls.md:10,yes,0.965,0.965,0.0740119,yes,0.965,yes
+hand 2 block edge excess,results/t600/controls.md:3,yes,0.276,0.275915,0.00451873,yes,0.276489,yes
+"control 2 edge excess, block 1",results/t600/controls.md:12,yes,0.12,0.119791,0.0154651,yes,0.126234,yes
+"control 2 edge excess, block 2",results/t600/controls.md:12,yes,0.153,0.152511,0.0155861,yes,0.152386,yes
+"control 2 edge excess, block 3",results/t600/controls.md:12,yes,0.152,0.152344,0.0165106,yes,0.149023,yes
+"control 2 edge excess, block 4",results/t600/controls.md:12,yes,0.155,0.154683,0.0179096,yes,0.157709,yes
+"control 2 edge excess, block 5",results/t600/controls.md:12,yes,0.147,0.146504,0.0184856,yes,0.145019,yes
+"control 2 edge excess, block 6",results/t600/controls.md:12,yes,0.16,0.160384,0.0180252,yes,0.161854,yes
+"control 2 edge excess, block 7",results/t600/controls.md:12,yes,0.141,0.140545,0.0192973,yes,0.13604,yes
+"control 2 edge excess, block 8",results/t600/controls.md:12,yes,0.193,0.192544,0.0188766,yes,0.190675,yes
+"control 2 edge excess, block 9",results/t600/controls.md:12,yes,0.185,0.184584,0.0183638,yes,0.181228,yes
+"control 2 edge excess, block 10",results/t600/controls.md:12,yes,0.184,0.183852,0.0189605,yes,0.147576,no
+control 1 passes (share >= .9),results/t600/controls.md:7,yes,no,no,same outcome,yes,no,yes
+control 2 passes (median >= .6),results/t600/controls.md:8,yes,yes,yes,same outcome,yes,no,no
+1b passes (share >= .95),results/t600/controls.md:10,yes,yes,yes,same outcome,yes,yes,yes
+call is control-failed,results/t600/controls.md:14,yes,yes,yes,same outcome,yes,yes,yes
