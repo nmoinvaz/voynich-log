@@ -1,0 +1,18 @@
+step,recount_before_code,reviewed_code,pooled_lines_moved,own_lines_moved,effect
+token order,"NFD, drop marks, casefold","casefold, NFD, drop marks",0,0,
+line-end marks,the hyphen list includes U+00AD,U+00AD is not in the list,0,0,
+Berlin linked words,"first and last w outside expan, note and del",first and last w that yields a token; a hyphen mark anywhere in the line,0,0,
+Herne cell lines,remove _x000D_ and split at newline,splitlines on the raw cell,0,0,
+ALTO labels,any Main-like zone or line label,"MainZone blocks; DefaultLine, Main or unlabeled lines",0,0,
+Vienna marginalia,custom or type names marginalia,any region attribute names marginalia,0,0,
+explicit marks on pilcrow lines,first lines skip previous-line marks,Vienna and Berlin apply them to every line,0,0,
+Berlin pilcrow test,reads w text and pc punctuation,"reads all line text outside expan, note and del",0,0,
+shuffle call,Random(641).shuffle on a copy of each sorted line,"Random(641).sample(line, len(line))",0,0,0 of 21 gate rows change
+tokens,"split at whitespace and punctuation, drop other non-letters inside a piece",split at every non-letter,,,the plan's reading gives 1590 for T652 screen F1 guessed 1575
+pilcrows,pilcrow U+00B6 or U+2E3F,pilcrow U+00B6 or U+204B,,,the plan's reading gives 11 for T652 screen L1 first 15
+terminal punctuation,one of . ! ? : ;,last character in Unicode category P,,,the plan's reading gives 115 for T652 screen L1 guessed 113
+first lines,previous-line marks and filters also apply to pilcrow lines,previous-line marks and filters skip first lines; a line's own source link still applies,,,the plan's reading gives 1559 for T652 screen H7 marked 1557
+Berlin link,"first word has prev, or previous line has a hyphen metamark",also: previous line's last word has next,,,the plan's reading gives 573 for T652 screen D3 marked 576
+Berlin word text,child text stripped and joined,XML whitespace inside a word kept,,,the plan's reading gives 392 for T652 openings D2 later a total 395
+Berlin token source,w and pc text in order,"letters from w elements only, including nested and deleted ones; pc adds punctuation only",,,the plan's reading gives 2231 for T652 openings D3 later d total 2230
+adjacency,openers of later lines,openers of every nonempty line in the block,,,the plan's reading gives 79 for T652 adjacency VA same 82

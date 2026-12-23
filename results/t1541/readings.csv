@@ -1,0 +1,9 @@
+step,planned,used,forcing_pooled_value,value_under_plan
+tokens,"split at whitespace and punctuation, drop other non-letters inside a piece","split at every non-letter",T652 screen F1 guessed 1575,1590
+pilcrows,"pilcrow U+00B6 or U+2E3F","pilcrow U+00B6 or U+204B",T652 screen L1 first 15,11
+terminal punctuation,"one of . ! ? : ;","last character in Unicode category P",T652 screen L1 guessed 113,115
+first lines,"previous-line marks and filters also apply to pilcrow lines","previous-line marks and filters skip first lines; a line's own source link still applies",T652 screen H7 marked 1557,1559
+Berlin link,"first word has prev, or previous line has a hyphen metamark","also: previous line's last word has next",T652 screen D3 marked 576,573
+Berlin word text,"child text stripped and joined","XML whitespace inside a word kept",T652 openings D2 later a total 395,392
+Berlin token source,"w and pc text in order","letters from w elements only, including nested and deleted ones; pc adds punctuation only",T652 openings D3 later d total 2230,2231
+adjacency,"openers of later lines","openers of every nonempty line in the block",T652 adjacency VA same 82,79
