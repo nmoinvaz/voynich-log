@@ -1,0 +1,13 @@
+controls.md byte-identical
+run.log byte-identical
+t583.json byte-identical
+t583.md DIFFERS
+   --- 
+   +++ 
+   @@ -3 +3 @@
+   -Controls passed (/home/sprite/w199/results/t583/controls.md). Words per text 22,996; interior y = a y that is not the first or last character of a written word.
+   +Controls passed (results/t1004/replay/controls.md). Words per text 22,996; interior y = a y that is not the first or last character of a written word.
+t583.md numbers: 206 of 206 equal; replay has 206
+25 of 25 findings numbers equal
+join-origin entries in top10: [('y', 'suffix'), ('dy', 'suffix'), ('ey', 'suffix'), ('edy', 'suffix'), ('eey', 'suffix'), ('oyr', 'suffix')]
+top entries: [('rych', 'prefix', 868, {'other': 868}), ('y', 'suffix', 293, {'join': 293}), ('dy', 'suffix', 261, {'join': 261}), ('ey', 'suffix', 256, {'join': 256}), ('edy', 'suffix', 248, {'join': 248}), ('oyr', 'suffix', 246, {'join': 2, 'other': 244}), ('sy', 'prefix', 241, {'seam': 241}), ('oly', 'prefix', 223, {'seam': 223}), ('eey', 'suffix', 220, {'join': 220}), ('daly', 'prefix', 207, {'seam': 207})]
