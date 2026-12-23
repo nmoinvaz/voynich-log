@@ -1,0 +1,91 @@
+check,value,expected,result
+annex rows Y,227,227,pass
+annex rows NO,30,30,pass
+foldout parents from Annex,"f101r,f101v","f101r,f101v",pass
+annex problems,0,0,pass
+anchor f1r,AA,AA,pass
+anchor fRos,ND,ND,pass
+anchor f116v,TX,TX,pass
+fixture suffix kept apart,True,True,pass
+fixture zero padding,True,True,pass
+fixture skipped numbers,True,True,pass
+fixture dropped leading zero detected,True,True,pass
+fixture panel versus placeholder,True,True,pass
+fixture absent header,True,True,pass
+fixture stale page state,True,True,pass
+fixture collision within file,True,True,pass
+fixture repeat is not a collision,True,True,pass
+fixture shifted $P detected,True,True,pass
+fixture missing $P detected,True,True,pass
+fixture ambiguous Annex detected,True,True,pass
+ZL3b pages,227,227,pass
+ZL3b loci,5385,5385,pass
+ZL3b foldout,1066,1066,pass
+ZL3b fRos,160,160,pass
+ZL3b collision,0,0,pass
+ZL3b missing,0,0,pass
+ZL3b mismatch,28,0,FAIL
+ZL3b forbidden,0,0,pass
+ZL3b unresolved,0,0,pass
+ZL3b wrong,0,0,pass
+ZL3b unencodable,0,0,pass
+ZL3b unparsed lines,0,0,pass
+IT2a pages,225,225,pass
+IT2a loci,5215,5215,pass
+IT2a foldout,1062,1062,pass
+IT2a fRos,0,0,pass
+IT2a collision,0,0,pass
+IT2a missing,0,0,pass
+IT2a mismatch,28,0,FAIL
+IT2a forbidden,0,0,pass
+IT2a unresolved,0,0,pass
+IT2a wrong,0,0,pass
+IT2a unencodable,0,0,pass
+IT2a unparsed lines,0,0,pass
+GC2a pages,226,226,pass
+GC2a loci,5367,5367,pass
+GC2a foldout,1065,1065,pass
+GC2a fRos,148,148,pass
+GC2a collision,0,0,pass
+GC2a missing,0,0,pass
+GC2a mismatch,28,0,FAIL
+GC2a forbidden,0,0,pass
+GC2a unresolved,0,0,pass
+GC2a wrong,0,0,pass
+GC2a unencodable,0,0,pass
+GC2a unparsed lines,0,0,pass
+FG2a pages,202,202,pass
+FG2a loci,4060,4060,pass
+FG2a foldout,388,388,pass
+FG2a fRos,0,0,pass
+FG2a collision,0,0,pass
+FG2a missing,0,0,pass
+FG2a mismatch,28,0,FAIL
+FG2a forbidden,0,0,pass
+FG2a unresolved,0,0,pass
+FG2a wrong,0,0,pass
+FG2a unencodable,0,0,pass
+FG2a unparsed lines,0,0,pass
+CD2a pages,131,131,pass
+CD2a loci,2196,2196,pass
+CD2a foldout,0,0,pass
+CD2a fRos,0,0,pass
+CD2a collision,0,0,pass
+CD2a missing,0,0,pass
+CD2a mismatch,28,0,FAIL
+CD2a forbidden,0,0,pass
+CD2a unresolved,0,0,pass
+CD2a wrong,0,0,pass
+CD2a unencodable,0,0,pass
+CD2a unparsed lines,0,0,pass
+all pages distinct,227,227,pass
+all loci,22223,22223,pass
+all foldout,3581,3581,pass
+all fRos,308,308,pass
+unique addresses,5386,5386,pass
+outside ZL3b count,1,1,pass
+outside ZL3b address,f89v2.026,f89v2.026,pass
+outside ZL3b files,GC2a+IT2a,GC2a+IT2a,pass
+cross-file collisions,0,0,pass
+outside address short key,OI026,OI026,pass
+sensitivity foldout by folio group (all files),3581,3581,pass

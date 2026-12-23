@@ -1,0 +1,13 @@
+step,source,effect if changed,note
+comment and blank lines skipped; lines starting with / not loci,mine,none,no locus lines start with # or /
+page header = <NAME> followed by <! ...>; state reset per header,mine,none,no effect on counts
+"locus = <NAME.num[;T][,locator]>, num as integer",mine,none,"all 22,223 lines parse; 0 unparsed"
+record address ignores locator and type,rule,"unique addresses 5,386 -> 5386 if locator kept","locators agree across files, so no change"
+foldout = panel-suffixed page name (f\d+[rv]\d+) or parent named by 'included in' in Annex,fitted to reference numbers,"plan default (panel names only) gave 3,447, not 3,581; missing loci are f101r and f101v",FITTED
+foldout by folio group (T962 code: folio number of any NO or digit-suffixed Annex row),reviewed code,same counts as the fitted rule: 3581,equivalent on this data
+"fRos counted apart, not in foldouts",reviewed README,none,stated in README
+pages with loci = distinct page names printing at least one locus,mine,none,matches reference
+"unique addresses = union over files of (page, int num, transcriber)",mine,none,matches reference
+"repeated address in one file is a repeat, not a collision",mine,none,0 repeats in every file
+Annex rows = regex quire page Q P Y|NO after the 'Annex 1:' heading,mine,none,"257 rows, 227 Y, 30 NO"
+transcriber suffix read as ;X after the number,mine,none,0 real records carry a suffix; fixtures only
