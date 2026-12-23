@@ -1,0 +1,166 @@
+task,value,file:line,logged,kept,result
+T048,words,results/t048_055.md:5,"30,000","30,000",pass
+T048,next word repeats,results/t048_055.md:5,0.34,0.34,pass
+T048,next word one-off,results/t048_055.md:5,1.65,1.65,pass
+T048,both in band,results/t048_055.md:5,no,no,pass
+T055,relative within 10 (excess),results/t048_055.md:5,+0.9%,+0.9%,pass
+T078,chapters,results/t078.md:3,800,800,pass
+T078,first line page-unique share,results/t078.md:3,10.0%,10.0%,pass
+T078,later lines share,results/t078.md:3,13.6%,13.6%,pass
+T078,ratio,results/t078.md:3,0.73,0.73,pass
+T389,item 1 Three parts,results/t389/stage1.md:15,− -0.43 a0b0 / -0.32 a0b0,− -0.43 a0b0 / -0.32 a0b0,pass
+T389,"item 1 Three parts, stored row",results/t389/stage1_b.jsonl:1,logged,logged,pass
+T389,item 2 Junction,results/t389/stage1.md:15,"− 15.1, -0.2 / 28.2, -1.2","− 15.1, -0.2 / 28.2, -1.2",pass
+T389,"item 2 Junction, stored row",results/t389/stage1_b.jsonl:2,logged,logged,pass
+T389,item 3 First glyph first,results/t389/stage1.md:15,"− 4.8, 21.2 / 11.6, 33.3","− 4.8, 21.2 / 11.6, 33.3",pass
+T389,"item 3 First glyph first, stored row",results/t389/stage1_b.jsonl:3,logged,logged,pass
+T389,item 4 Stops at pen jumps,results/t389/stage1.md:15,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 8.0 (in-line 8.8); gap 3.5 control-failed,pass
+T389,"item 4 Stops at pen jumps, stored row",results/t389/stage1_b.jsonl:4,logged,logged,pass
+T389,item 5 Openings carry no message,results/t389/stage1.md:15,**+** 0.99,**+** 0.99,pass
+T389,"item 5 Openings carry no message, stored row",results/t389/stage1_b.jsonl:5,logged,logged,pass
+T389,item 6 Vertical echo,results/t389/stage1.md:15,"− -0.028, z 0.4","− -0.028, z 0.4",pass
+T389,"item 6 Vertical echo, stored row",results/t389/stage1_b.jsonl:6,logged,logged,pass
+T389,item 7 Word is one unit,results/t389/stage1.md:15,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,pass
+T389,"item 7 Word is one unit, stored row",results/t389/stage1_b.jsonl:7,logged,logged,pass
+T389,item 8 Line-end form,results/t389/stage1.md:15,− none; top ν +0.010 (z 2.3),− none; top ν +0.010 (z 2.3),pass
+T389,"item 8 Line-end form, stored row",results/t389/stage1_b.jsonl:8,logged,logged,pass
+T389,item 10 End lock,results/t389/stage1.md:15,− 0.473,− 0.473,pass
+T389,"item 10 End lock, stored row",results/t389/stage1_b.jsonl:9,logged,logged,pass
+T389,item 1: panel positive,results/t389/verdicts.md:5,0/14,0/14,pass
+T389,item 1: verdict,results/t389/verdicts.md:5,Voynich-specific,Voynich-specific,pass
+T389,item 2: panel positive,results/t389/verdicts.md:6,1/14,1/14,pass
+T389,item 2: verdict,results/t389/verdicts.md:6,Voynich-specific,Voynich-specific,pass
+T389,item 3: panel positive,results/t389/verdicts.md:7,0/14,0/14,pass
+T389,item 3: verdict,results/t389/verdicts.md:7,Voynich-specific,Voynich-specific,pass
+T389,item 4: panel positive,results/t389/verdicts.md:8,1/19,1/19,pass
+T389,item 4: verdict,results/t389/verdicts.md:8,Voynich-specific,Voynich-specific,pass
+T389,item 5: panel positive,results/t389/verdicts.md:9,13/18,13/18,pass
+T389,item 5: verdict,results/t389/verdicts.md:9,generic,generic,pass
+T389,item 6: panel positive,results/t389/verdicts.md:10,1/19,1/19,pass
+T389,item 6: verdict,results/t389/verdicts.md:10,Voynich-specific,Voynich-specific,pass
+T389,item 7: panel positive,results/t389/verdicts.md:11,8/14,8/14,pass
+T389,item 7: verdict,results/t389/verdicts.md:11,generic,generic,pass
+T389,item 8: panel positive,results/t389/verdicts.md:12,1/19,1/19,pass
+T389,item 8: verdict,results/t389/verdicts.md:12,Voynich-specific,Voynich-specific,pass
+T389,item 10: panel positive,results/t389/verdicts.md:13,0/19,0/19,pass
+T389,item 10: verdict,results/t389/verdicts.md:13,Voynich-specific,Voynich-specific,pass
+T677,paragraphs,results/t677/gate.md:11,712,712,pass
+T677,lines,results/t677/gate.md:11,4023,4023,pass
+T677,eligible pairs,results/t677/gate.md:11,117,117,pass
+T677,found 16/20 or more,results/t677/gate.md:11,79,79,pass
+T677,gate passed,results/t677/gate.md:11,True,True,pass
+T677,clean shuffles with no call,results/t677/gate.md:11,19,19,pass
+T677,calls in 20 shuffles,results/t677/gate.md:11,1,1,pass
+T677,classes,results/t677/gate.md:11,κ τ ε δ π α σ ο μ λ η,κ τ ε δ π α σ ο μ λ η,pass
+T677,excess pairs,results/t677/scores.md:17,0,0,pass
+T677,short pairs,results/t677/scores.md:17,0,0,pass
+T677,displaced pairs,results/t677/scores.md:17,0,0,pass
+T677,same-opening O/E A,results/t677/scores.md:79,1.018,1.018,pass
+T677,same-opening O/E B,results/t677/scores.md:79,1.018,1.018,pass
+T677,pair table,results/t677/tables.md:1149,logged,logged,pass
+T821,ZL item 1 Three parts,results/t821/t389/zl/stage1.md:15,− -0.43 a0b0 / -0.32 a0b0,− -0.43 a0b0 / -0.32 a0b0,pass
+T821,"ZL item 1 Three parts, stored row",results/t821/t389/zl/stage1_b.jsonl:1,logged,logged,pass
+T821,ZL item 2 Junction,results/t821/t389/zl/stage1.md:15,"− 15.1, -0.2 / 28.2, -1.2","− 15.1, -0.2 / 28.2, -1.2",pass
+T821,"ZL item 2 Junction, stored row",results/t821/t389/zl/stage1_b.jsonl:2,logged,logged,pass
+T821,ZL item 3 First glyph first,results/t821/t389/zl/stage1.md:15,"− 4.8, 21.2 / 11.6, 33.3","− 4.8, 21.2 / 11.6, 33.3",pass
+T821,"ZL item 3 First glyph first, stored row",results/t821/t389/zl/stage1_b.jsonl:3,logged,logged,pass
+T821,ZL item 4 Stops at pen jumps,results/t821/t389/zl/stage1.md:15,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 8.0 (in-line 8.8); gap 3.5 control-failed,pass
+T821,"ZL item 4 Stops at pen jumps, stored row",results/t821/t389/zl/stage1_b.jsonl:4,logged,logged,pass
+T821,ZL item 5 Openings carry no message,results/t821/t389/zl/stage1.md:15,**+** 0.99,**+** 0.99,pass
+T821,"ZL item 5 Openings carry no message, stored row",results/t821/t389/zl/stage1_b.jsonl:5,logged,logged,pass
+T821,ZL item 6 Vertical echo,results/t821/t389/zl/stage1.md:15,"− -0.028, z 0.4","− -0.028, z 0.4",pass
+T821,"ZL item 6 Vertical echo, stored row",results/t821/t389/zl/stage1_b.jsonl:6,logged,logged,pass
+T821,ZL item 7 Word is one unit,results/t821/t389/zl/stage1.md:15,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,pass
+T821,"ZL item 7 Word is one unit, stored row",results/t821/t389/zl/stage1_b.jsonl:7,logged,logged,pass
+T821,ZL item 8 Line-end form,results/t821/t389/zl/stage1.md:15,− none; top ν +0.010 (z 2.3),− none; top ν +0.010 (z 2.3),pass
+T821,"ZL item 8 Line-end form, stored row",results/t821/t389/zl/stage1_b.jsonl:8,logged,logged,pass
+T821,ZL item 10 End lock,results/t821/t389/zl/stage1.md:15,− 0.473,− 0.473,pass
+T821,"ZL item 10 End lock, stored row",results/t821/t389/zl/stage1_b.jsonl:9,logged,logged,pass
+T821,IT2a item 1 Three parts,results/t821/t389/it2a/stage1.md:15,− -0.48 a0b0 / -0.48 a0b0,− -0.48 a0b0 / -0.48 a0b0,pass
+T821,"IT2a item 1 Three parts, stored row",results/t821/t389/it2a/stage1_b.jsonl:1,logged,logged,pass
+T821,IT2a item 2 Junction,results/t821/t389/it2a/stage1.md:15,"− 12.3, -2.4 / 26.3, -2.1","− 12.3, -2.4 / 26.3, -2.1",pass
+T821,"IT2a item 2 Junction, stored row",results/t821/t389/it2a/stage1_b.jsonl:2,logged,logged,pass
+T821,IT2a item 3 First glyph first,results/t821/t389/it2a/stage1.md:15,"− 7.1, 21.3 / 10.0, 36.4","− 7.1, 21.3 / 10.0, 36.4",pass
+T821,"IT2a item 3 First glyph first, stored row",results/t821/t389/it2a/stage1_b.jsonl:3,logged,logged,pass
+T821,IT2a item 4 Stops at pen jumps,results/t821/t389/it2a/stage1.md:15,− break 10.3 (in-line 7.5); gap 2.6 control-failed,− break 10.3 (in-line 7.5); gap 2.6 control-failed,pass
+T821,"IT2a item 4 Stops at pen jumps, stored row",results/t821/t389/it2a/stage1_b.jsonl:4,logged,logged,pass
+T821,IT2a item 5 Openings carry no message,results/t821/t389/it2a/stage1.md:15,**+** 1.94,**+** 1.94,pass
+T821,"IT2a item 5 Openings carry no message, stored row",results/t821/t389/it2a/stage1_b.jsonl:5,logged,logged,pass
+T821,IT2a item 6 Vertical echo,results/t821/t389/it2a/stage1.md:15,"− -0.012, z 0.3","− -0.012, z 0.3",pass
+T821,"IT2a item 6 Vertical echo, stored row",results/t821/t389/it2a/stage1_b.jsonl:6,logged,logged,pass
+T821,IT2a item 7 Word is one unit,results/t821/t389/it2a/stage1.md:15,**+** 0.07 0.09 0.08 / 0.08 0.09 0.08,**+** 0.07 0.09 0.08 / 0.08 0.09 0.08,pass
+T821,"IT2a item 7 Word is one unit, stored row",results/t821/t389/it2a/stage1_b.jsonl:7,logged,logged,pass
+T821,IT2a item 8 Line-end form,results/t821/t389/it2a/stage1.md:15,− none; top ι +0.003 (z 1.0),− none; top ι +0.003 (z 1.0),pass
+T821,"IT2a item 8 Line-end form, stored row",results/t821/t389/it2a/stage1_b.jsonl:8,logged,logged,pass
+T821,IT2a item 10 End lock,results/t821/t389/it2a/stage1.md:15,− 0.473,− 0.473,pass
+T821,"IT2a item 10 End lock, stored row",results/t821/t389/it2a/stage1_b.jsonl:9,logged,logged,pass
+T821,ZL item 1: panel positive,results/t821/t389/zl/verdicts.md:5,0/14,0/14,pass
+T821,ZL item 1: verdict,results/t821/t389/zl/verdicts.md:5,Voynich-specific,Voynich-specific,pass
+T821,ZL item 2: panel positive,results/t821/t389/zl/verdicts.md:6,1/14,1/14,pass
+T821,ZL item 2: verdict,results/t821/t389/zl/verdicts.md:6,Voynich-specific,Voynich-specific,pass
+T821,ZL item 3: panel positive,results/t821/t389/zl/verdicts.md:7,0/14,0/14,pass
+T821,ZL item 3: verdict,results/t821/t389/zl/verdicts.md:7,Voynich-specific,Voynich-specific,pass
+T821,ZL item 4: panel positive,results/t821/t389/zl/verdicts.md:8,1/19,1/19,pass
+T821,ZL item 4: verdict,results/t821/t389/zl/verdicts.md:8,Voynich-specific,Voynich-specific,pass
+T821,ZL item 5: panel positive,results/t821/t389/zl/verdicts.md:9,13/18,13/18,pass
+T821,ZL item 5: verdict,results/t821/t389/zl/verdicts.md:9,generic,generic,pass
+T821,ZL item 6: panel positive,results/t821/t389/zl/verdicts.md:10,1/19,1/19,pass
+T821,ZL item 6: verdict,results/t821/t389/zl/verdicts.md:10,Voynich-specific,Voynich-specific,pass
+T821,ZL item 7: panel positive,results/t821/t389/zl/verdicts.md:11,8/14,8/14,pass
+T821,ZL item 7: verdict,results/t821/t389/zl/verdicts.md:11,generic,generic,pass
+T821,ZL item 8: panel positive,results/t821/t389/zl/verdicts.md:12,1/19,1/19,pass
+T821,ZL item 8: verdict,results/t821/t389/zl/verdicts.md:12,Voynich-specific,Voynich-specific,pass
+T821,ZL item 10: panel positive,results/t821/t389/zl/verdicts.md:13,0/19,0/19,pass
+T821,ZL item 10: verdict,results/t821/t389/zl/verdicts.md:13,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 1: panel positive,results/t821/t389/it2a/verdicts.md:5,0/14,0/14,pass
+T821,IT2a item 1: verdict,results/t821/t389/it2a/verdicts.md:5,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 2: panel positive,results/t821/t389/it2a/verdicts.md:6,1/14,1/14,pass
+T821,IT2a item 2: verdict,results/t821/t389/it2a/verdicts.md:6,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 3: panel positive,results/t821/t389/it2a/verdicts.md:7,0/14,0/14,pass
+T821,IT2a item 3: verdict,results/t821/t389/it2a/verdicts.md:7,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 4: panel positive,results/t821/t389/it2a/verdicts.md:8,1/19,1/19,pass
+T821,IT2a item 4: verdict,results/t821/t389/it2a/verdicts.md:8,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 5: panel positive,results/t821/t389/it2a/verdicts.md:9,12/18,12/18,pass
+T821,IT2a item 5: verdict,results/t821/t389/it2a/verdicts.md:9,generic,generic,pass
+T821,IT2a item 6: panel positive,results/t821/t389/it2a/verdicts.md:10,1/19,1/19,pass
+T821,IT2a item 6: verdict,results/t821/t389/it2a/verdicts.md:10,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 7: panel positive,results/t821/t389/it2a/verdicts.md:11,8/14,8/14,pass
+T821,IT2a item 7: verdict,results/t821/t389/it2a/verdicts.md:11,generic,generic,pass
+T821,IT2a item 8: panel positive,results/t821/t389/it2a/verdicts.md:12,1/19,1/19,pass
+T821,IT2a item 8: verdict,results/t821/t389/it2a/verdicts.md:12,Voynich-specific,Voynich-specific,pass
+T821,IT2a item 10: panel positive,results/t821/t389/it2a/verdicts.md:13,0/19,0/19,pass
+T821,IT2a item 10: verdict,results/t821/t389/it2a/verdicts.md:13,Voynich-specific,Voynich-specific,pass
+T834,paragraphs,results/t834/controls.csv:5,1944,1944,pass
+T834,rho,results/t834/controls.csv:5,-0.6455,-0.6455,pass
+T834,"p (10,000 draws)",results/t834/controls.csv:5,0.0001,0.0001,pass
+T843,paragraphs,results/t843/controls.csv:7,1944,1944,pass
+T843,rho,results/t843/controls.csv:7,-0.6514,-0.6514,pass
+T843,"p (10,000 draws)",results/t843/controls.csv:7,0.0001,0.0001,pass
+T1000,"replayed row, item 1",results/t1000/replay/stage1_b.jsonl:1,logged,logged,pass
+T1000,"replayed row, item 2",results/t1000/replay/stage1_b.jsonl:2,logged,logged,pass
+T1000,"replayed row, item 3",results/t1000/replay/stage1_b.jsonl:3,logged,logged,pass
+T1000,"replayed row, item 4",results/t1000/replay/stage1_b.jsonl:4,logged,logged,pass
+T1000,"replayed row, item 5",results/t1000/replay/stage1_b.jsonl:5,logged,logged,pass
+T1000,"replayed row, item 6",results/t1000/replay/stage1_b.jsonl:6,logged,logged,pass
+T1000,"replayed row, item 7",results/t1000/replay/stage1_b.jsonl:7,logged,logged,pass
+T1000,"replayed row, item 8",results/t1000/replay/stage1_b.jsonl:8,logged,logged,pass
+T1000,"replayed row, item 10",results/t1000/replay/stage1_b.jsonl:9,logged,logged,pass
+T1095,replayed gate row,results/t1095/replay/gate.md:11,712 4023 117 79 pass 19/20 1,712 4023 117 79 pass 19/20 1,pass
+T1095,replayed score row,results/t1095/replay/scores.md:17,117 0 0 0,117 0 0 0,pass
+T1266,paragraphs,results/t1266/exact.json:15598,712,712,pass
+T1266,lines,results/t1266/exact.json:15598,4023,4023,pass
+T1266,eligible,results/t1266/exact.json:15598,117,117,pass
+T1266,excess,results/t1266/exact.json:15598,0,0,pass
+T1266,short,results/t1266/exact.json:15598,0,0,pass
+T1266,displaced,results/t1266/exact.json:15598,0,0,pass
+T1266,classes,results/t1266/exact.json:15598,κ τ ε δ π α σ ο μ λ η,κ τ ε δ π α σ ο μ λ η,pass
+T1266,pair rows,results/t1266/exact.json:15598,logged,logged,pass
+T1266,same-opening O/E,results/t1266/exact.json:15598,logged,logged,pass
+T1266,found centre,results/t1266/draws.json:1042,79.00,79.00,pass
+T1266,quiet shuffles,results/t1266/draws.json:1042,977,977,pass
+T1266,calls,results/t1266/draws.json:1042,26,26,pass
+T1266,draw row,results/t1266/draws.json:1042,logged,logged,pass
+T1266,"recount against T677 rerun, exact",results/t1266/README.md:3,agree,agree,pass
+T1266,"recount against T677 rerun, draws",results/t1266/README.md:3,agree,agree,pass
+T1373,blind Dioscorides.count,results/t1373/blind.csv:10,830,830,pass
+T1373,blind Dioscorides.raw,results/t1373/blind.csv:11,53.5%,53.5%,pass

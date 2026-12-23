@@ -1,0 +1,4651 @@
+{
+ "t048": "| Text | Words | Next word repeats | Next word one-off | Both in Voynich band | Relative within 10 (excess) |\n|---|---:|---:|---:|---|---:|\n| Apicius, recipes (Latin) | 7,733 | 0.20 | 0.58 | no | +0.2% |\n| Macer, herbal verse (Latin) | 13,967 | 0.00 | 0.88 | no | -0.1% |\n| Dioscorides, herbal (Greek) | 30,000 | 0.34 | 1.65 | no | +0.9% |\n| Liber iuratus, magic (Latin) | 30,000 | 0.05 | 1.98 | no | +0.8% |\n| Genealogies 1 Chr 1-9 (Latin) | 5,209 | 0.16 | 0.49 | no | -0.5% |\n| Census lists Num 1-3, 7, 26 (Latin) | 3,923 | 0.00 | 0.09 | no | -0.7% |\n| Psalm 119 + Ps 136 litany (Latin) | 2,230 | 0.00 | 0.04 | no | -1.5% |\n| Latin Bible narrative (reference) | 30,000 | 0.05 | 0.33 | no | -0.0% |\nVoynich band: repeats 0.89-1.60, one-off 1.00-1.70; Voynich excess +2.4% / +2.8%\n",
+ "t078": "| Text | Pages | First line: page-unique share | Later lines | Ratio |\n|---|---:|---:|---:|---:|\n| Dioscorides chapters (control) | 800 | 10.0% | 13.6% | 0.73 |\n| Voynich herbal pages (vs herbal pages only) | 111 | 35.5% | 18.4% | 1.93 |\n",
+ "t389": [
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "1",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "base": 0.19020563192705478,
+     "first": 0.8665506803515929,
+     "both": 0.43356001641164066,
+     "gain": -0.4329906639399522,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.29342872492392136,
+     "pairs": 9261,
+     "t219": false,
+     "t225": false
+    },
+    "B": {
+     "base": 0.13905319634813962,
+     "first": 0.8970541542234859,
+     "both": 0.5724645410062005,
+     "gain": -0.3245896132172854,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.33485461633631086,
+     "pairs": 19954,
+     "t219": false,
+     "t225": false
+    }
+   },
+   "positive": false,
+   "score": -0.4329906639399522
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "2",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "n": 9637,
+     "mi_z": 15.05295789174859,
+     "same_oe": 0.9923367588374474,
+     "same_z": -0.1988975851542813,
+     "pos": false
+    },
+    "B": {
+     "n": 20530,
+     "mi_z": 28.18806924491701,
+     "same_oe": 0.965330136597369,
+     "same_z": -1.1694308723468012,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": 0.1988975851542813
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "3",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "f_given_rest": 4.797656859856667,
+     "rest_given_f": 21.188865021548228,
+     "pos": false
+    },
+    "B": {
+     "f_given_rest": 11.555595699402037,
+     "rest_given_f": 33.31640896103769,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": -21.76081326163565
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "4",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "brk": {
+     "n": 3311,
+     "z": 7.975618637172851,
+     "s5": 6.654404815593017,
+     "s50": 8.788387650116348,
+     "call": "runs on"
+    },
+    "gap": {
+     "n": 732,
+     "z": 3.5499122994451984,
+     "same_oe": 0.8406572411157813,
+     "s5": 0.562476773436039,
+     "s50": 2.039210096676774,
+     "b50": 4.958164996013117,
+     "b95": 6.416812648636636,
+     "verdict": "control-failed"
+    }
+   },
+   "positive": false,
+   "score": 0.8127690129434972
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "5",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "lines": 882,
+     "z": -0.41638515809364685
+    },
+    "B": {
+     "lines": 1742,
+     "z": 1.81356111500293
+    },
+    "combined": 0.9879525936413576
+   },
+   "positive": true,
+   "score": -0.9879525936413576
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "6",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "n": 19984,
+    "oe": {
+     "-2": 1.0239012056046166,
+     "-1": 1.0125063856588374,
+     "0": 1.008768987152,
+     "1": 1.043848931642448,
+     "2": 1.050059115784823
+    },
+    "z0": 0.4075644507888587,
+    "peak": -0.028211173542719736
+   },
+   "positive": false,
+   "score": -0.028211173542719736
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "7",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "cov": 0.4338038234768626,
+     "within": 0.9529445129982144,
+     "R_es": 0.07727423911491775,
+     "R_ee": 0.0916350717358929,
+     "R_ss": 0.08526718668974617,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    },
+    "B": {
+     "cov": 0.4364237258653679,
+     "within": 0.9557447111871751,
+     "R_es": 0.07343243314847671,
+     "R_ee": 0.08741071455838624,
+     "R_ss": 0.07675153693320319,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    }
+   },
+   "positive": true,
+   "score": -0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "8",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "tokens": 2666,
+    "forms": [],
+    "top": [
+     [
+      "ν",
+      0.01008523599860571,
+      2.3382922495259337
+     ],
+     [
+      "ο",
+      0.0037186627099985003,
+      1.4999652082341308
+     ],
+     [
+      "τ",
+      0.0020448050008022856,
+      2.685890943335137
+     ]
+    ]
+   },
+   "positive": false,
+   "score": 0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "10",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "mf": 0.47330417991497026
+   },
+   "positive": false,
+   "score": 0.47330417991497026
+  }
+ ],
+ "zl": [
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "1",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "base": 0.19020563192705478,
+     "first": 0.8665506803515929,
+     "both": 0.43356001641164066,
+     "gain": -0.4329906639399522,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.29342872492392136,
+     "pairs": 9261,
+     "t219": false,
+     "t225": false
+    },
+    "B": {
+     "base": 0.13905319634813962,
+     "first": 0.8970541542234859,
+     "both": 0.5724645410062005,
+     "gain": -0.3245896132172854,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.33485461633631086,
+     "pairs": 19954,
+     "t219": false,
+     "t225": false
+    }
+   },
+   "positive": false,
+   "score": -0.4329906639399522
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "2",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "n": 9637,
+     "mi_z": 15.05295789174859,
+     "same_oe": 0.9923367588374474,
+     "same_z": -0.1988975851542813,
+     "pos": false
+    },
+    "B": {
+     "n": 20530,
+     "mi_z": 28.18806924491701,
+     "same_oe": 0.965330136597369,
+     "same_z": -1.1694308723468012,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": 0.1988975851542813
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "3",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "f_given_rest": 4.797656859856667,
+     "rest_given_f": 21.188865021548228,
+     "pos": false
+    },
+    "B": {
+     "f_given_rest": 11.555595699402037,
+     "rest_given_f": 33.31640896103769,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": -21.76081326163565
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "4",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "brk": {
+     "n": 3311,
+     "z": 7.975618637172851,
+     "s5": 6.654404815593017,
+     "s50": 8.788387650116348,
+     "call": "runs on"
+    },
+    "gap": {
+     "n": 732,
+     "z": 3.5499122994451984,
+     "same_oe": 0.8406572411157813,
+     "s5": 0.562476773436039,
+     "s50": 2.039210096676774,
+     "b50": 4.958164996013117,
+     "b95": 6.416812648636636,
+     "verdict": "control-failed"
+    }
+   },
+   "positive": false,
+   "score": 0.8127690129434972
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "5",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "lines": 882,
+     "z": -0.41638515809364685
+    },
+    "B": {
+     "lines": 1742,
+     "z": 1.81356111500293
+    },
+    "combined": 0.9879525936413576
+   },
+   "positive": true,
+   "score": -0.9879525936413576
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "6",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "n": 19984,
+    "oe": {
+     "-2": 1.0239012056046166,
+     "-1": 1.0125063856588374,
+     "0": 1.008768987152,
+     "1": 1.043848931642448,
+     "2": 1.050059115784823
+    },
+    "z0": 0.4075644507888587,
+    "peak": -0.028211173542719736
+   },
+   "positive": false,
+   "score": -0.028211173542719736
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "7",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "A": {
+     "cov": 0.4338038234768626,
+     "within": 0.9529445129982144,
+     "R_es": 0.07727423911491775,
+     "R_ee": 0.0916350717358929,
+     "R_ss": 0.08526718668974617,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    },
+    "B": {
+     "cov": 0.4364237258653679,
+     "within": 0.9557447111871751,
+     "R_es": 0.07343243314847671,
+     "R_ee": 0.08741071455838624,
+     "R_ss": 0.07675153693320319,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    }
+   },
+   "positive": true,
+   "score": -0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "8",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "tokens": 2666,
+    "forms": [],
+    "top": [
+     [
+      "ν",
+      0.01008523599860571,
+      2.3382922495259337
+     ],
+     [
+      "ο",
+      0.0037186627099985003,
+      1.4999652082341308
+     ],
+     [
+      "τ",
+      0.0020448050008022856,
+      2.685890943335137
+     ]
+    ]
+   },
+   "positive": false,
+   "score": 0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "10",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 34190,
+    "P_words": {
+     "A": 11194,
+     "B": 22996
+    }
+   },
+   "res": {
+    "mf": 0.47330417991497026
+   },
+   "positive": false,
+   "score": 0.47330417991497026
+  }
+ ],
+ "it2a": [
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "1",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "A": {
+     "base": 0.17623881398868796,
+     "first": 0.9097414693048959,
+     "both": 0.4298190899006369,
+     "gain": -0.47992237940425897,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.2817593012268569,
+     "pairs": 9145,
+     "t219": false,
+     "t225": false
+    },
+    "B": {
+     "base": 0.14491703207394108,
+     "first": 0.9000980207828354,
+     "both": 0.4213485415801386,
+     "gain": -0.4787494792026968,
+     "best": [
+      0,
+      0
+     ],
+     "best_v": 0.3449249317091061,
+     "pairs": 19760,
+     "t219": false,
+     "t225": false
+    }
+   },
+   "positive": false,
+   "score": -0.47992237940425897
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "2",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "A": {
+     "n": 9524,
+     "mi_z": 12.255890862384856,
+     "same_oe": 0.919613128270176,
+     "same_z": -2.35192719050914,
+     "pos": false
+    },
+    "B": {
+     "n": 20331,
+     "mi_z": 26.27971984458237,
+     "same_oe": 0.9484845698875303,
+     "same_z": -2.065628131218951,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": 2.065628131218951
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "3",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "A": {
+     "f_given_rest": 7.07915715550049,
+     "rest_given_f": 21.310322989781945,
+     "pos": false
+    },
+    "B": {
+     "f_given_rest": 9.954236005898926,
+     "rest_given_f": 36.43293722652884,
+     "pos": false
+    }
+   },
+   "positive": false,
+   "score": -26.478701220629915
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "4",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "brk": {
+     "n": 3277,
+     "z": 10.341319840586388,
+     "s5": 5.693197191007243,
+     "s50": 7.519836019102696,
+     "call": "runs on"
+    },
+    "gap": {
+     "n": 769,
+     "z": 2.606565854259973,
+     "same_oe": 1.0324801032480102,
+     "s5": 0.6221005104992106,
+     "s50": 2.4229912056471417,
+     "b50": 5.294382699028835,
+     "b95": 7.197159949376232,
+     "verdict": "control-failed"
+    }
+   },
+   "positive": false,
+   "score": -2.8214838214836924
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "5",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "A": {
+     "lines": 873,
+     "z": 2.246338616596729
+    },
+    "B": {
+     "lines": 1731,
+     "z": 0.49801538017431085
+    },
+    "combined": 1.9405513210932066
+   },
+   "positive": true,
+   "score": -1.9405513210932066
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "6",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "n": 19328,
+    "oe": {
+     "-2": 1.0244964551980102,
+     "-1": 1.0736790116595225,
+     "0": 1.0071683793454145,
+     "1": 1.0565985967420883,
+     "2": 1.0147296092284477
+    },
+    "z0": 0.3254122504436938,
+    "peak": -0.012444652867814598
+   },
+   "positive": false,
+   "score": -0.012444652867814598
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "7",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "A": {
+     "cov": 0.4334446349607436,
+     "within": 0.9583268348858978,
+     "R_es": 0.0723508286955736,
+     "R_ee": 0.09022633604705357,
+     "R_ss": 0.08288698712908865,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    },
+    "B": {
+     "cov": 0.4385226126244681,
+     "within": 0.9519425697688285,
+     "R_es": 0.07856223509104922,
+     "R_ee": 0.09041276115119803,
+     "R_ss": 0.0822605433179166,
+     "call": {
+      "R_es": "in",
+      "R_ee": "in",
+      "R_ss": "in"
+     },
+     "verdict": "word-like"
+    }
+   },
+   "positive": true,
+   "score": -0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "8",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "tokens": 2667,
+    "forms": [],
+    "top": [
+     [
+      "ι",
+      0.0026299110033144724,
+      0.9520470207634822
+     ],
+     [
+      "φ",
+      0.002194605702473835,
+      2.4976407669101577
+     ],
+     [
+      "ω",
+      0.0016666366050788067,
+      0.9028693240013845
+     ]
+    ]
+   },
+   "positive": false,
+   "score": 0.0
+  },
+  {
+   "stage": 1,
+   "text": "Dioscorides",
+   "group": "plain",
+   "item": "10",
+   "size": {
+    "L_lines": 4023,
+    "L_words": 33878,
+    "P_words": {
+     "A": 11081,
+     "B": 22797
+    }
+   },
+   "res": {
+    "mf": 0.47330417991497026
+   },
+   "positive": false,
+   "score": 0.47330417991497026
+  }
+ ],
+ "t677": {
+  "gate": {
+   "name": "Dioscorides",
+   "stage": 1,
+   "classes": [
+    "κ",
+    "τ",
+    "ε",
+    "δ",
+    "π",
+    "α",
+    "σ",
+    "ο",
+    "μ",
+    "λ",
+    "η"
+   ],
+   "paragraphs": 712,
+   "lines": 4023,
+   "powered": 79,
+   "passed": true,
+   "clean_calls": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pairs": [
+    {
+     "above": "κ",
+     "below": "τ",
+     "codes": "qC",
+     "expected": 59.817659255256615,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "ε",
+     "codes": "qH",
+     "expected": 53.444217002540334,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "δ",
+     "codes": "qo",
+     "expected": 44.18988685522179,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "π",
+     "codes": "qd",
+     "expected": 45.842181253013685,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "α",
+     "codes": "qy",
+     "expected": 40.36639958402419,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "σ",
+     "codes": "qs",
+     "expected": 28.81266067498905,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "ο",
+     "codes": "qt",
+     "expected": 24.9548667901102,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "μ",
+     "codes": "qk",
+     "expected": 22.761182000574806,
+     "found": 20
+    },
+    {
+     "above": "κ",
+     "below": "λ",
+     "codes": "qp",
+     "expected": 13.24248411092489,
+     "found": 2
+    },
+    {
+     "above": "κ",
+     "below": "η",
+     "codes": "qf",
+     "expected": 8.501696987223303,
+     "found": 0
+    },
+    {
+     "above": "κ",
+     "below": "other",
+     "codes": "qX",
+     "expected": 74.63421772995032,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "κ",
+     "codes": "Cq",
+     "expected": 54.40941570142483,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "ε",
+     "codes": "CH",
+     "expected": 44.39272939975969,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "δ",
+     "codes": "Co",
+     "expected": 35.24117233907687,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "π",
+     "codes": "Cd",
+     "expected": 33.84396827904587,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "α",
+     "codes": "Cy",
+     "expected": 35.187070564745135,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "σ",
+     "codes": "Cs",
+     "expected": 17.019984495756805,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "ο",
+     "codes": "Ct",
+     "expected": 26.37639610971254,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "μ",
+     "codes": "Ck",
+     "expected": 25.142944678177063,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "λ",
+     "codes": "Cp",
+     "expected": 6.223703840720333,
+     "found": 0
+    },
+    {
+     "above": "τ",
+     "below": "η",
+     "codes": "Cf",
+     "expected": 12.004064356695936,
+     "found": 20
+    },
+    {
+     "above": "τ",
+     "below": "other",
+     "codes": "CX",
+     "expected": 58.23331410325274,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "κ",
+     "codes": "Hq",
+     "expected": 50.5191767650001,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "τ",
+     "codes": "HC",
+     "expected": 43.94896605526105,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "δ",
+     "codes": "Ho",
+     "expected": 35.556637161705545,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "π",
+     "codes": "Hd",
+     "expected": 25.182217184735393,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "α",
+     "codes": "Hy",
+     "expected": 30.005956791057585,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "σ",
+     "codes": "Hs",
+     "expected": 20.00751213994921,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "ο",
+     "codes": "Ht",
+     "expected": 18.82586930573746,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "μ",
+     "codes": "Hk",
+     "expected": 16.81009353381917,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "λ",
+     "codes": "Hp",
+     "expected": 13.364131054685778,
+     "found": 20
+    },
+    {
+     "above": "ε",
+     "below": "η",
+     "codes": "Hf",
+     "expected": 11.663224348750665,
+     "found": 2
+    },
+    {
+     "above": "ε",
+     "below": "other",
+     "codes": "HX",
+     "expected": 63.98843896069946,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "κ",
+     "codes": "oq",
+     "expected": 41.37909914623614,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "τ",
+     "codes": "oC",
+     "expected": 38.630585597219095,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "ε",
+     "codes": "oH",
+     "expected": 33.44415302113216,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "π",
+     "codes": "od",
+     "expected": 31.92087359642433,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "α",
+     "codes": "oy",
+     "expected": 26.7073780800015,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "σ",
+     "codes": "os",
+     "expected": 16.79439394299234,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "ο",
+     "codes": "ot",
+     "expected": 17.897466814606773,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "μ",
+     "codes": "ok",
+     "expected": 17.072230730289203,
+     "found": 20
+    },
+    {
+     "above": "δ",
+     "below": "λ",
+     "codes": "op",
+     "expected": 6.890074185351547,
+     "found": 0
+    },
+    {
+     "above": "δ",
+     "below": "η",
+     "codes": "of",
+     "expected": 6.398056475688055,
+     "found": 0
+    },
+    {
+     "above": "δ",
+     "below": "other",
+     "codes": "oX",
+     "expected": 51.46696753185502,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "κ",
+     "codes": "dq",
+     "expected": 47.2827212685537,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "τ",
+     "codes": "dC",
+     "expected": 30.83697886323292,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "ε",
+     "codes": "dH",
+     "expected": 29.527091754609962,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "δ",
+     "codes": "do",
+     "expected": 30.805654065129282,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "α",
+     "codes": "dy",
+     "expected": 27.833953157977717,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "σ",
+     "codes": "ds",
+     "expected": 15.854198047905141,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "ο",
+     "codes": "dt",
+     "expected": 13.001337665789999,
+     "found": 0
+    },
+    {
+     "above": "π",
+     "below": "μ",
+     "codes": "dk",
+     "expected": 17.25886622539546,
+     "found": 20
+    },
+    {
+     "above": "π",
+     "below": "λ",
+     "codes": "dp",
+     "expected": 10.166648572982906,
+     "found": 0
+    },
+    {
+     "above": "π",
+     "below": "η",
+     "codes": "df",
+     "expected": 8.78847994111152,
+     "found": 0
+    },
+    {
+     "above": "π",
+     "below": "other",
+     "codes": "dX",
+     "expected": 36.46436229142678,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "κ",
+     "codes": "yq",
+     "expected": 38.79087443867146,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "τ",
+     "codes": "yC",
+     "expected": 32.61309322925665,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "ε",
+     "codes": "yH",
+     "expected": 32.56580714185621,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "δ",
+     "codes": "yo",
+     "expected": 26.743104130409357,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "π",
+     "codes": "yd",
+     "expected": 27.99515249503912,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "σ",
+     "codes": "ys",
+     "expected": 16.860084202389693,
+     "found": 20
+    },
+    {
+     "above": "α",
+     "below": "ο",
+     "codes": "yt",
+     "expected": 13.428699808567963,
+     "found": 0
+    },
+    {
+     "above": "α",
+     "below": "μ",
+     "codes": "yk",
+     "expected": 13.886292335017972,
+     "found": 1
+    },
+    {
+     "above": "α",
+     "below": "λ",
+     "codes": "yp",
+     "expected": 6.7867639773187,
+     "found": 0
+    },
+    {
+     "above": "α",
+     "below": "other",
+     "codes": "yX",
+     "expected": 40.56504875441452,
+     "found": 20
+    },
+    {
+     "above": "σ",
+     "below": "κ",
+     "codes": "sq",
+     "expected": 29.77172383405221,
+     "found": 20
+    },
+    {
+     "above": "σ",
+     "below": "τ",
+     "codes": "sC",
+     "expected": 14.47902822980054,
+     "found": 20
+    },
+    {
+     "above": "σ",
+     "below": "ε",
+     "codes": "sH",
+     "expected": 19.3827133276504,
+     "found": 20
+    },
+    {
+     "above": "σ",
+     "below": "δ",
+     "codes": "so",
+     "expected": 19.05441999944288,
+     "found": 20
+    },
+    {
+     "above": "σ",
+     "below": "π",
+     "codes": "sd",
+     "expected": 14.216122234829328,
+     "found": 2
+    },
+    {
+     "above": "σ",
+     "below": "α",
+     "codes": "sy",
+     "expected": 12.902125494430987,
+     "found": 0
+    },
+    {
+     "above": "σ",
+     "below": "ο",
+     "codes": "st",
+     "expected": 7.786281311281312,
+     "found": 0
+    },
+    {
+     "above": "σ",
+     "below": "μ",
+     "codes": "sk",
+     "expected": 9.17870414609545,
+     "found": 0
+    },
+    {
+     "above": "σ",
+     "below": "other",
+     "codes": "sX",
+     "expected": 28.018187624308904,
+     "found": 20
+    },
+    {
+     "above": "ο",
+     "below": "κ",
+     "codes": "tq",
+     "expected": 19.280829716073125,
+     "found": 20
+    },
+    {
+     "above": "ο",
+     "below": "τ",
+     "codes": "tC",
+     "expected": 17.29229034619501,
+     "found": 20
+    },
+    {
+     "above": "ο",
+     "below": "ε",
+     "codes": "tH",
+     "expected": 26.18166628653444,
+     "found": 20
+    },
+    {
+     "above": "ο",
+     "below": "δ",
+     "codes": "to",
+     "expected": 16.090865083005042,
+     "found": 20
+    },
+    {
+     "above": "ο",
+     "below": "π",
+     "codes": "td",
+     "expected": 11.909646024098357,
+     "found": 0
+    },
+    {
+     "above": "ο",
+     "below": "α",
+     "codes": "ty",
+     "expected": 13.179916408060425,
+     "found": 0
+    },
+    {
+     "above": "ο",
+     "below": "σ",
+     "codes": "ts",
+     "expected": 8.777695452695452,
+     "found": 0
+    },
+    {
+     "above": "ο",
+     "below": "μ",
+     "codes": "tk",
+     "expected": 11.40504887832474,
+     "found": 0
+    },
+    {
+     "above": "ο",
+     "below": "other",
+     "codes": "tX",
+     "expected": 30.34324984984214,
+     "found": 20
+    },
+    {
+     "above": "μ",
+     "below": "κ",
+     "codes": "kq",
+     "expected": 27.38008434006538,
+     "found": 20
+    },
+    {
+     "above": "μ",
+     "below": "τ",
+     "codes": "kC",
+     "expected": 25.046157968155057,
+     "found": 20
+    },
+    {
+     "above": "μ",
+     "below": "ε",
+     "codes": "kH",
+     "expected": 15.181863267353611,
+     "found": 1
+    },
+    {
+     "above": "μ",
+     "below": "δ",
+     "codes": "ko",
+     "expected": 14.290317701573104,
+     "found": 0
+    },
+    {
+     "above": "μ",
+     "below": "π",
+     "codes": "kd",
+     "expected": 17.980048637754344,
+     "found": 20
+    },
+    {
+     "above": "μ",
+     "below": "α",
+     "codes": "ky",
+     "expected": 16.868002702630978,
+     "found": 20
+    },
+    {
+     "above": "μ",
+     "below": "σ",
+     "codes": "ks",
+     "expected": 5.004411771803076,
+     "found": 0
+    },
+    {
+     "above": "μ",
+     "below": "ο",
+     "codes": "kt",
+     "expected": 10.131729550593647,
+     "found": 0
+    },
+    {
+     "above": "μ",
+     "below": "other",
+     "codes": "kX",
+     "expected": 26.75577211712453,
+     "found": 20
+    },
+    {
+     "above": "λ",
+     "below": "κ",
+     "codes": "pq",
+     "expected": 15.099956348831912,
+     "found": 20
+    },
+    {
+     "above": "λ",
+     "below": "τ",
+     "codes": "pC",
+     "expected": 7.895201425261395,
+     "found": 0
+    },
+    {
+     "above": "λ",
+     "below": "ε",
+     "codes": "pH",
+     "expected": 9.346394684775495,
+     "found": 0
+    },
+    {
+     "above": "λ",
+     "below": "δ",
+     "codes": "po",
+     "expected": 11.796732382227136,
+     "found": 1
+    },
+    {
+     "above": "λ",
+     "below": "π",
+     "codes": "pd",
+     "expected": 6.711049099992128,
+     "found": 0
+    },
+    {
+     "above": "λ",
+     "below": "α",
+     "codes": "py",
+     "expected": 5.527593562526096,
+     "found": 0
+    },
+    {
+     "above": "λ",
+     "below": "other",
+     "codes": "pX",
+     "expected": 11.931035522864608,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "κ",
+     "codes": "fq",
+     "expected": 7.892606078132394,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "τ",
+     "codes": "fC",
+     "expected": 9.029821932453512,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "ε",
+     "codes": "fH",
+     "expected": 6.990263975790292,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "δ",
+     "codes": "fo",
+     "expected": 9.787410542673701,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "π",
+     "codes": "fd",
+     "expected": 8.046055698687278,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "α",
+     "codes": "fy",
+     "expected": 8.854199309462468,
+     "found": 0
+    },
+    {
+     "above": "η",
+     "below": "other",
+     "codes": "fX",
+     "expected": 7.010200618095355,
+     "found": 0
+    },
+    {
+     "above": "other",
+     "below": "κ",
+     "codes": "Xq",
+     "expected": 69.76096460678794,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "τ",
+     "codes": "XC",
+     "expected": 55.48498096627596,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "ε",
+     "codes": "XH",
+     "expected": 48.415323439398826,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "δ",
+     "codes": "Xo",
+     "expected": 56.045078861331454,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "π",
+     "codes": "Xd",
+     "expected": 42.17297735049556,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "α",
+     "codes": "Xy",
+     "expected": 41.00341061437348,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "σ",
+     "codes": "Xs",
+     "expected": 25.704219136656207,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "ο",
+     "codes": "Xt",
+     "expected": 24.4896934445616,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "μ",
+     "codes": "Xk",
+     "expected": 23.969281568007204,
+     "found": 20
+    },
+    {
+     "above": "other",
+     "below": "λ",
+     "codes": "Xp",
+     "expected": 14.36606800662273,
+     "found": 0
+    },
+    {
+     "above": "other",
+     "below": "η",
+     "codes": "Xf",
+     "expected": 13.998797109323425,
+     "found": 20
+    }
+   ]
+  },
+  "score": {
+   "name": "Dioscorides",
+   "stage": 1,
+   "eligible": 117,
+   "excess": 0,
+   "short": 0,
+   "displaced": 0,
+   "pairs": [
+    {
+     "above": "κ",
+     "below": "τ",
+     "sign": 0,
+     "observed": 60,
+     "expected": 59.817659255256615,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 56,
+     "expected": 53.444217002540334,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "δ",
+     "sign": 0,
+     "observed": 45,
+     "expected": 44.18988685522179,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "π",
+     "sign": 0,
+     "observed": 45,
+     "expected": 45.842181253013685,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "α",
+     "sign": 0,
+     "observed": 37,
+     "expected": 40.36639958402419,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "σ",
+     "sign": 0,
+     "observed": 33,
+     "expected": 28.81266067498905,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "ο",
+     "sign": 0,
+     "observed": 27,
+     "expected": 24.9548667901102,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "μ",
+     "sign": 0,
+     "observed": 21,
+     "expected": 22.761182000574806,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "λ",
+     "sign": 0,
+     "observed": 14,
+     "expected": 13.24248411092489,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "η",
+     "sign": 0,
+     "observed": 14,
+     "expected": 8.501696987223303,
+     "bh": 0.7756558665166362,
+     "displaced": false
+    },
+    {
+     "above": "κ",
+     "below": "other",
+     "sign": 0,
+     "observed": 67,
+     "expected": 74.63421772995032,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "κ",
+     "sign": 0,
+     "observed": 57,
+     "expected": 54.40941570142483,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 36,
+     "expected": 44.39272939975969,
+     "bh": 0.9559276198550102,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "δ",
+     "sign": 0,
+     "observed": 39,
+     "expected": 35.24117233907687,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "π",
+     "sign": 0,
+     "observed": 32,
+     "expected": 33.84396827904587,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "α",
+     "sign": 0,
+     "observed": 38,
+     "expected": 35.187070564745135,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "σ",
+     "sign": 0,
+     "observed": 17,
+     "expected": 17.019984495756805,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "ο",
+     "sign": 0,
+     "observed": 28,
+     "expected": 26.37639610971254,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "μ",
+     "sign": 0,
+     "observed": 23,
+     "expected": 25.142944678177063,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "λ",
+     "sign": 0,
+     "observed": 5,
+     "expected": 6.223703840720333,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "η",
+     "sign": 0,
+     "observed": 12,
+     "expected": 12.004064356695936,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "τ",
+     "below": "other",
+     "sign": 0,
+     "observed": 62,
+     "expected": 58.23331410325274,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "κ",
+     "sign": 0,
+     "observed": 51,
+     "expected": 50.5191767650001,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "τ",
+     "sign": 0,
+     "observed": 46,
+     "expected": 43.94896605526105,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "δ",
+     "sign": 0,
+     "observed": 28,
+     "expected": 35.556637161705545,
+     "bh": 0.972996432952809,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "π",
+     "sign": 0,
+     "observed": 27,
+     "expected": 25.182217184735393,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "α",
+     "sign": 0,
+     "observed": 25,
+     "expected": 30.005956791057585,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "σ",
+     "sign": 0,
+     "observed": 25,
+     "expected": 20.00751213994921,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "ο",
+     "sign": 0,
+     "observed": 13,
+     "expected": 18.82586930573746,
+     "bh": 0.972996432952809,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "μ",
+     "sign": 0,
+     "observed": 20,
+     "expected": 16.81009353381917,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "λ",
+     "sign": 0,
+     "observed": 15,
+     "expected": 13.364131054685778,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "η",
+     "sign": 0,
+     "observed": 11,
+     "expected": 11.663224348750665,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ε",
+     "below": "other",
+     "sign": 0,
+     "observed": 61,
+     "expected": 63.98843896069946,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "κ",
+     "sign": 0,
+     "observed": 45,
+     "expected": 41.37909914623614,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "τ",
+     "sign": 0,
+     "observed": 46,
+     "expected": 38.630585597219095,
+     "bh": 0.9559276198550102,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 40,
+     "expected": 33.44415302113216,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "π",
+     "sign": 0,
+     "observed": 26,
+     "expected": 31.92087359642433,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "α",
+     "sign": 0,
+     "observed": 29,
+     "expected": 26.7073780800015,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "σ",
+     "sign": 0,
+     "observed": 12,
+     "expected": 16.79439394299234,
+     "bh": 0.972996432952809,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "ο",
+     "sign": 0,
+     "observed": 16,
+     "expected": 17.897466814606773,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "μ",
+     "sign": 0,
+     "observed": 16,
+     "expected": 17.072230730289203,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "λ",
+     "sign": 0,
+     "observed": 4,
+     "expected": 6.890074185351547,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "η",
+     "sign": 0,
+     "observed": 7,
+     "expected": 6.398056475688055,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "δ",
+     "below": "other",
+     "sign": 0,
+     "observed": 46,
+     "expected": 51.46696753185502,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "κ",
+     "sign": 0,
+     "observed": 37,
+     "expected": 47.2827212685537,
+     "bh": 0.5748195348154236,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "τ",
+     "sign": 0,
+     "observed": 31,
+     "expected": 30.83697886323292,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "ε",
+     "sign": 0,
+     "observed": 31,
+     "expected": 29.527091754609962,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "δ",
+     "sign": 0,
+     "observed": 40,
+     "expected": 30.805654065129282,
+     "bh": 0.5748195348154236,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "α",
+     "sign": 0,
+     "observed": 31,
+     "expected": 27.833953157977717,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "σ",
+     "sign": 0,
+     "observed": 13,
+     "expected": 15.854198047905141,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "ο",
+     "sign": 0,
+     "observed": 11,
+     "expected": 13.001337665789999,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "μ",
+     "sign": 0,
+     "observed": 17,
+     "expected": 17.25886622539546,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "λ",
+     "sign": 0,
+     "observed": 10,
+     "expected": 10.166648572982906,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "η",
+     "sign": 0,
+     "observed": 7,
+     "expected": 8.78847994111152,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "π",
+     "below": "other",
+     "sign": 0,
+     "observed": 40,
+     "expected": 36.46436229142678,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "κ",
+     "sign": 0,
+     "observed": 39,
+     "expected": 38.79087443867146,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "τ",
+     "sign": 0,
+     "observed": 27,
+     "expected": 32.61309322925665,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "ε",
+     "sign": 0,
+     "observed": 28,
+     "expected": 32.56580714185621,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "δ",
+     "sign": 0,
+     "observed": 22,
+     "expected": 26.743104130409357,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "π",
+     "sign": 0,
+     "observed": 30,
+     "expected": 27.99515249503912,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "σ",
+     "sign": 0,
+     "observed": 18,
+     "expected": 16.860084202389693,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "ο",
+     "sign": 0,
+     "observed": 15,
+     "expected": 13.428699808567963,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "μ",
+     "sign": 0,
+     "observed": 15,
+     "expected": 13.886292335017972,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "λ",
+     "sign": 0,
+     "observed": 7,
+     "expected": 6.7867639773187,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "α",
+     "below": "other",
+     "sign": 0,
+     "observed": 44,
+     "expected": 40.56504875441452,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "κ",
+     "sign": 0,
+     "observed": 33,
+     "expected": 29.77172383405221,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "τ",
+     "sign": 0,
+     "observed": 15,
+     "expected": 14.47902822980054,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 15,
+     "expected": 19.3827133276504,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "δ",
+     "sign": 0,
+     "observed": 20,
+     "expected": 19.05441999944288,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "π",
+     "sign": 0,
+     "observed": 15,
+     "expected": 14.216122234829328,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "α",
+     "sign": 0,
+     "observed": 12,
+     "expected": 12.902125494430987,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "ο",
+     "sign": 0,
+     "observed": 11,
+     "expected": 7.786281311281312,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "μ",
+     "sign": 0,
+     "observed": 7,
+     "expected": 9.17870414609545,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "σ",
+     "below": "other",
+     "sign": 0,
+     "observed": 31,
+     "expected": 28.018187624308904,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "κ",
+     "sign": 0,
+     "observed": 16,
+     "expected": 19.280829716073125,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "τ",
+     "sign": 0,
+     "observed": 21,
+     "expected": 17.29229034619501,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "ε",
+     "sign": 0,
+     "observed": 28,
+     "expected": 26.18166628653444,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "δ",
+     "sign": 0,
+     "observed": 13,
+     "expected": 16.090865083005042,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "π",
+     "sign": 0,
+     "observed": 9,
+     "expected": 11.909646024098357,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "α",
+     "sign": 0,
+     "observed": 13,
+     "expected": 13.179916408060425,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "σ",
+     "sign": 0,
+     "observed": 10,
+     "expected": 8.777695452695452,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "μ",
+     "sign": 0,
+     "observed": 11,
+     "expected": 11.40504887832474,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "ο",
+     "below": "other",
+     "sign": 0,
+     "observed": 34,
+     "expected": 30.34324984984214,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "κ",
+     "sign": 0,
+     "observed": 28,
+     "expected": 27.38008434006538,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "τ",
+     "sign": 0,
+     "observed": 24,
+     "expected": 25.046157968155057,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 16,
+     "expected": 15.181863267353611,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "δ",
+     "sign": 0,
+     "observed": 16,
+     "expected": 14.290317701573104,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "π",
+     "sign": 0,
+     "observed": 17,
+     "expected": 17.980048637754344,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "α",
+     "sign": 0,
+     "observed": 13,
+     "expected": 16.868002702630978,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "σ",
+     "sign": 0,
+     "observed": 5,
+     "expected": 5.004411771803076,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "ο",
+     "sign": 0,
+     "observed": 8,
+     "expected": 10.131729550593647,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "μ",
+     "below": "other",
+     "sign": 0,
+     "observed": 30,
+     "expected": 26.75577211712453,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "κ",
+     "sign": 0,
+     "observed": 15,
+     "expected": 15.099956348831912,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "τ",
+     "sign": 0,
+     "observed": 5,
+     "expected": 7.895201425261395,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "ε",
+     "sign": 0,
+     "observed": 10,
+     "expected": 9.346394684775495,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "δ",
+     "sign": 0,
+     "observed": 13,
+     "expected": 11.796732382227136,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "π",
+     "sign": 0,
+     "observed": 7,
+     "expected": 6.711049099992128,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "α",
+     "sign": 0,
+     "observed": 6,
+     "expected": 5.527593562526096,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "λ",
+     "below": "other",
+     "sign": 0,
+     "observed": 12,
+     "expected": 11.931035522864608,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "κ",
+     "sign": 0,
+     "observed": 6,
+     "expected": 7.892606078132394,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "τ",
+     "sign": 0,
+     "observed": 8,
+     "expected": 9.029821932453512,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "ε",
+     "sign": 0,
+     "observed": 2,
+     "expected": 6.990263975790292,
+     "bh": 0.5748195348154236,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "δ",
+     "sign": 0,
+     "observed": 7,
+     "expected": 9.787410542673701,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "π",
+     "sign": 0,
+     "observed": 8,
+     "expected": 8.046055698687278,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "α",
+     "sign": 0,
+     "observed": 11,
+     "expected": 8.854199309462468,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "η",
+     "below": "other",
+     "sign": 0,
+     "observed": 7,
+     "expected": 7.010200618095355,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "κ",
+     "sign": 0,
+     "observed": 77,
+     "expected": 69.76096460678794,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "τ",
+     "sign": 0,
+     "observed": 53,
+     "expected": 55.48498096627596,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "ε",
+     "sign": 0,
+     "observed": 49,
+     "expected": 48.415323439398826,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "δ",
+     "sign": 0,
+     "observed": 55,
+     "expected": 56.045078861331454,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "π",
+     "sign": 0,
+     "observed": 50,
+     "expected": 42.17297735049556,
+     "bh": 0.972996432952809,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "α",
+     "sign": 0,
+     "observed": 42,
+     "expected": 41.00341061437348,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "σ",
+     "sign": 0,
+     "observed": 22,
+     "expected": 25.704219136656207,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "ο",
+     "sign": 0,
+     "observed": 26,
+     "expected": 24.4896934445616,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "μ",
+     "sign": 0,
+     "observed": 24,
+     "expected": 23.969281568007204,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "λ",
+     "sign": 0,
+     "observed": 14,
+     "expected": 14.36606800662273,
+     "bh": 1.0,
+     "displaced": false
+    },
+    {
+     "above": "other",
+     "below": "η",
+     "sign": 0,
+     "observed": 8,
+     "expected": 13.998797109323425,
+     "bh": 0.5748195348154236,
+     "displaced": false
+    }
+   ],
+   "table": "\n## Dioscorides\n\n| Above | Below | Observed | Expected | Ratio | Upper | Lower | Two-sided | BH-p | Pass | Orientation-upper | Displaced-by |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| κ | τ | 60 | 59.817659 | 1.0030 | 0.52327154 | 0.56432239 | 1 | 1 | no | 0.63550268 | — |\n| κ | ε | 56 | 53.444217 | 1.0478 | 0.32535733 | 0.74714831 | 0.65071465 | 1 | no | 0.40455573 | — |\n| κ | δ | 45 | 44.189887 | 1.0183 | 0.4634933 | 0.63176202 | 0.9269866 | 1 | no | 0.65964812 | — |\n| κ | π | 45 | 45.842181 | 0.9816 | 0.61659381 | 0.47383979 | 0.94767957 | 1 | no | 0.070487904 | — |\n| κ | α | 37 | 40.366400 | 0.9166 | 0.82743714 | 0.24423467 | 0.48846934 | 1 | no | 0.80884039 | — |\n| κ | σ | 33 | 28.812661 | 1.1453 | 0.12899535 | 0.92333134 | 0.25799069 | 1 | no | 0.7052968 | — |\n| κ | ο | 27 | 24.954867 | 1.0820 | 0.31059473 | 0.78707193 | 0.62118947 | 1 | no | 0.34244717 | — |\n| κ | μ | 21 | 22.761182 | 0.9226 | 0.75327947 | 0.35569927 | 0.71139855 | 1 | no | 0.69437846 | — |\n| κ | λ | 14 | 13.242484 | 1.0572 | 0.45092987 | 0.69119021 | 0.90185975 | 1 | no | 0.79950503 | — |\n| κ | η | 14 | 8.501697 | 1.6467 | 0.016573843 | 0.99429095 | 0.033147687 | 0.77565587 | no | 0.028447877 | — |\n| κ | other | 67 | 74.634218 | 0.8977 | 0.93904621 | 0.088113201 | 0.1762264 | 1 | no | 0.96981256 | — |\n| τ | κ | 57 | 54.409416 | 1.0476 | 0.32363262 | 0.74841383 | 0.64726524 | 1 | no | 0.49054966 | — |\n| τ | ε | 36 | 44.392729 | 0.8109 | 0.98575121 | 0.026639029 | 0.053278058 | 0.95592762 | no | 0.98040927 | — |\n| τ | δ | 39 | 35.241172 | 1.1067 | 0.18353607 | 0.87878701 | 0.36707213 | 1 | no | 0.86540843 | — |\n| τ | π | 32 | 33.843968 | 0.9455 | 0.72976907 | 0.36649377 | 0.73298754 | 1 | no | 0.77458384 | — |\n| τ | α | 38 | 35.187071 | 1.0799 | 0.26907049 | 0.8081715 | 0.53814098 | 1 | no | 0.10544206 | — |\n| τ | σ | 17 | 17.019984 | 0.9988 | 0.56624266 | 0.5829467 | 1 | 1 | no | 0.9398837 | — |\n| τ | ο | 28 | 26.376396 | 1.0616 | 0.34721584 | 0.76299999 | 0.69443169 | 1 | no | 0.84463025 | — |\n| τ | μ | 23 | 25.142945 | 0.9148 | 0.78482591 | 0.31590374 | 0.63180748 | 1 | no | 0.70057113 | — |\n| τ | λ | 5 | 6.223704 | 0.8034 | 0.81225211 | 0.36779787 | 0.73559574 | 1 | no | 0.51644265 | — |\n| τ | η | 12 | 12.004064 | 0.9997 | 0.58953296 | 0.6124262 | 1 | 1 | no | 0.68465909 | — |\n| τ | other | 62 | 58.233314 | 1.0647 | 0.2388014 | 0.82170045 | 0.4776028 | 1 | no | 0.23900059 | — |\n| ε | κ | 51 | 50.519177 | 1.0095 | 0.49667476 | 0.58813766 | 0.99334952 | 1 | no | 0.70868822 | — |\n| ε | τ | 46 | 43.948966 | 1.0467 | 0.35659941 | 0.72381106 | 0.71319882 | 1 | no | 0.045751876 | — |\n| ε | δ | 28 | 35.556637 | 0.7875 | 0.98047772 | 0.036319164 | 0.072638327 | 0.97299643 | no | 0.96693546 | — |\n| ε | π | 27 | 25.182217 | 1.0722 | 0.35481937 | 0.73821874 | 0.70963874 | 1 | no | 0.22129513 | — |\n| ε | α | 25 | 30.005957 | 0.8332 | 0.92473902 | 0.12161195 | 0.2432239 | 1 | no | 0.7154376 | — |\n| ε | σ | 25 | 20.007512 | 1.2495 | 0.063402266 | 0.96782701 | 0.12680453 | 1 | no | 0.011192498 | — |\n| ε | ο | 13 | 18.825869 | 0.6905 | 0.98117296 | 0.042030779 | 0.084061558 | 0.97299643 | no | 0.97678056 | — |\n| ε | μ | 20 | 16.810094 | 1.1898 | 0.16816095 | 0.90272954 | 0.33632189 | 1 | no | 0.33935141 | — |\n| ε | λ | 15 | 13.364131 | 1.1224 | 0.3028469 | 0.82283487 | 0.6056938 | 1 | no | 0.52198191 | — |\n| ε | η | 11 | 11.663224 | 0.9431 | 0.69655943 | 0.4839074 | 0.9678148 | 1 | no | 0.21790541 | — |\n| ε | other | 61 | 63.988439 | 0.9533 | 0.76495687 | 0.30488605 | 0.60977209 | 1 | no | 0.79916162 | — |\n| δ | κ | 45 | 41.379099 | 1.0875 | 0.22598862 | 0.83785591 | 0.45197724 | 1 | no | 0.46780836 | — |\n| δ | τ | 46 | 38.630586 | 1.1908 | 0.028596125 | 0.9849392 | 0.057192251 | 0.95592762 | no | 0.24336701 | — |\n| δ | ε | 40 | 33.444153 | 1.1960 | 0.059261329 | 0.96479198 | 0.11852266 | 1 | no | 0.081130008 | — |\n| δ | π | 26 | 31.920874 | 0.8145 | 0.97165959 | 0.055616737 | 0.11123347 | 1 | no | 0.99263759 | — |\n| δ | α | 29 | 26.707378 | 1.0858 | 0.28777385 | 0.80352467 | 0.57554771 | 1 | no | 0.083868945 | — |\n| δ | σ | 12 | 16.794394 | 0.7145 | 0.98478017 | 0.043164799 | 0.086329597 | 0.97299643 | no | 0.95180402 | — |\n| δ | ο | 16 | 17.897467 | 0.8940 | 0.8003351 | 0.31721467 | 0.63442933 | 1 | no | 0.51384307 | — |\n| δ | μ | 16 | 17.072231 | 0.9372 | 0.72196329 | 0.42453174 | 0.84906348 | 1 | no | 0.8966878 | — |\n| δ | λ | 4 | 6.890074 | 0.5805 | 0.97618835 | 0.093956535 | 0.18791307 | 1 | no | 0.95388021 | — |\n| δ | η | 7 | 6.398056 | 1.0941 | 0.4665513 | 0.7093051 | 0.9331026 | 1 | no | 0.14591959 | — |\n| δ | other | 46 | 51.466968 | 0.8938 | 0.91480281 | 0.12834351 | 0.25668702 | 1 | no | 0.88370587 | — |\n| π | κ | 37 | 47.282721 | 0.7825 | 0.99513182 | 0.009825975 | 0.01965195 | 0.57481953 | no | 0.97102938 | — |\n| π | τ | 31 | 30.836979 | 1.0053 | 0.53112402 | 0.58759526 | 1 | 1 | no | 0.38853796 | — |\n| π | ε | 31 | 29.527092 | 1.0499 | 0.38826335 | 0.71053131 | 0.77652671 | 1 | no | 0.88656322 | — |\n| π | δ | 40 | 30.805654 | 1.2985 | 0.0057899637 | 0.99747495 | 0.011579927 | 0.57481953 | no | 0.020939929 | — |\n| π | α | 31 | 27.833953 | 1.1137 | 0.1817884 | 0.89074804 | 0.36357681 | 1 | no | 0.30692902 | — |\n| π | σ | 13 | 15.854198 | 0.8200 | 0.91432748 | 0.17518942 | 0.35037885 | 1 | no | 0.70061824 | — |\n| π | ο | 11 | 13.001338 | 0.8461 | 0.85873252 | 0.26761348 | 0.53522696 | 1 | no | 0.353125 | — |\n| π | μ | 17 | 17.258866 | 0.9850 | 0.59866454 | 0.54507664 | 1 | 1 | no | 0.5200299 | — |\n| π | λ | 10 | 10.166649 | 0.9836 | 0.61406794 | 0.57932458 | 1 | 1 | no | 0.62 | — |\n| π | η | 7 | 8.788480 | 0.7965 | 0.91188386 | 0.23547815 | 0.4709563 | 1 | no | 0.6875 | — |\n| π | other | 40 | 36.464362 | 1.0970 | 0.22765363 | 0.83746142 | 0.45530725 | 1 | no | 0.78077 | — |\n| α | κ | 39 | 38.790874 | 1.0054 | 0.52186793 | 0.5728186 | 1 | 1 | no | 0.30675605 | — |\n| α | τ | 27 | 32.613093 | 0.8279 | 0.95069947 | 0.085109625 | 0.17021925 | 1 | no | 0.94670204 | — |\n| α | ε | 28 | 32.565807 | 0.8598 | 0.93430755 | 0.11565608 | 0.23131215 | 1 | no | 0.4683116 | — |\n| α | δ | 22 | 26.743104 | 0.8226 | 0.94878774 | 0.095880628 | 0.19176126 | 1 | no | 0.96563091 | — |\n| α | π | 30 | 27.995152 | 1.0716 | 0.3157413 | 0.78251438 | 0.63148259 | 1 | no | 0.82886658 | — |\n| α | σ | 18 | 16.860084 | 1.0676 | 0.39334043 | 0.73927178 | 0.78668087 | 1 | no | 0.54432361 | — |\n| α | ο | 15 | 13.428700 | 1.1170 | 0.33472758 | 0.786135 | 0.66945516 | 1 | no | 0.58782587 | — |\n| α | μ | 15 | 13.886292 | 1.0802 | 0.3976835 | 0.73439504 | 0.795367 | 1 | no | 0.32986071 | — |\n| α | λ | 7 | 6.786764 | 1.0314 | 0.54612545 | 0.68004705 | 1 | 1 | no | 0.83827818 | — |\n| α | other | 44 | 40.565049 | 1.0847 | 0.22862666 | 0.8385395 | 0.45725333 | 1 | no | 0.43308037 | — |\n| σ | κ | 33 | 29.771724 | 1.1084 | 0.19965112 | 0.87288716 | 0.39930225 | 1 | no | 0.45749668 | — |\n| σ | τ | 15 | 14.479028 | 1.0360 | 0.48429417 | 0.66317655 | 0.96858833 | 1 | no | 0.19294941 | — |\n| σ | ε | 15 | 19.382713 | 0.7739 | 0.96291206 | 0.081671601 | 0.1633432 | 1 | no | 0.99751709 | — |\n| σ | δ | 20 | 19.054420 | 1.0496 | 0.41664594 | 0.72900255 | 0.83329188 | 1 | no | 0.14846395 | — |\n| σ | π | 15 | 14.216122 | 1.0551 | 0.44366776 | 0.70099313 | 0.88733552 | 1 | no | 0.59924889 | — |\n| σ | α | 12 | 12.902125 | 0.9301 | 0.70337657 | 0.44740036 | 0.89480072 | 1 | no | 0.67845456 | — |\n| σ | ο | 11 | 7.786281 | 1.4127 | 0.098935656 | 0.95761891 | 0.19787131 | 1 | no | 0.15896799 | — |\n| σ | μ | 7 | 9.178704 | 0.7626 | 0.94774941 | 0.17132104 | 0.34264207 | 1 | no | 0.78525383 | — |\n| σ | other | 31 | 28.018188 | 1.1064 | 0.21368587 | 0.86409091 | 0.42737174 | 1 | no | 0.30565937 | — |\n| ο | κ | 16 | 19.280830 | 0.8298 | 0.90256822 | 0.17409153 | 0.34818306 | 1 | no | 0.79907257 | — |\n| ο | τ | 21 | 17.292290 | 1.2144 | 0.13474001 | 0.92382019 | 0.26948002 | 1 | no | 0.28322149 | — |\n| ο | ε | 28 | 26.181666 | 1.0695 | 0.32229074 | 0.78438557 | 0.64458149 | 1 | no | 0.078572681 | — |\n| ο | δ | 13 | 16.090865 | 0.8079 | 0.91244394 | 0.16866289 | 0.33732578 | 1 | no | 0.71871953 | — |\n| ο | π | 9 | 11.909646 | 0.7557 | 0.93245683 | 0.15264577 | 0.30529155 | 1 | no | 0.8921875 | — |\n| ο | α | 13 | 13.179916 | 0.9863 | 0.59195947 | 0.55929641 | 1 | 1 | no | 0.61524105 | — |\n| ο | σ | 10 | 8.777695 | 1.1393 | 0.34639082 | 0.80773599 | 0.69278165 | 1 | no | 0.9453125 | — |\n| ο | μ | 11 | 11.405049 | 0.9645 | 0.65744548 | 0.53743321 | 1 | 1 | no | 0.5 | — |\n| ο | other | 34 | 30.343250 | 1.1205 | 0.17246266 | 0.89101858 | 0.34492533 | 1 | no | 0.68938967 | — |\n| μ | κ | 28 | 27.380084 | 1.0226 | 0.47820789 | 0.63506397 | 0.95641578 | 1 | no | 0.47988571 | — |\n| μ | τ | 24 | 25.046158 | 0.9582 | 0.67257454 | 0.44295118 | 0.88590236 | 1 | no | 0.47186327 | — |\n| μ | ε | 16 | 15.181863 | 1.0539 | 0.44358576 | 0.69025482 | 0.88717152 | 1 | no | 0.82214034 | — |\n| μ | δ | 16 | 14.290318 | 1.1196 | 0.32697814 | 0.78519425 | 0.65395627 | 1 | no | 0.22710675 | — |\n| μ | π | 17 | 17.980049 | 0.9455 | 0.69050022 | 0.44306794 | 0.88613588 | 1 | no | 0.67986634 | — |\n| μ | α | 13 | 16.868003 | 0.7707 | 0.93549372 | 0.12454411 | 0.24908822 | 1 | no | 0.8541115 | — |\n| μ | σ | 5 | 5.004412 | 0.9991 | 0.58761622 | 0.61845918 | 1 | 1 | no | 0.54086925 | — |\n| μ | ο | 8 | 10.131730 | 0.7896 | 0.87794504 | 0.24462151 | 0.48924301 | 1 | no | 0.7734375 | — |\n| μ | other | 30 | 26.755772 | 1.1213 | 0.21621764 | 0.85529121 | 0.43243527 | 1 | no | 0.52305832 | — |\n| λ | κ | 15 | 15.099956 | 0.9934 | 0.58257259 | 0.57091635 | 1 | 1 | no | 0.37994983 | — |\n| λ | τ | 5 | 7.895201 | 0.6333 | 0.97600714 | 0.093277741 | 0.18655548 | 1 | no | 0.81070341 | — |\n| λ | ε | 10 | 9.346395 | 1.0699 | 0.45600036 | 0.71401799 | 0.91200071 | 1 | no | 0.68563458 | — |\n| λ | δ | 13 | 11.796732 | 1.1020 | 0.35191425 | 0.80297433 | 0.70382849 | 1 | no | 0.23924479 | — |\n| λ | π | 7 | 6.711049 | 1.0431 | 0.52735718 | 0.67927086 | 1 | 1 | no | 0.755 | — |\n| λ | α | 6 | 5.527594 | 1.0855 | 0.48179781 | 0.73272343 | 0.96359561 | 1 | no | 0.69001884 | — |\n| λ | other | 12 | 11.931036 | 1.0058 | 0.56047421 | 0.60739748 | 1 | 1 | no | 0.56252603 | — |\n| η | κ | 6 | 7.892606 | 0.7602 | 0.86339091 | 0.27086657 | 0.54173314 | 1 | no | 0.99567104 | — |\n| η | τ | 8 | 9.029822 | 0.8860 | 0.77213759 | 0.40918271 | 0.81836543 | 1 | no | 0.62784091 | — |\n| η | ε | 2 | 6.990264 | 0.2861 | 0.99916805 | 0.0079787126 | 0.015957425 | 0.57481953 | no | 0.96114865 | — |\n| η | δ | 7 | 9.787411 | 0.7152 | 0.95862751 | 0.12332682 | 0.24665364 | 1 | no | 0.96554538 | — |\n| η | π | 8 | 8.046056 | 0.9943 | 0.60552194 | 0.61319244 | 1 | 1 | no | 0.6875 | — |\n| η | α | 11 | 8.854199 | 1.2423 | 0.18122175 | 0.92155215 | 0.36244349 | 1 | no | 0.90197336 | — |\n| η | other | 7 | 7.010201 | 0.9985 | 0.57868319 | 0.60120846 | 1 | 1 | no | 0.318426 | — |\n| other | κ | 77 | 69.760965 | 1.1038 | 0.094545069 | 0.93372747 | 0.18909014 | 1 | no | 0.05818891 | — |\n| other | τ | 53 | 55.484981 | 0.9552 | 0.75113606 | 0.32819227 | 0.65638454 | 1 | no | 0.85529852 | — |\n| other | ε | 49 | 48.415323 | 1.0121 | 0.48782932 | 0.59647007 | 0.97565863 | 1 | no | 0.29676566 | — |\n| other | δ | 55 | 56.045079 | 0.9814 | 0.62765803 | 0.45718404 | 0.91436808 | 1 | no | 0.19280087 | — |\n| other | π | 50 | 42.172977 | 1.1856 | 0.045739149 | 0.97200105 | 0.091478297 | 0.97299643 | no | 0.33205581 | — |\n| other | α | 42 | 41.003411 | 1.0243 | 0.44614328 | 0.64743245 | 0.89228657 | 1 | no | 0.69980387 | — |\n| other | σ | 22 | 25.704219 | 0.8559 | 0.91745314 | 0.14833532 | 0.29667064 | 1 | no | 0.85798492 | — |\n| other | ο | 26 | 24.489693 | 1.0617 | 0.3745366 | 0.72937121 | 0.7490732 | 1 | no | 0.46934051 | — |\n| other | μ | 24 | 23.969282 | 1.0013 | 0.54918806 | 0.57411616 | 1 | 1 | no | 0.63566002 | — |\n| other | λ | 14 | 14.366068 | 0.9745 | 0.62797348 | 0.53486814 | 1 | 1 | no | 0.69320371 | — |\n| other | η | 8 | 13.998797 | 0.5715 | 0.99831883 | 0.0079416995 | 0.015883399 | 0.57481953 | no | 0.87799374 | — |\n"
+  },
+  "same_opening": {
+   "A": 1.0183659239448097,
+   "B": 1.0180418809606435
+  }
+ },
+ "t1266": {
+  "exact": {
+   "name": "Dioscorides",
+   "stage": 1,
+   "classes": [
+    "κ",
+    "τ",
+    "ε",
+    "δ",
+    "π",
+    "α",
+    "σ",
+    "ο",
+    "μ",
+    "λ",
+    "η"
+   ],
+   "paragraphs": 712,
+   "lines": 4023,
+   "eligible": 117,
+   "excess": 0,
+   "short": 0,
+   "displaced": 0,
+   "pairs": [
+    {
+     "above": "κ",
+     "below": "τ",
+     "observed": 60,
+     "expected": "59.817659",
+     "ratio": "1.0030",
+     "upper": 0.5232715417451584,
+     "lower": 0.5643223940978438,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6355026824045147,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "ε",
+     "observed": 56,
+     "expected": "53.444217",
+     "ratio": "1.0478",
+     "upper": 0.3253573263668644,
+     "lower": 0.7471483065333375,
+     "two": 0.6507146527337287,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4045557264484392,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "δ",
+     "observed": 45,
+     "expected": "44.189887",
+     "ratio": "1.0183",
+     "upper": 0.4634932994442402,
+     "lower": 0.6317620215467848,
+     "two": 0.9269865988884805,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6596481243370329,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "π",
+     "observed": 45,
+     "expected": "45.842181",
+     "ratio": "0.9816",
+     "upper": 0.6165938102329546,
+     "lower": 0.4738397874692539,
+     "two": 0.9476795749385079,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.07048790352304002,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "α",
+     "observed": 37,
+     "expected": "40.366400",
+     "ratio": "0.9166",
+     "upper": 0.8274371371272835,
+     "lower": 0.24423466906961952,
+     "two": 0.48846933813923904,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8088403940369451,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "σ",
+     "observed": 33,
+     "expected": "28.812661",
+     "ratio": "1.1453",
+     "upper": 0.12899534621083833,
+     "lower": 0.9233313434468613,
+     "two": 0.25799069242167666,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7052968015940931,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "ο",
+     "observed": 27,
+     "expected": "24.954867",
+     "ratio": "1.0820",
+     "upper": 0.31059473297977935,
+     "lower": 0.7870719270424957,
+     "two": 0.6211894659595587,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.3424471677067806,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "μ",
+     "observed": 21,
+     "expected": "22.761182",
+     "ratio": "0.9226",
+     "upper": 0.7532794679413568,
+     "lower": 0.3556992744608773,
+     "two": 0.7113985489217546,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6943784641346882,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "λ",
+     "observed": 14,
+     "expected": "13.242484",
+     "ratio": "1.0572",
+     "upper": 0.4509298739736172,
+     "lower": 0.691190212703305,
+     "two": 0.9018597479472344,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7995050285211817,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "η",
+     "observed": 14,
+     "expected": "8.501697",
+     "ratio": "1.6467",
+     "upper": 0.016573843301637525,
+     "lower": 0.9942909503604364,
+     "two": 0.03314768660327505,
+     "bh": 0.7756558665166362,
+     "pass": false,
+     "orientation": 0.02844787685140946,
+     "displaced": "—"
+    },
+    {
+     "above": "κ",
+     "below": "other",
+     "observed": 67,
+     "expected": "74.634218",
+     "ratio": "0.8977",
+     "upper": 0.9390462116212214,
+     "lower": 0.08811320081282592,
+     "two": 0.17622640162565184,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9698125645915183,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "κ",
+     "observed": 57,
+     "expected": "54.409416",
+     "ratio": "1.0476",
+     "upper": 0.3236326204842044,
+     "lower": 0.7484138343618024,
+     "two": 0.6472652409684088,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.49054965814941043,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "ε",
+     "observed": 36,
+     "expected": "44.392729",
+     "ratio": "0.8109",
+     "upper": 0.9857512144069294,
+     "lower": 0.02663902919809654,
+     "two": 0.05327805839619308,
+     "bh": 0.9559276198550102,
+     "pass": false,
+     "orientation": 0.9804092672745321,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "δ",
+     "observed": 39,
+     "expected": "35.241172",
+     "ratio": "1.1067",
+     "upper": 0.18353606582551948,
+     "lower": 0.8787870098319172,
+     "two": 0.36707213165103897,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8654084265604708,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "π",
+     "observed": 32,
+     "expected": "33.843968",
+     "ratio": "0.9455",
+     "upper": 0.7297690693199527,
+     "lower": 0.3664937685380055,
+     "two": 0.732987537076011,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7745838431377347,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "α",
+     "observed": 38,
+     "expected": "35.187071",
+     "ratio": "1.0799",
+     "upper": 0.26907048986350784,
+     "lower": 0.8081714967770084,
+     "two": 0.5381409797270157,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.10544206350122974,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "σ",
+     "observed": 17,
+     "expected": "17.019984",
+     "ratio": "0.9988",
+     "upper": 0.5662426561569638,
+     "lower": 0.5829467004123893,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9398837022122511,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "ο",
+     "observed": 28,
+     "expected": "26.376396",
+     "ratio": "1.0616",
+     "upper": 0.3472158433432288,
+     "lower": 0.7629999874179791,
+     "two": 0.6944316866864576,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8446302530976282,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "μ",
+     "observed": 23,
+     "expected": "25.142945",
+     "ratio": "0.9148",
+     "upper": 0.7848259135635052,
+     "lower": 0.31590373862642435,
+     "two": 0.6318074772528487,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7005711275743154,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "λ",
+     "observed": 5,
+     "expected": "6.223704",
+     "ratio": "0.8034",
+     "upper": 0.8122521126048934,
+     "lower": 0.36779787149591725,
+     "two": 0.7355957429918345,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5164426523297491,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "η",
+     "observed": 12,
+     "expected": "12.004064",
+     "ratio": "0.9997",
+     "upper": 0.5895329566670721,
+     "lower": 0.6124261967517195,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6846590909090909,
+     "displaced": "—"
+    },
+    {
+     "above": "τ",
+     "below": "other",
+     "observed": 62,
+     "expected": "58.233314",
+     "ratio": "1.0647",
+     "upper": 0.2388014023450134,
+     "lower": 0.8217004466932785,
+     "two": 0.4776028046900268,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.23900059435827845,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "κ",
+     "observed": 51,
+     "expected": "50.519177",
+     "ratio": "1.0095",
+     "upper": 0.4966747590807806,
+     "lower": 0.5881376596407855,
+     "two": 0.9933495181615613,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7086882223222968,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "τ",
+     "observed": 46,
+     "expected": "43.948966",
+     "ratio": "1.0467",
+     "upper": 0.35659940788181504,
+     "lower": 0.7238110637481686,
+     "two": 0.7131988157636301,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.04575187638285051,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "δ",
+     "observed": 28,
+     "expected": "35.556637",
+     "ratio": "0.7875",
+     "upper": 0.9804777179103745,
+     "lower": 0.036319163687884785,
+     "two": 0.07263832737576957,
+     "bh": 0.972996432952809,
+     "pass": false,
+     "orientation": 0.966935457479166,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "π",
+     "observed": 27,
+     "expected": "25.182217",
+     "ratio": "1.0722",
+     "upper": 0.35481937018009274,
+     "lower": 0.7382187389311723,
+     "two": 0.7096387403601855,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.22129513081111912,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "α",
+     "observed": 25,
+     "expected": "30.005957",
+     "ratio": "0.8332",
+     "upper": 0.9247390246659151,
+     "lower": 0.12161194753287197,
+     "two": 0.24322389506574393,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7154376045705323,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "σ",
+     "observed": 25,
+     "expected": "20.007512",
+     "ratio": "1.2495",
+     "upper": 0.06340226597033186,
+     "lower": 0.9678270082707893,
+     "two": 0.1268045319406637,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.011192497889457385,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "ο",
+     "observed": 13,
+     "expected": "18.825869",
+     "ratio": "0.6905",
+     "upper": 0.9811729585278093,
+     "lower": 0.042030778895650184,
+     "two": 0.08406155779130037,
+     "bh": 0.972996432952809,
+     "pass": false,
+     "orientation": 0.9767805557319895,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "μ",
+     "observed": 20,
+     "expected": "16.810094",
+     "ratio": "1.1898",
+     "upper": 0.168160947107129,
+     "lower": 0.9027295425463732,
+     "two": 0.336321894214258,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.339351414612468,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "λ",
+     "observed": 15,
+     "expected": "13.364131",
+     "ratio": "1.1224",
+     "upper": 0.30284689943470866,
+     "lower": 0.8228348695689324,
+     "two": 0.6056937988694173,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5219819143556843,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "η",
+     "observed": 11,
+     "expected": "11.663224",
+     "ratio": "0.9431",
+     "upper": 0.6965594275805397,
+     "lower": 0.48390740127128196,
+     "two": 0.9678148025425639,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.2179054054054054,
+     "displaced": "—"
+    },
+    {
+     "above": "ε",
+     "below": "other",
+     "observed": 61,
+     "expected": "63.988439",
+     "ratio": "0.9533",
+     "upper": 0.7649568718334393,
+     "lower": 0.30488604589157375,
+     "two": 0.6097720917831475,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7991616244796965,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "κ",
+     "observed": 45,
+     "expected": "41.379099",
+     "ratio": "1.0875",
+     "upper": 0.22598862108863846,
+     "lower": 0.8378559132855666,
+     "two": 0.4519772421772769,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4678083634414007,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "τ",
+     "observed": 46,
+     "expected": "38.630586",
+     "ratio": "1.1908",
+     "upper": 0.028596125380278083,
+     "lower": 0.984939200330405,
+     "two": 0.05719225076055617,
+     "bh": 0.9559276198550102,
+     "pass": false,
+     "orientation": 0.24336701042146694,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "ε",
+     "observed": 40,
+     "expected": "33.444153",
+     "ratio": "1.1960",
+     "upper": 0.05926132854515848,
+     "lower": 0.9647919784448071,
+     "two": 0.11852265709031697,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.08113000848583392,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "π",
+     "observed": 26,
+     "expected": "31.920874",
+     "ratio": "0.8145",
+     "upper": 0.9716595862198819,
+     "lower": 0.055616736801532264,
+     "two": 0.11123347360306453,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9926375897185379,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "α",
+     "observed": 29,
+     "expected": "26.707378",
+     "ratio": "1.0858",
+     "upper": 0.287773853171547,
+     "lower": 0.8035246719701424,
+     "two": 0.575547706343094,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.08386894472335514,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "σ",
+     "observed": 12,
+     "expected": "16.794394",
+     "ratio": "0.7145",
+     "upper": 0.9847801716463502,
+     "lower": 0.0431647986922329,
+     "two": 0.0863295973844658,
+     "bh": 0.972996432952809,
+     "pass": false,
+     "orientation": 0.9518040213706469,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "ο",
+     "observed": 16,
+     "expected": "17.897467",
+     "ratio": "0.8940",
+     "upper": 0.8003350997501316,
+     "lower": 0.3172146665563933,
+     "two": 0.6344293331127866,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.513843074138563,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "μ",
+     "observed": 16,
+     "expected": "17.072231",
+     "ratio": "0.9372",
+     "upper": 0.7219632863732467,
+     "lower": 0.42453174180099784,
+     "two": 0.8490634836019957,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8966878010676458,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "λ",
+     "observed": 4,
+     "expected": "6.890074",
+     "ratio": "0.5805",
+     "upper": 0.9761883473201529,
+     "lower": 0.0939565349323551,
+     "two": 0.1879130698647102,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9538802083333333,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "η",
+     "observed": 7,
+     "expected": "6.398056",
+     "ratio": "1.0941",
+     "upper": 0.4665513023157404,
+     "lower": 0.7093050987325611,
+     "two": 0.9331026046314808,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.14591958598726115,
+     "displaced": "—"
+    },
+    {
+     "above": "δ",
+     "below": "other",
+     "observed": 46,
+     "expected": "51.466968",
+     "ratio": "0.8938",
+     "upper": 0.9148028087945543,
+     "lower": 0.12834351165235103,
+     "two": 0.25668702330470206,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.883705872546298,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "κ",
+     "observed": 37,
+     "expected": "47.282721",
+     "ratio": "0.7825",
+     "upper": 0.995131822457685,
+     "lower": 0.009825974954109805,
+     "two": 0.01965194990821961,
+     "bh": 0.5748195348154236,
+     "pass": false,
+     "orientation": 0.9710293820899015,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "τ",
+     "observed": 31,
+     "expected": "30.836979",
+     "ratio": "1.0053",
+     "upper": 0.5311240188650422,
+     "lower": 0.5875952561669241,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.3885379614069244,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "ε",
+     "observed": 31,
+     "expected": "29.527092",
+     "ratio": "1.0499",
+     "upper": 0.3882633525135972,
+     "lower": 0.7105313067259947,
+     "two": 0.7765267050271945,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8865632172714999,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "δ",
+     "observed": 40,
+     "expected": "30.805654",
+     "ratio": "1.2985",
+     "upper": 0.005789963681278292,
+     "lower": 0.997474946440271,
+     "two": 0.011579927362556584,
+     "bh": 0.5748195348154236,
+     "pass": false,
+     "orientation": 0.020939929225171645,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "α",
+     "observed": 31,
+     "expected": "27.833953",
+     "ratio": "1.1137",
+     "upper": 0.1817884037156527,
+     "lower": 0.890748038445027,
+     "two": 0.3635768074313054,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.30692901611328127,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "σ",
+     "observed": 13,
+     "expected": "15.854198",
+     "ratio": "0.8200",
+     "upper": 0.9143274782000714,
+     "lower": 0.1751894228047481,
+     "two": 0.3503788456094962,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7006182424351556,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "ο",
+     "observed": 11,
+     "expected": "13.001338",
+     "ratio": "0.8461",
+     "upper": 0.8587325238125642,
+     "lower": 0.26761347953806497,
+     "two": 0.5352269590761299,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.353125,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "μ",
+     "observed": 17,
+     "expected": "17.258866",
+     "ratio": "0.9850",
+     "upper": 0.5986645421681104,
+     "lower": 0.5450766448649149,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5200299020078322,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "λ",
+     "observed": 10,
+     "expected": "10.166649",
+     "ratio": "0.9836",
+     "upper": 0.6140679442758378,
+     "lower": 0.5793245767695421,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.62,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "η",
+     "observed": 7,
+     "expected": "8.788480",
+     "ratio": "0.7965",
+     "upper": 0.9118838583320235,
+     "lower": 0.23547815048882986,
+     "two": 0.4709563009776597,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6875,
+     "displaced": "—"
+    },
+    {
+     "above": "π",
+     "below": "other",
+     "observed": 40,
+     "expected": "36.464362",
+     "ratio": "1.0970",
+     "upper": 0.2276536251797504,
+     "lower": 0.8374614249077056,
+     "two": 0.4553072503595008,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7807699970852076,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "κ",
+     "observed": 39,
+     "expected": "38.790874",
+     "ratio": "1.0054",
+     "upper": 0.5218679301148164,
+     "lower": 0.5728185954033586,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.30675604569553494,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "τ",
+     "observed": 27,
+     "expected": "32.613093",
+     "ratio": "0.8279",
+     "upper": 0.9506994688057078,
+     "lower": 0.08510962500733628,
+     "two": 0.17021925001467256,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9467020394664019,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "ε",
+     "observed": 28,
+     "expected": "32.565807",
+     "ratio": "0.8598",
+     "upper": 0.934307553155928,
+     "lower": 0.1156560774921628,
+     "two": 0.2313121549843256,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.46831160048347614,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "δ",
+     "observed": 22,
+     "expected": "26.743104",
+     "ratio": "0.8226",
+     "upper": 0.9487877396731452,
+     "lower": 0.09588062754916325,
+     "two": 0.1917612550983265,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9656309063889479,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "π",
+     "observed": 30,
+     "expected": "27.995152",
+     "ratio": "1.0716",
+     "upper": 0.31574129646783344,
+     "lower": 0.7825143815697589,
+     "two": 0.6314825929356669,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8288665771484375,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "σ",
+     "observed": 18,
+     "expected": "16.860084",
+     "ratio": "1.0676",
+     "upper": 0.3933404329332592,
+     "lower": 0.7392717754295215,
+     "two": 0.7866808658665184,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5443236146525142,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "ο",
+     "observed": 15,
+     "expected": "13.428700",
+     "ratio": "1.1170",
+     "upper": 0.3347275782393338,
+     "lower": 0.7861349986063452,
+     "two": 0.6694551564786676,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5878258746524117,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "μ",
+     "observed": 15,
+     "expected": "13.886292",
+     "ratio": "1.0802",
+     "upper": 0.39768350135531205,
+     "lower": 0.7343950420278212,
+     "two": 0.7953670027106241,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.3298607065644303,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "λ",
+     "observed": 7,
+     "expected": "6.786764",
+     "ratio": "1.0314",
+     "upper": 0.5461254504925807,
+     "lower": 0.6800470515649739,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8382781792536425,
+     "displaced": "—"
+    },
+    {
+     "above": "α",
+     "below": "other",
+     "observed": 44,
+     "expected": "40.565049",
+     "ratio": "1.0847",
+     "upper": 0.2286266625989229,
+     "lower": 0.8385395029381575,
+     "two": 0.4572533251978458,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4330803650170555,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "κ",
+     "observed": 33,
+     "expected": "29.771724",
+     "ratio": "1.1084",
+     "upper": 0.1996511229696502,
+     "lower": 0.8728871553313854,
+     "two": 0.3993022459393004,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4574966821369386,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "τ",
+     "observed": 15,
+     "expected": "14.479028",
+     "ratio": "1.0360",
+     "upper": 0.4842941669626936,
+     "lower": 0.6631765535641285,
+     "two": 0.9685883339253872,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.19294940519972567,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "ε",
+     "observed": 15,
+     "expected": "19.382713",
+     "ratio": "0.7739",
+     "upper": 0.9629120604292425,
+     "lower": 0.0816716014162132,
+     "two": 0.1633432028324264,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9975170942062446,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "δ",
+     "observed": 20,
+     "expected": "19.054420",
+     "ratio": "1.0496",
+     "upper": 0.41664593941510036,
+     "lower": 0.7290025522099209,
+     "two": 0.8332918788302007,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.14846394826633955,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "π",
+     "observed": 15,
+     "expected": "14.216122",
+     "ratio": "1.0551",
+     "upper": 0.4436677583858894,
+     "lower": 0.7009931265121875,
+     "two": 0.8873355167717788,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5992488907044934,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "α",
+     "observed": 12,
+     "expected": "12.902125",
+     "ratio": "0.9301",
+     "upper": 0.7033765700490235,
+     "lower": 0.447400359496312,
+     "two": 0.894800718992624,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6784545550988793,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "ο",
+     "observed": 11,
+     "expected": "7.786281",
+     "ratio": "1.4127",
+     "upper": 0.09893565600489893,
+     "lower": 0.9576189060557696,
+     "two": 0.19787131200979785,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.15896798513986013,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "μ",
+     "observed": 7,
+     "expected": "9.178704",
+     "ratio": "0.7626",
+     "upper": 0.9477494107097167,
+     "lower": 0.17132103697578993,
+     "two": 0.34264207395157986,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7852538341226051,
+     "displaced": "—"
+    },
+    {
+     "above": "σ",
+     "below": "other",
+     "observed": 31,
+     "expected": "28.018188",
+     "ratio": "1.1064",
+     "upper": 0.21368586881361706,
+     "lower": 0.8640909143248502,
+     "two": 0.4273717376272341,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.3056593714471187,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "κ",
+     "observed": 16,
+     "expected": "19.280830",
+     "ratio": "0.8298",
+     "upper": 0.9025682162308599,
+     "lower": 0.1740915312763282,
+     "two": 0.3481830625526564,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7990725725483101,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "τ",
+     "observed": 21,
+     "expected": "17.292290",
+     "ratio": "1.2144",
+     "upper": 0.13474001112015999,
+     "lower": 0.9238201945019078,
+     "two": 0.26948002224031997,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.2832214850303645,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "ε",
+     "observed": 28,
+     "expected": "26.181666",
+     "ratio": "1.0695",
+     "upper": 0.32229074474073033,
+     "lower": 0.7843855698596297,
+     "two": 0.6445814894814607,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.07857268101555802,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "δ",
+     "observed": 13,
+     "expected": "16.090865",
+     "ratio": "0.8079",
+     "upper": 0.9124439449726544,
+     "lower": 0.16866289238519716,
+     "two": 0.3373257847703943,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7187195289589443,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "π",
+     "observed": 9,
+     "expected": "11.909646",
+     "ratio": "0.7557",
+     "upper": 0.9324568324693948,
+     "lower": 0.15264577367874096,
+     "two": 0.30529154735748193,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8921875,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "α",
+     "observed": 13,
+     "expected": "13.179916",
+     "ratio": "0.9863",
+     "upper": 0.5919594656732293,
+     "lower": 0.55929640841969,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6152410534957223,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "σ",
+     "observed": 10,
+     "expected": "8.777695",
+     "ratio": "1.1393",
+     "upper": 0.3463908227581839,
+     "lower": 0.8077359940295761,
+     "two": 0.6927816455163678,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9453125,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "μ",
+     "observed": 11,
+     "expected": "11.405049",
+     "ratio": "0.9645",
+     "upper": 0.6574454800779245,
+     "lower": 0.537433209271875,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5,
+     "displaced": "—"
+    },
+    {
+     "above": "ο",
+     "below": "other",
+     "observed": 34,
+     "expected": "30.343250",
+     "ratio": "1.1205",
+     "upper": 0.17246266490205867,
+     "lower": 0.8910185814486746,
+     "two": 0.34492532980411733,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6893896720427898,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "κ",
+     "observed": 28,
+     "expected": "27.380084",
+     "ratio": "1.0226",
+     "upper": 0.47820789176747625,
+     "lower": 0.6350639711841887,
+     "two": 0.9564157835349525,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4798857122419208,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "τ",
+     "observed": 24,
+     "expected": "25.046158",
+     "ratio": "0.9582",
+     "upper": 0.67257453686594,
+     "lower": 0.44295117929361544,
+     "two": 0.8859023585872309,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.47186327480085893,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "ε",
+     "observed": 16,
+     "expected": "15.181863",
+     "ratio": "1.0539",
+     "upper": 0.4435857579501739,
+     "lower": 0.6902548202393974,
+     "two": 0.8871715159003478,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8221403425340945,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "δ",
+     "observed": 16,
+     "expected": "14.290318",
+     "ratio": "1.1196",
+     "upper": 0.3269781366390965,
+     "lower": 0.7851942531466154,
+     "two": 0.653956273278193,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.2271067454264714,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "π",
+     "observed": 17,
+     "expected": "17.980049",
+     "ratio": "0.9455",
+     "upper": 0.6905002186485921,
+     "lower": 0.44306793763115526,
+     "two": 0.8861358752623105,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6798663394043122,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "α",
+     "observed": 13,
+     "expected": "16.868003",
+     "ratio": "0.7707",
+     "upper": 0.9354937238136878,
+     "lower": 0.12454410847873747,
+     "two": 0.24908821695747493,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8541115036431822,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "σ",
+     "observed": 5,
+     "expected": "5.004412",
+     "ratio": "0.9991",
+     "upper": 0.5876162205074238,
+     "lower": 0.6184591776315285,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5408692488160924,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "ο",
+     "observed": 8,
+     "expected": "10.131730",
+     "ratio": "0.7896",
+     "upper": 0.8779450432170646,
+     "lower": 0.24462150607095676,
+     "two": 0.4892430121419135,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.7734375,
+     "displaced": "—"
+    },
+    {
+     "above": "μ",
+     "below": "other",
+     "observed": 30,
+     "expected": "26.755772",
+     "ratio": "1.1213",
+     "upper": 0.21621763617144385,
+     "lower": 0.8552912085217669,
+     "two": 0.4324352723428877,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5230583175376292,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "κ",
+     "observed": 15,
+     "expected": "15.099956",
+     "ratio": "0.9934",
+     "upper": 0.582572585240034,
+     "lower": 0.5709163472655733,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.3799498297197802,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "τ",
+     "observed": 5,
+     "expected": "7.895201",
+     "ratio": "0.6333",
+     "upper": 0.9760071402983487,
+     "lower": 0.0932777411006186,
+     "two": 0.1865554822012372,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8107034050179212,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "ε",
+     "observed": 10,
+     "expected": "9.346395",
+     "ratio": "1.0699",
+     "upper": 0.45600035623052687,
+     "lower": 0.7140179892618984,
+     "two": 0.9120007124610537,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6856345751736548,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "δ",
+     "observed": 13,
+     "expected": "11.796732",
+     "ratio": "1.1020",
+     "upper": 0.3519142465010734,
+     "lower": 0.8029743272727479,
+     "two": 0.7038284930021468,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.23924479166666668,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "π",
+     "observed": 7,
+     "expected": "6.711049",
+     "ratio": "1.0431",
+     "upper": 0.52735718068302,
+     "lower": 0.6792708587890078,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.755,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "α",
+     "observed": 6,
+     "expected": "5.527594",
+     "ratio": "1.0855",
+     "upper": 0.4817978056124713,
+     "lower": 0.7327234337744616,
+     "two": 0.9635956112249426,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6900188375801797,
+     "displaced": "—"
+    },
+    {
+     "above": "λ",
+     "below": "other",
+     "observed": 12,
+     "expected": "11.931036",
+     "ratio": "1.0058",
+     "upper": 0.5604742062123182,
+     "lower": 0.607397477087713,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.5625260325253243,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "κ",
+     "observed": 6,
+     "expected": "7.892606",
+     "ratio": "0.7602",
+     "upper": 0.8633909054451712,
+     "lower": 0.2708665686302336,
+     "two": 0.5417331372604672,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9956710409156061,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "τ",
+     "observed": 8,
+     "expected": "9.029822",
+     "ratio": "0.8860",
+     "upper": 0.7721375864276322,
+     "lower": 0.40918271320813804,
+     "two": 0.8183654264162761,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6278409090909091,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "ε",
+     "observed": 2,
+     "expected": "6.990264",
+     "ratio": "0.2861",
+     "upper": 0.9991680481771488,
+     "lower": 0.007978712567258817,
+     "two": 0.015957425134517634,
+     "bh": 0.5748195348154236,
+     "pass": false,
+     "orientation": 0.9611486486486487,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "δ",
+     "observed": 7,
+     "expected": "9.787411",
+     "ratio": "0.7152",
+     "upper": 0.9586275122035225,
+     "lower": 0.12332681754543652,
+     "two": 0.24665363509087304,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9655453821656051,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "π",
+     "observed": 8,
+     "expected": "8.046056",
+     "ratio": "0.9943",
+     "upper": 0.6055219375570725,
+     "lower": 0.6131924375126652,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6875,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "α",
+     "observed": 11,
+     "expected": "8.854199",
+     "ratio": "1.2423",
+     "upper": 0.18122174618238446,
+     "lower": 0.9215521501903926,
+     "two": 0.3624434923647689,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.9019733626588465,
+     "displaced": "—"
+    },
+    {
+     "above": "η",
+     "below": "other",
+     "observed": 7,
+     "expected": "7.010201",
+     "ratio": "0.9985",
+     "upper": 0.5786831888188593,
+     "lower": 0.6012084618528742,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.31842600082093875,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "κ",
+     "observed": 77,
+     "expected": "69.760965",
+     "ratio": "1.1038",
+     "upper": 0.0945450691652506,
+     "lower": 0.9337274706032717,
+     "two": 0.1890901383305012,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.05818891046815579,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "τ",
+     "observed": 53,
+     "expected": "55.484981",
+     "ratio": "0.9552",
+     "upper": 0.7511360592300578,
+     "lower": 0.32819227099072235,
+     "two": 0.6563845419814447,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8552985217495569,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "ε",
+     "observed": 49,
+     "expected": "48.415323",
+     "ratio": "1.0121",
+     "upper": 0.48782931671244084,
+     "lower": 0.5964700718135414,
+     "two": 0.9756586334248817,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.29676566020841777,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "δ",
+     "observed": 55,
+     "expected": "56.045079",
+     "ratio": "0.9814",
+     "upper": 0.627658030611774,
+     "lower": 0.45718403845160344,
+     "two": 0.9143680769032069,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.19280086603052993,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "π",
+     "observed": 50,
+     "expected": "42.172977",
+     "ratio": "1.1856",
+     "upper": 0.04573914855761068,
+     "lower": 0.9720010530477372,
+     "two": 0.09147829711522136,
+     "bh": 0.972996432952809,
+     "pass": false,
+     "orientation": 0.33205581041341614,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "α",
+     "observed": 42,
+     "expected": "41.003411",
+     "ratio": "1.0243",
+     "upper": 0.4461432849702398,
+     "lower": 0.6474324457986103,
+     "two": 0.8922865699404796,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6998038694896508,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "σ",
+     "observed": 22,
+     "expected": "25.704219",
+     "ratio": "0.8559",
+     "upper": 0.9174531364697244,
+     "lower": 0.14833532245871875,
+     "two": 0.2966706449174375,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.8579849187840565,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "ο",
+     "observed": 26,
+     "expected": "24.489693",
+     "ratio": "1.0617",
+     "upper": 0.37453660126256,
+     "lower": 0.7293712063254978,
+     "two": 0.74907320252512,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.4693405087099736,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "μ",
+     "observed": 24,
+     "expected": "23.969282",
+     "ratio": "1.0013",
+     "upper": 0.5491880644852547,
+     "lower": 0.5741161646588894,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6356600231684241,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "λ",
+     "observed": 14,
+     "expected": "14.366068",
+     "ratio": "0.9745",
+     "upper": 0.6279734823081077,
+     "lower": 0.5348681431077456,
+     "two": 1.0,
+     "bh": 1.0,
+     "pass": false,
+     "orientation": 0.6932037080089498,
+     "displaced": "—"
+    },
+    {
+     "above": "other",
+     "below": "η",
+     "observed": 8,
+     "expected": "13.998797",
+     "ratio": "0.5715",
+     "upper": 0.9983188322125276,
+     "lower": 0.007941699538630083,
+     "two": 0.015883399077260166,
+     "bh": 0.5748195348154236,
+     "pass": false,
+     "orientation": 0.8779937403418968,
+     "displaced": "—"
+    }
+   ]
+  },
+  "draws": {
+   "name": "Dioscorides",
+   "plants": 100,
+   "shuffles": 1000,
+   "found": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    5,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    5,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    0,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    6,
+    100,
+    0,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    0,
+    6,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    4,
+    0,
+    0,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    0,
+    0,
+    0,
+    0,
+    100,
+    100,
+    100,
+    8,
+    0,
+    100,
+    100,
+    0,
+    0,
+    100,
+    100,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    2,
+    100
+   ],
+   "found_centre": 78.99999657700556,
+   "found_sd": 0.0018501335990771131,
+   "quiet": 977,
+   "clean_centre": 19.53046953046953,
+   "clean_sd": 0.6771318383000426,
+   "calls": 26,
+   "calls_centre": 0.5294705294705294,
+   "calls_sd": 0.7919009452621628
+  },
+  "same_opening": {
+   "A": 1.0183659239448097,
+   "B": 1.0180418809606435
+  }
+ },
+ "t834": {
+  "paragraphs": 1944,
+  "strata": 5,
+  "rho": -0.645548028807244,
+  "low": 0,
+  "p": 9.999000099990002e-05
+ },
+ "t843": {
+  "paragraphs": 1944,
+  "strata": 5,
+  "rho": -0.6513987038790245,
+  "low": 0,
+  "p": 9.999000099990002e-05
+ },
+ "t1373": {
+  "Dioscorides.count": "830",
+  "Dioscorides.raw": "53.5%"
+ }
+}

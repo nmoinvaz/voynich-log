@@ -1,0 +1,166 @@
+task,finding,value,logged,kept,without,call_logged,call_without,changed
+T048,F057,words,"30,000","30,000","30,000",refuted,refuted,no
+T048,F057,next word repeats,0.34,0.34,0.00,refuted,refuted,no
+T048,F057,next word one-off,1.65,1.65,0.45,refuted,refuted,no
+T048,F057,both in band,no,no,no,refuted,refuted,no
+T055,F058,relative within 10 (excess),+0.9%,+0.9%,-0.3%,refuted,refuted,no
+T078,F078,chapters,800,800,791,control-failed,control-failed,no
+T078,F078,first line page-unique share,10.0%,10.0%,14.4%,control-failed,control-failed,no
+T078,F078,later lines share,13.6%,13.6%,10.3%,control-failed,control-failed,no
+T078,F078,ratio,0.73,0.73,1.41,control-failed,control-failed,no
+T389,F454 F455,item 1 Three parts,− -0.43 a0b0 / -0.32 a0b0,− -0.43 a0b0 / -0.32 a0b0,− -0.69 a0b0 / -0.84 a0b0,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 1 Three parts, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 2 Junction,"− 15.1, -0.2 / 28.2, -1.2","− 15.1, -0.2 / 28.2, -1.2","− 17.8, 0.1 / 34.2, -0.8",supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 2 Junction, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 3 First glyph first,"− 4.8, 21.2 / 11.6, 33.3","− 4.8, 21.2 / 11.6, 33.3","− 9.9, 27.1 / 9.6, 40.3",supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 3 First glyph first, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 4 Stops at pen jumps,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 9.3 (in-line 9.8); gap 2.4 control-failed,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 4 Stops at pen jumps, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 5 Openings carry no message,**+** 0.99,**+** 0.99,**+** 2.38,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 5 Openings carry no message, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 6 Vertical echo,"− -0.028, z 0.4","− -0.028, z 0.4","− -0.066, z -0.6",supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 6 Vertical echo, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 7 Word is one unit,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.10 0.11 0.12 / 0.09 0.10 0.10,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 7 Word is one unit, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 8 Line-end form,− none; top ν +0.010 (z 2.3),− none; top ν +0.010 (z 2.3),− none; top ω +0.003 (z 1.9),supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 8 Line-end form, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 10 End lock,− 0.473,− 0.473,− 0.478,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,"item 10 End lock, stored row",logged,logged,differs,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 1: panel positive,0/14,0/14,0/14,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 1: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 2: panel positive,1/14,1/14,1/14,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 2: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 3: panel positive,0/14,0/14,0/14,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 3: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 4: panel positive,1/19,1/19,1/19,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 4: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 5: panel positive,13/18,13/18,13/18,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 5: verdict,generic,generic,generic,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 6: panel positive,1/19,1/19,1/19,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 6: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 7: panel positive,8/14,8/14,8/14,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 7: verdict,generic,generic,generic,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 8: panel positive,1/19,1/19,1/19,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 8: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 10: panel positive,0/19,0/19,0/19,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T389,F454 F455,item 10: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported: 7 Voynich-specific; items 5 and 7 generic,supported: 7 Voynich-specific; items 5 and 7 generic,no
+T677,F767,paragraphs,712,712,712,supported,supported,no
+T677,F767,lines,4023,4023,4023,supported,supported,no
+T677,F767,eligible pairs,117,117,115,supported,supported,no
+T677,F767,found 16/20 or more,79,79,78,supported,supported,no
+T677,F767,gate passed,True,True,True,supported,supported,no
+T677,F767,clean shuffles with no call,19,19,20,supported,supported,no
+T677,F767,calls in 20 shuffles,1,1,0,supported,supported,no
+T677,F767,classes,κ τ ε δ π α σ ο μ λ η,κ τ ε δ π α σ ο μ λ η,κ ε τ δ α π μ σ ο λ η,supported,supported,no
+T677,F767,excess pairs,0,0,0,supported,supported,no
+T677,F767,short pairs,0,0,0,supported,supported,no
+T677,F767,displaced pairs,0,0,0,supported,supported,no
+T677,F767,same-opening O/E A,1.018,1.018,1.073,supported,supported,no
+T677,F767,same-opening O/E B,1.018,1.018,0.963,supported,supported,no
+T677,F767,pair table,logged,logged,differs,supported,supported,no
+T821,F979,ZL item 1 Three parts,− -0.43 a0b0 / -0.32 a0b0,− -0.43 a0b0 / -0.32 a0b0,− -0.69 a0b0 / -0.84 a0b0,supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 1 Three parts, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 2 Junction,"− 15.1, -0.2 / 28.2, -1.2","− 15.1, -0.2 / 28.2, -1.2","− 17.8, 0.1 / 34.2, -0.8",supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 2 Junction, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 3 First glyph first,"− 4.8, 21.2 / 11.6, 33.3","− 4.8, 21.2 / 11.6, 33.3","− 9.9, 27.1 / 9.6, 40.3",supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 3 First glyph first, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 4 Stops at pen jumps,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 8.0 (in-line 8.8); gap 3.5 control-failed,− break 9.3 (in-line 9.8); gap 2.4 control-failed,supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 4 Stops at pen jumps, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 5 Openings carry no message,**+** 0.99,**+** 0.99,**+** 2.38,supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 5 Openings carry no message, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 6 Vertical echo,"− -0.028, z 0.4","− -0.028, z 0.4","− -0.066, z -0.6",supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 6 Vertical echo, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 7 Word is one unit,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.08 0.09 0.09 / 0.07 0.09 0.08,**+** 0.10 0.11 0.12 / 0.09 0.10 0.10,supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 7 Word is one unit, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 8 Line-end form,− none; top ν +0.010 (z 2.3),− none; top ν +0.010 (z 2.3),− none; top ω +0.003 (z 1.9),supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 8 Line-end form, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 10 End lock,− 0.473,− 0.473,− 0.478,supported (F454 holds),supported (F454 holds),no
+T821,F979,"ZL item 10 End lock, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 1 Three parts,− -0.48 a0b0 / -0.48 a0b0,− -0.48 a0b0 / -0.48 a0b0,− -0.70 a0b0 / -0.80 a0b0,supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 1 Three parts, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 2 Junction,"− 12.3, -2.4 / 26.3, -2.1","− 12.3, -2.4 / 26.3, -2.1","− 16.5, -0.1 / 36.6, -1.7",supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 2 Junction, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 3 First glyph first,"− 7.1, 21.3 / 10.0, 36.4","− 7.1, 21.3 / 10.0, 36.4","− 9.5, 30.2 / 11.7, 43.6",supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 3 First glyph first, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 4 Stops at pen jumps,− break 10.3 (in-line 7.5); gap 2.6 control-failed,− break 10.3 (in-line 7.5); gap 2.6 control-failed,− break 8.9 (in-line 9.1); gap 3.0 control-failed,supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 4 Stops at pen jumps, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 5 Openings carry no message,**+** 1.94,**+** 1.94,**+** 0.97,supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 5 Openings carry no message, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 6 Vertical echo,"− -0.012, z 0.3","− -0.012, z 0.3","− -0.032, z -0.0",supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 6 Vertical echo, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 7 Word is one unit,**+** 0.07 0.09 0.08 / 0.08 0.09 0.08,**+** 0.07 0.09 0.08 / 0.08 0.09 0.08,**+** 0.09 0.11 0.11 / 0.09 0.11 0.10,supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 7 Word is one unit, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 8 Line-end form,− none; top ι +0.003 (z 1.0),− none; top ι +0.003 (z 1.0),− none; top ε +0.003 (z 1.5),supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 8 Line-end form, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 10 End lock,− 0.473,− 0.473,− 0.478,supported (F454 holds),supported (F454 holds),no
+T821,F979,"IT2a item 10 End lock, stored row",logged,logged,differs,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 1: panel positive,0/14,0/14,0/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 1: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 2: panel positive,1/14,1/14,1/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 2: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 3: panel positive,0/14,0/14,0/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 3: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 4: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 4: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 5: panel positive,13/18,13/18,13/18,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 5: verdict,generic,generic,generic,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 6: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 6: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 7: panel positive,8/14,8/14,8/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 7: verdict,generic,generic,generic,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 8: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 8: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 10: panel positive,0/19,0/19,0/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,ZL item 10: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 1: panel positive,0/14,0/14,0/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 1: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 2: panel positive,1/14,1/14,1/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 2: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 3: panel positive,0/14,0/14,0/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 3: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 4: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 4: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 5: panel positive,12/18,12/18,12/18,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 5: verdict,generic,generic,generic,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 6: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 6: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 7: panel positive,8/14,8/14,8/14,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 7: verdict,generic,generic,generic,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 8: panel positive,1/19,1/19,1/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 8: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 10: panel positive,0/19,0/19,0/19,supported (F454 holds),supported (F454 holds),no
+T821,F979,IT2a item 10: verdict,Voynich-specific,Voynich-specific,Voynich-specific,supported (F454 holds),supported (F454 holds),no
+T834,F927,paragraphs,1944,1944,1943,undecided,undecided,no
+T834,F927,rho,-0.6455,-0.6455,-0.1626,undecided,undecided,no
+T834,F927,"p (10,000 draws)",0.0001,0.0001,0.0001,undecided,undecided,no
+T843,F931,paragraphs,1944,1944,1943,supported,supported,no
+T843,F931,rho,-0.6514,-0.6514,-0.1632,supported,supported,no
+T843,F931,"p (10,000 draws)",0.0001,0.0001,0.0001,supported,supported,no
+T1000,F1148,"replayed row, item 1",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 2",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 3",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 4",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 5",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 6",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 7",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 8",logged,logged,differs,supported,supported,no
+T1000,F1148,"replayed row, item 10",logged,logged,differs,supported,supported,no
+T1095,F1220,replayed gate row,712 4023 117 79 pass 19/20 1,712 4023 117 79 pass 19/20 1,712 4023 115 78 pass 20/20 0,supported,supported,no
+T1095,F1220,replayed score row,117 0 0 0,117 0 0 0,115 0 0 0,supported,supported,no
+T1266,F1382,paragraphs,712,712,712,supported,supported,no
+T1266,F1382,lines,4023,4023,4023,supported,supported,no
+T1266,F1382,eligible,117,117,115,supported,supported,no
+T1266,F1382,excess,0,0,0,supported,supported,no
+T1266,F1382,short,0,0,0,supported,supported,no
+T1266,F1382,displaced,0,0,0,supported,supported,no
+T1266,F1382,classes,κ τ ε δ π α σ ο μ λ η,κ τ ε δ π α σ ο μ λ η,κ ε τ δ α π μ σ ο λ η,supported,supported,no
+T1266,F1382,pair rows,logged,logged,differs,supported,supported,no
+T1266,F1382,same-opening O/E,logged,logged,differs,supported,supported,no
+T1266,F1382,found centre,79.00,79.00,78.00,supported,supported,no
+T1266,F1382,quiet shuffles,977,977,966,supported,supported,no
+T1266,F1382,calls,26,26,36,supported,supported,no
+T1266,F1382,draw row,logged,logged,differs,supported,supported,no
+T1266,F1382,"recount against T677 rerun, exact",agree,agree,agree,supported,supported,no
+T1266,F1382,"recount against T677 rerun, draws",agree,agree,agree,supported,supported,no
+T1373,F1459,blind Dioscorides.count,830,830,830,supported,supported,no
+T1373,F1459,blind Dioscorides.raw,53.5%,53.5%,15.3%,supported,supported,no
