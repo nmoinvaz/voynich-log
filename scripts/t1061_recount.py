@@ -118,10 +118,100 @@ def toy(mutate):
     return [('check', 'status')] + [(k, 'pass') for k in tests]
 
 
-if __name__ == '__main__':
+def records(path, conversion):
+    loci = []
+    locator = re.compile(r'<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)P\w?>\s*(.*)')
+    with path.open(encoding='utf-8') as source:
+        for raw in source:
+            m = locator.match(raw)
+            if m:
+                page, num, marker, text = m.groups()
+                loci.append(((page, int(num)), marker == '@' or '<%>' in text,
+                             '<$>' in text, parse(text, conversion)))
+    first = [i == 0 or key[0] != loci[i-1][0][0] or begins or loci[i-1][2]
+             for i, (key, begins, _, _) in enumerate(loci)] + [True]
+    rows = {key: (*info, role(first[i], first[i+1])) for i, (key, _, _, info) in enumerate(loci)}
+    if len(rows) != len(loci):
+        raise ValueError('Duplicate paragraph key')
+    return rows
+
+
+def inputs():
+    dl = Path(os.environ['DATA'])/'ivtff'
+    table = json.loads((ROOT/'results/t442/t442b_tables.json').read_text())['GC']
+    frame = records(dl/'ZL3b-n.txt', None)
+    for name, rows in [('ZL', frame), ('GC', records(dl/'GC2a-n.txt', table))]:
+        pages = defaultdict(list)
+        for key in frame:
+            if key in rows and rows[key][1]:
+                pages[key[0]].append(rows[key])
+        ordered = [grouped(rec) for page, rec in sorted(pages.items())]
+        yield name, ordered
+
+
+def selection(pages):
+    rng = Random(746)
+    return [rng.choices(range(len(pages)), k=len(pages)) for _ in range(2000)]
+
+
+def margins(page):
+    return (sum(row[0] for row in page), sum(row[1] for row in page),
+            sum(g for g, _, k in page if k == 'final'),
+            sum(g for g, _, k in page if k == 'middle'))
+
+
+def synth(rng, info, factor):
+    n, m, nf, nm = info
+    chosen = rng.sample(range(n), m)
+    f = sum(j < nf for j in chosen)
+    h = sum(nf <= j < nf+nm for j in chosen)
+    rate = m/n
+    p = min(1., (factor-1)*rate/(1-rate)) if m < n else 0.
+    extra = sum(rng.random() < p for _ in range(nf-f))
+    return f+extra, expectation(n, m+extra, nf), h, expectation(n, m+extra, nm)
+
+
+def controls(verify):
+    trials = [('reading', 'factor', 'index', 'low', 'high', 'omitted', 'called')]
+    summary = [('reading', 'pages', 'final_gaps', 'final_marks', 'raised', 'plain', 'pass')]
+    passed = True
+    for name, pages in inputs():
+        info = list(map(margins, pages))
+        gaps = sum(x[2] for x in info)
+        marks = sum(m for page in pages for _, m, k in page if k == 'final')
+        if (gaps, marks) != {'ZL': (752, 90), 'GC': (1216, 133)}[name]:
+            raise SystemExit(f'Inventory error {name}: {gaps} gaps, {marks} marks')
+        draws = selection(pages)
+        rng = Random(746)
+        stats = []
+        for factor in (1.3, 1.):
+            hits = 0
+            for k in range(20):
+                generated = [synth(rng, item, factor) for item in info]
+                bounds, omitted = paired(generated, draws)
+                lo, hi = bounds[2]
+                hits += lo > 0
+                trials.append((name, factor, k, f'{lo:.10f}', f'{hi:.10f}', omitted, int(lo > 0)))
+            stats.append(hits)
+        passed &= stats[0] >= 16
+        summary.append((name, len(pages), gaps, marks, *stats, int(stats[0] >= 16)))
+        print(summary[-1], flush=True)
+    emit('trials', trials, verify)
+    emit('controls', summary, verify)
+    if not passed:
+        raise SystemExit('Failed gate. Stop before measurement.')
+
+
+def main():
     p = argparse.ArgumentParser()
+    p.add_argument('step', choices=('toy', 'controls', 'all'), nargs='?', default='all')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--mutate', action='store_true')
-    opts = p.parse_args()
-    emit('toy', toy(opts.mutate), opts.verify)
-    print("Toy passed")
+    args = p.parse_args()
+    emit('toy', toy(args.mutate), True)
+    if args.step in ('controls', 'all'):
+        controls(args.verify)
+
+
+if __name__ == '__main__':
+    main()
