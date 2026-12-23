@@ -1,0 +1,324 @@
+{
+ "loader": "committed",
+ "label_tokens": 1103,
+ "pool": 32320,
+ "running_o": 6881,
+ "label_o": 604,
+ "label_o_oneoffs": 368,
+ "established_running_o": 0.540619096061619,
+ "recurring_running_o_t613": 0.8212469117860776,
+ "null_oneoff_n": {
+  "mean": 95.339,
+  "sd": 8.791778794668026,
+  "n": 1000
+ },
+ "null_oneoff_share": {
+  "mean": 0.3340102697387088,
+  "sd": 0.04435474215162366,
+  "n": 1000
+ },
+ "null_oneoff_share_pooled": 0.3335675851435404,
+ "power": {
+  "0.30": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 289,
+   "detected": {
+    "tokens": 11,
+    "oneoffs": 19
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.05133937222816344,
+     "sd": 0.03099838637505796,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.10480288135588044,
+     "sd": 0.029276539780083263,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 402.3,
+     "sd": 10.172718934793972,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 270.1,
+     "sd": 15.032946274240805,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.04186851211072664,
+   "planted_established_share": 0.5197231833910034
+  },
+  "0.35": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 337,
+   "detected": {
+    "tokens": 13,
+    "oneoffs": 19
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.05562543816154803,
+     "sd": 0.03055387461860407,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.10164711553535424,
+     "sd": 0.026487301740131516,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 434.05,
+     "sd": 9.741257889161846,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 291.55,
+     "sd": 16.563990747210777,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.04362017804154303,
+   "planted_established_share": 0.5183976261127596
+  },
+  "0.40": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 386,
+   "detected": {
+    "tokens": 13,
+    "oneoffs": 17
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.05979327922937612,
+     "sd": 0.02527676025677886,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.09482568203462992,
+     "sd": 0.028848871158359442,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 467.55,
+     "sd": 9.366654179925497,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 313.35,
+     "sd": 15.882048787364006,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.042746113989637305,
+   "planted_established_share": 0.5172279792746114
+  },
+  "0.45": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 434,
+   "detected": {
+    "tokens": 16,
+    "oneoffs": 17
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.06245680323823753,
+     "sd": 0.024102911854165562,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.08761310784949801,
+     "sd": 0.0288576134765974,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 500.9,
+     "sd": 7.724874381536979,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 332.8,
+     "sd": 15.073853277499385,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.043548387096774194,
+   "planted_established_share": 0.5169354838709678
+  },
+  "0.50": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 482,
+   "detected": {
+    "tokens": 17,
+    "oneoffs": 17
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.06603655652441519,
+     "sd": 0.02285660496776315,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.08113669786412189,
+     "sd": 0.025394495170560687,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 533.85,
+     "sd": 7.700136704186354,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 351.1,
+     "sd": 16.28011379761081,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.04325726141078838,
+   "planted_established_share": 0.5148340248962655
+  },
+  "0.55": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 530,
+   "detected": {
+    "tokens": 16,
+    "oneoffs": 14
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.06530335319067887,
+     "sd": 0.02250894577873701,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.06934778716013315,
+     "sd": 0.02770821388813236,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 567.8,
+     "sd": 7.487533498738877,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 368.35,
+     "sd": 15.373507629754027,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.04311320754716981,
+   "planted_established_share": 0.5118867924528302
+  },
+  "0.60": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 578,
+   "detected": {
+    "tokens": 18,
+    "oneoffs": 12
+   },
+   "diff": {
+    "tokens": {
+     "mean": 0.06737172642976487,
+     "sd": 0.020098397134693684,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 0.0576789865881973,
+     "sd": 0.022279850397422193,
+     "n": 20
+    }
+   },
+   "count": {
+    "tokens": {
+     "mean": 600.6,
+     "sd": 6.785433314325467,
+     "n": 20
+    },
+    "oneoffs": {
+     "mean": 380.45,
+     "sd": 17.653015248631636,
+     "n": 20
+    }
+   },
+   "short_remainder_share": 0.04169550173010381,
+   "planted_established_share": 0.5123702422145329
+  },
+  "0.65": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 627,
+   "infeasible": 16
+  },
+  "0.70": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 675,
+   "infeasible": 20
+  },
+  "0.75": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 723,
+   "infeasible": 20
+  },
+  "0.80": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 771,
+   "infeasible": 20
+  },
+  "0.85": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 819,
+   "infeasible": 20
+  },
+  "0.90": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 868,
+   "infeasible": 20
+  },
+  "0.95": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 916,
+   "infeasible": 20
+  },
+  "1.00": {
+   "eligible_min": 578,
+   "eligible_mean": 611.35,
+   "need": 964,
+   "infeasible": 20
+  }
+ },
+ "smallest_share": null,
+ "calibration_halves": 12,
+ "calibration_oneoffs": 18,
+ "calibration_oneoff_n": {
+  "mean": 95.195,
+  "sd": 8.713030006369305,
+  "n": 1000
+ }
+}
