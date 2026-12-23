@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1173/scripts/t728_thirds.py", line 210, in <module>
+    main(Path(sys.argv[4]), parser.parse_args(prev.ARGS))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1173/scripts/t728_thirds.py", line 194, in main
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1173/scripts/t728_thirds.py", line 31, in fixture
+    gap.fixture(mutation)
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1173/scripts/t728_gaps.py", line 88, in fixture
+    raise ValueError("uncertain spaces or breaks failed")
+ValueError: uncertain spaces or breaks failed
