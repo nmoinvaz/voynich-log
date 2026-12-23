@@ -7,7 +7,7 @@ Issue #952. Written before any count. Solver at 73d38a1c (built, not used).
 Read so far: `results/t709/plan.md`, `README.md`, `tables.md`, T709's `tasks.csv` row, F797, issue
 #952, and the raw IVTFF files. No `t709`, `t646`, `t637`, `t653` or `t369` script, log or report.
 
-A Mac mini handover note in the agent's memory was read at start. It states parse conventions from
+A handover note from earlier tasks was read at start. It states parse conventions from
 other recounts (T1324, T1325): ch, sh and benched gallows as one glyph, and P loci only.
 
 The first pass uses the guesses below. It is committed and pushed before any reviewed code is read.
