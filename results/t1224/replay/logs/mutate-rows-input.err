@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_rows.py", line 68, in <module>
+    run(sys.argv[:])
+    ~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_rows.py", line 28, in run
+    check_gate(source, "original", jobs == ["--mutate=input"])
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_rows.py", line 20, in check_gate
+    verify(f"| {variant} | {expected} |" in record, "input mismatch")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+    raise ValueError(label)
+ValueError: input mismatch

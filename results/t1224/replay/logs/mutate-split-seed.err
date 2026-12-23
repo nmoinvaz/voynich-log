@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_split.py", line 58, in <module>
+    controls(repo, variant, target, "--mutate=seed" in sys.argv)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_split.py", line 38, in controls
+    verify(all(split.fmt(v) in posted for v in values), "T434g controls differ")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+    raise ValueError(label)
+ValueError: T434g controls differ

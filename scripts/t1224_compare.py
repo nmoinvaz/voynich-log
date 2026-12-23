@@ -41,7 +41,9 @@ def main():
         print(state, sum(s == state for _, s in rows))
     extra = [str(p.relative_to(NEW)) for p in NEW.rglob("*") if p.is_file() and p.parts[-2] != "logs"
              and str(p.relative_to(NEW)) not in names and p.name not in (".gitignore", "compare.tsv", "texts.sha256")]
-    print("files only in the replay:", len(extra), *sorted(extra)[:20])
+    ignored = set(subprocess.run(["git", "-C", str(NEW), "check-ignore", "--stdin"], input="\n".join(extra),
+                                 capture_output=True, text=True).stdout.split())
+    print("files only in the replay, not ignored:", *sorted(set(extra) - ignored))
 
 
 if __name__ == "__main__":

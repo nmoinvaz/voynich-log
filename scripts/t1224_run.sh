@@ -36,6 +36,8 @@ if [ "$step" = setup ]; then
 fi
 
 out=$(cd "$out" && pwd) || exit 1
+tree=$(cd "$tree" && pwd) || exit 1
+root=$tree/results/t757
 cd "$tree" || exit 1
 case $step in
 gate)
