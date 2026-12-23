@@ -4,15 +4,18 @@ from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
+# Defaults are the reviewed code's conventions; FIRST holds what the first pass used instead.
 CONV = {
-    'pages': 'all',        # all | rv (only f<n>r/v pages)
+    'pages': 'rv',         # all | rv (only f<n>r/v pages, so fRos is skipped)
     'start': 'at_or_pct',  # at_or_pct | pct
-    'carry': '1',          # a dropped line's paragraph start passes to the next kept line
-    'gaps': 'split',       # split | join  (<-> and <~>)
+    'carry': '0',          # 1: a dropped line's paragraph start passes to the next kept line
+    'gaps': 'split',       # split | join  (<->)
+    'tilde': 'join',       # split | join  (<~> in the line loader; the word-token reader always splits)
+    'space': 'keep',       # split | keep  (whitespace in the line loader; the word-token reader removes it)
+    'apos': 'keep',        # drop | keep
     'zl_word': 'az',       # az | noq (readable unless it holds '?')
-    'apos': 'drop',        # drop | keep
-    'tail_dash': 'keep',
 }
+FIRST = {'pages': 'all', 'carry': '1', 'tilde': 'split', 'space': 'split', 'apos': 'drop'}
 GLYPH = re.compile(r'cth|ckh|cph|cfh|ch|sh|.')
 UNIT = re.compile(r'@\d+;|.')
 GALLOWS = {'k', 't', 'p', 'f', 'ckh', 'cth', 'cph', 'cfh'}
@@ -21,8 +24,8 @@ GROUPS = ('All', 'Paragraph later', 'Paragraph first')
 ROLE = {True: 'first', False: 'later'}
 
 
-def read(path):
-    """P lines in file order as dicts with raw tokens."""
+def read(path, loader):
+    """P lines in file order with raw tokens. loader 'line' builds openings, 'token' counts words."""
     langs, lines, seen = {}, [], set()
     for raw in path.read_text(encoding='latin-1').splitlines():
         if not raw or raw.startswith('#'):
@@ -40,16 +43,22 @@ def read(path):
             continue
         text = re.sub(r'<!.*?>', '', text)
         pct = '<%>' in text
-        text = re.sub(r'<[-~]>', ' ' if CONV['gaps'] == 'split' else '', text)
+        if CONV['gaps'] == 'split':
+            text = text.replace('<->', '.')
+        if loader == 'token' or CONV['tilde'] == 'split':
+            text = text.replace('<~>', '.')
         text = re.sub(r'<.*?>', '', text)
         text = re.sub(r'\[([^:\]]*)(?::[^\]]*)?\]', r'\1', text)
         text = text.replace('{', '').replace('}', '')
         if CONV['apos'] == 'drop':
             text = text.replace("'", '')
+        if loader == 'token':
+            text = re.sub(r'\s+', '', text)
+        split = r'[.,\s]+' if CONV['space'] == 'split' else r'[.,]'
         start = pct or page not in seen or (CONV['start'] == 'at_or_pct' and marker == '@')
         seen.add(page)
         lines.append({'page': page, 'num': int(num), 'lang': langs[page], 'start': start,
-                      'tokens': [t for t in re.split(r'[.,\s]+', text) if t]})
+                      'tokens': [t for t in re.split(split, text) if t]})
     return lines
 
 
@@ -271,15 +280,16 @@ def main():
             zl_tab[m[1]], it_tab[m[1]] = cells[4], cells[5]
 
     ivtff = args.dl / 'ivtff'
-    files = {n: read(ivtff / f) for n, f in
-             (('GC', 'GC2a-n.txt'), ('ZL', 'ZL3b-n.txt'), ('IT2a', 'IT2a-n.txt'))}
+    names = (('GC', 'GC2a-n.txt'), ('ZL', 'ZL3b-n.txt'), ('IT2a', 'IT2a-n.txt'))
+    files = {n: read(ivtff / f, 'token') for n, f in names}
+    loaded = {n: read(ivtff / f, 'line') for n, f in names}
 
     def gc_word(t):
         r = render(t, pooled)
         return None if '?' in r else r
 
-    gc = kept(files['GC'], gc_word)
-    zl = (kept(files['ZL'], plain),)
+    gc = kept(loaded['GC'], gc_word)
+    zl = (kept(loaded['ZL'], plain),)
 
     out = []
     agreement(out, files['GC'], files['ZL'], 'ZL', 'IT2a', it_tab)
