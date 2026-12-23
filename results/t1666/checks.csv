@@ -1,0 +1,17 @@
+number,t1659,blind,tolerance,blind_result,under_their_conventions,final_result,cause,file_line
+power planted_c,.9988,0.9990,0.0019,pass,.9988,pass,,
+power planted_g,.9922,0.9908,0.0111,pass,.9922,pass,,
+planted_c b_c excludes 0,20,20,4,pass,20,pass,,
+planted_g b_g excludes 0,20,20,4,pass,20,pass,,
+GC2a b_c,+.0690,+0.06970,0.00005,fail,+.0690,pass,blind loader kept words with a native ! (v101 sh shape),scripts/t1642.py:48 (reviewed); scripts/t1666_recount.py:55 (recount)
+GC2a b_c low,+.0398,+0.0366,0.0080,pass,+.0398,pass,,
+GC2a b_c high,+.1023,+0.1020,0.0080,pass,+.1023,pass,,
+GC2a b_g,-.0109,-0.01092,0.00005,pass,-.0109,pass,,
+GC2a b_g low,-.0478,-0.0478,0.0090,pass,-.0478,pass,,
+GC2a b_g high,+.0276,+0.0265,0.0090,pass,+.0276,pass,,
+GC2a without first lines b_c,+.0488,+0.04872,0.00005,fail,+.0488,pass,blind loader kept words with a native ! (v101 sh shape),scripts/t1642.py:48 (reviewed); scripts/t1666_recount.py:55 (recount)
+GC2a t/k b_c,-.085,-0.0850,0.0005,pass,-.085,pass,,
+GC2a t/k b_g,-.118,-0.1182,0.0005,pass,-.118,pass,,
+IT2a b_c,+.0674,+0.06741,0.00005,pass,+.0674,pass,,
+IT2a b_g,-.0174,-0.01739,0.00005,pass,-.0174,pass,,
+call,supported,supported,same,pass,supported,pass,,

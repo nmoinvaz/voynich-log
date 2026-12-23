@@ -1,15 +1,15 @@
 n,step,my_choice,their_code,changes_a_number
-1,GC codes written @NNN;,read as ? (word dropped; one glyph),pending,pending
-2,raw characters with no entry in the GC table,read as ?,pending,pending
-3,order of GC rendering and the ? ! ' word rules,render first then apply the rules,pending,pending
-4,paragraph marks,a P locus with <%> opens and <$> closes; text outside is left out; a page header closes,pending,pending
-5,kept words and r,index and count over words without ? or !,pending,pending
-6,which paragraphs count in g,every P paragraph of the page,pending,pending
-7,first line,the line that carries <%>,pending,pending
-8,t/k twin,a word with exactly one character t (cth included) against the same word with k,pending,pending
-9,rows of a twin with one form only in a sample,kept in the fit,pending,pending
-10,page bootstrap,rng.choices over pages with rows in the subset; a new Random(1647) for each fit,pending,pending
-11,copy,all lines of every paragraph shuffled with their locators; one generator in file order; paragraph generator separate,pending,pending
-12,plant,p and mean of x per twin over the copy's rows; one uniform draw per row in file order,pending,pending
-13,copy numbers in seeds,0 to 19,pending,pending
-14,pages in a copy,only entering pages,pending,pending
+1,GC codes written @NNN;,read as ? (word dropped; one glyph),same,no
+2,raw characters with no entry in the GC table,read as ?,same,no
+3,order of GC rendering and the ? ! rule,rule applied to the rendered word,"! and ? are tested in the file's own text too (t1642.py:48; stated in T1600's plan)","yes: b_c +.06970 to +.0690, without first lines +.04872 to +.0488, twin rows 14014 to 14001"
+4,paragraph marks,a P locus with <%> opens and <$> closes,same (stops on a mismatch),no
+5,kept words and r,index and count over kept words,same,no
+6,which paragraphs count in g,every P paragraph of the page,same,no
+7,first line,the line that carries <%>,same,no
+8,t/k twin,a word with exactly one t against the same word with k,each t in turn replaced by k; same lists here,no
+9,rows of a twin with one form only in a sample,kept in the fit,same,no
+10,page bootstrap,rng.choices over pages that have rows; each fit and pair resampled alone,"randrange over all entering pages; pair slopes from the pooled fit's resamples (t1647.py:148)",yes: interval ends within their tolerance
+11,copy,all lines of every paragraph shuffled; paragraph generator separate,same,no
+12,plant and row order,twin order by type,"twin order by glyph pair then type, which orders the draws for a word in two twins (t1642.py:91)",yes: planted copies
+13,copy numbers in seeds,0 to 19,same,no
+14,pages in a copy,entering pages only,same,no
