@@ -1,0 +1,12 @@
+step,blind_choice,reviewed_convention,effect,source
+braces {x},keep the letters,logged run deleted them with their letters; committed loader keeps them,"kept: raw A +0.113 and B +0.140 miss the printed +0.112 and +0.139; deleted: both match",scripts/vx.py:37
+locus types,paragraph (P) loci only,same,none,scripts/vx.py:33
+rosettes page fRos (Currier B),included,excluded by the page-name pattern,"B lines 2478 to 2467; raw +0.1388 to +0.1391; excess +0.0813 to +0.0815; near +0.0723 to +0.0726",scripts/vx.py:30
+alternate readings [x:y],first reading,same,none,scripts/vx.py:36
+words with unreadable or non-letter characters,"dropped, neighbors become adjacent",same,none,scripts/vx.py:38
+word breaks,"period, comma and drawing gap",same,none,scripts/vx.py:37
+glyph units,ch sh cth ckh cph cfh count one,same,none,scripts/song_check.py:22
+edit distance units,glyph units,EVA characters while lengths stay in glyph units,"near A +0.0408 on glyph units against +0.0482 on EVA characters; B +0.0724 against +0.0726; calls unchanged",scripts/t080_len_local.py:19
+pooling,one Pearson r over all neighbor pairs of a language,same,none,scripts/t079_len_rhythm.py:7-9
+near removal in shuffles,applied to observed and shuffled lines,same,none,scripts/t080_len_local.py:33
+shuffle seeds,one stream seeded 1416,"Random(i*31+j) for draw i and line j; 20 draws","draw noise only; with these seeds all six values match to the last digit",scripts/t080_len_local.py:33
