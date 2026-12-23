@@ -6,6 +6,7 @@ import math
 import os
 import re
 import sys
+from collections import Counter
 from fractions import Fraction
 
 FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt"}
@@ -26,7 +27,14 @@ CLAIMS = {
         "pilot": "2e5c1610f187299f4e0c2128437e8f1fe07ee42b80fb31463565c89329c89e41",
     },
 }
-BASE = dict(apostrophe="drop", braces="drop", end="anywhere", code="one", rank="all")
+# BASE holds the reviewed reader's conventions; each ALTERNATIVES entry changes one of them.
+BASE = dict(apostrophe="count", end="anywhere", space="drop", empty="units", quarter_extra=0, drop_marks=False)
+ALTERNATIVES = [
+    ("apostrophe", "drop", "first pass: ' is not a unit"),
+    ("end", "final", "<$> must close the record"),
+    ("space", "count", "a blank counts as a unit"),
+    ("empty", "text", "a record with any text is a line"),
+]
 
 
 def lower_priority():
@@ -65,37 +73,33 @@ def units(text, cfg):
     text = text.replace("<->", ".").replace("<~>", ".")
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^\]:]*):[^\]]*\]", r"\1", text)
-    if cfg["braces"] == "drop":
-        text = text.replace("{", "").replace("}", "")
+    text = text.replace("{", "").replace("}", "")
     if cfg["apostrophe"] == "drop":
         text = text.replace("'", "")
-    if cfg["code"] == "one":
-        text = re.sub(r"@[0-9]+;", "\x01", text)
+    text = re.sub(r"@[0-9]+;", "\x01", text)
     if re.search(r"[<>\[\]]", text):
         raise ValueError("unparsed markup: " + text)
-    return [c for c in text if c not in ".," and not c.isspace()]
+    return [c for c in text if c not in ".," and (cfg["space"] == "count" or not c.isspace())]
 
 
 def lines_of(pages, cfg):
     """(page, line number, quarter, band, end, flag) for each nonempty line of a page with n >= 8."""
     out = []
     for page, recs in pages.items():
-        if cfg["rank"] == "nonempty":
-            recs = [r for r in recs if units(r[1], cfg)]
         n = len(recs)
         if n < 8:
             continue
-        k = n // 4
+        k = n // 4 + cfg["quarter_extra"]
         for i, (no, text) in enumerate(recs):
             u = units(text, cfg)
-            if not u:
+            if not u and not (cfg["empty"] == "text" and text):
                 continue
             quarter = "top" if i < k else "bottom" if i >= n - k else "middle"
             if cfg["end"] == "anywhere":
                 end = int("<$>" in text)
             else:
                 end = int(text.rstrip().endswith("<$>"))
-            out.append((page, no, quarter, (len(u) - 1) // 10, end, int("?" in u)))
+            out.append((page, no, quarter, max(len(u) - 1, 0) // 10, end, int("?" in u and not cfg["drop_marks"])))
     return out
 
 
@@ -197,35 +201,67 @@ def write(path, header, rows):
         w.writerows(rows)
 
 
+def run(path, **change):
+    cfg = {**BASE, **change}
+    lines = lines_of(records(path), cfg)
+    return lines, analyze(lines)
+
+
+def moved(path, base_lines, **change):
+    """file:line of every line whose stratum or presence differs from the base reading."""
+    a = {ln[1]: (ln[0], ln[3], ln[4]) for ln in base_lines}
+    b = {ln[1]: (ln[0], ln[3], ln[4]) for ln in run(path, **change)[0]}
+    name = os.path.basename(path)
+    return " ".join(f"{name}:{n}" for n in sorted(a.keys() | b.keys()) if a.get(n) != b.get(n))
+
+
 def main(data, out):
     lower_priority()
     os.makedirs(out, exist_ok=True)
-    checks, cell_rows, marked_rows, digest_rows = [], [], [], []
+    checks, cell_rows, marked_rows, digest_rows, sweep = [], [], [], [], []
     for name, fname in FILES.items():
-        pages = records(os.path.join(data, fname))
-        lines = lines_of(pages, BASE)
-        res = analyze(lines)
+        path = os.path.join(data, fname)
+        lines, res = run(path)
         for row in compare(name, res):
-            checks.append((*row, "" if row[-1] == "pass" else "see compare.csv"))
-        for (page, band, end), (a, b, d) in sorted(res["cells"].items()):
-            cell_rows.append((name, page, band, end, a, b, d, int((page, band, end) in res["info_keys"])))
+            checks.append(("reviewed", *row, ""))
+        outer = Counter((ln[0], ln[3], ln[4]) for ln in lines if ln[5] and ln[2] != "middle")
+        for key, (a, b, d) in sorted(res["cells"].items()):
+            cell_rows.append((name, *key, a, b, d, outer[key], int(key in res["info_keys"])))
         for page, no, quarter, band, end, flag in lines:
             if flag:
                 marked_rows.append((name, f"{fname}:{no}", page, quarter, band, end,
                                     int((page, band, end) in res["info_keys"])))
         for form, digest in pilot_digests(res["cells"]).items():
             digest_rows.append((name, form, digest, "match" if digest == CLAIMS[name]["pilot"] else "differs"))
+        for step, value, note in ALTERNATIVES:
+            _, alt = run(path, **{step: value})
+            failed = [r for r in compare(name, alt) if r[-1] == "fail"]
+            cases = moved(path, lines, **{step: value}) if failed else ""
+            for row in failed:
+                checks.append((f"{step}={value}", *row, cases))
+            sweep.append((step, value, note, name, alt["info"]["cells"], alt["info"]["marked"], alt["info"]["X"],
+                          fixed(alt["info"]["E"], 2), fixed(alt["info"]["p"], 5),
+                          int(alt["info"]["p"] <= Fraction(1, 20)), alt["full"]["cells"], len(failed)))
     write(os.path.join(out, "checks.csv"),
-          ["reading", "scope", "quantity", "claimed", "recomputed", "result", "cases"], checks)
+          ["convention", "reading", "scope", "quantity", "claimed", "recomputed", "result", "cases"], checks)
     write(os.path.join(out, "cells.csv"),
-          ["reading", "page", "band", "end", "outer", "middle", "flagged", "informative"], cell_rows)
+          ["reading", "page", "band", "end", "outer", "middle", "flagged", "outer_flagged", "informative"], cell_rows)
     write(os.path.join(out, "marked.csv"),
           ["reading", "case", "page", "quarter", "band", "end", "informative"], marked_rows)
     write(os.path.join(out, "digests.csv"), ["reading", "repr_form", "sha256", "result"], digest_rows)
+    write(os.path.join(out, "sweep.csv"),
+          ["step", "value", "meaning", "reading", "cells", "marked", "X", "E", "p", "call", "full_cells",
+           "failed_checks"], sweep)
     for r in checks:
+        if r[-2] == "fail":
+            print(",".join(map(str, r)))
+    print(sum(r[0] == "reviewed" for r in checks), "reviewed checks,",
+          sum(r[0] == "reviewed" and r[-2] == "fail" for r in checks), "failed")
+    for r in sweep:
         print(",".join(map(str, r)))
     for r in digest_rows:
-        print(",".join(map(str, r)))
+        if r[1] == "list, end int":
+            print(",".join(map(str, r)))
 
 
 if __name__ == "__main__":
