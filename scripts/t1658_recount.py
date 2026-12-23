@@ -7,10 +7,15 @@ from itertools import accumulate
 from statistics import NormalDist
 
 PERMS, COPIES, P_PLANT = 10000, 20, 0.08
-BLIND = {
-    'locus': '@+',        # position markers kept for P loci
-    'lt_tilde': 'break',  # <~>: break | join
-    'twin': 'one',        # one ch written sh | all ch written sh
+# Blind pass: twin=one forecast=blind space=split
+OPTIONS = {
+    'locus': '@+',          # position markers kept for P loci
+    'lt_tilde': 'break',    # <~>: break | join
+    'twin': 'initial',      # initial | one | all: which ch is written sh
+    'forecast': 'excess',   # excess: planted gap over the copy's null mean | blind: the whole added gap
+    'space': 'drop',        # white space inside the text: drop | split
+    'pages': 'all',         # all | rv: f<n>r and f<n>v pages only
+    'bingap': 'strat',      # by-bin table: strat | unstrat
     'midmin': 30,
     'minwords': 4,
 }
@@ -24,16 +29,21 @@ def low_priority():
         k.SetPriorityClass(k.GetCurrentProcess(), 0x4000)
 
 
-def clean(text, o):
-    text = re.sub(r'<->', ' ', text)
-    text = text.replace('<~>', ' ' if o['lt_tilde'] == 'break' else '')
+def clean(text, o, table=None):
+    text = text.replace('<->', '.')
+    text = text.replace('<~>', '.' if o['lt_tilde'] == 'break' else '')
     text = re.sub(r'<[^>]*>', '', text)
     text = re.sub(r'\[([^:\]]*)(:[^\]]*)*\]', r'\1', text)
-    text = re.sub(r"[{}']", '', text)
-    return [w for w in re.split(r'[.,\s]+', text) if w]
+    text = re.sub(r'[{}]', '', text)
+    if o['space'] == 'drop':
+        text = re.sub(r'\s+', '', text)
+    words = [w for w in re.split(r'[.,\s]+', text) if w]
+    words = [(w, ''.join(table.get(u, '?') for u in re.findall(r'@\d{3};|.', w))) if table else (w, w)
+             for w in words]
+    return [eva.replace("'", '') for w, eva in words if '?' not in w + eva and '!' not in w]
 
 
-def load(path, o):
+def load(path, o, table=None):
     """Kept lines as (file line number, page, language, words)."""
     lines, lang = [], {}
     locus = re.compile(r'^<(f[^.,>]+)\.[^,>]+,([^A-Za-z0-9])([A-Za-z])[^>]*>\s*(.*)$')
@@ -48,7 +58,9 @@ def load(path, o):
             m = locus.match(raw)
             if not m or m.group(2) not in o['locus'] or m.group(3) != 'P':
                 continue
-            words = [w for w in clean(m.group(4), o) if '?' not in w and '!' not in w]
+            if o['pages'] == 'rv' and not re.fullmatch(r'f\d+[rv]\d?', m.group(1)):
+                continue
+            words = clean(m.group(4), o, table)
             if len(words) >= o['minwords']:
                 lines.append((no, m.group(1), lang.get(m.group(1), '-'), words))
     return lines
@@ -57,6 +69,8 @@ def load(path, o):
 def variants(word, o):
     if 'ch' not in word:
         return []
+    if o['twin'] == 'initial':
+        return ['sh' + word[2:]] if word.startswith('ch') else []
     if o['twin'] == 'all':
         return [word.replace('ch', 'sh')]
     return [word[:m.start()] + 'sh' + word[m.end():] for m in re.finditer('ch', word)]
@@ -186,7 +200,7 @@ def score(toks, seed='', perms=PERMS):
     return out
 
 
-def forecast(toks):
+def forecast(toks, how):
     cells = tabulate(toks, [t['sh'] for t in toks], [t['q'] for t in toks])
     strata, o = observed(cells)
     _, sd, _, _ = exact_null(cells, strata, o['N'])
@@ -195,6 +209,26 @@ def forecast(toks):
     need = NormalDist().inv_cdf(.99) * sd
     var = sum(n * n * P_PLANT * (1 - q / n) * (1 - P_PLANT * (1 - q / n)) / m
               for n, m, q, _ in strata.values()) / N ** 2
+    if how == 'excess':
+        # A planted q raises its stratum's gap by 1/sh, of which (n - a)/n of its twin cell is above the
+        # copy's own null mean.
+        mean = var_copy = var_null = 0.0
+        for s, d in cells.items():
+            n_s, m_s, _, _ = strata[s]
+            coef = n_s / N * (1 / m_s + 1 / (n_s - m_s))
+            for n, a, k, _ in d.values():
+                if n < 2:
+                    continue
+                ch = (n - a) / n
+                fresh = a - a * k / n
+                k2 = k + P_PLANT * fresh
+                var_h = a * (n - a) * k * (n - k) / (n * n * (n - 1))
+                mean += coef * P_PLANT * fresh * ch
+                var_copy += coef ** 2 * ((1 - P_PLANT * ch) ** 2 * var_h + ch ** 2 * P_PLANT * (1 - P_PLANT) * fresh)
+                var_null += coef ** 2 * a * (n - a) * k2 * (n - k2) / (n * n * (n - 1))
+        need = NormalDist().inv_cdf(.99) * math.sqrt(var_null)
+        return {'added_gap': mean * 100, 'needed_gap': need * 100,
+                'share': NormalDist().cdf((mean - need) / math.sqrt(var_copy))}
     return {'added_gap': added * 100, 'needed_gap': need * 100,
             'share': NormalDist().cdf((added - need) / math.sqrt(sd * sd + var))}
 
@@ -223,17 +257,19 @@ def planted(toks):
     return copies
 
 
-def run(path, o, full=True):
-    lines = load(path, o)
+def run(path, o, full=True, table=None):
+    lines = load(path, o, table)
     pairs = twins(lines, o)
     toks = tokens(lines, pairs)
     res = {'lines': len(lines), 'pairs': len(pairs), 'twin_list': [list(p) for p in pairs],
            'tokens_with_next': len(toks),
            'all': score(toks, '1652' if full else '', PERMS),
-           'forecast': forecast(toks)}
+           'forecast': forecast(toks, o['forecast']),
+           # place ignored: one cell, so labels move within twin only
+           'flat': score([dict(t, bin=0, nbin=0) for t in toks], '1652' if full else '')}
     res['lang'] = {L: score([t for t in toks if t['lang'] == L], '1652' if full else '')
                    for L in sorted({t['lang'] for t in toks})}
-    res['by_bin'] = {key: [score([t for t in toks if t[key] == b])['unstrat']
+    res['by_bin'] = {key: [score([t for t in toks if t[key] == b])[o['bingap']]
                            if len({t['sh'] for t in toks if t[key] == b}) == 2 else None
                            for b in range(5)] for key in ('bin', 'nbin')}
     if full:
@@ -250,17 +286,25 @@ def main():
     ap.add_argument('--set', action='append', default=[])
     a = ap.parse_args()
     low_priority()
-    o = dict(BLIND)
+    o = dict(OPTIONS)
     for kv in a.set:
         k, v = kv.split('=', 1)
         o[k] = type(o[k])(v)
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    with open(os.path.join(root, 'results', 't442', 't442b_tables.json'), encoding='utf-8') as fh:
+        gc = json.load(fh)['GC']
     res, _, _ = run(os.path.join(a.dl, 'ivtff', 'IT2a-n.txt'), o)
     res['options'] = o
+    res['gc2a'], _, _ = run(os.path.join(a.dl, 'ivtff', 'GC2a-n.txt'), o, table=gc)
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, 'recount.json'), 'w', newline='\n') as fh:
         json.dump(res, fh, indent=1, sort_keys=True)
         fh.write('\n')
-    print(json.dumps({k: v for k, v in res.items() if k not in ('twin_list', 'planted')}, indent=1))
+    for name, r in (('IT2a', res), ('GC2a', res['gc2a'])):
+        print(name, r['lines'], r['pairs'], r['all'], r['forecast'], r['planted_pass'], r['planted_mean_gap'])
+        print(' flat', r['flat'])
+        for L, v in r['lang'].items():
+            print(' lang', L, v)
 
 
 if __name__ == '__main__':
