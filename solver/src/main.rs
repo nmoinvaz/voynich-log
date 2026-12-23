@@ -19,7 +19,49 @@
 //! sum over type ids of n ln(n / M), n the id's tokens and M the known letters. Ids in a type with 2+ candidates must be known.
 //! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; score: "trigram_sum score".
 
+use std::alloc::{alloc, dealloc, Layout};
 use std::io::{self, Read, Write};
+use std::ops::Deref;
+
+/// The letter table. On Linux it is 2 MB aligned and marked for transparent huge pages, so random lookups miss the TLB less.
+struct Lp { ptr: *mut f64, len: usize, layout: Layout }
+
+#[cfg(target_os = "linux")]
+mod huge {
+    extern "C" { pub fn madvise(addr: *mut u8, len: usize, advice: i32) -> i32; }
+    pub const ALIGN: usize = 2 << 20;
+    pub const MADV_HUGEPAGE: i32 = 14;
+}
+
+impl Lp {
+    fn from_le_bytes(raw: &[u8]) -> Lp {
+        let len = raw.len() / 8;
+        #[cfg(target_os = "linux")]
+        let (align, size) = (huge::ALIGN, (raw.len().max(1) + huge::ALIGN - 1) / huge::ALIGN * huge::ALIGN);
+        #[cfg(not(target_os = "linux"))]
+        let (align, size) = (8, raw.len().max(8));
+        let layout = Layout::from_size_align(size, align).expect("layout");
+        // SAFETY: the layout has a nonzero size; every one of the len values is written before the table is read
+        let ptr = unsafe { alloc(layout) } as *mut f64;
+        assert!(!ptr.is_null(), "alloc lp");
+        #[cfg(target_os = "linux")]
+        unsafe { huge::madvise(ptr as *mut u8, size, huge::MADV_HUGEPAGE); }
+        for (i, b) in raw.chunks_exact(8).enumerate() {
+            // SAFETY: i < len and the allocation holds at least len values
+            unsafe { ptr.add(i).write(f64::from_le_bytes(b.try_into().unwrap())); }
+        }
+        Lp { ptr, len, layout }
+    }
+}
+
+impl Deref for Lp {
+    type Target = [f64];
+    fn deref(&self) -> &[f64] { unsafe { std::slice::from_raw_parts(self.ptr, self.len) } }
+}
+
+impl Drop for Lp {
+    fn drop(&mut self) { unsafe { dealloc(self.ptr as *mut u8, self.layout) } }
+}
 
 struct Rng(u64);
 
@@ -43,7 +85,7 @@ struct Problem {
     a: usize,
     order: usize,
     lambda: f64,
-    lp: Vec<f64>,
+    lp: Lp,
     q: Vec<f64>,
     toks: Vec<i64>,
     prev: Vec<i64>,
@@ -594,7 +636,7 @@ fn main() {
     let lpfile = next().to_string();
     let n: usize = next().parse().unwrap();
     let raw = std::fs::read(&lpfile).expect("read lpfile");
-    let lp: Vec<f64> = raw.chunks_exact(8).map(|b| f64::from_le_bytes(b.try_into().unwrap())).collect();
+    let lp = Lp::from_le_bytes(&raw);
     assert_eq!(lp.len(), a.pow(order as u32), "lpfile size");
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
     let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
