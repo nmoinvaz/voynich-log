@@ -1,0 +1,9 @@
+step,where_unstated,blind_reading,code_convention,code_line,effect
+distance between two pages,"task row says folio distance, report says distance",difference of folio numbers,difference of positions in the list of 51 kept pages,scripts/t177_183.py:138,"rho +.198; +.365 with folio numbers; call unchanged"
+ranks of tied values,"Spearman named, ties not mentioned",average ranks,"ordinal ranks, ties broken by pair order",scripts/t177_183.py:125-128,"rho +.198; +.190 with average ranks; +.187 to +.192 over 200 random tie orders (exploratory); call unchanged"
+which lines count,"not stated",every locus,paragraph lines only,scripts/t130_133.py:15,"rho +.198; +.200 with every locus; 5048 words against 5072"
+brace letters,"not stated",kept,kept (committed loader),scripts/t130_133.py:19,"rho +.198; +.204 with them deleted"
+page order,"folio order, sort key not stated",file order,folio number then page name,scripts/t177_183.py:145,none
+uncertain readings and separators,"not stated","first of [a:b]; comma and <-> split; <~> split; words not all a-z dropped","same, but <~> is removed without a split",scripts/t130_133.py:17-20,not measured separately
+permutations,"200 named; seed, sidedness and p formula not stated","seed 1406, one-sided, (1+hits)/201","seed 6, one-sided, (1+hits)/201",scripts/t177_183.py:138-141,"0 hits with either seed"
+JS,"log base not stated",base 2,base 2,scripts/t156_161.py:100-105,none

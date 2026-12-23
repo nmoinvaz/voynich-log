@@ -1,0 +1,23 @@
+name,T183,recount,tolerance,deciding,pass
+report Voynich pages (results/t177_183.md:68),51,51,exact,yes,yes
+report Voynich rho (results/t177_183.md:68),+0.198,+0.198,exact,yes,yes
+report Voynich p (results/t177_183.md:68),0.005,0.005,0.0204,yes,yes
+F185 Voynich pages (findings.csv:186),51,51,exact,yes,yes
+F185 Voynich rho (findings.csv:186),+0.198,+0.198,exact,yes,yes
+F185 Voynich p (findings.csv:186),0.005,0.005,0.0204,yes,yes
+call: rho > 0.1 and p < 0.01,drift,drift,same call,yes,yes
+task row: permutations of page order,200,200,exact,no,yes
+task row: word floor per page,80,82,floor holds,no,yes
+Latin pages (results/t177_183.md:66),120,,out of scope,no,as printed
+Latin rho (results/t177_183.md:66),+0.278,,out of scope,no,as printed
+Latin p (results/t177_183.md:66),0.005,,out of scope,no,as printed
+Naibbe pages (results/t177_183.md:67),120,,out of scope,no,as printed
+Naibbe rho (results/t177_183.md:67),+0.006,,out of scope,no,as printed
+Naibbe p (results/t177_183.md:67),0.413,,out of scope,no,as printed
+F185 Latin rho (findings.csv:186),+0.278,,out of scope,no,as printed
+F185 Latin p (findings.csv:186),0.005,,out of scope,no,as printed
+F185 Naibbe rho (findings.csv:186),+0.006,,out of scope,no,as printed
+F185 Naibbe p (findings.csv:186),0.41,,out of scope,no,as printed
+"rho with average ranks, not the code's ties",+0.198,+0.190,exact,no,no
+"rho with folio-number distance, not the code's",+0.198,+0.365,exact,no,no
+"rho with brace letters deleted, not the loader T183 ran",+0.198,+0.204,exact,no,no
