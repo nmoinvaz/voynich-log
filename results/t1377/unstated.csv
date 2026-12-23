@@ -1,0 +1,8 @@
+step,reading,Latin_tokens,Latin_cells,Latin_excess,Latin_p,A_tokens,A_cells,A_excess,A_p,B_tokens,B_cells,B_excess,B_p,A_share,B_share,calls_hold
+reviewed reading,bench and gallows groups one glyph; one-glyph words not tokens; Vulgate wrapped by paragraph width,4591,107,0.1055,0.002,4359,143,0.0275,0.002,12113,291,0.0185,0.002,26.1,17.5,yes
+glyph unit,each EVA letter a glyph,4591,107,0.1055,0.002,3372,138,0.0331,0.002,10879,275,0.0157,0.002,31.3,14.8,yes
+one-glyph words,kept as tokens with an empty stem,4613,109,0.1047,0.002,4824,151,0.0243,0.004,12616,298,0.0216,0.002,23.2,20.6,no
+Latin line breaks,each line takes the word count of the matching B line,4432,107,0.1033,0.002,4359,143,0.0275,0.002,12113,291,0.0185,0.002,26.7,17.9,yes
+Latin source,"Pliny in place of the Vulgate, same wrap",3108,113,0.1216,0.002,4359,143,0.0275,0.002,12113,291,0.0185,0.002,22.6,15.2,no
+unreadable words,no pair spans a removed word,4591,107,0.1055,0.002,4329,143,0.0280,0.002,12080,291,0.0189,0.002,26.5,17.9,yes
+braced letters,deleted in place of kept,4604,106,0.1064,0.002,4446,147,0.0274,0.004,12185,291,0.0183,0.002,25.7,17.2,yes

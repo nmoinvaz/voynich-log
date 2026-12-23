@@ -1,0 +1,35 @@
+name,where,T217,recount,tolerance,deciding,pass,recount_braces-deleted,pass_braces-deleted
+report Latin tokens,results/t217_218.md:5,4591,4591,0,yes,yes,4604,no
+report Latin cells,results/t217_218.md:5,107,107,0,yes,yes,106,no
+report Latin excess,results/t217_218.md:5,0.1056,0.105548,0.001654,yes,yes,0.106432,yes
+report Latin p,results/t217_218.md:5,0.002,0.001996,0.008488,yes,yes,0.001996,yes
+report Latin share %,results/t217_218.md:5,100,100.000,0.500,yes,yes,100.000,yes
+F215 Latin excess,findings.csv:216,0.106,0.105548,0.002104,yes,yes,0.106432,yes
+F215 Latin p,findings.csv:216,0.002,0.001996,0.008488,yes,yes,0.001996,yes
+report A tokens,results/t217_218.md:7,4359,4359,0,yes,yes,4446,no
+report A cells,results/t217_218.md:7,143,143,0,yes,yes,147,no
+report A excess,results/t217_218.md:7,0.0272,0.027538,0.001995,yes,yes,0.027394,yes
+report A p,results/t217_218.md:7,0.002,0.001996,0.008488,yes,yes,0.003992,yes
+report A share %,results/t217_218.md:7,26,26.091,2.385,yes,yes,25.739,yes
+F215 A excess,findings.csv:216,0.027,0.027538,0.002445,yes,yes,0.027394,yes
+F215 A p,findings.csv:216,0.002,0.001996,0.008488,yes,yes,0.003992,yes
+F215 A share %,findings.csv:216,26,26.091,2.385,yes,yes,25.739,yes
+report B tokens,results/t217_218.md:8,12113,12113,0,yes,yes,12185,no
+report B cells,results/t217_218.md:8,291,291,0,yes,yes,291,yes
+report B excess,results/t217_218.md:8,0.0185,0.018508,0.001082,yes,yes,0.018333,yes
+report B p,results/t217_218.md:8,0.002,0.001996,0.008488,yes,yes,0.001996,yes
+report B share %,results/t217_218.md:8,18,17.535,1.514,yes,yes,17.225,yes
+F215 B excess,findings.csv:216,0.019,0.018508,0.001532,yes,yes,0.018333,yes
+F215 B p,findings.csv:216,0.002,0.001996,0.008488,yes,yes,0.001996,yes
+F215 B share %,findings.csv:216,18,17.535,1.514,yes,yes,17.225,yes
+call Latin excess > 0 and p < 0.01,tasks.csv:218,yes,yes,0,yes,yes,yes,yes
+call B share <= 25 (junction-like),tasks.csv:218,yes,17.535,0,yes,yes,17.225,yes
+call A share > 25 and < 75 (over the bar),tasks.csv:218,yes,26.091,0,yes,yes,25.739,yes
+report Model 3 tokens,results/t217_218.md:6,6618,,,no,not run,,
+report Model 3 cells,results/t217_218.md:6,223,,,no,not run,,
+report Model 3 excess,results/t217_218.md:6,0.0055,,,no,not run,,
+report Model 3 p,results/t217_218.md:6,0.174,,,no,not run,,
+report Model 3 share %,results/t217_218.md:6,5,,,no,not run,,
+F215 Model 3 excess,findings.csv:216,0.006,,,no,not run,,
+F215 Model 3 share %,findings.csv:216,5,,,no,not run,,
+F215 Model 3 p,findings.csv:216,0.17,,,no,not run,,

@@ -1,0 +1,9 @@
+committed Latin: tokens=4591 cells=107 mi=0.603390 null=0.497842 excess=+0.105548 se=0.000283 hits=0 share=100.000 | seed-4 replay excess=+0.105561 p=0.001996
+committed A: tokens=4359 cells=143 mi=1.375180 null=1.347642 excess=+0.027538 se=0.000344 hits=0 share=26.091 | seed-4 replay excess=+0.027173 p=0.001996
+committed B: tokens=12113 cells=291 mi=0.932314 null=0.913806 excess=+0.018508 se=0.000182 hits=0 share=17.535 | seed-4 replay excess=+0.018528 p=0.001996
+braces-deleted Latin: tokens=4604 cells=106 mi=0.605276 null=0.498845 excess=+0.106432 se=0.000316 hits=0 share=100.000 | seed-4 replay excess=+0.106450 p=0.001996
+braces-deleted A: tokens=4446 cells=147 mi=1.378135 null=1.350741 excess=+0.027394 se=0.000353 hits=1 share=25.739 | seed-4 replay excess=+0.027262 p=0.001996
+braces-deleted B: tokens=12185 cells=291 mi=0.941852 null=0.923519 excess=+0.018333 se=0.000186 hits=0 share=17.225 | seed-4 replay excess=+0.018332 p=0.001996
+committed: 26/26 pass; failing: []
+braces-deleted: 21/26 pass; failing: ['report Latin tokens', 'report Latin cells', 'report A tokens', 'report A cells', 'report B tokens']
+judged reading: committed
