@@ -100,8 +100,8 @@ are the same set.
 * Read in earlier work: `t156_161`, `zl_lines`, `vx`, `t170_176`, `t162_169`, `t130_133`,
   `t184_192`, `t193_200`, `t082`, `t083`, `t201_205`, `t086_087`, `t252_joins`, `scorecard`, `mx`,
   `fold`, and the code of T419c, T717/T693/T667, T117-T122, T113-T116, T496, T042, T119, T236, T325,
-  T830 and T378. None of the 26 producing tasks is among them. Some producers import `vx` or
-  `t130_133`.
+  T830 and T378. None of the 26 producing tasks is among them. Some producers import code from that
+  list: `vx`, `mx`, `scorecard`, `t130_133`, `t193_200`, `t325`, `t667` and `t693`.
 * Only two producer scripts changed after their finding was logged: `t374_end_knows.py` and
   `t375_final_forms.py`, both in `da176f21`. Neither change touches the reader or the gap flag.
 * The issue names Python 3.10 on surface-laptop-4. This ran with Python 3.14 on macOS.
@@ -131,6 +131,9 @@ All paths are under `results/t802/`.
 | `README.md:85-91`; `items.csv:16-22` | `t434_load.py:17-41` | `vlines` ends at line 38; `vlabels` starts at 41 |
 | `README.md:95`; `items.csv:26` | `t732_transfer.py:140-153 mapped()` | `mapped` is at 95-118; 137 starts `subsets` |
 | `README.md:97`; `items.csv:28` | `t738_gaps.py` `read(path)` is 55-72 | It runs to line 75 |
+
+T802 also lists `t439c4_length_check.py` for F518, which this census does not. It uses the same
+reader, so the class is unaffected.
 
 The F829 row in `findings.csv` says "no IT2a arm read its own gaps", and F904 says the same. Both
 follow T802 and were left as they are.
