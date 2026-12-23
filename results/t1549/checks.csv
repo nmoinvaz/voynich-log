@@ -1,0 +1,81 @@
+loader,text,quantity,target,own,rule,tolerance,result,where,source,note
+logged-loader(braces deleted),Voynich A,edge MI (bits),0.144,0.143537,exact,printed digits,pass,,results/t045.md:3,
+logged-loader(braces deleted),Voynich A,within-word MI,1.401,1.400716,exact,printed digits,pass,,results/t071.md:3,
+logged-loader(braces deleted),Voynich A,edge MI excess,+0.118,0.117025,draw,0.00359,pass,,results/t071.md:3,own 500 draws; SE_t from 5 target draws
+logged-loader(braces deleted)/same seeds 0-4,Voynich A,edge MI excess,+0.118,0.117971,exact,printed digits,pass,,results/t071.md:3,
+logged-loader(braces deleted),Voynich A,R,0.08,0.083547,draw,0.00721,pass,,results/t071.md:3,
+logged-loader(braces deleted)/same seeds 0-4,Voynich A,R,0.08,0.084222,exact,printed digits,pass,,results/t071.md:3,
+logged-loader(braces deleted),Voynich B,edge MI (bits),0.238,0.238313,exact,printed digits,pass,,results/t045.md:4,
+logged-loader(braces deleted),Voynich B,within-word MI,1.631,1.630678,exact,printed digits,pass,,results/t071.md:4,
+logged-loader(braces deleted),Voynich B,edge MI excess,+0.226,0.225999,draw,0.00205,pass,,results/t071.md:4,own 500 draws; SE_t from 5 target draws
+logged-loader(braces deleted)/same seeds 0-4,Voynich B,edge MI excess,+0.226,0.225917,exact,printed digits,pass,,results/t071.md:4,
+logged-loader(braces deleted),Voynich B,R,0.14,0.138592,draw,0.00595,pass,,results/t071.md:4,
+logged-loader(braces deleted)/same seeds 0-4,Voynich B,R,0.14,0.138542,exact,printed digits,pass,,results/t071.md:4,
+all,Timm generator,edge MI (bits),0.031,0.031364,exact,printed digits,pass,,results/t045.md:5,
+all,Timm generator,within-word MI,1.513,1.512690,exact,printed digits,pass,,results/t071.md:5,
+all,Timm generator,edge MI excess,+0.019,0.017916,draw,0.00273,pass,,results/t071.md:5,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,Timm generator,edge MI excess,+0.019,0.018554,exact,printed digits,pass,,results/t071.md:5,
+all,Timm generator,R,0.01,0.011844,draw,0.00647,pass,,results/t071.md:5,
+all/same seeds 0-4,Timm generator,R,0.01,0.012265,exact,printed digits,pass,,results/t071.md:5,
+all,Latin,edge MI (bits),0.039,0.038581,exact,printed digits,pass,,results/t045.md:6,
+all,Latin,within-word MI,0.703,0.703300,exact,printed digits,pass,,results/t071.md:6,
+all,Latin,edge MI excess,+0.030,0.029995,draw,0.00172,pass,,results/t071.md:6,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,Latin,edge MI excess,+0.030,0.029867,exact,printed digits,pass,,results/t071.md:6,
+all,Latin,R,0.04,0.042649,draw,0.00673,pass,,results/t071.md:6,
+all/same seeds 0-4,Latin,R,0.04,0.042467,exact,printed digits,pass,,results/t071.md:6,
+all,Italian,edge MI (bits),0.091,0.090534,exact,printed digits,pass,,results/t045.md:7,
+all,Italian,within-word MI,0.847,0.847108,exact,printed digits,pass,,results/t071.md:7,
+all,Italian,edge MI excess,+0.078,0.077172,draw,0.00187,pass,,results/t071.md:7,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,Italian,edge MI excess,+0.078,0.077531,exact,printed digits,pass,,results/t071.md:7,
+all,Italian,R,0.09,0.091101,draw,0.00662,pass,,results/t071.md:7,
+all/same seeds 0-4,Italian,R,0.09,0.091524,exact,printed digits,pass,,results/t071.md:7,
+all,German,edge MI (bits),0.086,0.085735,exact,printed digits,pass,,results/t045.md:8,
+all,German,within-word MI,1.039,1.039200,exact,printed digits,pass,,results/t071.md:8,
+all,German,edge MI excess,+0.074,0.074175,draw,0.00176,pass,,results/t071.md:8,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,German,edge MI excess,+0.074,0.074223,exact,printed digits,pass,,results/t071.md:8,
+all,German,R,0.07,0.071377,draw,0.00622,pass,,results/t071.md:8,
+all/same seeds 0-4,German,R,0.07,0.071423,exact,printed digits,pass,,results/t071.md:8,
+all,Finnish,edge MI (bits),0.039,0.039178,exact,printed digits,pass,,results/t045.md:9,
+all,Finnish,within-word MI,0.694,0.694170,exact,printed digits,pass,,results/t071.md:9,
+all,Finnish,edge MI excess,+0.029,0.029210,draw,0.00176,pass,,results/t071.md:9,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,Finnish,edge MI excess,+0.029,0.029115,exact,printed digits,pass,,results/t071.md:9,
+all,Finnish,R,0.04,0.042079,draw,0.00681,pass,,results/t071.md:9,
+all/same seeds 0-4,Finnish,R,0.04,0.041942,exact,printed digits,pass,,results/t071.md:9,
+all,Vietnamese,edge MI (bits),0.192,0.192392,exact,printed digits,pass,,results/t045.md:10,
+all,Vietnamese,within-word MI,2.321,2.320899,exact,printed digits,pass,,results/t071.md:10,
+all,Vietnamese,edge MI excess,+0.147,0.146970,draw,0.00279,pass,,results/t071.md:10,own 500 draws; SE_t from 5 target draws
+all/same seeds 0-4,Vietnamese,edge MI excess,+0.147,0.146962,exact,printed digits,pass,,results/t071.md:10,
+all,Vietnamese,R,0.06,0.063325,draw,0.00599,pass,,results/t071.md:10,
+all/same seeds 0-4,Vietnamese,R,0.06,0.063321,exact,printed digits,pass,,results/t071.md:10,
+committed-loader(braces kept),Voynich A,edge MI (bits),0.144,0.146706,exact,printed digits,FAIL,results/t045.md:3,results/t045.md:3,
+committed-loader(braces kept),Voynich A,within-word MI,1.401,1.405146,exact,printed digits,FAIL,results/t071.md:3,results/t071.md:3,
+committed-loader(braces kept),Voynich A,edge MI excess,+0.118,0.118767,draw,0.00386,pass,,results/t071.md:3,own 500 draws; SE_t from 5 target draws
+committed-loader(braces kept)/same seeds 0-4,Voynich A,edge MI excess,+0.118,0.118689,exact,printed digits,FAIL,results/t071.md:3,results/t071.md:3,
+committed-loader(braces kept),Voynich A,R,0.08,0.084523,draw,0.00739,pass,,results/t071.md:3,
+committed-loader(braces kept)/same seeds 0-4,Voynich A,R,0.08,0.084467,exact,printed digits,pass,,results/t071.md:3,
+committed-loader(braces kept),Voynich B,edge MI (bits),0.238,0.238331,exact,printed digits,pass,,results/t045.md:4,
+committed-loader(braces kept),Voynich B,within-word MI,1.631,1.635208,exact,printed digits,FAIL,results/t071.md:4,results/t071.md:4,
+committed-loader(braces kept),Voynich B,edge MI excess,+0.226,0.225907,draw,0.00201,pass,,results/t071.md:4,own 500 draws; SE_t from 5 target draws
+committed-loader(braces kept)/same seeds 0-4,Voynich B,edge MI excess,+0.226,0.225159,exact,printed digits,FAIL,results/t071.md:4,results/t071.md:4,
+committed-loader(braces kept),Voynich B,R,0.14,0.138152,draw,0.00592,pass,,results/t071.md:4,
+committed-loader(braces kept)/same seeds 0-4,Voynich B,R,0.14,0.137695,exact,printed digits,pass,,results/t071.md:4,
+all,Latin re-cut at random (control),edge MI excess,+0.488,0.492382,draw,0.02212,pass,,results/t071.md:11,mean of 30 re-cuts; SD of one draw 0.00532
+all/same seed 1,Latin re-cut at random (control),edge MI excess,+0.488,0.487587,exact,printed digits,pass,,results/t071.md:11,
+all,Latin re-cut at random (control),within-word MI,0.495,0.494436,draw,0.00531,pass,,results/t071.md:11,mean of 30 re-cuts; SD of one draw 0.00118
+all/same seed 1,Latin re-cut at random (control),within-word MI,0.495,0.495384,exact,printed digits,pass,,results/t071.md:11,
+all,Latin re-cut at random (control),R,0.98,0.995875,draw,0.05821,pass,,results/t071.md:11,mean of 30 re-cuts; SD of one draw 0.01309
+all/same seed 1,Latin re-cut at random (control),R,0.98,0.984261,exact,printed digits,pass,,results/t071.md:11,
+logged-loader(braces deleted),Voynich A,stream-cut gate,False,False (R 0.0835 vs 0.7874),gate,clear,pass,,results/t071.md:12,max language R is Italian
+logged-loader(braces deleted),Voynich A,word-like gate,True,True (R 0.0835 vs 0.0911),gate,clear,pass,,results/t071.md:12,max language R is Italian
+logged-loader(braces deleted),Voynich B,stream-cut gate,False,False (R 0.1386 vs 0.7874),gate,clear,pass,,results/t071.md:13,max language R is Italian
+logged-loader(braces deleted),Voynich B,word-like gate,False,False (R 0.1386 vs 0.0911),gate,clear,pass,,results/t071.md:13,max language R is Italian
+committed-loader(braces kept),Voynich A,stream-cut gate,False,False (R 0.0845 vs 0.7874),gate,clear,pass,,results/t071.md:12,max language R is Italian
+committed-loader(braces kept),Voynich A,word-like gate,True,True (R 0.0845 vs 0.0911),gate,clear,pass,,results/t071.md:12,max language R is Italian
+committed-loader(braces kept),Voynich B,stream-cut gate,False,False (R 0.1382 vs 0.7874),gate,clear,pass,,results/t071.md:13,max language R is Italian
+committed-loader(braces kept),Voynich B,word-like gate,False,False (R 0.1382 vs 0.0911),gate,clear,pass,,results/t071.md:13,max language R is Italian
+logged-loader(braces deleted),Voynich B,call: R above every language,True,True,call,-,pass,,results/t071.md:13,
+logged-loader(braces deleted),Voynich A,call: R inside language range,True,True,call,-,pass,,results/t071.md:12,
+logged-loader(braces deleted),control,call: control R near 1 (>= 0.9),True,0.9959,call,-,pass,,results/t071.md:11,
+committed-loader(braces kept),Voynich B,call: R above every language,True,True,call,-,pass,,results/t071.md:13,
+committed-loader(braces kept),Voynich A,call: R inside language range,True,True,call,-,pass,,results/t071.md:12,
+committed-loader(braces kept),control,call: control R near 1 (>= 0.9),True,0.9959,call,-,pass,,results/t071.md:11,
