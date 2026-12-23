@@ -11,6 +11,8 @@ from collections import Counter, defaultdict
 READINGS = (("ZL3b", "ZL3b-n.txt"), ("IT2a", "IT2a-n.txt"))
 CELLS = ("A", "B")
 
+# Blind-pass conventions (plan.md): tilde=split, codes=split, apos=split. The values below are the
+# conventions adopted after the blind pass missed T790's published ZL3b word counts.
 DEFAULTS = {
     "bracket": "0",      # index of the [a:b:c] branch taken
     "brace": "keep",     # keep | drop
@@ -21,12 +23,13 @@ DEFAULTS = {
     "minwords": "40",
     "qfilter": "T",      # $Q value excluded
     "minrun": "3",       # window length
-    "codes": "split",    # @NNN; : split | drop (drop the whole chunk) | join (code removed, letters joined)
+    "codes": "drop",    # @NNN; : split | drop (drop the whole chunk) | join (code removed, letters joined)
+    "tilde": "join",    # <~> : split | join (removed like any other tag)
     "raw": "0",          # 1 : tests on the chunk before bracket resolution (all three)
     "rawq": "0",         # 1 : only the ? test is made before bracket resolution
     "rawc": "0",         # 1 : only the @ code test
     "rawa": "0",         # 1 : only the apostrophe test
-    "apos": "split",     # ' : split | join | drop (drop the whole chunk)
+    "apos": "drop",     # ' : split | join | drop (drop the whole chunk)
 }
 
 
@@ -57,7 +60,7 @@ def resolve(text, tog):
         text = new
     if tog["brace"] == "drop":
         text = BRACE.sub("", text)
-    else:
+    elif tog["brace"] != "dropchunk":
         text = text.replace("{", "").replace("}", "")
     return text
 
@@ -84,7 +87,7 @@ def keep_chunk(chunk, tog, out):
 def words_of(text, tog):
     text = COMMENT.sub("", text)
     text = text.replace("<->", "." if tog["gap"] == "split" else "")
-    text = text.replace("<~>", "." if tog["gap"] == "split" else "")
+    text = text.replace("<~>", "." if tog["tilde"] == "split" else "")
     text = TAG.sub("", text)
     out = []
     if tog["raw"] == "1":
@@ -96,6 +99,7 @@ def words_of(text, tog):
             if chunk is None:
                 continue
             chunk = resolve(chunk, tog)
+            chunk = chunk.replace("{", "").replace("}", "")
             if tog["codes"] == "join":
                 chunk = re.sub(r"@\d+;", "", chunk)
             if tog["apos"] == "join":
@@ -118,6 +122,7 @@ def words_of(text, tog):
         chunk = keep_chunk(chunk, tog, out)
         if chunk is None:
             continue
+        chunk = chunk.replace("{", "").replace("}", "")
         if tog["codes"] == "join":
             chunk = re.sub(r"@\d+;", "", chunk)
         if tog["apos"] == "join":

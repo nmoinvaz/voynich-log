@@ -1,0 +1,46 @@
+check,reading,cell,metric,published,recount,status
+T790 pages,ZL3b,A,pages,114,114,pass
+T790 pages,ZL3b,B,pages,59,59,pass
+T790 pages,IT2a,A,pages,114,114,pass
+T790 pages,IT2a,B,pages,59,59,pass
+T790 words,ZL3b,A,words,11194,11194,pass
+T790 words,ZL3b,B,words,12176,12176,pass
+T790 words,IT2a,A,words,11081,11081,pass
+T790 words,IT2a,B,words,12124,12124,pass
+T790 slots,ZL3b,A,slots,8087,8087,pass
+T790 slots,ZL3b,B,slots,9425,9425,pass
+T790 slots,IT2a,A,slots,7974,7974,pass
+T790 slots,IT2a,B,slots,9373,9373,pass
+X,ZL3b,B,X,120,120,pass
+X,IT2a,B,X,112,112,pass
+X,ZL3b,A,X,48,48,pass
+X,IT2a,A,X,40,40,pass
+strings repeating in both,both,B,strings,40,40,pass
+common copies by string,both,B,copies,90,90,pass
+same key,both,B,same_key,89,89,pass
+same key and shared partner,both,B,partner,89,89,pass
+strings repeating in both,both,A,strings,17,17,pass
+common copies by string,both,A,copies,34,34,pass
+same key,both,A,same_key,34,34,pass
+same key and shared partner,both,A,partner,34,34,pass
+beside: distinct repeated strings,ZL3b,B,distinct,54,54,pass
+beside: distinct repeated strings,IT2a,B,distinct,50,50,pass
+beside: distinct repeated strings,ZL3b,A,distinct,24,24,pass
+beside: distinct repeated strings,IT2a,A,distinct,20,20,pass
+beside: occurrences of shared strings,ZL3b,B,occ_ZL3b,92,92,pass
+beside: occurrences of shared strings,IT2a,B,occ_IT2a,92,92,pass
+beside: occurrences of shared strings,ZL3b,A,occ_ZL3b,34,34,pass
+beside: occurrences of shared strings,IT2a,A,occ_IT2a,34,34,pass
+beside: T790 repeats within a page,IT2a,A,within,1,1,pass
+beside: T790 repeats within a page,IT2a,B,within,8,8,pass
+beside: T790 repeats within a page,ZL3b,A,within,1,1,pass
+beside: T790 repeats within a page,ZL3b,B,within,9,9,pass
+share of X (%),ZL3b,A,share,70.8,70.8,pass
+share of X (%),IT2a,A,share,85.0,85.0,pass
+share of X (%),ZL3b,B,share,74.2,74.2,pass
+share of X (%),IT2a,B,share,79.5,79.5,pass
+beside: repeated slots whose P locus is absent from the other reading,both,A,missing,0,0,pass
+beside: duplicate shared keys,both,A,dup_keys,0,0,pass
+beside: repeated slots whose P locus is absent from the other reading,both,B,missing,0,0,pass
+beside: duplicate shared keys,both,B,dup_keys,1,1,pass
+beside: duplicate key page and locus,both,B,dup_page_locus,f75r.13,f75r.13,pass
