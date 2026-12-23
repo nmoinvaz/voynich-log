@@ -49,7 +49,7 @@ See `unstated.csv`.
 
 ## Departures from the plan
 
-- `--reviewed` conventions were added to the script after the blind pass, as the issue provides.
+- The `reviewed` conventions were added to the script after the blind pass, as the issue provides.
 - The `lexsort` and `diag` options were added after the results. They are exploratory. A first try, a shuffle within the page, gave 137 for C and was dropped for the exact move; its output is not kept.
 - The plan's independence note stands: the ledger search printed row F1279, and file names in `results/t791/` were listed.
 
