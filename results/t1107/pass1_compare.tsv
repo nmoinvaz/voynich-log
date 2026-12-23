@@ -1,0 +1,65 @@
+cell	draws	reading	unit	quantity	recount	published	status	detail
+blind	4999	ZL	whole	pairs	285	285	ok	
+blind	4999	ZL	whole	cross_pairs	160	160	ok	
+blind	4999	ZL	whole	matches	1	1	ok	
+blind	4999	ZL	whole	matches_cross	0	0	ok	
+blind	4999	ZL	whole	null_mean_vs_mc	1.1456	1.174	ok	3se=0.0588
+blind	4999	ZL	whole	null_mean_exact	1.147	1.174	ok	3se_pub=0.0419
+blind	4999	ZL	whole	null_sd	0.9716	0.988	ok	3se=0.0416
+blind	4999	ZL	whole	p_upper	0.7218	0.7256	ok	3se=0.0268
+blind	200k	ZL	whole	pairs	285	285	ok	
+blind	200k	ZL	whole	cross_pairs	160	160	ok	
+blind	200k	ZL	whole	matches	1	1	ok	
+blind	200k	ZL	whole	matches_cross	0	0	ok	
+blind	200k	ZL	whole	null_mean_vs_mc	1.1468	1.174	ok	3se=0.0424
+blind	200k	ZL	whole	null_mean_exact	1.147	1.174	ok	3se_pub=0.0419
+blind	200k	ZL	whole	null_sd	0.975	0.988	ok	3se=0.0300
+blind	200k	ZL	whole	p_upper	0.7198	0.7256	ok	3se=0.0192
+blind	4999	ZL	core	pairs	281	281	ok	
+blind	4999	ZL	core	cross_pairs	158	158	ok	
+blind	4999	ZL	core	matches	2	2	ok	
+blind	4999	ZL	core	matches_cross	1	1	ok	
+blind	4999	ZL	core	null_mean_vs_mc	2.6175	2.694	ok	3se=0.0902
+blind	4999	ZL	core	null_mean_exact	2.5921	2.694	FAIL	3se_pub=0.0642
+blind	4999	ZL	core	null_sd	1.4933	1.513	ok	3se=0.0638
+blind	4999	ZL	core	p_upper	0.7636	0.7762	ok	3se=0.0253
+blind	200k	ZL	core	pairs	281	281	ok	
+blind	200k	ZL	core	cross_pairs	158	158	ok	
+blind	200k	ZL	core	matches	2	2	ok	
+blind	200k	ZL	core	matches_cross	1	1	ok	
+blind	200k	ZL	core	null_mean_vs_mc	2.5903	2.694	FAIL	3se=0.0650
+blind	200k	ZL	core	null_mean_exact	2.5921	2.694	FAIL	3se_pub=0.0642
+blind	200k	ZL	core	null_sd	1.4908	1.513	ok	3se=0.0459
+blind	200k	ZL	core	p_upper	0.7546	0.7762	FAIL	3se=0.0179
+blind	4999	IT2a	whole	pairs	291	291	ok	
+blind	4999	IT2a	whole	cross_pairs	162	162	ok	
+blind	4999	IT2a	whole	matches	1	1	ok	
+blind	4999	IT2a	whole	matches_cross	0	0	ok	
+blind	4999	IT2a	whole	null_mean_vs_mc	1.0248	1.04	ok	3se=0.0549
+blind	4999	IT2a	whole	null_mean_exact	1.0478	1.04	ok	3se_pub=0.0394
+blind	4999	IT2a	whole	null_sd	0.9007	0.928	ok	3se=0.0388
+blind	4999	IT2a	whole	p_upper	0.6868	0.6908	ok	3se=0.0278
+blind	200k	IT2a	whole	pairs	291	291	ok	
+blind	200k	IT2a	whole	cross_pairs	162	162	ok	
+blind	200k	IT2a	whole	matches	1	1	ok	
+blind	200k	IT2a	whole	matches_cross	0	0	ok	
+blind	200k	IT2a	whole	null_mean_vs_mc	1.047	1.04	ok	3se=0.0399
+blind	200k	IT2a	whole	null_mean_exact	1.0478	1.04	ok	3se_pub=0.0394
+blind	200k	IT2a	whole	null_sd	0.9237	0.928	ok	3se=0.0282
+blind	200k	IT2a	whole	p_upper	0.6894	0.6908	ok	3se=0.0199
+blind	4999	IT2a	core	pairs	287	287	ok	
+blind	4999	IT2a	core	cross_pairs	160	160	ok	
+blind	4999	IT2a	core	matches	3	3	ok	
+blind	4999	IT2a	core	matches_cross	2	2	ok	
+blind	4999	IT2a	core	null_mean_vs_mc	2.7792	2.846	ok	3se=0.0931
+blind	4999	IT2a	core	null_mean_exact	2.8381	2.846	ok	3se_pub=0.0662
+blind	4999	IT2a	core	null_sd	1.5436	1.56	ok	3se=0.0659
+blind	4999	IT2a	core	p_upper	0.5356	0.5576	ok	3se=0.0299
+blind	200k	IT2a	core	pairs	287	287	ok	
+blind	200k	IT2a	core	cross_pairs	160	160	ok	
+blind	200k	IT2a	core	matches	3	3	ok	
+blind	200k	IT2a	core	matches_cross	2	2	ok	
+blind	200k	IT2a	core	null_mean_vs_mc	2.8375	2.846	ok	3se=0.0670
+blind	200k	IT2a	core	null_mean_exact	2.8381	2.846	ok	3se_pub=0.0662
+blind	200k	IT2a	core	null_sd	1.5759	1.56	ok	3se=0.0474
+blind	200k	IT2a	core	p_upper	0.5521	0.5576	ok	3se=0.0213

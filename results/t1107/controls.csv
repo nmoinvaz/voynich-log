@@ -1,0 +1,11 @@
+check,result,detail
+toy_pairs,pass,8
+toy_cross,pass,7
+toy_matches,pass,4 [(0, 7), (1, 8), (4, 11), (7, 14)]
+toy_match_cross,pass,3
+toy_exact_mean,pass,enum 0.933333 formula 0.933333 over 1440 perms
+toy_exact_mean_gaps,pass,enum 1.066667 formula 1.066667
+planted_all_match,pass,53 53
+distinct_zero,pass,
+synthetic_exact_vs_mc,pass,exact 14.6200 mc 14.6181 se 0.0216
+planted_detected,pass,obs 14 p 0.0005

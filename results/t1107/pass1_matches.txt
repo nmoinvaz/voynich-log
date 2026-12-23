@@ -1,0 +1,90 @@
+ZL blind u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u1_join u1=join u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u2_b u1=split u10=shuffled u2=b u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u3_gap u1=split u10=shuffled u2=a u3=gap u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u4_chars u1=split u10=shuffled u2=a u3=skip u4=chars u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u5_drop u1=split u10=shuffled u2=a u3=skip u4=units u5=drop u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u6_keep u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=keep u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u7_join u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=join u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u8_drop u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=drop
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+ZL single_u10_fixed u1=split u10=fixed u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 224 (f113v) = para 231 (f113v): polaiin
+  core: para 21 (f103r) = para 28 (f103v): a
+  core: para 224 (f113v) = para 231 (f113v): olaii
+IT2a blind u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u1_join u1=join u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u2_b u1=split u10=shuffled u2=b u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u3_gap u1=split u10=shuffled u2=a u3=gap u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u4_chars u1=split u10=shuffled u2=a u3=skip u4=chars u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u5_drop u1=split u10=shuffled u2=a u3=skip u4=units u5=drop u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u6_keep u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=keep u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u7_join u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=join u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u8_drop u1=split u10=shuffled u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=drop
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
+IT2a single_u10_fixed u1=split u10=fixed u2=a u3=skip u4=units u5=keep u6=drop u7=break u8=glyph
+  whole: para 232 (f113v) = para 239 (f113v): polaiin
+  core: para 23 (f103r) = para 30 (f103v): a
+  core: para 176 (f111r) = para 183 (f111v): ola
+  core: para 232 (f113v) = para 239 (f113v): olaii
