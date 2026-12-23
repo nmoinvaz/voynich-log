@@ -1,0 +1,88 @@
+| Voynich B | 5.71 | 96% | 7.0 / 5.8 / 5.7 / 3.9 | 1.10 | 1.20 | 1.28 | 1.35 | 1.43 | 1.52 | 1.58 | 1.63 | 1.69 | +0.25 |
+| trial 0 | 7.57 | 95% | 9.8 / 4.4 / 10.4 / 3.1 | 1.13 | 1.23 | 1.33 | 1.46 | 1.59 | 1.69 | 1.91 | 1.94 | 2.05 | +0.47 |
+<!-- trial 0: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 1 | 5.01 | 96% | 7.5 / 3.9 / 5.7 / 2.7 | 1.09 | 1.16 | 1.22 | 1.30 | 1.38 | 1.47 | 1.62 | 1.68 | 1.73 | +0.35 |
+<!-- trial 1: S79 misses 7 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 2 | 11.76 | 98% | 17.6 / 7.8 / 18.6 / 4.3 | 1.15 | 1.30 | 1.56 | 1.80 | 1.90 | 2.12 | 2.39 | 2.49 | 2.52 | +0.62 |
+<!-- trial 2: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 3 | 5.00 | 87% | 7.9 / 3.7 / 6.5 / 2.0 | 1.06 | 1.12 | 1.21 | 1.26 | 1.30 | 1.41 | 1.50 | 1.47 | 1.58 | +0.28 |
+<!-- trial 3: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['curve'] -->
+| trial 4 | 5.56 | 84% | 6.8 / 3.9 / 7.6 / 1.7 | 1.06 | 1.12 | 1.19 | 1.30 | 1.32 | 1.40 | 1.52 | 1.54 | 1.60 | +0.28 |
+<!-- trial 4: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['curve'] -->
+| trial 5 | 5.96 | 98% | 8.5 / 3.7 / 9.7 / 2.9 | 1.10 | 1.18 | 1.22 | 1.32 | 1.40 | 1.47 | 1.67 | 1.71 | 1.72 | +0.32 |
+<!-- trial 5: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 6 | 5.04 | 95% | 7.2 / 4.0 / 8.2 / 2.3 | 1.11 | 1.17 | 1.25 | 1.33 | 1.36 | 1.46 | 1.59 | 1.67 | 1.72 | +0.36 |
+<!-- trial 6: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise'] -->
+| trial 7 | 8.75 | 93% | 14.0 / 4.4 / 11.5 / 2.5 | 1.17 | 1.21 | 1.33 | 1.46 | 1.57 | 1.65 | 1.89 | 2.06 | 2.22 | +0.66 |
+<!-- trial 7: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 8 | 7.77 | 95% | 10.7 / 4.0 / 10.2 / 2.5 | 1.11 | 1.22 | 1.32 | 1.42 | 1.50 | 1.66 | 1.71 | 1.79 | 1.85 | +0.34 |
+<!-- trial 8: S79 misses 8 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'curve'] -->
+| trial 9 | 5.69 | 93% | 9.0 / 3.8 / 7.4 / 2.3 | 1.10 | 1.18 | 1.27 | 1.36 | 1.39 | 1.50 | 1.67 | 1.70 | 1.77 | +0.38 |
+<!-- trial 9: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise'] -->
+| trial 10 | 8.02 | 96% | 9.8 / 6.0 / 10.7 / 3.7 | 1.15 | 1.26 | 1.35 | 1.50 | 1.63 | 1.78 | 1.94 | 1.87 | 2.03 | +0.40 |
+<!-- trial 10: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 11 | 13.75 | 95% | 23.4 / 10.1 / 12.6 / 17.1 | 1.25 | 1.41 | 1.65 | 1.99 | 2.23 | 2.47 | 2.69 | 2.67 | 2.93 | +0.71 |
+<!-- trial 11: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 12 | 8.77 | 95% | 12.1 / 5.4 / 10.8 / 3.2 | 1.13 | 1.24 | 1.36 | 1.56 | 1.61 | 1.76 | 1.82 | 1.94 | 2.11 | +0.50 |
+<!-- trial 12: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 13 | 6.32 | 91% | 9.0 / 2.9 / 8.7 / 2.0 | 1.06 | 1.14 | 1.21 | 1.32 | 1.43 | 1.52 | 1.64 | 1.66 | 1.69 | +0.27 |
+<!-- trial 13: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 14 | 7.47 | 93% | 10.0 / 4.4 / 10.1 / 2.2 | 1.13 | 1.22 | 1.32 | 1.44 | 1.48 | 1.64 | 1.85 | 1.89 | 1.93 | +0.45 |
+<!-- trial 14: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 15 | 8.72 | 96% | 12.9 / 5.5 / 12.7 / 2.4 | 1.14 | 1.27 | 1.45 | 1.61 | 1.73 | 1.81 | 1.95 | 2.02 | 2.17 | +0.43 |
+<!-- trial 15: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 16 | 8.54 | 96% | 10.5 / 4.7 / 12.6 / 2.9 | 1.12 | 1.22 | 1.36 | 1.54 | 1.60 | 1.72 | 1.88 | 1.87 | 1.88 | +0.28 |
+<!-- trial 16: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'curve'] -->
+| trial 17 | 8.64 | 93% | 12.0 / 5.9 / 8.6 / 2.1 | 1.14 | 1.23 | 1.39 | 1.58 | 1.62 | 1.73 | 1.90 | 1.96 | 2.10 | +0.47 |
+<!-- trial 17: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 18 | 6.08 | 95% | 8.0 / 4.9 / 7.0 / 2.4 | 1.08 | 1.16 | 1.26 | 1.35 | 1.37 | 1.50 | 1.56 | 1.59 | 1.66 | +0.29 |
+<!-- trial 18: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 19 | 7.73 | 98% | 12.0 / 5.0 / 11.4 / 2.7 | 1.14 | 1.25 | 1.40 | 1.52 | 1.62 | 1.82 | 2.02 | 2.01 | 2.05 | +0.43 |
+<!-- trial 19: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 20 | 4.83 | 95% | 8.2 / 3.4 / 6.8 / 2.2 | 1.11 | 1.19 | 1.27 | 1.37 | 1.41 | 1.49 | 1.67 | 1.76 | 1.88 | +0.47 |
+<!-- trial 20: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| trial 21 | 6.05 | 93% | 10.6 / 3.3 / 9.7 / 2.2 | 1.11 | 1.17 | 1.26 | 1.34 | 1.41 | 1.54 | 1.70 | 1.75 | 1.81 | +0.41 |
+<!-- trial 21: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| trial 22 | 7.08 | 89% | 10.6 / 3.0 / 10.7 / 2.2 | 1.10 | 1.19 | 1.28 | 1.40 | 1.45 | 1.56 | 1.81 | 1.91 | 1.87 | +0.41 |
+<!-- trial 22: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| trial 23 | 8.99 | 96% | 13.6 / 5.9 / 15.4 / 3.3 | 1.12 | 1.24 | 1.35 | 1.52 | 1.64 | 1.89 | 2.19 | 2.22 | 2.27 | +0.63 |
+<!-- trial 23: S79 misses 11 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'alignement_vertical_rapport', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 24 | 7.95 | 95% | 9.7 / 4.9 / 10.5 / 3.1 | 1.15 | 1.28 | 1.42 | 1.59 | 1.65 | 1.77 | 1.93 | 1.87 | 1.88 | +0.22 |
+<!-- trial 24: S79 misses 9 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'curve'] -->
+| trial 25 | 9.12 | 96% | 12.0 / 5.6 / 11.9 / 3.2 | 1.14 | 1.25 | 1.48 | 1.65 | 1.81 | 1.91 | 2.11 | 2.13 | 2.30 | +0.49 |
+<!-- trial 25: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'entropie_signe_suivant_bits', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 26 | 9.04 | 96% | 10.5 / 6.1 / 9.4 / 3.7 | 1.13 | 1.24 | 1.40 | 1.55 | 1.65 | 1.75 | 1.86 | 1.96 | 2.01 | +0.36 |
+<!-- trial 26: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 27 | 11.65 | 98% | 16.7 / 5.8 / 14.7 / 4.2 | 1.12 | 1.25 | 1.44 | 1.70 | 1.77 | 1.94 | 2.16 | 2.12 | 2.16 | +0.39 |
+<!-- trial 27: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 28 | 6.44 | 89% | 9.5 / 4.2 / 8.6 / 2.1 | 1.10 | 1.16 | 1.28 | 1.37 | 1.42 | 1.51 | 1.63 | 1.73 | 1.84 | +0.42 |
+<!-- trial 28: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| trial 29 | 7.29 | 96% | 9.4 / 3.4 / 10.3 / 3.3 | 1.10 | 1.19 | 1.30 | 1.39 | 1.45 | 1.54 | 1.76 | 1.82 | 1.88 | +0.42 |
+<!-- trial 29: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 30 | 6.07 | 96% | 9.2 / 3.6 / 7.7 / 3.0 | 1.09 | 1.20 | 1.31 | 1.40 | 1.44 | 1.52 | 1.62 | 1.67 | 1.75 | +0.31 |
+<!-- trial 30: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 31 | 7.89 | 100% | 11.7 / 3.8 / 11.6 / 2.5 | 1.13 | 1.20 | 1.37 | 1.50 | 1.57 | 1.73 | 1.85 | 1.92 | 2.02 | +0.46 |
+<!-- trial 31: S79 misses 7 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 32 | 11.91 | 95% | 15.6 / 8.0 / 14.8 / 4.0 | 1.16 | 1.31 | 1.53 | 1.81 | 1.95 | 2.10 | 2.32 | 2.37 | 2.44 | +0.49 |
+<!-- trial 32: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'entropie_signe_suivant_bits', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 33 | 6.00 | 96% | 7.6 / 4.0 / 8.4 / 4.0 | 1.07 | 1.16 | 1.26 | 1.39 | 1.40 | 1.53 | 1.67 | 1.68 | 1.73 | +0.33 |
+<!-- trial 33: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+| trial 34 | 6.73 | 98% | 8.7 / 3.7 / 11.8 / 3.3 | 1.09 | 1.20 | 1.28 | 1.38 | 1.42 | 1.57 | 1.71 | 1.88 | 1.93 | +0.51 |
+<!-- trial 34: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| trial 35 | 8.51 | 93% | 10.9 / 3.0 / 11.7 / 2.5 | 1.12 | 1.24 | 1.40 | 1.57 | 1.66 | 1.78 | 1.91 | 1.91 | 1.99 | +0.32 |
+<!-- trial 35: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'part_mots_uniques', 'entropie_signe_suivant_bits', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'curve'] -->
+| trial 36 | 5.95 | 93% | 7.2 / 3.0 / 7.2 / 2.5 | 1.10 | 1.18 | 1.26 | 1.36 | 1.38 | 1.47 | 1.59 | 1.59 | 1.58 | +0.20 |
+<!-- trial 36: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['curve'] -->
+| trial 37 | 9.29 | 93% | 11.6 / 4.0 / 10.8 / 2.6 | 1.15 | 1.27 | 1.37 | 1.57 | 1.67 | 1.89 | 2.04 | 2.09 | 2.18 | +0.50 |
+<!-- trial 37: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 38 | 14.43 | 100% | 15.9 / 8.3 / 17.6 / 4.1 | 1.14 | 1.25 | 1.46 | 1.65 | 1.82 | 1.96 | 2.22 | 2.35 | 2.62 | +0.80 |
+<!-- trial 38: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| trial 39 | 12.54 | 96% | 16.8 / 5.7 / 16.9 / 5.4 | 1.20 | 1.39 | 1.70 | 1.88 | 2.03 | 2.23 | 2.36 | 2.37 | 2.45 | +0.42 |
+<!-- trial 39: S79 misses 10 ['repetition_immediate_rapport', 'ressemblance_voisins_ecart', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'suites_repetees_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['page style', 'rise', 'curve'] -->
+| test seed 21 | 5.77 | 93% | 7.3 / 3.6 / 9.6 / 2.5 | 1.07 | 1.13 | 1.21 | 1.29 | 1.33 | 1.43 | 1.55 | 1.62 | 1.60 | +0.27 |
+<!-- test seed 21: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['curve'] -->
+| test seed 22 | 6.65 | 93% | 9.2 / 4.0 / 8.1 / 3.0 | 1.12 | 1.21 | 1.28 | 1.37 | 1.44 | 1.57 | 1.73 | 1.84 | 2.01 | +0.57 |
+<!-- test seed 22: S79 misses 8 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses ['rise', 'curve'] -->
+| test seed 23 | 6.27 | 93% | 9.0 / 3.6 / 7.0 / 3.8 | 1.11 | 1.20 | 1.27 | 1.36 | 1.40 | 1.48 | 1.64 | 1.68 | 1.69 | +0.29 |
+<!-- test seed 23: S79 misses 9 ['repetition_immediate_rapport', 'debut_de_ligne_bits', 'fin_de_ligne_bits', 'alignement_vertical_rapport', 'sens_ordre_des_mots_ecart', 'types_par_mot', 'part_mots_uniques', 'mots_existants', 'formes_existantes'], drift misses [] -->
+best trial 1 (7, 4.6153840506748764) {"haut": 0.010949358862515753, "gauche": 0.04716020927142188, "page": 0.2437605519020506, "tel_quel": 0.6073476986450731, "deux_retouches": 0.159264306229716, "marque_debut": 0.7455052490113971, "marque_fin": 0.20458027007119828, "accord": 0.8320466227201025, "suite": 0.18563398154107394, "coupure": 0.07893378527781698, "reserve": 241}

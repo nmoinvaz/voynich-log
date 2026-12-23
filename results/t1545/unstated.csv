@@ -1,0 +1,8 @@
+step,reviewed code,blind choice,effect
+"geometric draw for in-page copies and what happens past the first word","max(0, n-1-int(expovariate(1/60))) (scripts/t286_near_pen.py:27)","1 + geometric with mean 60, clipped to the first word","same law in effect, different random stream; with the final settings the blind draw gives style 5.66/4.56/5.51, rise +.27/+.30/+.30, misses 8/8/8 (run_h0.json, other)"
+"search seed","random.Random(20261222) (scripts/t288_grammar.py:41)","20261220, as fabriquer2 chercher","changes every trial after trial 0 and so the chosen settings"
+"what each trial varies from","the best trial so far, a hill climb (scripts/t288_grammar.py:43)","REGLAGES.json each time, as fabriquer2 chercher","changes the chosen settings"
+"tie-break between equal scores","S79 band distance plus drift distance (scripts/t288_grammar.py:18,40)","S79 band distance only","part of the hill-climb path"
+"shuffles per measure on test seeds","8, as in the search (scripts/t288_grammar.py:24)","30, the batterie.py default","none on style, rise, miss counts or drift bars at the final settings (run_h0.json, other)"
+"previous-page fallback: which word, and the first page","uniform over the previous page; master list on the first page (scripts/t286_near_pen.py:29)","the same","none"
+"the two marks can bypass the rule","only the swaps are checked; agreement, line marks and splits are not","the same","none"
