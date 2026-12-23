@@ -1,0 +1,29 @@
+ZL3b-n.txt pages 227 227 parsed lines equal True
+ZL3b-n.txt herbal units equal True units with no kept word 0
+IT2a-n.txt pages 225 225 parsed lines equal True
+IT2a-n.txt herbal units equal True units with no kept word 0
+macer units equal True
+dioscorides units 582 582 equal False
+ZL3b types rows 50 min 46.0 max 48.0
+ZL3b p_bh rows 50 min 0.045954 max 0.047952
+ZL3b hits rows 50 min 0.0 max 0.0
+ZL3b plant_pages rows 50 min 28.0 max 28.0
+ZL3b found rows 50 min 0.0 max 0.0
+IT2a types rows 50 min 46.0 max 47.0
+IT2a p_bh rows 50 min 0.045954 max 0.046953
+IT2a hits rows 50 min 0.0 max 0.0
+IT2a plant_pages rows 50 min 28.0 max 28.0
+IT2a found rows 50 min 0.0 max 0.0
+macer types 99 min p_bh 0.024725 floor [(12, 'cum', '0.065133'), (31, 'gradus', '0.006198'), (85, 'si', '0.064108'), (96, 'uel', '0.048812')]
+dioscorides types 42 min p_bh 0.01049 floor [(5, 'δύναμιν', '0.053904'), (9, 'καὶ', '0.065991'), (18, 'σὺν', '0.055870'), (19, 'τε', '0.061416')]
+exit_codes 1 checks: exit 0
+exit_codes 2 controls ZL3b: exit 0
+exit_codes 3 controls IT2a: exit 0
+exit_codes 4 latin: exit 0
+exit_codes 5 gate: exit 0
+exit_codes 6 score: not run, a control failed
+exit_codes 7 verdict: exit 0
+ZL3b-n.txt pages 227 paragraph lines 4130 herbal units 95 non-herbal A units 19
+IT2a-n.txt pages 225 paragraph lines 4118 herbal units 95 non-herbal A units 19
+checks pass
+T1282 run1 and run2 8 files identical True

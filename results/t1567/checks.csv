@@ -1,0 +1,51 @@
+name,source,T1282,recount,tolerance,pass,kind
+exchanges,findings.csv F1365,1000,1000,exact,yes,deciding
+smallest p is 1/1001,findings.csv F1365,0.000999,0.000999,exact,yes,deciding
+plant pass bar of 50,findings.csv F1365,40,40,exact,yes,deciding
+Macer pass bar (types),findings.csv F1365,1,1,exact,yes,deciding
+ZL3b pages,results/t1282/README.md:40-43,227,227,exact,yes,deciding
+ZL3b paragraph lines,results/t1282/README.md:40-43,4130,4130,exact,yes,deciding
+ZL3b Herbal A units,results/t1282/README.md:40-43,95,95,exact,yes,deciding
+ZL3b non-herbal Currier A units,results/t1282/README.md:40-43,19,19,exact,yes,deciding
+ZL3b pages planted,results/t1282/README.md,28,28,exact,yes,deciding
+ZL3b plants with the word at the smallest p (of 50),findings.csv F1365,50,50,4.44,yes,deciding
+ZL3b plants found (of 50),findings.csv F1365,0,0,4.44,yes,deciding
+ZL3b plant m min,results/t1282/README.md,46,46,3.33204,yes,deciding
+ZL3b plant m max,results/t1282/README.md,48,48,0.5,yes,deciding
+ZL3b planted word BH p min,results/t1282/README.md; findings.csv F1365,0.046,0.045954,0.00332921,yes,deciding
+ZL3b planted word BH p max,results/t1282/README.md; findings.csv F1365,0.048,0.047952,0.0005,yes,deciding
+"ZL3b types needed at smallest p, plant",results/t1282/README.md:24-27,5,5,exact,yes,information
+IT2a pages,results/t1282/README.md:40-43,225,225,exact,yes,deciding
+IT2a paragraph lines,results/t1282/README.md:40-43,4118,4118,exact,yes,deciding
+IT2a Herbal A units,results/t1282/README.md:40-43,95,95,exact,yes,deciding
+IT2a non-herbal Currier A units,results/t1282/README.md:40-43,19,19,exact,yes,deciding
+IT2a pages planted,results/t1282/README.md,28,28,exact,yes,deciding
+IT2a plants with the word at the smallest p (of 50),findings.csv F1365,50,50,4.44,yes,deciding
+IT2a plants found (of 50),findings.csv F1365,0,0,4.44,yes,deciding
+IT2a plant m min,results/t1282/README.md,46,45,3.37945,yes,deciding
+IT2a plant m max,results/t1282/README.md,47,47,0.5,yes,deciding
+IT2a planted word BH p min,results/t1282/README.md; findings.csv F1365,0.046,0.044955,0.00337657,yes,deciding
+IT2a planted word BH p max,results/t1282/README.md; findings.csv F1365,0.047,0.046953,0.0005,yes,deciding
+"IT2a types needed at smallest p, plant",results/t1282/README.md:24-27,5,5,exact,yes,information
+Macer notices,results/t1282/README.md:11,76,76,exact,yes,deciding
+Macer types tested,findings.csv F1365,99,99,exact,yes,deciding
+Dioscorides chapters,results/t1282/README.md:12,582,582,exact,yes,deciding
+Dioscorides types tested,findings.csv F1365,42,42,exact,yes,deciding
+Macer types at BH .01,findings.csv F1365,0,0,4.47,yes,deciding
+Dioscorides types at BH .01,findings.csv F1365,0,5,9.84,yes,deciding
+"macer smallest BH p, seed-spread bound",findings.csv F1365,0.0247,0.032967,0.0300596,yes,deciding
+"macer smallest BH p, issue's pooled bound",findings.csv F1365,0.0247,0.032967,0.0989758,yes,deciding
+"dioscorides smallest BH p, seed-spread bound",results/t1282/README.md,0.0105,0.008392,0.00883509,yes,information
+"dioscorides smallest BH p, issue's pooled bound",results/t1282/README.md,0.0105,0.008392,0.0420185,yes,information
+Macer types needed at smallest p,results/t1282/README.md:28,10,10,exact,yes,information
+Dioscorides types needed at smallest p,results/t1282/README.md:29,5,5,exact,yes,information
+Macer types at smallest p,results/t1282/README.md:28,4,3,exact,no,information
+"Macer types at smallest p, names",results/t1282/README.md:33,cum gradus si uel,cum gradus uel,exact,no,information
+Dioscorides types at smallest p,results/t1282/README.md:29,4,5,exact,no,information
+"Dioscorides types at smallest p, names",results/t1282/README.md:34,δύναμιν καὶ σὺν τε,δύναμιν καὶ μέλιτι σὺν τε,exact,no,information
+gradus observed variance,results/t1282/README.md:34,.0062,.0062,exact,yes,information
+"Dioscorides types at BH .01, recount's NFC words",findings.csv F1365,0,0,exact,yes,information
+"Dioscorides smallest BH p, recount's NFC words",results/t1282/README.md:29,0.0105,0.0105,exact,yes,information
+ZL3b plant gate,findings.csv F1365,fail,fail,exact,yes,deciding
+IT2a plant gate,findings.csv F1365,fail,fail,exact,yes,deciding
+Macer gate,findings.csv F1365,fail,fail,exact,yes,deciding

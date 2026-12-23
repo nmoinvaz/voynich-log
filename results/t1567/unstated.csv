@@ -1,0 +1,8 @@
+step,T1282 convention,where,recount's first choice,effect
+Greek word form,no Unicode normalization; runs of [^\W\d_],scripts/t1282_lib.py:70,NFC then runs of letters,"same 94556 tokens, other words in 468 of 835 chapters; on the recount's seed types found 0 to 5, at the floor 4 to 5, smallest BH p .0105 to .0084; judged under T1282's"
+White space inside a line,removed rather than split on,scripts/t1282_lib.py:15,split on,none (parsed lines equal in both readings)
+Where chapters are searched,under body only,scripts/t1282_lib.py:67,whole file,none (835 chapters either way)
+Macer text column,last field of the row,scripts/t1282_lib.py:50,texte_edite by name,none (units equal)
+Plant pages without words,not candidates,scripts/t1282_lib.py:134,all units candidates,none (no Herbal A unit lacks a kept word)
+Nearest kept line tie,first line,scripts/t1282_lib.py:141,earlier line,none
+Meaning of Pages in the report table,page headers (227 and 225),scripts/t1282_check.py:22,not stated in the plan,none (207 and 206 of them have paragraph lines)
