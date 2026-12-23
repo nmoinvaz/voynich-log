@@ -144,42 +144,40 @@ def quoted():
         for field, v in fields.items():
             score(src, reading, unit, {'lo': 'low', 'hi': 'high'}.get(field, field), v)
 
-    for src in ('README.md:7', 'F851'):
+    for src in ('README.md:5', 'F851'):
         many(src, 'ZL3b', 'primary', o='225', e='220.3', oe='1.02', lo='0.93', hi='1.12')
-    many('README.md:7', 'ZL3b', 'primary', pairs='3311', p='.354')
+    many('README.md:5', 'ZL3b', 'primary', pairs='3311', p='.354')
     many('F851', 'ZL3b', 'primary', p='.35')
-    many('README.md:7', 'IT2a', 'primary', o='222', e='208.1', oe='1.07', lo='0.97', hi='1.17', p='.118')
+    many('README.md:5', 'IT2a', 'primary', o='222', e='208.1', oe='1.07', lo='0.97', hi='1.17', p='.118')
     many('F851', 'IT2a', 'primary', oe='1.07')
     for r, detected, false in (('ZL3b', '20', '1'), ('IT2a', '20', '0')):
         g = got[r]['gate']
-        of20(f'README.md:7 {r} detected', detected, g['detect_rate'], True)
-        of20(f'README.md:7 {r} false', false, g['false_rate'])
+        of20(f'README.md:5 {r} detected', detected, g['detect_rate'], True)
+        of20(f'README.md:5 {r} false', false, g['false_rate'])
         of20(f'F851 {r} detected', detected, g['detect_rate'], True)
-    for src in ('README.md:15', 'README.md:16'):
-        r, unit = 'ZL3b', 'primary'
-    many('README.md:15', r, unit, oe='1.02', lo='0.93', hi='1.12', p='.354')
-    many('README.md:15', 'IT2a', unit, oe='1.07', lo='0.97', hi='1.17', p='.118')
-    many('README.md:16', 'ZL3b', 'lastglyph', oe='1.07', lo='0.85', hi='1.29', p='.309')
-    many('README.md:16', 'IT2a', 'lastglyph', oe='1.06', lo='0.85', hi='1.27', p='.335')
-    many('README.md:17', 'ZL3b', 'near', oe='1.17', lo='1.04', hi='1.30', p='.005')
-    many('README.md:17', 'IT2a', 'near', oe='1.17', lo='1.03', hi='1.31', p='.007')
-    many('README.md:18', 'ZL3b', 'far', oe='0.83', lo='0.69', hi='0.98', p='.988')
-    many('README.md:18', 'IT2a', 'far', oe='0.87', lo='0.71', hi='1.04', p='.951')
+    many('README.md:13', 'ZL3b', 'primary', oe='1.02', lo='0.93', hi='1.12', p='.354')
+    many('README.md:13', 'IT2a', 'primary', oe='1.07', lo='0.97', hi='1.17', p='.118')
+    many('README.md:14', 'ZL3b', 'lastglyph', oe='1.07', lo='0.85', hi='1.29', p='.309')
+    many('README.md:14', 'IT2a', 'lastglyph', oe='1.06', lo='0.85', hi='1.27', p='.335')
+    many('README.md:15', 'ZL3b', 'near', oe='1.17', lo='1.04', hi='1.30', p='.005')
+    many('README.md:15', 'IT2a', 'near', oe='1.17', lo='1.03', hi='1.31', p='.007')
+    many('README.md:16', 'ZL3b', 'far', oe='0.83', lo='0.69', hi='0.98', p='.988')
+    many('README.md:16', 'IT2a', 'far', oe='0.87', lo='0.71', hi='1.04', p='.951')
     many('F851', 'ZL3b', 'near', oe='1.17', p='.005')
     many('F851', 'IT2a', 'near', oe='1.17', p='.007')
     many('F851', 'ZL3b', 'far', oe='.83')
     many('F851', 'IT2a', 'far', oe='.87')
     z = got['ZL3b']
-    exact('README.md:21 ZL3b same O', '670', z['primary']['same_total'][0])
-    exact('README.md:21 ZL3b same E', '742.2', z['primary']['same_total'][1])
-    for unit, v, line in (('primary', '0.90', 21), ('near', '0.84', 21), ('far', '1.00', 21)):
+    exact('README.md:19 ZL3b same O', '670', z['primary']['same_total'][0])
+    exact('README.md:19 ZL3b same E', '742.2', z['primary']['same_total'][1])
+    for unit, v, line in (('primary', '0.90', 19), ('near', '0.84', 19), ('far', '1.00', 19)):
         o, e = z[unit]['same_total']
         exact(f'README.md:{line} ZL3b {unit} same O/E', v, o / e)
     for r in ('ZL3b', 'IT2a'):
         e = {k: v[1] for k, v in got[r]['lastglyph']['pair'].items()}
-        truth(f'README.md:22 {r} only y>o y>d have expectation', 'so', [k for k in e if e[k]] == ['y>o', 'y>d'])
-        truth(f'README.md:20 {r} near interval above 1', 'so', got[r]['near']['interval']['low']['centre'] > 1)
-        truth(f'README.md:20 {r} rest below expectation', 'so', got[r]['far']['o'] < got[r]['far']['e'])
+        truth(f'README.md:20 {r} only y>o y>d have expectation', 'so', [k for k in e if e[k]] == ['y>o', 'y>d'])
+        truth(f'README.md:18 {r} near interval above 1', 'so', got[r]['near']['interval']['low']['centre'] > 1)
+        truth(f'README.md:18 {r} rest below expectation', 'so', got[r]['far']['o'] < got[r]['far']['e'])
 
 
 report()
