@@ -6,7 +6,7 @@ ZL sign,units of the L0 text after dropping <!..> and taking the first reading o
 Interlinear {&NNN},kept as one high-code unit,removed with every other {..} comment,two E6 U rows on f49v (L.11 and L.18 'r{&192}': multi against plain); E6 F none,toggles.csv; vs_t948.csv
 Interlinear whitespace,leading blanks only dropped,all whitespace removed,none,toggles.csv
 Trailing - and =,one final character,every trailing - or = (rstrip),none,toggles.csv
-Internal . and ,,unreadable,word break outside the sign (a sign with one. letter on each side would be multi),none,toggles.csv
+Internal . and ,,unreadable,word break kept out of the sign, so `o.y` reads as two units (multi),none,toggles.csv
 Internal =,not tested (other),internal = becomes # and is unreadable,none,toggles.csv
 Unreadable test,"?, %, *, internal - ,. or empty","?, %, *, # or empty",none,toggles.csv
 Case,upper case is "other",any non a-z single unit is "other",none,checks.csv

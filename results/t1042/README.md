@@ -69,8 +69,8 @@ only that row.
 
 | Command | Exit | Time |
 |---|---:|---|
-| `bash scripts/t1042_run.sh results/t1042` | 0 | under 2 s |
-| second run into the scratchpad | 0 | under 2 s |
+| `bash scripts/t1042_run.sh results/t1042` | 0 | a few seconds |
+| second run into the scratchpad | 0 | a few seconds |
 
 The two runs are byte-identical (`cmp` on every generated file). The runner sets below-normal
 priority inside the script and uses one process.
@@ -86,5 +86,6 @@ Files: [checks.csv](checks.csv), [positions.csv](positions.csv), [witnesses.csv]
 ## Disagreements with the text
 
 None on any decision number. T948's summary lists every witness code in each edition, including
-witnesses with no column record; this recount lists only witnesses that have one. The README text
-"The first standalone shift command ran the normal gate" and the gate replay were not rerun here.
+witnesses with no column record; this recount lists only witnesses that have one. T948's gate
+(synthetic round trip, forced shift, replay) was not rerun; the recount has its own self-test and
+shift control.
