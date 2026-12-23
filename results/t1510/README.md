@@ -161,3 +161,16 @@ done
 Compare the regenerated files with the committed ones, including
 checks.csv, blind/ and review/. The timing printed to the terminal is
 excluded.
+
+## Repeat check
+
+Both full runs completed. The blind files, reviewed files and regenerated
+checks.csv were byte-identical on repeat. The comparison against the
+archive also passed for every measurement CSV. Terminal timing was
+excluded. No file outside the assigned paths changed.
+
+| Check | Cases | Expected exit | Observed exit |
+|---|---:|---:|---:|
+| Verification | 3 | 0 | 0 |
+| Mutation | 3 | 1 | 1 |
+| Archived measurement file comparisons | 10 | 0 | 0 |
