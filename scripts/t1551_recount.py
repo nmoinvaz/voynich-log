@@ -10,7 +10,7 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 
 L_MEAN, V_PREV = 60, 0.8
-CONV = dict(edge="redraw", prev="uniform", nmel_search=8, nmel_test=30, stream=20261220, nsearch=40)
+CONV = dict(edge="redraw", prev="uniform", nmel_search=8, nmel_test=30, stream=20261220, nsearch=40, greedy=0, rank="note")
 
 
 def lower_priority():
@@ -43,6 +43,8 @@ def pick_near(ecrits, r, L, edge):
     n = len(ecrits)
     if L is None:
         return r.randrange(n)
+    if edge == "expo":
+        return max(0, n - 1 - int(r.expovariate(1 / L)))
     lg = math.log(1 - 1.0 / L)
     while True:
         d = 1 + int(math.log(1 - r.random()) / lg)
@@ -123,6 +125,10 @@ def drift_misses(rw, ref):
     return out
 
 
+def drift_dist(rw, ref):
+    return abs(rw["style"] - ref["style"]) / ref["style"] + abs(rw["rise"] - ref["rise"]) + sum(abs(rw["cv"][s] - ref["cv"][s]) for s in (24, 384, 6144))
+
+
 def jr(rw):
     return dict(style=rw["style"], share=rw["share"], rise=rw["rise"], gm=rw["gm"], cv={str(k): v for k, v in rw["cv"].items()})
 
@@ -158,10 +164,12 @@ def search(out, ref, kw):
     B.N_MEL = CONV["nmel_search"]
     base = json.loads((FAB / "REGLAGES.json").read_text()); r = random.Random(CONV["stream"]); trials = []; lines = []
     for t in range(CONV["nsearch"]):
-        R = dict(base) if t == 0 else F2.varier(base, r)
+        if t == 0: R = dict(base)
+        else: R = F2.varier(min(trials, key=lambda e: (e["total"], e["dist"]))["settings"] if CONV["greedy"] and trials else base, r)
         t0 = time.time(); p, m = measure(R, 1, **kw)
         rw, line = make_row(f"trial {t}", p)
         hors, d = F2.note(m, INT["B"]); dm = drift_misses(rw, ref)
+        if CONV["rank"] == "full": d += drift_dist(rw, ref)
         trials.append(dict(t=t, settings=R, s79=hors, drift=dm, dist=round(d, 3), measures=m, row=jr(rw), total=len(hors) + len(dm)))
         lines += [line, f"<!-- trial {t}: S79 misses {len(hors)} {hors}, drift misses {dm} -->"]
         print(line, f"[{len(hors)} + {len(dm)}]", file=sys.stderr, flush=True)
