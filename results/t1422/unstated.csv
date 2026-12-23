@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_choice,effect
+transliteration file,ZL3b-n.txt (vx.py),same,none
+unit of the Voynich and Timm rows,glyph units (cth ckh cph cfh ch sh count one); languages in letters,glyph units decide; letters beside,"letters give CV 0.38/0.35 and skew +0.11/-0.01 for A/B, not the printed values"
+brace letters,deleted by the loader as it ran when logged; kept by the committed vx.py,kept,"deleted reproduces all printed values; kept gives A mean 4.15, A skew +0.27, B mean 4.62, B CV 0.35; calls unchanged"
+locus types,paragraph lines only (P),all types,"all types give A mean 4.14, CV 0.40, skew +0.27; B skew +0.10"
+<~> drawing break,"removed, so the two sides join",breaks a word,splitting changes no printed digit of mean or CV; B skew +0.111 in place of +0.113
+folio pages only,page pattern f<number><r|v> leaves out fRos,fRos kept if tagged,no printed digit changes
+uncertain space (comma),breaks a word,same,"joining gives A skew +0.52, B +0.51"
+alternative readings [a:b],first reading,same,none
+words with other marks,dropped unless a-z only,same,none
+A and B pages,header $L,same,none
+CV and skewness estimators,population moments,same,none
