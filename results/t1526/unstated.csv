@@ -1,0 +1,9 @@
+step,blind_choice,T496_choice,at,effect
+glyph tokens,"benches and benched gallows as one glyph","same (vx.glyphs)",scripts/vx.py,"none; one glyph per EVA letter would give sd .021/.027 and fail the spread rows"
+braces,"letters kept","same",scripts/t130_133.py:19,"none; deleting them also gives sd .022/.029, so the older loader is not needed"
+<~> in a line,"word break","removed as a tag, joining two words",scripts/t130_133.py:19,"3,447 words against 3,453; same glyphs, spreads and detection counts"
+null for planted draws,"20,000 relabelings of the planted pages","one null from the unplanted pages for every draw",scripts/t496_hands_in_B.py:85,"detection counts unchanged; frequency p < .01 at 10% is 1 against 2"
+draw and plant seeds,"own string seeds, plant seed per strength","Random(496000+d) for pages, Random(49600+d) for every strength",scripts/t496_hands_in_B.py:90-92,"the main difference from the first counts: 0/0/0/1/3/16 becomes 0/0/0/0/0/15"
+null random numbers,"Python random","numpy default_rng(496), not rebuilt with the standard library",scripts/t496_hands_in_B.py:85,"20% reads 15 against 13; draws 0 and 10 sit at p near .005 (tail.json)"
+page spread,"sample sd","sample sd by the logged digits; no script writes page_sd.log",results/t496/page_sd.log,"none; the population sd rounds to the same digits"
+median p,"mean of the two middle draws","upper middle draw",scripts/t496_hands_in_B.py:98,"median fields only"

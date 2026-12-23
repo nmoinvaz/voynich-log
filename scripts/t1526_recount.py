@@ -18,7 +18,7 @@ BENCHED = re.compile("cth|ckh|cph|cfh|ch|sh|[a-z]")
 LETTERS = re.compile("[a-z]")
 
 
-def read_pages(path, keep_braces):
+def read_pages(path, keep_braces, split_tilde=True):
     data = Path(path).read_bytes()
     if hashlib.sha256(data).hexdigest() != SHA:
         raise SystemExit("unexpected transcription file")
@@ -32,7 +32,9 @@ def read_pages(path, keep_braces):
         locus = re.match(r"<(f\w+)\.\w+,[^>]*?(\w)\w>\s+(.*)", line)
         if not locus or locus.group(2) != "P":
             continue
-        text = locus.group(3).replace("<->", ".").replace("<~>", ".")
+        text = locus.group(3).replace("<->", ".")
+        if split_tilde:
+            text = text.replace("<~>", ".")
         text = re.sub(r"<[^>]*>", "", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
         text = re.sub(r"\{([^}]*)\}", r"\1" if keep_braces else "", text)
@@ -125,11 +127,11 @@ class Scorer:
         return freq, bigram
 
 
-def p_values(scorer, y, relabelings):
+def p_values(scorer, y, relabelings, null_scorer):
     observed = scorer.stats(y)
     hits = [0, 0]
     for other in relabelings:
-        null = scorer.stats(other)
+        null = null_scorer.stats(other)
         for k in (0, 1):
             hits[k] += null[k] >= observed[k] - 1e-12
     return [(1 + h) / (len(relabelings) + 1) for h in hits]
@@ -145,11 +147,14 @@ def main():
     parser.add_argument("ivtff")
     parser.add_argument("--braces", choices=("keep", "delete"), default="keep")
     parser.add_argument("--glyphs", choices=("benched", "letters"), default="benched")
+    parser.add_argument("--reviewed", nargs="*", choices=("tilde", "null", "seeds"),
+                        help="take T496's choice for these steps, or for all three if none is named")
     parser.add_argument("--draws", type=int, default=DRAWS)
     parser.add_argument("--strengths", type=float, nargs="+", default=STRENGTHS)
     args = parser.parse_args()
+    steps = set() if args.reviewed is None else set(args.reviewed or ("tilde", "null", "seeds"))
 
-    pages = read_pages(args.ivtff, args.braces == "keep")
+    pages = read_pages(args.ivtff, args.braces == "keep", "tilde" not in steps)
     names, hands, quires, words = design(pages)
     pattern = BENCHED if args.glyphs == "benched" else LETTERS
     glyph_pages = [[pattern.findall(w) for w in page] for page in words]
@@ -175,18 +180,25 @@ def main():
 
     rng = random.Random("t1526 null")
     relabelings = [sorted(rng.sample(range(n), ny)) for _ in range(RELABELINGS)]
-    groups = [sorted(random.Random(f"t1526 group {d}").sample(range(n), ny))
+    # rows are scored in `order`; planting always walks the pages in file order
+    order = sorted(range(n), key=names.__getitem__) if "seeds" in steps else list(range(n))
+    groups = [sorted(random.Random(496000 + d if "seeds" in steps else f"t1526 group {d}")
+                     .sample(range(n), ny))
               for d in range(args.draws)]
+    base_scorer = Scorer([base[i] for i in order])
+    median = statistics.median_high if steps else statistics.median
     out["control"] = []
     for share in args.strengths:
         p_freq, p_bigram = [], []
         for d, y in enumerate(groups):
-            changed = random.Random(f"t1526 plant {d} {share}")
+            changed = random.Random(49600 + d if "seeds" in steps else f"t1526 plant {d} {share}")
             rows = list(base)
             if share:
-                for i in y:
+                for i in sorted(order[k] for k in y):
                     rows[i] = features(plant(glyph_pages[i], share, changed))
-            freq, bigram = p_values(Scorer(rows), y, relabelings)
+            scorer = Scorer([rows[i] for i in order])
+            freq, bigram = p_values(scorer, y, relabelings,
+                                    base_scorer if "null" in steps else scorer)
             p_freq.append(freq)
             p_bigram.append(bigram)
         low = [min(pair) for pair in zip(p_freq, p_bigram)]
@@ -196,8 +208,8 @@ def main():
             "freq_p01": sum(p < 0.01 for p in p_freq),
             "bigram_p01": sum(p < 0.01 for p in p_bigram),
             "below_05": sum(p < 0.05 for p in low),
-            "median_p_freq": statistics.median(p_freq),
-            "median_p_bigram": statistics.median(p_bigram),
+            "median_p_freq": median(p_freq),
+            "median_p_bigram": median(p_bigram),
             "p_freq": p_freq,
             "p_bigram": p_bigram,
         })
