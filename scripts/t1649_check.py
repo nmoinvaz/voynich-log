@@ -160,7 +160,8 @@ def main():
         pvalue(f"{name} e-o p", p, r["hits"], f"{README}:{line}")
 
     for name in res:
-        singles = res[name]["one_page_strata"]
+        # T1632's reader takes $H=@ as missing
+        singles = [s.replace("@", "?") for s in res[name]["one_page_strata"]]
         claim(f"{name} one-page strata", "S B ?; T A 1; T B 5", "; ".join(singles),
               singles == ["S B ?", "T A 1", "T B 5"], f"{README}:91")
     shared = {f: [p for p in headers[f] if p != "f116v"] for f in "ILHQ"}

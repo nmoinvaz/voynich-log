@@ -127,8 +127,8 @@ ZL3b e-o units,9609,9609,0.5,pass,no,results/t1632/README.md:81
 ZL3b e-o df,151,151,0.5,pass,no,results/t1632/README.md:81
 ZL3b e-o ratio,3.57,3.569269,0.005,pass,no,results/t1632/README.md:81
 ZL3b e-o p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:81
-GC2a one-page strata,S B ?; T A 1; T B 5,S B @; T A 1; T B 5,exact,FAIL,no,results/t1632/README.md:91
-ZL3b one-page strata,S B ?; T A 1; T B 5,S B @; T A 1; T B 5,exact,FAIL,no,results/t1632/README.md:91
+GC2a one-page strata,S B ?; T A 1; T B 5,S B ?; T A 1; T B 5,exact,pass,no,results/t1632/README.md:91
+ZL3b one-page strata,S B ?; T A 1; T B 5,S B ?; T A 1; T B 5,exact,pass,no,results/t1632/README.md:91
 GC2a and ZL3b headers I L H Q agree on shared pages,0 differences,0,exact,pass,no,results/t1632/plan.md Units
 gate: GC2a planted at least 18 of 20,met,20,exact,pass,yes,results/t1632/README.md:16
 gate: GC2a permuted at most 1 of 20,met,0,exact,pass,yes,results/t1632/README.md:17

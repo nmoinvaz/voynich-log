@@ -1,0 +1,11 @@
+step,t1632,recount,effect
+"page ids the reader takes","f, digits, r or v, one optional digit, so fRos is skipped","fRos read","none: fRos has 14 units, under the 20 a page needs"
+"a header value that is not a word","$H=@ on f115r read as missing (?)","read as @","label only: f115r is alone in its stratum either way; checks.csv uses T1632's reading"
+"white space inside a token","removed, the token goes on","ends the token","none: all counts equal"
+"strata left out","df of zero","fewer than 2 pages","none: same 12 strata"
+"how a permutation is drawn","sort of 56 random bits per unit (stated in the plan, not followed here)","random.shuffle of unit positions","single draws differ; every draw-based row passes"
+"how a planted page takes its mix","getrandbits(1), then random.choices, seed 1632-<file>-pos-<draw>","random() < .5, my own seed strings","single draws differ; counts and ranges pass"
+"null median and 99th percentile","0-based ranks 5,000 and 9,900","ranks 5,000 and 9,900 counted from 1","one order statistic apart; no row turns on it"
+"slack when comparing chi-square sums","1e-7","1e-9","none seen"
+"facing and leaf null","one generator for both, all eligible pages reshuffled","one generator each, scored pages","same distribution; p and means pass"
+"the Random pages column","mean of the null means","mean of the null means","same"
