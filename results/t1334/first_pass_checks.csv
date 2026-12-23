@@ -1,0 +1,10 @@
+name,T402,recount,tolerance,deciding,pass,tolerance_3se,pass_3se
+end_lock ZL A,0.777,0.76554,0.01721,yes,pass,0.00886,FAIL
+end_lock ZL B,0.807,0.80050,0.01703,yes,pass,0.00877,pass
+end_lock IT A,0.770,0.76352,0.01673,yes,pass,0.00861,pass
+end_lock IT B,0.808,0.79948,0.01741,yes,pass,0.00897,pass
+"V = lower of ZL A, ZL B",0.777,0.76554,0.01721,yes,pass,0.00886,FAIL
+exact_mean ZL A,0.777,0.76633,,no,,,
+exact_mean ZL B,0.807,0.80602,,no,,,
+exact_mean IT A,0.770,0.76552,,no,,,
+exact_mean IT B,0.808,0.80667,,no,,,
