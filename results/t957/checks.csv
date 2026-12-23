@@ -1,0 +1,105 @@
+convention,check,cell,stat,t942,recount,tolerance,pass,failing_case
+rev,C1 eligible lines,IT2a-A,first,1515,1515,exact,True,
+rev,C2 E,IT2a-A,first,+.0430,+.0430,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",IT2a-A,first,.0084,0.0083,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),IT2a-A,first,.0084,0.0083,within 10%,True,
+rev,C1 eligible lines,IT2a-A,last,1515,1515,exact,True,
+rev,C2 E,IT2a-A,last,+.0771,+.0771,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",IT2a-A,last,.0082,0.0083,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),IT2a-A,last,.0082,0.0083,within 10%,True,
+rev,C1 eligible lines,IT2a-B,first,2437,2437,exact,True,
+rev,C2 E,IT2a-B,first,+.0683,+.0683,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",IT2a-B,first,.0060,0.0060,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),IT2a-B,first,.0060,0.0058,within 10%,True,
+rev,C1 eligible lines,IT2a-B,last,2437,2437,exact,True,
+rev,C2 E,IT2a-B,last,+.1062,+.1062,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",IT2a-B,last,.0061,0.0060,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),IT2a-B,last,.0061,0.0061,within 10%,True,
+rev,C1 eligible lines,ZL3b-A,first,1514,1514,exact,True,
+rev,C2 E,ZL3b-A,first,+.0354,+.0354,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",ZL3b-A,first,.0081,0.0082,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),ZL3b-A,first,.0081,0.0079,within 10%,True,
+rev,C1 eligible lines,ZL3b-A,last,1514,1514,exact,True,
+rev,C2 E,ZL3b-A,last,+.0802,+.0802,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",ZL3b-A,last,.0080,0.0082,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),ZL3b-A,last,.0080,0.0083,within 10%,True,
+rev,C1 eligible lines,ZL3b-B,first,2439,2439,exact,True,
+rev,C2 E,ZL3b-B,first,+.0685,+.0685,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",ZL3b-B,first,.0059,0.0059,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),ZL3b-B,first,.0059,0.0059,within 10%,True,
+rev,C1 eligible lines,ZL3b-B,last,2439,2439,exact,True,
+rev,C2 E,ZL3b-B,last,+.1125,+.1125,4 decimals,True,
+rev,"C3 null sd (within-page, exact)",ZL3b-B,last,.0060,0.0059,within 10%,True,
+rev,C3b null sd (1000 within-page shuffles),ZL3b-B,last,.0060,0.0059,within 10%,True,
+rev,C1b reader.csv tokens,IT2a-A,,11081,11081,exact,True,
+rev,C1b reader.csv lines,IT2a-A,,1557,1557,exact,True,
+rev,C1b reader.csv lines_3plus,IT2a-A,,1515,1515,exact,True,
+rev,C1b reader.csv pages,IT2a-A,,114,114,exact,True,
+rev,C1b reader.csv hapax_token_share,IT2a-A,,0.204,0.204,3 decimals,True,
+rev,C1b reader.csv tokens,IT2a-B,,22797,22797,exact,True,
+rev,C1b reader.csv lines,IT2a-B,,2466,2466,exact,True,
+rev,C1b reader.csv lines_3plus,IT2a-B,,2437,2437,exact,True,
+rev,C1b reader.csv pages,IT2a-B,,82,82,exact,True,
+rev,C1b reader.csv hapax_token_share,IT2a-B,,0.142,0.142,3 decimals,True,
+rev,C1b reader.csv tokens,ZL3b-A,,11194,11194,exact,True,
+rev,C1b reader.csv lines,ZL3b-A,,1557,1557,exact,True,
+rev,C1b reader.csv lines_3plus,ZL3b-A,,1514,1514,exact,True,
+rev,C1b reader.csv pages,ZL3b-A,,114,114,exact,True,
+rev,C1b reader.csv hapax_token_share,ZL3b-A,,0.196,0.196,3 decimals,True,
+rev,C1b reader.csv tokens,ZL3b-B,,23002,23002,exact,True,
+rev,C1b reader.csv lines,ZL3b-B,,2466,2466,exact,True,
+rev,C1b reader.csv lines_3plus,ZL3b-B,,2439,2439,exact,True,
+rev,C1b reader.csv pages,ZL3b-B,,82,82,exact,True,
+rev,C1b reader.csv hapax_token_share,ZL3b-B,,0.140,0.140,3 decimals,True,
+guess,C1 eligible lines,IT2a-A,first,1515,1516,exact,False,results/t942/README.md:17
+guess,C2 E,IT2a-A,first,+.0430,+.0464,4 decimals,False,results/t942/README.md:17
+guess,"C3 null sd (within-page, exact)",IT2a-A,first,.0084,0.0084,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),IT2a-A,first,.0084,0.0085,within 10%,True,
+guess,C1 eligible lines,IT2a-A,last,1515,1516,exact,False,results/t942/README.md:18
+guess,C2 E,IT2a-A,last,+.0771,+.0761,4 decimals,False,results/t942/README.md:18
+guess,"C3 null sd (within-page, exact)",IT2a-A,last,.0082,0.0084,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),IT2a-A,last,.0082,0.0080,within 10%,True,
+guess,C1 eligible lines,IT2a-B,first,2437,2437,exact,True,
+guess,C2 E,IT2a-B,first,+.0683,+.0693,4 decimals,False,results/t942/README.md:13
+guess,"C3 null sd (within-page, exact)",IT2a-B,first,.0060,0.0060,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),IT2a-B,first,.0060,0.0062,within 10%,True,
+guess,C1 eligible lines,IT2a-B,last,2437,2437,exact,True,
+guess,C2 E,IT2a-B,last,+.1062,+.1055,4 decimals,False,results/t942/README.md:14
+guess,"C3 null sd (within-page, exact)",IT2a-B,last,.0061,0.0060,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),IT2a-B,last,.0061,0.0059,within 10%,True,
+guess,C1 eligible lines,ZL3b-A,first,1514,1515,exact,False,results/t942/README.md:19
+guess,C2 E,ZL3b-A,first,+.0354,+.0428,4 decimals,False,results/t942/README.md:19
+guess,"C3 null sd (within-page, exact)",ZL3b-A,first,.0081,0.0083,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),ZL3b-A,first,.0081,0.0081,within 10%,True,
+guess,C1 eligible lines,ZL3b-A,last,1514,1515,exact,False,results/t942/README.md:20
+guess,C2 E,ZL3b-A,last,+.0802,+.0800,4 decimals,False,results/t942/README.md:20
+guess,"C3 null sd (within-page, exact)",ZL3b-A,last,.0080,0.0083,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),ZL3b-A,last,.0080,0.0081,within 10%,True,
+guess,C1 eligible lines,ZL3b-B,first,2439,2449,exact,False,results/t942/README.md:15
+guess,C2 E,ZL3b-B,first,+.0685,+.0718,4 decimals,False,results/t942/README.md:15
+guess,"C3 null sd (within-page, exact)",ZL3b-B,first,.0059,0.0060,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),ZL3b-B,first,.0059,0.0063,within 10%,True,
+guess,C1 eligible lines,ZL3b-B,last,2439,2449,exact,False,results/t942/README.md:16
+guess,C2 E,ZL3b-B,last,+.1125,+.1166,4 decimals,False,results/t942/README.md:16
+guess,"C3 null sd (within-page, exact)",ZL3b-B,last,.0060,0.0060,within 10%,True,
+guess,C3b null sd (1000 within-page shuffles),ZL3b-B,last,.0060,0.0060,within 10%,True,
+guess,C1b reader.csv tokens,IT2a-A,,11081,11133,exact,False,results/t942/reader.csv:2
+guess,C1b reader.csv lines,IT2a-A,,1557,1557,exact,True,
+guess,C1b reader.csv lines_3plus,IT2a-A,,1515,1516,exact,False,results/t942/reader.csv:2
+guess,C1b reader.csv pages,IT2a-A,,114,114,exact,True,
+guess,C1b reader.csv hapax_token_share,IT2a-A,,0.204,0.207,3 decimals,False,results/t942/reader.csv:2
+guess,C1b reader.csv tokens,IT2a-B,,22797,22823,exact,False,results/t942/reader.csv:3
+guess,C1b reader.csv lines,IT2a-B,,2466,2466,exact,True,
+guess,C1b reader.csv lines_3plus,IT2a-B,,2437,2437,exact,True,
+guess,C1b reader.csv pages,IT2a-B,,82,82,exact,True,
+guess,C1b reader.csv hapax_token_share,IT2a-B,,0.142,0.143,3 decimals,False,results/t942/reader.csv:3
+guess,C1b reader.csv tokens,ZL3b-A,,11194,11337,exact,False,results/t942/reader.csv:4
+guess,C1b reader.csv lines,ZL3b-A,,1557,1557,exact,True,
+guess,C1b reader.csv lines_3plus,ZL3b-A,,1514,1515,exact,False,results/t942/reader.csv:4
+guess,C1b reader.csv pages,ZL3b-A,,114,114,exact,True,
+guess,C1b reader.csv hapax_token_share,ZL3b-A,,0.196,0.206,3 decimals,False,results/t942/reader.csv:4
+guess,C1b reader.csv tokens,ZL3b-B,,23002,23188,exact,False,results/t942/reader.csv:5
+guess,C1b reader.csv lines,ZL3b-B,,2466,2478,exact,False,results/t942/reader.csv:5
+guess,C1b reader.csv lines_3plus,ZL3b-B,,2439,2449,exact,False,results/t942/reader.csv:5
+guess,C1b reader.csv pages,ZL3b-B,,82,83,exact,False,results/t942/reader.csv:5
+guess,C1b reader.csv hapax_token_share,ZL3b-B,,0.140,0.145,3 decimals,False,results/t942/reader.csv:5

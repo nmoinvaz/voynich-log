@@ -1,0 +1,14 @@
+step,file:line,text
+<-> and <~> are word spaces,IT2a-n.txt:35,<%>kchsy.chadaiin.ol<->oltchey.char.cfhar.am
+<-> and <~> are word spaces,ZL3b-n.txt:66,"<%>kchsy.chydaiin.ol<->o,l,tchey.char.cfhar,am"
+[a:b] reads as a,ZL3b-n.txt:24,<%>fachys.ykal.ar.ataiin.shol.shory.[cth:oto]res.y.kor.shold
+apostrophe word is dropped,ZL3b-n.txt:31,<%><!@252;>odar.{c'y}.shol.cphoy.oydar.sh.s.cfhoaiin.shodary
+comma is a word space,ZL3b-n.txt:25,"sory.ckhar.or,y.kair.chtaiin.shar.ase.cthar.cthar,dan"
+line with no [a-z]+ word is not a line,ZL3b-n.txt:5157,y{c'th}y
+page id outside f<num><r|v><digit> (fRos) is skipped,ZL3b-n.txt:5307,"<!7:5><%>kechy.qolchedar,ar"
+word with ? is dropped,IT2a-n.txt:9,ooiin.oteey.oteos.roloty.cth?ar.daiin.otaiin.or.okan
+word with ? is dropped,ZL3b-n.txt:39,dain.oiin.chol.odaiin.chodain.chdy.ok[a:o]in.d?n.cthy.kod
+word with @NNN; is dropped,ZL3b-n.txt:44,dchar.shcthaiin.okaiir.chey.@192;chy.@130;tol.cthols.dlo{ct}
+words outside [a-z]+ are dropped (line leaves the 3+ set),IT2a-n.txt:173,qokche?.ychear.kchdy
+words outside [a-z]+ are dropped (line leaves the 3+ set),ZL3b-n.txt:6029,shodam.okcheody.cthoctho'l
+{x} reads as x,ZL3b-n.txt:31,<%><!@252;>odar.{c'y}.shol.cphoy.oydar.sh.s.cfhoaiin.shodary
