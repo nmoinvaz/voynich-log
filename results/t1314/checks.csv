@@ -1,0 +1,28 @@
+name,T225,recount,tolerance,pass,deciding,replay_seeds_0_2,where
+pairs A,9034,9034,0,pass,yes,,results/t225.md:10
+A a0b0,+0.079,+0.085244,0.010455,pass,yes,+0.078673,results/t225.md:10 findings.csv:224
+A a0b1,+0.106,+0.108275,0.015637,pass,no,+0.105985,results/t225.md:10
+A a0b2,+0.117,+0.108520,0.022005,pass,no,+0.116635,results/t225.md:10
+A a1b0,+0.118,+0.120787,0.018362,pass,yes,+0.118169,results/t225.md:10 findings.csv:224
+A a1b1,+0.141,+0.138016,0.021991,pass,yes,+0.141101,results/t225.md:10 findings.csv:224
+A a1b2,+0.133,+0.123127,0.022482,pass,no,+0.133148,results/t225.md:10
+A a2b0,+0.119,+0.118580,0.020763,pass,no,+0.119416,results/t225.md:10
+A a2b1,+0.142,+0.134310,0.021805,pass,yes,+0.142428,results/t225.md:10 findings.csv:224
+A a2b2,+0.076,+0.075263,0.018122,pass,no,+0.075519,results/t225.md:10
+best cell A,a2b1,a1b1,a2b1|a1b1,pass,yes,a2b1,results/t225.md:10 findings.csv:224
+pairs B,19539,19539,0,pass,yes,,results/t225.md:11
+B a0b0,+0.186,+0.184719,0.008403,pass,yes,+0.185909,results/t225.md:11 findings.csv:224
+B a0b1,+0.208,+0.205964,0.010381,pass,yes,+0.207965,results/t225.md:11 findings.csv:224
+B a0b2,+0.210,+0.209877,0.013796,pass,no,+0.210148,results/t225.md:11
+B a1b0,+0.235,+0.235641,0.011528,pass,yes,+0.235260,results/t225.md:11 findings.csv:224
+B a1b1,+0.239,+0.239240,0.013471,pass,yes,+0.239279,results/t225.md:11 findings.csv:224
+B a1b2,+0.181,+0.181206,0.014217,pass,no,+0.180652,results/t225.md:11
+B a2b0,+0.174,+0.175697,0.013169,pass,no,+0.173719,results/t225.md:11
+B a2b1,+0.154,+0.156795,0.013345,pass,no,+0.154354,results/t225.md:11
+B a2b2,+0.090,+0.088793,0.011784,pass,no,+0.090208,results/t225.md:11
+best cell B,a1b1,a1b1,a1b1,pass,yes,a1b1,results/t225.md:11 findings.csv:224
+B a1b1 minus a1b0 (caveat: within 0.004),0.004,0.003599,0.004,pass,no,,findings.csv:224
+model 4 best a1b0,+0.402,,,out of scope,no,,findings.csv:224
+model 4 a0b0,+0.188,,,out of scope,no,,findings.csv:224
+Latin best a0b0,+0.353,,,out of scope,no,,findings.csv:224
+Timm best a0b0,+0.058,,,out of scope,no,,findings.csv:224

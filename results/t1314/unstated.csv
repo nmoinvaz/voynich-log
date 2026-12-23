@@ -1,0 +1,23 @@
+step,plan_guess,reviewed_convention,where,alternative,section,pairs_change,largest_excess_change,best_cell,deciding_cells_out
+loci,paragraph loci,paragraph loci,scripts/t130_133.py:15,all_loci,A,17,-0.0024,a1b1,
+loci,paragraph loci,paragraph loci,scripts/t130_133.py:15,all_loci,B,186,-0.0033,a1b1,
+pages,every page with $L,"folio pages only, so fRos ($L=B) is left out",scripts/t130_133.py:13,fros_included,A,0,+0.0012,a1b1,
+pages,every page with $L,"folio pages only, so fRos ($L=B) is left out",scripts/t130_133.py:13,fros_included,B,24,-0.0017,a1b1,
+unreadable words,form no pair and break adjacency,"dropped, and the words on both sides are paired",scripts/t130_133.py:20,unread_breaks,A,-75,+0.0031,a1b1,
+unreadable words,form no pair and break adjacency,"dropped, and the words on both sides are paired",scripts/t130_133.py:20,unread_breaks,B,-81,+0.0032,a1b1,
+unreadable words,form no pair and break adjacency,"dropped, and the words on both sides are paired",scripts/t130_133.py:20,unread_kept,A,146,+0.0050,a1b1,
+unreadable words,form no pair and break adjacency,"dropped, and the words on both sides are paired",scripts/t130_133.py:20,unread_kept,B,147,+0.0037,a1b1,
+comma,splits words,splits words,scripts/t130_133.py:19,comma_joins,A,-680,-0.0276,a1b1,a0b0
+comma,splits words,splits words,scripts/t130_133.py:19,comma_joins,B,-1471,-0.0530,a1b1,a0b0 a0b1 a1b0 a1b1
+<->,splits words,splits words,scripts/t130_133.py:17,gap_joins,A,-454,-0.0205,a1b1,a2b1
+<->,splits words,splits words,scripts/t130_133.py:17,gap_joins,B,-191,-0.0070,a1b1,
+glyph units,cth ckh cph cfh ch sh are one glyph,the same,scripts/song_check.py:22,raw_eva,A,112,+0.0338,a1b2,
+glyph units,cth ckh cph cfh ch sh are one glyph,the same,scripts/song_check.py:22,raw_eva,B,110,+0.0612,a1b1,
+near copy,edit distance 0 or 1 in glyphs,the same,scripts/anomaly_map.py:20 scripts/t225_grid.py:19,near_identical,A,508,+0.0359,a1b1,a0b0 a1b0 a1b1
+near copy,edit distance 0 or 1 in glyphs,the same,scripts/anomaly_map.py:20 scripts/t225_grid.py:19,near_identical,B,803,+0.0133,a1b1,
+near copy,edit distance 0 or 1 in glyphs,the same,scripts/anomaly_map.py:20 scripts/t225_grid.py:19,near_two,A,-1252,-0.0407,a1b0,a0b0 a1b0 a2b1
+near copy,edit distance 0 or 1 in glyphs,the same,scripts/anomaly_map.py:20 scripts/t225_grid.py:19,near_two,B,-1909,+0.0400,a1b0,a0b0 a0b1 a1b0 a1b1
+null,"1000 shuffles of second members, seed 1314","3 shuffles of second members, seeds 0 1 2",scripts/mx.py:213 scripts/t225_grid.py:20,shuffle_page,A,0,-0.2415,a2b1,a0b0 a1b0 a1b1 a2b1
+null,"1000 shuffles of second members, seed 1314","3 shuffles of second members, seeds 0 1 2",scripts/mx.py:213 scripts/t225_grid.py:20,shuffle_page,B,0,-0.3347,a1b2,a0b0 a0b1 a1b0 a1b1
+null,"1000 shuffles of second members, seed 1314","3 shuffles of second members, seeds 0 1 2",scripts/mx.py:213 scripts/t225_grid.py:20,shuffle_line,A,0,-0.2472,a2b1,a0b0 a1b0 a1b1 a2b1
+null,"1000 shuffles of second members, seed 1314","3 shuffles of second members, seeds 0 1 2",scripts/mx.py:213 scripts/t225_grid.py:20,shuffle_line,B,0,-0.3657,a1b2,a0b0 a0b1 a1b0 a1b1
