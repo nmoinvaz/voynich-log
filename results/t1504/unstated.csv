@@ -1,0 +1,10 @@
+step,reviewed code convention,effect
+pages read,"locus regex f<number><r|v><digit>, so the rosettes page is skipped","kept: label tokens 1103 not 964, pool 32314 not 32280, label o tokens 604 not 513, one-offs 368 not 323"
+<~> mark,"removed with other tags, so the words on each side join","split instead: pool 32286 not 32280, running o-words 6864 not 6862"
+braces,letters kept (t464_lib.clean),"deleted: 969 label tokens, pool 32365, 516 and 322; 60% plant infeasible in 2 of 20 trials"
+herbal first lines,first word of each herbal page is moved behind the rest of its line in the running-text order,"set sizes unchanged; seeded samples differ, so counts move within draw noise"
+glyphs,"cth ckh cph cfh ch sh are one glyph, else one letter (vx.glyphs)",none: the blind pass used the same
+seeds,null samples 627; trial i 6270+i with null draws Random(seed+500000); halves 6271; calibration draws 6272 carried into the one-off calibration; one-off samples 6273,"exact reproduction with them; own seeds give other counts, all within tolerance; trial seeds 6271-6273 reuse the calibration seeds"
+running-text halves,o-word tokens reshuffled and split again for each of the 1000 checks,"one fixed split instead (20 seeds, exploratory): 1 to 202 of 1000; only 5 of 20 inside 2-8%"
+plant,round(share x 964) of the eligible tokens; found uses the pool minus the unplanted sample; one-offs counted on the planted sample,none: the blind pass used the same
+infeasible share,any one of 20 trials short of eligible words fails the share,65% is short in 16 of 20 trials (own seeds 17)
