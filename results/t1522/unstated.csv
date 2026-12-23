@@ -1,0 +1,18 @@
+step,convention,effect_of_other_choice
+transliteration,ZL3b,not tried
+pages,f<n>r/v only (fRos skipped),"B within +26, across +7 by paragraph, +10 by page"
+loci,"every P type, titles included",not tried
+brace letters,deleted (logged loader),"keeping: within A -38, B -42"
+alternate readings,first of [a:b],not tried
+<->,splits words,not tried
+<~> and other tags,removed (halves join),splitting <~>: B within +6
+words,"split at . and , ; a-z only",not tried
+lines with no word,dropped,blocking: no change
+Voynich glyph,"cth ckh cph cfh ch sh, else one letter",letters: A within 0.102 not 0.113
+language text,"first 30,000 words, NFC, lowercase, letter and mark runs",not tried
+language glyph,one code point,not tried
+language paragraphs,30 lines of 8 words,fitted to the counts in the blind pass
+within sample,"random.Random(1), size of the across set",covered by 200 seeds
+shuffle null,"5 shuffles, seeds 0-4, second glyphs among the same pairs",covered by 200 seeds
+mutual information,plug-in bits,not tried
+kept share,ratio of the two excesses,not tried
