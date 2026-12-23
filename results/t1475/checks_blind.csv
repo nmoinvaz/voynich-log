@@ -1,0 +1,90 @@
+name,T412c,recount,tolerance,deciding,pass
+ZL AB pairs PP,23796,24072,exact,yes,fail
+ZL AB D PP,.057,0.05728,0.00193,yes,pass
+ZL AB z PP,10.9,10.72327,1.98485,yes,pass
+ZL AB pairs BP,5018,5083,exact,yes,fail
+ZL AB D BP,.044,0.04297,0.00360,yes,pass
+ZL AB z BP,3.4,3.65197,0.75056,yes,pass
+ZL AB pairs BB,370,380,exact,no,fail
+ZL AB D BB,.064,0.06917,0.01109,no,pass
+ZL AB z BB,1.6,1.76638,0.45478,no,pass
+ZL AB ratio,0.78,0.75012,0.06233,yes,pass
+ZL A pairs PP,4570,4648,exact,yes,fail
+ZL A D PP,.070,0.07118,0.00366,yes,pass
+ZL A z PP,5.9,6.09623,1.16949,yes,pass
+ZL A pairs BP,1834,1878,exact,yes,fail
+ZL A D BP,.031,0.03032,0.00567,yes,pass
+ZL A z BP,1.5,1.52826,0.42248,yes,pass
+ZL A pairs BB,228,236,exact,no,fail
+ZL A D BB,.028,0.02945,0.01261,no,pass
+ZL A z BB,0.6,0.63329,0.32719,no,pass
+ZL A ratio,0.44,0.42593,0.08007,yes,pass
+ZL B pairs PP,19226,19424,exact,yes,fail
+ZL B D PP,.054,0.05453,0.00203,yes,pass
+ZL B z PP,9.1,9.48784,1.76599,yes,pass
+ZL B pairs BP,3184,3205,exact,yes,fail
+ZL B D BP,.053,0.05006,0.00448,yes,pass
+ZL B z BP,3.4,3.34292,0.69931,yes,pass
+ZL B pairs BB,142,144,exact,no,fail
+ZL B D BB,.141,0.13216,0.02039,no,pass
+ZL B z BB,2.0,1.90327,0.47417,no,pass
+ZL B ratio,0.97,0.91805,0.08239,yes,pass
+IT AB pairs PP,23917,23983,exact,yes,fail
+IT AB D PP,.056,0.05641,0.00191,yes,pass
+IT AB z PP,11.0,10.66077,1.97376,yes,pass
+IT AB pairs BP,5115,5140,exact,yes,fail
+IT AB D BP,.047,0.04781,0.00374,yes,pass
+IT AB z BP,3.9,3.91641,0.79487,yes,pass
+IT AB pairs BB,389,390,exact,no,fail
+IT AB D BB,.084,0.08407,0.01040,no,pass
+IT AB z BB,2.1,2.32780,0.53723,no,pass
+IT AB ratio,0.84,0.84758,0.06618,yes,pass
+IT A pairs PP,4525,4561,exact,yes,fail
+IT A D PP,.068,0.07067,0.00362,yes,pass
+IT A z PP,5.6,6.14209,1.17748,yes,pass
+IT A pairs BP,1870,1893,exact,yes,fail
+IT A D BP,.025,0.02725,0.00554,yes,pass
+IT A z BP,1.3,1.40466,0.40656,yes,pass
+IT A pairs BB,243,244,exact,no,fail
+IT A D BB,.044,0.05065,0.01209,no,pass
+IT A z BB,1.0,1.16166,0.37739,no,pass
+IT A ratio,0.37,0.38559,0.07834,yes,pass
+IT B pairs PP,19392,19422,exact,yes,fail
+IT B D PP,.054,0.05251,0.00210,yes,pass
+IT B z PP,8.9,8.73481,1.63288,yes,pass
+IT B pairs BP,3245,3247,exact,yes,fail
+IT B D BP,.060,0.05879,0.00450,yes,pass
+IT B z BP,3.9,3.93255,0.79758,yes,pass
+IT B pairs BB,146,146,exact,no,pass
+IT B D BB,.151,0.15675,0.02044,no,pass
+IT B z BB,2.2,2.30026,0.53303,no,pass
+IT B ratio,1.13,1.11943,0.08853,yes,pass
+ZL pseudo median z,4.3,4.47230,1.10541,yes,pass
+ZL pseudo median ratio,0.90,0.96267,0.23838,yes,pass
+ZL shuffled median z,0.6,0.98728,1.19423,yes,pass
+ZL pseudo share z>=3,0.96,0.90000,0.24500,yes,pass
+ZL shuffled share |z|<3,0.98,0.98000,0.11700,yes,pass
+ZL control,pass,pass,exact,yes,pass
+ZL call,same letter,same letter,exact,yes,pass
+IT pseudo median z,4.1,3.95955,1.12881,yes,pass
+IT pseudo median ratio,0.87,0.90558,0.26883,yes,pass
+IT shuffled median z,0.2,0.89163,0.97741,yes,pass
+IT pseudo share z>=3,0.92,0.88000,0.26497,yes,pass
+IT shuffled share |z|<3,1.00,1.00000,0.08382,yes,pass
+IT control,pass,pass,exact,yes,pass
+IT call,same letter,same letter,exact,yes,pass
+verdict,same letter,same letter,exact,yes,pass
+F445 ZL AB ratio,0.78,0.75012,0.06233,yes,pass
+F445 IT AB ratio,0.84,0.84758,0.06618,yes,pass
+F445 ZL AB z BP,3.4,3.65197,0.75056,yes,pass
+F445 IT AB z BP,3.9,3.91641,0.79487,yes,pass
+F445 ZL B ratio,0.97,0.91805,0.08239,yes,pass
+F445 IT B ratio,1.13,1.11943,0.08853,yes,pass
+F445 ZL A ratio,0.44,0.42593,0.08007,yes,pass
+F445 IT A ratio,0.37,0.38559,0.07834,yes,pass
+F445 ZL A z BP,1.5,1.52826,0.42248,yes,pass
+F445 IT A z BP,1.3,1.40466,0.40656,yes,pass
+F445 ZL pseudo share,0.96,0.90000,0.24500,yes,pass
+F445 IT pseudo share,0.92,0.88000,0.26497,yes,pass
+F445 ZL shuffled share,0.98,0.98000,0.11700,yes,pass
+F445 IT shuffled share,1.00,1.00000,0.08382,yes,pass
