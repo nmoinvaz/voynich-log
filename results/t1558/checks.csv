@@ -1,0 +1,89 @@
+name,source,t596,recount,tolerance,abs_diff,pass,decides
+unplanted split one-offs,findings.csv:670,1330,1330,exact,,pass,yes
+unplanted S,findings.csv:670 results/t596/t596.md:13,0.22,0.219989,0.0045452,1.1e-05,pass,yes
+unplanted E,findings.csv:670 results/t596/t596.md:13,0.286,0.285885,0.000906001,0.000115,pass,yes
+unplanted D,findings.csv:670 results/t596/t596.md:13,-0.066,-0.065896,0.00456552,0.000104,pass,yes
+unplanted bootstrap SE,findings.csv:670 results/t596/t596.md:13,0.023,0.023361,0.00341345,0.000361,pass,yes
+5% split one-offs,findings.csv:670 results/t596/t596.md:15,1737.0,1737,109.756,0,pass,yes
+5% D,findings.csv:670 results/t596/t596.md:15,-0.027,-0.026859,0.080148,0.000141,pass,yes
+5% bootstrap SE,findings.csv:670 results/t596/t596.md:15,0.022,0.021639,0.00323978,0.000361,pass,yes
+2% planted-only D,findings.csv:670 results/t596/t596.md:16,-0.115,-0.114635,0.280762,0.000365,pass,yes
+5% planted-only D,findings.csv:670 results/t596/t596.md:17,-0.096,-0.096156,0.179031,0.000156,pass,yes
+2% shift / SE,findings.csv:670 results/t596/t596.md:21,0.5,0.549074,2.91289,0.0491,pass,yes
+5% shift / SE,findings.csv:670 results/t596/t596.md:22,1.7,1.671004,3.45937,0.029,pass,yes
+"5% joins that are one-offs, excess",findings.csv:670 results/t596/t596.md:35,0.2,0.200048,0.176957,4.8e-05,pass,yes
+5% E (exploratory table),findings.csv:670 results/t596/t596.md:34,0.287,0.286695,0.0174191,0.000305,pass,yes
+"5% other joins, count",findings.csv:670 results/t596/t596.md:36,143.0,143,61.3719,0,pass,yes
+"5% other joins, excess",findings.csv:670 results/t596/t596.md:36,0.613,0.612516,0.53348,0.000484,pass,yes
+gate at 5% (shift >= 2 SE),results/t596/t596.md:22,fail,fail,exact,,pass,yes
+verdict,results/t596/t596.md:3,control-failed,control-failed,exact,,pass,yes
+unplanted: n,results/t596/t596.json:7,1330,1330,exact,,pass,no
+unplanted: share with several cuts,results/t596/t596.json:8,0.21203007518796993,0.21203007518796993,0.063402,0,pass,no
+unplanted: across-space pairs,results/t596/t596.json:9,12503,12503,exact,,pass,no
+unplanted: S,results/t596/t596.json:10,0.2199889471559034,0.21998894715590311,0.0040452,2.78e-16,pass,no
+unplanted: E,results/t596/t596.json:11,0.28588540976541044,0.2858854097654098,0.000406001,6.11e-16,pass,no
+unplanted: D,results/t596/t596.json:12,-0.06589646260950704,-0.06589646260950671,0.00406552,3.33e-16,pass,no
+unplanted: bootstrap SE,results/t596/t596.json:13,0.023361483886102576,0.023361483886102583,0.00291345,6.94e-18,pass,no
+unplanted: E at S's size,results/t596/t596.json:14,0.2833101285091141,0.283310128509114,0.000406001,5.55e-17,pass,no
+2%: n,results/t596/t596.json:17,1490,1490,83.0103,0,pass,no
+2%: share with several cuts,results/t596/t596.json:18,0.17785234899328858,0.17785234899328858,0.0560385,0,pass,no
+2%: across-space pairs,results/t596/t596.json:19,11874,11874,exact,,pass,no
+2%: S,results/t596/t596.json:20,0.2312219597352869,0.23122195973528678,0.063389,1.11e-16,pass,no
+2%: E,results/t596/t596.json:21,0.28429123636836195,0.2842912363683606,0.0109216,1.33e-15,pass,no
+2%: D,results/t596/t596.json:22,-0.05306927663307506,-0.05306927663307384,0.0668813,1.22e-15,pass,no
+2%: bootstrap SE,results/t596/t596.json:23,0.02141854896479901,0.02141854896479902,0.0028582,1.04e-17,pass,no
+2%: E at S's size,results/t596/t596.json:24,0.2802019331146021,0.2802019331146021,0.0109216,0,pass,no
+2% planted only: n,results/t596/t596.json:27,201,201,37.4346,0,pass,no
+2% planted only: share with several cuts,results/t596/t596.json:28,0.024875621890547265,0.024875621890547265,0.0621432,0,pass,no
+2% planted only: across-space pairs,results/t596/t596.json:29,11874,11874,exact,,pass,no
+2% planted only: S,results/t596/t596.json:30,0.16965636344483284,0.16965636344483317,0.276363,3.33e-16,pass,no
+2% planted only: E,results/t596/t596.json:31,0.28429123636836195,0.2842912363683606,0.0109216,1.33e-15,pass,no
+2% planted only: D,results/t596/t596.json:32,-0.11463487292352911,-0.11463487292352745,0.280262,1.67e-15,pass,no
+2% planted only: bootstrap SE,results/t596/t596.json:33,0.05811771443960089,0.05811771443960089,0.00768327,0,pass,no
+2% planted only: E at S's size,results/t596/t596.json:34,0.2669328569032635,0.2669328569032635,0.0109216,0,pass,no
+5%: n,results/t596/t596.json:37,1737,1737,109.256,0,pass,no
+5%: share with several cuts,results/t596/t596.json:38,0.15716753022452504,0.15716753022452504,0.0494,0,pass,no
+5%: across-space pairs,results/t596/t596.json:39,10961,10961,exact,,pass,no
+5%: S,results/t596/t596.json:40,0.25983561545524775,0.25983561545524786,0.0732261,1.11e-16,pass,no
+5%: E,results/t596/t596.json:41,0.28669494530326917,0.2866949453032687,0.0169191,4.44e-16,pass,no
+5%: D,results/t596/t596.json:42,-0.026859329848021418,-0.026859329848020863,0.079648,5.55e-16,pass,no
+5%: bootstrap SE,results/t596/t596.json:43,0.021638586294386607,0.021638586294386593,0.00273978,1.39e-17,pass,no
+5%: E at S's size,results/t596/t596.json:44,0.2837419959926126,0.2837419959926126,0.0169191,0,pass,no
+5% planted only: n,results/t596/t596.json:47,482,482,60.8719,0,pass,no
+5% planted only: share with several cuts,results/t596/t596.json:48,0.06016597510373444,0.06016597510373444,0.0612707,0,pass,no
+5% planted only: across-space pairs,results/t596/t596.json:49,10961,10961,exact,,pass,no
+5% planted only: S,results/t596/t596.json:50,0.19053874341438823,0.1905387434143888,0.17118,5.83e-16,pass,no
+5% planted only: E,results/t596/t596.json:51,0.28669494530326917,0.2866949453032687,0.0169191,4.44e-16,pass,no
+5% planted only: D,results/t596/t596.json:52,-0.09615620188888094,-0.09615620188887991,0.178531,1.03e-15,pass,no
+5% planted only: bootstrap SE,results/t596/t596.json:53,0.0345517805726727,0.0345517805726727,0.00441981,0,pass,no
+5% planted only: E at S's size,results/t596/t596.json:54,0.2776673568214168,0.2776673568214168,0.0169191,0,pass,no
+2%: joins,results/t596/t596.json:59,250,250,exact,,pass,no
+2%: common neighbor positions,results/t596/t596.json:60,12503,12503,exact,,pass,no
+2%: split one-offs from joins,results/t596/t596.json:61,201,201,37.4346,0,pass,no
+2%: share cut at the join,results/t596/t596.json:62,0.9850746268656716,0.9850746268656716,0.0483809,0,pass,no
+2%: shift,results/t596/t596.json:63,0.012827185976431982,0.01282718597643287,0.0668813,8.88e-16,pass,no
+2%: SE of the shift rule,results/t596/t596.json:64,0.023361483886102576,0.023361483886102583,0.00291345,6.94e-18,pass,no
+2% all joins: n,results/t596/t596.json:79,250,250,1e-12,0,pass,no
+2% all joins: excess,results/t596/t596.json:80,0.28022368818205223,0.28022368818205223,0.312243,0,pass,no
+2% all joins: E,results/t596/t596.json:81,0.28429123636836195,0.2842912363683606,0.0109216,1.33e-15,pass,no
+2% joins that are one-offs: n,results/t596/t596.json:84,201,201,37.4346,0,pass,no
+2% joins that are one-offs: excess,results/t596/t596.json:85,0.17443565021087737,0.17443565021087756,0.279152,1.94e-16,pass,no
+2% joins that are one-offs: E,results/t596/t596.json:86,0.28429123636836195,0.2842912363683606,0.0109216,1.33e-15,pass,no
+2% other joins: n,results/t596/t596.json:89,49,49,37.4346,0,pass,no
+2% other joins: excess,results/t596/t596.json:90,0.6152605477701731,0.6152605477701731,0.87417,0,pass,no
+2% other joins: E,results/t596/t596.json:91,0.28429123636836195,0.2842912363683606,0.0109216,1.33e-15,pass,no
+5%: joins,results/t596/t596.json:67,625,625,exact,,pass,no
+5%: common neighbor positions,results/t596/t596.json:68,12503,12503,exact,,pass,no
+5%: split one-offs from joins,results/t596/t596.json:69,482,482,60.8719,0,pass,no
+5%: share cut at the join,results/t596/t596.json:70,0.9937759336099585,0.9937759336099585,0.0202644,0,pass,no
+5%: shift,results/t596/t596.json:71,0.03903713276148563,0.03903713276148585,0.079648,2.22e-16,pass,no
+5%: SE of the shift rule,results/t596/t596.json:72,0.023361483886102576,0.023361483886102583,0.00291345,6.94e-18,pass,no
+5% all joins: n,results/t596/t596.json:96,625,625,1e-12,0,pass,no
+5% all joins: excess,results/t596/t596.json:97,0.31085713704310475,0.3108571370431051,0.197884,3.33e-16,pass,no
+5% all joins: E,results/t596/t596.json:98,0.28669494530326917,0.2866949453032687,0.0169191,4.44e-16,pass,no
+5% joins that are one-offs: n,results/t596/t596.json:101,482,482,60.8719,0,pass,no
+5% joins that are one-offs: excess,results/t596/t596.json:102,0.20004800089125174,0.20004800089125246,0.176457,7.22e-16,pass,no
+5% joins that are one-offs: E,results/t596/t596.json:103,0.28669494530326917,0.2866949453032687,0.0169191,4.44e-16,pass,no
+5% other joins: n,results/t596/t596.json:106,143,143,60.8719,0,pass,no
+5% other joins: excess,results/t596/t596.json:107,0.6125164610307664,0.6125164610307661,0.53298,3.33e-16,pass,no
+5% other joins: E,results/t596/t596.json:108,0.28669494530326917,0.2866949453032687,0.0169191,4.44e-16,pass,no
