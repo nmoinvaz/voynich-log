@@ -1,0 +1,10 @@
+negative controls: a count changed by 1 and a null mean moved by 4 tolerances both fail
+judged failures: []
+blind failures: [('ZL', 'cores'), ('ZL', 'pairs'), ('ZL', 'ties'), ('ZL', 'reversals'), ('ZL', 'share'), ('ZL', 'null_mean')]
+glyph=letter failures: [('ZL', 'cores'), ('ZL', 'pairs'), ('ZL', 'ties'), ('ZL', 'reversals'), ('ZL', 'share'), ('ZL', 'null_mean'), ('IT', 'cores'), ('IT', 'pairs'), ('IT', 'ties'), ('IT', 'reversals'), ('IT', 'share'), ('IT', 'null_mean')]
+comma=join failures: [('ZL', 'cores'), ('ZL', 'pairs'), ('ZL', 'ties'), ('ZL', 'reversals'), ('ZL', 'share'), ('ZL', 'null_mean')]
+nonaz=keep failures: [('ZL', 'cores'), ('ZL', 'pairs'), ('ZL', 'ties'), ('ZL', 'reversals'), ('ZL', 'share'), ('ZL', 'null_mean'), ('IT', 'cores'), ('IT', 'pairs'), ('IT', 'ties'), ('IT', 'reversals'), ('IT', 'share')]
+tilde=split failures: [('ZL', 'cores'), ('ZL', 'pairs'), ('ZL', 'ties'), ('ZL', 'reversals'), ('ZL', 'share'), ('ZL', 'null_mean')]
+space=split failures: []
+bracket=colon failures: []
+pages=any failures: []

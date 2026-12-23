@@ -1,4 +1,4 @@
-"""Recount T624: A and B rankings of herbal cores one glyph apart. Usage: DL OUT [--set k=v ...]"""
+"""Recount T624: A and B rankings of herbal cores one glyph apart. Usage: DL OUT"""
 import ctypes
 import json
 import math
@@ -12,8 +12,12 @@ from fractions import Fraction
 READINGS = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 DRAWS = 4999
 COMPOSITE = re.compile(r"cth|ckh|cph|cfh|ch|sh|[^\s]")
-# conventions of the blind pass
-DEFAULTS = {"glyph": "composite", "comma": "split", "nonaz": "drop"}
+# conventions of the blind pass, and those of the reviewed loader where T624's plan is silent
+BLIND = {"glyph": "composite", "comma": "split", "nonaz": "drop",
+         "tilde": "split", "space": "split", "bracket": "colon", "pages": "any"}
+JUDGED = {**BLIND, "tilde": "join", "space": "keep", "bracket": "all", "pages": "rv"}
+FLIPS = {"glyph": "letter", "comma": "join", "nonaz": "keep",
+         "tilde": "split", "space": "split", "bracket": "colon", "pages": "any"}
 
 
 def lower_priority():
@@ -28,12 +32,14 @@ def lower_priority():
 
 def words_of(text, opt):
     text = re.sub(r"<!.*?>", "", text)
-    text = re.sub(r"<[-~]>", " ", text)
+    text = text.replace("<->", ".")
+    text = text.replace("<~>", "." if opt["tilde"] == "split" else "")
     text = re.sub(r"<.*?>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+    rest = r":[^\]]*" if opt["bracket"] == "colon" else r"(?::[^\]]*)?"
+    text = re.sub(r"\[([^:\]]*)" + rest + r"\]", r"\1", text)
     text = text.replace("{", "").replace("}", "")
-    text = text.replace(",", " " if opt["comma"] == "split" else "")
-    for w in re.split(r"[.\s]+", text):
+    text = text.replace(",", "." if opt["comma"] == "split" else "")
+    for w in re.split(r"[.\s]+" if opt["space"] == "split" else r"\.", text):
         if w and (opt["nonaz"] == "keep" or re.fullmatch(r"[a-z]+", w)):
             yield w
 
@@ -48,6 +54,9 @@ def herbal_words(path, opt):
                 continue
             head = re.match(r"<(f[^.>]+)>\s*(.*)", line)
             if head:
+                if opt["pages"] == "rv" and not re.fullmatch(r"f\d+[rv]\d?", head.group(1)):
+                    lang = None
+                    continue
                 var = dict(re.findall(r"\$(\w)=(\w+)", head.group(2)))
                 lang = var.get("L") if var.get("I") == "H" and var.get("L") in ("A", "B") else None
                 continue
@@ -171,7 +180,7 @@ def fixture():
     """Known answer: substitution, insertion, a tie, a two-edit pair, a short and a rare core."""
     spec = {"da": (3, 1), "do": (1, 3), "dal": (2, 1), "kee": (0, 3), "d": (4, 4), "dar": (1, 1)}
     words = [(lang, "y" + c + "y") for c, n in spec.items() for lang, k in zip("AB", n) for _ in range(k)]
-    cores = cores_of(words, DEFAULTS)
+    cores = cores_of(words, JUDGED)
     values, keys = list(cores.values()), ["".join(c) for c in cores]
     got = {(keys[i], keys[j]): (reverses(values[i], values[j]), tied(values[i], values[j]))
            for i, j in pairs_of(cores)}
@@ -179,37 +188,37 @@ def fixture():
     assert got == {("da", "dal"): (False, True), ("da", "do"): (True, False)}, got
 
 
+def write_cores(path, cores):
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("core,a,b\n")
+        fh.writelines(f"{' '.join(c)},{a},{b}\n" for c, (a, b) in cores.items())
+
+
 def main():
-    args = sys.argv[1:]
-    dl, out = args[0], args[1]
-    opt = dict(DEFAULTS)
-    for i, a in enumerate(args):
-        if a == "--set":
-            key, val = args[i + 1].split("=")
-            assert key in opt, key
-            opt[key] = val
+    dl, out = sys.argv[1:]
     lower_priority()
     fixture()
     os.makedirs(out, exist_ok=True)
-    result = {"options": opt, "readings": {}}
-    for name, fname in READINGS.items():
-        res, cores = measure(os.path.join(dl, "ivtff", fname), opt, seeds=(624,) + tuple(range(1, 11)))
-        result["readings"][name] = res
-        with open(os.path.join(out, f"{name.lower()}_cores.csv"), "w", encoding="utf-8", newline="\n") as fh:
-            fh.write("core,a,b\n")
-            fh.writelines(f"{' '.join(c)},{a},{b}\n" for c, (a, b) in cores.items())
-    result["toggles"] = {}
-    for key, val in (("glyph", "letter"), ("comma", "join"), ("nonaz", "keep")):
-        alt = {**opt, key: val}
-        result["toggles"][f"{key}={val}"] = {
-            name: measure(os.path.join(dl, "ivtff", f), alt)[0] for name, f in READINGS.items()}
+    paths = {name: os.path.join(dl, "ivtff", f) for name, f in READINGS.items()}
+    result = {"judged_options": JUDGED, "blind_options": BLIND, "judged": {}, "blind": {}, "flips": {}}
+    for name, path in paths.items():
+        res, cores = measure(path, JUDGED, seeds=(624,) + tuple(range(1, 11)))
+        result["judged"][name] = res
+        write_cores(os.path.join(out, f"{name.lower()}_cores.csv"), cores)
+        res, blind = measure(path, BLIND)
+        res.pop("other_seeds")
+        res["blind_cores_changed"] = {" ".join(c): n for c, n in blind.items() if cores.get(c) != n}
+        res["judged_cores_changed"] = {" ".join(c): n for c, n in cores.items() if blind.get(c) != n}
+        result["blind"][name] = res
+    for key, val in FLIPS.items():
+        flip = result["flips"][f"{key}={val}"] = {}
+        for name, path in paths.items():
+            res = measure(path, {**JUDGED, key: val})[0]
+            res.pop("other_seeds")
+            flip[name] = res
     with open(os.path.join(out, "counts.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(result, fh, indent=1)
         fh.write("\n")
-    for name, res in result["readings"].items():
-        print(name, {k: v for k, v in res.items() if k not in ("other_seeds", "exact_null_fraction")})
-    for t, r in result["toggles"].items():
-        print(t, r)
 
 
 if __name__ == "__main__":
