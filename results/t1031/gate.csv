@@ -1,0 +1,15 @@
+check,expected,actual,pass
+parser,"[(2, ['a', 'a', 'chdy'])]","[(2, ['a', 'a', 'chdy'])]",yes
+glyph units,3,3,yes
+grid 0,"[Fraction(0, 1), Fraction(1, 2), Fraction(1, 1)]","[Fraction(0, 1), Fraction(1, 2), Fraction(1, 1)]",yes
+exact E 0 held=0,3,3,yes
+observed Q 0 held=0,9/2,9/2,yes
+exact E 0 held=1,9/2,9/2,yes
+observed Q 0 held=1,9/2,9/2,yes
+grid 1,"[Fraction(1, 2), Fraction(1, 1), Fraction(3, 2)]","[Fraction(1, 2), Fraction(1, 1), Fraction(3, 2)]",yes
+exact E 1 held=0,12,12,yes
+observed Q 1 held=0,27/2,27/2,yes
+exact E 1 held=1,27/2,27/2,yes
+observed Q 1 held=1,27/2,27/2,yes
+PCG64 0,0xa30febcfd9c2825f,0xa30febcfd9c2825f,yes
+PCG64 3735928495,0x60d24054e17a0698,0x60d24054e17a0698,yes
