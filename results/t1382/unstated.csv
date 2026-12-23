@@ -1,0 +1,20 @@
+step,taken_from_reviewed_code,my_blind_choice,effect_of_the_blind_choice_alone
+which paragraph is last or first,"the last (first) paragraph of 20 words or more on the page; shorter ones are skipped",the page's own last (first) paragraph; the turn is dropped if it is short,"turns A 100, B 62; JS B .807"
+random cross-page pair,"any two paragraphs of 20 words or more from different pages",a last paragraph against a first paragraph,"null mean A .861, B .853"
+<~>,"removed, so the words on both sides join",splits words,JS B .804
+word with an apostrophe,dropped,apostrophe deleted and word kept,JS A .823
+fRos,"not read (pages are f<number>r or v)",read,"turns B 67; JS B .806"
+braces,"braces removed, letters kept (the loader as committed)","same; the other reading run here deletes the letters","deleting them: JS A .820, B .804; null mean A .867"
+Latin pages,"first 60,000 words; the last page of 300 is left out","299 pages, fitted to the published 298 turns",300 pages give 299 turns (JS .779)
+paragraph breaks,"at <%>, an @ marker or a new page; <$> ignored; a line with no kept word is skipped with its mark",from <%> to <$>,none at printed digits (JS B .80529 against .80511)
+page adjacency,"all page headers in file order; a page without paragraphs or of the other language breaks the turn",pages with paragraph text,none
+loci,"P loci with markers @ + * = ~ &",all P loci,none
+Latin tokens,"Latin.xml verses, NFC lower case, runs of letters and marks",runs of letters,none
+language,"$L A or B on the page header line",same,not run
+alternative readings,[a:b] reads a,same,not run
+separators,". and , and <-> split words; other tags and comments are removed",same,not run
+word filter,"only all a-z words; words are compared as glyph tuples, which keeps distinct words distinct","same filter, compared as strings",not run
+20-word floor,counts kept word tokens,same,not run
+JS and the text value,"base 2 on relative frequencies; mean over page turns",same,not run
+p,"(1 + draws with mean <= observed) / 201",same,not run
+null stream,"200 draws of 300 pairs, random.Random(2) for each text, same-page pairs redrawn","my seed random.Random('1382:<text>'), kept for the judged rows","replay of seed 2 gives .866, .870, .889"
