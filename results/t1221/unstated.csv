@@ -1,0 +1,16 @@
+step,judged_reading,alternative,read_from,blind_pass_had_it,b_across,b_within,b_drop,b_p,a_drop,a0,b0,a_mean,a_p5,a_p95,a_n05,b_mean,b_p5,b_p95,b_n05,verdict
+none,all readings below,,,,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00327,-0.00863,0.01794,2,0.04474,0.02954,0.05798,20,running-like
+pages,"pages f<n>r/v only, so fRos is dropped",keep fRos,t130_133.zl_lines,no,58,180,0.00608,0.63418,-0.03859,55/223,54/223,0.0028,-0.00989,0.01962,3,0.04474,0.02954,0.05798,20,control-failed
+empty_lines,"a line with no kept word is dropped, with its paragraph start",keep it,t130_133.zl_lines,no,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00327,-0.00863,0.01794,2,0.04474,0.02954,0.05798,20,running-like
+tilde,"<~> is removed, joining its two sides",split words there,t130_133.zl_lines,no,58,180,0.00553,0.63418,-0.03859,58/222,54/223,0.00286,-0.00936,0.01842,1,0.04501,0.03149,0.05924,20,running-like
+word_filter,words must be [a-z]+,keep every word,t130_133.zl_lines,from T1165 notes,58,181,0.00622,0.68616,-0.04203,56/225,56/233,0.00044,-0.01121,0.01459,0,0.04444,0.03284,0.05833,20,running-like
+comma_split,a comma splits words,a comma is deleted,t130_133.zl_lines,from T1165 notes,52,168,0.00631,0.52924,-0.03952,52/198,48/195,0.00203,-0.01843,0.0151,2,0.04787,0.0339,0.06128,20,running-like
+alt,[a:b] takes a,take b,t130_133.zl_lines,from T1165 notes,58,180,0.00484,0.68766,-0.03616,56/229,55/220,0.00256,-0.01071,0.01794,3,0.04576,0.03415,0.06291,20,control-failed
+at_starts_para,"<%>, @ or a page's first line starts a paragraph",@ does not,"t130_133.zl_lines, scorecard.structure",from T1165 notes,59,182,0.00647,0.65717,-0.03859,58/230,55/228,0.00269,-0.01064,0.01662,2,0.04578,0.02405,0.05718,20,running-like
+across_prev,the previous paragraph is on the same page,it may be on the previous page,t582_vocab.pairs,yes,91,180,0.01534,0.28036,-0.01845,88/223,85/223,0.00271,-0.00935,0.01572,5,0.04463,0.032,0.05799,20,control-failed
+latin_tok,a Latin word is a run of letters,split at whitespace,t575_topic.raw_chapters,no,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00327,-0.00863,0.01794,2,0.04474,0.02954,0.05798,20,running-like
+merge,"k, y, z become c, i, s in Latin",no merge,"t575_topic.clean, t492_swaps.MERGE",from T1165 notes,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00329,-0.0088,0.01832,2,0.04474,0.02954,0.05798,20,running-like
+pool,"arm (a) draws from the first 60,000 words",draw from the whole Bible,"t575_topic.Ctx, stream_a",no,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00015,-0.02091,0.01861,4,0.04474,0.02954,0.05798,20,control-failed
+width,each paragraph wraps at its own non-final lines' mean width,one width for all of B,"scorecard.skeleton, wrap_into",no,58,180,0.00608,0.63418,-0.03859,55/221,54/216,0.00467,-0.00899,0.01777,2,0.04461,0.02648,0.0614,20,running-like
+b_order,arm (b) gives chapters to the longest paragraphs first,layout order,t575_topic.stream_b,no,58,180,0.00608,0.63418,-0.03859,57/223,55/208,0.00327,-0.00863,0.01794,2,0.04617,0.03576,0.06025,20,running-like
+pct,percentiles interpolate linearly,nearest rank,t575_topic.pct,yes,58,180,0.00608,0.63418,-0.03859,57/223,54/223,0.00327,-0.01055,0.01777,2,0.04474,0.02688,0.05755,20,running-like

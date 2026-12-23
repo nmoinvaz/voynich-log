@@ -1,0 +1,92 @@
+kind,quantity,where,published,recount,tolerance,verdict
+exact,latin chapters,results/t582/t582.md:3,1189,1189,0,PASS
+exact,"first 60,000 words agree",results/t582/t582.md:3,True,True,0,PASS
+draw,arm a mean,results/t582/t582.md:9,+0.0033,0.003266,0.00611,PASS
+draw,arm a p5,results/t582/t582.md:9,-0.0086,-0.008628,0.01143,PASS
+draw,arm a median,results/t582/t582.md:9,+0.0033,0.003338,0.00691,PASS
+draw,arm a p95,results/t582/t582.md:9,+0.0179,0.017940,0.01225,PASS
+draw,arm a min,results/t582/t582.md:9,-0.0106,-0.010554,0.01567,PASS
+draw,arm a max,results/t582/t582.md:9,+0.0212,0.021183,0.01805,PASS
+draw,arm a n05,results/t582/t582.md:9,2,2,3.51371,PASS
+draw,arm a n01,results/t582/t582.md:9,1,1,2.61357,PASS
+draw,arm b mean,results/t582/t582.md:10,+0.0447,0.044735,0.00582,PASS
+draw,arm b p5,results/t582/t582.md:10,+0.0295,0.029539,0.00860,PASS
+draw,arm b median,results/t582/t582.md:10,+0.0431,0.043078,0.00771,PASS
+draw,arm b p95,results/t582/t582.md:10,+0.0580,0.057984,0.01244,PASS
+draw,arm b min,results/t582/t582.md:10,+0.0269,0.026883,0.01278,PASS
+draw,arm b max,results/t582/t582.md:10,+0.0663,0.066284,0.01892,PASS
+draw,arm b n05,results/t582/t582.md:10,20,20,0.00000,PASS
+draw,arm b n01,results/t582/t582.md:10,20,20,0.00000,PASS
+exact,control a passes,results/t582/t582.md:12,True,True,0,PASS
+exact,control b passes,results/t582/t582.md:13,True,True,0,PASS
+exact,Voynich B across,results/t582/t582.md:19,58,58,0,PASS
+exact,Voynich B within,results/t582/t582.md:19,180,180,0,PASS
+exact,Voynich B jaccard across,results/t582/t582.md:19,0.1131,0.1131,0,PASS
+exact,Voynich B jaccard within,results/t582/t582.md:19,0.1192,0.1192,0,PASS
+exact,Voynich B drop,results/t582/t582.md:19,+0.0061,+0.0061,0,PASS
+draw,Voynich B p,results/t582/t582.md:19,0.6342,0.634183,0.03236,PASS
+exact,Voynich A across,results/t582/t582.md:20,13,13,0,PASS
+exact,Voynich A within,results/t582/t582.md:20,48,48,0,PASS
+exact,Voynich A jaccard across,results/t582/t582.md:20,0.0990,0.0990,0,PASS
+exact,Voynich A jaccard within,results/t582/t582.md:20,0.0604,0.0604,0,PASS
+exact,Voynich A drop,results/t582/t582.md:20,-0.0386,-0.0386,0,PASS
+draw,Voynich A p,results/t582/t582.md:20,0.8716,0.871564,0.02249,PASS
+exact,inside chapter range,results/t582/t582.md:22,False,False,0,PASS
+exact,inside running range,results/t582/t582.md:22,True,True,0,PASS
+exact,verdict,results/t582/t582.md:23,running-like,running-like,0,PASS
+exact,section B H pages,results/t582/t582.md:29,32,32,0,PASS
+exact,section B H across,results/t582/t582.md:29,7,7,0,PASS
+exact,section B H within,results/t582/t582.md:29,0,0,0,PASS
+exact,section B H drop,results/t582/t582.md:29,n/a,n/a,0,PASS
+exact,section B B pages,results/t582/t582.md:30,19,19,0,PASS
+exact,section B B across,results/t582/t582.md:30,32,32,0,PASS
+exact,section B B within,results/t582/t582.md:30,85,85,0,PASS
+exact,section B B drop,results/t582/t582.md:30,+0.0064,+0.0064,0,PASS
+draw,section B B p,results/t582/t582.md:30,0.8096,0.809595,0.02639,PASS
+exact,section B S pages,results/t582/t582.md:31,23,23,0,PASS
+exact,section B S across,results/t582/t582.md:31,6,6,0,PASS
+exact,section B S within,results/t582/t582.md:31,61,61,0,PASS
+exact,section B S drop,results/t582/t582.md:31,+0.0183,+0.0183,0,PASS
+draw,section B S p,results/t582/t582.md:31,0.1464,0.146427,0.02377,PASS
+exact,section B T pages,results/t582/t582.md:32,5,5,0,PASS
+exact,section B T across,results/t582/t582.md:32,11,11,0,PASS
+exact,section B T within,results/t582/t582.md:32,34,34,0,PASS
+exact,section B T drop,results/t582/t582.md:32,+0.0011,+0.0011,0,PASS
+draw,section B T p,results/t582/t582.md:32,0.7546,0.754623,0.02892,PASS
+exact,section B C pages,results/t582/t582.md:33,3,3,0,PASS
+exact,section B C across,results/t582/t582.md:33,2,2,0,PASS
+exact,section B C within,results/t582/t582.md:33,0,0,0,PASS
+exact,section B C drop,results/t582/t582.md:33,n/a,n/a,0,PASS
+exact,section A H pages,results/t582/t582.md:34,95,95,0,PASS
+exact,section A H across,results/t582/t582.md:34,4,4,0,PASS
+exact,section A H within,results/t582/t582.md:34,26,26,0,PASS
+exact,section A H drop,results/t582/t582.md:34,-0.0422,-0.0422,0,PASS
+draw,section A H p,results/t582/t582.md:34,1.0000,1.000000,0.00005,PASS
+exact,section A S pages,results/t582/t582.md:35,2,2,0,PASS
+exact,section A S across,results/t582/t582.md:35,3,3,0,PASS
+exact,section A S within,results/t582/t582.md:35,22,22,0,PASS
+exact,section A S drop,results/t582/t582.md:35,-0.0139,-0.0139,0,PASS
+draw,section A S p,results/t582/t582.md:35,0.8716,0.871564,0.02249,PASS
+exact,section A T pages,results/t582/t582.md:36,1,1,0,PASS
+exact,section A T across,results/t582/t582.md:36,1,1,0,PASS
+exact,section A T within,results/t582/t582.md:36,0,0,0,PASS
+exact,section A T drop,results/t582/t582.md:36,n/a,n/a,0,PASS
+exact,plan Voynich B across,results/t582/plan.md:42,58,58,0,PASS
+exact,plan Voynich B within,results/t582/plan.md:42,180,180,0,PASS
+exact,plan Voynich A across,results/t582/plan.md:43,13,13,0,PASS
+exact,plan Voynich A within,results/t582/plan.md:43,48,48,0,PASS
+exact,plan Latin arm (a) seed 0 across,results/t582/plan.md:44,57,57,0,PASS
+exact,plan Latin arm (a) seed 0 within,results/t582/plan.md:44,223,223,0,PASS
+exact,plan Latin arm (b) seed 0 across,results/t582/plan.md:45,54,54,0,PASS
+exact,plan Latin arm (b) seed 0 within,results/t582/plan.md:45,223,223,0,PASS
+exact,F672 B drop and p,findings.csv:673,only +.0061 across a paragraph start (p .63),"['+.0061', '.63']",0,PASS
+exact,F672 running range,findings.csv:673,into B's layout (-.0086 to +.0179),"['-.0086', '+.0179']",0,PASS
+exact,F672 chapter range and count,findings.csv:673,"each paragraph (+.0295 to +.0580, detected on 20/20","['+.0295', '+.0580', 20]",0,PASS
+exact,F672 B pairs and Jaccard,findings.csv:673,"B 58 across and 180 within pairs, Jaccard .1131 and .1192","[58, 180, '.1131', '.1192']",0,PASS
+exact,F672 A,findings.csv:673,"A (descriptive) -.0386, p .87, 13 and 48 pairs","['-.0386', '.87', 13, 48]",0,PASS
+exact,F672 sections,findings.csv:673,"biological +.0064, stars +.0183, text +.0011","['+.0064', '+.0183', '+.0011']",0,PASS
+exact,F672 running arm count,findings.csv:673,running arm 2/20,[2],0,PASS
+exact,F672 chapter arm count,findings.csv:673,chapter arm 20/20,[20],0,PASS
+stream,"arm a: 20 seeds' pairs, drop, p",results/t582/arms.json,20,20,1e-12,PASS
+stream,"arm b: 20 seeds' pairs, drop, p",results/t582/arms.json,20,20,1e-12,PASS
+stream,exact and float comparisons give the same hit counts,scripts/t453_disk.py,47,47,0,PASS
