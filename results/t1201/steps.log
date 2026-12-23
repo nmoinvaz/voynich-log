@@ -1,0 +1,3 @@
+run exit 0 106 s: python3.14 -P -s -B scripts/t562_inner_lift_dose.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK ~/Source/voynich-log/dl results/t1201/replay SLOTDL
+report exit 1 1 s: python3.14 -P -s -B scripts/t562_report.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK ~/Source/voynich-log/dl results/t1201/replay
+report exit 0 1 s: python3.14 -P -s -B scripts/t562_report.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK ~/Source/voynich-log/dl results/t1201/replay SLOTDL

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t562_report.py", line 9, in <module>
+    from t562_inner_lift_dose import decide, spearman  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t562_inner_lift_dose.py", line 8, in <module>
+    import t557_lift_boundary as B  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t557_lift_boundary.py", line 8, in <module>
+    import t546_final_pen_lift as E  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t546_final_pen_lift.py", line 8, in <module>
+    import t544_unit_spaces as W  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t544_unit_spaces.py", line 8, in <module>
+    import t541_regular_joins as J  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t541_regular_joins.py", line 8, in <module>
+    import t535_combined_edge as T  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t535_combined_edge.py", line 8, in <module>
+    import t531_combined as C  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t531_combined.py", line 11, in <module>
+    import t518_slot_target as SLOT  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1201/scripts/t518_slot_target.py", line 15, in <module>
+    OUT, SLOTDL = Path(sys.argv[5]).resolve(), Path(sys.argv[6]).resolve()
+                                                    ~~~~~~~~^^^
+IndexError: list index out of range
