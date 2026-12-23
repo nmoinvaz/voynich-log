@@ -1,0 +1,14 @@
+step,recount before reading the code,T614 code (adopted),effect
+words kept,keep words holding ?; strip other characters,only words that are all lowercase letters,"hand 1 10,584 to 10,447 words and 21 to 20 blocks (reversed alone: rho -.14 to +.08; planted median .40 to .45)"
+drawing interruption <~>,word break,removed; the two words join,"hand 1 unchanged; hand 2 donors 10,773 to 10,779 words if split (planted median .40 to .36)"
+page fRos,read,skipped by the page pattern,none (fRos is hand 4)
+glyphs,"cth ckh cph cfh ch sh as one symbol",the same,none
+shuffle inside edge excess,words within each line,second members across the whole block,"hand 1 rho -.14 to -.22 if within lines; planted median .40 to .29"
+plant seeds,"one stream, Random(6000)","Random(6000+i) per plant","planted median .40 to .34 (another draw of plants)"
+hand 2 line when no line has the same word count (21 of 1477 hand 1 lines),keep the hand 1 line,take the nearest word count,"planted median .40 to .17 if kept; .34 and .36 against .14 and .18 over seed bases 7000 and 8000"
+T600 plant stream,line plant only,line and single-word plants draw from one Random(6000) stream,T600 planted median .62 against .64 without the word-plant draws; both within tolerance
+control 1 page shuffles,Random(6001),Random(614001),with the other steps: share 4.5% (blind) against 6.0%
+plant page permutations,Random(614000+i),Random(614100+i),another draw of the same null
+tie in p,perm rho >= rho,perm rho >= rho - 1e-12,none seen
+permuted rho SD,about the mean,about zero,.23068 against .23070
+percentiles and median,linear interpolation,"sorted index 10, 100, 189 of 200 and 1900 of 2000","planted median .394 against .397; T600 .618 against .624"
