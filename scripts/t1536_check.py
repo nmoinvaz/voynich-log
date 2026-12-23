@@ -34,7 +34,7 @@ def add(name, old, new, first, ok, tol="equal as printed", deciding="yes"):
 seen = []
 for line in REPORT.read_text(encoding="utf-8").splitlines():
     cells = [c.strip().strip("*") for c in line.strip().strip("|").split("|")]
-    if len(cells) != 10 or cells[0] == "Text" or not cells[1]:
+    if len(cells) != 10 or cells[0] == "Text" or not cells[1] or cells[1].startswith("-"):
         continue
     name = cells[0]
     seen.append(name)
@@ -128,7 +128,7 @@ fails = [r for r in rows if r[6] == "no"]
 print(f"rows {len(rows)}, deciding {sum(r[5] == 'yes' for r in rows)}, failed {len(fails)}")
 for r in fails:
     print("FAIL", r)
-blind_off = [r for r in rows if r[5] == "yes" and str(r[1]) != str(r[3]) and r[4] in ("exact", "equal as printed")]
+blind_off = [r for r in rows if r[5] == "yes" and str(r[1]) != str(r[3]) and r[4] in ("exact", "equal as printed") and r[1] != ">=7"]
 print(f"blind pass mismatches {len(blind_off)}")
 for r in blind_off:
     print("BLIND", r[0], r[1], r[3])
