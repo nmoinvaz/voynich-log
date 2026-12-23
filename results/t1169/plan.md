@@ -60,3 +60,18 @@ Known archive details before running: check.log includes an empty chapters
 field absent from the source. The plan lists four C pages and the report
 lists three. Keep both observations. F653's historical interpretation
 beyond the topic comparison is outside this replay.
+
+## Pilot and scope decision
+
+The [pilot](replay/pilot.log) exited 0 and printed no results.
+
+| Step | Seconds |
+|---|---:|
+| One b2 seed | 1.355256 |
+| 69 calls projected | 93.513 |
+| With setup allowance | 393.513 |
+
+Run the full replay. The coordinator confirmed the precision rule above.
+Raw JSON differences alone do not decide. If summation order demonstrably
+changes a published rounding, identify it as hash-seed drift and show both
+values. Record both source locations even when printed values agree.
