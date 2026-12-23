@@ -75,10 +75,10 @@ other three real values did not. The call was interleaving-like.
 
 ## Independence
 
-- The T1351 session on this machine read `zl_lines`, `vx.py` and `t156_161.py`. **`zl_lines` is
+- The T1351 runner on this machine read `zl_lines`, `vx.py` and `t156_161.py`. **`zl_lines` is
   T133's loader** (`scripts/t130_133.py:9`). T1358 read `t170_176.py` and `t162_169.py`, which use
   it.
-- This session did not open any of them before the blind push. The blind parse differs from T133's
+- I did not open any of them during this task before the blind push. The blind parse differs from T133's
   in eight steps, so I see no sign of carryover. That does not rule it out.
 
 ## Run
