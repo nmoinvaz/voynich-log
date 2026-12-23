@@ -1,0 +1,3821 @@
+{
+ "best": {
+  "accord": 0.9399449883652828,
+  "coupure": 0.14706932286264432,
+  "deux_retouches": 0.1300823586882352,
+  "gauche": 0.038786505734726286,
+  "haut": 0.007600728904969863,
+  "marque_debut": 0.98,
+  "marque_fin": 0.1738614911705896,
+  "page": 0.30242389220631644,
+  "reserve": 182,
+  "suite": 0.159751851511007,
+  "tel_quel": 0.6026910726330869
+ },
+ "best_trial": 27,
+ "call": "not supported",
+ "held_counts": {
+  "curve": 0,
+  "page style": 3,
+  "rise": 3
+ },
+ "mean_misses": 6.333333333333333,
+ "mode": "pairs",
+ "tests": [
+  {
+   "distance": 4.193177504110837,
+   "drift": {
+    "cv": {
+     "24": 1.0736048967522378,
+     "48": 1.134305617905875,
+     "96": 1.2129892598783103,
+     "192": 1.2708603446792102,
+     "384": 1.3212421197705027,
+     "768": 1.4103916637218055,
+     "1536": 1.502843675525637,
+     "3072": 1.528595469273115,
+     "6144": 1.581605015766556,
+     "12288": 1.5603492127304806
+    },
+    "gm": [
+     6.801241976583308,
+     2.631698592062829,
+     6.41943662746935,
+     1.9148132502370703
+    ],
+    "printed": "| seed 21 | 5.15 | 82% | 6.8 / 2.6 / 6.4 / 1.9 | 1.07 | 1.13 | 1.21 | 1.27 | 1.32 | 1.41 | 1.50 | 1.53 | 1.58 | +0.26 |",
+    "rise": 0.26036289599605333,
+    "share": 0.8181818181818182,
+    "style": 5.151350692385989
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.649,
+    "debut_de_ligne_bits": 0.197,
+    "entropie_signe_suivant_bits": 2.804,
+    "fin_de_ligne_bits": 0.0432,
+    "formes_existantes": 0.1105,
+    "longueur_moyenne": 5.044,
+    "mots": 23039,
+    "mots_existants": 0.4287,
+    "part_mots_uniques": 0.5547,
+    "repetition_immediate_rapport": 1.456,
+    "ressemblance_voisins_ecart": 0.0134,
+    "sens_ordre_des_mots_ecart": 0.1792,
+    "suites_repetees_rapport": 2.094,
+    "types_par_mot": 0.2902
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 21,
+   "settings": {
+    "accord": 0.9399449883652828,
+    "coupure": 0.14706932286264432,
+    "deux_retouches": 0.1300823586882352,
+    "gauche": 0.038786505734726286,
+    "haut": 0.007600728904969863,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1738614911705896,
+    "page": 0.30242389220631644,
+    "reserve": 182,
+    "suite": 0.159751851511007,
+    "tel_quel": 0.6026910726330869
+   }
+  },
+  {
+   "distance": 4.216062575803486,
+   "drift": {
+    "cv": {
+     "24": 1.0746479810270297,
+     "48": 1.1366683230534418,
+     "96": 1.2435978881056529,
+     "192": 1.333871960361244,
+     "384": 1.3555736345362772,
+     "768": 1.4047653906819269,
+     "1536": 1.4858353603261885,
+     "3072": 1.4809497301419696,
+     "6144": 1.5329399938152017,
+     "12288": 1.5310196053076464
+    },
+    "gm": [
+     7.471440107159465,
+     3.344317203790209,
+     7.524720523855921,
+     2.0992120603311384
+    ],
+    "printed": "| seed 22 | 4.89 | 84% | 7.5 / 3.3 / 7.5 / 2.1 | 1.07 | 1.14 | 1.24 | 1.33 | 1.36 | 1.40 | 1.49 | 1.48 | 1.53 | +0.18 |",
+    "rise": 0.17736635927892452,
+    "share": 0.8363636363636363,
+    "style": 4.886417079860522
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.255,
+    "debut_de_ligne_bits": 0.1833,
+    "entropie_signe_suivant_bits": 2.811,
+    "fin_de_ligne_bits": 0.0393,
+    "formes_existantes": 0.1111,
+    "longueur_moyenne": 5.137,
+    "mots": 23039,
+    "mots_existants": 0.4297,
+    "part_mots_uniques": 0.5547,
+    "repetition_immediate_rapport": 1.372,
+    "ressemblance_voisins_ecart": 0.0085,
+    "sens_ordre_des_mots_ecart": 0.1874,
+    "suites_repetees_rapport": 2.656,
+    "types_par_mot": 0.2922
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "alignement_vertical_rapport",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 22,
+   "settings": {
+    "accord": 0.9399449883652828,
+    "coupure": 0.14706932286264432,
+    "deux_retouches": 0.1300823586882352,
+    "gauche": 0.038786505734726286,
+    "haut": 0.007600728904969863,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1738614911705896,
+    "page": 0.30242389220631644,
+    "reserve": 182,
+    "suite": 0.159751851511007,
+    "tel_quel": 0.6026910726330869
+   }
+  },
+  {
+   "distance": 4.523367978062156,
+   "drift": {
+    "cv": {
+     "24": 1.0730491953094696,
+     "48": 1.1149689048321356,
+     "96": 1.2269050572581477,
+     "192": 1.3066400974542696,
+     "384": 1.3175532788455002,
+     "768": 1.416361352125301,
+     "1536": 1.4707103390379033,
+     "3072": 1.475834717752965,
+     "6144": 1.523840026865612,
+     "12288": 1.5513671831546243
+    },
+    "gm": [
+     6.8573393894512265,
+     2.9502816217205154,
+     8.225255523273358,
+     2.409950604617291
+    ],
+    "printed": "| seed 23 | 4.46 | 93% | 6.9 / 3.0 / 8.2 / 2.4 | 1.07 | 1.11 | 1.23 | 1.31 | 1.32 | 1.42 | 1.47 | 1.48 | 1.52 | +0.21 |",
+    "rise": 0.20628674802011182,
+    "share": 0.9272727272727272,
+    "style": 4.4616082631192855
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.452,
+    "debut_de_ligne_bits": 0.1891,
+    "entropie_signe_suivant_bits": 2.858,
+    "fin_de_ligne_bits": 0.0303,
+    "formes_existantes": 0.1037,
+    "longueur_moyenne": 5.015,
+    "mots": 23039,
+    "mots_existants": 0.4237,
+    "part_mots_uniques": 0.5471,
+    "repetition_immediate_rapport": 1.598,
+    "ressemblance_voisins_ecart": 0.0139,
+    "sens_ordre_des_mots_ecart": 0.1516,
+    "suites_repetees_rapport": 2.672,
+    "types_par_mot": 0.2917
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 23,
+   "settings": {
+    "accord": 0.9399449883652828,
+    "coupure": 0.14706932286264432,
+    "deux_retouches": 0.1300823586882352,
+    "gauche": 0.038786505734726286,
+    "haut": 0.007600728904969863,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1738614911705896,
+    "page": 0.30242389220631644,
+    "reserve": 182,
+    "suite": 0.159751851511007,
+    "tel_quel": 0.6026910726330869
+   }
+  }
+ ],
+ "trials": [
+  {
+   "distance": 9.955802112452965,
+   "drift": {
+    "cv": {
+     "24": 1.1070339399057194,
+     "48": 1.177171204804773,
+     "96": 1.2552353149138875,
+     "192": 1.3735311376297918,
+     "384": 1.387987339950392,
+     "768": 1.4803671311937536,
+     "1536": 1.5860878025662122,
+     "3072": 1.6474677638596675,
+     "6144": 1.7422978793253732,
+     "12288": 1.7033852240280487
+    },
+    "gm": [
+     8.210846689315556,
+     3.130884252966683,
+     6.09757430677153,
+     2.277564822144894
+    ],
+    "printed": "| seed 1 | 4.38 | 87% | 8.2 / 3.1 / 6.1 / 2.3 | 1.11 | 1.18 | 1.26 | 1.37 | 1.39 | 1.48 | 1.59 | 1.65 | 1.74 | +0.35 |",
+    "rise": 0.35431053937498125,
+    "share": 0.8727272727272727,
+    "style": 4.38241448533055
+   },
+   "drift_missed": [
+    "rise"
+   ],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.501,
+    "debut_de_ligne_bits": 0.1424,
+    "entropie_signe_suivant_bits": 2.819,
+    "fin_de_ligne_bits": 0.0478,
+    "formes_existantes": 0.0821,
+    "longueur_moyenne": 6.609,
+    "mots": 23039,
+    "mots_existants": 0.2881,
+    "part_mots_uniques": 0.6076,
+    "repetition_immediate_rapport": 1.697,
+    "ressemblance_voisins_ecart": 0.0176,
+    "sens_ordre_des_mots_ecart": 0.1373,
+    "suites_repetees_rapport": 10.892,
+    "types_par_mot": 0.4036
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "longueur_moyenne",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.65,
+    "coupure": 0.075,
+    "deux_retouches": 0.15,
+    "gauche": 0.045,
+    "haut": 0.01,
+    "marque_debut": 0.88,
+    "marque_fin": 0.22,
+    "page": 0.32,
+    "reserve": 200,
+    "suite": 0.17,
+    "tel_quel": 0.45
+   },
+   "trial": 0
+  },
+  {
+   "distance": 5.6490836326245235,
+   "drift": {
+    "cv": {
+     "24": 1.0982204541461706,
+     "48": 1.1718364392239486,
+     "96": 1.2764634347886912,
+     "192": 1.3656571201579275,
+     "384": 1.4003187128229522,
+     "768": 1.512015082647534,
+     "1536": 1.6032560390500956,
+     "3072": 1.661759826678586,
+     "6144": 1.7368399913688228,
+     "12288": 1.6194439983998767
+    },
+    "gm": [
+     7.893008101237461,
+     3.351655393236631,
+     6.9119147647388015,
+     2.0000140385579215
+    ],
+    "printed": "| seed 1 | 5.46 | 87% | 7.9 / 3.4 / 6.9 / 2.0 | 1.10 | 1.17 | 1.28 | 1.37 | 1.40 | 1.51 | 1.60 | 1.66 | 1.74 | +0.34 |",
+    "rise": 0.33652127854587066,
+    "share": 0.8727272727272727,
+    "style": 5.456559940480317
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.455,
+    "debut_de_ligne_bits": 0.1927,
+    "entropie_signe_suivant_bits": 2.906,
+    "fin_de_ligne_bits": 0.0368,
+    "formes_existantes": 0.0956,
+    "longueur_moyenne": 5.963,
+    "mots": 23039,
+    "mots_existants": 0.3344,
+    "part_mots_uniques": 0.6141,
+    "repetition_immediate_rapport": 1.705,
+    "ressemblance_voisins_ecart": 0.0147,
+    "sens_ordre_des_mots_ecart": 0.1405,
+    "suites_repetees_rapport": 2.651,
+    "types_par_mot": 0.3864
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7349797822507831,
+    "coupure": 0.1007711906229767,
+    "deux_retouches": 0.15819088937587716,
+    "gauche": 0.03704870366239808,
+    "haut": 0.010210344142958898,
+    "marque_debut": 0.98,
+    "marque_fin": 0.16766272193842371,
+    "page": 0.33164009139477707,
+    "reserve": 248,
+    "suite": 0.15659664929437392,
+    "tel_quel": 0.45464458902993427
+   },
+   "trial": 1
+  },
+  {
+   "distance": 11.81716009114951,
+   "drift": {
+    "cv": {
+     "24": 1.0442539891199556,
+     "48": 1.097392070399405,
+     "96": 1.143798628870306,
+     "192": 1.2132264656236071,
+     "384": 1.2520054765847144,
+     "768": 1.3160240946019977,
+     "1536": 1.3476867236218149,
+     "3072": 1.3770073444944386,
+     "6144": 1.3878261396503662,
+     "12288": 1.4351090102330428
+    },
+    "gm": [
+     6.614752379683592,
+     2.439938040956916,
+     5.25764074745921,
+     1.4067617082094874
+    ],
+    "printed": "| seed 1 | 4.30 | 78% | 6.6 / 2.4 / 5.3 / 1.4 | 1.04 | 1.10 | 1.14 | 1.21 | 1.25 | 1.32 | 1.35 | 1.38 | 1.39 | +0.14 |",
+    "rise": 0.13582066306565177,
+    "share": 0.7818181818181819,
+    "style": 4.302990388709375
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.596,
+    "debut_de_ligne_bits": 0.147,
+    "entropie_signe_suivant_bits": 2.864,
+    "fin_de_ligne_bits": 0.0276,
+    "formes_existantes": 0.0867,
+    "longueur_moyenne": 6.285,
+    "mots": 23039,
+    "mots_existants": 0.3048,
+    "part_mots_uniques": 0.6463,
+    "repetition_immediate_rapport": 1.084,
+    "ressemblance_voisins_ecart": 0.0095,
+    "sens_ordre_des_mots_ecart": -0.0003,
+    "suites_repetees_rapport": 9.891,
+    "types_par_mot": 0.4505
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "longueur_moyenne",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.5707213493798055,
+    "coupure": 0.08080135299140717,
+    "deux_retouches": 0.19321895911467707,
+    "gauche": 0.03149463307111758,
+    "haut": 0.011515163898525131,
+    "marque_debut": 0.8325948881410422,
+    "marque_fin": 0.13647731870302487,
+    "page": 0.25226253079674965,
+    "reserve": 304,
+    "suite": 0.20974053404928336,
+    "tel_quel": 0.3317210300622682
+   },
+   "trial": 2
+  },
+  {
+   "distance": 7.480456150626328,
+   "drift": {
+    "cv": {
+     "24": 1.0843004434969288,
+     "48": 1.1916147377176922,
+     "96": 1.3094334974515154,
+     "192": 1.4607400313566798,
+     "384": 1.514911153105054,
+     "768": 1.6273356313194112,
+     "1536": 1.73551323369902,
+     "3072": 1.766101007956217,
+     "6144": 1.8463039075108412,
+     "12288": 1.749513886667516
+    },
+    "gm": [
+     10.350650428364354,
+     3.3878916064303404,
+     9.206553196544423,
+     1.9439504173521853
+    ],
+    "printed": "| seed 1 | 7.18 | 87% | 10.4 / 3.4 / 9.2 / 1.9 | 1.08 | 1.19 | 1.31 | 1.46 | 1.51 | 1.63 | 1.74 | 1.77 | 1.85 | +0.33 |",
+    "rise": 0.3313927544057871,
+    "share": 0.8727272727272727,
+    "style": 7.1845997330591835
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.462,
+    "debut_de_ligne_bits": 0.1935,
+    "entropie_signe_suivant_bits": 2.993,
+    "fin_de_ligne_bits": 0.0423,
+    "formes_existantes": 0.075,
+    "longueur_moyenne": 6.194,
+    "mots": 23039,
+    "mots_existants": 0.2881,
+    "part_mots_uniques": 0.6266,
+    "repetition_immediate_rapport": 1.405,
+    "ressemblance_voisins_ecart": 0.0169,
+    "sens_ordre_des_mots_ecart": 0.0202,
+    "suites_repetees_rapport": 3.348,
+    "types_par_mot": 0.4142
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "longueur_moyenne",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.5648079844001636,
+    "coupure": 0.10759816063542643,
+    "deux_retouches": 0.199857190927972,
+    "gauche": 0.04598025950563053,
+    "haut": 0.013566378552930922,
+    "marque_debut": 0.98,
+    "marque_fin": 0.2099981755874675,
+    "page": 0.39319657606244485,
+    "reserve": 174,
+    "suite": 0.17379873760625075,
+    "tel_quel": 0.4123658121693635
+   },
+   "trial": 3
+  },
+  {
+   "distance": 4.557012529197014,
+   "drift": {
+    "cv": {
+     "24": 1.0737864111224786,
+     "48": 1.1558148452878052,
+     "96": 1.2360687713859433,
+     "192": 1.3127025082557147,
+     "384": 1.3769496667814456,
+     "768": 1.505596741195456,
+     "1536": 1.5669108757049708,
+     "3072": 1.6292628719086353,
+     "6144": 1.6317393257978796,
+     "12288": 1.702823206346196
+    },
+    "gm": [
+     11.29008819162205,
+     2.9047547023546123,
+     9.372302419459547,
+     1.884343096663098
+    ],
+    "printed": "| seed 1 | 5.27 | 82% | 11.3 / 2.9 / 9.4 / 1.9 | 1.07 | 1.16 | 1.24 | 1.31 | 1.38 | 1.51 | 1.57 | 1.63 | 1.63 | +0.25 |",
+    "rise": 0.254789659016434,
+    "share": 0.8181818181818182,
+    "style": 5.2709432928044375
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.409,
+    "debut_de_ligne_bits": 0.1908,
+    "entropie_signe_suivant_bits": 2.867,
+    "fin_de_ligne_bits": 0.0434,
+    "formes_existantes": 0.1007,
+    "longueur_moyenne": 5.37,
+    "mots": 23039,
+    "mots_existants": 0.3777,
+    "part_mots_uniques": 0.5874,
+    "repetition_immediate_rapport": 1.523,
+    "ressemblance_voisins_ecart": 0.0129,
+    "sens_ordre_des_mots_ecart": 0.1556,
+    "suites_repetees_rapport": 2.568,
+    "types_par_mot": 0.3327
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.9322070017316441,
+    "coupure": 0.1332522498879045,
+    "deux_retouches": 0.1681258563051429,
+    "gauche": 0.03805819494449492,
+    "haut": 0.007222680343385451,
+    "marque_debut": 0.98,
+    "marque_fin": 0.16371258308391973,
+    "page": 0.3544953540609186,
+    "reserve": 208,
+    "suite": 0.13282821467444894,
+    "tel_quel": 0.5347091338737638
+   },
+   "trial": 4
+  },
+  {
+   "distance": 6.8987140021502995,
+   "drift": {
+    "cv": {
+     "24": 1.0553288001462835,
+     "48": 1.1212066001546608,
+     "96": 1.179850421353366,
+     "192": 1.2304933379455525,
+     "384": 1.2570944290174604,
+     "768": 1.3406061097321902,
+     "1536": 1.4038961856789671,
+     "3072": 1.4023390071474566,
+     "6144": 1.4211732385501683,
+     "12288": 1.416724160764033
+    },
+    "gm": [
+     7.375922977337864,
+     2.5449134991187967,
+     5.403492434365601,
+     1.674761062885433
+    ],
+    "printed": "| seed 1 | 3.74 | 78% | 7.4 / 2.5 / 5.4 / 1.7 | 1.06 | 1.12 | 1.18 | 1.23 | 1.26 | 1.34 | 1.40 | 1.40 | 1.42 | +0.16 |",
+    "rise": 0.16407880953270793,
+    "share": 0.7818181818181819,
+    "style": 3.7434108563228023
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 2.066,
+    "debut_de_ligne_bits": 0.2196,
+    "entropie_signe_suivant_bits": 2.818,
+    "fin_de_ligne_bits": 0.0445,
+    "formes_existantes": 0.0879,
+    "longueur_moyenne": 5.781,
+    "mots": 23039,
+    "mots_existants": 0.3316,
+    "part_mots_uniques": 0.6291,
+    "repetition_immediate_rapport": 1.376,
+    "ressemblance_voisins_ecart": 0.0101,
+    "sens_ordre_des_mots_ecart": 0.0755,
+    "suites_repetees_rapport": 3.045,
+    "types_par_mot": 0.4137
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "alignement_vertical_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.9632985472603197,
+    "coupure": 0.10949582278016229,
+    "deux_retouches": 0.11928140582358329,
+    "gauche": 0.04067138783256667,
+    "haut": 0.00823007710315847,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1880497550783344,
+    "page": 0.2582184585636898,
+    "reserve": 214,
+    "suite": 0.17287681856690187,
+    "tel_quel": 0.3856676012324262
+   },
+   "trial": 5
+  },
+  {
+   "distance": 6.559150484059632,
+   "drift": {
+    "cv": {
+     "24": 1.1185412642678707,
+     "48": 1.2110479326572419,
+     "96": 1.3975199681764168,
+     "192": 1.5599240949788626,
+     "384": 1.5897763451986275,
+     "768": 1.7090798355567456,
+     "1536": 1.839498409382097,
+     "3072": 1.8963869197550112,
+     "6144": 1.8900652755506189,
+     "12288": 1.848600514634838
+    },
+    "gm": [
+     11.597602661180481,
+     3.8624169460264985,
+     9.380585579802327,
+     2.306163050302147
+    ],
+    "printed": "| seed 1 | 7.44 | 91% | 11.6 / 3.9 / 9.4 / 2.3 | 1.12 | 1.21 | 1.40 | 1.56 | 1.59 | 1.71 | 1.84 | 1.90 | 1.89 | +0.30 |",
+    "rise": 0.30028893035199133,
+    "share": 0.9090909090909091,
+    "style": 7.441995948559922
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.746,
+    "debut_de_ligne_bits": 0.0863,
+    "entropie_signe_suivant_bits": 2.877,
+    "fin_de_ligne_bits": 0.0396,
+    "formes_existantes": 0.0964,
+    "longueur_moyenne": 5.652,
+    "mots": 23039,
+    "mots_existants": 0.3562,
+    "part_mots_uniques": 0.5303,
+    "repetition_immediate_rapport": 1.593,
+    "ressemblance_voisins_ecart": 0.0213,
+    "sens_ordre_des_mots_ecart": 0.0791,
+    "suites_repetees_rapport": 5.173,
+    "types_par_mot": 0.2926
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.09527879005860439,
+    "deux_retouches": 0.1291164086593577,
+    "gauche": 0.051054826434865454,
+    "haut": 0.009329766271640765,
+    "marque_debut": 0.7431831938360648,
+    "marque_fin": 0.2128788040316464,
+    "page": 0.38613714524983006,
+    "reserve": 145,
+    "suite": 0.15628775243303006,
+    "tel_quel": 0.6265065205871005
+   },
+   "trial": 6
+  },
+  {
+   "distance": 5.820600168280742,
+   "drift": {
+    "cv": {
+     "24": 1.0771159996944748,
+     "48": 1.1349538754245165,
+     "96": 1.220221913391776,
+     "192": 1.2978906542961428,
+     "384": 1.3297363402951314,
+     "768": 1.397987869465996,
+     "1536": 1.4926814856621948,
+     "3072": 1.4339205957134091,
+     "6144": 1.4839001701697347,
+     "12288": 1.5028541187907947
+    },
+    "gm": [
+     6.146290091379027,
+     2.607834034795424,
+     5.407714856887818,
+     2.3958260949152477
+    ],
+    "printed": "| seed 1 | 3.90 | 89% | 6.1 / 2.6 / 5.4 / 2.4 | 1.08 | 1.13 | 1.22 | 1.30 | 1.33 | 1.40 | 1.49 | 1.43 | 1.48 | +0.15 |",
+    "rise": 0.1541638298746033,
+    "share": 0.8909090909090909,
+    "style": 3.8988670831039456
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.385,
+    "debut_de_ligne_bits": 0.1152,
+    "entropie_signe_suivant_bits": 2.78,
+    "fin_de_ligne_bits": 0.0278,
+    "formes_existantes": 0.1256,
+    "longueur_moyenne": 5.074,
+    "mots": 23039,
+    "mots_existants": 0.4497,
+    "part_mots_uniques": 0.5449,
+    "repetition_immediate_rapport": 1.313,
+    "ressemblance_voisins_ecart": 0.0119,
+    "sens_ordre_des_mots_ecart": 0.132,
+    "suites_repetees_rapport": 1.331,
+    "types_par_mot": 0.2793
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7070502717357973,
+    "coupure": 0.15994345471085192,
+    "deux_retouches": 0.16009099766146032,
+    "gauche": 0.04596402700018632,
+    "haut": 0.007222195950026709,
+    "marque_debut": 0.8069635478336707,
+    "marque_fin": 0.11609419584904318,
+    "page": 0.2632369500470106,
+    "reserve": 284,
+    "suite": 0.1090554977912802,
+    "tel_quel": 0.5817537421755212
+   },
+   "trial": 7
+  },
+  {
+   "distance": 6.702026669741253,
+   "drift": {
+    "cv": {
+     "24": 1.1412558048138866,
+     "48": 1.231621392774472,
+     "96": 1.3848590375720504,
+     "192": 1.558279164111498,
+     "384": 1.6580648283452442,
+     "768": 1.761268171588063,
+     "1536": 1.909207343777794,
+     "3072": 1.9340827940699081,
+     "6144": 2.0176282828449215,
+     "12288": 1.9972385078817618
+    },
+    "gm": [
+     10.584719008039995,
+     3.098575795966479,
+     12.073739570859992,
+     2.015121774146083
+    ],
+    "printed": "| seed 1 | 6.87 | 91% | 10.6 / 3.1 / 12.1 / 2.0 | 1.14 | 1.23 | 1.38 | 1.56 | 1.66 | 1.76 | 1.91 | 1.93 | 2.02 | +0.36 |",
+    "rise": 0.3595634544996773,
+    "share": 0.9090909090909091,
+    "style": 6.871036172514721
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.656,
+    "debut_de_ligne_bits": 0.1616,
+    "entropie_signe_suivant_bits": 2.959,
+    "fin_de_ligne_bits": 0.0372,
+    "formes_existantes": 0.0779,
+    "longueur_moyenne": 6.16,
+    "mots": 23039,
+    "mots_existants": 0.3016,
+    "part_mots_uniques": 0.6168,
+    "repetition_immediate_rapport": 1.67,
+    "ressemblance_voisins_ecart": 0.0222,
+    "sens_ordre_des_mots_ecart": 0.1639,
+    "suites_repetees_rapport": 2.575,
+    "types_par_mot": 0.386
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7941032343915363,
+    "coupure": 0.12228619481059015,
+    "deux_retouches": 0.18828542309453702,
+    "gauche": 0.046558678365882906,
+    "haut": 0.00509491723428812,
+    "marque_debut": 0.98,
+    "marque_fin": 0.20104187393157485,
+    "page": 0.4467406842258913,
+    "reserve": 181,
+    "suite": 0.12685938968508595,
+    "tel_quel": 0.4219491391115916
+   },
+   "trial": 8
+  },
+  {
+   "distance": 4.937533005632602,
+   "drift": {
+    "cv": {
+     "24": 1.1056840344149383,
+     "48": 1.22070847574299,
+     "96": 1.3813667141994874,
+     "192": 1.5694421459426848,
+     "384": 1.6508869509787356,
+     "768": 1.771129516535831,
+     "1536": 1.8735891928808706,
+     "3072": 1.9089621023602792,
+     "6144": 1.9920213115739809,
+     "12288": 1.945498349171798
+    },
+    "gm": [
+     13.123374870067197,
+     4.064591447972836,
+     10.654618768426602,
+     2.908536900743338
+    ],
+    "printed": "| seed 1 | 7.27 | 91% | 13.1 / 4.1 / 10.7 / 2.9 | 1.11 | 1.22 | 1.38 | 1.57 | 1.65 | 1.77 | 1.87 | 1.91 | 1.99 | +0.34 |",
+    "rise": 0.34113436059524527,
+    "share": 0.9090909090909091,
+    "style": 7.271005715950675
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.497,
+    "debut_de_ligne_bits": 0.1409,
+    "entropie_signe_suivant_bits": 2.853,
+    "fin_de_ligne_bits": 0.0373,
+    "formes_existantes": 0.1241,
+    "longueur_moyenne": 4.981,
+    "mots": 23039,
+    "mots_existants": 0.4144,
+    "part_mots_uniques": 0.5283,
+    "repetition_immediate_rapport": 1.576,
+    "ressemblance_voisins_ecart": 0.0145,
+    "sens_ordre_des_mots_ecart": 0.1538,
+    "suites_repetees_rapport": 2.169,
+    "types_par_mot": 0.264
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.146895437999581,
+    "deux_retouches": 0.19228521848830632,
+    "gauche": 0.0334257200186836,
+    "haut": 0.006646950429834902,
+    "marque_debut": 0.9780999056976691,
+    "marque_fin": 0.14057848732957665,
+    "page": 0.42817218692143133,
+    "reserve": 245,
+    "suite": 0.11673283787745667,
+    "tel_quel": 0.687106065906877
+   },
+   "trial": 9
+  },
+  {
+   "distance": 7.180387198072154,
+   "drift": {
+    "cv": {
+     "24": 1.125745732314009,
+     "48": 1.2751586585460672,
+     "96": 1.411828538147581,
+     "192": 1.554517641475461,
+     "384": 1.6841645257918392,
+     "768": 1.9245600218639387,
+     "1536": 2.132192884285344,
+     "3072": 2.1228219118775438,
+     "6144": 2.201096135400765,
+     "12288": 2.0292013599946204
+    },
+    "gm": [
+     11.634336282469814,
+     4.064591729467308,
+     9.60002599399319,
+     2.3277033103767844
+    ],
+    "printed": "| seed 1 | 6.56 | 93% | 11.6 / 4.1 / 9.6 / 2.3 | 1.13 | 1.28 | 1.41 | 1.55 | 1.68 | 1.92 | 2.13 | 2.12 | 2.20 | +0.52 |",
+    "rise": 0.5169316096089258,
+    "share": 0.9272727272727272,
+    "style": 6.55733796013801
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.631,
+    "debut_de_ligne_bits": 0.0928,
+    "entropie_signe_suivant_bits": 2.837,
+    "fin_de_ligne_bits": 0.0503,
+    "formes_existantes": 0.1071,
+    "longueur_moyenne": 5.811,
+    "mots": 23039,
+    "mots_existants": 0.3626,
+    "part_mots_uniques": 0.5641,
+    "repetition_immediate_rapport": 1.612,
+    "ressemblance_voisins_ecart": 0.0188,
+    "sens_ordre_des_mots_ecart": 0.078,
+    "suites_repetees_rapport": 1.91,
+    "types_par_mot": 0.3269
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.703380554244162,
+    "coupure": 0.13051999777412865,
+    "deux_retouches": 0.14427947742954003,
+    "gauche": 0.037270149075734935,
+    "haut": 0.009251958794875371,
+    "marque_debut": 0.7665506412886601,
+    "marque_fin": 0.19774493213253552,
+    "page": 0.4362281858325786,
+    "reserve": 279,
+    "suite": 0.12030459203934432,
+    "tel_quel": 0.5156273381443172
+   },
+   "trial": 10
+  },
+  {
+   "distance": 5.901469325795759,
+   "drift": {
+    "cv": {
+     "24": 1.100768426841983,
+     "48": 1.210370562930483,
+     "96": 1.337381554712499,
+     "192": 1.4129141437771628,
+     "384": 1.4726718194062574,
+     "768": 1.5472022485764314,
+     "1536": 1.6325899331721727,
+     "3072": 1.7037116386505424,
+     "6144": 1.7206422354810436,
+     "12288": 1.650096667929745
+    },
+    "gm": [
+     9.342496586410437,
+     2.6723695268375023,
+     8.640541595227342,
+     1.8722893255969886
+    ],
+    "printed": "| seed 1 | 5.76 | 84% | 9.3 / 2.7 / 8.6 / 1.9 | 1.10 | 1.21 | 1.34 | 1.41 | 1.47 | 1.55 | 1.63 | 1.70 | 1.72 | +0.25 |",
+    "rise": 0.2479704160747862,
+    "share": 0.8363636363636363,
+    "style": 5.755441955840245
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.315,
+    "debut_de_ligne_bits": 0.1974,
+    "entropie_signe_suivant_bits": 2.948,
+    "fin_de_ligne_bits": 0.0312,
+    "formes_existantes": 0.089,
+    "longueur_moyenne": 5.58,
+    "mots": 23039,
+    "mots_existants": 0.3626,
+    "part_mots_uniques": 0.6328,
+    "repetition_immediate_rapport": 1.483,
+    "ressemblance_voisins_ecart": 0.0175,
+    "sens_ordre_des_mots_ecart": 0.1738,
+    "suites_repetees_rapport": 1.736,
+    "types_par_mot": 0.3766
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "alignement_vertical_rapport",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.8532736920673251,
+    "coupure": 0.17204322699713484,
+    "deux_retouches": 0.17730584446913172,
+    "gauche": 0.05094869439604685,
+    "haut": 0.00533028405867142,
+    "marque_debut": 0.98,
+    "marque_fin": 0.13453868035863234,
+    "page": 0.4020953011703733,
+    "reserve": 165,
+    "suite": 0.11163909968774373,
+    "tel_quel": 0.427381340066507
+   },
+   "trial": 11
+  },
+  {
+   "distance": 6.993811259393398,
+   "drift": {
+    "cv": {
+     "24": 1.1078946221304207,
+     "48": 1.2135628441001958,
+     "96": 1.3669038626701466,
+     "192": 1.4842373440319234,
+     "384": 1.5953096319967766,
+     "768": 1.7434224832875833,
+     "1536": 1.9300862883412082,
+     "3072": 1.8621191699329895,
+     "6144": 2.000826835361954,
+     "12288": 1.9650322085041436
+    },
+    "gm": [
+     11.309042254939778,
+     3.924464380388585,
+     11.982732323602745,
+     2.167850380113806
+    ],
+    "printed": "| seed 1 | 7.03 | 91% | 11.3 / 3.9 / 12.0 / 2.2 | 1.11 | 1.21 | 1.37 | 1.48 | 1.60 | 1.74 | 1.93 | 1.86 | 2.00 | +0.41 |",
+    "rise": 0.40551720336517727,
+    "share": 0.9090909090909091,
+    "style": 7.028270778249057
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.614,
+    "debut_de_ligne_bits": 0.0954,
+    "entropie_signe_suivant_bits": 2.8,
+    "fin_de_ligne_bits": 0.0393,
+    "formes_existantes": 0.0999,
+    "longueur_moyenne": 5.868,
+    "mots": 23039,
+    "mots_existants": 0.358,
+    "part_mots_uniques": 0.5638,
+    "repetition_immediate_rapport": 1.66,
+    "ressemblance_voisins_ecart": 0.0162,
+    "sens_ordre_des_mots_ecart": 0.0873,
+    "suites_repetees_rapport": 1.967,
+    "types_par_mot": 0.3224
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.8147867323547845,
+    "coupure": 0.10703161354106831,
+    "deux_retouches": 0.17910829624450206,
+    "gauche": 0.04509944029186673,
+    "haut": 0.009203748814230967,
+    "marque_debut": 0.780373205667286,
+    "marque_fin": 0.19721370919811723,
+    "page": 0.4095778180877296,
+    "reserve": 250,
+    "suite": 0.1104396440847197,
+    "tel_quel": 0.5710426401060765
+   },
+   "trial": 12
+  },
+  {
+   "distance": 7.261053659594907,
+   "drift": {
+    "cv": {
+     "24": 1.114418636504273,
+     "48": 1.210792563130234,
+     "96": 1.3538407582840557,
+     "192": 1.5132275832069673,
+     "384": 1.5977661407109047,
+     "768": 1.7871805227244768,
+     "1536": 1.90851437280253,
+     "3072": 1.928170528301703,
+     "6144": 1.9428570782901449,
+     "12288": 2.012920694705195
+    },
+    "gm": [
+     10.321999837043155,
+     4.03040150458882,
+     11.368984489756743,
+     2.4529973138527876
+    ],
+    "printed": "| seed 1 | 6.74 | 89% | 10.3 / 4.0 / 11.4 / 2.5 | 1.11 | 1.21 | 1.35 | 1.51 | 1.60 | 1.79 | 1.91 | 1.93 | 1.94 | +0.35 |",
+    "rise": 0.34509093757924014,
+    "share": 0.8909090909090909,
+    "style": 6.735846444905886
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.639,
+    "debut_de_ligne_bits": 0.181,
+    "entropie_signe_suivant_bits": 2.791,
+    "fin_de_ligne_bits": 0.0404,
+    "formes_existantes": 0.0805,
+    "longueur_moyenne": 6.778,
+    "mots": 23039,
+    "mots_existants": 0.2971,
+    "part_mots_uniques": 0.6293,
+    "repetition_immediate_rapport": 1.867,
+    "ressemblance_voisins_ecart": 0.0189,
+    "sens_ordre_des_mots_ecart": 0.1294,
+    "suites_repetees_rapport": 5.321,
+    "types_par_mot": 0.4006
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "longueur_moyenne",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7668077487724482,
+    "coupure": 0.0999693085306425,
+    "deux_retouches": 0.13790732345666015,
+    "gauche": 0.047211569928446405,
+    "haut": 0.008454299083244939,
+    "marque_debut": 0.98,
+    "marque_fin": 0.20288093114266853,
+    "page": 0.41296118544823185,
+    "reserve": 146,
+    "suite": 0.14406209960220398,
+    "tel_quel": 0.39118905298689705
+   },
+   "trial": 13
+  },
+  {
+   "distance": 6.732383511627919,
+   "drift": {
+    "cv": {
+     "24": 1.1179337144000558,
+     "48": 1.235369664487379,
+     "96": 1.4109952720152483,
+     "192": 1.599653339770278,
+     "384": 1.6748234255708567,
+     "768": 1.7884481684487568,
+     "1536": 2.0242345755495372,
+     "3072": 2.037521273212724,
+     "6144": 2.113198489929218,
+     "12288": 2.0128214086058516
+    },
+    "gm": [
+     14.5312030782584,
+     3.7528398585886587,
+     14.973819375192493,
+     2.7130416563462547
+    ],
+    "printed": "| seed 1 | 7.97 | 89% | 14.5 / 3.8 / 15.0 / 2.7 | 1.12 | 1.24 | 1.41 | 1.60 | 1.67 | 1.79 | 2.02 | 2.04 | 2.11 | +0.44 |",
+    "rise": 0.4383750643583615,
+    "share": 0.8909090909090909,
+    "style": 7.968280501043646
+   },
+   "drift_missed": [
+    "page style",
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.496,
+    "debut_de_ligne_bits": 0.1901,
+    "entropie_signe_suivant_bits": 2.953,
+    "fin_de_ligne_bits": 0.0303,
+    "formes_existantes": 0.0824,
+    "longueur_moyenne": 5.762,
+    "mots": 23039,
+    "mots_existants": 0.3271,
+    "part_mots_uniques": 0.603,
+    "repetition_immediate_rapport": 1.685,
+    "ressemblance_voisins_ecart": 0.017,
+    "sens_ordre_des_mots_ecart": 0.1244,
+    "suites_repetees_rapport": 2.894,
+    "types_par_mot": 0.3622
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.904029447483218,
+    "coupure": 0.14600844437526736,
+    "deux_retouches": 0.13028224770179253,
+    "gauche": 0.03830897126822507,
+    "haut": 0.007769761527485259,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1312760836866588,
+    "page": 0.4706720226978174,
+    "reserve": 146,
+    "suite": 0.15843006641519775,
+    "tel_quel": 0.4774151109769418
+   },
+   "trial": 14
+  },
+  {
+   "distance": 6.569856738779601,
+   "drift": {
+    "cv": {
+     "24": 1.0880646476259959,
+     "48": 1.1929165726476352,
+     "96": 1.2716663523371938,
+     "192": 1.4075843304577467,
+     "384": 1.4584288587486138,
+     "768": 1.5802139011206617,
+     "1536": 1.641976880453391,
+     "3072": 1.6348267654391262,
+     "6144": 1.6770331169497619,
+     "12288": 1.650055069627047
+    },
+    "gm": [
+     8.006164831399012,
+     3.38401582416006,
+     8.351930077024367,
+     1.9161615827394751
+    ],
+    "printed": "| seed 1 | 5.33 | 85% | 8.0 / 3.4 / 8.4 / 1.9 | 1.09 | 1.19 | 1.27 | 1.41 | 1.46 | 1.58 | 1.64 | 1.63 | 1.68 | +0.22 |",
+    "rise": 0.21860425820114804,
+    "share": 0.8545454545454545,
+    "style": 5.326686684595822
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.404,
+    "debut_de_ligne_bits": 0.096,
+    "entropie_signe_suivant_bits": 2.744,
+    "fin_de_ligne_bits": 0.0344,
+    "formes_existantes": 0.0874,
+    "longueur_moyenne": 5.517,
+    "mots": 23039,
+    "mots_existants": 0.3786,
+    "part_mots_uniques": 0.6363,
+    "repetition_immediate_rapport": 1.221,
+    "ressemblance_voisins_ecart": 0.0075,
+    "sens_ordre_des_mots_ecart": 0.1713,
+    "suites_repetees_rapport": 1.521,
+    "types_par_mot": 0.3735
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.15679314648254414,
+    "deux_retouches": 0.19732534289904952,
+    "gauche": 0.03419999836798493,
+    "haut": 0.008635827888583485,
+    "marque_debut": 0.706110164098047,
+    "marque_fin": 0.15266883576049783,
+    "page": 0.3818551175943421,
+    "reserve": 216,
+    "suite": 0.15824671878764177,
+    "tel_quel": 0.396960740428754
+   },
+   "trial": 15
+  },
+  {
+   "distance": 4.106419866111953,
+   "drift": {
+    "cv": {
+     "24": 1.1114450548996573,
+     "48": 1.201213297599167,
+     "96": 1.3168764683509782,
+     "192": 1.45078730080268,
+     "384": 1.5122765873435564,
+     "768": 1.619575622087057,
+     "1536": 1.7422331792826569,
+     "3072": 1.761079396317569,
+     "6144": 1.8097931684725568,
+     "12288": 1.8632763606414147
+    },
+    "gm": [
+     11.714435453262896,
+     4.2531831189632126,
+     12.32096700396858,
+     2.4970536159560157
+    ],
+    "printed": "| seed 1 | 7.51 | 93% | 11.7 / 4.3 / 12.3 / 2.5 | 1.11 | 1.20 | 1.32 | 1.45 | 1.51 | 1.62 | 1.74 | 1.76 | 1.81 | +0.30 |",
+    "rise": 0.29751658112900037,
+    "share": 0.9272727272727272,
+    "style": 7.508619641792156
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.71,
+    "debut_de_ligne_bits": 0.1659,
+    "entropie_signe_suivant_bits": 2.807,
+    "fin_de_ligne_bits": 0.044,
+    "formes_existantes": 0.1212,
+    "longueur_moyenne": 5.182,
+    "mots": 23039,
+    "mots_existants": 0.4249,
+    "part_mots_uniques": 0.5203,
+    "repetition_immediate_rapport": 1.487,
+    "ressemblance_voisins_ecart": 0.0107,
+    "sens_ordre_des_mots_ecart": 0.1249,
+    "suites_repetees_rapport": 2.35,
+    "types_par_mot": 0.255
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.12037057713021215,
+    "deux_retouches": 0.22240875000399013,
+    "gauche": 0.02985888352540112,
+    "haut": 0.00896359571617,
+    "marque_debut": 0.98,
+    "marque_fin": 0.22052757963732514,
+    "page": 0.3612420804647247,
+    "reserve": 190,
+    "suite": 0.09845363464993417,
+    "tel_quel": 0.7209446826576509
+   },
+   "trial": 16
+  },
+  {
+   "distance": 4.6511688899680355,
+   "drift": {
+    "cv": {
+     "24": 1.0952668977751174,
+     "48": 1.1743030680890405,
+     "96": 1.286886137183716,
+     "192": 1.424482278494459,
+     "384": 1.4356383098629286,
+     "768": 1.5342572560533505,
+     "1536": 1.6251067839559532,
+     "3072": 1.6491008032902783,
+     "6144": 1.6822103376825512,
+     "12288": 1.6712668306541851
+    },
+    "gm": [
+     8.949147573609991,
+     3.3523127133084882,
+     8.382080061469823,
+     2.5716490734012614
+    ],
+    "printed": "| seed 1 | 6.43 | 96% | 8.9 / 3.4 / 8.4 / 2.6 | 1.10 | 1.17 | 1.29 | 1.42 | 1.44 | 1.53 | 1.63 | 1.65 | 1.68 | +0.25 |",
+    "rise": 0.24657202781962262,
+    "share": 0.9636363636363636,
+    "style": 6.432397679358649
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.469,
+    "debut_de_ligne_bits": 0.1051,
+    "entropie_signe_suivant_bits": 2.856,
+    "fin_de_ligne_bits": 0.0407,
+    "formes_existantes": 0.1159,
+    "longueur_moyenne": 5.027,
+    "mots": 23039,
+    "mots_existants": 0.423,
+    "part_mots_uniques": 0.5295,
+    "repetition_immediate_rapport": 1.354,
+    "ressemblance_voisins_ecart": 0.0113,
+    "sens_ordre_des_mots_ecart": 0.1815,
+    "suites_repetees_rapport": 1.989,
+    "types_par_mot": 0.2643
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.16830530348530878,
+    "deux_retouches": 0.20515977364241078,
+    "gauche": 0.03803335637599545,
+    "haut": 0.00962766853692569,
+    "marque_debut": 0.7905199864349514,
+    "marque_fin": 0.20143897756519275,
+    "page": 0.3477193183376351,
+    "reserve": 215,
+    "suite": 0.12832037184376388,
+    "tel_quel": 0.6594552911372513
+   },
+   "trial": 17
+  },
+  {
+   "distance": 4.7492010432410625,
+   "drift": {
+    "cv": {
+     "24": 1.0965932270807253,
+     "48": 1.2017135098800766,
+     "96": 1.3553011570887838,
+     "192": 1.5456409311158807,
+     "384": 1.600469494210037,
+     "768": 1.643797863149367,
+     "1536": 1.7991083825832317,
+     "3072": 1.7942057722677314,
+     "6144": 1.8655413477490415,
+     "12288": 1.8089216379755533
+    },
+    "gm": [
+     13.609170743117486,
+     3.3194920517830355,
+     10.911177193532373,
+     2.8659264918402862
+    ],
+    "printed": "| seed 1 | 8.40 | 100% | 13.6 / 3.3 / 10.9 / 2.9 | 1.10 | 1.20 | 1.36 | 1.55 | 1.60 | 1.64 | 1.80 | 1.79 | 1.87 | +0.27 |",
+    "rise": 0.2650718535390044,
+    "share": 1.0,
+    "style": 8.397228623424082
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.529,
+    "debut_de_ligne_bits": 0.1654,
+    "entropie_signe_suivant_bits": 2.861,
+    "fin_de_ligne_bits": 0.0427,
+    "formes_existantes": 0.1057,
+    "longueur_moyenne": 5.085,
+    "mots": 23039,
+    "mots_existants": 0.3912,
+    "part_mots_uniques": 0.5472,
+    "repetition_immediate_rapport": 1.446,
+    "ressemblance_voisins_ecart": 0.0148,
+    "sens_ordre_des_mots_ecart": 0.1452,
+    "suites_repetees_rapport": 2.531,
+    "types_par_mot": 0.2907
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.16824218968450366,
+    "deux_retouches": 0.2074095484442173,
+    "gauche": 0.03712017984367965,
+    "haut": 0.00919786513524532,
+    "marque_debut": 0.98,
+    "marque_fin": 0.19199650127256931,
+    "page": 0.41836427472152177,
+    "reserve": 229,
+    "suite": 0.13492832443151667,
+    "tel_quel": 0.6252722804044314
+   },
+   "trial": 18
+  },
+  {
+   "distance": 5.541504938039097,
+   "drift": {
+    "cv": {
+     "24": 1.1182865129210722,
+     "48": 1.2515747202524063,
+     "96": 1.3954463333454947,
+     "192": 1.5528930849405944,
+     "384": 1.581292667367082,
+     "768": 1.7301385316094915,
+     "1536": 1.8639263508085249,
+     "3072": 1.8687276563775883,
+     "6144": 1.8373125844981428,
+     "12288": 1.9580239844762337
+    },
+    "gm": [
+     11.836056213804458,
+     3.097146866054721,
+     11.053354064411545,
+     2.035875957492726
+    ],
+    "printed": "| seed 1 | 6.62 | 82% | 11.8 / 3.1 / 11.1 / 2.0 | 1.12 | 1.25 | 1.40 | 1.55 | 1.58 | 1.73 | 1.86 | 1.87 | 1.84 | +0.26 |",
+    "rise": 0.25601991713106087,
+    "share": 0.8181818181818182,
+    "style": 6.62426698983969
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.933,
+    "debut_de_ligne_bits": 0.145,
+    "entropie_signe_suivant_bits": 2.862,
+    "fin_de_ligne_bits": 0.0432,
+    "formes_existantes": 0.0863,
+    "longueur_moyenne": 5.591,
+    "mots": 23039,
+    "mots_existants": 0.3521,
+    "part_mots_uniques": 0.6176,
+    "repetition_immediate_rapport": 1.522,
+    "ressemblance_voisins_ecart": 0.0162,
+    "sens_ordre_des_mots_ecart": 0.1564,
+    "suites_repetees_rapport": 2.982,
+    "types_par_mot": 0.368
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.13081000609655558,
+    "deux_retouches": 0.19594584893813685,
+    "gauche": 0.050678165350662684,
+    "haut": 0.007717328644247416,
+    "marque_debut": 0.9034546145262843,
+    "marque_fin": 0.19470250423417876,
+    "page": 0.4180545820731832,
+    "reserve": 151,
+    "suite": 0.14031665308179792,
+    "tel_quel": 0.46739812927120505
+   },
+   "trial": 19
+  },
+  {
+   "distance": 4.7237785444527205,
+   "drift": {
+    "cv": {
+     "24": 1.1011326306209857,
+     "48": 1.1890888446571732,
+     "96": 1.3161290606829839,
+     "192": 1.4451858471063062,
+     "384": 1.5132341863367886,
+     "768": 1.621455648718047,
+     "1536": 1.8008034041956564,
+     "3072": 1.8626659695348868,
+     "6144": 1.9061668307551631,
+     "12288": 1.8008316977416905
+    },
+    "gm": [
+     10.699253716564542,
+     3.629864713364264,
+     11.563248151864283,
+     1.9335657019824435
+    ],
+    "printed": "| seed 1 | 6.96 | 85% | 10.7 / 3.6 / 11.6 / 1.9 | 1.10 | 1.19 | 1.32 | 1.45 | 1.51 | 1.62 | 1.80 | 1.86 | 1.91 | +0.39 |",
+    "rise": 0.3929326444183745,
+    "share": 0.8545454545454545,
+    "style": 6.95757289605243
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.318,
+    "debut_de_ligne_bits": 0.1514,
+    "entropie_signe_suivant_bits": 2.801,
+    "fin_de_ligne_bits": 0.037,
+    "formes_existantes": 0.1109,
+    "longueur_moyenne": 5.408,
+    "mots": 23039,
+    "mots_existants": 0.3684,
+    "part_mots_uniques": 0.5416,
+    "repetition_immediate_rapport": 1.572,
+    "ressemblance_voisins_ecart": 0.0158,
+    "sens_ordre_des_mots_ecart": 0.1391,
+    "suites_repetees_rapport": 2.869,
+    "types_par_mot": 0.2952
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "alignement_vertical_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.6683029866245922,
+    "coupure": 0.11207355699766737,
+    "deux_retouches": 0.14494987216735525,
+    "gauche": 0.03579357450989447,
+    "haut": 0.006624913649238065,
+    "marque_debut": 0.98,
+    "marque_fin": 0.15899677463861747,
+    "page": 0.38882600179763915,
+    "reserve": 289,
+    "suite": 0.12414116635077983,
+    "tel_quel": 0.6494984971071667
+   },
+   "trial": 20
+  },
+  {
+   "distance": 5.435136983356289,
+   "drift": {
+    "cv": {
+     "24": 1.0924474278259608,
+     "48": 1.1870919858789242,
+     "96": 1.288296830056996,
+     "192": 1.3961052817458948,
+     "384": 1.479368887381686,
+     "768": 1.55195691118502,
+     "1536": 1.6071846169049293,
+     "3072": 1.6249159209842698,
+     "6144": 1.6547360213553204,
+     "12288": 1.6570240525072135
+    },
+    "gm": [
+     9.944239686904266,
+     2.9404777917330502,
+     6.237582350987865,
+     2.555038447186543
+    ],
+    "printed": "| seed 1 | 5.39 | 89% | 9.9 / 2.9 / 6.2 / 2.6 | 1.09 | 1.19 | 1.29 | 1.40 | 1.48 | 1.55 | 1.61 | 1.62 | 1.65 | +0.18 |",
+    "rise": 0.17536713397363446,
+    "share": 0.8909090909090909,
+    "style": 5.38847527802406
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.571,
+    "debut_de_ligne_bits": 0.1437,
+    "entropie_signe_suivant_bits": 2.851,
+    "fin_de_ligne_bits": 0.0319,
+    "formes_existantes": 0.1029,
+    "longueur_moyenne": 5.258,
+    "mots": 23039,
+    "mots_existants": 0.3929,
+    "part_mots_uniques": 0.5672,
+    "repetition_immediate_rapport": 1.434,
+    "ressemblance_voisins_ecart": 0.0151,
+    "sens_ordre_des_mots_ecart": 0.1313,
+    "suites_repetees_rapport": 1.906,
+    "types_par_mot": 0.3213
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.16041565570385866,
+    "deux_retouches": 0.20193101241113734,
+    "gauche": 0.041103818656554554,
+    "haut": 0.007559676501082452,
+    "marque_debut": 0.8667526875277173,
+    "marque_fin": 0.1385869977528332,
+    "page": 0.36966873442526493,
+    "reserve": 229,
+    "suite": 0.14531649152994702,
+    "tel_quel": 0.5396850295639368
+   },
+   "trial": 21
+  },
+  {
+   "distance": 4.979028939615036,
+   "drift": {
+    "cv": {
+     "24": 1.122748692165619,
+     "48": 1.268645984481819,
+     "96": 1.437607704603656,
+     "192": 1.5883469666317231,
+     "384": 1.6564950648182648,
+     "768": 1.7544805365401646,
+     "1536": 1.8449706266498875,
+     "3072": 1.8052223700850967,
+     "6144": 1.9199796556389406,
+     "12288": 1.9246401023587816
+    },
+    "gm": [
+     13.979795228540404,
+     4.8363958122437705,
+     10.274545435293435,
+     2.9349588202753445
+    ],
+    "printed": "| seed 1 | 7.28 | 95% | 14.0 / 4.8 / 10.3 / 2.9 | 1.12 | 1.27 | 1.44 | 1.59 | 1.66 | 1.75 | 1.84 | 1.81 | 1.92 | +0.26 |",
+    "rise": 0.26348459082067577,
+    "share": 0.9454545454545454,
+    "style": 7.279479869197526
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.452,
+    "debut_de_ligne_bits": 0.1473,
+    "entropie_signe_suivant_bits": 2.947,
+    "fin_de_ligne_bits": 0.0367,
+    "formes_existantes": 0.1137,
+    "longueur_moyenne": 5.033,
+    "mots": 23039,
+    "mots_existants": 0.3863,
+    "part_mots_uniques": 0.5423,
+    "repetition_immediate_rapport": 1.679,
+    "ressemblance_voisins_ecart": 0.0178,
+    "sens_ordre_des_mots_ecart": 0.1321,
+    "suites_repetees_rapport": 3.099,
+    "types_par_mot": 0.2801
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.12060624849225682,
+    "deux_retouches": 0.20086529987235618,
+    "gauche": 0.037148454937448484,
+    "haut": 0.007574560119668715,
+    "marque_debut": 0.98,
+    "marque_fin": 0.15412563002715093,
+    "page": 0.417218558029195,
+    "reserve": 263,
+    "suite": 0.14172624061478176,
+    "tel_quel": 0.6605733028444324
+   },
+   "trial": 22
+  },
+  {
+   "distance": 5.867591631336373,
+   "drift": {
+    "cv": {
+     "24": 1.1356136574118467,
+     "48": 1.2556974716970881,
+     "96": 1.3894709661899625,
+     "192": 1.5671713021188025,
+     "384": 1.6594866125586294,
+     "768": 1.8738323010382094,
+     "1536": 2.118636148774838,
+     "3072": 2.1078334435417405,
+     "6144": 2.1379543041915907,
+     "12288": 2.075174668387218
+    },
+    "gm": [
+     17.30207283240598,
+     5.077295155432179,
+     8.741834936843558,
+     2.6855461393500195
+    ],
+    "printed": "| seed 1 | 7.48 | 93% | 17.3 / 5.1 / 8.7 / 2.7 | 1.14 | 1.26 | 1.39 | 1.57 | 1.66 | 1.87 | 2.12 | 2.11 | 2.14 | +0.48 |",
+    "rise": 0.4784676916329613,
+    "share": 0.9272727272727272,
+    "style": 7.478717172432378
+   },
+   "drift_missed": [
+    "page style",
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.615,
+    "debut_de_ligne_bits": 0.1392,
+    "entropie_signe_suivant_bits": 2.862,
+    "fin_de_ligne_bits": 0.0338,
+    "formes_existantes": 0.103,
+    "longueur_moyenne": 5.9,
+    "mots": 23039,
+    "mots_existants": 0.3419,
+    "part_mots_uniques": 0.5359,
+    "repetition_immediate_rapport": 1.46,
+    "ressemblance_voisins_ecart": 0.0166,
+    "sens_ordre_des_mots_ecart": 0.14,
+    "suites_repetees_rapport": 2.561,
+    "types_par_mot": 0.2945
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.9472841585515495,
+    "coupure": 0.12305999075563702,
+    "deux_retouches": 0.18385831936676317,
+    "gauche": 0.03981253585305658,
+    "haut": 0.006235816922869146,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1894445510065589,
+    "page": 0.44402013833913845,
+    "reserve": 254,
+    "suite": 0.10188337811611078,
+    "tel_quel": 0.6634685837903906
+   },
+   "trial": 23
+  },
+  {
+   "distance": 6.279574775312467,
+   "drift": {
+    "cv": {
+     "24": 1.0774200260756523,
+     "48": 1.1706373398619339,
+     "96": 1.2553017223294471,
+     "192": 1.3105788620645398,
+     "384": 1.371190814676185,
+     "768": 1.4407396484545372,
+     "1536": 1.5222476691544617,
+     "3072": 1.5208314351240486,
+     "6144": 1.5804644360052853,
+     "12288": 1.593789636864533
+    },
+    "gm": [
+     7.301318716927421,
+     2.6580494140541266,
+     5.533572134611088,
+     2.111426819168273
+    ],
+    "printed": "| seed 1 | 4.26 | 89% | 7.3 / 2.7 / 5.5 / 2.1 | 1.08 | 1.17 | 1.26 | 1.31 | 1.37 | 1.44 | 1.52 | 1.52 | 1.58 | +0.21 |",
+    "rise": 0.2092736213291002,
+    "share": 0.8909090909090909,
+    "style": 4.2578592582982004
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.762,
+    "debut_de_ligne_bits": 0.1163,
+    "entropie_signe_suivant_bits": 2.87,
+    "fin_de_ligne_bits": 0.0435,
+    "formes_existantes": 0.0911,
+    "longueur_moyenne": 5.272,
+    "mots": 23039,
+    "mots_existants": 0.3925,
+    "part_mots_uniques": 0.6045,
+    "repetition_immediate_rapport": 1.231,
+    "ressemblance_voisins_ecart": 0.0128,
+    "sens_ordre_des_mots_ecart": 0.1734,
+    "suites_repetees_rapport": 1.497,
+    "types_par_mot": 0.3484
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.6577549374181723,
+    "coupure": 0.17416897251016616,
+    "deux_retouches": 0.20533834940129822,
+    "gauche": 0.048968612981069824,
+    "haut": 0.005476534235622271,
+    "marque_debut": 0.7637609408978009,
+    "marque_fin": 0.1862543708373547,
+    "page": 0.309837000259562,
+    "reserve": 156,
+    "suite": 0.16151993056478006,
+    "tel_quel": 0.4586414157392457
+   },
+   "trial": 24
+  },
+  {
+   "distance": 5.040202827327973,
+   "drift": {
+    "cv": {
+     "24": 1.097471073003894,
+     "48": 1.198026219577506,
+     "96": 1.3156826526014382,
+     "192": 1.4262876507200097,
+     "384": 1.4873521119706237,
+     "768": 1.6074628345701922,
+     "1536": 1.7452221968756123,
+     "3072": 1.8145566268091566,
+     "6144": 1.9003811153774464,
+     "12288": 1.677757825426953
+    },
+    "gm": [
+     9.028624403870122,
+     3.6303417079945115,
+     7.931272410343396,
+     2.4804019751153157
+    ],
+    "printed": "| seed 1 | 5.82 | 93% | 9.0 / 3.6 / 7.9 / 2.5 | 1.10 | 1.20 | 1.32 | 1.43 | 1.49 | 1.61 | 1.75 | 1.81 | 1.90 | +0.41 |",
+    "rise": 0.4130290034068227,
+    "share": 0.9272727272727272,
+    "style": 5.822115068784023
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.554,
+    "debut_de_ligne_bits": 0.1169,
+    "entropie_signe_suivant_bits": 2.817,
+    "fin_de_ligne_bits": 0.0351,
+    "formes_existantes": 0.1035,
+    "longueur_moyenne": 5.301,
+    "mots": 23039,
+    "mots_existants": 0.4016,
+    "part_mots_uniques": 0.5469,
+    "repetition_immediate_rapport": 1.508,
+    "ressemblance_voisins_ecart": 0.0136,
+    "sens_ordre_des_mots_ecart": 0.1123,
+    "suites_repetees_rapport": 2.88,
+    "types_par_mot": 0.2842
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.9004576407474815,
+    "coupure": 0.145228708563027,
+    "deux_retouches": 0.20892962582376215,
+    "gauche": 0.03593638954828456,
+    "haut": 0.007628089373051977,
+    "marque_debut": 0.8406003131640623,
+    "marque_fin": 0.16529129555695854,
+    "page": 0.3751068518985426,
+    "reserve": 152,
+    "suite": 0.11184917815715548,
+    "tel_quel": 0.6226914782573937
+   },
+   "trial": 25
+  },
+  {
+   "distance": 4.453472810316462,
+   "drift": {
+    "cv": {
+     "24": 1.0667562225599057,
+     "48": 1.1506771128754008,
+     "96": 1.2361767975020588,
+     "192": 1.333692245178172,
+     "384": 1.362506050642227,
+     "768": 1.473228850885631,
+     "1536": 1.5799479717336644,
+     "3072": 1.5801904431553389,
+     "6144": 1.6234497983052159,
+     "12288": 1.6149069662732192
+    },
+    "gm": [
+     10.012157932210826,
+     2.7974947634695164,
+     8.30241962180283,
+     2.8421645976427374
+    ],
+    "printed": "| seed 1 | 5.18 | 93% | 10.0 / 2.8 / 8.3 / 2.8 | 1.07 | 1.15 | 1.24 | 1.33 | 1.36 | 1.47 | 1.58 | 1.58 | 1.62 | +0.26 |",
+    "rise": 0.2609437476629888,
+    "share": 0.9272727272727272,
+    "style": 5.176399984374907
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.367,
+    "debut_de_ligne_bits": 0.164,
+    "entropie_signe_suivant_bits": 2.864,
+    "fin_de_ligne_bits": 0.0282,
+    "formes_existantes": 0.1028,
+    "longueur_moyenne": 5.179,
+    "mots": 23039,
+    "mots_existants": 0.4012,
+    "part_mots_uniques": 0.5378,
+    "repetition_immediate_rapport": 1.31,
+    "ressemblance_voisins_ecart": 0.0077,
+    "sens_ordre_des_mots_ecart": 0.1264,
+    "suites_repetees_rapport": 2.774,
+    "types_par_mot": 0.2832
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7926865927385224,
+    "coupure": 0.15282164209587484,
+    "deux_retouches": 0.16751385621833617,
+    "gauche": 0.03184995707849743,
+    "haut": 0.006362475160183626,
+    "marque_debut": 0.98,
+    "marque_fin": 0.14851375196820363,
+    "page": 0.3421543846277514,
+    "reserve": 174,
+    "suite": 0.16719219284972947,
+    "tel_quel": 0.6353813138292081
+   },
+   "trial": 26
+  },
+  {
+   "distance": 4.227278226672015,
+   "drift": {
+    "cv": {
+     "24": 1.0791519395823403,
+     "48": 1.163627283333462,
+     "96": 1.2360531505581565,
+     "192": 1.3186525615414886,
+     "384": 1.3840262761075954,
+     "768": 1.4782966520076402,
+     "1536": 1.5659103240023637,
+     "3072": 1.5766672792026546,
+     "6144": 1.5931732798618838,
+     "12288": 1.6558623469183107
+    },
+    "gm": [
+     7.654828247788348,
+     3.246461679250605,
+     6.469810482517706,
+     2.344846796420296
+    ],
+    "printed": "| seed 1 | 4.63 | 93% | 7.7 / 3.2 / 6.5 / 2.3 | 1.08 | 1.16 | 1.24 | 1.32 | 1.38 | 1.48 | 1.57 | 1.58 | 1.59 | +0.21 |",
+    "rise": 0.2091470037542884,
+    "share": 0.9272727272727272,
+    "style": 4.6276837783097164
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.378,
+    "debut_de_ligne_bits": 0.1842,
+    "entropie_signe_suivant_bits": 2.867,
+    "fin_de_ligne_bits": 0.0358,
+    "formes_existantes": 0.1085,
+    "longueur_moyenne": 5.131,
+    "mots": 23039,
+    "mots_existants": 0.4098,
+    "part_mots_uniques": 0.5552,
+    "repetition_immediate_rapport": 1.351,
+    "ressemblance_voisins_ecart": 0.0101,
+    "sens_ordre_des_mots_ecart": 0.1935,
+    "suites_repetees_rapport": 2.682,
+    "types_par_mot": 0.2907
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.9399449883652828,
+    "coupure": 0.14706932286264432,
+    "deux_retouches": 0.1300823586882352,
+    "gauche": 0.038786505734726286,
+    "haut": 0.007600728904969863,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1738614911705896,
+    "page": 0.30242389220631644,
+    "reserve": 182,
+    "suite": 0.159751851511007,
+    "tel_quel": 0.6026910726330869
+   },
+   "trial": 27
+  },
+  {
+   "distance": 5.89355482304949,
+   "drift": {
+    "cv": {
+     "24": 1.1402832587910774,
+     "48": 1.2561185934922277,
+     "96": 1.3890110961991067,
+     "192": 1.56339265796097,
+     "384": 1.5813115959925101,
+     "768": 1.689655740894204,
+     "1536": 1.8360954216155019,
+     "3072": 1.8752821418594379,
+     "6144": 1.9639378621853558,
+     "12288": 1.8900604879322447
+    },
+    "gm": [
+     11.019132149006483,
+     3.530112671391387,
+     9.6361804630867,
+     2.8655655254349557
+    ],
+    "printed": "| seed 1 | 8.53 | 96% | 11.0 / 3.5 / 9.6 / 2.9 | 1.14 | 1.26 | 1.39 | 1.56 | 1.58 | 1.69 | 1.84 | 1.88 | 1.96 | +0.38 |",
+    "rise": 0.3826262661928457,
+    "share": 0.9636363636363636,
+    "style": 8.525028856407282
+   },
+   "drift_missed": [
+    "page style",
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.545,
+    "debut_de_ligne_bits": 0.1659,
+    "entropie_signe_suivant_bits": 2.94,
+    "fin_de_ligne_bits": 0.0331,
+    "formes_existantes": 0.0935,
+    "longueur_moyenne": 5.818,
+    "mots": 23039,
+    "mots_existants": 0.3514,
+    "part_mots_uniques": 0.5705,
+    "repetition_immediate_rapport": 1.515,
+    "ressemblance_voisins_ecart": 0.0138,
+    "sens_ordre_des_mots_ecart": 0.1153,
+    "suites_repetees_rapport": 3.564,
+    "types_par_mot": 0.319
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.8273891892346836,
+    "coupure": 0.13034396619443164,
+    "deux_retouches": 0.1315764393110795,
+    "gauche": 0.045136852809151265,
+    "haut": 0.0075671193699107025,
+    "marque_debut": 0.98,
+    "marque_fin": 0.1753205219344444,
+    "page": 0.3973999698532481,
+    "reserve": 165,
+    "suite": 0.21092622923596707,
+    "tel_quel": 0.5443803028504421
+   },
+   "trial": 28
+  },
+  {
+   "distance": 3.4174987521643003,
+   "drift": {
+    "cv": {
+     "24": 1.0728819437695394,
+     "48": 1.1448874591789626,
+     "96": 1.2356291680525748,
+     "192": 1.3341880619907165,
+     "384": 1.4035412400757274,
+     "768": 1.450211057109456,
+     "1536": 1.5409408140388536,
+     "3072": 1.557295622331243,
+     "6144": 1.5877427894432827,
+     "12288": 1.6143818963550751
+    },
+    "gm": [
+     7.631956419604054,
+     3.510112468318602,
+     7.593253825046933,
+     2.4214840472485464
+    ],
+    "printed": "| seed 1 | 5.77 | 91% | 7.6 / 3.5 / 7.6 / 2.4 | 1.07 | 1.14 | 1.24 | 1.33 | 1.40 | 1.45 | 1.54 | 1.56 | 1.59 | +0.18 |",
+    "rise": 0.18420154936755528,
+    "share": 0.9090909090909091,
+    "style": 5.770605289916944
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.404,
+    "debut_de_ligne_bits": 0.1601,
+    "entropie_signe_suivant_bits": 2.855,
+    "fin_de_ligne_bits": 0.0435,
+    "formes_existantes": 0.1295,
+    "longueur_moyenne": 4.931,
+    "mots": 23039,
+    "mots_existants": 0.4596,
+    "part_mots_uniques": 0.505,
+    "repetition_immediate_rapport": 1.391,
+    "ressemblance_voisins_ecart": 0.0089,
+    "sens_ordre_des_mots_ecart": 0.1962,
+    "suites_repetees_rapport": 2.718,
+    "types_par_mot": 0.2303
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.8436532451718233,
+    "coupure": 0.17927694297544688,
+    "deux_retouches": 0.12448826674434059,
+    "gauche": 0.0303398317714482,
+    "haut": 0.006368029270381441,
+    "marque_debut": 0.98,
+    "marque_fin": 0.21751488222582568,
+    "page": 0.3123311839461205,
+    "reserve": 172,
+    "suite": 0.16474736632065057,
+    "tel_quel": 0.7266798121089669
+   },
+   "trial": 29
+  },
+  {
+   "distance": 6.253843401703633,
+   "drift": {
+    "cv": {
+     "24": 1.0576185596313485,
+     "48": 1.1116053202923375,
+     "96": 1.1337180368113908,
+     "192": 1.1780611159462595,
+     "384": 1.2114978241175838,
+     "768": 1.2620563742692286,
+     "1536": 1.3133249269228688,
+     "3072": 1.3386942477720796,
+     "6144": 1.3744822919972446,
+     "12288": 1.3639593585445617
+    },
+    "gm": [
+     4.95621686051716,
+     2.4065244113151674,
+     5.884833472199983,
+     1.5130396092309968
+    ],
+    "printed": "| seed 1 | 3.51 | 75% | 5.0 / 2.4 / 5.9 / 1.5 | 1.06 | 1.11 | 1.13 | 1.18 | 1.21 | 1.26 | 1.31 | 1.34 | 1.37 | +0.16 |",
+    "rise": 0.1629844678796608,
+    "share": 0.7454545454545455,
+    "style": 3.5056190363748425
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.357,
+    "debut_de_ligne_bits": 0.1432,
+    "entropie_signe_suivant_bits": 2.766,
+    "fin_de_ligne_bits": 0.0246,
+    "formes_existantes": 0.1051,
+    "longueur_moyenne": 5.706,
+    "mots": 23039,
+    "mots_existants": 0.3881,
+    "part_mots_uniques": 0.5944,
+    "repetition_immediate_rapport": 1.176,
+    "ressemblance_voisins_ecart": 0.0102,
+    "sens_ordre_des_mots_ecart": 0.1866,
+    "suites_repetees_rapport": 2.425,
+    "types_par_mot": 0.3477
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.8335278744549538,
+    "coupure": 0.11756280645134592,
+    "deux_retouches": 0.16604296370739968,
+    "gauche": 0.04981830380887939,
+    "haut": 0.009786091479078624,
+    "marque_debut": 0.8808253303999379,
+    "marque_fin": 0.12268424220257929,
+    "page": 0.21437301023960018,
+    "reserve": 220,
+    "suite": 0.158570002294329,
+    "tel_quel": 0.5027665442634947
+   },
+   "trial": 30
+  },
+  {
+   "distance": 4.455304631192736,
+   "drift": {
+    "cv": {
+     "24": 1.096134013900104,
+     "48": 1.1998271169280394,
+     "96": 1.265201733824045,
+     "192": 1.3719344116878704,
+     "384": 1.4305451121469432,
+     "768": 1.544446568856114,
+     "1536": 1.6888694682802132,
+     "3072": 1.6651800721566328,
+     "6144": 1.7486842641192633,
+     "12288": 1.638016773933405
+    },
+    "gm": [
+     7.2820973339330894,
+     3.6530437866626477,
+     6.7432806551308815,
+     2.9717912902966193
+    ],
+    "printed": "| seed 1 | 5.01 | 91% | 7.3 / 3.7 / 6.7 / 3.0 | 1.10 | 1.20 | 1.27 | 1.37 | 1.43 | 1.54 | 1.69 | 1.67 | 1.75 | +0.32 |",
+    "rise": 0.31813915197232,
+    "share": 0.9090909090909091,
+    "style": 5.01160394753755
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.667,
+    "debut_de_ligne_bits": 0.1444,
+    "entropie_signe_suivant_bits": 2.837,
+    "fin_de_ligne_bits": 0.044,
+    "formes_existantes": 0.1233,
+    "longueur_moyenne": 4.939,
+    "mots": 23039,
+    "mots_existants": 0.4436,
+    "part_mots_uniques": 0.5089,
+    "repetition_immediate_rapport": 1.542,
+    "ressemblance_voisins_ecart": 0.0166,
+    "sens_ordre_des_mots_ecart": 0.098,
+    "suites_repetees_rapport": 5.424,
+    "types_par_mot": 0.2447
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.686413387294053,
+    "coupure": 0.11042858859654825,
+    "deux_retouches": 0.09979611080929598,
+    "gauche": 0.04800692383389446,
+    "haut": 0.00830337296351807,
+    "marque_debut": 0.9238295176496356,
+    "marque_fin": 0.22514693573238706,
+    "page": 0.285602472690581,
+    "reserve": 184,
+    "suite": 0.17504523866012192,
+    "tel_quel": 0.7212187723044658
+   },
+   "trial": 31
+  },
+  {
+   "distance": 3.972887531154969,
+   "drift": {
+    "cv": {
+     "24": 1.0484417049656853,
+     "48": 1.1085917238794907,
+     "96": 1.1810600380518863,
+     "192": 1.2528569187001968,
+     "384": 1.271297076052348,
+     "768": 1.3244771963943114,
+     "1536": 1.3782681118081606,
+     "3072": 1.4900797812154842,
+     "6144": 1.4707189280145077,
+     "12288": 1.473110427740346
+    },
+    "gm": [
+     5.553699186897875,
+     2.9297096425999767,
+     6.192864070454206,
+     2.2538679659899654
+    ],
+    "printed": "| seed 1 | 4.29 | 85% | 5.6 / 2.9 / 6.2 / 2.3 | 1.05 | 1.11 | 1.18 | 1.25 | 1.27 | 1.32 | 1.38 | 1.49 | 1.47 | +0.20 |",
+    "rise": 0.19942185196215956,
+    "share": 0.8545454545454545,
+    "style": 4.29362911753057
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.463,
+    "debut_de_ligne_bits": 0.1727,
+    "entropie_signe_suivant_bits": 2.795,
+    "fin_de_ligne_bits": 0.0307,
+    "formes_existantes": 0.1253,
+    "longueur_moyenne": 4.669,
+    "mots": 23039,
+    "mots_existants": 0.4656,
+    "part_mots_uniques": 0.5039,
+    "repetition_immediate_rapport": 1.287,
+    "ressemblance_voisins_ecart": 0.0081,
+    "sens_ordre_des_mots_ecart": 0.1757,
+    "suites_repetees_rapport": 2.791,
+    "types_par_mot": 0.2317
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.17979540781240239,
+    "deux_retouches": 0.1467200126193462,
+    "gauche": 0.041882683962279364,
+    "haut": 0.00840635159259086,
+    "marque_debut": 0.98,
+    "marque_fin": 0.16386172043230401,
+    "page": 0.2532558592851981,
+    "reserve": 182,
+    "suite": 0.1829631738610618,
+    "tel_quel": 0.751488879127765
+   },
+   "trial": 32
+  },
+  {
+   "distance": 3.311518086935702,
+   "drift": {
+    "cv": {
+     "24": 1.041635403247953,
+     "48": 1.127158647535039,
+     "96": 1.1834686589499537,
+     "192": 1.2680625799646497,
+     "384": 1.3060479400558271,
+     "768": 1.4023963037011387,
+     "1536": 1.4951139778998823,
+     "3072": 1.588454931689584,
+     "6144": 1.66427821079721,
+     "12288": 1.5275398463019723
+    },
+    "gm": [
+     7.313601897125771,
+     3.2268991161443,
+     5.422974742479924,
+     2.4177108223301977
+    ],
+    "printed": "| seed 1 | 4.79 | 91% | 7.3 / 3.2 / 5.4 / 2.4 | 1.04 | 1.13 | 1.18 | 1.27 | 1.31 | 1.40 | 1.50 | 1.59 | 1.66 | +0.36 |",
+    "rise": 0.3582302707413829,
+    "share": 0.9090909090909091,
+    "style": 4.786802290423493
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.504,
+    "debut_de_ligne_bits": 0.1663,
+    "entropie_signe_suivant_bits": 2.742,
+    "fin_de_ligne_bits": 0.042,
+    "formes_existantes": 0.1386,
+    "longueur_moyenne": 4.828,
+    "mots": 23039,
+    "mots_existants": 0.4701,
+    "part_mots_uniques": 0.509,
+    "repetition_immediate_rapport": 1.205,
+    "ressemblance_voisins_ecart": 0.007,
+    "sens_ordre_des_mots_ecart": 0.1445,
+    "suites_repetees_rapport": 3.951,
+    "types_par_mot": 0.2302
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.6642530014744739,
+    "coupure": 0.13745536089748359,
+    "deux_retouches": 0.14170270951886338,
+    "gauche": 0.02759586525963296,
+    "haut": 0.009449771958581855,
+    "marque_debut": 0.98,
+    "marque_fin": 0.18734007610017728,
+    "page": 0.2388061069984478,
+    "reserve": 232,
+    "suite": 0.19379656041375395,
+    "tel_quel": 0.7407764483686773
+   },
+   "trial": 33
+  },
+  {
+   "distance": 6.252408697066433,
+   "drift": {
+    "cv": {
+     "24": 1.0339911797055819,
+     "48": 1.0811380151949725,
+     "96": 1.1284680116158312,
+     "192": 1.1750215323502735,
+     "384": 1.2027468279456632,
+     "768": 1.2765285770775059,
+     "1536": 1.2870265248027328,
+     "3072": 1.3096812101961588,
+     "6144": 1.3641628341012133,
+     "12288": 1.3689785188768944
+    },
+    "gm": [
+     4.702979132688233,
+     2.2410248522380742,
+     4.901825593874897,
+     1.594428037923116
+    ],
+    "printed": "| seed 1 | 3.79 | 73% | 4.7 / 2.2 / 4.9 / 1.6 | 1.03 | 1.08 | 1.13 | 1.18 | 1.20 | 1.28 | 1.29 | 1.31 | 1.36 | +0.16 |",
+    "rise": 0.16141600615555007,
+    "share": 0.7272727272727273,
+    "style": 3.7938664397681205
+   },
+   "drift_missed": [
+    "page style",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.696,
+    "debut_de_ligne_bits": 0.138,
+    "entropie_signe_suivant_bits": 2.828,
+    "fin_de_ligne_bits": 0.0452,
+    "formes_existantes": 0.1115,
+    "longueur_moyenne": 5.074,
+    "mots": 23039,
+    "mots_existants": 0.4253,
+    "part_mots_uniques": 0.5795,
+    "repetition_immediate_rapport": 0.956,
+    "ressemblance_voisins_ecart": 0.0077,
+    "sens_ordre_des_mots_ecart": 0.1393,
+    "suites_repetees_rapport": 1.349,
+    "types_par_mot": 0.3168
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.19212581098957196,
+    "deux_retouches": 0.14543385148312996,
+    "gauche": 0.04052856774226385,
+    "haut": 0.009125814866105614,
+    "marque_debut": 0.8601187047041207,
+    "marque_fin": 0.17096360443685285,
+    "page": 0.2298183655858967,
+    "reserve": 224,
+    "suite": 0.18095631309846139,
+    "tel_quel": 0.5022033019641595
+   },
+   "trial": 34
+  },
+  {
+   "distance": 4.12908032545999,
+   "drift": {
+    "cv": {
+     "24": 1.1016047099151076,
+     "48": 1.171764635876295,
+     "96": 1.2679561729882314,
+     "192": 1.3493622312541345,
+     "384": 1.410547672289412,
+     "768": 1.4870088304345042,
+     "1536": 1.59168955110524,
+     "3072": 1.5743582151559192,
+     "6144": 1.6484675544711367,
+     "12288": 1.6474370571000616
+    },
+    "gm": [
+     7.870250404401839,
+     3.442926350847587,
+     8.365275695856795,
+     2.6318457447252994
+    ],
+    "printed": "| seed 1 | 6.15 | 93% | 7.9 / 3.4 / 8.4 / 2.6 | 1.10 | 1.17 | 1.27 | 1.35 | 1.41 | 1.49 | 1.59 | 1.57 | 1.65 | +0.24 |",
+    "rise": 0.23791988218172477,
+    "share": 0.9272727272727272,
+    "style": 6.14504358258343
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.475,
+    "debut_de_ligne_bits": 0.1542,
+    "entropie_signe_suivant_bits": 2.783,
+    "fin_de_ligne_bits": 0.0345,
+    "formes_existantes": 0.1346,
+    "longueur_moyenne": 4.847,
+    "mots": 23039,
+    "mots_existants": 0.4498,
+    "part_mots_uniques": 0.4816,
+    "repetition_immediate_rapport": 1.507,
+    "ressemblance_voisins_ecart": 0.015,
+    "sens_ordre_des_mots_ecart": 0.1196,
+    "suites_repetees_rapport": 2.175,
+    "types_par_mot": 0.2193
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "part_mots_uniques",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.7249192322467358,
+    "coupure": 0.1342357062674834,
+    "deux_retouches": 0.11302384110946698,
+    "gauche": 0.04895628349981858,
+    "haut": 0.006650919404786266,
+    "marque_debut": 0.98,
+    "marque_fin": 0.16458971168581404,
+    "page": 0.3136124088986873,
+    "reserve": 215,
+    "suite": 0.11762388916963219,
+    "tel_quel": 0.7836974261922206
+   },
+   "trial": 35
+  },
+  {
+   "distance": 5.18034383708895,
+   "drift": {
+    "cv": {
+     "24": 1.1134034952215126,
+     "48": 1.1991307748104818,
+     "96": 1.3197175606269773,
+     "192": 1.4547741460050563,
+     "384": 1.543457308993634,
+     "768": 1.6649073320503267,
+     "1536": 1.8077648201311498,
+     "3072": 1.9308099474779064,
+     "6144": 2.0397112237420245,
+     "12288": 1.8503500077171624
+    },
+    "gm": [
+     12.87478922064669,
+     3.045371074962425,
+     11.311368596702016,
+     2.3634384939820094
+    ],
+    "printed": "| seed 1 | 6.35 | 89% | 12.9 / 3.0 / 11.3 / 2.4 | 1.11 | 1.20 | 1.32 | 1.45 | 1.54 | 1.66 | 1.81 | 1.93 | 2.04 | +0.50 |",
+    "rise": 0.4962539147483904,
+    "share": 0.8909090909090909,
+    "style": 6.3488972110480875
+   },
+   "drift_missed": [
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.675,
+    "debut_de_ligne_bits": 0.1778,
+    "entropie_signe_suivant_bits": 2.879,
+    "fin_de_ligne_bits": 0.0436,
+    "formes_existantes": 0.0927,
+    "longueur_moyenne": 5.687,
+    "mots": 23039,
+    "mots_existants": 0.3561,
+    "part_mots_uniques": 0.5775,
+    "repetition_immediate_rapport": 1.575,
+    "ressemblance_voisins_ecart": 0.016,
+    "sens_ordre_des_mots_ecart": 0.1677,
+    "suites_repetees_rapport": 3.754,
+    "types_par_mot": 0.3376
+   },
+   "s79_missed": [
+    "fin_de_ligne_bits",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.1502298412097963,
+    "deux_retouches": 0.13923883946178153,
+    "gauche": 0.044584947448261886,
+    "haut": 0.010079455695339041,
+    "marque_debut": 0.98,
+    "marque_fin": 0.20147768872098007,
+    "page": 0.3923149459559694,
+    "reserve": 249,
+    "suite": 0.16866027055697588,
+    "tel_quel": 0.5396776351873961
+   },
+   "trial": 36
+  },
+  {
+   "distance": 5.708581948083205,
+   "drift": {
+    "cv": {
+     "24": 1.0941444651797991,
+     "48": 1.2035801901027987,
+     "96": 1.3455412706311227,
+     "192": 1.4323582154810834,
+     "384": 1.520967190059073,
+     "768": 1.6979319544995903,
+     "1536": 1.7798632544508115,
+     "3072": 1.872582819441584,
+     "6144": 1.9871317563971629,
+     "12288": 1.8313632549083803
+    },
+    "gm": [
+     9.516891142770765,
+     4.429472842896292,
+     11.248344848768323,
+     2.989101423141609
+    ],
+    "printed": "| seed 1 | 7.34 | 93% | 9.5 / 4.4 / 11.2 / 3.0 | 1.09 | 1.20 | 1.35 | 1.43 | 1.52 | 1.70 | 1.78 | 1.87 | 1.99 | +0.47 |",
+    "rise": 0.4661645663380898,
+    "share": 0.9272727272727272,
+    "style": 7.338636668293418
+   },
+   "drift_missed": [
+    "page style",
+    "rise",
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": false,
+    "rise": false
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.404,
+    "debut_de_ligne_bits": 0.1121,
+    "entropie_signe_suivant_bits": 2.81,
+    "fin_de_ligne_bits": 0.0421,
+    "formes_existantes": 0.1119,
+    "longueur_moyenne": 5.253,
+    "mots": 23039,
+    "mots_existants": 0.4043,
+    "part_mots_uniques": 0.5605,
+    "repetition_immediate_rapport": 1.298,
+    "ressemblance_voisins_ecart": 0.0071,
+    "sens_ordre_des_mots_ecart": 0.115,
+    "suites_repetees_rapport": 2.571,
+    "types_par_mot": 0.3077
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.15329054608654924,
+    "deux_retouches": 0.09481508196532014,
+    "gauche": 0.03161110328652524,
+    "haut": 0.009970409608430202,
+    "marque_debut": 0.7675002152612952,
+    "marque_fin": 0.20488677309737452,
+    "page": 0.39244300210166067,
+    "reserve": 251,
+    "suite": 0.14312316666549552,
+    "tel_quel": 0.5534606256582374
+   },
+   "trial": 37
+  },
+  {
+   "distance": 3.710913912503878,
+   "drift": {
+    "cv": {
+     "24": 1.0663057691206101,
+     "48": 1.1555367485506765,
+     "96": 1.24919234703891,
+     "192": 1.3819163157944778,
+     "384": 1.42977811498905,
+     "768": 1.5269462468341037,
+     "1536": 1.5838756826267817,
+     "3072": 1.6149632653241726,
+     "6144": 1.7192148009631472,
+     "12288": 1.6236135999348071
+    },
+    "gm": [
+     8.139105707700498,
+     3.625659773631466,
+     9.348898692468794,
+     2.4254435794027502
+    ],
+    "printed": "| seed 1 | 5.93 | 93% | 8.1 / 3.6 / 9.3 / 2.4 | 1.07 | 1.16 | 1.25 | 1.38 | 1.43 | 1.53 | 1.58 | 1.61 | 1.72 | +0.29 |",
+    "rise": 0.2894366859740971,
+    "share": 0.9272727272727272,
+    "style": 5.9307764974241985
+   },
+   "drift_missed": [],
+   "held": {
+    "curve": true,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.734,
+    "debut_de_ligne_bits": 0.1784,
+    "entropie_signe_suivant_bits": 2.814,
+    "fin_de_ligne_bits": 0.0516,
+    "formes_existantes": 0.108,
+    "longueur_moyenne": 5.232,
+    "mots": 23039,
+    "mots_existants": 0.3964,
+    "part_mots_uniques": 0.538,
+    "repetition_immediate_rapport": 1.627,
+    "ressemblance_voisins_ecart": 0.0139,
+    "sens_ordre_des_mots_ecart": 0.1555,
+    "suites_repetees_rapport": 4.975,
+    "types_par_mot": 0.2905
+   },
+   "s79_missed": [
+    "repetition_immediate_rapport",
+    "fin_de_ligne_bits",
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.11726283048952149,
+    "deux_retouches": 0.1247750158972508,
+    "gauche": 0.038163686671569344,
+    "haut": 0.008975237063275491,
+    "marque_debut": 0.98,
+    "marque_fin": 0.2109373408945887,
+    "page": 0.335049618027227,
+    "reserve": 184,
+    "suite": 0.1753522106789045,
+    "tel_quel": 0.6432281903556897
+   },
+   "trial": 38
+  },
+  {
+   "distance": 5.636272186456197,
+   "drift": {
+    "cv": {
+     "24": 1.0509401985594489,
+     "48": 1.1112680933168542,
+     "96": 1.1748588523064207,
+     "192": 1.23334620450489,
+     "384": 1.259251925981873,
+     "768": 1.335140861701772,
+     "1536": 1.4551803485144539,
+     "3072": 1.4678538102373837,
+     "6144": 1.496810862215827,
+     "12288": 1.4729519831837048
+    },
+    "gm": [
+     6.350574330772185,
+     2.7765064422757417,
+     6.748272488225216,
+     1.6412786217721422
+    ],
+    "printed": "| seed 1 | 4.92 | 84% | 6.4 / 2.8 / 6.7 / 1.6 | 1.05 | 1.11 | 1.17 | 1.23 | 1.26 | 1.34 | 1.46 | 1.47 | 1.50 | +0.24 |",
+    "rise": 0.23755893623395385,
+    "share": 0.8363636363636363,
+    "style": 4.92434442509012
+   },
+   "drift_missed": [
+    "curve"
+   ],
+   "held": {
+    "curve": false,
+    "page style": true,
+    "rise": true
+   },
+   "measures": {
+    "alignement_vertical_rapport": 1.406,
+    "debut_de_ligne_bits": 0.08,
+    "entropie_signe_suivant_bits": 2.716,
+    "fin_de_ligne_bits": 0.0255,
+    "formes_existantes": 0.1156,
+    "longueur_moyenne": 5.445,
+    "mots": 23039,
+    "mots_existants": 0.4197,
+    "part_mots_uniques": 0.5479,
+    "repetition_immediate_rapport": 1.37,
+    "ressemblance_voisins_ecart": 0.0107,
+    "sens_ordre_des_mots_ecart": 0.1077,
+    "suites_repetees_rapport": 2.909,
+    "types_par_mot": 0.288
+   },
+   "s79_missed": [
+    "debut_de_ligne_bits",
+    "fin_de_ligne_bits",
+    "sens_ordre_des_mots_ecart",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "seed": 1,
+   "settings": {
+    "accord": 0.98,
+    "coupure": 0.11247782314822705,
+    "deux_retouches": 0.13910590515390203,
+    "gauche": 0.027181272431994846,
+    "haut": 0.008929927793426886,
+    "marque_debut": 0.6922464504976082,
+    "marque_fin": 0.12378072224554618,
+    "page": 0.27799015446512987,
+    "reserve": 175,
+    "suite": 0.1287259620704727,
+    "tel_quel": 0.5698446700141939
+   },
+   "trial": 39
+  }
+ ],
+ "voynich": {
+  "cv": {
+   "24": 1.103098623316307,
+   "48": 1.1992266034716068,
+   "96": 1.2825039262904758,
+   "192": 1.3534748510780001,
+   "384": 1.4333194233072428,
+   "768": 1.5240985559958953,
+   "1536": 1.5758559998101862,
+   "3072": 1.629280871595944,
+   "6144": 1.687342554914131,
+   "12288": 1.710614320839432
+  },
+  "gm": [
+   6.955850142100989,
+   5.781604626364299,
+   5.6969681620511645,
+   3.8733310492681507
+  ],
+  "printed": "| Voynich B | 5.71 | 96% | 7.0 / 5.8 / 5.7 / 3.9 | 1.10 | 1.20 | 1.28 | 1.35 | 1.43 | 1.52 | 1.58 | 1.63 | 1.69 | +0.25 |",
+  "rise": 0.25402313160688816,
+  "share": 0.9636363636363636,
+  "style": 5.711816576268392
+ },
+ "weights": [
+  [
+   "e>ee",
+   415
+  ],
+  [
+   "ee>e",
+   415
+  ],
+  [
+   "ee>eee",
+   81
+  ],
+  [
+   "ch>sh",
+   396
+  ],
+  [
+   "sh>ch",
+   396
+  ],
+  [
+   "k>t",
+   425
+  ],
+  [
+   "t>k",
+   425
+  ],
+  [
+   "a>o",
+   396
+  ],
+  [
+   "o>a",
+   396
+  ],
+  [
+   "ol>or",
+   136
+  ],
+  [
+   "or>ol",
+   136
+  ],
+  [
+   "al>ar",
+   183
+  ],
+  [
+   "ar>al",
+   183
+  ],
+  [
+   "ol>al",
+   176
+  ],
+  [
+   "or>ar",
+   123
+  ],
+  [
+   "dy$>y$",
+   337
+  ],
+  [
+   "y$>dy$",
+   337
+  ],
+  [
+   "aiin>ain",
+   107
+  ],
+  [
+   "ain>aiin",
+   107
+  ],
+  [
+   "^o>^qo",
+   292
+  ],
+  [
+   "^qo>^o",
+   292
+  ],
+  [
+   "^>^o",
+   428
+  ],
+  [
+   "^ch>^",
+   247
+  ],
+  [
+   "^>^ch",
+   247
+  ],
+  [
+   "^>^l",
+   244
+  ],
+  [
+   "ch>che",
+   374
+  ],
+  [
+   "che>ch",
+   374
+  ],
+  [
+   "k>ckh",
+   62
+  ],
+  [
+   "t>cth",
+   48
+  ],
+  [
+   "y$>$",
+   311
+  ],
+  [
+   "$>y$",
+   311
+  ],
+  [
+   "d>l",
+   186
+  ],
+  [
+   "l>r",
+   389
+  ],
+  [
+   "r>l",
+   389
+  ],
+  [
+   "edy$>ey$",
+   203
+  ],
+  [
+   "ey$>edy$",
+   203
+  ],
+  [
+   "in$>r$",
+   190
+  ],
+  [
+   "^d>^",
+   191
+  ],
+  [
+   "^>^d",
+   191
+  ],
+  [
+   "^s>^",
+   123
+  ],
+  [
+   "^y>^",
+   199
+  ],
+  [
+   "p>t",
+   190
+  ],
+  [
+   "f>k",
+   88
+  ]
+ ],
+ "weights_by_position": [
+  [
+   "e>ee",
+   497
+  ],
+  [
+   "ee>e",
+   497
+  ],
+  [
+   "ee>eee",
+   83
+  ],
+  [
+   "ch>sh",
+   396
+  ],
+  [
+   "sh>ch",
+   396
+  ],
+  [
+   "k>t",
+   425
+  ],
+  [
+   "t>k",
+   425
+  ],
+  [
+   "a>o",
+   396
+  ],
+  [
+   "o>a",
+   396
+  ],
+  [
+   "ol>or",
+   136
+  ],
+  [
+   "or>ol",
+   136
+  ],
+  [
+   "al>ar",
+   183
+  ],
+  [
+   "ar>al",
+   183
+  ],
+  [
+   "ol>al",
+   176
+  ],
+  [
+   "or>ar",
+   123
+  ],
+  [
+   "dy$>y$",
+   337
+  ],
+  [
+   "y$>dy$",
+   337
+  ],
+  [
+   "aiin>ain",
+   107
+  ],
+  [
+   "ain>aiin",
+   107
+  ],
+  [
+   "^o>^qo",
+   292
+  ],
+  [
+   "^qo>^o",
+   292
+  ],
+  [
+   "^>^o",
+   428
+  ],
+  [
+   "^ch>^",
+   247
+  ],
+  [
+   "^>^ch",
+   247
+  ],
+  [
+   "^>^l",
+   244
+  ],
+  [
+   "ch>che",
+   374
+  ],
+  [
+   "che>ch",
+   374
+  ],
+  [
+   "k>ckh",
+   62
+  ],
+  [
+   "t>cth",
+   48
+  ],
+  [
+   "y$>$",
+   311
+  ],
+  [
+   "$>y$",
+   311
+  ],
+  [
+   "d>l",
+   186
+  ],
+  [
+   "l>r",
+   389
+  ],
+  [
+   "r>l",
+   389
+  ],
+  [
+   "edy$>ey$",
+   203
+  ],
+  [
+   "ey$>edy$",
+   203
+  ],
+  [
+   "in$>r$",
+   190
+  ],
+  [
+   "^d>^",
+   191
+  ],
+  [
+   "^>^d",
+   191
+  ],
+  [
+   "^s>^",
+   123
+  ],
+  [
+   "^y>^",
+   199
+  ],
+  [
+   "p>t",
+   190
+  ],
+  [
+   "f>k",
+   88
+  ]
+ ],
+ "weights_stated": [
+  [
+   "e>ee",
+   415
+  ],
+  [
+   "ee>e",
+   415
+  ],
+  [
+   "ee>eee",
+   81
+  ],
+  [
+   "ch>sh",
+   396
+  ],
+  [
+   "sh>ch",
+   396
+  ],
+  [
+   "k>t",
+   425
+  ],
+  [
+   "t>k",
+   425
+  ],
+  [
+   "a>o",
+   396
+  ],
+  [
+   "o>a",
+   396
+  ],
+  [
+   "ol>or",
+   136
+  ],
+  [
+   "or>ol",
+   136
+  ],
+  [
+   "al>ar",
+   183
+  ],
+  [
+   "ar>al",
+   183
+  ],
+  [
+   "ol>al",
+   176
+  ],
+  [
+   "or>ar",
+   123
+  ],
+  [
+   "dy$>y$",
+   337
+  ],
+  [
+   "y$>dy$",
+   337
+  ],
+  [
+   "aiin>ain",
+   107
+  ],
+  [
+   "ain>aiin",
+   107
+  ],
+  [
+   "^o>^qo",
+   292
+  ],
+  [
+   "^qo>^o",
+   292
+  ],
+  [
+   "^>^o",
+   428
+  ],
+  [
+   "^ch>^",
+   247
+  ],
+  [
+   "^>^ch",
+   247
+  ],
+  [
+   "^>^l",
+   244
+  ],
+  [
+   "ch>che",
+   374
+  ],
+  [
+   "che>ch",
+   374
+  ],
+  [
+   "k>ckh",
+   62
+  ],
+  [
+   "t>cth",
+   48
+  ],
+  [
+   "y$>$",
+   311
+  ],
+  [
+   "$>y$",
+   311
+  ],
+  [
+   "d>l",
+   186
+  ],
+  [
+   "l>r",
+   389
+  ],
+  [
+   "r>l",
+   389
+  ],
+  [
+   "edy$>ey$",
+   203
+  ],
+  [
+   "ey$>edy$",
+   203
+  ],
+  [
+   "in$>r$",
+   190
+  ],
+  [
+   "^d>^",
+   191
+  ],
+  [
+   "^>^d",
+   191
+  ],
+  [
+   "^s>^",
+   123
+  ],
+  [
+   "^y>^",
+   199
+  ],
+  [
+   "p>t",
+   190
+  ],
+  [
+   "f>k",
+   88
+  ]
+ ]
+}
