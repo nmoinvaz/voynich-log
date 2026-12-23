@@ -15,8 +15,9 @@ The control passes. A passes, B does not, and Timm passes, so the call follows.
 ## Blind pass
 
 `scripts/t1521_recount.py`, pushed in e4d88050 before the reviewed code was opened (`blind.csv`).
-It matched Timm and A, and gave the same four calls. It did not match the Latin turns (2,636
-against 481, all verses used) or the B turns (61 against 68). The reasons are in `unstated.csv`.
+It matched Timm and A within tolerance, and gave the same four calls. It did not match Latin (2,636 turns
+against 481, all verses used; observed .772 against .777) or the B turns (61 against 68). The reasons
+are in `unstated.csv`.
 
 Before that commit I read the T202 and T1521 rows, F204, the report and the docstring at the top of
 `scripts/t201_205.py`.

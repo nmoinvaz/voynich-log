@@ -5,7 +5,7 @@ Words,letters-only words; any other is dropped,only words with ? dropped,"A obse
 Paragraph start,"<%>, an @ locus or a new page; <$> ignored",<%> to <$>,no change at 3 decimals in observed; B null .8200 against .8205
 Turn filter,a turn needs 3 valid null pairs,1,none
 Latin extent,stops after the book that reaches 400 pages (t201_205.py:66),all verses,"2,625 turns, .772 / .835, p .005; still passes"
-Latin words,[a-z]+ on seg elements after entity decoding,any letter run,none seen in the capped run
+Latin words,[a-z]+ on seg elements after entity decoding,any letter run,not tested apart from the extent
 Timm,"letters only, pages of 200 words (t201_205.py:83)",whitespace words,none
 Null seed,"2, Python random",1521,draw noise only
 Braces,letters kept,letters kept,"deleting them: A .821 / .850, B .804 / .820, B p .050; same calls"
