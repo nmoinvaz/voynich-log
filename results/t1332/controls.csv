@@ -1,0 +1,17 @@
+control,what,convention,target,own,ok
+C1,"max |expected - T658 printed| over 89 pairs, ZL",first pass (plan reading),<= 5e-6,3.946499,NO
+C1,observed q>ch,first pass (plan reading),63,64,NO
+C1,observed ch>q,first pass (plan reading),23,25,NO
+C1,"max |expected - T658 printed| over 89 pairs, ZL",reviewed convention,<= 5e-6,0.000000,yes
+C1,observed q>ch,reviewed convention,63,63,yes
+C1,observed ch>q,reviewed convention,23,23,yes
+C2,"vertical pairs A+B, A, B at d = 0, ZL3b-n",first pass (plan reading),"19984, 5142, 14842","20031, 5149, 14882",NO
+C2,"vertical pairs A+B, A, B at d = 0, ZL3b-n",reviewed convention,"19984, 5142, 14842","19984, 5142, 14842",yes
+C2,"vertical pairs A+B, A, B at d = 0, IT2a-n",first pass (plan reading),"19328, 4665, 14663","19336, 4662, 14674",NO
+C2,"vertical pairs A+B, A, B at d = 0, IT2a-n",reviewed convention,"19328, 4665, 14663","19328, 4665, 14663",yes
+C3,"opener expectation vs enumeration of middle orders (6 lines, 3 middle)",fixture,<= 1e-9,2.22e-16,yes
+C3,MI of a perfect 2 x 2 table (nats),fixture,0.693147,0.693147,yes
+C3,MI of an independent 2 x 2 table,fixture,0,0.00e+00,yes
+C3,"Spearman rho of 5 points, 1 - 6 sum d^2/120",fixture,0.8,0.8000,yes
+C3,Spearman rho with a tie (average ranks),fixture,0.948683298,0.948683,yes
+C3,"worst |MC mean - exact mean| in SE over all 144 cells, ZL (10000 draws)",reviewed convention,<= 4.5,2.34,yes
