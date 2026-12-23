@@ -1,0 +1,32 @@
+reading,quantity,published,recount,unrounded,result,where
+zl_certain,eligible,15363,15363,,pass,results/t817/README.md:11
+zl_certain,pairs1,11899,11899,,pass,results/t817/README.md:11
+zl_certain,E1,+.067,+.066,0.066220,fail,results/t817/README.md:11
+zl_certain,D,+.066,+.065,0.065088,fail,results/t817/README.md:11
+zl_certain,E2,+.010,+.011,0.010579,differs,results/t817/README.md:11
+zl_certain,E3,-.008,-.008,-0.008314,same,results/t817/README.md:11
+zl_certain,p,.001,.001,0.001000,same,results/t817/README.md:11
+zl_joined,eligible,13746,13746,,pass,results/t817/README.md:12
+zl_joined,pairs1,11236,11236,,pass,results/t817/README.md:12
+zl_joined,E1,+.074,+.074,0.074411,pass,results/t817/README.md:12
+zl_joined,D,+.069,+.069,0.069446,pass,results/t817/README.md:12
+zl_joined,E2,+.010,+.011,0.010860,differs,results/t817/README.md:12
+zl_joined,E3,-.001,-.001,-0.000930,same,results/t817/README.md:12
+zl_joined,p,.001,.001,0.001000,same,results/t817/README.md:12
+it2a_all,eligible,15066,15066,,pass,results/t817/README.md:13
+it2a_all,pairs1,12540,12540,,pass,results/t817/README.md:13
+it2a_all,E1,+.096,+.096,0.095939,pass,results/t817/README.md:13
+it2a_all,D,+.093,+.094,0.093803,fail,results/t817/README.md:13
+it2a_all,E2,+.008,+.009,0.008624,differs,results/t817/README.md:13
+it2a_all,E3,-.003,-.004,-0.004351,differs,results/t817/README.md:13
+it2a_all,p,.001,.001,0.001000,same,results/t817/README.md:13
+zl_all,eligible,15363,15363,,pass,results/t817/README.md:14
+zl_all,pairs1,12815,12815,,pass,results/t817/README.md:14
+zl_all,E1,+.095,+.095,0.094721,pass,results/t817/README.md:14
+zl_all,D,+.097,+.096,0.096092,fail,results/t817/README.md:14
+zl_all,E2,+.009,+.009,0.009425,same,results/t817/README.md:14
+zl_all,E3,-.012,-.012,-0.012166,same,results/t817/README.md:14
+zl_all,p,.001,.001,0.001000,same,results/t817/README.md:14
+zl,doubtful separators,1634,1634,,pass,issue #420 comment 3
+zl,B words,23188,23188,,pass,issue #420 comment 3
+control,doubtful pairs kept is caught,fail,fail,,pass,scripts/t1062_compare.py
