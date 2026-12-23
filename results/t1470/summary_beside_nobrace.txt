@@ -1,0 +1,15 @@
+deciding=yes: 274 rows, 5 failing
+deciding=no: 32 rows, 5 failing
+ZL e hands herbal B s* up | 0.30 | 0.40 | call | yes | pass | share crosses .80 within tolerance at s 0.30
+ZL i hands all B s* up | 0.20 | 0.30 | call | yes | pass | share crosses .80 within tolerance at s 0.20
+ZL e hands all B tokens | 7295 | 7345 | exact | yes | FAIL | 
+ZL e hands herbal B tokens | 635 | 644 | exact | yes | FAIL | 
+ZL e hands herbal B O/E per hand | 2:0.95 3:1.35 5:1.01 | 2:0.95 3:1.36 5:1.01 | exact | yes | FAIL | 
+ZL i hands all B tokens | 3695 | 3697 | exact | yes | FAIL | 
+ZL i hands all B bound up | 1.05 | 1.048 | 0.019 | yes | pass | read at the report's s* 0.20; own s* 0.30
+ZL i hands herbal B tokens | 417 | 418 | exact | yes | FAIL | 
+T412e ZL e hands all B tokens | 7295 | 7345 | exact | no | FAIL | 
+T412e ZL e hands herbal B tokens | 635 | 644 | exact | no | FAIL | 
+T412e ZL e hands herbal B O/E per hand | 2:0.95 3:1.35 5:1.01 | 2:0.95 3:1.36 5:1.01 | exact | no | FAIL | 
+T412e ZL i hands all B tokens | 3695 | 3697 | exact | no | FAIL | 
+T412e ZL i hands herbal B tokens | 417 | 418 | exact | no | FAIL | 
