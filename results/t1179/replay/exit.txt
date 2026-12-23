@@ -1,0 +1,9 @@
+control exit 0
+tables exit 0
+graph exit 0
+mutate=mass exit 1 : ValueError: conditional probability
+mutate=odds exit 1 : ValueError: known MH odds
+mutate=page exit 1 : ValueError: bootstrap page weights
+mutate=edge exit 1 : ValueError: decision cutoffs
+mutate=chain exit 1 : ValueError: chain and drawing
+mutate=local exit 1 : ValueError: off-page counts
