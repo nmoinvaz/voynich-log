@@ -8,7 +8,7 @@ Written before any count.
 bytes of `results/t465/t465.json`, F585 and the T465, T496 and T1526 rows. No T496 or T465 script
 and no T496 log has been opened.
 
-Earlier sessions of this runner read shared loaders (`vx.py` among them). The runner's notes say of
+Earlier tasks of this runner read shared loaders (`vx.py` among them). The runner's notes say of
 `vx.lines`: `f<number>` pages only, words with a non-letter dropped, and `{...}` deleted before
 T796 and kept after. The choices below were made knowing that.
 
