@@ -1,0 +1,54 @@
+## T394: vowels one glyph each, consonants not one-to-one
+
+Voynich (ZL, Sukhotin): vowel-like a e n o y; consonant-like units with >= 0.2% of glyphs: 15 (d i ch l k r q t sh s p m cth ckh f).
+
+### Part 1: conditional glyph entropy h2 (bits)
+
+| Voynich | h2 |
+|---|---:|
+| ZL A | 2.324 |
+| ZL B | 2.090 |
+| IT A | 2.320 |
+| IT B | 2.097 |
+
+| Language | Vowels | Consonants | Plain | H | M k=4 | M k=6 | M k=8 | M k=10 | M k=12 | M k=14 | M k=15 | M k=16 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Latin | aeiou | 18 | 3.327 | 3.612 | 2.773 | 2.945 | 3.073 | 3.155 | 3.162 | 3.255 | 3.268 | 3.310 |
+| Italian | aeiou | 18 | 3.116 | 3.360 | 2.667 | 2.755 | 2.863 | 2.942 | 3.041 | 3.045 | 3.076 | 3.091 |
+| German | aceiopu | 20 | 3.100 | 3.185 | 2.590 | 2.814 | 2.880 | 2.951 | 2.946 | 2.997 | 2.980 | 3.028 |
+| French | aeiouy | 19 | 3.145 | 3.321 | 2.728 | 2.750 | 2.902 | 2.977 | 3.006 | 3.033 | 3.098 | 3.130 |
+| Spanish | aeiou | 19 | 3.092 | 3.298 | 2.594 | 2.760 | 2.840 | 2.923 | 2.964 | 3.021 | 2.982 | 3.032 |
+| Czech | aeiouy | 18 | 3.359 | 3.527 | 2.771 | 2.913 | 2.963 | 3.108 | 3.165 | 3.254 | 3.299 | 3.315 |
+| Polish | aehiosuy | 16 | 3.294 | 3.455 | 2.837 | 3.029 | 3.053 | 3.136 | 3.211 | 3.261 | 3.266 | 3.294 |
+| Hungarian | aceiouy | 17 | 3.306 | 3.505 | 2.708 | 2.891 | 3.033 | 3.103 | 3.127 | 3.228 | 3.283 | 3.294 |
+| Finnish | aeiouy | 15 | 3.140 | 3.500 | 2.697 | 2.804 | 2.895 | 3.003 | 3.077 | 3.116 | 3.140 | 3.140 |
+| Turkish | aeiouı | 17 | 3.350 | 3.613 | 2.641 | 2.895 | 2.996 | 3.077 | 3.161 | 3.269 | 3.291 | 3.327 |
+
+Part 1: at k = 15 the lowest language median is 2.980 (German); highest Voynich cell 2.324. Merged consonants cannot reach the Voynich's h2.
+
+### Part 2: language from the commonest words' CV templates, H and M controls
+
+| Model | Mode | Own first | Own top 3 | Own JSD q95 | max | Median margin | Control |
+|---|---|---:|---:|---:|---:|---:|---|
+| H | full | 100% | 100% | 0.158 | 0.224 | 0.105 | pass |
+| H | core | 96% | 99% | 0.130 | 0.196 | 0.051 | pass |
+| M | full | 92% | 92% | 0.287 | 0.533 | 0.123 | pass |
+| M | core | 92% | 94% | 0.191 | 0.403 | 0.073 | pass |
+
+| Cell | Variant | 1st | JSD | 2nd | JSD | 3rd | JSD |
+|---|---|---|---:|---|---:|---|---:|
+| ZL A | raw | French | 0.197 | Spanish | 0.204 | Creole | 0.211 |
+| ZL A | midline | French | 0.186 | Spanish | 0.203 | Esperanto | 0.219 |
+| ZL A | core | French | 0.113 | Syriac-NT | 0.126 | Afrikaans | 0.134 |
+| ZL B | raw | Lithuanian | 0.272 | Italian | 0.297 | Turkish | 0.332 |
+| ZL B | midline | Lithuanian | 0.283 | Italian | 0.309 | Quichua-NT | 0.336 |
+| ZL B | core | Cabecar-NT | 0.183 | Romani-NT | 0.183 | Croatian | 0.185 |
+| IT A | raw | French | 0.210 | Esperanto | 0.211 | Spanish | 0.222 |
+| IT A | midline | French | 0.201 | Esperanto | 0.210 | Spanish | 0.220 |
+| IT A | core | French | 0.116 | Syriac-NT | 0.131 | Afrikaans | 0.135 |
+| IT B | raw | Lithuanian | 0.277 | Italian | 0.321 | Latvian-NT | 0.328 |
+| IT B | midline | Lithuanian | 0.287 | Quichua-NT | 0.325 | Italian | 0.331 |
+| IT B | core | Romani-NT | 0.178 | Croatian | 0.182 | Cabecar-NT | 0.183 |
+
+Verdict. Part 1: merged consonants cannot reach the Voynich's h2. Part 2: A midline: undecided; A core: undecided; B midline: undecided; B core: undecided.
+exit 0
