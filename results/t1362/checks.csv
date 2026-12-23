@@ -1,0 +1,59 @@
+name,reviewed,recount,tolerance,deciding,pass
+-m words,625,625,exact,yes,yes
+T186 rows in order,iin r l in ir m iiin n,iin r l in ir m iiin n,exact,yes,yes
+T186 -iin m share,25.7,25.7,exact,yes,yes
+T186 -iin baseline,7.0,7.0,exact,yes,yes
+T186 -iin difference,+18.7,+18.7,exact,yes,yes
+T186 -r m share,16.6,16.6,exact,yes,yes
+T186 -r baseline,5.7,5.7,exact,yes,yes
+T186 -r difference,+10.9,+10.9,exact,yes,yes
+T186 -l m share,13.8,13.8,exact,yes,yes
+T186 -l baseline,5.4,5.4,exact,yes,yes
+T186 -l difference,+8.4,+8.4,exact,yes,yes
+T186 -in m share,11.0,11.0,exact,yes,yes
+T186 -in baseline,4.8,4.8,exact,yes,yes
+T186 -in difference,+6.2,+6.2,exact,yes,yes
+T186 -ir m share,3.4,3.4,exact,yes,yes
+T186 -ir baseline,0.9,0.9,exact,yes,yes
+T186 -ir difference,+2.4,+2.4,exact,yes,yes
+T186 -m m share,1.2,1.2,exact,yes,yes
+T186 -m baseline,0.4,0.4,exact,yes,yes
+T186 -m difference,+0.8,+0.8,exact,yes,yes
+T186 -iiin m share,1.2,1.2,exact,yes,yes
+T186 -iiin baseline,0.3,0.3,exact,yes,yes
+T186 -iiin difference,+0.9,+0.9,exact,yes,yes
+T186 -n m share,1.2,1.2,exact,yes,yes
+T186 -n baseline,8.0,8.0,exact,yes,yes
+T186 -n difference,-6.9,-6.9,exact,yes,yes
+T193 groups in order,a o i d y l e,a o i d y l e,exact,yes,yes
+T193 a n,496,496,exact,yes,yes
+T193 a m share,33.6,33.6,exact,yes,yes
+T193 a other share,36.1,36.1,exact,yes,yes
+T193 a difference,-2.4,-2.4,exact,yes,yes
+T193 o n,92,92,exact,yes,yes
+T193 o m share,0.6,0.6,exact,yes,yes
+T193 o other share,0.6,0.6,exact,yes,yes
+T193 o difference,+0.1,+0.1,exact,yes,yes
+T193 i n,29,29,exact,yes,yes
+T193 i m share,2.5,2.5,exact,yes,yes
+T193 i other share,0.6,0.6,exact,yes,yes
+T193 i difference,+1.9,+1.9,exact,yes,yes
+T193 d n,2,2,exact,yes,yes
+T193 d m share,0.0,0.0,exact,yes,yes
+T193 d other share,0.0,0.0,exact,yes,yes
+T193 d difference,+0.0,+0.0,exact,yes,yes
+T193 y n,2,2,exact,yes,yes
+T193 y m share,0.0,0.0,exact,yes,yes
+T193 y other share,0.0,0.0,exact,yes,yes
+T193 y difference,+0.0,+0.0,exact,yes,yes
+T193 l n,2,2,exact,yes,yes
+T193 l m share,0.0,0.0,exact,yes,yes
+T193 l other share,0.0,0.0,exact,yes,yes
+T193 l difference,+0.0,+0.0,exact,yes,yes
+T193 e n,1,1,exact,yes,yes
+T193 e m share,0.0,0.0,exact,yes,yes
+T193 e other share,0.0,0.0,exact,yes,yes
+T193 e difference,+0.0,+0.0,exact,yes,yes
+T193 weighted difference,-1.8,-1.8,exact,yes,yes
+T186 call: top ending iin and difference >= 15,True,True,exact,yes,yes
+T193 call: weighted difference under 15,True,True,exact,yes,yes

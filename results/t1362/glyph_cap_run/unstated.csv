@@ -1,0 +1,6 @@
+step,reviewed_convention,alternative,failing_rows_with_alternative,m_words,iin_difference,weighted_difference,calls_hold
+glyphs,compound glyphs cth ckh cph cfh ch sh count as one,one EVA character per glyph,19,625,+19.3,-1.8,True
+first_is_mid,mid-line includes the line's first word,neither first nor last,28,625,+18.1,-1.6,True
+filter_first,unreadable words are dropped before position is set,position set first,9,624,+18.9,-1.9,True
+t193_max,T193 takes endings of up to 6 glyphs,up to 4 as in T186,5,625,+18.7,-1.8,True
+min_n,T193 skips a last-glyph group with under 20 endings on either side,no minimum,1,625,+18.7,-1.8,True
