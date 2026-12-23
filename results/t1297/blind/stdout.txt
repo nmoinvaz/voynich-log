@@ -1,0 +1,299 @@
+ZL3b A 114 1557 234 301 1323 120
+ZL3b B 83 2478 480 605 1998 397
+IT2a A 114 1557 253 311 1304 139
+IT2a B 82 2466 491 608 1975 409
+rows 1049 failed 644 deciding 37 deciding failed 19
+FAIL merged ZL3b A within E 22.440 22.08855 0.08076 no no results/t636/tables.md:7
+FAIL exact pool merged ZL3b A within E 22.440 22.09923 3 decimals no no results/t636/tables.md:7
+FAIL merged ZL3b A across E 26.937 27.47410 0.09479 no no results/t636/tables.md:7
+FAIL exact pool merged ZL3b A across E 26.937 27.45308 3 decimals no no results/t636/tables.md:7
+FAIL merged ZL3b B within E 48.604 49.14205 0.11725 no no results/t636/tables.md:8
+FAIL exact pool merged ZL3b B within E 48.604 49.15588 3 decimals no no results/t636/tables.md:8
+FAIL merged ZL3b B across E 101.504 103.69675 0.16465 yes no results/t636/tables.md:8
+FAIL exact pool merged ZL3b B across E 101.504 103.72727 3 decimals no no results/t636/tables.md:8
+FAIL merged IT2a A within E 22.211 21.85950 0.08000 no no results/t636/tables.md:9
+FAIL exact pool merged IT2a A within E 22.211 21.87298 3 decimals no no results/t636/tables.md:9
+FAIL merged IT2a A across E 30.723 30.97675 0.09841 no no results/t636/tables.md:9
+FAIL exact pool merged IT2a A across E 30.723 30.91846 3 decimals no no results/t636/tables.md:9
+FAIL exact pool merged IT2a B within E 47.980 48.08853 3 decimals no no results/t636/tables.md:10
+FAIL merged IT2a B across E 106.546 106.37835 0.16625 yes no results/t636/tables.md:10
+FAIL exact pool merged IT2a B across E 106.546 106.43766 3 decimals no no results/t636/tables.md:10
+FAIL control ZL3b A type within E 17.883 17.65545 0.06187 no no results/t636/tables.md:16
+FAIL exact pool control ZL3b A type within E 17.883 17.69419 3 decimals no no results/t636/tables.md:16
+FAIL control ZL3b A type within detected 19 20 0.000 no no results/t636/tables.md:16
+FAIL exact pool control ZL3b A type across E 4.601 4.63787 3 decimals no no results/t636/tables.md:17
+FAIL control ZL3b A page within E 18.586 18.31125 0.06338 no no results/t636/tables.md:18
+FAIL exact pool control ZL3b A page within E 18.586 18.29991 3 decimals no no results/t636/tables.md:18
+FAIL control ZL3b A page across E 4.111 4.33320 0.03004 no no results/t636/tables.md:19
+FAIL exact pool control ZL3b A page across E 4.111 4.33333 3 decimals no no results/t636/tables.md:19
+FAIL control ZL3b A page across detected 2 0 0.000 no no results/t636/tables.md:19
+FAIL control ZL3b B type within movable 99.96% 100.00% 2 decimals no no results/t636/tables.md:20
+FAIL control ZL3b B type within E 49.657 50.06750 0.09234 no no results/t636/tables.md:20
+FAIL exact pool control ZL3b B type within E 49.657 50.11803 3 decimals no no results/t636/tables.md:20
+FAIL control ZL3b B type across movable 99.96% 100.00% 2 decimals no no results/t636/tables.md:21
+FAIL control ZL3b B type across E 28.955 29.82035 0.06132 no no results/t636/tables.md:21
+FAIL exact pool control ZL3b B type across E 28.955 29.80155 3 decimals no no results/t636/tables.md:21
+FAIL control ZL3b B page within movable 98.74% 98.75% 2 decimals no no results/t636/tables.md:22
+FAIL control ZL3b B page within E 51.725 52.61975 0.09038 no no results/t636/tables.md:22
+FAIL exact pool control ZL3b B page within E 51.725 52.57445 3 decimals no no results/t636/tables.md:22
+FAIL control ZL3b B page across movable 98.74% 98.75% 2 decimals no no results/t636/tables.md:23
+FAIL control ZL3b B page across E 30.166 30.79125 0.06083 no no results/t636/tables.md:23
+FAIL exact pool control ZL3b B page across E 30.166 30.77380 3 decimals no no results/t636/tables.md:23
+FAIL control IT2a A type within E 18.360 18.14945 0.05900 no no results/t636/tables.md:24
+FAIL exact pool control IT2a A type within E 18.360 18.13020 3 decimals no no results/t636/tables.md:24
+FAIL control IT2a A type within detected 19 20 0.000 no no results/t636/tables.md:24
+FAIL exact pool control IT2a A type across E 6.217 6.23655 3 decimals no no results/t636/tables.md:25
+FAIL control IT2a A type across detected 3 0 0.000 no no results/t636/tables.md:25
+FAIL control IT2a A page within E 20.114 19.84600 0.06007 no no results/t636/tables.md:26
+FAIL exact pool control IT2a A page within E 20.114 19.82827 3 decimals no no results/t636/tables.md:26
+FAIL control IT2a A page within detected 19 20 0.000 no no results/t636/tables.md:26
+FAIL control IT2a A page across E 5.722 5.94200 0.03145 no no results/t636/tables.md:27
+FAIL exact pool control IT2a A page across E 5.722 5.94444 3 decimals no no results/t636/tables.md:27
+FAIL control IT2a B type within movable 100.00% 99.96% 2 decimals no no results/t636/tables.md:28
+FAIL control IT2a B type within E 50.508 50.64885 0.09051 no no results/t636/tables.md:28
+FAIL exact pool control IT2a B type within E 50.508 50.64887 3 decimals no no results/t636/tables.md:28
+FAIL control IT2a B type across movable 100.00% 99.96% 2 decimals no no results/t636/tables.md:29
+FAIL control IT2a B type across E 32.344 32.41705 0.06303 no no results/t636/tables.md:29
+FAIL exact pool control IT2a B type across E 32.344 32.41858 3 decimals no no results/t636/tables.md:29
+FAIL control IT2a B page within movable 98.42% 98.46% 2 decimals no no results/t636/tables.md:30
+FAIL exact pool control IT2a B page within E 51.620 51.64712 3 decimals no no results/t636/tables.md:30
+FAIL control IT2a B page across movable 98.42% 98.46% 2 decimals no no results/t636/tables.md:31
+FAIL control IT2a B page across E 32.294 32.37695 0.06028 no no results/t636/tables.md:31
+FAIL exact pool control IT2a B page across E 32.294 32.37612 3 decimals no no results/t636/tables.md:31
+FAIL ZL3b A type within O 10 9 exact yes no results/t636/tables.md:37
+FAIL ZL3b A type within E 17.883 17.65545 0.06187 yes no results/t636/tables.md:37
+FAIL exact pool ZL3b A type within E 17.883 17.69419 3 decimals no no results/t636/tables.md:37
+FAIL ZL3b A type within O/E 0.559 0.50976 0.00179 yes no results/t636/tables.md:37
+FAIL IT2a A type within O 11 10 exact yes no results/t636/tables.md:38
+FAIL IT2a A type within E 18.360 18.14945 0.05900 yes no results/t636/tables.md:38
+FAIL exact pool IT2a A type within E 18.360 18.13020 3 decimals no no results/t636/tables.md:38
+FAIL IT2a A type within O/E 0.599 0.55098 0.00179 yes no results/t636/tables.md:38
+FAIL IT2a A type within p 0.00500 0.00130 0.00242 no no results/t636/tables.md:38
+FAIL ZL3b A page within O 10 9 exact no no results/t636/tables.md:40
+FAIL ZL3b A page within E 18.586 18.31125 0.06338 no no results/t636/tables.md:40
+FAIL exact pool ZL3b A page within E 18.586 18.29991 3 decimals no no results/t636/tables.md:40
+FAIL ZL3b A page within O/E 0.538 0.49150 0.00170 no no results/t636/tables.md:40
+FAIL ZL3b A page within p 0.00450 0.00100 0.00212 no no results/t636/tables.md:40
+FAIL IT2a A page within O 11 10 exact no no results/t636/tables.md:41
+FAIL IT2a A page within E 20.114 19.84600 0.06007 no no results/t636/tables.md:41
+FAIL exact pool IT2a A page within E 20.114 19.82827 3 decimals no no results/t636/tables.md:41
+FAIL IT2a A page within O/E 0.547 0.50388 0.00153 no no results/t636/tables.md:41
+FAIL ZL3b B type within O 52 53 exact yes no results/t636/tables.md:43
+FAIL ZL3b B type within E 49.657 50.06750 0.09234 yes no results/t636/tables.md:43
+FAIL exact pool ZL3b B type within E 49.657 50.11803 3 decimals no no results/t636/tables.md:43
+FAIL ZL3b B type within O/E 1.047 1.05857 0.00195 yes no results/t636/tables.md:43
+FAIL ZL3b B type within p 0.73913 0.78641 0.02749 no no results/t636/tables.md:43
+FAIL IT2a B type within E 50.508 50.64885 0.09051 yes no results/t636/tables.md:44
+FAIL exact pool IT2a B type within E 50.508 50.64887 3 decimals no no results/t636/tables.md:44
+FAIL IT2a B type within O/E 1.010 1.00693 0.00180 yes no results/t636/tables.md:44
+FAIL ZL3b B type across E 28.955 29.82035 0.06132 yes no results/t636/tables.md:45
+FAIL exact pool ZL3b B type across E 28.955 29.80155 3 decimals no no results/t636/tables.md:45
+FAIL ZL3b B type across O/E 1.071 1.03956 0.00214 yes no results/t636/tables.md:45
+FAIL ZL3b B type across p 0.80360 0.71431 0.03030 no no results/t636/tables.md:45
+FAIL IT2a B type across E 32.344 32.41705 0.06303 yes no results/t636/tables.md:46
+FAIL exact pool IT2a B type across E 32.344 32.41858 3 decimals no no results/t636/tables.md:46
+FAIL IT2a B type across O/E 1.020 1.01798 0.00198 yes no results/t636/tables.md:46
+FAIL ZL3b B page within O 52 53 exact no no results/t636/tables.md:47
+FAIL ZL3b B page within E 51.725 52.61975 0.09038 no no results/t636/tables.md:47
+FAIL exact pool ZL3b B page within E 51.725 52.57445 3 decimals no no results/t636/tables.md:47
+FAIL ZL3b B page within O/E 1.005 1.00723 0.00173 no no results/t636/tables.md:47
+FAIL exact pool IT2a B page within E 51.620 51.64712 3 decimals no no results/t636/tables.md:48
+FAIL ZL3b B page across E 30.166 30.79125 0.06083 yes no results/t636/tables.md:49
+FAIL exact pool ZL3b B page across E 30.166 30.77380 3 decimals no no results/t636/tables.md:49
+FAIL ZL3b B page across O/E 1.028 1.00678 0.00199 no no results/t636/tables.md:49
+FAIL ZL3b B page across p 0.67516 0.59287 0.03296 no no results/t636/tables.md:49
+FAIL IT2a B page across E 32.294 32.37695 0.06028 yes no results/t636/tables.md:50
+FAIL exact pool IT2a B page across E 32.294 32.37612 3 decimals no no results/t636/tables.md:50
+FAIL IT2a B page across O/E 1.022 1.01924 0.00190 no no results/t636/tables.md:50
+FAIL exact pool directed ZL3b A within o>q type E 39.086 40.09628 3 decimals no no results/t636/tables.md:56
+FAIL exact pool directed ZL3b A within o>q page E 44.488 46.21064 3 decimals no no results/t636/tables.md:56
+FAIL exact pool directed ZL3b A within q>ch type E 11.148 10.33854 3 decimals no no results/t636/tables.md:57
+FAIL exact pool directed ZL3b A within q>ch page E 14.228 13.21602 3 decimals no no results/t636/tables.md:57
+FAIL exact pool directed ZL3b A within y>o type E 35.861 36.05278 3 decimals no no results/t636/tables.md:58
+FAIL exact pool directed ZL3b A within y>o page E 38.002 38.17686 3 decimals no no results/t636/tables.md:58
+FAIL exact pool directed ZL3b A within k>d type E 17.172 17.13707 3 decimals no no results/t636/tables.md:59
+FAIL exact pool directed ZL3b A within d>t type E 13.738 13.66327 3 decimals no no results/t636/tables.md:60
+FAIL exact pool directed ZL3b A within d>t page E 15.048 14.99661 3 decimals no no results/t636/tables.md:60
+FAIL exact pool directed ZL3b A within t>o type E 25.035 25.00383 3 decimals no no results/t636/tables.md:61
+FAIL exact pool directed ZL3b A within t>o page E 29.301 28.96809 3 decimals no no results/t636/tables.md:61
+FAIL exact pool directed ZL3b A within d>q type E 31.806 32.68749 3 decimals no no results/t636/tables.md:62
+FAIL exact pool directed ZL3b A within d>q page E 32.749 33.00972 3 decimals no no results/t636/tables.md:62
+FAIL exact pool directed ZL3b A within d>sh type E 15.689 15.39679 3 decimals no no results/t636/tables.md:63
+FAIL exact pool directed ZL3b A within d>sh page E 13.918 13.73221 3 decimals no no results/t636/tables.md:63
+FAIL exact pool directed ZL3b A within y>d type E 28.461 28.28598 3 decimals no no results/t636/tables.md:64
+FAIL exact pool directed ZL3b A within y>d page E 32.594 32.87955 3 decimals no no results/t636/tables.md:64
+FAIL exact pool directed ZL3b A within t>y type E 22.560 22.96710 3 decimals no no results/t636/tables.md:65
+FAIL exact pool directed ZL3b A within t>y page E 26.943 28.08559 3 decimals no no results/t636/tables.md:65
+FAIL exact pool directed ZL3b A across o>q type E 1.081 0.81088 3 decimals no no results/t636/tables.md:66
+FAIL exact pool directed ZL3b A across o>q page E 1.472 1.09722 3 decimals no no results/t636/tables.md:66
+FAIL exact pool directed ZL3b A across y>o type E 1.114 0.58075 3 decimals no no results/t636/tables.md:68
+FAIL exact pool directed ZL3b A across y>o page E 0.410 0.18750 3 decimals no no results/t636/tables.md:68
+FAIL exact pool directed ZL3b A across d>t type E 5.298 5.42598 3 decimals no no results/t636/tables.md:70
+FAIL exact pool directed ZL3b A across d>t page E 4.389 4.61111 3 decimals no no results/t636/tables.md:70
+FAIL exact pool directed ZL3b A across t>o type E 0.226 0.07865 3 decimals no no results/t636/tables.md:71
+FAIL exact pool directed ZL3b A across d>q type E 1.287 0.94917 3 decimals no no results/t636/tables.md:72
+FAIL exact pool directed ZL3b A across d>sh type E 0.484 0.07865 3 decimals no no results/t636/tables.md:73
+FAIL exact pool directed ZL3b A across d>sh page E 0.222 0.00000 3 decimals no no results/t636/tables.md:73
+FAIL exact pool directed ZL3b A across y>d type E 0.643 0.56405 3 decimals no no results/t636/tables.md:74
+FAIL exact pool directed ZL3b A all o>q type E 40.167 40.90715 3 decimals no no results/t636/tables.md:76
+FAIL exact pool directed ZL3b A all o>q page E 45.960 47.30786 3 decimals no no results/t636/tables.md:76
+FAIL exact pool directed ZL3b A all q>ch type E 11.148 10.33854 3 decimals no no results/t636/tables.md:77
+FAIL exact pool directed ZL3b A all q>ch page E 14.228 13.21602 3 decimals no no results/t636/tables.md:77
+FAIL exact pool directed ZL3b A all y>o type E 36.975 36.63352 3 decimals no no results/t636/tables.md:78
+FAIL exact pool directed ZL3b A all y>o page E 38.412 38.36436 3 decimals no no results/t636/tables.md:78
+FAIL exact pool directed ZL3b A all k>d type E 17.172 17.13707 3 decimals no no results/t636/tables.md:79
+FAIL exact pool directed ZL3b A all d>t type E 19.037 19.08925 3 decimals no no results/t636/tables.md:80
+FAIL exact pool directed ZL3b A all d>t page E 19.437 19.60772 3 decimals no no results/t636/tables.md:80
+FAIL exact pool directed ZL3b A all t>o type E 25.261 25.08248 3 decimals no no results/t636/tables.md:81
+FAIL exact pool directed ZL3b A all t>o page E 29.551 29.21809 3 decimals no no results/t636/tables.md:81
+FAIL exact pool directed ZL3b A all d>q type E 33.093 33.63666 3 decimals no no results/t636/tables.md:82
+FAIL exact pool directed ZL3b A all d>q page E 33.666 33.92638 3 decimals no no results/t636/tables.md:82
+FAIL exact pool directed ZL3b A all d>sh type E 16.173 15.47544 3 decimals no no results/t636/tables.md:83
+FAIL exact pool directed ZL3b A all d>sh page E 14.140 13.73221 3 decimals no no results/t636/tables.md:83
+FAIL exact pool directed ZL3b A all y>d type E 29.104 28.85003 3 decimals no no results/t636/tables.md:84
+FAIL exact pool directed ZL3b A all y>d page E 33.448 33.73371 3 decimals no no results/t636/tables.md:84
+FAIL exact pool directed ZL3b A all t>y type E 22.592 22.99856 3 decimals no no results/t636/tables.md:85
+FAIL exact pool directed ZL3b A all t>y page E 27.165 28.30781 3 decimals no no results/t636/tables.md:85
+FAIL exact pool directed ZL3b B within d>q type E 48.006 47.57808 3 decimals no no results/t636/tables.md:86
+FAIL exact pool directed ZL3b B within d>q page E 50.760 50.72582 3 decimals no no results/t636/tables.md:86
+FAIL exact pool directed ZL3b B within q>ch type E 7.846 7.73617 3 decimals no no results/t636/tables.md:87
+FAIL exact pool directed ZL3b B within q>ch page E 10.890 11.20699 3 decimals no no results/t636/tables.md:87
+FAIL exact pool directed ZL3b B within p>o type E 59.876 60.57036 3 decimals no no results/t636/tables.md:88
+FAIL exact pool directed ZL3b B within p>o page E 58.185 58.38276 3 decimals no no results/t636/tables.md:88
+FAIL exact pool directed ZL3b B within q>sh type E 11.122 10.93250 3 decimals no no results/t636/tables.md:89
+FAIL exact pool directed ZL3b B within q>sh page E 12.384 12.12393 3 decimals no no results/t636/tables.md:89
+FAIL exact pool directed ZL3b B within o>q type E 30.229 29.66172 3 decimals no no results/t636/tables.md:90
+FAIL exact pool directed ZL3b B within o>q page E 31.254 29.97712 3 decimals no no results/t636/tables.md:90
+FAIL exact pool directed ZL3b B within y>d type E 45.457 45.44032 3 decimals no no results/t636/tables.md:91
+FAIL exact pool directed ZL3b B within y>d page E 47.717 47.90415 3 decimals no no results/t636/tables.md:91
+FAIL exact pool directed ZL3b B within s>p type E 5.853 5.87214 3 decimals no no results/t636/tables.md:92
+FAIL exact pool directed ZL3b B within s>p page E 7.147 7.19938 3 decimals no no results/t636/tables.md:92
+FAIL exact pool directed ZL3b B within p>d type E 61.950 62.12952 3 decimals no no results/t636/tables.md:93
+FAIL exact pool directed ZL3b B within p>d page E 62.559 62.74651 3 decimals no no results/t636/tables.md:93
+FAIL exact pool directed ZL3b B within p>y type E 58.970 59.12530 3 decimals no no results/t636/tables.md:94
+FAIL exact pool directed ZL3b B within p>y page E 59.887 60.41848 3 decimals no no results/t636/tables.md:94
+FAIL exact pool directed ZL3b B within s>q type E 47.271 46.81192 3 decimals no no results/t636/tables.md:95
+FAIL exact pool directed ZL3b B within s>q page E 44.857 44.29511 3 decimals no no results/t636/tables.md:95
+FAIL exact pool directed ZL3b B across d>q type E 2.699 2.25316 3 decimals no no results/t636/tables.md:96
+FAIL exact pool directed ZL3b B across d>q page E 2.201 1.57477 3 decimals no no results/t636/tables.md:96
+FAIL exact pool directed ZL3b B across q>ch type E 0.100 0.06129 3 decimals no no results/t636/tables.md:97
+FAIL exact pool directed ZL3b B across p>o type E 0.433 0.29079 3 decimals no no results/t636/tables.md:98
+FAIL exact pool directed ZL3b B across q>sh type E 0.244 0.20074 3 decimals no no results/t636/tables.md:99
+FAIL exact pool directed ZL3b B across q>sh page E 0.917 0.80556 3 decimals no no results/t636/tables.md:99
+FAIL exact pool directed ZL3b B across o>q type E 2.240 1.88709 3 decimals no no results/t636/tables.md:100
+FAIL exact pool directed ZL3b B across y>d type E 2.434 1.98697 3 decimals no no results/t636/tables.md:101
+FAIL exact pool directed ZL3b B across y>d page E 2.801 2.29402 3 decimals no no results/t636/tables.md:101
+FAIL exact pool directed ZL3b B across s>p type E 33.771 34.13142 3 decimals no no results/t636/tables.md:102
+FAIL exact pool directed ZL3b B across s>p page E 33.914 33.99827 3 decimals no no results/t636/tables.md:102
+FAIL exact pool directed ZL3b B across p>d type E 0.029 0.02580 3 decimals no no results/t636/tables.md:103
+FAIL exact pool directed ZL3b B across p>y type E 0.019 0.01613 3 decimals no no results/t636/tables.md:104
+FAIL exact pool directed ZL3b B across s>q type E 2.970 2.57563 3 decimals no no results/t636/tables.md:105
+FAIL exact pool directed ZL3b B all d>q type E 50.706 49.83124 3 decimals no no results/t636/tables.md:106
+FAIL exact pool directed ZL3b B all d>q page E 52.960 52.30058 3 decimals no no results/t636/tables.md:106
+FAIL exact pool directed ZL3b B all q>ch type E 7.947 7.79746 3 decimals no no results/t636/tables.md:107
+FAIL exact pool directed ZL3b B all q>ch page E 10.999 11.31636 3 decimals no no results/t636/tables.md:107
+FAIL exact pool directed ZL3b B all p>o type E 60.309 60.86114 3 decimals no no results/t636/tables.md:108
+FAIL exact pool directed ZL3b B all p>o page E 58.467 58.66520 3 decimals no no results/t636/tables.md:108
+FAIL exact pool directed ZL3b B all q>sh type E 11.365 11.13324 3 decimals no no results/t636/tables.md:109
+FAIL exact pool directed ZL3b B all q>sh page E 13.301 12.92948 3 decimals no no results/t636/tables.md:109
+FAIL exact pool directed ZL3b B all o>q type E 32.470 31.54881 3 decimals no no results/t636/tables.md:110
+FAIL exact pool directed ZL3b B all o>q page E 33.251 31.97324 3 decimals no no results/t636/tables.md:110
+FAIL exact pool directed ZL3b B all y>d type E 47.891 47.42730 3 decimals no no results/t636/tables.md:111
+FAIL exact pool directed ZL3b B all y>d page E 50.517 50.19817 3 decimals no no results/t636/tables.md:111
+FAIL exact pool directed ZL3b B all s>p type E 39.624 40.00357 3 decimals no no results/t636/tables.md:112
+FAIL exact pool directed ZL3b B all s>p page E 41.061 41.19765 3 decimals no no results/t636/tables.md:112
+FAIL exact pool directed ZL3b B all p>d type E 61.979 62.15532 3 decimals no no results/t636/tables.md:113
+FAIL exact pool directed ZL3b B all p>d page E 62.559 62.74651 3 decimals no no results/t636/tables.md:113
+FAIL exact pool directed ZL3b B all p>y type E 58.990 59.14142 3 decimals no no results/t636/tables.md:114
+FAIL exact pool directed ZL3b B all p>y page E 60.029 60.56049 3 decimals no no results/t636/tables.md:114
+FAIL exact pool directed ZL3b B all s>q type E 50.242 49.38755 3 decimals no no results/t636/tables.md:115
+FAIL exact pool directed ZL3b B all s>q page E 48.255 47.69324 3 decimals no no results/t636/tables.md:115
+FAIL exact pool directed IT2a A within o>q type E 40.091 40.18758 3 decimals no no results/t636/tables.md:116
+FAIL exact pool directed IT2a A within o>q page E 46.161 46.28126 3 decimals no no results/t636/tables.md:116
+FAIL exact pool directed IT2a A within q>ch type E 10.534 10.61996 3 decimals no no results/t636/tables.md:117
+FAIL exact pool directed IT2a A within q>ch page E 13.531 13.59323 3 decimals no no results/t636/tables.md:117
+FAIL exact pool directed IT2a A within y>o type E 34.554 34.40683 3 decimals no no results/t636/tables.md:118
+FAIL exact pool directed IT2a A within y>o page E 35.991 36.17385 3 decimals no no results/t636/tables.md:118
+FAIL exact pool directed IT2a A within k>d type E 17.586 17.21082 3 decimals no no results/t636/tables.md:119
+FAIL exact pool directed IT2a A within k>d page E 22.503 22.12824 3 decimals no no results/t636/tables.md:119
+FAIL exact pool directed IT2a A within t>o type E 25.160 25.15703 3 decimals no no results/t636/tables.md:121
+FAIL exact pool directed IT2a A within d>q type E 33.627 33.65895 3 decimals no no results/t636/tables.md:122
+FAIL exact pool directed IT2a A within d>q page E 34.419 33.81441 3 decimals no no results/t636/tables.md:122
+FAIL exact pool directed IT2a A within d>sh type E 15.856 15.75562 3 decimals no no results/t636/tables.md:123
+FAIL exact pool directed IT2a A within d>sh page E 14.087 13.98734 3 decimals no no results/t636/tables.md:123
+FAIL exact pool directed IT2a A within y>d type E 26.447 26.86263 3 decimals no no results/t636/tables.md:124
+FAIL exact pool directed IT2a A within y>d page E 31.108 31.81122 3 decimals no no results/t636/tables.md:124
+FAIL exact pool directed IT2a A within t>y type E 22.155 22.41320 3 decimals no no results/t636/tables.md:125
+FAIL exact pool directed IT2a A within t>y page E 25.298 26.10713 3 decimals no no results/t636/tables.md:125
+FAIL exact pool directed IT2a A across y>o type E 1.478 1.29037 3 decimals no no results/t636/tables.md:128
+FAIL exact pool directed IT2a A across y>o page E 1.625 1.43750 3 decimals no no results/t636/tables.md:128
+FAIL exact pool directed IT2a A across d>t type E 5.489 5.56253 3 decimals no no results/t636/tables.md:130
+FAIL exact pool directed IT2a A across d>sh type E 0.221 0.14730 3 decimals no no results/t636/tables.md:133
+FAIL exact pool directed IT2a A all o>q type E 40.965 41.06251 3 decimals no no results/t636/tables.md:136
+FAIL exact pool directed IT2a A all o>q page E 47.202 47.32292 3 decimals no no results/t636/tables.md:136
+FAIL exact pool directed IT2a A all q>ch type E 10.671 10.75732 3 decimals no no results/t636/tables.md:137
+FAIL exact pool directed IT2a A all q>ch page E 13.865 13.92656 3 decimals no no results/t636/tables.md:137
+FAIL exact pool directed IT2a A all y>o type E 36.032 35.69720 3 decimals no no results/t636/tables.md:138
+FAIL exact pool directed IT2a A all y>o page E 37.616 37.61135 3 decimals no no results/t636/tables.md:138
+FAIL exact pool directed IT2a A all k>d type E 17.645 17.26984 3 decimals no no results/t636/tables.md:139
+FAIL exact pool directed IT2a A all k>d page E 22.837 22.46157 3 decimals no no results/t636/tables.md:139
+FAIL exact pool directed IT2a A all d>t type E 18.326 18.39949 3 decimals no no results/t636/tables.md:140
+FAIL exact pool directed IT2a A all t>o type E 25.406 25.40265 3 decimals no no results/t636/tables.md:141
+FAIL exact pool directed IT2a A all d>q type E 34.537 34.56871 3 decimals no no results/t636/tables.md:142
+FAIL exact pool directed IT2a A all d>q page E 35.336 34.73108 3 decimals no no results/t636/tables.md:142
+FAIL exact pool directed IT2a A all d>sh type E 16.077 15.90292 3 decimals no no results/t636/tables.md:143
+FAIL exact pool directed IT2a A all d>sh page E 14.310 14.20956 3 decimals no no results/t636/tables.md:143
+FAIL exact pool directed IT2a A all y>d type E 27.562 27.97821 3 decimals no no results/t636/tables.md:144
+FAIL exact pool directed IT2a A all y>d page E 32.358 33.06122 3 decimals no no results/t636/tables.md:144
+FAIL exact pool directed IT2a A all t>y type E 22.284 22.54274 3 decimals no no results/t636/tables.md:145
+FAIL exact pool directed IT2a A all t>y page E 25.742 26.55157 3 decimals no no results/t636/tables.md:145
+FAIL exact pool directed IT2a B within d>q type E 47.978 47.51595 3 decimals no no results/t636/tables.md:146
+FAIL exact pool directed IT2a B within d>q page E 51.045 50.58291 3 decimals no no results/t636/tables.md:146
+FAIL exact pool directed IT2a B within q>ch type E 7.542 7.22840 3 decimals no no results/t636/tables.md:147
+FAIL exact pool directed IT2a B within q>ch page E 10.517 10.19762 3 decimals no no results/t636/tables.md:147
+FAIL exact pool directed IT2a B within p>o type E 61.362 60.92074 3 decimals no no results/t636/tables.md:148
+FAIL exact pool directed IT2a B within p>o page E 59.851 59.54767 3 decimals no no results/t636/tables.md:148
+FAIL exact pool directed IT2a B within q>sh type E 11.094 11.08681 3 decimals no no results/t636/tables.md:149
+FAIL exact pool directed IT2a B within q>sh page E 12.591 12.59271 3 decimals no no results/t636/tables.md:149
+FAIL exact pool directed IT2a B within o>q type E 30.393 30.31931 3 decimals no no results/t636/tables.md:150
+FAIL exact pool directed IT2a B within o>q page E 31.359 31.09102 3 decimals no no results/t636/tables.md:150
+FAIL exact pool directed IT2a B within y>d type E 44.897 45.00131 3 decimals no no results/t636/tables.md:151
+FAIL exact pool directed IT2a B within y>d page E 47.632 47.83833 3 decimals no no results/t636/tables.md:151
+FAIL exact pool directed IT2a B within s>p type E 5.445 5.42794 3 decimals no no results/t636/tables.md:152
+FAIL exact pool directed IT2a B within s>p page E 6.428 6.34980 3 decimals no no results/t636/tables.md:152
+FAIL exact pool directed IT2a B within p>d type E 61.656 60.94171 3 decimals no no results/t636/tables.md:153
+FAIL exact pool directed IT2a B within p>d page E 61.760 61.13645 3 decimals no no results/t636/tables.md:153
+FAIL exact pool directed IT2a B within p>y type E 58.554 58.63185 3 decimals no no results/t636/tables.md:154
+FAIL exact pool directed IT2a B within p>y page E 58.870 58.95012 3 decimals no no results/t636/tables.md:154
+FAIL exact pool directed IT2a B within s>q type E 46.031 45.68988 3 decimals no no results/t636/tables.md:155
+FAIL exact pool directed IT2a B within s>q page E 43.318 42.67370 3 decimals no no results/t636/tables.md:155
+FAIL exact pool directed IT2a B across d>q type E 2.340 2.25218 3 decimals no no results/t636/tables.md:156
+FAIL exact pool directed IT2a B across d>q page E 1.564 1.44440 3 decimals no no results/t636/tables.md:156
+FAIL exact pool directed IT2a B across p>o type E 0.481 0.48962 3 decimals no no results/t636/tables.md:158
+FAIL exact pool directed IT2a B across p>o page E 0.632 0.65972 3 decimals no no results/t636/tables.md:158
+FAIL exact pool directed IT2a B across q>sh type E 0.300 0.24707 3 decimals no no results/t636/tables.md:159
+FAIL exact pool directed IT2a B across q>sh page E 0.909 0.78859 3 decimals no no results/t636/tables.md:159
+FAIL exact pool directed IT2a B across o>q type E 1.917 1.85491 3 decimals no no results/t636/tables.md:160
+FAIL exact pool directed IT2a B across s>p type E 36.023 36.20628 3 decimals no no results/t636/tables.md:162
+FAIL exact pool directed IT2a B across s>p page E 37.017 37.07193 3 decimals no no results/t636/tables.md:162
+FAIL exact pool directed IT2a B across s>q type E 2.596 2.46474 3 decimals no no results/t636/tables.md:165
+FAIL exact pool directed IT2a B all d>q type E 50.318 49.76812 3 decimals no no results/t636/tables.md:166
+FAIL exact pool directed IT2a B all d>q page E 52.610 52.02731 3 decimals no no results/t636/tables.md:166
+FAIL exact pool directed IT2a B all q>ch type E 7.599 7.28598 3 decimals no no results/t636/tables.md:167
+FAIL exact pool directed IT2a B all q>ch page E 10.626 10.30699 3 decimals no no results/t636/tables.md:167
+FAIL exact pool directed IT2a B all p>o type E 61.843 61.41036 3 decimals no no results/t636/tables.md:168
+FAIL exact pool directed IT2a B all p>o page E 60.484 60.20739 3 decimals no no results/t636/tables.md:168
+FAIL exact pool directed IT2a B all q>sh type E 11.393 11.33388 3 decimals no no results/t636/tables.md:169
+FAIL exact pool directed IT2a B all q>sh page E 13.499 13.38130 3 decimals no no results/t636/tables.md:169
+FAIL exact pool directed IT2a B all o>q type E 32.310 32.17422 3 decimals no no results/t636/tables.md:170
+FAIL exact pool directed IT2a B all o>q page E 33.509 33.24138 3 decimals no no results/t636/tables.md:170
+FAIL exact pool directed IT2a B all y>d type E 47.238 47.34319 3 decimals no no results/t636/tables.md:171
+FAIL exact pool directed IT2a B all y>d page E 50.219 50.42513 3 decimals no no results/t636/tables.md:171
+FAIL exact pool directed IT2a B all s>p type E 41.468 41.63422 3 decimals no no results/t636/tables.md:172
+FAIL exact pool directed IT2a B all s>p page E 43.445 43.42173 3 decimals no no results/t636/tables.md:172
+FAIL exact pool directed IT2a B all p>d type E 61.706 60.99199 3 decimals no no results/t636/tables.md:173
+FAIL exact pool directed IT2a B all p>d page E 61.760 61.13645 3 decimals no no results/t636/tables.md:173
+FAIL exact pool directed IT2a B all p>y type E 58.653 58.73069 3 decimals no no results/t636/tables.md:174
+FAIL exact pool directed IT2a B all p>y page E 58.941 59.02112 3 decimals no no results/t636/tables.md:174
+FAIL exact pool directed IT2a B all s>q type E 48.627 48.15462 3 decimals no no results/t636/tables.md:175
+FAIL exact pool directed IT2a B all s>q page E 46.354 45.70990 3 decimals no no results/t636/tables.md:175
