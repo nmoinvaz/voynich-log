@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 268, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 179, in fixture
+    check(isclose(shifted(w, i, 2, -delta if fault == "sign" else delta)-old.d(w, 2, i), delta),
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          "planted sign")
+          ^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: planted sign

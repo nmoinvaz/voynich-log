@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 268, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 183, in fixture
+    check([decision(x) for x in ([], [hit], [fade], [hit, fade], [fade if fault == "tie" else tie])]
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          == ["untestable", "holds", "fades", "mixed", "mixed"], "decision rule")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: decision rule

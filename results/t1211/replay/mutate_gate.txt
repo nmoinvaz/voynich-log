@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 277, in <module>
+    check(log.getvalue().encode() == (frozen[1:] if args.mutate == "gate" else frozen), "gate changed")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: gate changed

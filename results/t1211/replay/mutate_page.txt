@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 268, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 176, in fixture
+    check(np.allclose(pg.estimate(values), (4.25, *np.percentile(manual, [2.5, 97.5]))), "page draws")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1211/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: page draws
