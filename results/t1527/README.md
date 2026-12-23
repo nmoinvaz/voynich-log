@@ -22,7 +22,8 @@ counts in the chart agree. The code runs 200 shuffles, 20 planted trials and
 ## Blind pass
 
 The [plan](plan.md) and the [first pass](checks_blind.csv) were committed and
-pushed before the reviewed code was read. Against the current checks the first
+pushed before the reviewed code was read. The linked file now carries the 12
+chart rows too; the original is at commit 05edbc18. Against the current checks the first
 pass fails 26 of 66 deciding rows and 44 others. Its paragraph counts, null SDs
 and matched ranges (132 to 165) differ. Its control outcome was the same: the
 shuffle checks passed and the plant check failed.
