@@ -1,0 +1,194 @@
+check,claim,stated,observed,status,file_line
+plan_sha,plan.md present before scoring,,c05202aaba4b2840ae88b8faaa9775506cbd49984a93555f701eef1d1967c091,pass,
+pct_all_pages,end-mark starts equal <%> starts on all 3b pages (information),0,64,pass,
+star_starts,233 star starts reconstructed in 3b,233,quire T all 24 pages: 280; analysis pages: 253 (non-first 234); orphans: 0,FAIL,dl/ivtff/ZL3b-n.txt:6683
+points_units,"214 points units (128 seven, 86 eight)","214 (128, 86)","213 (127, 86)",FAIL,dl/ivtff/ZL3b-n.txt:6683; dl/ivtff/ZL3b-n.txt:6800
+points_pages,18 pages with both classes,18,18,pass,
+dot_units,191 dot units,191,192,FAIL,not located
+dot_pages,16 pages with 40% or more dotted,16,16,pass,
+lost_points_1b,points units lost in 1b,5,5,pass,
+changed_points_1b,points units changing class in 1b,0,0,pass,
+lost_dot_1b,dot units lost in 1b,5,5,pass,
+changed_dot_1b,dot units changing class in 1b,0,4,FAIL,
+lost_points_1c,points units lost in 1c,4,4,pass,
+changed_points_1c,points units changing class in 1c,0,0,pass,
+lost_dot_1c,dot units lost in 1c,4,4,pass,
+changed_dot_1c,dot units changing class in 1c,0,3,FAIL,
+lost_points_1r,points units lost in 1r,4,4,pass,
+changed_points_1r,points units changing class in 1r,0,0,pass,
+lost_dot_1r,dot units lost in 1r,4,4,pass,
+changed_dot_1r,dot units changing class in 1r,0,3,FAIL,
+lost_points_2b,points units lost in 2b,0,0,pass,
+changed_points_2b,points units changing class in 2b,0,0,pass,
+lost_dot_2b,dot units lost in 2b,0,0,pass,
+changed_dot_2b,dot units changing class in 2b,0,0,pass,
+lost_points_3a,points units lost in 3a,0,0,pass,
+changed_points_3a,points units changing class in 3a,0,0,pass,
+lost_dot_3a,dot units lost in 3a,0,0,pass,
+changed_dot_3a,dot units changing class in 3a,0,0,pass,
+lost_points_3b,points units lost in 3b,0,0,pass,
+changed_points_3b,points units changing class in 3b,0,0,pass,
+lost_dot_3b,dot units lost in 3b,0,0,pass,
+changed_dot_3b,dot units changing class in 3b,0,0,pass,
+five_percent,no edition changes more than 5% of units,<= 0.05,0.0469,pass,
+conv_units,"reviewed reading: 214 points (128 seven, 86 eight), 191 dot units","214 (128, 86); 191","214 (128, 86); 191",pass,
+conv_star_starts,reviewed reading: 233 star starts,233,233,pass,
+conv_dot_pages,reviewed reading: 16 dot pages,16,16,pass,
+conv_lost_points_1b,reviewed reading: points units lost or changed in 1b,5,5,pass,
+conv_changed_points_1b,reviewed reading: points units changed class in 1b,0,0,pass,
+conv_unit_points_1b_f105r.11,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_points_1b_f107r.34,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7345
+conv_unit_points_1b_f112r.42,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_points_1b_f112v.45,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_points_1b_f114v.8,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_dot_1b,reviewed reading: dot units lost or changed in 1b,5,5,pass,
+conv_changed_dot_1b,reviewed reading: dot units changed class in 1b,0,0,pass,
+conv_unit_dot_1b_f105r.11,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_dot_1b_f107r.34,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7345
+conv_unit_dot_1b_f112r.42,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_dot_1b_f112v.45,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_dot_1b_f114v.8,unit not matched in 1b (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_points_1c,reviewed reading: points units lost or changed in 1c,4,4,pass,
+conv_changed_points_1c,reviewed reading: points units changed class in 1c,0,0,pass,
+conv_unit_points_1c_f105r.11,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_points_1c_f112r.42,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_points_1c_f112v.45,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_points_1c_f114v.8,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_dot_1c,reviewed reading: dot units lost or changed in 1c,4,4,pass,
+conv_changed_dot_1c,reviewed reading: dot units changed class in 1c,0,0,pass,
+conv_unit_dot_1c_f105r.11,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_dot_1c_f112r.42,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_dot_1c_f112v.45,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_dot_1c_f114v.8,unit not matched in 1c (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_points_1r,reviewed reading: points units lost or changed in 1r,4,4,pass,
+conv_changed_points_1r,reviewed reading: points units changed class in 1r,0,0,pass,
+conv_unit_points_1r_f105r.11,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_points_1r_f112r.42,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_points_1r_f112v.45,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_points_1r_f114v.8,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_dot_1r,reviewed reading: dot units lost or changed in 1r,4,4,pass,
+conv_changed_dot_1r,reviewed reading: dot units changed class in 1r,0,0,pass,
+conv_unit_dot_1r_f105r.11,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7015
+conv_unit_dot_1r_f112r.42,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7862
+conv_unit_dot_1r_f112v.45,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:7944
+conv_unit_dot_1r_f114v.8,unit not matched in 1r (reviewed reading),match,missing,FAIL,dl/ivtff/ZL3b-n.txt:8217
+conv_lost_points_2b,reviewed reading: points units lost or changed in 2b,0,0,pass,
+conv_changed_points_2b,reviewed reading: points units changed class in 2b,0,0,pass,
+conv_lost_dot_2b,reviewed reading: dot units lost or changed in 2b,0,0,pass,
+conv_changed_dot_2b,reviewed reading: dot units changed class in 2b,0,0,pass,
+conv_lost_points_3a,reviewed reading: points units lost or changed in 3a,0,0,pass,
+conv_changed_points_3a,reviewed reading: points units changed class in 3a,0,0,pass,
+conv_lost_dot_3a,reviewed reading: dot units lost or changed in 3a,0,0,pass,
+conv_changed_dot_3a,reviewed reading: dot units changed class in 3a,0,0,pass,
+conv_lost_points_3b,reviewed reading: points units lost or changed in 3b,0,0,pass,
+conv_changed_points_3b,reviewed reading: points units changed class in 3b,0,0,pass,
+conv_lost_dot_3b,reviewed reading: dot units lost or changed in 3b,0,0,pass,
+conv_changed_dot_3b,reviewed reading: dot units changed class in 3b,0,0,pass,
+unit_pts_1b_f105r.11,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_pts_1c_f105r.11,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_pts_1r_f105r.11,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_pts_1b_f107r.34,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7345
+unit_pts_1b_f112r.42,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_pts_1c_f112r.42,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_pts_1r_f112r.42,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_pts_1b_f112v.45,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_pts_1c_f112v.45,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_pts_1r_f112v.45,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_pts_1b_f114v.8,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+unit_pts_1c_f114v.8,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+unit_pts_1r_f114v.8,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+unit_dot_1b_f105r.11,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_dot_1c_f105r.11,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_dot_1r_f105r.11,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7015
+unit_dot_1b_f107r.30,unit not matched in 1b,match,changed:False>True,FAIL,dl/t748_zl/ZL_ivtff_1b.txt:7348
+unit_dot_1b_f107r.34,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7345
+unit_dot_1b_f112r.39,unit not matched in 1b,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1b.txt:7864
+unit_dot_1c_f112r.39,unit not matched in 1c,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1c.txt:7864
+unit_dot_1r_f112r.39,unit not matched in 1r,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1r.txt:7854
+unit_dot_1b_f112r.42,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_dot_1c_f112r.42,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_dot_1r_f112r.42,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7862
+unit_dot_1b_f112v.42,unit not matched in 1b,match,changed:False>True,FAIL,dl/t748_zl/ZL_ivtff_1b.txt:7945
+unit_dot_1c_f112v.42,unit not matched in 1c,match,changed:False>True,FAIL,dl/t748_zl/ZL_ivtff_1c.txt:7945
+unit_dot_1r_f112v.42,unit not matched in 1r,match,changed:False>True,FAIL,dl/t748_zl/ZL_ivtff_1r.txt:7935
+unit_dot_1b_f112v.45,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_dot_1c_f112v.45,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_dot_1r_f112v.45,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:7944
+unit_dot_1b_f114v.6,unit not matched in 1b,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1b.txt:8218
+unit_dot_1c_f114v.6,unit not matched in 1c,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1c.txt:8218
+unit_dot_1r_f114v.6,unit not matched in 1r,match,changed:True>False,FAIL,dl/t748_zl/ZL_ivtff_1r.txt:8208
+unit_dot_1b_f114v.8,unit not matched in 1b,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+unit_dot_1c_f114v.8,unit not matched in 1c,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+unit_dot_1r_f114v.8,unit not matched in 1r,match,lost:no paragraph,FAIL,dl/ivtff/ZL3b-n.txt:8217
+first_match_f107r.34,f107r.34 first matches in 1c,1c,1c,pass,
+first_match_f105r.11,f105r.11 first matches in 2b,2b,2b,pass,
+first_match_f112r.42,f112r.42 first matches in 2b,2b,2b,pass,
+first_match_f112v.45,f112v.45 first matches in 2b,2b,2b,pass,
+first_match_f114v.8,f114v.8 first matches in 2b,2b,2b,pass,
+lost_set_1b,1b lost points units (listing),5,f105r.11 f107r.34 f112r.42 f112v.45 f114v.8,pass,
+same_keys_both,same missing keys affect both comparisons,all,5 of 9 lost dot keys are lost points keys,FAIL,
+variant_planned_h3_only,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=203 dot=180; lost pts 5/4/4/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 222,FAIL,
+variant_darkish_light,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=213 dot=192; lost pts 5/4/4/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 234,FAIL,
+variant_dotq_dotted,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=213 dot=192; lost pts 5/4/4/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 234,FAIL,
+variant_dotq_not,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=213 dot=192; lost pts 5/4/4/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 234,FAIL,
+variant_pick_first,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=215 dot=192; lost pts 5/4/4/0/0/0; lost dot 5/4/4/0/0/0; non-first star paragraphs 234,FAIL,
+variant_pick_rank,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=215 dot=192; lost pts 5/4/4/0/0/0; lost dot 5/4/4/0/0/0; non-first star paragraphs 234,FAIL,
+variant_lastline_own,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=206 dot=185; lost pts 4/3/3/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 226,FAIL,
+variant_dotden_allstar,"variant reproduces stated counts (sensitivity, not the rule)","214/191, 5/4/4/0/0/0 both",units pts=213 dot=192; lost pts 5/4/4/0/0/0; lost dot 9/7/7/0/0/0; non-first star paragraphs 234,FAIL,
+ivtff_CD2a-n.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_FG2a-n.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_GC2a-n.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_IT2a-n.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_RF1b-e.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_RF1b-er.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_VT0e-n.txt,no star or plant comment records,"0, 0","stars 0, plant 0",pass,
+ivtff_ZL3b-n.txt,ZL3b carries both record types,yes,"stars 322, plant 82",pass,
+herbal_pages,"127 herbal pages (95 A, 32 B)","127 (95, 32)","127 (95, 32)",pass,
+plant_candidates,18 candidates in ten groups,18 in 10,21 in 10,FAIL,
+plant_kept,14 pairs in nine groups after the 4-page spacing rule,14 in 9,18 in 10,FAIL,
+plant_membership_extra,pages my keywords add to T782's groups (information),none,f15r f66v,pass,
+plant_same_pairs,my kept pairs equal T782's table,equal,differ,FAIL,
+plant_apart_f10r_f33v,herbal pages apart (scabiosa),45,45,pass,
+plant_apart_f10r_f34r,herbal pages apart (scabiosa),46,46,pass,
+plant_apart_f8v_f11r,herbal pages apart (silene),5,5,pass,
+plant_apart_f40v_f54r,herbal pages apart (thistle),27,27,pass,
+plant_apart_f41r_f54r,herbal pages apart (thistle),26,26,pass,
+plant_apart_f30v_f46v,herbal pages apart (boragine),32,32,pass,
+plant_apart_f30v_f56r,herbal pages apart (boragine),51,51,pass,
+plant_apart_f46v_f56r,herbal pages apart (boragine),19,19,pass,
+plant_apart_f17v_f49r,herbal pages apart (tamus),63,63,pass,
+plant_apart_f5r_f15v,herbal pages apart (herba paris),19,19,pass,
+plant_apart_f3r_f13v,herbal pages apart (crassulatea),19,19,pass,
+plant_apart_f27r_f42r,herbal pages apart (arum),30,30,pass,
+plant_apart_f28r_f42r,herbal pages apart (arum),28,28,pass,
+plant_apart_f40v_f50r,herbal pages apart (artichoke),19,19,pass,
+plant_1b,"scored pairs changed or lost in 1b (note present, keyword status as in 3b)",0,0,pass,
+plant_text_1b,scored pairs whose notes differ in text from 3b in 1b,0 (informational),0,pass,
+plant_1c,"scored pairs changed or lost in 1c (note present, keyword status as in 3b)",0,0,pass,
+plant_text_1c,scored pairs whose notes differ in text from 3b in 1c,0 (informational),0,pass,
+plant_1r,"scored pairs changed or lost in 1r (note present, keyword status as in 3b)",0,0,pass,
+plant_text_1r,scored pairs whose notes differ in text from 3b in 1r,0 (informational),0,pass,
+plant_2b,"scored pairs changed or lost in 2b (note present, keyword status as in 3b)",0,0,pass,
+plant_text_2b,scored pairs whose notes differ in text from 3b in 2b,0 (informational),0,pass,
+plant_3a,"scored pairs changed or lost in 3a (note present, keyword status as in 3b)",0,0,pass,
+plant_text_3a,scored pairs whose notes differ in text from 3b in 3a,0 (informational),0,pass,
+plant_3b,"scored pairs changed or lost in 3b (note present, keyword status as in 3b)",0,0,pass,
+plant_text_3b,scored pairs whose notes differ in text from 3b in 3b,0 (informational),0,pass,
+arum_literal_1b,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_1b,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/t748_zl/ZL_ivtff_1b.txt:1128
+arum_literal_1c,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_1c,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/t748_zl/ZL_ivtff_1c.txt:1128
+arum_literal_1r,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_1r,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/t748_zl/ZL_ivtff_1r.txt:1127
+arum_literal_2b,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_2b,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/t748_zl/ZL_ivtff_2b.txt:1127
+arum_literal_3a,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_3a,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/t748_zl/ZL3a-n.txt:1127
+arum_literal_3b,f27r-f42r lacks a literal Arum match (word),lacks,lacks,pass,
+arum_substring_3b,f27r note contains 'arum' as substring (F878 spells Asarum),no,no,pass,dl/ivtff/ZL3b-n.txt:1122
+source_1b,sha256 prefix of dl/t748_zl/ZL_ivtff_1b.txt,,9cac8fa9cb592162,pass,
+source_1c,sha256 prefix of dl/t748_zl/ZL_ivtff_1c.txt,,58cba3c2ee2b8200,pass,
+source_1r,sha256 prefix of dl/t748_zl/ZL_ivtff_1r.txt,,933a7eb0e257448f,pass,
+source_2b,sha256 prefix of dl/t748_zl/ZL_ivtff_2b.txt,,c7ffff9e1f3ecbec,pass,
+source_3a,sha256 prefix of dl/t748_zl/ZL3a-n.txt,,56419297682d338f,pass,
+source_3b,sha256 prefix of dl/ivtff/ZL3b-n.txt,,bf5b6d4ac1e3a51b,pass,
