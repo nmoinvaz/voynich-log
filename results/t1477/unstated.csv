@@ -1,0 +1,13 @@
+step,blind_reading,code_convention,effect
+words with unreadable marks,skipped but keep their place,dropped before positions are taken (also @nnn; words),"line-initial counts: ZL A d 226 to 228, ZL B y 292 to 293, IT B d 363 to 364; no reading changes"
+first line of a paragraph,<%> only,<%> or an @ locus,none seen once the other steps agree
+pour: which lines,"each layout's ZL lines, each from the start of the Bible",one pour over all ZL paragraph lines in file order,"unplanted control counts differ (e.g. Latin A e 209 to 195, German A u 184 to 211); under the blind pour T412a's Latin A plant passes (d 0.99) and Latin B fails (d 0.83), so control-failed holds but not the 57%"
+word cleaning,"strip accents, a-z only, w to uu","also j to i, k to c, ligatures spelled out; seg ids b.X.n.n only",part of the pour difference
+plant rate,min(1; 2 x target/source) over line-initial words of 2+ letters,same ratio over all line-initial words,small
+ties for best score,split,first candidate,none seen
+target's own prefix under 250 mid-line tokens,kept as a candidate,cell skipped (also qo targets),none on the printed rows
+add-0.5 vocabulary,"mid-line and line-initial rests of the layout","mid-line rests plus the target's rests",none beyond draw noise
+qo prefix on Latin and German words,first letter only,qo counts as one prefix there too,none seen
+percentiles,linear interpolation,"sorted gaps at int(.025 n) and int(.975 n) - 1",third decimal of the interval ends
+random stream,own seed per cell,"one stream seeded 412 across cells; plant Random(412)",draw noise; the code's stream reproduces both reports byte for byte (exploratory)
+exploratory risers s and t,not counted,tried and skipped for lack of 250 mid-line tokens,none; no row printed

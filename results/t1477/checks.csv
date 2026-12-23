@@ -1,0 +1,638 @@
+name,target,recount,tolerance,deciding,pass,blind_value,where
+"T412a Latin A, planted d -> s (rate 1.00) s target words",190,190,0.5,yes,pass,217,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s rate",1.00,1.00,exact,yes,pass,1.00,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s share d",0.57,0.5650,0.1452,yes,pass,0.9925,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s share identity",0.43,0.4350,0.1452,yes,pass,0.0075,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s gap",-0.034,-0.018,0.047,no,pass,-0.450,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s lo",-0.379,-0.339,0.137,no,pass,-0.796,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s hi",+0.241,+0.326,0.129,no,pass,-0.114,results/t412a/t412a.md:9
+"T412a Latin A, planted d -> s (rate 1.00) s control",FAIL,FAIL,exact,yes,pass,pass,results/t412a/t412a.md:9
+"T412a Latin A, no plant e target words",195,195,exact,yes,pass,209,results/t412a/t412a.md:10
+"T412a Latin A, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:10
+"T412a Latin A, no plant e share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:10
+"T412a Latin A, no plant e share t",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:10
+"T412a Latin A, no plant e gap",+3.070,+3.089,0.066,no,pass,+3.015,results/t412a/t412a.md:10
+"T412a Latin A, no plant e lo",+2.702,+2.704,0.106,no,pass,+2.634,results/t412a/t412a.md:10
+"T412a Latin A, no plant e hi",+3.619,+3.606,0.236,no,pass,+3.545,results/t412a/t412a.md:10
+"T412a Latin A, no plant e control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:10
+"T412a Latin A, no plant a target words",119,119,exact,yes,pass,119,results/t412a/t412a.md:11
+"T412a Latin A, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:11
+"T412a Latin A, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:11
+"T412a Latin A, no plant a share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:11
+"T412a Latin A, no plant a gap",+1.844,+1.840,0.047,no,pass,+1.827,results/t412a/t412a.md:11
+"T412a Latin A, no plant a lo",+1.524,+1.506,0.111,no,pass,+1.500,results/t412a/t412a.md:11
+"T412a Latin A, no plant a hi",+2.182,+2.139,0.120,no,pass,+2.186,results/t412a/t412a.md:11
+"T412a Latin A, no plant a control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:11
+"T412a Latin A, no plant s target words",112,112,exact,yes,pass,106,results/t412a/t412a.md:12
+"T412a Latin A, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:12
+"T412a Latin A, no plant s share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:12
+"T412a Latin A, no plant s share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:12
+"T412a Latin A, no plant s gap",+1.147,+1.146,0.042,no,pass,+1.108,results/t412a/t412a.md:12
+"T412a Latin A, no plant s lo",+0.876,+0.876,0.081,no,pass,+0.778,results/t412a/t412a.md:12
+"T412a Latin A, no plant s hi",+1.432,+1.423,0.110,no,pass,+1.437,results/t412a/t412a.md:12
+"T412a Latin A, no plant s control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:12
+"T412a Latin A, no plant i target words",102,102,exact,yes,pass,109,results/t412a/t412a.md:13
+"T412a Latin A, no plant i share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:13
+"T412a Latin A, no plant i share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:13
+"T412a Latin A, no plant i share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:13
+"T412a Latin A, no plant i gap",+2.083,+2.104,0.065,no,pass,+2.154,results/t412a/t412a.md:13
+"T412a Latin A, no plant i lo",+1.693,+1.725,0.148,no,pass,+1.791,results/t412a/t412a.md:13
+"T412a Latin A, no plant i hi",+2.564,+2.638,0.318,no,pass,+2.646,results/t412a/t412a.md:13
+"T412a Latin A, no plant i control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:13
+"T412a Latin B, planted d -> s (rate 1.00) s target words",278,278,0.5,yes,pass,304,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s rate",1.00,1.00,exact,yes,pass,1.00,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s share d",0.99,0.9950,0.0249,yes,pass,0.8275,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s share identity",0.01,0.0050,0.0249,yes,pass,0.1725,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s gap",-0.317,-0.325,0.039,no,pass,-0.120,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s lo",-0.567,-0.630,0.156,no,pass,-0.387,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s hi",-0.061,-0.072,0.091,no,pass,+0.129,results/t412a/t412a.md:14
+"T412a Latin B, planted d -> s (rate 1.00) s control",pass,pass,exact,yes,pass,FAIL,results/t412a/t412a.md:14
+"T412a Latin B, no plant e target words",314,314,exact,yes,pass,299,results/t412a/t412a.md:15
+"T412a Latin B, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:15
+"T412a Latin B, no plant e share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:15
+"T412a Latin B, no plant e share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:15
+"T412a Latin B, no plant e gap",+1.177,+1.182,0.022,no,pass,+1.295,results/t412a/t412a.md:15
+"T412a Latin B, no plant e lo",+1.000,+1.036,0.036,no,FAIL,+1.142,results/t412a/t412a.md:15
+"T412a Latin B, no plant e hi",+1.330,+1.321,0.078,no,pass,+1.456,results/t412a/t412a.md:15
+"T412a Latin B, no plant e control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:15
+"T412a Latin B, no plant i target words",182,182,exact,yes,pass,175,results/t412a/t412a.md:16
+"T412a Latin B, no plant i share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:16
+"T412a Latin B, no plant i share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:16
+"T412a Latin B, no plant i share c",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:16
+"T412a Latin B, no plant i gap",+2.390,+2.394,0.064,no,pass,+2.028,results/t412a/t412a.md:16
+"T412a Latin B, no plant i lo",+2.049,+2.040,0.136,no,pass,+1.691,results/t412a/t412a.md:16
+"T412a Latin B, no plant i hi",+2.929,+2.999,0.321,no,pass,+2.445,results/t412a/t412a.md:16
+"T412a Latin B, no plant i control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:16
+"T412a Latin B, no plant a target words",176,176,exact,yes,pass,177,results/t412a/t412a.md:17
+"T412a Latin B, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:17
+"T412a Latin B, no plant a share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:17
+"T412a Latin B, no plant a share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:17
+"T412a Latin B, no plant a gap",+1.623,+1.630,0.044,no,pass,+1.560,results/t412a/t412a.md:17
+"T412a Latin B, no plant a lo",+1.328,+1.355,0.105,no,pass,+1.309,results/t412a/t412a.md:17
+"T412a Latin B, no plant a hi",+1.932,+1.935,0.197,no,pass,+1.811,results/t412a/t412a.md:17
+"T412a Latin B, no plant a control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:17
+"T412a Latin B, no plant s target words",142,142,exact,yes,pass,164,results/t412a/t412a.md:18
+"T412a Latin B, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:18
+"T412a Latin B, no plant s share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:18
+"T412a Latin B, no plant s share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:18
+"T412a Latin B, no plant s gap",+0.973,+0.972,0.041,no,pass,+1.030,results/t412a/t412a.md:18
+"T412a Latin B, no plant s lo",+0.727,+0.694,0.098,no,pass,+0.826,results/t412a/t412a.md:18
+"T412a Latin B, no plant s hi",+1.227,+1.238,0.043,no,pass,+1.266,results/t412a/t412a.md:18
+"T412a Latin B, no plant s control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:18
+"T412a Latin B, no plant p target words",138,138,exact,yes,pass,116,results/t412a/t412a.md:19
+"T412a Latin B, no plant p share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:19
+"T412a Latin B, no plant p share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:19
+"T412a Latin B, no plant p share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:19
+"T412a Latin B, no plant p gap",+1.085,+1.087,0.030,no,pass,+0.820,results/t412a/t412a.md:19
+"T412a Latin B, no plant p lo",+0.885,+0.891,0.072,no,pass,+0.633,results/t412a/t412a.md:19
+"T412a Latin B, no plant p hi",+1.288,+1.272,0.070,no,pass,+1.057,results/t412a/t412a.md:19
+"T412a Latin B, no plant p control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:19
+"T412a Latin B, no plant d target words",136,136,exact,yes,pass,140,results/t412a/t412a.md:20
+"T412a Latin B, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:20
+"T412a Latin B, no plant d share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:20
+"T412a Latin B, no plant d share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:20
+"T412a Latin B, no plant d gap",+1.490,+1.495,0.041,no,pass,+1.540,results/t412a/t412a.md:20
+"T412a Latin B, no plant d lo",+1.215,+1.191,0.140,no,pass,+1.284,results/t412a/t412a.md:20
+"T412a Latin B, no plant d hi",+1.769,+1.769,0.150,no,pass,+1.777,results/t412a/t412a.md:20
+"T412a Latin B, no plant d control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:20
+"T412a Latin B, no plant m target words",131,131,exact,yes,pass,106,results/t412a/t412a.md:21
+"T412a Latin B, no plant m share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:21
+"T412a Latin B, no plant m share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:21
+"T412a Latin B, no plant m share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:21
+"T412a Latin B, no plant m gap",+1.178,+1.171,0.039,no,pass,+1.136,results/t412a/t412a.md:21
+"T412a Latin B, no plant m lo",+0.932,+0.917,0.082,no,pass,+0.852,results/t412a/t412a.md:21
+"T412a Latin B, no plant m hi",+1.422,+1.427,0.092,no,pass,+1.393,results/t412a/t412a.md:21
+"T412a Latin B, no plant m control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:21
+"T412a Latin B, no plant t target words",111,111,exact,yes,pass,115,results/t412a/t412a.md:22
+"T412a Latin B, no plant t share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:22
+"T412a Latin B, no plant t share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:22
+"T412a Latin B, no plant t share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:22
+"T412a Latin B, no plant t gap",+1.337,+1.337,0.047,no,pass,+1.536,results/t412a/t412a.md:22
+"T412a Latin B, no plant t lo",+1.049,+1.024,0.118,no,pass,+1.234,results/t412a/t412a.md:22
+"T412a Latin B, no plant t hi",+1.627,+1.671,0.100,no,pass,+1.840,results/t412a/t412a.md:22
+"T412a Latin B, no plant t control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:22
+"T412a Latin B, no plant c target words",101,101,exact,yes,pass,105,results/t412a/t412a.md:23
+"T412a Latin B, no plant c share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:23
+"T412a Latin B, no plant c share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:23
+"T412a Latin B, no plant c share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:23
+"T412a Latin B, no plant c gap",+1.162,+1.157,0.041,no,pass,+0.868,results/t412a/t412a.md:23
+"T412a Latin B, no plant c lo",+0.891,+0.909,0.097,no,pass,+0.677,results/t412a/t412a.md:23
+"T412a Latin B, no plant c hi",+1.467,+1.451,0.126,no,pass,+1.069,results/t412a/t412a.md:23
+"T412a Latin B, no plant c control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:23
+"T412a German A, planted d -> m (rate 0.54) m target words",171,172,63.5,yes,pass,189,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m rate",0.54,0.54,exact,yes,pass,0.54,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m share d",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m gap",-1.459,-1.442,0.067,no,pass,-1.045,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m lo",-1.967,-1.895,0.330,no,pass,-1.484,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m hi",-0.972,-0.977,0.150,no,pass,-0.562,results/t412a/t412a.md:24
+"T412a German A, planted d -> m (rate 0.54) m control",pass,pass,exact,yes,pass,pass,results/t412a/t412a.md:24
+"T412a German A, no plant u target words",211,211,exact,yes,pass,184,results/t412a/t412a.md:25
+"T412a German A, no plant u share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:25
+"T412a German A, no plant u share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:25
+"T412a German A, no plant u share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:25
+"T412a German A, no plant u gap",+3.927,+3.918,0.045,no,pass,+3.992,results/t412a/t412a.md:25
+"T412a German A, no plant u lo",+3.613,+3.615,0.091,no,pass,+3.621,results/t412a/t412a.md:25
+"T412a German A, no plant u hi",+4.232,+4.212,0.064,no,pass,+4.329,results/t412a/t412a.md:25
+"T412a German A, no plant u control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:25
+"T412a German A, no plant d target words",207,207,exact,yes,pass,223,results/t412a/t412a.md:26
+"T412a German A, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:26
+"T412a German A, no plant d share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:26
+"T412a German A, no plant d share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:26
+"T412a German A, no plant d gap",+2.484,+2.472,0.042,no,pass,+2.754,results/t412a/t412a.md:26
+"T412a German A, no plant d lo",+2.231,+2.174,0.123,no,pass,+2.543,results/t412a/t412a.md:26
+"T412a German A, no plant d hi",+2.742,+2.728,0.077,no,pass,+2.971,results/t412a/t412a.md:26
+"T412a German A, no plant d control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:26
+"T412a German A, no plant s target words",131,131,exact,yes,pass,151,results/t412a/t412a.md:27
+"T412a German A, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:27
+"T412a German A, no plant s share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:27
+"T412a German A, no plant s share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:27
+"T412a German A, no plant s gap",+1.499,+1.498,0.039,no,pass,+1.355,results/t412a/t412a.md:27
+"T412a German A, no plant s lo",+1.234,+1.243,0.072,no,pass,+1.072,results/t412a/t412a.md:27
+"T412a German A, no plant s hi",+1.743,+1.767,0.095,no,pass,+1.645,results/t412a/t412a.md:27
+"T412a German A, no plant s control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:27
+"T412a German A, no plant a target words",109,109,exact,yes,pass,104,results/t412a/t412a.md:28
+"T412a German A, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:28
+"T412a German A, no plant a share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:28
+"T412a German A, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:28
+"T412a German A, no plant a gap",+2.127,+2.134,0.055,no,pass,+2.217,results/t412a/t412a.md:28
+"T412a German A, no plant a lo",+1.754,+1.730,0.154,no,pass,+1.877,results/t412a/t412a.md:28
+"T412a German A, no plant a hi",+2.479,+2.521,0.219,no,pass,+2.531,results/t412a/t412a.md:28
+"T412a German A, no plant a control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:28
+"T412a German B, planted d -> m (rate 0.54) m target words",236,233,63.5,yes,pass,293,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m rate",0.54,0.54,exact,yes,pass,0.75,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m share d",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m gap",-1.323,-1.183,0.060,no,FAIL,-1.103,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m lo",-1.713,-1.596,0.141,no,pass,-1.501,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m hi",-0.887,-0.759,0.175,no,pass,-0.713,results/t412a/t412a.md:29
+"T412a German B, planted d -> m (rate 0.54) m control",pass,pass,exact,yes,pass,pass,results/t412a/t412a.md:29
+"T412a German B, no plant d target words",293,293,exact,yes,pass,276,results/t412a/t412a.md:30
+"T412a German B, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:30
+"T412a German B, no plant d share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:30
+"T412a German B, no plant d share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:30
+"T412a German B, no plant d gap",+2.510,+2.504,0.033,no,pass,+2.305,results/t412a/t412a.md:30
+"T412a German B, no plant d lo",+2.284,+2.269,0.097,no,pass,+2.113,results/t412a/t412a.md:30
+"T412a German B, no plant d hi",+2.729,+2.743,0.115,no,pass,+2.484,results/t412a/t412a.md:30
+"T412a German B, no plant d control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:30
+"T412a German B, no plant u target words",289,289,exact,yes,pass,296,results/t412a/t412a.md:31
+"T412a German B, no plant u share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:31
+"T412a German B, no plant u share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:31
+"T412a German B, no plant u share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:31
+"T412a German B, no plant u gap",+3.630,+3.625,0.045,no,pass,+3.741,results/t412a/t412a.md:31
+"T412a German B, no plant u lo",+3.339,+3.341,0.153,no,pass,+3.443,results/t412a/t412a.md:31
+"T412a German B, no plant u hi",+3.947,+3.906,0.121,no,pass,+4.021,results/t412a/t412a.md:31
+"T412a German B, no plant u control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:31
+"T412a German B, no plant s target words",226,226,exact,yes,pass,232,results/t412a/t412a.md:32
+"T412a German B, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:32
+"T412a German B, no plant s share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:32
+"T412a German B, no plant s share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:32
+"T412a German B, no plant s gap",+1.274,+1.270,0.034,no,pass,+1.290,results/t412a/t412a.md:32
+"T412a German B, no plant s lo",+1.066,+1.047,0.098,no,pass,+1.082,results/t412a/t412a.md:32
+"T412a German B, no plant s hi",+1.504,+1.488,0.141,no,pass,+1.491,results/t412a/t412a.md:32
+"T412a German B, no plant s control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:32
+"T412a German B, no plant i target words",174,174,exact,yes,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i share identity",1.00,1.0000,0.0150,yes,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i share u",0.00,0.0000,0.0150,yes,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i share a",0.00,0.0000,0.0150,yes,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i gap",+2.714,+2.718,0.042,no,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i lo",+2.427,+2.451,0.059,no,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i hi",+3.006,+3.035,0.142,no,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant i control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:33
+"T412a German B, no plant a target words",132,132,exact,yes,pass,150,results/t412a/t412a.md:34
+"T412a German B, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:34
+"T412a German B, no plant a share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:34
+"T412a German B, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:34
+"T412a German B, no plant a gap",+2.305,+2.303,0.043,no,pass,+2.249,results/t412a/t412a.md:34
+"T412a German B, no plant a lo",+2.018,+2.028,0.121,no,pass,+1.982,results/t412a/t412a.md:34
+"T412a German B, no plant a hi",+2.623,+2.595,0.088,no,pass,+2.497,results/t412a/t412a.md:34
+"T412a German B, no plant a control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:34
+"T412a German B, no plant h target words",121,121,exact,yes,pass,101,results/t412a/t412a.md:35
+"T412a German B, no plant h share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:35
+"T412a German B, no plant h share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:35
+"T412a German B, no plant h share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:35
+"T412a German B, no plant h gap",+1.902,+1.902,0.043,no,pass,+2.016,results/t412a/t412a.md:35
+"T412a German B, no plant h lo",+1.623,+1.599,0.090,no,pass,+1.724,results/t412a/t412a.md:35
+"T412a German B, no plant h hi",+2.167,+2.196,0.081,no,pass,+2.283,results/t412a/t412a.md:35
+"T412a German B, no plant h control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:35
+"T412a German B, no plant e target words",109,109,exact,yes,pass,114,results/t412a/t412a.md:36
+"T412a German B, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:36
+"T412a German B, no plant e share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:36
+"T412a German B, no plant e share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:36
+"T412a German B, no plant e gap",+2.835,+2.850,0.050,no,pass,+2.440,results/t412a/t412a.md:36
+"T412a German B, no plant e lo",+2.478,+2.509,0.185,no,pass,+2.124,results/t412a/t412a.md:36
+"T412a German B, no plant e hi",+3.221,+3.188,0.115,no,pass,+2.755,results/t412a/t412a.md:36
+"T412a German B, no plant e control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:36
+"T412a German B, no plant g target words",101,101,exact,yes,pass,112,results/t412a/t412a.md:37
+"T412a German B, no plant g share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:37
+"T412a German B, no plant g share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:37
+"T412a German B, no plant g share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:37
+"T412a German B, no plant g gap",+1.642,+1.642,0.041,no,pass,+1.639,results/t412a/t412a.md:37
+"T412a German B, no plant g lo",+1.357,+1.332,0.180,no,pass,+1.338,results/t412a/t412a.md:37
+"T412a German B, no plant g hi",+1.951,+1.936,0.132,no,pass,+1.914,results/t412a/t412a.md:37
+"T412a German B, no plant g control",pass,pass,exact,yes,pass,,results/t412a/t412a.md:37
+T412a ZL A y target words,211,211,exact,yes,pass,211,results/t412a/t412a.md:45
+T412a ZL A y share identity,0.60,0.5975,0.1437,yes,pass,0.6225,results/t412a/t412a.md:45
+T412a ZL A y share k,0.38,0.3875,0.1428,yes,pass,0.3625,results/t412a/t412a.md:45
+T412a ZL A y share qo,0.02,0.0150,0.0394,yes,pass,0.015,results/t412a/t412a.md:45
+T412a ZL A y share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:45
+T412a ZL A y gap,+0.014,+0.016,0.031,no,pass,+0.024,results/t412a/t412a.md:45
+T412a ZL A y lo,-0.221,-0.217,0.073,no,pass,-0.189,results/t412a/t412a.md:45
+T412a ZL A y hi,+0.182,+0.174,0.044,no,pass,+0.182,results/t412a/t412a.md:45
+T412a ZL A y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:45
+T412a ZL A d target words,228,228,exact,yes,pass,226,results/t412a/t412a.md:46
+T412a ZL A d share identity,1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:46
+T412a ZL A d share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:46
+T412a ZL A d share k,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:46
+T412a ZL A d share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:46
+T412a ZL A d gap,+0.467,+0.471,0.034,no,pass,+0.456,results/t412a/t412a.md:46
+T412a ZL A d lo,+0.259,+0.246,0.068,no,pass,+0.238,results/t412a/t412a.md:46
+T412a ZL A d hi,+0.689,+0.693,0.097,no,pass,+0.688,results/t412a/t412a.md:46
+T412a ZL A d reading,itself,itself,exact,yes,pass,itself,results/t412a/t412a.md:46
+T412a ZL B y target words,293,293,exact,yes,pass,292,results/t412a/t412a.md:47
+T412a ZL B y share l,0.55,0.5700,0.1450,yes,pass,0.5825,results/t412a/t412a.md:47
+T412a ZL B y share identity,0.45,0.4300,0.1450,yes,pass,0.4175,results/t412a/t412a.md:47
+T412a ZL B y share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:47
+T412a ZL B y share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:47
+T412a ZL B y gap,-0.011,-0.013,0.026,no,pass,-0.024,results/t412a/t412a.md:47
+T412a ZL B y lo,-0.180,-0.184,0.053,no,pass,-0.192,results/t412a/t412a.md:47
+T412a ZL B y hi,+0.185,+0.157,0.073,no,pass,+0.142,results/t412a/t412a.md:47
+T412a ZL B y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:47
+T412a ZL B d target words,363,363,exact,yes,pass,363,results/t412a/t412a.md:48
+T412a ZL B d share identity,0.79,0.7725,0.1236,yes,pass,0.755,results/t412a/t412a.md:48
+T412a ZL B d share k,0.21,0.2275,0.1236,yes,pass,0.245,results/t412a/t412a.md:48
+T412a ZL B d share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:48
+T412a ZL B d share y,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:48
+T412a ZL B d gap,+0.057,+0.061,0.023,no,pass,+0.054,results/t412a/t412a.md:48
+T412a ZL B d lo,-0.068,-0.081,0.065,no,pass,-0.079,results/t412a/t412a.md:48
+T412a ZL B d hi,+0.200,+0.220,0.041,no,pass,+0.198,results/t412a/t412a.md:48
+T412a ZL B d reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:48
+T412a IT A y target words,204,204,exact,yes,pass,204,results/t412a/t412a.md:49
+T412a IT A y share identity,0.64,0.6675,0.1382,yes,pass,0.665,results/t412a/t412a.md:49
+T412a IT A y share k,0.34,0.3250,0.1375,yes,pass,0.3275,results/t412a/t412a.md:49
+T412a IT A y share qo,0.02,0.0075,0.0294,yes,pass,0.0075,results/t412a/t412a.md:49
+T412a IT A y share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:49
+T412a IT A y gap,+0.018,+0.022,0.034,no,pass,+0.022,results/t412a/t412a.md:49
+T412a IT A y lo,-0.236,-0.273,0.144,no,pass,-0.226,results/t412a/t412a.md:49
+T412a IT A y hi,+0.183,+0.192,0.044,no,pass,+0.190,results/t412a/t412a.md:49
+T412a IT A y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:49
+T412a IT A d target words,226,226,exact,yes,pass,226,results/t412a/t412a.md:50
+T412a IT A d share identity,1.00,1.0000,0.0150,yes,pass,1.0,results/t412a/t412a.md:50
+T412a IT A d share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:50
+T412a IT A d share k,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:50
+T412a IT A d share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:50
+T412a IT A d gap,+0.387,+0.380,0.031,no,pass,+0.360,results/t412a/t412a.md:50
+T412a IT A d lo,+0.181,+0.160,0.068,no,pass,+0.172,results/t412a/t412a.md:50
+T412a IT A d hi,+0.590,+0.576,0.101,no,pass,+0.558,results/t412a/t412a.md:50
+T412a IT A d reading,itself,itself,exact,yes,pass,itself,results/t412a/t412a.md:50
+T412a IT B y target words,317,317,exact,yes,pass,317,results/t412a/t412a.md:51
+T412a IT B y share l,0.64,0.6925,0.1355,yes,pass,0.635,results/t412a/t412a.md:51
+T412a IT B y share identity,0.36,0.3075,0.1355,yes,pass,0.365,results/t412a/t412a.md:51
+T412a IT B y share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:51
+T412a IT B y share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:51
+T412a IT B y gap,-0.030,-0.042,0.023,no,pass,-0.034,results/t412a/t412a.md:51
+T412a IT B y lo,-0.193,-0.188,0.052,no,pass,-0.180,results/t412a/t412a.md:51
+T412a IT B y hi,+0.128,+0.100,0.077,no,pass,+0.106,results/t412a/t412a.md:51
+T412a IT B y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:51
+T412a IT B d target words,364,364,exact,yes,pass,363,results/t412a/t412a.md:52
+T412a IT B d share identity,0.90,0.9175,0.0828,yes,pass,0.9325,results/t412a/t412a.md:52
+T412a IT B d share k,0.10,0.0825,0.0828,yes,pass,0.0675,results/t412a/t412a.md:52
+T412a IT B d share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:52
+T412a IT B d share y,0.00,0.0000,0.0150,yes,pass,0,results/t412a/t412a.md:52
+T412a IT B d gap,+0.106,+0.109,0.021,no,pass,+0.107,results/t412a/t412a.md:52
+T412a IT B d lo,-0.068,-0.034,0.041,no,pass,-0.037,results/t412a/t412a.md:52
+T412a IT B d hi,+0.260,+0.253,0.073,no,pass,+0.240,results/t412a/t412a.md:52
+T412a IT B d reading,mixed,mixed,exact,yes,pass,mixed,results/t412a/t412a.md:52
+T412a control rows with no report line,0,0,exact,yes,pass,,results/t412a/t412a.md
+T412a false alarms,0,0,4.38,yes,pass,,results/t412a/t412a.md
+T412a positive control,FAIL,FAIL,exact,yes,pass,,results/t412a/t412a.md
+T412a negative control,pass,pass,exact,yes,pass,,results/t412a/t412a.md
+T412a verdict,control-failed,control-failed,exact,yes,pass,,results/t412a/t412a.md
+"T412a2 Latin A, planted e -> m (rate 0.76) m target words",216,213,55.1,yes,pass,189,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m rate",0.76,0.76,exact,yes,pass,0.63,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m share e",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m share t",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m gap",-2.115,-2.072,0.064,no,pass,-2.014,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m lo",-2.538,-2.461,0.162,no,pass,-2.529,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m hi",-1.667,-1.621,0.143,no,pass,-1.485,results/t412a2/t412a2.md:9
+"T412a2 Latin A, planted e -> m (rate 0.76) m control",pass,pass,exact,yes,pass,pass,results/t412a2/t412a2.md:9
+"T412a2 Latin A, no plant e target words",195,195,exact,yes,pass,209,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e share t",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e gap",+3.070,+3.089,0.066,no,pass,+3.015,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e lo",+2.702,+2.704,0.106,no,pass,+2.634,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e hi",+3.619,+3.606,0.236,no,pass,+3.545,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant e control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:10
+"T412a2 Latin A, no plant a target words",119,119,exact,yes,pass,119,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a gap",+1.844,+1.840,0.047,no,pass,+1.827,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a lo",+1.524,+1.506,0.111,no,pass,+1.500,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a hi",+2.182,+2.139,0.120,no,pass,+2.186,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant a control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:11
+"T412a2 Latin A, no plant s target words",112,112,exact,yes,pass,106,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s gap",+1.147,+1.146,0.042,no,pass,+1.108,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s lo",+0.876,+0.876,0.081,no,pass,+0.778,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s hi",+1.432,+1.423,0.110,no,pass,+1.437,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant s control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:12
+"T412a2 Latin A, no plant i target words",102,102,exact,yes,pass,109,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i share v",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i gap",+2.083,+2.104,0.065,no,pass,+2.154,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i lo",+1.693,+1.725,0.148,no,pass,+1.791,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i hi",+2.564,+2.638,0.318,no,pass,+2.646,results/t412a2/t412a2.md:13
+"T412a2 Latin A, no plant i control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:13
+"T412a2 Latin B, planted e -> m (rate 0.76) m target words",371,379,55.1,yes,pass,317,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m rate",0.76,0.76,exact,yes,pass,0.71,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m share e",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m gap",-1.655,-1.733,0.045,no,FAIL,-1.802,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m lo",-1.980,-2.033,0.100,no,pass,-2.197,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m hi",-1.380,-1.445,0.164,no,pass,-1.447,results/t412a2/t412a2.md:14
+"T412a2 Latin B, planted e -> m (rate 0.76) m control",pass,pass,exact,yes,pass,pass,results/t412a2/t412a2.md:14
+"T412a2 Latin B, no plant e target words",314,314,exact,yes,pass,299,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e gap",+1.177,+1.182,0.022,no,pass,+1.295,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e lo",+1.000,+1.036,0.036,no,FAIL,+1.142,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e hi",+1.330,+1.321,0.078,no,pass,+1.456,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant e control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:15
+"T412a2 Latin B, no plant i target words",182,182,exact,yes,pass,175,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i share c",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i gap",+2.390,+2.394,0.064,no,pass,+2.028,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i lo",+2.049,+2.040,0.136,no,pass,+1.691,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i hi",+2.929,+2.999,0.321,no,pass,+2.445,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant i control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:16
+"T412a2 Latin B, no plant a target words",176,176,exact,yes,pass,177,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a gap",+1.623,+1.630,0.044,no,pass,+1.560,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a lo",+1.328,+1.355,0.105,no,pass,+1.309,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a hi",+1.932,+1.935,0.197,no,pass,+1.811,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant a control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:17
+"T412a2 Latin B, no plant s target words",142,142,exact,yes,pass,164,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s gap",+0.973,+0.972,0.041,no,pass,+1.030,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s lo",+0.727,+0.694,0.098,no,pass,+0.826,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s hi",+1.227,+1.238,0.043,no,pass,+1.266,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant s control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:18
+"T412a2 Latin B, no plant p target words",138,138,exact,yes,pass,116,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p gap",+1.085,+1.087,0.030,no,pass,+0.820,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p lo",+0.885,+0.891,0.072,no,pass,+0.633,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p hi",+1.288,+1.272,0.070,no,pass,+1.057,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant p control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:19
+"T412a2 Latin B, no plant d target words",136,136,exact,yes,pass,140,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d gap",+1.490,+1.495,0.041,no,pass,+1.540,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d lo",+1.215,+1.191,0.140,no,pass,+1.284,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d hi",+1.769,+1.769,0.150,no,pass,+1.777,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant d control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:20
+"T412a2 Latin B, no plant m target words",131,131,exact,yes,pass,106,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m gap",+1.178,+1.171,0.039,no,pass,+1.136,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m lo",+0.932,+0.917,0.082,no,pass,+0.852,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m hi",+1.422,+1.427,0.092,no,pass,+1.393,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant m control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:21
+"T412a2 Latin B, no plant t target words",111,111,exact,yes,pass,115,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t gap",+1.337,+1.337,0.047,no,pass,+1.536,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t lo",+1.049,+1.024,0.118,no,pass,+1.234,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t hi",+1.627,+1.671,0.100,no,pass,+1.840,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant t control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:22
+"T412a2 Latin B, no plant c target words",101,101,exact,yes,pass,105,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c share h",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c share i",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c gap",+1.162,+1.157,0.041,no,pass,+0.868,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c lo",+0.891,+0.909,0.097,no,pass,+0.677,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c hi",+1.467,+1.451,0.126,no,pass,+1.069,results/t412a2/t412a2.md:23
+"T412a2 Latin B, no plant c control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:23
+"T412a2 German A, planted d -> m (rate 0.54) m target words",171,172,63.5,yes,pass,189,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m rate",0.54,0.54,exact,yes,pass,0.54,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m share d",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m gap",-1.459,-1.442,0.067,no,pass,-1.045,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m lo",-1.967,-1.895,0.330,no,pass,-1.484,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m hi",-0.972,-0.977,0.150,no,pass,-0.562,results/t412a2/t412a2.md:24
+"T412a2 German A, planted d -> m (rate 0.54) m control",pass,pass,exact,yes,pass,pass,results/t412a2/t412a2.md:24
+"T412a2 German A, no plant u target words",211,211,exact,yes,pass,184,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u gap",+3.927,+3.918,0.045,no,pass,+3.992,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u lo",+3.613,+3.615,0.091,no,pass,+3.621,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u hi",+4.232,+4.212,0.064,no,pass,+4.329,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant u control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:25
+"T412a2 German A, no plant d target words",207,207,exact,yes,pass,223,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d gap",+2.484,+2.472,0.042,no,pass,+2.754,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d lo",+2.231,+2.174,0.123,no,pass,+2.543,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d hi",+2.742,+2.728,0.077,no,pass,+2.971,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant d control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:26
+"T412a2 German A, no plant s target words",131,131,exact,yes,pass,151,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s gap",+1.499,+1.498,0.039,no,pass,+1.355,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s lo",+1.234,+1.243,0.072,no,pass,+1.072,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s hi",+1.743,+1.767,0.095,no,pass,+1.645,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant s control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:27
+"T412a2 German A, no plant a target words",109,109,exact,yes,pass,104,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a gap",+2.127,+2.134,0.055,no,pass,+2.217,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a lo",+1.754,+1.730,0.154,no,pass,+1.877,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a hi",+2.479,+2.521,0.219,no,pass,+2.531,results/t412a2/t412a2.md:28
+"T412a2 German A, no plant a control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:28
+"T412a2 German B, planted d -> m (rate 0.54) m target words",236,233,63.5,yes,pass,293,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m rate",0.54,0.54,exact,yes,pass,0.75,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m share d",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m gap",-1.323,-1.183,0.060,no,FAIL,-1.103,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m lo",-1.713,-1.596,0.141,no,pass,-1.501,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m hi",-0.887,-0.759,0.175,no,pass,-0.713,results/t412a2/t412a2.md:29
+"T412a2 German B, planted d -> m (rate 0.54) m control",pass,pass,exact,yes,pass,pass,results/t412a2/t412a2.md:29
+"T412a2 German B, no plant d target words",293,293,exact,yes,pass,276,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d gap",+2.510,+2.504,0.033,no,pass,+2.305,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d lo",+2.284,+2.269,0.097,no,pass,+2.113,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d hi",+2.729,+2.743,0.115,no,pass,+2.484,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant d control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:30
+"T412a2 German B, no plant u target words",289,289,exact,yes,pass,296,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u gap",+3.630,+3.625,0.045,no,pass,+3.741,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u lo",+3.339,+3.341,0.153,no,pass,+3.443,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u hi",+3.947,+3.906,0.121,no,pass,+4.021,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant u control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:31
+"T412a2 German B, no plant s target words",226,226,exact,yes,pass,232,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s gap",+1.274,+1.270,0.034,no,pass,+1.290,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s lo",+1.066,+1.047,0.098,no,pass,+1.082,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s hi",+1.504,+1.488,0.141,no,pass,+1.491,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant s control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:32
+"T412a2 German B, no plant i target words",174,174,exact,yes,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i share identity",1.00,1.0000,0.0150,yes,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i share u",0.00,0.0000,0.0150,yes,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i share a",0.00,0.0000,0.0150,yes,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i gap",+2.714,+2.718,0.042,no,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i lo",+2.427,+2.451,0.059,no,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i hi",+3.006,+3.035,0.142,no,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant i control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:33
+"T412a2 German B, no plant a target words",132,132,exact,yes,pass,150,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a share e",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a gap",+2.305,+2.303,0.043,no,pass,+2.249,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a lo",+2.018,+2.028,0.121,no,pass,+1.982,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a hi",+2.623,+2.595,0.088,no,pass,+2.497,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant a control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:34
+"T412a2 German B, no plant h target words",121,121,exact,yes,pass,101,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h gap",+1.902,+1.902,0.043,no,pass,+2.016,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h lo",+1.623,+1.599,0.090,no,pass,+1.724,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h hi",+2.167,+2.196,0.081,no,pass,+2.283,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant h control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:35
+"T412a2 German B, no plant e target words",109,109,exact,yes,pass,114,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e gap",+2.835,+2.850,0.050,no,pass,+2.440,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e lo",+2.478,+2.509,0.185,no,pass,+2.124,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e hi",+3.221,+3.188,0.115,no,pass,+2.755,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant e control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:36
+"T412a2 German B, no plant g target words",101,101,exact,yes,pass,112,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g share identity",1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g share u",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g share a",0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g gap",+1.642,+1.642,0.041,no,pass,+1.639,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g lo",+1.357,+1.332,0.180,no,pass,+1.338,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g hi",+1.951,+1.936,0.132,no,pass,+1.914,results/t412a2/t412a2.md:37
+"T412a2 German B, no plant g control",pass,pass,exact,yes,pass,,results/t412a2/t412a2.md:37
+T412a2 ZL A y target words,211,211,exact,yes,pass,211,results/t412a2/t412a2.md:45
+T412a2 ZL A y share identity,0.60,0.5975,0.1437,yes,pass,0.6225,results/t412a2/t412a2.md:45
+T412a2 ZL A y share k,0.38,0.3875,0.1428,yes,pass,0.3625,results/t412a2/t412a2.md:45
+T412a2 ZL A y share qo,0.02,0.0150,0.0394,yes,pass,0.015,results/t412a2/t412a2.md:45
+T412a2 ZL A y share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:45
+T412a2 ZL A y gap,+0.014,+0.016,0.031,no,pass,+0.024,results/t412a2/t412a2.md:45
+T412a2 ZL A y lo,-0.221,-0.217,0.073,no,pass,-0.189,results/t412a2/t412a2.md:45
+T412a2 ZL A y hi,+0.182,+0.174,0.044,no,pass,+0.182,results/t412a2/t412a2.md:45
+T412a2 ZL A y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:45
+T412a2 ZL A d target words,228,228,exact,yes,pass,226,results/t412a2/t412a2.md:46
+T412a2 ZL A d share identity,1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:46
+T412a2 ZL A d share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:46
+T412a2 ZL A d share k,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:46
+T412a2 ZL A d share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:46
+T412a2 ZL A d gap,+0.467,+0.471,0.034,no,pass,+0.456,results/t412a2/t412a2.md:46
+T412a2 ZL A d lo,+0.259,+0.246,0.068,no,pass,+0.238,results/t412a2/t412a2.md:46
+T412a2 ZL A d hi,+0.689,+0.693,0.097,no,pass,+0.688,results/t412a2/t412a2.md:46
+T412a2 ZL A d reading,itself,itself,exact,yes,pass,itself,results/t412a2/t412a2.md:46
+T412a2 ZL B y target words,293,293,exact,yes,pass,292,results/t412a2/t412a2.md:47
+T412a2 ZL B y share l,0.55,0.5700,0.1450,yes,pass,0.5825,results/t412a2/t412a2.md:47
+T412a2 ZL B y share identity,0.45,0.4300,0.1450,yes,pass,0.4175,results/t412a2/t412a2.md:47
+T412a2 ZL B y share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:47
+T412a2 ZL B y share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:47
+T412a2 ZL B y gap,-0.011,-0.013,0.026,no,pass,-0.024,results/t412a2/t412a2.md:47
+T412a2 ZL B y lo,-0.180,-0.184,0.053,no,pass,-0.192,results/t412a2/t412a2.md:47
+T412a2 ZL B y hi,+0.185,+0.157,0.073,no,pass,+0.142,results/t412a2/t412a2.md:47
+T412a2 ZL B y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:47
+T412a2 ZL B d target words,363,363,exact,yes,pass,363,results/t412a2/t412a2.md:48
+T412a2 ZL B d share identity,0.79,0.7725,0.1236,yes,pass,0.755,results/t412a2/t412a2.md:48
+T412a2 ZL B d share k,0.21,0.2275,0.1236,yes,pass,0.245,results/t412a2/t412a2.md:48
+T412a2 ZL B d share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:48
+T412a2 ZL B d share y,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:48
+T412a2 ZL B d gap,+0.057,+0.061,0.023,no,pass,+0.054,results/t412a2/t412a2.md:48
+T412a2 ZL B d lo,-0.068,-0.081,0.065,no,pass,-0.079,results/t412a2/t412a2.md:48
+T412a2 ZL B d hi,+0.200,+0.220,0.041,no,pass,+0.198,results/t412a2/t412a2.md:48
+T412a2 ZL B d reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:48
+T412a2 IT A y target words,204,204,exact,yes,pass,204,results/t412a2/t412a2.md:49
+T412a2 IT A y share identity,0.64,0.6675,0.1382,yes,pass,0.665,results/t412a2/t412a2.md:49
+T412a2 IT A y share k,0.34,0.3250,0.1375,yes,pass,0.3275,results/t412a2/t412a2.md:49
+T412a2 IT A y share qo,0.02,0.0075,0.0294,yes,pass,0.0075,results/t412a2/t412a2.md:49
+T412a2 IT A y share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:49
+T412a2 IT A y gap,+0.018,+0.022,0.034,no,pass,+0.022,results/t412a2/t412a2.md:49
+T412a2 IT A y lo,-0.236,-0.273,0.144,no,pass,-0.226,results/t412a2/t412a2.md:49
+T412a2 IT A y hi,+0.183,+0.192,0.044,no,pass,+0.190,results/t412a2/t412a2.md:49
+T412a2 IT A y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:49
+T412a2 IT A d target words,226,226,exact,yes,pass,226,results/t412a2/t412a2.md:50
+T412a2 IT A d share identity,1.00,1.0000,0.0150,yes,pass,1.0,results/t412a2/t412a2.md:50
+T412a2 IT A d share o,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:50
+T412a2 IT A d share k,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:50
+T412a2 IT A d share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:50
+T412a2 IT A d gap,+0.387,+0.380,0.031,no,pass,+0.360,results/t412a2/t412a2.md:50
+T412a2 IT A d lo,+0.181,+0.160,0.068,no,pass,+0.172,results/t412a2/t412a2.md:50
+T412a2 IT A d hi,+0.590,+0.576,0.101,no,pass,+0.558,results/t412a2/t412a2.md:50
+T412a2 IT A d reading,itself,itself,exact,yes,pass,itself,results/t412a2/t412a2.md:50
+T412a2 IT B y target words,317,317,exact,yes,pass,317,results/t412a2/t412a2.md:51
+T412a2 IT B y share l,0.64,0.6925,0.1355,yes,pass,0.635,results/t412a2/t412a2.md:51
+T412a2 IT B y share identity,0.36,0.3075,0.1355,yes,pass,0.365,results/t412a2/t412a2.md:51
+T412a2 IT B y share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:51
+T412a2 IT B y share ch,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:51
+T412a2 IT B y gap,-0.030,-0.042,0.023,no,pass,-0.034,results/t412a2/t412a2.md:51
+T412a2 IT B y lo,-0.193,-0.188,0.052,no,pass,-0.180,results/t412a2/t412a2.md:51
+T412a2 IT B y hi,+0.128,+0.100,0.077,no,pass,+0.106,results/t412a2/t412a2.md:51
+T412a2 IT B y reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:51
+T412a2 IT B d target words,364,364,exact,yes,pass,363,results/t412a2/t412a2.md:52
+T412a2 IT B d share identity,0.90,0.9175,0.0828,yes,pass,0.9325,results/t412a2/t412a2.md:52
+T412a2 IT B d share k,0.10,0.0825,0.0828,yes,pass,0.0675,results/t412a2/t412a2.md:52
+T412a2 IT B d share a,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:52
+T412a2 IT B d share y,0.00,0.0000,0.0150,yes,pass,0,results/t412a2/t412a2.md:52
+T412a2 IT B d gap,+0.106,+0.109,0.021,no,pass,+0.107,results/t412a2/t412a2.md:52
+T412a2 IT B d lo,-0.068,-0.034,0.041,no,pass,-0.037,results/t412a2/t412a2.md:52
+T412a2 IT B d hi,+0.260,+0.253,0.073,no,pass,+0.240,results/t412a2/t412a2.md:52
+T412a2 IT B d reading,mixed,mixed,exact,yes,pass,mixed,results/t412a2/t412a2.md:52
+T412a2 control rows with no report line,0,0,exact,yes,pass,,results/t412a2/t412a2.md
+T412a2 false alarms,0,0,4.38,yes,pass,,results/t412a2/t412a2.md
+T412a2 positive control,pass,pass,exact,yes,pass,,results/t412a2/t412a2.md
+T412a2 negative control,pass,pass,exact,yes,pass,,results/t412a2/t412a2.md
+T412a2 verdict,A: mixed; B: mixed,A: mixed; B: mixed,exact,yes,pass,,results/t412a2/t412a2.md
+F443 T412a plant found,0.57,0.5650,0.1452,yes,pass,0.9925,findings.csv F443
+F443 o min over four y cells,0.00,0.0000,0.0150,yes,pass,0,findings.csv F443
+F443 o max over four y cells,0.00,0.0000,0.0150,yes,pass,0,findings.csv F443
+F443 qo min over four y cells,0.00,0.0000,0.0150,yes,pass,0,findings.csv F443
+F443 qo max over four y cells,0.02,0.0150,0.0394,yes,pass,0.015,findings.csv F443
+F443 plant found Latin A e->m,1.00,1.0000,0.0150,yes,pass,1.0,findings.csv F443
+F443 plant found Latin B e->m,1.00,1.0000,0.0150,yes,pass,1.0,findings.csv F443
+F443 plant found German A d->m,1.00,1.0000,0.0150,yes,pass,1.0,findings.csv F443
+F443 plant found German B d->m,1.00,1.0000,0.0150,yes,pass,1.0,findings.csv F443
+F443 unplanted letters tried (false-alarm count base),24,25,exact,yes,FAIL,25,findings.csv F443
+F443 bar,95%,95%,exact,yes,pass,,findings.csv F443
