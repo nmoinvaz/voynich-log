@@ -8,7 +8,7 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 unset VOYNICH_APPROX
 np=(nice -n 10 uv run -q --no-project --python 3.14 --with numpy python -I -B)
 py=(nice -n 10 python3.14 -I -B)
-args=("$HOME/Source/voynich-research" "$HOME/Source/voynich-log/dl/bible-corpus/bibles" scripts "$HOME/Source/voynich-log/dl")
+args=("$HOME/Source/voynich-research" "$HOME/Source/voynich-log/dl/bible-corpus/bibles" scripts "$repo/results/t1224/dl")
 root=$tree/results/t757
 
 run() {
@@ -31,6 +31,7 @@ if [ "$step" = setup ]; then
     ln -s "$out/full" "$root/full"
     ln -s "$out/shared" "$root/shared"
     cp "$repo/results/t757/.gitignore" "$out/.gitignore"
+    find "$repo/results/t757" -type f -size +100k | sed "s|$repo/results/t757/||" >> "$out/.gitignore"
     exit
 fi
 

@@ -72,3 +72,16 @@ Not decisive, declared now:
   The control's pass or fail stays decisive.
 - Any drift rho or p. No T757 finding rests on one.
 - Run times and paths.
+
+## Amendment: gibberish samples
+
+Written after both row streams stopped in t402, their 25th job (`statistics.median` of an empty
+list). The gate step and 24 jobs per input had finished. Of their replayed files, only the three
+gate outputs had been compared, and all three matched.
+
+This machine has no `dl/gaskell/gib`, which `t402_end_lock.py` globs. `scripts/t1224_dl.sh` builds
+the untracked `results/t1224/dl`: links to every entry of `~/Source/voynich-log/dl`, plus the 38
+samples from `data/gibberish_transcriptions.zip` of danielgaskell/voynich at d076a7d (sha256 as in
+`results/t458/sources.md`). The wrapper now passes that folder as the fourth argument of `A`. This
+is the second path fix, the same one T1212 made. The 24 finished jobs are kept and every output is
+still compared byte for byte.
