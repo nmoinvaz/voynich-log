@@ -1,0 +1,679 @@
+file,key,original_line,replay_line,original,replay,comparison
+check.log,1,1,1,chapters 1189 books 66 words 534301 first-60000 parse equals vx.bible: True,chapters 1189 books 66 words 534301 first-60000 parse equals vx.bible: True,equal
+check.log,2,2,2,latin60 60000 need 22996 scale 1.1448 pages 82 paras 478,latin60 60000 need 22996 scale 1.1448 pages 82 paras 478,equal
+check.log,3,3,3,"a {'across': 303, 'within': 1209, 'm': 0.2047, 'o': 0.2033, 'diff': 0.0014, 'p': 0.3255, 'offset': 30000, 'seed': 0, 'arm': 'a'}","a {'across': 303, 'within': 1209, 'm': 0.2047, 'o': 0.2033, 'diff': 0.0014, 'p': 0.3255, 'offset': 30000, 'seed': 0, 'arm': 'a'}",equal
+check.log,4,4,4,"b {'across': 295, 'within': 1137, 'm': 0.2192, 'o': 0.2031, 'diff': 0.0161, 'p': 0.0006, 'chapters': [], 'books': 61, 'seed': 0, 'arm': 'b'}","b {'across': 295, 'within': 1137, 'm': 0.2192, 'o': 0.2031, 'diff': 0.0161, 'p': 0.0006, 'books': 61, 'seed': 0, 'arm': 'b'}",empty field
+check.log,5,5,5,"b2 {'across': 300, 'within': 1147, 'm': 0.2193, 'o': 0.2038, 'diff': 0.0156, 'p': 0.0175, 'fallback': 0, 'seed': 0, 'arm': 'b2'}","b2 {'across': 300, 'within': 1147, 'm': 0.2193, 'o': 0.2038, 'diff': 0.0156, 'p': 0.0175, 'fallback': 0, 'seed': 0, 'arm': 'b2'}",equal
+check.log,6,6,6,T556 B no-swap: 303/1209 +0.0014 p 0.3255,T556 B no-swap: 303/1209 +0.0014 p 0.3255,equal
+arms.json,arms.a.0.across,5,5,303,303,equal
+arms.json,arms.a.0.within,6,6,1209,1209,equal
+arms.json,arms.a.0.m,7,7,0.20474131105394688,0.20474131105394688,equal
+arms.json,arms.a.0.o,8,8,0.20332015841406204,0.20332015841406204,equal
+arms.json,arms.a.0.diff,9,9,0.0014211526398848484,0.0014211526398848484,equal
+arms.json,arms.a.0.p,10,10,0.3254674532546745,0.3254674532546745,equal
+arms.json,arms.a.0.offset,11,11,30000,30000,equal
+arms.json,arms.a.0.seed,12,12,0,0,equal
+arms.json,arms.a.0.arm,13,13,"""a""","""a""",equal
+arms.json,arms.a.1.across,16,16,307,307,equal
+arms.json,arms.a.1.within,17,17,1202,1202,equal
+arms.json,arms.a.1.m,18,18,0.20047790367971002,0.20047790367971002,equal
+arms.json,arms.a.1.o,19,19,0.2051640705505071,0.2051640705505071,equal
+arms.json,arms.a.1.diff,20,20,-0.004686166870797065,-0.004686166870797065,equal
+arms.json,arms.a.1.p,21,21,0.5468453154684532,0.5468453154684532,equal
+arms.json,arms.a.1.offset,22,22,32084,32084,equal
+arms.json,arms.a.1.seed,23,23,1,1,equal
+arms.json,arms.a.1.arm,24,24,"""a""","""a""",equal
+arms.json,arms.a.2.across,27,27,298,298,equal
+arms.json,arms.a.2.within,28,28,1176,1176,equal
+arms.json,arms.a.2.m,29,29,0.2046452505141641,0.2046452505141641,equal
+arms.json,arms.a.2.o,30,30,0.2044496312643325,0.2044496312643325,equal
+arms.json,arms.a.2.diff,31,31,0.00019561924983160783,0.00019561924983160783,equal
+arms.json,arms.a.2.p,32,32,0.34696530346965304,0.34696530346965304,equal
+arms.json,arms.a.2.offset,33,33,25665,25665,equal
+arms.json,arms.a.2.seed,34,34,2,2,equal
+arms.json,arms.a.2.arm,35,35,"""a""","""a""",equal
+arms.json,arms.a.3.across,38,38,296,296,equal
+arms.json,arms.a.3.within,39,39,1163,1163,equal
+arms.json,arms.a.3.m,40,40,0.20661865900591736,0.20661865900591736,equal
+arms.json,arms.a.3.o,41,41,0.20613676956125424,0.20613676956125424,equal
+arms.json,arms.a.3.diff,42,42,0.000481889444663125,0.000481889444663125,equal
+arms.json,arms.a.3.p,43,43,0.7259274072592741,0.7259274072592741,equal
+arms.json,arms.a.3.offset,44,44,19021,19021,equal
+arms.json,arms.a.3.seed,45,45,3,3,equal
+arms.json,arms.a.3.arm,46,46,"""a""","""a""",equal
+arms.json,arms.a.4.across,49,49,290,290,equal
+arms.json,arms.a.4.within,50,50,1160,1160,equal
+arms.json,arms.a.4.m,51,51,0.20732169638484402,0.20732169638484402,equal
+arms.json,arms.a.4.o,52,52,0.20613304758714857,0.20613304758714857,equal
+arms.json,arms.a.4.diff,53,53,0.0011886487976954518,0.0011886487976954518,equal
+arms.json,arms.a.4.p,54,54,0.31696830316968305,0.31696830316968305,equal
+arms.json,arms.a.4.offset,55,55,20712,20712,equal
+arms.json,arms.a.4.seed,56,56,4,4,equal
+arms.json,arms.a.4.arm,57,57,"""a""","""a""",equal
+arms.json,arms.a.5.across,60,60,296,296,equal
+arms.json,arms.a.5.within,61,61,1225,1225,equal
+arms.json,arms.a.5.m,62,62,0.20673136178344728,0.20673136178344728,equal
+arms.json,arms.a.5.o,63,63,0.20161400273910687,0.20161400273910687,equal
+arms.json,arms.a.5.diff,64,64,0.005117359044340408,0.005117359044340408,equal
+arms.json,arms.a.5.p,65,65,0.14128587141285873,0.14128587141285873,equal
+arms.json,arms.a.5.offset,66,66,34319,34319,equal
+arms.json,arms.a.5.seed,67,67,5,5,equal
+arms.json,arms.a.5.arm,68,68,"""a""","""a""",equal
+arms.json,arms.a.6.across,71,71,296,296,equal
+arms.json,arms.a.6.within,72,72,1112,1112,equal
+arms.json,arms.a.6.m,73,73,0.215169511293151,0.21516951129315098,same at four decimals
+arms.json,arms.a.6.o,74,74,0.2120164875737511,0.2120164875737511,equal
+arms.json,arms.a.6.diff,75,75,0.0031530237193999056,0.003153023719399878,same at four decimals
+arms.json,arms.a.6.p,76,76,0.06269373062693731,0.06269373062693731,equal
+arms.json,arms.a.6.offset,77,77,453,453,equal
+arms.json,arms.a.6.seed,78,78,6,6,equal
+arms.json,arms.a.6.arm,79,79,"""a""","""a""",equal
+arms.json,arms.a.7.across,82,82,286,286,equal
+arms.json,arms.a.7.within,83,83,1140,1140,equal
+arms.json,arms.a.7.m,84,84,0.20661940946396798,0.20661940946396798,equal
+arms.json,arms.a.7.o,85,85,0.20633262256495424,0.20633262256495424,equal
+arms.json,arms.a.7.diff,86,86,0.00028678689901373566,0.00028678689901373566,equal
+arms.json,arms.a.7.p,87,87,0.17748225177482252,0.17748225177482252,equal
+arms.json,arms.a.7.offset,88,88,13427,13427,equal
+arms.json,arms.a.7.seed,89,89,7,7,equal
+arms.json,arms.a.7.arm,90,90,"""a""","""a""",equal
+arms.json,arms.a.8.across,93,93,301,301,equal
+arms.json,arms.a.8.within,94,94,1237,1237,equal
+arms.json,arms.a.8.m,95,95,0.20454640145320857,0.20454640145320857,equal
+arms.json,arms.a.8.o,96,96,0.20222417982859855,0.20222417982859855,equal
+arms.json,arms.a.8.diff,97,97,0.002322221624610016,0.002322221624610016,equal
+arms.json,arms.a.8.p,98,98,0.27217278272172785,0.27217278272172785,equal
+arms.json,arms.a.8.offset,99,99,35256,35256,equal
+arms.json,arms.a.8.seed,100,100,8,8,equal
+arms.json,arms.a.8.arm,101,101,"""a""","""a""",equal
+arms.json,arms.a.9.across,104,104,285,285,equal
+arms.json,arms.a.9.within,105,105,1140,1140,equal
+arms.json,arms.a.9.m,106,106,0.20925695479759926,0.20925695479759926,equal
+arms.json,arms.a.9.o,107,107,0.2080380069203348,0.2080380069203348,equal
+arms.json,arms.a.9.diff,108,108,0.0012189478772644535,0.0012189478772644535,equal
+arms.json,arms.a.9.p,109,109,0.2823717628237176,0.2823717628237176,equal
+arms.json,arms.a.9.offset,110,110,16479,16479,equal
+arms.json,arms.a.9.seed,111,111,9,9,equal
+arms.json,arms.a.9.arm,112,112,"""a""","""a""",equal
+arms.json,arms.a.10.across,115,115,298,298,equal
+arms.json,arms.a.10.within,116,116,1101,1101,equal
+arms.json,arms.a.10.m,117,117,0.2071829658705581,0.2071829658705581,equal
+arms.json,arms.a.10.o,118,118,0.21353072861742772,0.21353072861742772,equal
+arms.json,arms.a.10.diff,119,119,-0.0063477627468696285,-0.0063477627468696285,equal
+arms.json,arms.a.10.p,120,120,0.7895210478952105,0.7895210478952105,equal
+arms.json,arms.a.10.offset,121,121,4090,4090,equal
+arms.json,arms.a.10.seed,122,122,10,10,equal
+arms.json,arms.a.10.arm,123,123,"""a""","""a""",equal
+arms.json,arms.a.11.across,126,126,300,300,equal
+arms.json,arms.a.11.within,127,127,1158,1158,equal
+arms.json,arms.a.11.m,128,128,0.20102518809162498,0.20102518809162498,equal
+arms.json,arms.a.11.o,129,129,0.20542934118242354,0.20542934118242354,equal
+arms.json,arms.a.11.diff,130,130,-0.004404153090798557,-0.004404153090798557,equal
+arms.json,arms.a.11.p,131,131,0.6411358864113589,0.6411358864113589,equal
+arms.json,arms.a.11.offset,132,132,17934,17934,equal
+arms.json,arms.a.11.seed,133,133,11,11,equal
+arms.json,arms.a.11.arm,134,134,"""a""","""a""",equal
+arms.json,arms.a.12.across,137,137,296,296,equal
+arms.json,arms.a.12.within,138,138,1160,1160,equal
+arms.json,arms.a.12.m,139,139,0.20594600595931062,0.20594600595931062,equal
+arms.json,arms.a.12.o,140,140,0.20570298418836988,0.20570298418836988,equal
+arms.json,arms.a.12.diff,141,141,0.00024302177094073785,0.00024302177094073785,equal
+arms.json,arms.a.12.p,142,142,0.5905409459054095,0.5905409459054095,equal
+arms.json,arms.a.12.offset,143,143,21336,21336,equal
+arms.json,arms.a.12.seed,144,144,12,12,equal
+arms.json,arms.a.12.arm,145,145,"""a""","""a""",equal
+arms.json,arms.a.13.across,148,148,311,311,equal
+arms.json,arms.a.13.within,149,149,1188,1188,equal
+arms.json,arms.a.13.m,150,150,0.20707897863683333,0.20707897863683333,equal
+arms.json,arms.a.13.o,151,151,0.2024141546649026,0.2024141546649026,equal
+arms.json,arms.a.13.diff,152,152,0.004664823971930743,0.004664823971930743,equal
+arms.json,arms.a.13.p,153,153,0.12378762123787622,0.12378762123787622,equal
+arms.json,arms.a.13.offset,154,154,26334,26334,equal
+arms.json,arms.a.13.seed,155,155,13,13,equal
+arms.json,arms.a.13.arm,156,156,"""a""","""a""",equal
+arms.json,arms.a.14.across,159,159,284,284,equal
+arms.json,arms.a.14.within,160,160,1114,1114,equal
+arms.json,arms.a.14.m,161,161,0.20991582854827795,0.20991582854827798,same at four decimals
+arms.json,arms.a.14.o,162,162,0.21276219925747378,0.21276219925747378,equal
+arms.json,arms.a.14.diff,163,163,-0.002846370709195828,-0.0028463707091958,same at four decimals
+arms.json,arms.a.14.p,164,164,0.5188481151884812,0.5188481151884812,equal
+arms.json,arms.a.14.offset,165,165,7908,7908,equal
+arms.json,arms.a.14.seed,166,166,14,14,equal
+arms.json,arms.a.14.arm,167,167,"""a""","""a""",equal
+arms.json,arms.a.15.across,170,170,288,288,equal
+arms.json,arms.a.15.within,171,171,1112,1112,equal
+arms.json,arms.a.15.m,172,172,0.21276083362371134,0.21276083362371134,equal
+arms.json,arms.a.15.o,173,173,0.21620803705626343,0.21620803705626343,equal
+arms.json,arms.a.15.diff,174,174,-0.0034472034325520873,-0.0034472034325520873,equal
+arms.json,arms.a.15.p,175,175,0.34626537346265374,0.34626537346265374,equal
+arms.json,arms.a.15.offset,176,176,1645,1645,equal
+arms.json,arms.a.15.seed,177,177,15,15,equal
+arms.json,arms.a.15.arm,178,178,"""a""","""a""",equal
+arms.json,arms.a.16.across,181,181,304,304,equal
+arms.json,arms.a.16.within,182,182,1238,1238,equal
+arms.json,arms.a.16.m,183,183,0.20723918697593172,0.20723918697593172,equal
+arms.json,arms.a.16.o,184,184,0.20169934969529976,0.20169934969529976,equal
+arms.json,arms.a.16.diff,185,185,0.005539837280631954,0.005539837280631954,equal
+arms.json,arms.a.16.p,186,186,0.008399160083991601,0.008399160083991601,equal
+arms.json,arms.a.16.offset,187,187,35958,35958,equal
+arms.json,arms.a.16.seed,188,188,16,16,equal
+arms.json,arms.a.16.arm,189,189,"""a""","""a""",equal
+arms.json,arms.a.17.across,192,192,290,290,equal
+arms.json,arms.a.17.within,193,193,1107,1107,equal
+arms.json,arms.a.17.m,194,194,0.2132013308599256,0.2132013308599256,equal
+arms.json,arms.a.17.o,195,195,0.21732368549425993,0.21732368549425993,equal
+arms.json,arms.a.17.diff,196,196,-0.00412235463433433,-0.00412235463433433,equal
+arms.json,arms.a.17.p,197,197,0.833916608339166,0.833916608339166,equal
+arms.json,arms.a.17.offset,198,198,4759,4759,equal
+arms.json,arms.a.17.seed,199,199,17,17,equal
+arms.json,arms.a.17.arm,200,200,"""a""","""a""",equal
+arms.json,arms.a.18.across,203,203,285,285,equal
+arms.json,arms.a.18.within,204,204,1144,1144,equal
+arms.json,arms.a.18.m,205,205,0.20777980617056788,0.20777980617056788,equal
+arms.json,arms.a.18.o,206,206,0.20594714227650965,0.20594714227650965,equal
+arms.json,arms.a.18.diff,207,207,0.0018326638940582285,0.0018326638940582285,equal
+arms.json,arms.a.18.p,208,208,0.6162383761623837,0.6162383761623837,equal
+arms.json,arms.a.18.offset,209,209,20670,20670,equal
+arms.json,arms.a.18.seed,210,210,18,18,equal
+arms.json,arms.a.18.arm,211,211,"""a""","""a""",equal
+arms.json,arms.a.19.across,214,214,296,296,equal
+arms.json,arms.a.19.within,215,215,1120,1120,equal
+arms.json,arms.a.19.m,216,216,0.2109723345788103,0.2109723345788103,equal
+arms.json,arms.a.19.o,217,217,0.21285145218666807,0.21285145218666807,equal
+arms.json,arms.a.19.diff,218,218,-0.0018791176078577776,-0.0018791176078577776,equal
+arms.json,arms.a.19.p,219,219,0.47365263473652636,0.47365263473652636,equal
+arms.json,arms.a.19.offset,220,220,8242,8242,equal
+arms.json,arms.a.19.seed,221,221,19,19,equal
+arms.json,arms.a.19.arm,222,222,"""a""","""a""",equal
+arms.json,arms.b.0.across,227,227,295,295,equal
+arms.json,arms.b.0.within,228,228,1137,1137,equal
+arms.json,arms.b.0.m,229,229,0.219192059267422,0.219192059267422,equal
+arms.json,arms.b.0.o,230,230,0.2031270777480822,0.2031270777480822,equal
+arms.json,arms.b.0.diff,231,231,0.0160649815193398,0.0160649815193398,equal
+arms.json,arms.b.0.p,232,232,0.0005999400059994001,0.0005999400059994001,equal
+arms.json,arms.b.0.books,233,233,61,61,equal
+arms.json,arms.b.0.seed,234,234,0,0,equal
+arms.json,arms.b.0.arm,235,235,"""b""","""b""",equal
+arms.json,arms.b.1.across,238,238,293,293,equal
+arms.json,arms.b.1.within,239,239,1151,1151,equal
+arms.json,arms.b.1.m,240,240,0.2160858224195521,0.2160858224195521,equal
+arms.json,arms.b.1.o,241,241,0.20593561154027007,0.20593561154027007,equal
+arms.json,arms.b.1.diff,242,242,0.010150210879282029,0.010150210879282029,equal
+arms.json,arms.b.1.p,243,243,0.0730926907309269,0.0730926907309269,equal
+arms.json,arms.b.1.books,244,244,59,59,equal
+arms.json,arms.b.1.seed,245,245,1,1,equal
+arms.json,arms.b.1.arm,246,246,"""b""","""b""",equal
+arms.json,arms.b.2.across,249,249,291,291,equal
+arms.json,arms.b.2.within,250,250,1153,1153,equal
+arms.json,arms.b.2.m,251,251,0.21725364928323532,0.21725364928323532,equal
+arms.json,arms.b.2.o,252,252,0.20736807659685674,0.20736807659685674,equal
+arms.json,arms.b.2.diff,253,253,0.009885572686378574,0.009885572686378574,equal
+arms.json,arms.b.2.p,254,254,0.0770922907709229,0.0770922907709229,equal
+arms.json,arms.b.2.books,255,255,62,62,equal
+arms.json,arms.b.2.seed,256,256,2,2,equal
+arms.json,arms.b.2.arm,257,257,"""b""","""b""",equal
+arms.json,arms.b.3.across,260,260,288,288,equal
+arms.json,arms.b.3.within,261,261,1141,1141,equal
+arms.json,arms.b.3.m,262,262,0.21459446453058004,0.21459446453058004,equal
+arms.json,arms.b.3.o,263,263,0.20026000908238145,0.20026000908238145,equal
+arms.json,arms.b.3.diff,264,264,0.014334455448198585,0.014334455448198585,equal
+arms.json,arms.b.3.p,265,265,0.025797420257974202,0.025797420257974202,equal
+arms.json,arms.b.3.books,266,266,62,62,equal
+arms.json,arms.b.3.seed,267,267,3,3,equal
+arms.json,arms.b.3.arm,268,268,"""b""","""b""",equal
+arms.json,arms.b.4.across,271,271,285,285,equal
+arms.json,arms.b.4.within,272,272,1155,1155,equal
+arms.json,arms.b.4.m,273,273,0.21072599549278484,0.21072599549278484,equal
+arms.json,arms.b.4.o,274,274,0.20620492222255632,0.20620492222255632,equal
+arms.json,arms.b.4.diff,275,275,0.004521073270228521,0.004521073270228521,equal
+arms.json,arms.b.4.p,276,276,0.17198280171982802,0.17198280171982802,equal
+arms.json,arms.b.4.books,277,277,62,62,equal
+arms.json,arms.b.4.seed,278,278,4,4,equal
+arms.json,arms.b.4.arm,279,279,"""b""","""b""",equal
+arms.json,arms.b.5.across,282,282,290,290,equal
+arms.json,arms.b.5.within,283,283,1150,1150,equal
+arms.json,arms.b.5.m,284,284,0.22020799711720396,0.22020799711720396,equal
+arms.json,arms.b.5.o,285,285,0.2059281285007779,0.2059281285007779,equal
+arms.json,arms.b.5.diff,286,286,0.01427986861642605,0.01427986861642605,equal
+arms.json,arms.b.5.p,287,287,0.0045995400459954,0.0045995400459954,equal
+arms.json,arms.b.5.books,288,288,61,61,equal
+arms.json,arms.b.5.seed,289,289,5,5,equal
+arms.json,arms.b.5.arm,290,290,"""b""","""b""",equal
+arms.json,arms.b.6.across,293,293,286,286,equal
+arms.json,arms.b.6.within,294,294,1120,1120,equal
+arms.json,arms.b.6.m,295,295,0.21450081771738772,0.21450081771738772,equal
+arms.json,arms.b.6.o,296,296,0.20841716827870363,0.20841716827870363,equal
+arms.json,arms.b.6.diff,297,297,0.006083649438684086,0.006083649438684086,equal
+arms.json,arms.b.6.p,298,298,0.06719328067193281,0.06719328067193281,equal
+arms.json,arms.b.6.books,299,299,59,59,equal
+arms.json,arms.b.6.seed,300,300,6,6,equal
+arms.json,arms.b.6.arm,301,301,"""b""","""b""",equal
+arms.json,arms.b.7.across,304,304,295,295,equal
+arms.json,arms.b.7.within,305,305,1131,1131,equal
+arms.json,arms.b.7.m,306,306,0.22017697786219048,0.22017697786219048,equal
+arms.json,arms.b.7.o,307,307,0.20311026420341294,0.20311026420341294,equal
+arms.json,arms.b.7.diff,308,308,0.017066713658777544,0.017066713658777544,equal
+arms.json,arms.b.7.p,309,309,0.00019998000199980003,0.00019998000199980003,equal
+arms.json,arms.b.7.books,310,310,60,60,equal
+arms.json,arms.b.7.seed,311,311,7,7,equal
+arms.json,arms.b.7.arm,312,312,"""b""","""b""",equal
+arms.json,arms.b.8.across,315,315,294,294,equal
+arms.json,arms.b.8.within,316,316,1155,1155,equal
+arms.json,arms.b.8.m,317,317,0.2238865024767207,0.2238865024767207,equal
+arms.json,arms.b.8.o,318,318,0.20651281860459134,0.20651281860459134,equal
+arms.json,arms.b.8.diff,319,319,0.01737368387212937,0.01737368387212937,equal
+arms.json,arms.b.8.p,320,320,0.0040995900409959,0.0040995900409959,equal
+arms.json,arms.b.8.books,321,321,60,60,equal
+arms.json,arms.b.8.seed,322,322,8,8,equal
+arms.json,arms.b.8.arm,323,323,"""b""","""b""",equal
+arms.json,arms.b.9.across,326,326,291,291,equal
+arms.json,arms.b.9.within,327,327,1146,1146,equal
+arms.json,arms.b.9.m,328,328,0.21965717475937915,0.21965717475937915,equal
+arms.json,arms.b.9.o,329,329,0.2083675599095298,0.2083675599095298,equal
+arms.json,arms.b.9.diff,330,330,0.011289614849849361,0.011289614849849361,equal
+arms.json,arms.b.9.p,331,331,0.039396060393960604,0.039396060393960604,equal
+arms.json,arms.b.9.books,332,332,56,56,equal
+arms.json,arms.b.9.seed,333,333,9,9,equal
+arms.json,arms.b.9.arm,334,334,"""b""","""b""",equal
+arms.json,arms.b.10.across,337,337,293,293,equal
+arms.json,arms.b.10.within,338,338,1179,1179,equal
+arms.json,arms.b.10.m,339,339,0.2097710129888117,0.2097710129888117,equal
+arms.json,arms.b.10.o,340,340,0.20549294577775679,0.20549294577775679,equal
+arms.json,arms.b.10.diff,341,341,0.00427806721105492,0.00427806721105492,equal
+arms.json,arms.b.10.p,342,342,0.20337966203379662,0.20337966203379662,equal
+arms.json,arms.b.10.books,343,343,56,56,equal
+arms.json,arms.b.10.seed,344,344,10,10,equal
+arms.json,arms.b.10.arm,345,345,"""b""","""b""",equal
+arms.json,arms.b.11.across,348,348,296,296,equal
+arms.json,arms.b.11.within,349,349,1135,1135,equal
+arms.json,arms.b.11.m,350,350,0.2166185179259557,0.2166185179259557,equal
+arms.json,arms.b.11.o,351,351,0.20341786528549063,0.20341786528549063,equal
+arms.json,arms.b.11.diff,352,352,0.013200652640465077,0.013200652640465077,equal
+arms.json,arms.b.11.p,353,353,0.00029997000299970003,0.00029997000299970003,equal
+arms.json,arms.b.11.books,354,354,60,60,equal
+arms.json,arms.b.11.seed,355,355,11,11,equal
+arms.json,arms.b.11.arm,356,356,"""b""","""b""",equal
+arms.json,arms.b.12.across,359,359,294,294,equal
+arms.json,arms.b.12.within,360,360,1148,1148,equal
+arms.json,arms.b.12.m,361,361,0.22299430741038392,0.22299430741038392,equal
+arms.json,arms.b.12.o,362,362,0.20561949591109516,0.20561949591109516,equal
+arms.json,arms.b.12.diff,363,363,0.017374811499288767,0.017374811499288767,equal
+arms.json,arms.b.12.p,364,364,9.999000099990002e-05,9.999000099990002e-05,equal
+arms.json,arms.b.12.books,365,365,58,58,equal
+arms.json,arms.b.12.seed,366,366,12,12,equal
+arms.json,arms.b.12.arm,367,367,"""b""","""b""",equal
+arms.json,arms.b.13.across,370,370,287,287,equal
+arms.json,arms.b.13.within,371,371,1152,1152,equal
+arms.json,arms.b.13.m,372,372,0.2098795782108056,0.2098795782108056,equal
+arms.json,arms.b.13.o,373,373,0.2058201266508355,0.2058201266508355,equal
+arms.json,arms.b.13.diff,374,374,0.0040594515599701175,0.0040594515599701175,equal
+arms.json,arms.b.13.p,375,375,0.263973602639736,0.263973602639736,equal
+arms.json,arms.b.13.books,376,376,57,57,equal
+arms.json,arms.b.13.seed,377,377,13,13,equal
+arms.json,arms.b.13.arm,378,378,"""b""","""b""",equal
+arms.json,arms.b.14.across,381,381,290,290,equal
+arms.json,arms.b.14.within,382,382,1125,1125,equal
+arms.json,arms.b.14.m,383,383,0.21767876924586416,0.21767876924586416,equal
+arms.json,arms.b.14.o,384,384,0.21007500181273545,0.21007500181273545,equal
+arms.json,arms.b.14.diff,385,385,0.007603767433128711,0.007603767433128711,equal
+arms.json,arms.b.14.p,386,386,0.08639136086391361,0.08639136086391361,equal
+arms.json,arms.b.14.books,387,387,59,59,equal
+arms.json,arms.b.14.seed,388,388,14,14,equal
+arms.json,arms.b.14.arm,389,389,"""b""","""b""",equal
+arms.json,arms.b.15.across,392,392,300,300,equal
+arms.json,arms.b.15.within,393,393,1153,1153,equal
+arms.json,arms.b.15.m,394,394,0.211511963973432,0.211511963973432,equal
+arms.json,arms.b.15.o,395,395,0.20572538405786228,0.20572538405786228,equal
+arms.json,arms.b.15.diff,396,396,0.005786579915569717,0.005786579915569717,equal
+arms.json,arms.b.15.p,397,397,0.033396660333966606,0.033396660333966606,equal
+arms.json,arms.b.15.books,398,398,63,63,equal
+arms.json,arms.b.15.seed,399,399,15,15,equal
+arms.json,arms.b.15.arm,400,400,"""b""","""b""",equal
+arms.json,arms.b.16.across,403,403,294,294,equal
+arms.json,arms.b.16.within,404,404,1154,1154,equal
+arms.json,arms.b.16.m,405,405,0.2225037659854214,0.2225037659854214,equal
+arms.json,arms.b.16.o,406,406,0.2040841852114309,0.2040841852114309,equal
+arms.json,arms.b.16.diff,407,407,0.0184195807739905,0.0184195807739905,equal
+arms.json,arms.b.16.p,408,408,0.00019998000199980003,0.00019998000199980003,equal
+arms.json,arms.b.16.books,409,409,58,58,equal
+arms.json,arms.b.16.seed,410,410,16,16,equal
+arms.json,arms.b.16.arm,411,411,"""b""","""b""",equal
+arms.json,arms.b.17.across,414,414,303,303,equal
+arms.json,arms.b.17.within,415,415,1150,1150,equal
+arms.json,arms.b.17.m,416,416,0.21153121067333086,0.21153121067333086,equal
+arms.json,arms.b.17.o,417,417,0.20464726665104813,0.20464726665104813,equal
+arms.json,arms.b.17.diff,418,418,0.006883944022282734,0.006883944022282734,equal
+arms.json,arms.b.17.p,419,419,0.06159384061593841,0.06159384061593841,equal
+arms.json,arms.b.17.books,420,420,60,60,equal
+arms.json,arms.b.17.seed,421,421,17,17,equal
+arms.json,arms.b.17.arm,422,422,"""b""","""b""",equal
+arms.json,arms.b.18.across,425,425,292,292,equal
+arms.json,arms.b.18.within,426,426,1155,1155,equal
+arms.json,arms.b.18.m,427,427,0.22371680055748563,0.22371680055748563,equal
+arms.json,arms.b.18.o,428,428,0.20630607416766528,0.20630607416766528,equal
+arms.json,arms.b.18.diff,429,429,0.017410726389820358,0.017410726389820358,equal
+arms.json,arms.b.18.p,430,430,0.0011998800119988001,0.0011998800119988001,equal
+arms.json,arms.b.18.books,431,431,63,63,equal
+arms.json,arms.b.18.seed,432,432,18,18,equal
+arms.json,arms.b.18.arm,433,433,"""b""","""b""",equal
+arms.json,arms.b.19.across,436,436,286,286,equal
+arms.json,arms.b.19.within,437,437,1144,1144,equal
+arms.json,arms.b.19.m,438,438,0.2197128079007205,0.2197128079007205,equal
+arms.json,arms.b.19.o,439,439,0.20386482485708138,0.20386482485708138,equal
+arms.json,arms.b.19.diff,440,440,0.01584798304363913,0.01584798304363913,equal
+arms.json,arms.b.19.p,441,441,0.00029997000299970003,0.00029997000299970003,equal
+arms.json,arms.b.19.books,442,442,62,62,equal
+arms.json,arms.b.19.seed,443,443,19,19,equal
+arms.json,arms.b.19.arm,444,444,"""b""","""b""",equal
+arms.json,arms.b2.0.across,449,449,300,300,equal
+arms.json,arms.b2.0.within,450,450,1147,1147,equal
+arms.json,arms.b2.0.m,451,451,0.21934388822348747,0.21934388822348747,equal
+arms.json,arms.b2.0.o,452,452,0.20377046933898255,0.20377046933898255,equal
+arms.json,arms.b2.0.diff,453,453,0.01557341888450492,0.01557341888450492,equal
+arms.json,arms.b2.0.p,454,454,0.0174982501749825,0.0174982501749825,equal
+arms.json,arms.b2.0.fallback,455,455,0,0,equal
+arms.json,arms.b2.0.seed,456,456,0,0,equal
+arms.json,arms.b2.0.arm,457,457,"""b2""","""b2""",equal
+arms.json,arms.b2.1.across,460,460,299,299,equal
+arms.json,arms.b2.1.within,461,461,1151,1151,equal
+arms.json,arms.b2.1.m,462,462,0.21165036675360901,0.21165036675360901,equal
+arms.json,arms.b2.1.o,463,463,0.20598831239468962,0.20598831239468968,same at four decimals
+arms.json,arms.b2.1.diff,464,464,0.005662054358919394,0.005662054358919338,same at four decimals
+arms.json,arms.b2.1.p,465,465,0.21707829217078292,0.21707829217078292,equal
+arms.json,arms.b2.1.fallback,466,466,0,0,equal
+arms.json,arms.b2.1.seed,467,467,1,1,equal
+arms.json,arms.b2.1.arm,468,468,"""b2""","""b2""",equal
+arms.json,arms.b2.2.across,471,471,297,297,equal
+arms.json,arms.b2.2.within,472,472,1160,1160,equal
+arms.json,arms.b2.2.m,473,473,0.21621904219246332,0.21621904219246332,equal
+arms.json,arms.b2.2.o,474,474,0.20388139760515991,0.20388139760515991,equal
+arms.json,arms.b2.2.diff,475,475,0.012337644587303409,0.012337644587303409,equal
+arms.json,arms.b2.2.p,476,476,0.004999500049995001,0.004999500049995001,equal
+arms.json,arms.b2.2.fallback,477,477,0,0,equal
+arms.json,arms.b2.2.seed,478,478,2,2,equal
+arms.json,arms.b2.2.arm,479,479,"""b2""","""b2""",equal
+arms.json,arms.b2.3.across,482,482,293,293,equal
+arms.json,arms.b2.3.within,483,483,1127,1127,equal
+arms.json,arms.b2.3.m,484,484,0.22535788511321875,0.22535788511321875,equal
+arms.json,arms.b2.3.o,485,485,0.20970022584108952,0.20970022584108952,equal
+arms.json,arms.b2.3.diff,486,486,0.015657659272129226,0.015657659272129226,equal
+arms.json,arms.b2.3.p,487,487,0.0028997100289971,0.0028997100289971,equal
+arms.json,arms.b2.3.fallback,488,488,0,0,equal
+arms.json,arms.b2.3.seed,489,489,3,3,equal
+arms.json,arms.b2.3.arm,490,490,"""b2""","""b2""",equal
+arms.json,arms.b2.4.across,493,493,294,294,equal
+arms.json,arms.b2.4.within,494,494,1147,1147,equal
+arms.json,arms.b2.4.m,495,495,0.21306580083811338,0.21306580083811338,equal
+arms.json,arms.b2.4.o,496,496,0.20148492539863805,0.20148492539863805,equal
+arms.json,arms.b2.4.diff,497,497,0.011580875439475335,0.011580875439475335,equal
+arms.json,arms.b2.4.p,498,498,0.0476952304769523,0.0476952304769523,equal
+arms.json,arms.b2.4.fallback,499,499,0,0,equal
+arms.json,arms.b2.4.seed,500,500,4,4,equal
+arms.json,arms.b2.4.arm,501,501,"""b2""","""b2""",equal
+arms.json,arms.b2.5.across,504,504,289,289,equal
+arms.json,arms.b2.5.within,505,505,1140,1140,equal
+arms.json,arms.b2.5.m,506,506,0.21883818487511508,0.21883818487511508,equal
+arms.json,arms.b2.5.o,507,507,0.20596846228978247,0.20596846228978247,equal
+arms.json,arms.b2.5.diff,508,508,0.012869722585332616,0.012869722585332616,equal
+arms.json,arms.b2.5.p,509,509,0.0017998200179982,0.0017998200179982,equal
+arms.json,arms.b2.5.fallback,510,510,0,0,equal
+arms.json,arms.b2.5.seed,511,511,5,5,equal
+arms.json,arms.b2.5.arm,512,512,"""b2""","""b2""",equal
+arms.json,arms.b2.6.across,515,515,311,311,equal
+arms.json,arms.b2.6.within,516,516,1131,1131,equal
+arms.json,arms.b2.6.m,517,517,0.21059801057147814,0.21059801057147814,equal
+arms.json,arms.b2.6.o,518,518,0.2070808928557689,0.2070808928557689,equal
+arms.json,arms.b2.6.diff,519,519,0.003517117715709256,0.003517117715709256,equal
+arms.json,arms.b2.6.p,520,520,0.20027997200279973,0.20027997200279973,equal
+arms.json,arms.b2.6.fallback,521,521,0,0,equal
+arms.json,arms.b2.6.seed,522,522,6,6,equal
+arms.json,arms.b2.6.arm,523,523,"""b2""","""b2""",equal
+arms.json,arms.b2.7.across,526,526,286,286,equal
+arms.json,arms.b2.7.within,527,527,1132,1132,equal
+arms.json,arms.b2.7.m,528,528,0.20757323210716871,0.20757323210716871,equal
+arms.json,arms.b2.7.o,529,529,0.2014041259253496,0.20140412592534962,same at four decimals
+arms.json,arms.b2.7.diff,530,530,0.006169106181819123,0.006169106181819095,same at four decimals
+arms.json,arms.b2.7.p,531,531,0.30286971302869714,0.30286971302869714,equal
+arms.json,arms.b2.7.fallback,532,532,0,0,equal
+arms.json,arms.b2.7.seed,533,533,7,7,equal
+arms.json,arms.b2.7.arm,534,534,"""b2""","""b2""",equal
+arms.json,arms.b2.8.across,537,537,300,300,equal
+arms.json,arms.b2.8.within,538,538,1150,1150,equal
+arms.json,arms.b2.8.m,539,539,0.2176900132208205,0.2176900132208205,equal
+arms.json,arms.b2.8.o,540,540,0.20607896815211862,0.20607896815211862,equal
+arms.json,arms.b2.8.diff,541,541,0.011611045068701864,0.011611045068701864,equal
+arms.json,arms.b2.8.p,542,542,0.0017998200179982,0.0017998200179982,equal
+arms.json,arms.b2.8.fallback,543,543,0,0,equal
+arms.json,arms.b2.8.seed,544,544,8,8,equal
+arms.json,arms.b2.8.arm,545,545,"""b2""","""b2""",equal
+arms.json,arms.b2.9.across,548,548,294,294,equal
+arms.json,arms.b2.9.within,549,549,1142,1142,equal
+arms.json,arms.b2.9.m,550,550,0.22510045717452634,0.22510045717452634,equal
+arms.json,arms.b2.9.o,551,551,0.20399656222223397,0.20399656222223397,equal
+arms.json,arms.b2.9.diff,552,552,0.021103894952292368,0.021103894952292368,equal
+arms.json,arms.b2.9.p,553,553,9.999000099990002e-05,9.999000099990002e-05,equal
+arms.json,arms.b2.9.fallback,554,554,0,0,equal
+arms.json,arms.b2.9.seed,555,555,9,9,equal
+arms.json,arms.b2.9.arm,556,556,"""b2""","""b2""",equal
+arms.json,arms.b2.10.across,559,559,294,294,equal
+arms.json,arms.b2.10.within,560,560,1153,1153,equal
+arms.json,arms.b2.10.m,561,561,0.2220158490179229,0.2220158490179229,equal
+arms.json,arms.b2.10.o,562,562,0.20200383971005192,0.20200383971005192,equal
+arms.json,arms.b2.10.diff,563,563,0.020012009307870976,0.020012009307870976,equal
+arms.json,arms.b2.10.p,564,564,0.0014998500149985001,0.0014998500149985001,equal
+arms.json,arms.b2.10.fallback,565,565,0,0,equal
+arms.json,arms.b2.10.seed,566,566,10,10,equal
+arms.json,arms.b2.10.arm,567,567,"""b2""","""b2""",equal
+arms.json,arms.b2.11.across,570,570,284,284,equal
+arms.json,arms.b2.11.within,571,571,1152,1152,equal
+arms.json,arms.b2.11.m,572,572,0.21466856428317282,0.21466856428317282,equal
+arms.json,arms.b2.11.o,573,573,0.20435761139826888,0.20435761139826888,equal
+arms.json,arms.b2.11.diff,574,574,0.01031095288490394,0.01031095288490394,equal
+arms.json,arms.b2.11.p,575,575,0.005499450054994501,0.005499450054994501,equal
+arms.json,arms.b2.11.fallback,576,576,0,0,equal
+arms.json,arms.b2.11.seed,577,577,11,11,equal
+arms.json,arms.b2.11.arm,578,578,"""b2""","""b2""",equal
+arms.json,arms.b2.12.across,581,581,296,296,equal
+arms.json,arms.b2.12.within,582,582,1152,1152,equal
+arms.json,arms.b2.12.m,583,583,0.21332080023136718,0.21332080023136718,equal
+arms.json,arms.b2.12.o,584,584,0.2023774368465058,0.2023774368465058,equal
+arms.json,arms.b2.12.diff,585,585,0.010943363384861376,0.010943363384861376,equal
+arms.json,arms.b2.12.p,586,586,0.0022997700229977,0.0022997700229977,equal
+arms.json,arms.b2.12.fallback,587,587,0,0,equal
+arms.json,arms.b2.12.seed,588,588,12,12,equal
+arms.json,arms.b2.12.arm,589,589,"""b2""","""b2""",equal
+arms.json,arms.b2.13.across,592,592,299,299,equal
+arms.json,arms.b2.13.within,593,593,1158,1158,equal
+arms.json,arms.b2.13.m,594,594,0.21694760357008447,0.21694760357008447,equal
+arms.json,arms.b2.13.o,595,595,0.20644361953826196,0.20644361953826196,equal
+arms.json,arms.b2.13.diff,596,596,0.01050398403182251,0.01050398403182251,equal
+arms.json,arms.b2.13.p,597,597,0.025897410258974102,0.025897410258974102,equal
+arms.json,arms.b2.13.fallback,598,598,0,0,equal
+arms.json,arms.b2.13.seed,599,599,13,13,equal
+arms.json,arms.b2.13.arm,600,600,"""b2""","""b2""",equal
+arms.json,arms.b2.14.across,603,603,304,304,equal
+arms.json,arms.b2.14.within,604,604,1141,1141,equal
+arms.json,arms.b2.14.m,605,605,0.22167987513149748,0.22167987513149748,equal
+arms.json,arms.b2.14.o,606,606,0.2078227011960031,0.2078227011960031,equal
+arms.json,arms.b2.14.diff,607,607,0.013857173935494377,0.013857173935494377,equal
+arms.json,arms.b2.14.p,608,608,0.0059994000599940004,0.0059994000599940004,equal
+arms.json,arms.b2.14.fallback,609,609,0,0,equal
+arms.json,arms.b2.14.seed,610,610,14,14,equal
+arms.json,arms.b2.14.arm,611,611,"""b2""","""b2""",equal
+arms.json,arms.b2.15.across,614,614,293,293,equal
+arms.json,arms.b2.15.within,615,615,1153,1153,equal
+arms.json,arms.b2.15.m,616,616,0.21414006539350977,0.21414006539350977,equal
+arms.json,arms.b2.15.o,617,617,0.20573883025027825,0.20573883025027825,equal
+arms.json,arms.b2.15.diff,618,618,0.008401235143231517,0.008401235143231517,equal
+arms.json,arms.b2.15.p,619,619,0.0720927907209279,0.0720927907209279,equal
+arms.json,arms.b2.15.fallback,620,620,1,1,equal
+arms.json,arms.b2.15.seed,621,621,15,15,equal
+arms.json,arms.b2.15.arm,622,622,"""b2""","""b2""",equal
+arms.json,arms.b2.16.across,625,625,288,288,equal
+arms.json,arms.b2.16.within,626,626,1144,1144,equal
+arms.json,arms.b2.16.m,627,627,0.20876706524737598,0.20876706524737598,equal
+arms.json,arms.b2.16.o,628,628,0.20746873380447314,0.20746873380447314,equal
+arms.json,arms.b2.16.diff,629,629,0.0012983314429028392,0.0012983314429028392,equal
+arms.json,arms.b2.16.p,630,630,0.41055894410558946,0.41055894410558946,equal
+arms.json,arms.b2.16.fallback,631,631,0,0,equal
+arms.json,arms.b2.16.seed,632,632,16,16,equal
+arms.json,arms.b2.16.arm,633,633,"""b2""","""b2""",equal
+arms.json,arms.b2.17.across,636,636,284,284,equal
+arms.json,arms.b2.17.within,637,637,1149,1149,equal
+arms.json,arms.b2.17.m,638,638,0.2116111881311017,0.21161118813110172,same at four decimals
+arms.json,arms.b2.17.o,639,639,0.20399963951937006,0.20399963951937003,same at four decimals
+arms.json,arms.b2.17.diff,640,640,0.007611548611731633,0.007611548611731689,same at four decimals
+arms.json,arms.b2.17.p,641,641,0.22777722227777222,0.22777722227777222,equal
+arms.json,arms.b2.17.fallback,642,642,0,0,equal
+arms.json,arms.b2.17.seed,643,643,17,17,equal
+arms.json,arms.b2.17.arm,644,644,"""b2""","""b2""",equal
+arms.json,arms.b2.18.across,647,647,291,291,equal
+arms.json,arms.b2.18.within,648,648,1142,1142,equal
+arms.json,arms.b2.18.m,649,649,0.22331975537192444,0.22331975537192444,equal
+arms.json,arms.b2.18.o,650,650,0.19942966377759933,0.19942966377759933,equal
+arms.json,arms.b2.18.diff,651,651,0.02389009159432512,0.02389009159432512,equal
+arms.json,arms.b2.18.p,652,652,0.00019998000199980003,0.00019998000199980003,equal
+arms.json,arms.b2.18.fallback,653,653,0,0,equal
+arms.json,arms.b2.18.seed,654,654,18,18,equal
+arms.json,arms.b2.18.arm,655,655,"""b2""","""b2""",equal
+arms.json,arms.b2.19.across,658,658,295,295,equal
+arms.json,arms.b2.19.within,659,659,1145,1145,equal
+arms.json,arms.b2.19.m,660,660,0.21596157077173098,0.21596157077173098,equal
+arms.json,arms.b2.19.o,661,661,0.20624270791615928,0.20624270791615928,equal
+arms.json,arms.b2.19.diff,662,662,0.009718862855571692,0.009718862855571692,equal
+arms.json,arms.b2.19.p,663,663,0.055394460553944605,0.055394460553944605,equal
+arms.json,arms.b2.19.fallback,664,664,0,0,equal
+arms.json,arms.b2.19.seed,665,665,19,19,equal
+arms.json,arms.b2.19.arm,666,666,"""b2""","""b2""",equal
+arms.json,parse_ok,670,670,true,true,equal
+run.log,1,1,1,"a {'mean': -3.35664390700291e-06, 'p5': -0.0047692466646006935, 'p50': 0.00038433817183843033, 'p95': 0.005138482956154986, 'min': -0.0063477627468696285, 'max': 0.005539837280631954, 'n_p05': 1, 'n_p01': 1}","a {'mean': -3.35664390700291e-06, 'p5': -0.0047692466646006935, 'p50': 0.00038433817183843033, 'p95': 0.005138482956154986, 'min': -0.0063477627468696285, 'max': 0.005539837280631954, 'n_p05': 1, 'n_p01': 1}",equal
+run.log,2,2,2,"b {'mean': 0.011595769436425197, 'p5': 0.00426713642850068, 'p50': 0.012245133745157219, 'p95': 0.017461169109028864, 'min': 0.0040594515599701175, 'max': 0.0184195807739905, 'n_p05': 12, 'n_p01': 9}","b {'mean': 0.011595769436425197, 'p5': 0.00426713642850068, 'p50': 0.012245133745157219, 'p95': 0.017461169109028864, 'min': 0.0040594515599701175, 'max': 0.0184195807739905, 'n_p05': 12, 'n_p01': 9}",equal
+run.log,3,3,3,"b2 {'mean': 0.011631504611945174, 'p5': 0.003406178402068935, 'p50': 0.011262119412168356, 'p95': 0.021243204784394006, 'min': 0.0012983314429028392, 'max': 0.02389009159432512, 'n_p05': 13, 'n_p01': 10}","b2 {'mean': 0.011631504611945172, 'p5': 0.003406178402068935, 'p50': 0.011262119412168356, 'p95': 0.021243204784394006, 'min': 0.0012983314429028392, 'max': 0.02389009159432512, 'n_p05': 13, 'n_p01': 10}",same at four decimals
+t575.json,sm.a.mean,4,4,-3.35664390700291e-06,-3.35664390700291e-06,equal
+t575.json,sm.a.p5,5,5,-0.0047692466646006935,-0.0047692466646006935,equal
+t575.json,sm.a.p50,6,6,0.00038433817183843033,0.00038433817183843033,equal
+t575.json,sm.a.p95,7,7,0.005138482956154986,0.005138482956154986,equal
+t575.json,sm.a.min,8,8,-0.0063477627468696285,-0.0063477627468696285,equal
+t575.json,sm.a.max,9,9,0.005539837280631954,0.005539837280631954,equal
+t575.json,sm.a.n_p05,10,10,1,1,equal
+t575.json,sm.a.n_p01,11,11,1,1,equal
+t575.json,sm.b.mean,14,14,0.011595769436425197,0.011595769436425197,equal
+t575.json,sm.b.p5,15,15,0.00426713642850068,0.00426713642850068,equal
+t575.json,sm.b.p50,16,16,0.012245133745157219,0.012245133745157219,equal
+t575.json,sm.b.p95,17,17,0.017461169109028864,0.017461169109028864,equal
+t575.json,sm.b.min,18,18,0.0040594515599701175,0.0040594515599701175,equal
+t575.json,sm.b.max,19,19,0.0184195807739905,0.0184195807739905,equal
+t575.json,sm.b.n_p05,20,20,12,12,equal
+t575.json,sm.b.n_p01,21,21,9,9,equal
+t575.json,sm.b2.mean,24,24,0.011631504611945174,0.011631504611945172,same at four decimals
+t575.json,sm.b2.p5,25,25,0.003406178402068935,0.003406178402068935,equal
+t575.json,sm.b2.p50,26,26,0.011262119412168356,0.011262119412168356,equal
+t575.json,sm.b2.p95,27,27,0.021243204784394006,0.021243204784394006,equal
+t575.json,sm.b2.min,28,28,0.0012983314429028392,0.0012983314429028392,equal
+t575.json,sm.b2.max,29,29,0.02389009159432512,0.02389009159432512,equal
+t575.json,sm.b2.n_p05,30,30,13,13,equal
+t575.json,sm.b2.n_p01,31,31,10,10,equal
+t575.json,ctrl_a,34,34,true,true,equal
+t575.json,ctrl_b,35,35,true,true,equal
+t575.json,repro,36,36,true,true,equal
+t575.json,voynich.across,38,38,281,281,equal
+t575.json,voynich.within,39,39,913,913,equal
+t575.json,voynich.m,40,40,0.19884728077764463,0.19884728077764463,equal
+t575.json,voynich.o,41,41,0.18566933982535827,0.18566933982535827,equal
+t575.json,voynich.diff,42,42,0.01317794095228636,0.01317794095228636,equal
+t575.json,voynich.p,43,43,0.0022997700229977,0.0022997700229977,equal
+t575.json,sections.H.starts,47,47,169,169,equal
+t575.json,sections.H.marked,48,48,29,29,equal
+t575.json,sections.H.m,49,49,0.19945224897098515,0.19945224897098515,equal
+t575.json,sections.H.o,50,50,0.19697725113462344,0.19697725113462344,equal
+t575.json,sections.H.diff,51,51,0.0024749978363617087,0.0024749978363617087,equal
+t575.json,sections.H.p,52,52,0.2906709329067093,0.2906709329067093,equal
+t575.json,sections.B.starts,55,55,487,487,equal
+t575.json,sections.B.marked,56,56,61,61,equal
+t575.json,sections.B.m,57,57,0.19302904331942003,0.19302904331942003,equal
+t575.json,sections.B.o,58,58,0.1769578904288081,0.17695789042880808,same at four decimals
+t575.json,sections.B.diff,59,59,0.016071152890611923,0.01607115289061195,same at four decimals
+t575.json,sections.B.p,60,60,0.09959004099590041,0.09959004099590041,equal
+t575.json,sections.S.starts,63,63,387,387,equal
+t575.json,sections.S.marked,64,64,163,163,equal
+t575.json,sections.S.m,65,65,0.19445160834441996,0.19445160834441994,same at four decimals
+t575.json,sections.S.o,66,66,0.18802698507898238,0.1880269850789824,same at four decimals
+t575.json,sections.S.diff,67,67,0.006424623265437579,0.0064246232654375235,same at four decimals
+t575.json,sections.S.p,68,68,0.08559144085591441,0.08559144085591441,equal
+t575.json,sections.T.starts,71,71,125,125,equal
+t575.json,sections.T.marked,72,72,20,20,equal
+t575.json,sections.T.m,73,73,0.22191766667399365,0.2219176666739937,same at four decimals
+t575.json,sections.T.o,74,74,0.19660621567736142,0.19660621567736142,equal
+t575.json,sections.T.diff,75,75,0.025311450996632234,0.02531145099663229,same at four decimals
+t575.json,sections.T.p,76,76,0.0240975902409759,0.0240975902409759,equal
+t575.json,sections.C.starts,79,79,26,26,equal
+t575.json,sections.C.marked,80,80,8,8,equal
+t575.json,sections.C.m,81,81,0.27290419278182854,0.2729041927818286,same at four decimals
+t575.json,sections.C.o,82,82,0.21075185973430977,0.21075185973430974,same at four decimals
+t575.json,sections.C.diff,83,83,0.06215233304751877,0.062152333047518854,same at four decimals
+t575.json,sections.C.p,84,84,0.044795520447955206,0.044795520447955206,equal
+t575.json,verdict,87,87,"""explained by topic""","""explained by topic""",equal
+t575.md,1,1,1,"## T575: topic breaks at paragraph starts, Latin in B's layout","## T575: topic breaks at paragraph starts, Latin in B's layout",equal
+t575.md,2,2,2,,,equal
+t575.md,3,3,3,"Parse: 1189 chapters; first 60,000 words equal vx.bible: True. Seed 0 of (a) reproduces T556's Latin B no-swap line: True.","Parse: 1189 chapters; first 60,000 words equal vx.bible: True. Seed 0 of (a) reproduces T556's Latin B no-swap line: True.",equal
+t575.md,4,4,4,,,equal
+t575.md,5,5,5,### Effect distributions (20 seeds; effect = JSD across minus within),### Effect distributions (20 seeds; effect = JSD across minus within),equal
+t575.md,6,6,6,,,equal
+t575.md,7,7,7,| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |,| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |,equal
+t575.md,8,8,8,|---|---:|---:|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|---:|---:|,equal
+t575.md,9,9,9,| (a) running text | -0.0000 | -0.0048 | +0.0004 | +0.0051 | -0.0063 | +0.0055 | 1/20 | 1/20 |,| (a) running text | -0.0000 | -0.0048 | +0.0004 | +0.0051 | -0.0063 | +0.0055 | 1/20 | 1/20 |,equal
+t575.md,10,10,10,| (b) new chapter per paragraph | +0.0116 | +0.0043 | +0.0122 | +0.0175 | +0.0041 | +0.0184 | 12/20 | 9/20 |,| (b) new chapter per paragraph | +0.0116 | +0.0043 | +0.0122 | +0.0175 | +0.0041 | +0.0184 | 12/20 | 9/20 |,equal
+t575.md,11,11,11,"| (b2) one book per page, new chapter per paragraph (exploratory) | +0.0116 | +0.0034 | +0.0113 | +0.0212 | +0.0013 | +0.0239 | 13/20 | 10/20 |","| (b2) one book per page, new chapter per paragraph (exploratory) | +0.0116 | +0.0034 | +0.0113 | +0.0212 | +0.0013 | +0.0239 | 13/20 | 10/20 |",equal
+t575.md,12,12,12,,,equal
+t575.md,13,13,13,"Control (a) clean (p > .05 on at least 18 of 20, i.e. p < .05 on at most 2): True (19/20)","Control (a) clean (p > .05 on at least 18 of 20, i.e. p < .05 on at most 2): True (19/20)",equal
+t575.md,14,14,14,Control (b) shows a jump (p < .05 on at least 10 of 20): True (12/20),Control (b) shows a jump (p < .05 on at least 10 of 20): True (12/20),equal
+t575.md,15,15,15,,,equal
+t575.md,16,16,16,### Voynich B (ZL),### Voynich B (ZL),equal
+t575.md,17,17,17,,,equal
+t575.md,18,18,18,| Text | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,| Text | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,equal
+t575.md,19,19,19,|---|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|,equal
+t575.md,20,20,20,| Voynich B | 281 | 913 | 0.1988 | 0.1857 | +0.0132 | 0.0023 |,| Voynich B | 281 | 913 | 0.1988 | 0.1857 | +0.0132 | 0.0023 |,equal
+t575.md,21,21,21,,,equal
+t575.md,22,22,22,"Verdict: **explained by topic** (+0.0132 inside (b) P5-P95 [+0.0043, +0.0175])","Verdict: **explained by topic** (+0.0132 inside (b) P5-P95 [+0.0043, +0.0175])",equal
+t575.md,23,23,23,,,equal
+t575.md,24,24,24,### Voynich B by section (descriptive),### Voynich B by section (descriptive),equal
+t575.md,25,25,25,,,equal
+t575.md,26,26,26,| Section | Pages | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,| Section | Pages | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,equal
+t575.md,27,27,27,|---|---:|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|---:|,equal
+t575.md,28,28,28,| herbal (H) | 32 | 29 | 140 | 0.1995 | 0.1970 | +0.0025 | 0.2907 |,| herbal (H) | 32 | 29 | 140 | 0.1995 | 0.1970 | +0.0025 | 0.2907 |,equal
+t575.md,29,29,29,| biological (B) | 19 | 61 | 426 | 0.1930 | 0.1770 | +0.0161 | 0.0996 |,| biological (B) | 19 | 61 | 426 | 0.1930 | 0.1770 | +0.0161 | 0.0996 |,equal
+t575.md,30,30,30,| stars (S) | 23 | 163 | 224 | 0.1945 | 0.1880 | +0.0064 | 0.0856 |,| stars (S) | 23 | 163 | 224 | 0.1945 | 0.1880 | +0.0064 | 0.0856 |,equal
+t575.md,31,31,31,| text (T) | 5 | 20 | 105 | 0.2219 | 0.1966 | +0.0253 | 0.0241 |,| text (T) | 5 | 20 | 105 | 0.2219 | 0.1966 | +0.0253 | 0.0241 |,equal
+t575.md,32,32,32,| other (C) (C) | 3 | 8 | 18 | 0.2729 | 0.2108 | +0.0622 | 0.0448 |,| other (C) (C) | 3 | 8 | 18 | 0.2729 | 0.2108 | +0.0622 | 0.0448 |,equal
+final.log,1,1,1,"## T575: topic breaks at paragraph starts, Latin in B's layout","## T575: topic breaks at paragraph starts, Latin in B's layout",equal
+final.log,2,2,2,,,equal
+final.log,3,3,3,"Parse: 1189 chapters; first 60,000 words equal vx.bible: True. Seed 0 of (a) reproduces T556's Latin B no-swap line: True.","Parse: 1189 chapters; first 60,000 words equal vx.bible: True. Seed 0 of (a) reproduces T556's Latin B no-swap line: True.",equal
+final.log,4,4,4,,,equal
+final.log,5,5,5,### Effect distributions (20 seeds; effect = JSD across minus within),### Effect distributions (20 seeds; effect = JSD across minus within),equal
+final.log,6,6,6,,,equal
+final.log,7,7,7,| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |,| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |,equal
+final.log,8,8,8,|---|---:|---:|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|---:|---:|,equal
+final.log,9,9,9,| (a) running text | -0.0000 | -0.0048 | +0.0004 | +0.0051 | -0.0063 | +0.0055 | 1/20 | 1/20 |,| (a) running text | -0.0000 | -0.0048 | +0.0004 | +0.0051 | -0.0063 | +0.0055 | 1/20 | 1/20 |,equal
+final.log,10,10,10,| (b) new chapter per paragraph | +0.0116 | +0.0043 | +0.0122 | +0.0175 | +0.0041 | +0.0184 | 12/20 | 9/20 |,| (b) new chapter per paragraph | +0.0116 | +0.0043 | +0.0122 | +0.0175 | +0.0041 | +0.0184 | 12/20 | 9/20 |,equal
+final.log,11,11,11,"| (b2) one book per page, new chapter per paragraph (exploratory) | +0.0116 | +0.0034 | +0.0113 | +0.0212 | +0.0013 | +0.0239 | 13/20 | 10/20 |","| (b2) one book per page, new chapter per paragraph (exploratory) | +0.0116 | +0.0034 | +0.0113 | +0.0212 | +0.0013 | +0.0239 | 13/20 | 10/20 |",equal
+final.log,12,12,12,,,equal
+final.log,13,13,13,"Control (a) clean (p > .05 on at least 18 of 20, i.e. p < .05 on at most 2): True (19/20)","Control (a) clean (p > .05 on at least 18 of 20, i.e. p < .05 on at most 2): True (19/20)",equal
+final.log,14,14,14,Control (b) shows a jump (p < .05 on at least 10 of 20): True (12/20),Control (b) shows a jump (p < .05 on at least 10 of 20): True (12/20),equal
+final.log,15,15,15,,,equal
+final.log,16,16,16,### Voynich B (ZL),### Voynich B (ZL),equal
+final.log,17,17,17,,,equal
+final.log,18,18,18,| Text | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,| Text | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,equal
+final.log,19,19,19,|---|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|,equal
+final.log,20,20,20,| Voynich B | 281 | 913 | 0.1988 | 0.1857 | +0.0132 | 0.0023 |,| Voynich B | 281 | 913 | 0.1988 | 0.1857 | +0.0132 | 0.0023 |,equal
+final.log,21,21,21,,,equal
+final.log,22,22,22,"Verdict: **explained by topic** (+0.0132 inside (b) P5-P95 [+0.0043, +0.0175])","Verdict: **explained by topic** (+0.0132 inside (b) P5-P95 [+0.0043, +0.0175])",equal
+final.log,23,23,23,,,equal
+final.log,24,24,24,### Voynich B by section (descriptive),### Voynich B by section (descriptive),equal
+final.log,25,25,25,,,equal
+final.log,26,26,26,| Section | Pages | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,| Section | Pages | Across pairs | Within pairs | JSD across | JSD within | Effect | p |,equal
+final.log,27,27,27,|---|---:|---:|---:|---:|---:|---:|---:|,|---|---:|---:|---:|---:|---:|---:|---:|,equal
+final.log,28,28,28,| herbal (H) | 32 | 29 | 140 | 0.1995 | 0.1970 | +0.0025 | 0.2907 |,| herbal (H) | 32 | 29 | 140 | 0.1995 | 0.1970 | +0.0025 | 0.2907 |,equal
+final.log,29,29,29,| biological (B) | 19 | 61 | 426 | 0.1930 | 0.1770 | +0.0161 | 0.0996 |,| biological (B) | 19 | 61 | 426 | 0.1930 | 0.1770 | +0.0161 | 0.0996 |,equal
+final.log,30,30,30,| stars (S) | 23 | 163 | 224 | 0.1945 | 0.1880 | +0.0064 | 0.0856 |,| stars (S) | 23 | 163 | 224 | 0.1945 | 0.1880 | +0.0064 | 0.0856 |,equal
+final.log,31,31,31,| text (T) | 5 | 20 | 105 | 0.2219 | 0.1966 | +0.0253 | 0.0241 |,| text (T) | 5 | 20 | 105 | 0.2219 | 0.1966 | +0.0253 | 0.0241 |,equal
+final.log,32,32,32,| other (C) (C) | 3 | 8 | 18 | 0.2729 | 0.2108 | +0.0622 | 0.0448 |,| other (C) (C) | 3 | 8 | 18 | 0.2729 | 0.2108 | +0.0622 | 0.0448 |,equal
