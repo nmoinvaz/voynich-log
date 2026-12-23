@@ -66,7 +66,7 @@ shared cuts. They agree on every line.
 ## Limits
 
 This is a recount of T847's counts. It does not widen T847's claim: the result covers fully readable lines with
-equal glyph streams, 54% to 62% of the parent lines, and says nothing about the excluded lines. The samples overlap.
+equal glyph streams, 60% to 65% of the parent lines, and says nothing about the excluded lines. The samples overlap.
 The convention sweep shows the counts depend on the spacing conventions above; a reading of `<->`, `,` or `[a:b]`
 other than the shared one changes the lines that qualify.
 
@@ -80,4 +80,4 @@ python3 -I -B scripts/t1036_compare.py DL WT results/t1036
 ```
 
 `DL` is `~/Source/voynich-log/dl`, `WT` this worktree. The compare run takes about 12 s. A second run into another
-folder matched `checks.csv`, `cells.csv`, `sweep.csv` and `affected.csv` byte for byte.
+folder matched `blind.csv`, `checks.csv`, `cells.csv`, `sweep.csv` and `affected.csv` byte for byte.
