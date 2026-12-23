@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1218/scripts/t751_join.py", line 279, in <module>
+    fixture(MUTATE)
+    ~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1218/scripts/t751_join.py", line 129, in fixture
+    X.fixture(fault if fault in ("rank", "line", "tail") else "")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1218/scripts/t745_exchange.py", line 119, in fixture
+    raise ValueError("rank check failed")
+ValueError: rank check failed
