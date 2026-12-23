@@ -1,0 +1,15 @@
+step,judged,flipped,values_failing,calls_changed,which
+alt,first,second,1,0,B B last top 3 12->11
+bad,skip,drop,2,0,A P olast share 4->5; B H ofirst share 5->6
+comma,split,join,14,0,A H last share 12->11; A H last top 3 17->15; A P last word daiin->sam; A P last share 7->2; A P last top 3 11->7; A P olast share 4->3; B B last share 6->4; B B last top 3 12->11; B B ofirst word sol->qokeedy; B B ofirst share 4->3; B B olast share 4->3; B H first top 3 11->9; B S first top 3 6->5; B S olast share 3->2
+gap,split,join,0,0,
+tilde,join,split,0,0,
+rare,drop,delete,0,0,
+brace,keep,drop,0,0,
+other,edge,inner,3,0,B B ofirst word sol->qokeedy; B H olast share 3->4; B S ofirst share 6->7
+para,start,marks,5,0,B B paragraphs 89->86; B B first share 4->5; B B last top 3 12->13; B B ofirst share 4->3; B B olast share 4->3
+para,start,nomark,4,0,B B paragraphs 89->86; B B first share 4->5; B B ofirst share 4->3; B B olast share 4->3
+para,start,end,0,0,
+empty,drop,keep,0,0,
+pages,rv,all,0,0,
+loci,P,all,23,0,A H paragraphs 179->183; A H last share 12->11; A H last top 3 17->16; A P paragraphs 44->266; A P first word pcheol->okol; A P first share 5->2; A P first top 3 9->3; A P last word daiin->okol; A P last share 7->1; A P last top 3 11->3; B B paragraphs 89->145; B B first share 4->3; B B first top 3 9->6; B B last share 6->3; B B last top 3 12->8; B B ofirst share 4->3; B B olast share 4->3; B H paragraphs 66->67; B H first share 5->4; B H first top 3 11->10; B H last share 5->4; B H last top 3 11->10; all sections with 30+ A H; A P; B B; B H; B S->A H; A P; B B; B H; B S; B T
