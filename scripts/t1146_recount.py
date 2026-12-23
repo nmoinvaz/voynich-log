@@ -162,6 +162,54 @@ def toy(mutate):
     return rows
 
 
+def average(rows):
+    return tuple(fmean(v) for v in zip(*rows))
+
+
+def score(verify):
+    data=Path(os.environ["DATA"])/"ivtff"
+    contents={name:parse((data/(name+"-n.txt")).read_text(encoding="utf8").splitlines())
+              for name in TARGET}
+    checks=[("reading","measure","quantity","target","observed","lower","upper","pass")]
+    def compare(kind,key,goal,value,lo,hi):
+        checks.append((name,kind,key,goal,value,lo,hi,lo<=value<=hi))
+
+    detail=[("reading","page","first_locus","labels",*COLUMNS)]
+    table=[("reading","measure","published_rho","rho","published_p","p","original_hits",
+            "new_hits","low","high")]
+    for name,targets in TARGET.items():
+        sample=rings(contents["ZL3b"],contents[name])
+        compare("units","rings",20,len(sample),20,20)
+        compare("units","labels",258,sum(len(row[3]) for row in sample),258,258)
+        models=[]
+        true=[]
+        for page,loc,times,sizes in sample:
+            d=Design(room(times))
+            rho=d.measure(sizes)
+            detail.append((name,page,loc,len(times),*rho))
+            true.append(rho)
+            models.append((d,sizes))
+        obs=average(true)
+        counts=[0]*3
+        rng=random.Random("1146 "+name)
+        for _ in range(N):
+            drawn=average(d.measure(rng.sample(y,len(y))) for d,y in models)
+            for j,v in enumerate(drawn):
+                counts[j]+=int(v>=obs[j])
+        for key,(ref,p),value,hits in zip(COLUMNS,targets,obs,counts,strict=True):
+            original=recover(p)
+            lo,hi=interval(original+hits)
+            compare(key,"rho",ref,value,ref-.0005,ref+.0005)
+            compare(key,"upper count",original,hits,lo,hi)
+            table.append((name,key,ref,value,p,(hits+1)/(N+1),original,hits,lo,hi))
+    for label,rows in [("rings",detail),("scores",table),("checks",checks)]:
+        emit(label,rows,verify)
+    failed=[r for r in checks[1:] if not r[-1]]
+    if failed:
+        raise SystemExit("refuted "+str(failed))
+    print("supported")
+
+
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     for flag in ("--toy","--verify","--mutate"):
@@ -174,3 +222,5 @@ if __name__=="__main__":
     if args.mutate:
         raise RuntimeError("mutation escaped")
     emit("toy",rows,args.verify or not args.toy)
+    if not args.toy:
+        score(args.verify)
