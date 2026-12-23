@@ -1,0 +1,50 @@
+name,source,T913,recount,tolerance,deciding,pass
+ZL3b rare,results/t913/README.md:47,6275,6275,0,yes,pass
+ZL3b common,results/t913/README.md:47,21824,21824,0,yes,pass
+IT2a rare,results/t913/README.md:38,6185,6185,0,yes,pass
+timm rare,results/t913/README.md:36,3162,3162,0,yes,pass
+timm hits,results/t913/README.md:36,3493,3493,0,yes,pass
+timm A,results/t913/README.md:22,.112,0.112335,printed digits,yes,pass
+timm se,results/t913/README.md:22,.039,0.038569,0.0020514,yes,pass
+timm p,results/t913/README.md:22,.004,0.00355,0.00159701,yes,pass
+ZL3b unplanted supported,results/t913/README.md:13,7,3,13.0755,yes,pass
+IT2a unplanted supported,results/t913/README.md:13,2,4,10.2652,yes,pass
+ZL3b unplanted reversed,results/t913/README.md:14,9,2,13.6636,yes,pass
+IT2a unplanted reversed,results/t913/README.md:14,2,5,11.0391,yes,pass
+ZL3b planted supported,results/t913/README.md:15,195,200,62.332,yes,pass
+IT2a planted supported,results/t913/README.md:15,206,221,63.0391,yes,pass
+ZL3b planted refuted,results/t913/README.md:16,4,0,9.41302,yes,pass
+IT2a planted refuted,results/t913/README.md:16,1,0,6.14556,yes,pass
+ZL3b unplanted refuted,results/t913/README.md:17,160,155,59.2537,yes,pass
+IT2a unplanted refuted,results/t913/README.md:17,152,139,57.9317,yes,pass
+ZL3b planted mean A,results/t913/README.md:18,.084,0.08567,0.010211,yes,pass
+ZL3b planted mean se,results/t913/README.md:18,.040,0.040229,0.00141504,yes,pass
+IT2a planted mean A,results/t913/README.md:18,.088,0.09101,0.0106962,yes,pass
+IT2a planted mean se,results/t913/README.md:18,.041,0.041313,0.00145349,yes,pass
+ZL3b copies mean hits,results/t913/README.md:37,2546,2543.91,14.8821,yes,pass
+ZL3b copies mean hits_above,results/t913/hits.csv:2,1270.6,1272.52,9.56511,yes,pass
+ZL3b copies mean hits_below,results/t913/hits.csv:2,1275.4,1271.39,9.94056,yes,pass
+IT2a copies mean hits,results/t913/README.md:38,2400,2395.61,14.5458,yes,pass
+IT2a copies mean hits_above,results/t913/hits.csv:3,1198.2,1198.21,9.84982,yes,pass
+IT2a copies mean hits_below,results/t913/hits.csv:3,1201.7,1197.4,9.57672,yes,pass
+ZL3b plants,results/t913/gate.csv:7,116,116,calibrated,no,pass
+IT2a plants,results/t913/gate.csv:9,112,112,calibrated,no,pass
+ZL3b unplanted mean A,results/t913/gate.csv:6,-.0036,0.001143,0.0103909,no,pass
+ZL3b unplanted mean se,results/t913/gate.csv:6,.0411,0.040898,0.000933667,no,pass
+IT2a unplanted mean A,results/t913/gate.csv:8,-.0023,0.000398,0.0110077,no,pass
+IT2a unplanted mean se,results/t913/gate.csv:8,.0422,0.04209,0.000975915,no,pass
+ZL3b bar unplanted supported <= 10,results/t913/README.md:13,met,met,same outcome,yes,pass
+ZL3b bar unplanted reversed <= 10,results/t913/README.md:14,met,met,same outcome,yes,pass
+ZL3b bar planted supported >= 400,results/t913/README.md:15,not met,not met,same outcome,yes,pass
+ZL3b bar planted refuted <= 25,results/t913/README.md:16,met,met,same outcome,yes,pass
+ZL3b bar unplanted refuted under 250,results/t913/README.md:17,under,under,same outcome,yes,pass
+IT2a bar unplanted supported <= 10,results/t913/README.md:13,met,met,same outcome,yes,pass
+IT2a bar unplanted reversed <= 10,results/t913/README.md:14,met,met,same outcome,yes,pass
+IT2a bar planted supported >= 400,results/t913/README.md:15,not met,not met,same outcome,yes,pass
+IT2a bar planted refuted <= 25,results/t913/README.md:16,met,met,same outcome,yes,pass
+IT2a bar unplanted refuted under 250,results/t913/README.md:17,under,under,same outcome,yes,pass
+timm gate,results/t913/README.md:22,passes,passes,same outcome,yes,pass
+call,results/t913/README.md:3,control-failed,control-failed,exact,yes,pass
+latin control row,results/t913/README.md:23,as printed,not rebuilt,,no,
+italian control row,results/t913/README.md:24,as printed,not rebuilt,,no,
+naibbe control row,results/t913/README.md:25,as printed,not rebuilt,,no,
