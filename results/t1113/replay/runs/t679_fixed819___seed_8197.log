@@ -1,0 +1,30 @@
+
+ZL3b has 624 later edges. Plant 374 and separately 125 in o→q (capacity 124).
+
+## ZL3b · control trials
+
+| Trial | Clean | Clean-call | Affected | Plant | P99 | Plant-call | Single | P99 | Single-call |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0.03365 | spread | 374 | 0.60897 | 0.16987 | formula | — | — | infeasible |
+| 2 | 0.04006 | spread | 375 | 0.61218 | 0.17147 | formula | — | — | infeasible |
+| 3 | 0.04167 | spread | 375 | 0.61378 | 0.17147 | formula | — | — | infeasible |
+| 4 | 0.03686 | spread | 376 | 0.61218 | 0.17308 | formula | — | — | infeasible |
+| 5 | 0.04327 | spread | 375 | 0.61538 | 0.17147 | formula | — | — | infeasible |
+| 6 | 0.03686 | spread | 376 | 0.61218 | 0.16827 | formula | — | — | infeasible |
+| 7 | 0.04647 | spread | 374 | 0.61218 | 0.16667 | formula | — | — | infeasible |
+| 8 | 0.03686 | spread | 376 | 0.61218 | 0.16987 | formula | — | — | infeasible |
+| 9 | 0.03365 | spread | 374 | 0.61058 | 0.17468 | formula | — | — | infeasible |
+| 10 | 0.04327 | spread | 377 | 0.61378 | 0.17468 | formula | — | — | infeasible |
+| 11 | 0.03846 | spread | 375 | 0.61058 | 0.17628 | formula | — | — | infeasible |
+| 12 | 0.04167 | spread | 374 | 0.61378 | 0.16987 | formula | — | — | infeasible |
+| 13 | 0.03686 | spread | 374 | 0.61058 | 0.17149 | formula | — | — | infeasible |
+| 14 | 0.03526 | spread | 374 | 0.61058 | 0.17147 | formula | — | — | infeasible |
+| 15 | 0.04487 | spread | 375 | 0.61058 | 0.16827 | formula | — | — | infeasible |
+| 16 | 0.03686 | spread | 375 | 0.61058 | 0.16987 | formula | — | — | infeasible |
+| 17 | 0.03686 | spread | 375 | 0.61058 | 0.16987 | formula | — | — | infeasible |
+| 18 | 0.04327 | spread | 374 | 0.61058 | 0.16989 | formula | — | — | infeasible |
+| 19 | 0.03846 | spread | 375 | 0.60897 | 0.16987 | formula | — | — | infeasible |
+| 20 | 0.03846 | spread | 375 | 0.61218 | 0.17468 | formula | — | — | infeasible |
+
+Formula calls for ZL3b · clean 0/20, planted 20/20, single infeasible.
+
