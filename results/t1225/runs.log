@@ -1,0 +1,28 @@
+== replay exit 0 (4 s)
+1110 114 693 730 852 2
+== run2 exit 0 (4 s)
+1110 114 693 730 852 2
+== fault-gap exit 1 (0 s)
+    raise ValueError(label)
+ValueError: toy after
+files written: 0
+== fault-edge exit 1 (0 s)
+    raise ValueError(label)
+ValueError: strict bar
+files written: 0
+== fault-rare exit 1 (0 s)
+    raise ValueError(label)
+ValueError: numeric loader
+files written: 0
+== fault-trace exit 1 (0 s)
+    raise ValueError(label)
+ValueError: trace fixture
+files written: 0
+== fault-result exit 1 (0 s)
+    raise ValueError(label)
+ValueError: producer fixture
+files written: 0
+== current exit 1 (7 s)
+    raise ValueError(label)
+ValueError: run at frozen inventory
+files written: 0
