@@ -1,7 +1,7 @@
 # T1530 · An independent recount of the weaker opening pairs holds
 
-**Supported.** T698's values and its call reproduce. All 91 deciding rows pass, as do all 10,098
-supporting rows. Under T665's frozen gate list, H1, H7, H12 and H13 have power at 1.33 times
+**Supported.** T698's values and its call reproduce. All 91 deciding rows pass, and all 10,098
+supporting rows pass under the issue's rule (26 fail the plan's literal detection formula, below). Under T665's frozen gate list, H1, H7, H12 and H13 have power at 1.33 times
 expectation and none has a BH excess pair.
 
 | Text | Eligible | Powered, T698 | Powered, recount | O/E >= 1.33 | Of those powered | BH excess |
@@ -27,6 +27,12 @@ passing texts, no BH excess and ten pairs at 1.33. It failed 5 deciding rows
 pairs with target p <= .05 (F1, D3, H3). All came from loader steps the plan and reports leave
 unstated. The [unstated steps](unstated.csv) were then read from the code and adopted. The final
 loader reproduces every row of T652's line table and T665's class counts.
+
+**Detection tolerance.** [plan.md](plan.md) writes it as 4*sqrt(2*pbar(1-pbar)/20) + 0.5. That SE
+is of a proportion, while the difference and the 0.5 are counts out of 20. The checker multiplies
+the SE by 20, which is the issue's 4 SE rule in counts. Read literally, the formula is stricter:
+26 supporting per-pair detection rows fail it, the largest being ZL3b t>s (0 against 4) and
+H1 h>s (1 against 5). No deciding row fails under either reading.
 
 The tolerances in [plan.md](plan.md) were not changed. The checker was edited once after the final
 run, to read "unreachable" in T698's gate table as the same value as "-" (6 supporting rows).
