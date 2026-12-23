@@ -47,7 +47,7 @@ Taken from `scripts/t910_par.py` and `scripts/t806_tie.py`, read after the recou
 | 8 | Unreadable | `?` in the word | `?` in the first reading | none |
 | 9 | Short paragraphs | dropped, then pages need 2 | same order | keeping them breaks IT A (221 paragraphs) |
 | 10 | Page language | `$L` of the page header; no `$L` is neither arm | same | inheriting breaks page counts |
-| 11 | Rotation offset | `randrange(n)` | `randrange(1, n)`, 0 never drawn | Moves the sampled excess by up to 0.06 points (below). |
+| 11 | Rotation offset | `randrange(n)` | `randrange(1, n)`, 0 never drawn | Changes the draw stream. Not isolated from steps 4 to 8, but R1 misses T910's sampled excess in all four cells and R2 hits all four. |
 | 12 | Draw loop | per draw, then pages in file order | same | none |
 | 13 | Null mean | mean of 1,000 | `statistics.mean`; sd is `statistics.stdev`, n-1 | none |
 | 14 | RNG seed | `random.Random('910:' + label)` | `random.Random(f'910:{READING}:{LANG}:real')` | none |
