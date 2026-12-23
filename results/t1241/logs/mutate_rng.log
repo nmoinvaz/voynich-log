@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_bar.py", line 148, in <module>
+    main(Path(sys.argv[1]).resolve(),sys.argv[2],sys.argv[3] if len(sys.argv)>3 else "all")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_bar.py", line 129, in main
+    fixture(action=="--mutate=rng")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_bar.py", line 69, in fixture
+    require(sample==(expected[:-1] if fault else expected),"continuous RNG")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_bar.py", line 22, in require
+    raise ValueError(why)
+ValueError: continuous RNG
