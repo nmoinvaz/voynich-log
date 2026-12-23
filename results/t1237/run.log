@@ -1,0 +1,18 @@
+$ python3.14 -I -B scripts/t804_audit.py current results/t1237/replay/current
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1237/scripts/t804_audit.py", line 653, in <module>
+    main()
+    ~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1237/scripts/t804_audit.py", line 614, in main
+    assert want == have, (set(want) ^ set(have))
+           ^^^^^^^^^^^^
+AssertionError: {'F999', 'F1053', 'F1072', 'F919', 'F977', 'F978', 'F958', 'F1095', 'F956', 'F938', 'F1021', 'F924', 'F927', 'F911', 'F932', 'F1015', 'F917', 'F995', 'F965', 'F1054', 'F908'}
+exit 1
+$ python3.14 -I -B scripts/t804_audit.py scope results/t1237/replay/scope
+53 rows written
+README written
+exit 0
+$ python3.14 -I -B scripts/t804_audit.py commit results/t1237/replay/commit
+53 rows written
+README written
+exit 0
