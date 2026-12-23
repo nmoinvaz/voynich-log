@@ -1,0 +1,19 @@
+step,source,reviewed_convention
+eligible pages,scripts/t739_gate.py:119-125,Use all margin pages. T721 reading_rows limits only its reference sample to pages with post-stem pairs.
+input,scripts/t328_gap_junction.py:12-29,Keep A and B paragraph lines with readable lower-case tokens. Keep primary alternatives and ligature contents. Only the dash drawing gap creates a split.
+adjacency,scripts/t343_stem_columns.py:13-24,Pair retained neighbors on the same page unless the lower starts or the upper ends a paragraph.
+classes,scripts/song_check.py:22 and scripts/t658_screen.py:11-20,Recognize the longer bench forms before ch and sh. Collapse the four benches to their middle class.
+sizing,scripts/t739_gate.py:40-53,Shuffle sorted page names with seed 739 plus zero-based index. Skip overshoots above 115 percent only after positive mass. Stop at 95 percent.
+strata,scripts/t705_break.py:55-91,Sort page keys again. Keep within-page input order and shuffle fresh lower lists. Accumulate expectations by pair then sum.
+streams,scripts/t739_gate.py:151-194,Use 839 plus index for the sweep. Use 939 for the reference and 1039 plus index for post hoc units.
+draw order,scripts/t739_gate.py:56-87,One stream per unit. Draw null then controls then a fresh exchange per trial. Use it twice with fixed swaps before the binomial goal and swaps.
+rounding,scripts/t739_gate.py:62-64,Round positive fixed goals half up. Cap binomial probability at one.
+binomial,scripts/t739_gate.py:36-37,Use one uniform comparison for every pair.
+swap,scripts/t708_glance.py:193-226 and scripts/t705_break.py:94-103,Pick uniformly among allowable improving swaps in page order then gain order then index order. Exclude overshoots.
+stopping,scripts/t708_glance.py:206-225,Keep starting totals already at or above target for both plants. An unreachable target cannot detect.
+moments,scripts/t739_gate.py:75-93,Population null SD. Average attained totals including failures. The raw midp mean field stays zero although the actual totals are shared with fixed.
+cross-reading,scripts/t732_transfer.py:33-154,Match readable native positions on equal token counts without tilde lines. M intersects ZL and GC. M3 also requires IT.
+groups,scripts/t736_groups.py:25-47 and scripts/t739_gate.py:182-193,Use own hand and language but ZL section. Group by hand then section then Currier in sorted order with at least 20 rows.
+prior gates,scripts/t739_gate.py:179-190,T732 labels are literals and T736 labels use saved gates. Check provenance separately from the new simulations.
+report,scripts/t739_gate.py:209-239,Round displayed percentages to whole numbers with ties to even. The first 200 controls and the long rates share draws.
+float accumulation,scripts/t739_run.sh:6 and scripts/t705_break.py:72-78,The launcher requests Python 3.14. Recheck the seven binary increments with math.fsum in 3.10 beside the exact rational reconstruction.
