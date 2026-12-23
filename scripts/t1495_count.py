@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """T1495: independent recount of T717, built from the reports, ledger rows and F805."""
 import argparse
+import json
 import math
 import random
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from t1495_pcg import integers
 
 READINGS = ("ZL3b", "IT2a", "GC2a")
 INVENTORY = ("physical", "nolast", "split", "unknown", "short", "final", "main")
@@ -14,6 +19,8 @@ GLYPH = re.compile(r"@[0-9]+;|cth|ckh|cph|cfh|ch|sh|.")
 ONE = re.compile(r"@[0-9]+;|.")
 SECTION_SHIFT = {"A": 0.23, "B": 0.13}
 DECIDING = (("A", "1"), ("B", "2"), ("B", "3"))
+REVERTS = ("readable", "split", "drop", "unknown", "paragraph", "gcmap", "ownlang", "stream",
+           "calseed", "secsd")
 
 
 def load(path):
@@ -107,17 +114,112 @@ def quantile(ordered, q):
     return ordered[lo] + (ordered[hi] - ordered[lo]) * (pos - lo)
 
 
+def code_tokens(text):
+    """Words as T442's reader splits them: a list of unit lists."""
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
+    text = re.sub(r"<!.*?>|<@[^>]*>", "", text)
+    text = re.sub(r"\{([^}]*)\}", r"\1", text).replace("<%>", "").replace("<$>", "")
+    text = re.sub(r"<[^>]*>", "", text.replace("<->", ".").replace("<~>", "."))
+    units = (re.findall(r"@[0-9]{3};|.", "".join(w.split())) for w in re.split(r"[.,]", text))
+    return [u for u in units if u]
+
+
+def code_lines(reading, data, zl_meta):
+    """Rows with T663's classes; the words a row keeps are glyph lists, or None when unreadable."""
+    path = data / f"{reading}-n.txt"
+    table = None
+    if reading == "GC2a" and OPTS.revert != "gcmap":
+        tables = Path(__file__).resolve().parents[1] / "results/t442/t442b_tables.json"
+        table = json.loads(tables.read_text())["GC"]
+    meta, loci = {}, []
+    for line in path.read_text(encoding="utf-8").split("\n"):
+        if m := re.match(r"<(f\d+[rv]\d?)>\s*<!(.*)>", line):
+            meta[m[1]] = dict(re.findall(r"\$(\w)=(\w+)", m[2]))
+        elif m := re.match(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)([A-Z]\w?)>\s*(.*)", line):
+            loci.append(m.groups())
+    rows = []
+    for lang in "AB":
+        vocab, whole, blocks, previous = {}, set(), [], None
+        for page, num, locator, kind, text in loci:
+            tag = zl_meta if OPTS.revert == "ownlang" else meta
+            if tag.get(page, {}).get("L") != lang or not kind.startswith("P"):
+                continue
+            opened = "<%>" in text or locator == "@"
+            if previous != page or opened and OPTS.revert != "paragraph":
+                blocks.append([])
+            words = []
+            for units in code_tokens(text):
+                w = "".join(table.get(u, "?") for u in units) if table else "".join(units)
+                if OPTS.revert == "readable" or OPTS.revert == "gcmap" and reading == "GC2a":
+                    good = "?" not in w and "*" not in w
+                else:
+                    good = re.fullmatch("[a-z]+", w)
+                unit = ONE if reading == "GC2a" and not table else GLYPH
+                words.append(unit.findall(w) if good else None)
+            whole.update("".join(w) for w in words if w)
+            for w in words[1:-1]:
+                if w:
+                    key = "".join(w)
+                    vocab[key] = vocab.get(key, 0) + 1
+            blocks[-1].append((page, num, words))
+            previous = None if "<$>" in text else page
+        for block in blocks:
+            guessed = []
+            for i, (_, _, words) in enumerate(block):
+                before = block[i - 1][2] if i else None
+                if OPTS.revert == "split":
+                    guessed.append(bool(i and words and words[0] and before and before[-1])
+                                   and "".join(before[-1] + words[0]) in whole)
+                    continue
+                if not i or not words or not words[0] or not before or not before[-1]:
+                    guessed.append(False)
+                    continue
+                first = vocab.get("".join(words[0]), 0)
+                guessed.append(vocab.get("".join(before[-1] + words[0]), 0) > first or not first)
+            for i, (page, num, words) in enumerate(block):
+                kept = words[1:] if guessed[i] and OPTS.revert != "drop" else words
+                end = i + 1 == len(block)
+                sizes = [w for w in kept if w]
+                if not kept or not kept[-1]:
+                    cls = "nolast"
+                elif not end and guessed[i + 1]:
+                    cls = "split"
+                elif (not all(words) if OPTS.revert == "unknown"
+                      else not end and (not block[i + 1][2] or not block[i + 1][2][0])):
+                    cls = "unknown"
+                elif len(sizes) < 4:
+                    cls = "short"
+                else:
+                    cls = "final" if end else "main"
+                rows.append({"page": page, "num": num, "lang": lang, "end": end, "words": sizes,
+                             "class": cls})
+    return rows
+
+
+def pick_matrix(seed, k, draws, stream):
+    key = seed, k, draws, stream
+    if key not in MATRIX:
+        if stream == "numpy":
+            flat = integers(seed, k, draws * k)
+            MATRIX[key] = [flat[i * k:(i + 1) * k] for i in range(draws)]
+        else:
+            rng = random.Random(seed)
+            MATRIX[key] = [rng.choices(range(k), k=k) for _ in range(draws)]
+    return MATRIX[key]
+
+
+MATRIX = {}
+
+
 def bootstrap(by_page, seed, draws=2000):
     """by_page: list of (sum of D, line count) per page."""
-    rng = random.Random(seed)
     k = len(by_page)
-    index = range(k)
-    sums = [s for s, _ in by_page]
+    sums = [t for t, _ in by_page]
     counts = [c for _, c in by_page]
-    means = []
-    for _ in range(draws):
-        pick = rng.choices(index, k=k) if OPTS.pick == "choices" else [rng.randrange(k) for _ in index]
-        means.append(sum(map(sums.__getitem__, pick)) / sum(map(counts.__getitem__, pick)))
+    stream = ("numpy" if OPTS.convention == "code" and seed == 663 and OPTS.revert != "stream"
+              else "python")
+    means = [sum(map(sums.__getitem__, pick)) / sum(map(counts.__getitem__, pick))
+             for pick in pick_matrix(seed, k, draws, stream)]
     means.sort()
     return quantile(means, 0.025), quantile(means, 0.975)
 
@@ -146,12 +248,12 @@ def cells_of(rows, meta, sections):
     return dict(sorted(out.items()))
 
 
-def score_cell(lines, gate_shift):
+def score_cell(lines, gate_shift, sd=None):
     main = [r for r in lines if r["class"] == "main"]
     final = [r for r in lines if r["class"] == "final"]
     if not main or not final:
         return None
-    sd = word_sd(main)
+    sd = sd or word_sd(main)
     lengths = [[len(w) for w in r["words"]] for r in final]
     pages = [r["page"] for r in final]
     values = [contrast(x) / sd for x in lengths]
@@ -179,7 +281,7 @@ def score_cell(lines, gate_shift):
         hits += lo > 0
         unplanted += bootstrap(page_totals(pages, shuffled), 663)[0] > 0
     cell.update(hits=hits, unplanted=unplanted, min_low=min(lows), max_low=max(lows))
-    rng = random.Random(663)
+    rng = random.Random(717 if OPTS.convention == "code" and OPTS.revert != "calseed" else 663)
     z = []
     for _ in range(200):
         total = 0.0
@@ -207,7 +309,8 @@ def main():
     ap.add_argument("out", type=Path)
     ap.add_argument("--inventory", action="store_true")
     ap.add_argument("--reps", type=int, default=40)
-    ap.add_argument("--pick", choices=("choices", "randrange"), default="choices")
+    ap.add_argument("--convention", choices=("first", "code"), default="first")
+    ap.add_argument("--revert", choices=REVERTS, help="with --convention code, undo one step")
     OPTS = ap.parse_args()
     meta = load(OPTS.data / "ZL3b-n.txt")[0]
     OPTS.out.mkdir(parents=True, exist_ok=True)
@@ -215,9 +318,17 @@ def main():
            + "\tfinal_assigned\tfinal_omitted\tmain_assigned\tmain_omitted"]
     cell_rows = ["reading\tlang\thand\tgroup\tpages\tlines\tword_sd\tnull_sd\tmean\tlow\tse_low"
                  "\thigh\tse_high\thits\tunplanted\tmin_low\tmax_low"]
+    section_rows = ["reading\tlang\tfinal_lines\traw_d\tsd\tstandardized_d"]
     calls, z_all, z_cells = [], [], ["reading\tlang\thand\tmean\tvariance\tmean_in_se"]
     for reading in READINGS:
-        rows = lines_of(reading, OPTS.data, meta, OPTS)
+        rows = (code_lines(reading, OPTS.data, meta) if OPTS.convention == "code"
+                else lines_of(reading, OPTS.data, meta, OPTS))
+        for lang in "AB":
+            pooled = [r for r in rows if r["lang"] == lang]
+            sd = word_sd([r for r in pooled if r["class"] == "main"])
+            values = [contrast([len(w) for w in r["words"]]) for r in pooled if r["class"] == "final"]
+            raw = sum(values) / len(values)
+            section_rows.append(f"{reading}\t{lang}\t{len(values)}\t{raw:.6f}\t{sd:.6f}\t{raw / sd:.6f}")
         for lang, counts in inventory(rows).items():
             extra = []
             for cls in ("final", "main"):
@@ -232,18 +343,25 @@ def main():
             for (lang, hand, group), lines in cells_of(rows, meta, sections).items():
                 if sections and sum(r["class"] == "final" for r in lines) < 20:
                     continue
-                c = score_cell(lines, SECTION_SHIFT[lang])
+                hand_sd = sections and OPTS.convention == "code" and OPTS.revert != "secsd"
+                sd = hand_cells[lang, hand]["sd"] if hand_sd else None
+                c = score_cell(lines, SECTION_SHIFT[lang], sd)
                 if c is None:
                     continue
+                digits = 6 if OPTS.convention == "first" else 9
                 cell_rows.append("\t".join(
                     [reading, lang, hand, group, str(c["pages"]), str(c["lines"])]
-                    + [f"{c[k]:.6f}" for k in ("sd", "null_sd", "mean", "low", "se_low", "high", "se_high")]
+                    + [f"{c[k]:.{digits}f}" for k in ("sd", "null_sd", "mean", "low", "se_low", "high", "se_high")]
                     + [str(c["hits"]), str(c["unplanted"]), f"{c['min_low']:.6f}", f"{c['max_low']:.6f}"]))
                 if not sections:
                     hand_cells[lang, hand] = c
                     z_all += c["z"]
                     mean, var, se, _ = moments(c["z"])
-                    z_cells.append(f"{reading}\t{lang}\t{hand}\t{mean:.6f}\t{var:.6f}\t{mean / se:.5f}")
+                    if OPTS.convention == "code":
+                        row = f"{mean:.9f}\t{var:.9f}\t{mean * math.sqrt(len(c['z'])):.9f}"
+                    else:
+                        row = f"{mean:.6f}\t{var:.6f}\t{mean / se:.5f}"
+                    z_cells.append(f"{reading}\t{lang}\t{hand}\t{row}")
         testable = [hand_cells[k] for k in DECIDING if k in hand_cells and hand_cells[k]["hits"] >= 16]
         above = sum(c["low"] > 0 for c in testable)
         call = ("untestable" if len(testable) < 2 else "shared" if above == len(testable)
@@ -253,6 +371,7 @@ def main():
     if OPTS.inventory:
         return
     mean, var, se_mean, se_var = moments(z_all)
+    (OPTS.out / "pooled.tsv").write_text("\n".join(section_rows) + "\n")
     (OPTS.out / "cells.tsv").write_text("\n".join(cell_rows) + "\n")
     (OPTS.out / "calibration_cells.tsv").write_text("\n".join(z_cells) + "\n")
     (OPTS.out / "calibration.tsv").write_text(
