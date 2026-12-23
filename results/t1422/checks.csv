@@ -1,0 +1,60 @@
+name,T064,recount_logged_loader,recount_committed_loader,tolerance,deciding,pass
+report A mean (glyphs),4.11,4.11,4.15,exact to printed digit,yes,yes
+report A cv (glyphs),0.39,0.39,0.39,exact to printed digit,yes,yes
+report A skewness (glyphs),+0.26,+0.26,+0.27,exact to printed digit,yes,yes
+report B mean (glyphs),4.60,4.60,4.62,exact to printed digit,yes,yes
+report B cv (glyphs),0.36,0.36,0.35,exact to printed digit,yes,yes
+report B skewness (glyphs),+0.11,+0.11,+0.11,exact to printed digit,yes,yes
+F059 CV low end (B),0.36,0.36,0.35,exact to printed digit,yes,yes
+F059 CV high end (A),0.39,0.39,0.39,exact to printed digit,yes,yes
+F059 skew A,+0.26,+0.26,+0.27,exact to printed digit,yes,yes
+F059 skew B,+0.11,+0.11,+0.11,exact to printed digit,yes,yes
+A mean in letters against printed,4.11,4.75,4.79,exact to printed digit,no,no
+A cv in letters against printed,0.39,0.38,0.37,exact to printed digit,no,no
+A skewness in letters against printed,+0.26,+0.11,+0.12,exact to printed digit,no,no
+B mean in letters against printed,4.60,5.07,5.09,exact to printed digit,no,no
+B cv in letters against printed,0.36,0.35,0.35,exact to printed digit,no,no
+B skewness in letters against printed,+0.11,-0.01,-0.01,exact to printed digit,no,no
+cv A outside language range,False,False,False,same truth value,yes,yes
+cv A within 25% of Timm,True,True,True,same truth value,yes,yes
+cv B outside language range,False,False,False,same truth value,yes,yes
+cv B within 25% of Timm,True,True,True,same truth value,yes,yes
+skewness A outside language range,True,True,True,same truth value,yes,yes
+skewness A within 25% of Timm,True,True,True,same truth value,yes,yes
+skewness B outside language range,True,True,True,same truth value,yes,yes
+skewness B within 25% of Timm,False,False,False,same truth value,yes,yes
+call: word-length shape separates,refuted,refuted,,same call,yes,yes
+F059 language CV range low,0.31,0.31,,against report table only,no,yes
+F059 language CV range high,0.60,0.60,,against report table only,no,yes
+F059 Hebrew skew,+0.33,+0.33,,against report table only,no,yes
+F059 Vietnamese skew,+0.37,+0.37,,against report table only,no,yes
+F059 Latin skew,+0.66,+0.66,,against report table only,no,yes
+F059 German skew,+1.61,+1.61,,against report table only,no,yes
+F059 Timm skew,+0.32,+0.32,,against report table only,no,yes
+report Timm generator mean,4.23,taken as printed,,out of scope,no,not checked
+report Timm generator cv,0.33,taken as printed,,out of scope,no,not checked
+report Timm generator skewness,+0.32,taken as printed,,out of scope,no,not checked
+report Latin mean,5.35,taken as printed,,out of scope,no,not checked
+report Latin cv,0.49,taken as printed,,out of scope,no,not checked
+report Latin skewness,+0.66,taken as printed,,out of scope,no,not checked
+report Italian mean,4.38,taken as printed,,out of scope,no,not checked
+report Italian cv,0.56,taken as printed,,out of scope,no,not checked
+report Italian skewness,+0.75,taken as printed,,out of scope,no,not checked
+report German mean,4.48,taken as printed,,out of scope,no,not checked
+report German cv,0.45,taken as printed,,out of scope,no,not checked
+report German skewness,+1.61,taken as printed,,out of scope,no,not checked
+report Finnish mean,5.91,taken as printed,,out of scope,no,not checked
+report Finnish cv,0.47,taken as printed,,out of scope,no,not checked
+report Finnish skewness,+0.83,taken as printed,,out of scope,no,not checked
+report Vietnamese mean,3.10,taken as printed,,out of scope,no,not checked
+report Vietnamese cv,0.31,taken as printed,,out of scope,no,not checked
+report Vietnamese skewness,+0.37,taken as printed,,out of scope,no,not checked
+report Hungarian mean,4.96,taken as printed,,out of scope,no,not checked
+report Hungarian cv,0.60,taken as printed,,out of scope,no,not checked
+report Hungarian skewness,+0.72,taken as printed,,out of scope,no,not checked
+report Turkish mean,6.13,taken as printed,,out of scope,no,not checked
+report Turkish cv,0.43,taken as printed,,out of scope,no,not checked
+report Turkish skewness,+0.68,taken as printed,,out of scope,no,not checked
+report Hebrew mean,3.79,taken as printed,,out of scope,no,not checked
+report Hebrew cv,0.32,taken as printed,,out of scope,no,not checked
+report Hebrew skewness,+0.33,taken as printed,,out of scope,no,not checked

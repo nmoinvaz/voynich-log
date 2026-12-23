@@ -3,7 +3,9 @@ import re
 import sys
 from pathlib import Path
 
-UNITS = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
+sys.path.insert(0, str(Path(__file__).parent))
+from t1422_common import UNITS, stats  # noqa: E402
+
 HEADER = re.compile(r"^<([^.,>]+)>\s*(<!.*)?$")
 LOCUS = re.compile(r"^<([^.>]+)\.[^,>]+,([^>]+)>\s*(.*)$")
 
@@ -28,14 +30,6 @@ def tokens(path):
         text = text.replace("{", "").replace("}", "")
         out[lang[locus[1]]] += [w for w in re.split(r"[.,\s]+", text) if re.fullmatch("[a-z]+", w)]
     return out
-
-
-def stats(lengths):
-    n = len(lengths)
-    mean = sum(lengths) / n
-    m2 = sum((x - mean) ** 2 for x in lengths) / n
-    m3 = sum((x - mean) ** 3 for x in lengths) / n
-    return n, mean, m2 ** 0.5 / mean, m3 / m2 ** 1.5
 
 
 def main():
