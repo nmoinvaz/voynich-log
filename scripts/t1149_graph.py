@@ -27,8 +27,8 @@ h = row * len(bars)
 svg = dg.Svg(W)
 dg.caption(svg, 16, 22, "T470 replay: letters read on the positive control",
            "Every solve of the replay lands on T470's value; long signs stay far under the 60% bar")
-xm, _ = dg.axes(svg, x, y, w, h, (0, 100), (0, len(bars)), "letters read (%)", "",
-                xfmt=lambda v: f"{v:g}%", yfmt=lambda v: "")
+xm, _ = dg.axes(svg, x, y, w, h, (0, 100), (0, len(bars)), "letters read (%)", "solve",
+                xfmt=lambda v: f"{v:g}%", yfmt=lambda v: " " * 26)
 limit = xm(60)
 svg.line(limit, y, limit, y + h, dg.INK_SOFT, 1.5)
 svg.text(limit, y - 6, "60% bar", size=10, anchor="middle")
@@ -42,11 +42,11 @@ for i, (label, a, b) in enumerate(bars):
     tx = xm(b) + 10
     if tx < limit + 4 and tx + 36 > limit:
         tx = limit + 5
-    if b < 99:
+    if b < 99 and i != 1:
         svg.text(tx, gy + 16, f"{b:.1f}%", size=10, tabular=True)
     print(f"{label:32} {a:6.1f}% {b:6.1f}%")
 dg.callout(svg, xm(bars[-1][2]), y + (len(bars) - 1) * row + 12, "Italian letters only: 100%", dx=-40, dy=-30)
-dg.callout(svg, xm(bars[1][2]), y + row + 12, "best long-sign solve: 17.3%", dx=190, dy=20)
+dg.callout(svg, xm(bars[1][2]), y + row + 12, "best long-sign solve: 17.3%", dx=230, dy=50)
 dg.better_hint(svg, x, y, w, h, "axis")
 dg.legend(svg, x + w, y - 24, [("replay (bar)", dg.SERIES[0]), ("T470 (diamond)", dg.SERIES[1])])
 height = dg.footnote(svg, ["scripts/t470_long_signs.py on origin/main d7c8d698, solver at 73d38a1c"], dg.host_specs(), [],

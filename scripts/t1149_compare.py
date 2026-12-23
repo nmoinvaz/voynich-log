@@ -144,9 +144,10 @@ md = ["# T1149: does T470 reproduce on a replay of its own scripts?", "",
       "- Full replay, no subset. No T470 script patched or copied.",
       "- Solver built in this worktree, last solver commit 73d38a1c (same `solver/` tree as 0edb968c, T989). `VOYNICH_APPROX` unset.",
       "- Excluded from comparison: wall and CPU seconds.",
-      "- `solved_check` is a field the current script adds; T470's gate files do not hold it.",
+      "- T470's two long-sign gate files predate the `solved_check` field. The two letters-only files hold it, and it is equal.",
+      "- F563's -3.2 is a round figure. The four long-sign solves score -3.18 to -3.28 in both T470 and the replay.",
       "- `plan.md` says four control file pairs. There are three pairs, six files; all six are compared.",
-      "- The old logs lack the verdict line that the current script prints.", ""]
+      "- T470's `gate_16m32.log` lacks the verdict lines that the current script prints. The other three logs are identical.", ""]
 if bad:
     md += ["## Differences", ""] + [f"- {b}" for b in bad] + [""]
 md += ["![Letters read, T470 and replay](t1149.svg)", "", "## F563 numbers", ""] + ftab
