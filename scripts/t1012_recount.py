@@ -7,12 +7,16 @@ import os
 import re
 import sys
 
+# Plan defaults, with the reviewed reader's convention on the last three tag, brace and space steps.
 DEFAULTS = {
     "page": "numeric",      # numeric | all
     "alt": "first",         # first | last
     "angle": "break",       # break | join   (<-> and <~>)
     "comma": "break",       # break | join
-    "brace": "keep",        # keep | raw
+    "brace": "pairs",       # pairs | every | raw
+    "othertag": "drop",     # drop | keep
+    "space": "drop",        # drop | ends
+    "tokcount": "before",   # before | after   (deleting ? marks)
     "apos": "keep",         # keep | strip
     "high": "keep",         # keep | decode
 }
@@ -21,7 +25,7 @@ SHA = {
     "VT0e-n.txt": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
 }
 LOCUS = re.compile(r"<([^.<>,]+)\.(\d+),([^<>]+)>(.*)")
-NUMERIC = re.compile(r"f\d+[rv]\d*")
+NUMERIC = re.compile(r"f\d+[rv]\d?")
 PLAIN = re.compile(r"[a-zA-Z]+")
 
 
@@ -39,15 +43,20 @@ def tokens(text, opt):
     text = re.sub(r"<![^>]*>", "", text)
     text = re.sub(r"<->|<~>", "." if opt["angle"] == "break" else "", text)
     text = re.sub(r"<%>|<\$>|<@[^>]*>", "", text)
-    pick = 1 if opt["alt"] == "first" else -1
+    if opt["othertag"] == "drop":
+        text = re.sub(r"<[^>]*>", "", text)
 
     def choose(m):
         parts = m.group(1).split(":")
-        return parts[0] if pick == 1 else parts[-1]
+        return parts[0] if opt["alt"] == "first" else parts[-1]
 
     text = re.sub(r"\[([^\]]*)\]", choose, text)
-    if opt["brace"] == "keep":
+    if opt["brace"] == "pairs":
+        text = re.sub(r"\{([^}]*)\}", r"\1", text)
+    elif opt["brace"] == "every":
         text = text.replace("{", "").replace("}", "")
+    if opt["space"] == "drop":
+        text = re.sub(r"\s+", "", text)
     if opt["apos"] == "strip":
         text = text.replace("'", "")
     if opt["high"] == "decode":
@@ -86,7 +95,7 @@ def cuts(toks):
     return out
 
 
-def census(it, vt):
+def census(it, vt, opt=DEFAULTS):
     shared = sorted(set(it) & set(vt))
     c = dict(shared=len(shared), unmatched=len(set(it) ^ set(vt)), empty=0, plain=0,
              letter_diff=0, moved_cuts=0, plain_unequal=0, one_equal=0, one_unequal=0,
@@ -96,7 +105,10 @@ def census(it, vt):
     for key in shared:
         (i_line, i_toks), (v_line, v_toks) = it[key], vt[key]
         a, b = "".join(i_toks), "".join(v_toks)
-        same_count = len(i_toks) == len(v_toks)
+        if opt["tokcount"] == "after":
+            same_count = len([t for t in i_toks if t.strip("?")]) == len(v_toks)
+        else:
+            same_count = len(i_toks) == len(v_toks)
         c["unequal_all"] += not same_count
         if not a or not b:
             c["empty"] += 1
@@ -113,12 +125,12 @@ def census(it, vt):
         elif "?" in a and re.fullmatch(r"[a-zA-Z?]+", a) and PLAIN.fullmatch(b):
             low, target = a.lower(), b.lower()
             one = re.fullmatch(low.replace("?", "[a-z]"), target)
-            opt = re.fullmatch(low.replace("?", "[a-z]?"), target)
+            loose = re.fullmatch(low.replace("?", "[a-z]?"), target)
             suffix = "equal" if same_count else "unequal"
             if one:
                 c["one_" + suffix] += 1
                 kind = "one_letter"
-            elif opt and low.replace("?", "") == target:
+            elif loose and low.replace("?", "") == target:
                 c["del_" + suffix] += 1
                 kind = "deletion_only"
                 marks = low.count("?")
