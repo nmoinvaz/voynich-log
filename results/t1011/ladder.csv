@@ -1,0 +1,65 @@
+variant,cell,pages,paragraphs,words,vs T910 margins
+base,ZL3b:A,82,202,8828,differs
+base,IT2a:A,83,208,8755,match
+base,ZL3b:B,73,471,22227,differs
+base,IT2a:B,74,472,22033,differs
+1 marker only,ZL3b:A,17,45,2558,differs
+1 marker only,IT2a:A,17,45,2534,differs
+1 marker only,ZL3b:B,13,39,3848,differs
+1 marker only,IT2a:B,12,37,3780,differs
+2 end at <$>,ZL3b:A,82,202,8828,differs
+2 end at <$>,IT2a:A,83,208,8755,match
+2 end at <$>,ZL3b:B,73,471,22227,differs
+2 end at <$>,IT2a:B,74,472,22033,differs
+3 keep short paragraphs,ZL3b:A,82,202,8828,differs
+3 keep short paragraphs,IT2a:A,83,221,8796,differs
+3 keep short paragraphs,ZL3b:B,73,478,22269,differs
+3 keep short paragraphs,IT2a:B,74,489,22125,differs
+4 <-> joins,ZL3b:A,82,202,8427,differs
+4 <-> joins,IT2a:A,83,208,8325,differs
+4 <-> joins,ZL3b:B,73,471,22032,differs
+4 <-> joins,IT2a:B,74,472,21843,differs
+5 comma joins,ZL3b:A,82,202,8157,differs
+5 comma joins,IT2a:A,83,208,8755,match
+5 comma joins,ZL3b:B,73,470,20637,differs
+5 comma joins,IT2a:B,74,472,22033,differs
+6 apostrophes removed,ZL3b:A,82,202,8828,differs
+6 apostrophes removed,IT2a:A,83,208,8755,match
+6 apostrophes removed,ZL3b:B,73,471,22227,differs
+6 apostrophes removed,IT2a:B,74,472,22033,differs
+7 @NNN; words kept,ZL3b:A,82,202,8886,match
+7 @NNN; words kept,IT2a:A,83,208,8755,match
+7 @NNN; words kept,ZL3b:B,73,471,22269,differs
+7 @NNN; words kept,IT2a:B,74,472,22033,differs
+8 pages without $L inherit,ZL3b:A,83,204,8873,differs
+8 pages without $L inherit,IT2a:A,84,210,8799,differs
+8 pages without $L inherit,ZL3b:B,75,475,22328,differs
+8 pages without $L inherit,IT2a:B,77,478,22148,differs
+a start at <%> or @,ZL3b:A,82,202,8828,differs
+a start at <%> or @,IT2a:A,83,208,8755,match
+a start at <%> or @,ZL3b:B,73,467,22236,differs
+a start at <%> or @,IT2a:B,74,468,22042,differs
+b start at <%> only,ZL3b:A,82,202,8828,differs
+b start at <%> only,IT2a:A,83,208,8755,match
+b start at <%> only,ZL3b:B,73,466,22247,differs
+b start at <%> only,IT2a:B,74,467,22051,match
+b+7,ZL3b:A,82,202,8886,match
+b+7,IT2a:A,83,208,8755,match
+b+7,ZL3b:B,73,466,22289,differs
+b+7,IT2a:B,74,467,22051,match
+b+7+whitespace splits,ZL3b:A,82,202,8886,match
+b+7+whitespace splits,IT2a:A,83,208,8755,match
+b+7+whitespace splits,ZL3b:B,73,466,22289,differs
+b+7+whitespace splits,IT2a:B,74,467,22051,match
+b+7+apostrophes+literal codes+whitespace,ZL3b:A,82,202,8886,match
+b+7+apostrophes+literal codes+whitespace,IT2a:A,83,208,8755,match
+b+7+apostrophes+literal codes+whitespace,ZL3b:B,73,466,22289,differs
+b+7+apostrophes+literal codes+whitespace,IT2a:B,74,467,22051,match
+b+7+<~> is a gap,ZL3b:A,82,202,8886,match
+b+7+<~> is a gap,IT2a:A,83,208,8755,match
+b+7+<~> is a gap,ZL3b:B,73,466,22295,match
+b+7+<~> is a gap,IT2a:B,74,467,22051,match
+R2 (all of the above),ZL3b:A,82,202,8886,match
+R2 (all of the above),IT2a:A,83,208,8755,match
+R2 (all of the above),ZL3b:B,73,466,22295,match
+R2 (all of the above),IT2a:B,74,467,22051,match
