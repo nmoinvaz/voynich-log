@@ -1,0 +1,18 @@
+control,ok,detail
+B_pairs,1,"got [(('f1r', 1), ('f1r', 2)), (('f1r', 2), ('f1r', 3)), (('f1r', 4), ('f1r', 5))] want [(('f1r', 1), ('f1r', 2)), (('f1r', 2), ('f1r', 3)), (('f1r', 4), ('f1r', 5))]"
+B_end_blocks,1,got False want False
+B_start_blocks,1,got [] want []
+B_offsets_slots,1,got [4] want [4]
+B_first_cut_ref,1,got 4 want 4
+B_unreadable_slot_idx,1,"got [0, 2, 3, 4] want [0, 2, 3, 4]"
+B_usable_map,1,"got [(2, 3)] want [(2, 3)]"
+B_usable_zero_slot,1,got [] want []
+B_usable_collapse,1,"got [(1, 2)] want [(1, 2)]"
+B_tilde_splits_slot,1,got [3] want [3]
+B_drift_same_slot,1,got [3] want [3]
+B_edge_not_inside,1,got [] want []
+B_same,1,got 'Same' want 'Same'
+B_moved,1,got 'Moved' want 'Moved'
+B_lost,1,got 'Lost' want 'Lost'
+B_missing_line,1,got 'Missing' want 'Missing'
+B_no_marks_edition,1,got 'Missing' want 'Missing'
