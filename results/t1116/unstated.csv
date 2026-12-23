@@ -1,0 +1,8 @@
+step,adopted_from_t834,blind_default,zl_paragraphs,zl_ten_words,zl_held,it_paragraphs,it_ten_words,it_held,strata_counts_changed
+pages,only f<n>r/v headers are read,every page,280>285,261>263,236>238,280>280,262>262,236>236,1
+tags,"<...> deleted, so <-> joins its two words",tags separate words,280>280,261>261,236>236,280>280,262>262,236>236,0
+braces,{x} becomes x,braces left in place,280>280,261>261,236>236,280>280,262>262,236>236,0
+words,"split on . and , ; a chunk counts only if wholly a-z",every a-z run,280>280,261>262,236>236,280>280,262>262,236>236,0
+emptyline,a P line with no word opens no paragraph,it opens one,280>280,261>261,236>236,280>280,262>262,236>236,0
+tags+braces+words,T834's text rules,all three blind,280>280,261>264,236>238,280>280,262>262,236>236,1
+all parse steps,T834's reading,all five blind,280>285,261>266,236>240,280>280,262>262,236>236,2

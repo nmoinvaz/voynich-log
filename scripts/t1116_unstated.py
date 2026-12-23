@@ -1,4 +1,4 @@
-"""Effect of each unstated step, and of the calibration seed. Usage: t1116_unstated.py DL OUTDIR SCRATCH"""
+"""Effect of each unstated step, and of the calibration seed. Usage: t1116_unstated.py DL OUTDIR SCRATCH [counts]"""
 import csv
 import os
 import sys
@@ -12,8 +12,8 @@ GATES = ('plant-short', 'plant-long', 'scramble')
 PUBLISHED_C = '.31,.261,.283,.324'  # results/t834/logs/gates.log
 STEPS = [
     ('pages', 'only f<n>r/v headers are read', 'every page'),
-    ('tags', '<...> deleted, so <-> joins its two words', 'tags become a space'),
-    ('braces', '{x} becomes x', 'braces split words'),
+    ('tags', '<...> deleted, so <-> joins its two words', 'tags separate words'),
+    ('braces', '{x} becomes x', 'braces left in place'),
     ('words', "split on . and , ; a chunk counts only if wholly a-z", 'every a-z run'),
     ('emptyline', 'a P line with no word opens no paragraph', 'it opens one'),
     ('frac', 'rank fraction (rank-1)/(n-1)', '(rank-.5)/n'),
@@ -43,11 +43,16 @@ def write(path, head, rows):
 
 def main():
     dl, out, scratch = sys.argv[1:4]
+    counts_only = sys.argv[4:] == ['counts']
     base = C.my_counts(dl, adopted())
     table = []
-    for key, taken, blind in STEPS[:5]:
-        flip = C.my_counts(dl, adopted(**{key: R.OPT[key]}))
-        row = [key, taken, blind]
+    flips = [([key], key, taken, blind) for key, taken, blind in STEPS[:5]]
+    # these three only move counts in combination
+    flips.append((['tags', 'braces', 'words'], 'tags+braces+words', "T834's text rules", 'all three blind'))
+    flips.append(([k for k, _, _ in STEPS[:5]], 'all parse steps', "T834's reading", 'all five blind'))
+    for keys, name, taken, blind in flips:
+        flip = C.my_counts(dl, adopted(**{k: R.OPT[k] for k in keys}))
+        row = [name, taken, blind]
         for r in ('ZL3b', 'IT2a'):
             for what in ('paragraphs', 'ten_words', 'held'):
                 row.append(f'{base[r, what]}>{flip[r, what]}')
@@ -56,6 +61,8 @@ def main():
     write(os.path.join(out, 'unstated.csv'),
           ['step', 'adopted_from_t834', 'blind_default', 'zl_paragraphs', 'zl_ten_words', 'zl_held',
            'it_paragraphs', 'it_ten_words', 'it_held', 'strata_counts_changed'], table)
+    if counts_only:
+        return
 
     variants = [('adopted', adopted())]
     variants += [(f'blind {k}', adopted(**{k: R.OPT[k]})) for k, _, _ in STEPS[5:]]

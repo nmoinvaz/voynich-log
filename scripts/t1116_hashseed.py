@@ -31,7 +31,7 @@ def units_check(dl):
     opt.update(R.T834)
     for reading, name in R.READINGS:
         T, paras = load(dl, name)
-        theirs = [(u['s'], u['x'], round(u['y'] * u['x'])) for u in T.units(paras)]
+        theirs = [(u['s'].replace('None', '?'), u['x'], round(u['y'] * u['x'])) for u in T.units(paras)]
         mine = [(f'{p[2]}|{p[3]}', len(p[4]), sum(p[4]))
                 for p in R.paragraphs(os.path.join(dl, name), opt) if len(p[4]) >= 10]
         differ = sum(a != b for a, b in zip(theirs, mine)) + abs(len(theirs) - len(mine))

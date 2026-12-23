@@ -25,7 +25,7 @@ OPT = {
     'sddraws': '100000',
     'seed': '1116',
     'pages': 'all',         # or 'rv': only f<n>r/v headers (drops fRos)
-    'tags': 'space',        # or 'join': <...> deleted, its neighbors join
+    'tags': 'space',        # <...> separates words; or 'join': deleted, its neighbors join
     'braces': 'split',      # or 'keep': {x} becomes x
     'emptyline': 'opens',   # or 'skip': a P line with no word opens nothing
     'calkind': 'realized',  # or 'expected': rho of the expected planted y
@@ -48,7 +48,7 @@ def below_normal():
 
 def words_of(text, opt):
     text = re.sub(r'\[([^\]:]*):[^\]]*\]', r'\1', text)
-    text = re.sub(r'<[^>]*>', ' ' if opt['tags'] == 'space' else '', text)
+    text = re.sub(r'<[^>]*>', '.' if opt['tags'] == 'space' else '', text)
     if opt['braces'] == 'keep':
         text = re.sub(r'\{([^}]*)\}', r'\1', text)
     if opt['words'] == 'findall':
