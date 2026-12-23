@@ -26,9 +26,17 @@ T1607's p is (1 + shuffles at or beyond D) / (1 + shuffles). With 1,000 shuffles
 If no p reaches the first step, Holm rejects nothing. With 11 or more decidable classes the verdict
 would be `refuted` whatever the data showed. GC2a has 12 eligible classes.
 
-**Proposed change, not the issue's figure:** p comes from 10,000 shuffles, floor .0001. The seed and
-the stream are the same, so the first 1,000 shuffles are the issue's. The .01 level, Holm and every
-other bar stay. The 1,000-shuffle result is reported beside it as the reading "as written".
+## Amendment: 10,000 shuffles decide
+
+Approved by the coordinator and recorded 2026-12-23 09:33 PST, before any position was computed for
+these classes. It was first proposed in this plan at `bb65430b`.
+
+p comes from 10,000 shuffles, floor .0001, in place of the issue's 1,000. The seed and the stream are
+the same, so the first 1,000 shuffles are the issue's. The .01 level, Holm and every other bar stay.
+
+Reason: the table above. The issue's own figure makes its Holm bar unreachable for this class count.
+
+The 1,000-shuffle result is reported beside it as the reading "as written".
 
 ## Inputs
 
@@ -118,8 +126,8 @@ Python 3.14, standard library, `nice -n 10`.
 ```
 python3.14 -B -s scripts/t1619.py check
 python3.14 -B -s scripts/t1619.py pairs   <dl>
-python3.14 -B -s scripts/t1619.py control <dl>
-python3.14 -B -s scripts/t1619.py score   <dl>
+bash scripts/t1619_run.sh control <dl> <scratch>
+bash scripts/t1619_run.sh score <dl> <scratch>
 ```
 
 The control is committed before `score`. No value depends on set order: lists are sorted and copy seeds
