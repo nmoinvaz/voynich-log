@@ -46,7 +46,7 @@ Replayed values are read from `results/t1228/replay`.
 
 Neither is in F866 or changes a call. Neither is a rounding slip.
 
-1. `results/t773/plan.md:51` gives the two-above expected reuse rate in ZL3b B as "5.2% against 4.0%". `count.json` gives 5.30% for two above, 3.90% same line, 4.20% line above, 4.12% over all pairs. 5.21% and 4.06% are the IT2a B values.
+1. `results/t773/plan.md:49` gives the two-above expected reuse rate in ZL3b B as "5.2% against 4.0%". `count.json` gives 5.30% for two above, 3.90% same line, 4.20% line above, 4.12% over all pairs. 5.21% and 4.06% are the IT2a B values.
 2. `results/t773/README.md:5` says "Two above exists only at D >= 7", and `plan.md:37` says the same. ZL3b B has 34 two-above pairs at D 5-6 (`plan.md:32`, `count.json`), and IT2a B has 1 at D 3-4 and 32 at D 5-6. These bins are under the 100-pair floor, so "d1 rests on three D bins" is right.
 
 ## Commands
