@@ -1,0 +1,11 @@
+step,convention taken (base60.py),effect
+Voynich file and loader,"ZL3b-n.txt; {...} and <...> deleted; first alternate reading; words of a-z only","decides the Voynich row; brace letters kept gives 37,858 words, 8,376 types, top 10 12.1%, H2 1.87, same word twice .79%"
+Latin file,"voynich_phase28/data/source_texts/latin.txt of the research archive, first N words of a-z","not in the data folder and not named in the report; decides the Latin row"
+H2,"entropy of adjacent glyph pairs inside words minus H1 of all glyphs; 0 when there are no pairs","decides every H2; the low end 0 of the table range is the no-pairs default"
+Mean motion rates,"sun 0;59,8,19,37 and moon 13;10,35,1,15 degrees a day","decides 12 table rows"
+Mean motion row,"day mod 60, day//60 mod 60, degrees//60, degrees mod 60, four fraction digits truncated","decides types and shares of 12 table rows"
+Sine table,"0;1 to 90;0 by one minute; 60 sin rounded to 1/60^3, two fraction digits kept; integer part mod 60","decides 6 table rows; degrees 60 to 90 are single signs, so 91 signs"
+Styles,"one sign per digit; tens letter and units letter with one zero sign; tens wedges and unit wedges with one zero sign","decides glyph counts, H1 and H2"
+Whole number as word,"the first two digits of a row make one word, the rest another","decides types and seen-once shares of 9 table rows"
+Sample,"first N words (N = Voynich words); the sine table is one pass and stops at 27,000 or 10,800","sine rows are smaller samples than the report heading says"
+Call,"Voynich and Latin each tested against the lowest and highest table value","Latin is one value, so 'outside the Latin control' is read as Latin lying outside the table range"
