@@ -1,0 +1,893 @@
+++ dirname scripts/t1184_run.sh
++ cd scripts/..
++ out=results/t1184/replay
++ work=/private/tmp/claude-501/t1184
++ jobs='t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs'
++ export TMPDIR=/private/tmp/claude-501/t1184/tmp
++ TMPDIR=/private/tmp/claude-501/t1184/tmp
++ mkdir -p /private/tmp/claude-501/t1184/tmp
++ for r in unpatched rare
++ run unpatched results/t1184/replay/unpatched t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs
++ r=unpatched
++ o=results/t1184/replay/unpatched
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t086
++ echo 'exit 0 : t785_run.sh unpatched t086'
+exit 0 : t785_run.sh unpatched t086
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t123
++ echo 'exit 0 : t785_run.sh unpatched t123'
+exit 0 : t785_run.sh unpatched t123
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t127
++ echo 'exit 0 : t785_run.sh unpatched t127'
+exit 0 : t785_run.sh unpatched t127
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t156
++ echo 'exit 0 : t785_run.sh unpatched t156'
+exit 0 : t785_run.sh unpatched t156
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t201
++ echo 'exit 0 : t785_run.sh unpatched t201'
+exit 0 : t785_run.sh unpatched t201
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t294
++ echo 'exit 0 : t785_run.sh unpatched t294'
+exit 0 : t785_run.sh unpatched t294
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t363
++ echo 'exit 0 : t785_run.sh unpatched t363'
+exit 0 : t785_run.sh unpatched t363
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t365
++ echo 'exit 0 : t785_run.sh unpatched t365'
+exit 0 : t785_run.sh unpatched t365
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t373
++ echo 'exit 0 : t785_run.sh unpatched t373'
+exit 0 : t785_run.sh unpatched t373
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t413f
++ echo 'exit 0 : t785_run.sh unpatched t413f'
+exit 0 : t785_run.sh unpatched t413f
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_ab_ends
++ echo 'exit 0 : t785_run.sh unpatched t386_ab_ends'
+exit 0 : t785_run.sh unpatched t386_ab_ends
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_abab
++ echo 'exit 0 : t785_run.sh unpatched t386_abab'
+exit 0 : t785_run.sh unpatched t386_abab
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_two_keys
++ echo 'exit 0 : t785_run.sh unpatched t386_two_keys'
+exit 0 : t785_run.sh unpatched t386_two_keys
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_galen_slot
++ echo 'exit 0 : t785_run.sh unpatched t386_galen_slot'
+exit 0 : t785_run.sh unpatched t386_galen_slot
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_planet_cycle
++ echo 'exit 0 : t785_run.sh unpatched t386_planet_cycle'
+exit 0 : t785_run.sh unpatched t386_planet_cycle
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_copy_runs
++ echo 'exit 0 : t785_run.sh unpatched t386_copy_runs'
+exit 0 : t785_run.sh unpatched t386_copy_runs
++ for r in unpatched rare
++ run rare results/t1184/replay/rare t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs
++ r=rare
++ o=results/t1184/replay/rare
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t086
++ echo 'exit 0 : t785_run.sh rare t086'
+exit 0 : t785_run.sh rare t086
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t123
++ echo 'exit 0 : t785_run.sh rare t123'
+exit 0 : t785_run.sh rare t123
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t127
++ echo 'exit 0 : t785_run.sh rare t127'
+exit 0 : t785_run.sh rare t127
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t156
++ echo 'exit 0 : t785_run.sh rare t156'
+exit 0 : t785_run.sh rare t156
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t201
++ echo 'exit 0 : t785_run.sh rare t201'
+exit 0 : t785_run.sh rare t201
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t294
++ echo 'exit 0 : t785_run.sh rare t294'
+exit 0 : t785_run.sh rare t294
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t363
++ echo 'exit 0 : t785_run.sh rare t363'
+exit 0 : t785_run.sh rare t363
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t365
++ echo 'exit 0 : t785_run.sh rare t365'
+exit 0 : t785_run.sh rare t365
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t373
++ echo 'exit 0 : t785_run.sh rare t373'
+exit 0 : t785_run.sh rare t373
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t413f
++ echo 'exit 0 : t785_run.sh rare t413f'
+exit 0 : t785_run.sh rare t413f
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_ab_ends
++ echo 'exit 0 : t785_run.sh rare t386_ab_ends'
+exit 0 : t785_run.sh rare t386_ab_ends
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_abab
++ echo 'exit 0 : t785_run.sh rare t386_abab'
+exit 0 : t785_run.sh rare t386_abab
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_two_keys
++ echo 'exit 0 : t785_run.sh rare t386_two_keys'
+exit 0 : t785_run.sh rare t386_two_keys
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_galen_slot
++ echo 'exit 0 : t785_run.sh rare t386_galen_slot'
+exit 0 : t785_run.sh rare t386_galen_slot
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_planet_cycle
++ echo 'exit 0 : t785_run.sh rare t386_planet_cycle'
+exit 0 : t785_run.sh rare t386_planet_cycle
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_copy_runs
++ echo 'exit 0 : t785_run.sh rare t386_copy_runs'
+exit 0 : t785_run.sh rare t386_copy_runs
++ for r in unpatched-discard rare-discard
++ run unpatched-discard results/t1184/replay/unpatched-discard t123 t127
++ r=unpatched-discard
++ o=results/t1184/replay/unpatched-discard
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched-discard results/t1184/replay/unpatched-discard t123
++ echo 'exit 0 : t785_run.sh unpatched-discard t123'
+exit 0 : t785_run.sh unpatched-discard t123
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched-discard results/t1184/replay/unpatched-discard t127
++ echo 'exit 0 : t785_run.sh unpatched-discard t127'
+exit 0 : t785_run.sh unpatched-discard t127
++ for r in unpatched-discard rare-discard
++ run rare-discard results/t1184/replay/rare-discard t123 t127
++ r=rare-discard
++ o=results/t1184/replay/rare-discard
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh rare-discard results/t1184/replay/rare-discard t123
++ echo 'exit 0 : t785_run.sh rare-discard t123'
+exit 0 : t785_run.sh rare-discard t123
++ for j in '"$@"'
++ scripts/t785_run.sh rare-discard results/t1184/replay/rare-discard t127
++ echo 'exit 0 : t785_run.sh rare-discard t127'
+exit 0 : t785_run.sh rare-discard t127
++ mkdir -p results/t1184/replay/posthoc
++ for r in unpatched rare
++ direct unpatched t785_heads results/t1184/replay/heads_unpatched.json
++ nice -n 10 uv run -q --python python3.14 --with numpy python -I -B scripts/t785_rerun.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t1184/tmp/t785_dl unpatched t785_heads results/t1184/replay/heads_unpatched.json
+[t785_rerun unpatched t785_heads 0.3s]
++ echo 'exit 0 : heads unpatched'
+exit 0 : heads unpatched
++ s=unpatched
++ '[' unpatched = rare ']'
++ direct unpatched t785_planet_posthoc ZL3b-n.txt results/t1184/replay/posthoc/planet_ZL_unpatched.md
++ echo 'exit 0 : posthoc unpatched'
+exit 0 : posthoc unpatched
++ for r in unpatched rare
++ direct rare t785_heads results/t1184/replay/heads_rare.json
++ nice -n 10 uv run -q --python python3.14 --with numpy python -I -B scripts/t785_rerun.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible /private/tmp/claude-501/t1184/tmp/t785_dl rare t785_heads results/t1184/replay/heads_rare.json
+[t785_rerun rare t785_heads 0.3s]
++ echo 'exit 0 : heads rare'
+exit 0 : heads rare
++ s=unpatched
++ '[' rare = rare ']'
++ s=rare
++ direct rare t785_planet_posthoc ZL3b-n.txt results/t1184/replay/posthoc/planet_ZL_rare.md
++ echo 'exit 0 : posthoc rare'
+exit 0 : posthoc rare
++ export TMPDIR=/private/tmp/claude-501/t1184/tmp_novn
++ TMPDIR=/private/tmp/claude-501/t1184/tmp_novn
++ mkdir -p /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Achuar-NT.xml
++ n=Achuar-NT.xml
++ '[' Achuar-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Achuar-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Achuar-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Achuar-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Afrikaans.xml
++ n=Afrikaans.xml
++ '[' Afrikaans.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Afrikaans.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Afrikaans.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Afrikaans.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Aguaruna-NT.xml
++ n=Aguaruna-NT.xml
++ '[' Aguaruna-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Aguaruna-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Aguaruna-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Aguaruna-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Akawaio-NT.xml
++ n=Akawaio-NT.xml
++ '[' Akawaio-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Akawaio-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Akawaio-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Akawaio-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Albanian.xml
++ n=Albanian.xml
++ '[' Albanian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Albanian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Albanian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Albanian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Amharic.xml
++ n=Amharic.xml
++ '[' Amharic.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Amharic.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Amharic.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Amharic.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Amuzgo-NT.xml
++ n=Amuzgo-NT.xml
++ '[' Amuzgo-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Amuzgo-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Amuzgo-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Amuzgo-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Arabic.xml
++ n=Arabic.xml
++ '[' Arabic.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Arabic.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Arabic.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Arabic.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Armenian-PART.xml
++ n=Armenian-PART.xml
++ '[' Armenian-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Armenian-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Armenian-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Armenian-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Ashaninka-NT.xml
++ n=Ashaninka-NT.xml
++ '[' Ashaninka-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ashaninka-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Ashaninka-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ashaninka-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Aukan-NT.xml
++ n=Aukan-NT.xml
++ '[' Aukan-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Aukan-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Aukan-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Aukan-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Barasana-NT.xml
++ n=Barasana-NT.xml
++ '[' Barasana-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Barasana-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Barasana-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Barasana-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Basque-NT.xml
++ n=Basque-NT.xml
++ '[' Basque-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Basque-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Basque-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Basque-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Bulgarian.xml
++ n=Bulgarian.xml
++ '[' Bulgarian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Bulgarian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Bulgarian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Bulgarian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Burmese.xml
++ n=Burmese.xml
++ '[' Burmese.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Burmese.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Burmese.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Burmese.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Cabecar-NT.xml
++ n=Cabecar-NT.xml
++ '[' Cabecar-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cabecar-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Cabecar-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cabecar-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Cakchiquel-NT.xml
++ n=Cakchiquel-NT.xml
++ '[' Cakchiquel-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cakchiquel-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Cakchiquel-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cakchiquel-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Camsa-NT.xml
++ n=Camsa-NT.xml
++ '[' Camsa-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Camsa-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Camsa-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Camsa-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Cebuano.xml
++ n=Cebuano.xml
++ '[' Cebuano.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cebuano.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Cebuano.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cebuano.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Chamorro-PART.xml
++ n=Chamorro-PART.xml
++ '[' Chamorro-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chamorro-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Chamorro-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chamorro-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Cherokee-NT.xml
++ n=Cherokee-NT.xml
++ '[' Cherokee-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cherokee-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Cherokee-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Cherokee-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Chinantec-NT.xml
++ n=Chinantec-NT.xml
++ '[' Chinantec-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinantec-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Chinantec-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinantec-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Chinese-tok.xml
++ n=Chinese-tok.xml
++ '[' Chinese-tok.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinese-tok.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Chinese-tok.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinese-tok.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Chinese.xml
++ n=Chinese.xml
++ '[' Chinese.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinese.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Chinese.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Chinese.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/COMMIT.txt
++ n=COMMIT.txt
++ '[' COMMIT.txt = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/COMMIT.txt ']'
++ ln -s ~/Source/voynich-log/dl/bible/COMMIT.txt /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/COMMIT.txt
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Coptic-NT.xml
++ n=Coptic-NT.xml
++ '[' Coptic-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Coptic-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Coptic-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Coptic-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Creole.xml
++ n=Creole.xml
++ '[' Creole.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Creole.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Creole.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Creole.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Croatian.xml
++ n=Croatian.xml
++ '[' Croatian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Croatian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Croatian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Croatian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Czech.xml
++ n=Czech.xml
++ '[' Czech.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Czech.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Czech.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Czech.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Danish.xml
++ n=Danish.xml
++ '[' Danish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Danish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Danish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Danish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Dinka-NT.xml
++ n=Dinka-NT.xml
++ '[' Dinka-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Dinka-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Dinka-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Dinka-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Dutch.xml
++ n=Dutch.xml
++ '[' Dutch.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Dutch.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Dutch.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Dutch.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/English-WEB.xml
++ n=English-WEB.xml
++ '[' English-WEB.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/English-WEB.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/English-WEB.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/English-WEB.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/English.xml
++ n=English.xml
++ '[' English.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/English.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/English.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/English.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Esperanto.xml
++ n=Esperanto.xml
++ '[' Esperanto.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Esperanto.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Esperanto.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Esperanto.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Estonian-PART.xml
++ n=Estonian-PART.xml
++ '[' Estonian-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Estonian-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Estonian-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Estonian-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Ewe-NT.xml
++ n=Ewe-NT.xml
++ '[' Ewe-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ewe-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Ewe-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ewe-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Farsi.xml
++ n=Farsi.xml
++ '[' Farsi.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Farsi.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Farsi.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Farsi.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Finnish.xml
++ n=Finnish.xml
++ '[' Finnish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Finnish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Finnish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Finnish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/French.xml
++ n=French.xml
++ '[' French.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/French.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/French.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/French.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Gaelic-PART.xml
++ n=Gaelic-PART.xml
++ '[' Gaelic-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Gaelic-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Gaelic-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Gaelic-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Galela-NT.xml
++ n=Galela-NT.xml
++ '[' Galela-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Galela-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Galela-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Galela-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/German.xml
++ n=German.xml
++ '[' German.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/German.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/German.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/German.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Greek.xml
++ n=Greek.xml
++ '[' Greek.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Greek.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Greek.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Greek.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Gujarati-NT.xml
++ n=Gujarati-NT.xml
++ '[' Gujarati-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Gujarati-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Gujarati-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Gujarati-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Hebrew.xml
++ n=Hebrew.xml
++ '[' Hebrew.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hebrew.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Hebrew.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hebrew.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Hindi.xml
++ n=Hindi.xml
++ '[' Hindi.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hindi.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Hindi.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hindi.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Hungarian.xml
++ n=Hungarian.xml
++ '[' Hungarian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hungarian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Hungarian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Hungarian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Icelandic.xml
++ n=Icelandic.xml
++ '[' Icelandic.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Icelandic.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Icelandic.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Icelandic.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Indonesian.xml
++ n=Indonesian.xml
++ '[' Indonesian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Indonesian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Indonesian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Indonesian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Italian.xml
++ n=Italian.xml
++ '[' Italian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Italian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Italian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Italian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Jakalteko-NT.xml
++ n=Jakalteko-NT.xml
++ '[' Jakalteko-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Jakalteko-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Jakalteko-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Jakalteko-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Japanese-tok.xml
++ n=Japanese-tok.xml
++ '[' Japanese-tok.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Japanese-tok.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Japanese-tok.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Japanese-tok.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Japanese.xml
++ n=Japanese.xml
++ '[' Japanese.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Japanese.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Japanese.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Japanese.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename '~/Source/voynich-log/dl/bible/K'\''iche'\''-NT-SIL.xml'
++ n='K'\''iche'\''-NT-SIL.xml'
++ '[' 'K'\''iche'\''-NT-SIL.xml' = Vietnamese.xml ']'
++ '[' -e '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/K'\''iche'\''-NT-SIL.xml' ']'
++ ln -s '~/Source/voynich-log/dl/bible/K'\''iche'\''-NT-SIL.xml' '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/K'\''iche'\''-NT-SIL.xml'
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename '~/Source/voynich-log/dl/bible/K'\''iche'\''-NT.xml'
++ n='K'\''iche'\''-NT.xml'
++ '[' 'K'\''iche'\''-NT.xml' = Vietnamese.xml ']'
++ '[' -e '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/K'\''iche'\''-NT.xml' ']'
++ ln -s '~/Source/voynich-log/dl/bible/K'\''iche'\''-NT.xml' '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/K'\''iche'\''-NT.xml'
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Kabyle-NT.xml
++ n=Kabyle-NT.xml
++ '[' Kabyle-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Kabyle-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Kabyle-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Kabyle-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Kannada.xml
++ n=Kannada.xml
++ '[' Kannada.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Kannada.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Kannada.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Kannada.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Korean.xml
++ n=Korean.xml
++ '[' Korean.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Korean.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Korean.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Korean.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Latin.xml
++ n=Latin.xml
++ '[' Latin.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Latin.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Latin.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Latin.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Latvian-NT.xml
++ n=Latvian-NT.xml
++ '[' Latvian-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Latvian-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Latvian-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Latvian-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Lithuanian.xml
++ n=Lithuanian.xml
++ '[' Lithuanian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Lithuanian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Lithuanian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Lithuanian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Lukpa-NT.xml
++ n=Lukpa-NT.xml
++ '[' Lukpa-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Lukpa-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Lukpa-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Lukpa-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Malagasy.xml
++ n=Malagasy.xml
++ '[' Malagasy.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Malagasy.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Malagasy.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Malagasy.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Malayalam.xml
++ n=Malayalam.xml
++ '[' Malayalam.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Malayalam.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Malayalam.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Malayalam.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Mam-NT.xml
++ n=Mam-NT.xml
++ '[' Mam-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Mam-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Mam-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Mam-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Manx-PART.xml
++ n=Manx-PART.xml
++ '[' Manx-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Manx-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Manx-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Manx-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Maori.xml
++ n=Maori.xml
++ '[' Maori.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Maori.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Maori.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Maori.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Marathi.xml
++ n=Marathi.xml
++ '[' Marathi.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Marathi.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Marathi.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Marathi.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Nahuatl-NT.xml
++ n=Nahuatl-NT.xml
++ '[' Nahuatl-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Nahuatl-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Nahuatl-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Nahuatl-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/names.txt
++ n=names.txt
++ '[' names.txt = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/names.txt ']'
++ ln -s ~/Source/voynich-log/dl/bible/names.txt /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/names.txt
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Nepali.xml
++ n=Nepali.xml
++ '[' Nepali.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Nepali.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Nepali.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Nepali.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Norwegian.xml
++ n=Norwegian.xml
++ '[' Norwegian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Norwegian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Norwegian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Norwegian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Ojibwa-NT.xml
++ n=Ojibwa-NT.xml
++ '[' Ojibwa-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ojibwa-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Ojibwa-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ojibwa-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Paite.xml
++ n=Paite.xml
++ '[' Paite.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Paite.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Paite.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Paite.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Polish.xml
++ n=Polish.xml
++ '[' Polish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Polish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Polish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Polish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Portuguese.xml
++ n=Portuguese.xml
++ '[' Portuguese.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Portuguese.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Portuguese.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Portuguese.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Potawatomi-PART.xml
++ n=Potawatomi-PART.xml
++ '[' Potawatomi-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Potawatomi-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Potawatomi-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Potawatomi-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename '~/Source/voynich-log/dl/bible/Q'\''eqchi'\''.xml'
++ n='Q'\''eqchi'\''.xml'
++ '[' 'Q'\''eqchi'\''.xml' = Vietnamese.xml ']'
++ '[' -e '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Q'\''eqchi'\''.xml' ']'
++ ln -s '~/Source/voynich-log/dl/bible/Q'\''eqchi'\''.xml' '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Q'\''eqchi'\''.xml'
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Quichua-NT.xml
++ n=Quichua-NT.xml
++ '[' Quichua-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Quichua-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Quichua-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Quichua-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Romani-NT.xml
++ n=Romani-NT.xml
++ '[' Romani-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Romani-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Romani-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Romani-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Romanian.xml
++ n=Romanian.xml
++ '[' Romanian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Romanian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Romanian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Romanian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Russian.xml
++ n=Russian.xml
++ '[' Russian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Russian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Russian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Russian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Serbian.xml
++ n=Serbian.xml
++ '[' Serbian.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Serbian.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Serbian.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Serbian.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Shona.xml
++ n=Shona.xml
++ '[' Shona.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Shona.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Shona.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Shona.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Shuar-NT.xml
++ n=Shuar-NT.xml
++ '[' Shuar-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Shuar-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Shuar-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Shuar-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Slovak.xml
++ n=Slovak.xml
++ '[' Slovak.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Slovak.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Slovak.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Slovak.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Slovene.xml
++ n=Slovene.xml
++ '[' Slovene.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Slovene.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Slovene.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Slovene.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Somali.xml
++ n=Somali.xml
++ '[' Somali.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Somali.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Somali.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Somali.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Spanish.xml
++ n=Spanish.xml
++ '[' Spanish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Spanish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Spanish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Spanish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Swahili-NT.xml
++ n=Swahili-NT.xml
++ '[' Swahili-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Swahili-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Swahili-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Swahili-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Swedish.xml
++ n=Swedish.xml
++ '[' Swedish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Swedish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Swedish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Swedish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Syriac-NT.xml
++ n=Syriac-NT.xml
++ '[' Syriac-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Syriac-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Syriac-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Syriac-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Tachelhit-NT.xml
++ n=Tachelhit-NT.xml
++ '[' Tachelhit-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tachelhit-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Tachelhit-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tachelhit-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Tagalog.xml
++ n=Tagalog.xml
++ '[' Tagalog.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tagalog.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Tagalog.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tagalog.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Telugu.xml
++ n=Telugu.xml
++ '[' Telugu.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Telugu.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Telugu.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Telugu.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Thai-tok.xml
++ n=Thai-tok.xml
++ '[' Thai-tok.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Thai-tok.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Thai-tok.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Thai-tok.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Thai.xml
++ n=Thai.xml
++ '[' Thai.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Thai.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Thai.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Thai.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Tuareg-PART.xml
++ n=Tuareg-PART.xml
++ '[' Tuareg-PART.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tuareg-PART.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Tuareg-PART.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Tuareg-PART.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Turkish.xml
++ n=Turkish.xml
++ '[' Turkish.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Turkish.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Turkish.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Turkish.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Ukranian-NT.xml
++ n=Ukranian-NT.xml
++ '[' Ukranian-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ukranian-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Ukranian-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Ukranian-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Uma-NT.xml
++ n=Uma-NT.xml
++ '[' Uma-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Uma-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Uma-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Uma-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Uspanteco-NT.xml
++ n=Uspanteco-NT.xml
++ '[' Uspanteco-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Uspanteco-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Uspanteco-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Uspanteco-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Vietnamese-tok.xml
++ n=Vietnamese-tok.xml
++ '[' Vietnamese-tok.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Vietnamese-tok.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Vietnamese-tok.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Vietnamese-tok.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Vietnamese.xml
++ n=Vietnamese.xml
++ '[' Vietnamese.xml = Vietnamese.xml ']'
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Wolaytta-NT.xml
++ n=Wolaytta-NT.xml
++ '[' Wolaytta-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Wolaytta-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Wolaytta-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Wolaytta-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Wolof-NT.xml
++ n=Wolof-NT.xml
++ '[' Wolof-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Wolof-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Wolof-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Wolof-NT.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Xhosa.xml
++ n=Xhosa.xml
++ '[' Xhosa.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Xhosa.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Xhosa.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Xhosa.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Zarma.xml
++ n=Zarma.xml
++ '[' Zarma.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Zarma.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Zarma.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Zarma.xml
++ for f in '"$HOME"/Source/voynich-log/dl/bible/*'
+++ basename ~/Source/voynich-log/dl/bible/Zulu-NT.xml
++ n=Zulu-NT.xml
++ '[' Zulu-NT.xml = Vietnamese.xml ']'
++ '[' -e /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Zulu-NT.xml ']'
++ ln -s ~/Source/voynich-log/dl/bible/Zulu-NT.xml /private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Zulu-NT.xml
++ for r in unpatched rare unpatched-discard rare-discard
++ run unpatched results/t1184/replay/novn/unpatched t127
++ r=unpatched
++ o=results/t1184/replay/novn/unpatched
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/novn/unpatched t127
++ echo 'exit 1 : t785_run.sh unpatched t127'
+exit 1 : t785_run.sh unpatched t127
++ for r in unpatched rare unpatched-discard rare-discard
++ run rare results/t1184/replay/novn/rare t127
++ r=rare
++ o=results/t1184/replay/novn/rare
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/novn/rare t127
++ echo 'exit 1 : t785_run.sh rare t127'
+exit 1 : t785_run.sh rare t127
++ for r in unpatched rare unpatched-discard rare-discard
++ run unpatched-discard results/t1184/replay/novn/unpatched-discard t127
++ r=unpatched-discard
++ o=results/t1184/replay/novn/unpatched-discard
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched-discard results/t1184/replay/novn/unpatched-discard t127
++ echo 'exit 1 : t785_run.sh unpatched-discard t127'
+exit 1 : t785_run.sh unpatched-discard t127
++ for r in unpatched rare unpatched-discard rare-discard
++ run rare-discard results/t1184/replay/novn/rare-discard t127
++ r=rare-discard
++ o=results/t1184/replay/novn/rare-discard
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh rare-discard results/t1184/replay/novn/rare-discard t127
++ echo 'exit 1 : t785_run.sh rare-discard t127'
+exit 1 : t785_run.sh rare-discard t127

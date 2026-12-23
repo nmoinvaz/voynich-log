@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1184/scripts/t785_rerun.py", line 128, in <module>
+    run()
+    ~~~^^
+  File "~/Source/voynich-log-wt/replay/t1184/scripts/t785_rerun.py", line 110, in run
+    runpy.run_path(str(path), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/Source/voynich-log-wt/replay/t1184/scripts/t127_129_092.py", line 69, in <module>
+    for n in vx.LANGS5: series[n] = [len(w) for w in vx.bible(n)[:30000]]
+                                                     ~~~~~~~~^^^
+  File "~/Source/voynich-log-wt/replay/t1184/scripts/vx.py", line 62, in bible
+    return ["".join(w) for w in st.bible(name, norm)]
+                                ~~~~~~~~^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1184/scripts/slot_types.py", line 32, in bible
+    raw = (rs.BIBLES / f"{name}.xml").read_text(encoding="utf-8")
+  File "~/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/claude-501/t1184/tmp_novn/t785_dl/bible/Vietnamese.xml'
