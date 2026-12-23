@@ -239,10 +239,63 @@ def verify(mutate=False):
 FACTS = "lines marked mg unmarked ug same pairs starts unknown few"
 SCORES = "sample full_g full_n short_g short_n D low high p mean call exact tol_low tol_high tol_p tol_mean skipped"
 
-if __name__ == "__main__":
+
+def run(dl, out, fit=estimate, prep=prepare, reader=parse):
+    out.mkdir(parents=True, exist_ok=False)
+    inputs, pages, marks = [], {}, {}
+    for name in FILES:
+        path = dl/(name+"-n.txt")
+        inputs.append((path.name, sha256(path.read_bytes()).hexdigest()))
+        pages[name] = reader(path.read_text().splitlines())
+        marks[name] = {x.key for lines in pages[name].values() for x in lines if x.mark}
+    save(out/"inputs.csv", "file sha256", inputs)
+    facts, scores, lines, matrix, agreement = [], [], [], [], []
+    for name in FILES[:2]:
+        pg, ma = pages[name], marks[name]
+        counts, ledger, pairs = prep(pg, ma)
+        facts.append((name, *(counts[k] for k in FACTS.split())))
+        lines.extend((name, *row) for row in ledger)
+        for short in (1, 0):
+            for tall in (1, 0):
+                events = [x[2] for x in pairs.values() if x[:2] == (short, tall)]
+                matrix.append((name, short, tall, len(events), sum(events)))
+        if name == "ZL3b":
+            for n in (2, 1, 0):
+                part = [v for k, v in pairs.items() if v[2]+int(k in marks["IT2a"]) == n]
+                agreement.append((n, len(part), sum(v[1] for v in part),
+                                  sum(1-v[0] for v in part), sum(v[1]*(1-v[0]) for v in part)))
+        scores.append((name, *fit(pairs, pg)))
+        for label, args in (("A", dict(section="A")), ("B", dict(section="B")),
+                            ("70", dict(cutoff=.7)), ("90", dict(cutoff=.9)),
+                            ("last", dict(omit_last=True)), ("drawing", dict(no_draw=True))):
+            scores.append((name+"_"+label, *fit(prep(pg, ma, **args)[2], pg)))
+    for name in FILES[1:]:
+        pg = pages["ZL3b"]
+        scores.append(("from_"+name, *fit(prep(pg, marks[name])[2], pg)))
+    save(out/"facts.csv", "edition "+FACTS, facts)
+    save(out/"pairs.csv", "edition page line lower_src upper_src length ref_n median short mark gallows", lines)
+    save(out/"matrix.csv", "edition short tall lines marked", matrix)
+    save(out/"agreement.csv", "marks lines gallows full full_gallows", agreement)
+    save(out/"scores.csv", SCORES, scores)
+    verdict = joint([row[10] for row in scores if row[0] in FILES[:2]])
+    save(out/"decision.csv", "call overlap", [(verdict, len(marks["ZL3b"] & marks["IT2a"]))])
+    print(verdict)
+
+
+def cli(action):
     parser = argparse.ArgumentParser()
     parser.add_argument("--verify", action="store_true")
     parser.add_argument("--mutate", action="store_true")
+    parser.add_argument("paths", nargs="*", type=Path)
     args = parser.parse_args()
     verify(args.mutate)
-    print("fixtures passed")
+    if args.verify:
+        print("fixtures passed")
+    elif len(args.paths) == 2:
+        action(*args.paths)
+    else:
+        parser.error("supply DATA/ivtff and a new directory, or --verify")
+
+
+if __name__ == "__main__":
+    cli(run)
