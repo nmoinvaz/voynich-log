@@ -1,0 +1,330 @@
+id,name,T811,recount,tolerance,pass
+D1,FG2a served seven pairs rows,3190,3190,exact,yes
+D1,FG2a native seven pairs rows,3190,3190,exact,yes
+D1,FG2a served seven pairs pages,194,194,exact,yes
+D1,FG2a native seven pairs pages,194,194,exact,yes
+D1,FG2a served seven pairs total,636,636,exact,yes
+D1,FG2a native seven pairs total,636,636,exact,yes
+D1,FG2a served seven pairs expected,367.4334,367.4334,exact,yes
+D1,FG2a native seven pairs expected,367.4334,367.4334,exact,yes
+D1,FG2a served seven pairs counts,87 107 130 120 74 64 54,87 107 130 120 74 64 54,exact,yes
+D1,FG2a native seven pairs counts,87 107 130 120 74 64 54,87 107 130 120 74 64 54,exact,yes
+D1,FG2a served seven pairs exp_by_pair,63.6 74.2 63.4 69.0 49.7 21.7 25.9,63.6 74.2 63.4 69.0 49.7 21.7 25.9,exact,yes
+D1,FG2a native seven pairs exp_by_pair,63.6 74.2 63.4 69.0 49.7 21.7 25.9,63.6 74.2 63.4 69.0 49.7 21.7 25.9,exact,yes
+D1,FG2a map check aligned,2362,2362,exact,yes
+D1,FG2a map check unmapped,5,5,exact,yes
+D1,FG2a map check agree8,2338,2338,exact,yes
+D1,FG2a map check agree12,2331,2331,exact,yes
+D1,FG2a map check confusion table,23 cells,23 cells,exact,yes
+beside,FG2a openers lines,3919,3919,exact,yes
+beside,FG2a openers first_token_skipped,22,22,exact,yes
+beside,FG2a openers no_opener,0,0,exact,yes
+beside,FG2a openers per class,12 cells,12 cells,exact,yes
+beside,FG2a served sha256,5b6212d037eae0536c0a74685d17e191ad9ee53c9e261965484f786cad0f5f14,5b6212d037eae0536c0a74685d17e191ad9ee53c9e261965484f786cad0f5f14,exact,yes
+beside,FG2a served gap_flags,639,639,exact,yes
+beside,FG2a words,33233,33233,exact,yes
+beside,FG2a unreadable words,254,254,exact,yes
+beside,FG2a loaders' seven pairs total,632,632,exact,yes
+beside,FG2a loaders' seven pairs expected,366.8814,366.8814,exact,yes
+beside,CD2a served seven pairs rows,1932,1932,exact,yes
+beside,CD2a native seven pairs rows,1932,1932,exact,yes
+beside,CD2a served seven pairs pages,131,131,exact,yes
+beside,CD2a native seven pairs pages,131,131,exact,yes
+beside,CD2a served seven pairs total,427,427,exact,yes
+beside,CD2a native seven pairs total,427,427,exact,yes
+beside,CD2a served seven pairs expected,243.8033,243.8033,exact,yes
+beside,CD2a native seven pairs expected,243.8033,243.8033,exact,yes
+beside,CD2a served seven pairs counts,55 45 100 85 58 45 39,55 45 100 85 58 45 39,exact,yes
+beside,CD2a native seven pairs counts,55 45 100 85 58 45 39,55 45 100 85 58 45 39,exact,yes
+beside,CD2a served seven pairs exp_by_pair,35.6 31.9 53.3 49.7 36.0 18.0 19.4,35.6 31.9 53.3 49.7 36.0 18.0 19.4,exact,yes
+beside,CD2a native seven pairs exp_by_pair,35.6 31.9 53.3 49.7 36.0 18.0 19.4,35.6 31.9 53.3 49.7 36.0 18.0 19.4,exact,yes
+beside,CD2a map check aligned,1382,1382,exact,yes
+beside,CD2a map check unmapped,5,5,exact,yes
+beside,CD2a map check agree8,1344,1344,exact,yes
+beside,CD2a map check agree12,1342,1342,exact,yes
+beside,CD2a map check confusion table,30 cells,30 cells,exact,yes
+beside,CD2a openers lines,2175,2175,exact,yes
+beside,CD2a openers first_token_skipped,14,14,exact,yes
+beside,CD2a openers no_opener,0,0,exact,yes
+beside,CD2a openers per class,12 cells,12 cells,exact,yes
+beside,CD2a served sha256,bd61a9dfeaa116f686b2474c71904bf82fbe5702d0fb6aff44e84d6710bdeeaf,bd61a9dfeaa116f686b2474c71904bf82fbe5702d0fb6aff44e84d6710bdeeaf,exact,yes
+beside,CD2a served gap_flags,507,507,exact,yes
+beside,CD2a words,16231,16231,exact,yes
+beside,CD2a unreadable words,165,165,exact,yes
+beside,CD2a loaders' seven pairs total,422,422,exact,yes
+beside,CD2a loaders' seven pairs expected,242.5878,242.5878,exact,yes
+D2,rows in t811.md,44,44,exact,yes
+D2,row 1a FG2a value,2.94 vs 2.38 / 2.13 vs 1.89,2.94 vs 2.38 / 2.13 vs 1.89,exact,yes
+D3,row 1a FG2a call,weaker,weaker,exact,yes
+beside,row 1a ZL value,2.96 vs 2.11 / 2.37 vs 1.83,2.96 vs 2.11 / 2.37 vs 1.83,exact,yes
+beside,row 1a GC2a value,2.17 vs 1.81 / 2.28 vs 1.83,2.17 vs 1.81 / 2.28 vs 1.83,exact,yes
+beside,row 1a GC2a call,replicates,replicates,exact,yes
+D2,row 1b FG2a value,a1b1 / a1b0,a1b1 / a1b0,exact,yes
+D3,row 1b FG2a call,weaker,weaker,exact,yes
+beside,row 1b ZL value,a2b1 / a1b1,a2b1 / a1b1,exact,yes
+beside,row 1b GC2a value,a1b0 / a1b0,a1b0 / a1b0,exact,yes
+beside,row 1b GC2a call,weaker,weaker,exact,yes
+D2,row 1c FG2a value,0.073 / 0.113,0.073 / 0.113,exact,yes
+D3,row 1c FG2a call,replicates,replicates,exact,yes
+beside,row 1c ZL value,0.071 / 0.112,0.071 / 0.112,exact,yes
+beside,row 1c GC2a value,0.074 / 0.117,0.074 / 0.117,exact,yes
+beside,row 1c GC2a call,replicates,replicates,exact,yes
+D2,row 1d FG2a value,"0.134, 0.168 / 0.171, 0.368","0.134, 0.168 / 0.171, 0.368",exact,yes
+D3,row 1d FG2a call,replicates,replicates,exact,yes
+beside,row 1d ZL value,"0.138, 0.138 / 0.171, 0.088","0.138, 0.138 / 0.171, 0.088",exact,yes
+beside,row 1d GC2a value,"0.131, 0.128 / 0.171, 0.098","0.131, 0.128 / 0.171, 0.098",exact,yes
+beside,row 1d GC2a call,replicates,replicates,exact,yes
+D2,row 1e FG2a value,"z 4.3, ratio 1.01","z 4.3, ratio 1.01",exact,yes
+D3,row 1e FG2a call,replicates,replicates,exact,yes
+beside,row 1e ZL value,"z 3.4, ratio 0.78","z 3.4, ratio 0.78",exact,yes
+beside,row 1e GC2a value,"z 4.3, ratio 0.94","z 4.3, ratio 0.94",exact,yes
+beside,row 1e GC2a call,replicates,replicates,exact,yes
+D2,row 1f FG2a value,10 of 10 context-set,10 of 10 context-set,exact,yes
+D3,row 1f FG2a call,replicates,replicates,exact,yes
+beside,row 1f ZL value,10 of 10 context-set,10 of 10 context-set,exact,yes
+beside,row 1f GC2a value,9 of 10 context-set (A a/o before closer: unclear),9 of 10 context-set (A a/o before closer: unclear),exact,yes
+beside,row 1f GC2a call,weaker,weaker,exact,yes
+D2,row 1g FG2a value,4 of 4 free,4 of 4 free,exact,yes
+D3,row 1g FG2a call,replicates,replicates,exact,yes
+beside,row 1g ZL value,4 of 4 free,4 of 4 free,exact,yes
+beside,row 1g GC2a value,4 of 4 free,4 of 4 free,exact,yes
+beside,row 1g GC2a call,replicates,replicates,exact,yes
+D2,row 1h FG2a value,0.163 (Q3 0.59) / 0.242 (Q3 0.74),0.163 (Q3 0.59) / 0.242 (Q3 0.74),exact,yes
+D3,row 1h FG2a call,replicates,replicates,exact,yes
+beside,row 1h ZL value,0.160 (Q3 0.59) / 0.218 (Q3 0.74),0.160 (Q3 0.59) / 0.218 (Q3 0.74),exact,yes
+beside,row 1h GC2a value,0.162 (Q3 0.60) / 0.224 (Q3 0.70),0.162 (Q3 0.60) / 0.224 (Q3 0.70),exact,yes
+beside,row 1h GC2a call,replicates,replicates,exact,yes
+D2,row 1i FG2a value,-0.233 (z -29.3) / -0.214 (z -49.5),-0.233 (z -29.3) / -0.214 (z -49.5),exact,yes
+D3,row 1i FG2a call,replicates,replicates,exact,yes
+beside,row 1i ZL value,-0.200 (z -27.7) / -0.191 (z -45.9),-0.200 (z -27.7) / -0.191 (z -45.9),exact,yes
+beside,row 1i GC2a value,-0.187 (z -27.1) / -0.183 (z -50.9),-0.187 (z -27.1) / -0.183 (z -50.9),exact,yes
+beside,row 1i GC2a call,replicates,replicates,exact,yes
+D2,row 2a FG2a value,24.6 / 97.8,24.6 / 97.8,exact,yes
+D3,row 2a FG2a call,replicates,replicates,exact,yes
+beside,row 2a ZL value,33.3 / 102.2,33.3 / 102.2,exact,yes
+beside,row 2a GC2a value,40.0 / 123.9,40.0 / 123.9,exact,yes
+beside,row 2a GC2a call,replicates,replicates,exact,yes
+D2,row 2b FG2a value,0.79 (z -5.6) / 0.86 (z -4.9),0.79 (z -5.6) / 0.86 (z -4.9),exact,yes
+D3,row 2b FG2a call,replicates,replicates,exact,yes
+beside,row 2b ZL value,0.73 (z -6.8) / 0.80 (z -6.8),0.73 (z -6.8) / 0.80 (z -6.8),exact,yes
+beside,row 2b GC2a value,0.72 (z -7.0) / 0.73 (z -10.8),0.72 (z -7.0) / 0.73 (z -10.8),exact,yes
+beside,row 2b GC2a call,replicates,replicates,exact,yes
+D2,row 3a FG2a value,6.8 vs 2.0 / 11.7 vs 4.8,6.8 vs 2.0 / 11.7 vs 4.8,exact,yes
+D3,row 3a FG2a call,replicates,replicates,exact,yes
+beside,row 3a ZL value,6.0 vs 3.0 / 11.8 vs 5.1,6.0 vs 3.0 / 11.8 vs 5.1,exact,yes
+beside,row 3a GC2a value,6.5 vs 3.1 / 13.9 vs 6.2,6.5 vs 3.1 / 13.9 vs 6.2,exact,yes
+beside,row 3a GC2a call,replicates,replicates,exact,yes
+D2,row 3b FG2a value,1.95 (-5.19 to 11.65) / 1.22 (0.94 to 1.65),1.95 (-5.19 to 11.65) / 1.22 (0.94 to 1.65),exact,yes
+D3,row 3b FG2a call,weaker,weaker,exact,yes
+beside,row 3b ZL value,1.83 (1.11 to 4.72) / 1.01 (0.71 to 1.40),1.83 (1.11 to 4.72) / 1.01 (0.71 to 1.40),exact,yes
+beside,row 3b GC2a value,1.35 (0.89 to 2.41) / 1.44 (1.08 to 2.11),1.35 (0.89 to 2.41) / 1.44 (1.08 to 2.11),exact,yes
+beside,row 3b GC2a call,replicates,replicates,exact,yes
+D2,row 4a FG2a value,"z 0.3, in-line median 17.5","z 0.3, in-line median 17.5",exact,yes
+D3,row 4a FG2a call,replicates,replicates,exact,yes
+beside,row 4a ZL value,"z -1.2, in-line median 20.6","z -1.2, in-line median 20.6",exact,yes
+beside,row 4a GC2a value,"z -0.2, in-line median 22.9","z -0.2, in-line median 22.9",exact,yes
+beside,row 4a GC2a call,not testable,not testable,exact,yes
+D2,row 4b FG2a value,z -1.24,z -1.24,exact,yes
+D3,row 4b FG2a call,replicates,replicates,exact,yes
+beside,row 4b ZL value,z -0.59,z -0.59,exact,yes
+beside,row 4b GC2a value,z -0.22,z -0.22,exact,yes
+beside,row 4b GC2a call,replicates,replicates,exact,yes
+D2,row 4c FG2a value,0.49 (z -7.1) / 0.75 (z -5.5),0.49 (z -7.1) / 0.75 (z -5.5),exact,yes
+D3,row 4c FG2a call,replicates,replicates,exact,yes
+beside,row 4c ZL value,0.48 (z -7.9) / 0.77 (z -5.3),0.48 (z -7.9) / 0.77 (z -5.3),exact,yes
+beside,row 4c GC2a value,0.48 (z -7.6) / 0.77 (z -5.4),0.48 (z -7.6) / 0.77 (z -5.4),exact,yes
+beside,row 4c GC2a call,replicates,replicates,exact,yes
+D2,row 4d FG2a value,z -2.2,z -2.2,exact,yes
+D3,row 4d FG2a call,replicates,replicates,exact,yes
+beside,row 4d ZL value,z -2.3,z -2.3,exact,yes
+beside,row 4d GC2a value,z -2.8,z -2.8,exact,yes
+beside,row 4d GC2a call,replicates,replicates,exact,yes
+D2,row 4e FG2a value,"z -0.2, excess -0.0002","z -0.2, excess -0.0002",exact,yes
+D3,row 4e FG2a call,replicates,replicates,exact,yes
+beside,row 4e ZL value,"z -0.1, excess -0.0002","z -0.1, excess -0.0002",exact,yes
+beside,row 4e GC2a value,"z -2.1, excess -0.0034","z -2.1, excess -0.0034",exact,yes
+beside,row 4e GC2a call,replicates,replicates,exact,yes
+D2,row 4f FG2a value,-0.023 (-0.075 to +0.031),-0.023 (-0.075 to +0.031),exact,yes
+D3,row 4f FG2a call,replicates,replicates,exact,yes
+beside,row 4f ZL value,+0.024 (-0.025 to +0.070),+0.024 (-0.025 to +0.070),exact,yes
+beside,row 4f GC2a value,+0.011 (-0.043 to +0.062),+0.011 (-0.043 to +0.062),exact,yes
+beside,row 4f GC2a call,replicates,replicates,exact,yes
+D2,row 5a FG2a value,z -0.05,z -0.05,exact,yes
+D3,row 5a FG2a call,replicates,replicates,exact,yes
+beside,row 5a ZL value,z 1.02,z 1.02,exact,yes
+beside,row 5a GC2a value,z 0.52,z 0.52,exact,yes
+beside,row 5a GC2a call,replicates,replicates,exact,yes
+D2,row 6a FG2a value,"peak +0.038, z 5.4, highest control +0.071","peak +0.038, z 5.4, highest control +0.071",exact,yes
+D3,row 6a FG2a call,weaker,weaker,exact,yes
+beside,row 6a ZL value,"peak +0.053, z 7.1, highest control +0.021","peak +0.053, z 7.1, highest control +0.021",exact,yes
+beside,row 6a GC2a value,"peak +0.054, z 6.9, highest control +0.027","peak +0.054, z 6.9, highest control +0.027",exact,yes
+beside,row 6a GC2a call,replicates,replicates,exact,yes
+D2,row 6b FG2a value,"-0.0010 (-0.0135 to +0.0112), midpoint +0.0485","-0.0010 (-0.0135 to +0.0112), midpoint +0.0485",exact,yes
+D3,row 6b FG2a call,replicates,replicates,exact,yes
+beside,row 6b ZL value,"-0.0058 (-0.0177 to +0.0053), midpoint +0.0587","-0.0058 (-0.0177 to +0.0053), midpoint +0.0587",exact,yes
+beside,row 6b GC2a value,"-0.0053 (-0.0177 to +0.0061), midpoint +0.0614","-0.0053 (-0.0177 to +0.0061), midpoint +0.0614",exact,yes
+beside,row 6b GC2a call,replicates,replicates,exact,yes
+D2,row 7a FG2a value,"0.17, 0.08, 0.09 / 0.24, 0.08, 0.12; word-like / word-like","0.17, 0.08, 0.09 / 0.24, 0.08, 0.12; word-like / word-like",exact,yes
+D3,row 7a FG2a call,replicates,replicates,exact,yes
+beside,row 7a ZL value,"0.18, 0.09, 0.11 / 0.18, 0.06, 0.09; word-like / word-like","0.18, 0.09, 0.11 / 0.18, 0.06, 0.09; word-like / word-like",exact,yes
+beside,row 7a GC2a value,"0.20, 0.11, 0.11 / 0.21, 0.08, 0.10; word-like / word-like","0.20, 0.11, 0.11 / 0.21, 0.08, 0.10; word-like / word-like",exact,yes
+beside,row 7a GC2a call,replicates,replicates,exact,yes
+D2,row 7b FG2a value,0.032 copy-driven / 0.065 undecided,0.032 copy-driven / 0.065 undecided,exact,yes
+D3,row 7b FG2a call,replicates,replicates,exact,yes
+beside,row 7b ZL value,0.049 undecided / 0.048 copy-driven,0.049 undecided / 0.048 copy-driven,exact,yes
+beside,row 7b GC2a value,0.078 agreement-like / 0.069 undecided,0.078 agreement-like / 0.069 undecided,exact,yes
+beside,row 7b GC2a call,contradicts,contradicts,exact,yes
+D2,row 7c FG2a value,letter (1.21 vs 4.02) / letter (1.31 vs 3.49),letter (1.21 vs 4.02) / letter (1.31 vs 3.49),exact,yes
+D3,row 7c FG2a call,replicates,replicates,exact,yes
+beside,row 7c ZL value,letter (1.22 vs 3.53) / letter (1.51 vs 3.08),letter (1.22 vs 3.53) / letter (1.51 vs 3.08),exact,yes
+beside,row 7c GC2a value,letter (1.34 vs 3.85) / letter (1.43 vs 3.35),letter (1.34 vs 3.85) / letter (1.43 vs 3.35),exact,yes
+beside,row 7c GC2a call,replicates,replicates,exact,yes
+D2,row 8a FG2a value,"+0.154, z 33.3","+0.154, z 33.3",exact,yes
+D3,row 8a FG2a call,replicates,replicates,exact,yes
+beside,row 8a ZL value,"+0.142, z 36.2","+0.142, z 36.2",exact,yes
+beside,row 8a GC2a value,"+0.138, z 33.8","+0.138, z 33.8",exact,yes
+beside,row 8a GC2a call,replicates,replicates,exact,yes
+D2,row 8b FG2a value,"+0.082, z 16.9; r +0.88, z 9.5","+0.082, z 16.9; r +0.88, z 9.5",exact,yes
+D3,row 8b FG2a call,replicates,replicates,exact,yes
+beside,row 8b ZL value,"+0.077, z 14.4; r +0.89, z 8.0","+0.077, z 14.4; r +0.89, z 8.0",exact,yes
+beside,row 8b GC2a value,"+0.082, z 16.1; r +0.92, z 8.2","+0.082, z 16.1; r +0.92, z 8.2",exact,yes
+beside,row 8b GC2a call,replicates,replicates,exact,yes
+D2,row 8c FG2a value,"+2.6%, p 0.032 / +0.0%, p 0.982","+2.6%, p 0.032 / +0.0%, p 0.982",exact,yes
+D3,row 8c FG2a call,replicates,replicates,exact,yes
+beside,row 8c ZL value,"+2.4%, p 0.0645 / -0.5%, p 0.3703","+2.4%, p 0.0645 / -0.5%, p 0.3703",exact,yes
+beside,row 8c GC2a value,"+3.2%, p 0.0205 / -0.0%, p 0.96","+3.2%, p 0.0205 / -0.0%, p 0.96",exact,yes
+beside,row 8c GC2a call,replicates,replicates,exact,yes
+D2,row 9a FG2a value,z 7.09,z 7.09,exact,yes
+D3,row 9a FG2a call,replicates,replicates,exact,yes
+beside,row 9a ZL value,z 7.36,z 7.36,exact,yes
+beside,row 9a GC2a value,z 6.90,z 6.90,exact,yes
+beside,row 9a GC2a call,replicates,replicates,exact,yes
+D2,row 9b FG2a value,z 6.14,z 6.14,exact,yes
+D3,row 9b FG2a call,replicates,replicates,exact,yes
+beside,row 9b ZL value,z 5.11,z 5.11,exact,yes
+beside,row 9b GC2a value,z 4.96,z 4.96,exact,yes
+beside,row 9b GC2a call,weaker,weaker,exact,yes
+D2,row 9c FG2a value,z 4.73,z 4.73,exact,yes
+D3,row 9c FG2a call,weaker,weaker,exact,yes
+beside,row 9c ZL value,z 6.08,z 6.08,exact,yes
+beside,row 9c GC2a value,z 5.48,z 5.48,exact,yes
+beside,row 9c GC2a call,replicates,replicates,exact,yes
+D2,row 9d FG2a value,"z 14.2, O/E 1.17","z 14.2, O/E 1.17",exact,yes
+D3,row 9d FG2a call,replicates,replicates,exact,yes
+beside,row 9d ZL value,"z 11.9, O/E 1.18","z 11.9, O/E 1.18",exact,yes
+beside,row 9d GC2a value,"z 11.9, O/E 1.18","z 11.9, O/E 1.18",exact,yes
+beside,row 9d GC2a call,replicates,replicates,exact,yes
+D2,row 9e FG2a value,"z -1.2, O/E 0.94","z -1.2, O/E 0.94",exact,yes
+D3,row 9e FG2a call,replicates,replicates,exact,yes
+beside,row 9e ZL value,"z 0.0, O/E 0.94","z 0.0, O/E 0.94",exact,yes
+beside,row 9e GC2a value,"z 1.0, O/E 0.94","z 1.0, O/E 0.94",exact,yes
+beside,row 9e GC2a call,replicates,replicates,exact,yes
+D2,row 10a FG2a value,0.769 / 0.797 vs 0.579,0.769 / 0.797 vs 0.579,exact,yes
+D3,row 10a FG2a call,replicates,replicates,exact,yes
+beside,row 10a ZL value,0.777 / 0.807 vs 0.579,0.777 / 0.807 vs 0.579,exact,yes
+beside,row 10a GC2a value,0.779 / 0.811 vs 0.580,0.779 / 0.811 vs 0.580,exact,yes
+beside,row 10a GC2a call,replicates,replicates,exact,yes
+D2,row 10b FG2a value,0.0087 / 0.0086 vs 0.0139,0.0087 / 0.0086 vs 0.0139,exact,yes
+D3,row 10b FG2a call,replicates,replicates,exact,yes
+beside,row 10b ZL value,0.0080 / 0.0084 vs 0.0139,0.0080 / 0.0084 vs 0.0139,exact,yes
+beside,row 10b GC2a value,0.0080 / 0.0085 vs 0.0139,0.0080 / 0.0085 vs 0.0139,exact,yes
+beside,row 10b GC2a call,replicates,replicates,exact,yes
+D2,row 10c FG2a value,0.971 in 0.882-1.000,0.971 in 0.882-1.000,exact,yes
+D3,row 10c FG2a call,replicates,replicates,exact,yes
+beside,row 10c ZL value,0.924 in 0.921-0.957,0.924 in 0.921-0.957,exact,yes
+beside,row 10c GC2a value,0.925 in 0.909-0.952,0.925 in 0.909-0.952,exact,yes
+beside,row 10c GC2a call,replicates,replicates,exact,yes
+D2,row 11a FG2a value,"-0.040 (-0.308 to +0.201), bar +0.274","-0.040 (-0.308 to +0.201), bar +0.274",exact,yes
+D3,row 11a FG2a call,replicates,replicates,exact,yes
+beside,row 11a ZL value,"-0.115 (-0.293 to +0.078), bar +0.261","-0.115 (-0.293 to +0.078), bar +0.261",exact,yes
+beside,row 11a GC2a value,greedy CI lower > 0 in 4/5 (needs 5/5),greedy CI lower > 0 in 4/5 (needs 5/5),exact,yes
+beside,row 11a GC2a call,not testable,not testable,exact,yes
+D2,row 11b FG2a value,"+0.083 (+0.064 to +0.113), M +0.045","+0.083 (+0.064 to +0.113), M +0.045",exact,yes
+D3,row 11b FG2a call,replicates,replicates,exact,yes
+beside,row 11b ZL value,"+0.218 (+0.178 to +0.262), M +0.073","+0.218 (+0.178 to +0.262), M +0.073",exact,yes
+beside,row 11b GC2a value,"+0.217 (+0.179 to +0.254), M +0.077","+0.217 (+0.179 to +0.254), M +0.077",exact,yes
+beside,row 11b GC2a call,replicates,replicates,exact,yes
+D2,row 11c FG2a value,"+0.063 (+0.011 to +0.120), bar +0.365","+0.063 (+0.011 to +0.120), bar +0.365",exact,yes
+D3,row 11c FG2a call,replicates,replicates,exact,yes
+beside,row 11c ZL value,"+0.046 (-0.029 to +0.129), bar +0.346","+0.046 (-0.029 to +0.129), bar +0.346",exact,yes
+beside,row 11c GC2a value,"+0.054 (-0.019 to +0.130), bar +0.336","+0.054 (-0.019 to +0.130), bar +0.336",exact,yes
+beside,row 11c GC2a call,replicates,replicates,exact,yes
+D2,row 11d FG2a value,"+0.000 (-0.000 to +0.001), E_03 +0.014","+0.000 (-0.000 to +0.001), E_03 +0.014",exact,yes
+D3,row 11d FG2a call,replicates,replicates,exact,yes
+beside,row 11d ZL value,"+0.000 (-0.000 to +0.001), E_03 +0.016","+0.000 (-0.000 to +0.001), E_03 +0.016",exact,yes
+beside,row 11d GC2a value,"+0.000 (-0.000 to +0.002), E_03 +0.016","+0.000 (-0.000 to +0.002), E_03 +0.016",exact,yes
+beside,row 11d GC2a call,replicates,replicates,exact,yes
+D2,row 11e FG2a value,"+0.005 (+0.000 to +0.012) of 413, bar 0.043","+0.005 (+0.000 to +0.012) of 413, bar 0.043",exact,yes
+D3,row 11e FG2a call,replicates,replicates,exact,yes
+beside,row 11e ZL value,"+0.000 (+0.000 to +0.000) of 398, bar 0.050","+0.000 (+0.000 to +0.000) of 398, bar 0.050",exact,yes
+beside,row 11e GC2a value,"+0.003 (+0.000 to +0.011) of 307, bar 0.037","+0.003 (+0.000 to +0.011) of 307, bar 0.037",exact,yes
+beside,row 11e GC2a call,replicates,replicates,exact,yes
+D2,row 11f FG2a value,"+0.017 (-0.043 to +0.074), bar +0.094","+0.017 (-0.043 to +0.074), bar +0.094",exact,yes
+D3,row 11f FG2a call,replicates,replicates,exact,yes
+beside,row 11f ZL value,"+0.008 (-0.047 to +0.064), bar +0.091","+0.008 (-0.047 to +0.064), bar +0.091",exact,yes
+beside,row 11f GC2a value,"+0.014 (-0.049 to +0.072), bar +0.087","+0.014 (-0.049 to +0.072), bar +0.087",exact,yes
+beside,row 11f GC2a call,replicates,replicates,exact,yes
+D2,row L1 FG2a value,38.4% / 33.8%,38.4% / 33.8%,exact,yes
+D3,row L1 FG2a call,replicates,replicates,exact,yes
+beside,row L1 ZL value,33.5% / 37.2%,33.5% / 37.2%,exact,yes
+beside,row L1 GC2a value,38.6% / 44.1%,38.6% / 44.1%,exact,yes
+beside,row L1 GC2a call,replicates,replicates,exact,yes
+D2,row L5 FG2a value,1.194 vs 1.449 / 1.091 vs 1.151,1.194 vs 1.449 / 1.091 vs 1.151,exact,yes
+D3,row L5 FG2a call,replicates,replicates,exact,yes
+beside,row L5 ZL value,1.178 vs 1.419 / 1.113 vs 1.135,1.178 vs 1.419 / 1.113 vs 1.135,exact,yes
+beside,row L5 GC2a value,1.139 vs 1.416 / 1.093 vs 1.171,1.139 vs 1.416 / 1.093 vs 1.171,exact,yes
+beside,row L5 GC2a call,replicates,replicates,exact,yes
+D4,FG2a testable,44,44,exact,yes
+D4,FG2a replicates,39,39,exact,yes
+D4,FG2a weaker,5,5,exact,yes
+D4,FG2a contradicts,0,0,exact,yes
+D4,FG2a call,replicated,replicated,exact,yes
+D4,FG2a share,89%,89%,exact,yes
+D4,bar,80%,80%,exact,yes
+D4,FG2a weaker rows,1a 1b 3b 6a 9c,1a 1b 3b 6a 9c,exact,yes
+D5,rows replicating in both GC2a and FG2a,34,34,exact,yes
+D5,rows replicating in neither,1b,1b,exact,yes
+D5,GC2a testable,42,42,exact,yes
+D5,GC2a replicates,38,38,exact,yes
+D5,GC2a weaker,3,3,exact,yes
+D5,GC2a contradicts,1,1,exact,yes
+D5,GC2a contradicting row,7b,7b,exact,yes
+D6,FG2a jobs exiting 0,38 of 38,38 of 38,exact,yes
+D6,FG2a rows not testable or not run (control gates),0,0,exact,yes
+D7,frozen scorer on stored ZL and GC: scores.json,same bytes,same bytes,byte,yes
+D7,frozen scorer on stored ZL and GC: scores.md,same bytes,same bytes,byte,yes
+D7,frozen scorer on stored ZL and GC: table.md,same bytes,same bytes,byte,yes
+D8,rows testable in FG2a only,4a 11a,4a 11a,exact,yes
+D8,4a and 11a FG2a calls,replicates replicates,replicates replicates,exact,yes
+D8,"1f 7b 9b replicate in FG2a, not GC2a",yes,yes,exact,yes
+D8,11b FG F and M,+0.083 +0.045,+0.083 +0.045,exact,yes
+D8,11b ZL F and M,+0.218 +0.073,+0.218 +0.073,exact,yes
+D8,FG2a label loci,98,98,exact,yes
+D8,ZL label loci on numbered folios,892,892,exact,yes
+note,ZL label loci on all pages (fRos included),892,1029,exact,note
+note,FG2a label words row 10c scores,98,34,exact,note
+note,ZL label words row 10c scores,892,1072,exact,note
+beside,FG uncertain spaces,4,4,exact,yes
+beside,ZL uncertain spaces,2460,2460,exact,yes
+beside,CD2a pages lacking a language tag,66,66,exact,yes
+beside,CD2a t611 exit code,1,1,exact,yes
+beside,CD2a t630 exit code,1,1,exact,yes
+beside,CD2a t434b.out against T811's,same bytes,same bytes,byte,yes
+beside,CD2a t611.out against T811's,same bytes,same bytes,byte,yes
+beside,CD2a t630.out against T811's,same bytes,same bytes,byte,yes
+beside,FG2a job files identical between two runs,110 of 112,110 of 112,exact,yes
+beside,files that differ between runs,fg/t419b.md fg/t419b.out,fg/t419b.md fg/t419b.out,exact,yes
+beside,T419b with PYTHONHASHSEED=0 twice,same,same,exact,yes
+beside,"T419b planted column A, spread over seeds 0-4",.01 to .02,0.02,spread,yes
+beside,"T419b planted column B, spread over seeds 0-4",.01 to .02,0.02,spread,yes
+beside,FG2a job stdout files differing from T811's,t419b.out at most,t419b.out,byte,yes
+beside,t219.out against T811's,same bytes,same bytes,byte,yes
+beside,t225.out against T811's,same bytes,same bytes,byte,yes
+beside,"t383a plant, ZL",fails,fails,exact,yes
+beside,"t383a plant, GC2a",fails,fails,exact,yes
+beside,"t383a plant, FG2a",fails,fails,exact,yes
+beside,t419d IT2a i-run cell in A,FAIL,FAIL,exact,yes
+beside,"t630 required controls, served FG2a",False,False,exact,yes
+beside,F790's 7b in T646's scorer,contradicts,contradicts,exact,yes
+beside,map check committed before any item output,yes,yes,commit order,yes
+beside,scripts modified between T646's and T811's results,0,0,exact,yes

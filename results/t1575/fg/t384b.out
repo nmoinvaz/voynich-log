@@ -1,0 +1,29 @@
+## T384b: commonest words exempt from the junction? (voynich_20261028/data/ZL3b-n.txt)
+
+In-line pairs; rests seen >= 10 times with >= 2 first glyphs, thirds of token mass (H, M, L). share = junction gain / first-glyph entropy given the rest, cross-fitted on page halves. rho = share(H) / share(L). Surrogates: 5 seeds each; Voynich interval: 300 page bootstraps.
+
+### Layout A: 8767 pairs; class tokens H 2066 (4 rests: aiin, ol, y, or), M 2099 (22 rests), L 2026 (89 rests)
+
+| Text | rho = share(H) / share(L) |
+|---|---|
+| Surrogate, uniform junction (5 seeds) | 0.87, 1.45, 0.63, 1.14, 0.73 |
+| Surrogate, H exempt (5 seeds) | -1.12, -0.71, -0.90, -0.91, -0.71 |
+| Voynich | 1.95 (95% -5.19 to 11.65) |
+
+Voynich shares: H 0.017, M 0.026, L 0.009.
+
+- Controls pass. Verdict (A): undecided
+
+### Layout B: 19702 pairs; class tokens H 5476 (11 rests: edy, aiin, l, ey, ol, okaiin, r, kaiin), M 4907 (29 rests), L 5122 (185 rests)
+
+| Text | rho = share(H) / share(L) |
+|---|---|
+| Surrogate, uniform junction (5 seeds) | 0.84, 0.92, 1.08, 0.99, 1.04 |
+| Surrogate, H exempt (5 seeds) | -0.69, -0.79, -0.82, -0.88, -0.75 |
+| Voynich | 1.22 (95% 0.94 to 1.65) |
+
+Voynich shares: H 0.046, M 0.042, L 0.037.
+
+- Controls pass. Verdict (B): uniform (common words bend like rare ones)
+
+- Rule (posted on #28 before the run): exempt if rho < midpoint of the two surrogate means and its upper bound < the uniform minimum; uniform if rho > midpoint and its lower bound > the exempt maximum; common words bend more if the lower bound > the uniform maximum; else undecided. Controls: every exempt seed below every uniform seed, means >= .5 apart.

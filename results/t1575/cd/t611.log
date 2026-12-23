@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t646_run.py", line 184, in <module>
+    main()
+    ~~~~^^
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t646_run.py", line 166, in main
+    if jobs[:1] == ["--child"]: return child(jobs[1], reading, jobs[2], outdir)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t646_run.py", line 158, in child
+    elif job in ("t611", "t636"): f(reading)
+                                  ~^^^^^^^^^
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t646_run.py", line 78, in t611
+    M.report(data); M.remainders(src)
+    ~~~~~~~~^^^^^^
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t611_openings.py", line 135, in report
+    indices, population, opened, null, types = simulate(data)
+                                               ~~~~~~~~^^^^^^
+  File "~/Source/voynich-log-wt/recount/t1575/scripts/t611_openings.py", line 130, in simulate
+    raise ValueError("pooled control below 190")
+ValueError: pooled control below 190
