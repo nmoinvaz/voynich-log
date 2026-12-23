@@ -13,6 +13,7 @@ OPT = dict(
     page_filter="all", # all or rv (only f<n>r/v)
     skip_empty_last=1, # last paragraph line must hold a word
     min_len=4,
+    strict=0,          # 1: split on . and , only, keep whole [a-z]+ tokens, tags removed without a gap
     text_any=0,        # 1: a page has text when any locus type holds a word
 )
 
@@ -28,6 +29,11 @@ LOC = re.compile(r"^<([^>.\s]+)\.([^,>;\s]+)[,;]?([^>]*)>\s*(.*)$")
 GRP = re.compile(r"\[([^\]\[:]*):([^\]\[]*)\]")
 
 def clean_words(text, o):
+    if o["strict"]:
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", lambda m: m.group(1) if o["branch"] == 0 else (m.group(2) or ":")[1:] or m.group(1), text)
+        t = re.sub(r"<[^>]*>", "", t)
+        t = re.sub(r"\{([^}]*)\}", r"", t).replace(",", ".")
+        return [x for x in t.split(".") if re.fullmatch(r"[a-z]+", x)]
     t = re.sub(r"<![^>]*>", "", text)
     t = t.replace("<->", " ").replace("<~>", " ")
     t = re.sub(r"<[^>]*>", "", t)
