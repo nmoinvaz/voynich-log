@@ -215,5 +215,121 @@ def cli(action=None):
     else:
         ap.error("give DATA/ivtff and a new output directory or --verify")
 
+
+def exchanges(pairs):
+    rng = Random(737)
+    targets = {a: {k[1] for k in TARGET if k[0] == a} for a in CLASSES}
+    blocks = []
+    fixed = 0
+    for rows in pairs.values():
+        y = [b.label for _, b in rows]
+        need = [(j, targets[a.label]) for j, (a, _) in enumerate(rows) if targets[a.label]]
+        if len(set(y)) == 1 or not need:
+            fixed += sum(y[j] in t for j, t in need)
+        else:
+            blocks.append((y, need))
+    draws = []
+    for _ in range(N):
+        count = fixed
+        for labels, need in blocks:
+            rng.shuffle(labels)
+            for i, target in need:
+                count += labels[i] in target
+        draws.append(count)
+    return draws
+
+
+def chain_draws(groups, strict):
+    rng = Random(737)
+    target = set(TARGET)
+    blocks = []
+    for runs in groups.values():
+        for group in ([[seq] for seq in runs] if strict else [runs]):
+            labels, active = [], []
+            for seq in group:
+                active.extend(range(len(labels)+1, len(labels)+len(seq)))
+                labels.extend(x.label for x in seq)
+            if active:
+                blocks.append((labels, active))
+    draws = []
+    for _ in range(N):
+        count = 0
+        for seq, indices in blocks:
+            rng.shuffle(seq)
+            for j in indices:
+                count += seq[j-1]+seq[j] in target
+        draws.append(count)
+    return draws
+
+
+def reference(units, names):
+    openers = edges(chains(units, "openers"))
+    return {"openers_ring": {k: v for k, v in openers.items() if k in names},
+            "openers": openers, "labels": edges(chains(units, "labels"))}
+
+
+def run(dl, out, classifier=classify, group=chains, refs=reference,
+        exchange=exchanges, permuted=chain_draws, reader=parse):
+    out.mkdir(parents=True, exist_ok=False)
+    files, inventory, units_out, page_rows, links = [], [], [], [], []
+    scores, components, decisions = [], [], []
+    for name in ("ZL3b", "IT2a"):
+        path = dl/(name+"-n.txt")
+        files.append((path.name, sha256(path.read_bytes()).hexdigest()))
+        units = reader(path.read_text().splitlines(), classifier)
+        rings = [u for u in units if u.kind in TYPES]
+        names = list(dict.fromkeys(x.page for x in rings))
+        groups = {mode: group(units, mode) for mode in VARIANTS}
+        data = {mode: edges(g) for mode, g in groups.items()}
+        primary = data["primary"]
+        data.update(refs(units, primary))
+        runs = [seq for page in groups["primary"].values() for seq in page]
+        inventory.append((name, len(units), len(rings), len(names), sum(not x.label for x in rings),
+                          sum(u.kind.startswith("R") and u.kind not in TYPES for u in units),
+                          len(runs), sum(len(s) >= 2 for s in runs),
+                          sum(map(len, primary.values())), len(primary),
+                          *(sum(map(len, data[m].values())) for m in (*VARIANTS[1:], "openers_ring"))))
+        for u in rings:
+            units_out.append((name, u.page, u.num, u.source, u.marker, u.kind, u.label, len(tokens(u.text))))
+        for page in names:
+            counts = Counter(u.kind for u in rings if u.page == page)
+            page_rows.append((name, page, *(counts[k] for k in TYPES), len(primary.get(page, []))))
+        for mode in VARIANTS:
+            for key, rows in data[mode].items():
+                links.extend((name, mode, key, a.num, b.num, a.kind, b.kind, a.label, b.label)
+                             for a, b in rows)
+        save(out, "inventory.csv", "edition loci units pages unreadable radius chains multi pairs "
+             "with_pairs adjacent same_type starts_only openers_ring", inventory)
+        save(out, "pages.csv", "edition page Cc Ri Ro pairs", page_rows)
+        save(out, "units.csv", "edition page locus source marker kind label words", units_out)
+        print(inventory[-1], flush=True)
+        prob = []
+        for mode, pairs in data.items():
+            obs, exp, pages = margin(pairs)
+            for k in (*TARGET, *(l+l for l in CLASSES)):
+                components.append((name, mode, k, obs[k], exp[k], obs[k]/exp[k] if exp[k] else ""))
+            O, E = map(sum, zip(*pages.values()))
+            counts = sum(map(len, pairs.values())), len(pairs), O, E, O/E
+            interval = bootstrap(pages)
+            sims = stats(O, exchange(pairs))
+            scores.append((name, mode, "exchange", *counts, *interval, *sims))
+            if mode in VARIANTS:
+                check(abs(sims[0]-E) <= 4*sims[3], "null expectation")
+                for strict in ([False, True] if mode == "primary" else [False]):
+                    other = stats(O, permuted(groups[mode], strict))
+                    scores.append((name, mode, "strict" if strict else "pooled",
+                                   *counts, *interval, *other))
+                    if mode == "primary" and not strict:
+                        prob = [sims[2], other[2]]
+        decisions.append((name, *prob, call(*prob)))
+        print(decisions[-1], flush=True)
+    save(out, "inputs.csv", "file sha256", files)
+    save(out, "edges.csv", "edition mode page earlier later upper_type lower_type upper lower", links)
+    save(out, "components.csv", "edition mode pair O E ratio", components)
+    save(out, "scores.csv", "edition mode test pairs pages O E ratio low high se_low se_high "
+         "valid mean sd p se_mean se_sd se_p hits", scores)
+    save(out, "decision.csv", "edition exchange chain call", decisions)
+
+
 if __name__ == "__main__":
-    cli()
+    cli(run)
