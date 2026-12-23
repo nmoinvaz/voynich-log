@@ -1,0 +1,36 @@
+language,check,expected,got,verdict,where
+Latin,verse count,4000,4000,pass,results/t117_122.md:29
+Latin,T119 last info %,1.1,1.1,pass,results/t117_122.md:29
+Latin,"T119 kept % (its code, its seeds)",45,45,pass,results/t117_122.md:29
+Latin,within MI against mx.mi,0.037818967,0.037818967,pass,scripts/mx.py:mi
+Latin,across MI against mx.mi,0.070756698,0.070756698,pass,scripts/mx.py:mi
+Latin,within pairs = words - verses,39746,39746,pass,scripts/t1524_kept.py:collect
+Latin,across pairs = verses - pages,3866,3866,pass,scripts/t1524_kept.py:collect
+Italian,verse count,4000,4000,pass,results/t117_122.md:30
+Italian,T119 last info %,0.6,0.6,pass,results/t117_122.md:30
+Italian,"T119 kept % (its code, its seeds)",32,32,pass,results/t117_122.md:30
+Italian,within MI against mx.mi,0.095919764,0.095919764,pass,scripts/mx.py:mi
+Italian,across MI against mx.mi,0.119791101,0.119791101,pass,scripts/mx.py:mi
+Italian,within pairs = words - verses,41222,41222,pass,scripts/t1524_kept.py:collect
+Italian,across pairs = verses - pages,3866,3866,pass,scripts/t1524_kept.py:collect
+German,verse count,4000,4000,pass,results/t117_122.md:31
+German,T119 last info %,1.0,1.0,pass,results/t117_122.md:31
+German,"T119 kept % (its code, its seeds)",122,122,pass,results/t117_122.md:31
+German,within MI against mx.mi,0.071935185,0.071935185,pass,scripts/mx.py:mi
+German,across MI against mx.mi,0.128664398,0.128664398,pass,scripts/mx.py:mi
+German,within pairs = words - verses,42041,42041,pass,scripts/t1524_kept.py:collect
+German,across pairs = verses - pages,3866,3866,pass,scripts/t1524_kept.py:collect
+Finnish,verse count,4000,4000,pass,results/t117_122.md:32
+Finnish,T119 last info %,1.0,1.0,pass,results/t117_122.md:32
+Finnish,"T119 kept % (its code, its seeds)",43,43,pass,results/t117_122.md:32
+Finnish,within MI against mx.mi,0.039293255,0.039293255,pass,scripts/mx.py:mi
+Finnish,across MI against mx.mi,0.074766334,0.074766334,pass,scripts/mx.py:mi
+Finnish,within pairs = words - verses,39822,39822,pass,scripts/t1524_kept.py:collect
+Finnish,across pairs = verses - pages,3866,3866,pass,scripts/t1524_kept.py:collect
+Vietnamese,verse count,3358,3358,pass,results/t117_122.md:33
+Vietnamese,T119 last info %,0.8,0.8,pass,results/t117_122.md:33
+Vietnamese,"T119 kept % (its code, its seeds)",41,41,pass,results/t117_122.md:33
+Vietnamese,within MI against mx.mi,0.171683674,0.171683674,pass,scripts/mx.py:mi
+Vietnamese,across MI against mx.mi,0.264584111,0.264584111,pass,scripts/mx.py:mi
+Vietnamese,within pairs = words - verses,38658,38658,pass,scripts/t1524_kept.py:collect
+Vietnamese,across pairs = verses - pages,3246,3246,pass,scripts/t1524_kept.py:collect
