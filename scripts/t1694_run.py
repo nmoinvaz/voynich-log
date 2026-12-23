@@ -309,36 +309,42 @@ def committed(dl, name, out):
     return lines, index, d
 
 
+def power(d):
+    """The forecast from stratum margins alone."""
+    g = groups(d)
+    null = nulls(d, g)["all"]
+    mean = math.fsum(null) / len(null)
+    w = weights(d, g["all"])
+    top = expected_excess(d, w, MAX_THETA)
+    theta = theta_for(d, w, TARGET)
+    values, passed = arm(d, g, null, theta, FORECAST_SEED, COPIES)
+    low, high, needed = 0.0, top, None
+    if arm(d, g, null, MAX_THETA, FORECAST_SEED, COPIES)[1] >= NEED_COPIES:
+        while high - low > .0005:
+            middle = (low + high) / 2
+            if arm(d, g, null, theta_for(d, w, middle), FORECAST_SEED, COPIES)[1] >= NEED_COPIES:
+                high = middle
+            else:
+                low = middle
+        needed = high
+    ordered = sorted(values)
+    record = {"target_excess": TARGET, "largest_possible_expected_excess": top, "theta": theta,
+              "expected_excess": expected_excess(d, w, theta), "copies": COPIES, "passed": passed,
+              "need": NEED_COPIES, "pass": passed >= NEED_COPIES and top >= TARGET,
+              "excess_for_need": needed, "null_mean": mean,
+              "null_sd": math.sqrt(math.fsum((v - mean) ** 2 for v in null) / len(null)),
+              "null_q99_excess": t1663.quantile(null, 99) - mean,
+              "planted_excess_min": ordered[0], "planted_excess_median": t1663.quantile(ordered, 50),
+              "planted_excess_max": ordered[-1]}
+    return record
+
+
 def run_forecast(dl, out):
     for name in FILES:
-        d = committed(dl, name, out)[2]
-        g = groups(d)
-        null = nulls(d, g)["all"]
-        mean = math.fsum(null) / len(null)
-        w = weights(d, g["all"])
-        top = expected_excess(d, w, MAX_THETA)
-        theta = theta_for(d, w, TARGET)
-        values, passed = arm(d, g, null, theta, FORECAST_SEED, COPIES)
-        low, high, needed = 0.0, top, None
-        if arm(d, g, null, MAX_THETA, FORECAST_SEED, COPIES)[1] >= NEED_COPIES:
-            while high - low > .0005:
-                middle = (low + high) / 2
-                if arm(d, g, null, theta_for(d, w, middle), FORECAST_SEED, COPIES)[1] >= NEED_COPIES:
-                    high = middle
-                else:
-                    low = middle
-            needed = high
-        ordered = sorted(values)
-        record = {"target_excess": TARGET, "largest_possible_expected_excess": top, "theta": theta,
-                  "expected_excess": expected_excess(d, w, theta), "copies": COPIES, "passed": passed,
-                  "need": NEED_COPIES, "pass": passed >= NEED_COPIES and top >= TARGET,
-                  "excess_for_need": needed, "null_mean": mean,
-                  "null_sd": math.sqrt(math.fsum((v - mean) ** 2 for v in null) / len(null)),
-                  "null_q99_excess": t1663.quantile(null, 99) - mean,
-                  "planted_excess_min": ordered[0], "planted_excess_median": t1663.quantile(ordered, 50),
-                  "planted_excess_max": ordered[-1]}
+        record = power(committed(dl, name, out)[2])
         dump(out, f"forecast_{name}.json", record)
-        print(name, f"passed {passed}/{COPIES}, need {NEED_COPIES}; excess for that {needed}; theta {theta:.4f}")
+        print(name, f"passed {record['passed']}/{COPIES}, need {NEED_COPIES}; excess for that "
+                    f"{record['excess_for_need']}; theta {record['theta']:.4f}")
 
 
 def run_control(dl, out):
