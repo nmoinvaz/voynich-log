@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_reading,effect_when_blind_reading_is_put_back,where
+currier_pages_only,only pages whose header gives $L=A or B are read,every page with paragraph text,"units 47 to 51 (ZL), 44 to 48 (IT); pages 46 to 50, 42 to 46; reference 224/213.2 to 235/221.9; partner O and E unchanged",scripts/t328_gap_junction.py
+start_past_upper_line,a lower word starting past the end of line n takes its last word,such a unit is dropped,"units 47 to 41, 44 to 39; (ii) 9/9.0 to 5/5.0; reference 224/213.2 to 197/188.0",scripts/t348_vertical_avoid.py cover
+drop_words_with_other_marks,words that are not all a-z (? or @nnn;) are dropped before positions are taken,such words are kept,"units 47 to 46 (ZL), IT unchanged; pages 46 to 45; reference 224/213.2 to 225/214.5",scripts/t328_gap_junction.py
+offsets_count_spaces,glyph offsets add one per word for the space,glyphs only,"units unchanged; reference 224/213.2 to 218/213.0",scripts/t348_vertical_avoid.py offsets
+midline_fifth,fifth of the line by glyph offset,fifth by word index,"reference expectation 213.2 to 217.9 (ZL), 134.7 to 133.7 (IT)",scripts/t357_null_audit.py word_pairs
+midline_parity,parity of the line's index in the whole file,parity of its number on the page,none,scripts/t357_null_audit.py collect
+locus_at_starts_paragraph,the @ locus marker also starts a paragraph,<%> or <$> only,none,scripts/t328_gap_junction.py
+drawing_mark_tilde,<~> is deleted and joins the words,<~> separates words,none,scripts/t328_gap_junction.py
+plant_detection,a trial is detected only if the plant completes,a trial is detected if its total has p < .05,none (0 completions; no partial total reaches the cut),scripts/t730_nosplit.py run_gate
+midline_bootstrap,the reference interval resamples the 390 strata,resample pages,"ZL interval .96-1.14 to .95-1.15, IT .91-1.14 to .89-1.17 (ref_by_page in judged.json)",scripts/t730_nosplit.py stat
+bootstrap_generator,numpy default_rng(730),random.Random(730),within tolerance,scripts/t721_post.py bootstrap
