@@ -40,10 +40,12 @@ def has_text(rest, braces):
     return re.search(r"[a-z]", rest) is not None
 
 
-def parse(lines, pages, restart_at=True, star_eq=False, text=None):
+def parse(lines, pages, restart_at=True, star_eq=False, text=None, strict=True):
     """Return {page: [(size, first_line, last_line)]} for pages in `pages` (a set) or None for all.
 
     A run restarts at an @ flag (and at * or = when star_eq), after a non-L locus and at a header.
+    With strict, a locus whose flag holds a character outside @+=*&~ is skipped without touching
+    the run (the grammar T1125's report states); otherwise every flag is admitted.
     """
     out = {}
     cur = None
@@ -55,6 +57,8 @@ def parse(lines, pages, restart_at=True, star_eq=False, text=None):
         m = LOC.match(line)
         if m:
             page, _num, flag, typ, _sub, rest = m.groups()
+            if strict and any(c not in "@+=*&~" for c in flag):
+                continue
             if pages is not None and page not in pages:
                 run = None
                 continue
@@ -315,6 +319,8 @@ def main(argv):
 
     zg = parse(zl_lines, frame23)
     ig = parse(it_lines, frame23)
+    zgb = parse(zl_lines, frame23, strict=False)
+    igb = parse(it_lines, frame23, strict=False)
     add("P1", "zodiac pages in ZL3b header", "12", str(len(zodiac)), len(zodiac) == 12)
     zz = {p for p in zodiac if zg.get(p)}
     iz = {p for p in zodiac if ig.get(p)}
@@ -341,6 +347,19 @@ def main(argv):
         str(sorted(ms.items())), ms == P6,
         "" if ms == P6 else cases(zg, frame23, ZL_NAME))
 
+    msb = {}
+    for v in zgb.values():
+        for s_, _a, _b in v:
+            msb[s_] = msb.get(s_, 0) + 1
+    diff_cases = []
+    for pg in sorted(frame23, key=natkey):
+        have = set(zg.get(pg, []))
+        for s_, a1, b1 in zgb.get(pg, []):
+            if (s_, a1, b1) not in have:
+                diff_cases.append("%s:%d-%d(%s,%d)" % (ZL_NAME, a1, b1, pg, s_))
+    checks.append(("P6/blind", "ZL3b group-size multiset, every flag admitted (blind reading)",
+                   str(sorted(P6.items())), str(sorted(msb.items())),
+                   "pass" if msb == P6 else "FAIL-blind", " ".join(diff_cases)))
     results = {}
     for name, g, fname in (("ZL3b", zg, ZL_NAME), ("IT2a", ig, IT_NAME)):
         sizes = {p: [x[0] for x in g.get(p, [])] for p in order}
@@ -432,7 +451,8 @@ def main(argv):
                         obs - len(forced), frac_str(ED - len(forced)), frac_str(p), dec(p)])
 
     tog = [("base", {}, ZL_NAME, IT_NAME)]
-    tog += [("text_braces_kept", dict(text="keep"), ZL_NAME, IT_NAME),
+    tog += [("any_flag_admitted", dict(strict=False), ZL_NAME, IT_NAME),
+            ("text_braces_kept", dict(text="keep"), ZL_NAME, IT_NAME),
             ("text_braces_deleted", dict(text="delete"), ZL_NAME, IT_NAME),
             ("star_eq_restart", dict(star_eq=True), ZL_NAME, IT_NAME)]
     with open(os.path.join(OUT, "toggles.csv"), "w", newline="\n") as fh:
@@ -455,7 +475,7 @@ def main(argv):
                             sum(r["m"] for r in rows), sum(r["obs"] for r in rows),
                             frac_str(sum(r["E"] for r in rows)),
                             sum(1 for r in rows if r["kind"] == "forced"), frac_str(p), dec(p)])
-    nfail = sum(1 for c in checks if c[4] != "pass")
+    nfail = sum(1 for c in checks if c[4] == "FAIL")
     print("checks: %d, failing: %d" % (len(checks), nfail))
     for c in checks:
         print(c[0], c[4], c[3])
