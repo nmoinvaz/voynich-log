@@ -21,7 +21,7 @@ command lines are in `plan.md`. Times are whole seconds.
 | score | t742_pairs.py score | 0 | 17 |
 | report | t742_pairs.py report | 0 | 0 |
 | graph | t1215_graph.py | 0 | 0 |
-| compare | `python3.14 -I -B scripts/t1215_compare.py` | 0 | 0 |
+| compare | `python3.14 -I -B scripts/t1215_compare.py` | 0 | not timed |
 
 ## Compared files and numbers
 
