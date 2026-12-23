@@ -1,0 +1,7 @@
+step,T495_convention,blind_reading,effect,source
+Which clusters are planted in the half control,Every other one of the 7 page layouts in sorted order (4+16+10 and 20+10 among the testable three),Each cluster with probability 0.5,"Half cluster rate at TOL 12: .205 blind, .685 under the convention, .735 in T495. Blind reading fails; convention passes",scripts/t495_decan_arcs.py:110
+Jitter distribution and grid,"Uniform +-7.5 drawn per label, then snapped to the 7.5-degree grid",Uniform +-7.5 on the cluster offset only; minute resolution,"Unplanted cluster rate at TOL 12: .005 blind, .050 under the convention, .025 in T495. Both pass the gate; blind rate fails the tolerance (SE .005)",scripts/t495_decan_arcs.py:98
+Label positions inside a synthetic group,Evenly spaced from the group start,Evenly spaced,none,scripts/t495_decan_arcs.py:120
+Reference label in synthetic files,"Snapped to the grid, not jittered","Uniform on the clock, to the minute",none seen,scripts/t495_decan_arcs.py:120
+Which tolerance gates scoring,"TOL 12 only; the failed TOL 36 control does not stop the TOL 36 rows",TOL 12 only,none,scripts/t495_decan_arcs.py:204
+Which L types are label loci,Any L type,Lz only,none: the zodiac pages hold only Lz and Cc loci,scripts/t495_decan_arcs.py:31

@@ -196,7 +196,42 @@ def synthetic(real, mode, rng, path):
         f.write('\n'.join(lines) + '\n')
 
 
-def controls(real):
+def on_grid(deg):
+    return round(deg / 7.5) * 15 % TURN
+
+
+def synthetic_reviewed(real, mode, rng, path):
+    """Each label jittered then snapped to 7.5 degrees; 'half' plants every other sorted layout."""
+    layouts = sorted({tuple(len(g) for g in gs) for gs in real.values()})
+    base = {}
+    for i, c in enumerate(layouts):
+        planted = mode == 'planted' or (mode == 'half' and i % 2 == 0)
+        base[c] = rng.choice((0, 120, 240)) if planted else rng.uniform(0, 360)
+    lines = []
+    for p, gs in sorted(real.items()):
+        lines.append(f'<{p}>      <! $I=Z>')
+        c = tuple(len(g) for g in gs)
+        ref = rng.uniform(0, 360)
+        number = 0
+        for i, g in enumerate(gs):
+            start = ref
+            if i:
+                start = ref + (base[c] if len(g) == 10 else rng.uniform(0, 360))
+            for j in range(len(g)):
+                number += 1
+                if i or j:
+                    a = on_grid(start + j * 360 / len(g) + rng.uniform(-7.5, 7.5))
+                else:
+                    a = on_grid(ref)
+                lines.append(f'<{p}.{number},{"@" if j == 0 else "&"}Lz>     '
+                             f'<!{a // 60:02d}:{a % 60:02d}>x')
+            number += 1
+            lines.append(f'<{p}.{number},@Cc>     <!09:00>x')
+    with open(path, 'w') as f:
+        f.write('\n'.join(lines) + '\n')
+
+
+def controls(real, make):
     out = {}
     with tempfile.TemporaryDirectory() as tmp:
         for mode in ('unplanted', 'planted', 'half'):
@@ -204,7 +239,7 @@ def controls(real):
             files = []
             for i in range(FILES):
                 path = os.path.join(tmp, f'{mode}{i}.txt')
-                synthetic(real, mode, rng, path)
+                make(real, mode, rng, path)
                 files.append(layout(path))
             for tol, units in TOLS.items():
                 s = [score(d, units) for d in files]
@@ -225,12 +260,13 @@ def plain(v):
     return v
 
 
-def main(folder, out):
+def main(folder, out, convention='blind'):
     zl = os.path.join(folder, 'ZL3b-n.txt')
     real = layout(zl)
     clocks = {n: a for gs in real.values() for g in gs for n, a in g}
     other = layout(os.path.join(folder, 'IT2a-n.txt'), clocks)
-    result = {'zodiac_pages': len(real), 'controls': controls(real)}
+    result = {'zodiac_pages': len(real), 'controls': controls(real, {'blind': synthetic,
+                                                               'reviewed': synthetic_reviewed}[convention])}
     for name, data in (('ZL3b', real), ('IT2a', other)):
         result[name] = {'pages_with_labels': sum(bool(g) for g in data.values()),
                         'structure': structure(data),
@@ -259,4 +295,4 @@ def main(folder, out):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])
