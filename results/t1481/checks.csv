@@ -1,0 +1,60 @@
+name,T305,recount,tolerance,deciding,pass
+sheets,23,23,exact,yes,pass
+chance,0.172,0.1717,0.0056,yes,pass
+positive recovery d2+path,0.243,0.2431,0.5023,yes,pass
+positive neighbors d2+path,0.691,0.6909,0.4103,yes,pass
+positive R d2+path,0.833,0.8330,0.4148,yes,pass
+negative R mean d2+path,0.313,0.3127,0.2926,yes,pass
+negative R max d2+path,0.774,0.7737,0.2876,yes,pass
+positive recovery d2+spectral,0.223,0.2225,0.1674,yes,pass
+positive neighbors d2+spectral,0.191,0.1909,0.1711,yes,pass
+positive R d2+spectral,0.815,0.8148,0.2497,yes,pass
+negative R mean d2+spectral,0.687,0.6869,0.3033,yes,pass
+negative R max d2+spectral,0.964,0.9644,0.1744,yes,pass
+positive recovery cos+path,0.999,0.9990,0.0048,yes,pass
+positive neighbors cos+path,0.973,0.9727,0.1034,yes,pass
+positive R cos+path,0.680,0.6798,0.8818,yes,pass
+negative R mean cos+path,0.190,0.1905,0.1833,yes,pass
+negative R max cos+path,0.550,0.5504,0.5381,yes,pass
+positive recovery cos+spectral,0.416,0.4160,0.8305,yes,pass
+positive neighbors cos+spectral,0.318,0.3182,0.3358,yes,pass
+positive R cos+spectral,0.476,0.4765,0.8237,yes,pass
+negative R mean cos+spectral,0.192,0.1921,0.1409,yes,pass
+negative R max cos+spectral,0.457,0.4565,0.3417,yes,pass
+pick,cos+path,cos+path,exact,yes,pass
+control gate,PASS,PASS,exact,yes,pass
+gate threshold,.272,.272,exact,yes,pass
+Voynich R d2+path,0.697,0.6966,0.3828,no,pass
+negatives at or above d2+path,0.15,0.150,0.4567,no,pass
+Voynich R d2+spectral,0.811,0.811,exact,no,pass
+negatives at or above d2+spectral,0.30,0.300,0.5847,no,pass
+Voynich R cos+path,0.230,0.2302,0.8934,yes,pass
+negatives at or above cos+path,0.45,0.450,0.6343,yes,pass
+Voynich R cos+spectral,0.512,0.512,exact,no,pass
+negatives at or above cos+spectral,0.00,0.000,0.1978,no,pass
+p,0.476,0.4762,0.6170,yes,pass
+call,refuted,refuted,exact,yes,pass
+full order cos+path,G4 G3 Q1 O1 A2 D3 G1 B3 B1 F4 C4 D4 B2 E4 C3 B4 C2 C1 A3 E3 F2 A4 D1,G4 G3 Q1 O1 A2 D3 G1 B3 B1 F4 C4 D4 B2 E4 C3 B4 C2 C1 A3 E3 F2 A4 D1,exact,no,pass
+binding rho,0.435,0.4348,0.1423,no,pass
+binding p,0.0384,0.03840,0.0109,no,pass
+same-quire neighbors (of 22),3,3.0,4.6952,no,pass
+same-quire p,0.3188,0.31877,0.0264,no,pass
+agreement d2+path,0.272,0.2717,0.4048,no,pass
+agreement d2+spectral,0.387,0.3874,0.4574,no,pass
+agreement cos+spectral,0.374,0.3735,0.5090,no,pass
+quire M d2 paths,60,60,exact,no,pass
+quire M d2 shortest,3-2-1-4-5,3-2-1-4-5,exact,no,pass
+quire M d2 nesting,21,21,exact,no,pass
+quire M d2 ld14,25,25,exact,no,pass
+quire M d2 ld15,8,8,exact,no,pass
+quire M cos paths,60,60,exact,no,pass
+quire M cos shortest,1-4-2-5-3,1-4-2-5-3,exact,no,pass
+quire M cos nesting,36,36,exact,no,pass
+quire M cos ld14,13,13,exact,no,pass
+quire M cos ld15,12,12,exact,no,pass
+quire T d2 paths,360,360,exact,no,pass
+quire T d2 shortest,1-6-5-4-2-3,1-6-5-4-2-3,exact,no,pass
+quire T d2 nesting,51,51,exact,no,pass
+quire T cos paths,360,360,exact,no,pass
+quire T cos shortest,1-6-5-4-2-3,1-6-5-4-2-3,exact,no,pass
+quire T cos nesting,45,45,exact,no,pass
