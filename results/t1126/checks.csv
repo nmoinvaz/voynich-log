@@ -1,0 +1,42 @@
+kind,check,published,recount,tolerance,status,file:line
+exact,GC held-out paragraphs,148,148,0,pass,results/t442/t442f_GC.md:5
+exact,GC held-out pages,57,57,0,pass,results/t442/t442f_GC.md:5
+exact,shared with ZL (T439b set + T439e set),131,131,0,pass,results/t442/summary.md
+exact,ZL T439b set overlap,97,97,0,pass,results/t442/t442f_GC.md:7
+exact,ZL T439e set overlap,34,34,0,pass,results/t442/t442f_GC.md:7
+exact,IT2a T439b set overlap,115,115,0,pass,results/t442/t442f_GC.md:7
+exact,IT2a T439e set overlap,9,9,0,pass,results/t442/t442f_GC.md:7
+exact,in neither ZL set,17,17,0,pass,results/t442/t442f_GC.md:7
+exact,pipeline control: ZL held-out paragraphs,75,75,0,pass,results/t439/t439e.md:5
+exact,pipeline control: ZL held-out pages,47,47,0,pass,results/t439/t439e.md:5
+exact,pipeline control: IT2a held-out paragraphs,14,14,0,pass,results/t439/t439e.md:21
+exact,pipeline control: IT2a held-out pages,11,11,0,pass,results/t439/t439e.md:21
+exact,pipeline control: ZL T439b paragraphs,273,273,0,pass,results/t439/t439b.md:5
+exact,pipeline control: IT2a T439b paragraphs,344,344,0,pass,results/t439/t439b.md:21
+exact,"Voynich share in [.4,.7) (79/148)",0.534,0.534,0.0005,pass,results/t442/t442f_GC.md:17
+exact,full last lines share (fill>=.9) 25/148,0.169,0.169,0.0005,pass,results/t442/t442f_GC.md:19
+"same seed (4396), own code",H Voynich,0.218,+0.218,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",H lo,0.126,+0.126,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",H hi,0.308,+0.308,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",pour share,0.316,+0.316,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",plan plant H,0.086,+0.086,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",plan plant lo,0.062,+0.062,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",plan plant hi,0.11,+0.110,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",second pour H,-0.007,-0.007,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",second pour lo,-0.035,-0.035,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",second pour hi,0.024,+0.024,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"same seed (4396), own code",plan plant paragraphs,734,734,3 decimals,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",H Voynich,+0.218,+0.220,SD 0.028; z -0.08; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",H interval low,+0.126,+0.123,SD 0.030; z +0.11; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",H interval high,+0.308,+0.318,SD 0.028; z -0.36; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",pour share,+0.316,+0.314,SD 0.028; z +0.09; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",plan plant H (bar),+0.086,+0.104,SD 0.016; z -1.17; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",plan plant lo,+0.062,+0.075,SD 0.013; z -0.99; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",plan plant hi,+0.110,+0.136,SD 0.019; z -1.40; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",second pour H,-0.007,-0.001,SD 0.016; z -0.37; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",second pour lo,-0.035,-0.032,SD 0.017; z -0.19; 3 SD,pass,results/t442/t442f_GC.md:11-17
+"draw-based, own seeds (200 reps)",second pour hi,+0.024,+0.030,SD 0.017; z -0.35; 3 SD,pass,results/t442/t442f_GC.md:11-17
+verdict stability (note),controls pass in own-seed draws,pass,188/200 (plan plant CI excludes 0 fails 0; second pour CI includes 0 fails 12),,note,scripts/t442f_t439e.py:62
+verdict stability (note),among control-passing draws: supported / undecided / refuted,supported,140 / 48 / 0 of 188,,note,scripts/t442f_t439e.py:71-72
+verdict stability (note),supported in all 200 draws incl. control failures,supported,140/200,,note,scripts/t442f_t439e.py:62-72
+unstated step,"held-out by cause of unclean line (native ?, @code only, table dropout only)",GC uncertainty marks,3 / 69 / 76 of 148,,plan defect,"scripts/t434_load.py:33,36 (clean = every token a-z after the learned EVA table)"
