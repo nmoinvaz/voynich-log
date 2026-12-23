@@ -64,7 +64,7 @@ was read. No count or D depends on the plant.
 
 ## How independent
 
-- Plan 16efc4e0 preceded every count. Counts and both fixes of my own code were pushed before any
+- Plan 16efc4e0 preceded every count. Counts and the fix to my plant were pushed before any
   T1661 CSV or script was opened.
 - T1661's README was read first, as the rule requires, so the targets were known.
 - I recounted T1652 (T1658) and wrote T1615 and T1640, which share T1607's twin rule.
@@ -76,7 +76,7 @@ was read. No count or D depends on the plant.
 
 The recount checks the numbers and the rule's call. The agreed pool is 94.1% of all memberships, so
 the share compares two samples that mostly overlap. Agreement also cannot rule out a bias all three
-readings share. T1661's README says both readings share pages and biases, and that "in the ink" is
+readings share. T1661's README says the readings share pages and can share biases, and that "in the ink" is
 stronger than agreement establishes. I agree. No decoding was attempted.
 
 ## Reproduce
