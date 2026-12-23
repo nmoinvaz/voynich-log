@@ -1,0 +1,1037 @@
+name,T743,recount,tolerance,deciding,pass
+by-unit table rows,104,104,exact,yes,pass
+logged null units,18,18,exact,yes,pass
+F743 ZL3b facing: pairs,81,81,exact,no,pass
+F743 ZL3b facing: E,2.74,2.74,exact at 2 decimals,no,pass
+F743 ZL3b facing: cut,7,7,7..7,no,pass
+F743 ZL3b facing: fixed detections of 20,15,0,2.0,no,FAIL
+F743 ZL3b facing: binomial detections of 200,16,15,11.3,no,pass
+F743 ZL3b facing: completed of 200,198,199,3.7,no,pass
+F743 ZL3b facing: predicted %,8%,8.5,1.33,no,pass
+F743 ZL3b facing: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F743 ZL3b facing: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F743 ZL3b turned: pairs,86,86,exact,no,pass
+F743 ZL3b turned: E,2.10,2.10,exact at 2 decimals,no,pass
+F743 ZL3b turned: cut,6,6,6..6,no,pass
+F743 ZL3b turned: fixed detections of 20,14,0,2.0,no,FAIL
+F743 ZL3b turned: binomial detections of 200,15,20,12.8,no,pass
+F743 ZL3b turned: completed of 200,200,200,2.1,no,pass
+F743 ZL3b turned: predicted %,7%,7.5,1.29,no,pass
+F743 ZL3b turned: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F743 ZL3b turned: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F743 IT2a facing: pairs,81,81,exact,no,pass
+F743 IT2a facing: E,1.19,1.19,exact at 2 decimals,no,pass
+F743 IT2a facing: cut,4,4,4..5,no,pass
+F743 IT2a facing: fixed detections of 20,16,1,3.5,no,FAIL
+F743 IT2a facing: binomial detections of 200,17,19,12.6,no,pass
+F743 IT2a facing: completed of 200,198,199,3.7,no,pass
+F743 IT2a facing: predicted %,9%,8.8,1.35,no,pass
+F743 IT2a facing: fixed gate untestable or control-failed,not read,fixed 1/20,gate or task verdict,no,pass
+F743 IT2a facing: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F743 IT2a turned: pairs,86,86,exact,no,pass
+F743 IT2a turned: E,1.23,1.23,exact at 2 decimals,no,pass
+F743 IT2a turned: cut,4,4,4..5,no,pass
+F743 IT2a turned: fixed detections of 20,0,0,2.0,no,pass
+F743 IT2a turned: binomial detections of 200,14,17,12.0,no,pass
+F743 IT2a turned: completed of 200,196,192,8.5,no,pass
+F743 IT2a turned: predicted %,10%,9.7,1.39,no,pass
+F743 IT2a turned: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F743 IT2a turned: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F743 GC2a facing: pairs,81,81,exact,no,pass
+F743 GC2a facing: E,1.68,1.68,exact at 2 decimals,no,pass
+F743 GC2a facing: cut,5,5,5..5,no,pass
+F743 GC2a facing: fixed detections of 20,17,0,2.0,no,FAIL
+F743 GC2a facing: binomial detections of 200,14,16,11.6,no,pass
+F743 GC2a facing: completed of 200,199,200,2.1,no,pass
+F743 GC2a facing: predicted %,8%,8.4,1.33,no,pass
+F743 GC2a facing: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F743 GC2a facing: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F743 GC2a turned: pairs,86,86,exact,no,pass
+F743 GC2a turned: E,1.38,1.38,exact at 2 decimals,no,pass
+F743 GC2a turned: cut,5,5,5..5,no,pass
+F743 GC2a turned: fixed detections of 20,7,0,2.0,no,FAIL
+F743 GC2a turned: binomial detections of 200,12,4,6.3,no,FAIL
+F743 GC2a turned: completed of 200,200,199,3.7,no,pass
+F743 GC2a turned: predicted %,4%,4.2,1.10,no,pass
+F743 GC2a turned: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F743 GC2a turned: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b 1: pairs,1250,1250,exact,no,pass
+F760 ZL3b 1: E,204.90,204.90,exact at 2 decimals,no,pass
+F760 ZL3b 1: side,excess,"excess (O 281, p 0.0001)",same side,no,pass
+F760 ZL3b 1: cut,227,227,227..228,no,pass
+F760 ZL3b 1: fixed detections of 20,20,20,2.0,no,pass
+F760 ZL3b 1: binomial detections of 200,200,200,2.1,no,pass
+F760 ZL3b 1: completed of 200,200,200,2.1,no,pass
+F760 ZL3b 1: predicted %,100%,100.0,0.53,no,pass
+F760 ZL3b 1: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b 2: pairs,1063,1063,exact,no,pass
+F760 ZL3b 2: E,154.09,154.09,exact at 2 decimals,no,pass
+F760 ZL3b 2: side,excess,"excess (O 230, p 0.0001)",same side,no,pass
+F760 ZL3b 2: cut,173,174,174..175,no,FAIL
+F760 ZL3b 2: fixed detections of 20,20,20,2.0,no,pass
+F760 ZL3b 2: binomial detections of 200,200,199,3.7,no,pass
+F760 ZL3b 2: completed of 200,200,200,2.1,no,pass
+F760 ZL3b 2: predicted %,100%,99.8,0.62,no,pass
+F760 ZL3b 2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b 3: pairs,888,888,exact,no,pass
+F760 ZL3b 3: E,102.81,102.81,exact at 2 decimals,no,pass
+F760 ZL3b 3: side,excess,"excess (O 122, p 0.0001)",same side,no,pass
+F760 ZL3b 3: cut,114,114,113..114,no,pass
+F760 ZL3b 3: fixed detections of 20,20,20,2.0,no,pass
+F760 ZL3b 3: binomial detections of 200,147,160,17.0,no,pass
+F760 ZL3b 3: completed of 200,148,162,16.7,no,pass
+F760 ZL3b 3: predicted %,100%,99.5,0.71,no,pass
+F760 ZL3b 3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b 5: pairs,78,78,exact,no,pass
+F760 ZL3b 5: E,8.08,8.08,exact at 2 decimals,no,pass
+F760 ZL3b 5: cut,14,14,14..14,no,pass
+F760 ZL3b 5: fixed detections of 20,0,0,2.0,no,pass
+F760 ZL3b 5: binomial detections of 200,36,47,18.0,no,pass
+F760 ZL3b 5: completed of 200,192,194,7.5,no,pass
+F760 ZL3b 5: predicted %,22%,21.6,1.73,no,pass
+F760 ZL3b 5: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F760 ZL3b 5: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b A-1: pairs,73,73,exact,no,pass
+F760 ZL3b A-1: E,7.54,7.54,exact at 2 decimals,no,pass
+F760 ZL3b A-1: cut,13,13,13..14,no,pass
+F760 ZL3b A-1: fixed detections of 20,0,0,2.0,no,pass
+F760 ZL3b A-1: binomial detections of 200,53,43,17.5,no,pass
+F760 ZL3b A-1: completed of 200,199,200,2.1,no,pass
+F760 ZL3b A-1: predicted %,23%,23.4,1.77,no,pass
+F760 ZL3b A-1: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F760 ZL3b A-1: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F760 IT2a 1: pairs,1233,1233,exact,no,pass
+F760 IT2a 1: E,204.88,204.88,exact at 2 decimals,no,pass
+F760 IT2a 1: side,excess,"excess (O 281, p 0.0001)",same side,no,pass
+F760 IT2a 1: cut,227,228,226..229,no,pass
+F760 IT2a 1: fixed detections of 20,20,20,2.0,no,pass
+F760 IT2a 1: binomial detections of 200,200,200,2.1,no,pass
+F760 IT2a 1: completed of 200,200,200,2.1,no,pass
+F760 IT2a 1: predicted %,100%,100.0,0.54,no,pass
+F760 IT2a 1: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 IT2a 2: pairs,1054,1054,exact,no,pass
+F760 IT2a 2: E,154.44,154.44,exact at 2 decimals,no,pass
+F760 IT2a 2: side,excess,"excess (O 233, p 0.0001)",same side,no,pass
+F760 IT2a 2: cut,176,174,173..175,no,FAIL
+F760 IT2a 2: fixed detections of 20,20,20,2.0,no,pass
+F760 IT2a 2: binomial detections of 200,198,200,2.1,no,pass
+F760 IT2a 2: completed of 200,200,200,2.1,no,pass
+F760 IT2a 2: predicted %,100%,99.9,0.61,no,pass
+F760 IT2a 2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 IT2a 3: pairs,880,880,exact,no,pass
+F760 IT2a 3: E,98.85,98.85,exact at 2 decimals,no,pass
+F760 IT2a 3: side,excess,"excess (O 119, p 0.0001)",same side,no,pass
+F760 IT2a 3: cut,110,110,109..110,no,pass
+F760 IT2a 3: fixed detections of 20,20,20,2.0,no,pass
+F760 IT2a 3: binomial detections of 200,169,153,18.0,no,pass
+F760 IT2a 3: completed of 200,169,153,18.0,no,pass
+F760 IT2a 3: predicted %,99%,99.3,0.74,no,pass
+F760 IT2a 3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F760 IT2a 5: pairs,78,78,exact,no,pass
+F760 IT2a 5: E,8.17,8.17,exact at 2 decimals,no,pass
+F760 IT2a 5: cut,14,14,14..14,no,pass
+F760 IT2a 5: fixed detections of 20,0,0,2.0,no,pass
+F760 IT2a 5: binomial detections of 200,28,46,17.9,no,FAIL
+F760 IT2a 5: completed of 200,192,188,10.2,no,pass
+F760 IT2a 5: predicted %,23%,22.5,1.75,no,pass
+F760 IT2a 5: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F760 IT2a 5: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F760 IT2a A-1: pairs,71,71,exact,no,pass
+F760 IT2a A-1: E,7.33,7.33,exact at 2 decimals,no,pass
+F760 IT2a A-1: cut,13,13,13..13,no,pass
+F760 IT2a A-1: fixed detections of 20,0,1,3.5,no,pass
+F760 IT2a A-1: binomial detections of 200,40,38,16.7,no,pass
+F760 IT2a A-1: completed of 200,200,200,2.1,no,pass
+F760 IT2a A-1: predicted %,20%,20.2,1.70,no,pass
+F760 IT2a A-1: fixed gate untestable or control-failed,not read,fixed 1/20,gate or task verdict,no,pass
+F760 IT2a A-1: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F760 ZL3b_davis 2: pairs,1045,1045,exact,no,pass
+F760 ZL3b_davis 2: E,149.92,149.92,exact at 2 decimals,no,pass
+F760 ZL3b_davis 2: side,excess,"excess (O 226, p 0.0001)",same side,no,pass
+F760 ZL3b_davis 2: cut,170,170,169..171,no,pass
+F760 ZL3b_davis 2: fixed detections of 20,20,20,2.0,no,pass
+F760 ZL3b_davis 2: binomial detections of 200,200,199,3.7,no,pass
+F760 ZL3b_davis 2: completed of 200,200,200,2.1,no,pass
+F760 ZL3b_davis 2: predicted %,100%,99.8,0.64,no,pass
+F760 ZL3b_davis 2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 1 / H: pairs,1046,1046,exact,no,pass
+F780 ZL3b 1 / H: E,174.39,174.39,exact at 2 decimals,no,pass
+F780 ZL3b 1 / H: side,excess,"excess (O 239, p 0.0001)",same side,no,pass
+F780 ZL3b 1 / H: cut,196,195,194..197,no,pass
+F780 ZL3b 1 / H: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b 1 / H: binomial detections of 200,200,200,2.1,no,pass
+F780 ZL3b 1 / H: completed of 200,200,200,2.1,no,pass
+F780 ZL3b 1 / H: predicted %,100%,100.0,0.56,no,pass
+F780 ZL3b 1 / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 1 / P: pairs,180,180,exact,no,pass
+F780 ZL3b 1 / P: E,26.76,26.76,exact at 2 decimals,no,pass
+F780 ZL3b 1 / P: side,excess,"excess (O 38, p 0.0002)",same side,no,pass
+F780 ZL3b 1 / P: cut,34,34,34..35,no,pass
+F780 ZL3b 1 / P: fixed detections of 20,20,19,3.5,no,pass
+F780 ZL3b 1 / P: binomial detections of 200,85,96,21.2,no,pass
+F780 ZL3b 1 / P: completed of 200,142,147,18.8,no,pass
+F780 ZL3b 1 / P: predicted %,72%,71.9,1.85,no,pass
+F780 ZL3b 1 / P: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 2 / B: pairs,655,655,exact,no,pass
+F780 ZL3b 2 / B: E,105.18,105.18,exact at 2 decimals,no,pass
+F780 ZL3b 2 / B: side,excess,"excess (O 158, p 0.0001)",same side,no,pass
+F780 ZL3b 2 / B: cut,123,122,121..123,no,pass
+F780 ZL3b 2 / B: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b 2 / B: binomial detections of 200,197,197,5.5,no,pass
+F780 ZL3b 2 / B: completed of 200,200,200,2.1,no,pass
+F780 ZL3b 2 / B: predicted %,98%,98.5,0.87,no,pass
+F780 ZL3b 2 / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 2 / H: pairs,212,212,exact,no,pass
+F780 ZL3b 2 / H: E,21.96,21.96,exact at 2 decimals,no,pass
+F780 ZL3b 2 / H: side,excess,"excess (O 31, p 0.0005)",same side,no,pass
+F780 ZL3b 2 / H: cut,29,29,29..29,no,pass
+F780 ZL3b 2 / H: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b 2 / H: binomial detections of 200,110,112,21.1,no,pass
+F780 ZL3b 2 / H: completed of 200,198,188,10.2,no,pass
+F780 ZL3b 2 / H: predicted %,62%,61.7,1.96,no,pass
+F780 ZL3b 2 / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 3 / S: pairs,840,840,exact,no,pass
+F780 ZL3b 3 / S: E,99.31,99.31,exact at 2 decimals,no,pass
+F780 ZL3b 3 / S: side,excess,"excess (O 116, p 0.0001)",same side,no,pass
+F780 ZL3b 3 / S: cut,110,110,110..111,no,pass
+F780 ZL3b 3 / S: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b 3 / S: binomial detections of 200,158,141,19.4,no,pass
+F780 ZL3b 3 / S: completed of 200,160,141,19.4,no,pass
+F780 ZL3b 3 / S: predicted %,99%,99.5,0.72,no,pass
+F780 ZL3b 3 / S: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b * / H: pairs,1357,1357,exact,no,pass
+F780 ZL3b * / H: E,204.27,204.27,exact at 2 decimals,no,pass
+F780 ZL3b * / H: side,excess,"excess (O 282, p 0.0001)",same side,no,pass
+F780 ZL3b * / H: cut,227,227,226..228,no,pass
+F780 ZL3b * / H: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b * / H: binomial detections of 200,200,200,2.1,no,pass
+F780 ZL3b * / H: completed of 200,200,200,2.1,no,pass
+F780 ZL3b * / H: predicted %,100%,100.0,0.54,no,pass
+F780 ZL3b * / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b * / T: pairs,195,195,exact,no,pass
+F780 ZL3b * / T: E,26.56,26.56,exact at 2 decimals,no,pass
+F780 ZL3b * / T: side,excess,"excess (O 41, p 0.0003)",same side,no,pass
+F780 ZL3b * / T: cut,36,36,36..36,no,pass
+F780 ZL3b * / T: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b * / T: binomial detections of 200,112,122,20.7,no,pass
+F780 ZL3b * / T: completed of 200,200,200,2.1,no,pass
+F780 ZL3b * / T: predicted %,56%,56.0,1.99,no,pass
+F780 ZL3b * / T: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 ZL3b 2+3 / H-B: pairs,260,260,exact,no,pass
+F780 ZL3b 2+3 / H-B: E,25.46,25.46,exact at 2 decimals,no,pass
+F780 ZL3b 2+3 / H-B: side,excess,"excess (O 37, p 0.0002)",same side,no,pass
+F780 ZL3b 2+3 / H-B: cut,33,33,33..34,no,pass
+F780 ZL3b 2+3 / H-B: fixed detections of 20,20,20,2.0,no,pass
+F780 ZL3b 2+3 / H-B: binomial detections of 200,125,125,20.5,no,pass
+F780 ZL3b 2+3 / H-B: completed of 200,190,191,9.0,no,pass
+F780 ZL3b 2+3 / H-B: predicted %,66%,66.4,1.92,no,pass
+F780 ZL3b 2+3 / H-B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 1 / H: pairs,1032,1032,exact,no,pass
+F780 IT2a 1 / H: E,173.26,173.26,exact at 2 decimals,no,pass
+F780 IT2a 1 / H: side,excess,"excess (O 239, p 0.0001)",same side,no,pass
+F780 IT2a 1 / H: cut,194,194,193..196,no,pass
+F780 IT2a 1 / H: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a 1 / H: binomial detections of 200,200,200,2.1,no,pass
+F780 IT2a 1 / H: completed of 200,200,200,2.1,no,pass
+F780 IT2a 1 / H: predicted %,100%,100.0,0.57,no,pass
+F780 IT2a 1 / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 1 / P: pairs,177,177,exact,no,pass
+F780 IT2a 1 / P: E,28.37,28.37,exact at 2 decimals,no,pass
+F780 IT2a 1 / P: side,excess,"excess (O 39, p 0.0003)",same side,no,pass
+F780 IT2a 1 / P: cut,36,36,36..36,no,pass
+F780 IT2a 1 / P: fixed detections of 20,18,18,4.3,no,pass
+F780 IT2a 1 / P: binomial detections of 200,79,79,20.7,no,pass
+F780 IT2a 1 / P: completed of 200,117,131,20.2,no,pass
+F780 IT2a 1 / P: predicted %,73%,72.7,1.84,no,pass
+F780 IT2a 1 / P: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 2 / B: pairs,656,656,exact,no,pass
+F780 IT2a 2 / B: E,106.58,106.58,exact at 2 decimals,no,pass
+F780 IT2a 2 / B: side,excess,"excess (O 160, p 0.0001)",same side,no,pass
+F780 IT2a 2 / B: cut,124,124,123..125,no,pass
+F780 IT2a 2 / B: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a 2 / B: binomial detections of 200,198,199,3.7,no,pass
+F780 IT2a 2 / B: completed of 200,200,200,2.1,no,pass
+F780 IT2a 2 / B: predicted %,98%,98.4,0.87,no,pass
+F780 IT2a 2 / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 2 / H: pairs,207,207,exact,no,pass
+F780 IT2a 2 / H: E,21.13,21.13,exact at 2 decimals,no,pass
+F780 IT2a 2 / H: side,excess,"excess (O 31, p 0.0004)",same side,no,pass
+F780 IT2a 2 / H: cut,28,28,28..29,no,pass
+F780 IT2a 2 / H: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a 2 / H: binomial detections of 200,108,115,21.0,no,pass
+F780 IT2a 2 / H: completed of 200,190,191,9.0,no,pass
+F780 IT2a 2 / H: predicted %,61%,60.9,1.96,no,pass
+F780 IT2a 2 / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 3 / S: pairs,833,833,exact,no,pass
+F780 IT2a 3 / S: E,95.68,95.68,exact at 2 decimals,no,pass
+F780 IT2a 3 / S: side,excess,"excess (O 114, p 0.0001)",same side,no,pass
+F780 IT2a 3 / S: cut,107,107,106..107,no,pass
+F780 IT2a 3 / S: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a 3 / S: binomial detections of 200,157,157,17.5,no,pass
+F780 IT2a 3 / S: completed of 200,159,157,17.5,no,pass
+F780 IT2a 3 / S: predicted %,99%,99.2,0.77,no,pass
+F780 IT2a 3 / S: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a * / H: pairs,1337,1337,exact,no,pass
+F780 IT2a * / H: E,202.31,202.31,exact at 2 decimals,no,pass
+F780 IT2a * / H: side,excess,"excess (O 282, p 0.0001)",same side,no,pass
+F780 IT2a * / H: cut,225,224,224..225,no,pass
+F780 IT2a * / H: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a * / H: binomial detections of 200,200,200,2.1,no,pass
+F780 IT2a * / H: completed of 200,200,200,2.1,no,pass
+F780 IT2a * / H: predicted %,100%,100.0,0.54,no,pass
+F780 IT2a * / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a * / T: pairs,193,193,exact,no,pass
+F780 IT2a * / T: E,25.87,25.87,exact at 2 decimals,no,pass
+F780 IT2a * / T: side,excess,"excess (O 40, p 0.0001)",same side,no,pass
+F780 IT2a * / T: cut,35,35,35..36,no,pass
+F780 IT2a * / T: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a * / T: binomial detections of 200,114,104,21.2,no,pass
+F780 IT2a * / T: completed of 200,200,200,2.1,no,pass
+F780 IT2a * / T: predicted %,56%,56.5,1.99,no,pass
+F780 IT2a * / T: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F780 IT2a 2+3 / H-B: pairs,254,254,exact,no,pass
+F780 IT2a 2+3 / H-B: E,24.30,24.30,exact at 2 decimals,no,pass
+F780 IT2a 2+3 / H-B: side,excess,"excess (O 36, p 0.0001)",same side,no,pass
+F780 IT2a 2+3 / H-B: cut,32,32,32..32,no,pass
+F780 IT2a 2+3 / H-B: fixed detections of 20,20,20,2.0,no,pass
+F780 IT2a 2+3 / H-B: binomial detections of 200,122,110,21.1,no,pass
+F780 IT2a 2+3 / H-B: completed of 200,188,189,9.9,no,pass
+F780 IT2a 2+3 / H-B: predicted %,63%,62.5,1.95,no,pass
+F780 IT2a 2+3 / H-B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F788 ZL3b cross-break: pairs,516,516,exact,yes,pass
+F788 ZL3b cross-break: E,19.11,19.11,exact at 2 decimals,yes,pass
+F788 ZL3b cross-break: side,null,"null (O 23, p 0.1622)",same side,yes,pass
+F788 ZL3b cross-break: cut,26,26,26..26,no,pass
+F788 ZL3b cross-break: fixed detections of 20,20,20,2.0,no,pass
+F788 ZL3b cross-break: binomial detections of 200,107,114,21.0,yes,pass
+F788 ZL3b cross-break: completed of 200,200,200,2.1,no,pass
+F788 ZL3b cross-break: predicted %,56%,55.8,1.99,no,pass
+F788 ZL3b cross-break: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F788 IT2a cross-break: pairs,550,550,exact,no,pass
+F788 IT2a cross-break: E,19.90,19.90,exact at 2 decimals,no,pass
+F788 IT2a cross-break: side,excess,"excess (O 27, p 0.0323)",same side,no,pass
+F788 IT2a cross-break: cut,27,27,27..27,no,pass
+F788 IT2a cross-break: fixed detections of 20,20,20,2.0,no,pass
+F788 IT2a cross-break: binomial detections of 200,114,125,20.5,no,pass
+F788 IT2a cross-break: completed of 200,200,200,2.1,no,pass
+F788 IT2a cross-break: predicted %,56%,56.3,1.99,no,pass
+F788 IT2a cross-break: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 ZL3b 1→2: pairs,711,711,exact,no,pass
+F795 ZL3b 1→2: E,10.32,10.32,exact at 2 decimals,no,pass
+F795 ZL3b 1→2: side,excess,"excess (O 23, p 0.0001)",same side,no,pass
+F795 ZL3b 1→2: cut,16,16,16..16,no,pass
+F795 ZL3b 1→2: fixed detections of 20,0,0,2.0,no,pass
+F795 ZL3b 1→2: binomial detections of 200,71,71,20.3,no,pass
+F795 ZL3b 1→2: completed of 200,200,200,2.1,no,pass
+F795 ZL3b 1→2: predicted %,36%,36.2,1.94,no,pass
+F795 ZL3b 1→2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 ZL3b 2→3: pairs,649,649,exact,no,pass
+F795 ZL3b 2→3: E,121.59,121.59,exact at 2 decimals,no,pass
+F795 ZL3b 2→3: side,excess,"excess (O 164, p 0.0001)",same side,no,pass
+F795 ZL3b 2→3: cut,135,135,134..135,no,pass
+F795 ZL3b 2→3: fixed detections of 20,20,20,2.0,no,pass
+F795 ZL3b 2→3: binomial detections of 200,200,200,2.1,no,pass
+F795 ZL3b 2→3: completed of 200,200,200,2.1,no,pass
+F795 ZL3b 2→3: predicted %,100%,99.8,0.62,no,pass
+F795 ZL3b 2→3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 ZL3b Middle: pairs,1459,1459,exact,no,pass
+F795 ZL3b Middle: E,207.58,207.58,exact at 2 decimals,no,pass
+F795 ZL3b Middle: side,excess,"excess (O 373, p 0.0001)",same side,no,pass
+F795 ZL3b Middle: cut,227,227,227..228,no,pass
+F795 ZL3b Middle: fixed detections of 20,20,20,2.0,no,pass
+F795 ZL3b Middle: binomial detections of 200,200,200,2.1,no,pass
+F795 ZL3b Middle: completed of 200,200,200,2.1,no,pass
+F795 ZL3b Middle: predicted %,100%,100.0,0.53,no,pass
+F795 ZL3b Middle: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 ZL3b Last: pairs,492,492,exact,no,pass
+F795 ZL3b Last: E,53.95,53.95,exact at 2 decimals,no,pass
+F795 ZL3b Last: side,excess,"excess (O 87, p 0.0001)",same side,no,pass
+F795 ZL3b Last: cut,65,65,64..65,no,pass
+F795 ZL3b Last: fixed detections of 20,20,20,2.0,no,pass
+F795 ZL3b Last: binomial detections of 200,174,175,14.1,no,pass
+F795 ZL3b Last: completed of 200,200,200,2.1,no,pass
+F795 ZL3b Last: predicted %,89%,88.8,1.45,no,pass
+F795 ZL3b Last: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 IT2a 1→2: pairs,717,717,exact,no,pass
+F795 IT2a 1→2: E,8.58,8.58,exact at 2 decimals,no,pass
+F795 IT2a 1→2: side,excess,"excess (O 22, p 0.0001)",same side,no,pass
+F795 IT2a 1→2: cut,14,14,14..14,no,pass
+F795 IT2a 1→2: fixed detections of 20,0,0,2.0,no,pass
+F795 IT2a 1→2: binomial detections of 200,64,54,18.9,no,pass
+F795 IT2a 1→2: completed of 200,200,200,2.1,no,pass
+F795 IT2a 1→2: predicted %,31%,31.0,1.89,no,pass
+F795 IT2a 1→2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 IT2a 2→3: pairs,648,648,exact,no,pass
+F795 IT2a 2→3: E,123.98,123.98,exact at 2 decimals,no,pass
+F795 IT2a 2→3: side,excess,"excess (O 169, p 0.0001)",same side,no,pass
+F795 IT2a 2→3: cut,137,138,137..138,no,pass
+F795 IT2a 2→3: fixed detections of 20,20,20,2.0,no,pass
+F795 IT2a 2→3: binomial detections of 200,200,198,4.7,no,pass
+F795 IT2a 2→3: completed of 200,200,200,2.1,no,pass
+F795 IT2a 2→3: predicted %,100%,99.8,0.62,no,pass
+F795 IT2a 2→3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 IT2a Middle: pairs,1420,1420,exact,no,pass
+F795 IT2a Middle: E,204.43,204.43,exact at 2 decimals,no,pass
+F795 IT2a Middle: side,excess,"excess (O 367, p 0.0001)",same side,no,pass
+F795 IT2a Middle: cut,224,224,223..225,no,pass
+F795 IT2a Middle: fixed detections of 20,20,20,2.0,no,pass
+F795 IT2a Middle: binomial detections of 200,200,200,2.1,no,pass
+F795 IT2a Middle: completed of 200,200,200,2.1,no,pass
+F795 IT2a Middle: predicted %,100%,100.0,0.53,no,pass
+F795 IT2a Middle: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 IT2a Last: pairs,492,492,exact,no,pass
+F795 IT2a Last: E,54.37,54.37,exact at 2 decimals,no,pass
+F795 IT2a Last: side,excess,"excess (O 90, p 0.0001)",same side,no,pass
+F795 IT2a Last: cut,65,65,65..65,no,pass
+F795 IT2a Last: fixed detections of 20,20,20,2.0,no,pass
+F795 IT2a Last: binomial detections of 200,180,184,11.6,no,pass
+F795 IT2a Last: completed of 200,200,200,2.1,no,pass
+F795 IT2a Last: predicted %,90%,90.2,1.39,no,pass
+F795 IT2a Last: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 GC2a 1→2: pairs,746,746,exact,no,pass
+F795 GC2a 1→2: E,11.75,11.75,exact at 2 decimals,no,pass
+F795 GC2a 1→2: side,excess,"excess (O 28, p 0.0001)",same side,no,pass
+F795 GC2a 1→2: cut,18,17,17..18,no,pass
+F795 GC2a 1→2: fixed detections of 20,0,2,4.3,no,pass
+F795 GC2a 1→2: binomial detections of 200,78,109,21.1,no,FAIL
+F795 GC2a 1→2: completed of 200,200,200,2.1,no,pass
+F795 GC2a 1→2: predicted %,37%,47.1,2.00,no,FAIL
+F795 GC2a 1→2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 GC2a 2→3: pairs,667,667,exact,no,pass
+F795 GC2a 2→3: E,122.09,122.09,exact at 2 decimals,no,pass
+F795 GC2a 2→3: side,excess,"excess (O 169, p 0.0001)",same side,no,pass
+F795 GC2a 2→3: cut,136,136,135..136,no,pass
+F795 GC2a 2→3: fixed detections of 20,20,20,2.0,no,pass
+F795 GC2a 2→3: binomial detections of 200,200,200,2.1,no,pass
+F795 GC2a 2→3: completed of 200,200,200,2.1,no,pass
+F795 GC2a 2→3: predicted %,100%,99.8,0.63,no,pass
+F795 GC2a 2→3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 GC2a Middle: pairs,1367,1367,exact,no,pass
+F795 GC2a Middle: E,195.46,195.46,exact at 2 decimals,no,pass
+F795 GC2a Middle: side,excess,"excess (O 348, p 0.0001)",same side,no,pass
+F795 GC2a Middle: cut,215,215,214..216,no,pass
+F795 GC2a Middle: fixed detections of 20,20,20,2.0,no,pass
+F795 GC2a Middle: binomial detections of 200,200,200,2.1,no,pass
+F795 GC2a Middle: completed of 200,200,200,2.1,no,pass
+F795 GC2a Middle: predicted %,100%,100.0,0.54,no,pass
+F795 GC2a Middle: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F795 GC2a Last: pairs,491,491,exact,no,pass
+F795 GC2a Last: E,52.80,52.80,exact at 2 decimals,no,pass
+F795 GC2a Last: side,excess,"excess (O 84, p 0.0001)",same side,no,pass
+F795 GC2a Last: cut,63,63,63..64,no,pass
+F795 GC2a Last: fixed detections of 20,20,20,2.0,no,pass
+F795 GC2a Last: binomial detections of 200,177,184,11.6,no,pass
+F795 GC2a Last: completed of 200,200,200,2.1,no,pass
+F795 GC2a Last: predicted %,90%,90.1,1.40,no,pass
+F795 GC2a Last: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F796 ZL3b mid-line words: pairs,19984,19984,exact,no,pass
+F796 ZL3b mid-line words: E,2412.92,2412.92,exact at 2 decimals,no,pass
+F796 ZL3b mid-line words: side,excess,"excess (O 2492, p 0.0187)",same side,no,pass
+F796 ZL3b mid-line words: cut,2475,2475,2473..2478,no,pass
+F796 ZL3b mid-line words: fixed detections of 20,20,20,2.0,no,pass
+F796 ZL3b mid-line words: binomial detections of 200,200,200,2.1,no,pass
+F796 ZL3b mid-line words: completed of 200,200,200,2.1,no,pass
+F796 ZL3b mid-line words: predicted %,100%,100.0,0.52,no,pass
+F796 ZL3b mid-line words: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F800 ZL3b 1 / A: pairs,166,166,exact,yes,pass
+F800 ZL3b 1 / A: E,28.72,28.72,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / A: side,excess,"null (O 35, p 0.0526)",same side,no,FAIL
+F800 ZL3b 1 / A: cut,36,36,35..36,no,pass
+F800 ZL3b 1 / A: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / A: binomial detections of 200,143,152,18.2,yes,pass
+F800 ZL3b 1 / A: completed of 200,194,196,6.3,no,pass
+F800 ZL3b 1 / A: predicted %,76%,76.3,1.78,no,pass
+F800 ZL3b 1 / A: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 1 / B: pairs,124,124,exact,yes,pass
+F800 ZL3b 1 / B: E,25.68,25.68,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / B: side,excess,"excess (O 33, p 0.0024)",same side,no,pass
+F800 ZL3b 1 / B: cut,31,31,31..31,no,pass
+F800 ZL3b 1 / B: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / B: binomial detections of 200,111,115,21.0,yes,pass
+F800 ZL3b 1 / B: completed of 200,131,142,19.3,no,pass
+F800 ZL3b 1 / B: predicted %,83%,82.8,1.63,no,pass
+F800 ZL3b 1 / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 1 / C: pairs,185,185,exact,yes,pass
+F800 ZL3b 1 / C: E,32.33,32.33,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / C: side,excess,"excess (O 48, p 0.0002)",same side,no,pass
+F800 ZL3b 1 / C: cut,39,40,39..40,no,pass
+F800 ZL3b 1 / C: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / C: binomial detections of 200,169,155,17.8,yes,pass
+F800 ZL3b 1 / C: completed of 200,200,199,3.7,no,pass
+F800 ZL3b 1 / C: predicted %,85%,80.0,1.70,no,FAIL
+F800 ZL3b 1 / C: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 1 / D: pairs,107,107,exact,yes,pass
+F800 ZL3b 1 / D: E,23.33,23.33,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / D: side,excess,"excess (O 32, p 0.0032)",same side,no,pass
+F800 ZL3b 1 / D: cut,29,29,29..30,no,pass
+F800 ZL3b 1 / D: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / D: binomial detections of 200,137,132,20.1,yes,pass
+F800 ZL3b 1 / D: completed of 200,183,175,14.1,no,pass
+F800 ZL3b 1 / D: predicted %,78%,77.6,1.75,no,pass
+F800 ZL3b 1 / D: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 1 / F: pairs,90,90,exact,yes,pass
+F800 ZL3b 1 / F: E,14.90,14.90,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / F: side,null,"null (O 16, p 0.3986)",same side,yes,pass
+F800 ZL3b 1 / F: cut,20,20,20..20,no,pass
+F800 ZL3b 1 / F: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / F: binomial detections of 200,93,111,21.1,yes,pass
+F800 ZL3b 1 / F: completed of 200,184,186,11.0,no,pass
+F800 ZL3b 1 / F: predicted %,60%,59.5,1.97,no,pass
+F800 ZL3b 1 / F: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 1 / G: pairs,162,162,exact,yes,pass
+F800 ZL3b 1 / G: E,22.70,22.70,exact at 2 decimals,yes,pass
+F800 ZL3b 1 / G: side,excess,"excess (O 33, p 0.0028)",same side,no,pass
+F800 ZL3b 1 / G: cut,29,30,29..30,no,pass
+F800 ZL3b 1 / G: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 1 / G: binomial detections of 200,140,132,20.1,yes,pass
+F800 ZL3b 1 / G: completed of 200,200,200,2.1,no,pass
+F800 ZL3b 1 / G: predicted %,71%,62.8,1.95,no,FAIL
+F800 ZL3b 1 / G: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 2 / M: pairs,698,698,exact,yes,pass
+F800 ZL3b 2 / M: E,113.02,113.02,exact at 2 decimals,yes,pass
+F800 ZL3b 2 / M: side,excess,"excess (O 172, p 0.0001)",same side,no,pass
+F800 ZL3b 2 / M: cut,126,126,125..126,no,pass
+F800 ZL3b 2 / M: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 2 / M: binomial detections of 200,200,200,2.1,yes,pass
+F800 ZL3b 2 / M: completed of 200,200,200,2.1,no,pass
+F800 ZL3b 2 / M: predicted %,100%,99.7,0.67,no,pass
+F800 ZL3b 2 / M: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 ZL3b 2 / N: pairs,153,153,exact,no,pass
+F800 ZL3b 2 / N: E,19.10,19.10,exact at 2 decimals,no,pass
+F800 ZL3b 2 / N: side,excess,"excess (O 27, p 0.0061)",same side,no,pass
+F800 ZL3b 2 / N: cut,25,25,25..25,no,pass
+F800 ZL3b 2 / N: fixed detections of 20,20,20,2.0,no,pass
+F800 ZL3b 2 / N: binomial detections of 200,123,127,20.4,no,pass
+F800 ZL3b 2 / N: completed of 200,198,196,6.3,no,pass
+F800 ZL3b 2 / N: predicted %,64%,64.3,1.94,no,pass
+F800 ZL3b 2 / N: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F800 ZL3b 3 / T: pairs,767,767,exact,no,pass
+F800 ZL3b 3 / T: E,91.77,91.77,exact at 2 decimals,no,pass
+F800 ZL3b 3 / T: cut,99,99,99..99,no,pass
+F800 ZL3b 3 / T: fixed detections of 20,0,0,2.0,no,pass
+F800 ZL3b 3 / T: binomial detections of 200,75,68,20.1,no,pass
+F800 ZL3b 3 / T: completed of 200,76,68,20.1,no,pass
+F800 ZL3b 3 / T: predicted %,100%,99.7,0.67,no,pass
+F800 ZL3b 3 / T: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F800 ZL3b 3 / T: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F800 IT2a 1 / A: pairs,166,166,exact,yes,pass
+F800 IT2a 1 / A: E,29.65,29.65,exact at 2 decimals,yes,pass
+F800 IT2a 1 / A: side,null,"null (O 35, p 0.0919)",same side,yes,pass
+F800 IT2a 1 / A: cut,37,37,36..37,no,pass
+F800 IT2a 1 / A: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / A: binomial detections of 200,159,136,19.8,yes,FAIL
+F800 IT2a 1 / A: completed of 200,191,190,9.4,no,pass
+F800 IT2a 1 / A: predicted %,78%,77.6,1.75,no,pass
+F800 IT2a 1 / A: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 1 / B: pairs,122,122,exact,yes,pass
+F800 IT2a 1 / B: E,23.93,23.93,exact at 2 decimals,yes,pass
+F800 IT2a 1 / B: side,excess,"excess (O 31, p 0.0041)",same side,no,pass
+F800 IT2a 1 / B: cut,29,29,29..29,no,pass
+F800 IT2a 1 / B: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / B: binomial detections of 200,113,118,20.9,yes,pass
+F800 IT2a 1 / B: completed of 200,144,156,17.6,no,pass
+F800 IT2a 1 / B: predicted %,81%,81.4,1.67,no,pass
+F800 IT2a 1 / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 1 / C: pairs,180,180,exact,yes,pass
+F800 IT2a 1 / C: E,31.08,31.08,exact at 2 decimals,yes,pass
+F800 IT2a 1 / C: side,excess,"excess (O 48, p 0.0001)",same side,no,pass
+F800 IT2a 1 / C: cut,38,38,38..38,no,pass
+F800 IT2a 1 / C: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / C: binomial detections of 200,165,158,17.3,yes,pass
+F800 IT2a 1 / C: completed of 200,196,198,4.7,no,pass
+F800 IT2a 1 / C: predicted %,82%,82.0,1.65,no,pass
+F800 IT2a 1 / C: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 1 / D: pairs,105,105,exact,yes,pass
+F800 IT2a 1 / D: E,22.58,22.58,exact at 2 decimals,yes,pass
+F800 IT2a 1 / D: side,excess,"excess (O 31, p 0.0049)",same side,no,pass
+F800 IT2a 1 / D: cut,29,28,28..29,no,pass
+F800 IT2a 1 / D: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / D: binomial detections of 200,118,137,19.7,yes,pass
+F800 IT2a 1 / D: completed of 200,177,181,12.6,no,pass
+F800 IT2a 1 / D: predicted %,70%,77.8,1.75,no,FAIL
+F800 IT2a 1 / D: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 1 / F: pairs,86,86,exact,yes,pass
+F800 IT2a 1 / F: E,15.72,15.72,exact at 2 decimals,yes,pass
+F800 IT2a 1 / F: side,null,"null (O 17, p 0.3735)",same side,yes,pass
+F800 IT2a 1 / F: cut,21,21,20..21,no,pass
+F800 IT2a 1 / F: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / F: binomial detections of 200,71,66,20.0,yes,pass
+F800 IT2a 1 / F: completed of 200,147,164,16.4,no,FAIL
+F800 IT2a 1 / F: predicted %,60%,60.1,1.97,no,pass
+F800 IT2a 1 / F: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 1 / G: pairs,162,162,exact,yes,pass
+F800 IT2a 1 / G: E,24.39,24.39,exact at 2 decimals,yes,pass
+F800 IT2a 1 / G: side,excess,"excess (O 36, p 0.0017)",same side,no,pass
+F800 IT2a 1 / G: cut,31,31,31..32,no,pass
+F800 IT2a 1 / G: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 1 / G: binomial detections of 200,150,152,18.2,yes,pass
+F800 IT2a 1 / G: completed of 200,200,200,2.1,no,pass
+F800 IT2a 1 / G: predicted %,72%,72.2,1.84,no,pass
+F800 IT2a 1 / G: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 2 / M: pairs,699,699,exact,yes,pass
+F800 IT2a 2 / M: E,114.42,114.42,exact at 2 decimals,yes,pass
+F800 IT2a 2 / M: side,excess,"excess (O 174, p 0.0001)",same side,no,pass
+F800 IT2a 2 / M: cut,127,127,127..128,no,pass
+F800 IT2a 2 / M: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 2 / M: binomial detections of 200,200,198,4.7,yes,pass
+F800 IT2a 2 / M: completed of 200,200,200,2.1,no,pass
+F800 IT2a 2 / M: predicted %,100%,99.8,0.65,no,pass
+F800 IT2a 2 / M: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,yes,pass
+F800 IT2a 2 / N: pairs,148,148,exact,no,pass
+F800 IT2a 2 / N: E,18.89,18.89,exact at 2 decimals,no,pass
+F800 IT2a 2 / N: side,excess,"excess (O 28, p 0.0004)",same side,no,pass
+F800 IT2a 2 / N: cut,24,24,24..25,no,pass
+F800 IT2a 2 / N: fixed detections of 20,20,20,2.0,no,pass
+F800 IT2a 2 / N: binomial detections of 200,133,131,20.2,no,pass
+F800 IT2a 2 / N: completed of 200,197,197,5.5,no,pass
+F800 IT2a 2 / N: predicted %,70%,70.5,1.87,no,pass
+F800 IT2a 2 / N: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F800 IT2a 3 / T: pairs,762,762,exact,no,pass
+F800 IT2a 3 / T: E,88.35,88.35,exact at 2 decimals,no,pass
+F800 IT2a 3 / T: cut,95,95,95..96,no,pass
+F800 IT2a 3 / T: fixed detections of 20,6,8,6.6,no,pass
+F800 IT2a 3 / T: binomial detections of 200,81,88,21.1,no,pass
+F800 IT2a 3 / T: completed of 200,82,88,21.1,no,pass
+F800 IT2a 3 / T: predicted %,100%,99.7,0.67,no,pass
+F800 IT2a 3 / T: fixed gate untestable or control-failed,not read,fixed 8/20,gate or task verdict,no,pass
+F800 IT2a 3 / T: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F811 ZL3b post-stem: pairs,452,452,exact,no,pass
+F811 ZL3b post-stem: E,31.36,31.36,exact at 2 decimals,no,pass
+F811 ZL3b post-stem: side,excess,"excess (O 49, p 0.0001)",same side,no,pass
+F811 ZL3b post-stem: cut,39,39,39..39,no,pass
+F811 ZL3b post-stem: fixed detections of 20,20,20,2.0,no,pass
+F811 ZL3b post-stem: binomial detections of 200,153,159,17.2,no,pass
+F811 ZL3b post-stem: completed of 200,200,200,2.1,no,pass
+F811 ZL3b post-stem: predicted %,77%,76.9,1.76,no,pass
+F811 ZL3b post-stem: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F811 ZL3b last word before stem: pairs,452,452,exact,yes,pass
+F811 ZL3b last word before stem: E,51.33,51.33,exact at 2 decimals,yes,pass
+F811 ZL3b last word before stem: side,null,"null (O 51, p 0.5651)",same side,yes,pass
+F811 ZL3b last word before stem: cut,60,60,60..60,no,pass
+F811 ZL3b last word before stem: binomial detections of 200,191,181,12.6,yes,pass
+F811 ZL3b last word before stem: completed of 200,200,200,2.1,no,pass
+F811 ZL3b last word before stem: predicted %,93%,92.5,1.29,no,pass
+F811 ZL3b last word before stem: call,stands (null),stands (null),exact; either if 160 is within tolerance,yes,pass
+F811 IT2a post-stem: pairs,465,465,exact,no,pass
+F811 IT2a post-stem: E,33.91,33.91,exact at 2 decimals,no,pass
+F811 IT2a post-stem: side,excess,"excess (O 50, p 0.0002)",same side,no,pass
+F811 IT2a post-stem: cut,42,42,41..42,no,pass
+F811 IT2a post-stem: fixed detections of 20,20,20,2.0,no,pass
+F811 IT2a post-stem: binomial detections of 200,160,148,18.6,no,pass
+F811 IT2a post-stem: completed of 200,200,200,2.1,no,pass
+F811 IT2a post-stem: predicted %,78%,78.3,1.74,no,pass
+F811 IT2a post-stem: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F811 IT2a last word before stem: pairs,465,465,exact,yes,pass
+F811 IT2a last word before stem: E,50.36,50.36,exact at 2 decimals,yes,pass
+F811 IT2a last word before stem: side,null,"null (O 52, p 0.4002)",same side,yes,pass
+F811 IT2a last word before stem: cut,59,59,59..60,no,pass
+F811 IT2a last word before stem: binomial detections of 200,180,188,10.2,yes,pass
+F811 IT2a last word before stem: completed of 200,200,200,2.1,no,pass
+F811 IT2a last word before stem: predicted %,92%,92.1,1.31,no,pass
+F811 IT2a last word before stem: call,stands (null),stands (null),exact; either if 160 is within tolerance,yes,pass
+F814 ZL3b (i) post-stem above: pairs,452,452,exact,no,pass
+F814 ZL3b (i) post-stem above: E,31.36,31.36,exact at 2 decimals,no,pass
+F814 ZL3b (i) post-stem above: side,excess,"excess (O 49, p 0.0002)",same side,no,pass
+F814 ZL3b (i) post-stem above: cut,39,39,39..40,no,pass
+F814 ZL3b (i) post-stem above: fixed detections of 20,20,20,2.0,no,pass
+F814 ZL3b (i) post-stem above: binomial detections of 200,150,153,18.0,no,pass
+F814 ZL3b (i) post-stem above: completed of 200,200,200,2.1,no,pass
+F814 ZL3b (i) post-stem above: predicted %,77%,77.0,1.76,no,pass
+F814 ZL3b (i) post-stem above: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F814 ZL3b (ii) line n opener: pairs,452,452,exact,yes,pass
+F814 ZL3b (ii) line n opener: E,37.56,37.56,exact at 2 decimals,yes,pass
+F814 ZL3b (ii) line n opener: side,null,"null (O 33, p 0.8766)",same side,yes,pass
+F814 ZL3b (ii) line n opener: cut,46,46,46..46,no,pass
+F814 ZL3b (ii) line n opener: fixed detections of 20,20,20,2.0,no,pass
+F814 ZL3b (ii) line n opener: binomial detections of 200,168,155,17.8,yes,pass
+F814 ZL3b (ii) line n opener: completed of 200,200,200,2.1,no,pass
+F814 ZL3b (ii) line n opener: predicted %,82%,81.7,1.66,no,pass
+F814 ZL3b (ii) line n opener: call,stands (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F814 ZL3b (iii) own line opener: pairs,452,452,exact,yes,pass
+F814 ZL3b (iii) own line opener: E,49.80,49.80,exact at 2 decimals,yes,pass
+F814 ZL3b (iii) own line opener: side,null,"null (O 58, p 0.0611)",same side,yes,pass
+F814 ZL3b (iii) own line opener: cut,59,59,59..59,no,pass
+F814 ZL3b (iii) own line opener: fixed detections of 20,20,20,2.0,no,pass
+F814 ZL3b (iii) own line opener: binomial detections of 200,178,183,12.0,yes,pass
+F814 ZL3b (iii) own line opener: completed of 200,200,200,2.1,no,pass
+F814 ZL3b (iii) own line opener: predicted %,91%,90.5,1.38,no,pass
+F814 ZL3b (iii) own line opener: call,stands (null),stands (null),exact; either if 160 is within tolerance,yes,pass
+F814 IT2a (i) post-stem above: pairs,465,465,exact,no,pass
+F814 IT2a (i) post-stem above: E,33.91,33.91,exact at 2 decimals,no,pass
+F814 IT2a (i) post-stem above: side,excess,"excess (O 50, p 0.0002)",same side,no,pass
+F814 IT2a (i) post-stem above: cut,42,42,42..42,no,pass
+F814 IT2a (i) post-stem above: fixed detections of 20,20,20,2.0,no,pass
+F814 IT2a (i) post-stem above: binomial detections of 200,151,145,19.0,no,pass
+F814 IT2a (i) post-stem above: completed of 200,200,200,2.1,no,pass
+F814 IT2a (i) post-stem above: predicted %,78%,78.4,1.74,no,pass
+F814 IT2a (i) post-stem above: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F814 IT2a (ii) line n opener: pairs,465,465,exact,yes,pass
+F814 IT2a (ii) line n opener: E,39.24,39.24,exact at 2 decimals,yes,pass
+F814 IT2a (ii) line n opener: side,null,"null (O 35, p 0.8612)",same side,yes,pass
+F814 IT2a (ii) line n opener: cut,48,48,47..48,no,pass
+F814 IT2a (ii) line n opener: fixed detections of 20,20,20,2.0,no,pass
+F814 IT2a (ii) line n opener: binomial detections of 200,160,164,16.4,yes,pass
+F814 IT2a (ii) line n opener: completed of 200,200,200,2.1,no,pass
+F814 IT2a (ii) line n opener: predicted %,82%,82.3,1.64,no,pass
+F814 IT2a (ii) line n opener: call,stands (null),stands (null),exact; either if 160 is within tolerance,yes,pass
+F814 IT2a (iii) own line opener: pairs,465,465,exact,yes,pass
+F814 IT2a (iii) own line opener: E,51.20,51.20,exact at 2 decimals,yes,pass
+F814 IT2a (iii) own line opener: side,null,"null (O 58, p 0.1013)",same side,yes,pass
+F814 IT2a (iii) own line opener: cut,60,60,60..61,no,pass
+F814 IT2a (iii) own line opener: fixed detections of 20,20,20,2.0,no,pass
+F814 IT2a (iii) own line opener: binomial detections of 200,181,181,12.6,yes,pass
+F814 IT2a (iii) own line opener: completed of 200,200,200,2.1,no,pass
+F814 IT2a (iii) own line opener: predicted %,92%,92.2,1.30,no,pass
+F814 IT2a (iii) own line opener: call,stands (null),stands (null),exact; either if 160 is within tolerance,yes,pass
+F821 ZL3b label pairs: pairs,643,643,exact,no,pass
+F821 ZL3b label pairs: E,31.73,31.73,exact at 2 decimals,no,pass
+F821 ZL3b label pairs: side,excess,"excess (O 39, p 0.0254)",same side,no,pass
+F821 ZL3b label pairs: cut,38,38,38..39,no,pass
+F821 ZL3b label pairs: fixed detections of 20,20,20,2.0,no,pass
+F821 ZL3b label pairs: binomial detections of 200,166,167,15.8,no,pass
+F821 ZL3b label pairs: completed of 200,200,200,2.1,no,pass
+F821 ZL3b label pairs: predicted %,83%,83.4,1.62,no,pass
+F821 ZL3b label pairs: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F821 ZL3b label under line: pairs,317,317,exact,yes,pass
+F821 ZL3b label under line: E,30.34,30.34,exact at 2 decimals,yes,pass
+F821 ZL3b label under line: side,null,"null (O 27, p 0.9805)",same side,yes,pass
+F821 ZL3b label under line: cut,34,34,34..34,no,pass
+F821 ZL3b label under line: binomial detections of 200,42,52,18.6,yes,pass
+F821 ZL3b label under line: completed of 200,66,72,20.4,no,pass
+F821 ZL3b label under line: predicted %,92%,91.6,1.33,no,pass
+F821 ZL3b label under line: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F821 IT2a label pairs: pairs,663,663,exact,no,pass
+F821 IT2a label pairs: E,34.83,34.83,exact at 2 decimals,no,pass
+F821 IT2a label pairs: side,excess,"null (O 41, p 0.0511)",same side,no,FAIL
+F821 IT2a label pairs: cut,41,42,41..42,no,pass
+F821 IT2a label pairs: fixed detections of 20,20,20,2.0,no,pass
+F821 IT2a label pairs: binomial detections of 200,180,171,15.0,no,pass
+F821 IT2a label pairs: completed of 200,200,200,2.1,no,pass
+F821 IT2a label pairs: predicted %,87%,82.9,1.63,no,FAIL
+F821 IT2a label pairs: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F821 IT2a label under line: pairs,298,298,exact,yes,pass
+F821 IT2a label under line: E,28.87,28.87,exact at 2 decimals,yes,pass
+F821 IT2a label under line: side,null,"null (O 25, p 0.9950)",same side,yes,pass
+F821 IT2a label under line: cut,33,33,33..33,no,pass
+F821 IT2a label under line: binomial detections of 200,45,43,17.5,yes,pass
+F821 IT2a label under line: completed of 200,67,63,19.7,no,pass
+F821 IT2a label under line: predicted %,89%,89.0,1.44,no,pass
+F821 IT2a label under line: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F822 ZL3b on M: pairs,172,172,exact,no,pass
+F822 ZL3b on M: E,12.03,12.03,exact at 2 decimals,no,pass
+F822 ZL3b on M: side,excess,"excess (O 17, p 0.0214)",same side,no,pass
+F822 ZL3b on M: cut,17,17,17..17,no,pass
+F822 ZL3b on M: fixed detections of 20,0,1,3.5,no,pass
+F822 ZL3b on M: binomial detections of 200,102,84,20.9,no,pass
+F822 ZL3b on M: completed of 200,196,195,6.9,no,pass
+F822 ZL3b on M: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F822 GC2a on M: pairs,172,172,exact,no,pass
+F822 GC2a on M: E,12.78,12.78,exact at 2 decimals,no,pass
+F822 GC2a on M: side,excess,"excess (O 18, p 0.0166)",same side,no,pass
+F822 GC2a on M: cut,17,17,17..18,no,pass
+F822 GC2a on M: fixed detections of 20,20,20,2.0,no,pass
+F822 GC2a on M: binomial detections of 200,107,111,21.1,no,pass
+F822 GC2a on M: completed of 200,190,196,6.3,no,pass
+F822 GC2a on M: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F822 IT2a on M3: pairs,120,120,exact,no,pass
+F822 IT2a on M3: E,11.35,11.35,exact at 2 decimals,no,pass
+F822 IT2a on M3: side,excess,"excess (O 15, p 0.0464)",same side,no,pass
+F822 IT2a on M3: cut,15,15,15..16,no,pass
+F822 IT2a on M3: fixed detections of 20,20,20,2.0,no,pass
+F822 IT2a on M3: binomial detections of 200,90,108,21.1,no,pass
+F822 IT2a on M3: completed of 200,163,179,13.1,no,FAIL
+F822 IT2a on M3: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b hand / 1: pairs,314,314,exact,no,pass
+F824 ZL3b hand / 1: E,12.33,12.33,exact at 2 decimals,no,pass
+F824 ZL3b hand / 1: cut,18,18,18..18,no,pass
+F824 ZL3b hand / 1: fixed detections of 20,1,0,2.0,no,pass
+F824 ZL3b hand / 1: binomial detections of 200,95,94,21.2,no,pass
+F824 ZL3b hand / 1: completed of 200,200,200,2.1,no,pass
+F824 ZL3b hand / 1: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 ZL3b hand / 1: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b hand / 2: pairs,103,103,exact,no,pass
+F824 ZL3b hand / 2: E,14.33,14.33,exact at 2 decimals,no,pass
+F824 ZL3b hand / 2: side,excess,"excess (O 21, p 0.0143)",same side,no,pass
+F824 ZL3b hand / 2: cut,20,20,20..20,no,pass
+F824 ZL3b hand / 2: fixed detections of 20,20,20,2.0,no,pass
+F824 ZL3b hand / 2: binomial detections of 200,111,91,21.1,no,pass
+F824 ZL3b hand / 2: completed of 200,200,200,2.1,no,pass
+F824 ZL3b hand / 2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b hand / 5: pairs,24,24,exact,no,pass
+F824 ZL3b hand / 5: E,3.85,3.85,exact at 2 decimals,no,pass
+F824 ZL3b hand / 5: cut,7,7,7..7,no,pass
+F824 ZL3b hand / 5: fixed detections of 20,0,0,2.0,no,pass
+F824 ZL3b hand / 5: binomial detections of 200,49,29,15.0,no,FAIL
+F824 ZL3b hand / 5: completed of 200,188,182,12.3,no,pass
+F824 ZL3b hand / 5: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 ZL3b hand / 5: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b section / B: pairs,45,45,exact,no,pass
+F824 ZL3b section / B: E,5.50,5.50,exact at 2 decimals,no,pass
+F824 ZL3b section / B: cut,9,9,9..9,no,pass
+F824 ZL3b section / B: fixed detections of 20,1,0,2.0,no,pass
+F824 ZL3b section / B: binomial detections of 200,72,75,20.5,no,pass
+F824 ZL3b section / B: completed of 200,200,199,3.7,no,pass
+F824 ZL3b section / B: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 ZL3b section / B: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b section / H: pairs,394,394,exact,no,pass
+F824 ZL3b section / H: E,24.24,24.24,exact at 2 decimals,no,pass
+F824 ZL3b section / H: side,excess,"excess (O 38, p 0.0001)",same side,no,pass
+F824 ZL3b section / H: cut,31,31,31..32,no,pass
+F824 ZL3b section / H: fixed detections of 20,20,20,2.0,no,pass
+F824 ZL3b section / H: binomial detections of 200,133,143,19.2,no,pass
+F824 ZL3b section / H: completed of 200,200,200,2.1,no,pass
+F824 ZL3b section / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b currier / A: pairs,314,314,exact,no,pass
+F824 ZL3b currier / A: E,12.33,12.33,exact at 2 decimals,no,pass
+F824 ZL3b currier / A: cut,18,18,18..18,no,pass
+F824 ZL3b currier / A: fixed detections of 20,1,0,2.0,no,pass
+F824 ZL3b currier / A: binomial detections of 200,92,96,21.2,no,pass
+F824 ZL3b currier / A: completed of 200,200,200,2.1,no,pass
+F824 ZL3b currier / A: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 ZL3b currier / A: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 ZL3b currier / B: pairs,138,138,exact,no,pass
+F824 ZL3b currier / B: E,19.03,19.03,exact at 2 decimals,no,pass
+F824 ZL3b currier / B: side,excess,"excess (O 29, p 0.0007)",same side,no,pass
+F824 ZL3b currier / B: cut,25,25,25..25,no,pass
+F824 ZL3b currier / B: fixed detections of 20,20,20,2.0,no,pass
+F824 ZL3b currier / B: binomial detections of 200,132,126,20.5,no,pass
+F824 ZL3b currier / B: completed of 200,200,200,2.1,no,pass
+F824 ZL3b currier / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 IT2a hand / 1: pairs,333,333,exact,no,pass
+F824 IT2a hand / 1: E,13.98,13.98,exact at 2 decimals,no,pass
+F824 IT2a hand / 1: cut,20,20,20..20,no,pass
+F824 IT2a hand / 1: fixed detections of 20,1,2,4.3,no,pass
+F824 IT2a hand / 1: binomial detections of 200,78,91,21.1,no,pass
+F824 IT2a hand / 1: completed of 200,200,200,2.1,no,pass
+F824 IT2a hand / 1: fixed gate untestable or control-failed,not read,fixed 2/20,gate or task verdict,no,pass
+F824 IT2a hand / 1: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 IT2a hand / 2: pairs,97,97,exact,no,pass
+F824 IT2a hand / 2: E,15.34,15.34,exact at 2 decimals,no,pass
+F824 IT2a hand / 2: side,excess,"excess (O 23, p 0.0047)",same side,no,pass
+F824 IT2a hand / 2: cut,21,21,21..21,no,pass
+F824 IT2a hand / 2: fixed detections of 20,20,20,2.0,no,pass
+F824 IT2a hand / 2: binomial detections of 200,104,100,21.2,no,pass
+F824 IT2a hand / 2: completed of 200,200,200,2.1,no,pass
+F824 IT2a hand / 2: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 IT2a hand / 5: pairs,24,24,exact,no,pass
+F824 IT2a hand / 5: E,3.72,3.72,exact at 2 decimals,no,pass
+F824 IT2a hand / 5: cut,7,7,7..7,no,pass
+F824 IT2a hand / 5: fixed detections of 20,0,0,2.0,no,pass
+F824 IT2a hand / 5: binomial detections of 200,45,46,17.9,no,pass
+F824 IT2a hand / 5: completed of 200,198,197,5.5,no,pass
+F824 IT2a hand / 5: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 IT2a hand / 5: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 IT2a section / B: pairs,39,39,exact,no,pass
+F824 IT2a section / B: E,5.39,5.39,exact at 2 decimals,no,pass
+F824 IT2a section / B: cut,9,9,9..9,no,pass
+F824 IT2a section / B: fixed detections of 20,1,0,2.0,no,pass
+F824 IT2a section / B: binomial detections of 200,86,67,20.0,no,pass
+F824 IT2a section / B: completed of 200,200,197,5.5,no,pass
+F824 IT2a section / B: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 IT2a section / B: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 IT2a section / H: pairs,392,392,exact,no,pass
+F824 IT2a section / H: E,24.60,24.60,exact at 2 decimals,no,pass
+F824 IT2a section / H: side,excess,"excess (O 37, p 0.0005)",same side,no,pass
+F824 IT2a section / H: cut,32,32,31..32,no,pass
+F824 IT2a section / H: fixed detections of 20,20,20,2.0,no,pass
+F824 IT2a section / H: binomial detections of 200,141,120,20.8,no,FAIL
+F824 IT2a section / H: completed of 200,200,200,2.1,no,pass
+F824 IT2a section / H: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F824 IT2a section / P: pairs,33,33,exact,no,pass
+F824 IT2a section / P: E,3.92,3.92,exact at 2 decimals,no,pass
+F824 IT2a section / P: cut,7,7,7..7,no,pass
+F824 IT2a section / P: fixed detections of 20,1,2,4.3,no,pass
+F824 IT2a section / P: binomial detections of 200,44,61,19.6,no,pass
+F824 IT2a section / P: completed of 200,187,187,10.6,no,pass
+F824 IT2a section / P: fixed gate untestable or control-failed,not read,fixed 2/20,gate or task verdict,no,pass
+F824 IT2a section / P: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 IT2a currier / A: pairs,333,333,exact,no,pass
+F824 IT2a currier / A: E,13.98,13.98,exact at 2 decimals,no,pass
+F824 IT2a currier / A: cut,20,20,19..20,no,pass
+F824 IT2a currier / A: fixed detections of 20,1,0,2.0,no,pass
+F824 IT2a currier / A: binomial detections of 200,89,108,21.1,no,pass
+F824 IT2a currier / A: completed of 200,200,200,2.1,no,pass
+F824 IT2a currier / A: fixed gate untestable or control-failed,not read,fixed 0/20,gate or task verdict,no,pass
+F824 IT2a currier / A: call,weak (not read),weak (not read),exact; either if 160 is within tolerance,no,pass
+F824 IT2a currier / B: pairs,132,132,exact,no,pass
+F824 IT2a currier / B: E,19.92,19.92,exact at 2 decimals,no,pass
+F824 IT2a currier / B: side,excess,"excess (O 30, p 0.0011)",same side,no,pass
+F824 IT2a currier / B: cut,26,26,26..26,no,pass
+F824 IT2a currier / B: fixed detections of 20,20,20,2.0,no,pass
+F824 IT2a currier / B: binomial detections of 200,118,140,19.5,no,FAIL
+F824 IT2a currier / B: completed of 200,200,200,2.1,no,pass
+F824 IT2a currier / B: call,stands (excess),stands (excess),exact; either if 160 is within tolerance,no,pass
+F825 ZL3b ring pairs: pairs,177,177,exact,yes,pass
+F825 ZL3b ring pairs: E,17.08,17.08,exact at 2 decimals,yes,pass
+F825 ZL3b ring pairs: side,null,"null (O 18, p 0.4338)",same side,yes,pass
+F825 ZL3b ring pairs: cut,22,22,22..22,no,pass
+F825 ZL3b ring pairs: fixed detections of 20,20,20,2.0,no,pass
+F825 ZL3b ring pairs: binomial detections of 200,128,109,21.1,yes,pass
+F825 ZL3b ring pairs: completed of 200,190,185,11.3,no,pass
+F825 ZL3b ring pairs: predicted %,67%,66.7,1.91,no,pass
+F825 ZL3b ring pairs: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F825 IT2a ring pairs: pairs,184,184,exact,yes,pass
+F825 IT2a ring pairs: E,17.91,17.91,exact at 2 decimals,yes,pass
+F825 IT2a ring pairs: side,null,"null (O 19, p 0.4019)",same side,yes,pass
+F825 IT2a ring pairs: cut,23,23,23..23,no,pass
+F825 IT2a ring pairs: fixed detections of 20,20,20,2.0,no,pass
+F825 IT2a ring pairs: binomial detections of 200,124,123,20.7,yes,pass
+F825 IT2a ring pairs: completed of 200,185,185,11.3,no,pass
+F825 IT2a ring pairs: predicted %,67%,67.1,1.91,no,pass
+F825 IT2a ring pairs: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F840 ZL3b (i) word above: pairs,47,47,exact,yes,pass
+F840 ZL3b (i) word above: E,3.00,3.00,exact at 2 decimals,yes,pass
+F840 ZL3b (i) word above: side,null,"null (O 3, p 1.0000)",same side,yes,pass
+F840 ZL3b (i) word above: cut,4,4,4..4,no,pass
+F840 ZL3b (i) word above: fixed detections of 20,0,0,2.0,no,pass
+F840 ZL3b (i) word above: binomial detections of 200,0,0,2.1,yes,pass
+F840 ZL3b (i) word above: completed of 200,84,76,20.6,no,pass
+F840 ZL3b (i) word above: predicted %,60%,59.7,1.97,no,pass
+F840 ZL3b (i) word above: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F840 ZL3b (ii) line n opener: pairs,47,47,exact,yes,pass
+F840 ZL3b (ii) line n opener: E,9.00,9.00,exact at 2 decimals,yes,pass
+F840 ZL3b (ii) line n opener: side,null,"null (O 9, p 1.0000)",same side,yes,pass
+F840 ZL3b (ii) line n opener: cut,10,10,10..10,no,pass
+F840 ZL3b (ii) line n opener: fixed detections of 20,0,0,2.0,no,pass
+F840 ZL3b (ii) line n opener: binomial detections of 200,0,0,2.1,yes,pass
+F840 ZL3b (ii) line n opener: completed of 200,17,38,16.7,no,FAIL
+F840 ZL3b (ii) line n opener: predicted %,83%,82.5,1.64,no,pass
+F840 ZL3b (ii) line n opener: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F840 IT2a (i) word above: pairs,44,44,exact,yes,pass
+F840 IT2a (i) word above: E,2.00,2.00,exact at 2 decimals,yes,pass
+F840 IT2a (i) word above: side,null,"null (O 2, p 1.0000)",same side,yes,pass
+F840 IT2a (i) word above: cut,3,3,3..3,no,pass
+F840 IT2a (i) word above: fixed detections of 20,0,0,2.0,no,pass
+F840 IT2a (i) word above: binomial detections of 200,0,0,2.1,yes,pass
+F840 IT2a (i) word above: completed of 200,98,92,21.1,no,pass
+F840 IT2a (i) word above: predicted %,52%,52.2,2.00,no,pass
+F840 IT2a (i) word above: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F840 IT2a (ii) line n opener: pairs,44,44,exact,yes,pass
+F840 IT2a (ii) line n opener: E,7.00,7.00,exact at 2 decimals,yes,pass
+F840 IT2a (ii) line n opener: side,null,"null (O 6, p 1.0000)",same side,yes,pass
+F840 IT2a (ii) line n opener: cut,9,9,9..9,no,pass
+F840 IT2a (ii) line n opener: fixed detections of 20,0,0,2.0,no,pass
+F840 IT2a (ii) line n opener: binomial detections of 200,0,0,2.1,yes,pass
+F840 IT2a (ii) line n opener: completed of 200,63,59,19.4,no,pass
+F840 IT2a (ii) line n opener: predicted %,64%,64.3,1.94,no,pass
+F840 IT2a (ii) line n opener: call,WEAK (null),WEAK (null),exact; either if 160 is within tolerance,yes,pass
+F847: null units keeping 80%,6,5,4..6,yes,pass
+F847: null units weak,12,13,12..14,yes,pass
+report: logged excess units (all stand),65,63,exact,no,FAIL
+report: withheld units,21,21,exact,no,pass
+report: withheld units that stand,0,0,exact,no,pass
+F847: T705 ZL3b cross-break %,53.5,57.0,10.5,yes,pass
+F847: quire F ZL3b %,46.5,55.5,10.5,yes,pass
+F847: quire F IT2a %,35.5,33.0,10.0,yes,pass
+report: quire A IT2a %,79.5,68.0,9.9,yes,FAIL
+F847: label under line ZL3b %,21,26.0,9.3,yes,pass
+F847: label under line IT2a %,22.5,21.5,8.7,yes,pass
+report: F825 ZL3b %,64,54.5,10.6,yes,pass
+report: F825 IT2a %,62,61.5,10.3,yes,pass
+report: F814 IT2a line n %,80,82.0,8.2,yes,pass
+"F847 T1216: quire M ZL3b of 200, %",100,100.0,1.1,yes,pass
+"F847 T1216: quire M IT2a of 200, %",100,99.0,2.4,yes,pass
+F847: testable hand-1 quires ZL3b,C,none,either for: A C,yes,pass
+F847: fewer than 4 testable hand-1 quires ZL3b,<4,0,exact,yes,pass
+report: hand-1 quires testable by predicted rate ZL3b,2,1,exact,no,FAIL
+F847: testable hand-1 quires IT2a,C,none,either for: C G,yes,pass
+F847: fewer than 4 testable hand-1 quires IT2a,<4,0,exact,yes,pass
+report: hand-1 quires testable by predicted rate IT2a,2,2,exact,no,pass
+report: F743 units (t743.md:90),6,6,0 units near 160,no,pass
+report: F743 binomial >=80% (t743.md:90),0,0,0 units near 160,no,pass
+report: F743 excess (t743.md:90),0,0,0 units near 160,no,pass
+report: F743 null kept (t743.md:90),0,0,0 units near 160,no,pass
+report: F743 null weak (t743.md:90),0,0,0 units near 160,no,pass
+report: F743 not read weak (t743.md:90),6,6,0 units near 160,no,pass
+"report: F743 fixed testable, binomial under 80% (t743.md:90)",2,2,0 units near 160,no,pass
+report: F760 units (t743.md:91),11,11,0 units near 160,no,pass
+report: F760 binomial >=80% (t743.md:91),6,6,2 units near 160,no,pass
+report: F760 excess (t743.md:91),7,7,0 units near 160,no,pass
+report: F760 null kept (t743.md:91),0,0,2 units near 160,no,pass
+report: F760 null weak (t743.md:91),0,0,2 units near 160,no,pass
+report: F760 not read weak (t743.md:91),4,4,2 units near 160,no,pass
+"report: F760 fixed testable, binomial under 80% (t743.md:91)",1,1,2 units near 160,no,pass
+report: F780 units (t743.md:92),16,16,0 units near 160,no,pass
+report: F780 binomial >=80% (t743.md:92),6,6,2 units near 160,no,pass
+report: F780 excess (t743.md:92),16,16,0 units near 160,no,pass
+report: F780 null kept (t743.md:92),0,0,2 units near 160,no,pass
+report: F780 null weak (t743.md:92),0,0,2 units near 160,no,pass
+report: F780 not read weak (t743.md:92),0,0,2 units near 160,no,pass
+"report: F780 fixed testable, binomial under 80% (t743.md:92)",10,10,2 units near 160,no,pass
+report: F788 units (t743.md:93),2,2,0 units near 160,no,pass
+report: F788 binomial >=80% (t743.md:93),0,0,0 units near 160,no,pass
+report: F788 excess (t743.md:93),1,1,0 units near 160,no,pass
+report: F788 null kept (t743.md:93),0,0,0 units near 160,no,pass
+report: F788 null weak (t743.md:93),1,1,0 units near 160,no,pass
+report: F788 not read weak (t743.md:93),0,0,0 units near 160,no,pass
+"report: F788 fixed testable, binomial under 80% (t743.md:93)",2,2,0 units near 160,no,pass
+report: F795 units (t743.md:94),12,12,0 units near 160,no,pass
+report: F795 binomial >=80% (t743.md:94),9,9,0 units near 160,no,pass
+report: F795 excess (t743.md:94),12,12,0 units near 160,no,pass
+report: F795 null kept (t743.md:94),0,0,0 units near 160,no,pass
+report: F795 null weak (t743.md:94),0,0,0 units near 160,no,pass
+report: F795 not read weak (t743.md:94),0,0,0 units near 160,no,pass
+"report: F795 fixed testable, binomial under 80% (t743.md:94)",0,0,0 units near 160,no,pass
+report: F796 units (t743.md:95),1,1,0 units near 160,no,pass
+report: F796 binomial >=80% (t743.md:95),1,1,0 units near 160,no,pass
+report: F796 excess (t743.md:95),1,1,0 units near 160,no,pass
+report: F796 null kept (t743.md:95),0,0,0 units near 160,no,pass
+report: F796 null weak (t743.md:95),0,0,0 units near 160,no,pass
+report: F796 not read weak (t743.md:95),0,0,0 units near 160,no,pass
+"report: F796 fixed testable, binomial under 80% (t743.md:95)",0,0,0 units near 160,no,pass
+report: F800 units (t743.md:96),18,18,0 units near 160,no,pass
+report: F800 binomial >=80% (t743.md:96),4,2,4 units near 160,no,pass
+report: F800 excess (t743.md:96),13,13,0 units near 160,no,pass
+report: F800 null kept (t743.md:96),0,0,4 units near 160,no,pass
+report: F800 null weak (t743.md:96),3,3,4 units near 160,no,pass
+report: F800 not read weak (t743.md:96),2,2,4 units near 160,no,pass
+"report: F800 fixed testable, binomial under 80% (t743.md:96)",12,14,4 units near 160,no,pass
+report: F811 units (t743.md:97),4,4,0 units near 160,no,pass
+report: F811 binomial >=80% (t743.md:97),3,2,2 units near 160,no,pass
+report: F811 excess (t743.md:97),2,2,0 units near 160,no,pass
+report: F811 null kept (t743.md:97),2,2,2 units near 160,no,pass
+report: F811 null weak (t743.md:97),0,0,2 units near 160,no,pass
+report: F811 not read weak (t743.md:97),0,0,2 units near 160,no,pass
+"report: F811 fixed testable, binomial under 80% (t743.md:97)",1,2,2 units near 160,no,pass
+report: F814 units (t743.md:98),6,6,0 units near 160,no,pass
+report: F814 binomial >=80% (t743.md:98),4,3,4 units near 160,no,pass
+report: F814 excess (t743.md:98),2,2,0 units near 160,no,pass
+report: F814 null kept (t743.md:98),4,3,4 units near 160,no,pass
+report: F814 null weak (t743.md:98),0,1,4 units near 160,no,pass
+report: F814 not read weak (t743.md:98),0,0,4 units near 160,no,pass
+"report: F814 fixed testable, binomial under 80% (t743.md:98)",2,3,4 units near 160,no,pass
+report: F821 units (t743.md:99),4,4,0 units near 160,no,pass
+report: F821 binomial >=80% (t743.md:99),2,2,2 units near 160,no,pass
+report: F821 excess (t743.md:99),2,2,0 units near 160,no,pass
+report: F821 null kept (t743.md:99),0,0,2 units near 160,no,pass
+report: F821 null weak (t743.md:99),2,2,2 units near 160,no,pass
+report: F821 not read weak (t743.md:99),0,0,2 units near 160,no,pass
+"report: F821 fixed testable, binomial under 80% (t743.md:99)",0,0,2 units near 160,no,pass
+report: F822 units (t743.md:100),3,3,0 units near 160,no,pass
+report: F822 binomial >=80% (t743.md:100),0,0,0 units near 160,no,pass
+report: F822 excess (t743.md:100),3,3,0 units near 160,no,pass
+report: F822 null kept (t743.md:100),0,0,0 units near 160,no,pass
+report: F822 null weak (t743.md:100),0,0,0 units near 160,no,pass
+report: F822 not read weak (t743.md:100),0,0,0 units near 160,no,pass
+"report: F822 fixed testable, binomial under 80% (t743.md:100)",2,2,0 units near 160,no,pass
+report: F824 units (t743.md:101),15,15,0 units near 160,no,pass
+report: F824 binomial >=80% (t743.md:101),0,0,1 units near 160,no,pass
+report: F824 excess (t743.md:101),6,6,0 units near 160,no,pass
+report: F824 null kept (t743.md:101),0,0,1 units near 160,no,pass
+report: F824 null weak (t743.md:101),0,0,1 units near 160,no,pass
+report: F824 not read weak (t743.md:101),9,9,1 units near 160,no,pass
+"report: F824 fixed testable, binomial under 80% (t743.md:101)",6,6,1 units near 160,no,pass
+report: F825 units (t743.md:102),2,2,0 units near 160,no,pass
+report: F825 binomial >=80% (t743.md:102),0,0,0 units near 160,no,pass
+report: F825 excess (t743.md:102),0,0,0 units near 160,no,pass
+report: F825 null kept (t743.md:102),0,0,0 units near 160,no,pass
+report: F825 null weak (t743.md:102),2,2,0 units near 160,no,pass
+report: F825 not read weak (t743.md:102),0,0,0 units near 160,no,pass
+"report: F825 fixed testable, binomial under 80% (t743.md:102)",2,2,0 units near 160,no,pass
+report: F840 units (t743.md:103),4,4,0 units near 160,no,pass
+report: F840 binomial >=80% (t743.md:103),0,0,0 units near 160,no,pass
+report: F840 excess (t743.md:103),0,0,0 units near 160,no,pass
+report: F840 null kept (t743.md:103),0,0,0 units near 160,no,pass
+report: F840 null weak (t743.md:103),4,4,0 units near 160,no,pass
+report: F840 not read weak (t743.md:103),0,0,0 units near 160,no,pass
+"report: F840 fixed testable, binomial under 80% (t743.md:103)",0,0,0 units near 160,no,pass
