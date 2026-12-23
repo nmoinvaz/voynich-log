@@ -57,7 +57,7 @@ All three were run a second time into a scratch folder. `cmp` found `recount.jso
 
 1. `results/t599/t599.md:39`: the single glyphs that stand alone 5 or more times are listed as `o y d s l`.
    `r`, `g` and `sh` do too, in both pools.
-2. `results/t599/t599.md:20`, and `results/t599/plan.md` on labels and running text: "all running text" and
+2. `results/t599/t599.md:20`, and `results/t599/plan.md:15-16` and `:28`: "all running text" and
    the label set both leave out `fRos` (138 label tokens), and neither file says so.
 3. `results/t599/t599.md:109`: the 12 dropped pages are said to have an unreadable glyph. Eleven first words
    carry a rare-glyph code (`@nnn;`) and one (f34v `ke'chdy`) an apostrophe. None has `?`. There are 129
