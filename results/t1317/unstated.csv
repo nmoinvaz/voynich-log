@@ -1,0 +1,49 @@
+step,adopted,alternative,text,kind,published_pairs,pairs,pairs_adopted,joined_n,joined_n_adopted,exact_z,exact_z_adopted
+pages read,f<n>r/v pages with $L A or B (fRos left out),pages=lang,ZL,gap,732,732,732,27,27,2.889,2.889
+pages read,f<n>r/v pages with $L A or B (fRos left out),pages=lang,ZL,space,29435,29461,29435,1808,1807,39.380,39.382
+pages read,f<n>r/v pages with $L A or B (fRos left out),pages=lang,IT,gap,769,769,769,26,26,2.558,2.558
+pages read,f<n>r/v pages with $L A or B (fRos left out),pages=lang,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+<~> mark,"removed with no space, joining its neighbors",tilde=space,ZL,gap,732,732,732,28,27,3.143,2.889
+<~> mark,"removed with no space, joining its neighbors",tilde=space,ZL,space,29435,29429,29435,1807,1807,39.373,39.382
+<~> mark,"removed with no space, joining its neighbors",tilde=space,IT,gap,769,769,769,26,26,2.558,2.558
+<~> mark,"removed with no space, joining its neighbors",tilde=space,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+<~> mark,"removed with no space, joining its neighbors",tilde=gap,ZL,gap,732,738,732,27,27,2.836,2.889
+<~> mark,"removed with no space, joining its neighbors",tilde=gap,ZL,space,29435,29435,29435,1807,1807,39.350,39.382
+<~> mark,"removed with no space, joining its neighbors",tilde=gap,IT,gap,769,769,769,26,26,2.558,2.558
+<~> mark,"removed with no space, joining its neighbors",tilde=gap,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+unreadable word,"skipped; its neighbors pair, and a gap carries over",unread=drop,ZL,gap,732,725,732,27,27,2.961,2.889
+unreadable word,"skipped; its neighbors pair, and a gap carries over",unread=drop,ZL,space,29435,29278,29435,1803,1807,39.544,39.382
+unreadable word,"skipped; its neighbors pair, and a gap carries over",unread=drop,IT,gap,769,757,769,26,26,2.606,2.558
+unreadable word,"skipped; its neighbors pair, and a gap carries over",unread=drop,IT,space,29086,29049,29086,1263,1263,30.902,30.814
+joining two words,"as glyph sequences (ch, sh, cth, ckh, cph, cfh are units)",join=string,ZL,gap,732,732,732,27,27,2.889,2.889
+joining two words,"as glyph sequences (ch, sh, cth, ckh, cph, cfh are units)",join=string,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+joining two words,"as glyph sequences (ch, sh, cth, ckh, cph, cfh are units)",join=string,IT,gap,769,769,769,26,26,2.558,2.558
+joining two words,"as glyph sequences (ch, sh, cth, ckh, cph, cfh are units)",join=string,IT,space,29086,29086,29086,1264,1263,30.860,30.814
+gap null 'per layout',layout = Currier language,gap_group=rlast,ZL,gap,732,732,732,27,27,2.772,2.889
+gap null 'per layout',layout = Currier language,gap_group=rlast,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+gap null 'per layout',layout = Currier language,gap_group=rlast,IT,gap,769,769,769,26,26,2.686,2.558
+gap null 'per layout',layout = Currier language,gap_group=rlast,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+gap null 'per layout',layout = Currier language,gap_group=page,ZL,gap,732,732,732,27,27,2.561,2.889
+gap null 'per layout',layout = Currier language,gap_group=page,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+gap null 'per layout',layout = Currier language,gap_group=page,IT,gap,769,769,769,26,26,2.408,2.558
+gap null 'per layout',layout = Currier language,gap_group=page,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+gap null 'per layout',layout = Currier language,gap_group=page_rlast,ZL,gap,732,732,732,27,27,2.229,2.889
+gap null 'per layout',layout = Currier language,gap_group=page_rlast,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+gap null 'per layout',layout = Currier language,gap_group=page_rlast,IT,gap,769,769,769,26,26,2.257,2.558
+gap null 'per layout',layout = Currier language,gap_group=page_rlast,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+gap null 'per layout',layout = Currier language,gap_group=pool,ZL,gap,732,732,732,27,27,2.985,2.889
+gap null 'per layout',layout = Currier language,gap_group=pool,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+gap null 'per layout',layout = Currier language,gap_group=pool,IT,gap,769,769,769,26,26,2.639,2.558
+gap null 'per layout',layout = Currier language,gap_group=pool,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+space inside the text,"stays in the word, which then is unreadable",blank=split,ZL,gap,732,732,732,27,27,2.889,2.889
+space inside the text,"stays in the word, which then is unreadable",blank=split,ZL,space,29435,29435,29435,1807,1807,39.382,39.382
+space inside the text,"stays in the word, which then is unreadable",blank=split,IT,gap,769,769,769,26,26,2.558,2.558
+space inside the text,"stays in the word, which then is unreadable",blank=split,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+comma,splits words,comma=join,ZL,gap,732,732,732,25,27,4.075,2.889
+comma,splits words,comma=join,ZL,space,29435,26998,29435,953,1807,26.282,39.382
+comma,splits words,comma=join,IT,gap,769,769,769,26,26,2.558,2.558
+comma,splits words,comma=join,IT,space,29086,29086,29086,1263,1263,30.814,30.814
+vocabulary scope,the subset tested,vocab=all,ZL,gap,732,732,732,27,27,2.828,2.889
+vocabulary scope,the subset tested,vocab=all,ZL,space,29435,29435,29435,1816,1807,39.212,39.382
+vocabulary scope,the subset tested,vocab=all,IT,gap,769,769,769,26,26,2.449,2.558
+vocabulary scope,the subset tested,vocab=all,IT,space,29086,29086,29086,1274,1263,30.710,30.814

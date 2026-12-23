@@ -6,13 +6,19 @@ TEXTS = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 BLIND = {
     "pages": "lang",      # lang: any page with $L A or B; rv: f<n>r/v pages only
     "comma": "split",     # split or join
-    "tilde": "space",     # <~> is a plain space, or a gap
+    "tilde": "space",     # <~> is a plain space, a gap, or removed (drop)
     "unread": "drop",     # drop the pair, or bridge over the unreadable word
     "vocab": "subset",    # subset, or all (every paragraph line in the file)
     "space_group": "page",
     "gap_group": "rlast",  # rlast, page_rlast, page, pool, lang
     "sd": "pop",          # pop or sample
+    "join": "string",     # string, or glyph (ch, sh, cth, ckh, cph, cfh are single units)
+    "blank": "split",     # a space inside the text splits words, or stays in the word (keep)
 }
+ADOPTED = dict(BLIND, pages="rv", tilde="drop", unread="bridge", join="glyph",
+               gap_group="lang", blank="keep")
+GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
+CODE = {"cth": "1", "ckh": "2", "cph": "3", "cfh": "4", "ch": "5", "sh": "6"}
 
 def low_priority():
     if os.name == "nt":
@@ -26,13 +32,16 @@ def low_priority():
 def clean(body, conv):
     body = re.sub(r"<!.*?>", "", body)
     body = body.replace("<->", " | ")
-    body = body.replace("<~>", " | " if conv["tilde"] == "gap" else " ")
+    body = body.replace("<~>", {"gap": " | ", "space": " ", "drop": ""}[conv["tilde"]])
     body = re.sub(r"<[^>]*>", "", body)
     body = re.sub(r"\[([^\]:]*):[^\]]*\]", r"\1", body)
     body = body.replace("{", "").replace("}", "")
     if conv["comma"] == "join":
         body = body.replace(",", "")
-    return [t for t in re.split(r"[.,\s]+", body) if t]
+    if conv["blank"] == "split":
+        return [t for t in re.split(r"[.,\s]+", body) if t]
+    body = body.replace(" | ", ".|.")
+    return [t for t in re.split(r"[.,]+", body) if t]
 
 def parse(path, conv):
     """Paragraph lines as (page, lang, file line, locus, words, gap_before)."""
@@ -64,20 +73,26 @@ def parse(path, conv):
 def readable(w):
     return re.fullmatch(r"[a-z]+", w) is not None
 
+def encode(w, conv):
+    """One character per unit, so that joining strings joins unit sequences."""
+    if conv["join"] == "string":
+        return w
+    return "".join(CODE.get(g, g) for g in GLYPH.findall(w))
+
 def build(lines, subset, conv):
     """Vocabulary and pairs (kind, left, right, page, lang, right_last, file line)."""
     words, pairs = Counter(), []
     for page, lang, no, _locus, ws, gaps in lines:
         inside = lang is not None and lang in subset
         if inside or conv["vocab"] == "all":
-            words.update(w for w in ws if readable(w))
+            words.update(encode(w, conv) for w in ws if readable(w))
         if not inside:
             continue
         keep, gap = [], False
         for i, w in enumerate(ws):
             gap = gap or gaps[i]
             if readable(w):
-                keep.append((w, gap, i))
+                keep.append((encode(w, conv), gap, i))
                 gap = False
         for (a, _, i), (b, g, j) in zip(keep, keep[1:]):
             if conv["unread"] == "drop" and j != i + 1:
@@ -190,11 +205,12 @@ def main():
     ap.add_argument("dl")
     ap.add_argument("out")
     ap.add_argument("--set", action="append", default=[], metavar="K=V")
+    ap.add_argument("--blind", action="store_true", help="the readings fixed in plan.md")
     ap.add_argument("--draws", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=1)
     args = ap.parse_args()
     low_priority()
-    conv = dict(BLIND)
+    conv = dict(BLIND if args.blind else ADOPTED)
     for kv in args.set:
         k, v = kv.split("=")
         assert k in conv, k
