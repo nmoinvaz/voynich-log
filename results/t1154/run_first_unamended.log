@@ -1,0 +1,138 @@
+checks 137  fail 2
+FAIL C00        header regex covers every header line | want 227 got 226 
+pass C01        every locus belongs to a header | want 0 got 0 
+pass T01        raw header panels in D,E,F,G,H,Q | want 82 got 82 
+pass T02        retained (P-locus) panels | want 80 got 80 
+pass T03        retained by quire D,E,F,G,H,Q | want [16, 16, 16, 16, 6, 10] got [16, 16, 16, 16, 6, 10] 
+pass T03b       raw by quire (report) | want "report" got [16, 16, 16, 16, 8, 10] 
+pass T04        no panel tagged to a quire lies outside its mirror bounds | want {} got {} 
+pass T05        bounds from all headers (report) | want "report" got {"D": [25, 32], "E": [33, 40], "F": [41, 48], "G": [49, 56], "H": [57, 66], "Q": [93, 96]} 
+pass T06        retained sheets by quire | want [4, 4, 4, 4, 2, 2] got [4, 4, 4, 4, 2, 2] 
+pass T06b       nominal sheets by quire (report) | want "report" got [4, 4, 4, 4, 5, 2] 
+pass T07        hand strings by lower leaf | want ["1211", "2211", "5121", "1211", "53", "13"] got ["1211", "2211", "5121", "1211", "53", "13"] 
+pass T08        distinct allocations (enumerated) | want [4, 6, 12, 4, 2, 2] got [4, 6, 12, 4, 2, 2] 
+pass T08b       enumeration equals multinomial | want [4, 6, 12, 4, 2, 2] got [4, 6, 12, 4, 2, 2] 
+pass T09        pooled allocations | want 4608 got 4608 
+pass T10        retained sheets single-hand | want 20 got 20 
+pass T11        sheets mixed before filtering | want [["H", [57, 66]]] got [["H", [57, 66]]] 
+pass T12        f57v H=1 excluded; f57r,f66r,f66v H=5 retained | want {"f57r": "5", "f57v": "1", "f66r": "5", "f66v": "5", "retained": [true, false, true, true]} got {"f57r": "5", "f57v": "1", "f66r": "5", "f66v": "5", "retained": [true, false, true, true]} ZL3b-n.txt:2506
+pass T13        f58r and f58v H=3 L=A | want {"f58r": ["3", "A"], "f58v": ["3", "A"]} got {"f58r": ["3", "A"], "f58v": ["3", "A"]} ZL3b-n.txt:2535
+pass T14        f65r,f65v missing L; f65r excluded, f65v retained | want {"L": [null, null], "ret": [false, true]} got {"L": [null, null], "ret": [false, true]} ZL3b-n.txt:2649
+pass T15        quire Q hand 3 is language B on every hand-3 panel | want "all B" got {"f94r": "B", "f94v": "B", "f95r1": "B", "f95r2": "B", "f95v1": "B", "f95v2": "B"} 
+pass T16        f95: four panels, one sheet (94,95), all H=3 L=B retained | want {"n": 4, "sheet": [[94, 95]]} got {"n": 4, "sheet": [[94, 95]], "panels": {"f95r1": ["3", "B"], "f95r2": ["3", "B"], "f95v1": ["3", "B"], "f95v2": ["3", "B"]}} 
+pass T17        H and L partitions agree in 5 of 6 quires, F the exception | want {"agree": 5, "exception": ["F"]} got {"agree": 5, "exception": ["F"], "detail": {"D": {"agree": true, "tagged": 16, "retained": 16}, "E": {"agree": true, "tagged": 16, "retained": 16}, "F": {"agree": false, "tagged": 16, "retained": 16}, "G": {"agree": true, "tagged": 16, "retained": 16}, "H": {"agree": true, "tagged": 5, "retained": 6}, "Q": {"agree": true, "tagged": 10, "retained": 10}}} 
+pass T18        hand 3 changes language across quires (no global map; report) | want "report" got {"1": {"D": ["A"], "E": ["A"], "F": ["A"], "G": ["A"], "Q": ["A"]}, "2": {"D": ["B"], "E": ["B"], "F": ["B"], "G": ["B"]}, "3": {"H": ["A"], "Q": ["B"]}, "5": {"F": ["B"], "H": ["B"]}} 
+pass T19        F562 control-failed (stored result, not recomputed) | want "false" got "false" t465/t465.json
+pass LD0        D: stored pair set equals rebuilt retained sheets | want [[25, 32], [26, 31], [27, 30], [28, 29]] got [[25, 32], [26, 31], [27, 30], [28, 29]] results/t465/layout.json:5
+pass LD1        D: stored relabelings | want 4 got 4 
+pass PD25.pages D sheet 25/32 pages | want ["f25r", "f25v", "f32r", "f32v"] got ["f25r", "f25v", "f32r", "f32v"] results/t465/layout.json:5
+pass PD25.hand  D sheet 25/32 hand | want "1" got "1" results/t465/layout.json:5
+pass PD25.hands_disagree D sheet 25/32 hands_disagree | want false got false results/t465/layout.json:5
+pass PD25.lang  D sheet 25/32 lang | want ["A"] got ["A"] results/t465/layout.json:5
+pass PD25.sec   D sheet 25/32 sec | want ["H"] got ["H"] results/t465/layout.json:5
+pass PD26.pages D sheet 26/31 pages | want ["f26r", "f26v", "f31r", "f31v"] got ["f26r", "f26v", "f31r", "f31v"] results/t465/layout.json:25
+pass PD26.hand  D sheet 26/31 hand | want "2" got "2" results/t465/layout.json:25
+pass PD26.hands_disagree D sheet 26/31 hands_disagree | want false got false results/t465/layout.json:25
+pass PD26.lang  D sheet 26/31 lang | want ["B"] got ["B"] results/t465/layout.json:25
+pass PD26.sec   D sheet 26/31 sec | want ["H"] got ["H"] results/t465/layout.json:25
+pass PD27.pages D sheet 27/30 pages | want ["f27r", "f27v", "f30r", "f30v"] got ["f27r", "f27v", "f30r", "f30v"] results/t465/layout.json:45
+pass PD27.hand  D sheet 27/30 hand | want "1" got "1" results/t465/layout.json:45
+pass PD27.hands_disagree D sheet 27/30 hands_disagree | want false got false results/t465/layout.json:45
+pass PD27.lang  D sheet 27/30 lang | want ["A"] got ["A"] results/t465/layout.json:45
+pass PD27.sec   D sheet 27/30 sec | want ["H"] got ["H"] results/t465/layout.json:45
+pass PD28.pages D sheet 28/29 pages | want ["f28r", "f28v", "f29r", "f29v"] got ["f28r", "f28v", "f29r", "f29v"] results/t465/layout.json:65
+pass PD28.hand  D sheet 28/29 hand | want "1" got "1" results/t465/layout.json:65
+pass PD28.hands_disagree D sheet 28/29 hands_disagree | want false got false results/t465/layout.json:65
+pass PD28.lang  D sheet 28/29 lang | want ["A"] got ["A"] results/t465/layout.json:65
+pass PD28.sec   D sheet 28/29 sec | want ["H"] got ["H"] results/t465/layout.json:65
+pass LE0        E: stored pair set equals rebuilt retained sheets | want [[33, 40], [34, 39], [35, 38], [36, 37]] got [[33, 40], [34, 39], [35, 38], [36, 37]] results/t465/layout.json:90
+pass LE1        E: stored relabelings | want 6 got 6 
+pass PE33.pages E sheet 33/40 pages | want ["f33r", "f33v", "f40r", "f40v"] got ["f33r", "f33v", "f40r", "f40v"] results/t465/layout.json:90
+pass PE33.hand  E sheet 33/40 hand | want "2" got "2" results/t465/layout.json:90
+pass PE33.hands_disagree E sheet 33/40 hands_disagree | want false got false results/t465/layout.json:90
+pass PE33.lang  E sheet 33/40 lang | want ["B"] got ["B"] results/t465/layout.json:90
+pass PE33.sec   E sheet 33/40 sec | want ["H"] got ["H"] results/t465/layout.json:90
+pass PE34.pages E sheet 34/39 pages | want ["f34r", "f34v", "f39r", "f39v"] got ["f34r", "f34v", "f39r", "f39v"] results/t465/layout.json:110
+pass PE34.hand  E sheet 34/39 hand | want "2" got "2" results/t465/layout.json:110
+pass PE34.hands_disagree E sheet 34/39 hands_disagree | want false got false results/t465/layout.json:110
+pass PE34.lang  E sheet 34/39 lang | want ["B"] got ["B"] results/t465/layout.json:110
+pass PE34.sec   E sheet 34/39 sec | want ["H"] got ["H"] results/t465/layout.json:110
+pass PE35.pages E sheet 35/38 pages | want ["f35r", "f35v", "f38r", "f38v"] got ["f35r", "f35v", "f38r", "f38v"] results/t465/layout.json:130
+pass PE35.hand  E sheet 35/38 hand | want "1" got "1" results/t465/layout.json:130
+pass PE35.hands_disagree E sheet 35/38 hands_disagree | want false got false results/t465/layout.json:130
+pass PE35.lang  E sheet 35/38 lang | want ["A"] got ["A"] results/t465/layout.json:130
+pass PE35.sec   E sheet 35/38 sec | want ["H"] got ["H"] results/t465/layout.json:130
+pass PE36.pages E sheet 36/37 pages | want ["f36r", "f36v", "f37r", "f37v"] got ["f36r", "f36v", "f37r", "f37v"] results/t465/layout.json:150
+pass PE36.hand  E sheet 36/37 hand | want "1" got "1" results/t465/layout.json:150
+pass PE36.hands_disagree E sheet 36/37 hands_disagree | want false got false results/t465/layout.json:150
+pass PE36.lang  E sheet 36/37 lang | want ["A"] got ["A"] results/t465/layout.json:150
+pass PE36.sec   E sheet 36/37 sec | want ["H"] got ["H"] results/t465/layout.json:150
+pass LF0        F: stored pair set equals rebuilt retained sheets | want [[41, 48], [42, 47], [43, 46], [44, 45]] got [[41, 48], [42, 47], [43, 46], [44, 45]] results/t465/layout.json:175
+pass LF1        F: stored relabelings | want 12 got 12 
+pass PF41.pages F sheet 41/48 pages | want ["f41r", "f41v", "f48r", "f48v"] got ["f41r", "f41v", "f48r", "f48v"] results/t465/layout.json:175
+pass PF41.hand  F sheet 41/48 hand | want "5" got "5" results/t465/layout.json:175
+pass PF41.hands_disagree F sheet 41/48 hands_disagree | want false got false results/t465/layout.json:175
+pass PF41.lang  F sheet 41/48 lang | want ["B"] got ["B"] results/t465/layout.json:175
+pass PF41.sec   F sheet 41/48 sec | want ["H"] got ["H"] results/t465/layout.json:175
+pass PF42.pages F sheet 42/47 pages | want ["f42r", "f42v", "f47r", "f47v"] got ["f42r", "f42v", "f47r", "f47v"] results/t465/layout.json:195
+pass PF42.hand  F sheet 42/47 hand | want "1" got "1" results/t465/layout.json:195
+pass PF42.hands_disagree F sheet 42/47 hands_disagree | want false got false results/t465/layout.json:195
+pass PF42.lang  F sheet 42/47 lang | want ["A"] got ["A"] results/t465/layout.json:195
+pass PF42.sec   F sheet 42/47 sec | want ["H"] got ["H"] results/t465/layout.json:195
+pass PF43.pages F sheet 43/46 pages | want ["f43r", "f43v", "f46r", "f46v"] got ["f43r", "f43v", "f46r", "f46v"] results/t465/layout.json:215
+pass PF43.hand  F sheet 43/46 hand | want "2" got "2" results/t465/layout.json:215
+pass PF43.hands_disagree F sheet 43/46 hands_disagree | want false got false results/t465/layout.json:215
+pass PF43.lang  F sheet 43/46 lang | want ["B"] got ["B"] results/t465/layout.json:215
+pass PF43.sec   F sheet 43/46 sec | want ["H"] got ["H"] results/t465/layout.json:215
+pass PF44.pages F sheet 44/45 pages | want ["f44r", "f44v", "f45r", "f45v"] got ["f44r", "f44v", "f45r", "f45v"] results/t465/layout.json:235
+pass PF44.hand  F sheet 44/45 hand | want "1" got "1" results/t465/layout.json:235
+pass PF44.hands_disagree F sheet 44/45 hands_disagree | want false got false results/t465/layout.json:235
+pass PF44.lang  F sheet 44/45 lang | want ["A"] got ["A"] results/t465/layout.json:235
+pass PF44.sec   F sheet 44/45 sec | want ["H"] got ["H"] results/t465/layout.json:235
+pass LG0        G: stored pair set equals rebuilt retained sheets | want [[49, 56], [50, 55], [51, 54], [52, 53]] got [[49, 56], [50, 55], [51, 54], [52, 53]] results/t465/layout.json:260
+pass LG1        G: stored relabelings | want 4 got 4 
+pass PG49.pages G sheet 49/56 pages | want ["f49r", "f49v", "f56r", "f56v"] got ["f49r", "f49v", "f56r", "f56v"] results/t465/layout.json:260
+pass PG49.hand  G sheet 49/56 hand | want "1" got "1" results/t465/layout.json:260
+pass PG49.hands_disagree G sheet 49/56 hands_disagree | want false got false results/t465/layout.json:260
+pass PG49.lang  G sheet 49/56 lang | want ["A"] got ["A"] results/t465/layout.json:260
+pass PG49.sec   G sheet 49/56 sec | want ["H"] got ["H"] results/t465/layout.json:260
+pass PG50.pages G sheet 50/55 pages | want ["f50r", "f50v", "f55r", "f55v"] got ["f50r", "f50v", "f55r", "f55v"] results/t465/layout.json:280
+pass PG50.hand  G sheet 50/55 hand | want "2" got "2" results/t465/layout.json:280
+pass PG50.hands_disagree G sheet 50/55 hands_disagree | want false got false results/t465/layout.json:280
+pass PG50.lang  G sheet 50/55 lang | want ["B"] got ["B"] results/t465/layout.json:280
+pass PG50.sec   G sheet 50/55 sec | want ["H"] got ["H"] results/t465/layout.json:280
+pass PG51.pages G sheet 51/54 pages | want ["f51r", "f51v", "f54r", "f54v"] got ["f51r", "f51v", "f54r", "f54v"] results/t465/layout.json:300
+pass PG51.hand  G sheet 51/54 hand | want "1" got "1" results/t465/layout.json:300
+pass PG51.hands_disagree G sheet 51/54 hands_disagree | want false got false results/t465/layout.json:300
+pass PG51.lang  G sheet 51/54 lang | want ["A"] got ["A"] results/t465/layout.json:300
+pass PG51.sec   G sheet 51/54 sec | want ["H"] got ["H"] results/t465/layout.json:300
+pass PG52.pages G sheet 52/53 pages | want ["f52r", "f52v", "f53r", "f53v"] got ["f52r", "f52v", "f53r", "f53v"] results/t465/layout.json:320
+pass PG52.hand  G sheet 52/53 hand | want "1" got "1" results/t465/layout.json:320
+pass PG52.hands_disagree G sheet 52/53 hands_disagree | want false got false results/t465/layout.json:320
+pass PG52.lang  G sheet 52/53 lang | want ["A"] got ["A"] results/t465/layout.json:320
+pass PG52.sec   G sheet 52/53 sec | want ["H"] got ["H"] results/t465/layout.json:320
+pass LH0        H: stored pair set equals rebuilt retained sheets | want [[57, 66], [58, 65]] got [[57, 66], [58, 65]] results/t465/layout.json:345
+pass LH1        H: stored relabelings | want 2 got 2 
+pass PH57.pages H sheet 57/66 pages | want ["f57r", "f66r", "f66v"] got ["f57r", "f66r", "f66v"] results/t465/layout.json:345
+pass PH57.hand  H sheet 57/66 hand | want "5" got "5" results/t465/layout.json:345
+pass PH57.hands_disagree H sheet 57/66 hands_disagree | want false got false results/t465/layout.json:345
+pass PH57.lang  H sheet 57/66 lang | want ["B"] got ["B"] results/t465/layout.json:345
+pass PH57.sec   H sheet 57/66 sec | want ["H", "T"] got ["H", "T"] results/t465/layout.json:345
+pass PH58.pages H sheet 58/65 pages | want ["f58r", "f58v", "f65v"] got ["f58r", "f58v", "f65v"] results/t465/layout.json:365
+pass PH58.hand  H sheet 58/65 hand | want "3" got "3" results/t465/layout.json:365
+pass PH58.hands_disagree H sheet 58/65 hands_disagree | want false got false results/t465/layout.json:365
+FAIL PH58.lang  H sheet 58/65 lang | want ["A", "None"] got ["A"] results/t465/layout.json:365
+pass PH58.sec   H sheet 58/65 sec | want ["H", "S"] got ["H", "S"] results/t465/layout.json:365
+pass LQ0        Q: stored pair set equals rebuilt retained sheets | want [[93, 96], [94, 95]] got [[93, 96], [94, 95]] results/t465/layout.json:391
+pass LQ1        Q: stored relabelings | want 2 got 2 
+pass PQ93.pages Q sheet 93/96 pages | want ["f93r", "f93v", "f96r", "f96v"] got ["f93r", "f93v", "f96r", "f96v"] results/t465/layout.json:391
+pass PQ93.hand  Q sheet 93/96 hand | want "1" got "1" results/t465/layout.json:391
+pass PQ93.hands_disagree Q sheet 93/96 hands_disagree | want false got false results/t465/layout.json:391
+pass PQ93.lang  Q sheet 93/96 lang | want ["A"] got ["A"] results/t465/layout.json:391
+pass PQ93.sec   Q sheet 93/96 sec | want ["H"] got ["H"] results/t465/layout.json:391
+pass PQ94.pages Q sheet 94/95 pages | want ["f94r", "f94v", "f95r1", "f95r2", "f95v1", "f95v2"] got ["f94r", "f94v", "f95r1", "f95r2", "f95v1", "f95v2"] results/t465/layout.json:411
+pass PQ94.hand  Q sheet 94/95 hand | want "3" got "3" results/t465/layout.json:411
+pass PQ94.hands_disagree Q sheet 94/95 hands_disagree | want false got false results/t465/layout.json:411
+pass PQ94.lang  Q sheet 94/95 lang | want ["B"] got ["B"] results/t465/layout.json:411
+pass PQ94.sec   Q sheet 94/95 sec | want ["H"] got ["H"] results/t465/layout.json:411
+pass L99        stored pairs compared | want 20 got 20 

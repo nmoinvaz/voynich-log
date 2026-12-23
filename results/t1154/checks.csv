@@ -1,0 +1,139 @@
+id,case,target,observed,status,where
+C00,"header regex misses no header tagged to D,E,F,G,H,Q (unmatched listed)",0,0,pass,ZL3b-n.txt:5253
+C00b,unmatched headers (report),"""report""","[""<fRos>""]",pass,
+C01,every locus belongs to a header,0,0,pass,
+T01,"raw header panels in D,E,F,G,H,Q",82,82,pass,
+T02,retained (P-locus) panels,80,80,pass,
+T03,"retained by quire D,E,F,G,H,Q","[16, 16, 16, 16, 6, 10]","[16, 16, 16, 16, 6, 10]",pass,
+T03b,raw by quire (report),"""report""","[16, 16, 16, 16, 8, 10]",pass,
+T04,no panel tagged to a quire lies outside its mirror bounds,{},{},pass,
+T05,bounds from all headers (report),"""report""","{""D"": [25, 32], ""E"": [33, 40], ""F"": [41, 48], ""G"": [49, 56], ""H"": [57, 66], ""Q"": [93, 96]}",pass,
+T06,retained sheets by quire,"[4, 4, 4, 4, 2, 2]","[4, 4, 4, 4, 2, 2]",pass,
+T06b,nominal sheets by quire (report),"""report""","[4, 4, 4, 4, 5, 2]",pass,
+T07,hand strings by lower leaf,"[""1211"", ""2211"", ""5121"", ""1211"", ""53"", ""13""]","[""1211"", ""2211"", ""5121"", ""1211"", ""53"", ""13""]",pass,
+T08,distinct allocations (enumerated),"[4, 6, 12, 4, 2, 2]","[4, 6, 12, 4, 2, 2]",pass,
+T08b,enumeration equals multinomial,"[4, 6, 12, 4, 2, 2]","[4, 6, 12, 4, 2, 2]",pass,
+T09,pooled allocations,4608,4608,pass,
+T10,retained sheets single-hand,20,20,pass,
+T11,sheets mixed before filtering,"[[""H"", [57, 66]]]","[[""H"", [57, 66]]]",pass,
+T12,"f57v H=1 excluded; f57r,f66r,f66v H=5 retained","{""f57r"": ""5"", ""f57v"": ""1"", ""f66r"": ""5"", ""f66v"": ""5"", ""retained"": [true, false, true, true]}","{""f57r"": ""5"", ""f57v"": ""1"", ""f66r"": ""5"", ""f66v"": ""5"", ""retained"": [true, false, true, true]}",pass,ZL3b-n.txt:2506
+T13,f58r and f58v H=3 L=A,"{""f58r"": [""3"", ""A""], ""f58v"": [""3"", ""A""]}","{""f58r"": [""3"", ""A""], ""f58v"": [""3"", ""A""]}",pass,ZL3b-n.txt:2535
+T14,"f65r,f65v missing L; f65r excluded, f65v retained","{""L"": [null, null], ""ret"": [false, true]}","{""L"": [null, null], ""ret"": [false, true]}",pass,ZL3b-n.txt:2649
+T15,quire Q hand 3 is language B on every hand-3 panel,"""all B""","{""f94r"": ""B"", ""f94v"": ""B"", ""f95r1"": ""B"", ""f95r2"": ""B"", ""f95v1"": ""B"", ""f95v2"": ""B""}",pass,
+T16,"f95: four panels, one sheet (94,95), all H=3 L=B retained","{""n"": 4, ""sheet"": [[94, 95]]}","{""n"": 4, ""sheet"": [[94, 95]], ""panels"": {""f95r1"": [""3"", ""B""], ""f95r2"": [""3"", ""B""], ""f95v1"": [""3"", ""B""], ""f95v2"": [""3"", ""B""]}}",pass,
+T17,"H and L partitions agree in 5 of 6 quires, F the exception","{""agree"": 5, ""exception"": [""F""]}","{""agree"": 5, ""exception"": [""F""], ""detail"": {""D"": {""agree"": true, ""tagged"": 16, ""retained"": 16}, ""E"": {""agree"": true, ""tagged"": 16, ""retained"": 16}, ""F"": {""agree"": false, ""tagged"": 16, ""retained"": 16}, ""G"": {""agree"": true, ""tagged"": 16, ""retained"": 16}, ""H"": {""agree"": true, ""tagged"": 5, ""retained"": 6}, ""Q"": {""agree"": true, ""tagged"": 10, ""retained"": 10}}}",pass,
+T18,hand 3 changes language across quires (no global map; report),"""report""","{""1"": {""D"": [""A""], ""E"": [""A""], ""F"": [""A""], ""G"": [""A""], ""Q"": [""A""]}, ""2"": {""D"": [""B""], ""E"": [""B""], ""F"": [""B""], ""G"": [""B""]}, ""3"": {""H"": [""A""], ""Q"": [""B""]}, ""5"": {""F"": [""B""], ""H"": [""B""]}}",pass,
+T19,"F562 control-failed (stored result, not recomputed)","""false""","""false""",pass,t465/t465.json
+LD0,D: stored pair set equals rebuilt retained sheets,"[[25, 32], [26, 31], [27, 30], [28, 29]]","[[25, 32], [26, 31], [27, 30], [28, 29]]",pass,results/t465/layout.json:5
+LD1,D: stored relabelings,4,4,pass,
+PD25.pages,D sheet 25/32 pages,"[""f25r"", ""f25v"", ""f32r"", ""f32v""]","[""f25r"", ""f25v"", ""f32r"", ""f32v""]",pass,results/t465/layout.json:9
+PD25.hand,D sheet 25/32 hand,"""1""","""1""",pass,results/t465/layout.json:15
+PD25.hands_disagree,D sheet 25/32 hands_disagree,false,false,pass,results/t465/layout.json:16
+PD25.lang,D sheet 25/32 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:17
+PD25.sec,D sheet 25/32 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:20
+PD26.pages,D sheet 26/31 pages,"[""f26r"", ""f26v"", ""f31r"", ""f31v""]","[""f26r"", ""f26v"", ""f31r"", ""f31v""]",pass,results/t465/layout.json:29
+PD26.hand,D sheet 26/31 hand,"""2""","""2""",pass,results/t465/layout.json:35
+PD26.hands_disagree,D sheet 26/31 hands_disagree,false,false,pass,results/t465/layout.json:36
+PD26.lang,D sheet 26/31 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:37
+PD26.sec,D sheet 26/31 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:40
+PD27.pages,D sheet 27/30 pages,"[""f27r"", ""f27v"", ""f30r"", ""f30v""]","[""f27r"", ""f27v"", ""f30r"", ""f30v""]",pass,results/t465/layout.json:49
+PD27.hand,D sheet 27/30 hand,"""1""","""1""",pass,results/t465/layout.json:55
+PD27.hands_disagree,D sheet 27/30 hands_disagree,false,false,pass,results/t465/layout.json:56
+PD27.lang,D sheet 27/30 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:57
+PD27.sec,D sheet 27/30 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:60
+PD28.pages,D sheet 28/29 pages,"[""f28r"", ""f28v"", ""f29r"", ""f29v""]","[""f28r"", ""f28v"", ""f29r"", ""f29v""]",pass,results/t465/layout.json:69
+PD28.hand,D sheet 28/29 hand,"""1""","""1""",pass,results/t465/layout.json:75
+PD28.hands_disagree,D sheet 28/29 hands_disagree,false,false,pass,results/t465/layout.json:76
+PD28.lang,D sheet 28/29 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:77
+PD28.sec,D sheet 28/29 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:80
+LE0,E: stored pair set equals rebuilt retained sheets,"[[33, 40], [34, 39], [35, 38], [36, 37]]","[[33, 40], [34, 39], [35, 38], [36, 37]]",pass,results/t465/layout.json:90
+LE1,E: stored relabelings,6,6,pass,
+PE33.pages,E sheet 33/40 pages,"[""f33r"", ""f33v"", ""f40r"", ""f40v""]","[""f33r"", ""f33v"", ""f40r"", ""f40v""]",pass,results/t465/layout.json:94
+PE33.hand,E sheet 33/40 hand,"""2""","""2""",pass,results/t465/layout.json:100
+PE33.hands_disagree,E sheet 33/40 hands_disagree,false,false,pass,results/t465/layout.json:101
+PE33.lang,E sheet 33/40 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:102
+PE33.sec,E sheet 33/40 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:105
+PE34.pages,E sheet 34/39 pages,"[""f34r"", ""f34v"", ""f39r"", ""f39v""]","[""f34r"", ""f34v"", ""f39r"", ""f39v""]",pass,results/t465/layout.json:114
+PE34.hand,E sheet 34/39 hand,"""2""","""2""",pass,results/t465/layout.json:120
+PE34.hands_disagree,E sheet 34/39 hands_disagree,false,false,pass,results/t465/layout.json:121
+PE34.lang,E sheet 34/39 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:122
+PE34.sec,E sheet 34/39 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:125
+PE35.pages,E sheet 35/38 pages,"[""f35r"", ""f35v"", ""f38r"", ""f38v""]","[""f35r"", ""f35v"", ""f38r"", ""f38v""]",pass,results/t465/layout.json:134
+PE35.hand,E sheet 35/38 hand,"""1""","""1""",pass,results/t465/layout.json:140
+PE35.hands_disagree,E sheet 35/38 hands_disagree,false,false,pass,results/t465/layout.json:141
+PE35.lang,E sheet 35/38 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:142
+PE35.sec,E sheet 35/38 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:145
+PE36.pages,E sheet 36/37 pages,"[""f36r"", ""f36v"", ""f37r"", ""f37v""]","[""f36r"", ""f36v"", ""f37r"", ""f37v""]",pass,results/t465/layout.json:154
+PE36.hand,E sheet 36/37 hand,"""1""","""1""",pass,results/t465/layout.json:160
+PE36.hands_disagree,E sheet 36/37 hands_disagree,false,false,pass,results/t465/layout.json:161
+PE36.lang,E sheet 36/37 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:162
+PE36.sec,E sheet 36/37 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:165
+LF0,F: stored pair set equals rebuilt retained sheets,"[[41, 48], [42, 47], [43, 46], [44, 45]]","[[41, 48], [42, 47], [43, 46], [44, 45]]",pass,results/t465/layout.json:175
+LF1,F: stored relabelings,12,12,pass,
+PF41.pages,F sheet 41/48 pages,"[""f41r"", ""f41v"", ""f48r"", ""f48v""]","[""f41r"", ""f41v"", ""f48r"", ""f48v""]",pass,results/t465/layout.json:179
+PF41.hand,F sheet 41/48 hand,"""5""","""5""",pass,results/t465/layout.json:185
+PF41.hands_disagree,F sheet 41/48 hands_disagree,false,false,pass,results/t465/layout.json:186
+PF41.lang,F sheet 41/48 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:187
+PF41.sec,F sheet 41/48 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:190
+PF42.pages,F sheet 42/47 pages,"[""f42r"", ""f42v"", ""f47r"", ""f47v""]","[""f42r"", ""f42v"", ""f47r"", ""f47v""]",pass,results/t465/layout.json:199
+PF42.hand,F sheet 42/47 hand,"""1""","""1""",pass,results/t465/layout.json:205
+PF42.hands_disagree,F sheet 42/47 hands_disagree,false,false,pass,results/t465/layout.json:206
+PF42.lang,F sheet 42/47 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:207
+PF42.sec,F sheet 42/47 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:210
+PF43.pages,F sheet 43/46 pages,"[""f43r"", ""f43v"", ""f46r"", ""f46v""]","[""f43r"", ""f43v"", ""f46r"", ""f46v""]",pass,results/t465/layout.json:219
+PF43.hand,F sheet 43/46 hand,"""2""","""2""",pass,results/t465/layout.json:225
+PF43.hands_disagree,F sheet 43/46 hands_disagree,false,false,pass,results/t465/layout.json:226
+PF43.lang,F sheet 43/46 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:227
+PF43.sec,F sheet 43/46 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:230
+PF44.pages,F sheet 44/45 pages,"[""f44r"", ""f44v"", ""f45r"", ""f45v""]","[""f44r"", ""f44v"", ""f45r"", ""f45v""]",pass,results/t465/layout.json:239
+PF44.hand,F sheet 44/45 hand,"""1""","""1""",pass,results/t465/layout.json:245
+PF44.hands_disagree,F sheet 44/45 hands_disagree,false,false,pass,results/t465/layout.json:246
+PF44.lang,F sheet 44/45 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:247
+PF44.sec,F sheet 44/45 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:250
+LG0,G: stored pair set equals rebuilt retained sheets,"[[49, 56], [50, 55], [51, 54], [52, 53]]","[[49, 56], [50, 55], [51, 54], [52, 53]]",pass,results/t465/layout.json:260
+LG1,G: stored relabelings,4,4,pass,
+PG49.pages,G sheet 49/56 pages,"[""f49r"", ""f49v"", ""f56r"", ""f56v""]","[""f49r"", ""f49v"", ""f56r"", ""f56v""]",pass,results/t465/layout.json:264
+PG49.hand,G sheet 49/56 hand,"""1""","""1""",pass,results/t465/layout.json:270
+PG49.hands_disagree,G sheet 49/56 hands_disagree,false,false,pass,results/t465/layout.json:271
+PG49.lang,G sheet 49/56 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:272
+PG49.sec,G sheet 49/56 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:275
+PG50.pages,G sheet 50/55 pages,"[""f50r"", ""f50v"", ""f55r"", ""f55v""]","[""f50r"", ""f50v"", ""f55r"", ""f55v""]",pass,results/t465/layout.json:284
+PG50.hand,G sheet 50/55 hand,"""2""","""2""",pass,results/t465/layout.json:290
+PG50.hands_disagree,G sheet 50/55 hands_disagree,false,false,pass,results/t465/layout.json:291
+PG50.lang,G sheet 50/55 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:292
+PG50.sec,G sheet 50/55 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:295
+PG51.pages,G sheet 51/54 pages,"[""f51r"", ""f51v"", ""f54r"", ""f54v""]","[""f51r"", ""f51v"", ""f54r"", ""f54v""]",pass,results/t465/layout.json:304
+PG51.hand,G sheet 51/54 hand,"""1""","""1""",pass,results/t465/layout.json:310
+PG51.hands_disagree,G sheet 51/54 hands_disagree,false,false,pass,results/t465/layout.json:311
+PG51.lang,G sheet 51/54 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:312
+PG51.sec,G sheet 51/54 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:315
+PG52.pages,G sheet 52/53 pages,"[""f52r"", ""f52v"", ""f53r"", ""f53v""]","[""f52r"", ""f52v"", ""f53r"", ""f53v""]",pass,results/t465/layout.json:324
+PG52.hand,G sheet 52/53 hand,"""1""","""1""",pass,results/t465/layout.json:330
+PG52.hands_disagree,G sheet 52/53 hands_disagree,false,false,pass,results/t465/layout.json:331
+PG52.lang,G sheet 52/53 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:332
+PG52.sec,G sheet 52/53 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:335
+LH0,H: stored pair set equals rebuilt retained sheets,"[[57, 66], [58, 65]]","[[57, 66], [58, 65]]",pass,results/t465/layout.json:345
+LH1,H: stored relabelings,2,2,pass,
+PH57.pages,H sheet 57/66 pages,"[""f57r"", ""f66r"", ""f66v""]","[""f57r"", ""f66r"", ""f66v""]",pass,results/t465/layout.json:349
+PH57.hand,H sheet 57/66 hand,"""5""","""5""",pass,results/t465/layout.json:354
+PH57.hands_disagree,H sheet 57/66 hands_disagree,false,false,pass,results/t465/layout.json:355
+PH57.lang,H sheet 57/66 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:356
+PH57.sec,H sheet 57/66 sec,"[""H"", ""T""]","[""H"", ""T""]",pass,results/t465/layout.json:359
+PH58.pages,H sheet 58/65 pages,"[""f58r"", ""f58v"", ""f65v""]","[""f58r"", ""f58v"", ""f65v""]",pass,results/t465/layout.json:369
+PH58.hand,H sheet 58/65 hand,"""3""","""3""",pass,results/t465/layout.json:374
+PH58.hands_disagree,H sheet 58/65 hands_disagree,false,false,pass,results/t465/layout.json:375
+PH58.lang,H sheet 58/65 lang,"[""A"", ""None""]","[""A""]",FAIL,results/t465/layout.json:376
+PH58.sec,H sheet 58/65 sec,"[""H"", ""S""]","[""H"", ""S""]",pass,results/t465/layout.json:380
+LQ0,Q: stored pair set equals rebuilt retained sheets,"[[93, 96], [94, 95]]","[[93, 96], [94, 95]]",pass,results/t465/layout.json:391
+LQ1,Q: stored relabelings,2,2,pass,
+PQ93.pages,Q sheet 93/96 pages,"[""f93r"", ""f93v"", ""f96r"", ""f96v""]","[""f93r"", ""f93v"", ""f96r"", ""f96v""]",pass,results/t465/layout.json:395
+PQ93.hand,Q sheet 93/96 hand,"""1""","""1""",pass,results/t465/layout.json:401
+PQ93.hands_disagree,Q sheet 93/96 hands_disagree,false,false,pass,results/t465/layout.json:402
+PQ93.lang,Q sheet 93/96 lang,"[""A""]","[""A""]",pass,results/t465/layout.json:403
+PQ93.sec,Q sheet 93/96 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:406
+PQ94.pages,Q sheet 94/95 pages,"[""f94r"", ""f94v"", ""f95r1"", ""f95r2"", ""f95v1"", ""f95v2""]","[""f94r"", ""f94v"", ""f95r1"", ""f95r2"", ""f95v1"", ""f95v2""]",pass,results/t465/layout.json:415
+PQ94.hand,Q sheet 94/95 hand,"""3""","""3""",pass,results/t465/layout.json:423
+PQ94.hands_disagree,Q sheet 94/95 hands_disagree,false,false,pass,results/t465/layout.json:424
+PQ94.lang,Q sheet 94/95 lang,"[""B""]","[""B""]",pass,results/t465/layout.json:425
+PQ94.sec,Q sheet 94/95 sec,"[""H""]","[""H""]",pass,results/t465/layout.json:428
+L99,stored pairs compared,20,20,pass,
