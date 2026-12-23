@@ -1,0 +1,13 @@
+finding,task,reading,part,logged_fixed,fixed_rerun,fixed819,binomial,draws,binomial_false,weak30,bar,bar_met,explore_hits,explore_draws,explore_runs,explore_rate,fixed819_hits,fixed819_draws,capped_hits,capped_draws,exact_rate,call,ceiling,target
+F732,t653,ZL3b,opening,20,20,20,20,20,,0,opening 20/20; any >=18/20,yes,199,200,10,0.995,200,200,,,0.9985,backed,,
+F732,t653,ZL3b,any,20,20,20,20,20,,20,opening 20/20; any >=18/20,yes,200,200,10,1.000,200,200,,,,backed,,
+F757,t661,ZL3b,,20,20,20,10,20,0,8,">=18/20, false <=1",no,117,200,10,0.585,200,200,190,200,,flag,131,128
+F757,t661,IT2a,,20,20,20,13,20,0,4,">=18/20, false <=1",no,93,200,10,0.465,200,200,189,200,,flag,127,126
+F757,t661,GC2a,,20,20,20,5,20,0,9,">=18/20, false <=1",no,88,200,10,0.440,200,200,182,200,,flag,124,124
+F763,t679,ZL3b,,20,20,20,20,20,0,0,">=18/20, clean <=1",yes,200,200,10,1.000,200,200,,,,backed,,
+F763,t679,IT2a,,20,20,20,20,20,0,0,">=18/20, clean <=1",yes,200,200,10,1.000,200,200,,,,backed,,
+F763,t679,GC2a,,20,20,20,20,20,0,0,">=18/20, clean <=1",yes,200,200,10,1.000,200,200,,,,backed,,
+F857,t765,ZL3b,A,20,20,15,18,20,1,2,ZL3b >=16/20 in A and B,yes,173,200,10,0.865,174,200,,,,backed,,
+F857,t765,ZL3b,B,19,19,19,19,20,0,5,ZL3b >=16/20 in A and B,yes,183,200,10,0.915,191,200,,,,backed,,
+F857,t765,IT2a,A,19,19,19,19,20,2,6,ZL3b >=16/20 in A and B,beside,180,200,10,0.900,180,200,,,,backed,,
+F857,t765,IT2a,B,19,19,19,16,20,1,4,ZL3b >=16/20 in A and B,beside,168,200,10,0.840,191,200,,,,backed,,
