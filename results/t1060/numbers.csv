@@ -1,0 +1,27 @@
+source,quantity,logged,replayed,match
+F564,scan settings on A within 25% of edge excess,0 of 108,0 of 108,True
+F564,lowest scan edge excess,+0.216,+0.216,True
+F564,highest scan edge excess,+2.252,+2.252,True
+F564,chosen setting,r2_j025_s02_jump,r2_j025_s02_jump,True
+F564,"fixed, A: median misses",4,4,True
+F564,"fixed, A: median edge excess",0.218,0.218,True
+F564,"fixed, B: median misses",7,7,True
+F564,"fixed, B: median edge excess",0.153,0.153,True
+F564,exploratory settings within 25% on A,47 of 108,47 of 108,True
+F564,exploratory chosen setting,r4_j015_s02_jump,r4_j015_s02_jump,True
+F564,"r4 j .15, A: median misses",2,2,True
+F564,"r4 j .15, A: median edge excess",0.147,0.147,True
+F564,"r4 j .15, B: median misses",7,7,True
+F564,"r4 j .15, B: median edge excess",0.088,0.088,True
+F564,r4 traits missed on A,drift near,drift near,True
+F564,Voynich B edge excess,+0.250,+0.250,True
+F564,"near-repeats, chosen A vs Voynich A",+127% vs +25%,+127% vs +25%,True
+F564,"fitted chart, A median misses",3,3,True
+F564,T467 fitted chart reproduced byte for byte,"A 1 of 1, B 5 of 5","A 1 of 1, B 5 of 5",True
+F564,"legal words, control and all runs",pass True,pass True,True
+Reading,Voynich A edge excess,+0.138,+0.138,True
+Reading,walk near-repeat range,+127% to +132%,+127% to +132%,True
+Reading,"Voynich near-repeats A, B","+25%, +29%","+25%, +29%",True
+Reading,"r4 singleton share A, B","0.59, 0.51","0.59, 0.51",True
+Reading,"Voynich singleton share A, B","0.69, 0.68","0.69, 0.68",True
+Verdict,T486 verdict,refuted,refuted,True
