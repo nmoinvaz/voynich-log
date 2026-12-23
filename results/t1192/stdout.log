@@ -1,0 +1,264 @@
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17512}, "A": {"pages": 114, "words": 11194, "slots": 8087}, "B": {"pages": 59, "words": 12176, "slots": 9425}}
+ZL3b pooled bar 184.5 detected 20 gate True
+ZL3b A bar 56.4 detected 20 gate True
+ZL3b B bar 114.5 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17347}, "A": {"pages": 114, "words": 11081, "slots": 7974}, "B": {"pages": 59, "words": 12124, "slots": 9373}}
+IT2a pooled bar 169.0 detected 20 gate True
+IT2a A bar 42.6 detected 20 gate True
+IT2a B bar 109.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1241 bar 1066.5 present True
+ZL3b bible A words 11194 X 360 bar 301.2 present True
+ZL3b bible B words 12176 X 463 bar 370.1 present True
+ZL3b pliny pooled words 23370 X 345 bar 301.4 present True
+ZL3b pliny A words 11194 X 147 bar 139.4 present True
+ZL3b pliny B words 12176 X 188 bar 168.2 present True
+IT2a bible pooled words 23205 X 1237 bar 1077.2 present True
+IT2a bible A words 11081 X 363 bar 315.1 present True
+IT2a bible B words 12124 X 411 bar 346.1 present True
+IT2a pliny pooled words 23205 X 346 bar 289.2 present True
+IT2a pliny A words 11081 X 164 bar 150.1 present True
+IT2a pliny B words 12124 X 184 bar 174.6 present True
+V0 identical files 20
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 184.5, "null_mean": 166.3, "bar_within": 11.150000000000002, "within_null_mean": 7.05, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 56.400000000000006, "null_mean": 47.3, "bar_within": 2.0500000000000007, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 114.5, "null_mean": 96.15, "bar_within": 8.05, "within_null_mean": 6.0, "gate": true, "detected": 20, "present": true, "within_present": true}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 169.0, "null_mean": 140.55, "bar_within": 9.150000000000002, "within_null_mean": 5.8, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 42.60000000000001, "null_mean": 37.15, "bar_within": 1.1500000000000021, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 109.2, "null_mean": 96.6, "bar_within": 9.05, "within_null_mean": 5.4, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+V0 identical files 21
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23357, "slots": 17499}, "A": {"pages": 114, "words": 11192, "slots": 8085}, "B": {"pages": 59, "words": 12165, "slots": 9414}}
+ZL3b pooled bar 182.2 detected 20 gate True
+ZL3b A bar 59.0 detected 20 gate True
+ZL3b B bar 129.3 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17347}, "A": {"pages": 114, "words": 11081, "slots": 7974}, "B": {"pages": 59, "words": 12124, "slots": 9373}}
+IT2a pooled bar 169.0 detected 20 gate True
+IT2a A bar 42.6 detected 20 gate True
+IT2a B bar 109.2 detected 20 gate True
+ZL3b bible pooled words 23357 X 1253 bar 1104.1 present True
+ZL3b bible A words 11192 X 358 bar 318.1 present True
+ZL3b bible B words 12165 X 427 bar 347.1 present True
+ZL3b pliny pooled words 23357 X 355 bar 319.0 present True
+ZL3b pliny A words 11192 X 144 bar 133.0 present True
+ZL3b pliny B words 12165 X 183 bar 165.1 present True
+IT2a bible pooled words 23205 X 1237 bar 1077.2 present True
+IT2a bible A words 11081 X 363 bar 315.1 present True
+IT2a bible B words 12124 X 411 bar 346.1 present True
+IT2a pliny pooled words 23205 X 346 bar 289.2 present True
+IT2a pliny A words 11081 X 164 bar 150.1 present True
+IT2a pliny B words 12124 X 184 bar 174.6 present True
+V0 identical files 21
+mixed {"ZL3b": {"pooled": {"X": 195, "within": 9, "bar": 182.2, "null_mean": 162.0, "bar_within": 10.100000000000001, "within_null_mean": 7.15, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 59.05, "null_mean": 48.0, "bar_within": 3.0, "within_null_mean": 1.15, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 122, "within": 8, "bar": 129.35, "null_mean": 102.65, "bar_within": 10.100000000000001, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": false, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 169.0, "null_mean": 140.55, "bar_within": 9.150000000000002, "within_null_mean": 5.8, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 42.60000000000001, "null_mean": 37.15, "bar_within": 1.1500000000000021, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 109.2, "null_mean": 96.6, "bar_within": 9.05, "within_null_mean": 5.4, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+V1 identical files 10
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17450}, "A": {"pages": 114, "words": 11194, "slots": 8042}, "B": {"pages": 59, "words": 12176, "slots": 9408}}
+ZL3b pooled bar 180.2 detected 20 gate True
+ZL3b A bar 58.6 detected 20 gate True
+ZL3b B bar 110.2 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1223 bar 1071.0 present True
+ZL3b bible A words 11194 X 356 bar 301.1 present True
+ZL3b bible B words 12176 X 460 bar 368.2 present True
+ZL3b pliny pooled words 23370 X 343 bar 299.1 present True
+ZL3b pliny A words 11194 X 146 bar 136.1 present True
+ZL3b pliny B words 12176 X 188 bar 170.2 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+V0 identical files 21
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 180.15, "null_mean": 160.1, "bar_within": 9.150000000000002, "within_null_mean": 5.95, "gate": true, "detected": 20, "present": true, "within_present": true}, "A": {"X": 48, "within": 1, "bar": 58.55000000000001, "null_mean": 47.45, "bar_within": 2.0, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 110.2, "null_mean": 97.35, "bar_within": 8.0, "within_null_mean": 5.45, "gate": true, "detected": 20, "present": true, "within_present": true}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17317}, "A": {"pages": 114, "words": 11194, "slots": 7960}, "B": {"pages": 59, "words": 12176, "slots": 9357}}
+ZL3b pooled bar 180.2 detected 20 gate True
+ZL3b A bar 58.5 detected 20 gate True
+ZL3b B bar 111.7 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1206 bar 1029.5 present True
+ZL3b bible A words 11194 X 354 bar 295.1 present True
+ZL3b bible B words 12176 X 456 bar 364.2 present True
+ZL3b pliny pooled words 23370 X 341 bar 291.1 present True
+ZL3b pliny A words 11194 X 145 bar 131.0 present True
+ZL3b pliny B words 12176 X 187 bar 169.2 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+V0 identical files 21
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 180.2, "null_mean": 162.75, "bar_within": 11.05, "within_null_mean": 7.1, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 58.50000000000001, "null_mean": 49.3, "bar_within": 2.0, "within_null_mean": 0.9, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 111.70000000000002, "null_mean": 96.65, "bar_within": 11.0, "within_null_mean": 6.45, "gate": true, "detected": 20, "present": true, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+V3 identical files 10
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23357, "slots": 17420}, "A": {"pages": 114, "words": 11192, "slots": 8039}, "B": {"pages": 59, "words": 12165, "slots": 9381}}
+ZL3b pooled bar 190.2 detected 20 gate True
+ZL3b A bar 56.2 detected 20 gate True
+ZL3b B bar 114.2 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23357 X 1248 bar 1087.3 present True
+ZL3b bible A words 11192 X 356 bar 324.1 present True
+ZL3b bible B words 12165 X 423 bar 354.4 present True
+ZL3b pliny pooled words 23357 X 353 bar 307.3 present True
+ZL3b pliny A words 11192 X 140 bar 130.1 present True
+ZL3b pliny B words 12165 X 183 bar 157.1 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+V0 identical files 21
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 9, "bar": 190.2, "null_mean": 159.3, "bar_within": 10.100000000000001, "within_null_mean": 7.45, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 56.25, "null_mean": 48.0, "bar_within": 3.0500000000000007, "within_null_mean": 1.15, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 122, "within": 8, "bar": 114.25, "null_mean": 99.6, "bar_within": 10.05, "within_null_mean": 6.55, "gate": true, "detected": 20, "present": true, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+V4 identical files 10
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17512}, "A": {"pages": 114, "words": 11194, "slots": 8087}, "B": {"pages": 59, "words": 12176, "slots": 9425}}
+ZL3b pooled bar 184.5 detected 20 gate True
+ZL3b A bar 56.4 detected 20 gate True
+ZL3b B bar 114.5 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17347}, "A": {"pages": 114, "words": 11081, "slots": 7974}, "B": {"pages": 59, "words": 12124, "slots": 9373}}
+IT2a pooled bar 169.0 detected 20 gate True
+IT2a A bar 42.6 detected 20 gate True
+IT2a B bar 109.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1241 bar 1066.5 present True
+ZL3b bible A words 11194 X 360 bar 301.2 present True
+ZL3b bible B words 12176 X 463 bar 370.1 present True
+ZL3b pliny pooled words 23370 X 345 bar 301.4 present True
+ZL3b pliny A words 11194 X 147 bar 139.4 present True
+ZL3b pliny B words 12176 X 188 bar 168.2 present True
+IT2a bible pooled words 23205 X 1237 bar 1077.2 present True
+IT2a bible A words 11081 X 363 bar 315.1 present True
+IT2a bible B words 12124 X 411 bar 346.1 present True
+IT2a pliny pooled words 23205 X 346 bar 289.2 present True
+IT2a pliny A words 11081 X 164 bar 150.1 present True
+IT2a pliny B words 12124 X 184 bar 174.6 present True
+repeat identical files 20
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 184.5, "null_mean": 166.3, "bar_within": 11.150000000000002, "within_null_mean": 7.05, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 56.400000000000006, "null_mean": 47.3, "bar_within": 2.0500000000000007, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 114.5, "null_mean": 96.15, "bar_within": 8.05, "within_null_mean": 6.0, "gate": true, "detected": 20, "present": true, "within_present": true}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 169.0, "null_mean": 140.55, "bar_within": 9.150000000000002, "within_null_mean": 5.8, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 42.60000000000001, "null_mean": 37.15, "bar_within": 1.1500000000000021, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 109.2, "null_mean": 96.6, "bar_within": 9.05, "within_null_mean": 5.4, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+repeat identical files 21
+repeat identical files 24
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23357, "slots": 17499}, "A": {"pages": 114, "words": 11192, "slots": 8085}, "B": {"pages": 59, "words": 12165, "slots": 9414}}
+ZL3b pooled bar 182.2 detected 20 gate True
+ZL3b A bar 59.0 detected 20 gate True
+ZL3b B bar 129.3 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17347}, "A": {"pages": 114, "words": 11081, "slots": 7974}, "B": {"pages": 59, "words": 12124, "slots": 9373}}
+IT2a pooled bar 169.0 detected 20 gate True
+IT2a A bar 42.6 detected 20 gate True
+IT2a B bar 109.2 detected 20 gate True
+ZL3b bible pooled words 23357 X 1253 bar 1104.1 present True
+ZL3b bible A words 11192 X 358 bar 318.1 present True
+ZL3b bible B words 12165 X 427 bar 347.1 present True
+ZL3b pliny pooled words 23357 X 355 bar 319.0 present True
+ZL3b pliny A words 11192 X 144 bar 133.0 present True
+ZL3b pliny B words 12165 X 183 bar 165.1 present True
+IT2a bible pooled words 23205 X 1237 bar 1077.2 present True
+IT2a bible A words 11081 X 363 bar 315.1 present True
+IT2a bible B words 12124 X 411 bar 346.1 present True
+IT2a pliny pooled words 23205 X 346 bar 289.2 present True
+IT2a pliny A words 11081 X 164 bar 150.1 present True
+IT2a pliny B words 12124 X 184 bar 174.6 present True
+mixed {"ZL3b": {"pooled": {"X": 195, "within": 9, "bar": 182.2, "null_mean": 162.0, "bar_within": 10.100000000000001, "within_null_mean": 7.15, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 59.05, "null_mean": 48.0, "bar_within": 3.0, "within_null_mean": 1.15, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 122, "within": 8, "bar": 129.35, "null_mean": 102.65, "bar_within": 10.100000000000001, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": false, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 169.0, "null_mean": 140.55, "bar_within": 9.150000000000002, "within_null_mean": 5.8, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 42.60000000000001, "null_mean": 37.15, "bar_within": 1.1500000000000021, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 109.2, "null_mean": 96.6, "bar_within": 9.05, "within_null_mean": 5.4, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+repeat identical files 10
+repeat identical files 24
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17450}, "A": {"pages": 114, "words": 11194, "slots": 8042}, "B": {"pages": 59, "words": 12176, "slots": 9408}}
+ZL3b pooled bar 180.2 detected 20 gate True
+ZL3b A bar 58.6 detected 20 gate True
+ZL3b B bar 110.2 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1223 bar 1071.0 present True
+ZL3b bible A words 11194 X 356 bar 301.1 present True
+ZL3b bible B words 12176 X 460 bar 368.2 present True
+ZL3b pliny pooled words 23370 X 343 bar 299.1 present True
+ZL3b pliny A words 11194 X 146 bar 136.1 present True
+ZL3b pliny B words 12176 X 188 bar 170.2 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 180.15, "null_mean": 160.1, "bar_within": 9.150000000000002, "within_null_mean": 5.95, "gate": true, "detected": 20, "present": true, "within_present": true}, "A": {"X": 48, "within": 1, "bar": 58.55000000000001, "null_mean": 47.45, "bar_within": 2.0, "within_null_mean": 0.75, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 110.2, "null_mean": 97.35, "bar_within": 8.0, "within_null_mean": 5.45, "gate": true, "detected": 20, "present": true, "within_present": true}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+repeat identical files 24
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23370, "slots": 17317}, "A": {"pages": 114, "words": 11194, "slots": 7960}, "B": {"pages": 59, "words": 12176, "slots": 9357}}
+ZL3b pooled bar 180.2 detected 20 gate True
+ZL3b A bar 58.5 detected 20 gate True
+ZL3b B bar 111.7 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23370 X 1206 bar 1029.5 present True
+ZL3b bible A words 11194 X 354 bar 295.1 present True
+ZL3b bible B words 12176 X 456 bar 364.2 present True
+ZL3b pliny pooled words 23370 X 341 bar 291.1 present True
+ZL3b pliny A words 11194 X 145 bar 131.0 present True
+ZL3b pliny B words 12176 X 187 bar 169.2 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 10, "bar": 180.2, "null_mean": 162.75, "bar_within": 11.05, "within_null_mean": 7.1, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 58.50000000000001, "null_mean": 49.3, "bar_within": 2.0, "within_null_mean": 0.9, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 120, "within": 9, "bar": 111.70000000000002, "null_mean": 96.65, "bar_within": 11.0, "within_null_mean": 6.45, "gate": true, "detected": 20, "present": true, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+repeat identical files 10
+repeat identical files 24
+V0 identical files 21
+selftest ok
+ZL3b {"pooled": {"pages": 173, "words": 23357, "slots": 17420}, "A": {"pages": 114, "words": 11192, "slots": 8039}, "B": {"pages": 59, "words": 12165, "slots": 9381}}
+ZL3b pooled bar 190.2 detected 20 gate True
+ZL3b A bar 56.2 detected 20 gate True
+ZL3b B bar 114.2 detected 20 gate True
+IT2a {"pooled": {"pages": 173, "words": 23205, "slots": 17278}, "A": {"pages": 114, "words": 11081, "slots": 7923}, "B": {"pages": 59, "words": 12124, "slots": 9355}}
+IT2a pooled bar 153.7 detected 20 gate True
+IT2a A bar 46.1 detected 20 gate True
+IT2a B bar 105.2 detected 20 gate True
+ZL3b bible pooled words 23357 X 1248 bar 1087.3 present True
+ZL3b bible A words 11192 X 356 bar 324.1 present True
+ZL3b bible B words 12165 X 423 bar 354.4 present True
+ZL3b pliny pooled words 23357 X 353 bar 307.3 present True
+ZL3b pliny A words 11192 X 140 bar 130.1 present True
+ZL3b pliny B words 12165 X 183 bar 157.1 present True
+IT2a bible pooled words 23205 X 1221 bar 1063.3 present True
+IT2a bible A words 11081 X 363 bar 319.1 present True
+IT2a bible B words 12124 X 411 bar 350.1 present True
+IT2a pliny pooled words 23205 X 346 bar 286.1 present True
+IT2a pliny A words 11081 X 162 bar 148.2 present True
+IT2a pliny B words 12124 X 182 bar 166.3 present True
+one language's {"ZL3b": {"pooled": {"X": 195, "within": 9, "bar": 190.2, "null_mean": 159.3, "bar_within": 10.100000000000001, "within_null_mean": 7.45, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 48, "within": 1, "bar": 56.25, "null_mean": 48.0, "bar_within": 3.0500000000000007, "within_null_mean": 1.15, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 122, "within": 8, "bar": 114.25, "null_mean": 99.6, "bar_within": 10.05, "within_null_mean": 6.55, "gate": true, "detected": 20, "present": true, "within_present": false}}, "IT2a": {"pooled": {"X": 172, "within": 9, "bar": 153.70000000000002, "null_mean": 142.7, "bar_within": 10.05, "within_null_mean": 6.5, "gate": true, "detected": 20, "present": true, "within_present": false}, "A": {"X": 40, "within": 1, "bar": 46.1, "null_mean": 37.9, "bar_within": 3.0, "within_null_mean": 0.95, "gate": true, "detected": 20, "present": false, "within_present": false}, "B": {"X": 112, "within": 8, "bar": 105.25, "null_mean": 92.15, "bar_within": 9.0, "within_null_mean": 5.0, "gate": true, "detected": 20, "present": true, "within_present": false}}}
+repeat identical files 10
+repeat identical files 24
+['V0', 'Original', "one language's", 'both above']
+['V1', 'Second branches', 'mixed', 'miss']
+['V2', 'Question barriers', "one language's", 'both above']
+['V3', 'All omission barriers', "one language's", 'both above']
+['V4', 'Second then question', "one language's", 'both above']
+Traceback (most recent call last):
+  File "WORK/scripts/t813_variants.py", line 196, in <module>
+    fixture(phase=="--mutate=gap")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/scripts/t813_variants.py", line 80, in fixture
+    check(runs("a.?.b.c", "question") == ([["a","b","c"]] if mutate else [["a"],["b","c"]]),
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          "blocked window")
+          ^^^^^^^^^^^^^^^^^
+  File "WORK/scripts/t813_variants.py", line 31, in check
+    raise ValueError(message)
+ValueError: blocked window

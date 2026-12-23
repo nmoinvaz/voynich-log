@@ -1,0 +1,91 @@
+{
+ "cells": {
+  "ZL3b": {
+   "pooled": {
+    "X": 195,
+    "within": 10,
+    "bar": 180.2,
+    "null_mean": 162.75,
+    "bar_within": 11.05,
+    "within_null_mean": 7.1,
+    "gate": true,
+    "detected": 20,
+    "present": true,
+    "within_present": false
+   },
+   "A": {
+    "X": 48,
+    "within": 1,
+    "bar": 58.50000000000001,
+    "null_mean": 49.3,
+    "bar_within": 2.0,
+    "within_null_mean": 0.9,
+    "gate": true,
+    "detected": 20,
+    "present": false,
+    "within_present": false
+   },
+   "B": {
+    "X": 120,
+    "within": 9,
+    "bar": 111.70000000000002,
+    "null_mean": 96.65,
+    "bar_within": 11.0,
+    "within_null_mean": 6.45,
+    "gate": true,
+    "detected": 20,
+    "present": true,
+    "within_present": false
+   }
+  },
+  "IT2a": {
+   "pooled": {
+    "X": 172,
+    "within": 9,
+    "bar": 153.70000000000002,
+    "null_mean": 142.7,
+    "bar_within": 10.05,
+    "within_null_mean": 6.5,
+    "gate": true,
+    "detected": 20,
+    "present": true,
+    "within_present": false
+   },
+   "A": {
+    "X": 40,
+    "within": 1,
+    "bar": 46.1,
+    "null_mean": 37.9,
+    "bar_within": 3.0,
+    "within_null_mean": 0.95,
+    "gate": true,
+    "detected": 20,
+    "present": false,
+    "within_present": false
+   },
+   "B": {
+    "X": 112,
+    "within": 8,
+    "bar": 105.25,
+    "null_mean": 92.15,
+    "bar_within": 9.0,
+    "within_null_mean": 5.0,
+    "gate": true,
+    "detected": 20,
+    "present": true,
+    "within_present": false
+   }
+  }
+ },
+ "controls": {
+  "ZL3b": {
+   "bible": true,
+   "pliny": true
+  },
+  "IT2a": {
+   "bible": true,
+   "pliny": true
+  }
+ },
+ "call": "one language's"
+}
