@@ -157,11 +157,13 @@ def recount(dl, src, served):
     nat, _, _ = openers(nat_loci, lambda t: native_class(t, src, T))
     srv, skipped, none = openers(list(paragraph_loci(served, lang)), served_class)
     words = [t for m in locus_lines(served) for t in tokens(m[5])]
+    para = [t for l in paragraph_loci(served, None) if re.fullmatch(r"f\d+[rv]\d?", l["page"]) for t in l["toks"]]
     readable = [dict(l, toks=[t for t in l["toks"] if "?" not in t]) for l in paragraph_loci(served, lang)]
     return dict(seven_native=seven(nat), seven_served=seven(srv), map_check=map_check(dl, src),
                 openers=dict(lines=len(nat_loci), first_token_skipped=skipped, no_opener=none,
                              classes=dict(sorted(Counter(l["cls"] for l in srv).items()))),
                 loaders=seven(openers(readable, served_class)[0]),
+                para_tokens=len(para), para_unreadable=sum("?" in t for t in para),
                 tokens=len(words), unreadable=sum("?" in t for t in words), gap_flags=flags, sha256=sha,
                 pages_tagged_in_zl_not_here=len(set(zl_lang) - set(lang)))
 

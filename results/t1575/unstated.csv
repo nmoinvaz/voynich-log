@@ -1,0 +1,10 @@
+step,reviewed_code,first_pass,effect
+"<~> joins the words on both sides",scripts/t742_pairs.py:68,"split words (plan); changed after the first map check","FG2a map check 2,314 of 2,337 with the split kept, 2,338 of 2,362 with the join, no $L filter in either. T742's plan states the join; T811's report does not"
+"The map check takes every page, with or without $L","scripts/t742_pairs.py:143-159 (the $L filter is at line 116, count rows only)","applied $L to it; changed after the first map check","FG2a map check 2,314 of 2,337 with the filter, 2,338 of 2,362 without"
+"Only pages named f<number><r|v> are read, so not fRos",scripts/t742_pairs.py:39,"read f<anything>","No effect on the FG2a counts"
+"The unreadable and total word counts take P loci on those pages",scripts/t811_mapcheck.py:84-86,"all loci","267 of 33,336 over all loci; 254 of 33,233 as reviewed. CD2a 166 of 16,254 against 165 of 16,231"
+"Digraphs DZ, HZ, PZ and FZ become one @ code each before T646's renderer",scripts/t811_run.py:24-28,"taken from the reviewed design in T742's plan: one unit per digraph","No effect: same served file (sha256)"
+"Openers on the served file: only the first unit of a word must be readable",scripts/t811_mapcheck.py:24-29,"same rule","No effect: the 12 class counts match"
+"Row 10c's 892 ZL label loci are those on numbered pages; no committed script counts them","results/t811/README.md:27, results/t811/plan.md:49","all L loci","1,029 over all pages, 137 more on fRos; 892 on numbered pages. No effect on any row"
+"The row table takes the rows whose T646 GC call is not 'covered elsewhere'",scripts/t811_table.py:42,"replicates, weaker and contradicts rows","No effect: the same 44 testable FG2a rows"
+"The jobs run under an unpinned numpy",scripts/t811_run.sh:13,"numpy 2.5.5, Python 3.14","No effect: job outputs identical but T419b's seed-dependent column"
