@@ -1,0 +1,415 @@
+name,source,T586,recount,tolerance,deciding,pass
+F685 A same-page pairs,findings.csv:686,"1,443",1443,exact,yes,yes
+F685 A same-glyph removed MI z,findings.csv:686,8.5,8.6636,0.4925,yes,yes
+F685 A later->later MI z,findings.csv:686,13.9,13.9149,0.7355,yes,yes
+F685 A line 1->2 MI z,findings.csv:686,0.8,0.8628,0.1341,yes,yes
+F685 A across a start MI z,findings.csv:686,0.8,0.8430,0.1323,yes,yes
+F685 A last glyph->opening inside paragraphs MI z,findings.csv:686,-1.5,-1.5034,0.1419,yes,yes
+F685 A gallows>gallows O/E,findings.csv:686,0.30,0.3041,0.0073,yes,yes
+F685 A top ten share of positive excess,findings.csv:686,0.56,0.5606,0.0064,yes,yes
+"F685 A top ten share, shuffled 95th percentile",findings.csv:686,0.47,0.4608,0.0225,yes,yes
+F685 A top successor share,findings.csv:686,0.27,0.27,exact,yes,yes
+"F685 A top successor share, shuffled",findings.csv:686,0.20,0.1995,0.0054,yes,yes
+F685 A planted habit found of 20,findings.csv:686,18,17.9302,4.5866,yes,yes
+F685 B same-page pairs,findings.csv:686,"2,384",2384,exact,yes,yes
+F685 B same-glyph removed MI z,findings.csv:686,14.4,14.5294,0.7567,yes,yes
+F685 B later->later MI z,findings.csv:686,8.2,8.4106,0.4697,yes,yes
+F685 B line 1->2 MI z,findings.csv:686,0.4,0.3622,0.1220,yes,yes
+F685 B across a start MI z,findings.csv:686,1.0,0.9863,0.1372,yes,yes
+F685 B last glyph->opening inside paragraphs MI z,findings.csv:686,-0.9,-0.8748,0.1239,yes,yes
+F685 B gallows>gallows O/E,findings.csv:686,0.55,0.5527,0.0072,yes,yes
+F685 B top ten share of positive excess,findings.csv:686,0.54,0.5452,0.0072,yes,yes
+"F685 B top ten share, shuffled 95th percentile",findings.csv:686,0.45,0.4586,0.0235,yes,yes
+F685 B top successor share,findings.csv:686,0.21,0.21,exact,yes,yes
+"F685 B top successor share, shuffled",findings.csv:686,0.18,0.1824,0.0053,yes,yes
+F685 B planted habit found of 20,findings.csv:686,20,20.0000,0.9735,yes,yes
+F685 A o>q O/E,findings.csv:686,2.02,2.0181,0.0226,yes,yes
+F685 A q>ch O/E,findings.csv:686,2.61,2.6182,0.0473,yes,yes
+F685 B q>ch O/E,findings.csv:686,3.43,3.4481,0.0705,yes,yes
+F685 B q>sh O/E,findings.csv:686,3.02,2.9877,0.0576,yes,yes
+F685 B d>q O/E,findings.csv:686,1.74,1.7427,0.0187,yes,yes
+A open all pairs,results/t586/t586.md:9,1443,1443,exact,no,yes
+A open all MI z,results/t586/t586.md:9,16.1,16.1939,0.8530,no,yes
+A open all same-glyph O/E,results/t586/t586.md:9,0.39,0.3874,0.0067,no,yes
+B open all pairs,results/t586/t586.md:9,2384,2384,exact,no,yes
+B open all MI z,results/t586/t586.md:9,15.0,15.4106,0.8056,no,yes
+B open all same-glyph O/E,results/t586/t586.md:9,0.58,0.5791,0.0068,no,yes
+A open all_diff pairs,results/t586/t586.md:10,1375,1375,exact,no,yes
+A open all_diff MI z,results/t586/t586.md:10,8.5,8.6636,0.4925,no,yes
+B open all_diff pairs,results/t586/t586.md:10,2185,2185,exact,no,yes
+B open all_diff MI z,results/t586/t586.md:10,14.4,14.5294,0.7567,no,yes
+A open within pairs,results/t586/t586.md:11,1323,1323,exact,no,yes
+A open within MI z,results/t586/t586.md:11,15.8,15.6505,0.8152,no,yes
+A open within same-glyph O/E,results/t586/t586.md:11,0.39,0.3908,0.0068,no,yes
+B open within pairs,results/t586/t586.md:11,1988,1988,exact,no,yes
+B open within MI z,results/t586/t586.md:11,12.4,12.6208,0.6748,no,yes
+B open within same-glyph O/E,results/t586/t586.md:11,0.63,0.6285,0.0071,no,yes
+A open within_diff pairs,results/t586/t586.md:12,1259,1259,exact,no,yes
+A open within_diff MI z,results/t586/t586.md:12,7.5,7.3719,0.4227,no,yes
+B open within_diff pairs,results/t586/t586.md:12,1806,1806,exact,no,yes
+B open within_diff MI z,results/t586/t586.md:12,12.2,12.2278,0.6567,no,yes
+A open across pairs,results/t586/t586.md:13,120,120,exact,no,yes
+A open across MI z,results/t586/t586.md:13,0.8,0.8430,0.1323,no,yes
+A open across same-glyph O/E,results/t586/t586.md:13,0.34,0.3401,0.0111,no,yes
+B open across pairs,results/t586/t586.md:13,396,396,exact,no,yes
+B open across MI z,results/t586/t586.md:13,1.0,0.9863,0.1372,no,yes
+B open across same-glyph O/E,results/t586/t586.md:13,0.31,0.3143,0.0075,no,yes
+A open across_diff pairs,results/t586/t586.md:14,116,116,exact,no,yes
+A open across_diff MI z,results/t586/t586.md:14,0.1,0.0633,0.1175,no,yes
+B open across_diff pairs,results/t586/t586.md:14,379,379,exact,no,yes
+B open across_diff MI z,results/t586/t586.md:14,-2.3,-2.3057,0.1735,no,yes
+A open l1 pairs,results/t586/t586.md:15,234,234,exact,no,yes
+A open l1 MI z,results/t586/t586.md:15,0.8,0.8628,0.1341,no,yes
+A open l1 same-glyph O/E,results/t586/t586.md:15,0.39,0.3928,0.0137,no,yes
+B open l1 pairs,results/t586/t586.md:15,477,477,exact,no,yes
+B open l1 MI z,results/t586/t586.md:15,0.4,0.3622,0.1220,no,yes
+B open l1 same-glyph O/E,results/t586/t586.md:15,0.81,0.8145,0.0161,no,yes
+A open later pairs,results/t586/t586.md:16,1089,1089,exact,no,yes
+A open later MI z,results/t586/t586.md:16,13.9,13.9149,0.7355,no,yes
+A open later same-glyph O/E,results/t586/t586.md:16,0.39,0.3907,0.0068,no,yes
+B open later pairs,results/t586/t586.md:16,1511,1511,exact,no,yes
+B open later MI z,results/t586/t586.md:16,8.2,8.4106,0.4697,no,yes
+B open later same-glyph O/E,results/t586/t586.md:16,0.62,0.6150,0.0071,no,yes
+A open nogal pairs,results/t586/t586.md:17,955,955,exact,no,yes
+A open nogal MI z,results/t586/t586.md:17,17.1,17.0714,0.8910,no,yes
+A open nogal same-glyph O/E,results/t586/t586.md:17,0.40,0.3978,0.0068,no,yes
+B open nogal pairs,results/t586/t586.md:17,1352,1352,exact,no,yes
+B open nogal MI z,results/t586/t586.md:17,8.1,8.1271,0.4550,no,yes
+B open nogal same-glyph O/E,results/t586/t586.md:17,0.61,0.6114,0.0070,no,yes
+A open nogal_diff pairs,results/t586/t586.md:18,892,892,exact,no,yes
+A open nogal_diff MI z,results/t586/t586.md:18,5.7,5.7074,0.3503,no,yes
+B open nogal_diff pairs,results/t586/t586.md:18,1181,1181,exact,no,yes
+B open nogal_diff MI z,results/t586/t586.md:18,7.3,7.4175,0.4245,no,yes
+A end all pairs,results/t586/t586.md:24,1443,1443,exact,no,yes
+A end all MI z,results/t586/t586.md:24,-1.6,-1.6410,0.1466,no,yes
+A end all same-glyph O/E,results/t586/t586.md:24,1.01,1.0090,0.0105,no,yes
+B end all pairs,results/t586/t586.md:24,2384,2384,exact,no,yes
+B end all MI z,results/t586/t586.md:24,2.6,2.6319,0.2027,no,yes
+B end all same-glyph O/E,results/t586/t586.md:24,1.11,1.1162,0.0094,no,yes
+A end all_diff pairs,results/t586/t586.md:25,1353,1353,exact,no,yes
+A end all_diff MI z,results/t586/t586.md:25,-1.0,-1.0258,0.1287,no,yes
+B end all_diff pairs,results/t586/t586.md:25,2204,2204,exact,no,yes
+B end all_diff MI z,results/t586/t586.md:25,2.5,2.5168,0.1946,no,yes
+A end within pairs,results/t586/t586.md:26,1323,1323,exact,no,yes
+A end within MI z,results/t586/t586.md:26,-1.5,-1.5034,0.1419,no,yes
+A end within same-glyph O/E,results/t586/t586.md:26,0.99,0.9877,0.0105,no,yes
+B end within pairs,results/t586/t586.md:26,1988,1988,exact,no,yes
+B end within MI z,results/t586/t586.md:26,-0.9,-0.8748,0.1239,no,yes
+B end within same-glyph O/E,results/t586/t586.md:26,1.13,1.1281,0.0095,no,yes
+A end within_diff pairs,results/t586/t586.md:27,1236,1236,exact,no,yes
+A end within_diff MI z,results/t586/t586.md:27,-1.5,-1.5198,0.1432,no,yes
+B end within_diff pairs,results/t586/t586.md:27,1810,1810,exact,no,yes
+B end within_diff MI z,results/t586/t586.md:27,-1.6,-1.6343,0.1490,no,yes
+A end across pairs,results/t586/t586.md:28,120,120,exact,no,yes
+A end across MI z,results/t586/t586.md:28,4.4,4.3415,0.2785,no,yes
+A end across same-glyph O/E,results/t586/t586.md:28,2.76,2.6879,0.1538,no,yes
+B end across pairs,results/t586/t586.md:28,396,396,exact,no,yes
+B end across MI z,results/t586/t586.md:28,2.2,2.1726,0.1858,no,yes
+B end across same-glyph O/E,results/t586/t586.md:28,0.57,0.5766,0.0224,no,yes
+A end across_diff pairs,results/t586/t586.md:29,117,117,exact,no,yes
+A end across_diff MI z,results/t586/t586.md:29,3.7,3.7087,0.2492,no,yes
+B end across_diff pairs,results/t586/t586.md:29,394,394,exact,no,yes
+B end across_diff MI z,results/t586/t586.md:29,2.0,1.9963,0.1785,no,yes
+A end l1 pairs,results/t586/t586.md:30,234,234,exact,no,yes
+A end l1 MI z,results/t586/t586.md:30,-1.0,-0.9792,0.1251,no,yes
+A end l1 same-glyph O/E,results/t586/t586.md:30,1.30,1.3048,0.0251,no,yes
+B end l1 pairs,results/t586/t586.md:30,477,477,exact,no,yes
+B end l1 MI z,results/t586/t586.md:30,-1.4,-1.4032,0.1364,no,yes
+B end l1 same-glyph O/E,results/t586/t586.md:30,1.44,1.4341,0.0192,no,yes
+A end later pairs,results/t586/t586.md:31,1089,1089,exact,no,yes
+A end later MI z,results/t586/t586.md:31,-0.9,-0.9483,0.1266,no,yes
+A end later same-glyph O/E,results/t586/t586.md:31,0.93,0.9249,0.0108,no,yes
+B end later pairs,results/t586/t586.md:31,1511,1511,exact,no,yes
+B end later MI z,results/t586/t586.md:31,-0.5,-0.4782,0.1173,no,yes
+B end later same-glyph O/E,results/t586/t586.md:31,1.04,1.0413,0.0099,no,yes
+A end nogal pairs,results/t586/t586.md:32,955,955,exact,no,yes
+A end nogal MI z,results/t586/t586.md:32,-0.7,-0.6714,0.1199,no,yes
+A end nogal same-glyph O/E,results/t586/t586.md:32,0.92,0.9138,0.0110,no,yes
+B end nogal pairs,results/t586/t586.md:32,1352,1352,exact,no,yes
+B end nogal MI z,results/t586/t586.md:32,-0.4,-0.4371,0.1167,no,yes
+B end nogal same-glyph O/E,results/t586/t586.md:32,1.01,1.0088,0.0099,no,yes
+A end nogal_diff pairs,results/t586/t586.md:33,893,893,exact,no,yes
+A end nogal_diff MI z,results/t586/t586.md:33,-1.5,-1.4737,0.1418,no,yes
+B end nogal_diff pairs,results/t586/t586.md:33,1231,1231,exact,no,yes
+B end nogal_diff MI z,results/t586/t586.md:33,-1.7,-1.6877,0.1488,no,yes
+A total excess,results/t586/t586.md:39,0.154,0.1544,0.0011,no,yes
+A MI of the data,results/t586/t586.md:39,0.273,0.273,exact,no,yes
+A null mean MI,results/t586/t586.md:39,0.119,0.1186,0.0011,no,yes
+A top ten share of total excess,results/t586/t586.md:39,136%,135.5100,1.1433,no,yes
+A diagonal share,results/t586/t586.md:39,-32%,-32.0679,1.0113,no,yes
+A top cell o>q O,results/t586/t586.md:43,79,79,exact,no,yes
+A top cell o>q E,results/t586/t586.md:43,39.1,39.1466,0.3918,no,yes
+A top cell o>q O/E,results/t586/t586.md:43,2.02,2.0181,0.0226,no,yes
+A top cell o>q z,results/t586/t586.md:43,8.0,7.8225,0.4271,no,yes
+A top cell o>q share,results/t586/t586.md:43,37.5%,37.3093,0.2516,no,yes
+F685 A o>q count,results/t586/t586.md:43,79,79,exact,yes,yes
+F685 A reverse q>o O/E,results/t586/t586.md:43,1.15,1.1495,0.0150,yes,yes
+A top cell q>ch O,results/t586/t586.md:44,32,32,exact,no,yes
+A top cell q>ch E,results/t586/t586.md:44,12.3,12.2222,0.2475,no,yes
+A top cell q>ch O/E,results/t586/t586.md:44,2.61,2.6182,0.0473,no,yes
+A top cell q>ch z,results/t586/t586.md:44,6.8,6.7164,0.3756,no,yes
+A top cell q>ch share,results/t586/t586.md:44,20.2%,20.2253,0.2240,no,yes
+F685 A q>ch count,results/t586/t586.md:44,32,32,exact,yes,yes
+F685 A reverse ch>q O/E,results/t586/t586.md:44,1.06,1.0636,0.0221,yes,yes
+A top cell y>o O,results/t586/t586.md:45,61,61,exact,no,yes
+A top cell y>o E,results/t586/t586.md:45,40.8,40.8442,0.3981,no,yes
+A top cell y>o O/E,results/t586/t586.md:45,1.50,1.4935,0.0177,no,yes
+A top cell y>o z,results/t586/t586.md:45,4.0,3.8838,0.2461,no,yes
+A top cell y>o share,results/t586/t586.md:45,16.8%,16.6428,0.2208,no,yes
+A reverse o>y O/E,results/t586/t586.md:45,0.98,0.9793,0.0132,no,yes
+A top cell k>d O,results/t586/t586.md:46,25,25,exact,no,yes
+A top cell k>d E,results/t586/t586.md:46,10.5,10.4901,0.2394,no,yes
+A top cell k>d O/E,results/t586/t586.md:46,2.39,2.3832,0.0480,no,yes
+A top cell k>d z,results/t586/t586.md:46,5.1,5.1400,0.3029,no,yes
+A top cell k>d share,results/t586/t586.md:46,12.8%,12.7781,0.1953,no,yes
+A reverse d>k O/E,results/t586/t586.md:46,0.76,0.7626,0.0186,no,yes
+A top cell d>t O,results/t586/t586.md:47,30,30,exact,no,yes
+A top cell d>t E,results/t586/t586.md:47,19.8,19.6549,0.3025,no,yes
+A top cell d>t O/E,results/t586/t586.md:47,1.52,1.5263,0.0246,no,yes
+A top cell d>t z,results/t586/t586.md:47,2.8,2.7486,0.1966,no,yes
+A top cell d>t share,results/t586/t586.md:47,10.5%,10.4808,0.2950,no,yes
+A reverse t>d O/E,results/t586/t586.md:47,1.33,1.3228,0.0220,no,yes
+A top cell t>o O,results/t586/t586.md:48,35,35,exact,no,yes
+A top cell t>o E,results/t586/t586.md:48,21.6,21.5411,0.3098,no,yes
+A top cell t>o O/E,results/t586/t586.md:48,1.62,1.6248,0.0246,no,yes
+A top cell t>o z,results/t586/t586.md:48,3.4,3.4757,0.2280,no,yes
+A top cell t>o share,results/t586/t586.md:48,8.1%,8.1703,0.1953,no,yes
+A reverse o>t O/E,results/t586/t586.md:48,1.07,1.0677,0.0179,no,yes
+A top cell d>q O,results/t586/t586.md:49,41,41,exact,no,yes
+A top cell d>q E,results/t586/t586.md:49,28.7,28.6960,0.3523,no,yes
+A top cell d>q O/E,results/t586/t586.md:49,1.43,1.4288,0.0201,no,yes
+A top cell d>q z,results/t586/t586.md:49,2.7,2.7300,0.1958,no,yes
+A top cell d>q share,results/t586/t586.md:49,7.9%,7.8813,0.2402,no,yes
+A reverse q>d O/E,results/t586/t586.md:49,0.94,0.9409,0.0148,no,yes
+A top cell d>sh O,results/t586/t586.md:50,24,24,exact,no,yes
+A top cell d>sh E,results/t586/t586.md:50,13.3,13.2763,0.2617,no,yes
+A top cell d>sh O/E,results/t586/t586.md:50,1.81,1.8077,0.0338,no,yes
+A top cell d>sh z,results/t586/t586.md:50,3.4,3.3980,0.2246,no,yes
+A top cell d>sh share,results/t586/t586.md:50,7.6%,7.5656,0.1713,no,yes
+A reverse sh>d O/E,results/t586/t586.md:50,0.68,0.6779,0.0157,no,yes
+A top cell y>d O,results/t586/t586.md:51,45,45,exact,no,yes
+A top cell y>d E,results/t586/t586.md:51,35.0,34.7843,0.3764,no,yes
+A top cell y>d O/E,results/t586/t586.md:51,1.29,1.2937,0.0171,no,yes
+A top cell y>d z,results/t586/t586.md:51,2.1,2.0992,0.1701,no,yes
+A top cell y>d share,results/t586/t586.md:51,7.4%,7.4546,0.1920,no,yes
+A reverse d>y O/E,results/t586/t586.md:51,0.84,0.8337,0.0128,no,yes
+A top cell t>y O,results/t586/t586.md:52,34,34,exact,no,yes
+A top cell t>y E,results/t586/t586.md:52,23.3,23.3534,0.3192,no,yes
+A top cell t>y O/E,results/t586/t586.md:52,1.46,1.4559,0.0218,no,yes
+A top cell t>y z,results/t586/t586.md:52,2.6,2.6531,0.1926,no,yes
+A top cell t>y share,results/t586/t586.md:52,7.0%,7.0019,0.2986,no,yes
+A reverse y>t O/E,results/t586/t586.md:52,0.85,0.8564,0.0150,no,yes
+B total excess,results/t586/t586.md:54,0.104,0.1040,0.0010,no,yes
+B MI of the data,results/t586/t586.md:54,0.186,0.186,exact,no,yes
+B null mean MI,results/t586/t586.md:54,0.082,0.0822,0.0010,no,yes
+B top ten share of total excess,results/t586/t586.md:54,163%,162.7955,1.1399,no,yes
+B diagonal share,results/t586/t586.md:54,-76%,-76.5410,1.2734,no,yes
+B top cell d>q O,results/t586/t586.md:58,84,84,exact,no,yes
+B top cell d>q E,results/t586/t586.md:58,48.3,48.2019,0.4298,no,yes
+B top cell d>q O/E,results/t586/t586.md:58,1.74,1.7427,0.0187,no,yes
+B top cell d>q z,results/t586/t586.md:58,6.3,6.3228,0.3573,no,yes
+B top cell d>q share,results/t586/t586.md:58,26.1%,26.1698,0.2170,no,yes
+F685 B d>q count,results/t586/t586.md:58,84,84,exact,yes,yes
+F685 B reverse q>d O/E,results/t586/t586.md:58,1.08,1.0788,0.0134,yes,yes
+B top cell q>ch O,results/t586/t586.md:59,32,32,exact,no,yes
+B top cell q>ch E,results/t586/t586.md:59,9.3,9.2804,0.2263,no,yes
+B top cell q>ch O/E,results/t586/t586.md:59,3.43,3.4481,0.0705,no,yes
+B top cell q>ch z,results/t586/t586.md:59,8.7,8.6440,0.4655,no,yes
+B top cell q>ch share,results/t586/t586.md:59,25.0%,25.0527,0.1654,no,yes
+F685 B q>ch count,results/t586/t586.md:59,32,32,exact,yes,yes
+F685 B reverse ch>q O/E,results/t586/t586.md:59,1.08,1.0775,0.0252,yes,yes
+B top cell p>o O,results/t586/t586.md:60,62,62,exact,no,yes
+B top cell p>o E,results/t586/t586.md:60,32.0,32.0704,0.3811,no,yes
+B top cell p>o O/E,results/t586/t586.md:60,1.94,1.9332,0.0250,no,yes
+B top cell p>o z,results/t586/t586.md:60,6.1,6.0640,0.3454,no,yes
+B top cell p>o share,results/t586/t586.md:60,22.7%,22.7449,0.1804,no,yes
+B reverse o>p O/E,results/t586/t586.md:60,1.03,1.0290,0.0155,no,yes
+B top cell q>sh O,results/t586/t586.md:61,33,33,exact,no,yes
+B top cell q>sh E,results/t586/t586.md:61,10.9,11.0452,0.2443,no,yes
+B top cell q>sh O/E,results/t586/t586.md:61,3.02,2.9877,0.0576,no,yes
+B top cell q>sh z,results/t586/t586.md:61,7.8,7.5780,0.4157,no,yes
+B top cell q>sh share,results/t586/t586.md:61,20.1%,20.0248,0.1957,no,yes
+F685 B q>sh count,results/t586/t586.md:61,33,33,exact,yes,yes
+F685 B reverse sh>q O/E,results/t586/t586.md:61,1.35,1.3581,0.0289,yes,yes
+B top cell o>q O,results/t586/t586.md:62,56,56,exact,no,yes
+B top cell o>q E,results/t586/t586.md:62,31.5,31.4815,0.3634,no,yes
+B top cell o>q O/E,results/t586/t586.md:62,1.78,1.7788,0.0227,no,yes
+B top cell o>q z,results/t586/t586.md:62,5.2,5.2478,0.3078,no,yes
+B top cell o>q share,results/t586/t586.md:62,17.2%,17.1940,0.2246,no,yes
+B reverse q>o O/E,results/t586/t586.md:62,1.05,1.0482,0.0154,no,yes
+B top cell y>d O,results/t586/t586.md:63,71,71,exact,no,yes
+B top cell y>d E,results/t586/t586.md:63,53.1,53.0778,0.4510,no,yes
+B top cell y>d O/E,results/t586/t586.md:63,1.34,1.3377,0.0151,no,yes
+B top cell y>d z,results/t586/t586.md:63,3.0,2.9982,0.2072,no,yes
+B top cell y>d share,results/t586/t586.md:63,11.3%,11.2921,0.4520,no,yes
+B reverse d>y O/E,results/t586/t586.md:63,0.92,0.9232,0.0120,no,yes
+B top cell s>p O,results/t586/t586.md:64,48,48,exact,no,yes
+B top cell s>p E,results/t586/t586.md:64,36.4,36.3311,0.3931,no,yes
+B top cell s>p O/E,results/t586/t586.md:64,1.32,1.3212,0.0175,no,yes
+B top cell s>p z,results/t586/t586.md:64,2.3,2.2817,0.1773,no,yes
+B top cell s>p share,results/t586/t586.md:64,11.1%,11.1002,0.1917,no,yes
+B reverse p>s O/E,results/t586/t586.md:64,1.18,1.1836,0.0161,no,yes
+B top cell p>d O,results/t586/t586.md:65,63,63,exact,no,yes
+B top cell p>d E,results/t586/t586.md:65,44.4,44.2474,0.4265,no,yes
+B top cell p>d O/E,results/t586/t586.md:65,1.42,1.4238,0.0171,no,yes
+B top cell p>d z,results/t586/t586.md:65,3.3,3.3409,0.2221,no,yes
+B top cell p>d share,results/t586/t586.md:65,10.8%,10.8304,0.2350,no,yes
+B reverse d>p O/E,results/t586/t586.md:65,0.92,0.9266,0.0130,no,yes
+B top cell p>y O,results/t586/t586.md:66,62,62,exact,no,yes
+B top cell p>y E,results/t586/t586.md:66,45.4,45.4896,0.4259,no,yes
+B top cell p>y O/E,results/t586/t586.md:66,1.37,1.3629,0.0163,no,yes
+B top cell p>y z,results/t586/t586.md:66,3.0,2.9465,0.2050,no,yes
+B top cell p>y share,results/t586/t586.md:66,10.1%,9.9990,0.3643,no,yes
+B reverse y>p O/E,results/t586/t586.md:66,1.01,1.0112,0.0134,no,yes
+B top cell s>q O,results/t586/t586.md:67,58,58,exact,no,yes
+B top cell s>q E,results/t586/t586.md:67,46.0,46.0410,0.4161,no,yes
+B top cell s>q O/E,results/t586/t586.md:67,1.26,1.2597,0.0150,no,yes
+B top cell s>q z,results/t586/t586.md:67,2.2,2.1912,0.1737,no,yes
+B top cell s>q share,results/t586/t586.md:67,8.4%,8.3876,0.2491,no,yes
+B reverse q>s O/E,results/t586/t586.md:67,1.24,1.2380,0.0149,no,yes
+A concentration,results/t586/t586.md:73,0.35,0.3551,0.0061,no,yes
+B concentration,results/t586/t586.md:73,0.36,0.3657,0.0066,no,yes
+"A concentration, shuffled 95th",results/t586/t586.md:74,0.26,0.2525,0.0144,no,yes
+"B concentration, shuffled 95th",results/t586/t586.md:74,0.26,0.2604,0.0143,no,yes
+A top ten share of positive excess,results/t586/t586.md:75,0.56,0.5606,0.0064,no,yes
+B top ten share of positive excess,results/t586/t586.md:75,0.54,0.5452,0.0072,no,yes
+"A top ten share, shuffled 95th",results/t586/t586.md:76,0.47,0.4608,0.0225,no,yes
+"B top ten share, shuffled 95th",results/t586/t586.md:76,0.45,0.4586,0.0235,no,yes
+A cells for half the positive excess,results/t586/t586.md:77,8,8,exact,no,yes
+"A cells for half, shuffled median",results/t586/t586.md:77,15,15,exact,no,yes
+B cells for half the positive excess,results/t586/t586.md:77,9,9,exact,no,yes
+"B cells for half, shuffled median",results/t586/t586.md:77,15,15,exact,no,yes
+A top successor share,results/t586/t586.md:78,0.27,0.27,exact,no,yes
+"A top successor share, shuffled",results/t586/t586.md:78,0.20,0.1995,0.0054,no,yes
+B top successor share,results/t586/t586.md:78,0.21,0.21,exact,no,yes
+"B top successor share, shuffled",results/t586/t586.md:78,0.18,0.1824,0.0053,no,yes
+A successor share z all,results/t586/t586.md:79,12.9,12.6812,0.6873,no,yes
+A successor share z all_diff,results/t586/t586.md:79,9.0,8.8819,0.4967,no,yes
+B successor share z all,results/t586/t586.md:79,6.1,6.3243,0.3731,no,yes
+B successor share z all_diff,results/t586/t586.md:79,7.2,7.3842,0.4180,no,yes
+F685 A gal>gal O,results/t586/t586.md:85,15,15,exact,yes,yes
+A gal>gal E,results/t586/t586.md:85,49.5,49.3318,0.4154,no,yes
+F685 A gal>gal O/E,results/t586/t586.md:85,0.30,0.3041,0.0073,yes,yes
+A gal>gal z,results/t586/t586.md:85,-6.1,-6.3029,0.3574,no,yes
+F685 B gal>gal O,results/t586/t586.md:85,83,83,exact,yes,yes
+B gal>gal E,results/t586/t586.md:85,150.2,150.1726,0.6408,no,yes
+F685 B gal>gal O/E,results/t586/t586.md:85,0.55,0.5527,0.0072,yes,yes
+B gal>gal z,results/t586/t586.md:85,-7.8,-7.6266,0.4166,no,yes
+A gal>not O,results/t586/t586.md:86,283,283,exact,no,yes
+A gal>not E,results/t586/t586.md:86,228.7,228.9793,0.4809,no,yes
+A gal>not O/E,results/t586/t586.md:86,1.24,1.2359,0.0073,no,yes
+A gal>not z,results/t586/t586.md:86,8.2,8.4106,0.4561,no,yes
+B gal>not O,results/t586/t586.md:86,505,505,exact,no,yes
+B gal>not E,results/t586/t586.md:86,426.0,425.8803,0.6681,no,yes
+B gal>not O/E,results/t586/t586.md:86,1.19,1.1858,0.0067,no,yes
+B gal>not z,results/t586/t586.md:86,8.9,8.5868,0.4585,no,yes
+A not>gal O,results/t586/t586.md:87,190,190,exact,no,yes
+A not>gal E,results/t586/t586.md:87,229.0,228.9269,0.4821,no,yes
+A not>gal O/E,results/t586/t586.md:87,0.83,0.8300,0.0066,no,yes
+A not>gal z,results/t586/t586.md:87,-6.0,-6.0429,0.3468,no,yes
+B not>gal O,results/t586/t586.md:87,444,444,exact,no,yes
+B not>gal E,results/t586/t586.md:87,425.9,425.9214,0.6674,no,yes
+B not>gal O/E,results/t586/t586.md:87,1.04,1.0424,0.0065,no,yes
+B not>gal z,results/t586/t586.md:87,2.0,1.9643,0.1632,no,yes
+A not>not O,results/t586/t586.md:88,955,955,exact,no,yes
+A not>not E,results/t586/t586.md:88,935.8,935.7621,0.5239,no,yes
+A not>not O/E,results/t586/t586.md:88,1.02,1.0206,0.0055,no,yes
+A not>not z,results/t586/t586.md:88,2.7,2.7234,0.1989,no,yes
+B not>not O,results/t586/t586.md:88,1352,1352,exact,no,yes
+B not>not E,results/t586/t586.md:88,1381.9,1382.0258,0.6865,no,yes
+B not>not O/E,results/t586/t586.md:88,0.98,0.9783,0.0055,no,yes
+B not>not z,results/t586/t586.md:88,-3.3,-3.1643,0.2117,no,yes
+F685 A same_gallows O,results/t586/t586.md:89,5,5,exact,yes,yes
+A same_gallows E,results/t586/t586.md:89,17.2,17.1496,0.2877,no,yes
+F685 A same_gallows O/E,results/t586/t586.md:89,0.29,0.2916,0.0090,yes,yes
+A same_gallows z,results/t586/t586.md:89,-3.4,-3.4294,0.2197,no,yes
+F685 B same_gallows O,results/t586/t586.md:89,28,28,exact,yes,yes
+B same_gallows E,results/t586/t586.md:89,64.1,63.9879,0.5070,no,yes
+F685 B same_gallows O/E,results/t586/t586.md:89,0.44,0.4376,0.0081,yes,yes
+B same_gallows z,results/t586/t586.md:89,-5.3,-5.2825,0.3055,no,yes
+F685 A other_gallows O,results/t586/t586.md:90,10,10,exact,yes,yes
+A other_gallows E,results/t586/t586.md:90,32.3,32.1822,0.3599,no,yes
+F685 A other_gallows O/E,results/t586/t586.md:90,0.31,0.3107,0.0080,yes,yes
+A other_gallows z,results/t586/t586.md:90,-4.6,-4.8013,0.2825,no,yes
+F685 B other_gallows O,results/t586/t586.md:90,55,55,exact,yes,yes
+B other_gallows E,results/t586/t586.md:90,86.1,86.1847,0.5568,no,yes
+F685 B other_gallows O/E,results/t586/t586.md:90,0.64,0.6382,0.0088,yes,yes
+B other_gallows z,results/t586/t586.md:90,-4.2,-4.1280,0.2539,no,yes
+A strong cell o>o O,results/t586/t586.md:94,4,4,exact,no,yes
+A strong cell o>o E,results/t586/t586.md:94,43.1,42.8887,0.4004,no,yes
+A strong cell o>o z,results/t586/t586.md:94,-7.4,-7.4448,0.4095,no,yes
+A strong cell o>q O,results/t586/t586.md:94,79,79,exact,no,yes
+A strong cell o>q E,results/t586/t586.md:94,39.1,39.1466,0.3918,no,yes
+A strong cell o>q z,results/t586/t586.md:94,8.0,7.8225,0.4271,no,yes
+A strong cell y>o O,results/t586/t586.md:94,61,61,exact,no,yes
+A strong cell y>o E,results/t586/t586.md:94,40.8,40.8442,0.3981,no,yes
+A strong cell y>o z,results/t586/t586.md:94,4.0,3.8838,0.2461,no,yes
+A strong cell q>q O,results/t586/t586.md:94,3,3,exact,no,yes
+A strong cell q>q E,results/t586/t586.md:94,25.8,25.8055,0.3299,no,yes
+A strong cell q>q z,results/t586/t586.md:94,-5.5,-5.4650,0.3178,no,yes
+A strong cell q>ch O,results/t586/t586.md:94,32,32,exact,no,yes
+A strong cell q>ch E,results/t586/t586.md:94,12.3,12.2222,0.2475,no,yes
+A strong cell q>ch z,results/t586/t586.md:94,6.8,6.7164,0.3756,no,yes
+A strong cell k>d O,results/t586/t586.md:94,25,25,exact,no,yes
+A strong cell k>d E,results/t586/t586.md:94,10.5,10.4901,0.2394,no,yes
+A strong cell k>d z,results/t586/t586.md:94,5.1,5.1400,0.3029,no,yes
+"A strong cells, same set",results/t586/t586.md:94,k>d o>o o>q q>ch q>q y>o,k>d o>o o>q q>ch q>q,exact,no,NO
+B strong cell d>q O,results/t586/t586.md:96,84,84,exact,no,yes
+B strong cell d>q E,results/t586/t586.md:96,48.3,48.2019,0.4298,no,yes
+B strong cell d>q z,results/t586/t586.md:96,6.3,6.3228,0.3573,no,yes
+B strong cell q>q O,results/t586/t586.md:96,22,22,exact,no,yes
+B strong cell q>q E,results/t586/t586.md:96,61.6,61.6382,0.4510,no,yes
+B strong cell q>q z,results/t586/t586.md:96,-6.6,-6.6318,0.3716,no,yes
+B strong cell q>sh O,results/t586/t586.md:96,33,33,exact,no,yes
+B strong cell q>sh E,results/t586/t586.md:96,10.9,11.0452,0.2443,no,yes
+B strong cell q>sh z,results/t586/t586.md:96,7.8,7.5780,0.4157,no,yes
+B strong cell q>ch O,results/t586/t586.md:96,32,32,exact,no,yes
+B strong cell q>ch E,results/t586/t586.md:96,9.3,9.2804,0.2263,no,yes
+B strong cell q>ch z,results/t586/t586.md:96,8.7,8.6440,0.4655,no,yes
+B strong cell p>p O,results/t586/t586.md:96,8,8,exact,no,yes
+B strong cell p>p E,results/t586/t586.md:96,35.0,34.9262,0.3888,no,yes
+B strong cell p>p z,results/t586/t586.md:96,-5.4,-5.3319,0.3117,no,yes
+B strong cell p>o O,results/t586/t586.md:96,62,62,exact,no,yes
+B strong cell p>o E,results/t586/t586.md:96,32.0,32.0704,0.3811,no,yes
+B strong cell p>o z,results/t586/t586.md:96,6.1,6.0640,0.3454,no,yes
+B strong cell o>q O,results/t586/t586.md:96,56,56,exact,no,yes
+B strong cell o>q E,results/t586/t586.md:96,31.5,31.4815,0.3634,no,yes
+B strong cell o>q z,results/t586/t586.md:96,5.2,5.2478,0.3078,no,yes
+"B strong cells, same set",results/t586/t586.md:96,d>q o>q p>o p>p q>ch q>q q>sh,d>q o>q p>o p>p q>ch q>q q>sh,exact,no,yes
+"A closing cells, same set",results/t586/t586.md:98,none,none,exact,no,yes
+B closing cell m>p O,results/t586/t586.md:98,23,23,exact,no,yes
+B closing cell m>p E,results/t586/t586.md:98,55.4,55.4417,0.4589,no,yes
+B closing cell m>p z,results/t586/t586.md:98,-5.4,-5.3220,0.3112,no,yes
+"B closing cells, same set",results/t586/t586.md:98,m>p,m>p,exact,no,yes
+A open power size,results/t586/t586.md:104,120,120,exact,no,yes
+A open power median z,results/t586/t586.md:104,1.5,1.6389,0.3439,no,yes
+A open across z (power table),results/t586/t586.md:104,0.8,0.8430,0.1323,no,yes
+A end power size,results/t586/t586.md:105,120,120,exact,no,yes
+A end power median z,results/t586/t586.md:105,-0.1,-0.2704,0.2925,no,yes
+A end across z (power table),results/t586/t586.md:105,4.4,4.3415,0.2785,no,yes
+B open power size,results/t586/t586.md:106,396,396,exact,no,yes
+B open power median z,results/t586/t586.md:106,3.0,2.9150,0.3979,no,yes
+B open across z (power table),results/t586/t586.md:106,1.0,0.9863,0.1372,no,yes
+B end power size,results/t586/t586.md:107,396,396,exact,no,yes
+B end power median z,results/t586/t586.md:107,0.2,0.1210,0.3196,no,yes
+B end across z (power table),results/t586/t586.md:107,2.2,2.1726,0.1858,no,yes
+A F325 line start -> next line start F F MI z,results/t586/controls.md:52,15.3,15.7697,2.4304,no,yes
+A F325 line end -> next line start L F MI z,results/t586/controls.md:53,-1.3,-1.2658,0.3201,no,yes
+A F325 word i -> word i+1 L L MI z,results/t586/controls.md:54,0.5,0.5683,0.2879,no,yes
+A F325 same opening O/E,results/t586/controls.md:55,0.48,0.4799,0.0119,no,yes
+A F325 two lines down same-glyph O/E,results/t586/controls.md:56,1.2,1.1937,0.0659,no,yes
+A F325 same word twice O/E,results/t586/controls.md:57,0.94,0.9451,0.0192,no,yes
+B F325 line start -> next line start F F MI z,results/t586/controls.md:58,11.6,11.4781,1.8176,no,yes
+B F325 line end -> next line start L F MI z,results/t586/controls.md:59,0.8,0.7704,0.3076,no,yes
+B F325 word i -> word i+1 L L MI z,results/t586/controls.md:60,7.9,6.9519,1.1092,no,yes
+B F325 same opening O/E,results/t586/controls.md:61,0.77,0.7694,0.0120,no,yes
+B F325 two lines down same-glyph O/E,results/t586/controls.md:62,1.21,1.2021,0.0169,no,yes
+B F325 same word twice O/E,results/t586/controls.md:63,0.89,0.8870,0.0154,no,yes
+"A planted, five cells in top ten of 20",results/t586/controls.md:69,18,18.5500,4.0025,no,yes
+A planted median top ten share,results/t586/controls.md:69,2.85,2.9158,0.4678,no,yes
+A planted median MI z,results/t586/controls.md:69,6.4,6.4560,1.3447,no,yes
+A planted median concentration,results/t586/controls.md:69,0.396,0.3872,0.0201,no,yes
+"B planted, five cells in top ten of 20",results/t586/controls.md:70,20,20.0000,0.9735,no,yes
+B planted median top ten share,results/t586/controls.md:70,2.34,2.3237,0.1540,no,yes
+B planted median MI z,results/t586/controls.md:70,13.8,14.1667,1.5745,no,yes
+B planted median concentration,results/t586/controls.md:70,0.482,0.4856,0.0151,no,yes

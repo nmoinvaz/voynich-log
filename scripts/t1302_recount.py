@@ -1,4 +1,5 @@
-"""Recount of T586. Usage: t1302_recount.py {grid|run} DL OUT [switch ...]"""
+"""Recount of T586. Usage: t1302_recount.py {grid|run|dropped} DL OUT [switch ...]
+Switches fros notilde at azwords topshare take the reviewed code's convention."""
 import json
 import math
 import random
@@ -29,12 +30,14 @@ NAMES = [n + s for n in SUBSETS for s in ("", "_diff")]
 def clean(text, on):
     start = "<%>" in text
     text = re.sub(r"<![^>]*>", "", text)
-    text = text.replace("<->", ".").replace("<~>", ".")
+    text = text.replace("<->", ".").replace("<~>", "" if "notilde" in on else ".")
     text = re.sub(r"<[^>]*>", "", text)
     pick = -1 if "altlast" in on else 0
     text = re.sub(r"\[([^\]]*)\]", lambda m: m.group(1).split(":")[pick], text)
-    text = re.sub(r"[{}']", "", text)
+    text = re.sub(r"[{}]" if {"azwords", "apostrophes"} & on else r"[{}']", "", text)
     words = [w for w in re.split(r"[.,\s]+", text) if w]
+    if "azwords" in on:
+        words = [w for w in words if re.fullmatch("[a-z]+", w)]
     if "dropqword" in on:
         words = [w for w in words if "?" not in w]
     if "dropqchar" in on:
@@ -49,6 +52,9 @@ def parse(dl, on):
     for raw in (Path(dl) / "ivtff" / "ZL3b-n.txt").read_text(encoding="latin-1").splitlines():
         head = PAGE.match(raw)
         if head:
+            if "fros" in on and not re.fullmatch(r"f\d+[rv]\d?", head.group(1)):
+                lang = None
+                continue
             found = re.search(r"\$L=(.)", head.group(2))
             lang = found.group(1) if found else None
             cur = None
@@ -61,6 +67,8 @@ def parse(dl, on):
         start, words = clean(loc.group(4), on)
         if "atstart" in on and loc.group(2) in "@*":
             start = True
+        if "at" in on and loc.group(2) == "@":
+            start = True
         if cur is None:
             cur = []
             pages.append((lang, cur))
@@ -71,7 +79,7 @@ def parse(dl, on):
         first = GLYPH.findall(words[0])[0]
         last = GLYPH.findall(words[-1])[-1]
         later = not (start or not any(x for x in cur))
-        cur.append((first, last, later))
+        cur.append((first, last, later, tuple(tuple(GLYPH.findall(w)) for w in words)))
     return pages
 
 
@@ -257,22 +265,36 @@ def sd(values):
     return math.sqrt(math.fsum((x - m) ** 2 for x in values) / (len(values) - 1))
 
 
-def run_lang(lang, pages, counts, seed_offset):
+def run_lang(lang, pages, counts, seed_offset, on):
     L = Lang([lines for g, lines in pages if g == lang])
     W, g = len(L.glyphs), L.glyphs
     identity = L.flat
     data = {"open": L.tables(identity, L.a_open), "end": L.tables(identity, L.a_end)}
     null = {kind: [Moments() for _ in NAMES] for kind in data}
     succ = {"all": Moments(), "all_diff": Moments()}
+    same = {kind: {name: Moments() for name in SUBSETS} for kind in data}
+    gals = {}
+
+    def diagonal(subs, name):
+        i = NAMES.index(name)
+        return sum(subs[i].values()) - sum(subs[i + 1].values())
+
+    def gallows(table):
+        out = dict.fromkeys(("gal>gal", "gal>not", "not>gal", "not>not", "same_gallows", "other_gallows"), 0)
+        for k, c in table.items():
+            x, y = divmod(k, W)
+            out[("gal" if L.gal[x] else "not") + ">" + ("gal" if L.gal[y] else "not")] += c
+            if L.gal[x] and L.gal[y]:
+                out["same_gallows" if x == y else "other_gallows"] += c
+        return out
     batch_terms = [{} for _ in range(DRAWS // BATCH)]
     cell_sum, cell_sq = Counter(), Counter()
-    across_n = {name: sum(data["open"][NAMES.index(name)].values()) for name in ("across",)}["across"]
-    power_null, keep_within = [], []
+    end_sum, end_sq = Counter(), Counter()
+    across_n = sum(data["open"][NAMES.index("across")].values())
     rng = random.Random(1302 + seed_offset)
-    prng = random.Random(13023 + seed_offset)
     iw = NAMES.index("within")
 
-    def sample(table, table_end, rnd):
+    def sample(table, rnd):
         flat = [k for k, c in table.items() for _ in range(c)]
         return mi(Counter(rnd.sample(flat, across_n)), W)
 
@@ -283,6 +305,11 @@ def run_lang(lang, pages, counts, seed_offset):
             if i:
                 null["open"][i].v.append(mi(opened[i], W))
             null["end"][i].v.append(mi(ended[i], W))
+        for name in SUBSETS:
+            same["open"][name].v.append(diagonal(opened, name))
+            same["end"][name].v.append(diagonal(ended, name))
+        for name, value in gallows(opened[0]).items():
+            gals.setdefault(name, Moments()).v.append(value)
         t = terms(opened[0], W)
         null["open"][0].v.append(math.fsum(t.values()))
         acc = batch_terms[d // BATCH]
@@ -291,10 +318,11 @@ def run_lang(lang, pages, counts, seed_offset):
         for k, c in opened[0].items():
             cell_sum[k] += c
             cell_sq[k] += c * c
+        for k, c in ended[0].items():
+            end_sum[k] += c
+            end_sq[k] += c * c
         for name in succ:
             succ[name].v.append(successor(opened[NAMES.index(name)], W))
-        if d < BATCH:
-            power_null.append(sample(opened[iw], None, prng))
     cells = sorted(set().union(*batch_terms))
     mean_terms = {k: math.fsum(b.get(k, 0.0) for b in batch_terms) / DRAWS for k in cells}
 
@@ -305,33 +333,43 @@ def run_lang(lang, pages, counts, seed_offset):
             out = score(mi(table, W), null[kind][i])
             out["n"] = sum(table.values())
             res["subsets"][f"{kind}:{name}"] = out
+    res["same"] = {f"{kind}:{name}": score(diagonal(data[kind], name), same[kind][name])
+                   for kind in data for name in SUBSETS}
+    res["gallows"] = {name: score(value, gals[name]) for name, value in gallows(data["open"][0]).items()}
     for name in succ:
         res["successor"][name] = score(successor(data["open"][NAMES.index(name)], W), succ[name])
 
     # exact expected cell counts under the within-page shuffle
-    expect = Counter()
-    for p in L.pages:
-        by = Counter(L.first[i] for i in p)
-        n = len(p)
-        for x in by:
-            for y in by:
-                expect[x * W + y] += (by[x] * by[y] - (by[x] if x == y else 0)) / n
+    def cell_table(above, seen, sums, squares):
+        expect = Counter()
+        for p in L.pages:
+            xs, ys = Counter(above[i] for i in p), Counter(L.first[i] for i in p)
+            own = Counter((above[i], L.first[i]) for i in p)
+            for x in xs:
+                for y in ys:
+                    expect[x * W + y] += (xs[x] * ys[y] - own[x, y]) / len(p)
+        out = {}
+        for k in sorted(expect):
+            x, y = divmod(k, W)
+            m = sums[k] / DRAWS
+            out[f"{g[x]}>{g[y]}"] = {"o": seen.get(k, 0), "e": expect[k], "e_drawn": m,
+                                     "sd": math.sqrt(max(0.0, squares[k] / DRAWS - m * m))}
+        return out
+
     obs = data["open"][0]
-    res["cells"] = {}
-    for k in sorted(expect):
-        x, y = divmod(k, W)
-        m = cell_sum[k] / DRAWS
-        res["cells"][f"{g[x]}>{g[y]}"] = {
-            "o": obs.get(k, 0), "e": expect[k], "e_drawn": m,
-            "sd": math.sqrt(max(0.0, cell_sq[k] / DRAWS - m * m))}
+    res["cells"] = cell_table(L.first, obs, cell_sum, cell_sq)
+    res["end_cells"] = cell_table(L.last, data["end"][0], end_sum, end_sq)
 
     total = res["subsets"]["open:all"]["value"] - res["subsets"]["open:all"]["mean"]
     data_terms = terms(obs, W)
     main = shares(data_terms, mean_terms, total)
-    batch = [shares(data_terms, {k: v / BATCH for k, v in b.items()},
-                    res["subsets"]["open:all"]["value"] - math.fsum(b.values()) / BATCH)
-             for b in batch_terms]
-    res["shares"] = {key: main[key] for key in ("pos_share", "total_share", "concentration", "half")}
+    totals = [res["subsets"]["open:all"]["value"] - math.fsum(b.values()) / BATCH for b in batch_terms]
+    batch = [shares(data_terms, {k: v / BATCH for k, v in b.items()}, t)
+             for b, t in zip(batch_terms, totals)]
+    res["shares"] = {"cells": {f"{g[k // W]}>{g[k % W]}": {
+        "share": main["excess"][k] / total,
+        "se": sd([b["excess"].get(k, 0.0) / t for b, t in zip(batch, totals)])} for k in sorted(main["excess"])}}
+    res["shares"].update({key: main[key] for key in ("pos_share", "total_share", "concentration", "half")})
     res["shares"]["se"] = {key: sd([b[key] for b in batch])
                            for key in ("pos_share", "total_share", "concentration")}
     res["shares"]["top"] = []
@@ -389,12 +427,15 @@ def run_lang(lang, pages, counts, seed_offset):
         share = math.fsum(s["excess"][k] for k in sorted(cellset)) / (value - mean_mi)
         z = (value - mean_mi) / sd_mi
         top5 += inside
+        if "topshare" in on:
+            share = s["total_share"]
         joint += inside and share >= 0.5 and z >= 4 and s["concentration"] > limit
         meds["total_share"].append(s["total_share"])
         meds["z"].append(z)
         meds["concentration"].append(s["concentration"])
     res["plant"] = {"datasets": PLANTS, "top5": top5, "joint": joint,
-                    **{"median_" + k: quantile(v, 0.5) for k, v in meds.items()}}
+                    **{"median_" + k: quantile(v, 0.5) for k, v in meds.items()},
+                    **{"se_median_" + k: 1.2533 * sd(v) / math.sqrt(20) for k, v in meds.items()}}
 
     # power of the across-start comparison, opening and closing
     res["power"] = {}
@@ -402,18 +443,123 @@ def run_lang(lang, pages, counts, seed_offset):
         rnd = random.Random(13025 + seed_offset)
         nulls = []
         for _ in range(BATCH):
-            nulls.append(sample(L.tables(L.shuffle(rnd), table)[iw], None, rnd))
+            nulls.append(sample(L.tables(L.shuffle(rnd), table)[iw], rnd))
         mean, dev = math.fsum(nulls) / len(nulls), sd(nulls)
-        zs = [(sample(data[kind][iw], None, rnd) - mean) / dev for _ in range(SUBS)]
+        zs = [(sample(data[kind][iw], rnd) - mean) / dev for _ in range(SUBS)]
         res["power"][kind] = {"n": across_n, "median_z": quantile(zs, 0.5),
                               "se": 1.2533 * sd(zs) / math.sqrt(SUBS)}
     res["counts"] = counts
     return res
 
 
+def f325(pages, seed):
+    """T325's line and word pairs inside paragraphs, the second item permuted as T327 does it"""
+    paras = []
+    for lines in pages:
+        for x in filter(None, lines):
+            if not x[2]:
+                paras.append([])
+            paras[-1].append(x[3])
+    words, pairs = [], {"FF": [], "LF": [], "LL": [], "two": [], "word": []}
+    for pi, lines in enumerate(paras):
+        ids = []
+        for li, line in enumerate(lines):
+            ids.append(list(range(len(words), len(words) + len(line))))
+            words += line
+            n = len(line)
+            for k in range(n - 1):
+                j = k + 1
+                place = "last" if j == n - 1 else "second" if j == 1 else "mid"
+                pair = (ids[li][k], ids[li][j], (pi, li, place))
+                pairs["LL"].append(pair)
+                pairs["word"].append(pair)
+        for li in range(len(lines) - 1):
+            a, b, s = ids[li], ids[li + 1], (pi, li + 1 == len(lines) - 1)
+            pairs["FF"].append((a[0], b[0], s))
+            pairs["LF"].append((a[-1], b[0], s))
+            if li + 2 < len(lines):
+                pairs["two"].append((a[0], ids[li + 2][0], (pi, li + 2 == len(lines) - 1)))
+    feature = {"FF": (0, 0), "LF": (-1, 0), "LL": (-1, -1), "two": (0, 0)}
+    rng = random.Random(seed)
+    out = {}
+    for name, pr in pairs.items():
+        first = [p[0] for p in pr]
+        second = [p[1] for p in pr]
+        groups = {}
+        for i, p in enumerate(pr):
+            groups.setdefault(p[2], []).append(i)
+        groups = [g for g in groups.values() if len(g) > 1]
+
+        def measure(bs):
+            if name == "word":
+                return sum(words[a] == words[b] for a, b in zip(first, bs)), 0.0
+            fx, fy = feature[name]
+            cells = Counter((words[a][fx], words[b][fy]) for a, b in zip(first, bs))
+            code = {g: i for i, g in enumerate(sorted({g for k in cells for g in k}))}
+            table = {code[x] * len(code) + code[y]: c for (x, y), c in cells.items()}
+            return sum(c for (x, y), c in cells.items() if x == y), mi(table, len(code))
+
+        same, info = measure(second)
+        nulls = []
+        for _ in range(BATCH):
+            nb = second[:]
+            for g in groups:
+                values = [second[i] for i in g]
+                rng.shuffle(values)
+                for i, v in zip(g, values):
+                    nb[i] = v
+                for i in g:
+                    if nb[i] == first[i]:
+                        for _ in range(20):
+                            j = rng.choice(g)
+                            if nb[j] != first[i] and nb[i] != first[j]:
+                                nb[i], nb[j] = nb[j], nb[i]
+                                break
+            nulls.append(measure(nb))
+        e = math.fsum(n[0] for n in nulls) / len(nulls)
+        dev = sd([n[0] for n in nulls])
+        out[name] = {"n": len(pr), "same_o": same, "same_e": e, "oe": same / e,
+                     "se_oe": same / e * dev / e / math.sqrt(200)}
+        if name != "word":
+            moments = Moments()
+            moments.v = [n[1] for n in nulls]
+            stat = score(info, moments)
+            out[name]["z"] = stat["z"]
+            out[name]["se_z"] = stat["se_z"] * math.sqrt(BATCH / 200)
+    return out
+
+
+def dropped(dl):
+    """lines whose first or last word the a-z rule skips, under the other reviewed conventions"""
+    base = {"fros", "notilde", "at", "apostrophes"}
+    rows = Counter()
+    for lang, lines in parse(dl, base):
+        for x in filter(None, lines):
+            words = ["".join(w) for w in x[3]]
+            ok = [w for w in words if re.fullmatch("[a-z]+", w)]
+            plain = [w.replace("'", "") or w for w in words]
+            rows[lang, "lines"] += 1
+            if not ok:
+                rows[lang, "line lost"] += 1
+                continue
+            for name, end, at in (("opening", 0, 0), ("closing", -1, -1)):
+                if words[end] != ok[end]:
+                    rows[lang, f"{name} word skipped"] += 1
+                    mark = next((m for m in "?@'" if m in words[end]), "other")
+                    rows[lang, f"{name} word skipped, {mark}"] += 1
+                    before = GLYPH.findall(plain[end])[at]
+                    after = GLYPH.findall(ok[end])[at]
+                    rows[lang, f"{name} glyph changed"] += before != after
+    return rows
+
+
 def main():
     mode, dl, out, *on = sys.argv[1:]
     out = Path(out)
+    if mode == "dropped":
+        rows = dropped(dl)
+        out.write_text("lang,field,lines\n" + "".join(f"{a},{b},{v}\n" for (a, b), v in sorted(rows.items())))
+        return
     if mode == "grid":
         base = None
         lines = ["variant,lang,field,value"]
@@ -438,7 +584,8 @@ def main():
     counts = exact_counts(pages)
     res = {}
     for offset, lang in enumerate(LANGS):
-        res[lang] = run_lang(lang, pages, counts[lang], 100 * offset)
+        res[lang] = run_lang(lang, pages, counts[lang], 100 * offset, on)
+        res[lang]["f325"] = f325([lines for g, lines in pages if g == lang], 13026 + offset)
         print(lang, "done", file=sys.stderr, flush=True)
     out.write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")
 
