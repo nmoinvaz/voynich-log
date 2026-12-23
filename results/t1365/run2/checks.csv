@@ -1,0 +1,53 @@
+name,reviewed,recount,tolerance,deciding,pass
+T169 A line-final words,1315,1315,exact as printed,yes,yes
+T169 A mid-line words,7354,7354,exact as printed,yes,yes
+T169 A line-final mean,4.17,4.17,exact as printed,yes,yes
+T169 A mid-line mean,4.05,4.05,exact as printed,yes,yes
+T169 A shortening %,-3.1,-3.1,exact as printed,yes,yes
+T169 B line-final words,1975,1975,exact as printed,yes,yes
+T169 B mid-line words,15900,15900,exact as printed,yes,yes
+T169 B line-final mean,4.28,4.28,exact as printed,yes,yes
+T169 B mid-line mean,4.60,4.60,exact as printed,yes,yes
+T169 B shortening %,+6.9,+6.9,exact as printed,yes,yes
+T169 A CI low %,-5.7,-5.444,1.044 points,yes,yes
+T169 A CI high %,-0.9,-0.520,0.637 points,yes,yes
+T169 B CI low %,+5.5,+5.174,0.814 points,yes,yes
+T169 B CI high %,+8.4,+8.531,0.614 points,yes,yes
+T169 dump A shortening,-0.030543852910349,-0.030543852910349,1e-12,yes,yes
+T169 dump A CI low,-0.0574803177048302,-0.05443571836544316,0.994 points,yes,yes
+T169 dump A CI high,-0.009443700585531234,-0.005201843290201075,0.587 points,yes,yes
+T169 dump B shortening,0.06871747918633297,0.06871747918633297,1e-12,yes,yes
+T169 dump B CI low,0.05529583594270948,0.05173823716463907,0.764 points,yes,yes
+T169 dump B CI high,0.08350961710860583,0.08530679123864116,0.564 points,yes,yes
+F171 B shortening %,+6.9,+6.9,exact as printed,yes,yes
+F171 A shortening %,-3.1,-3.1,exact as printed,yes,yes
+F171 B CI low %,+5.5,+5.174,0.814 points,yes,yes
+F171 B CI high %,+8.4,+8.531,0.614 points,yes,yes
+F171 A CI low %,-5.7,-5.444,1.044 points,yes,yes
+F171 A CI high %,-0.9,-0.520,0.637 points,yes,yes
+"T170 line-final words, all",1975,1975,exact as printed,yes,yes
+"T170 shortening, all %",+6.9,+6.9,exact as printed,yes,yes
+T170 line-final words without m/g,1538,1538,exact as printed,yes,yes
+T170 shortening without m/g %,+6.8,+6.8,exact as printed,yes,yes
+T170 dump shortening all,0.06871747918633297,0.06871747918633297,1e-12,yes,yes
+T170 dump shortening without m/g,0.06767141889393213,0.06767141889393213,1e-12,yes,yes
+"T170 six commonest line-final glyphs, in order",ymlnrs,ymlnrs,exact as printed,yes,yes
+T170 share y line-final %,40.4,40.4,exact as printed,yes,yes
+T170 share y mid-line %,47.1,47.1,exact as printed,yes,yes
+T170 share m line-final %,20.4,20.4,exact as printed,yes,yes
+T170 share m mid-line %,0.6,0.6,exact as printed,yes,yes
+T170 share l line-final %,12.5,12.5,exact as printed,yes,yes
+T170 share l mid-line %,14.5,14.5,exact as printed,yes,yes
+T170 share n line-final %,10.3,10.3,exact as printed,yes,yes
+T170 share n mid-line %,16.6,16.6,exact as printed,yes,yes
+T170 share r line-final %,8.3,8.3,exact as printed,yes,yes
+T170 share r mid-line %,14.2,14.2,exact as printed,yes,yes
+T170 share s line-final %,2.4,2.4,exact as printed,yes,yes
+T170 share s mid-line %,2.2,2.2,exact as printed,yes,yes
+F172 shortening all %,6.9,6.9,exact as printed,yes,yes
+F172 shortening without m/g %,6.8,6.8,exact as printed,yes,yes
+F172 m share line-final %,20.4,20.4,exact as printed,yes,yes
+F172 m share mid-line %,0.6,0.6,exact as printed,yes,yes
+T170 call (general if >= 5%),general,general,exact as printed,yes,yes
+"T169 call B (>= control + 5 points, p < 0.01)",yes,yes,exact as printed,yes,yes
+"T169 call A (>= control + 5 points, p < 0.01)",no,no,exact as printed,yes,yes
