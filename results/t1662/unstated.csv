@@ -1,0 +1,18 @@
+id,step,my_choice,t1640_code,changes_a_printed_number
+U01,v101 unit,"one character, or one @NNN; code",same,no
+U02,unit absent from the GC table (@NNN; and ^),renders as ? so the word is dropped,same,no
+U03,mid-line position,taken among kept words; the line needs 4 kept words,same,no
+U04,page name,the locus name before the dot,same,no
+U05,null random stream,"random.Random(1640) per file, pair and reading; each draw shuffles each page's rank list","random.Random(1640).random as a sort key over each page's line values, reset per pair","yes: q95, q99, p, null hits; the o/qo result and the call under one seed"
+U06,control random streams,"strings 1640:file:pair:purpose","strings 1640:file:pair:cal|gate:k:arm, through T1615's gate","yes: planted D, mean q99, pass counts, all within tolerance"
+U07,plant search,"12 halvings of P on [0,1], 200 calibration copies",same,no
+U08,plant target,"uniform unused mid-line non-twin word on a lower line","same rule, A tokens and slots in file order with two uniforms per token",yes: through the random draws only
+U09,t/k plant and test,plant moves A tokens to earlier lines; the score negates D,lines of each page reversed for the plant and the score,"yes: t/k q95 and q99 through the stream only"
+U10,unplanted copy,the same 20 base copies with their own nulls,same,no
+U11,twins in the direction,pairs whose own mean rank difference has the tested sign,same (on reversed pages for t/k),no
+U12,p,(1 + null values at least D)/1001,same,no
+U13,line after <$>,the next paragraph line on the same page,same,no
+U14,! words kept,"deciding pair list, ! read as sh","same list, token counts recounted",no
+U15,p and f share,"k t p f characters of kept words, all positions, entering pages","same; fifth taken as 5k//(n-1)",no
+U16,pair list for the other readings,the deciding list,same,no
+U17,token counts behind a pair's weight,recounted on the pages of each reading,same (recount),no
