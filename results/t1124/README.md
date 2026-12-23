@@ -18,7 +18,7 @@ Replayed on origin/main `fdeca2a4` with the data in `~/Source/voynich-research` 
 | Claim in h2.md / F543 | Replayed (`replay/score.md`) | Match |
 |---|---|---|
 | Naibbe fails against Currier A, glyph tokens .17 off | 2.152 vs 2.324 = .172, fail | yes |
-| Naibbe passes against Currier B | .069 single, .069 glyph off, pass | yes |
+| Naibbe passes against Currier B | .080 single, .069 glyph off, pass | yes |
 | Timm fails against Currier A | glyph 2.172 vs 2.323 = .151, fail | yes |
 | Timm passes against Currier B | .073 single, .138 glyph off, pass | yes |
 
