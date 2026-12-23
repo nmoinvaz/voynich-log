@@ -1,0 +1,9 @@
+gate 0
+score 0
+score --mutate=section 1 ValueError: section pooling
+score --mutate=page 1 ValueError: page fixture
+score --mutate=plant 1 ValueError: conditional probability
+score --mutate=unit 1 ValueError: native compound units
+score --mutate=local 1 ValueError: off-page counts
+score --mutate=gate 1 ValueError: frozen gate
+graph 0
