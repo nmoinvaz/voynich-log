@@ -21,7 +21,7 @@
 | Without keys that have a comma | 621 | −22 | 0 | −22 | +105 |
 | Both extra locators admitted | 645 | −11 | −5 | −16 | +128 |
 
-Rule: supported if D ≥ 64, so T840's refutation stands. `checks.csv` has 31 rows and 0 failures (27 targets, self-copy zero, swap negates, and a per-key comparison).
+Rule: supported if D ≥ 64, so T840's refutation stands. `checks.csv` has 31 rows and 0 failures (28 targets, self-copy zero, swap negates, and a per-key comparison).
 Two loci fall outside T409's pattern, as T840 states: ZL3b fRos.110 `/L0` (`ZL3b-n.txt:5388`) and IT2a f89v2.26 `!Lf` (`IT2a-n.txt:3842`). See [excluded.csv](excluded.csv).
 
 ## How independent
@@ -59,7 +59,7 @@ Each row shows the headline numbers when only that step is changed. The primary 
 
 | Check | Result |
 |---|---|
-| 27 published quantities, exact | 27 of 27 |
+| 28 published quantities, exact | 28 of 28 |
 | ZL3b against itself, every class | zero net, zero gains, zero raw |
 | Swap ZL and IT2a | every net, word count and D negate |
 | Per-key class, raw and kept words against T840 `loci.csv` | 1,028 of 1,028 keys, 0 diffs |
