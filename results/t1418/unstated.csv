@@ -1,0 +1,10 @@
+step,reviewed_convention,natural_reading,pages,ashman_d,agreement,effect
+"Loci counted (vx.py:33)","paragraph loci only","every locus",191,3.1478,"188/191","fails pages and D (3.15)"
+"Words with an apostrophe (vx.py:38)","dropped","apostrophe removed, word kept",190,3.1119,"187/190","fails D (3.11)"
+"Pages without $L (t093_094_145_146_148.py:56)","left out of the fit","left out (same); fitting them is the alternative",193,3.0740,"187/190","alternative fails pages and D"
+"Braced letters (vx.py:37)","kept","kept; deleting them is the pre-T155 reading",190,3.0682,"187/190","deleting fails D (3.07)"
+"Tag <~> (vx.py:37)","deleted, joining the words","word break",190,3.1385,"187/190","none at printed digits"
+"Page names (vx.py:30)","f<number><r|v> only, so fRos is left out","every page header",190,3.1363,"187/190","none"
+"Ties at rank 50 (t093_094_145_146_148.py:35)","order of first appearance","spelling",190,3.1363,"187/190","none"
+"PC1 (t093_094_145_146_148.py:20-21)","300 power steps from 1+0.01j","iterate to convergence",190,3.1363,"187/190","none (D differs after 10 decimals)"
+"EM (t093_094_145_146_148.py:25-32)","500 steps from the quartiles, SD 1","median halves, stop on likelihood",190,3.1363,"187/190","none (D differs after 5 decimals)"

@@ -1,0 +1,22 @@
+name,T093,recount,tolerance,deciding,pass,where
+report table: Voynich pages,190,190,exact,yes,yes,results/t093_094_145_146_148.md:7
+report table: Ashman D,3.14,3.14,last printed digit,yes,yes,results/t093_094_145_146_148.md:7
+report table: agreement,98%,98%,last printed digit,yes,yes,results/t093_094_145_146_148.md:7
+report tuple: agreement,0.9842105263157894,0.9842105263157894,1e-12,yes,yes,results/t093_094_145_146_148.md:11
+report tuple: Ashman D,3.1362629805571256,3.1362629805571256,1e-12 (flag only),no,yes,results/t093_094_145_146_148.md:11
+report tuple: pages,190,190,exact,yes,yes,results/t093_094_145_146_148.md:11
+F153: pages,190,190,exact,yes,yes,findings.csv:154
+F153: Ashman D,3.14,3.14,last printed digit,yes,yes,findings.csv:154
+F153: agreement,98%,98%,last printed digit,yes,yes,findings.csv:154
+bimodal call D > 2,yes,yes,same call,yes,yes,findings.csv:154
+F153: verdict,supported,supported,same call,yes,yes,findings.csv:154
+Latin+Italian pages,200,,out of scope,no,not run,results/t093_094_145_146_148.md:5
+Latin+Italian D,12.72,,out of scope,no,not run,results/t093_094_145_146_148.md:5
+Latin+Italian agreement,100%,,out of scope,no,not run,results/t093_094_145_146_148.md:5
+Latin halves pages,200,,out of scope,no,not run,results/t093_094_145_146_148.md:6
+Latin halves D,1.86,,out of scope,no,not run,results/t093_094_145_146_148.md:6
+Latin halves agreement,73%,,out of scope,no,not run,results/t093_094_145_146_148.md:6
+controls pass,yes,,out of scope,no,not run,results/t093_094_145_146_148.md:9
+F153: Latin+Italian D,12.7,,out of scope,no,not run,findings.csv:154
+F153: Latin+Italian agreement,100%,,out of scope,no,not run,findings.csv:154
+F153: Latin halves D,1.86,,out of scope,no,not run,findings.csv:154
