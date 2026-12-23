@@ -66,6 +66,8 @@ class Checks:
 
     def printed(self, name, target, own, deciding, source):
         """A value without draws: equal to the last printed digit."""
+        if target == "unreachable":
+            target = "-"
         if own in (None, "-") or target == "-":
             self.add(name, target, own, deciding, source)
             return

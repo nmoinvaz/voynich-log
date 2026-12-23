@@ -30,22 +30,13 @@ FRENCH = {
     "B2": "t641_Liber/src/data/BnF_fr_263",
 }
 IDS = "F1 D3 H1 H3 H4 H5 H7 H11 H12 H13".split()
-END_PUNCT = ".!?;:·"
+SPLIT_MARKS = tuple("-‐‑⸗=¬")
 
 
 def tokens(text):
-    bare = "".join(c for c in unicodedata.normalize("NFD", text)
-                   if not unicodedata.category(c).startswith("M")).casefold()
-    out, word = [], []
-    for c in bare:
-        if c.isalpha():
-            word.append(c)
-        elif word:
-            out.append("".join(word))
-            word = []
-    if word:
-        out.append("".join(word))
-    return out
+    bare = unicodedata.normalize("NFD", text.casefold())
+    return "".join(c if c.isalpha() else " " for c in bare
+                   if not unicodedata.category(c).startswith("M")).split()
 
 
 def local(tag):
@@ -60,48 +51,47 @@ def alto_blocks(folder):
         root = ET.parse(path).getroot()
         labels = {e.get("ID"): e.get("LABEL") for e in root.iter() if local(e.tag) == "OtherTag"}
 
-        def label(element):
-            return " ".join(labels.get(t, "") for t in element.get("TAGREFS", "").split())
-
         for block in (e for e in root.iter() if local(e.tag) == "TextBlock"):
-            kind = label(block)
-            if kind and not kind.lower().startswith("main"):
+            role = labels.get(block.get("TAGREFS"), "")
+            if role and not role.startswith("MainZone"):
                 continue
             lines = []
             for line in (e for e in block if local(e.tag) == "TextLine"):
-                if label(line).lower() not in ("", "default", "main", "defaultline", "mainline"):
+                if labels.get(line.get("TAGREFS"), "") not in ("DefaultLine", "Main", ""):
                     continue
-                text = " ".join(s.get("CONTENT", "") for s in line if local(s.tag) == "String")
-                if text.strip():
+                text = " ".join(s.get("CONTENT", "") for s in line
+                                if local(s.tag) == "String").strip()
+                if any(c.isalpha() for c in text):
                     lines.append((text, False))
             if lines:
                 blocks.append(lines)
     return blocks
 
 
-SKIP = {"expan", "ex", "note", "del", "pc"}
+SKIP = {"expan", "note", "del"}
 
 
 def tei_text(element):
     if local(element.tag) in SKIP:
         return ""
-    out = element.text or ""
-    for child in element:
-        out += tei_text(child) + (child.tail or "")
-    return out
+    return (element.text or "") + "".join(tei_text(c) + (c.tail or "") for c in element)
 
 
-def tei_words(element, out):
-    for child in element:
-        name = local(child.tag)
-        if name in SKIP:
-            continue
-        if name == "w":
-            out.append((tei_text(child), child.get("prev") is not None))
-        elif name == "metamark" and child.get("function") == "hyphen":
-            out.append((None, False))
-        else:
-            tei_words(child, out)
+def tei_line(line):
+    """Text and the backward and forward word links of one TEI line."""
+    text, previous, following, found = [], False, False, False
+    for word in (e for e in line.iter() if local(e.tag) == "w"):
+        words = tokens(tei_text(word))
+        if words:
+            if not found:
+                previous = word.get("prev") is not None
+                found = True
+            text += words
+            following = word.get("next") is not None
+    if text:
+        hyphen = any(local(e.tag) == "metamark" and e.get("function") == "hyphen"
+                     for e in line.iter())
+        return " ".join(text), (previous, following or hyphen)
 
 
 def tei_blocks(dl):
@@ -111,23 +101,7 @@ def tei_blocks(dl):
     root = ET.fromstring(inner.read(name))
     blocks = []
     for surface in (e for e in root.iter() if local(e.tag) == "surface"):
-        lines = []
-
-        def walk(element):
-            for child in element:
-                if local(child.tag) == "zone":
-                    if child.get("type") in (None, "page", "column"):
-                        walk(child)
-                elif local(child.tag) == "line":
-                    words = []
-                    tei_words(child, words)
-                    text = " ".join(w for w, _ in words if w is not None)
-                    if text.strip():
-                        lines.append((text, words))
-                else:
-                    walk(child)
-
-        walk(surface)
+        lines = [row for e in surface.iter() if local(e.tag) == "line" if (row := tei_line(e))]
         if lines:
             blocks.append(lines)
     return blocks
@@ -164,7 +138,7 @@ def herne_blocks(dl):
                     or row.get("region_type") not in (None, "paragraph")):
                 continue
             text = row.get("text", "").replace("_x000D_", "")
-            lines = [(x, False) for x in text.splitlines() if tokens(x)]
+            lines = [(x.strip(), False) for x in text.splitlines() if tokens(x)]
             if lines:
                 blocks.append(lines)
         out[key] = blocks
@@ -184,34 +158,31 @@ def openings(blocks, seen):
     """Return the kept opening token of each line, block by block, and the loss counts."""
     kept, stats = [], Counter()
     for block in blocks:
-        out, previous = [], None
-        for position, (text, extra) in enumerate(block):
+        out = []
+        for i, (text, links) in enumerate(block):
             words = tokens(text)
             stats["physical"] += 1
+            first = i == 0 or text.startswith(("¶", "⁋"))
             drop = None
-            if words and seen is None:
-                first = next((flag for word, flag in extra if word is not None and tokens(word)), False)
-                marked = bool(previous and previous[1] and previous[1][-1][0] is None)
-                if first or marked:
+            if seen is None:
+                if links[0] or (i and block[i - 1][1][1]):
                     drop = "marked"
-            elif words and previous:
-                before, before_words = previous[0].rstrip(), tokens(previous[0])
-                start = words[0]
-                if before.endswith(("-", "=")):
+            elif not first:
+                before = block[i - 1][0]
+                if before.endswith(SPLIT_MARKS):
                     drop = "marked"
-                elif before_words and seen[before_words[-1] + start] > seen[start]:
+                elif seen[tokens(before)[-1] + words[0]] > seen[words[0]]:
                     drop = "guessed"
-                elif not seen[start] and not before.endswith(tuple(END_PUNCT)):
+                elif not seen[words[0]] and not unicodedata.category(before[-1]).startswith("P"):
                     drop = "guessed"
             if drop:
                 stats[drop] += 1
                 words = words[1:]
             if words:
                 out.append(words[0])
-                stats["first" if position == 0 else "later"] += 1
+                stats["first" if first else "later"] += 1
             else:
                 stats["empty"] += 1
-            previous = (text, extra)
         if out:
             kept.append(out)
     return kept, stats
@@ -241,40 +212,41 @@ def classed(blocks):
 
 ZL_CLASSES = "q ch sh o d y s t k p f other".split()
 BENCHED = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
+GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
 
 
 def zl_class(word):
-    if word[:3] in BENCHED:
-        return BENCHED[word[:3]]
-    if word[:2] in ("ch", "sh"):
-        return word[:2]
-    return word[0] if word[0] in "qodystkpf" else "other"
+    glyph = GLYPH.match(word)[0]
+    glyph = BENCHED.get(glyph, glyph)
+    return glyph if glyph in ZL_CLASSES else "other"
 
 
 def zl_blocks(dl, delete_braces=False):
-    paragraphs, page, currier = [], None, None
-    for raw in (Path(dl) / "ivtff/ZL3b-n.txt").read_text(encoding="utf-8", errors="replace").splitlines():
-        head = re.match(r"<(f\w+)>\s+<!(.*)>", raw)
+    """Paragraph openings of Currier A, then B, from the running-text loci."""
+    language, rows = {}, []
+    for raw in open(Path(dl) / "ivtff/ZL3b-n.txt", encoding="utf-8"):
+        head = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
         if head:
-            currier = re.search(r"\$L=([AB])", head.group(2))
+            language[head[1]] = head[2]
             continue
-        match = re.match(r"<(f[^.>]+)\.[^,>]+,(.)(\w)[^>]*>\s*(.*)", raw)
+        match = re.match(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)", raw)
         if not match:
             continue
-        folio, mark, kind, text = match.groups()
-        if kind != "P" or not currier:
-            continue
-        start = folio != page or mark == "@" or "<%>" in text
-        page = folio
-        text = re.sub(r"<![^>]*>", "", text)
-        text = text.replace("<->", ".").replace("<~>", ".")
+        text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", match[4]).replace("<->", ".")
+        start = "<%>" in text or match[3] == "@"
         text = re.sub(r"<[^>]*>", "", text)
-        text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-        text = re.sub(r"\{[^}]*\}", "", text) if delete_braces else text.replace("{", "").replace("}", "")
-        text = re.sub(r"@\d+;", "@", text)
-        words = [w for w in re.split(r"[.,\s]+", text) if w and "?" not in w]
-        if start:
-            paragraphs.append([])
+        text = re.sub(r"\{([^}]*)\}", "" if delete_braces else r"\1", text).replace(",", ".")
+        words = [w for w in text.split(".") if re.fullmatch(r"[a-z]+", w)]
         if words:
-            paragraphs[-1].append(zl_class(words[0].lower()))
-    return [p for p in paragraphs if p]
+            rows.append((language.get(match[1]), match[1], zl_class(words[0]), start))
+    paragraphs = []
+    for wanted in "AB":
+        page = None
+        for lang, folio, glyph, start in rows:
+            if lang != wanted:
+                continue
+            if start or folio != page:
+                page = folio
+                paragraphs.append([])
+            paragraphs[-1].append(glyph)
+    return paragraphs
