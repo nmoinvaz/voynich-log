@@ -116,3 +116,22 @@ here. T1665's Latin turn counts are known and led to the amendment.
 
 Each runs twice (`PYTHONHASHSEED` 0 and 1) and compares bytes. No value depends
 on set order.
+
+## Forecast and controls, added before the score
+
+From `controls.json`. No observed repeat count of the manuscript is in it.
+
+| | ZL3b | IT2a |
+|---|---:|---:|
+| Pages with a pair | 196 | 196 |
+| Turn pairs | 3234 | 3262 |
+| Inner pairs | 22220 | 21889 |
+| Latin planted, lower bound above 1 (bar 18) | 20/20 | 20/20 |
+| Latin plain, lower bound above 1 (bar at most 2) | 1/20 | 1/20 |
+| Forecast planted, lower bound above 1 (bar 194) | 200/200 | 200/200 |
+| R = 1, upper bound below 1.5: shuffled manuscript words | 73/200 | 70/200 |
+| R = 1, upper bound below 1.5: plain Latin | 30/200 | 41/200 |
+
+At the manuscript's counts, a text with R = 1 would reach "refuted" in one
+transcription only about 36% of the time. A "mixed" result is therefore likely
+even with no copying at the turn.
