@@ -1,6 +1,7 @@
 """T1543: independent recount of T286, the near-the-pen copying scribe.
 Usage: t1543_recount.py RESEARCH OUT [--time]        grid, recovery and test; writes OUT/counts.json
-       t1543_recount.py RESEARCH OUT --measures      test-seed S79 measures under this PYTHONHASHSEED"""
+       t1543_recount.py RESEARCH OUT --measures      test-seed S79 measures under this PYTHONHASHSEED
+       --t286 draws the distance back as T286's script does, int(expovariate(1/L)), not geometric with mean L"""
 import json, math, os, random, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -19,6 +20,7 @@ sys.argv = argv
 GRID = [(L, v) for L in (20, 60, 180, None) for v in (0.7, 0.8, 0.9)]
 ORDER_L, ORDER_V = [20, 60, 180, None], [0.7, 0.8, 0.9]
 TEST = (12, 13, 14)
+T286_DRAW = "--t286" in sys.argv
 
 
 def scribe(mep, res, R, seed, L=None, v=0.0):
@@ -38,7 +40,9 @@ def scribe(mep, res, R, seed, L=None, v=0.0):
                     src = line[-r.choice((1, 1, 2, 3)) if len(line) >= 3 else -1]; variant = True
                 elif written and u < R["haut"] + R["gauche"] + R["page"]:
                     if L is None: thread = r.randrange(len(written))
-                    else: thread = max(0, len(written) - 1 - int(math.log(1 - r.random()) / math.log(1 - 1 / L)))
+                    else:
+                        back = r.expovariate(1 / L) if T286_DRAW else math.log(1 - r.random()) / math.log(1 - 1 / L)
+                        thread = max(0, len(written) - 1 - int(back))
                     src = written[thread]
                 if src is None:
                     if pages and v and r.random() < v: src = r.choice([w for l in pages[-1] for w in l])

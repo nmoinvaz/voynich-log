@@ -1,0 +1,9 @@
+step,t286_convention,recount_plan,effect
+distance of an in-page copy,"max(0, words so far - 1 - int(expovariate(1/L))): floor of an exponential; mean distance about L + 0.5","geometric d >= 1 with mean L, clipped to the first word","every L 20/60/180 row and the test rows change. With the plan's draw the fit (L 60, v .8) and recovery hold, but the curve bar passes in 1/3 test seeds instead of 2/3, so the drift-matched call does not follow. With T286's draw the whole table is identical"
+which copy routes get the recency weight,only the random earlier word on the page,same,none
+previous-page word,"uniform over all words of the previous page, split halves included",same,"none (L uniform rows identical under both)"
+first page of the text,master list,same,none
+fit score,"sum of squared D errors over 24..6,144 plus style error relative to the target's own style",same,"none; the mean of squares and a 5.71 divisor pick the same cells"
+edit function,"fabriquer.retoucher, restored after importing fabriquer3",fabriquer3 not imported,none
+battery settings,"mesurer graine 1, N_MEL 30",same,none
+Python hash seed,not fixed,fixed at 0 and repeated over 0..4,"test seed 12 has 10 misses under hash seeds 0 and 1, and 9 (as logged) under 2, 3 and 4"
