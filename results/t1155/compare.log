@@ -1,0 +1,38 @@
+bytes controls.json identical
+same controls.json 4 values without seconds
+bytes controls.md identical
+same controls.md
+bytes recover.json identical
+same recover.json 194 values without seconds
+bytes t550.md differ
+same t550.md generated part is a prefix of the old file
+bytes t550.svg identical
+same t550.svg 48 cell titles
+bytes grid.json differ
+same grid.json 1296 values without seconds
+bytes hidden.json differ
+same hidden.json 27 values without seconds
+same run.log from grid on, without seconds and counts, 70 lines sorted
+same 98 text files, names
+same 98/98 text files byte-identical to 6b9743d
+same 12 s 3 / s 3.5 pairs identical, .lines.jsonl
+same 12 s 3 / s 3.5 pairs identical, .layout.json
+deck 2 [44, 4, 1, 1, 1, 1] first share 84.6%
+deck 2.5 [46, 2, 1, 1, 1, 1] first share 88.5%
+deck 3 [47, 1, 1, 1, 1, 1] first share 90.4%
+deck 3.5 [47, 1, 1, 1, 1, 1] first share 90.4%
+f 0.06 types 3,001-3,076, spread over deck 2.50%
+f 0.1 types 3,342-3,403, spread over deck 1.83%
+f 0.15 types 3,737-3,785, spread over deck 1.28%
+f 0.2 types 4,159-4,213, spread over deck 1.30%
+s 2 types f .06 to .2 +38.5%
+s 2.5 types f .06 to .2 +35.2%
+s 3 types f .06 to .2 +39.8%
+s 3.5 types f .06 to .2 +39.8%
+h2 chars 2.234 to 2.329
+split 22.8% to 27.0%
+singletons f .06 63.7% to 63.9%
+singletons f .2 76.3% to 76.5%
+reader, lowest of all grid and hidden texts 99.39%
+recover [3, 0.15, 521] picked [2.5, 0.15] pass False | controls {'reproduced': [True, True], 'reader': 0.9930278884462151, 'pass': True}
+differences: 0
