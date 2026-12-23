@@ -1,0 +1,115 @@
+name,T299,recount,tolerance,deciding,pass,note
+strata,11,11,exact,yes,yes,
+leaf pairs,45,45,exact,yes,yes,
+page pairs,174,174,exact,yes,yes,
+stratum AA5,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum BA5,"[1, 1, 3]","[1, 1, 3]",exact,yes,yes,
+stratum CA5,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum MB5,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum MB6,"[2, 2, 4, 4]","[2, 2, 4, 4]",exact,yes,yes,
+stratum MB7,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum TB5,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum TB6,"[2, 2, 4, 4]","[2, 2, 4, 4]",exact,yes,yes,
+stratum TB7,"[1, 1, 3, 3, 5, 5]","[1, 1, 3, 3, 5, 5]",exact,yes,yes,
+stratum TB8,"[2, 2, 4, 4]","[2, 2, 4, 4]",exact,yes,yes,
+stratum TB9,"[1, 1, 3, 3]","[1, 1, 3, 3]",exact,yes,yes,
+stratum list,AA5 BA5 CA5 MB5 MB6 MB7 TB5 TB6 TB7 TB8 TB9,AA5 BA5 CA5 MB5 MB6 MB7 TB5 TB6 TB7 TB8 TB9,exact,yes,yes,
+"Voynich, unknown slope",+0.500,+0.500,exact,yes,yes,blind pass +0.522
+"Voynich, unknown p",0.0103,0.0103,0.00576,yes,yes,
+"Voynich, unknown reverse p",0.9898,0.9898,0.00573,yes,yes,
+"Voynich A only, unknown slope",+0.132,+0.132,exact,yes,yes,blind pass -0.154
+"Voynich A only, unknown p",0.2296,0.2296,0.02384,yes,yes,
+"Voynich A only, unknown reverse p",0.7802,0.7802,0.02348,yes,yes,
+"Voynich B only, unknown slope",+0.589,+0.589,exact,yes,yes,blind pass +0.686
+"Voynich B only, unknown p",0.0129,0.0129,0.00643,yes,yes,
+"Voynich B only, unknown reverse p",0.9872,0.9872,0.00641,yes,yes,
+"Voynich quire A, unknown slope",+0.234,+0.234,exact,yes,yes,blind pass -0.151
+"Voynich quire A, unknown p",0.5086,0.5086,0.02833,yes,yes,
+"Voynich quire A, unknown reverse p",0.6568,0.6568,0.02691,yes,yes,
+"Voynich quire B, unknown slope",-0.304,-0.304,exact,yes,yes,blind pass -0.452
+"Voynich quire B, unknown p",1.0000,1.0000,0.00045,yes,yes,
+"Voynich quire B, unknown reverse p",0.3369,0.3369,0.02679,yes,yes,
+"Voynich quire C, unknown slope",+0.321,+0.321,exact,yes,yes,blind pass +0.041
+"Voynich quire C, unknown p",0.1655,0.1655,0.02107,yes,yes,
+"Voynich quire C, unknown reverse p",1.0000,1.0000,0.00045,yes,yes,
+"Voynich quire M, unknown slope",+0.180,+0.180,exact,yes,yes,blind pass +0.713
+"Voynich quire M, unknown p",0.1989,0.1989,0.02263,yes,yes,
+"Voynich quire M, unknown reverse p",0.8056,0.8056,0.02244,yes,yes,
+"Voynich quire T, unknown slope",+0.742,+0.742,exact,yes,yes,blind pass +0.676
+"Voynich quire T, unknown p",0.0208,0.0208,0.00812,yes,yes,
+"Voynich quire T, unknown reverse p",0.9793,0.9793,0.00810,yes,yes,
+"Scribe seed 21, nesting order slope",+2.469,+2.469,4.5167,yes,yes,equal to the printed digit
+"Scribe seed 21, nesting order p",0.0001,0.0001,0.00045,yes,yes,
+"Scribe seed 21, nesting order reverse p",1.0000,1.0000,0.00045,yes,yes,
+"Scribe seed 21, binding order slope",+0.819,+0.819,2.2130,yes,yes,equal to the printed digit
+"Scribe seed 21, binding order p",0.0498,0.0498,0.01236,yes,yes,
+"Scribe seed 21, binding order reverse p",0.9503,0.9503,0.01234,yes,yes,
+"Scribe seed 21, sheets as units, shuffled slope",-0.091,-0.091,1.4504,yes,yes,equal to the printed digit
+"Scribe seed 21, sheets as units, shuffled p",0.5729,0.5729,0.02803,yes,yes,
+"Scribe seed 21, sheets as units, shuffled reverse p",0.4272,0.4272,0.02803,yes,yes,
+"Scribe seed 22, nesting order slope",+1.044,+1.044,4.5167,yes,yes,equal to the printed digit
+"Scribe seed 22, nesting order p",0.0001,0.0001,0.00045,yes,yes,
+"Scribe seed 22, nesting order reverse p",1.0000,1.0000,0.00045,yes,yes,
+"Scribe seed 22, binding order slope",+0.323,+0.323,2.2130,yes,yes,equal to the printed digit
+"Scribe seed 22, binding order p",0.0650,0.0650,0.01400,yes,yes,
+"Scribe seed 22, binding order reverse p",0.9351,0.9351,0.01399,yes,yes,
+"Scribe seed 22, sheets as units, shuffled slope",+0.330,+0.330,1.4504,yes,yes,equal to the printed digit
+"Scribe seed 22, sheets as units, shuffled p",0.1141,0.1141,0.01803,yes,yes,
+"Scribe seed 22, sheets as units, shuffled reverse p",0.8860,0.8860,0.01803,yes,yes,
+"Scribe seed 23, nesting order slope",+1.132,+1.132,4.5167,yes,yes,equal to the printed digit
+"Scribe seed 23, nesting order p",0.0002,0.0002,0.00085,yes,yes,
+"Scribe seed 23, nesting order reverse p",0.9999,0.9999,0.00062,yes,yes,
+"Scribe seed 23, binding order slope",+0.048,+0.048,2.2130,yes,yes,equal to the printed digit
+"Scribe seed 23, binding order p",0.4255,0.4255,0.02802,yes,yes,
+"Scribe seed 23, binding order reverse p",0.5746,0.5746,0.02802,yes,yes,
+"Scribe seed 23, sheets as units, shuffled slope",-0.133,-0.133,1.4504,yes,yes,equal to the printed digit
+"Scribe seed 23, sheets as units, shuffled p",0.6642,0.6642,0.02677,yes,yes,
+"Scribe seed 23, sheets as units, shuffled reverse p",0.3359,0.3359,0.02677,yes,yes,
+"Scribe, 3 seeds pooled, nesting order slope",+1.548,+1.548,2.6080,yes,yes,equal to the printed digit
+"Scribe, 3 seeds pooled, nesting order p",0.0001,0.0001,0.00045,yes,yes,
+"Scribe, 3 seeds pooled, nesting order reverse p",1.0000,1.0000,0.00045,yes,yes,
+"Scribe, 3 seeds pooled, binding order slope",+0.397,+0.397,1.2779,yes,yes,equal to the printed digit
+"Scribe, 3 seeds pooled, binding order p",0.0201,0.0201,0.00799,yes,yes,
+"Scribe, 3 seeds pooled, binding order reverse p",0.9800,0.9800,0.00797,yes,yes,
+"Scribe, 3 seeds pooled, sheets as units, shuffled slope",+0.035,+0.035,0.8376,yes,yes,equal to the printed digit
+"Scribe, 3 seeds pooled, sheets as units, shuffled p",0.4488,0.4488,0.02819,yes,yes,
+"Scribe, 3 seeds pooled, sheets as units, shuffled reverse p",0.5513,0.5513,0.02818,yes,yes,
+control: nest-order p < .05 in each seed,True,True,exact,yes,yes,
+control: binding and shuffled two-sided p >= .05,False,False,exact,yes,yes,
+control outcome,FAIL,FAIL,exact,yes,yes,
+call,no verdict,no verdict,exact,yes,yes,
+F301 binding pooled two-sided p,0.04,0.04,0.02086,yes,yes,3.5 SE under the .05 gate
+F301 binding pooled slope,+0.40,+0.40,1.2824,yes,yes,
+F301 Voynich slope,+0.50,+0.50,exact,yes,yes,
+F301 Voynich B slope,+0.59,+0.59,exact,yes,yes,
+F301 Voynich A slope,+0.13,+0.13,exact,yes,yes,
+F301 Voynich T299 row slope,+0.500,+0.500,exact,yes,yes,
+F301 Voynich p,0.01,0.01,0.01067,yes,yes,
+F301 Voynich p (four digits),0.0103,0.0103,0.00576,yes,yes,
+F301 nest seed 21 slope,+2.47,+2.47,4.5212,yes,yes,
+F301 nest seed 22 slope,+1.04,+1.04,4.5212,yes,yes,
+F301 nest seed 23 slope,+1.13,+1.13,4.5212,yes,yes,
+F301 binding order seed 21 slope,+0.82,+0.82,2.2175,yes,yes,
+F301 binding order seed 22 slope,+0.32,+0.32,2.2175,yes,yes,
+F301 binding order seed 23 slope,+0.05,+0.05,2.2175,yes,yes,
+"F301 sheets as units, shuffled seed 21 slope",-0.09,-0.09,1.4549,yes,yes,
+"F301 sheets as units, shuffled seed 22 slope",+0.33,+0.33,1.4549,yes,yes,
+"F301 sheets as units, shuffled seed 23 slope",-0.13,-0.13,1.4549,yes,yes,
+F301 Voynich below every nest-order seed,True,True,exact,no,yes,
+F301 Voynich inside binding-order range,True,True,exact,no,yes,
+"seriation Voynich, nesting order",16,16,exact,no,yes,
+"seriation Voynich, Table 14",30,30,exact,no,yes,
+"seriation Voynich, Table 15",9,9,exact,no,yes,
+"seriation Voynich, smoothest",3-2-1-4-5,3-2-1-4-5,exact,no,yes,
+"seriation Scribe seed 21, nesting order",1,1,exact,no,yes,
+"seriation Scribe seed 21, Table 14",32,32,exact,no,yes,
+"seriation Scribe seed 21, Table 15",55,55,exact,no,yes,
+"seriation Scribe seed 21, smoothest",1-2-3-4-5,1-2-3-4-5,exact,no,yes,
+"seriation Scribe seed 22, nesting order",2,2,exact,no,yes,
+"seriation Scribe seed 22, Table 14",4,4,exact,no,yes,
+"seriation Scribe seed 22, Table 15",41,41,exact,no,yes,
+"seriation Scribe seed 22, smoothest",4-3-2-1-5,4-3-2-1-5,exact,no,yes,
+"seriation Scribe seed 23, nesting order",1,1,exact,no,yes,
+"seriation Scribe seed 23, Table 14",49,49,exact,no,yes,
+"seriation Scribe seed 23, Table 15",46,46,exact,no,yes,
+"seriation Scribe seed 23, smoothest",1-2-3-4-5,1-2-3-4-5,exact,no,yes,

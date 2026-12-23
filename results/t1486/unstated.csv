@@ -1,0 +1,16 @@
+step,convention in the reviewed code,effect
+D (leaf-pair style distance),"mean over up to 55 word measures of the squared gap of page means over its sampling variance (T282); measures are the most common items of each language pool, per text",large: the blind letter chi-square gave Voynich +0.522 p .0344 (A -0.154) against +0.500 p .0103 (A +0.132)
+page,"folio side (number and r or v); foldout panels merged, header of the first panel",none on the Voynich row
+words counted,"paragraph lines only, words of plain letters a-z; words with other marks dropped",every locus gives +0.503 p .0100
+letters in braces,kept (the loader has not changed since the run),deleting them gives +0.509 p .0097
+sheet half,"$F letter a-f first half, u-z second; $B is the sheet number",counts match the blind lowest-folio reading
+leaf,"all folio sides of one quire, language, sheet and half taken together",counts match
+permutation seed,random.Random(5),seed 1 leaves the Voynich p at .0103 and moves the binding pooled two-sided p from .040 to .042
+pooled rows,"the three seeds' strata stacked, not D averaged over seeds","same slopes; binding upper p .0199 against .0201"
+two-sided p,twice the smaller tail,no other reading tried
+scribe generator,"the fabriquer function of scripts/t289_fuse.py with no joins, best settings of T287, L 60, v 0.8",writes the same text as the T286 function T287 used (explore.txt)
+scribe text for language A,"B layout, B pool and B settings; A stream starts at the seed, B at seed + 100, each extended at + 1000 and cut to the words needed",not varied
+binding order,pages sorted by quire order of appearance then $P,not varied
+nesting order,"within a quire, pages outside the layout first by $P, then sheet 1 outward to inner, each sheet as first recto, first verso, second recto, second verso",not varied
+shuffled sheets,"sheet ranks shuffled per quire with random.Random(seed)",not varied
+seriation,"path cost is the sum of mean page-pair D between adjacent sheets; Layfield-Davis tables are given as first-half folio numbers in the code (table 14: 77 78 75 76 79; table 15: 76 77 79 75 78)",exploratory rows; the two orders cannot be rebuilt from the reports
