@@ -1,0 +1,6 @@
+step,question,T635_code,first_pass,effect_of_first_pass_choice
+words,Which words give a line's opening,"first word made of a-z only; words with ?, @nnn; or ' are dropped, then empty lines","first token of the line, ? kept as a glyph, lowercased","ZL3b B lines 2466 to 2467; IT2a A MI z 8.4 to 8.6; ZL3b A gallows O/E inside 0.446 to 0.407; ZL3b B gallows O/E inside 1.070 to 1.082; IT2a A gallows O/E inside 0.495 to 0.457; IT2a A gallows O/E inside, 2 places 0.50 to 0.46; ZL3b B across expected 101.5 to 103.4; ZL3b B inside observed 52 to 53; ZL3b B inside expected 48.6 to 49.0; ZL3b A across expected 26.9 to 27.5"
+at,What starts a paragraph,<%> or an @ locus,<%> only,IT2a B MI z 11.7 to 11.6; IT2a B gallows O/E inside 1.063 to 1.061
+first,First kept line of a page,always paragraph-initial,initial only with <%>,no F710 value changes
+tags,Tags other than <->,"removed, joining the text around them",turned into a break,no F710 value changes
+rosettes,"The Rosettes foldout fRos ($L=B in ZL3b, no lines in IT2a)","skipped, page names must read f<number><r or v>",counted as a B page,ZL3b B lines 2466 to 2477; ZL3b B gallows O/E inside 1.070 to 1.066; ZL3b B across expected 101.5 to 101.9; ZL3b B inside expected 48.6 to 48.8
