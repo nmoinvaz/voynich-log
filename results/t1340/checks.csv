@@ -1,0 +1,190 @@
+table,row,field,target,own,rule,result,case
+inventory,A,Lines,1557,1557,exact,pass,results/t653/tables.md:17
+inventory,A,Missing,0,0,exact,pass,results/t653/tables.md:17
+inventory,A,Unequal,707,707,exact,pass,results/t653/tables.md:17
+inventory,A,Equal,850,850,exact,pass,results/t653/tables.md:17
+inventory,A,Unreadable-open,35,35,exact,pass,results/t653/tables.md:17
+inventory,A,No-rest,7,7,exact,pass,results/t653/tables.md:17
+inventory,A,Kept,808,808,exact,pass,results/t653/tables.md:17
+inventory,A,Kept-share,51.89%,51.89%,exact print,pass,results/t653/tables.md:17
+inventory,B,Lines,2467,2467,exact,pass,results/t653/tables.md:18
+inventory,B,Missing,1,1,exact,pass,results/t653/tables.md:18
+inventory,B,Unequal,1356,1356,exact,pass,results/t653/tables.md:18
+inventory,B,Equal,1110,1110,exact,pass,results/t653/tables.md:18
+inventory,B,Unreadable-open,29,29,exact,pass,results/t653/tables.md:18
+inventory,B,No-rest,13,13,exact,pass,results/t653/tables.md:18
+inventory,B,Kept,1068,1068,exact,pass,results/t653/tables.md:18
+inventory,B,Kept-share,43.29%,43.29%,exact print,pass,results/t653/tables.md:18
+inventory,AB,Lines,4024,4024,exact,pass,results/t653/tables.md:19
+inventory,AB,Missing,1,1,exact,pass,results/t653/tables.md:19
+inventory,AB,Unequal,2063,2063,exact,pass,results/t653/tables.md:19
+inventory,AB,Equal,1960,1960,exact,pass,results/t653/tables.md:19
+inventory,AB,Unreadable-open,64,64,exact,pass,results/t653/tables.md:19
+inventory,AB,No-rest,20,20,exact,pass,results/t653/tables.md:19
+inventory,AB,Kept,1876,1876,exact,pass,results/t653/tables.md:19
+inventory,AB,Kept-share,46.62%,46.62%,exact print,pass,results/t653/tables.md:19
+coverage,A First,ZL,1557,1557,exact,pass,results/t653/tables.md:25
+coverage,A First,Equal,850,850,exact,pass,results/t653/tables.md:25
+coverage,A First,Readable-all,815,815,exact,pass,results/t653/tables.md:25
+coverage,A First,Used,808,808,exact,pass,results/t653/tables.md:25
+coverage,A First,Used/ZL,51.89%,51.89%,exact print,pass,results/t653/tables.md:25
+coverage,A Rest,ZL,9780,9780,exact,pass,results/t653/tables.md:26
+coverage,A Rest,Equal,4686,4686,exact,pass,results/t653/tables.md:26
+coverage,A Rest,Readable-all,4523,4523,exact,pass,results/t653/tables.md:26
+coverage,A Rest,Used,4328,4328,exact,pass,results/t653/tables.md:26
+coverage,A Rest,Used/ZL,44.25%,44.25%,exact print,pass,results/t653/tables.md:26
+coverage,B First,ZL,2467,2467,exact,pass,results/t653/tables.md:27
+coverage,B First,Equal,1110,1110,exact,pass,results/t653/tables.md:27
+coverage,B First,Readable-all,1081,1081,exact,pass,results/t653/tables.md:27
+coverage,B First,Used,1068,1068,exact,pass,results/t653/tables.md:27
+coverage,B First,Used/ZL,43.29%,43.29%,exact print,pass,results/t653/tables.md:27
+coverage,B Rest,ZL,20682,20682,exact,pass,results/t653/tables.md:28
+coverage,B Rest,Equal,8581,8581,exact,pass,results/t653/tables.md:28
+coverage,B Rest,Readable-all,8446,8446,exact,pass,results/t653/tables.md:28
+coverage,B Rest,Used,8230,8230,exact,pass,results/t653/tables.md:28
+coverage,B Rest,Used/ZL,39.79%,39.79%,exact print,pass,results/t653/tables.md:28
+coverage,AB First,ZL,4024,4024,exact,pass,results/t653/tables.md:29
+coverage,AB First,Equal,1960,1960,exact,pass,results/t653/tables.md:29
+coverage,AB First,Readable-all,1896,1896,exact,pass,results/t653/tables.md:29
+coverage,AB First,Used,1876,1876,exact,pass,results/t653/tables.md:29
+coverage,AB First,Used/ZL,46.62%,46.62%,exact print,pass,results/t653/tables.md:29
+coverage,AB Rest,ZL,30462,30462,exact,pass,results/t653/tables.md:30
+coverage,AB Rest,Equal,13267,13267,exact,pass,results/t653/tables.md:30
+coverage,AB Rest,Readable-all,12969,12969,exact,pass,results/t653/tables.md:30
+coverage,AB Rest,Used,12558,12558,exact,pass,results/t653/tables.md:30
+coverage,AB Rest,Used/ZL,41.23%,41.23%,exact print,pass,results/t653/tables.md:30
+agreement,A,Pages,112,112,exact,pass,results/t653/tables.md:36
+agreement,A,First,802/808,802/808,exact,pass,results/t653/tables.md:36
+agreement,A,Rest,4241/4328,4241/4328,exact,pass,results/t653/tables.md:36
+agreement,A,Initial-%,99.257%,99.257%,exact print,pass,results/t653/tables.md:36
+agreement,A,Rest-%,97.990%,97.990%,exact print,pass,results/t653/tables.md:36
+agreement,A,Gap,+1.268,+1.268,exact print (float); exact fraction 1.267592,pass,results/t653/tables.md:36
+agreement,A,Low,+0.570,+0.559,draw-based: |d|=0.011 <= 0.119 (SE 0.0210),pass,results/t653/tables.md:36
+agreement,A,High,+1.929,+1.958,draw-based: |d|=0.029 <= 0.131 (SE 0.0230),pass,results/t653/tables.md:36
+agreement,A,Decision,as reliable,as reliable,exact,pass,results/t653/tables.md:36
+agreement,B,Pages,82,82,exact,pass,results/t653/tables.md:37
+agreement,B,First,1054/1068,1054/1068,exact,pass,results/t653/tables.md:37
+agreement,B,Rest,8039/8230,8039/8230,exact,pass,results/t653/tables.md:37
+agreement,B,Initial-%,98.689%,98.689%,exact print,pass,results/t653/tables.md:37
+agreement,B,Rest-%,97.679%,97.679%,exact print,pass,results/t653/tables.md:37
+agreement,B,Gap,+1.010,+1.010,exact print (float); exact fraction 1.009916,pass,results/t653/tables.md:37
+agreement,B,Low,+0.048,+0.035,draw-based: |d|=0.013 <= 0.157 (SE 0.0276),pass,results/t653/tables.md:37
+agreement,B,High,+1.959,+1.993,draw-based: |d|=0.034 <= 0.160 (SE 0.0283),pass,results/t653/tables.md:37
+agreement,B,Decision,as reliable,as reliable,exact,pass,results/t653/tables.md:37
+agreement,AB,Pages,194,194,exact,pass,results/t653/tables.md:38
+agreement,AB,First,1856/1876,1856/1876,exact,pass,results/t653/tables.md:38
+agreement,AB,Rest,12280/12558,12280/12558,exact,pass,results/t653/tables.md:38
+agreement,AB,Initial-%,98.934%,98.934%,exact print,pass,results/t653/tables.md:38
+agreement,AB,Rest-%,97.786%,97.786%,exact print,pass,results/t653/tables.md:38
+agreement,AB,Gap,+1.148,+1.148,exact print (float); exact fraction 1.147630,pass,results/t653/tables.md:38
+agreement,AB,Low,+0.473,+0.487,draw-based: |d|=0.014 <= 0.115 (SE 0.0203),pass,results/t653/tables.md:38
+agreement,AB,High,+1.766,+1.808,draw-based: |d|=0.042 <= 0.119 (SE 0.0210),pass,results/t653/tables.md:38
+agreement,AB,Decision,as reliable,as reliable,exact,pass,results/t653/tables.md:38
+controls,None,self-agreement,3939/3939 and 29788/29788,3939/3939 and 29788/29788,exact,pass,results/t653/tables.md:7
+controls,Opening,Min-gap,-5.001,-5.001,exact (planted 5% of openings is deterministic),pass,results/t653/tables.md:8
+controls,Opening,Max-gap,-5.001,-5.001,exact,pass,results/t653/tables.md:8
+controls,Opening,Passes,20,20,criterion >= 20/20 drop >= 4,pass,results/t653/tables.md:8
+controls,Any,Passes,20,20,criterion: >= 18/20 below 2 points,pass,results/t653/tables.md:9
+controls (descriptive),Any,Min-gap / Max-gap,-0.836 / +0.429,-0.865 / +0.601,"draw-based, not deciding",pass,results/t653/tables.md:9
+controls,Gap rule,lines with different token sequence,6,6,exact,pass,results/t653/tables.md:11
+secondary,Test A y,T632,37.073%,37.073%,exact print,pass,results/t653/tables.md:44
+secondary,Test A y,Open/total,118/284,118/284,exact,pass,results/t653/tables.md:44
+secondary,Test A y,Share,41.549%,41.549%,exact print,pass,results/t653/tables.md:44
+secondary,Test A y,Relative-change,+12.07%,+12.07%,exact print,pass,results/t653/tables.md:44
+secondary,Test A y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:44
+secondary,Test A t,T632,31.102%,31.102%,exact print,pass,results/t653/tables.md:45
+secondary,Test A t,Open/total,41/121,41/121,exact,pass,results/t653/tables.md:45
+secondary,Test A t,Share,33.884%,33.884%,exact print,pass,results/t653/tables.md:45
+secondary,Test A t,Relative-change,+8.94%,+8.94%,exact print,pass,results/t653/tables.md:45
+secondary,Test A t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:45
+secondary,Test A ch,T632,4.189%,4.189%,exact print,pass,results/t653/tables.md:46
+secondary,Test A ch,Open/total,43/965,43/965,exact,pass,results/t653/tables.md:46
+secondary,Test A ch,Share,4.456%,4.456%,exact print,pass,results/t653/tables.md:46
+secondary,Test A ch,Relative-change,+6.38%,+6.38%,exact print,pass,results/t653/tables.md:46
+secondary,Test A ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:46
+secondary,Test B y,T632,41.351%,41.351%,exact print,pass,results/t653/tables.md:47
+secondary,Test B y,Open/total,129/338,129/338,exact,pass,results/t653/tables.md:47
+secondary,Test B y,Share,38.166%,38.166%,exact print,pass,results/t653/tables.md:47
+secondary,Test B y,Relative-change,-7.70%,-7.70%,exact print,pass,results/t653/tables.md:47
+secondary,Test B y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:47
+secondary,Test B t,T632,33.907%,33.907%,exact print,pass,results/t653/tables.md:48
+secondary,Test B t,Open/total,70/175,70/175,exact,pass,results/t653/tables.md:48
+secondary,Test B t,Share,40.000%,40.000%,exact print,pass,results/t653/tables.md:48
+secondary,Test B t,Relative-change,+17.97%,+17.97%,exact print,pass,results/t653/tables.md:48
+secondary,Test B t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:48
+secondary,Test B ch,T632,1.990%,1.990%,exact print,pass,results/t653/tables.md:49
+secondary,Test B ch,Open/total,25/1180,25/1180,exact,pass,results/t653/tables.md:49
+secondary,Test B ch,Share,2.119%,2.119%,exact print,pass,results/t653/tables.md:49
+secondary,Test B ch,Relative-change,+6.48%,+6.48%,exact print,pass,results/t653/tables.md:49
+secondary,Test B ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:49
+secondary,Test-unanimous A y,T632,37.073%,37.073%,exact print,pass,results/t653/tables.md:50
+secondary,Test-unanimous A y,Open/total,117/283,117/283,exact,pass,results/t653/tables.md:50
+secondary,Test-unanimous A y,Share,41.343%,41.343%,exact print,pass,results/t653/tables.md:50
+secondary,Test-unanimous A y,Relative-change,+11.52%,+11.52%,exact print,pass,results/t653/tables.md:50
+secondary,Test-unanimous A y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:50
+secondary,Test-unanimous A t,T632,31.102%,31.102%,exact print,pass,results/t653/tables.md:51
+secondary,Test-unanimous A t,Open/total,41/120,41/120,exact,pass,results/t653/tables.md:51
+secondary,Test-unanimous A t,Share,34.167%,34.167%,exact print,pass,results/t653/tables.md:51
+secondary,Test-unanimous A t,Relative-change,+9.85%,+9.85%,exact print,pass,results/t653/tables.md:51
+secondary,Test-unanimous A t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:51
+secondary,Test-unanimous A ch,T632,4.189%,4.189%,exact print,pass,results/t653/tables.md:52
+secondary,Test-unanimous A ch,Open/total,42/958,42/958,exact,pass,results/t653/tables.md:52
+secondary,Test-unanimous A ch,Share,4.384%,4.384%,exact print,pass,results/t653/tables.md:52
+secondary,Test-unanimous A ch,Relative-change,+4.66%,+4.66%,exact print,pass,results/t653/tables.md:52
+secondary,Test-unanimous A ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:52
+secondary,Test-unanimous B y,T632,41.351%,41.351%,exact print,pass,results/t653/tables.md:53
+secondary,Test-unanimous B y,Open/total,128/337,128/337,exact,pass,results/t653/tables.md:53
+secondary,Test-unanimous B y,Share,37.982%,37.982%,exact print,pass,results/t653/tables.md:53
+secondary,Test-unanimous B y,Relative-change,-8.15%,-8.15%,exact print,pass,results/t653/tables.md:53
+secondary,Test-unanimous B y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:53
+secondary,Test-unanimous B t,T632,33.907%,33.907%,exact print,pass,results/t653/tables.md:54
+secondary,Test-unanimous B t,Open/total,70/174,70/174,exact,pass,results/t653/tables.md:54
+secondary,Test-unanimous B t,Share,40.230%,40.230%,exact print,pass,results/t653/tables.md:54
+secondary,Test-unanimous B t,Relative-change,+18.65%,+18.65%,exact print,pass,results/t653/tables.md:54
+secondary,Test-unanimous B t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:54
+secondary,Test-unanimous B ch,T632,1.990%,1.990%,exact print,pass,results/t653/tables.md:55
+secondary,Test-unanimous B ch,Open/total,25/1174,25/1174,exact,pass,results/t653/tables.md:55
+secondary,Test-unanimous B ch,Share,2.129%,2.129%,exact print,pass,results/t653/tables.md:55
+secondary,Test-unanimous B ch,Relative-change,+7.02%,+7.02%,exact print,pass,results/t653/tables.md:55
+secondary,Test-unanimous B ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:55
+secondary,All-unanimous A y,T632,37.073%,37.073%,exact print,pass,results/t653/tables.md:56
+secondary,All-unanimous A y,Open/total,218/583,218/583,exact,pass,results/t653/tables.md:56
+secondary,All-unanimous A y,Share,37.393%,37.393%,exact print,pass,results/t653/tables.md:56
+secondary,All-unanimous A y,Relative-change,+0.86%,+0.86%,exact print,pass,results/t653/tables.md:56
+secondary,All-unanimous A y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:56
+secondary,All-unanimous A t,T632,31.102%,31.102%,exact print,pass,results/t653/tables.md:57
+secondary,All-unanimous A t,Open/total,79/248,79/248,exact,pass,results/t653/tables.md:57
+secondary,All-unanimous A t,Share,31.855%,31.855%,exact print,pass,results/t653/tables.md:57
+secondary,All-unanimous A t,Relative-change,+2.42%,+2.42%,exact print,pass,results/t653/tables.md:57
+secondary,All-unanimous A t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:57
+secondary,All-unanimous A ch,T632,4.189%,4.189%,exact print,pass,results/t653/tables.md:58
+secondary,All-unanimous A ch,Open/total,66/1811,66/1811,exact,pass,results/t653/tables.md:58
+secondary,All-unanimous A ch,Share,3.644%,3.644%,exact print,pass,results/t653/tables.md:58
+secondary,All-unanimous A ch,Relative-change,-13.00%,-13.00%,exact print,pass,results/t653/tables.md:58
+secondary,All-unanimous A ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:58
+secondary,All-unanimous B y,T632,41.351%,41.351%,exact print,pass,results/t653/tables.md:59
+secondary,All-unanimous B y,Open/total,341/821,341/821,exact,pass,results/t653/tables.md:59
+secondary,All-unanimous B y,Share,41.535%,41.535%,exact print,pass,results/t653/tables.md:59
+secondary,All-unanimous B y,Relative-change,+0.44%,+0.44%,exact print,pass,results/t653/tables.md:59
+secondary,All-unanimous B y,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:59
+secondary,All-unanimous B t,T632,33.907%,33.907%,exact print,pass,results/t653/tables.md:60
+secondary,All-unanimous B t,Open/total,137/398,137/398,exact,pass,results/t653/tables.md:60
+secondary,All-unanimous B t,Share,34.422%,34.422%,exact print,pass,results/t653/tables.md:60
+secondary,All-unanimous B t,Relative-change,+1.52%,+1.52%,exact print,pass,results/t653/tables.md:60
+secondary,All-unanimous B t,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:60
+secondary,All-unanimous B ch,T632,1.990%,1.990%,exact print,pass,results/t653/tables.md:61
+secondary,All-unanimous B ch,Open/total,55/2844,55/2844,exact,pass,results/t653/tables.md:61
+secondary,All-unanimous B ch,Share,1.934%,1.934%,exact print,pass,results/t653/tables.md:61
+secondary,All-unanimous B ch,Relative-change,-2.81%,-2.81%,exact print,pass,results/t653/tables.md:61
+secondary,All-unanimous B ch,Within-20%,yes,yes,exact fraction,pass,results/t653/tables.md:61
+secondary,README claim,"largest relative change (Test, Test-unanimous)",+18.65% t B,+18.65% t B,exact,pass,results/t653/README.md:44
+secondary,README claim,all six tested shares within 20% (Test-unanimous),yes,yes,exact,pass,results/t653/README.md:36
+claims,A,README gap,+1.27,+1.27,exact print,pass,results/t653/README.md:11
+claims,A,README low,+0.57,+0.559,draw-based: |d|=0.011 <= 0.124,pass,results/t653/README.md:11
+claims,A,README high,+1.93,+1.958,draw-based: |d|=0.028 <= 0.135,pass,results/t653/README.md:11
+claims,B,README gap,+1.01,+1.01,exact print,pass,results/t653/README.md:11
+claims,B,README low,+0.05,+0.035,draw-based: |d|=0.015 <= 0.161,pass,results/t653/README.md:11
+claims,B,README high,+1.96,+1.993,draw-based: |d|=0.033 <= 0.165,pass,results/t653/README.md:11
+claims,AB,README gap,+1.15,+1.15,exact print,pass,results/t653/README.md:11
+claims,AB,README low,+0.47,+0.487,draw-based: |d|=0.017 <= 0.120,pass,results/t653/README.md:11
+claims,AB,README high,+1.77,+1.808,draw-based: |d|=0.038 <= 0.124,pass,results/t653/README.md:11
