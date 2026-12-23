@@ -1,0 +1,10 @@
+step,reviewed_convention,other_reading,blind_used_other,Latin stem ratio,Latin last-off ratio,A stem ratio,A last-off ratio,B stem ratio,B last-off ratio
+none,all as reviewed,,,0.892,0.870,2.164,1.629,1.850,1.362
+letters inside {...},kept (committed loader),deleted,no,0.904,0.908,2.098,1.508,1.861,1.347
+Latin text and lines,Vulgate to 60000 words wrapped in the Voynich B layout,first 35000 words; one verse per line,yes,0.896,0.902,2.164,1.629,1.850,1.362
+word with a non a-z sign,dropped; its neighbors pair,breaks the pair,yes,0.892,0.870,2.147,1.516,1.758,1.250
+tags other than <->,removed; words join,split words,yes,0.901,0.902,2.164,1.629,1.900,1.344
+one-glyph word when stripped,kept whole,empty stem,yes,0.896,0.883,2.113,1.745,1.832,1.410
+glyph unit,ch sh cth ckh cph cfh count as one,one EVA letter,no,0.889,0.908,1.518,1.617,1.736,1.361
+loci,paragraph text only,all loci,no,0.927,0.904,2.061,1.430,1.878,1.355
+sampling seed,2,1378,yes,0.878,0.892,1.991,1.584,1.755,1.316
