@@ -1,0 +1,689 @@
+script,config,mark,committed_fixture,census,agree
+t1003_recount,default,<->,space,space,1
+t1003_recount,default,<~>,space,space,1
+t1003_recount,default,comma,space,space,1
+t1003_recount,default,<$>,join,join,1
+t1003_recount,option join,<->,join,join,1
+t1003_recount,option join,<~>,join,join,1
+t1003_recount,option join,comma,space,space,1
+t1003_recount,option join,<$>,join,join,1
+t800_padding,default,<->,space,space,1
+t800_padding,default,<~>,join,join,1
+t800_padding,default,comma,space,space,1
+t800_padding,default,<$>,join,join,1
+t801_audit,default,<->,space,space,1
+t801_audit,default,<~>,join,join,1
+t801_audit,default,comma,space,space,1
+t801_audit,default,<$>,join,join,1
+t802_audit,default,<->,space,space,1
+t802_audit,default,<~>,join,join,1
+t802_audit,default,comma,space,space,1
+t802_audit,default,<$>,join,join,1
+t806_tie,default,<->,space,space,1
+t806_tie,default,<~>,space,space,1
+t806_tie,default,comma,space,space,1
+t806_tie,default,<$>,join,join,1
+t807_branches,default,<->,space,space,1
+t807_branches,default,<~>,join,join,1
+t807_branches,default,comma,space,space,1
+t807_branches,default,<$>,join,join,1
+t807_findings,default,<->,space,space,1
+t807_findings,default,<~>,join,join,1
+t807_findings,default,comma,space,space,1
+t807_findings,default,<$>,join,join,1
+t807_findings#foot,default,<->,join,join,1
+t807_findings#foot,default,<~>,join,join,1
+t807_findings#foot,default,comma,space,space,1
+t807_findings#foot,default,<$>,join,join,1
+t807_units,default,<->,join,join,1
+t807_units,default,<~>,join,join,1
+t807_units,default,comma,space,space,1
+t807_units,default,<$>,join,join,1
+t808_order,default,<->,space,space,1
+t808_order,default,<~>,join,join,1
+t808_order,default,comma,space,space,1
+t808_order,default,<$>,join,join,1
+t808_order#readable,default,<->,join,join,1
+t808_order#readable,default,<~>,join,join,1
+t808_order#readable,default,comma,space,space,1
+t808_order#readable,default,<$>,join,join,1
+t809_independent,default,<->,space,space,1
+t809_independent,default,<~>,join,join,1
+t809_independent,default,comma,space,space,1
+t809_independent,default,<$>,join,join,1
+t809_slots,default,<->,space,space,1
+t809_slots,default,<~>,join,join,1
+t809_slots,default,comma,space,space,1
+t809_slots,default,<$>,join,join,1
+t809_slots,option fused-gap,<->,join,join,1
+t809_slots,option fused-gap,<~>,join,join,1
+t809_slots,option fused-gap,comma,space,space,1
+t809_slots,option fused-gap,<$>,join,join,1
+t809_slots,option join,<->,space,space,1
+t809_slots,option join,<~>,join,join,1
+t809_slots,option join,comma,join,join,1
+t809_slots,option join,<$>,join,join,1
+t810_register,default,<->,space,space,1
+t810_register,default,<~>,join,join,1
+t810_register,default,comma,space,space,1
+t810_register,default,<$>,join,join,1
+t810_register,option merge,<->,space,space,1
+t810_register,option merge,<~>,join,join,1
+t810_register,option merge,comma,join,join,1
+t810_register,option merge,<$>,join,join,1
+t813_variants,default,<->,space,space,1
+t813_variants,default,<~>,join,join,1
+t813_variants,default,comma,space,space,1
+t813_variants,default,<$>,join,join,1
+t815_gate,default,<->,space,space,1
+t815_gate,default,<~>,join,join,1
+t815_gate,default,comma,space,space,1
+t815_gate,default,<$>,join,join,1
+t817_spaces,default,<->,space,space,1
+t817_spaces,default,<~>,space,space,1
+t817_spaces,default,comma,space,space,1
+t817_spaces,default,<$>,join,join,1
+t824_gate,default,<->,space,space,1
+t824_gate,default,<~>,join,join,1
+t824_gate,default,comma,space,space,1
+t824_gate,default,<$>,join,join,1
+t827_direction,default,<->,join,join,1
+t827_direction,default,<~>,join,join,1
+t827_direction,default,comma,space,space,1
+t827_direction,default,<$>,join,join,1
+t828_direction,default,<->,join,join,1
+t828_direction,default,<~>,join,join,1
+t828_direction,default,comma,space,space,1
+t828_direction,default,<$>,join,join,1
+t830_turnkind,default,<->,join,join,1
+t830_turnkind,default,<~>,join,join,1
+t830_turnkind,default,comma,space,space,1
+t830_turnkind,default,<$>,join,join,1
+t831_squares,default,<->,join,join,1
+t831_squares,default,<~>,join,join,1
+t831_squares,default,comma,space,space,1
+t831_squares,default,<$>,join,join,1
+t834_menzerath,default,<->,join,join,1
+t834_menzerath,default,<~>,join,join,1
+t834_menzerath,default,comma,space,space,1
+t834_menzerath,default,<$>,join,join,1
+t840_gate,default,<->,space,space,1
+t840_gate,default,<~>,join,join,1
+t840_gate,default,comma,space,space,1
+t840_gate,default,<$>,join,join,1
+t843_menzerath,default,<->,join,join,1
+t843_menzerath,default,<~>,join,join,1
+t843_menzerath,default,comma,space,space,1
+t843_menzerath,default,<$>,join,join,1
+t848_brevity,default,<->,join,join,1
+t848_brevity,default,<~>,join,join,1
+t848_brevity,default,comma,space,space,1
+t848_brevity,default,<$>,join,join,1
+t855_recount,default,<->,space,space,1
+t855_recount,default,<~>,join,join,1
+t855_recount,default,comma,space,space,1
+t855_recount,default,<$>,join,join,1
+t855_recount,option join,<->,join,join,1
+t855_recount,option join,<~>,join,join,1
+t855_recount,option join,comma,space,space,1
+t855_recount,option join,<$>,join,join,1
+t855_recount,option comma_keep,<->,space,space,1
+t855_recount,option comma_keep,<~>,join,join,1
+t855_recount,option comma_keep,comma,drop,join,0
+t855_recount,option comma_keep,<$>,join,join,1
+t857_recount,default,<->,space,space,1
+t857_recount,default,<~>,join,join,1
+t857_recount,default,comma,space,space,1
+t857_recount,default,<$>,join,join,1
+t857_recount,option V4,<->,join,join,1
+t857_recount,option V4,<~>,join,join,1
+t857_recount,option V4,comma,space,space,1
+t857_recount,option V4,<$>,join,join,1
+t857_recount,option V8,<->,space,space,1
+t857_recount,option V8,<~>,space,space,1
+t857_recount,option V8,comma,space,space,1
+t857_recount,option V8,<$>,join,join,1
+t857_recount#V3,default,<->,space,space,1
+t857_recount#V3,default,<~>,join,join,1
+t857_recount#V3,default,comma,join,join,1
+t857_recount#V3,default,<$>,join,join,1
+t858_recount,default,<->,space,space,1
+t858_recount,default,<~>,space,space,1
+t858_recount,default,comma,space,space,1
+t858_recount,default,<$>,join,join,1
+t858_recount,option gapjoin,<->,space,space,1
+t858_recount,option gapjoin,<~>,join,join,1
+t858_recount,option gapjoin,comma,space,space,1
+t858_recount,option gapjoin,<$>,join,join,1
+t859_surprisal,default,<->,join,join,1
+t859_surprisal,default,<~>,join,join,1
+t859_surprisal,default,comma,space,space,1
+t859_surprisal,default,<$>,join,join,1
+t865_alternation,default,<->,space,space,1
+t865_alternation,default,<~>,space,space,1
+t865_alternation,default,comma,space,space,1
+t865_alternation,default,<$>,join,join,1
+t868_recount,default,<->,space,space,1
+t868_recount,default,<~>,space,space,1
+t868_recount,default,comma,space,space,1
+t868_recount,default,<$>,join,join,1
+t869_recount,default,<->,space,space,1
+t869_recount,default,<~>,join,join,1
+t869_recount,default,comma,space,space,1
+t869_recount,default,<$>,join,join,1
+t869_recount,option tilde,<->,space,space,1
+t869_recount,option tilde,<~>,space,space,1
+t869_recount,option tilde,comma,space,space,1
+t869_recount,option tilde,<$>,join,join,1
+t870_recount,default,<->,space,space,1
+t870_recount,default,<~>,space,space,1
+t870_recount,default,comma,space,space,1
+t870_recount,default,<$>,join,join,1
+t870_recount,option naive,<->,join,join,1
+t870_recount,option naive,<~>,join,join,1
+t870_recount,option naive,comma,space,space,1
+t870_recount,option naive,<$>,join,join,1
+t871_recount,default,<->,space,space,1
+t871_recount,default,<~>,space,space,1
+t871_recount,default,comma,space,space,1
+t871_recount,default,<$>,join,join,1
+t872_gate,default,<->,space,space,1
+t872_gate,default,<~>,space,space,1
+t872_gate,default,comma,space,space,1
+t872_gate,default,<$>,join,join,1
+t877_recount,default,<->,space,space,1
+t877_recount,default,<~>,space,space,1
+t877_recount,default,comma,space,space,1
+t877_recount,default,<$>,join,join,1
+t878_recount,default,<->,space,space,1
+t878_recount,default,<~>,space,space,1
+t878_recount,default,comma,space,space,1
+t878_recount,default,<$>,join,join,1
+t889_order,default,<->,space,space,1
+t889_order,default,<~>,space,space,1
+t889_order,default,comma,space,space,1
+t889_order,default,<$>,join,join,1
+t890_pilot,default,<->,space,space,1
+t890_pilot,default,<~>,space,space,1
+t890_pilot,default,comma,space,space,1
+t890_pilot,default,<$>,join,join,1
+t890_run,default,<->,space,space,1
+t890_run,default,<~>,space,space,1
+t890_run,default,comma,space,space,1
+t890_run,default,<$>,join,join,1
+t890_run,option join_commas,<->,space,space,1
+t890_run,option join_commas,<~>,space,space,1
+t890_run,option join_commas,comma,join,join,1
+t890_run,option join_commas,<$>,join,join,1
+t891_recount,default,<->,space,space,1
+t891_recount,default,<~>,space,space,1
+t891_recount,default,comma,space,space,1
+t891_recount,default,<$>,join,join,1
+t891_recount,option commajoin,<->,space,space,1
+t891_recount,option commajoin,<~>,space,space,1
+t891_recount,option commajoin,comma,join,join,1
+t891_recount,option commajoin,<$>,join,join,1
+t892_recount,default,<->,space,space,1
+t892_recount,default,<~>,space,space,1
+t892_recount,default,comma,space,space,1
+t892_recount,default,<$>,join,join,1
+t892_recount,option comma,<->,space,space,1
+t892_recount,option comma,<~>,space,space,1
+t892_recount,option comma,comma,join,join,1
+t892_recount,option comma,<$>,join,join,1
+t894_recount,default,<->,space,space,1
+t894_recount,default,<~>,space,space,1
+t894_recount,default,comma,space,space,1
+t894_recount,default,<$>,space,space,1
+t895_lags,option join_commas,<->,space,space,1
+t895_lags,option join_commas,<~>,space,space,1
+t895_lags,option join_commas,comma,join,join,1
+t895_lags,option join_commas,<$>,join,join,1
+t895_pilot,default,<->,space,space,1
+t895_pilot,default,<~>,space,space,1
+t895_pilot,default,comma,space,space,1
+t895_pilot,default,<$>,join,join,1
+t896_restart,default,<->,space,space,1
+t896_restart,default,<~>,space,space,1
+t896_restart,default,comma,space,space,1
+t896_restart,default,<$>,join,join,1
+t902_corebreak,default,<->,space,space,1
+t902_corebreak,default,<~>,space,space,1
+t902_corebreak,default,comma,space,space,1
+t902_corebreak,default,<$>,join,join,1
+t904_repaired,default,<->,space,space,1
+t904_repaired,default,<~>,join,join,1
+t904_repaired,default,comma,space,space,1
+t904_repaired,default,<$>,join,join,1
+t905_recount,default,<->,space,space,1
+t905_recount,default,<~>,space,space,1
+t905_recount,default,comma,space,space,1
+t905_recount,default,<$>,join,join,1
+t906_recount,default,<->,space,space,1
+t906_recount,default,<~>,space,space,1
+t906_recount,default,comma,space,space,1
+t906_recount,default,<$>,join,join,1
+t906_recount,option join_commas,<->,space,space,1
+t906_recount,option join_commas,<~>,space,space,1
+t906_recount,option join_commas,comma,join,join,1
+t906_recount,option join_commas,<$>,join,join,1
+t907_recount,default,<->,space,space,1
+t907_recount,default,<~>,space,space,1
+t907_recount,default,comma,space,space,1
+t907_recount,default,<$>,join,join,1
+t907_recount,option comma_split,<->,space,space,1
+t907_recount,option comma_split,<~>,space,space,1
+t907_recount,option comma_split,comma,join,join,1
+t907_recount,option comma_split,<$>,join,join,1
+t908_recount,default,<->,space,space,1
+t908_recount,default,<~>,space,space,1
+t908_recount,default,comma,space,space,1
+t908_recount,default,<$>,join,join,1
+t909_recount,default,<->,space,space,1
+t909_recount,default,<~>,space,space,1
+t909_recount,default,comma,space,space,1
+t909_recount,default,<$>,join,join,1
+t909_recount,option drawing join,<->,join,join,1
+t909_recount,option drawing join,<~>,join,join,1
+t909_recount,option drawing join,comma,space,space,1
+t909_recount,option drawing join,<$>,join,join,1
+t909_recount,option comma join,<->,space,space,1
+t909_recount,option comma join,<~>,space,space,1
+t909_recount,option comma join,comma,join,join,1
+t909_recount,option comma join,<$>,join,join,1
+t911_recount,default,<->,space,space,1
+t911_recount,default,<~>,space,space,1
+t911_recount,default,comma,space,space,1
+t911_recount,default,<$>,join,join,1
+t911_recount,option drawing join,<->,join,join,1
+t911_recount,option drawing join,<~>,join,join,1
+t911_recount,option drawing join,comma,space,space,1
+t911_recount,option drawing join,<$>,join,join,1
+t911_recount,option comma join,<->,space,space,1
+t911_recount,option comma join,<~>,space,space,1
+t911_recount,option comma join,comma,join,join,1
+t911_recount,option comma join,<$>,join,join,1
+t913_above,default,<->,space,space,1
+t913_above,default,<~>,space,space,1
+t913_above,default,comma,space,space,1
+t913_above,default,<$>,join,join,1
+t915_recount,default,<->,space,space,1
+t915_recount,default,<~>,space,space,1
+t915_recount,default,comma,space,space,1
+t915_recount,default,<$>,join,join,1
+t916_quota,default,<->,space,space,1
+t916_quota,default,<~>,space,space,1
+t916_quota,default,comma,space,space,1
+t916_quota,default,<$>,join,join,1
+t918_pilot,default,<->,space,space,1
+t918_pilot,default,<~>,space,space,1
+t918_pilot,default,comma,space,space,1
+t918_pilot,default,<$>,join,join,1
+t918_run,default,<->,space,space,1
+t918_run,default,<~>,space,space,1
+t918_run,default,comma,space,space,1
+t918_run,default,<$>,join,join,1
+t920_recount,default,<->,space,space,1
+t920_recount,default,<~>,space,space,1
+t920_recount,default,comma,space,space,1
+t920_recount,default,<$>,join,join,1
+t923_recount,default,<->,space,space,1
+t923_recount,default,<~>,space,space,1
+t923_recount,default,comma,space,space,1
+t923_recount,default,<$>,join,join,1
+t923_recount,option tilde join,<->,space,space,1
+t923_recount,option tilde join,<~>,join,join,1
+t923_recount,option tilde join,comma,space,space,1
+t923_recount,option tilde join,<$>,join,join,1
+t924_recount,default,<->,space,space,1
+t924_recount,default,<~>,space,space,1
+t924_recount,default,comma,space,space,1
+t924_recount,default,<$>,join,join,1
+t924_recount,option V3 comma,<->,space,space,1
+t924_recount,option V3 comma,<~>,space,space,1
+t924_recount,option V3 comma,comma,drop,join,0
+t924_recount,option V3 comma,<$>,join,join,1
+t925_pass2,default,<->,space,space,1
+t925_pass2,default,<~>,space,space,1
+t925_pass2,default,comma,space,space,1
+t925_pass2,default,<$>,join,join,1
+t925_pass2,option gap_split,<->,join,join,1
+t925_pass2,option gap_split,<~>,join,join,1
+t925_pass2,option gap_split,comma,space,space,1
+t925_pass2,option gap_split,<$>,join,join,1
+t925_pass2,option comma_split,<->,space,space,1
+t925_pass2,option comma_split,<~>,space,space,1
+t925_pass2,option comma_split,comma,join,join,1
+t925_pass2,option comma_split,<$>,join,join,1
+t925_recount,default,<->,space,space,1
+t925_recount,default,<~>,space,space,1
+t925_recount,default,comma,space,space,1
+t925_recount,default,<$>,join,join,1
+t925_recount,option gap,<->,join,join,1
+t925_recount,option gap,<~>,join,join,1
+t925_recount,option gap,comma,space,space,1
+t925_recount,option gap,<$>,join,join,1
+t925_recount,option comma,<->,space,space,1
+t925_recount,option comma,<~>,space,space,1
+t925_recount,option comma,comma,join,join,1
+t925_recount,option comma,<$>,join,join,1
+t930_forms,default,<->,space,space,1
+t930_forms,default,<~>,join,join,1
+t930_forms,default,comma,space,space,1
+t930_forms,default,<$>,join,join,1
+t942_hapax,default,<->,space,space,1
+t942_hapax,default,<~>,space,space,1
+t942_hapax,default,comma,space,space,1
+t942_hapax,default,<$>,join,join,1
+t944_recount,default,<->,space,space,1
+t944_recount,default,<~>,space,space,1
+t944_recount,default,comma,space,space,1
+t944_recount,default,<$>,join,join,1
+t944_recount,option code,<->,space,space,1
+t944_recount,option code,<~>,space,space,1
+t944_recount,option code,comma,space,space,1
+t944_recount,option code,<$>,join,join,1
+t945_parse,default,<->,space,space,1
+t945_parse,default,<~>,space,space,1
+t945_parse,default,comma,space,space,1
+t945_parse,default,<$>,join,join,1
+t945_parse,option gaps,<->,join,join,1
+t945_parse,option gaps,<~>,join,join,1
+t945_parse,option gaps,comma,space,space,1
+t945_parse,option gaps,<$>,join,join,1
+t945_parse,option comma,<->,space,space,1
+t945_parse,option comma,<~>,space,space,1
+t945_parse,option comma,comma,join,join,1
+t945_parse,option comma,<$>,join,join,1
+t946_recount,default,<->,space,space,1
+t946_recount,default,<~>,space,space,1
+t946_recount,default,comma,space,space,1
+t946_recount,default,<$>,join,join,1
+t946_recount,path plan only,<->,space,space,1
+t946_recount,path plan only,<~>,space,space,1
+t946_recount,path plan only,comma,space,space,1
+t946_recount,path plan only,<$>,join,join,1
+t946_sensitivity,default,<->,space,space,1
+t946_sensitivity,default,<~>,space,space,1
+t946_sensitivity,default,comma,space,space,1
+t946_sensitivity,default,<$>,join,join,1
+t946_sensitivity,option gap,<->,join,join,1
+t946_sensitivity,option gap,<~>,join,join,1
+t946_sensitivity,option gap,comma,space,space,1
+t946_sensitivity,option gap,<$>,join,join,1
+t946_sensitivity,option comma,<->,space,space,1
+t946_sensitivity,option comma,<~>,space,space,1
+t946_sensitivity,option comma,comma,join,join,1
+t946_sensitivity,option comma,<$>,join,join,1
+t947_recount,default,<->,space,space,1
+t947_recount,default,<~>,space,space,1
+t947_recount,default,comma,space,space,1
+t947_recount,default,<$>,join,join,1
+t947_recount,option gap,<->,join,join,1
+t947_recount,option gap,<~>,join,join,1
+t947_recount,option gap,comma,space,space,1
+t947_recount,option gap,<$>,join,join,1
+t947_recount,option comma,<->,space,space,1
+t947_recount,option comma,<~>,space,space,1
+t947_recount,option comma,comma,join,join,1
+t947_recount,option comma,<$>,join,join,1
+t949_run,default,<->,space,space,1
+t949_run,default,<~>,join,join,1
+t949_run,default,comma,space,space,1
+t949_run,default,<$>,join,join,1
+t953_fill,default,<->,space,space,1
+t953_fill,default,<~>,space,space,1
+t953_fill,default,comma,space,space,1
+t953_fill,default,<$>,join,join,1
+t955_recount,default,<->,space,space,1
+t955_recount,default,<~>,space,space,1
+t955_recount,default,comma,space,space,1
+t955_recount,default,<$>,join,join,1
+t955_recount,option tags keep,<->,space,space,1
+t955_recount,option tags keep,<~>,space,space,1
+t955_recount,option tags keep,comma,space,space,1
+t955_recount,option tags keep,<$>,join,join,1
+t961_recount,default,<->,space,space,1
+t961_recount,default,<~>,space,space,1
+t961_recount,default,comma,space,space,1
+t961_recount,default,<$>,join,join,1
+t964_recount,default,<->,space,space,1
+t964_recount,default,<~>,space,space,1
+t964_recount,default,comma,space,space,1
+t964_recount,default,<$>,join,join,1
+t964_recount,option comma join,<->,space,space,1
+t964_recount,option comma join,<~>,space,space,1
+t964_recount,option comma join,comma,join,join,1
+t964_recount,option comma join,<$>,join,join,1
+t967_recount,default,<->,space,space,1
+t967_recount,default,<~>,space,space,1
+t967_recount,default,comma,space,space,1
+t967_recount,default,<$>,join,join,1
+t967_recount,option gaps,<->,join,join,1
+t967_recount,option gaps,<~>,join,join,1
+t967_recount,option gaps,comma,space,space,1
+t967_recount,option gaps,<$>,join,join,1
+t967_recount,option comma,<->,space,space,1
+t967_recount,option comma,<~>,space,space,1
+t967_recount,option comma,comma,join,join,1
+t967_recount,option comma,<$>,join,join,1
+t968_compare,default,<->,space,space,1
+t968_compare,default,<~>,space,space,1
+t968_compare,default,comma,space,space,1
+t968_compare,default,<$>,join,join,1
+t968_compare,option drop_comma,<->,space,space,1
+t968_compare,option drop_comma,<~>,space,space,1
+t968_compare,option drop_comma,comma,join,join,1
+t968_compare,option drop_comma,<$>,join,join,1
+t968_recount,default,<->,space,space,1
+t968_recount,default,<~>,space,space,1
+t968_recount,default,comma,space,space,1
+t968_recount,default,<$>,join,join,1
+t974_zipfshape,default,<->,join,join,1
+t974_zipfshape,default,<~>,join,join,1
+t974_zipfshape,default,comma,space,space,1
+t974_zipfshape,default,<$>,join,join,1
+t978_compare,default,<->,space,space,1
+t978_compare,default,<~>,join,join,1
+t978_compare,default,comma,space,space,1
+t978_compare,default,<$>,join,join,1
+t978_compare,option all_tags,<->,space,space,1
+t978_compare,option all_tags,<~>,join,join,1
+t978_compare,option all_tags,comma,space,space,1
+t978_compare,option all_tags,<$>,join,join,1
+t978_recount,default,<->,space,space,1
+t978_recount,default,<~>,join,join,1
+t978_recount,default,comma,space,space,1
+t978_recount,default,<$>,join,join,1
+t979_run,default,<->,space,space,1
+t979_run,default,<~>,space,space,1
+t979_run,default,comma,space,space,1
+t979_run,default,<$>,join,join,1
+t991_recount,default,<->,space,space,1
+t991_recount,default,<~>,space,space,1
+t991_recount,default,comma,space,space,1
+t991_recount,default,<$>,join,join,1
+t957_examples,default,<->,space,space,1
+t957_examples,default,<~>,space,space,1
+t957_examples,default,comma,space,space,1
+t957_examples,default,<$>,join,join,1
+t957_examples,option comma,<->,space,space,1
+t957_examples,option comma,<~>,space,space,1
+t957_examples,option comma,comma,join,join,1
+t957_examples,option comma,<$>,join,join,1
+t957_recount,default,<->,space,space,1
+t957_recount,default,<~>,space,space,1
+t957_recount,default,comma,space,space,1
+t957_recount,default,<$>,join,join,1
+t957_recount,option comma drop,<->,space,space,1
+t957_recount,option comma drop,<~>,space,space,1
+t957_recount,option comma drop,comma,join,join,1
+t957_recount,option comma drop,<$>,join,join,1
+t958_recount,default,<->,space,space,1
+t958_recount,default,<~>,space,space,1
+t958_recount,default,comma,space,space,1
+t958_recount,default,<$>,join,join,1
+t960_recount,default,<->,space,space,1
+t960_recount,default,<~>,space,space,1
+t960_recount,default,comma,space,space,1
+t960_recount,default,<$>,join,join,1
+t960_recount,option gap join,<->,join,join,1
+t960_recount,option gap join,<~>,join,join,1
+t960_recount,option gap join,comma,space,space,1
+t960_recount,option gap join,<$>,join,join,1
+t960_recount,option no comma split,<->,space,space,1
+t960_recount,option no comma split,<~>,space,space,1
+t960_recount,option no comma split,comma,join,join,1
+t960_recount,option no comma split,<$>,join,join,1
+chant_match,default,<->,space,space,1
+chant_match,default,<~>,join,join,1
+chant_match,default,comma,space,space,1
+chant_match,default,<$>,join,join,1
+fold,default,<->,space,space,1
+fold,default,<~>,join,join,1
+fold,default,comma,space,space,1
+fold,default,<$>,join,join,1
+nulls_hapax_confirm,default,<->,space,space,1
+nulls_hapax_confirm,default,<~>,join,join,1
+nulls_hapax_confirm,default,comma,space,space,1
+nulls_hapax_confirm,default,<$>,join,join,1
+repeat_screen,default,<->,space,space,1
+repeat_screen,default,<~>,join,join,1
+repeat_screen,default,comma,space,space,1
+repeat_screen,default,<$>,join,join,1
+t072_uncertain,default,<->,space,space,1
+t072_uncertain,default,<~>,join,join,1
+t072_uncertain,default,comma,space,space,1
+t072_uncertain,default,<$>,join,join,1
+t086_087_line_shape,default,<->,space,space,1
+t086_087_line_shape,default,<~>,join,join,1
+t086_087_line_shape,default,comma,space,space,1
+t086_087_line_shape,default,<$>,join,join,1
+t088_labels,default,<->,space,space,1
+t088_labels,default,<~>,join,join,1
+t088_labels,default,comma,space,space,1
+t088_labels,default,<$>,join,join,1
+t093_094_145_146_148,default,<->,space,space,1
+t093_094_145_146_148,default,<~>,join,join,1
+t093_094_145_146_148,default,comma,space,space,1
+t093_094_145_146_148,default,<$>,join,join,1
+t127_129_092,default,<->,space,space,1
+t127_129_092,default,<~>,join,join,1
+t127_129_092,default,comma,space,space,1
+t127_129_092,default,<$>,join,join,1
+t130_133,default,<->,space,space,1
+t130_133,default,<~>,join,join,1
+t130_133,default,comma,space,space,1
+t130_133,default,<$>,join,join,1
+t162_169,default,<->,space,space,1
+t162_169,default,<~>,join,join,1
+t162_169,default,comma,space,space,1
+t162_169,default,<$>,join,join,1
+t201_205,default,<->,space,space,1
+t201_205,default,<~>,join,join,1
+t201_205,default,comma,space,space,1
+t201_205,default,<$>,join,join,1
+t294_catchwords,default,<->,join,join,1
+t294_catchwords,default,<~>,join,join,1
+t294_catchwords,default,comma,space,space,1
+t294_catchwords,default,<$>,join,join,1
+t322_stacked_margin,default,<->,join,join,1
+t322_stacked_margin,default,<~>,join,join,1
+t322_stacked_margin,default,comma,space,space,1
+t322_stacked_margin,default,<$>,join,join,1
+t328_gap_junction,default,<->,space,space,1
+t328_gap_junction,default,<~>,join,join,1
+t328_gap_junction,default,comma,space,space,1
+t328_gap_junction,default,<$>,join,join,1
+t338_339,default,<->,space,space,1
+t338_339,default,<~>,join,join,1
+t338_339,default,comma,space,space,1
+t338_339,default,<$>,join,join,1
+t385_common,default,<->,space,space,1
+t385_common,default,<~>,join,join,1
+t385_common,default,comma,space,space,1
+t385_common,default,<$>,join,join,1
+t409_label_closers,default,<->,space,space,1
+t409_label_closers,default,<~>,join,join,1
+t409_label_closers,default,comma,space,space,1
+t409_label_closers,default,<$>,join,join,1
+t414_load,default,<->,space,space,1
+t414_load,default,<~>,join,join,1
+t414_load,default,comma,space,space,1
+t414_load,default,<$>,join,join,1
+t414_load,option ZL-join,<->,space,space,1
+t414_load,option ZL-join,<~>,join,join,1
+t414_load,option ZL-join,comma,join,join,1
+t414_load,option ZL-join,<$>,join,join,1
+t418c_short_line_end,default,<->,space,space,1
+t418c_short_line_end,default,<~>,join,join,1
+t418c_short_line_end,default,comma,space,space,1
+t418c_short_line_end,default,<$>,join,join,1
+t434_load,default,<->,space,space,1
+t434_load,default,<~>,join,join,1
+t434_load,default,comma,space,space,1
+t434_load,default,<$>,join,join,1
+t435_zodiac_room,default,<->,join,join,1
+t435_zodiac_room,default,<~>,join,join,1
+t435_zodiac_room,default,comma,space,space,1
+t435_zodiac_room,default,<$>,join,join,1
+t442_ivtff,default,<->,space,space,1
+t442_ivtff,default,<~>,space,space,1
+t442_ivtff,default,comma,space,space,1
+t442_ivtff,default,<$>,join,join,1
+t451_label_names,default,<->,join,join,1
+t451_label_names,default,<~>,join,join,1
+t451_label_names,default,comma,join,join,1
+t451_label_names,default,<$>,join,join,1
+t451_label_names,option comma_splits,<->,join,join,1
+t451_label_names,option comma_splits,<~>,join,join,1
+t451_label_names,option comma_splits,comma,space,space,1
+t451_label_names,option comma_splits,<$>,join,join,1
+t527_ring_label_order,default,<->,space,space,1
+t527_ring_label_order,default,<~>,join,join,1
+t527_ring_label_order,default,comma,space,space,1
+t527_ring_label_order,default,<$>,join,join,1
+t621_forms,default,<->,space,space,1
+t621_forms,default,<~>,join,join,1
+t621_forms,default,comma,space,space,1
+t621_forms,default,<$>,join,join,1
+t729_marks,default,<->,space,space,1
+t729_marks,default,<~>,join,join,1
+t729_marks,default,comma,space,space,1
+t729_marks,default,<$>,join,join,1
+t732_transfer,default,<->,space,space,1
+t732_transfer,default,<~>,join,join,1
+t732_transfer,default,comma,space,space,1
+t732_transfer,default,<$>,join,join,1
+t742_pairs,default,<->,space,space,1
+t742_pairs,default,<~>,join,join,1
+t742_pairs,default,comma,space,space,1
+t742_pairs,default,<$>,join,join,1
+t762_rerun,default,<->,space,space,1
+t762_rerun,default,<~>,join,join,1
+t762_rerun,default,comma,space,space,1
+t762_rerun,default,<$>,join,join,1
+t763_units,default,<->,space,space,1
+t763_units,default,<~>,join,join,1
+t763_units,default,comma,space,space,1
+t763_units,default,<$>,join,join,1
+t763_units#catchwords,default,<->,join,join,1
+t763_units#catchwords,default,<~>,join,join,1
+t763_units#catchwords,default,comma,space,space,1
+t763_units#catchwords,default,<$>,join,join,1
+t788_forms,default,<->,space,space,1
+t788_forms,default,<~>,join,join,1
+t788_forms,default,comma,space,space,1
+t788_forms,default,<$>,join,join,1
+t790_phrase,default,<->,unseen,space,0
+t790_phrase,default,<~>,unseen,join,0
+t790_phrase,default,comma,unseen,space,0
+t790_phrase,default,<$>,unseen,join,0
+t793_gaps,default,<->,space,space,1
+t793_gaps,default,<~>,space,space,1
+t793_gaps,default,comma,space,space,1
+t793_gaps,default,<$>,join,join,1
+vx,default,<->,space,space,1
+vx,default,<~>,join,join,1
+vx,default,comma,space,space,1
+vx,default,<$>,join,join,1
