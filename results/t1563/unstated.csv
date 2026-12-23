@@ -1,0 +1,10 @@
+step,reviewed_code_convention,blind_reading,effect
+"T253 feature list","14 glyphs (share of the word's glyphs), 8 first, 6 last, 8 two-glyph starts, 8 endings, 10 words, length","glyph presence at 5%, first and last at 3%, 10 starts, endings and words, length","with step below: Voynich A+B -.067 to -.064, slope +.048 to +.075, A -.35 to -.28, B +.34 to +.25, later > first 8 to 7"
+"Feature vocabulary and variance","kept pages of one language, population variance, dropped at 1e-12","same, dropped at 0","none seen"
+"Near-the-pen copy (T287 report names L 60 and v 0.8 only)","in-page source an exponential distance back (mean 60) on the current page; previous page only as fallback with chance .8","view = previous plus current page; with chance .8 one of the last 60 words","with step below: RESET -.31 (-.89 to +.12) to +1.13 (-.08 to +2.55); CONTINUOUS -.26 (-.85 to +.20) to -1.70 (-4.74 to +.81); gates unchanged"
+"Edit rules of the scribe","fabriquer.py (first version) retouches and marks","fabriquer2.py","not isolated from the step above"
+"Bootstrap","random seed 3, sorted[50] and sorted[1949], A groups then B","random seed 1, same ends","not isolated"
+"Foldout panels in the controls","not merged, each panel is a page","merged","exploratory merged: RESET +1.37 (-.24 to +3.21), 21 groups; CONTINUOUS -1.88 (-5.21 to +.94)"
+"Page order in the controls","rank by layout order","$P","included in the merged row above"
+"Quire of fRos","'?', because the header pattern skips fRos","quire N from its header","exploratory, fRos alone in N: RESET +1.11 (-.28 to +2.85), 12/24; CONTINUOUS -1.84 (-4.82 to +.62)"
+"Quire starts","changes of quire after the first layout page","first page counted too","10 with fRos as '?', 8 with its header; blind count 9"

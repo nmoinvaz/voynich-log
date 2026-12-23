@@ -1,0 +1,10 @@
+hash seed 0 exit 0
+hash seed 1 exit 0
+hash seed 2 exit 0
+hash seed 3 exit 0
+hash seed 4 exit 0
+repeat identical
+<scratch>/hash0.json <scratch>/hash1.json differ: char 63, line 4
+<scratch>/hash0.json <scratch>/hash2.json differ: char 64, line 4
+<scratch>/hash0.json <scratch>/hash3.json differ: char 187, line 9
+<scratch>/hash0.json <scratch>/hash4.json differ: char 64, line 4
