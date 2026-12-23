@@ -1,4 +1,7 @@
-"""T1645 recount of the mid-line glyph drift. Usage: t1645.py <dl> <out> [--time]"""
+"""T1645 recount of the mid-line glyph drift. Usage: t1645.py <dl> <out> [--code] [--time]
+
+--code takes the reviewed code's convention where the plan left a step open.
+"""
 import hashlib
 import json
 import math
@@ -9,6 +12,7 @@ import sys
 import time
 
 DL, OUT = sys.argv[1], sys.argv[2]
+CODE = "--code" in sys.argv
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = {
     "GC": (os.path.join(DL, "ivtff", "GC2a-n.txt"),
@@ -20,6 +24,7 @@ FILES = {
 }
 PAIRS = ("ch", "o", "t")
 NSHUF, NCAL, NGATE, STEPS = 1000, 200, 20, 20
+CAL, SEEDS = "calibrate", {"plant": "planted", "null": "unplanted"}
 GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|@\d+;|.")
 UNIT = re.compile(r"@\d+;|.")
 
@@ -148,7 +153,8 @@ class Corpus:
         d = sum(w[t] * s[t] for t in sorted(w))
         ahead = sum(s[a] / n[a] - s[b] / n[b] > 1e-12 for a, b in pairs)
         sides = [sorted({p[i] for p in pairs}) for i in (0, 1)]
-        means = [sum(s[t] for t in side) / sum(n[t] for t in side) for side in sides]
+        weighted = [[p[i] for p in pairs] for i in (0, 1)] if CODE else sides
+        means = [sum(s[t] for t in side) / sum(n[t] for t in side) for side in weighted]
         strata = {}
         for i, side in enumerate(sides):
             for t in side:
@@ -186,10 +192,10 @@ def null(c, groups):
     for _ in range(NSHUF):
         s = {cell: {t: 0.0 for t in c.listed} for cell in cells}
         for m, r, cell in zip(c.mid, c.pos, c.cell):
-            m2 = m[:]
-            rng.shuffle(m2)
+            m2, r2 = m[:], r[:]
+            rng.shuffle(r2 if CODE else m2)
             acc = s[cell]
-            for t, x in zip(m2, r):
+            for t, x in zip(m2, r2):
                 if t in acc:
                     acc[t] += x
         for name, (members, _, ws) in plans.items():
@@ -208,7 +214,7 @@ def judged(c, mids, g, values, count=None):
     srt = sorted(values)
     m["q99"] = srt[989]
     m["q99_se"] = (srt[992] - srt[986]) / 2
-    m["hits"] = sum(v >= m["D"] for v in values)
+    m["hits"] = sum(v >= m["D"] - 1e-12 for v in values)
     m["p"] = (1 + m["hits"]) / (NSHUF + 1)
     m["pass"] = passes(m, m["q99"])
     return m
@@ -230,20 +236,34 @@ def plant(mids, pos, fam, p, rng, w):
         r = pos[i]
         for j in range(len(m) - 1, -1, -1):
             t = m[j]
-            if fam[t] and rng.random() < p:
+            if not fam[t]:
+                continue
+            move, pick = rng.random(), rng.random() if CODE else None
+            if move < p:
                 cands = [k for k in range(j + 1, len(m)) if not fam[m[k]]]
                 if cands:
-                    k = rng.choice(cands)
+                    k = cands[int(pick * len(cands))] if CODE else rng.choice(cands)
                     u = m[k]
                     delta += (w.get(t, 0.0) - w.get(u, 0.0)) * (r[k] - r[j])
                     m[j], m[k] = u, t
     return delta
 
 
+def interleaved(c, fam, p, rng, w):
+    """The reviewed code's copy: each line is shuffled and planted before the next."""
+    mids = []
+    for m, r in zip(c.mid, c.pos):
+        m2 = m[:]
+        rng.shuffle(m2)
+        plant([m2], [r], fam, p, rng, w)
+        mids.append(m2)
+    return mids
+
+
 def calibrate(c, g, target):
     fam, w = c.family(g), c.weights(g)[0]
     copies = []
-    for i in range(NCAL):
+    for i in range(0 if CODE else NCAL):
         rng = random.Random(f"1600:cal:{g}:{i}")
         mids = shuffled(c, rng)
         s = c.sums(mids)
@@ -252,6 +272,10 @@ def calibrate(c, g, target):
 
     def mean_d(p):
         total = 0.0
+        if CODE:
+            for i in range(NCAL):
+                s = c.sums(interleaved(c, fam, p, random.Random(f"1600:{CAL}:{g}:{i}"), w))
+                total += sum(w[t] * s[t] for t in sorted(w))
         for mids, base, state in copies:
             rng.setstate(state)
             total += base + plant([m[:] for m in mids], c.pos, fam, p, rng, w)
@@ -277,10 +301,13 @@ def gate(c, g, p, q99):
     for name, prob in (("plant", p), ("null", 0.0)):
         ds, npass, parts = [], 0, [0, 0, 0]
         for i in range(NGATE):
-            rng = random.Random(f"1600:{name}:{g}:{i}")
-            mids = shuffled(c, rng)
-            if prob:
-                plant(mids, c.pos, fam, prob, rng, w)
+            rng = random.Random(f"1600:{SEEDS[name] if CODE else name}:{g}:{i}")
+            if CODE:
+                mids = interleaved(c, fam, prob, rng, w)
+            else:
+                mids = shuffled(c, rng)
+                if prob:
+                    plant(mids, c.pos, fam, prob, rng, w)
             m = c.measure(g, c.sums(mids))
             ds.append(m["D"])
             npass += passes(m, q99)
@@ -358,7 +385,7 @@ def main():
         note("gate " + g)
 
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "counts.json"), "w") as fh:
+    with open(os.path.join(OUT, "counts_code.json" if CODE else "counts.json"), "w") as fh:
         json.dump(out, fh, indent=1, sort_keys=True)
         fh.write("\n")
 
