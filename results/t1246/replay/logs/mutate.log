@@ -1,0 +1,14 @@
+[['single_page', 8632, 9160, 230], ['constant', 3049, 25551, 40], ['mobile', 1, 26, 1]]
+Traceback (most recent call last):
+  File "SCRATCH/mutate/scripts/t851_gate.py", line 174, in <module>
+    gate(Path(sys.argv[1]))
+    ~~~~^^^^^^^^^^^^^^^^^^^
+  File "SCRATCH/mutate/scripts/t851_gate.py", line 155, in gate
+    toy()
+    ~~~^^
+  File "SCRATCH/mutate/scripts/t851_gate.py", line 135, in toy
+    require(counts.sum()==3 and int(statistic(counts))==reference, "fixture margin or pairs")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "SCRATCH/mutate/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: fixture margin or pairs

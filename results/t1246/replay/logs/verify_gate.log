@@ -1,0 +1,12 @@
+[['single_page', 8632, 9160, 230], ['constant', 3049, 25551, 40], ['mobile', 1, 26, 1]]
+[0, 0] untestable
+Traceback (most recent call last):
+  File "SCRATCH/verify/scripts/t851_gate.py", line 174, in <module>
+    gate(Path(sys.argv[1]))
+    ~~~~^^^^^^^^^^^^^^^^^^^
+  File "SCRATCH/verify/scripts/t851_gate.py", line 170, in gate
+    require(status=="pass", "untestable")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "SCRATCH/verify/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: untestable
