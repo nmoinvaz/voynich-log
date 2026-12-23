@@ -19,9 +19,8 @@ p("\nNew files with no original: " + (", ".join(sorted(str(f.relative_to(NEW)) f
 p("\n## ORDER.md final hashes against the replay\n\n| File | Match |\n|---|---|")
 final = (OLD / "ORDER.md").read_text().split("Final outputs")[1]
 for h, f in re.findall(r"^([0-9a-f]{60,})\s+(\S+)$", final, re.M):
-    q = (OLD / f) if f.startswith("../") else NEW / f
+    q = (OLD / f) if f.startswith("../") or f == "plan.md" else NEW / f
     a = hashlib.sha256(q.read_bytes()).hexdigest()
-    if f == "plan.md": a = hashlib.sha256((OLD / f).read_bytes()).hexdigest()
     p(f"| {f} | {'yes' if a == h else 'NO (ORDER.md length ' + str(len(h)) + ')'} |")
 
 J = lambda n: json.loads((NEW / n).read_text())
@@ -34,9 +33,9 @@ p("\n## Numbers no script writes, recomputed from the replay\n\n| Quantity | Rep
 for k, v in [
     ("calib6 real peak, z0", f"{c6['real_peak']:.4f}, {c6['real_z0']:.2f}"), ("calib6 base, halfway, frac, added", f"{c6['base']:+.4f}, {c6['halfway']:+.4f}, {c6['frac']:.4f}, {c6['cal_added']:+.4f}"),
     ("calib6 planted, rel. error", f"{c6['planted']:+.4f}, {100 * c6['rel_err']:.1f}%"), ("calib6 planted each", ", ".join(f"{x:+.3f}" for x in c6["planted_each"])),
-    ("diag base mean (SD), n", f"{st.mean(base):+.4f} ({st.stdev(base):.4f}), {len(d)}"), ("diag planted mean (SD)", f"{st.mean(plan):+.4f} ({st.stdev(plan):.4f})"),
-    ("diag paired mean (SD)", f"{st.mean(pair):+.4f} ({st.stdev(pair):.4f})"), ("diag halfway, rel. error", f"{half:+.4f}, {100 * abs(st.mean(plan) - half) / half:.1f}%"),
-    ("base SE, paired SE, SE for 6 bases", f"{st.stdev(base) / 15 ** .5:.4f}, {st.stdev(pair) / 15 ** .5:.4f}, {st.stdev(base) / 6 ** .5:.4f}"),
+    ("diag base mean (SD), n", f"{st.mean(base):+.4f} ({st.pstdev(base):.4f}), {len(d)}"), ("diag planted mean (SD)", f"{st.mean(plan):+.4f} ({st.pstdev(plan):.4f})"),
+    ("diag paired mean (SD)", f"{st.mean(pair):+.4f} ({st.pstdev(pair):.4f})"), ("diag halfway, rel. error", f"{half:+.4f}, {100 * abs(st.mean(plan) - half) / half:.1f}%"),
+    ("base SE, paired SE, SE for 6 bases", f"{st.pstdev(base) / 15 ** .5:.4f}, {st.pstdev(pair) / 15 ** .5:.4f}, {st.pstdev(base) / 6 ** .5:.4f}"),
     ("paired over .02645; .0296 over .0265", f"{100 * (st.mean(pair) / .02645 - 1):.1f}%; {100 * (.0296 / .0265 - 1):.1f}%"),
     ("calib10 A real, base, SD, halfway, q, planted", ", ".join(f"{c10['A'][k]:.4f}" for k in ("real", "base", "base_sd", "target", "q", "planted"))),
     ("calib10 B real, base, SD, halfway, q, planted", ", ".join(f"{c10['B'][k]:.4f}" for k in ("real", "base", "base_sd", "target", "q", "planted"))),
