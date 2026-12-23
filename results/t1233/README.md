@@ -12,12 +12,12 @@ The first two ran from `~/Source/voynich-research` (816e49d), the others from th
 
 | Command | Exit | Output |
 |---|---:|---|
-| `python3.14 -I -B $W/scripts/t1233_time.py $W/scripts . ~/Source/voynich-log/dl/bible ~/Source/voynich-log/dl` | 0 | timing only |
-| `python3.14 -I -B -u $W/scripts/t801_audit.py . ~/Source/voynich-log/dl/bible $W/scripts ~/Source/voynich-log/dl $W/results/t1233/replay > $W/results/t1233/replay/run.log` | 0 | the four replayed files |
-| `python3.14 -I -B scripts/t1233_compare.py ~/Source/voynich-research` | 0 | 4/4 files, 64/64 values |
-| `python3.14 -I -B scripts/t1233_compare.py ~/Source/voynich-research mutate` | 1, as intended | planted fault caught: T705 breaks 550 read as 551 |
+| `nice -n 10 python3.14 -I -B $W/scripts/t1233_time.py $W/scripts . ~/Source/voynich-log/dl/bible ~/Source/voynich-log/dl` | 0 | timing only |
+| `nice -n 10 python3.14 -I -B -u $W/scripts/t801_audit.py . ~/Source/voynich-log/dl/bible $W/scripts ~/Source/voynich-log/dl $W/results/t1233/replay > $W/results/t1233/replay/run.log` | 0 | the four replayed files |
+| `nice -n 10 python3.14 -I -B scripts/t1233_compare.py ~/Source/voynich-research` | 0 | 4/4 files, 64/64 values |
+| `nice -n 10 python3.14 -I -B scripts/t1233_compare.py ~/Source/voynich-research mutate` | 1, as intended | planted fault caught: T705 breaks 550 read as 551 |
 
-All ran at `nice -n 10`, one process at a time, except the two compare runs, which ran at normal priority.
+All ran one process at a time at `nice -n 10`.
 
 ## Limits
 
