@@ -1,0 +1,9 @@
+C1 {'passed': True, 'voynich': {'Voynichese - Currier A - EVA Basic': 0.3468, 'Voynichese - Currier B - EVA Basic': 0.347, 'Voynichese - EVA Basic': 0.3238, 'Voynichese - EVA Full': 0.2518, 'Voynichese - v101': 0.3029}, 'top_gibberish': 'Gibberish - DC_18', 'top_score': 0.295, 'importance': [('charbias_mean', 0.09945722880427318), ('wordbias_mean', 0.05839609658543031), ('repeated_chars', 0.053798267467487414), ('wordbias_skew', 0.05322013154017435), ('wordbias_std', 0.05029930244122279), ('compression', 0.05011684021456145), ('repeated_words', 0.047120053044862976), ('charbias_words_skew', 0.04293900150775551), ('zipf', 0.041815123229149063), ('wordlen_autocorr', 0.04084703467039745)]}
+C2 {'passed': True, 'measures_passing': 42, 'texts': 101}
+C3_all {'balanced': 0.8673541963015647, 'gibberish': 0.8157894736842105, 'meaningful': 0.918918918918919, 'n': 112}
+C3_same_published {'balanced': 0.8911070780399275, 'gibberish': 0.868421052631579, 'meaningful': 0.9137931034482759, 'n': 96}
+C3_mine {'balanced': 0.8779491833030852, 'gibberish': 0.8421052631578947, 'meaningful': 0.9137931034482759, 'n': 96}
+C3 {'passed': True}
+C4 {'balanced': 0.7400181488203267, 'cuts_called_meaningful': 0.6379310344827587, 'full_texts_called_meaningful': 0.9137931034482759, 'passed': False}
+C6 {'balanced': 0.7316091954022989, 'gibberish': 0.5666666666666667, 'meaningful': 0.896551724137931, 'n': 88, 'passed': False}
+C2 failing: []

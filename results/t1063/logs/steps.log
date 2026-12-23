@@ -1,0 +1,7 @@
+selfcite exit 0 6 s: scripts/t458_selfcite.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay
+signatures exit 0 4 s: scripts/t458_signatures.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay
+classifier_measure exit 0 131 s: scripts/t458_classifier.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay measure
+classifier_controls exit 0 88 s: scripts/t458_classifier.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay controls
+classifier_selfcite exit 0 45 s: scripts/t458_classifier.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay selfcite
+classifier_voynich exit 0 28 s: scripts/t458_classifier.py ~/Source/voynich-research ~/Source/voynich-log/dl/bible WORK DL results/t1063/replay voynich
+report exit 0 0 s: scripts/t458_report.py results/t1063/replay

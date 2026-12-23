@@ -1,6 +1,6 @@
 """T1063: compare the replayed T458 outputs with results/t458, byte by byte, value by value and against
 every number t458.md and F741 state. Run from the repository root. Usage: t1063_compare.py DL [REPLAYDIR]"""
-import csv, hashlib, json, sys, zipfile
+import csv, hashlib, json, re, sys, zipfile
 from pathlib import Path
 import numpy as np
 
@@ -20,6 +20,13 @@ def leaves(x, path=""):
     else: yield path, x
 
 
+def svg_apart_from_jitter(a, b):
+    """True when two graphs differ only in which vertical jitter each dot got."""
+    dot = r'<circle cx="([\d.]+)" cy="[\d.]+" r="3" ([^>]*)/>'
+    dots, rest = (lambda s: sorted(re.findall(dot, s))), (lambda s: re.sub(dot, "", s))
+    return len(dots(a)), dots(a) == dots(b) and rest(a) == rest(b)
+
+
 def files():
     rows = []
     for name in FILES:
@@ -29,7 +36,12 @@ def files():
             x, y = dict(leaves(json.loads(a))), dict(leaves(json.loads(b)))
             num = [k for k, v in x.items() if isinstance(v, (int, float))]
             n, diff = len(num), sum(1 for k in set(x) | set(y) if k not in x or k not in y or x[k] != y[k])
-        rows.append((name, len(a), "yes" if a == b else "no", n, diff, hashlib.sha256(b).hexdigest()[:12]))
+        why = ""
+        if a != b and name.endswith(".json") and json.loads(a) == json.loads(b): why = "key order"
+        if a != b and name.endswith(".svg"):
+            dots, same = svg_apart_from_jitter(a.decode(), b.decode())
+            why = f"jitter order of {dots} dots" if same else "content"
+        rows.append((name, len(a), "yes" if a == b else "no", why, n, diff, hashlib.sha256(b).hexdigest()[:12]))
     return rows
 
 
@@ -214,6 +226,19 @@ add("F741,", "end-to-start at 1,000: Voynich; generator", "65-72%; 42-54%", lamb
 add("F741,", "length tie: Voynich; generator", "+.09; +.12; -.01",
     lambda r: "; ".join(autocorr(r, g) for g in ("Voynich A", "Voynich B", "selfcite")), F741)
 PLAN = "plan.md"
+
+
+def s0(r, L):
+    m, words = r.G["S0"][L], r.G["one_piece"][f"Voynich {L}"]["words"]
+    return f"{m['es']:.1f}; {f'{m['mi']:.4f}'[1:]}; {m['se']:g}/{m['ee']:g}; {f3(m['r2'])}; {m['cv']:.2f}; {words}; {m['shape']}"
+
+
+for L, logged in (("A", "71.0; .5856; 3/3; .863; 1.45; 9892; Zipfian"), ("B", "64.3; .4980; 3/7; .805; 1.53; 19640; Intermediate")):
+    add("S0. Reproduce his calibration", f"S0 {L}: end-to-start %; bits; extremes; R2; CV; words; shape", logged, lambda r, d=L: s0(r, d), PLAN)
+add("his English control", "S0 English control: end-to-start %; bits", "31.4; 1.2594",
+    lambda r: f"{r.G['S0']['english']['es']:.1f}; {r.G['S0']['english']['mi']:.4f}", PLAN)
+
+
 add("longest 482, median about 280", "premise: median gibberish length, raw words (to the nearest 10)", "280",
     lambda r: str(round(float(np.median(raw_lengths())), -1))[:-2], PLAN)
 add("samples of 200 words or more (31)", "premise: gibberish samples of 200+ words, raw (30 after cleaning)", "31",
@@ -230,8 +255,8 @@ def line(where, anchor):
 def main():
     old, new = Results(OLD), Results(NEW)
     T = ["# T1063 comparison tables", "", "## Output files", "",
-         "| File | Bytes | Byte-identical | Numbers in T458's JSON | JSON values that differ | Replay sha256, first 12 |",
-         "|---|---:|---|---:|---:|---|"]
+         "| File | Bytes | Byte-identical | Only difference | Numbers in T458's JSON | JSON values that differ | Replay sha256, first 12 |",
+         "|---|---:|---|---|---:|---:|---|"]
     for r in files(): T.append("| " + " | ".join(str(x) for x in r) + " |")
     T += ["", "## Stated numbers", "", "| Where | Number | Logged | From T458's files | From the replay | Match |", "|---|---|---|---|---|---|"]
     bad = 0
