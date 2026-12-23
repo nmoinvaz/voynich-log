@@ -1,0 +1,19 @@
+step,code convention,where,other choice,D under other choice,gates under other choice
+(code),all conventions as run,,,jump M1 A +0.7 B -0.8; timm M2 A -2.1 B -0.5; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+braces,letters inside {...} kept,scripts/t130_133.py:19,delete,jump M1 A +1.7 B +0.1; timm M2 A -1.9 B -0.5; voynich M1 A +1.7 B -3.8; voynich M2 A -4.6 B -1.9;,"jump full bar fail, jump D>0 pass, timm full bar fail, voynich effect none"
+units,ch sh cth ckh cph cfh are one glyph,scripts/song_check.py:22,letter,jump M1 A -0.7 B +1.7; timm M2 A -2.0 B -1.3; voynich M1 A +1.2 B -4.0; voynich M2 A -3.5 B -2.3;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+bad,tokens not all a-z dropped from the line,scripts/t130_133.py:20,keep,jump M1 A -1.0 B +1.6; timm M2 A -1.2 B -1.9; voynich M1 A +1.2 B -4.0; voynich M2 A -4.1 B -2.4;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+tilde,<~> removed so the two words join,scripts/t130_133.py:19,break,jump M1 A -2.5 B +1.3; timm M2 A -2.1 B -0.4; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.4;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+at_start,an @ locus also starts a paragraph,scripts/t130_133.py:18,False,jump M1 A +0.7 B -1.7; timm M2 A -2.1 B -0.5; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+folios,"only folios named f<number>r/v, so fRos is left out",scripts/t130_133.py:15,all,jump M1 A +3.0 B -1.7; timm M2 A -2.1 B -0.9; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+ratio,M3 uses the Voynich's smoothed edge ratio for every text,scripts/t236_intro.py:75,own,jump M1 A +0.7 B -0.8; timm M2 A -2.1 B -0.5; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+wrap,Pliny and Timm wrapped by glyph width per paragraph,scripts/t236_intro.py:83,lines,jump M1 A +0.7 B -0.8; timm M2 A -2.1 B -0.8; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+jump_sigma,jump control sigma 0.5 against 2 for the smooth window,scripts/t236_intro.py:86,2,jump M1 A +2.4 B -3.5; timm M2 A -2.1 B -0.5; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+pliny,Pliny read by regex as runs of a-z,scripts/t223_solver3.py:20,xml,jump M1 A +0.7 B -0.8; timm M2 A -2.1 B -0.5; voynich M1 A +1.2 B -4.0; voynich M2 A -3.9 B -2.5;,"jump full bar fail, jump D>0 fail, timm full bar fail, voynich effect none"
+near,"one-edit source excludes the identical word, previous 20 tokens of the page",scripts/t236_intro.py:49,as the plan,,
+m3,M3 skips line-initial tokens,scripts/t236_intro.py:50,as the plan,,
+clock,jump window moves 5/paragraphs tables at every paragraph start,scripts/t236_intro.py:34,see window_step_per_paragraph in stage2.json,,
+seeds,"plaintext seed 20261218, generator seed 7, relabel seed 3",scripts/t236_intro.py:73,see seed_spread in stage2.json,,
+slices,"B takes the first nB+3000 plaintext units, A the next",scripts/t236_intro.py:74,not varied,,
+scale,"width scale from a T231 run with beta 0, gamma 0, seed 1",scripts/t236_intro.py:77,not varied,,
+ties,"relabel hits compare raw floats, so some exact ties are missed",scripts/t236_intro.py:67,see exact_tie_p in stage2.json,,
