@@ -6,9 +6,9 @@ Plan, benchmark set and commands: `plan.md`. Raw timings, outputs and sums: `raw
 
 ## Answer
 
-Supported on the macmini: five kept phase 1 changes cut median CPU time by 13.1% (p1a), 13.0% (p1b), 40.6% (p2) and 19.1% (p3),
-and all 20 benchmark outputs are byte-identical to the baseline. The dh170 identity check of the final commit is the open
-condition (see "Identity"). Phase 2 (information only): an f32 letter table cuts a further 6.5% to 13.6% and found the same key
+Supported. Five kept phase 1 changes cut median CPU time on the macmini by 13.1% (p1a), 13.0% (p1b), 40.6% (p2) and 19.1% (p3),
+and all 20 benchmark outputs are byte-identical to the baseline on the macmini and on dh170. The dh170 timings are weaker
+(-10.0%, -8.9%, -50.0%, -5.8%) and were taken under load 8 to 11, so the verdict rests on the macmini (see "dh170 timing"). Phase 2 (information only): an f32 letter table cuts a further 6.5% to 13.6% and found the same key
 on all 60 runs; `ln(u)` acceptance saves nothing.
 
 ![cumulative change in CPU time](t989.svg)
@@ -38,12 +38,28 @@ shift and lattice-choice lines) was compared with `base_sums_macmini.txt`.
 | baseline source (39661244 recipe) | identical by definition | 20 of 20 identical; sums equal `base_sums_macmini.txt` byte for byte (posted on #592) |
 | e76a2dcf panic=abort | 20 of 20 identical | not run |
 | 39312cf8 window cache | 20 of 20 identical | not run |
-| e801a3f6 KL memo | 20 of 20 identical | running when this README was written |
-| 3c8c3f7e huge pages | 20 of 20 identical | queued |
-| 0b195a45 per-type invalidation (final) | 20 of 20 identical | queued (coordinator's chain) |
-| 0edb968c flags unset | 20 of 20 identical | not run |
+| e801a3f6 KL memo | 20 of 20 identical | 20 of 20 identical |
+| 3c8c3f7e huge pages | 20 of 20 identical | not run alone (inside 0b195a45; the Linux branch builds and runs) |
+| 0b195a45 per-type invalidation (final) | 20 of 20 identical | 20 of 20 identical |
+| 0edb968c flags unset | 20 of 20 identical | 20 of 20 identical |
 
-The dh170 rows are filled in on #592 by the coordinator's runs; this README is not changed after them.
+The dh170 runs were made by the coordinator (Linux 7.2.11 x86_64, i7-7700, 8 threads) with `scripts/t989_dh170.sh` and posted on #592.
+
+## dh170 timing
+
+Posted on #592 by the coordinator; load was 8 to 11 on 8 threads from another task, so these numbers are noisy.
+
+| Case | base (s) | 0b195a45 (s) | Change | e801a3f6 (s) | 0b195a45, same pass (s) | Change |
+|---|---|---|---|---|---|---|
+| p1a | 16.995 | 15.299 | -10.0% | 18.005 | 16.589 | -7.9% |
+| p1b | 16.961 | 15.453 | -8.9% | 17.382 | 15.730 | -9.5% |
+| p2 | 67.750 | 33.867 | -50.0% | 43.228 | 33.554 | -22.4% |
+| p3 | 3.322 | 3.128 | -5.8% | 3.226 | 3.150 | -2.4% |
+
+On dh170 the bar holds only for p2; p1b and p3 fall short and p1a is at the edge, so by the plan's rule (two of three problems, p1 needing
+both of its cases) the dh170 timings alone would not support the verdict. The two machines disagree on p3 (-19.1% against -5.8%) and on how
+much each change contributes. The second pair of columns separates the Linux-only huge-page change on the p1 cases, where the lattice
+invalidation does not run: -7.9% and -9.5% from e801a3f6 to 0b195a45. The change is kept for that.
 
 ## Profile (`sample`, debug-info build, 1 to 3 s)
 
