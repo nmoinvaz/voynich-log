@@ -1,0 +1,12 @@
+step,key,adopted,alternative,A first/rest words,A means,A diff,B first/rest words,B means,B diff,Latin first/rest words,Latin diff,hits A/B/Latin,failing checks
+one-line paragraphs are dropped,minlines,2,1,1656 / 7981,4.29 / 4.02,0.2723,4280 / 16250,4.86 / 4.48,0.3802,10493 / 41972,1.0182,0/0/0,3
+a locus marker @ starts a paragraph,at_start,1,0,1656 / 7981,4.29 / 4.02,0.2723,4273 / 16257,4.87 / 4.48,0.3815,10493 / 41972,1.0182,0/0/0,3
+words holding @NNN; are dropped,at_words,drop,keep,1688 / 8016,4.30 / 4.02,0.2845,4286 / 16275,4.87 / 4.48,0.3872,10493 / 41972,1.0182,0/0/0,9
+<-> splits words (other tags join),gap,gap,join,1561 / 7554,4.54 / 4.24,0.2970,4232 / 16071,4.91 / 4.53,0.3730,10493 / 41972,1.0182,0/0/0,12
+letters inside {...} kept (committed loader) or deleted,braces,keep,delete,1678 / 7997,4.24 / 3.99,0.2493,4285 / 16274,4.85 / 4.47,0.3755,10493 / 41972,1.0182,0/0/0,11
+"glyph = EVA token, not character",glyph,token,char,1656 / 7981,5.04 / 4.64,0.3969,4267 / 16250,5.38 / 4.94,0.4404,10493 / 41972,1.0182,0/0/0,9
+only f<n>[rv]<n>? pages,pages,strict,all,1656 / 7981,4.29 / 4.02,0.2723,4276 / 16267,4.87 / 4.48,0.3830,10493 / 41972,1.0182,0/0/0,3
+only a-z words kept,words,az,loose,1671 / 8040,4.29 / 4.02,0.2706,4291 / 16328,4.87 / 4.48,0.3865,10493 / 41972,1.0182,0/0/0,7
+"Latin paragraph count: range(0, n-40, 40)",latin_rule,exclusive,floor,1656 / 7981,4.29 / 4.02,0.2723,4267 / 16250,4.87 / 4.48,0.3828,10500 / 42000,1.0190,0/0/0,3
+Latin words split at non-letters,latin,letters,ws,1656 / 7981,4.29 / 4.02,0.2723,4267 / 16250,4.87 / 4.48,0.3828,10493 / 41972,1.0182,0/0/0,0
+null picks the pseudo-first line among lines 2+,null,any,later,1656 / 7981,4.29 / 4.02,0.2723,4267 / 16250,4.87 / 4.48,0.3828,10493 / 41972,1.0182,0/0/0,0
