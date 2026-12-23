@@ -80,12 +80,13 @@ def reference(lines, marks, omit_last):
             (j+1 < len(lines) and not (lines[j+1].adjacent and lines[j+1].key in marks))]
 
 
-def prepare(pages, marks, section="All", cutoff=.8, omit_last=False, no_draw=False):
+def prepare(pages, marks, section="All", cutoff=.8, omit_last=False, no_draw=False,
+            ref_fn=reference, integer_cut=False):
     facts, ledger, pairs = Counter(), [], {}
     for page, lines in pages.items():
         if section != "All" and lines[0].section != section:
             continue
-        ref = reference(lines, marks, omit_last)
+        ref = ref_fn(lines, marks, omit_last)
         mid = median(ref) if len(ref) >= 3 else None
         facts["few"] += mid is None
         facts["same"] += len(lines)-1
@@ -102,7 +103,8 @@ def prepare(pages, marks, section="All", cutoff=.8, omit_last=False, no_draw=Fal
             facts["unknown"] += mark and x.tall is None
             if mid is None or (no_draw and above.drawing):
                 continue
-            short = above.length < cutoff*mid
+            short = (100*above.length < round(100*cutoff)*mid if integer_cut
+                     else above.length < cutoff*mid)
             ledger.append((*x.key, x.source, above.source, above.length, len(ref), mid,
                            int(short), int(mark), x.tall))
             if x.tall is not None:
@@ -166,7 +168,7 @@ def hyper(pages):
     return sum(distribution[sum(row[0] for row in pages):])
 
 
-def simulate(pages):
+def simulate(pages, shuffle=False):
     rng = Random(638)
     fixed = 0
     variable = []
@@ -179,7 +181,11 @@ def simulate(pages):
     for _ in range(N):
         hits = fixed
         for population, width in variable:
-            hits += sum(rng.sample(population, width))
+            if shuffle:
+                rng.shuffle(population)
+                hits += sum(population[:width])
+            else:
+                hits += sum(rng.sample(population, width))
         samples.append(hits)
     rng = Random(638)
     boots = []
