@@ -35,9 +35,11 @@ for n in ("controls.json", "controls.md", "recover.json", "t550.md", "t550.svg",
         say(x == y, n, f"{len(x)} cell titles")
     else: say(a == b, n)
 
-# the old log has seconds as the second figure of each progress line
-log = lambda p: sorted(re.sub(r"(\(\d\.\d+, )\d+,", r"\1-,", l) for l in p.read_text().splitlines() if not l.startswith("== "))
-say(log(OLD / "run.log") == log(NEW / "run.log"), "run.log without seconds, lines sorted")
+# the old log has seconds as the second figure of each progress line, counts lines as two workers finished,
+# and has no controls section
+log = lambda p: sorted(re.sub(r"^\d+ / \d+ |(?<=\d, )\d+(?=, \d\.\d+, \d{4}, )", "", l) for l in p.read_text().split("== grid", 1)[1].splitlines()[1:] if not l.startswith("== "))
+a = log(OLD / "run.log")
+say(a == log(NEW / "run.log"), f"run.log from grid on, without seconds and counts, {len(a)} lines sorted")
 
 sha = lambda b: hashlib.sha256(b).hexdigest()
 texts = sorted(p for d in ("grid", "hidden") for p in (NEW / d).iterdir())
@@ -52,6 +54,9 @@ for kind in (".lines.jsonl", ".layout.json"):
     xs = [(a, b) for a, b in pairs if a.name.endswith(kind)]
     say(sum(a.read_bytes() == b.read_bytes() for a, b in xs) == len(xs) == 12, f"{len(xs)} s 3 / s 3.5 pairs identical, {kind}")
 
+# the imported scripts read REPO BIBLES WORK DL from argv
+D = str(Path.home() / "Source/voynich-log/dl")
+sys.argv = ["t550", str(Path.home() / "Source/voynich-research"), D + "/bible", "/private/tmp/claude-501", D, str(NEW), D]
 import t550_budget as B  # noqa: E402
 B.setup()
 for s in B.S_GRID:
