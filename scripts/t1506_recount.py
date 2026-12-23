@@ -88,4 +88,5 @@ def main(dl, out):
               f"non {v['nonclosing']} matched {v['matched']:.3f} {v['lo']:.3f}-{v['hi']:.3f} {v['call']}")
 
 
-main(*sys.argv[1:])
+if __name__ == "__main__":
+    main(*sys.argv[1:])
