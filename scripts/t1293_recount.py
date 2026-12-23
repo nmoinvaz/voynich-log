@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Recount the power of the seven opening pairs under planted excesses (T1293)."""
 import bisect
+import functools
 import json
 import math
 import random
@@ -21,7 +22,6 @@ SEVEN = [("y", "o"), ("y", "d"), ("o", "q"), ("d", "q"), ("s", "q"), ("q", "ch")
 T = [0] * (K * K)
 for a, b in SEVEN:
     T[CODE[a] * K + CODE[b]] = 1
-V101 = {"9": "y", "o": "o", "8": "d", "s": "s", "4": "q", "1": "ch", "2": "sh"}
 FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt", "GC2a": "GC2a-n.txt"}
 NULLS = 10000
 TRIALS = 200
@@ -29,78 +29,131 @@ TRIALS = 200
 
 # ---------------------------------------------------------------- reading the files
 
-def load(reading):
-    pages = []
-    with open(DATA / FILES[reading], encoding="utf-8", errors="replace") as f:
-        for line in f:
-            line = line.rstrip("\n")
-            head = re.match(r"<(f[^.,>]+)>\s*(.*)", line)
-            if head:
-                meta = dict(re.findall(r"\$(\w)=(\w+)", head.group(2)))
-                pages.append({"name": head.group(1), "meta": meta, "loci": []})
+PAGE = r"f\d+[rv]\d?"
+GC_TABLE = ROOT / "results/t442/t442b_tables.json"
+UNIT = re.compile(r"@\d{3};|.")
+GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
+ALT = re.compile(r"\[([^:\]]*)(:[^\]]*)?\]")
+
+
+@functools.lru_cache(None)
+def gc_table():
+    return json.loads(GC_TABLE.read_text())["GC"]
+
+
+def render(text):
+    """A GC2a locus text with its v101 units replaced by EVA."""
+    out = []
+    for piece in re.split(r"(<[^>]*>|[.,])", text):
+        if not piece or piece.startswith("<") or piece in ".,":
+            out.append(piece)
+            continue
+        piece = re.sub(r"\{([^}]*)\}", r"\1", ALT.sub(r"\1", piece))
+        out.append("".join(gc_table().get(u, "?") for u in UNIT.findall(piece) if not u.isspace()))
+    return "".join(out)
+
+
+@functools.lru_cache(None)
+def raw_lines(reading):
+    with open(DATA / FILES[reading], encoding="utf-8") as f:
+        return f.read().split("\n")
+
+
+@functools.lru_cache(None)
+def headers(reading):
+    out = {}
+    for raw in raw_lines(reading):
+        h = re.match(rf"<({PAGE})>\s*<!(.*)>", raw)
+        if h:
+            out[h[1]] = dict(re.findall(r"\$(\w)=(\w+)", h[2]))
+    return out
+
+
+def loci(reading):
+    """Every locus of the f-numbered pages: (page, number, marker, type, text)."""
+    for raw in raw_lines(reading):
+        m = re.match(rf"<({PAGE})\.(\d+[a-z]?),([@+*=~&]?)([A-Z]\w?)>\s*(.*)", raw)
+        if m:
+            text = render(m[5]) if reading == "GC2a" else m[5]
+            yield m[1], m[2], m[3], m[4], text
+
+
+def split_words(text, gap="."):
+    t = ALT.sub(r"\1", text).replace("<->", gap)
+    t = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", t)).replace(",", ".")
+    return t.split(".")
+
+
+def readable(word):
+    return re.fullmatch(r"[a-z]+", word) is not None
+
+
+@functools.lru_cache(None)
+def lines(reading):
+    """Paragraph-text lines with at least one readable word."""
+    out = []
+    language = {}
+    for raw in raw_lines(reading):
+        h = re.match(rf"<({PAGE})>\s.*\$L=([AB])", raw)
+        if h:
+            language[h[1]] = h[2]
+    for page, number, marker, kind, text in loci(reading):
+        if not kind.startswith("P") or not number.isdigit():
+            continue
+        words_, gaps, gap = [], [], False
+        for token in split_words(text, ".GAP."):
+            if token == "GAP":
+                gap = True
+            elif readable(token):
+                gaps.append(gap and bool(words_))
+                words_.append(token)
+                gap = False
+        if words_:
+            out.append({"page": page, "number": number, "language": language.get(page), "words": words_,
+                        "gaps": gaps, "start": "<%>" in text or marker == "@", "end": "<$>" in text,
+                        "cls": cls(words_[0]), "tilde": "<~>" in text})
+    return out
+
+
+def glyphs(word):
+    return GLYPH.findall(word)
+
+
+def cls(word):
+    g = glyphs(word)[0]
+    return CODE[g] if g in ("y", "o", "d", "s", "q", "ch", "sh") else CODE["-"]
+
+
+@functools.lru_cache(None)
+def paragraphs(reading):
+    """Paragraphs of language A, then of language B; a new one at a start mark or a new page."""
+    out = []
+    for language in "AB":
+        current = None
+        for line in lines(reading):
+            if line["language"] != language:
                 continue
-            locus = re.match(r"<(f[^.,>]+)\.([^,>]+),(.)(\w+)>\s*(.*)", line)
-            if locus:
-                pages[-1]["loci"].append({"marker": locus.group(3), "type": locus.group(4),
-                                          "raw": locus.group(5)})
-    return pages
-
-
-def clean(raw):
-    text = re.sub(r"<!.*?>", "", raw)
-    text = text.replace("<%>", "").replace("<$>", "")
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    return text.replace("{", "").replace("}", "").strip()
-
-
-def words(text):
-    text = re.sub(r"<[^>]*>", ".", text)
-    return [w for w in re.split(r"[.,\s]+", text) if w]
-
-
-def cls(word, reading):
-    if reading == "GC2a":
-        return CODE[V101.get(word[0], "-")]
-    if word[:2] in ("ch", "sh"):
-        return CODE[word[:2]]
-    return CODE[word[0]] if word[0] in "yodsq" else CODE["-"]
-
-
-def build(reading):
-    """Pages with paragraphs; each line is a dict of its words and gap split."""
-    pages = load(reading)
-    for page in pages:
-        paragraphs, current = [], []
-        for locus in page["loci"]:
-            if not locus["type"].startswith("P"):
-                continue
-            raw = locus["raw"]
-            if "<%>" in raw and current:
-                paragraphs.append(current)
-                current = []
-            text = clean(raw)
-            ws = words(text)
-            if ws:
-                split = None
-                if "<->" in text:
-                    left, right = text.split("<->", 1)
-                    split = (words(left), words(right))
-                current.append({"words": ws, "split": split, "cls": cls(ws[0], reading),
-                                "text": text})
-            if "<$>" in raw and current:
-                paragraphs.append(current)
-                current = []
-        if current:
-            paragraphs.append(current)
-        page["paragraphs"] = paragraphs
-    return pages
+            if line["start"] or current is None or current["page"] != line["page"]:
+                current = {"page": line["page"], "language": language, "lines": []}
+                out.append(current)
+            current["lines"].append(line)
+    return out
 
 
 ZL_META = {}
 
 
-def section(page):
-    return ZL_META[page["name"]].get("I")
+def zl_meta(page):
+    if not ZL_META:
+        for raw in raw_lines("ZL3b"):
+            m = re.match(r"<(f\w+)>\s+<!(.*)>", raw)
+            if m:
+                ZL_META[m[1]] = dict(re.findall(r"\$(\w)=([^\s>]+)", m[2]))
+    return ZL_META[page]
+
+
+def meta(reading, page):
+    return headers(reading).get(page, {})
 
 
 # ---------------------------------------------------------------- nulls and plants
@@ -112,16 +165,14 @@ class Exchange:
         groups = defaultdict(list)
         for stratum, up, low in pairs:
             groups[stratum].append((up, low))
-        self.strata = [([u * K for u, _ in g], [l for _, l in g]) for g in groups.values()]
+        self.strata = [([u * K for u, _ in g], [l for _, l in g]) for _, g in sorted(groups.items(), key=repr)]
         self.n = len(pairs)
         self.observed = sum(T[u * K + l] for _, u, l in pairs)
-        expected = 0.0
+        expected = [0.0] * len(SEVEN)
         for up, low in self.strata:
-            lows = [0] * K
-            for l in low:
-                lows[l] += 1
-            expected += sum(T[u + l] * lows[l] for u in up for l in range(K)) / len(low)
-        self.E = expected
+            for i, (a, b) in enumerate(SEVEN):
+                expected[i] += up.count(CODE[a] * K) * low.count(CODE[b]) / len(low)
+        self.E = sum(expected)
         self.fixed = 0
         self.live = []
         for up, low in self.strata:
@@ -248,6 +299,8 @@ class Shuffle:
 def plant(unit, goal, rng):
     """Return (completed, total) of one fresh copy pushed up to the goal."""
     state, total = unit.copy(rng)
+    if callable(goal):
+        goal = goal(total)
     if goal <= total:
         return True, total
     moves = [unit.moves(s) for s in state]
@@ -284,7 +337,7 @@ def binomial_cdf(n, p):
     return list(accumulate(pmf))
 
 
-def measure(name, unit, level, read):
+def measure(name, unit, level, read, extra=None):
     rng = random.Random(f"t1293 {name} null")
     null = sorted(unit.draw(rng) for _ in range(NULLS))
 
@@ -307,7 +360,9 @@ def measure(name, unit, level, read):
 
     rng = random.Random(f"t1293 {name} fixed")
     goal = round(1.3701 * unit.E)
-    results = [plant(unit, goal, rng) for _ in range(20)]
+    if extra:
+        goal = f"+{extra}"
+    results = [plant(unit, (lambda t: t + extra) if extra else goal, rng) for _ in range(20)]
     out["fixed_goal"] = goal
     out["fixed"] = sum(done and total >= cut for done, total in results)
 
@@ -329,143 +384,143 @@ def measure(name, unit, level, read):
 
 # ---------------------------------------------------------------- units
 
-def lines_pairs(pages):
-    """Consecutive lines of one paragraph on one page."""
-    for page in pages:
-        for para in page["paragraphs"]:
-            for above, below in zip(para, para[1:]):
-                yield page, above, below
+def neighbours(reading):
+    """Consecutive lines on one page, the upper not ending and the lower not starting a paragraph.
+
+    Only pages with a Currier language count.
+    """
+    seq = [line for line in lines(reading) if line["language"]]
+    for index in range(1, len(seq)):
+        a, b = seq[index - 1], seq[index]
+        if a["page"] == b["page"] and not b["start"] and not a["end"]:
+            yield index, a, b
 
 
-def poststem(pages, reading):
-    rows = []
-    for page, a, b in lines_pairs(pages):
-        if a["split"] and b["split"] and a["split"][1] and b["split"][1]:
-            rows.append((page, a, b))
-    return rows
+def split_at(line):
+    return next((k for k, gap in enumerate(line["gaps"]) if gap), None)
 
 
-def offsets(line_words):
-    return [0] + list(accumulate(len(w) for w in line_words))
+def poststem(reading):
+    for _, a, b in neighbours(reading):
+        ga, gb = split_at(a), split_at(b)
+        if ga is not None and gb is not None:
+            yield a, b, ga, gb
 
 
-def covering(above_words, start):
-    off = offsets(above_words)
-    for i, w in enumerate(above_words):
-        if off[i] <= start < off[i + 1]:
-            return w
-    return None
+def offsets(words_):
+    out, x = [], 0
+    for w in words_:
+        out.append(x)
+        x += len(glyphs(w)) + 1
+    return out, x - 1
 
 
-def t662_units(pages, reading):
-    kept = []
-    for index, page in enumerate(pages):
-        lines = [l for p in page["paragraphs"] for l in p]
-        name = page["name"]
-        match = re.match(r"f(\d+)([rv])$", name)
-        if lines and match:
-            kept.append((index, int(match.group(1)), match.group(2), lines))
+def cover(off, at):
+    k = 0
+    while k + 1 < len(off) and off[k + 1] <= at:
+        k += 1
+    return k
+
+
+def t662_units(reading):
+    pages = {name: [] for name in headers(reading)}
+    for line in lines(reading):
+        pages[line["page"]].append(line)
     pairs = {"facing": [], "turned": []}
-    for (i, leaf, side, lines), (j, leaf2, side2, lines2) in zip(kept, kept[1:]):
-        if j != i + 1:
+    names = list(pages)
+    for a, b in zip(names, names[1:]):
+        if re.search(r"\d$", a) or re.search(r"\d$", b) or not pages[a] or not pages[b]:
             continue
-        pair = (0, lines[-1]["cls"], lines2[0]["cls"])
-        if side == "v" and side2 == "r" and leaf2 > leaf:
+        leaf, leaf2 = int(re.match(r"f(\d+)", a)[1]), int(re.match(r"f(\d+)", b)[1])
+        pair = (0, pages[a][-1]["cls"], pages[b][0]["cls"])
+        if a[-1] == "v" and b[-1] == "r" and leaf2 > leaf:
             pairs["facing"].append(pair)
-        elif side == "r" and side2 == "v" and leaf2 == leaf:
+        elif a[-1] == "r" and b[-1] == "v" and leaf2 == leaf:
             pairs["turned"].append(pair)
     for key, rows in pairs.items():
         yield ("F743", reading, key), Exchange(rows), .01
 
 
-def shuffle_unit(pages, keep):
-    return Shuffle([[l["cls"] for l in p] for page in pages if keep(page) for p in page["paragraphs"]])
+def shuffle_unit(reading, keep):
+    return Shuffle([[l["cls"] for l in p["lines"]] for p in paragraphs(reading) if keep(p["page"])])
 
 
-def t668_units(pages, reading):
-    hand = lambda page: page["meta"].get("H")
+def t668_units(reading):
+    hand = lambda page: meta(reading, page).get("H")
     for h in ("1", "2", "3", "5"):
-        yield ("F760", reading, h), shuffle_unit(pages, lambda p: hand(p) == h), .01
+        yield ("F760", reading, h), shuffle_unit(reading, lambda p: hand(p) == h), .01
     yield ("F760", reading, "A-1"), shuffle_unit(
-        pages, lambda p: p["meta"].get("L") == "A" and hand(p) not in (None, "1")), .01
+        reading, lambda p: meta(reading, p).get("L") == "A" and hand(p) not in (None, "1")), .01
     if reading == "ZL3b":
-        yield ("F760", "ZL3b_davis", "2"), shuffle_unit(
-            pages, lambda p: hand(p) == "2" and p["name"] != "f85r2"), .01
+        yield ("F760", "ZL3b_davis", "2"), shuffle_unit(reading, lambda p: hand(p) == "2" and p != "f85r2"), .01
 
 
-def t701_units(pages, reading):
-    hand = lambda page: page["meta"].get("H")
+def t701_units(reading):
+    hand = lambda page: meta(reading, page).get("H")
+    section = lambda page: zl_meta(page).get("I")
     groups = {f"{h} / {s}": (lambda p, h=h, s=s: hand(p) == h and section(p) == s)
               for h, s in (("1", "H"), ("1", "P"), ("2", "B"), ("2", "H"), ("3", "S"))}
     for s in "HT":
         groups[f"* / {s}"] = lambda p, s=s: hand(p) is not None and section(p) == s
-    groups["2+3 / H-B"] = lambda p: section(p) == "H" and p["meta"].get("L") == "B" and hand(p) in ("2", "3")
+    groups["2+3 / H-B"] = lambda p: (section(p) == "H" and meta(reading, p).get("L") == "B"
+                                    and hand(p) in ("2", "3"))
     for key, keep in groups.items():
-        yield ("F780", reading, key), shuffle_unit(pages, keep), .01
+        yield ("F780", reading, key), shuffle_unit(reading, keep), .01
 
 
-def t705_units(pages, reading):
-    rows = []
-    for page in pages:
-        stratum = (page["meta"].get("L"), section(page))
-        for a, b in zip(page["paragraphs"], page["paragraphs"][1:]):
-            rows.append((stratum, a[-1]["cls"], b[0]["cls"]))
+def stratum(reading, paragraph):
+    return paragraph["language"], meta(reading, paragraph["page"]).get("I")
+
+
+def t705_units(reading):
+    paras = paragraphs(reading)
+    rows = [(stratum(reading, q), p["lines"][-1]["cls"], q["lines"][0]["cls"])
+            for p, q in zip(paras, paras[1:]) if p["page"] == q["page"] and p["language"] == q["language"]]
     yield ("F788", reading, "cross-break"), Exchange(rows), .05
 
 
-def t707_units(pages, reading):
+def t707_units(reading):
     rows = defaultdict(list)
-    for page in pages:
-        stratum = (page["meta"].get("L"), section(page))
-        for para in page["paragraphs"]:
-            for i, (a, b) in enumerate(zip(para, para[1:])):
-                if i == 0:
-                    position = "1→2"
-                elif i == 1:
-                    position = "2→3"
-                elif i == len(para) - 2:
-                    position = "Last"
-                else:
-                    position = "Middle"
-                rows[position].append((stratum, a["cls"], b["cls"]))
+    for para in paragraphs(reading):
+        seq = para["lines"]
+        for i in range(1, len(seq)):
+            position = ("1→2", "2→3")[i - 1] if i < 3 else "Last" if i == len(seq) - 1 else "Middle"
+            rows[position].append((stratum(reading, para), seq[i - 1]["cls"], seq[i]["cls"]))
     for position in ("1→2", "2→3", "Middle", "Last"):
         yield ("F795", reading, position), Exchange(rows[position]), .05
 
 
-def t708_units(pages, reading):
+def t708_units(reading):
     rows = []
-    for page, a, b in lines_pairs(pages):
-        if a["split"] or b["split"]:
+    for index, a, b in neighbours(reading):
+        if any(a["gaps"]) or any(b["gaps"]):
             continue
-        off = offsets(b["words"])
-        count = len(b["words"])
-        for i in range(1, count):
-            above = covering(a["words"], off[i])
-            if above:
-                stratum = (page["name"], 5 * i // count, i % 2)
-                rows.append((stratum, cls(above, reading), cls(b["words"][i], reading)))
+        over, _ = offsets(a["words"])
+        under, length = offsets(b["words"])
+        for k in range(1, len(b["words"])):
+            above = a["words"][cover(over, under[k])]
+            key = (b["page"], min(4, 5 * under[k] // max(length, 1)), index % 2)
+            rows.append((key, cls(above), cls(b["words"][k])))
     yield ("F796", reading, "mid-line words"), Exchange(rows), .05
 
 
-def t712_units(pages, reading):
+def t712_units(reading):
     for h, quires in (("1", "ABCDFG"), ("2", "MN"), ("3", "T")):
         for q in quires:
-            keep = lambda p, h=h, q=q: (p["meta"].get("H") == h and ZL_META[p["name"]].get("Q") == q
-                                        and (h != "1" or section(p) == "H"))
-            yield ("F800", reading, f"{h} / {q}"), shuffle_unit(pages, keep), .05
+            keep = lambda p, h=h, q=q: (meta(reading, p).get("H") == h and zl_meta(p).get("Q") == q
+                                        and (h != "1" or zl_meta(p).get("I") == "H"))
+            yield ("F800", reading, f"{h} / {q}"), shuffle_unit(reading, keep), .05
 
 
-def stem_units(pages, reading):
+def stem_units(reading):
     post, last, opener, own = [], [], [], []
-    for page, a, b in poststem(pages, reading):
-        name = page["name"]
-        low = cls(b["split"][1][0], reading)
-        up = cls(a["split"][1][0], reading)
-        post.append((name, up, low))
-        if b["split"][0]:
-            last.append((name, up, cls(b["split"][0][-1], reading)))
-        opener.append((name, a["cls"], low))
-        own.append((name, b["cls"], low))
+    for a, b, ga, gb in poststem(reading):
+        page = b["page"]
+        up, low = cls(a["words"][ga]), cls(b["words"][gb])
+        post.append((page, up, low))
+        last.append((page, up, cls(b["words"][gb - 1])))
+        opener.append((page, a["cls"], low))
+        own.append((page, b["cls"], low))
     yield ("F811", reading, "post-stem"), Exchange(post), .05
     yield ("F811", reading, "last word before stem"), Exchange(last), .05
     yield ("F814", reading, "(i) post-stem above"), Exchange(post), .05
@@ -473,98 +528,120 @@ def stem_units(pages, reading):
     yield ("F814", reading, "(iii) own line opener"), Exchange(own), .05
 
 
-def label_class(raw, reading):
-    text = clean(raw).replace("<->", "")
-    text = re.sub(r"<[^>]*>", "", text)
-    ws = [w for w in re.split(r"[.,\s]+", text) if w]
-    if not ws or not re.fullmatch(r"[a-z]+", ws[0]):
-        return None
-    return cls(ws[0], reading)
+def first_class(text):
+    tokens = [t for t in split_words(text) if t]
+    return cls(tokens[0]) if tokens and readable(tokens[0]) else None
 
 
-def t726_units(pages, reading):
+def t726_units(reading):
     chain, under = [], []
-    for page in pages:
-        previous = None
-        line = None
-        for locus in page["loci"]:
-            kind = locus["type"]
-            if kind.startswith("P"):
-                ws = words(clean(locus["raw"]))
-                if ws:
-                    line = cls(ws[0], reading)
-            got = label_class(locus["raw"], reading) if kind.startswith("L") else None
-            if got is None:
-                previous = None
-                continue
-            if previous and previous[0] == kind:
-                chain.append((page["name"], previous[1], got))
-            previous = (kind, got)
-            if line is not None:
-                under.append((page["name"], line, got))
+    previous = line = page_now = None
+    for page, _, _, kind, text in loci(reading):
+        if page != page_now:
+            previous = line = None
+            page_now = page
+        got = first_class(text)
+        if kind[0] == "P":
+            line = got
+        if kind[0] != "L" or got is None:
+            previous = None
+            continue
+        if previous and previous[0] == kind:
+            chain.append((page, previous[1], got))
+        previous = (kind, got)
+        if line is not None:
+            under.append((page, line, got))
     yield ("F821", reading, "label pairs"), Exchange(chain), .05
     yield ("F821", reading, "label under line"), Exchange(under), .05
 
 
-def t737_units(pages, reading):
+def t737_units(reading):
     rows = []
-    for page in pages:
-        previous = None
-        for locus in page["loci"]:
-            if locus["type"][0] not in "RC":
-                continue
-            got = label_class(locus["raw"].replace("<->", "."), reading)
-            if got is not None and previous is not None:
-                rows.append((page["name"], previous, got))
-            previous = got
+    previous = page_now = None
+    for page, _, _, kind, text in loci(reading):
+        if page != page_now:
+            previous = None
+            page_now = page
+        if kind[0] not in "RC":
+            continue
+        got = first_class(text)
+        if got is not None and previous is not None:
+            rows.append((page, previous, got))
+        previous = got
     yield ("F825", reading, "ring pairs"), Exchange(rows), .05
 
 
-def t730_units(pages, reading):
+def t730_units(reading):
     above, opener = [], []
-    for page, a, b in lines_pairs(pages):
-        if a["split"] or not b["split"] or not b["split"][1]:
+    for _, a, b in neighbours(reading):
+        gb = split_at(b)
+        if any(a["gaps"]) or gb is None:
             continue
-        word = b["split"][1][0]
-        over = covering(a["words"], sum(map(len, b["split"][0])))
-        if over is None:
-            continue
-        above.append((page["name"], cls(over, reading), cls(word, reading)))
-        opener.append((page["name"], a["cls"], cls(word, reading)))
+        over, _ = offsets(a["words"])
+        under, _ = offsets(b["words"])
+        word = a["words"][cover(over, under[gb])]
+        above.append((b["page"], cls(word), cls(b["words"][gb])))
+        opener.append((b["page"], a["cls"], cls(b["words"][gb])))
     yield ("F840", reading, "(i) word above"), Exchange(above), .05
     yield ("F840", reading, "(ii) line n opener"), Exchange(opener), .05
 
 
-def t732_units(books):
-    lookup = {}
-    for reading, pages in books.items():
-        for page in pages:
-            number = 0
-            for locus in page["loci"]:
-                number += 1
-                lookup[reading, page["name"], locus.get("number", number)] = locus
+@functools.lru_cache(None)
+def tokens(reading):
+    """Every token of each paragraph locus, readable or not."""
+    out = {}
+    with_table = reading == "GC2a"
+    for raw in raw_lines(reading):
+        m = re.match(rf"<({PAGE})\.(\d+),([@+*=~&/!]?)(P\w?)>\s*(.*)", raw)
+        if not m:
+            continue
+        t = re.sub(r"<!.*?>|<@[^>]*>", "", ALT.sub(r"\1", m[5]))
+        t = re.sub(r"\{([^}]*)\}", r"\1", t).replace("<%>", "").replace("<$>", "")
+        t = re.sub(r"<[^>]*>", "", t.replace("<->", ".").replace("<~>", "."))
+        found = [UNIT.findall("".join(x.split())) for x in re.split(r"[.,]", t)]
+        out[m[1], m[2]] = ["".join(gc_table().get(u, "?") for u in x) if with_table else "".join(x)
+                           for x in found if x]
+    return out
+
+
+def zl_positions():
+    """For each ZL3b line: token count and the token index of each readable word."""
+    out = {}
+    for raw in raw_lines("ZL3b"):
+        m = re.match(rf"<({PAGE})\.(\d+),([@+*=~&]?)P\w?>\s*(.*)", raw)
+        if not m:
+            continue
+        index, position = [], 0
+        for token in split_words(m[4], ".GAP."):
+            if token == "GAP":
+                continue
+            if readable(token):
+                index.append(position)
+                position += 1
+            elif token.strip():
+                position += 1
+        out[m[1], m[2]] = (position, index)
+    return out
+
+
+def t732_units():
+    positions = zl_positions()
     mapped = defaultdict(list)
-    for page, a, b in poststem(books["ZL3b"], "ZL3b"):
+    for a, b, ga, gb in poststem("ZL3b"):
+        ka, kb = (a["page"], a["number"]), (b["page"], b["number"])
         found = {}
-        for reading in books:
-            chosen = []
-            for line in (a, b):
-                if "<~>" in line["text"]:
-                    break
-                other = lookup.get((reading, page["name"], line["number"]))
-                if other is None:
-                    break
-                ws = words(clean(other["raw"]))
-                index = len(line["split"][0])
-                if len(ws) != len(line["words"]) or index >= len(ws):
-                    break
-                if reading != "GC2a" and not re.fullmatch(r"[a-z]+", ws[index]):
-                    break
-                if not re.fullmatch(r"[a-z]+", line["split"][1][0]):
-                    break
-                chosen.append(cls(ws[index], reading))
-            if len(chosen) == 2:
-                found[reading] = (page["name"], *chosen)
+        for reading in FILES:
+            other = tokens(reading)
+            if a["tilde"] or b["tilde"] or ka not in other or kb not in other:
+                continue
+            if len(other[ka]) != positions[ka][0] or len(other[kb]) != positions[kb][0]:
+                continue
+            ia, ib = positions[ka][1][ga], positions[kb][1][gb]
+            if ia >= len(other[ka]) or ib >= len(other[kb]):
+                continue
+            wa, wb = other[ka][ia], other[kb][ib]
+            if readable(wa) and readable(wb):
+                found[reading] = (b["page"], cls(wa), cls(wb))
         if "ZL3b" in found and "GC2a" in found:
             mapped["ZL3b"].append(found["ZL3b"])
             mapped["GC2a"].append(found["GC2a"])
@@ -575,12 +652,13 @@ def t732_units(books):
     yield ("F822", "IT2a", "on M3"), Exchange(mapped["IT2a"]), .05
 
 
-def t736_units(pages, reading):
+def t736_units(reading):
     groups = defaultdict(list)
-    for page, a, b in poststem(pages, reading):
-        row = (page["name"], cls(a["split"][1][0], reading), cls(b["split"][1][0], reading))
-        for family, value in (("hand", page["meta"].get("H")), ("section", section(page)),
-                              ("currier", page["meta"].get("L"))):
+    for a, b, ga, gb in poststem(reading):
+        page = b["page"]
+        row = (page, cls(a["words"][ga]), cls(b["words"][gb]))
+        for family, value in (("hand", meta(reading, page).get("H")), ("section", zl_meta(page).get("I")),
+                              ("currier", meta(reading, page).get("L"))):
             if value:
                 groups[f"{family} / {value}"].append(row)
     for key, rows in groups.items():
@@ -589,43 +667,26 @@ def t736_units(pages, reading):
 
 
 def units():
-    books = {r: build(r) for r in FILES}
-    ZL_META.update({p["name"]: p["meta"] for p in books["ZL3b"]})
-    number_lines(books)
     for reading in ("ZL3b", "IT2a", "GC2a"):
-        pages = books[reading]
-        yield from t662_units(pages, reading)
-        yield from t707_units(pages, reading)
+        yield from t662_units(reading)
+        yield from t707_units(reading)
         if reading == "GC2a":
             continue
         for maker in (t668_units, t701_units, t705_units, t712_units, stem_units, t726_units,
                       t737_units, t730_units, t736_units):
-            yield from maker(pages, reading)
-    yield from t708_units(books["ZL3b"], "ZL3b")
-    yield from t732_units(books)
+            yield from maker(reading)
+    yield from t708_units("ZL3b")
+    yield from t732_units()
 
 
-def number_lines(books):
-    """Tie each paragraph line to its locus number, for mapping lines across readings."""
-    for reading, pages in books.items():
-        raw = load_numbers(reading)
-        for page in pages:
-            for locus, number in zip(page["loci"], raw[page["name"]]):
-                locus["number"] = number
-            by_text = [l for l in page["loci"] if l["type"].startswith("P") and words(clean(l["raw"]))]
-            lines = [l for p in page["paragraphs"] for l in p]
-            for line, locus in zip(lines, by_text):
-                line["number"] = locus["number"]
-
-
-def load_numbers(reading):
-    numbers = defaultdict(list)
-    with open(DATA / FILES[reading], encoding="utf-8", errors="replace") as f:
-        for line in f:
-            match = re.match(r"<(f[^.,>]+)\.([^,>]+),", line)
-            if match:
-                numbers[match.group(1)].append(match.group(2))
-    return numbers
+def logged_extra():
+    """T662's fixed gate added its own number of hits to each copy."""
+    extra = {}
+    for line in (ROOT / "results/t743/units.md").read_text().splitlines():
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) == 13 and cells[7].startswith("+"):
+            extra[cells[0], cells[2], cells[3]] = int(cells[7])
+    return extra
 
 
 def logged_sides():
@@ -641,13 +702,14 @@ def main():
     out_name = sys.argv[1]
     only = sys.argv[2:]
     sides = logged_sides()
+    extra = logged_extra()
     records = []
     for key, unit, level in units():
         if key not in sides or (only and key[0] not in only):
             continue
         record = {"finding": key[0], "reading": key[1], "unit": key[2], "level": level,
                   "side": sides[key]}
-        record.update(measure(" ".join(key), unit, level, sides[key] != "not read"))
+        record.update(measure(" ".join(key), unit, level, sides[key] != "not read", extra.get(key)))
         records.append(record)
         print(*key, record["n"], round(record["E"], 2), record["detected"], flush=True)
     (OUT / out_name).write_text(json.dumps(records, indent=1, ensure_ascii=False) + "\n")
