@@ -24,7 +24,17 @@ OPT = {
     'draws': '10000',       # permutation draws per borderline call
     'sddraws': '100000',
     'seed': '1116',
+    'pages': 'all',         # or 'rv': only f<n>r/v headers (drops fRos)
+    'tags': 'space',        # or 'join': <...> deleted, its neighbors join
+    'braces': 'split',      # or 'keep': {x} becomes x
+    'emptyline': 'opens',   # or 'skip': a P line with no word opens nothing
+    'calkind': 'realized',  # or 'expected': rho of the expected planted y
+    'fixedc': '',           # skip calibration: ZL-short,ZL-long,IT-short,IT-long
+    'call': 'full',         # or 'rho': the rho bar alone, no permutation p
 }
+# T834's reading, taken from scripts/t834_menzerath.py after the blind pass
+T834 = {'pages': 'rv', 'tags': 'join', 'braces': 'keep', 'words': 'chunk', 'emptyline': 'skip',
+        'frac': 'n1', 'calkind': 'expected', 'cal': '10'}
 
 
 def below_normal():
@@ -38,10 +48,12 @@ def below_normal():
 
 def words_of(text, opt):
     text = re.sub(r'\[([^\]:]*):[^\]]*\]', r'\1', text)
-    text = re.sub(r'<[^>]*>', ' ', text)
+    text = re.sub(r'<[^>]*>', ' ' if opt['tags'] == 'space' else '', text)
+    if opt['braces'] == 'keep':
+        text = re.sub(r'\{([^}]*)\}', r'\1', text)
     if opt['words'] == 'findall':
         return re.findall(r'[a-z]+', text)
-    return [w for w in re.split(r'[\s.,]+', text) if re.fullmatch(r'[a-z]+', w)]
+    return [w for w in re.split(r'[.,]', text) if re.fullmatch(r'[a-z]+', w)]
 
 
 def glyphs(word):
@@ -59,12 +71,16 @@ def paragraphs(path, opt):
             head = re.match(r'<(f[0-9A-Za-z]+)>(.*)', line)
             if head:
                 page, cur = head.group(1), None
+                if opt['pages'] == 'rv' and not re.fullmatch(r'f\d+[rv]\d?', page):
+                    page = None
                 meta = dict(re.findall(r'\$([A-Z])=([^\s>]+)', head.group(2)))
                 continue
             loc = re.match(r'<(f[0-9A-Za-z]+)\.([^,>]+),(.)([A-Za-z])([0-9a-z]*)>\s*(.*)', line)
-            if not loc or loc.group(4) != 'P':
+            if page is None or not loc or loc.group(4) != 'P':
                 continue
             lengths = [glyphs(w) for w in words_of(loc.group(6), opt)]
+            if not lengths and opt['emptyline'] == 'skip':
+                continue
             if cur is None or loc.group(3) in opt['start']:
                 cur = [page, loc.group(2), meta.get('I', '?'), meta.get('L', '?'), []]
                 out.append(cur)
@@ -165,12 +181,16 @@ def p_ok(strata, cys, sxy, sign, rng, draws):
     return True
 
 
+def over_bar(sxy, sxx, syy, sign):
+    return sign * sxy > 0 and 400 * sxy * sxy >= 9 * sxx * syy
+
+
 def is_call(strata, cys, sxy, sxx, syy, sign, rng, opt):
     """sign -1: rho <= -.15 with p_neg <= .05; sign +1: the mirror."""
-    if sign * sxy <= 0 or 400 * sxy * sxy < 9 * sxx * syy:
+    if not over_bar(sxy, sxx, syy, sign):
         return False
-    # past |rho| .17 the one-sided p is near .03, far below .05 at any draw count used here
-    if sxy * sxy > 0.17 ** 2 * sxx * syy:
+    # past |rho| .16 the one-sided p is under .04, over 7 Monte Carlo sd below .05 at 10,000 draws
+    if opt['call'] == 'rho' or sxy * sxy > 0.16 ** 2 * sxx * syy:
         return True
     return p_ok(strata, cys, sxy, sign, rng, int(opt['draws']))
 
@@ -203,7 +223,12 @@ def calibrate(strata, sign, label, opt):
         for i in range(copies):
             rng = random.Random(f"{opt['seed']}:{label}:cal:{i}")
             perm = pairs(strata, rng)
-            sxy, sxx, syy, _ = sums(strata, perm, planted_y(strata, perm, c, sign, rng))
+            if opt['calkind'] == 'expected':
+                ys = [[(s.g[j] + sign * c * s.f[idx[j]] * (s.long[j] if sign < 0 else s.x[j])) / s.x[j]
+                       for j in range(s.n)] for s, idx in zip(strata, perm)]
+            else:
+                ys = planted_y(strata, perm, c, sign, rng)
+            sxy, sxx, syy, _ = sums(strata, perm, ys)
             total += sxy / math.sqrt(sxx * syy)
         return total / copies
 
@@ -262,39 +287,48 @@ def run(dl, out, opt):
 
         copies = int(opt['copies'])
         rng = random.Random(f"{opt['seed']}:{reading}:scramble")
+        prng = random.Random(f"{opt['seed']}:{reading}:scramble:p")
         calls = [0, 0]
+        bar_only = 0
         swaps = 0
         for _ in range(copies):
             perm = pairs(strata, rng)
             sxy, sxx, syy, cy = sums(strata, perm, ys)
             swaps += sum(sum(map(mul, [-s.cx[i] for i in idx], c))
                          for s, idx, c in zip(strata, perm, cy)) == -sxy
+            bar_only += over_bar(sxy, sxx, syy, -1) or over_bar(sxy, sxx, syy, 1)
             for k, sign in enumerate((-1, 1)):
-                calls[k] += is_call(strata, cy, sxy, sxx, syy, sign, rng, opt)
-        rows['gates'].append([reading, 'swap', swaps, copies, 'pass' if swaps == copies else 'FAIL', '', '', ''])
+                calls[k] += is_call(strata, cy, sxy, sxx, syy, sign, prng, opt)
+        rows['gates'].append([reading, 'swap', swaps, copies, 'pass' if swaps == copies else 'FAIL', '', '', '', ''])
         hits = sum(calls)
         rows['gates'].append([reading, 'scramble', hits, '<= 70', 'pass' if hits <= 70 else 'FAIL',
-                              '', f'{calls[0]}', f'{calls[1]}'])
+                              '', f'{calls[0]}', f'{calls[1]}', bar_only])
         for gate, sign in (('plant-short', -1), ('plant-long', 1)):
             label = f'{reading}:{gate}'
-            c, mean = calibrate(strata, sign, label, opt)
+            if opt['fixedc']:
+                c = float(opt['fixedc'].split(',')[2 * (reading == 'IT2a') + (sign > 0)])
+                mean = float('nan')
+            else:
+                c, mean = calibrate(strata, sign, label, opt)
             rng = random.Random(f"{opt['seed']}:{label}")
-            hits = 0
+            prng = random.Random(f"{opt['seed']}:{label}:p")
+            hits = bar_only = 0
             rhos = 0.0
             for _ in range(copies):
                 perm = pairs(strata, rng)
                 sxy, sxx, syy, cy = sums(strata, perm, planted_y(strata, perm, c, sign, rng))
                 rhos += sxy / math.sqrt(sxx * syy)
-                hits += is_call(strata, cy, sxy, sxx, syy, sign, rng, opt)
+                bar_only += over_bar(sxy, sxx, syy, sign)
+                hits += is_call(strata, cy, sxy, sxx, syy, sign, prng, opt)
             rows['gates'].append([reading, gate, hits, '>= 800', 'pass' if hits >= 800 else 'FAIL',
-                                  f'{c:.5f}', f'{mean:.5f}', f'{rhos / copies:.5f}'])
+                                  f'{c:.5f}', f'{mean:.5f}', f'{rhos / copies:.5f}', bar_only])
             print(reading, gate, hits, f'c={c:.4f}', flush=True)
         print(reading, 'scramble', sum(calls), 'sd', f'{exact:.5f}', flush=True)
 
     heads = {'counts': ['reading', 'stratum', 'paragraphs', 'status'],
              'paragraphs': ['reading', 'page', 'first_line', 'stratum', 'words', 'glyphs'],
              'gates': ['reading', 'gate', 'calls', 'bar', 'result', 'c',
-                       'cal_mean_rho_or_neg_calls', 'copy_mean_rho_or_pos_calls'],
+                       'cal_mean_rho_or_neg_calls', 'copy_mean_rho_or_pos_calls', 'rho_bar_only'],
              'nullsd': ['reading', 'exact_sd', 'drawn_sd', 'draws', 'p_le_-.15', 'p_ge_+.15']}
     for key, head in heads.items():
         with open(os.path.join(out, key + '.csv'), 'w', newline='', encoding='utf-8') as f:
@@ -313,6 +347,9 @@ def main(argv=None):
     opt = dict(OPT)
     for kv in a.set:
         k, v = kv.split('=', 1)
+        if k == 'preset' and v == 't834':
+            opt.update(T834)
+            continue
         if k not in opt:
             sys.exit(f'unknown option {k}')
         opt[k] = v

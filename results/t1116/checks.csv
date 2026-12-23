@@ -1,0 +1,43 @@
+check,reading,published,mine,tolerance,result,case
+count dropped,IT2a,26,26,0,pass,results/t834/logs/reader.log:4
+count held,IT2a,236,236,0,pass,results/t834/logs/reader.log:4
+count paragraphs,IT2a,280,280,0,pass,results/t834/logs/reader.log:4
+count strata,IT2a,6,6,0,pass,results/t834/logs/reader.log:4
+count stratum B|B,IT2a,34,34,0,pass,results/t834/logs/reader.log:5
+count stratum C|B,IT2a,10,10,0,pass,results/t834/logs/reader.log:5
+count stratum H|A,IT2a,99,99,0,pass,results/t834/logs/reader.log:5
+count stratum H|B,IT2a,32,32,0,pass,results/t834/logs/reader.log:5
+count stratum P|A,IT2a,36,36,0,pass,results/t834/logs/reader.log:5
+count stratum S|B,IT2a,25,25,0,pass,results/t834/logs/reader.log:5
+count ten_words,IT2a,262,262,0,pass,results/t834/logs/reader.log:4
+count dropped,ZL3b,25,25,0,pass,results/t834/logs/reader.log:2
+count held,ZL3b,236,236,0,pass,results/t834/logs/reader.log:2
+count paragraphs,ZL3b,280,280,0,pass,results/t834/logs/reader.log:2
+count strata,ZL3b,6,6,0,pass,results/t834/logs/reader.log:2
+count stratum B|B,ZL3b,34,34,0,pass,results/t834/logs/reader.log:3
+count stratum C|B,ZL3b,10,10,0,pass,results/t834/logs/reader.log:3
+count stratum H|A,ZL3b,99,99,0,pass,results/t834/logs/reader.log:3
+count stratum H|B,ZL3b,32,32,0,pass,results/t834/logs/reader.log:3
+count stratum P|A,ZL3b,36,36,0,pass,results/t834/logs/reader.log:3
+count stratum S|B,ZL3b,25,25,0,pass,results/t834/logs/reader.log:3
+count ten_words,ZL3b,261,261,0,pass,results/t834/logs/reader.log:2
+swap flips rho,ZL3b,pass,pass,0,pass,results/t834/gates.csv:2
+swap flips rho,IT2a,pass,pass,0,pass,results/t834/gates.csv:2
+plant-short calls,ZL3b,739,772,41.7,pass,results/t834/gates.csv:3
+plant-short bar,ZL3b,FAIL,FAIL,800,pass,results/t834/gates.csv:3
+plant-long calls,ZL3b,671,744,44.6,FAIL,results/t834/gates.csv:4
+plant-long bar,ZL3b,FAIL,FAIL,800,pass,results/t834/gates.csv:4
+scramble calls,ZL3b,92,91,27.4,pass,results/t834/gates.csv:5
+scramble bar,ZL3b,FAIL,FAIL,70,pass,results/t834/gates.csv:5
+plant-short calls,IT2a,683,562,44.1,FAIL,results/t834/gates.csv:6
+plant-short bar,IT2a,FAIL,FAIL,800,pass,results/t834/gates.csv:6
+plant-long calls,IT2a,815,675,36.8,FAIL,results/t834/gates.csv:7
+plant-long bar,IT2a,pass,FAIL,800,FAIL,results/t834/gates.csv:7
+scramble calls,IT2a,94,80,27.7,pass,results/t834/gates.csv:8
+scramble bar,IT2a,FAIL,FAIL,70,pass,results/t834/gates.csv:8
+null exact_sd,ZL3b,0.08951,0.08937,0.00139,pass,results/t834/logs/nullsd.log:1
+null drawn_sd,ZL3b,0.08951,0.08919,0.00139,pass,results/t834/logs/nullsd.log:1
+null exact_sd,IT2a,0.08897,0.08937,0.00138,pass,results/t834/logs/nullsd.log:2
+null drawn_sd,IT2a,0.08897,0.08911,0.00138,pass,results/t834/logs/nullsd.log:2
+control: shifted value is rejected,ZL3b,92,120,27.4,pass,
+control: 11-word floor is rejected,both,0,8,0,pass,
