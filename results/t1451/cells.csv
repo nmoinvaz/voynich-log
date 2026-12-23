@@ -1,0 +1,649 @@
+script,config,cell,tokens,tokens_split,net
+t1003_recount,default,ZL3b_A,11462,11462,0
+t1003_recount,default,ZL3b_B,23901,23901,0
+t1003_recount,default,IT2a_A,11348,11348,0
+t1003_recount,default,IT2a_B,23175,23175,0
+t1003_recount,option join,ZL3b_A,10937,11462,525
+t1003_recount,option join,ZL3b_B,23676,23901,225
+t1003_recount,option join,IT2a_A,10798,11348,550
+t1003_recount,option join,IT2a_B,22957,23175,218
+t800_padding,default,ZL3b_A,11337,11337,0
+t800_padding,default,ZL3b_B,23182,23188,6
+t800_padding,default,IT2a_A,11133,11133,0
+t800_padding,default,IT2a_B,22823,22823,0
+t801_audit,default,ZL3b_A,11194,11194,0
+t801_audit,default,ZL3b_B,23033,23039,6
+t801_audit,default,IT2a_A,11081,11081,0
+t801_audit,default,IT2a_B,22797,22797,0
+t806_tie,default,ZL3b_A,11337,11337,0
+t806_tie,default,ZL3b_B,23188,23188,0
+t806_tie,default,IT2a_A,11133,11133,0
+t806_tie,default,IT2a_B,22823,22823,0
+t807_branches,default,ZL3b_A,11194,11194,0
+t807_branches,default,ZL3b_B,23033,23039,6
+t807_branches,default,IT2a_A,11081,11081,0
+t807_branches,default,IT2a_B,22797,22797,0
+t807_findings,default,ZL3b_A,11194,11194,0
+t807_findings,default,ZL3b_B,23033,23039,6
+t807_findings,default,IT2a_A,11081,11081,0
+t807_findings,default,IT2a_B,22797,22797,0
+t807_units,default,ZL3b_A,10815,11337,522
+t807_units,default,ZL3b_B,22968,23188,220
+t807_units,default,IT2a_A,10577,11133,556
+t807_units,default,IT2a_B,22610,22823,213
+t808_order,default,ZL3b_A,11194,11194,0
+t808_order,default,ZL3b_B,23033,23039,6
+t808_order,default,IT2a_A,11081,11081,0
+t808_order,default,IT2a_B,22797,22797,0
+t809_independent,default,ZL3b_A,11337,11337,0
+t809_independent,default,ZL3b_B,23143,23149,6
+t809_independent,default,IT2a_A,11133,11133,0
+t809_independent,default,IT2a_B,22823,22823,0
+t809_slots,default,ZL3b_A,11337,11337,0
+t809_slots,default,ZL3b_B,23143,23149,6
+t809_slots,default,IT2a_A,11133,11133,0
+t809_slots,default,IT2a_B,22823,22823,0
+t809_slots,option fused-gap,ZL3b_A,10815,11337,522
+t809_slots,option fused-gap,ZL3b_B,22929,23149,220
+t809_slots,option fused-gap,IT2a_A,10577,11133,556
+t809_slots,option fused-gap,IT2a_B,22610,22823,213
+t809_slots,option join,ZL3b_A,10528,11337,809
+t809_slots,option join,ZL3b_B,21512,23149,1637
+t809_slots,option join,IT2a_A,11133,11133,0
+t809_slots,option join,IT2a_B,22823,22823,0
+t810_register,default,ZL3b_A,11194,11194,0
+t810_register,default,ZL3b_B,23033,23039,6
+t810_register,default,IT2a_A,11081,11081,0
+t810_register,default,IT2a_B,22797,22797,0
+t810_register,option merge,ZL3b_A,10387,11194,807
+t810_register,option merge,ZL3b_B,21400,23039,1639
+t810_register,option merge,IT2a_A,11081,11081,0
+t810_register,option merge,IT2a_B,22797,22797,0
+t813_variants,default,ZL3b_A,11194,11194,0
+t813_variants,default,ZL3b_B,23033,23039,6
+t813_variants,default,IT2a_A,11081,11081,0
+t813_variants,default,IT2a_B,22797,22797,0
+t815_gate,default,ZL3b_A,11194,11194,0
+t815_gate,default,ZL3b_B,22996,23002,6
+t815_gate,default,IT2a_A,11081,11081,0
+t815_gate,default,IT2a_B,22797,22797,0
+t817_spaces,default,ZL3b_A,11337,11337,0
+t817_spaces,default,ZL3b_B,23188,23188,0
+t817_spaces,default,IT2a_A,11133,11133,0
+t817_spaces,default,IT2a_B,22823,22823,0
+t824_gate,default,ZL3b_A,11194,11194,0
+t824_gate,default,ZL3b_B,23033,23039,6
+t824_gate,default,IT2a_A,11081,11081,0
+t824_gate,default,IT2a_B,22797,22797,0
+t827_direction,default,ZL3b_A,10937,11462,525
+t827_direction,default,ZL3b_B,23154,23375,221
+t827_direction,default,IT2a_A,10798,11348,550
+t827_direction,default,IT2a_B,22957,23175,218
+t828_direction,default,ZL3b_A,10937,11462,525
+t828_direction,default,ZL3b_B,23154,23375,221
+t828_direction,default,IT2a_A,10798,11348,550
+t828_direction,default,IT2a_B,22957,23175,218
+t830_turnkind,default,ZL3b_A,10937,11462,525
+t830_turnkind,default,ZL3b_B,23154,23375,221
+t830_turnkind,default,IT2a_A,10798,11348,550
+t830_turnkind,default,IT2a_B,22957,23175,218
+t831_squares,default,ZL3b_A,10937,11462,525
+t831_squares,default,ZL3b_B,23154,23375,221
+t831_squares,default,IT2a_A,10798,11348,550
+t831_squares,default,IT2a_B,22957,23175,218
+t834_menzerath,default,ZL3b_A,10672,11194,522
+t834_menzerath,default,ZL3b_B,22782,23002,220
+t834_menzerath,default,IT2a_A,10534,11081,547
+t834_menzerath,default,IT2a_B,22584,22797,213
+t840_gate,default,ZL3b_A,283,283,0
+t840_gate,default,ZL3b_B,348,348,0
+t840_gate,default,IT2a_A,282,282,0
+t840_gate,default,IT2a_B,191,191,0
+t843_menzerath,default,ZL3b_A,10672,11194,522
+t843_menzerath,default,ZL3b_B,22782,23002,220
+t843_menzerath,default,IT2a_A,10534,11081,547
+t843_menzerath,default,IT2a_B,22584,22797,213
+t848_brevity,default,ZL3b_A,10672,11194,522
+t848_brevity,default,ZL3b_B,22782,23002,220
+t848_brevity,default,IT2a_A,10534,11081,547
+t848_brevity,default,IT2a_B,22584,22797,213
+t855_recount,default,ZL3b_A,11194,11194,0
+t855_recount,default,ZL3b_B,23033,23039,6
+t855_recount,default,IT2a_A,11081,11081,0
+t855_recount,default,IT2a_B,22797,22797,0
+t855_recount,option join,ZL3b_A,10672,11194,522
+t855_recount,option join,ZL3b_B,22819,23039,220
+t855_recount,option join,IT2a_A,10534,11081,547
+t855_recount,option join,IT2a_B,22584,22797,213
+t855_recount,option comma_keep,ZL3b_A,9684,11194,1510
+t855_recount,option comma_keep,ZL3b_B,19959,23039,3080
+t855_recount,option comma_keep,IT2a_A,11081,11081,0
+t855_recount,option comma_keep,IT2a_B,22797,22797,0
+t857_recount,default,ZL3b_A,11194,11194,0
+t857_recount,default,ZL3b_B,23033,23039,6
+t857_recount,default,IT2a_A,11081,11081,0
+t857_recount,default,IT2a_B,22797,22797,0
+t857_recount,option V4,ZL3b_A,10672,11194,522
+t857_recount,option V4,ZL3b_B,22819,23039,220
+t857_recount,option V4,IT2a_A,10534,11081,547
+t857_recount,option V4,IT2a_B,22584,22797,213
+t857_recount,option V8,ZL3b_A,11194,11194,0
+t857_recount,option V8,ZL3b_B,23039,23039,0
+t857_recount,option V8,IT2a_A,11081,11081,0
+t857_recount,option V8,IT2a_B,22797,22797,0
+t858_recount,default,ZL3b_A,11337,11337,0
+t858_recount,default,ZL3b_B,23188,23188,0
+t858_recount,default,IT2a_A,11133,11133,0
+t858_recount,default,IT2a_B,22823,22823,0
+t858_recount,option gapjoin,ZL3b_A,11337,11337,0
+t858_recount,option gapjoin,ZL3b_B,23182,23188,6
+t858_recount,option gapjoin,IT2a_A,11133,11133,0
+t858_recount,option gapjoin,IT2a_B,22823,22823,0
+t859_surprisal,default,ZL3b_A,10672,11194,522
+t859_surprisal,default,ZL3b_B,22782,23002,220
+t859_surprisal,default,IT2a_A,10534,11081,547
+t859_surprisal,default,IT2a_B,22584,22797,213
+t865_alternation,default,ZL3b_A,11194,11194,0
+t865_alternation,default,ZL3b_B,23002,23002,0
+t865_alternation,default,IT2a_A,11081,11081,0
+t865_alternation,default,IT2a_B,22797,22797,0
+t868_recount,default,ZL3b_A,283,283,0
+t868_recount,default,ZL3b_B,348,348,0
+t868_recount,default,IT2a_A,282,282,0
+t868_recount,default,IT2a_B,191,191,0
+t869_recount,default,ZL3b_A,11194,11194,0
+t869_recount,default,ZL3b_B,23033,23039,6
+t869_recount,default,IT2a_A,11081,11081,0
+t869_recount,default,IT2a_B,22797,22797,0
+t869_recount,option tilde,ZL3b_A,11194,11194,0
+t869_recount,option tilde,ZL3b_B,23039,23039,0
+t869_recount,option tilde,IT2a_A,11081,11081,0
+t869_recount,option tilde,IT2a_B,22797,22797,0
+t870_recount,default,ZL3b_A,11337,11337,0
+t870_recount,default,ZL3b_B,23188,23188,0
+t870_recount,default,IT2a_A,11133,11133,0
+t870_recount,default,IT2a_B,22823,22823,0
+t870_recount,option naive,ZL3b_A,10815,11337,522
+t870_recount,option naive,ZL3b_B,22968,23188,220
+t870_recount,option naive,IT2a_A,10577,11133,556
+t870_recount,option naive,IT2a_B,22610,22823,213
+t871_recount,default,ZL3b_A,11337,11337,0
+t871_recount,default,ZL3b_B,23188,23188,0
+t871_recount,default,IT2a_A,11133,11133,0
+t871_recount,default,IT2a_B,22823,22823,0
+t872_gate,default,ZL3b_A,283,283,0
+t872_gate,default,ZL3b_B,348,348,0
+t872_gate,default,IT2a_A,282,282,0
+t872_gate,default,IT2a_B,191,191,0
+t877_recount,default,ZL3b_A,11194,11194,0
+t877_recount,default,ZL3b_B,23039,23039,0
+t877_recount,default,IT2a_A,11081,11081,0
+t877_recount,default,IT2a_B,22797,22797,0
+t878_recount,default,ZL3b_A,11337,11337,0
+t878_recount,default,ZL3b_B,23188,23188,0
+t878_recount,default,IT2a_A,11133,11133,0
+t878_recount,default,IT2a_B,22823,22823,0
+t889_order,default,ZL3b_A,11337,11337,0
+t889_order,default,ZL3b_B,23188,23188,0
+t889_order,default,IT2a_A,11133,11133,0
+t889_order,default,IT2a_B,22823,22823,0
+t890_pilot,default,ZL3b_A,11337,11337,0
+t890_pilot,default,ZL3b_B,23188,23188,0
+t890_pilot,default,IT2a_A,11133,11133,0
+t890_pilot,default,IT2a_B,22823,22823,0
+t890_run,default,ZL3b_A,11337,11337,0
+t890_run,default,ZL3b_B,23188,23188,0
+t890_run,default,IT2a_A,11133,11133,0
+t890_run,default,IT2a_B,22823,22823,0
+t890_run,option join_commas,ZL3b_A,10528,11337,809
+t890_run,option join_commas,ZL3b_B,21554,23188,1634
+t890_run,option join_commas,IT2a_A,11133,11133,0
+t890_run,option join_commas,IT2a_B,22823,22823,0
+t891_recount,default,ZL3b_A,11337,11337,0
+t891_recount,default,ZL3b_B,23188,23188,0
+t891_recount,default,IT2a_A,11133,11133,0
+t891_recount,default,IT2a_B,22823,22823,0
+t891_recount,option commajoin,ZL3b_A,10528,11337,809
+t891_recount,option commajoin,ZL3b_B,21554,23188,1634
+t891_recount,option commajoin,IT2a_A,11133,11133,0
+t891_recount,option commajoin,IT2a_B,22823,22823,0
+t892_recount,default,ZL3b_A,11337,11337,0
+t892_recount,default,ZL3b_B,23188,23188,0
+t892_recount,default,IT2a_A,11133,11133,0
+t892_recount,default,IT2a_B,22823,22823,0
+t892_recount,option comma,ZL3b_A,10528,11337,809
+t892_recount,option comma,ZL3b_B,21554,23188,1634
+t892_recount,option comma,IT2a_A,11133,11133,0
+t892_recount,option comma,IT2a_B,22823,22823,0
+t894_recount,default,ZL3b_A,11337,11337,0
+t894_recount,default,ZL3b_B,23188,23188,0
+t894_recount,default,IT2a_A,11133,11133,0
+t894_recount,default,IT2a_B,22823,22823,0
+t895_pilot,default,ZL3b_A,11194,11194,0
+t895_pilot,default,ZL3b_B,23039,23039,0
+t895_pilot,default,IT2a_A,11081,11081,0
+t895_pilot,default,IT2a_B,22797,22797,0
+t896_restart,default,ZL3b_A,11337,11337,0
+t896_restart,default,ZL3b_B,23188,23188,0
+t896_restart,default,IT2a_A,11133,11133,0
+t896_restart,default,IT2a_B,22823,22823,0
+t902_corebreak,default,ZL3b_A,11337,11337,0
+t902_corebreak,default,ZL3b_B,23188,23188,0
+t902_corebreak,default,IT2a_A,11133,11133,0
+t902_corebreak,default,IT2a_B,22823,22823,0
+t904_repaired,default,ZL3b_A,283,283,0
+t904_repaired,default,ZL3b_B,348,348,0
+t904_repaired,default,IT2a_A,282,282,0
+t904_repaired,default,IT2a_B,191,191,0
+t905_recount,default,ZL3b_A,11231,11231,0
+t905_recount,default,ZL3b_B,23099,23099,0
+t905_recount,default,IT2a_A,11133,11133,0
+t905_recount,default,IT2a_B,22823,22823,0
+t906_recount,default,ZL3b_A,11337,11337,0
+t906_recount,default,ZL3b_B,23188,23188,0
+t906_recount,default,IT2a_A,11133,11133,0
+t906_recount,default,IT2a_B,22823,22823,0
+t906_recount,option join_commas,ZL3b_A,10528,11337,809
+t906_recount,option join_commas,ZL3b_B,21554,23188,1634
+t906_recount,option join_commas,IT2a_A,11133,11133,0
+t906_recount,option join_commas,IT2a_B,22823,22823,0
+t907_recount,default,ZL3b_A,11337,11337,0
+t907_recount,default,ZL3b_B,23188,23188,0
+t907_recount,default,IT2a_A,11133,11133,0
+t907_recount,default,IT2a_B,22823,22823,0
+t907_recount,option comma_split,ZL3b_A,10528,11337,809
+t907_recount,option comma_split,ZL3b_B,21554,23188,1634
+t907_recount,option comma_split,IT2a_A,11133,11133,0
+t907_recount,option comma_split,IT2a_B,22823,22823,0
+t908_recount,default,ZL3b_A,11337,11337,0
+t908_recount,default,ZL3b_B,23188,23188,0
+t908_recount,default,IT2a_A,11133,11133,0
+t908_recount,default,IT2a_B,22823,22823,0
+t909_recount,default,ZL3b_A,11337,11337,0
+t909_recount,default,ZL3b_B,23188,23188,0
+t909_recount,default,IT2a_A,11133,11133,0
+t909_recount,default,IT2a_B,22823,22823,0
+t909_recount,option drawing join,ZL3b_A,10815,11337,522
+t909_recount,option drawing join,ZL3b_B,22968,23188,220
+t909_recount,option drawing join,IT2a_A,10577,11133,556
+t909_recount,option drawing join,IT2a_B,22610,22823,213
+t909_recount,option comma join,ZL3b_A,10528,11337,809
+t909_recount,option comma join,ZL3b_B,21554,23188,1634
+t909_recount,option comma join,IT2a_A,11133,11133,0
+t909_recount,option comma join,IT2a_B,22823,22823,0
+t911_recount,default,ZL3b_A,11337,11337,0
+t911_recount,default,ZL3b_B,23188,23188,0
+t911_recount,default,IT2a_A,11133,11133,0
+t911_recount,default,IT2a_B,22823,22823,0
+t911_recount,option drawing join,ZL3b_A,10815,11337,522
+t911_recount,option drawing join,ZL3b_B,22968,23188,220
+t911_recount,option drawing join,IT2a_A,10577,11133,556
+t911_recount,option drawing join,IT2a_B,22610,22823,213
+t911_recount,option comma join,ZL3b_A,10528,11337,809
+t911_recount,option comma join,ZL3b_B,21554,23188,1634
+t911_recount,option comma join,IT2a_A,11133,11133,0
+t911_recount,option comma join,IT2a_B,22823,22823,0
+t913_above,default,ZL3b_A,11300,11300,0
+t913_above,default,ZL3b_B,23128,23128,0
+t913_above,default,IT2a_A,11081,11081,0
+t913_above,default,IT2a_B,22797,22797,0
+t915_recount,default,ZL3b_A,11337,11337,0
+t915_recount,default,ZL3b_B,23188,23188,0
+t915_recount,default,IT2a_A,11133,11133,0
+t915_recount,default,IT2a_B,22823,22823,0
+t916_quota,default,ZL3b_A,11194,11194,0
+t916_quota,default,ZL3b_B,23002,23002,0
+t916_quota,default,IT2a_A,11081,11081,0
+t916_quota,default,IT2a_B,22797,22797,0
+t918_pilot,default,ZL3b_A,11194,11194,0
+t918_pilot,default,ZL3b_B,23039,23039,0
+t918_pilot,default,IT2a_A,11081,11081,0
+t918_pilot,default,IT2a_B,22797,22797,0
+t918_run,default,ZL3b_A,11194,11194,0
+t918_run,default,ZL3b_B,23039,23039,0
+t918_run,default,IT2a_A,11081,11081,0
+t918_run,default,IT2a_B,22797,22797,0
+t920_recount,default,ZL3b_A,11194,11194,0
+t920_recount,default,ZL3b_B,23039,23039,0
+t920_recount,default,IT2a_A,11081,11081,0
+t920_recount,default,IT2a_B,22797,22797,0
+t923_recount,default,ZL3b_A,11337,11337,0
+t923_recount,default,ZL3b_B,23188,23188,0
+t923_recount,default,IT2a_A,11133,11133,0
+t923_recount,default,IT2a_B,22823,22823,0
+t923_recount,option tilde join,ZL3b_A,11337,11337,0
+t923_recount,option tilde join,ZL3b_B,23182,23188,6
+t923_recount,option tilde join,IT2a_A,11133,11133,0
+t923_recount,option tilde join,IT2a_B,22823,22823,0
+t924_recount,default,ZL3b_A,11194,11194,0
+t924_recount,default,ZL3b_B,23039,23039,0
+t924_recount,default,IT2a_A,11081,11081,0
+t924_recount,default,IT2a_B,22797,22797,0
+t924_recount,option V3 comma,ZL3b_A,9355,10833,1478
+t924_recount,option V3 comma,ZL3b_B,19566,22585,3019
+t924_recount,option V3 comma,IT2a_A,11081,11081,0
+t924_recount,option V3 comma,IT2a_B,22797,22797,0
+t925_pass2,default,ZL3b_A,11337,11337,0
+t925_pass2,default,ZL3b_B,23188,23188,0
+t925_pass2,default,IT2a_A,11133,11133,0
+t925_pass2,default,IT2a_B,22823,22823,0
+t925_pass2,option gap_split,ZL3b_A,10815,11337,522
+t925_pass2,option gap_split,ZL3b_B,22968,23188,220
+t925_pass2,option gap_split,IT2a_A,10577,11133,556
+t925_pass2,option gap_split,IT2a_B,22610,22823,213
+t925_pass2,option comma_split,ZL3b_A,10528,11337,809
+t925_pass2,option comma_split,ZL3b_B,21554,23188,1634
+t925_pass2,option comma_split,IT2a_A,11133,11133,0
+t925_pass2,option comma_split,IT2a_B,22823,22823,0
+t925_recount,default,ZL3b_A,11337,11337,0
+t925_recount,default,ZL3b_B,23188,23188,0
+t925_recount,default,IT2a_A,11133,11133,0
+t925_recount,default,IT2a_B,22823,22823,0
+t925_recount,option gap,ZL3b_A,10815,11337,522
+t925_recount,option gap,ZL3b_B,22968,23188,220
+t925_recount,option gap,IT2a_A,10577,11133,556
+t925_recount,option gap,IT2a_B,22610,22823,213
+t925_recount,option comma,ZL3b_A,10528,11337,809
+t925_recount,option comma,ZL3b_B,21554,23188,1634
+t925_recount,option comma,IT2a_A,11133,11133,0
+t925_recount,option comma,IT2a_B,22823,22823,0
+t930_forms,default,ZL3b_A,11337,11337,0
+t930_forms,default,ZL3b_B,23182,23188,6
+t930_forms,default,IT2a_A,11133,11133,0
+t930_forms,default,IT2a_B,22823,22823,0
+t942_hapax,default,ZL3b_A,11194,11194,0
+t942_hapax,default,ZL3b_B,23002,23002,0
+t942_hapax,default,IT2a_A,11081,11081,0
+t942_hapax,default,IT2a_B,22797,22797,0
+t944_recount,default,ZL3b_A,11337,11337,0
+t944_recount,default,ZL3b_B,23188,23188,0
+t944_recount,default,IT2a_A,11133,11133,0
+t944_recount,default,IT2a_B,22823,22823,0
+t944_recount,option code,ZL3b_A,11194,11194,0
+t944_recount,option code,ZL3b_B,23039,23039,0
+t944_recount,option code,IT2a_A,11081,11081,0
+t944_recount,option code,IT2a_B,22797,22797,0
+t945_parse,default,ZL3b_A,11337,11337,0
+t945_parse,default,ZL3b_B,23188,23188,0
+t945_parse,default,IT2a_A,11133,11133,0
+t945_parse,default,IT2a_B,22823,22823,0
+t945_parse,option gaps,ZL3b_A,10815,11337,522
+t945_parse,option gaps,ZL3b_B,22968,23188,220
+t945_parse,option gaps,IT2a_A,10577,11133,556
+t945_parse,option gaps,IT2a_B,22610,22823,213
+t945_parse,option comma,ZL3b_A,10528,11337,809
+t945_parse,option comma,ZL3b_B,21554,23188,1634
+t945_parse,option comma,IT2a_A,11133,11133,0
+t945_parse,option comma,IT2a_B,22823,22823,0
+t946_recount,default,ZL3b_A,11194,11194,0
+t946_recount,default,ZL3b_B,23039,23039,0
+t946_recount,default,IT2a_A,11081,11081,0
+t946_recount,default,IT2a_B,22797,22797,0
+t946_recount,path plan only,ZL3b_A,11300,11300,0
+t946_recount,path plan only,ZL3b_B,23128,23128,0
+t946_recount,path plan only,IT2a_A,11081,11081,0
+t946_recount,path plan only,IT2a_B,22797,22797,0
+t946_sensitivity,default,ZL3b_A,11194,11194,0
+t946_sensitivity,default,ZL3b_B,23039,23039,0
+t946_sensitivity,default,IT2a_A,11081,11081,0
+t946_sensitivity,default,IT2a_B,22797,22797,0
+t946_sensitivity,option gap,ZL3b_A,10672,11194,522
+t946_sensitivity,option gap,ZL3b_B,22819,23039,220
+t946_sensitivity,option gap,IT2a_A,10534,11081,547
+t946_sensitivity,option gap,IT2a_B,22584,22797,213
+t946_sensitivity,option comma,ZL3b_A,10387,11194,807
+t946_sensitivity,option comma,ZL3b_B,21406,23039,1633
+t946_sensitivity,option comma,IT2a_A,11081,11081,0
+t946_sensitivity,option comma,IT2a_B,22797,22797,0
+t947_recount,default,ZL3b_A,11337,11337,0
+t947_recount,default,ZL3b_B,23188,23188,0
+t947_recount,default,IT2a_A,11133,11133,0
+t947_recount,default,IT2a_B,22823,22823,0
+t947_recount,option gap,ZL3b_A,10815,11337,522
+t947_recount,option gap,ZL3b_B,22968,23188,220
+t947_recount,option gap,IT2a_A,10577,11133,556
+t947_recount,option gap,IT2a_B,22610,22823,213
+t947_recount,option comma,ZL3b_A,10528,11337,809
+t947_recount,option comma,ZL3b_B,21554,23188,1634
+t947_recount,option comma,IT2a_A,11133,11133,0
+t947_recount,option comma,IT2a_B,22823,22823,0
+t949_run,default,ZL3b_A,11337,11337,0
+t949_run,default,ZL3b_B,23182,23188,6
+t949_run,default,IT2a_A,11133,11133,0
+t949_run,default,IT2a_B,22823,22823,0
+t953_fill,default,ZL3b_A,11194,11194,0
+t953_fill,default,ZL3b_B,23002,23002,0
+t953_fill,default,IT2a_A,11081,11081,0
+t953_fill,default,IT2a_B,22797,22797,0
+t955_recount,default,ZL3b_A,11337,11337,0
+t955_recount,default,ZL3b_B,23188,23188,0
+t955_recount,default,IT2a_A,11133,11133,0
+t955_recount,default,IT2a_B,22823,22823,0
+t955_recount,option tags keep,ZL3b_A,11337,11337,0
+t955_recount,option tags keep,ZL3b_B,23188,23188,0
+t955_recount,option tags keep,IT2a_A,11133,11133,0
+t955_recount,option tags keep,IT2a_B,22823,22823,0
+t961_recount,default,ZL3b_A,11337,11337,0
+t961_recount,default,ZL3b_B,23188,23188,0
+t961_recount,default,IT2a_A,11133,11133,0
+t961_recount,default,IT2a_B,22823,22823,0
+t964_recount,default,ZL3b_A,11300,11300,0
+t964_recount,default,ZL3b_B,23128,23128,0
+t964_recount,default,IT2a_A,11081,11081,0
+t964_recount,default,IT2a_B,22797,22797,0
+t964_recount,option comma join,ZL3b_A,10491,11300,809
+t964_recount,option comma join,ZL3b_B,21494,23128,1634
+t964_recount,option comma join,IT2a_A,11081,11081,0
+t964_recount,option comma join,IT2a_B,22797,22797,0
+t967_recount,default,ZL3b_A,11194,11194,0
+t967_recount,default,ZL3b_B,23039,23039,0
+t967_recount,default,IT2a_A,11081,11081,0
+t967_recount,default,IT2a_B,22797,22797,0
+t967_recount,option gaps,ZL3b_A,10672,11194,522
+t967_recount,option gaps,ZL3b_B,22819,23039,220
+t967_recount,option gaps,IT2a_A,10534,11081,547
+t967_recount,option gaps,IT2a_B,22584,22797,213
+t967_recount,option comma,ZL3b_A,10387,11194,807
+t967_recount,option comma,ZL3b_B,21406,23039,1633
+t967_recount,option comma,IT2a_A,11081,11081,0
+t967_recount,option comma,IT2a_B,22797,22797,0
+t968_recount,default,ZL3b_A,11337,11337,0
+t968_recount,default,ZL3b_B,23188,23188,0
+t968_recount,default,IT2a_A,11133,11133,0
+t968_recount,default,IT2a_B,22823,22823,0
+t974_zipfshape,default,ZL3b_A,10672,11194,522
+t974_zipfshape,default,ZL3b_B,22782,23002,220
+t974_zipfshape,default,IT2a_A,10534,11081,547
+t974_zipfshape,default,IT2a_B,22584,22797,213
+t978_compare,default,ZL3b_A,11337,11337,0
+t978_compare,default,ZL3b_B,23182,23188,6
+t978_compare,default,IT2a_A,11133,11133,0
+t978_compare,default,IT2a_B,22823,22823,0
+t978_compare,option all_tags,ZL3b_A,11337,11337,0
+t978_compare,option all_tags,ZL3b_B,23182,23188,6
+t978_compare,option all_tags,IT2a_A,11133,11133,0
+t978_compare,option all_tags,IT2a_B,22823,22823,0
+t978_recount,default,ZL3b_A,11337,11337,0
+t978_recount,default,ZL3b_B,23182,23188,6
+t978_recount,default,IT2a_A,11133,11133,0
+t978_recount,default,IT2a_B,22823,22823,0
+t979_run,default,ZL3b_A,11337,11337,0
+t979_run,default,ZL3b_B,23188,23188,0
+t979_run,default,IT2a_A,11133,11133,0
+t979_run,default,IT2a_B,22823,22823,0
+t991_recount,default,ZL3b_A,11337,11337,0
+t991_recount,default,ZL3b_B,23188,23188,0
+t991_recount,default,IT2a_A,11133,11133,0
+t991_recount,default,IT2a_B,22823,22823,0
+t957_examples,default,ZL3b_A,11337,11337,0
+t957_examples,default,ZL3b_B,23188,23188,0
+t957_examples,default,IT2a_A,11133,11133,0
+t957_examples,default,IT2a_B,22823,22823,0
+t957_examples,option comma,ZL3b_A,10528,11337,809
+t957_examples,option comma,ZL3b_B,21554,23188,1634
+t957_examples,option comma,IT2a_A,11133,11133,0
+t957_examples,option comma,IT2a_B,22823,22823,0
+t957_recount,default,ZL3b_A,11194,11194,0
+t957_recount,default,ZL3b_B,23039,23039,0
+t957_recount,default,IT2a_A,11081,11081,0
+t957_recount,default,IT2a_B,22797,22797,0
+t957_recount,option comma drop,ZL3b_A,10387,11194,807
+t957_recount,option comma drop,ZL3b_B,21406,23039,1633
+t957_recount,option comma drop,IT2a_A,11081,11081,0
+t957_recount,option comma drop,IT2a_B,22797,22797,0
+t958_recount,default,ZL3b_A,11337,11337,0
+t958_recount,default,ZL3b_B,23188,23188,0
+t958_recount,default,IT2a_A,11133,11133,0
+t958_recount,default,IT2a_B,22823,22823,0
+t960_recount,default,ZL3b_A,11337,11337,0
+t960_recount,default,ZL3b_B,23188,23188,0
+t960_recount,default,IT2a_A,11133,11133,0
+t960_recount,default,IT2a_B,22823,22823,0
+t960_recount,option gap join,ZL3b_A,10815,11337,522
+t960_recount,option gap join,ZL3b_B,22968,23188,220
+t960_recount,option gap join,IT2a_A,10577,11133,556
+t960_recount,option gap join,IT2a_B,22610,22823,213
+t960_recount,option no comma split,ZL3b_A,10528,11337,809
+t960_recount,option no comma split,ZL3b_B,21554,23188,1634
+t960_recount,option no comma split,IT2a_A,11133,11133,0
+t960_recount,option no comma split,IT2a_B,22823,22823,0
+chant_match,default,ZL3b_A,11232,11232,0
+chant_match,default,ZL3b_B,23039,23045,6
+chant_match,default,IT2a_A,11081,11081,0
+chant_match,default,IT2a_B,22797,22797,0
+fold,default,ZL3b_A,11322,11322,0
+fold,default,ZL3b_B,23140,23146,6
+fold,default,IT2a_A,11133,11133,0
+fold,default,IT2a_B,22823,22823,0
+nulls_hapax_confirm,default,ZL3b_A,11194,11194,0
+nulls_hapax_confirm,default,ZL3b_B,22996,23002,6
+nulls_hapax_confirm,default,IT2a_A,11081,11081,0
+nulls_hapax_confirm,default,IT2a_B,22797,22797,0
+repeat_screen,default,ZL3b_A,11232,11232,0
+repeat_screen,default,ZL3b_B,23039,23045,6
+repeat_screen,default,IT2a_A,11081,11081,0
+repeat_screen,default,IT2a_B,22797,22797,0
+t072_uncertain,default,ZL3b_A,11232,11232,0
+t072_uncertain,default,ZL3b_B,23076,23082,6
+t072_uncertain,default,IT2a_A,11081,11081,0
+t072_uncertain,default,IT2a_B,22797,22797,0
+t086_087_line_shape,default,ZL3b_A,11232,11232,0
+t086_087_line_shape,default,ZL3b_B,23039,23045,6
+t086_087_line_shape,default,IT2a_A,11081,11081,0
+t086_087_line_shape,default,IT2a_B,22797,22797,0
+t088_labels,default,ZL3b_A,268,268,0
+t088_labels,default,ZL3b_B,336,336,0
+t088_labels,default,IT2a_A,267,267,0
+t088_labels,default,IT2a_B,189,189,0
+t127_129_092,default,ZL3b_A,11232,11232,0
+t127_129_092,default,ZL3b_B,23039,23045,6
+t127_129_092,default,IT2a_A,11081,11081,0
+t127_129_092,default,IT2a_B,22797,22797,0
+t130_133,default,ZL3b_A,11194,11194,0
+t130_133,default,ZL3b_B,22996,23002,6
+t130_133,default,IT2a_A,11081,11081,0
+t130_133,default,IT2a_B,22797,22797,0
+t162_169,default,ZL3b_A,11337,11337,0
+t162_169,default,ZL3b_B,23143,23149,6
+t162_169,default,IT2a_A,11133,11133,0
+t162_169,default,IT2a_B,22823,22823,0
+t201_205,default,ZL3b_A,11194,11194,0
+t201_205,default,ZL3b_B,22996,23002,6
+t201_205,default,IT2a_A,11081,11081,0
+t201_205,default,IT2a_B,22797,22797,0
+t294_catchwords,default,ZL3b_A,10937,11462,525
+t294_catchwords,default,ZL3b_B,23154,23375,221
+t294_catchwords,default,IT2a_A,10798,11348,550
+t294_catchwords,default,IT2a_B,22957,23175,218
+t322_stacked_margin,default,ZL3b_A,10672,11194,522
+t322_stacked_margin,default,ZL3b_B,22782,23002,220
+t322_stacked_margin,default,IT2a_A,10534,11081,547
+t322_stacked_margin,default,IT2a_B,22584,22797,213
+t328_gap_junction,default,ZL3b_A,11194,11194,0
+t328_gap_junction,default,ZL3b_B,22996,23002,6
+t328_gap_junction,default,IT2a_A,11081,11081,0
+t328_gap_junction,default,IT2a_B,22797,22797,0
+t338_339,default,ZL3b_A,11194,11194,0
+t338_339,default,ZL3b_B,22996,23002,6
+t338_339,default,IT2a_A,11081,11081,0
+t338_339,default,IT2a_B,22797,22797,0
+t385_common,default,ZL3b_A,11194,11194,0
+t385_common,default,ZL3b_B,23033,23039,6
+t385_common,default,IT2a_A,11081,11081,0
+t385_common,default,IT2a_B,22797,22797,0
+t409_label_closers,default,ZL3b_A,10930,10930,0
+t409_label_closers,default,ZL3b_B,23216,23222,6
+t409_label_closers,default,IT2a_A,10976,10976,0
+t409_label_closers,default,IT2a_B,22912,22912,0
+t414_load,default,ZL3b_A,11194,11194,0
+t414_load,default,ZL3b_B,22996,23002,6
+t414_load,default,IT2a_A,11081,11081,0
+t414_load,default,IT2a_B,22797,22797,0
+t414_load,option ZL-join,ZL3b_A,10387,11194,807
+t414_load,option ZL-join,ZL3b_B,21366,23002,1636
+t414_load,option ZL-join,IT2a_A,11081,11081,0
+t414_load,option ZL-join,IT2a_B,22797,22797,0
+t418c_short_line_end,default,ZL3b_A,11337,11337,0
+t418c_short_line_end,default,ZL3b_B,23143,23149,6
+t418c_short_line_end,default,IT2a_A,11133,11133,0
+t418c_short_line_end,default,IT2a_B,22823,22823,0
+t434_load,default,ZL3b_A,11194,11194,0
+t434_load,default,ZL3b_B,22996,23002,6
+t434_load,default,IT2a_A,11081,11081,0
+t434_load,default,IT2a_B,22797,22797,0
+t435_zodiac_room,default,ZL3b_A,0,0,0
+t435_zodiac_room,default,ZL3b_B,0,0,0
+t435_zodiac_room,default,IT2a_A,0,0,0
+t435_zodiac_room,default,IT2a_B,0,0,0
+t442_ivtff,default,ZL3b_A,11620,11620,0
+t442_ivtff,default,ZL3b_B,24070,24070,0
+t442_ivtff,default,IT2a_A,11415,11415,0
+t442_ivtff,default,IT2a_B,23205,23205,0
+t451_label_names,default,ZL3b_A,258,268,10
+t451_label_names,default,ZL3b_B,179,185,6
+t451_label_names,default,IT2a_A,263,266,3
+t451_label_names,default,IT2a_B,188,189,1
+t451_label_names,option comma_splits,ZL3b_A,265,268,3
+t451_label_names,option comma_splits,ZL3b_B,185,185,0
+t451_label_names,option comma_splits,IT2a_A,263,266,3
+t451_label_names,option comma_splits,IT2a_B,188,189,1
+t527_ring_label_order,default,ZL3b_A,268,268,0
+t527_ring_label_order,default,ZL3b_B,335,335,0
+t527_ring_label_order,default,IT2a_A,267,267,0
+t527_ring_label_order,default,IT2a_B,189,189,0
+t621_forms,default,ZL3b_A,11261,11261,0
+t621_forms,default,ZL3b_B,23040,23046,6
+t621_forms,default,IT2a_A,11081,11081,0
+t621_forms,default,IT2a_B,22797,22797,0
+t729_marks,default,ZL3b_A,11337,11337,0
+t729_marks,default,ZL3b_B,23182,23188,6
+t729_marks,default,IT2a_A,11133,11133,0
+t729_marks,default,IT2a_B,22823,22823,0
+t732_transfer,default,ZL3b_A,11194,11194,0
+t732_transfer,default,ZL3b_B,22996,23002,6
+t732_transfer,default,IT2a_A,11081,11081,0
+t732_transfer,default,IT2a_B,22797,22797,0
+t742_pairs,default,ZL3b_A,11337,11337,0
+t742_pairs,default,ZL3b_B,23143,23149,6
+t742_pairs,default,IT2a_A,11133,11133,0
+t742_pairs,default,IT2a_B,22823,22823,0
+t762_rerun,default,ZL3b_A,11194,11194,0
+t762_rerun,default,ZL3b_B,22996,23002,6
+t762_rerun,default,IT2a_A,11081,11081,0
+t762_rerun,default,IT2a_B,22797,22797,0
+t763_units,default,ZL3b_A,11261,11261,0
+t763_units,default,ZL3b_B,23040,23046,6
+t763_units,default,IT2a_A,11081,11081,0
+t763_units,default,IT2a_B,22797,22797,0
+t790_phrase,default,ZL3b_A,11194,11194,0
+t790_phrase,default,ZL3b_B,12176,12182,6
+t790_phrase,default,IT2a_A,11081,11081,0
+t790_phrase,default,IT2a_B,12124,12124,0
+t793_gaps,default,ZL3b_A,11337,11337,0
+t793_gaps,default,ZL3b_B,23188,23188,0
+t793_gaps,default,IT2a_A,11133,11133,0
+t793_gaps,default,IT2a_B,22823,22823,0
+vx,default,ZL3b_A,11194,11194,0
+vx,default,ZL3b_B,22996,23002,6
+vx,default,IT2a_A,11081,11081,0
+vx,default,IT2a_B,22797,22797,0
