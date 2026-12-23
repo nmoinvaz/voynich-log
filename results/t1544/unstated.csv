@@ -1,0 +1,10 @@
+id,step,choice,same_as_reviewed,effect_of_other_choice
+U1,Which words of the previous page can be drawn,"uniform over every word written on it, repeats and split halves included",yes,"distinct words only: all 22 rows still match; 86 of 204 cells equal"
+U2,Is random() drawn at v = 0,yes,yes,"no draw: v = 0 is S79 word for word (T280's rows); v 0 means style 1.79, share 34%, rise .01, misses 1.0, all inside tolerance"
+U3,Is random() drawn on the first page,"no (there is no previous page)",yes,"draw: all 22 rows still match; 40 of 204 cells equal"
+U4,Which page is the previous one,"the previous page of S79's B layout (pages with at least two lines), even across skipped A pages",yes,not varied
+U5,Pages counted in style and share,"pages with at least 30 words (t280 row)",yes,not varied
+U6,Page order shuffle of the control,random.Random(3) (t280),yes,not varied
+U7,Shuffles and miss rule of the 13 measures,"batterie's 30 shuffles, seed 1; outside INTERVALLES2 B, ends included",yes,not varied
+U8,Hash seed,"0 judged, 0 to 4 reported",reviewed script sets none,"sens_ordre_des_mots_ecart moves by at most .0076; misses per seed unchanged"
+U9,Most often missed column,"compared on the top five, ties by first appearance",yes,"sens_ordre_des_mots_ecart (v 1, seed 13) is missed once and cut from the report's list"
