@@ -40,7 +40,7 @@ height.
 | ZL3b | 19 | 95 | 15 | 28.1 | 46 | `run1/draws_ZL3b.csv:2-201` |
 | IT2a | 19 | 95 | 13 | 24.6 | 43 | `run1/draws_IT2a.csv:2-201` |
 
-**These counts are not a template on non-herbal pages.** Each draw repeats 19 pages to make 95,
+**Do not read these counts as a template on non-herbal pages.** Each draw repeats 19 pages to make 95,
 and the copies share heights, which the exchange does not mimic. `plan.md` expected this. The
 exploratory check below finds no template type on the same 19 pages tested once.
 
