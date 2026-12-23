@@ -1,0 +1,30 @@
+## T454: common words as single signs
+
+Latin Bible 534,301 words, Pliny 406,352, Voynich A 11,194, B 22,996, Timm 10,832.
+
+### Control (a): relabeled Latin Bible
+
+| Size | Words | Recovered of 30 | In both top lists | S |
+|---|---:|---:|---:|---:|
+| A | 11,194 | 40% | 73% | 0.524 |
+| A lines, 200k words (descriptive) | 199,994 | 60% | 80% | 0.639 |
+| B | 22,996 | 50% | 77% | 0.555 |
+| B lines, 200k words (descriptive) | 199,995 | 67% | 80% | 0.702 |
+
+### Control (b): Italian Bible against Latin Bible
+
+| Source vs reference | S | Random matchings below | Shuffled S, mean | Shuffled S, q99 | Shuffled below | Beats |
+|---|---:|---:|---:|---:|---:|---|
+| Italian, A size | 0.458 | 100.0% | 0.320 | 0.367 | 100.0% | yes |
+| Italian, B size | 0.512 | 100.0% | 0.311 | 0.354 | 100.0% | yes |
+
+Controls pass: False
+
+### Timm's generator (descriptive, B line lengths)
+
+| Source vs reference | S | Random matchings below | Shuffled S, mean | Shuffled S, q99 | Shuffled below | Beats |
+|---|---:|---:|---:|---:|---:|---|
+| Timm vs Bible | 0.344 | 100.0% | 0.301 | 0.350 | 98.3% | no |
+| Timm vs Pliny | 0.365 | 100.0% | 0.311 | 0.352 | 100.0% | yes |
+
+Verdict: **control-failed** (Voynich not scored)
