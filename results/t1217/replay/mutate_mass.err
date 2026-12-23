@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_shared.py", line 301, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_shared.py", line 189, in fixture
+    check(isclose(p, exact[k]/100), "enumeration")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: enumeration

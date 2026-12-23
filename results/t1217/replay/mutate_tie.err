@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_shared.py", line 301, in <module>
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_shared.py", line 195, in fixture
+    check(call(True, ci) == "line only" and call(False, ci) == "untestable"
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          and call(True, (2, 1.1, 3)) == "same gap" and call(True, (.7, .5, .9)) == "mixed", "call boundary")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: call boundary

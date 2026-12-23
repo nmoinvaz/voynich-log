@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_source.py", line 100, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_source.py", line 46, in fixture
+    check(list(matches(source, unit)) == [("1r.5", 1, {2: ","})], "single-byte offset")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: single-byte offset

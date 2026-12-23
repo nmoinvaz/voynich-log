@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t744_shared.py", line 309, in <module>
+    check((OUT / "gate.md").read_text() == output.getvalue()+("!" if args.mutate == "gate" else ""),
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          "gate changed")
+          ^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1217/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: gate changed
