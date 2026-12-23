@@ -13,6 +13,7 @@ OPT = dict(
     page_filter="all", # all or rv (only f<n>r/v)
     skip_empty_last=1, # last paragraph line must hold a word
     min_len=4,
+    text_any=0,        # 1: a page has text when any locus type holds a word
 )
 
 def set_priority():
@@ -54,7 +55,7 @@ def parse(path, o):
                     cur = None
                     continue
                 cur = dict(name=m.group(1), line=ln, Q=attrs.get("Q"), H=attrs.get("H"),
-                           L=attrs.get("L"), I=attrs.get("I"), lines=[], labels=[])
+                           L=attrs.get("L"), I=attrs.get("I"), lines=[], labels=[], nany=0)
                 pages.append(cur)
                 continue
             m = LOC.match(line)
@@ -64,6 +65,7 @@ def parse(path, o):
             body = m.group(4)
             nc = re.sub(r"<![^>]*>", "", body)
             groups_all += len(GRP.findall(nc))
+            cur["nany"] += len(clean_words(body, o))
             if typ in o["para_types"]:
                 groups_pl += len(GRP.findall(nc))
                 ws = clean_words(body, o)
@@ -77,7 +79,10 @@ def finish(pages, o):
     out = []
     for p in pages:
         allw = [w for l in p["lines"] for w in l["words"]]
-        if not allw:
+        if o["text_any"]:
+            if not p["nany"]:
+                continue
+        elif not allw:
             continue
         p["first"] = allw[:3]
         ls = [l for l in p["lines"] if l["words"]] if o["skip_empty_last"] else p["lines"]
