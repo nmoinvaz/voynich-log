@@ -1,0 +1,8 @@
+step,reviewed_code,in_T742_plan,my_first_pass,reviewed_convention,effect_alone,changes_verdict
+paragraph start,scripts/t742_pairs.py:66; scripts/t328_gap_junction.py:21,"no (plan.md:21 names @ as an editor's paragraph mark, not as a parse rule)",<%> only,<%> or an @ locus,"rows ZL3b -2, IT2a -2, GC2a -2, FG2a -3, CD2a -7; CD2a total 428 to 427, expected 245.02 to 243.8; FG2a expected 367.93 to 367.43",no
+page fRos,scripts/t742_pairs.py:39-40; scripts/t328_gap_junction.py:18,no,kept ($L=B),dropped: page pattern needs digits,"ZL3b rows -7, total 648 to 647; GC2a rows -7, total 645 to 644; FG2a and CD2a unchanged",no
+<~>,scripts/t742_pairs.py:68,yes (plan.md:112 calls it a join); my misreading,token break,tokens joined,FG2a map 2342 of 2366 to 2338 of 2362,no
+<-> with no token on one side,"scripts/t742_pairs.py:86,206",no; plan.md:112 says between tokens,not counted,counted,"CD2a gaps 259 to 260 (f42v.16), share .996 to .992; on ZL gap lines stays 258",no
+post-gap word,scripts/t328_gap_junction.py:26; scripts/t343_stem_columns.py:21,"cites T343 and T328, rule not written out",word after the first <->,a usable word must also precede the gap,"ZL3b post pairs 453 to 452, expected 31.33 to 31.36; total stays 49",no
+plant swaps,scripts/t708_glance.py:193,names T708's plant only,random pairs that raise the total,uniform over all raising swaps (not adopted),none seen: detection rate 1.0 against 20 of 20,no
+bootstrap generator,scripts/t721_post.py:60,yes (numpy default_rng); plan.md here requires standard library,random.Random,numpy default_rng (not adopted),bounds within 3 standard errors; CD2a low is closest (1.635 against 1.644),no

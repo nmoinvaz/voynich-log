@@ -1,0 +1,214 @@
+name,T742,recount,tolerance,pass,deciding,source
+FG2a observed total,636,636,exact,yes,yes,findings.csv:838
+FG2a expected,367.4,367.4,exact,yes,yes,findings.csv:838
+FG2a O/E,1.73,1.73,exact,yes,yes,findings.csv:838
+FG2a interval low,1.64,1.64004,0.01418,yes,yes,findings.csv:838
+FG2a interval high,1.82,1.82159,0.01187,yes,yes,findings.csv:838
+FG2a p,.0001,0.00010,0.00035,yes,yes,findings.csv:838
+FG2a gate detections of 20,20,20.00,0.00,yes,yes,findings.csv:838
+CD2a observed total,427,427,exact,yes,yes,findings.csv:838
+CD2a expected,243.8,243.8,exact,yes,yes,findings.csv:838
+CD2a O/E,1.75,1.75,exact,yes,yes,findings.csv:838
+CD2a interval low,1.63,1.64423,0.01583,yes,yes,findings.csv:838
+CD2a interval high,1.86,1.86206,0.01407,yes,yes,findings.csv:838
+CD2a p,.0001,0.00010,0.00035,yes,yes,findings.csv:838
+CD2a gate detections of 20,20,20.00,0.00,yes,yes,findings.csv:838
+ZL3b O/E,1.70,1.70,exact,yes,yes,findings.csv:838
+ZL3b p,.0001,0.00010,0.00035,yes,yes,findings.csv:838
+IT2a O/E,1.73,1.73,exact,yes,yes,findings.csv:838
+IT2a p,.0001,0.00010,0.00035,yes,yes,findings.csv:838
+GC2a O/E,1.72,1.72,exact,yes,yes,findings.csv:838
+GC2a p,.0001,0.00010,0.00035,yes,yes,findings.csv:838
+FG2a map share,.990,.990,exact,yes,yes,findings.csv:838
+FG2a map agreeing lines,2338,2338,exact,yes,yes,findings.csv:838
+FG2a map aligned lines,2362,2362,exact,yes,yes,findings.csv:838
+CD2a map share,.973,.973,exact,yes,yes,findings.csv:838
+CD2a gaps on a ZL gap line,258,258,exact,yes,yes,findings.csv:838
+CD2a gaps,260,260,exact,yes,yes,findings.csv:838
+CD2a gap share,.992,.992,exact,yes,yes,findings.csv:838
+ZL3b total,647,647,exact,yes,yes,findings.csv:838
+IT2a total,648,648,exact,yes,yes,findings.csv:838
+ZL3b post-stem total,49,49,exact,yes,yes,findings.csv:838
+lowest per-pair O/E over five readings,>1.3,1.362 (IT2a y>o),above 1.3,yes,yes,findings.csv:838
+ZL3b rows equal to T343's,3311,3311,same list,yes,yes,findings.csv:838
+post-stem control row,"49, E 31.36 (452 pairs)","49, E 31.36 (452 pairs)",exact,yes,no,results/t742/t742.md:14
+FG2a map aligned,2362,2362,exact,yes,no,results/t742/t742.md:20
+FG2a map unmapped,5,5,exact,yes,no,results/t742/t742.md:20
+FG2a map agree8,2338,2338,exact,yes,no,results/t742/t742.md:20
+FG2a map share8,0.990,0.990,exact,yes,no,results/t742/t742.md:20
+FG2a map share_mapped,0.992,0.992,exact,yes,no,results/t742/t742.md:20
+FG2a map share12,0.987,0.987,exact,yes,no,results/t742/t742.md:20
+CD2a map aligned,1382,1382,exact,yes,no,results/t742/t742.md:21
+CD2a map unmapped,5,5,exact,yes,no,results/t742/t742.md:21
+CD2a map agree8,1344,1344,exact,yes,no,results/t742/t742.md:21
+CD2a map share8,0.973,0.973,exact,yes,no,results/t742/t742.md:21
+CD2a map share_mapped,0.976,0.976,exact,yes,no,results/t742/t742.md:21
+CD2a map share12,0.971,0.971,exact,yes,no,results/t742/t742.md:21
+GC2a map aligned,2428,2428,exact,yes,no,results/t742/t742.md:22
+GC2a map unmapped,11,11,exact,yes,no,results/t742/t742.md:22
+GC2a map agree8,2404,2404,exact,yes,no,results/t742/t742.md:22
+GC2a map share8,0.990,0.990,exact,yes,no,results/t742/t742.md:22
+GC2a map share_mapped,0.995,0.995,exact,yes,no,results/t742/t742.md:22
+GC2a map share12,0.985,0.985,exact,yes,no,results/t742/t742.md:22
+IT2a map aligned,2899,2899,exact,yes,no,results/t742/t742.md:23
+IT2a map unmapped,3,3,exact,yes,no,results/t742/t742.md:23
+IT2a map agree8,2879,2879,exact,yes,no,results/t742/t742.md:23
+IT2a map share8,0.993,0.993,exact,yes,no,results/t742/t742.md:23
+IT2a map share_mapped,0.994,0.994,exact,yes,no,results/t742/t742.md:23
+IT2a map share12,0.991,0.991,exact,yes,no,results/t742/t742.md:23
+FG2a confusion row y,323 0 0 0 0 1 0 1 3,323 0 0 0 0 1 0 1 3,exact,yes,no,results/t742/t742.md:30
+FG2a confusion row o,0 312 2 0 0 0 0 2 0,0 312 2 0 0 0 0 2 0,exact,yes,no,results/t742/t742.md:31
+FG2a confusion row d,1 0 375 0 0 0 0 1 0,1 0 375 0 0 0 0 1 0,exact,yes,no,results/t742/t742.md:32
+FG2a confusion row s,0 0 0 256 0 0 0 2 2,0 0 0 256 0 0 0 2 2,exact,yes,no,results/t742/t742.md:33
+FG2a confusion row q,0 0 0 0 304 0 0 1 0,0 0 0 0 304 0 0 1 0,exact,yes,no,results/t742/t742.md:34
+FG2a confusion row ch,0 0 0 0 0 78 0 0 0,0 0 0 0 0 78 0 0 0,exact,yes,no,results/t742/t742.md:35
+FG2a confusion row sh,0 0 0 0 1 1 126 0 0,0 0 0 0 1 1 126 0 0,exact,yes,no,results/t742/t742.md:36
+FG2a confusion row other,0 0 1 1 4 0 0 564 0,0 0 1 1 4 0 0 564 0,exact,yes,no,results/t742/t742.md:37
+CD2a confusion row y,149 4 0 0 1 0 0 2 2,149 4 0 0 1 0 0 2 2,exact,yes,no,results/t742/t742.md:43
+CD2a confusion row o,1 186 0 0 0 0 0 2 1,1 186 0 0 0 0 0 2 1,exact,yes,no,results/t742/t742.md:44
+CD2a confusion row d,0 1 191 0 0 1 0 1 1,0 1 191 0 0 1 0 1 1,exact,yes,no,results/t742/t742.md:45
+CD2a confusion row s,0 0 0 140 0 0 2 1 1,0 0 0 140 0 0 2 1 1,exact,yes,no,results/t742/t742.md:46
+CD2a confusion row q,0 4 0 0 257 0 0 0 0,0 4 0 0 257 0 0 0 0,exact,yes,no,results/t742/t742.md:47
+CD2a confusion row ch,0 2 0 0 0 57 0 1 0,0 2 0 0 0 57 0 1 0,exact,yes,no,results/t742/t742.md:48
+CD2a confusion row sh,0 1 0 0 0 3 68 0 0,0 1 0 0 0 3 68 0 0,exact,yes,no,results/t742/t742.md:49
+CD2a confusion row other,0 3 2 1 0 0 0 296 0,0 3 2 1 0 0 0 296 0,exact,yes,no,results/t742/t742.md:50
+FG2a paragraph lines,3919,3919,exact,yes,no,results/t742/t742.md:54
+FG2a lines starting past the first token,22,22,exact,yes,no,results/t742/t742.md:54
+FG2a opener unit 8,604,604,exact,yes,no,results/t742/t742.md:58
+FG2a opener unit G,557,557,exact,yes,no,results/t742/t742.md:59
+FG2a opener unit 4,522,522,exact,yes,no,results/t742/t742.md:60
+FG2a opener unit O,515,515,exact,yes,no,results/t742/t742.md:61
+FG2a opener unit 2,406,406,exact,yes,no,results/t742/t742.md:62
+FG2a opener unit P,370,370,exact,yes,no,results/t742/t742.md:63
+FG2a opener unit H,370,370,exact,yes,no,results/t742/t742.md:64
+FG2a opener unit S,190,190,exact,yes,no,results/t742/t742.md:65
+FG2a opener unit T,135,135,exact,yes,no,results/t742/t742.md:66
+FG2a opener unit D,99,99,exact,yes,no,results/t742/t742.md:67
+FG2a opener unit E,66,66,exact,yes,no,results/t742/t742.md:68
+FG2a opener unit F,31,31,exact,yes,no,results/t742/t742.md:69
+FG2a opener unit HZ,17,17,exact,yes,no,results/t742/t742.md:70
+FG2a opener unit R,13,13,exact,yes,no,results/t742/t742.md:71
+FG2a opener unit A,13,13,exact,yes,no,results/t742/t742.md:72
+FG2a opener unit C,6,6,exact,yes,no,results/t742/t742.md:73
+FG2a opener unit PZ,4,4,exact,yes,no,results/t742/t742.md:74
+FG2a opener unit DZ,1,1,exact,yes,no,results/t742/t742.md:75
+CD2a paragraph lines,2175,2175,exact,yes,no,results/t742/t742.md:77
+CD2a lines starting past the first token,14,14,exact,yes,no,results/t742/t742.md:77
+CD2a opener unit 4,397,397,exact,yes,no,results/t742/t742.md:81
+CD2a opener unit O,313,313,exact,yes,no,results/t742/t742.md:82
+CD2a opener unit 8,299,299,exact,yes,no,results/t742/t742.md:83
+CD2a opener unit 9,252,252,exact,yes,no,results/t742/t742.md:84
+CD2a opener unit 2,215,215,exact,yes,no,results/t742/t742.md:85
+CD2a opener unit P,181,181,exact,yes,no,results/t742/t742.md:86
+CD2a opener unit B,161,161,exact,yes,no,results/t742/t742.md:87
+CD2a opener unit Z,115,115,exact,yes,no,results/t742/t742.md:88
+CD2a opener unit S,95,95,exact,yes,no,results/t742/t742.md:89
+CD2a opener unit F,53,53,exact,yes,no,results/t742/t742.md:90
+CD2a opener unit E,45,45,exact,yes,no,results/t742/t742.md:91
+CD2a opener unit V,17,17,exact,yes,no,results/t742/t742.md:92
+CD2a opener unit R,10,10,exact,yes,no,results/t742/t742.md:93
+CD2a opener unit Q,7,7,exact,yes,no,results/t742/t742.md:94
+CD2a opener unit C,6,6,exact,yes,no,results/t742/t742.md:95
+CD2a opener unit A,4,4,exact,yes,no,results/t742/t742.md:96
+CD2a opener unit W,2,2,exact,yes,no,results/t742/t742.md:97
+CD2a opener unit 3,2,2,exact,yes,no,results/t742/t742.md:98
+CD2a opener unit X,1,1,exact,yes,no,results/t742/t742.md:99
+ZL3b gate expected,380.3,380.3,exact,yes,no,results/t742/t742.md:105
+ZL3b gate null sd,14.97,14.96425,0.32244,yes,no,results/t742/t742.md:105
+ZL3b gate cut,406,406,1.16,yes,no,results/t742/t742.md:105
+ZL3b gate detected of 20,20,20,exact,yes,no,results/t742/t742.md:105
+IT2a gate expected,375.6,375.6,exact,yes,no,results/t742/t742.md:106
+IT2a gate null sd,14.79,14.64476,0.31566,yes,no,results/t742/t742.md:106
+IT2a gate cut,401,401,1.17,yes,no,results/t742/t742.md:106
+IT2a gate detected of 20,20,20,exact,yes,no,results/t742/t742.md:106
+GC2a gate expected,374.1,374.1,exact,yes,no,results/t742/t742.md:107
+GC2a gate null sd,14.74,14.86464,0.32033,yes,no,results/t742/t742.md:107
+GC2a gate cut,400,399,1.31,yes,no,results/t742/t742.md:107
+GC2a gate detected of 20,20,20,exact,yes,no,results/t742/t742.md:107
+FG2a gate expected,367.4,367.4,exact,yes,no,results/t742/t742.md:108
+FG2a gate null sd,14.72,14.53421,0.31332,yes,no,results/t742/t742.md:108
+FG2a gate cut,393,393,1.56,yes,no,results/t742/t742.md:108
+FG2a gate detected of 20,20,20,exact,yes,no,results/t742/t742.md:108
+CD2a gate expected,243.8,243.8,exact,yes,no,results/t742/t742.md:109
+CD2a gate null sd,12.00,11.80734,0.25547,yes,no,results/t742/t742.md:109
+CD2a gate cut,264,265,1.50,yes,no,results/t742/t742.md:109
+CD2a gate detected of 20,20,20,exact,yes,no,results/t742/t742.md:109
+ZL3b rows,3311,3311,exact,yes,no,results/t742/t742.md:115
+ZL3b pages,196,196,exact,yes,no,results/t742/t742.md:115
+ZL3b table total,647,647,exact,yes,no,results/t742/t742.md:115
+ZL3b table expected,380.3,380.3,exact,yes,no,results/t742/t742.md:115
+ZL3b table O/E,1.701,1.701,exact,yes,no,results/t742/t742.md:115
+ZL3b table interval low,1.61,1.61034,0.01243,yes,no,results/t742/t742.md:115
+ZL3b table interval high,1.79,1.79390,0.01377,yes,no,results/t742/t742.md:115
+ZL3b table p,0.0001,0.00010,0.00035,yes,no,results/t742/t742.md:115
+IT2a rows,3277,3277,exact,yes,no,results/t742/t742.md:116
+IT2a pages,196,196,exact,yes,no,results/t742/t742.md:116
+IT2a table total,648,648,exact,yes,no,results/t742/t742.md:116
+IT2a table expected,375.6,375.6,exact,yes,no,results/t742/t742.md:116
+IT2a table O/E,1.725,1.725,exact,yes,no,results/t742/t742.md:116
+IT2a table interval low,1.63,1.63564,0.01338,yes,no,results/t742/t742.md:116
+IT2a table interval high,1.81,1.81584,0.01232,yes,no,results/t742/t742.md:116
+IT2a table p,0.0001,0.00010,0.00035,yes,no,results/t742/t742.md:116
+GC2a rows,3274,3274,exact,yes,no,results/t742/t742.md:117
+GC2a pages,196,196,exact,yes,no,results/t742/t742.md:117
+GC2a table total,644,644,exact,yes,no,results/t742/t742.md:117
+GC2a table expected,374.1,374.1,exact,yes,no,results/t742/t742.md:117
+GC2a table O/E,1.721,1.721,exact,yes,no,results/t742/t742.md:117
+GC2a table interval low,1.63,1.63237,0.01211,yes,no,results/t742/t742.md:117
+GC2a table interval high,1.81,1.81090,0.01195,yes,no,results/t742/t742.md:117
+GC2a table p,0.0001,0.00010,0.00035,yes,no,results/t742/t742.md:117
+FG2a rows,3190,3190,exact,yes,no,results/t742/t742.md:118
+FG2a pages,194,194,exact,yes,no,results/t742/t742.md:118
+FG2a table total,636,636,exact,yes,no,results/t742/t742.md:118
+FG2a table expected,367.4,367.4,exact,yes,no,results/t742/t742.md:118
+FG2a table O/E,1.731,1.731,exact,yes,no,results/t742/t742.md:118
+FG2a table interval low,1.64,1.64004,0.01418,yes,no,results/t742/t742.md:118
+FG2a table interval high,1.82,1.82159,0.01187,yes,no,results/t742/t742.md:118
+FG2a table p,0.0001,0.00010,0.00035,yes,no,results/t742/t742.md:118
+CD2a rows,1932,1932,exact,yes,no,results/t742/t742.md:119
+CD2a pages,131,131,exact,yes,no,results/t742/t742.md:119
+CD2a table total,427,427,exact,yes,no,results/t742/t742.md:119
+CD2a table expected,243.8,243.8,exact,yes,no,results/t742/t742.md:119
+CD2a table O/E,1.751,1.751,exact,yes,no,results/t742/t742.md:119
+CD2a table interval low,1.63,1.64423,0.01583,yes,no,results/t742/t742.md:119
+CD2a table interval high,1.86,1.86206,0.01407,yes,no,results/t742/t742.md:119
+CD2a table p,0.0001,0.00010,0.00035,yes,no,results/t742/t742.md:119
+ZL3b y>o,94/68.8 = 1.37,94/68.8 = 1.37,exact,yes,no,results/t742/t742.md:125
+ZL3b y>d,114/79.4 = 1.44,114/79.4 = 1.44,exact,yes,no,results/t742/t742.md:125
+ZL3b o>q,130/65.1 = 2.00,130/65.1 = 2.00,exact,yes,no,results/t742/t742.md:125
+ZL3b d>q,119/69.8 = 1.70,119/69.8 = 1.70,exact,yes,no,results/t742/t742.md:125
+ZL3b s>q,75/50.2 = 1.49,75/50.2 = 1.49,exact,yes,no,results/t742/t742.md:125
+ZL3b q>ch,63/22.4 = 2.81,63/22.4 = 2.81,exact,yes,no,results/t742/t742.md:125
+ZL3b q>sh,52/24.4 = 2.13,52/24.4 = 2.13,exact,yes,no,results/t742/t742.md:125
+IT2a y>o,90/66.1 = 1.36,90/66.1 = 1.36,exact,yes,no,results/t742/t742.md:126
+IT2a y>d,110/76.8 = 1.43,110/76.8 = 1.43,exact,yes,no,results/t742/t742.md:126
+IT2a o>q,134/66.1 = 2.03,134/66.1 = 2.03,exact,yes,no,results/t742/t742.md:126
+IT2a d>q,123/71.0 = 1.73,123/71.0 = 1.73,exact,yes,no,results/t742/t742.md:126
+IT2a s>q,76/49.6 = 1.53,76/49.6 = 1.53,exact,yes,no,results/t742/t742.md:126
+IT2a q>ch,62/21.4 = 2.90,62/21.4 = 2.90,exact,yes,no,results/t742/t742.md:126
+IT2a q>sh,53/24.6 = 2.16,53/24.6 = 2.16,exact,yes,no,results/t742/t742.md:126
+GC2a y>o,94/68.0 = 1.38,94/68.0 = 1.38,exact,yes,no,results/t742/t742.md:127
+GC2a y>d,110/78.5 = 1.40,110/78.5 = 1.40,exact,yes,no,results/t742/t742.md:127
+GC2a o>q,134/65.2 = 2.06,134/65.2 = 2.06,exact,yes,no,results/t742/t742.md:127
+GC2a d>q,118/68.8 = 1.71,118/68.8 = 1.71,exact,yes,no,results/t742/t742.md:127
+GC2a s>q,74/48.5 = 1.53,74/48.5 = 1.53,exact,yes,no,results/t742/t742.md:127
+GC2a q>ch,62/20.6 = 3.01,62/20.6 = 3.01,exact,yes,no,results/t742/t742.md:127
+GC2a q>sh,52/24.4 = 2.13,52/24.4 = 2.13,exact,yes,no,results/t742/t742.md:127
+FG2a y>o,87/63.6 = 1.37,87/63.6 = 1.37,exact,yes,no,results/t742/t742.md:128
+FG2a y>d,107/74.2 = 1.44,107/74.2 = 1.44,exact,yes,no,results/t742/t742.md:128
+FG2a o>q,130/63.4 = 2.05,130/63.4 = 2.05,exact,yes,no,results/t742/t742.md:128
+FG2a d>q,120/69.0 = 1.74,120/69.0 = 1.74,exact,yes,no,results/t742/t742.md:128
+FG2a s>q,74/49.7 = 1.49,74/49.7 = 1.49,exact,yes,no,results/t742/t742.md:128
+FG2a q>ch,64/21.7 = 2.95,64/21.7 = 2.95,exact,yes,no,results/t742/t742.md:128
+FG2a q>sh,54/25.9 = 2.08,54/25.9 = 2.08,exact,yes,no,results/t742/t742.md:128
+CD2a y>o,55/35.6 = 1.54,55/35.6 = 1.54,exact,yes,no,results/t742/t742.md:129
+CD2a y>d,45/31.9 = 1.41,45/31.9 = 1.41,exact,yes,no,results/t742/t742.md:129
+CD2a o>q,100/53.3 = 1.88,100/53.3 = 1.88,exact,yes,no,results/t742/t742.md:129
+CD2a d>q,85/49.7 = 1.71,85/49.7 = 1.71,exact,yes,no,results/t742/t742.md:129
+CD2a s>q,58/36.0 = 1.61,58/36.0 = 1.61,exact,yes,no,results/t742/t742.md:129
+CD2a q>ch,45/18.0 = 2.50,45/18.0 = 2.50,exact,yes,no,results/t742/t742.md:129
+CD2a q>sh,39/19.4 = 2.01,39/19.4 = 2.01,exact,yes,no,results/t742/t742.md:129
+CD2a <-> gaps in paragraph lines,260 on 237 lines,260 on 237 lines,exact,yes,no,results/t742/t742.md:137
+ZL3b <-> gaps,746 on 616 lines,746 on 616 lines,exact,yes,no,results/t742/t742.md:138
+CD2a gaps at a ZL gap's token index,192 (0.738),192 (0.738),exact,yes,no,results/t742/t742.md:140
+... on lines with equal token counts,135 of 140 (0.964),135 of 140 (0.964),exact,yes,no,results/t742/t742.md:141

@@ -1,6 +1,8 @@
 """Recount of T742 from results/t742/plan.md and results/t1272/plan.md.
 
-usage: python3.14 -I -B t1272_recount.py IVTFF_DIR TABLES_JSON OUT_JSON
+usage: python3.14 -I -B t1272_recount.py IVTFF_DIR TABLES_JSON OUT_JSON [plan]
+
+Parse steps follow T742's code (see unstated.csv); "plan" gives the first pass under plan.md.
 """
 import hashlib
 import json
@@ -21,12 +23,14 @@ BENCH = {"cth": "t", "ckh": "k", "cph": "p", "cfh": "f"}
 EIGHT = ["y", "o", "d", "s", "q", "ch", "sh", "other"]
 NATIVE = {"FG2a": "FG", "CD2a": "CD", "GC2a": "GC"}
 EVA = ("ZL3b", "IT2a")
+PLAN = dict.fromkeys(("at_starts", "no_fros", "tilde_joins", "edge_gaps", "word_before_gap"), False)
+REVIEWED = dict.fromkeys(PLAN, True)
 
 HEADER = re.compile(r"^<(f[^.>,]+)>\s*(?:<!(.*)>)?\s*$")
 LOCUS = re.compile(r"^<(f[^.>,]+)\.([^,>]+),([^>])(\w)([^>]*)>\s*(.*)$")
 
 
-def parse(path):
+def parse(path, conv):
     pages, lines = {}, []
     with open(path, encoding="utf-8") as handle:
         for raw in handle:
@@ -41,15 +45,15 @@ def parse(path):
             m = LOCUS.match(raw)
             if not m:
                 raise ValueError(f"{path}: cannot parse {raw[:60]!r}")
-            if m.group(4) != "P":
+            if m.group(4) != "P" or (conv["no_fros"] and not re.fullmatch(r"f\d+[rv]\d?", m.group(1))):
                 continue
-            lines.append(make_line(m.group(1), m.group(2), m.group(6)))
+            lines.append(make_line(m.group(1), m.group(2), m.group(3), m.group(6), conv))
     return pages, lines
 
 
-def make_line(page, num, text):
-    start, end = "<%>" in text, "<$>" in text
-    text = text.replace("<->", "\x00").replace("<~>", ".")
+def make_line(page, num, indicator, text, conv):
+    start, end = "<%>" in text or (conv["at_starts"] and indicator == "@"), "<$>" in text
+    text = text.replace("<->", "\x00").replace("<~>", "" if conv["tilde_joins"] else ".")
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^\]:]*):[^\]]*\]", r"\1", text)
     text = text.replace("{", "").replace("}", "")
@@ -127,13 +131,16 @@ def margin_rows(pages, lines, reading, tables):
     return continuing(pages, items), dict(stats), dict(units)
 
 
-def post_rows(pages, lines, tables):
+def post_rows(pages, lines, tables, conv):
     items = []
     for line in lines:
         value = None
-        if line["gaps"]:
-            found = opener(line["tokens"][line["gaps"][0]:], "ZL3b", tables)
+        for gap in line["gaps"]:
+            if conv["word_before_gap"] and opener(line["tokens"][:gap], "ZL3b", tables) is None:
+                continue
+            found = opener(line["tokens"][gap:], "ZL3b", tables)
             value = found[1] if found else None
+            break
         items.append((line, value))
     return [row for row in continuing(pages, items) if row[1] is not None and row[2] is not None]
 
@@ -236,6 +243,18 @@ def plant(groups, lows, total, target, rng):
     return total
 
 
+def null_cut(null):
+    """smallest total whose inclusive upper tail is under .05"""
+    histogram = Counter(null)
+    tail, cut = 0, max(null) + 1
+    for value in range(max(null), min(null) - 1, -1):
+        tail += histogram[value]
+        if (1 + tail) / (len(null) + 1) >= 0.05:
+            break
+        cut = value
+    return cut
+
+
 def score(rows):
     groups = by_page(rows)
     observed, expected = page_counts(groups)
@@ -246,13 +265,9 @@ def score(rows):
     null = [shuffled_total(groups, rng)[0] for _ in range(NULL_DRAWS)]
     null_mean, null_sd = mean_sd(null)
     p = (1 + sum(v >= total for v in null)) / (NULL_DRAWS + 1)
-    histogram = Counter(null)
-    tail, cut = 0, max(null) + 1
-    for value in range(max(null), min(null) - 1, -1):
-        tail += histogram[value]
-        if (1 + tail) / (NULL_DRAWS + 1) >= 0.05:
-            break
-        cut = value
+    cut = null_cut(null)
+    rng = random.Random(SEED + 1)
+    cut_se = mean_sd([null_cut(rng.choices(null, k=NULL_DRAWS)) for _ in range(500)])[1]
 
     (low, low_se), (high, high_se) = bootstrap(observed, expected)
 
@@ -270,7 +285,7 @@ def score(rows):
     return {
         "rows": n, "pages": len(groups), "observed": total, "expected": mean_expected,
         "oe": total / mean_expected, "p": p, "interval_low": low, "interval_low_se": low_se,
-        "interval_high": high, "interval_high_se": high_se, "cut": cut,
+        "interval_high": high, "interval_high_se": high_se, "cut": cut, "cut_se": cut_se,
         "null_mean": null_mean, "null_sd": null_sd,
         "null_mean_ok": abs(null_mean - mean_expected) <= 4 * null_sd / math.sqrt(NULL_DRAWS),
         "gate_rate": detected / GATE_TRIALS, "gate_completed_rate": completed / GATE_TRIALS,
@@ -313,35 +328,39 @@ def inner_gaps(line):
     return [g for g in line["gaps"] if 0 < g < len(line["tokens"])]
 
 
-def gap_check(cd_lines, zl_lines):
+def gap_check(cd_lines, zl_lines, conv):
+    def counted(line):
+        return line["gaps"] if conv["edge_gaps"] else inner_gaps(line)
+
     zl = {line["id"]: line for line in zl_lines}
     out = Counter()
     misses = []
     for line in cd_lines:
-        gaps = inner_gaps(line)
+        gaps = counted(line)
         out["gap_lines"] += bool(gaps)
         ref = zl.get(line["id"])
         for gap in gaps:
             out["gaps"] += 1
-            if ref is None or not inner_gaps(ref):
+            if ref is None or not counted(ref):
                 misses.append(line["id"])
                 continue
             out["on_zl_gap_line"] += 1
-            out["at_zl_index"] += gap in inner_gaps(ref)
+            out["at_zl_index"] += gap in counted(ref)
         if ref is not None and len(ref["tokens"]) == len(line["tokens"]):
             for gap in gaps:
                 out["equal_count_gaps"] += 1
-                out["equal_count_at_index"] += gap in inner_gaps(ref)
+                out["equal_count_at_index"] += gap in counted(ref)
     out = dict(out)
     out["share"] = out["on_zl_gap_line"] / out["gaps"]
     out["misses"] = misses
-    out["zl_gaps"] = sum(len(inner_gaps(line)) for line in zl_lines)
-    out["zl_gap_lines"] = sum(bool(inner_gaps(line)) for line in zl_lines)
+    out["zl_gaps"] = sum(len(counted(line)) for line in zl_lines)
+    out["zl_gap_lines"] = sum(bool(counted(line)) for line in zl_lines)
     return out
 
 
 def main():
     data_dir, table_path, out_path = sys.argv[1:4]
+    conv = PLAN if sys.argv[4:] == ["plan"] else REVIEWED
     with open(table_path, "rb") as handle:
         blob = handle.read()
     tables = json.loads(blob)
@@ -352,7 +371,7 @@ def main():
         path = f"{data_dir}/{reading}-n.txt"
         with open(path, "rb") as handle:
             result["data_sha256"][reading] = hashlib.sha256(handle.read()).hexdigest()
-        parsed[reading] = parse(path)
+        parsed[reading] = parse(path, conv)
     zl_pages, zl_lines = parsed["ZL3b"]
     for reading, (pages, lines) in parsed.items():
         rows, stats, units = margin_rows(pages, lines, reading, tables)
@@ -363,14 +382,14 @@ def main():
         print(reading, entry["observed"], round(entry["expected"], 1), round(entry["oe"], 3),
               entry["p"], round(entry["interval_low"], 3), round(entry["interval_high"], 3),
               entry["gate_rate"], flush=True)
-    result["post"] = score(post_rows(zl_pages, zl_lines, tables))
+    result["post"] = score(post_rows(zl_pages, zl_lines, tables, conv))
     print("post", result["post"]["rows"], result["post"]["observed"],
           result["post"]["expected"], flush=True)
     for reading in ("FG2a", "CD2a", "GC2a", "IT2a"):
         result["maps"][reading] = map_check(reading, parsed[reading][1], zl_lines, tables)
         print("map", reading, {k: v for k, v in result["maps"][reading].items()
                                if k != "confusion"}, flush=True)
-    result["gaps"] = gap_check(parsed["CD2a"][1], zl_lines)
+    result["gaps"] = gap_check(parsed["CD2a"][1], zl_lines, conv)
     print("gaps", {k: v for k, v in result["gaps"].items() if k != "misses"}, flush=True)
     with open(out_path, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(result, handle, indent=1, sort_keys=True)
