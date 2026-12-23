@@ -69,8 +69,8 @@ name; native P line is any locus type starting with P; `<!...>` comments, `<%>` 
   `<@H=n>` tag. Treat it as a convention confirmed by the counts, not as a blind confirmation.
 - fRos: the blind pass kept ZL3b's fRos (`$L=B`) and added 7 offsets (`ZL3b-n.txt:5307-5308`,
   `:5423-5424`, `:5424-5425`). The reviewed reader `scripts/t442_ivtff.py:17` only accepts
-  `f<n>[rv]` pages. Taken from the reviewed code. Neither hits nor which expectation digit moves much
-  (557.54 either way), but the offset count does.
+  `f<n>[rv]` pages. Taken from the reviewed code. The extra offsets carry no paired gallows, so pairs and the
+  expectation (557.54) do not move; only the offset count does.
 - The reviewed code's parity (`layout.loc[b]%2`) agrees with my ordinal parity (same slots).
 
 ## Failing cases under the blind reading
