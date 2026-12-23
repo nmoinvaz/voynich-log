@@ -76,6 +76,17 @@ def main():
         rows.append((f'{name} share follows, 1e-12', f'{T171}:24', f'{share:.6f}', f'{got:.6f}',
                      '1e-12', abs(got - share) <= 1e-12, 'no'))
 
+    if len(sys.argv) > 3:
+        replay = json.loads(Path(sys.argv[3]).read_text())
+        pairs = [(f'replay curve r at {round(s * 100)}%', f'{T171}:24', a[1], b[1])
+                 for s, a, b in zip((c[0] for c in curve), curve, replay['curve'])]
+        pairs += [(f'replay {key}', f'{T171}:24', printed[i], replay[key])
+                  for i, key in ((0, 'comma_share'), (1, 'boot_lo'), (2, 'boot_hi'), (3, 'one_share'))]
+        pairs += [('replay comma r', f'{T165}:30', reviewed['T164'], replay['comma']['r']),
+                  ('replay one-only r', f'{T165}:30', reviewed['T165'], replay['one']['r'])]
+        rows += [(name, where, f'{a:.12f}', f'{b:.12f}', '1e-12', abs(a - b) <= 1e-12, 'no')
+                 for name, where, a, b in pairs]
+
     with open(sys.argv[2], 'w', newline='') as out:
         writer = csv.writer(out, lineterminator='\n')
         writer.writerow(('name', 'file_line', 'T171', 'recount', 'tolerance', 'pass', 'deciding'))
