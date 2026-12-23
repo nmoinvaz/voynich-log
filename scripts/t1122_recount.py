@@ -4,9 +4,10 @@ from collections import Counter
 from fractions import Fraction
 
 FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt"}
-DEFAULTS = dict(pages="rv", para="mark+first", comma="split", gap="split", apos="keep",
-                braces="keep", code="glyph", alt="first", unreadable="drop", short="remove",
-                draws="1000", seed="t1122")
+DEFAULTS = dict(pages="all", para="mark+first", comma="split", gap="split", apos="drop",
+                braces="keep", code="glyph", alt="first", unreadable="q", short="remove",
+                null="perm", draws="1000", seed="t1122")
+BLIND = dict(pages="rv", apos="keep", unreadable="drop")
 
 PAGE = re.compile(r"^<(f[^.>]+)>\s*(<!.*>)?")
 LOCUS = re.compile(r"^<(f[^.>]+)\.(\w+),(.)(\w)\w*(;\w)?>\s*(.*)$")
@@ -28,8 +29,8 @@ def words_of(text, o):
     if o["comma"] == "join":
         text = text.replace(",", "")
     words = [w for w in re.split(r"[.,\s]+", text) if w]
-    if o["unreadable"] == "drop":
-        words = [w for w in words if "?" not in w and "*" not in w]
+    bad = {"drop": "?*", "q": "?", "keep": ""}[o["unreadable"]]
+    words = [w for w in words if not any(c in w for c in bad)]
     return words
 
 
@@ -101,18 +102,37 @@ def cut(w, sizes):
     return total
 
 
-def exact_mean(w, sizes):
-    """Mean same-type pairs over all orders of the sizes, by subsets of the paragraphs placed before each one."""
+def turn(stream, sizes, k):
+    """T910's null, used as a negative control: rotate the words and keep the sizes in order."""
+    return cut(weigher(stream[k:] + stream[:k]), sizes)
+
+
+def exact_moments(w, sizes):
+    """Mean and variance of the same-type pairs over all orders of the sizes, by the set of paragraphs placed."""
     k = len(sizes)
-    total = 0
-    for i, z in enumerate(sizes):
-        ways = Counter({(0, 0): 1})
-        for j, y in enumerate(sizes):
-            if j != i:
-                for (m, s), c in list(ways.items()):
-                    ways[(m + 1, s + y)] += c
-        total += sum(c * math.factorial(m) * math.factorial(k - 1 - m) * w(s, z) for (m, s), c in ways.items())
-    return Fraction(total, math.factorial(k))
+    start, first, second = [0] * (1 << k), [0] * (1 << k), [0] * (1 << k)
+    orders = [math.factorial(bin(m).count("1")) for m in range(1 << k)]
+    for mask in range(1 << k):
+        at, s1, s2, n = start[mask], first[mask], second[mask], orders[mask]
+        for i, z in enumerate(sizes):
+            if not mask >> i & 1:
+                to, v = mask | 1 << i, w(at, z)
+                start[to] = at + z
+                first[to] += s1 + n * v
+                second[to] += s2 + 2 * v * s1 + n * v * v
+    mean = Fraction(first[-1], orders[-1])
+    return mean, Fraction(second[-1], orders[-1]) - mean * mean
+
+
+def exact(pages):
+    num = mean = var = den = 0
+    for _, stream, sizes, _ in pages:
+        w = weigher(stream)
+        m, v = exact_moments(w, sizes)
+        num, mean, var = num + cut(w, sizes), mean + m, var + v
+        den += sum(z * (z - 1) // 2 for z in sizes)
+    c, m, sd = num / den, float(mean) / den, math.sqrt(var) / den
+    return dict(exact_mean=m, exact_sd=sd, exact_excess=(c - m) / m, exact_upper=(c + 1.645 * sd - m) / m)
 
 
 def score(pages, reading, o):
@@ -124,23 +144,24 @@ def score(pages, reading, o):
     draws = []
     for _ in range(int(o["draws"])):
         total = 0
-        for w, (_, _, sizes, _) in zip(weigh, pages):
-            z = sizes[:]
-            rng.shuffle(z)
-            total += cut(w, z)
+        for w, (_, stream, sizes, _) in zip(weigh, pages):
+            if o["null"] == "perm":
+                z = sizes[:]
+                rng.shuffle(z)
+                total += cut(w, z)
+            else:
+                total += turn(stream, sizes, rng.randrange(1, len(stream)))
         draws.append(total)
     n = len(draws)
     mean = sum(draws) / n / den
     sd = math.sqrt(sum((d / den - mean) ** 2 for d in draws) / (n - 1))
     c = num / den
     hits = sum(d >= num for d in draws)
-    emean = sum(exact_mean(w, p[2]) for w, p in zip(weigh, pages)) / den
     return dict(
         pages=len(pages), paragraphs=sum(len(p[2]) for p in pages), words=sum(len(p[1]) for p in pages),
         two_paragraph_pages=sum(len(p[2]) == 2 for p in pages),
         num=num, den=den, C=c, mean=mean, sd=sd, excess=(c - mean) / mean,
         upper=(c + 1.645 * sd - mean) / mean, hits=hits, p=(1 + hits) / (n + 1),
-        exact_mean=float(emean), exact_excess=c / float(emean) - 1,
     ), obs
 
 
@@ -168,6 +189,7 @@ def main():
         pages = layout(read(os.path.join(args.data, name), o), o)
         assert pages, "no pages read"
         result[reading], _ = score(pages, reading, o)
+        result[reading].update(exact(pages))
         for page, stream, sizes, lines in pages:
             start = 0
             for i, (z, line) in enumerate(zip(sizes, lines), 1):
