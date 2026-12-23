@@ -1,0 +1,43 @@
+ZL (0.2655680691993562, 0.1328751995544578, 0.16535694439719206) [0.0001999600079984003, 0.03079384123175365, 0.009198160367926415]
+IT2a (0.28014270750368986, 0.10756656138837534, 0.18334404990100187) [0.0001999600079984003, 0.0665866826634673, 0.004399120175964807]
+## T435 (exploratory): zodiac label length, room on the ring vs order
+
+| Lengths from | Rings | Labels | Length vs room | p | Length vs order, room fixed | p | Length vs room, order fixed | p |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ZL | 20 | 258 | +0.266 | 0.0002 | +0.133 | 0.0308 | +0.165 | 0.0092 |
+| IT2a | 20 | 258 | +0.280 | 0.0002 | +0.108 | 0.0666 | +0.183 | 0.0044 |
+
+### Hour profile (ZL)
+
+| Clock hour | 9 | 10 | 11 | 12 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Length z | +0.50 | +0.00 | -0.51 | -0.38 | -0.50 | +0.04 | +0.01 | +0.07 | +0.74 | +0.23 | +0.08 | -0.03 |
+| Room (min) | 52 | 59 | 52 | 49 | 79 | 51 | 60 | 59 | 67 | 60 | 60 | 57 |
+| Labels | 20 | 23 | 24 | 20 | 25 | 25 | 22 | 18 | 19 | 20 | 20 | 22 |
+
+### Check: room from the S71 readers' figure positions (images only)
+
+Rings: f70v2 exterieur (19), f70v2 interieur (10), f70v1 exterieur (10), f71r exterieur (10), f71v exterieur (10), f72r1 exterieur (10); 69 labels.
+
+| Measure | Mean within-ring rho |
+|---|---:|
+| Length vs readers' room | +0.584 (p 0.0001) |
+| Length vs ZL room, same rings (cyclic) | +0.527 |
+| Readers' room vs ZL room | +0.629 |
+
+### Which part grows with room (ZL)
+
+| Measure vs room | Mean within-ring rho | p |
+|---|---:|---:|
+| words in the label | +0.134 | 0.0052 |
+| first word's glyphs | +0.101 | 0.0696 |
+| glyphs, one-word labels only (15 rings) | +0.006 | |
+
+Labels with 2+ words: 35 of 251; commonest added words: `ar` 4, `am` 3, `arar` 2, `al` 2, `dy` 2, `ary` 2, `ody` 1, `tar` 1
+
+| Label kind | Labels | First word glyphs | Second word glyphs | All glyphs |
+|---|---:|---:|---:|---:|
+| one word | 216 | 5.77 | | 5.77 |
+| two words | 29 | 4.69 | 3.97 | 8.66 |
+
+       20.63 real        20.60 user         0.02 sys
