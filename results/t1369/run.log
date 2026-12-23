@@ -1,0 +1,20 @@
+logged       A lines  units [687, 636] glyphs [20015, 17867] real 0.00047 mean 0.00068 ratio 0.69 share 0.105
+logged       B lines  units [1014, 975] glyphs [42134, 40314] real 0.00022 mean 0.00031 ratio 0.72 share 0.145
+logged       A words  units [4351, 3685] glyphs [17308, 14749] real 0.00125 mean 0.00069 ratio 1.81 share 1.000
+logged       B words  units [9615, 8471] glyphs [43718, 38909] real 0.00060 mean 0.00025 ratio 2.38 share 1.000
+logged failing: [] call: interleaving-like
+committed    A lines  units [687, 636] glyphs [20118, 17973] real 0.00045 mean 0.00069 ratio 0.64 share 0.085
+committed    B lines  units [1013, 975] glyphs [42194, 40378] real 0.00019 mean 0.00030 ratio 0.63 share 0.100
+committed    A words  units [4329, 3667] glyphs [17328, 14841] real 0.00119 mean 0.00067 ratio 1.79 share 1.000
+committed    B words  units [9599, 8445] glyphs [43764, 38923] real 0.00064 mean 0.00026 ratio 2.45 share 1.000
+committed failing: ['A lines real JS', 'A words real JS', 'B lines real JS', 'B lines ratio', 'B words real JS'] call: interleaving-like
+blind        A lines  units [633, 690] glyphs [20839, 23421] real 0.00043 mean 0.00042 ratio 1.01 share 0.615
+blind        B lines  units [988, 1011] glyphs [45013, 46475] real 0.00014 mean 0.00020 ratio 0.69 share 0.145
+blind        A words  units [4489, 3733] glyphs [21131, 17485] real 0.00075 mean 0.00044 ratio 1.71 share 0.965
+blind        B words  units [9715, 8520] glyphs [49223, 43278] real 0.00060 mean 0.00017 ratio 3.53 share 1.000
+blind failing: ['A lines real JS', 'A lines split mean', 'A lines ratio', 'A lines percentile', 'A words real JS', 'A words split mean', 'B lines real JS', 'B lines split mean', 'B words split mean', 'B words ratio', 'F131 B words ratio'] call: interleaving-like
+logged_seed3 A lines  units [687, 636] glyphs [20015, 17867] real 0.00047 mean 0.00066 ratio 0.71 share 0.175
+logged_seed3 B lines  units [1014, 975] glyphs [42134, 40314] real 0.00022 mean 0.00031 ratio 0.72 share 0.170
+logged_seed3 A words  units [4351, 3685] glyphs [17308, 14749] real 0.00125 mean 0.00066 ratio 1.89 share 0.995
+logged_seed3 B words  units [9615, 8471] glyphs [43718, 38909] real 0.00060 mean 0.00025 ratio 2.38 share 1.000
+logged_seed3 failing: [] call: interleaving-like

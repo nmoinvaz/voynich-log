@@ -1,0 +1,22 @@
+name,source,T133,recount,tolerance,pass,recount_braces_deleted,pass_braces_deleted
+A lines real JS,results/t130_133.md:19,0.00047,0.000427441,5e-06,False,0.000453758,False
+A lines split mean,results/t130_133.md:19,0.00066,0.000421435,6.1e-05,False,0.000425658,False
+A lines ratio,results/t130_133.md:19,0.71,1.01425,0.14,False,1.06602,False
+A lines percentile,results/t130_133.md:19,0.18,0.615,0.18,False,0.635,False
+A words real JS,results/t130_133.md:20,0.00125,0.000751071,5e-06,False,0.000787746,False
+A words split mean,results/t130_133.md:20,0.00066,0.000439199,6.04e-05,False,0.000441067,False
+A words ratio,results/t130_133.md:20,1.89,1.71009,0.221,True,1.786,True
+A words percentile,results/t130_133.md:20,1.0,0.965,0.0609,True,0.98,True
+B lines real JS,results/t130_133.md:21,0.00022,0.000138325,5e-06,False,0.000135443,False
+B lines split mean,results/t130_133.md:21,0.00031,0.000199798,3e-05,False,0.000194181,False
+B lines ratio,results/t130_133.md:21,0.72,0.692324,0.0916,True,0.697512,True
+B lines percentile,results/t130_133.md:21,0.17,0.145,0.151,True,0.165,True
+B words real JS,results/t130_133.md:22,0.0006,0.000600271,5e-06,True,0.000600113,True
+B words split mean,results/t130_133.md:22,0.00025,0.000169965,2.86e-05,False,0.000176667,False
+B words ratio,results/t130_133.md:22,2.38,3.53173,0.495,False,3.39686,False
+B words percentile,results/t130_133.md:22,1.0,1,0.0249,True,1,True
+F131 A words ratio,findings.csv:132,1.89,1.71009,0.221,True,1.786,True
+F131 A words share of splits below,findings.csv:132,1.0,0.965,0.0609,True,0.98,True
+F131 B words ratio,findings.csv:132,2.38,3.53173,0.495,False,3.39686,False
+F131 B words share of splits below,findings.csv:132,1.0,1,0.0249,True,1,True
+call,tasks.csv:134,interleaving-like,interleaving-like,exact,True,interleaving-like,True

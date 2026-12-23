@@ -1,0 +1,22 @@
+name,source,T133,recount,tolerance,pass,recount_committed,pass_committed,recount_blind,pass_blind,recount_seed3
+A lines real JS,results/t130_133.md:19,0.00047,0.000468741,5e-06,True,0.000445444,False,0.000427441,False,0.000468741
+A lines split mean,results/t130_133.md:19,0.00066,0.000680576,8.64e-05,True,0.000693923,True,0.000421435,False,0.000655986
+A lines ratio,results/t130_133.md:19,0.71,0.688742,0.0873,True,0.641922,True,1.01425,False,0.71456
+A lines percentile,results/t130_133.md:19,0.18,0.105,0.144,True,0.085,True,0.615,False,0.175
+A words real JS,results/t130_133.md:20,0.00125,0.00124573,5e-06,True,0.00119317,False,0.000751071,False,0.00124573
+A words split mean,results/t130_133.md:20,0.00066,0.000688809,7.86e-05,True,0.000668366,True,0.000439199,False,0.000660438
+A words ratio,results/t130_133.md:20,1.89,1.80853,0.198,True,1.78521,True,1.71009,True,1.88622
+A words percentile,results/t130_133.md:20,1.0,1,0.0249,True,1,True,0.965,True,0.995
+B lines real JS,results/t130_133.md:21,0.00022,0.000223347,5e-06,True,0.000187843,False,0.000138325,False,0.000223347
+B lines split mean,results/t130_133.md:21,0.00031,0.000309213,3.98e-05,True,0.000300373,True,0.000199798,False,0.00031135
+B lines ratio,results/t130_133.md:21,0.72,0.722307,0.0864,True,0.625364,False,0.692324,True,0.71735
+B lines percentile,results/t130_133.md:21,0.17,0.145,0.151,True,0.1,True,0.145,True,0.17
+B words real JS,results/t130_133.md:22,0.0006,0.000599371,5e-06,True,0.000635814,False,0.000600271,True,0.000599371
+B words split mean,results/t130_133.md:22,0.00025,0.000251493,3.08e-05,True,0.000259306,True,0.000169965,False,0.00025159
+B words ratio,results/t130_133.md:22,2.38,2.38325,0.25,True,2.45199,True,3.53173,False,2.38233
+B words percentile,results/t130_133.md:22,1.0,1,0.0249,True,1,True,1,True,1
+F131 A words ratio,findings.csv:132,1.89,1.80853,0.198,True,1.78521,True,1.71009,True,1.88622
+F131 A words share of splits below,findings.csv:132,1.0,1,0.0249,True,1,True,0.965,True,0.995
+F131 B words ratio,findings.csv:132,2.38,2.38325,0.25,True,2.45199,True,3.53173,False,2.38233
+F131 B words share of splits below,findings.csv:132,1.0,1,0.0249,True,1,True,1,True,1
+call,tasks.csv:134,interleaving-like,interleaving-like,exact,True,interleaving-like,True,interleaving-like,True,interleaving-like

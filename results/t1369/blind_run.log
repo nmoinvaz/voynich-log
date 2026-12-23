@@ -1,0 +1,10 @@
+kept    A lines  units [633, 690] glyphs [20839, 23421] real 0.00043 mean 0.00042 ratio 1.01 share 0.615
+kept    B lines  units [988, 1011] glyphs [45013, 46475] real 0.00014 mean 0.00020 ratio 0.69 share 0.145
+kept    A words  units [4489, 3733] glyphs [21131, 17485] real 0.00075 mean 0.00044 ratio 1.71 share 0.965
+kept    B words  units [9715, 8520] glyphs [49223, 43278] real 0.00060 mean 0.00017 ratio 3.53 share 1.000
+kept failing: ['A lines real JS', 'A lines split mean', 'A lines ratio', 'A lines percentile', 'A words real JS', 'A words split mean', 'B lines real JS', 'B lines split mean', 'B words split mean', 'B words ratio', 'F131 B words ratio'] call: interleaving-like
+deleted A lines  units [633, 690] glyphs [20663, 23242] real 0.00045 mean 0.00043 ratio 1.07 share 0.635
+deleted B lines  units [988, 1011] glyphs [44869, 46292] real 0.00014 mean 0.00019 ratio 0.70 share 0.165
+deleted A words  units [4482, 3725] glyphs [20939, 17290] real 0.00079 mean 0.00044 ratio 1.79 share 0.980
+deleted B words  units [9714, 8518] glyphs [49004, 43111] real 0.00060 mean 0.00018 ratio 3.40 share 1.000
+deleted failing: ['A lines real JS', 'A lines split mean', 'A lines ratio', 'A lines percentile', 'A words real JS', 'A words split mean', 'B lines real JS', 'B lines split mean', 'B words split mean', 'B words ratio', 'F131 B words ratio'] call: interleaving-like
