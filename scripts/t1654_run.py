@@ -237,8 +237,14 @@ def call_of(share):
     return "supported" if share > HI else "refuted" if share < LO else "mixed"
 
 
+def read_csv(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        rows = [l.rstrip("\r\n").split(",") for l in f]
+    return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+
 def targets(out):
-    return {r["pair"]: float(r["target"]) for r in T.read_csv(os.path.join(out, "zl3b_z.csv"))}
+    return {r["pair"]: float(r["target"]) for r in read_csv(os.path.join(out, "zl3b_z.csv"))}
 
 
 def calibrations(pop, tg):
@@ -264,7 +270,7 @@ CAL_HEAD = ("arm", "pair", "target_z", "slope", "intercept", "mean", "sd", "toke
 
 def read_cal(out):
     cal = {a: {} for a in ARMS}
-    for r in T.read_csv(os.path.join(out, "calib.csv")):
+    for r in read_csv(os.path.join(out, "calib.csv")):
         if r["reachable"] == "yes":
             cal[r["arm"]][r["pair"]] = (float(r["slope"]), float(r["intercept"]), float(r["mean"]), float(r["sd"]))
     return cal
@@ -439,7 +445,7 @@ def score_cmd(dl, out):
 
 def baseline_rows(out, ev):
     """Reported reading: the observed values against the mean of the 100 unplanted shuffled copies."""
-    rows = [r for r in T.read_csv(os.path.join(out, "forecast_copies.csv")) if r["arm"] == "none"]
+    rows = [r for r in read_csv(os.path.join(out, "forecast_copies.csv")) if r["arm"] == "none"]
     res = []
     for p in PAIRS:
         base = sum(float(r["z_room_" + p]) - float(r["z_ink_" + p]) for r in rows) / len(rows)
@@ -473,7 +479,7 @@ def check_cmd(dl):
     ev = observed(pop)
     sc = {}
     base = os.path.join(HERE, "..", "results", "t1610", "score.csv")
-    for r in T.read_csv(base):
+    for r in read_csv(base):
         if r["population"] == "IT2a":
             sc[(r["pair"], r["variable"])] = float(r["z"])
     for p in PAIRS:
