@@ -34,3 +34,10 @@ Five seeds plus the Voynich pass: about 7 minutes. Under 1 hour, so no subset. T
 
 As in the issue: supported if every decisive number reproduces exactly (or files are byte-identical),
 refuted if one differs, undecided if the script cannot run.
+
+## Amendment (before the second run)
+
+The first run hit the 1 hour cap (exit 124) with seeds 980-983 done and 984 not. The cause is machine
+load (load average 230-470), not the script: the worker got a few CPU minutes in the hour. Its partial
+log and `controls.md` are kept in `replay_capped/`. The second run is the same command with
+`timeout 14400`. Scope, seeds and rule are unchanged.
