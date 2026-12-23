@@ -1,0 +1,11 @@
+step,recount_blind,reviewed_code,effect
+EVA units,"cth ckh cph cfh ch sh and @nnn; one unit, else one character",same (scripts/t913_above.py:13),none
+Plant number,bisection to the mean A nearest .09 on 100 calibration copies,first guess from mean hits then two proportional updates (scripts/t913_above.py:206-208),applied in counts.csv (115 and 111 plants); bisection gave 116 and 112 in counts_blind.csv
+A planted spot replaced again,allowed,each spot replaced once (scripts/t913_above.py:178-183),applied in counts.csv; counts_blind.csv shows the run without it
+Plant draw,"uniform over rare tokens with a look-alike and counted offsets, by redraw","uniform over rare tokens and counted offsets, redrawn if no look-alike (scripts/t913_above.py:164-175)",same distribution
+Shuffles of unplanted and planted copies,independent,the same shuffles (scripts/t913_above.py:209-214),none on either row alone
+Bar on p ties,1e-12,1e-9 (scripts/t913_above.py:149-150),none expected
+Page bootstrap,"10,000 resamples of all pages with P lines, population sd","the same pages and number by multinomial weights, sample sd (scripts/t913_above.py:151)",factor 1.00005
+Printed se,mean of the copies' bootstrap se,same (scripts/t913_above.py:246),none; the sd of A across copies is .038 (ZL) and .040 (IT2a)
+Draws run,"p 100,000; se 10,000; 500 copies; 100 calibration copies",same (scripts/t913_above.py:11),none
+Timm tokens,every word left after the IVTFF parse,"words failing isalpha dropped, blank lines cut after paging (scripts/t913_above.py:44-46)",none: no such word or line in the file

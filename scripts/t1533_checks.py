@@ -69,7 +69,8 @@ def main(counts, out):
 
     for reading, printed, line in (("ZL3b", 116, 7), ("IT2a", 112, 9)):
         value = int(own[reading, "planted", "plants"])
-        put(f"{reading} plants", f"{GATE}:{line}", printed, value, "calibrated", value == printed, False)
+        put(f"{reading} plants", f"{GATE}:{line}", printed, value, "none set (calibrated by draw)", None, False)
+        rows[-1][6] = "same" if value == printed else "differs"
     for reading, printed, se, line in (("ZL3b", "-.0036", ".0411", 6), ("IT2a", "-.0023", ".0422", 8)):
         for name, target in (("A", printed), ("se", se)):
             tolerance = 4 * math.sqrt(2) * own[reading, "unplanted", "sd_" + name] / math.sqrt(N) + .00005

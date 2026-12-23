@@ -113,7 +113,7 @@ class Text:
 
     def plant(self, rng, order, number):
         """Returns changed partner matrices, keyed by page."""
-        matrices, lines, done, tries = {}, {}, 0, 0
+        matrices, lines, used, done, tries = {}, {}, set(), 0, 0
         while done < number:
             tries += 1
             assert tries < 1000 * number
@@ -126,7 +126,7 @@ class Text:
                 continue
             m = order[p][pos - k]
             line = lines.get((p, m), self.common[p][m])
-            open_ = [i for i, w in enumerate(line) if w not in self.near[r]]
+            open_ = [i for i, w in enumerate(line) if w not in self.near[r] and (p, m, i) not in used]
             if not open_:
                 continue
             i = rng.choice(open_)
@@ -135,6 +135,7 @@ class Text:
             if (p, m) not in lines:
                 line = lines[p, m] = line[:]
             line[i] = new
+            used.add((p, m, i))
             if p not in matrices:
                 matrices[p] = [row[:] for row in self.partners[p]]
             for jj, rs in enumerate(self.rare[p]):
@@ -224,16 +225,16 @@ def mean_a(text, name, number):
 
 
 def calibrate(text, name):
-    seen = {}
-    def f(n):
-        if n not in seen:
-            seen[n] = mean_a(text, name, n)
-        return seen[n]
-    lo, hi = 0, 400
-    while hi - lo > 1:
-        mid = (lo + hi) // 2
-        lo, hi = (mid, hi) if f(mid) < TARGET_A else (lo, mid)
-    return min((lo, hi), key=lambda n: abs(f(n) - TARGET_A))
+    """A first guess from the mean hits, then two proportional corrections."""
+    hits = []
+    for i in range(100):
+        order = text.shuffle(random.Random(f"t1533:{name}:calibration:{i}"))
+        rows = text.tally(order)
+        hits.append(sum(r[0] + r[2] for r in rows) / 2)
+    number = round(statistics.mean(hits) * 2 * (TARGET_A / 2) / (1 - TARGET_A / 2))
+    for _ in range(2):
+        number = round(number * TARGET_A / mean_a(text, name, number))
+    return number
 
 
 def main(data, out, copies=500):
