@@ -1,0 +1,20 @@
+check,deciding,target,own,status,file:line,note
+"A units, logged loader",yes,11232,11232,pass,,
+"B units, logged loader",yes,23039,23039,pass,,
+"A alpha, logged loader",yes,0.590,0.590,pass,,0.5900
+"B alpha, logged loader",yes,0.595,0.595,pass,,0.5949
+"shuffled A alpha vs own mean of 400, target draws=1",yes,0.525,0.5212,pass,,tol 0.0392; diff 0.0038
+"shuffled A alpha vs own mean of 400, target draws=400",sensitivity,0.525,0.5212,FAIL,,tol 0.0032; diff 0.0038
+"shuffled A alpha, own seed-1 single shuffle",no,0.525,0.525,pass,,same RNG call as reviewed code; not independent
+call: A nearer Vietnamese .570 than chant .694,yes,,0.020 vs 0.104,pass,,
+call: B nearer Vietnamese .570 than chant .694,yes,,0.025 vs 0.099,pass,,
+call: Vietnamese nearest language (printed .570 .529 .514 .493 .481),yes,,,pass,,
+call: both Voynich alphas above own shuffled mean,yes,,0.590 0.595 > 0.5212,pass,,
+"A units, committed loader (braces kept)",no,11232,11194,FAIL,scripts/vx.py:37,letters in {...} kept
+"B units, committed loader (braces kept)",no,23039,22996,FAIL,scripts/vx.py:37,
+"A alpha, committed loader",no,0.590,0.592,FAIL,scripts/vx.py:37,
+"B alpha, committed loader",no,0.595,0.593,FAIL,scripts/vx.py:37,
+call under committed loader: both nearer Vietnamese,no,,,pass,,
+"blind baseline (all loci, 7 scales) A units",no,11232,11605,FAIL,plan.md,"unstated steps: P loci only, [a-z]+ filter"
+blind baseline B units,no,23039,24067,FAIL,plan.md,
+"7-scale alpha, logged loader A / B",no,0.590 / 0.595,0.592 / 0.601,FAIL,scripts/t127_129_092.py:19,report says 4 to 256 only; code uses 13 scales
