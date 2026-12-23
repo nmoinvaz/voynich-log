@@ -183,6 +183,45 @@ def main(args):
     require(False,args.verify)
     table("checks",tests,args.verify or not args.gate)
     table("gate",report,args.verify or not args.gate)
+    if not args.gate:
+        results=[("reading","indices","S","null_mean","upper","p","call")]
+        nearby=[("reading","layout","pairs","same_slot_matches_per_pair","rotated_mean_per_pair")]
+        breakdown=[("reading","index","matches_weighted","known_labels","opening_counts")]
+        dist=[("reading","indices","S","phases")]
+        ps=[]
+        for r,pages in datasets.items():
+            data=cluster(pages)
+            for skip in (0,1):
+                values=list(pool(data,skip))
+                counts=Counter(values)
+                if not skip and counts!=Counter(pool(masked(data))):
+                    raise SystemExit("unmask changed null")
+                s=values[0]
+                tail=sum(v>=s for v in values)
+                if not skip:
+                    ps.append(tail/len(values))
+                dist.extend((r,10-skip,key,n) for key,n in sorted(counts.items()))
+                results.append([r,10-skip,float(s),float(sum(values)/len(values)),
+                                tail,tail/len(values),"beside" if skip else ""])
+            for k,rows in enumerate(data):
+                pairs=list(combinations(rows,2))
+                if not pairs:
+                    continue
+                stat=[sum(matches(a,shift(b,i)) for a,b in pairs)/len(pairs) for i in range(10)]
+                nearby.append((r,("10+5","19+10+1","20+10","4+16+10")[k],len(pairs),
+                               stat[0],sum(stat)/10))
+            for i in range(10):
+                subset=[[x[i:i+1] for x in rings] for rings in data]
+                breakdown.append((r,i+1,float(next(pool(subset))),sum(bool(x[0]) for a in subset for x in a),
+                                  " ".join(f"{g}={n}" for g,n in sorted(Counter(x[0] or "?" for a in subset for x in a).items()))))
+        verdict=("untestable" if min(powers)<Decimal(".8") else "supported" if max(ps)<=.05
+                 else "refuted at gated strength" if min(ps)>.05 else "undecided")
+        for row in results[1:]:
+            if not row[-1]:
+                row[-1]=verdict
+        for name,rows in [("scores",results),("within",nearby),("slots",breakdown),("phases",dist)]:
+            table(name,rows,args.verify)
+        print(verdict)
 
 
 if __name__=="__main__":
