@@ -74,3 +74,10 @@ t068_naibbe.py and t150_read.py are left out, as the issue says.
 
 Every rho and p named in the bar column above, for each finding in the table, under the logged
 reading. The committed reading is reported beside it and decides nothing.
+
+## Change after the first full run started
+
+Under average ranks T076's plain-Latin control has a vector tied throughout, so the producer's
+`spearman` divides by zero and the script stops. In the average arm only, the wrapper now returns
+nan for such a pair and lets the producer finish. Such a rho is reported as undefined, and no bar
+on it counts as reached. No other rule changes.
