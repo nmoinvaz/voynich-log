@@ -1,0 +1,7 @@
+id,step,blind_reading,reviewed_convention,effect,source
+1,pages with non-numeric ids,fRos counted (Currier B),page pattern f<number> leaves fRos out,"eligible openings 3947 to 3939 (11 ZL lines); paragraphs 714/744/752 to 712/746/750",scripts/t328_gap_junction.py; nulls_hapax_confirm.py; t653_agreement.py
+2,GC2a conversion to EVA,own alignment with ZL3b and IT2a,T442 pooled table (results/t442/t442b_tables.json),"GC ceiling 127 to 124; target 127 to 124; later edges 612 to 601",scripts/t637_openings.py; t679_pairs.py
+3,paragraph breaks and drawing gaps,<%> to <$>; <~> splits words,"new paragraph at <%>, @ locator or new page; <~> deleted except in T653's own reader",scripts/t325_oddity_screen.py; t328_gap_junction.py
+4,T661 weak plant: what 30% of the plant means,30% of the planted total,null mean plus 30% of the planted excess,"expected detections in 20: about 0.1 to 8.9, 8.6, 8.9; T819 reports 8, 4, 9; three deciding rows turn from fail to pass",scripts/t819_gate.py
+5,T765 movable lines,strata with two or more lower lengths,strata where both lengths vary,"ZL3b movable 952/1700 to 884/1661; per-draw rates move by under 0.02",scripts/t765_len.py
+6,T765 swap proposal,"random line, random other line of the stratum","random line, any line of the stratum",none: a self swap is never accepted,scripts/t765_len.py
