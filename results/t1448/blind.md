@@ -1,6 +1,6 @@
 # Blind pass (before reading t109_112.py or t113_116.py)
 
-`python -I -B scripts/t1448_recount.py DL OUT` with the defaults of that commit (brace=delete, unit=glyph, space=no, 30,000 words, pairs within a page, 200 shuffles, 20 seeds). Raw: blind.json.
+`python -I -B scripts/t1448_blind.py (named t1448_recount.py when committed as the blind pass) DL OUT` with the defaults of that commit (brace=delete, unit=glyph, space=no, 30,000 words, pairs within a page, 200 shuffles, 20 seeds). Raw: blind.json.
 
 | Row | Target | Blind |
 |---|---:|---:|

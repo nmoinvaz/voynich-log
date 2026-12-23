@@ -1,13 +1,13 @@
-"""T1448: independent recount of T110 and T116 (prose wrapped to Voynich line widths).
+"""T1448: independent recount of T110 and T116 under the conventions adopted from the reviewed code.
 
-Usage: python -I -B t1448_recount.py DL OUT [--set key=value ...] [--seeds N]
-DL = folder holding ivtff/ and bible/. Standard library only.
+Usage: python -I -B t1448_recount.py DL OUT [--set key=value ...]
+DL = folder holding ivtff/ and bible/. Standard library only. Writes OUT/recount.json.
 """
-import sys, os, re, math, random, json, ctypes, xml.etree.ElementTree as ET
+import sys, os, re, math, random, json, ctypes, html, unicodedata
+from collections import Counter
 
-OPT = dict(brace="delete", unit="glyph", classes="three", skip1="yes", words=30000, space="no",
-           shuf=200, bible="verse", letters="az", paragraph="page", pages="rv1")
-SEEDS = 20
+OPT = dict(brace="discard", scale="yes", pagebreak="yes", minw=4, words=30000, cap=60000,
+           reps=5, perpage=210, minacross=200)
 
 def lower_priority():
     try:
@@ -15,204 +15,196 @@ def lower_priority():
     except Exception:
         pass
 
-GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|@\d+;|[a-z]")
+TOK = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
 
-def clean_line(txt):
-    txt = re.sub(r"<![^>]*>", "", txt)
-    txt = re.sub(r"<[^>]*>", "", txt)
-    txt = re.sub(r"\[([^\[\]:]*):[^\[\]]*\]", lambda m: m.group(1), txt)
-    if OPT["brace"] == "delete":
-        txt = re.sub(r"\{[^}]*\}", "", txt)
-    else:
-        txt = txt.replace("{", "").replace("}", "")
-    return txt
-
-def parse_zl(path):
-    """returns {'A': [[(words...), para_id]...], 'B': ...} lines in file order"""
-    out = {"A": [], "B": []}
-    lang = None; page_ok = False; pid = 0; first_on_page = False
-    for raw in open(path, encoding="latin-1"):
-        raw = raw.rstrip("\n")
-        if raw.startswith("<f") and re.match(r"<f\d+[rv]\d?>", raw):
-            m = re.search(r"\$L=(\w)", raw)
-            lang = m.group(1) if m else None
-            pat = r"<f\d+[rv]>" if OPT["pages"] == "rv" else r"<f\d+[rv]\d?>"
-            page_ok = bool(re.match(pat, raw)) and lang in ("A", "B")
-            first_on_page = True
+# ---- Voynich ----
+def zl_rows(path):
+    lang, out = {}, []
+    for raw in open(path, encoding="utf-8"):
+        h = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
+        if h:
+            lang[h[1]] = h[2]
             continue
-        if raw.startswith("<f") and "," not in raw.split(">")[0]:
-            page_ok = False
+        m = re.match(r"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)", raw)
+        if not m:
             continue
-        m = re.match(r"<(f\d+[rv]\d?)\.(\d+),([@+*=])(P\w?)>\s*(.*)$", raw)
-        if not m or not page_ok:
-            continue
-        marker, body = m.group(3), m.group(5)
-        starts = "<%>" in re.sub(r"<![^>]*>", "", body) or first_on_page
-        if OPT["paragraph"] == "para" and marker in "@*":
-            pass
-        first_on_page = False
-        if starts:
-            pid += 1
-        txt = clean_line(body)
-        words = []
-        for w in re.split(r"[.,\s]+", txt):
-            if not w:
-                continue
-            if re.fullmatch(r"(?:[a-z]|@\d+;)+", w):
-                words.append(w)
-        if words:
-            out[lang].append((tuple(words), pid if OPT["paragraph"] == "para" else m.group(1)))
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[3]).replace("<->", ".")
+        if OPT["brace"] == "discard":
+            t = re.sub(r"<[^>]*>|\{[^}]*\}", "", t)
         else:
-            pass
+            t = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", t))
+        t = t.replace(",", ".")
+        words = [w for w in t.split(".") if re.fullmatch(r"[a-z]+", w)]
+        if words:
+            out.append((m[1], int(m[2]), lang.get(m[1]), words))
     return out
 
-def glyphs(w):
-    return GLYPH.findall(w) if OPT["unit"] == "glyph" else list(w)
+def voynich_pages(rows, L):
+    """pages of (brk, glyph tuple); brk '' inside a line and for a page's first word, 'line' for other line starts"""
+    pages, last = [], None
+    for page, _, lg, words in rows:
+        if lg != L:
+            continue
+        if page != last:
+            pages.append([])
+            last = page
+        first_line = not pages[-1]
+        for k, w in enumerate(words):
+            pages[-1].append(("line" if (k == 0 and not first_line) else "", tuple(TOK.findall(w))))
+    return pages
 
-def line_width(words):
-    if OPT["unit"] == "glyph":
-        return sum(len(glyphs(w)) for w in words)
-    return sum(len(re.sub(r"@\d+;", "#", w)) for w in words)
+def lines_of(pages):
+    out = []
+    for p in pages:
+        cur = []
+        for b, u in p:
+            if b == "line" and cur:
+                out.append(cur)
+                cur = []
+            cur.append(u)
+        if cur:
+            out.append(cur)
+    return out
 
-# ---------- measures on a list of (words, para) lines ----------
-def entropy(counter):
-    n = sum(counter.values())
-    return -sum(c / n * math.log2(c / n) for c in counter.values() if c)
-
-def mi_pairs(pairs):
-    n = len(pairs)
-    ca = {}; cb = {}; cab = {}
-    for a, b in pairs:
-        ca[a] = ca.get(a, 0) + 1; cb[b] = cb.get(b, 0) + 1
-        cab[(a, b)] = cab.get((a, b), 0) + 1
-    s = 0.0
-    for (a, b), c in cab.items():
-        s += c / n * math.log2(c * n / (ca[a] * cb[b]))
-    return s
+# ---- measures ----
+def H(c):
+    n = sum(c.values())
+    return -sum(v / n * math.log2(v / n) for v in c.values())
 
 def edge_info(lines):
-    res = {}
-    for which in ("first", "last"):
-        obs = []
-        for words, _ in lines:
-            if OPT["skip1"] == "yes" and len(words) < 2:
-                continue
-            L = len(words)
-            for i, w in enumerate(words):
-                g = glyphs(w)
-                sym = g[0] if which == "first" else g[-1]
-                if OPT["classes"] == "three":
-                    cls = 0 if i == 0 else (2 if i == L - 1 else 1)
-                else:
-                    cls = (i == 0) if which == "first" else (i == L - 1)
-                obs.append((cls, sym))
-        n = len(obs)
-        cs = {}; ss = {}; css = {}
-        for c, s in obs:
-            cs[c] = cs.get(c, 0) + 1; ss[s] = ss.get(s, 0) + 1
-            css[(c, s)] = css.get((c, s), 0) + 1
-        mi = sum(v / n * math.log2(v * n / (cs[c] * ss[s])) for (c, s), v in css.items())
-        res[which] = mi / entropy(ss)
-    return res
+    fs, ls = Counter(), Counter()
+    for ln in lines:
+        if len(ln) < 3:
+            continue
+        for i, u in enumerate(ln):
+            p = "first" if i == 0 else "last" if i == len(ln) - 1 else "mid"
+            fs[p, u[0]] += 1
+            ls[p, u[-1]] += 1
+    out = []
+    for j in (fs, ls):
+        a, b = Counter(), Counter()
+        for (p, s), c in j.items():
+            a[p] += c
+            b[s] += c
+        out.append((H(a) + H(b) - H(j)) / H(b))
+    return out  # first, last
 
-def coupling(lines, seed):
-    rng = random.Random(seed)
-    within = []; across = []
-    for i, (words, pid) in enumerate(lines):
-        for a, b in zip(words, words[1:]):
-            within.append((glyphs(a)[-1], glyphs(b)[0]))
-        if i + 1 < len(lines) and lines[i + 1][1] == pid:
-            across.append((glyphs(words[-1])[-1], glyphs(lines[i + 1][0][0])[0]))
-    k = len(across)
-    wsample = rng.sample(within, k) if len(within) > k else list(within)
-    def excess(pairs):
-        real = mi_pairs(pairs)
-        seconds = [b for _, b in pairs]
-        tot = 0.0
-        for _ in range(OPT["shuf"]):
-            rng.shuffle(seconds)
-            tot += mi_pairs([(a, b) for (a, _), b in zip(pairs, seconds)])
-        return real - tot / OPT["shuf"]
-    ew = excess(wsample); ea = excess(across)
-    return dict(within_all=len(within), across=k, ew=ew, ea=ea, kept=ea / ew if ew else float("nan"))
+def mi(pairs):
+    n = len(pairs)
+    a = Counter(x for x, _ in pairs)
+    b = Counter(y for _, y in pairs)
+    ab = Counter(pairs)
+    return sum(c / n * math.log2(c * n / (a[x] * b[y])) for (x, y), c in ab.items())
 
-# ---------- Bible ----------
-def load_bible(path):
-    root = ET.parse(path).getroot()
+def pair_excess(pairs):
+    ends = [a for a, _ in pairs]
+    base = 0
+    for s in range(OPT["reps"]):
+        st = [b for _, b in pairs]
+        random.Random(s).shuffle(st)
+        base += mi(list(zip(ends, st)))
+    return mi(pairs) - base / OPT["reps"]
+
+def retention(pages, seed):
+    wi, ac = [], []
+    for p in pages:
+        for (b0, u0), (b1, u1) in zip(p, p[1:]):
+            if b1 == "line":
+                ac.append((u0[-1], u1[0]))
+            elif b1 == "":
+                wi.append((u0[-1], u1[0]))
+    if len(ac) < OPT["minacross"]:
+        return None, len(ac), None
+    sub = random.Random(seed).sample(wi, min(len(ac), len(wi)))
+    ea, ew = pair_excess(ac), pair_excess(sub)
+    return ea / ew, len(ac), (ea, ew)
+
+# ---- Bible and wrap ----
+def bible(path):
+    raw = open(path, encoding="utf-8").read()
     words = []
-    for seg in root.iter("seg"):
-        t = (seg.text or "").lower()
-        if OPT["letters"] == "az":
-            ws = re.findall(r"[a-z]+", t)
-        else:
-            ws = re.findall(r"[^\W\d_]+", t)
-        words.extend(ws)
-        if len(words) >= OPT["words"]:
+    for seg in re.findall(r"<seg(?:\s[^>]*)?>(.*?)</seg>", raw, flags=re.S):
+        cur = []
+        for ch in unicodedata.normalize("NFC", html.unescape(seg).lower()):
+            if unicodedata.category(ch)[0] in "LM":
+                cur.append(ch)
+            elif cur:
+                words.append("".join(cur))
+                cur = []
+        if cur:
+            words.append("".join(cur))
+        if len(words) >= OPT["cap"]:
             break
     return words[:OPT["words"]]
 
 def wrap(words, widths, seed):
-    rng = random.Random(seed)
-    lines = []; i = 0; n = len(words)
-    sp = 1 if OPT["space"] == "yes" else 0
-    while i < n:
-        W = rng.choice(widths)
-        cur = [words[i]]; tot = len(words[i]); i += 1
-        while i < n and tot + len(words[i]) + sp <= W:
-            tot += len(words[i]) + sp; cur.append(words[i]); i += 1
-        lines.append((tuple(cur), 0))
-    return lines
-
-def pct(x):
-    return round(100 * x, 1)
+    rnd = random.Random(seed)
+    pages, cur, line, w = [], [], 0, rnd.choice(widths)
+    for x in words:
+        if line and line + len(x) > w:
+            line, w = 0, rnd.choice(widths)
+            if OPT["pagebreak"] == "yes" and len(cur) >= OPT["perpage"]:
+                pages.append(cur)
+                cur = []
+            cur.append(("line" if cur else "", tuple(x)))
+        else:
+            cur.append(("", tuple(x)))
+        line += len(x)
+    return pages + [cur]
 
 def main():
     args = sys.argv[1:]
     DL, OUT = args[0], args[1]
-    seeds = SEEDS
     i = 2
     while i < len(args):
         if args[i] == "--set":
             k, v = args[i + 1].split("=", 1)
-            OPT[k] = int(v) if v.isdigit() else v; i += 2
-        elif args[i] == "--seeds":
-            seeds = int(args[i + 1]); i += 2
+            OPT[k] = int(v) if v.isdigit() else v
+            i += 2
         else:
             raise SystemExit("bad arg " + args[i])
     lower_priority()
     os.makedirs(OUT, exist_ok=True)
-    zl = parse_zl(os.path.join(DL, "ivtff", "ZL3b-n.txt"))
-    res = {"opt": dict(OPT), "voynich": {}, "wrap": {}}
-    for sec in ("A", "B"):
-        lines = zl[sec]
-        widths = [line_width(w) for w, _ in lines]
-        ei = edge_info(lines)
-        cp = coupling(lines, 1448)
-        res["voynich"][sec] = dict(lines=len(lines), words=sum(len(w) for w, _ in lines),
-                                   wpl=round(sum(len(w) for w, _ in lines) / len(lines), 2),
-                                   across=cp["across"], first=pct(ei["first"]), last=pct(ei["last"]),
-                                   kept=round(100 * cp["kept"], 1), ew=round(cp["ew"], 4), ea=round(cp["ea"], 4),
-                                   w_mean=round(sum(widths) / len(widths), 2))
-    for lang, fn in (("Latin", "Latin.xml"), ("Italian", "Italian.xml")):
-        bw = load_bible(os.path.join(DL, "bible", fn))
-        for sec in ("A", "B"):
-            widths = [line_width(w) for w, _ in zl[sec]]
-            rows = []
-            for s in range(1, seeds + 1):
-                lines = wrap(bw, widths, s)
-                ei = edge_info(lines); cp = coupling(lines, 1000 + s)
-                rows.append(dict(seed=s, lines=len(lines), across=cp["across"], first=ei["first"],
-                                 last=ei["last"], kept=cp["kept"], ew=cp["ew"], ea=cp["ea"]))
-            res["wrap"][f"{lang} {sec}"] = rows
-    with open(os.path.join(OUT, "blind.json"), "w", newline="\n") as f:
+    rows = zl_rows(os.path.join(DL, "ivtff", "ZL3b-n.txt"))
+    res = {"opt": dict(OPT), "voynich": {}, "t110": {}, "t116": {}}
+    V = {}
+    for L in "AB":
+        V[L] = voynich_pages(rows, L)
+        ln = lines_of(V[L])
+        f, l = edge_info(ln)
+        ret, k, ex = retention(V[L], 1)
+        res["voynich"][L] = dict(lines=len(ln), words=sum(map(len, ln)), wpl=sum(map(len, ln)) / len(ln),
+                                 first=f, last=l, kept=ret, pairs=k, ea=ex[0], ew=ex[1])
+    for L in "AB":
+        widths = [sum(len(u) for u in l) for l in lines_of(V[L])]
+        vm = sum(len(u) for p in V[L] for _, u in p) / sum(len(p) for p in V[L])
+        for name in ("Latin", "Italian"):
+            ws = bible(os.path.join(DL, "bible", name + ".xml"))
+            lm = sum(map(len, ws)) / len(ws)
+            wd = [max(OPT["minw"], round(w * lm / vm)) if OPT["scale"] == "yes" else w for w in widths]
+            key = f"{name} {L}"
+            pg = wrap(ws, wd, 1)
+            ln = lines_of(pg)
+            f, l = edge_info(ln)
+            ret, k, ex = retention(pg, 1)
+            res["t110"][key] = dict(lines=len(ln), last=l, first=f, kept=ret, pairs=k, words=len(ws), lm=lm, vm=vm)
+            seeds = []
+            for s in range(20):
+                pg = wrap(ws, wd, s)
+                ln = lines_of(pg)
+                f, l = edge_info(ln)
+                ret, k, ex = retention(pg, s)
+                seeds.append(dict(seed=s, lines=len(ln), pairs=k, first=f, last=l, kept=ret))
+            res["t116"][key] = seeds
+    with open(os.path.join(OUT, "recount.json"), "w", newline="\n") as f:
         json.dump(res, f, indent=1, sort_keys=True)
         f.write("\n")
-    def mean(x): return sum(x) / len(x)
-    for k, rows in res["wrap"].items():
-        print(k, "lines", rows[0]["lines"], "across", rows[0]["across"],
-              "last %.2f first %.2f" % (100 * mean([r["last"] for r in rows]), 100 * mean([r["first"] for r in rows])),
-              "kept(seed1) %.0f%%" % (100 * rows[0]["kept"]), "mean kept %.0f%%" % (100 * mean([r["kept"] for r in rows])))
-    print(json.dumps(res["voynich"], sort_keys=True))
+    for key, r in res["t110"].items():
+        ks = sorted(s["kept"] for s in res["t116"][key])
+        print(key, "lines", r["lines"], "pairs", r["pairs"], "last %.1f%% first %.1f%% kept %.0f%%" % (100 * r["last"], 100 * r["first"], 100 * r["kept"]),
+              "| 20: mean %.0f%% p10 %.0f%% p90 %.0f%%" % (100 * sum(ks) / 20, 100 * ks[2], 100 * ks[17]))
+    for L, r in res["voynich"].items():
+        print("Voynich", L, r["lines"], "%.1f" % r["wpl"], "first %.1f%% last %.1f%% kept %.0f%% (%d)" % (100 * r["first"], 100 * r["last"], 100 * r["kept"], r["pairs"]))
 
 if __name__ == "__main__":
     main()
