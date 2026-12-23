@@ -1,0 +1,50 @@
+value,logged,code_convention,own_seeds,tolerance,pass,role,loader,committed_loader
+groups 0.004,33288,33288.00000,,exact,yes,deciding,,
+edge MI excess 0.004,0.007,0.00747,0.00748,0.0014,yes,deciding,,
+stream rho 0.004,-0.09,-0.09103,,exact,yes,deciding,,
+reuse excess pct 0.004,-0.5,-0.49387,-0.41036,0.2774,yes,deciding,,
+lag1 0.004,,0.43126,,,,reported,,
+lag2 0.004,,0.74740,,,,reported,,
+lag1 first 20000 words 0.004,,0.47653,,,,reported,,
+lag2 first 20000 words 0.004,,0.78359,,,,reported,,
+groups 0.02,33288,33288.00000,,exact,yes,deciding,,
+edge MI excess 0.02,0.009,0.00871,0.00849,0.0014,yes,deciding,,
+stream rho 0.02,-0.20,-0.20233,,exact,yes,deciding,,
+reuse excess pct 0.02,-0.4,-0.36289,-0.36890,0.4700,yes,deciding,,
+lag1 0.02,,0.43559,,,,reported,,
+lag2 0.02,,0.84289,,,,reported,,
+lag1 first 20000 words 0.02,,0.49104,,,,reported,,
+lag2 first 20000 words 0.02,,0.86869,,,,reported,,
+groups 0.05,33288,33288.00000,,exact,yes,deciding,,
+edge MI excess 0.05,0.009,0.00949,0.00905,0.0012,yes,deciding,,
+stream rho 0.05,-0.06,-0.05537,,exact,yes,deciding,,
+reuse excess pct 0.05,-0.5,-0.45902,-0.47164,0.3830,yes,deciding,,
+lag1 0.05,,0.50887,,,,reported,,
+lag2 0.05,,0.78907,,,,reported,,
+lag1 first 20000 words 0.05,,0.57738,,,,reported,,
+lag2 first 20000 words 0.05,,0.77681,,,,reported,,
+groups 0.10,33288,33288.00000,,exact,yes,deciding,,
+edge MI excess 0.10,0.006,0.00593,0.00609,0.0015,yes,deciding,,
+stream rho 0.10,-0.08,-0.07956,,exact,yes,deciding,,
+reuse excess pct 0.10,-0.8,-0.76604,-0.57678,0.3998,yes,deciding,,
+lag1 0.10,,0.46398,,,,reported,,
+lag2 0.10,,1.07374,,,,reported,,
+lag1 first 20000 words 0.10,,0.47421,,,,reported,,
+lag2 first 20000 words 0.10,,1.11438,,,,reported,,
+lag1 minimum,0.43,0.43126,,exact,yes,deciding,,
+lag1 maximum,0.51,0.50887,,exact,yes,deciding,,
+lag2 0.004,0.75,0.74740,,exact,yes,deciding,,
+lag2 0.10,1.07,1.07374,,exact,yes,deciding,,
+Voynich A edge MI excess,0.118,0.11843,0.11577,0.0039,yes,deciding,braces deleted,0.11892
+Voynich A stream rho,0.46,0.45890,,exact,yes,deciding,braces deleted,0.45341
+Voynich A reuse excess pct,4.0,3.96368,4.07229,1.1823,yes,deciding,braces deleted,3.49652
+"Voynich A reuse excess pct, manuscript pages (F064)",2.4,2.43946,2.50000,0.9558,yes,deciding,braces deleted,2.48526
+"Voynich A edge MI excess, manuscript pages (T045)",0.118,0.11797,0.11719,0.0042,yes,reported,braces deleted,0.11869
+Voynich A lag1,1.25,1.24711,,exact,yes,deciding,braces deleted,
+Voynich B edge MI excess,0.226,0.22587,0.22606,0.0028,yes,deciding,braces deleted,0.22542
+Voynich B stream rho,0.62,0.62155,,exact,yes,deciding,braces deleted,0.61573
+Voynich B reuse excess pct,2.8,2.84214,2.90638,0.3131,yes,deciding,braces deleted,2.73526
+"Voynich B reuse excess pct, manuscript pages (F064)",2.8,2.82130,2.81696,0.6265,yes,deciding,braces deleted,2.85267
+"Voynich B edge MI excess, manuscript pages (T045)",0.226,0.22592,0.22617,0.0031,yes,reported,braces deleted,0.22516
+Voynich B lag1,1.24,1.24177,,exact,yes,deciding,braces deleted,
+"gates: edge < 0.089, reuse < 2.0 pct, rho <= 0 at all rates",12 of 12,12 of 12,,,yes,deciding,,

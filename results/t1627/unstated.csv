@@ -1,0 +1,13 @@
+step,code_convention,alternative,printed_values_that_change
+Naibbe pages,300-word pseudo-pages; the last short page is kept for edge and reuse,last short page dropped,reuse 0.02 -0.4->-0.3; edge 0.05 0.009->0.010; reuse 0.05 -0.5->-0.4
+Edge pairs,"adjacent words inside a pseudo-page, across line breaks",inside lines only,edge 0.004 0.007->0.008; edge 0.05 0.009->0.010; edge 0.10 0.006->0.007; edge A 0.118->0.137; edge B 0.226->0.248
+Voynich pages,traits() cuts 300-word pseudo-pages for the Voynich too (T054 and F064 use manuscript pages),manuscript pages,reuse A 4.0->2.4
+Glyph for edge and rho,units cth ckh cph cfh ch sh,EVA letters,edge 0.004 0.007->0.006; rho 0.004 -0.09->-0.14; edge 0.02 0.009->0.008; rho 0.02 -0.20->-0.23; rho 0.05 -0.06->-0.02; edge 0.10 0.006->0.005; rho 0.10 -0.08->-0.11; edge A 0.118->0.108; rho A 0.46->0.57; edge B 0.226->0.214; rho B 0.62->0.63
+Edit distance unit,EVA letters,glyph units,reuse 0.004 -0.5->-0.7; reuse A 4.0->4.3; reuse B 2.8->3.0
+Rho cells,"only pairs seen across a space, expectation >= 20",unseen pairs too,rho 0.004 -0.09->-0.14; rho 0.02 -0.20->-0.22; rho 0.05 -0.06->-0.08; rho 0.10 -0.08->-0.10; rho A 0.46->0.47
+Rho ties,ranked by order of first appearance,mean ranks,rho 0.004 -0.09->-0.10; rho 0.02 -0.20->-0.19; rho 0.05 -0.06->-0.05; rho A 0.46->0.47
+Shuffle seeds,Random(0) to Random(4),Random(1000) to Random(1004),reuse 0.004 -0.5->-0.4; edge 0.02 0.009->0.008; reuse 0.10 -0.8->-0.6; edge A 0.118->0.116; reuse A 4.0->4.1; reuse B 2.8->2.9
+Naibbe lines for rho,the file's own lines,8-word lines,rho 0.004 -0.09->-0.06; rho 0.02 -0.20->-0.21; rho 0.05 -0.06->-0.05; rho 0.10 -0.08->-0.10
+Lag pairs (no committed script prints T069 lags),repeat_screen.ratios: pairs inside full 300-word pages,pairs inside lines,lag2 0.004 0.75->0.71; lag1 A 1.25->1.42; lag1 B 1.24->1.35; lag1 min 0.43->0.42; lag1 max 0.51->0.50
+Lag word cap (same),"all 33,288 words; the eight-measure routine would take 20,000","first 20,000 words",lag2 0.004 0.75->0.78; lag2 0.10 1.07->1.11; lag1 min 0.43->0.47; lag1 max 0.51->0.58
+Voynich braces,letters inside {...} deleted (loader before T796),braces kept,edge A 0.118->0.119; rho A 0.46->0.45; reuse A 4.0->3.5; edge B 0.226->0.225; reuse B 2.8->2.7
