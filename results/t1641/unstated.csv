@@ -1,0 +1,13 @@
+step,reports_say,code_does,code_line,effect,changes_printed_number
+ch/sh twin rule,"""twin words"" only; T1607 plan points to the T1600 plan",A starts ch and B is the same word with sh for that ch,scripts/t1600.py:65,"at any position instead: IT2a 19 pairs for 18, 4,267 tokens for 4,144, D +.0508/+.0511 for +.0513/+.0513; GC2a 20 pairs for 19",yes
+t/k twin rule,"""twin words"" only; T1624 plan lists cth and ckh as single units","any one letter t of the word read as k, cth to ckh included",scripts/t1600.py:68,"t glyphs only: IT2a 22 pairs for 24, 4,324 tokens for 4,601, D +.0422/+.0428 for +.0437/+.0440; GC2a 21 pairs for 25",yes
+GC2a @nnn; codes,"""one @nnn; code"" is a single unit",the code has no v101 table entry so its word is dropped,scripts/t1600.py:43,"codes kept instead: GC2a 27,552 mid-line words for 27,284, 197 unreadable previous words for 336, D and share move; IT2a unaffected",yes (GC2a)
+apostrophes,not stated,removed from every word,scripts/t1600.py:42,none in either file,no
+"alternative readings and braces","not stated","[a:b] reads a; braces dropped, contents kept",scripts/t442_ivtff.py:22,none in either file,no
+copy seed strings,"1624:planted:<pair>:<k>; T1607 names pairs ch/sh, o/qo, t/k","<pair> is ch, o or t; k runs 0 to 19",scripts/t1624.py:205,"planted passes and mean planted D are draws: 20/17/19 logged, 17/15/17 in the blind run, within tolerance",yes (planted rows)
+random draws per planted copy,not stated,one uniform draw for every A token including those in the last slot,scripts/t1624.py:150,same draw stream as above,yes (planted rows)
+cell order in the null,not stated,"pairs sorted, endings in the order y n l r s m o other",scripts/t1624.py:77,draw stream only; every p is at the floor in both,no
+tokens counted and pooled,"""the same tokens with the endings merged""",tokens of cells holding both twins,scripts/t1624.py:84,same as the blind choice,no
+ties in p,not stated,at or above D within 1e-12,scripts/t1624.py:131,same as the blind choice,no
+null q99,not stated,sorted value at index 9899,scripts/t1600.py:179,same as the blind choice,no
+T1607 statistic weights,not stated in T1624 or T1607 reports,n(A) + n(B) per twin pair,scripts/t1600.py:102,same as the blind choice,no
