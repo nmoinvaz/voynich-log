@@ -60,7 +60,7 @@ p = .001 is the floor of 1,000 shuffles.
 ## What the plan got wrong
 
 The plan expected a planted copy's mean D to equal its target. The probability is set on 200 copies and
-the gate uses 20 others, whose means are +1.1% (ch/sh), -1.2% (o/qo) and +5.9% (t/k) off target. No
+the gate uses 20 others, whose means are +1.1% (ch/sh), -1.2% (o/qo) and +5.8% (t/k) off target. No
 verdict depends on it. No bar was changed.
 
 ## Departures from T1600
