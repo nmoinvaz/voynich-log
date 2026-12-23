@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="920" height="480" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">T997: one step of each script, CPython 3.14 against PyPy 3.11</text>
+<text x="16.0" y="42.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Median wall time of three runs. Only the unchanged script counts toward the verdict.</text>
+<text x="672.0" y="66" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">CPython</tspan><tspan dx="16" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">PyPy, unchanged script</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">PyPy, quote-only copies</tspan></text>
+<line x1="172.0" y1="92.0" x2="172.0" y2="380.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="172.0" y="395.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="306.7" y1="92.0" x2="306.7" y2="380.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="306.7" y="395.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="408.6" y1="92.0" x2="408.6" y2="380.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="408.6" y="395.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="510.5" y1="92.0" x2="510.5" y2="380.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="510.5" y="395.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">200</text>
+<line x1="645.2" y1="92.0" x2="645.2" y2="380.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="645.2" y="395.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">500</text>
+<line x1="172.0" y1="380.0" x2="672.0" y2="380.0" stroke="#52514e" stroke-width="1"/>
+<line x1="172.0" y1="92.0" x2="172.0" y2="380.0" stroke="#52514e" stroke-width="1"/>
+<text x="422.0" y="414.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">wall time (seconds, log scale)</text>
+<text x="162.0" y="82.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">script</text>
+<text x="772.0" y="82.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">unchanged</text>
+<text x="862.0" y="82.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">copies</text>
+<text x="162.0" y="114.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t920_recount</text>
+<text x="772.0" y="114.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-66.4%</text>
+<line x1="458.3" y1="110.0" x2="618.5" y2="110.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="618.5" cy="110.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t920_recount, CPython: 416.9 s</title></g>
+<g><circle cx="458.3" cy="110.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>t920_recount, PyPy: 140.2 s</title></g>
+<circle cx="458.3" cy="110.0" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="467.0" y1="114.9" x2="488.3" y2="127.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="492.3" y="131.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">identical and over 50% faster</text>
+<text x="162.0" y="150.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t924_recount</text>
+<text x="772.0" y="150.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-47.6%</text>
+<line x1="189.7" y1="146.0" x2="284.7" y2="146.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="284.7" cy="146.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t924_recount, CPython: 43.0 s</title></g>
+<g><circle cx="189.7" cy="146.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>t924_recount, PyPy: 22.6 s</title></g>
+<text x="162.0" y="186.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t544_unit_spaces</text>
+<text x="772.0" y="186.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="186.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-9.5% ≠</text>
+<line x1="302.7" y1="182.0" x2="328.2" y2="182.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="328.2" cy="182.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t544_unit_spaces, CPython: 57.9 s</title></g>
+<g><circle cx="302.7" cy="189.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t544_unit_spaces, PyPy copies: 48.7 s</title></g>
+<text x="162.0" y="222.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t543_own_model</text>
+<text x="772.0" y="222.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="222.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-2.4% ≠</text>
+<line x1="301.7" y1="218.0" x2="320.9" y2="218.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="320.9" cy="218.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t543_own_model, CPython: 55.1 s</title></g>
+<g><circle cx="301.7" cy="225.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t543_own_model, PyPy copies: 48.3 s</title></g>
+<text x="162.0" y="258.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t535_combined_edge</text>
+<text x="772.0" y="258.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="258.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-3.4% ≠</text>
+<line x1="289.6" y1="254.0" x2="312.5" y2="254.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="312.5" cy="254.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t535_combined_edge, CPython: 52.0 s</title></g>
+<g><circle cx="289.6" cy="261.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t535_combined_edge, PyPy copies: 44.5 s</title></g>
+<text x="162.0" y="294.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t533_edge_card</text>
+<text x="772.0" y="294.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="294.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.3% ≠</text>
+<line x1="277.2" y1="290.0" x2="296.7" y2="290.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="296.7" cy="290.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t533_edge_card, CPython: 46.7 s</title></g>
+<g><circle cx="277.2" cy="297.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t533_edge_card, PyPy copies: 40.9 s</title></g>
+<text x="162.0" y="330.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t580_soft_cap_run_on</text>
+<text x="772.0" y="330.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="330.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+5.6% ≠</text>
+<line x1="269.9" y1="326.0" x2="273.7" y2="326.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="273.7" cy="326.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t580_soft_cap_run_on, CPython: 40.0 s</title></g>
+<g><circle cx="269.9" cy="333.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t580_soft_cap_run_on, PyPy copies: 38.9 s</title></g>
+<text x="162.0" y="366.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">t524_one_cipher</text>
+<text x="772.0" y="366.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">fails to load</text>
+<text x="862.0" y="366.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+16.4% ≠</text>
+<line x1="222.5" y1="362.0" x2="232.7" y2="362.0" stroke="#e7e6e2" stroke-width="3"/>
+<g><circle cx="222.5" cy="362.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>t524_one_cipher, CPython: 28.2 s</title></g>
+<g><circle cx="232.7" cy="369.0" r="5.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>t524_one_cipher, PyPy copies: 30.2 s</title></g>
+<g opacity="0.35"><line x1="236.0" y1="424.0" x2="178.0" y2="424.0" stroke="#52514e" stroke-width="2"/><polygon points="172.0,424.0 181.0,420.0 181.0,428.0" fill="#52514e"/><text x="204.0" y="417.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(360.0 204.0 424.0)">faster</text></g>
+<text x="862.0" y="395.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal">≠ result.json differs</text>
+<text x="16.0" y="468.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">CPython 3.14.10  ·  PyPy 8.0.1 (Python 3.11.17)  ·  PYTHONHASHSEED=0, nice 10  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<text x="16.0" y="452.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="452.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">shared machine, load average 9 to 18 during the runs</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="904" y="468" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
