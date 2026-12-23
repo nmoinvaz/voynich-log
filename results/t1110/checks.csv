@@ -1,0 +1,30 @@
+check,published,recount,tolerance,result,case
+loci glyph counts 8/7/6,9429/2370/88,9429/2370/88,exact,pass,
+d tokens kept (glyph context = single EVA letters),8077,8077,exact,pass,
+eligible word types (single-letter context),117,117,exact,pass,
+tokens covered by the 117 types,5527,5527,exact,pass,
+minority share,0.229,0.2286,3 decimals,pass,
+types varying in both halves,107,107,exact,pass,
+S,-7.5,-7.509,1 decimal,pass,
+r over the 107 varying types,-0.065,-0.0646,3 decimals,pass,
+null mean of S,0.0,0 exact; MC 0.017 (SE 0.052),exact,pass,
+shuffle SD of S,10.3 (draws: 10.281),exact 10.463; MC 10.477 at 40000 draws,3 SE of published draw (SE .074),pass (2.5 SE),results/t1110/score_single.json:5
+shuffle 95% point,17.1 (17.052),17.335,3 SE (spread over seeds .21),pass (1.3 SE),
+one-sided p,0.774 (0.7735),0.7654,3 x sqrt(.0042^2+.0021^2)=.014,pass (1.8 SE),results/t1110/score_single.json:54
+"gate word preference SD .5, conditional design",200/200,>=198 needed; found 200,c>=198,pass,results/t1110/gate_cond_pref_0.json
+"gate word preference SD .5, Bernoulli design",200/200,>=198 needed; found 199 (100+99),c>=198,pass,"results/t1110/gate_bern_pref_0.json, gate_bern_pref_1.json"
+"gate no preference, conditional",10/200,4/200,<=20,pass,results/t1110/gate_cond_none_0.json
+"gate no preference, Bernoulli",10/200,12/200 (7+5),<=20,pass,"results/t1110/gate_bern_none_0.json, gate_bern_none_1.json"
+gate local copying and line drift arms,"20/200, 3/200",not rebuilt,plan leaves planting unstated,not run,results/t788/plan.md:29
+fixture: exact Var(S) vs 40000 draws,,10.463 vs 10.477,3 SE of SD (.037),pass,
+"fixture: mean of z^2 over 223 cells, mean and variance",1,"0.951, 0.993",about 1 (SE .095),pass,
+"fixture: worst single cell (mean z, variance z)",,"3.66, 3.58 of 223 cells",3 SE per cell as filed in plan,"flag: expected max of 223 cells, Bonferroni p .06",results/t1110/score_single.json:57
+"reruns byte-identical (score, one shard per gate design, counts)",,identical,cmp,pass,
+"plan-literal arm: ch/sh as glyph units, tokens kept",8077,7944,exact,FAIL (unstated step),results/t1110/counts_default.json:38
+plan-literal arm: eligible types,117,114,exact,FAIL (unstated step),results/t1110/counts_default.json:13
+plan-literal arm: S,-7.5,-3.216,1 decimal,FAIL (unstated step),results/t1110/score_default.json:2
+plan-literal arm: r over varying types,-0.065,-0.029,3 decimals,FAIL (unstated step),results/t1110/score_default.json:57
+r over all 117 types instead of the 107 varying,-0.065,-0.0582,3 decimals,FAIL (unstated step),results/t1110/score_single.json:56
+line position over readable words only: eligible types,117,112,exact,FAIL (unstated step),results/t1110/counts_readpos.json:13
+paragraph start from the @ and * locus mark instead of <%>: eligible types,117,119,exact,FAIL (unstated step),results/t1110/counts_markerstart_single.json:13
+paragraph start from the @ and * locus mark: S,-7.5,-2.484,1 decimal,FAIL (unstated step),results/t1110/score_markerstart_single.json:2
