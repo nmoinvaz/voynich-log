@@ -1,6 +1,6 @@
 """Recount T365's paragraph-edge word shares from ZL3b.
 
-usage: t1361_recount.py DLDIR OUTDIR [--set key=value ...]
+usage: t1361_recount.py DLDIR OUTDIR [--blind] [--set key=value ...]
 """
 import json
 import os
@@ -9,21 +9,27 @@ import sys
 from collections import Counter
 from fractions import Fraction
 
+# the reading judged: the blind one, with T365's loader conventions where the report is silent
 DEFAULTS = {
     'alt': 'first',        # first|second reading of [a:b]
     'bad': 'skip',         # skip to the next readable word | drop the line
     'comma': 'split',      # split|join
-    'gap': 'split',        # split|join at <-> and <~>
+    'gap': 'split',        # split|join at <->
+    'tilde': 'join',       # split|join at <~>
     'rare': 'drop',        # @nnn; makes the word unreadable | is deleted from it
     'brace': 'keep',       # keep|drop the letters inside braces
     'other': 'edge',       # edge: not starting (ending) a paragraph | inner: neither
-    'para': 'marks',       # marks: <%>..<$> | unit: each run of =P-closed loci
+    'para': 'start',       # start: <%>, @ locus or page top opens, <$> ignored |
+                           # nomark: the same without @ | end: also opens after <$> |
+                           # marks: <%>..<$>, lines outside are reference only
+    'empty': 'drop',       # drop|keep a line with no readable word when placing paragraph edges
+    'pages': 'rv',         # rv: f<n>r/v only | all: fRos too
     'loci': 'P',           # P|all
 }
 
 HEADER = re.compile(r'^<(f\w+)>\s*(?:<!(.*)>)?\s*$')
 LOCUS = re.compile(r'^<(f\w+)\.(\w+),(.)(.)([^>;]?)(?:;\w)?>\s*(.*)$')
-ROWS = [('A', 'H'), ('A', 'P'), ('B', 'B'), ('B', 'H'), ('B', 'S')]
+BLIND = {'tilde': 'split', 'para': 'marks', 'empty': 'keep', 'pages': 'all'}
 
 
 def low_priority():
@@ -39,10 +45,11 @@ def low_priority():
 
 def words(text, o):
     text = re.sub(r'<![^>]*>', '', text)
-    text = re.sub(r'<[-~]>', '.' if o['gap'] == 'split' else '', text)
+    text = text.replace('<->', '.' if o['gap'] == 'split' else '')
+    text = text.replace('<~>', '.' if o['tilde'] == 'split' else '')
     text = re.sub(r'<[^>]*>', '', text)
     group = 1 if o['alt'] == 'first' else 2
-    text = re.sub(r'\[([^\]:]*):([^\]:]*)[^\]]*\]', lambda m: m.group(group), text)
+    text = re.sub(r'\[([^\]:]*)(?::([^\]:]*))?[^\]]*\]', lambda m: m.group(group) or m.group(1), text)
     if o['brace'] == 'keep':
         text = text.replace('{', '').replace('}', '')
     else:
@@ -88,42 +95,50 @@ def read(path):
 
 
 def paragraphs(lines, o, odd):
-    """Lists of line records; lines outside every paragraph come back alone, flagged."""
+    """(is_paragraph, line records); in 'marks' mode, lines outside every paragraph come back alone."""
     out, cur = [], None
+    marks = o['para'] == 'marks'
+    ended = False
     for ln in lines:
         start = '<%>' in ln['text']
-        end = '<$>' in ln['text']
-        if o['para'] == 'unit':
-            start = cur is None
-        if start:
-            if cur:
+        if o['para'] in ('start', 'end'):
+            start = start or ln['mark'] == '@'
+        if o['para'] == 'end':
+            start = start or ended
+        ended = '<$>' in ln['text']
+        if start or (cur is None and not marks):
+            if cur and marks:
                 odd.append(('start inside an open paragraph', ln['n'], ln['locus']))
-                out.append((True, cur))
             cur = []
+            out.append((True, cur))
         if cur is None:
             odd.append(('line outside a paragraph', ln['n'], ln['locus']))
             out.append((False, [ln]))
             continue
         cur.append(ln)
-        if end:
-            out.append((True, cur))
+        if marks and ended:
             cur = None
-    if cur:
+    if cur and marks:
         odd.append(('paragraph open at page end', cur[-1]['n'], cur[-1]['locus']))
-        out.append((True, cur))
     return out
 
 
 def count(pages, o):
     secs, odd = {}, []
     for p in pages:
+        if o['pages'] == 'rv' and not re.fullmatch(r'f\d+[rv]\d?', p['page']):
+            continue
         key = (p['vars'].get('L'), p['vars'].get('I'))
         lines = [ln for ln in p['lines'] if o['loci'] == 'all' or ln['type'] == 'P']
+        if o['empty'] == 'drop':
+            lines = [ln for ln in lines if edge(words(ln['text'], o), 0, dict(o, bad='skip'))]
         if not lines:
             continue
-        s = secs.setdefault(key, {'n': 0, 'first': [], 'last': [], 'ofirst': [], 'olast': []})
+        s = secs.setdefault(key, {'n': 0, 'first': [], 'last': [], 'ofirst': [], 'olast': [], 'paras': []})
         for is_par, par in paragraphs(lines, o, odd):
             s['n'] += is_par
+            if is_par:
+                s['paras'].append([[ln['n'], ln['locus']] for ln in par])
             for j, ln in enumerate(par):
                 opens = is_par and j == 0
                 closes = is_par and j == len(par) - 1
@@ -143,7 +158,7 @@ def percent(c, n):
 
 
 def summarize(s):
-    out = {'paragraphs': s['n']}
+    out = {'paragraphs': s['n'], 'para_lines': s['paras']}
     for key in ('first', 'last', 'ofirst', 'olast'):
         items = s[key]
         c = Counter(w for w, _, _ in items)
@@ -155,7 +170,8 @@ def summarize(s):
         out[key] = {'top': top, 'count': k, 'den': den, 'words': len(items), 'pct': percent(k, den),
                     'top3_count': top3, 'top3_pct': percent(top3, den),
                     'top3_words': ranked[:3], 'ties': [w for w, v in ranked if v == k],
-                    'lines': [[n, loc] for w, n, loc in items if w == top]}
+                    'lines': [[n, loc] for w, n, loc in items if w == top],
+                    'all': [[w, n, loc] for w, n, loc in items]}
     for key in ('first', 'last'):
         d = out[key]
         if 100 * d['count'] >= 25 * d['den']:
@@ -196,6 +212,9 @@ def main():
     low_priority()
     args = sys.argv[1:]
     o = dict(DEFAULTS)
+    if '--blind' in args:
+        args.remove('--blind')
+        o.update(BLIND)
     while '--set' in args:
         i = args.index('--set')
         k, v = args[i + 1].split('=')
@@ -205,6 +224,10 @@ def main():
     dl, outdir = args
     res = run(dl, o)
     os.makedirs(outdir, exist_ok=True)
+    for r in res['rows'].values():
+        del r['para_lines']
+        for key in ('first', 'last', 'ofirst', 'olast'):
+            del r[key]['all']
     with open(os.path.join(outdir, 'recount.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump(res, f, indent=1, sort_keys=True)
         f.write('\n')
