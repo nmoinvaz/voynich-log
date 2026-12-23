@@ -1,5 +1,6 @@
-"""Recount T988's paragraph lean from its stated rule. Usage: t1005_recount.py DL OUT STAGE"""
+"""Recount T988's paragraph lean from its stated rule. Usage: t1005_recount.py DL OUT"""
 
+import csv
 import json
 import random
 import re
@@ -10,26 +11,52 @@ from pathlib import Path
 
 FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt"}
 DRAWS = 10_000
+CLAIMED = {
+    "ZL3b": {"paragraphs": 491, "kept_lines": 2441, "kept_words": 16751, "units": 284,
+             "unit_tokens": 10696, "R": "1.121", "p": .067},
+    "IT2a": {"paragraphs": 492, "kept_lines": 2408, "kept_words": 16142, "units": 285,
+             "unit_tokens": 10178, "R": "1.101", "p": .103},
+}
+
+# the reviewed code's convention
+JUDGED = {"comma_breaks": True, "alternative": 1, "drop": "", "only_a_to_z": False,
+          "empty_line_marks": False}
+# my choices, fixed in plan.md before any count
+FIRST = JUDGED | {"drop": "'", "only_a_to_z": True, "empty_line_marks": True}
+# one change from JUDGED each
+STEPS = {
+    "word with ? dropped": {"drop": "?"},
+    "word with @nnn; dropped": {"drop": "@"},
+    "word with an apostrophe dropped": {"drop": "'"},
+    "comma joins the two halves": {"comma_breaks": False},
+    "second reading of [a:b]": {"alternative": 2},
+    "line with no words still opens or closes": {"empty_line_marks": True},
+}
 
 
-def words_first(text):
+def split_words(text, rules):
     text = re.sub(r"<![^>]*>", "", text)
-    text = re.sub(r"<[%$]>", "", text)
     text = re.sub(r"<[-~]>", ".", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    text = text.replace("{", "").replace("}", "")
-    return [w for w in re.split(r"[.,\s]+", text) if re.fullmatch("[a-z]+", w)]
+    text = re.sub(r"<[^>]*>", "", text)
+    text = re.sub(r"\[([^:\]]*):([^:\]]*)[^\]]*\]", rf"\{rules['alternative']}", text)
+    text = re.sub(r"[{}]", "", text)
+    if "'" not in rules["drop"]:
+        text = text.replace("'", "")
+    words = re.split(r"[.\s,]+" if rules["comma_breaks"] else r"[.\s]+", text)
+    if not rules["comma_breaks"]:
+        words = [w.replace(",", "") for w in words]
+    words = [w for w in words if w and not any(c in w for c in rules["drop"])]
+    if rules["only_a_to_z"]:
+        words = [w for w in words if re.fullmatch("[a-z]+", w)]
+    return words
 
 
-CLEAN = {"first": words_first}
-
-
-def paragraphs(path, clean):
+def paragraphs(path, rules):
     """Return paragraphs as (language, [(line number, words)]), lines with no words left out."""
     out = []
     lang = None
     open_par = None
-    for number, raw in enumerate(path.read_text(encoding="utf-8").split("\n"), 1):
+    for number, raw in enumerate(path.read_text(encoding="ascii").split("\n"), 1):
         if raw.startswith("#"):
             continue
         header = re.match(r"<(f\w+)>\s", raw)
@@ -42,11 +69,13 @@ def paragraphs(path, clean):
         if not locus or lang not in ("A", "B") or not locus.group(2).startswith("P"):
             continue
         text = locus.group(3)
+        words = split_words(text, rules)
+        if not words and not rules["empty_line_marks"]:
+            continue
         if "<%>" in text:
             open_par = []
         if open_par is None:
             continue
-        words = clean(text)
         if words:
             open_par.append((number, words))
         if "<$>" in text:
@@ -65,8 +94,7 @@ def kept(pars):
     return out
 
 
-def recount(path, clean, seed):
-    pars = kept(paragraphs(path, clean))
+def recount(pars, seed):
     tokens = defaultdict(list)
     for j, (lang, lines) in enumerate(pars):
         n = len(lines)
@@ -82,12 +110,9 @@ def recount(path, clean, seed):
             sums[j] += position
         if len(occurrences) >= 10 and len(sums) >= 5:
             units[key] = (len(occurrences), dict(sums))
-    order = sorted(units)
-    scored = [key for key in order if any(units[key][1].values())]
+    scored = [key for key in sorted(units) if any(units[key][1].values())]
 
-    z2 = []
-    totals = []
-    squares = []
+    z2, totals, squares = [], [], []
     by_par = [[] for _ in pars]
     for i, key in enumerate(scored):
         sums = units[key][1]
@@ -123,6 +148,7 @@ def recount(path, clean, seed):
         "units": len(units),
         "unit_tokens": sum(count for count, _ in units.values()),
         "units_without_z": len(units) - len(scored),
+        "units_not_all_a_to_z": sorted(w for _, w in units if not re.fullmatch("[a-z]+", w)),
         "R": round(observed, 6),
         "R_exact_fraction_3dp": f"{float(round(exact, 3)):.3f}",
         "p": round((1 + reached) / (DRAWS + 1), 4),
@@ -131,16 +157,59 @@ def recount(path, clean, seed):
     }
 
 
+def line_differences(claimed_pars, got_pars):
+    """(line number, words under JUDGED, words under the other rules) for each kept line that differs."""
+    a = {number: words for _, lines in claimed_pars for number, words in lines}
+    b = {number: words for _, lines in got_pars for number, words in lines}
+    return [(n, a.get(n), b.get(n)) for n in sorted(a.keys() | b.keys()) if a.get(n) != b.get(n)]
+
+
+def passes(name, claimed, got):
+    return abs(claimed - got) <= .01 if name == "p" else claimed == got
+
+
 def main():
-    dl, out, stage = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
-    result = {
-        label: recount(dl / "ivtff" / name, CLEAN[stage], f"1005:{label}")
-        for label, name in FILES.items()
-    }
-    text = json.dumps(result, indent=2) + "\n"
+    dl, out = Path(sys.argv[1]), Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
-    (out / f"{stage}.json").write_text(text)
-    sys.stdout.write(text)
+    results = {"first": {}, "judged": {}}
+    steps = {step: {} for step in STEPS}
+    rows = []
+    for label, name in FILES.items():
+        path = dl / "ivtff" / name
+        seed = f"1005:{label}"
+        parsed = {stage: kept(paragraphs(path, rules))
+                  for stage, rules in (("first", FIRST), ("judged", JUDGED))}
+        for stage, pars in parsed.items():
+            got = results[stage][label] = recount(pars, seed)
+            differences = line_differences(parsed["judged"], pars)
+            case = f"dl/ivtff/{name}:{differences[0][0]}" if differences else ""
+            for check, claimed in CLAIMED[label].items():
+                value = got["R_exact_fraction_3dp"] if check == "R" else got[check]
+                ok = passes(check, claimed, value)
+                rows.append([stage, label, check, claimed, value, "yes" if ok else "no",
+                             "" if ok else case])
+            for number, a, b in differences:
+                rows.append([stage, label, "line_words", " ".join(a or []), " ".join(b or []), "no",
+                             f"dl/ivtff/{name}:{number}"])
+        for step, change in STEPS.items():
+            pars = kept(paragraphs(path, JUDGED | change))
+            got = recount(pars, seed)
+            got["kept_lines_changed"] = len(line_differences(parsed["judged"], pars))
+            del got["units_not_all_a_to_z"]
+            steps[step][label] = got
+
+    for stem, data in (("first", results["first"]), ("judged", results["judged"]), ("steps", steps)):
+        (out / f"{stem}.json").write_text(json.dumps(data, indent=2) + "\n")
+    with (out / "checks.csv").open("w", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(["run", "reading", "check", "claimed", "got", "pass", "case"])
+        writer.writerows(rows)
+    for stage, data in results.items():
+        failed = [r for r in rows if r[0] == stage and r[2] != "line_words" and r[5] == "no"]
+        print(stage, "failed checks:", len(failed))
+        for label, got in data.items():
+            print(" ", label, *(f"{k}={got[k]}" for k in ("paragraphs", "kept_lines", "kept_words",
+                                                          "units", "unit_tokens", "R", "p")))
 
 
 if __name__ == "__main__":
