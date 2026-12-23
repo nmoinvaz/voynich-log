@@ -64,3 +64,14 @@ Verdict, as issue #815 fixes it: supported if every decisive number reproduces e
 one differs, undecided if a script cannot run. The graph's footnote names the host, so a
 difference confined to it does not count. No T734 finding rests on a drift rho or p, so any such
 value is not decisive.
+
+## Amendment: Bible folder
+
+Written after the `rows` stream stopped in its third job (t395) and before it restarted. `control`
+had finished and `tables` was running. No replayed value had been compared.
+
+`dl/bible` on this machine holds 19 XML files and lacks `Korean.xml`. T734's archived t402 output
+lists 79 languages without final forms, so its folder held far more. The wrapper now passes
+`dl/bible-corpus/bibles` (108 XML, christos-c/bible-corpus at 44e5fca) as the Bible folder, the
+second argument of `A`. All 19 files in `dl/bible` are byte-identical to that copy. This is the only
+path fix. The partial `rows` output went to the Trash and every job runs again.
