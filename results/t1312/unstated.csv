@@ -1,0 +1,10 @@
+step,reviewed_code_convention,where,blind_reading,effect_of_changing_only_this_step
+null_class,parity of the line's index in the file,scripts/t322_stacked_margin.py:33,locus type of the lower line with self-matches excluded by rule,"With self exclusion: ZL expected 415.7 to 438.1 and O/E .55 to .52 stacked, .55 to .55 displaced. Without it the pool holds self-matches (expected 571.2; O/E .40/.41)"
+opening_glyph,"first glyph of the first word made only of a-z; words with ?, @ codes or other marks are skipped",scripts/t322_stacked_margin.py:23,first glyph unit of the line; a line opening with ? is dropped,"ZL displaced 65 7 .55 to 63 9 .68; stacked 3184 228 .55 to 3178 215 .52. IT2a displaced .57 to .64; stacked .52 to .52"
+line_dropping,"a line with no clean word is removed, so its neighbors pair with each other",scripts/t322_stacked_margin.py:24,line kept and its pairs dropped,"1 line in each file; counted inside opening_glyph"
+paragraph_start,"<%> or locator @; the pair is skipped if the lower line starts or the upper line ends a paragraph",scripts/t322_stacked_margin.py:21,<%> only,"ZL displaced n 65 to 66, O/E .55 to .54. IT2a n 66 to 68, O/E .57 to .55"
+paragraph_bounds,no open-paragraph state is required,scripts/t322_stacked_margin.py:33,pair only inside <%> to <$>,none
+locus_filter,"pages matching f<number><r or v><digit>, locus P plus one character",scripts/t322_stacked_margin.py:18,any page with a P locus,none
+displaced_upper,upper line may be any P type,scripts/t322_stacked_margin.py:39,same,"none; 64 of 65 ZL upper lines are themselves P1 (IT2a 65 of 66)"
+drawing_marker,"<-> is deleted, joining the words on both sides",scripts/t322_stacked_margin.py:22,same for the first glyph,"Splitting instead: ZL stacked observed 228 to 227; displaced and IT2a unchanged"
+percentile_index,"sorted[int(p*N)], median as statistics.median, 5000 draws, seed 322",scripts/t322_stacked_margin.py:50,"same index, seed 1312",within Monte Carlo error

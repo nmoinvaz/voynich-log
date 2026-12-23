@@ -1,0 +1,56 @@
+ZL3b-n bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+  stacked n = 3184
+  stacked observed = 228
+  stacked expected = 415.6519
+  stacked O/E = 0.5485
+  displaced n = 65
+  displaced observed = 7
+  displaced expected = 12.8187
+  displaced O/E = 0.5461
+  all n = 3378
+  all observed = 251
+  all expected = 447.1594
+  all O/E = 0.5613
+  p5 = 0.2015
+  p50 = 0.5354
+  p95 = 0.9505
+  p5 se = 0.0096
+  p50 se = 0.0044
+  p95 se = 0.0088
+  verdict = undecided
+  selfmeet = 0
+  P1 lines = 72
+  P1 pair upper = {'1': 64, 't': 1}
+IT2a-n 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+  stacked n = 3174
+  stacked observed = 216
+  stacked expected = 413.0557
+  stacked O/E = 0.5229
+  displaced n = 66
+  displaced observed = 8
+  displaced expected = 14.1424
+  displaced O/E = 0.5657
+  all n = 3343
+  all observed = 239
+  all expected = 442.7430
+  all O/E = 0.5398
+  p5 = 0.1447
+  p50 = 0.5171
+  p95 = 0.9358
+  p5 se = 0.0096
+  p50 se = 0.0036
+  p95 se = 0.0100
+  verdict = undecided
+  selfmeet = 0
+  P1 lines = 72
+  P1 pair upper = {'1': 65, 't': 1}
+ZL3b-n exploratory: P lines 4119, dropped for no clean word 1, opening differs from first glyph 58 (P1: 2)
+  <f83r.29,+P1> first glyph s, counted ch
+  <f83r.32,+P1> first glyph None, counted q
+  displaced pairs on 7 pages; upper also P1 in 64 of 65
+IT2a-n exploratory: P lines 4118, dropped for no clean word 1, opening differs from first glyph 16 (P1: 2)
+  <f83r.32,+P1> first glyph None, counted q
+  <f84r.45,+P1> first glyph y, counted ch
+  displaced pairs on 7 pages; upper also P1 in 65 of 66
+checks 58 deciding 43 failing 1
+  FAIL ('findings.csv F355', 'P1 lower lines in the manuscript (ZL)', '65', 72, 'exact', 'no', 'no')

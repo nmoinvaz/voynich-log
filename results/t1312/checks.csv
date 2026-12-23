@@ -1,0 +1,59 @@
+source,name,T322,recount,tolerance,deciding,pass
+results/t322_ZL3b-n.md,ZL3b-n stacked n,3184,3184,exact,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n stacked observed,228,228,exact,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n stacked expected,415.7,415.7,exact at 1 dp,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n stacked O/E,.55,.55,exact at 2 dp,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n displaced n,65,65,exact,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n displaced observed,7,7,exact,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n displaced expected,12.8,12.8,exact at 1 dp,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n displaced O/E,.55,.55,exact at 2 dp,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n all n,3378,3378,exact,no,yes
+results/t322_ZL3b-n.md,ZL3b-n all observed,251,251,exact,no,yes
+results/t322_ZL3b-n.md,ZL3b-n all expected,447.2,447.2,exact at 1 dp,no,yes
+results/t322_ZL3b-n.md,ZL3b-n all O/E,.56,.56,exact at 2 dp,no,yes
+results/t322_ZL3b-n.md,ZL3b-n subset p5,.20,0.2015,0.0339,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n subset p50,.54,0.5354,0.0182,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n subset p95,.96,0.9505,0.0315,yes,yes
+results/t322_ZL3b-n.md,ZL3b-n verdict,undecided,undecided,exact,yes,yes
+results/t322_IT2a-n.md,IT2a-n stacked n,3174,3174,exact,yes,yes
+results/t322_IT2a-n.md,IT2a-n stacked observed,216,216,exact,yes,yes
+results/t322_IT2a-n.md,IT2a-n stacked expected,413.1,413.1,exact at 1 dp,yes,yes
+results/t322_IT2a-n.md,IT2a-n stacked O/E,.52,.52,exact at 2 dp,yes,yes
+results/t322_IT2a-n.md,IT2a-n displaced n,66,66,exact,yes,yes
+results/t322_IT2a-n.md,IT2a-n displaced observed,8,8,exact,yes,yes
+results/t322_IT2a-n.md,IT2a-n displaced expected,14.1,14.1,exact at 1 dp,yes,yes
+results/t322_IT2a-n.md,IT2a-n displaced O/E,.57,.57,exact at 2 dp,yes,yes
+results/t322_IT2a-n.md,IT2a-n all n,3343,3343,exact,no,yes
+results/t322_IT2a-n.md,IT2a-n all observed,239,239,exact,no,yes
+results/t322_IT2a-n.md,IT2a-n all expected,442.7,442.7,exact at 1 dp,no,yes
+results/t322_IT2a-n.md,IT2a-n all O/E,.54,.54,exact at 2 dp,no,yes
+results/t322_IT2a-n.md,IT2a-n subset p5,.16,0.1447,0.0339,yes,yes
+results/t322_IT2a-n.md,IT2a-n subset p50,.51,0.5171,0.0158,yes,yes
+results/t322_IT2a-n.md,IT2a-n subset p95,.92,0.9358,0.0351,yes,yes
+results/t322_IT2a-n.md,IT2a-n verdict,undecided,undecided,exact,yes,yes
+findings.csv F355,ZL stacked pairs,3184,3184,exact,yes,yes
+findings.csv F355,ZL stacked observed,228,228,exact,yes,yes
+findings.csv F355,ZL stacked expected,415.7,415.7,exact,yes,yes
+findings.csv F355,ZL stacked O/E,.55,.55,exact,yes,yes
+findings.csv F355,ZL displaced pairs,65,65,exact,yes,yes
+findings.csv F355,ZL displaced observed,7,7,exact,yes,yes
+findings.csv F355,ZL displaced expected,12.8,12.8,exact,yes,yes
+findings.csv F355,ZL displaced O/E,.55,.55,exact,yes,yes
+findings.csv F355,IT2a stacked O/E,.52,.52,exact,yes,yes
+findings.csv F355,IT2a displaced O/E,.57,.57,exact,yes,yes
+findings.csv F355,IT2a displaced n,66,66,exact,yes,yes
+findings.csv F355,ZL3b-n subset p5,.20,0.2015,0.0339,yes,yes
+findings.csv F355,ZL3b-n subset p50,.54,0.5354,0.0182,yes,yes
+findings.csv F355,ZL3b-n subset p95,.96,0.9505,0.0315,yes,yes
+findings.csv F355,IT2a-n subset p5,.16,0.1447,0.0339,yes,yes
+findings.csv F355,IT2a-n subset p50,.51,0.5171,0.0158,yes,yes
+findings.csv F355,IT2a-n subset p95,.92,0.9358,0.0351,yes,yes
+findings.csv F355,ZL subset range low,.20,0.2015,0.0339,yes,yes
+findings.csv F355,ZL subset range high,.96,0.9505,0.0315,yes,yes
+findings.csv F355,P1 lower lines in the manuscript (ZL),65,72,exact,no,no
+findings.csv F355,T866 note: ZL stacked observed with drawing markers split,227,227,exact,no,yes
+findings.csv F355,T866 note: ZL stacked O/E,.55,.55,exact,no,yes
+findings.csv F355,T866 note: ZL displaced O/E,.55,.55,exact,no,yes
+findings.csv F355,T866 note: IT2a stacked observed unchanged,216,216,exact,no,yes
+findings.csv F355,T866 note: IT2a stacked O/E unchanged,.52,.52,exact,no,yes
+findings.csv F355,T866 note: IT2a displaced O/E unchanged,.57,.57,exact,no,yes
