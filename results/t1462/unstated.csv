@@ -1,0 +1,21 @@
+step,reviewed_convention,blind_choice,effect
+brace groups,"letters kept (t328 reader, unchanged since it was added)",deleted,pair counts; no second loader is needed
+paragraph start,<%> or locator @,<%> or first line after <$>,pair counts
+words kept,"only words of a-z; a word with ?, @n;, an apostrophe or a capital is dropped","kept, lowercased",pair counts and offsets
+page names,f<number>[rv] only,every page with $L,pair counts
+drawing gap,a line is excluded only if a gap has words on both sides,any <-> excludes the line,pair counts
+adjacent lines,"consecutive in the layout-filtered list, same page, no <%> or <$> between",previous P line of the page in the same paragraph,pair counts
+glyph-unit offsets,one unit per space,no space,which word covers
+covering word,"last upper word starting at or before the offset, so a space or the line end maps to the word before",no pair,pair counts
+fifth of line,"offset of the last glyph over line length in units, capped at 4",word index over word count,null
+parity class,index of the lower line in the layout list; (i//2) mod 2 for two lines up,line index in the page,null
+other line,random line of the page more than 2 away with the other parity (seed 4185); no paragraph condition,"line 3 above, else 3 below","other pairs 8745 to 11487 in ZL B; drawn, so pair counts depend on the seed"
+controls per layout,one control flag for both layouts in T418e,same as reviewed (layout calls computed from all controls),"read per layout, B would be undecided instead of control-failed (IT2a O/E 1.045 is under 1.05)"
+Bible cleaning,"[^\W\d_]+ tokens, marks stripped, ligatures expanded, w to uu, j to i, k to c",letters only,Bible rows
+Latin plant,"replacement drawn uniformly over word types (seed 4186), applied to pairs only","drawn over tokens, applied to the text",plant rows; pair counts depend on the draw
+offsets d,the word at d=0 must be a middle word for any d to count,each d on its own,T422a pair counts and O/E at d
+permutations,"T418e 1000; T422a Voynich 400, controls 100 (the T422a report gives no Voynich count)",1000,tolerances
+quire halves,quires ordered by lowest folio number; ZL headers used for IT2a; unknown quire in half 1,order of first appearance,none seen
+plant sizes q,"glance 0.05 p0/(1-p0); line-mix that times m, the mean middle words in an upper line; p0 from one extra shuffle",0.05 p0/(m-p0) with m a match share,line-mix q
+line-mix filter,"first glyph and one-edit tests are against the drawn upper word, not the covering word",against the covering word,line-mix rows
+plant pool,middle words of the page before planting; lines planted top to bottom,all words of the page,glance and line-mix rows
