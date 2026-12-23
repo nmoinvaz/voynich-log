@@ -1,0 +1,7 @@
+step,blind reading,reviewed convention (scripts/t289_fuse.py),effect when only this step is put back to the blind reading
+draw for the in-page copy distance,"k = 1 + floor(log(1-u) / log(1-1/60)), cut to the page","max(0, len-1-int(expovariate(1/60)))",near-identical law but another random stream: seed 1 misses at J 0/.02/.04/.08 go 4/5/5/8 to 5/6/5/5; test misses stay 5/5/5; test hapax splits 34.5/35.0/35.0 to 32.8/37.4/40.3%
+held word when the next word is split in two,joined to the first half,joined to the second half,seed 1 misses at J .02/.04/.08: 5/5/9 against 5/5/8; splits 34.6/28.3/26.6% against 32.9/31.9/29.7%
+line position tested before holding a word,after any split of that word,before the split,seed 1 misses at J .02/.04/.08: 7/5/8 against 5/5/8; splits 31.5/29.9/31.9% against 32.9/31.9/29.7%
+unit for splitting a hapax,EVA characters,"glyphs (ch, sh and the gallows pairs are one unit)",at most 0.05 points on any row; Voynich B 41.4% both ways
+shuffles in the S79 measures (N_MEL),"8, as in the S79 search",8,none; at 30 the misses on seed 1 are 4/5/5/8 and on test seeds 5/5/5
+tie break in the J sweep,summed S79 distance,summed S79 distance plus drift distance,none under the reviewed build (no tie); the blind build ties J 0 and J .02 at 6 and both rules pick J 0

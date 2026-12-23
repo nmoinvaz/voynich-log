@@ -1,0 +1,16 @@
+## T252: are rare words two common words run together?
+
+Hapax types that split into two types each used >= 5 times.
+
+| Text | Hapax types | Split into two common words | Examples |
+|---|---:|---:|---|
+| Voynich A | 2,199 | 33.2% | otoloaiin, dcheodaiin, qotodaiin, qokaiinos, qokalcheal, keeodaiin |
+| German window hybrid (A) | 1,807 | 5.4% | qokedaiin, qolcheedy, alyeaiin, olyeedal, qolcheeor, qokedair |
+| Latin (A size) | 1,741 | 1.2% | interfecit, propterea, ubicumque, tollerem, nequando, intulit |
+| Voynich B | 3,229 | 41.2% | oksheyqolkeey, qokcheodaiin, qokeeolchedy, qokeeylkain, okeeylkaiin, olkedykain |
+| German window hybrid (B) | 2,273 | 9.3% | qoteedaiin, qoeedaiin, qolkeedal, opchedaiin, qolchdaiin, olyedaiin |
+| Latin (B size) | 3,240 | 2.3% | interfecit, invenerunt, alterutrum, servierant, quodcumque, benefaciam |
+
+- A: Voynich minus model +27.8 points -> joins are a Voynich feature
+- B: Voynich minus model +31.9 points -> joins are a Voynich feature
+

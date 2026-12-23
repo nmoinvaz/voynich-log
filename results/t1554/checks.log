@@ -1,0 +1,17 @@
+rows 162, deciding 34
+reviewed convention: 1 of 162 fail, 0 deciding
+   other    F291, hapax share at J 0, seed 1 (%) | T289 35 | recount 36.0
+blind pass: 13 of 158 fail, 2 deciding
+   other    seed 1, J 0.04, share > 2 (%) | T289 87 | recount 96.36
+   other    seed 1, J 0.04, D 192 | T289 1.42 | recount 1.5261
+   other    seed 1, J 0.04, D 384 | T289 1.45 | recount 1.559
+   other    seed 1, J 0.08, median word | T289 1.8 | recount 3.216
+   deciding seed 1, J 0.0, S79 misses | T289 4 | recount 5
+   other    seed 1, J 0.0, miss names | T289 entropie_signe_suivant_bits formes_existantes mots_existants types_par_mot | recount entropie_signe_suivant_bits formes_existantes mots_existants sens_ordre_des_mots_ecart types_par_mot
+   other    seed 1, J 0.0, drift misses | T289 - | recount rise
+   other    seed 1, J 0.02, miss names | T289 entropie_signe_suivant_bits formes_existantes mots_existants sens_ordre_des_mots_ecart types_par_mot | recount entropie_signe_suivant_bits fin_de_ligne_bits formes_existantes mots_existants sens_ordre_des_mots_ecart types_par_mot
+   other    seed 1, J 0.04, miss names | T289 entropie_signe_suivant_bits formes_existantes mots_existants suites_repetees_rapport types_par_mot | recount entropie_signe_suivant_bits formes_existantes longueur_moyenne mots_existants sens_ordre_des_mots_ecart types_par_mot
+   other    seed 1, J 0.04, drift misses | T289 - | recount curve page style
+   deciding seed 1, J 0.08, S79 misses | T289 8 | recount 9
+   other    seed 1, J 0.08, miss names | T289 debut_de_ligne_bits entropie_signe_suivant_bits fin_de_ligne_bits formes_existantes longueur_moyenne mots_existants suites_repetees_rapport types_par_mot | recount alignement_vertical_rapport entropie_signe_suivant_bits fin_de_ligne_bits formes_existantes longueur_moyenne mots_existants sens_ordre_des_mots_ecart suites_repetees_rapport types_par_mot
+   other    test miss names (union) | T289 entropie_signe_suivant_bits fin_de_ligne_bits formes_existantes mots_existants suites_repetees_rapport types_par_mot | recount entropie_signe_suivant_bits formes_existantes mots_existants sens_ordre_des_mots_ecart types_par_mot
