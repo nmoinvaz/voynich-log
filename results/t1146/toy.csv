@@ -1,0 +1,14 @@
+test,expected,actual,pass
+ZL sample,"[('f2v', 1, [705, 15], [3, 1])]","[('f2v', 1, [705, 15], [3, 1])]",True
+IT keyed to ZL,"[('f2v', 1, [705, 15], [1, 2])]","[('f2v', 1, [705, 15], [1, 2])]",True
+wrap and endpoints,"[30, 45, 40, 20]","[30, 45.0, 40.0, 20]",True
+midranks,"[0, -3, 0, 3]","[0, -3, 0, 3]",True
+constant,0.0,0.0,True
+room only,"(1.0, 0.0, 1.0)","(1.0, 0.0, 1.0)",True
+order only,"(0.0, 1.0, 0.0)","(0.0, 1.0, 0.0)",True
+all six orders,"[-1, -0.5, -0.5, 0.5, 0.5, 1]","[-1.0, -0.5, -0.5, 0.5, 0.5, 1.0]",True
+zero exceedances,0,0,True
+zero interval,"(0, 0)","(0, 0)",True
+one total,"(0, 1)","(0, 1)",True
+nontrivial central interval,"(1, 9)","(1, 9)",True
+all exceedances,"(5000, 5000)","(5000, 5000)",True
