@@ -1,0 +1,6 @@
+step,T167,first pass,failing rows if set back alone,words,ligature words,hand chi-square,section chi-square,position chi-square,position p
+none,,,0,34737,271,53.951,64.260,9.957,0.023952
+alpha_only,"words not all a-z once braces are removed are dropped, before positions",keep every word,37,35030,373,70.852,89.206,0.527,0.792415
+join_at_gap,"<~> is removed, which joins the words on both sides",<~> breaks words,6,34743,271,53.984,64.216,9.956,0.023952
+folios_only,"only pages named f<number><r|v> are read, so fRos is skipped",read every page,10,34774,271,53.662,63.935,9.967,0.023952
+all_groups,"chi-square and permutation use sections A and Z, which the table omits",test only the listed groups,2,34737,271,53.951,61.554,9.957,0.023952
