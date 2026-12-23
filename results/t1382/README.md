@@ -39,7 +39,7 @@ file:line. The null means fail because of how the null is defined, not because o
 | random cross-page pair | any two paragraphs of 20 words or more from different pages | a last paragraph against a first paragraph | null mean A .861, B .853 |
 | `<~>` | removed, so the words on both sides join | splits words | JS B .804 |
 | word with an apostrophe | dropped | apostrophe deleted and word kept | JS A .823 |
-| fRos | not read (pages are f<number>r or v) | read | turns B 67; JS B .806 |
+| fRos | not read (pages are `f<number>r` or `v`) | read | turns B 67; JS B .806 |
 | braces | braces removed, letters kept (the loader as committed) | same; the other reading run here deletes the letters | deleting them: JS A .820, B .804; null mean A .867 |
 | Latin pages | first 60,000 words; the last page of 300 is left out | 299 pages, fitted to the published 298 turns | 300 pages give 299 turns (JS .779) |
 | paragraph breaks | at `<%>`, an @ marker or a new page; `<$>` ignored; a line with no kept word is skipped with its mark | from `<%>` to `<$>` | none at printed digits (JS B .80529 against .80511) |
