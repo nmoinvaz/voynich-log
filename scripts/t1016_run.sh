@@ -15,7 +15,10 @@ run() { # script stdout-log args...
   nice -n 10 uv run -q --no-project --with numpy python -I -B "scripts/$s.py" "$R" "$D/bible" "$W" "$D" "$@" > "$O/$log.log" 2>&1
   local rc=$?
   echo "$s $log exit=$rc seconds=$((SECONDS - t0))" | tee -a "$O/exits.txt"
+  if [ $((SECONDS - last)) -ge 420 ]; then save "Save partial T1016 replay outputs"; fi
 }
+save() { git add "$O" && git commit -qm "$1" && git push -q origin runs/i619-t1016; last=$SECONDS; }
+last=0
 
 for t in ZL3b-n IT2a-n; do
   src=voynich_20261028/data/$t.txt
@@ -29,4 +32,5 @@ for t in ZL3b-n IT2a-n; do
   run t383_profile     "t383e_$t"         "$src" "$O/t383e_$t.md"
 done
 run t383_rare t383c "$O/t383c_ZL3b-n.md"
+save "Add T1016 replay outputs"
 echo ALLDONE
