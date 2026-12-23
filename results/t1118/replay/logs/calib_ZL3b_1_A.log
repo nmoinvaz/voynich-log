@@ -1,0 +1,13 @@
+search base mean 0.811 target 0.8296
+  q 0.5 mean 26.6598
+  q 0.25 mean 5.6891
+  q 0.125 mean 2.285
+  q 0.0625 mean 1.1831
+search q 0.005
+ZL3b 1 A search 107s
+check 1 q 0.005 base 1.359 plant 2.454 target 1.104 NOT ok
+ZL3b 1 A check 104s
+check 2 q 0.005 base 1.075 plant 1.111 target 0.962 NOT ok
+ZL3b 1 A check 104s
+check 3 q 0.005 base 1.165 plant 1.19 target 1.007 NOT ok
+ZL3b 1 A check 106s
