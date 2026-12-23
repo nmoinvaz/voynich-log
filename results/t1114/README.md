@@ -34,9 +34,9 @@ Beside, no call and no weight on the verdict:
 | ZL3b language A D | +7 | +7 | pass |
 | Within-page offset, IT2a: pairs, D, p | 3,425, +4, .46 | 3,425, +4, .451 | pass |
 | Within-page offset, ZL3b: pairs, D, p | 3,423, +6, .43 | 3,414, +11, .368 | **differs** |
-| T808 Table 14 and 15 page orders | ZL +9 and +10 | not run | the orders are not in the sources I may read |
+| T808 Table 14 and 15 page orders | not stated in my sources | not run | the orders are not in the sources I may read |
 
-Scramble counts are rare events (SE 4 to 5), so 14 against 20 and 30 against 21 sit inside sampling noise. The sampled p values differ from the exact tails by up to .004; the exact tail for IT2a V1 (.2025) is below the published .206 by .0035, inside the band.
+Scramble counts are rare events (SE 4 to 5), so 14 against 20 and 30 against 21 sit inside sampling noise. The sampled p values differ from the exact tails by up to .005; the exact tail for IT2a V1 (.2025) is below the published .206 by .0035, inside the band.
 
 ## How independent
 
@@ -46,7 +46,7 @@ Scramble counts are rare events (SE 4 to 5), so 14 against 20 and 30 against 21 
 - Reviewed code read after counts: the reader's `parse` and `Corpus` in `t827_direction.py` and its `latin_pages` and offset loop in `cmd_controls`. I did not import or run it, and read no T828 script, `scores.csv`, `verdicts.csv` or log.
 - A `grep` listing of `t827_direction.py` printed lines 97, 99, 108 and 124 (the plant's eligibility test and overwrite, the plant's F and R rescoring, the scramble's draw from a pool) before I wrote my gates. I wrote the gates from the plan afterwards, but that sighting is not blind.
 - The tokenizer, the page set, the Latin stop rule and the offset rule are therefore fitted from the reviewed code, not independent confirmation. The page set was fitted from the published page counts first. The label rule, the null and the sign-flip test were mine and unchanged by the reviewed code; the plant and scramble follow the plan, with the sighting above.
-- One exploration I discarded: before reading the reviewed code I searched subsets of label locus subtypes and found 256 subsets that give F/R 25/18 and 24/18 on both readings. The counts alone do not pin label subtypes; I kept "type starts with L" (my blind default), which the reviewed reader also uses.
+- One exploration I discarded: before reading the reviewed code I searched subsets of label locus subtypes and found subsets that reach F/R 25/18 and 24/18. I did not keep the list. Counts alone do not pin label subtypes, and I treated that search as fitting, not recounting; I kept "type starts with L" (my blind default), which the reviewed reader also uses.
 
 ## Unresolved
 

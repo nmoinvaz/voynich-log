@@ -1,5 +1,5 @@
 step,plan_says,convention_used,source,effect_of_alternative,status
-Pages with text,plan: pages with text,a page has text when any locus type holds a word,reviewed reader; fitted first on page counts 226/225,"paragraph words only: 206 pages, F/R 26/17 ZL and 25/18 IT2a (also 207/206 pages in the blind pass)",fitted
+Pages with text,plan: pages with text,a page has text when any locus type holds a word,reviewed reader; fitted first on page counts 226/225,"paragraph words only: 206 pages in both readings, F/R 26/17 ZL and 25/18 IT2a (my blind pass also lost pages: 207)",fitted
 Folio names,plan: header order,only f<n>r/v with an optional digit; fRos dropped,reviewed reader; page count 226 needs it,"all folios: ZL 227 pages, F/R 26/18",fitted
 Word tokens,plan: words are [a-z]+ after cleanup,"split on . and , only; keep a token only if it is wholly [a-z]+; tags removed without a gap; {x} keeps x; [a:b] takes a",reviewed reader; blind pass split on ' ? and read [a-z]+ runs,"runs: F/R 22/17 ZL, 23/17 IT2a (miss 25/18 and 24/18)",fitted
 Label words,plan: all label words,loci whose type starts with L,my blind default; unchanged,"L+C 30/22, L+R 29/19, L+C+R 31/22, none 21/16 (ZL)",blind
