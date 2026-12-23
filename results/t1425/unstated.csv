@@ -1,0 +1,8 @@
+step,blind_reading,reviewed_code,effect_A_B
+"Lines column","lines with 3+ words","every line with a readable word; the share uses only lines with 3+ words","1514/2439 lines enter the share; printed 1557/2467"
+"Unreadable or non-letter words (? @NNN; ')","? word keeps its place; @NNN; is one glyph","word dropped, so the word before can become last","kept: share .0809/.1486 against .0834/.1392 (B prints .15)"
+"Word-length unit","glyph units, as the issue names","glyph units (cth ckh cph cfh ch sh as one)","EVA letters: .128/.274"
+"Length cap","none","lengths above 12 counted as 12","none on the printed values"
+"Braces","letters kept","deleted when logged; kept by the committed loader","committed: .0767/.1413, B lines 2466"
+"<~>","separates words","deleted, so the two words join","split: .0834/.1391"
+"Estimator","plug-in, no shuffle","plug-in, no shuffle","none"

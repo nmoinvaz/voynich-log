@@ -1,0 +1,16 @@
+name,T124,recount,tolerance,deciding,pass,recount_first_words_in_middle,committed_loader_first_words_in_middle
+report lines A,1557,1557,exact,yes,pass,1557,1557
+report share A,0.08,0.14,exact,yes,FAIL,0.08,0.08
+report lines B,2467,2467,exact,yes,pass,2467,2466
+report share B,0.14,0.13,exact,yes,FAIL,0.14,0.14
+F121 share A,0.08,0.14,exact,yes,FAIL,0.08,0.08
+F121 share B,0.14,0.13,exact,yes,FAIL,0.14,0.14
+call,unlike,unlike,exact,yes,pass,unlike,unlike
+Macer verse share,1.33,,as printed,no,not checked,,
+Dante verse share,4.28,,as printed,no,not checked,,
+Macer 8-word cuts share,0.02,,as printed,no,not checked,,
+Latin 8-word cuts share,0.01,,as printed,no,not checked,,
+Macer lines,2269,,as printed,no,not checked,,
+Dante lines,14260,,as printed,no,not checked,,
+Macer cuts lines,1746,,as printed,no,not checked,,
+Latin cuts lines,3750,,as printed,no,not checked,,
