@@ -1,0 +1,33 @@
+step,code_reading,undone_to,language,lines,before,other,change_pct,p
+(none),,All code conventions,A,63,26.0794,25.1724,+3.6029,0.229239
+(none),,All code conventions,B,44,46.5227,43.1375,+7.8474,0.000050
+pages,"Pages f<n>r/v only, so fRos is skipped",all,A,63,26.0794,25.1724,+3.6029,0.229239
+pages,"Pages f<n>r/v only, so fRos is skipped",all,B,44,46.5227,43.1375,+7.8474,0.000050
+paragraphs,"A paragraph opens at <%>, an @ locus or a new page; <$> is ignored",open_close,A,63,26.0794,25.1724,+3.6029,0.229239
+paragraphs,"A paragraph opens at <%>, an @ locus or a new page; <$> is ignored",open_close,B,44,46.5227,43.1375,+7.8474,0.000050
+tilde,"<~> is removed, joining the words on both sides",split,A,63,26.0794,25.1724,+3.6029,0.229239
+tilde,"<~> is removed, joining the words on both sides",split,B,44,46.5227,43.1375,+7.8474,0.000050
+apostrophe,A word with an apostrophe is dropped,remove,A,63,26.2540,25.2069,+4.1539,0.148143
+apostrophe,A word with an apostrophe is dropped,remove,B,44,46.5227,43.3500,+7.3189,0.000050
+comma,A comma splits words,join,A,42,25.4286,24.5135,+3.7327,0.354632
+comma,A comma splits words,join,B,18,47.6667,43.5742,+9.3920,0.008850
+braces,Letters inside {...} are kept,delete,A,68,26.5441,25.3012,+4.9127,0.066447
+braces,Letters inside {...} are kept,delete,B,46,45.8261,42.6767,+7.3796,0.000150
+empty_lines,A line with no readable word is dropped before paragraphs are built,keep,A,63,26.0794,25.1724,+3.6029,0.229239
+empty_lines,A line with no readable word is dropped before paragraphs are built,keep,B,44,46.5227,43.1375,+7.8474,0.000050
+candidate_min_words,A candidate line needs at least two words,1,A,63,26.0794,25.1724,+3.6029,0.229239
+candidate_min_words,A candidate line needs at least two words,1,B,44,46.5227,43.1375,+7.8474,0.000050
+other_min_words,A comparison line needs at least two words,1,A,63,26.0794,25.1604,+3.6524,0.223339
+other_min_words,A comparison line needs at least two words,1,B,44,46.5227,43.1375,+7.8474,0.000050
+glyphs,cth ckh cph cfh ch sh are one glyph each,letters,A,62,30.7258,29.3224,+4.7860,0.083696
+glyphs,cth ckh cph cfh ch sh are one glyph each,letters,B,44,51.2955,47.6590,+7.6302,0.000050
+others,Comparison lines include other lines that end in a one-glyph word,not_lone,A,63,26.0794,24.8991,+4.7402,0.135193
+others,Comparison lines include other lines that end in a one-glyph word,not_lone,B,44,46.5227,43.1356,+7.8523,0.000050
+other_last_word,Comparison lines are counted without their last word,kept,A,63,26.0794,29.1584,-10.5596,0.000050
+other_last_word,Comparison lines are counted without their last word,kept,B,44,46.5227,47.5812,-2.2246,0.187291
+change,"Change is mean glyphs before over mean comparison, minus 1",mean_of_ratios,A,63,26.0794,25.1724,+4.9360,0.229239
+change,"Change is mean glyphs before over mean comparison, minus 1",mean_of_ratios,B,44,46.5227,43.1375,+8.5744,0.000050
+sides,The sign-flip p is two-sided,1,A,63,26.0794,25.1724,+3.6029,0.116394
+sides,The sign-flip p is two-sided,1,B,44,46.5227,43.1375,+7.8474,0.000050
+(all),,Blind first pass,A,63,26.2540,25.1949,+4.2036,0.143193
+(all),,Blind first pass,B,44,46.5227,43.3500,+7.3189,0.000050

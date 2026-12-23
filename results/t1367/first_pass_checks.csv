@@ -1,0 +1,18 @@
+language,value,source,target,own,tolerance,result,cases
+A,lines,results/t162_169.md:77,63,63,exact,pass,
+A,before,results/t162_169.md:77,26.1,26.2540,0.05,FAIL,ZL3b-n.txt:89 ZL3b-n.txt:729 ZL3b-n.txt:964 ZL3b-n.txt:1334 ZL3b-n.txt:6027 ZL3b-n.txt:6033 ZL3b-n.txt:6044 ZL3b-n.txt:6048 ZL3b-n.txt:6390
+A,other,results/t162_169.md:77,25.2,25.1949,0.05,pass,
+A,change_pct,results/t162_169.md:77,+3.6,4.2036,0.05,FAIL,ZL3b-n.txt:89 ZL3b-n.txt:729 ZL3b-n.txt:964 ZL3b-n.txt:1334 ZL3b-n.txt:6027 ZL3b-n.txt:6033 ZL3b-n.txt:6044 ZL3b-n.txt:6048 ZL3b-n.txt:6390
+A,p,results/t162_169.md:77,0.2149,0.143193,0.032908,FAIL,ZL3b-n.txt:89 ZL3b-n.txt:729 ZL3b-n.txt:964 ZL3b-n.txt:1334 ZL3b-n.txt:6027 ZL3b-n.txt:6033 ZL3b-n.txt:6044 ZL3b-n.txt:6048 ZL3b-n.txt:6390
+B,lines,results/t162_169.md:78,44,44,exact,pass,
+B,before,results/t162_169.md:78,46.5,46.5227,0.05,pass,
+B,other,results/t162_169.md:78,43.1,43.3500,0.05,FAIL,ZL3b-n.txt:1109 ZL3b-n.txt:4388 ZL3b-n.txt:4417 ZL3b-n.txt:4422 ZL3b-n.txt:7470 ZL3b-n.txt:7735
+B,change_pct,results/t162_169.md:78,+7.8,7.3189,0.05,FAIL,ZL3b-n.txt:1109 ZL3b-n.txt:4388 ZL3b-n.txt:4417 ZL3b-n.txt:4422 ZL3b-n.txt:7470 ZL3b-n.txt:7735
+B,p,results/t162_169.md:78,0.0005,0.000050,0.000682,pass,
+A,F170 change_pct,findings.csv:171,+3.6,4.2036,0.05,FAIL,ZL3b-n.txt:89 ZL3b-n.txt:729 ZL3b-n.txt:964 ZL3b-n.txt:1334 ZL3b-n.txt:6027 ZL3b-n.txt:6033 ZL3b-n.txt:6044 ZL3b-n.txt:6048 ZL3b-n.txt:6390
+A,F170 p,findings.csv:171,0.21,0.143193,0.037858,FAIL,ZL3b-n.txt:89 ZL3b-n.txt:729 ZL3b-n.txt:964 ZL3b-n.txt:1334 ZL3b-n.txt:6027 ZL3b-n.txt:6033 ZL3b-n.txt:6044 ZL3b-n.txt:6048 ZL3b-n.txt:6390
+A,F170 lines,findings.csv:171,63,63,exact,pass,
+B,F170 change_pct,findings.csv:171,+7.8,7.3189,0.05,FAIL,ZL3b-n.txt:1109 ZL3b-n.txt:4388 ZL3b-n.txt:4417 ZL3b-n.txt:4422 ZL3b-n.txt:7470 ZL3b-n.txt:7735
+B,F170 p,findings.csv:171,0.0005,0.000050,0.000682,pass,
+B,F170 lines,findings.csv:171,44,44,exact,pass,
+both,call,findings.csv:171,refuted,refuted,same,pass,
