@@ -41,8 +41,10 @@ voynich-research/voynich_20261028/data).
 
 - A shuffle permutes position labels among all words (`line`, `gap`, `in`) sharing a remainder.
   Groups are taken in order of first appearance, words in manuscript order.
-- Matched edge words: `line` words whose remainder also occurs `in`. Excess of glyph g is
-  (observed - exact null mean) / matched edge words. z is (observed - draw mean) / draw SD.
+- Matched edge words: `line` words whose remainder also occurs `in`. X(g) is the number of them
+  starting (or ending) with g minus the number expected from the `in` words of the same remainder.
+  The excess is (observed X - mean X over the draws) / observed matched words, and z is
+  (observed X - mean) / SD. Each draw matches its own labels again.
 - Plant: shuffle with `Random(6310)`; then in manuscript order each `line` word starting `ch`
   becomes `y` + remainder if `Random(6311).random() < 0.3`. No plant: the same shuffle only.
 - Pairing, hits, strata, weights, exact tail and Bonferroni count (every first glyph but y) as in
@@ -51,14 +53,13 @@ voynich-research/voynich_20261028/data).
 ## Tolerances (fixed now)
 
 - Exact (file counts that no draw touches: matched line-final words, changes with no plant) match
-  exactly. Excess, shares and z from exact arithmetic match to the last printed digit.
+  exactly. Shares and ratios from exact arithmetic match to the last printed digit.
 - Draw-based values: |T631 - recount| <= 4 * sqrt(SE_t^2 + SE_o^2) + half the last printed digit.
   - Values set by the one plant shuffle and plant draw (ch openings, changed openings, strata
     counts, hit shares, references, diagnosis counts): T631 ran one draw of each, so SE_t = SE_o =
     the SD of that value over 2,000 other seed pairs (shuffle 100000+k, plant 200000+k).
   - Shuffle z over n = 500 draws: SE = sqrt(1/n + z^2 / (2n)) on each side.
-  - Excess: exact arithmetic here. If T631's code takes the null mean from its draws, SE_t =
-    SD_null / sqrt(500) / matched words and SE_o = 0.
+  - Excess, centered on the draw mean: SE = SD of X / sqrt(500) / matched words on each side.
   - Exact tail and adjusted p depend on the plant draw: SE from the same 2,000 seed pairs. If a
     share or p sits at 0 or 1 in either run and is itself counted over draws, SE is taken from the
     pooled value, sqrt(pbar(1-pbar)/n), pbar = (hits_t + hits_o + 1)/(n_t + n_o + 2).
@@ -81,3 +82,7 @@ fails, with the case. undecided: a check cannot run.
 
 Steps T631 leaves unstated are judged under its code's convention, read after the blind counts are
 pushed, and listed in unstated.csv.
+
+Changed before any count: the first version of this file defined the excess against the pooled
+expectation and called it exact. T375's table text says expected from in-line use, centered on the
+null.
