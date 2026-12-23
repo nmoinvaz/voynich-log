@@ -1,0 +1,136 @@
+name,t1632,recount,tolerance,pass,deciding,where
+GC2a eligible pages,185,185,0.5,pass,yes,results/t1632/plan.md Units table
+GC2a units,11569,11569,0.5,pass,yes,results/t1632/plan.md Units table
+GC2a pages scored,182,182,0.5,pass,yes,results/t1632/README.md:18
+GC2a df,510,510,0.5,pass,yes,results/t1632/README.md:23
+GC2a chi-square,1502.3,1502.335415,0.05,pass,yes,results/t1632/README.md:23
+GC2a ratio,2.946,2.945756,0.0005,pass,yes,results/t1632/README.md:23
+"GC2a ratio, verdict text",2.95,2.945756,0.005,pass,no,results/t1632/README.md:5
+GC2a p,.0001,0.00010,0.00045,pass,yes,results/t1632/README.md:19
+GC2a null median,1.000,0.9992,0.0054,pass,yes,results/t1632/README.md:24
+GC2a null 99th percentile,1.155,1.1462,0.0126,pass,yes,results/t1632/README.md:24
+GC2a null largest,1.271,1.2789,0.1790,pass,yes,results/t1632/README.md:24
+"GC2a null largest, verdict text",1.27,1.2789,0.1835,pass,no,results/t1632/README.md:5
+GC2a planted draws with p<.01,20,20,4.36,pass,yes,results/t1632/README.md:16
+GC2a permuted draws with p<.01,0,0,4.36,pass,yes,results/t1632/README.md:17
+ZL3b planted draws with p<.01,19,20,5.89,pass,no,results/t1632/README.md:35
+ZL3b permuted draws with p<.01,0,0,4.36,pass,no,results/t1632/README.md:36
+GC2a planted lowest ratio,1.229,1.2066,0.2350,pass,yes,results/t1632/README.md:25
+GC2a planted highest ratio,1.448,1.4089,0.2594,pass,yes,results/t1632/README.md:25
+GC2a permuted lowest ratio,0.851,0.8835,0.1538,pass,yes,results/t1632/README.md:26
+GC2a permuted highest ratio,1.092,1.1068,0.2032,pass,yes,results/t1632/README.md:26
+GC2a ratio above every planted draw,yes,2.946 > 1.409,exact,pass,no,results/t1632/README.md:28
+ZL3b pages scored,180,180,0.5,pass,yes,results/t1632/README.md:37
+ZL3b df,503,503,0.5,pass,yes,results/t1632/README.md:38
+ZL3b chi-square,1440.6,1440.614368,0.05,pass,yes,results/t1632/README.md:38
+ZL3b ratio,2.864,2.864044,0.0005,pass,yes,results/t1632/README.md:38
+ZL3b p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:39
+ZL3b eligible pages,183,183,0.5,pass,no,results/t1632/plan.md Units table
+ZL3b units,11545,11545,0.5,pass,no,results/t1632/plan.md Units table
+GC2a H A 1 ratio,3.61,3.609136,0.005,pass,no,results/t1632/README.md:47
+GC2a H A 1 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:47
+GC2a H A 1 pages,89,89,0.5,pass,no,results/t1632/README.md:47
+GC2a H A 1 units,3642,3642,0.5,pass,no,results/t1632/README.md:47
+ZL3b H A 1 ratio,3.52,3.522558,0.005,pass,no,results/t1632/README.md:47
+ZL3b H A 1 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:47
+GC2a S B 3 ratio,3.46,3.463544,0.005,pass,no,results/t1632/README.md:48
+GC2a S B 3 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:48
+GC2a S B 3 pages,22,22,0.5,pass,no,results/t1632/README.md:48
+GC2a S B 3 units,3404,3404,0.5,pass,no,results/t1632/README.md:48
+ZL3b S B 3 ratio,3.32,3.315413,0.005,pass,no,results/t1632/README.md:48
+ZL3b S B 3 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:48
+GC2a B B 2 ratio,1.39,1.386009,0.005,pass,no,results/t1632/README.md:49
+GC2a B B 2 p,.033,0.03040,0.01040,pass,no,results/t1632/README.md:49
+GC2a B B 2 pages,19,19,0.5,pass,no,results/t1632/README.md:49
+GC2a B B 2 units,1965,1965,0.5,pass,no,results/t1632/README.md:49
+ZL3b B B 2 ratio,1.44,1.437781,0.005,pass,no,results/t1632/README.md:49
+ZL3b B B 2 p,.019,0.01850,0.00815,pass,no,results/t1632/README.md:49
+GC2a P A 1 ratio,1.36,1.363508,0.005,pass,no,results/t1632/README.md:50
+GC2a P A 1 p,.055,0.05000,0.01310,pass,no,results/t1632/README.md:50
+GC2a P A 1 pages,16,16,0.5,pass,no,results/t1632/README.md:50
+GC2a P A 1 units,768,768,0.5,pass,no,results/t1632/README.md:50
+ZL3b P A 1 ratio,1.25,1.248399,0.005,pass,no,results/t1632/README.md:50
+ZL3b P A 1 p,.12,0.11839,0.02332,pass,no,results/t1632/README.md:50
+GC2a H B 2 ratio,2.16,2.163320,0.005,pass,no,results/t1632/README.md:51
+GC2a H B 2 p,.0002,0.00010,0.00062,pass,no,results/t1632/README.md:51
+GC2a H B 2 pages,15,15,0.5,pass,no,results/t1632/README.md:51
+GC2a H B 2 units,530,530,0.5,pass,no,results/t1632/README.md:51
+ZL3b H B 2 ratio,1.93,1.935252,0.005,FAIL,no,results/t1632/README.md:51
+ZL3b H B 2 p,.0005,0.00100,0.00149,pass,no,results/t1632/README.md:51
+GC2a H B 5 ratio,0.87,0.866912,0.005,pass,no,results/t1632/README.md:52
+GC2a H B 5 p,.63,0.60924,0.03246,pass,no,results/t1632/README.md:52
+GC2a H B 5 pages,5,5,0.5,pass,no,results/t1632/README.md:52
+GC2a H B 5 units,165,165,0.5,pass,no,results/t1632/README.md:52
+ZL3b H B 5 ratio,1.14,1.135991,0.005,pass,no,results/t1632/README.md:52
+ZL3b H B 5 p,.31,0.32147,0.03129,pass,no,results/t1632/README.md:52
+GC2a T B 2 ratio,6.01,6.007161,0.005,pass,no,results/t1632/README.md:53
+GC2a T B 2 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:53
+GC2a T B 2 pages,4,4,0.5,pass,no,results/t1632/README.md:53
+GC2a T B 2 units,494,494,0.5,pass,no,results/t1632/README.md:53
+ZL3b T B 2 ratio,5.59,5.588565,0.005,pass,no,results/t1632/README.md:53
+ZL3b T B 2 p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:53
+GC2a A ? 4 ratio,1.52,1.520583,0.005,pass,no,results/t1632/README.md:54
+GC2a A ? 4 p,.13,0.13739,0.02424,pass,no,results/t1632/README.md:54
+GC2a A ? 4 pages,3,3,0.5,pass,no,results/t1632/README.md:54
+GC2a A ? 4 units,72,72,0.5,pass,no,results/t1632/README.md:54
+ZL3b A ? 4 ratio,1.26,1.255457,0.005,pass,no,results/t1632/README.md:54
+ZL3b A ? 4 p,.33,0.32727,0.03157,pass,no,results/t1632/README.md:54
+GC2a H B 3 ratio,1.30,1.300773,0.005,pass,no,results/t1632/README.md:55
+GC2a H B 3 p,.25,0.25517,0.02958,pass,no,results/t1632/README.md:55
+GC2a H B 3 pages,3,3,0.5,pass,no,results/t1632/README.md:55
+GC2a H B 3 units,96,96,0.5,pass,no,results/t1632/README.md:55
+ZL3b H B 3 ratio,1.43,1.435132,0.005,FAIL,no,results/t1632/README.md:55
+ZL3b H B 3 p,.20,0.20418,0.02771,pass,no,results/t1632/README.md:55
+GC2a S A 3 ratio,7.00,6.995018,0.005,pass,no,results/t1632/README.md:56
+GC2a S A 3 p,.0001,0.00020,0.00062,pass,no,results/t1632/README.md:56
+GC2a S A 3 pages,2,2,0.5,pass,no,results/t1632/README.md:56
+GC2a S A 3 units,240,240,0.5,pass,no,results/t1632/README.md:56
+ZL3b S A 3 ratio,5.13,5.132668,0.005,pass,no,results/t1632/README.md:56
+ZL3b S A 3 p,.0014,0.00100,0.00193,pass,no,results/t1632/README.md:56
+GC2a C B 2 ratio,0.28,0.284713,0.005,pass,no,results/t1632/README.md:57
+GC2a C B 2 p,.86,0.86461,0.02449,pass,no,results/t1632/README.md:57
+GC2a C B 2 pages,2,2,0.5,pass,no,results/t1632/README.md:57
+GC2a C B 2 units,135,135,0.5,pass,no,results/t1632/README.md:57
+ZL3b C B 2 ratio,0.24,0.236225,0.005,pass,no,results/t1632/README.md:57
+ZL3b C B 2 p,.90,0.90371,0.02183,pass,no,results/t1632/README.md:57
+GC2a C ? 4 ratio,0.34,0.341276,0.005,pass,no,results/t1632/README.md:58
+GC2a C ? 4 p,.80,0.80752,0.02747,pass,no,results/t1632/README.md:58
+GC2a C ? 4 pages,2,2,0.5,pass,no,results/t1632/README.md:58
+GC2a C ? 4 units,58,58,0.5,pass,no,results/t1632/README.md:58
+ZL3b C ? 4 ratio,0.45,0.445930,0.005,pass,no,results/t1632/README.md:58
+ZL3b C ? 4 p,.75,0.75182,0.02947,pass,no,results/t1632/README.md:58
+GC2a strata listed,12,12,exact,pass,no,results/t1632/README.md:43
+ZL3b strata listed,12,12,exact,pass,no,results/t1632/README.md:43
+GC2a leaf pairs,72,72,0.5,pass,no,results/t1632/README.md:69
+GC2a leaf distance,.153,0.153466,0.0005,pass,no,results/t1632/README.md:69
+GC2a leaf random pages,.194,0.1941,0.0010,pass,no,results/t1632/README.md:69
+GC2a leaf p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:69
+GC2a facing pairs,48,48,0.5,pass,no,results/t1632/README.md:70
+GC2a facing distance,.166,0.165775,0.0005,pass,no,results/t1632/README.md:70
+GC2a facing random pages,.188,0.1877,0.0012,pass,no,results/t1632/README.md:70
+GC2a facing p,.036,0.03620,0.01104,pass,no,results/t1632/README.md:70
+ZL3b leaf pairs,72,72,0.5,pass,no,results/t1632/README.md:71
+ZL3b leaf distance,.155,0.155413,0.0005,pass,no,results/t1632/README.md:71
+ZL3b leaf random pages,.191,0.1914,0.0010,pass,no,results/t1632/README.md:71
+ZL3b leaf p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:71
+ZL3b facing pairs,48,48,0.5,pass,no,results/t1632/README.md:72
+ZL3b facing distance,.165,0.165211,0.0005,pass,no,results/t1632/README.md:72
+ZL3b facing random pages,.187,0.1870,0.0012,pass,no,results/t1632/README.md:72
+ZL3b facing p,.038,0.03760,0.01127,pass,no,results/t1632/README.md:72
+GC2a e-o pages,162,162,0.5,pass,no,results/t1632/README.md:80
+GC2a e-o units,9599,9599,0.5,pass,no,results/t1632/README.md:80
+GC2a e-o df,150,150,0.5,pass,no,results/t1632/README.md:80
+GC2a e-o ratio,3.66,3.657720,0.005,pass,no,results/t1632/README.md:80
+GC2a e-o p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:80
+ZL3b e-o pages,163,163,0.5,pass,no,results/t1632/README.md:81
+ZL3b e-o units,9609,9609,0.5,pass,no,results/t1632/README.md:81
+ZL3b e-o df,151,151,0.5,pass,no,results/t1632/README.md:81
+ZL3b e-o ratio,3.57,3.569269,0.005,pass,no,results/t1632/README.md:81
+ZL3b e-o p,.0001,0.00010,0.00045,pass,no,results/t1632/README.md:81
+GC2a one-page strata,S B ?; T A 1; T B 5,S B @; T A 1; T B 5,exact,FAIL,no,results/t1632/README.md:91
+ZL3b one-page strata,S B ?; T A 1; T B 5,S B @; T A 1; T B 5,exact,FAIL,no,results/t1632/README.md:91
+GC2a and ZL3b headers I L H Q agree on shared pages,0 differences,0,exact,pass,no,results/t1632/plan.md Units
+gate: GC2a planted at least 18 of 20,met,20,exact,pass,yes,results/t1632/README.md:16
+gate: GC2a permuted at most 1 of 20,met,0,exact,pass,yes,results/t1632/README.md:17
+gate: at least 30 pages,met,182,exact,pass,yes,results/t1632/README.md:18
+call: p below .01,met,0.00010,exact,pass,yes,results/t1632/README.md:19
