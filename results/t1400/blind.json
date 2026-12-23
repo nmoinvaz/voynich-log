@@ -1,0 +1,487 @@
+{
+ "primary": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 382,
+   "words_first": 5936,
+   "share_first": 0.06435309973045822,
+   "odd_other": 1050,
+   "words_other": 24249,
+   "share_other": 0.043300754670295684,
+   "null_mean": 0.0476657025742808,
+   "null_sd": 0.002603315371285309,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 239,
+   "words_first": 4833,
+   "share_first": 0.0494516863231947,
+   "odd_other": 1003,
+   "words_other": 23952,
+   "share_other": 0.04187541750167001,
+   "null_mean": 0.04293355554740869,
+   "null_sd": 0.002500553688405562,
+   "hits": 2,
+   "draws": 500,
+   "p": 0.005988023952095809
+  }
+ },
+ "data_lines": {
+  "cfg": {
+   "lines": "data",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 196,
+  "lines": 4023,
+  "paragraphs": 712,
+  "words_without_score": 0,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 382,
+   "words_first": 5936,
+   "share_first": 0.06435309973045822,
+   "odd_other": 1050,
+   "words_other": 24231,
+   "share_other": 0.04333292063885106,
+   "null_mean": 0.0473419756313329,
+   "null_sd": 0.0025565422139520325,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 239,
+   "words_first": 4836,
+   "share_first": 0.049421009098428455,
+   "odd_other": 1003,
+   "words_other": 23934,
+   "share_other": 0.04190691067101195,
+   "null_mean": 0.04254045025024195,
+   "null_sd": 0.0024773288427404347,
+   "hits": 2,
+   "draws": 500,
+   "p": 0.005988023952095809
+  }
+ },
+ "odd_strict": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "gt",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1677,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 374,
+   "words_first": 5936,
+   "share_first": 0.06300539083557952,
+   "odd_other": 1032,
+   "words_other": 24249,
+   "share_other": 0.0425584560188049,
+   "null_mean": 0.04680487470363996,
+   "null_sd": 0.00254452654148272,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 234,
+   "words_first": 4833,
+   "share_first": 0.048417132216014895,
+   "odd_other": 986,
+   "words_other": 23952,
+   "share_other": 0.04116566466265865,
+   "null_mean": 0.042188747365028055,
+   "null_sd": 0.002455855310484511,
+   "hits": 4,
+   "draws": 500,
+   "p": 0.00998003992015968
+  }
+ },
+ "odd_per_language": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "lang",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1727,
+  "cut": {
+   "A": 1.69,
+   "B": 1.46
+  },
+  "t190": {
+   "odd_first": 397,
+   "words_first": 5936,
+   "share_first": 0.06688005390835579,
+   "odd_other": 1041,
+   "words_other": 24249,
+   "share_other": 0.042929605344550294,
+   "null_mean": 0.04877294625747337,
+   "null_sd": 0.002664280882763069,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 251,
+   "words_first": 4833,
+   "share_first": 0.05193461618042624,
+   "odd_other": 994,
+   "words_other": 23952,
+   "share_other": 0.041499665998664,
+   "null_mean": 0.04393749079673409,
+   "null_sd": 0.0025436913819732753,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  }
+ },
+ "first_word_kept": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": false,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 468,
+   "words_first": 6649,
+   "share_first": 0.07038652428936683,
+   "odd_other": 1241,
+   "words_other": 27570,
+   "share_other": 0.045012694958287996,
+   "null_mean": 0.05104239787413225,
+   "null_sd": 0.002504963708027938,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 282,
+   "words_first": 5158,
+   "share_first": 0.05467235362543622,
+   "odd_other": 1193,
+   "words_other": 27219,
+   "share_other": 0.04382967779859657,
+   "null_mean": 0.046188591580843597,
+   "null_sd": 0.0024166194145821326,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  }
+ },
+ "braces_deleted": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "delete",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 682,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 363,
+   "words_first": 5924,
+   "share_first": 0.0612761647535449,
+   "odd_other": 981,
+   "words_other": 24216,
+   "share_other": 0.04051040634291377,
+   "null_mean": 0.04503641514115449,
+   "null_sd": 0.00253907853632377,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 234,
+   "words_first": 4851,
+   "share_first": 0.04823747680890538,
+   "odd_other": 937,
+   "words_other": 23930,
+   "share_other": 0.039155871291266194,
+   "null_mean": 0.0407810676831714,
+   "null_sd": 0.002437142293411226,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  }
+ },
+ "comma_joins": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "join",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 1973,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 297,
+   "words_first": 5099,
+   "share_first": 0.05824671504216513,
+   "odd_other": 847,
+   "words_other": 21212,
+   "share_other": 0.03993022817273242,
+   "null_mean": 0.04380434812549094,
+   "null_sd": 0.002724539320116833,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 185,
+   "words_first": 4123,
+   "share_first": 0.04487024011642008,
+   "odd_other": 804,
+   "words_other": 20944,
+   "share_other": 0.038388082505729566,
+   "null_mean": 0.03940523055186288,
+   "null_sd": 0.0026329826344718157,
+   "hits": 9,
+   "draws": 500,
+   "p": 0.01996007984031936
+  }
+ },
+ "pf_cut_recomputed": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "recompute",
+   "seed": 1400,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 382,
+   "words_first": 5936,
+   "share_first": 0.06435309973045822,
+   "odd_other": 1050,
+   "words_other": 24249,
+   "share_other": 0.043300754670295684,
+   "null_mean": 0.0476657025742808,
+   "null_sd": 0.002603315371285309,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 264,
+   "words_first": 4833,
+   "share_first": 0.05462445685909373,
+   "odd_other": 1127,
+   "words_other": 23952,
+   "share_other": 0.04705243820975284,
+   "null_mean": 0.04796383253961468,
+   "null_sd": 0.002673760619879749,
+   "hits": 3,
+   "draws": 500,
+   "p": 0.007984031936127744
+  }
+ },
+ "seed_2": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 2,
+   "draws": 500
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 382,
+   "words_first": 5936,
+   "share_first": 0.06435309973045822,
+   "odd_other": 1050,
+   "words_other": 24249,
+   "share_other": 0.043300754670295684,
+   "null_mean": 0.047767062461107984,
+   "null_sd": 0.0025441274444506674,
+   "hits": 0,
+   "draws": 500,
+   "p": 0.001996007984031936
+  },
+  "t195": {
+   "odd_first": 239,
+   "words_first": 4833,
+   "share_first": 0.0494516863231947,
+   "odd_other": 1003,
+   "words_other": 23952,
+   "share_other": 0.04187541750167001,
+   "null_mean": 0.04298528796216927,
+   "null_sd": 0.0024344735086535216,
+   "hits": 2,
+   "draws": 500,
+   "p": 0.005988023952095809
+  }
+ },
+ "draws_10000": {
+  "cfg": {
+   "lines": "zl",
+   "odd": "ge",
+   "scope": "all",
+   "drop_first": true,
+   "braces": "keep",
+   "comma": "split",
+   "pf": "keep_marks",
+   "seed": 1400,
+   "draws": 10000
+  },
+  "pages": 207,
+  "lines": 4130,
+  "paragraphs": 740,
+  "words_without_score": 555,
+  "map_tokens": 34190,
+  "map_odd": 1709,
+  "cut": {
+   "None": 1.55
+  },
+  "t190": {
+   "odd_first": 382,
+   "words_first": 5936,
+   "share_first": 0.06435309973045822,
+   "odd_other": 1050,
+   "words_other": 24249,
+   "share_other": 0.043300754670295684,
+   "null_mean": 0.04766702408748329,
+   "null_sd": 0.0025771267808668554,
+   "hits": 0,
+   "draws": 10000,
+   "p": 9.999000099990002e-05
+  },
+  "t195": {
+   "odd_first": 239,
+   "words_first": 4833,
+   "share_first": 0.0494516863231947,
+   "odd_other": 1003,
+   "words_other": 23952,
+   "share_other": 0.04187541750167001,
+   "null_mean": 0.04293360488139718,
+   "null_sd": 0.0024749745716184726,
+   "hits": 45,
+   "draws": 10000,
+   "p": 0.0045995400459954
+  }
+ },
+ "inputs": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "data.json": "728cc097ca4329ffec726d3ef15f0d101c1ca916d7f0134ca6a81729f23b5c92"
+ }
+}
