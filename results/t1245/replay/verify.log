@@ -1,0 +1,14 @@
+['ZL3b', 'clear', 23, 47, 341, 0, 58, 'untestable']
+['ZL3b', 'drawing', 79, 90, 520, 0, 56, 'untestable']
+['IT2a', 'clear', 23, 48, 339, 0, 63, 'untestable']
+['IT2a', 'drawing', 75, 85, 458, 0, 43, 'untestable']
+Traceback (most recent call last):
+  File "$TREE/scripts/t846_gate.py", line 183, in <module>
+    gate(Path(sys.argv[1]), Path(sys.argv[4]))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$TREE/scripts/t846_gate.py", line 179, in gate
+    require(all(r[-1] == "pass" for r in summary), "untestable")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$TREE/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: untestable

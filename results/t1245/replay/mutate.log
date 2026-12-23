@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "$TREE/scripts/t846_gate.py", line 183, in <module>
+    gate(Path(sys.argv[1]), Path(sys.argv[4]))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$TREE/scripts/t846_gate.py", line 134, in gate
+    fixture()
+    ~~~~~~~^^
+  File "$TREE/scripts/t846_gate.py", line 125, in fixture
+    require(np.allclose(a, .5) and np.allclose(b-a, 0) and np.allclose(a-c, 1),
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "page bootstrap contrast")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$TREE/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: page bootstrap contrast
