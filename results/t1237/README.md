@@ -37,8 +37,8 @@ The 55 result files the script reads are unchanged since 283a1136. `findings.csv
 | Rerun classes A / K / R / C / D / E | 10 / 6 / 7 / 24 / 3 / 3 | same | yes |
 | Gate items by unit factor: <=1.5x, 1.5-3x, 3-10x, >10x, none | 4, 6, 7, 4, 2 | same | yes |
 
-The class and gate rows rest on the byte comparison of `README.md`. [compare.md](compare.md) lists every
-other compared number: 139 README lines (1,673 numbers) and each numeric cell of `items.csv` (1,911 numbers).
+The class and gate rows rest on the byte comparison of `README.md`. [compare.md](compare.md) checks the
+1,673 numbers on 139 README lines and lists each numeric cell of `items.csv` (1,911 numbers).
 
 ## Commands
 
