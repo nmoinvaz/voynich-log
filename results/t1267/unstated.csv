@@ -1,0 +1,8 @@
+step,convention,zl_paragraphs,zl_lines,zl_links,testable,observed_differing,means_differing,excess_set
+none (reviewed convention),,712,4023,3311,89,0,0,d>q o>q q>ch q>sh s>q y>d y>o
+paragraph marks,"start at <%>, @ or a new page, <$> ignored; natural: <%> to <$>",709,4014,3305,89,9,75,d>q o>q q>ch q>sh s>q y>d y>o
+unreadable first word,drop it and take the next readable word; natural: class other,712,4023,3311,89,138,197,d>q o>q q>ch q>sh s>q y>d y>o
+pages without a Currier label,left out; natural (missed in the first pass): all pages,740,4118,3378,89,92,131,d>q o>q q>ch q>sh s>q y>d y>o
+GC2a conversion,T442 pooled table; natural: majority ZL class per v101 glyph,712,4023,3311,89,3,12,d>q o>q q>ch q>sh s>q y>d y>o
+all of the above (first pass),first pass,740,4117,3377,89,171,238,d>q o>q q>ch q>sh s>q y>d y>o
+joint plant order,"one target at a time, paragraph then swap; natural: random target each step, any swap. Natural gives 1.120 additional calls per trial, 0.195 after displacement",,,,,,,
