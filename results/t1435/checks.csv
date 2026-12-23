@@ -1,0 +1,38 @@
+check,reading,role,printed_at,printed,own,result
+D1,blind,beside,results/t101_104.md:32,1514,1550,FAIL
+D2,blind,beside,results/t101_104.md:33,2439,2463,FAIL
+D3,blind,beside,results/t101_104.md:32,2.5,2.544798,pass
+D4,blind,beside,results/t101_104.md:32,2.1,2.153821,FAIL
+D5,blind,beside,results/t101_104.md:33,3.9,3.947607,pass
+D6,blind,beside,results/t101_104.md:33,2.6,2.551028,pass
+D7,blind,beside,results/t101_104.md:36,3-8x,2.692-7.895,pass
+D8,blind,beside,findings.csv:102,undecided; neume refuted,word undecided; neume refuted,pass
+D1,committed,judged,results/t101_104.md:32,1514,1514,pass
+D2,committed,judged,results/t101_104.md:33,2439,2439,pass
+D3,committed,judged,results/t101_104.md:32,2.5,2.529708,pass
+D4,committed,judged,results/t101_104.md:32,2.1,2.146622,pass
+D5,committed,judged,results/t101_104.md:33,3.9,3.948175,pass
+D6,committed,judged,results/t101_104.md:33,2.6,2.572065,pass
+D7,committed,judged,results/t101_104.md:36,3-8x,2.683-7.896,pass
+D8,committed,judged,findings.csv:102,undecided; neume refuted,word undecided; neume refuted,pass
+D1,logged,beside,results/t101_104.md:32,1514,1514,pass
+D2,logged,beside,results/t101_104.md:33,2439,2439,pass
+D3,logged,beside,results/t101_104.md:32,2.5,2.540686,pass
+D4,logged,beside,results/t101_104.md:32,2.1,2.128783,pass
+D5,logged,beside,results/t101_104.md:33,3.9,3.933500,pass
+D6,logged,beside,results/t101_104.md:33,2.6,2.565746,pass
+D7,logged,beside,results/t101_104.md:36,3-8x,2.661-7.867,pass
+D8,logged,beside,findings.csv:102,undecided; neume refuted,word undecided; neume refuted,pass
+N1,committed,note,findings.csv:102,chant words fall between the bars,first 0.5 against a quarter of A 0.625,below quarter
+N2,committed,note,results/t101_104.md:38,3-8x chant phrase values,over neume phrases 5.4-13.2x,outside 3-8x
+X-A-first,committed,precision,,2.529707796,2.529707796 margin 0.0203,pass
+X-A-last,committed,precision,,2.146621991,2.146621991 margin 0.0034,pass
+X-B-first,committed,precision,,3.948175167,3.948175167 margin 0.0018,pass
+X-B-last,committed,precision,,2.572065029,2.572065029 margin 0.0221,pass
+X-A-first,logged,precision,,2.540685975,2.540685975 margin 0.0093,pass
+X-A-last,logged,precision,,2.128782569,2.128782569 margin 0.0212,pass
+X-B-first,logged,precision,,3.933500457,3.933500457 margin 0.0165,pass
+X-B-last,logged,precision,,2.565745590,2.565745590 margin 0.0157,pass
+NEG-D1,committed,control,,perturbed 1515,,pass
+NEG-D3,committed,control,,perturbed 2.6,,pass
+NEG-D6,committed,control,,perturbed 2.5,,pass
