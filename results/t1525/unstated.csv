@@ -1,0 +1,12 @@
+step,report_or_row,code_convention,effect
+loader braces,not stated,letters inside {...} deleted (loader as logged),word counts 10481/10796/11705/504/873 match; kept braces give 10447/10773/11685/502/871; no excess changes the call
+loci,not stated,paragraph loci only,all loci give 10925/11117/11710/3046/925 words; hand 5 near excess 4.16 against 2.9
+page names,not stated,only names like f12r or f85r1 so fRos is skipped,including fRos gives hand 4 541 words against 504 and near excess 2.05 against 1.72
+language column,not stated,set of $L values on the hand's pages with ? for none,hand 3 reads ?AB (paragraph lines: 1100 B and 80 A and 6 unmarked)
+word cleanup,not stated,[a:b] takes a; <-> and . and , split; a word with anything but a-z is dropped,needed for exact word counts
+glyphs for edge MI,not stated,cth ckh cph cfh ch sh single and otherwise one letter,MI values match
+edge MI pairs,not stated,adjacent words within a page across line breaks,within-line pairs give 0.135/0.261/0.240 for hands 1 to 3 against 0.117/0.227/0.235
+edge MI unit,not stated in results/t065.md,bits (log2),values match
+edit distance unit,T054 row says edit distance 1,EVA letters not glyphs,glyphs give 2.83/3.35/2.75 for hands 1 to 3 against 2.55/3.22/2.34
+relative search scope,T054 table says (pages),within the page only,across pages gives hand 4 2.84 against 1.72
+draws,T065 row says 5 within-page shuffles,random.Random(seed) for seeds 0 to 4 sampling page by page,reproduces all ten values at their printed digits

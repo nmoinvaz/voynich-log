@@ -1,0 +1,34 @@
+name,T065,recount,tolerance,deciding,pass,kept_braces,where
+hand1_words,10481,10481,exact,yes,yes,10447,results/t065.md:3
+hand1_pages,112,112,exact,no,yes,112,results/t065.md:3
+hand1_language,A,A,exact,no,yes,A,results/t065.md:3
+hand1_mi_excess,0.117,0.1162,0.0035,yes,yes,0.1185,results/t065.md:3
+hand1_near_excess_pct,2.3,2.553,0.663,yes,yes,2.522,results/t065.md:3
+hand2_words,10796,10796,exact,yes,yes,10773,results/t065.md:4
+hand2_pages,46,46,exact,no,yes,46,results/t065.md:4
+hand2_language,B,B,exact,no,yes,B,results/t065.md:4
+hand2_mi_excess,0.227,0.2257,0.0036,yes,yes,0.2250,results/t065.md:4
+hand2_near_excess_pct,3.3,3.310,0.663,yes,yes,3.337,results/t065.md:4
+hand3_words,11705,11705,exact,yes,yes,11685,results/t065.md:5
+hand3_pages,31,31,exact,no,yes,31,results/t065.md:5
+hand3_language,?AB,?AB,exact,no,yes,?AB,results/t065.md:5
+hand3_mi_excess,0.235,0.2344,0.0032,yes,yes,0.2344,results/t065.md:5
+hand3_near_excess_pct,2.2,2.356,0.575,yes,yes,2.368,results/t065.md:5
+hand4_words,504,504,exact,yes,yes,502,results/t065.md:6
+hand4_pages,9,9,exact,no,yes,9,results/t065.md:6
+hand4_language,?,?,exact,no,yes,?,results/t065.md:6
+hand4_mi_excess,0.12,0.1293,0.0379,yes,yes,0.1335,results/t065.md:6
+hand4_near_excess_pct,1.4,1.635,2.216,yes,yes,1.828,results/t065.md:6
+hand5_words,873,873,exact,yes,yes,871,results/t065.md:7
+hand5_pages,7,7,exact,no,yes,7,results/t065.md:7
+hand5_language,B,B,exact,no,yes,B,results/t065.md:7
+hand5_mi_excess,0.143,0.1332,0.0242,yes,yes,0.1317,results/t065.md:7
+hand5_near_excess_pct,2.9,2.585,2.065,yes,yes,2.834,results/t065.md:7
+call,text-wide,text-wide,exact,yes,yes,text-wide,results/t065.md:3
+min_over_max_mi_hands_123,>=0.30,0.496,bound,no,yes,0.506,results/t065.md:3
+min_over_max_near_hands_123,>=0.30,0.712,bound,no,yes,0.710,results/t065.md:3
+F060_mi_range,0.12 to 0.24,0.12 to 0.23,printed digits,no,no,0.12 to 0.23,results/t065.md:3
+F060_near_range_pct,1.4 to 3.3,1.6 to 3.3,printed digits,no,no,1.8 to 3.3,results/t065.md:3
+F060_every_hand_positive,yes,yes,sign,no,yes,yes,results/t065.md:3
+F060_mi_hand2_over_hand1,about 2 (doubles),1.94,1.5 to 2.5,no,yes,1.90,results/t065.md:3
+F060_mi_hand3_over_hand1,about 2 (doubles),2.02,1.5 to 2.5,no,yes,1.98,results/t065.md:3
