@@ -1,0 +1,70 @@
+row,transcription,deciding,target,mine,tolerance,result
+paragraph lines,ZL3b,yes,4024,4024,exact,pass
+pages with a pair,ZL3b,yes,196,196,exact,pass
+turn pairs,ZL3b,yes,3234,3234,exact,pass
+inner pairs,ZL3b,yes,22220,22220,exact,pass
+turn repeats observed,ZL3b,yes,6,6,exact,pass
+inner repeats observed,ZL3b,yes,246,246,exact,pass
+E turn (exact; target is a 1000-draw mean),ZL3b,yes,10.1,10.0188,0.427,pass
+E inner,ZL3b,yes,201.7,201.1041,1.809,pass
+turn O/E,ZL3b,yes,0.59,0.5989,0.0275,pass
+inner O/E,ZL3b,yes,1.22,1.2232,0.0157,pass
+R,ZL3b,yes,0.49,0.4896,0.0239,pass
+R lower bound,ZL3b,yes,0.09,0.0913,0.0956,pass
+R upper bound,ZL3b,yes,1.11,1.1134,0.1723,pass
+turn repeats at the inner rate,ZL3b,yes,12.3,12.2554,0.523,pass
+turn repeat loci,ZL3b,no,f47v.11/f47v.12 chy;f78v.22/f78v.23 qol;f82r.3/f82r.4 qokaiin;f84r.22/f84r.23 dar;f84r.39/f84r.40 qokeedy;f87r.13/f87r.14 daiin,f47v.11/f47v.12 chy;f78v.22/f78v.23 qol;f82r.3/f82r.4 qokaiin;f84r.22/f84r.23 dar;f84r.39/f84r.40 qokeedy;f87r.13/f87r.14 daiin,exact,pass
+R Currier A,ZL3b,no,0.29,0.2912,0.0275,pass
+R Currier A lower,ZL3b,no,0.0,0.0,0.105,pass
+R Currier A upper,ZL3b,no,0.78,0.7799,0.205,pass
+R Currier B,ZL3b,no,0.73,0.7427,0.0623,pass
+R Currier B lower,ZL3b,no,0.0,0.0,0.105,pass
+R Currier B upper,ZL3b,no,1.96,1.9996,0.205,pass
+R literal null,ZL3b,no,0.87,0.8807,0.073,pass
+R literal lower,ZL3b,no,0.17,0.1651,0.125,pass
+R literal upper,ZL3b,no,1.99,2.0072,0.245,pass
+plant size round(0.01 T),ZL3b,yes,32,32,exact,pass
+"Latin planted, lower bound above 1",ZL3b,yes,20/20,20/20,4.36,pass
+"Latin plain, lower bound above 1",ZL3b,yes,1/20,2/20,7.93,pass
+"Latin plain, interval includes 1 (issue bar)",ZL3b,no,19/20,14/20,10.43,pass
+"Latin plain, 0/0 as R=0, lower above 1",ZL3b,no,0/20,0/20,4.36,pass
+"Latin plain, 0/0 as R=0, includes 1",ZL3b,no,17/20,14/20,11.27,pass
+"Forecast planted, lower bound above 1",ZL3b,yes,200/200,200/200,4.49,pass
+"Forecast R=1, shuffled manuscript, upper below 1.5",ZL3b,no,73/200,78/200,39.29,pass
+"Forecast R=1, plain Latin, upper below 1.5",ZL3b,no,30/200,29/200,29.01,pass
+"gate outcomes (planted>=18, plain<=2, forecast>=194)",ZL3b,yes,"pass,pass,pass","pass,pass,pass",exact,pass
+paragraph lines,IT2a,yes,4023,4023,exact,pass
+pages with a pair,IT2a,yes,196,196,exact,pass
+turn pairs,IT2a,yes,3262,3262,exact,pass
+inner pairs,IT2a,yes,21889,21889,exact,pass
+turn repeats observed,IT2a,yes,8,8,exact,pass
+inner repeats observed,IT2a,yes,250,250,exact,pass
+E turn (exact; target is a 1000-draw mean),IT2a,yes,9.4,9.3095,0.415,pass
+E inner,IT2a,yes,197.3,196.8883,1.79,pass
+turn O/E,IT2a,yes,0.86,0.8593,0.0387,pass
+inner O/E,IT2a,yes,1.27,1.2698,0.0162,pass
+R,IT2a,yes,0.68,0.6768,0.0322,pass
+R lower bound,IT2a,yes,0.24,0.2359,0.1121,pass
+R upper bound,IT2a,yes,1.3,1.3079,0.179,pass
+turn repeats at the inner rate,IT2a,yes,11.8,11.8208,0.525,pass
+turn repeat loci,IT2a,no,f6r.3/f6r.4 dar;f35v.16/f35v.17 daiin;f78v.22/f78v.23 qol;f82r.3/f82r.4 qokaiin;f84r.22/f84r.23 dar;f84r.39/f84r.40 qokeedy;f87r.13/f87r.14 daiin;f90r2.5/f90r2.6 daiin,f6r.3/f6r.4 dar;f35v.16/f35v.17 daiin;f78v.22/f78v.23 qol;f82r.3/f82r.4 qokaiin;f84r.22/f84r.23 dar;f84r.39/f84r.40 qokeedy;f87r.13/f87r.14 daiin;f90r2.5/f90r2.6 daiin,exact,pass
+R Currier A,IT2a,no,0.52,0.5237,0.0471,pass
+R Currier A lower,IT2a,no,0.12,0.1192,0.105,pass
+R Currier A upper,IT2a,no,1.08,1.0834,0.205,pass
+R Currier B,IT2a,no,0.91,0.9218,0.0791,pass
+R Currier B lower,IT2a,no,0.0,0.0,0.105,pass
+R Currier B upper,IT2a,no,2.24,2.274,0.205,pass
+R literal null,IT2a,no,1.23,1.2296,0.1039,pass
+R literal lower,IT2a,no,0.42,0.4225,0.125,pass
+R literal upper,IT2a,no,2.38,2.386,0.245,pass
+plant size round(0.01 T),IT2a,yes,33,33,exact,pass
+"Latin planted, lower bound above 1",IT2a,yes,20/20,20/20,4.36,pass
+"Latin plain, lower bound above 1",IT2a,yes,1/20,1/20,7.02,pass
+"Latin plain, interval includes 1 (issue bar)",IT2a,no,17/20,17/20,9.93,pass
+"Latin plain, 0/0 as R=0, lower above 1",IT2a,no,0/20,0/20,4.36,pass
+"Latin plain, 0/0 as R=0, includes 1",IT2a,no,14/20,15/20,11.93,pass
+"Forecast planted, lower bound above 1",IT2a,yes,200/200,200/200,4.49,pass
+"Forecast R=1, shuffled manuscript, upper below 1.5",IT2a,no,70/200,69/200,38.61,pass
+"Forecast R=1, plain Latin, upper below 1.5",IT2a,no,41/200,37/200,32.29,pass
+"gate outcomes (planted>=18, plain<=2, forecast>=194)",IT2a,yes,"pass,pass,pass","pass,pass,pass",exact,pass
+call (supported if lower>1 in both; refuted if upper<1.5 in both; else mixed),both,yes,refuted,"ZL3b refuted, IT2a refuted -> refuted",exact,pass
