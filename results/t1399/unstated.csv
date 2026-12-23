@@ -1,0 +1,11 @@
+step,reviewed_convention,blind_choice,effect
+brace letters,"committed loader keeps them (t130_133.py zl_lines)",kept,"none at 2 decimals; logged-era dropping gives A .8970, B .8668"
+Voynich locus types,paragraph loci only,all loci,"B pages 82 vs 83 in the blind pass (fRos); A types 90 vs 89 in the blind pass"
+Voynich page ids,"f<number><r or v><digit> only, so fRos is left out",any f id,"one extra B page (fRos) when all loci are read"
+words with an apostrophe,dropped,"apostrophe removed, word kept",A types 89 vs 90; no median moves at 2 decimals
+expected count,"each token falls on a page with probability page/total: sum of 1-(1-n/N)^s",without replacement (hypergeometric),none at 2 decimals
+median of an even count,upper of the two middle ratios,mean of the two,none at 2 decimals
+pages for the controls,"first 60,000 words, 170 a page, last partial page dropped",same,none
+Latin words,"runs of letters and marks in seg elements, NFC, lowercase",runs of letters,none
+Dioscorides notes,editor's footnotes kept,removed,"types 280 vs about 315; median .89 vs .95"
+Dioscorides chapters,"header and preface dropped, chapters of 5 words or fewer dropped, Greek letters only, accents stripped","whole body, all letters",part of the notes effect above

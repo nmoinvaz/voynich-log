@@ -70,3 +70,9 @@ result.
 Any unstated step is settled by the reviewed code's convention, listed in unstated.csv, and
 the values are judged under it. If the logged values need the loader as it ran when logged,
 they are judged under it and the committed loader's values are reported beside them.
+
+## After the blind pass, before the recount under review
+
+The reviewed code was read. Its `spread` draws nothing: the expected count is the closed form
+sum over pages of 1 - (1 - n/N)^s. It ran zero draws, so every deciding value is exact and
+the draw-based tolerance applies to no row.
