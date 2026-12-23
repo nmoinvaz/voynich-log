@@ -1,0 +1,13 @@
+step,convention_taken_from_the_code,blind_reading,effect
+verses taken,first 6000 <seg> elements in file order (cap before empty ones are dropped),first 6000 non-empty verses,same verses here; whole Bible puts all five below 30%
+Bible files,"Latin, Italian, Vietnamese, German, Finnish .xml",same,Vietnamese-tok: share stays 20%
+segment reading,regex over the raw XML for every <seg> then html.unescape (not rebuilt),XML parser on <seg type=verse>,none seen: the XML parser replay matches all 15 printed values
+normalization,NFC,none,none on printed values; NFD moves within and across values but no gate
+words,runs of Unicode letters and combining marks,runs of letters,none on printed values; whitespace split puts no language below 30%
+edge glyph,one code point,same,
+across pairs,"every consecutive verse pair, chapter and book ends included",same,"inside one chapter only: Latin 88%, Finnish 106%"
+shuffle baseline,"second letters of the same pair set, 5 shuffles, seeds 0-4",exact expectation of that shuffle,"200 shuffles: Finnish 92% for 79%"
+within sample,one random.Random(1).sample of the across count,mean of 200 samples,Latin 64% against a mean of 41.5%
+kept share,across over within before rounding,same,
+MI,plug-in in bits,same,
+call rule,"T058 row: entry boundaries explain the Voynich if languages fall below 30%","refuted if at least 3 of 5 keep 30% or more (plan.md)","4 of 5 keep it on the first 6000 verses"

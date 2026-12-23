@@ -1,0 +1,61 @@
+convention,language,verse_ends,within,across,share_pct,below_30
+reviewed,Latin,5999,+0.020,+0.013,64,no
+reviewed,Italian,5999,+0.099,+0.034,34,no
+reviewed,Vietnamese,5999,+0.203,+0.040,20,yes
+reviewed,German,5999,+0.086,+0.040,47,no
+reviewed,Finnish,5999,+0.017,+0.013,79,no
+no NFC,Latin,5999,+0.020,+0.013,64,no
+no NFC,Italian,5999,+0.099,+0.034,34,no
+no NFC,Vietnamese,5999,+0.203,+0.040,20,yes
+no NFC,German,5999,+0.086,+0.040,47,no
+no NFC,Finnish,5999,+0.017,+0.013,79,no
+NFD,Latin,5999,+0.020,+0.013,64,no
+NFD,Italian,5999,+0.095,+0.031,32,no
+NFD,Vietnamese,5999,+0.147,+0.031,21,yes
+NFD,German,5999,+0.084,+0.039,47,no
+NFD,Finnish,5999,+0.017,+0.013,77,no
+"words are letter runs, marks dropped",Latin,5999,+0.020,+0.013,64,no
+"words are letter runs, marks dropped",Italian,5999,+0.099,+0.034,34,no
+"words are letter runs, marks dropped",Vietnamese,5999,+0.203,+0.040,20,yes
+"words are letter runs, marks dropped",German,5999,+0.086,+0.040,47,no
+"words are letter runs, marks dropped",Finnish,5999,+0.017,+0.013,79,no
+words split on whitespace,Latin,5999,+0.020,+0.013,64,no
+words split on whitespace,Italian,5999,+0.108,+0.034,32,no
+words split on whitespace,Vietnamese,5999,+0.104,+0.040,39,no
+words split on whitespace,German,5999,+0.069,+0.040,58,no
+words split on whitespace,Finnish,5999,+0.019,+0.013,70,no
+Vietnamese-tok file,Latin,5999,+0.020,+0.013,64,no
+Vietnamese-tok file,Italian,5999,+0.099,+0.034,34,no
+Vietnamese-tok file,Vietnamese,5999,+0.205,+0.040,20,yes
+Vietnamese-tok file,German,5999,+0.086,+0.040,47,no
+Vietnamese-tok file,Finnish,5999,+0.017,+0.013,79,no
+across pairs inside a chapter only,Latin,5999,+0.017,+0.015,88,no
+across pairs inside a chapter only,Italian,5999,+0.099,+0.037,37,no
+across pairs inside a chapter only,Vietnamese,5999,+0.197,+0.039,20,yes
+across pairs inside a chapter only,German,5999,+0.084,+0.044,53,no
+across pairs inside a chapter only,Finnish,5999,+0.016,+0.017,106,no
+"whole Bible, no 6,000 cap",Latin,31210,+0.029,+0.007,25,yes
+"whole Bible, no 6,000 cap",Italian,31279,+0.073,+0.017,24,yes
+"whole Bible, no 6,000 cap",Vietnamese,31101,+0.152,+0.007,5,yes
+"whole Bible, no 6,000 cap",German,31101,+0.055,+0.013,24,yes
+"whole Bible, no 6,000 cap",Finnish,31017,+0.018,+0.005,25,yes
+"all within pairs, no sample",Latin,5999,+0.031,+0.013,41,no
+"all within pairs, no sample",Italian,5999,+0.096,+0.034,35,no
+"all within pairs, no sample",Vietnamese,5999,+0.232,+0.040,17,yes
+"all within pairs, no sample",German,5999,+0.077,+0.040,52,no
+"all within pairs, no sample",Finnish,5999,+0.018,+0.013,73,no
+sample seed 2,Latin,5999,+0.028,+0.013,45,no
+sample seed 2,Italian,5999,+0.092,+0.034,37,no
+sample seed 2,Vietnamese,5999,+0.193,+0.040,21,yes
+sample seed 2,German,5999,+0.070,+0.040,57,no
+sample seed 2,Finnish,5999,+0.020,+0.013,67,no
+sample seed 3,Latin,5999,+0.035,+0.013,36,no
+sample seed 3,Italian,5999,+0.091,+0.034,37,no
+sample seed 3,Vietnamese,5999,+0.192,+0.040,21,yes
+sample seed 3,German,5999,+0.082,+0.040,49,no
+sample seed 3,Finnish,5999,+0.024,+0.013,54,no
+200 shuffles,Latin,5999,+0.020,+0.012,62,no
+200 shuffles,Italian,5999,+0.099,+0.033,34,no
+200 shuffles,Vietnamese,5999,+0.203,+0.041,20,yes
+200 shuffles,German,5999,+0.086,+0.040,46,no
+200 shuffles,Finnish,5999,+0.016,+0.015,92,no
