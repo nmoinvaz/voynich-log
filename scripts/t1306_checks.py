@@ -210,6 +210,20 @@ def build(data):
     c.add("F821 post-stem total", f, "49", stem and stem["O"], None, False, "findings.csv")
     c.add("F821 post-stem expected", f, "31.36", stem and stem["E"], None, False, "findings.csv")
     c.add("F821 post-stem O/E", f, "1.56", stem and stem["OE"], None, False, "findings.csv")
+    if stem:
+        for val, rec, name in (("49", stem["O"], "total"), ("31.3649", stem["E"], "expected"), ("452", stem["pairs"], "pairs")):
+            c.add(f"reproduction line, ZL3b post-stem {name}", 5, val, rec, None, False)
+    for r in ("ZL3b", "IT2a"):
+        rec, tol = share(data[r]["gate"]["detected"], data[r]["gate"]["trials"], 20)
+        c.add(f"F821 {r} gate detected of 20", f, "20", rec, tol, True, "findings.csv")
+        rec, tol = share(data[r]["gate"]["false"], data[r]["gate"]["trials"], 20)
+        c.add(f"F821 {r} gate false of 20", f, "0", rec, tol, True, "findings.csv")
+    line = next(i for i, x in enumerate(LINES, 1) if x.startswith("- The seven pairs are mostly out of reach"))
+    c.add("share of labels opening with o, percent (ZL3b)", line, "85", 100 * zl["units"]["o_share"], 2.5, False)
+    table = zl["table"]["label"]["pair"]
+    ending = [n for n in table if n.split(">")[1] in ("q", "ch", "sh")]
+    c.add("pairs ending in q, ch or sh", line, "4", len(ending), None, False)
+    c.add("their expected total", line, "2", sum(table[n][1] for n in ending), 0, False)
     return c.rows
 
 

@@ -1,0 +1,12 @@
+step,where,other reading,reviewed convention,effect (reviewed -> other)
+page,plan.md:18 says only that the stratum is the page fNNN[rv][n],the fRos loci counted,loci on pages not named fNNN[rv][n] skipped,ZL3b labels: 39/31.7 over 643 -> 45/37.1 over 759; ZL3b under_line: 27/30.3 over 317 -> 28/31.3 over 414; ZL3b chain mean: 37.5 -> 42.5
+gallows,plan.md:17 names classify and vx.glyphs but not how benched gallows class,cth ckh cph cfh as other,benched gallows class as t k p f,none on these counts
+bare_bracket,plan.md:16 covers [a:b] only,[a] left as is,[a] read as a,none on these counts
+gap_break,plan.md:16 says <-> is ignored; t726_labels.py:37 makes it a word break,tag removed,<-> breaks the word,none on these counts
+openers,plan.md:31 names T343's pairs without their rules,"consecutive P loci of one <%>..<$> paragraph, first word only","lines of pages with $L, first all-a-z word, lines with none skipped, @ opens a paragraph",ZL3b openers_on_label_pages: 116/72.0 over 526 -> 121/73.8 over 558; IT2a openers_on_label_pages: 117/71.4 over 523 -> 120/72.0 over 559
+chain_shuffle,t726.md:117 says permuted inside each page's chains,each chain permuted alone,all chain labels of a page permuted together,ZL3b chain mean: 37.5 -> 37.0
+plant_gain,plan.md:27 names T708's plant,one hit per swap,a swap may add two hits,gate only: draw-based detected and false counts; no exact value moves
+marker,plan.md:14 lists the markers @ + * = ~ & only; f89v2.26 in IT2a is marked !,the ! locus is a label locus and breaks the chain,"the ! locus is not read, so its neighbours pair",IT2a labels: 41/34.8 over 663 -> 41/34.8 over 662
+post_stem,t726.md:34 and F821 give numbers; the files read before the count define no post-stem unit,no count possible,"t721_post.py: first word after each line's first <-> under the same, lines as under openers",needed for every post-stem row
+type_floor,t726.md:119 lists six types,every type scored,types with fewer than 20 pairs left out,La and Lc are not in the table
+bootstrap_stream,plan.md:23 uses numpy default_rng(726); standard library only here,same draws,random.Random draws,interval bounds compared within 3 Monte Carlo standard errors

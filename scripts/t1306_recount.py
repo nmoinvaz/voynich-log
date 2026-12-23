@@ -20,16 +20,31 @@ for a, b in PAIRS:
 HEADER = re.compile(r"^<(f[^.>]+)\.[^,>]+,(.)([A-Z].)>\s*(.*)$")
 
 
+CONVENTIONS = ("page", "gallows", "bare_bracket", "gap_break", "openers", "chain_shuffle", "plant_gain", "marker")
+ON = set(CONVENTIONS)
+PAGE = re.compile(r"f\d+[rv]\d?")
+BENCH = (("ckh", "k"), ("cth", "t"), ("cph", "p"), ("cfh", "f"))
+
+
 def cls(word):
+    if "gallows" in ON:
+        for lead, plain in BENCH:
+            if word.startswith(lead):
+                return CODE[plain]
     for lead, name in (("ch", "C"), ("sh", "H"), ("cth", "X"), ("ckh", "X"), ("cph", "X"), ("cfh", "X")):
         if word.startswith(lead):
             return CODE[name]
     return CODE[word[0] if word[0] in "qodystkpf" else "X"]
 
 
+def clean(text, gap):
+    colon = "(?::[^\\]]*)?" if "bare_bracket" in ON else ":[^\\]]*"
+    text = re.sub(r"\[([^:\]]*)" + colon + r"\]", r"\1", text).replace("<->", gap)
+    return re.sub(r"<[^>]*>", "", text).replace("{", "").replace("}", "").replace(",", ".")
+
+
 def first_word(text):
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    text = re.sub(r"<[^>]*>", "", text).replace("{", "").replace("}", "").replace(",", ".")
+    text = clean(text, "." if "gap_break" in ON else "")
     for token in text.split("."):
         token = token.strip()
         if token:
@@ -46,6 +61,10 @@ def parse(path):
         if not m:
             continue
         pg, marker, kind, text = m.groups()
+        if "page" in ON and not PAGE.fullmatch(pg):
+            continue
+        if "marker" in ON and marker not in "@+*=~&":
+            continue
         if pg != page:
             page = pg
             para += 1
@@ -102,6 +121,44 @@ def units(loci):
             elif kind[0] == "L" and word is not None and seen and above is not None:
                 out["under"].append((page, kind, above, word))
     return out, chains
+
+
+def glyph_lines(path):
+    """Paragraph lines the reviewed code's way: (page, readable words, gap flags, starts, ends)."""
+    lang, out = set(), []
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        head = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=[AB]", raw)
+        if head:
+            lang.add(head[1])
+            continue
+        m = re.match(r"<(f\d+[rv]\d?)\.\d+,([@+*=~&]?)P\w?>\s*(.*)", raw)
+        if not m:
+            continue
+        starts, ends = "<%>" in m[3] or m[2] == "@", "<$>" in m[3]
+        words, gaps, gap = [], [], False
+        for token in clean(m[3], ".GAP." if "<->" in m[3] else "").split("."):
+            if token == "GAP":
+                gap = True
+            elif re.fullmatch("[a-z]+", token):
+                words.append(token)
+                gaps.append(gap and len(words) > 1)
+                gap = False
+        if words and m[1] in lang:
+            out.append((m[1], words, gaps, starts, ends))
+    return out
+
+
+def line_pairs(path):
+    """Line openers, and first words after the first drawing gap, of consecutive lines in a paragraph."""
+    margin, stem = [], []
+    lines = glyph_lines(path)
+    for a, b in zip(lines, lines[1:]):
+        if a[0] != b[0] or b[3] or a[4]:
+            continue
+        margin.append((b[0], "P", cls(a[1][0]), cls(b[1][0])))
+        if any(a[2]) and any(b[2]):
+            stem.append((b[0], "P", cls(a[1][a[2].index(True)]), cls(b[1][b[2].index(True)])))
+    return margin, stem
 
 
 def strata(rows, key=lambda r: r[0]):
@@ -223,14 +280,14 @@ def gate(groups, sims, trials=200):
                     for j in range(i + 1, len(u)):
                         gain = (HIT[u[i] * 12 + l[j]] + HIT[u[j] * 12 + l[i]]
                                 - HIT[u[i] * 12 + l[i]] - HIT[u[j] * 12 + l[j]])
-                        if gain == 1:
-                            moves.append((n, i, j))
+                        if gain == 1 or ("plant_gain" in ON and 1 < gain <= target - t):
+                            moves.append((n, i, j, gain))
             if not moves:
                 break
-            n, i, j = rnd.choice(moves)
+            n, i, j, gain = rnd.choice(moves)
             low = work[n][1]
             low[i], low[j] = low[j], low[i]
-            t += 1
+            t += gain
         if t == target:
             done += 1
             detected += p_of(t) < 0.05
@@ -251,29 +308,47 @@ def tables(groups):
     return out
 
 
+def shuffler(chains):
+    """Chains as lists, and a function that permutes their classes in place."""
+    work = [list(c) for _, c in chains]
+    pages = {}
+    for (page, _), c in zip(chains, work):
+        pages.setdefault(page, []).append(c)
+
+    def shuffle(rnd):
+        if "chain_shuffle" not in ON:
+            for c in work:
+                rnd.shuffle(c)
+            return
+        for group in pages.values():
+            flat = [x for c in group for x in c]
+            rnd.shuffle(flat)
+            k = 0
+            for c in group:
+                c[:] = flat[k:k + len(c)]
+                k += len(c)
+
+    return work, shuffle
+
+
 def chain_test(chains, draws=10000):
     rnd = random.Random(726)
     obs = sum(total(c[:-1], c[1:]) for _, c in chains)
-    work = [list(c) for _, c in chains]
+    work, shuffle = shuffler(chains)
     sims = []
     for _ in range(draws):
-        t = 0
-        for c in work:
-            rnd.shuffle(c)
-            t += total(c[:-1], c[1:])
-        sims.append(t)
+        shuffle(rnd)
+        sims.append(sum(total(c[:-1], c[1:]) for c in work))
     return {"O": obs, "mean": mean(sims), "sd": sd(sims), "p": (1 + sum(t >= obs for t in sims)) / (1 + draws)}
 
 
 def calibration(chains, sets=200, draws=1000):
     rnd = random.Random(726)
     fires, ratios = 0, []
-    work = [(page, list(c)) for page, c in chains]
+    work, shuffle = shuffler(chains)
     for _ in range(sets):
-        rows = []
-        for page, c in work:
-            rnd.shuffle(c)
-            rows += [(page, "", a, b) for a, b in zip(c, c[1:])]
+        shuffle(rnd)
+        rows = [(page, "", a, b) for (page, _), c in zip(chains, work) for a, b in zip(c, c[1:])]
         groups = strata(rows)
         obs = sum(total(u, l) for u, l in groups)
         sims = null(groups, draws, rnd)
@@ -296,6 +371,9 @@ def run(reading):
         "loci_type": Counter(r[2] for r in labels), "markers": Counter(r[1] for r in labels),
         "o_share": sum(r[3] == CODE["o"] for r in labels) / sum(r[3] is not None for r in labels),
     }}
+    stem = None
+    if "openers" in ON:
+        u["opener"], stem = line_pairs(DATA / FILES[reading])
     pages = {r[0] for r in u["label"]}
     opener_here = [r for r in u["opener"] if r[0] in pages]
     res["units"]["opener_pairs"] = len(opener_here)
@@ -303,6 +381,8 @@ def run(reading):
             "opener_all": strata(u["opener"]), "under": strata(u["under"]),
             "page_type": strata(u["label"], lambda r: (r[0], r[1])), "skip": strata(u["skip"]),
             "any": strata(u["any"])}
+    if stem is not None:
+        sets["stem"] = strata(stem)
     res["score"], res["table"] = {}, {}
     for name, groups in sets.items():
         res["score"][name], sims = score(groups, 10000 if name.startswith("opener") else 100000)
@@ -319,4 +399,6 @@ def run(reading):
 
 if __name__ == "__main__":
     out = Path(sys.argv[1])
+    if "--blind" in sys.argv:
+        ON.clear()
     out.write_text(json.dumps({r: run(r) for r in FILES}, indent=1, sort_keys=True) + "\n")
