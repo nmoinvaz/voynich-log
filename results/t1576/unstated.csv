@@ -1,0 +1,8 @@
+n,step,reviewed code's convention,source,mine before reading it,effect
+1,Which lines V1 edits,"Only lines that open with a locus tag",scripts/t813_variants.py:60,Every line that does not start with #,"None: 817 groups and the same digest either way"
+2,F880 when a set's gate fails,"Never untestable; the a > b > c order uses IT2a sets a and b although their gates fail",scripts/t822_collect.py:99-110,"Plan copied the report's table: untestable per set","Call holds. Dropping IT2a a and b leaves ZL a > b > c with all three ZL gates passed, so the call is the same"
+3,F880 on V0,"Holds only if V0 meets the rule as well as V1",scripts/t822_collect.py:125,Not stated,"None: V0 meets it"
+4,F763 rows compared and controls,"All six Verdict cells (raw and excess share, three readings); untestable if any reading's controls fail",scripts/t822_collect.py:77-78,"Same reading of the report's table","None"
+5,Environment of the producers,"The caller's environment plus PYTHONHASHSEED=0 and one thread",scripts/t822_wrap.py:27-28,A clean environment with the same settings,"None: outputs byte-identical"
+6,Old result folders in the tree,"t679, t782 and t789 start empty; five t658 markdown files are copied",scripts/t822_wrap.py:29,"Copies with the old outputs deleted","None: outputs byte-identical"
+7,Order of T789 and the T782 report phase,"Run side by side",scripts/t822_run.sh:13-14,T789 after the whole of T782,"None: outputs byte-identical"
