@@ -7,9 +7,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import t1267_lib as lib
 
 
-def main(dl, out):
+TABLES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "t442",
+                      "t442b_tables.json")
+
+
+def main(dl, out, mode="natural"):
     folder = os.path.join(dl, "ivtff")
-    data = {r: lib.paragraphs(folder, r) for r in lib.READINGS}
+    data = {r: lib.paragraphs(folder, r) if mode == "natural"
+            else lib.reviewed_paragraphs(folder, r, TABLES) for r in lib.READINGS}
+    os.makedirs(out, exist_ok=True)
     pairs = lib.testable(data["ZL3b"])
     rows, passing = [], {}
     for reading in lib.READINGS:
@@ -52,4 +58,4 @@ def main(dl, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:])

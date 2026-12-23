@@ -1,6 +1,7 @@
 """Recount of directed line-opening pairs: loading, exact nulls, BH, displacement."""
 import collections
 import functools
+import json
 import math
 import os
 import re
@@ -74,6 +75,102 @@ def paragraphs(folder, reading):
     if current:
         result.append(current)
     return result
+
+
+REVIEWED = {"marks": "code", "unreadable": "drop", "labels": "AB", "gc": "t442"}
+HEADER = re.compile(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])")
+REVIEWED_LOCUS = re.compile(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)")
+NATIVE_LOCUS = re.compile(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&/!]?)([A-Z]\w?)>\s*(.*)")
+
+
+def render(line, table):
+    """A native GC locus with each word's units replaced by EVA strings, unknown units by ?."""
+    match = NATIVE_LOCUS.match(line)
+    if not match:
+        return line
+    pieces = []
+    for piece in re.split(r"(<[^>]*>|[.,])", match.group(5)):
+        if piece and not piece.startswith("<") and piece not in ".,":
+            piece = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", piece)
+            piece = re.sub(r"\{([^}]*)\}", r"\1", piece)
+            piece = "".join(table.get(u, "?") for u in re.findall(r"@\d{3};|.", piece)
+                            if not u.isspace())
+        pieces.append(piece)
+    return line[:match.start(5)] + "".join(pieces)
+
+
+def split_words(text):
+    """Words of a locus text, split as the reviewed reader splits them."""
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text).replace("<->", ".")
+    text = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", text)).replace(",", ".")
+    return text.split(".")
+
+
+def reviewed_paragraphs(folder, reading, tables, **change):
+    """Paragraphs under the reviewed code's convention; keyword changes undo one choice."""
+    option = dict(REVIEWED, **change)
+    with open(tables) as handle:
+        table = json.load(handle)["GC"]
+    majority = (v101_map(folder) if reading == "GC2a" and option["gc"] == "majority" else None)
+    language, current, page_of, inside = {}, None, None, False
+    groups = {"A": [], "B": []} if option["labels"] == "AB" else {"all": []}
+    previous = {}
+    with open(os.path.join(folder, reading + "-n.txt"), encoding="utf-8") as handle:
+        for line in handle:
+            line = line.rstrip("\n")
+            header = HEADER.match(line)
+            if header:
+                language[header.group(1)] = header.group(2)
+                continue
+            native = line
+            if reading == "GC2a":
+                line = render(line, table)
+            match = REVIEWED_LOCUS.match(line)
+            if not match:
+                continue
+            page, locator, text = match.group(1), match.group(3), match.group(4)
+            group = language.get(page) if option["labels"] == "AB" else "all"
+            words = split_words(text)
+            readable = [i for i, w in enumerate(words) if re.fullmatch(r"[a-z]+", w)]
+            start, end = "<%>" in text or locator == "@", "<$>" in text
+            if option["marks"] != "code":
+                start = "<%>" in text
+            if group not in groups:
+                continue
+            state = previous.setdefault(group, {"page": None, "open": False, "pending": False})
+            if option["marks"] == "code":
+                if not readable:
+                    continue
+                new = start or state["page"] != page
+            else:
+                state["pending"] = state["pending"] or start
+                if state["pending"]:
+                    new, state["open"] = True, True
+                elif state["open"]:
+                    new = False
+                else:
+                    continue
+                if end:
+                    state["open"] = False
+                if not readable:
+                    continue
+                state["pending"] = False
+            if option["unreadable"] == "drop":
+                index = readable[0]
+            else:
+                index = next((i for i, w in enumerate(words) if w.strip()), 0)
+            if majority is not None:
+                raw = split_words(REVIEWED_LOCUS.match(native).group(4))
+                name = majority.get(v101_glyph(raw[index]), "other")
+            elif re.fullmatch(r"[a-z]+", words[index]):
+                name = eva_class(words[index])
+            else:
+                name = "other"
+            if new:
+                groups[group].append([])
+            groups[group][-1].append(name)
+            state["page"] = page
+    return [p for group in groups.values() for p in group]
 
 
 def fixed_slots(length):

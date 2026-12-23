@@ -79,6 +79,29 @@ def swaps(line, middle, targets):
     return out
 
 
+def plant_in_turn(design, layout, targets, goals, rng):
+    """Fill one target at a time, picking a paragraph and then a swap inside it."""
+    order = [0, 1, 2]
+    rng.shuffle(order)
+    counts = [lib.adjacencies(layout, *t) for t in targets]
+    for t in order:
+        if counts[t] > goals[t]:
+            return False
+        others = [targets[u] for u in order if u != t]
+        cache = [swaps(line, middle, [targets[t]] + others)[0]
+                 for line, middle in zip(layout, design.middle)]
+        for _ in range(goals[t] - counts[t]):
+            usable = [n for n, found in enumerate(cache) if found]
+            if not usable:
+                return False
+            n = rng.choice(usable)
+            i, j = rng.choice(cache[n])
+            line = layout[n]
+            line[i], line[j] = line[j], line[i]
+            cache[n] = swaps(line, design.middle[n], [targets[t]] + others)[0]
+    return True
+
+
 def plant(design, layout, targets, goals, rng):
     cache = [swaps(line, middle, targets) for line, middle in zip(layout, design.middle)]
     counts = [lib.adjacencies(layout, *t) for t in targets]
@@ -102,7 +125,7 @@ def plant(design, layout, targets, goals, rng):
             return False
 
 
-def joint_trials(design, out):
+def joint_trials(design, out, planter):
     rng = random.Random(658)
     pool = [i for i in range(len(design.pairs))
             if design.maximum[i] >= int(design.means[i] + 0.5) + 26]
@@ -113,7 +136,7 @@ def joint_trials(design, out):
             targets = [design.pairs[i] for i in chosen]
             goals = [int(design.means[i] + 0.5) + 26 for i in chosen]
             layout = design.shuffled(rng)
-            if plant(design, layout, targets, goals, rng):
+            if planter(design, layout, targets, goals, rng):
                 break
         else:
             raise SystemExit("no feasible triple")
@@ -132,28 +155,31 @@ def joint_trials(design, out):
     print("pool", len(pool))
 
 
+def moves(pattern, i, ra, rb, ro, prev, need):
+    options = ([(c, n) for c, n in enumerate((ra, rb, ro)) if n] if pattern[i] is None
+               else [(pattern[i], 1)])
+    for c, weight in options:
+        left = [ra, rb, ro]
+        if pattern[i] is None:
+            left[c] -= 1
+        yield (i + 1, *left, c, need - (prev == 0 and c == 1)), weight, c
+
+
+@functools.lru_cache(maxsize=None)
+def ways(pattern, i, ra, rb, ro, prev, need):
+    if i == len(pattern):
+        return int(need == 0)
+    return sum(w * ways(pattern, *step)
+               for step, w, _ in moves(pattern, i, ra, rb, ro, prev, need))
+
+
 def sample_line(para, fixed, pair, want, rng):
     pattern, na, nb, no = lib.paragraph_key(para, *pair)
 
-    @functools.lru_cache(maxsize=None)
-    def ways(i, ra, rb, ro, prev, need):
-        if i == len(pattern):
-            return int(need == 0)
-        return sum(w * ways(*step) for step, w, _ in moves(i, ra, rb, ro, prev, need))
-
-    def moves(i, ra, rb, ro, prev, need):
-        options = ([(c, n) for c, n in enumerate((ra, rb, ro)) if n] if pattern[i] is None
-                   else [(pattern[i], 1)])
-        for c, weight in options:
-            left = [ra, rb, ro]
-            if pattern[i] is None:
-                left[c] -= 1
-            yield (i + 1, *left, c, need - (prev == 0 and c == 1)), weight, c
-
     state, code = (0, na, nb, no, -1, want), []
     while state[0] < len(pattern):
-        options = list(moves(*state))
-        weights = [w * ways(*step) for step, w, _ in options]
+        options = list(moves(pattern, *state))
+        weights = [w * ways(pattern, *step) for step, w, _ in options]
         step, _, c = rng.choices(options, weights)[0]
         state = step
         code.append(c)
@@ -207,11 +233,19 @@ def write(out, name, header, rows):
         writer.writerows(rows)
 
 
-def main(dl, out, part="all"):
+def main(dl, out, part="all", mode="natural"):
     self_check()
-    design = Design(lib.paragraphs(os.path.join(dl, "ivtff"), "ZL3b"))
+    folder = os.path.join(dl, "ivtff")
+    if mode == "natural":
+        paras, planter = lib.paragraphs(folder, "ZL3b"), plant
+    else:
+        tables = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "t442",
+                              "t442b_tables.json")
+        paras, planter = lib.reviewed_paragraphs(folder, "ZL3b", tables), plant_in_turn
+    design = Design(paras)
+    os.makedirs(out, exist_ok=True)
     if part in ("all", "joint"):
-        joint_trials(design, out)
+        joint_trials(design, out, planter)
     if part in ("all", "single"):
         single_plants(design, out)
 
