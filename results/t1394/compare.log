@@ -1,0 +1,40 @@
+run,check,target,own,se_target,se_own,tolerance,pass,failing_cases
+judged,T164 comma spots,2420,2420,,,,yes,
+judged,T164 excess at commas,0.517,0.5181,0.0004,0.0004,0.0030,yes,
+judged,T164 excess at clear spaces,0.161,0.1620,0.0032,0.0032,0.0188,yes,
+judged,T164 excess within words,1.456,1.4555,0.0051,0.0051,0.0294,yes,
+judged,T164 r,0.27,0.2753,0.0022,0.0022,0.0175,yes,
+judged,T165 one-only spots,796,796,,,,yes,
+judged,T165 excess at one-only spots,0.503,0.5053,0.0012,0.0012,0.0072,yes,
+judged,T165 excess both-clear,0.173,0.1920,0.0083,0.0083,0.0472,yes,
+judged,T165 excess none,1.417,1.4145,0.0086,0.0086,0.0492,yes,
+judged,T165 r,0.27,0.2563,0.0059,0.0059,0.0381,yes,
+judged,T164 call undecided (.25 <= r <= .5),0.25 to 0.5,0.2753,,0.0022,,yes,
+judged,T165 call undecided (.25 <= r <= .5),0.25 to 0.5,0.2563,,0.0059,,yes,
+blind first pass,T164 comma spots,2420,2458,,,,no,ZL3b-n.txt:292 (own only: cha|chodam); ZL3b-n.txt:634 (own only: ?ain|dar); ZL3b-n.txt:963 (own only: y|yfchy); ZL3b-n.txt:1032 (own only: k|o@146;am); ZL3b-n.txt:1128 (own only: c@148;har|y); ZL3b-n.txt:1458 (own only: choly|c@196;hy); ZL3b-n.txt:1796 (own only: ck@191;hy|cty); ZL3b-n.txt:1861 (own only: dchhey|ykeedy); ZL3b-n.txt:1954 (own only: ?s|aiin); ZL3b-n.txt:2105 (own only: or|sheees); ZL3b-n.txt:2152 (own only: qoksho|daiin); ZL3b-n.txt:2426 (own only: otar|cho@194;ar); ZL3b-n.txt:2614 (own only: tal|ckhhy); ZL3b-n.txt:2762 (own only: akar|ih); ZL3b-n.txt:2762 (own only: ih|y); ZL3b-n.txt:4388 (own only: s|@176;am); ZL3b-n.txt:4422 (own only: d|@206;ol); ZL3b-n.txt:4888 (own only: y|l@152;l); ZL3b-n.txt:4896 (own only: qokal|ih); ZL3b-n.txt:4896 (own only: ih|olshalsy); ZL3b-n.txt:5658 (own only: qockheo|ldaiin); ZL3b-n.txt:5857 (own only: dair|y?dair); ZL3b-n.txt:5893 (own only: y|cheo); ZL3b-n.txt:6167 (own only: c@132;holteedy|c@133;hoepaiin); ZL3b-n.txt:6355 (own only: c@132;eol|soc@133;hey); ZL3b-n.txt:6390 (own only: c@132;hda|@168;oto); ZL3b-n.txt:6503 (own only: otch???y|kcho); ZL3b-n.txt:6507 (own only: ?sodaiin|dy); ZL3b-n.txt:6508 (own only: keeol@138;|rch); ZL3b-n.txt:6514 (own only: ???cheo|r); ZL3b-n.txt:6683 (own only: ??olkechdy|lo); ZL3b-n.txt:6985 (own only: y|@206;); ZL3b-n.txt:6985 (own only: @206;|ais); ZL3b-n.txt:7001 (own only: @199;aiin|dar); ZL3b-n.txt:7659 (own only: l|kai@175;); ZL3b-n.txt:7740 (own only: chhey|kaiin); ZL3b-n.txt:8066 (own only: @187;ar|ar); ZL3b-n.txt:8186 (own only: al|chol?)
+blind first pass,T164 excess at commas,0.517,0.5150,0.0011,0.0011,0.0067,yes,
+blind first pass,T164 excess at clear spaces,0.161,0.1628,0.0030,0.0030,0.0176,yes,
+blind first pass,T164 excess within words,1.456,1.4597,0.0050,0.0050,0.0286,yes,
+blind first pass,T164 r,0.27,0.2716,0.0022,0.0022,0.0175,yes,
+blind first pass,T165 one-only spots,796,801,,,,no,ZL3b-n.txt:801 (own only: k|ch); ZL3b-n.txt:1397 (own only: r|a); ZL3b-n.txt:2152 (own only: o|k); ZL3b-n.txt:2152 (own only: o|d); ZL3b-n.txt:5658 (own only: o|l); ZL3b-n.txt:5658 (own only: l|d); ZL3b-n.txt:6618 (own only: o|s); ZL3b-n.txt:6618 (own only: o|k); ZL3b-n.txt:6618 (own only: r|a); ZL3b-n.txt:1416 (target only: y|o); ZL3b-n.txt:1418 (target only: r|y); ZL3b-n.txt:1422 (target only: y|o); ZL3b-n.txt:4027 (target only: ch|d)
+blind first pass,T165 excess at one-only spots,0.503,0.5148,0.0031,0.0031,0.0183,yes,
+blind first pass,T165 excess both-clear,0.173,0.1931,0.0078,0.0078,0.0444,yes,
+blind first pass,T165 excess none,1.417,1.3945,0.0078,0.0078,0.0448,yes,
+blind first pass,T165 r,0.27,0.2677,0.0066,0.0066,0.0422,yes,
+blind first pass,T164 call undecided (.25 <= r <= .5),0.25 to 0.5,0.2716,,0.0022,,yes,
+blind first pass,T165 call undecided (.25 <= r <= .5),0.25 to 0.5,0.2677,,0.0066,,yes,
+
+flips:
+flip,comma_spots,one_only_spots,T164_excess_comma,T164_r,T165_excess_one_only,T165_r,failing_rows
+alt_second,2416,786,+0.5138,0.2726,+0.5267,0.2769,T164 comma spots; T165 one-only spots; T165 excess at one-only spots
+apos_drop,2433,802,+0.5097,0.2699,+0.5045,0.2587,T164 comma spots; T164 excess at commas; T165 one-only spots
+brace_delete,2430,759,+0.5129,0.2745,+0.5354,0.2835,T164 comma spots; T165 one-only spots; T165 excess at one-only spots
+comma165_nospace,2420,1207,+0.5181,0.2753,+0.4385,0.2107,T165 one-only spots; T165 excess at one-only spots; T165 r; T165 call undecided (.25 <= r <= .5)
+dash_break,2420,792,+0.5181,0.2744,+0.5098,0.2523,T165 one-only spots; T165 excess at one-only spots
+glyph_char,2420,796,+0.4829,0.2185,+0.4813,0.2097,T164 excess at commas; T164 excess within words; T164 r; T165 excess at one-only spots; T165 excess none; T165 r; T164 call undecided (.25 <= r <= .5); T165 call undecided (.25 <= r <= .5)
+loci_all,2651,845,+0.5042,0.2673,+0.4984,0.2619,T164 comma spots; T164 excess at commas; T164 excess within words; T165 one-only spots
+marker_any,2420,796,+0.5181,0.2753,+0.5053,0.2563,
+pages_all,2420,796,+0.5181,0.2753,+0.5053,0.2563,
+shuf_1,2420,796,+0.5194,0.2755,+0.5075,0.2579,
+tilde_space,2420,793,+0.5181,0.2725,+0.5096,0.2568,T165 one-only spots
+words_free,2457,799,+0.5149,0.2735,+0.5069,0.2603,T164 comma spots; T165 one-only spots

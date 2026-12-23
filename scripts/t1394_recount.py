@@ -24,6 +24,8 @@ CONV = {
     "wild": "no",         # no | yes   (T165 '?' matches anything)
     "comma165": "space",  # space | nospace
     "shuf": "1",          # shuffles per draw
+    "words": "free",      # free | az   (a word that is not [a-z]+ blocks its pairs; T165 skips the line)
+    "marker": "any",      # any | rev    (locus marker in [@+*=~&] or none)
 }
 
 LOCUS = re.compile(r"^<(f\d+[rv]\d*)\.(\w+)[^>,]*,([@+=*&-])([A-Za-z])\w*[^>]*>\s*(.*)$")
@@ -82,6 +84,8 @@ def read(path):
             if not m:
                 continue
             page, line, marker, typ, text = m.groups()
+            if CONV["marker"] == "rev" and marker == "-":
+                continue
             if CONV["pages"] == "rv" and not PAGE_RV.match(page):
                 continue
             if CONV["loci"] == "P" and typ != "P":
@@ -90,58 +94,72 @@ def read(path):
     return out
 
 
-def split_line(text):
-    """-> list of items: words (str) and seps ('.', ',', '\\x01')"""
-    items = []
+def word_list(text):
+    """-> list of (sep, word): sep is '', '.', ',' or '\x01' (break); empty words skipped, a run of
+    separators merges as break > '.' > ','"""
+    rank = {"": 0, ",": 1, ".": 2, "\x01": 3}
+    out = []
+    sep = ""
     cur = ""
-    for ch in text:
-        if ch in ".,\x01":
-            items.append(cur)
-            items.append(ch)
-            cur = ""
+    for ch in text + "\x00":
+        if ch in ".,\x01\x00":
+            if cur:
+                out.append((sep, cur))
+                sep = ""
+                cur = ""
+            if ch != "\x00" and rank[ch] > rank[sep]:
+                sep = ch
         else:
             cur += ch
-    items.append(cur)
-    return items
+    return out
 
 
-def t164_pairs(lines):
+def valid_word(w):
+    if CONV["words"] == "az":
+        return re.fullmatch(r"[a-z]+", w) is not None
+    return True
+
+
+def t164_pairs(lines, trace=None):
     comma, clear, within = [], [], []
     for page, line, ln, text in lines:
-        items = split_line(text)
-        words = items[0::2]
-        seps = items[1::2]
-        toks = [tokens(w) for w in words]
-        for t in toks:
+        wl = word_list(text)
+        toks = [tokens(w) for _, w in wl]
+        ok = [valid_word(w) for _, w in wl]
+        for t, o in zip(toks, ok):
+            if not o:
+                continue
             for a, b in zip(t, t[1:]):
                 if readable(a) and readable(b):
                     within.append((a, b))
-        i = 0
-        # collapse empty words: an empty word between two seps drops the pair
-        for k, s in enumerate(seps):
-            L, R = toks[k], toks[k + 1]
-            if not L or not R or s == "\x01":
+        for k in range(1, len(wl)):
+            s = wl[k][0]
+            if s == "\x01" or not (ok[k - 1] and ok[k]):
                 continue
-            a, b = L[-1], R[0]
+            a, b = toks[k - 1][-1], toks[k][0]
             if readable(a) and readable(b):
                 (comma if s == "," else clear).append((a, b))
+                if trace is not None and s == ",":
+                    trace.append((ln, k, wl[k - 1][1], wl[k][1]))
     return comma, clear, within
 
 
 def line_struct(text):
-    """-> (despaced string, set of char offsets with '.', set with ',', set with break)"""
-    items = split_line(text)
-    s = ""
-    dots, commas, brk = set(), set(), set()
-    for k, it in enumerate(items):
-        if k % 2 == 0:
-            s += it
-        else:
-            (dots if it == "." else commas if it == "," else brk).add(len(s))
-    return s, dots, commas, brk
+    """-> (glyph list, set of token indexes with a space before them, set of break indexes, all valid)"""
+    g, sp, brk = [], set(), set()
+    allok = True
+    for sep, w in word_list(text):
+        if not valid_word(w):
+            allok = False
+        if g and sep == "\x01":
+            brk.add(len(g))
+        elif g and (sep == "." or (sep == "," and CONV["comma165"] == "space")):
+            sp.add(len(g))
+        g += tokens(w)
+    return g, sp, brk, allok
 
 
-def t165_spots(zl, it):
+def t165_spots(zl, it, trace=None):
     zi = {}
     for page, line, ln, text in zl:
         zi.setdefault((page, line), (ln, text))
@@ -149,45 +167,35 @@ def t165_spots(zl, it):
     for page, line, ln, text in it:
         ii.setdefault((page, line), (ln, text))
     both, one, none = [], [], []
-    stats = {"zl_lines": len(zi), "it_lines": len(ii), "common": 0, "matched": 0, "inside_glyph": 0}
+    stats = {"zl_lines": len(zi), "it_lines": len(ii), "common": 0, "matched": 0, "invalid_lines": 0}
     for key in sorted(zi):
         if key not in ii:
             continue
         stats["common"] += 1
-        zs, zd, zc, zb = line_struct(zi[key][1])
-        is_, idt, ic, ib = line_struct(ii[key][1])
+        gz, zsp, zb, zok = line_struct(zi[key][1])
+        gi, isp, ib, iok = line_struct(ii[key][1])
+        if not (zok and iok):
+            stats["invalid_lines"] += 1
+            continue
         if CONV["wild"] == "yes":
-            if len(zs) != len(is_):
+            if len(gz) != len(gi) or any(a != b and a != "?" and b != "?" for a, b in zip(gz, gi)):
                 continue
-            if any(a != b and a != "?" and b != "?" for a, b in zip(zs, is_)):
-                continue
-            s = "".join(a if a != "?" else b for a, b in zip(zs, is_))
+            g = [a if a != "?" else b for a, b in zip(gz, gi)]
         else:
-            if zs != is_:
+            if gz != gi:
                 continue
-            s = zs
+            g = gz
         stats["matched"] += 1
-        toks = tokens(s)
-        pos = 0
-        bounds = []
-        for t in toks:
-            bounds.append(pos)
-            pos += len(t)
-        zsp = set(zd) | (set(zc) if CONV["comma165"] == "space" else set())
-        isp = set(idt) | (set(ic) if CONV["comma165"] == "space" else set())
-        bset = set(bounds)
-        for off in zsp | isp:
-            if off not in bset and 0 < off < len(s):
-                stats["inside_glyph"] += 1
-        for k in range(1, len(toks)):
-            a, b = toks[k - 1], toks[k]
-            off = bounds[k]
-            if off in zb or off in ib:
+        for k in range(1, len(g)):
+            a, b = g[k - 1], g[k]
+            if k in zb or k in ib:
                 continue
             if not (readable(a) and readable(b)):
                 continue
-            zin, iin = off in zsp, off in isp
+            zin, iin = k in zsp, k in isp
             (both if zin and iin else one if zin or iin else none).append((a, b))
+            if trace is not None and (zin != iin):
+                trace.append((zi[key][0], k, a, b))
     return both, one, none, stats
 
 
@@ -266,6 +274,10 @@ def main(argv):
     while i < len(args):
         if args[i] == "--set":
             sets.append(args[i + 1])
+            i += 2
+        elif args[i] == "--preset":
+            assert args[i + 1] == "reviewed"
+            sets += ["words=az", "apos=glyph", "dash=space", "marker=rev", "shuf=5"]
             i += 2
         elif args[i] == "--draws":
             ndraw = int(args[i + 1])

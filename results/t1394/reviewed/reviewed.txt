@@ -1,0 +1,11 @@
+## T164-T165: uncertain and disputed spaces
+
+| Case | Spots | Excess at spots | Clear spaces | Inside words | r |
+|---|---:|---:|---:|---:|---:|
+| Latin, marks on real spaces (control, want <= 0.15) | 1,500 | +0.041 | +0.031 | +0.604 | 0.02 |
+| Latin, marks inside words (control, want >= 0.85) | 1,500 | +0.606 | +0.031 | +0.604 | 1.00 |
+| ZL uncertain spaces (commas) | 2,420 | +0.517 | +0.161 | +1.456 | 0.27 |
+| Spaces in one transcription only | 796 | +0.503 | +0.173 | +1.417 | 0.27 |
+
+Control passes.
+
