@@ -79,24 +79,27 @@ class Table:
                     self.pairs.append((a, b))
                     self.mean[a, b] = m
         for a, b in self.pairs:
-            const, d = 0, [1.0]
-            for blk in blocks:
-                if len(blk) <= 4:
-                    const += sum(blk[i] == a and blk[i + 1] == b for i in range(len(blk) - 1))
-                    continue
-                mid = Counter(kind(o, a, b) for o in blk[2:-1])
-                d = convolve(d, blockdist(kind(blk[0], a, b), kind(blk[1], a, b), kind(blk[-1], a, b),
-                                          mid[0], mid[1], mid[2]))
-            d = [0.0] * const + list(d)
-            self.dist[a, b] = d
-            hi = [0.0] * (len(d) + 1)
-            for i in range(len(d) - 1, -1, -1):
-                hi[i] = hi[i + 1] + d[i]
-            lo, s = [], 0.0
-            for v in d:
-                s += v
-                lo.append(s)
-            self.hi[a, b], self.lo[a, b] = hi, lo
+            self.build(blocks, a, b)
+
+    def build(self, blocks, a, b):
+        const, d = 0, [1.0]
+        for blk in blocks:
+            if len(blk) <= 4:
+                const += sum(blk[i] == a and blk[i + 1] == b for i in range(len(blk) - 1))
+                continue
+            mid = Counter(kind(o, a, b) for o in blk[2:-1])
+            d = convolve(d, blockdist(kind(blk[0], a, b), kind(blk[1], a, b), kind(blk[-1], a, b),
+                                      mid[0], mid[1], mid[2]))
+        d = [0.0] * const + list(d)
+        self.dist[a, b] = d
+        hi = [0.0] * (len(d) + 1)
+        for i in range(len(d) - 1, -1, -1):
+            hi[i] = hi[i + 1] + d[i]
+        lo, s = [], 0.0
+        for v in d:
+            s += v
+            lo.append(s)
+        self.hi[a, b], self.lo[a, b] = hi, lo
 
     @staticmethod
     def expect(blocks, a, b):

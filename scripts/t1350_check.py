@@ -7,7 +7,7 @@ from t1350_core import blockdist
 
 rng = random.Random(1)
 for trial in range(3000):
-    mid = [rng.randrange(3) for _ in range(rng.randrange(2, 8))]
+    mid = [rng.randrange(3) for _ in range(rng.randrange(1, 8))]
     f0, f1, last = (rng.randrange(3) for _ in range(3))
     c = Counter()
     for p in itertools.permutations(mid):
