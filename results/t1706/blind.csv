@@ -1,0 +1,13 @@
+row,value,target,own,tolerance,result
+1,pages in pooled rho,53,53,exact,pass
+2,pooled rho,.239,0.2393,0.0005,pass
+3,null mean,.282,0.2797,0.0048,pass
+4,two-sided p,.614,0.6061,0.0525,pass
+5,forecast copies p<.01,1000,1000,4.50,pass
+6,forecast gate,pass,pass,outcome,pass
+7,control copies p<.01,20,20,4.36,pass
+8,control gate,pass,pass,outcome,pass
+9,null arm copies p<.01,0,0,4.36,pass
+10,e score p,.650,0.6481,0.0535,pass
+11,i score p,.252,0.2516,0.0380,pass
+13,call,refuted,refuted,same,pass
