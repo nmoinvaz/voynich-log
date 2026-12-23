@@ -1,0 +1,14 @@
+control,status,detail
+toy site counts,pass,"{'f1r': (5, 5, 5, 3), 'f2r': (2, 1, 2, 2)}"
+toy no-comma site counts,pass,"{'f1r': (5, 5, 3, 2), 'f2r': (2, 1, 2, 2)}"
+toy pages and expectation,pass,11/2
+toy convolution equals exhaustive enumeration,pass,0.5 vs 0.5
+toy tail is inclusive (deliberate error detected),pass,
+toy self-copy has zero disagreements,pass,
+toy reader swap keeps site and disagreement counts,pass,
+real ZL3b self-copy has zero disagreements,pass,
+real IT2a self-copy has zero disagreements,pass,
+real reader swap (ZL page map kept) gives equal site and disagreement counts,pass,
+real convolution mean equals sum of page means,pass,49.7663
+real convolution variance equals sum of page variances,pass,23.7340
+real convolution mass equals product of binomials,pass,
