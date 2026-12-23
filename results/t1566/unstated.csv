@@ -1,0 +1,11 @@
+step,reviewed_code_convention,blind_pass,effect
+braced letters in ZL,deleted (loader as logged; T796),kept,"kept: A edge MI .144 to .147, A excess .118 to .119, B .226 to .225, A hapax 19.9 to 20.6, B 16.1 to 16.4; calls unchanged"
+glyph unit in Voynich and Timm,"cth ckh cph cfh ch sh count as one glyph",one character,"characters: A excess .118 to .108, B .226 to .214, Timm .019 to .018; calls unchanged"
+pairs at line ends,lines of a page are joined; pairs cross line ends (Timm too: flat list),pairs stay inside a line,"inside lines: A excess .118 to .135, B .226 to .247; calls unchanged"
+Bible sample,"first 30,000 words (vx.py docstring says 60k)","first 60,000","60,000: excess Latin .030 to .027, Finnish .029 to .021, Vietnamese .147 to .185; calls unchanged"
+hapax samples,"5 overlapping 10k windows, start random.Random(s).randrange, s 0-4",consecutive non-overlapping,"non-overlapping: B 16.1 to 17.2, A 19.9 to 19.8, Timm 11.6 to 11.6; calls unchanged"
+shuffle generator,"random.Random(s).sample per page, s 0-4",random.Random(1566),"other seeds: excess moves by at most .001; calls unchanged"
+Vietnamese file,dl/bible/Vietnamese.xml (syllables),Vietnamese.xml,"Vietnamese-tok.xml: excess .1470 to .1471; no change"
+word cleaning,"comma splits words; [a:b] takes the first; <-> splits; other <...> removed; words with any non a-z dropped, including @n; codes","same, but @n; codes deleted and word kept; <~> splits","small; see blind.txt token counts"
+Voynich loci,"pages named f<number><r|v>[digit] only, so fRos is left out",all type P loci,"small; see blind.txt token counts"
+"""language side" call",Voynich value nearer the midpoint of the language range than to Timm,Voynich above Timm,"both readings give the same edge call"

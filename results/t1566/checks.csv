@@ -1,0 +1,45 @@
+name,T045,recount,tolerance,deciding,pass,committed_loader,own_shuffle_seed,source
+Voynich A edge MI,0.144,0.1435,last digit,yes,yes,0.1467,0.1435,results/t045.md:3
+Voynich A excess,0.118,+0.1180,0.0045,yes,yes,+0.1187,+0.1176,results/t045.md:3
+Voynich A hapax %,19.9,19.94,last digit,yes,yes,20.61,19.94,results/t045.md:3
+Voynich B edge MI,0.238,0.2383,last digit,yes,yes,0.2383,0.2383,results/t045.md:4
+Voynich B excess,0.226,+0.2259,0.0027,yes,yes,+0.2252,+0.2255,results/t045.md:4
+Voynich B hapax %,16.1,16.11,last digit,yes,yes,16.35,16.11,results/t045.md:4
+Timm edge MI,0.031,0.0314,last digit,yes,yes,0.0314,0.0314,results/t045.md:5
+Timm excess,0.019,+0.0186,0.0038,yes,yes,+0.0186,+0.0178,results/t045.md:5
+Timm hapax %,11.6,11.61,last digit,yes,yes,11.61,11.61,results/t045.md:5
+Latin edge MI,0.039,0.0386,last digit,yes,yes,0.0386,0.0386,results/t045.md:6
+Latin excess,0.030,+0.0299,0.0020,yes,yes,+0.0299,+0.0294,results/t045.md:6
+Latin hapax %,18.0,18.03,last digit,yes,yes,18.03,18.03,results/t045.md:6
+Italian edge MI,0.091,0.0905,last digit,yes,yes,0.0905,0.0905,results/t045.md:7
+Italian excess,0.078,+0.0775,0.0023,yes,yes,+0.0775,+0.0771,results/t045.md:7
+Italian hapax %,10.0,9.95,last digit,yes,yes,9.95,9.95,results/t045.md:7
+German edge MI,0.086,0.0857,last digit,yes,yes,0.0857,0.0857,results/t045.md:8
+German excess,0.074,+0.0742,0.0024,yes,yes,+0.0742,+0.0738,results/t045.md:8
+German hapax %,7.5,7.45,last digit,yes,yes,7.45,7.45,results/t045.md:8
+Finnish edge MI,0.039,0.0392,last digit,yes,yes,0.0392,0.0392,results/t045.md:9
+Finnish excess,0.029,+0.0291,0.0023,yes,yes,+0.0291,+0.0296,results/t045.md:9
+Finnish hapax %,16.9,16.85,last digit,yes,yes,16.85,16.85,results/t045.md:9
+Vietnamese edge MI,0.192,0.1924,last digit,yes,yes,0.1924,0.1924,results/t045.md:10
+Vietnamese excess,0.147,+0.1470,0.0040,yes,yes,+0.1470,+0.1471,results/t045.md:10
+Vietnamese hapax %,3.5,3.46,last digit,yes,yes,3.46,3.46,results/t045.md:10
+F049 Voynich A excess,0.118,+0.1180,0.0045,yes,yes,+0.1187,+0.1176,findings.csv:50
+F049 Voynich B excess,0.226,+0.2259,0.0027,yes,yes,+0.2252,+0.2255,findings.csv:50
+F049 Timm excess,0.019,+0.0186,0.0038,yes,yes,+0.0186,+0.0178,findings.csv:50
+F049 Latin excess,0.030,+0.0299,0.0020,yes,yes,+0.0299,+0.0294,findings.csv:50
+F049 Vietnamese excess,0.147,+0.1470,0.0040,yes,yes,+0.1470,+0.1471,findings.csv:50
+language excess low,0.029,+0.0291,0.0023,yes,yes,+0.0291,+0.0294,results/t045.md:11
+language excess high,0.147,+0.1470,0.0040,yes,yes,+0.1470,+0.1471,results/t045.md:11
+language hapax low %,3.5,3.46,last digit,yes,yes,3.46,3.46,results/t045.md:12
+language hapax high %,18.0,18.03,last digit,yes,yes,18.03,18.03,results/t045.md:12
+F049 Timm hapax %,11.6,11.61,last digit,yes,yes,11.61,11.61,findings.csv:50
+F049 Voynich B hapax % (rounded),16,16.1,last digit,yes,yes,16.4,16.1,findings.csv:50
+F049 Voynich A hapax % (rounded),20,19.9,last digit,yes,yes,20.6,19.9,findings.csv:50
+edge: Timm outside language range,True,True,exact,yes,yes,True,True,results/t045.md:11
+edge: A above Timm,True,True,exact,yes,yes,True,True,results/t045.md:11
+edge: B above Timm,True,True,exact,yes,yes,True,True,results/t045.md:11
+edge: A nearer language midrange than Timm,True,True,exact,yes,yes,True,True,results/t045.md:11
+edge: B nearer language midrange than Timm,True,True,exact,yes,yes,True,True,results/t045.md:11
+hapax: Timm outside language range,False,False,exact,yes,yes,False,False,results/t045.md:12
+hapax: A nearer language midrange than Timm,False,False,exact,yes,yes,False,False,results/t045.md:12
+hapax: B nearer language midrange than Timm,False,False,exact,yes,yes,False,False,results/t045.md:12
