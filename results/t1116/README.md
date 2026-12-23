@@ -23,10 +23,10 @@ Failing cases are in `checks.csv`: gates.csv lines 4, 6 and 7.
 ## Why the detections miss
 
 The plan says `c` is calibrated so the mean expected rho is -.20 (or +.20), but not over how many copies. T834 uses
-10 permutations, whose own mean rho is off zero by about .03. The calibrated `c`, and so the detection count, moves
-with whichever permutations are drawn.
+10 permutations, whose own mean rho has a standard error near .03. The calibrated `c`, and so the detection count,
+moves with whichever permutations are drawn.
 
-| row | published | at published `c` | `c` from 400 permutations | 20 calibration seeds, range | seeds within 3 SE | seeds >= 800 |
+| row | published | at published `c` | `c` from 400 permutations | 20 seeds, range | seeds within 3 SE | seeds >= 800 |
 |---|---|---|---|---|---|---|
 | ZL plant-short | 739 | 767 | 701 | 479-844 | 4 | 3 |
 | ZL plant-long | 671 | 673 | 709 | 545-875 | 7 | 2 |
