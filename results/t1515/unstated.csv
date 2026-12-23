@@ -1,0 +1,19 @@
+step,blind_reading,reviewed_convention,effect
+locus types,every locus,paragraph loci only,"all types: 371 runs, 68,602 pairs, 2.4%; 22 report values fail"
+unnumbered pages,kept (fRos),dropped by the page-name pattern,"keeping them alone: 2 values fail; in the blind pass fRos adds one ABAB site (ol al) and one triple (otody)"
+words with other marks,every non-empty piece,letters a-z only,7 values fail
+comma,breaks words,breaks words,"joining: 298 runs, 31 values fail"
+drawing gap <->,breaks words,breaks words,"joining: 341 runs, 35 values fail"
+brace letters,kept,kept,"deleted: 355 runs, 62,803 pairs, 2.6% and 1.0%"
+alternative readings,first,first,not varied
+transcription,ZL3b and IT2a,ZL3b only,IT values in loaders.csv
+runs and different lines,within one locus,within one locus,none
+opposite sides,any left-equals-right match,only when no word also matches on the same side,"0.97% against 0.94%: prints 1.0% against 0.9%, both under the 1% bar"
+top neighbors tie order,alphabetical,order of first appearance,order of the rows only
+cthaiin expectation slots,existing positions beside each chol token,no code; blind reading matches,"run neighbor slots (684) give 0.24 in all text: 2 values fail"
+cthaiin test,Poisson P(X >= observed),no code; blind reading matches,none
+Currier A,pages with $L=A,no code; blind reading matches,none
+ABAB sites,every four-word window with x != y,same,none
+exact triple,maximal run of three or more,same for the count; table rows use runs of exactly three,"exactly three: 9 sites, 1 value fails"
+leaf,folio number,no code; blind reading matches,99 leaves with paragraph text against 102 with all loci
+same-leaf chance,leaves placed at random (hypergeometric),no code; blind reading matches,"exact, no draws"
