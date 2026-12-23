@@ -1,0 +1,260 @@
+name,T646,recount,tolerance,deciding,pass,source,SE_T646,SE_own,method
+1a.A_both,2.17,2.1726136787962207,0.4698720969327712,0,1,results/t646/table.md:3,0.08217855303139314,0.08217855303139314,paired samples n=10
+1a.A_first,1.81,1.807576539856689,0.34906683208111833,0,1,results/t646/table.md:3,0.06082299753648298,0.06082299753648298,paired samples n=10
+1a.B_both,2.28,2.277650194194002,0.48074256716959773,0,1,results/t646/table.md:3,0.08410019883617978,0.08410019883617978,paired samples n=10
+1a.B_first,1.83,1.8310373119487566,0.18111810922793403,0,1,results/t646/table.md:3,0.031133577331206305,0.031133577331206305,paired samples n=10
+1a.issue,replicates,replicates,0,1,1,results/t646/table.md:3,0.0,0.0,exact
+1a.strict,replicates,replicates,0,0,1,results/t646/table.md:3,0.0,0.0,exact
+1b.A_start,1,1,0.0,0,1,results/t646/table.md:4,0.0,0.0,exact
+1b.A_end,0,0,0.0,0,1,results/t646/table.md:4,0.0,0.0,exact
+1b.B_start,1,1,0.0,0,1,results/t646/table.md:4,0.0,0.0,exact
+1b.B_end,0,0,0.0,0,1,results/t646/table.md:4,0.0,0.0,exact
+1b.issue,weaker,weaker,0,1,1,results/t646/table.md:4,0.0,0.0,exact
+1b.strict,weaker,weaker,0,0,1,results/t646/table.md:4,0.0,0.0,exact
+1c.A_D,0.074,0.07440026771715477,0.0015201902878124061,0,1,results/t646/table.md:5,0.000180345867653202,0.000180345867653202,column permutations n=20
+1c.B_D,0.117,0.11746171533260455,0.0012374524384779497,0,1,results/t646/table.md:5,0.00013036440501257835,0.00013036440501257835,column permutations n=20
+1c.issue,replicates,replicates,0,1,1,results/t646/table.md:5,0.0,0.0,exact
+1c.strict,replicates,replicates,0,0,1,results/t646/table.md:5,0.0,0.0,exact
+1d.A_e,0.131,0.131415935144584,0.006316155967588173,0,1,results/t646/table.md:6,0.0010281608312800508,0.0010281608312800508,page permutations n=100
+1d.A_i,0.128,0.12800731361101325,0.007094806460072099,0,1,results/t646/table.md:6,0.0011658080921324579,0.0011658080921324579,page permutations n=100
+1d.B_e,0.171,0.17082009212930907,0.0025915043549562668,0,1,results/t646/table.md:6,0.000369729228067693,0.000369729228067693,page permutations n=100
+1d.B_i,0.098,0.09844837569116532,0.0030066825033879287,0,1,results/t646/table.md:6,0.00044312304910681884,0.00044312304910681884,page permutations n=100
+1d.issue,replicates,replicates,0,1,1,results/t646/table.md:6,0.0,0.0,exact
+1d.strict,replicates,replicates,0,0,1,results/t646/table.md:6,0.0,0.0,exact
+1e.z,4.3,4.322228400868416,0.861632018582545,0,1,results/t646/table.md:7,0.1431432848582147,0.1438111899306641,normal z and paired ratio n=500
+1e.ratio,0.94,0.9381389607938148,0.06818052337205592,0,1,results/t646/table.md:7,0.011168844128823975,0.011168844128823975,normal z and paired ratio n=500
+1e.issue,replicates,replicates,0,1,1,results/t646/table.md:7,0.0,0.0,exact
+1e.strict,replicates,replicates,0,0,1,results/t646/table.md:7,0.0,0.0,exact
+1f.context,9,9,0.0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.total,10,10,0.0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.issue,weaker,weaker,0,1,1,results/t646/table.md:8,0.0,0.0,exact
+1f.strict,weaker,weaker,0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.layout,A,A,0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.switch,a/o before closer,a/o before closer,0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.call,unclear,unclear,0,0,1,results/t646/table.md:8,0.0,0.0,exact
+1f.context_z,3.8,3.787534618609245,2.6106803192575003,0,1,results/t646/README.md:25,0.45332107826572543,0.45201518900313903,normal z n=40
+1g.free,4,4,0.0,0,1,results/t646/table.md:9,0.0,0.0,exact
+1g.total,4,4,0.0,0,1,results/t646/table.md:9,0.0,0.0,exact
+1g.issue,replicates,replicates,0,1,1,results/t646/table.md:9,0.0,0.0,exact
+1g.strict,replicates,replicates,0,0,1,results/t646/table.md:9,0.0,0.0,exact
+1h.A_R,0.162,0.16195823145251334,0.001667088358028865,0,1,results/t646/table.md:10,0.0002063140230515209,0.0002063140230515209,R n=50 and Q3 n=10 propagated
+1h.A_Q3,0.60,0.5998070946405512,0.01117740581926905,0,1,results/t646/table.md:10,0.0010920213862365964,0.0010920213862365964,R n=50 and Q3 n=10 propagated
+1h.B_R,0.224,0.22382038231683565,0.0012431755558363045,0,1,results/t646/table.md:10,0.00013137611878598314,0.00013137611878598314,R n=50 and Q3 n=10 propagated
+1h.B_Q3,0.70,0.6982182779226358,0.008620551609875177,0,1,results/t646/table.md:10,0.0006400291487446522,0.0006400291487446522,R n=50 and Q3 n=10 propagated
+1h.issue,replicates,replicates,0,1,1,results/t646/table.md:10,0.0,0.0,exact
+1h.strict,replicates,replicates,0,0,1,results/t646/table.md:10,0.0,0.0,exact
+1i.A_delta,-0.187,-0.186789505871706,0.003316233642968336,0,1,results/t646/table.md:11,0.0004978444765871513,0.0004978444765871513,mean and normal z n=200
+1i.A_z,-27.1,-26.596974804854945,7.6547592171484,0,1,results/t646/table.md:11,1.3568437640347544,1.331727326416794,mean and normal z n=200
+1i.B_delta,-0.183,-0.18273730727638138,0.00205342165310277,0,1,results/t646/table.md:11,0.0002746087462377463,0.0002746087462377463,mean and normal z n=200
+1i.B_z,-50.9,-47.172220243090706,13.935284819063176,0,1,results/t646/table.md:11,2.5459821287668145,2.3596707199642584,mean and normal z n=200
+1i.issue,replicates,replicates,0,1,1,results/t646/table.md:11,0.0,0.0,exact
+1i.strict,replicates,replicates,0,0,1,results/t646/table.md:11,0.0,0.0,exact
+2a.A_z,40.0,40.00275371173823,11.371555739462618,0,1,results/t646/table.md:12,2.0013872092388736,2.0013872092388736,normal z n=200
+2a.B_z,123.9,123.8549616183753,35.08375688388468,0,1,results/t646/table.md:12,6.193151765758937,6.193151765758937,normal z n=200
+2a.issue,replicates,replicates,0,1,1,results/t646/table.md:12,0.0,0.0,exact
+2a.strict,replicates,replicates,0,0,1,results/t646/table.md:12,0.0,0.0,exact
+2b.A_oe,0.72,0.7243258749282846,0.016377585069335777,0,1,results/t646/table.md:13,0.002011291889013536,0.002011291889013536,paired count mean and normal z n=200
+2b.A_z,-7.0,-7.037661338038824,2.080343362270065,0,1,results/t646/table.md:13,0.35891738989956457,0.35891738989956457,paired count mean and normal z n=200
+2b.B_oe,0.73,0.7279127697975866,0.012364832188941514,0,1,results/t646/table.md:13,0.0013019306957753772,0.0013019306957753772,paired count mean and normal z n=200
+2b.B_z,-10.8,-10.78383149737609,3.1262447466194967,0,1,results/t646/table.md:13,0.5438083802310347,0.5438083802310347,paired count mean and normal z n=200
+2b.issue,replicates,replicates,0,1,1,results/t646/table.md:13,0.0,0.0,exact
+2b.strict,replicates,replicates,0,0,1,results/t646/table.md:13,0.0,0.0,exact
+3a.A_first,6.5,6.4724074704394825,2.7000432740134888,0,1,results/t646/table.md:14,0.46846589237318453,0.46846589237318453,normal z n=100
+3a.A_rest,3.1,3.1262543095510424,1.4224993848005305,0,1,results/t646/table.md:14,0.24262590554170493,0.24262590554170493,normal z n=100
+3a.B_first,13.9,13.913300253461927,5.643995694570866,0,1,results/t646/table.md:14,0.9888880723898527,0.9888880723898527,normal z n=100
+3a.B_rest,6.2,6.175105356613386,2.583990565579133,0,1,results/t646/table.md:14,0.44795047809593497,0.44795047809593497,normal z n=100
+3a.issue,replicates,replicates,0,1,1,results/t646/table.md:14,0.0,0.0,exact
+3a.strict,replicates,replicates,0,0,1,results/t646/table.md:14,0.0,0.0,exact
+3b.A_rho,1.35,1.3489092811834131,0.005,0,1,results/t646/table.md:15,0.0,0.0,exact
+3b.A_low,0.89,0.8855912975685517,0.2318618671216317,0,1,results/t646/table.md:15,0.04010389115858681,0.04010389115858681,empirical order statistics n=300
+3b.A_high,2.41,2.4098216551097025,0.6945299470203646,0,1,results/t646/table.md:15,0.12189282534232516,0.12189282534232516,empirical order statistics n=300
+3b.B_rho,1.44,1.4351910071419232,0.005,0,1,results/t646/table.md:15,0.0,0.0,exact
+3b.B_low,1.08,1.080916280269273,0.1843494903119391,0,1,results/t646/table.md:15,0.031704810200480785,0.031704810200480785,empirical order statistics n=300
+3b.B_high,2.11,2.106512216226039,0.6471076785922115,0,1,results/t646/table.md:15,0.11350967344612622,0.11350967344612622,empirical order statistics n=300
+3b.issue,replicates,replicates,0,1,1,results/t646/table.md:15,0.0,0.0,exact
+3b.strict,replicates,replicates,0,0,1,results/t646/table.md:15,0.0,0.0,exact
+4b.z,-0.22,-0.21615363234903592,0.26097257330511586,0,1,results/t646/table.md:17,0.04525925319755066,0.04524071609488164,normal z n=500
+4b.issue,replicates,replicates,0,1,1,results/t646/table.md:17,0.0,0.0,exact
+4b.strict,replicates,replicates,0,0,1,results/t646/table.md:17,0.0,0.0,exact
+4c.A_oe,0.48,0.4836109618484685,0.01825399062283176,0,1,results/t646/table.md:18,0.0023429966617968126,0.0023429966617968126,paired count mean and normal z n=200
+4c.A_z,-7.6,-7.555704122066837,2.224187936314941,0,1,results/t646/table.md:18,0.3843457583355701,0.3843457583355701,paired count mean and normal z n=200
+4c.B_oe,0.77,0.7660590766735011,0.018240536649498772,0,1,results/t646/table.md:18,0.002340618312852398,0.002340618312852398,paired count mean and normal z n=200
+4c.B_z,-5.4,-5.427643638441897,1.6364253015107593,0,1,results/t646/table.md:18,0.2804430221360428,0.2804430221360428,paired count mean and normal z n=200
+4c.issue,replicates,replicates,0,1,1,results/t646/table.md:18,0.0,0.0,exact
+4c.strict,replicates,replicates,0,0,1,results/t646/table.md:18,0.0,0.0,exact
+4d.z,-2.8,-2.775627375922059,0.32960048161595124,0,1,results/t646/table.md:19,0.04959838707054898,0.04925471380986792,normal z n=2000
+4d.issue,replicates,replicates,0,1,1,results/t646/table.md:19,0.0,0.0,exact
+4d.strict,replicates,replicates,0,0,1,results/t646/table.md:19,0.0,0.0,exact
+4e.z,-2.1,-2.100264278695269,0.3702637667968496,0,1,results/t646/table.md:20,0.056612719418872644,0.05661762111023104,normal z and mean n=1000
+4e.excess,-0.0034,-0.0034218893304799767,0.00034159781051942823,0,1,results/t646/table.md:20,5.1547697299359414e-05,5.1547697299359414e-05,normal z and mean n=1000
+4e.issue,replicates,replicates,0,1,1,results/t646/table.md:20,0.0,0.0,exact
+4e.strict,replicates,replicates,0,0,1,results/t646/table.md:20,0.0,0.0,exact
+4f.D,+0.011,0.011071970799037368,0.016712726200480685,0,1,results/t646/table.md:21,0.002866032159470175,0.002866032159470175,paired null n=100 and bootstrap n=500
+4f.low,-0.043,-0.04293973322086447,0.022016888338765413,0,1,results/t646/table.md:21,0.0038036844135936926,0.0038036844135936926,paired null n=100 and bootstrap n=500
+4f.high,+0.062,0.0621631302293555,0.02575483604210389,0,1,results/t646/table.md:21,0.004464466455781522,0.004464466455781522,paired null n=100 and bootstrap n=500
+4f.issue,replicates,replicates,0,1,1,results/t646/table.md:21,0.0,0.0,exact
+4f.strict,replicates,replicates,0,0,1,results/t646/table.md:21,0.0,0.0,exact
+5a.z,0.52,0.5210586951054808,0.20578990652580723,0,1,results/t646/table.md:22,0.035494976124552824,0.035494976124552824,combined normal z n=1000
+5a.issue,replicates,replicates,0,1,1,results/t646/table.md:22,0.0,0.0,exact
+5a.strict,replicates,replicates,0,0,1,results/t646/table.md:22,0.0,0.0,exact
+6a.peak,+0.054,0.05351472982136585,0.004104522087132087,0,1,results/t646/table.md:23,0.0006371955026869466,0.0006371955026869466,count ratio and normal z n=1000
+6a.z,6.9,6.891293481184021,0.9403928384429399,0,1,results/t646/table.md:23,0.1574960316960399,0.15730531752583793,count ratio and normal z n=1000
+6a.issue,replicates,replicates,0,1,1,results/t646/table.md:23,0.0,0.0,exact
+6a.strict,replicates,replicates,0,0,1,results/t646/table.md:23,0.0,0.0,exact
+6b.K,-0.0053,-0.005315462942581586,5e-05,0,1,results/t646/table.md:24,0.0,0.0,exact
+6b.low,-0.0177,-0.017721473863388244,0.003318870456555047,0,1,results/t646/table.md:24,0.0005778601166626098,0.0005778601166626098,empirical page quantiles n=1000
+6b.high,+0.0061,0.006129169970116484,0.003061536223950544,0,1,results/t646/table.md:24,0.0005323694214360897,0.0005323694214360897,empirical page quantiles n=1000
+6b.issue,replicates,replicates,0,1,1,results/t646/table.md:24,0.0,0.0,exact
+6b.strict,replicates,replicates,0,0,1,results/t646/table.md:24,0.0,0.0,exact
+7a.A_es,0.20,0.19762824032533466,0.01102989345385855,0,1,results/t646/table.md:25,0.0010659446377639383,0.0010659446377639383,paired excess n=20
+7a.A_ee,0.11,0.10729781380314055,0.008993405107948927,0,1,results/t646/table.md:25,0.0007059409579639208,0.0007059409579639208,paired excess n=20
+7a.A_ss,0.11,0.10530739560263626,0.012132459746803565,0,1,results/t646/table.md:25,0.0012608526633762218,0.0012608526633762218,paired excess n=20
+7a.B_es,0.21,0.20637476227898438,0.007202793362755812,0,1,results/t646/table.md:25,0.00038940253108933837,0.00038940253108933837,paired excess n=20
+7a.B_ee,0.08,0.07855859851474623,0.0064693173219632,0,1,results/t646/table.md:25,0.000259741060518759,0.000259741060518759,paired excess n=20
+7a.B_ss,0.10,0.10389338686747775,0.006879394512889768,0,1,results/t646/table.md:25,0.0003322331511472857,0.0003322331511472857,paired excess n=20
+7a.issue,replicates,replicates,0,1,1,results/t646/table.md:25,0.0,0.0,exact
+7a.strict,replicates,replicates,0,0,1,results/t646/table.md:25,0.0,0.0,exact
+7a.A_class,word-like,word-like,0,0,1,results/t646/table.md:25,0.0,0.0,exact
+7a.B_class,word-like,word-like,0,0,1,results/t646/table.md:25,0.0,0.0,exact
+7b.A_R,0.078,0.0779983783769008,0.006398936584688899,0,1,results/t646/table.md:26,0.0010427945152057332,0.0010427945152057332,page excess n=20
+7b.B_R,0.069,0.06837854674411378,0.0031285987189623053,0,1,results/t646/table.md:26,0.0004646749947991295,0.0004646749947991295,page excess n=20
+7b.issue,unresolved,unresolved,0,1,1,findings.csv:791,0.0,0.0,exact
+7b.strict,contradicts,contradicts,0,0,1,results/t646/table.md:26,0.0,0.0,exact
+7b.A_class,agreement-like,agreement-like,0,0,1,results/t646/table.md:26,0.0,0.0,exact
+7b.B_class,undecided,undecided,0,0,1,results/t646/table.md:26,0.0,0.0,exact
+7c.A_letter,1.34,1.3527171304624566,0.060954831925177824,0,1,results/t646/table.md:27,0.00989151027361169,0.00989151027361169,delta method n=20 with fixed published reference panel
+7c.A_verbose,3.85,3.857481670951324,0.01672313485299075,0,1,results/t646/table.md:27,0.00207237703782853,0.00207237703782853,delta method n=20 with fixed published reference panel
+7c.B_letter,1.43,1.4251130563249963,0.02483165276911523,0,1,results/t646/table.md:27,0.0035057740387945875,0.0035057740387945875,delta method n=20 with fixed published reference panel
+7c.B_verbose,3.35,3.3509720519308632,0.005753262397098586,0,1,results/t646/table.md:27,0.00013315923725031102,0.00013315923725031102,delta method n=20 with fixed published reference panel
+7c.issue,replicates,replicates,0,1,1,results/t646/table.md:27,0.0,0.0,exact
+7c.strict,replicates,replicates,0,0,1,results/t646/table.md:27,0.0,0.0,exact
+7c.A_class,letter,letter,0,0,1,results/t646/table.md:27,0.0,0.0,exact
+7c.B_class,letter,letter,0,0,1,results/t646/table.md:27,0.0,0.0,exact
+8a.excess,+0.138,0.13804358260380628,0.001534187639256833,0,1,results/t646/table.md:28,0.0001828202731844534,0.0001828202731844534,centered mean and normal z n=500
+8a.z,33.8,33.801937585754025,6.101791119397576,0,1,results/t646/table.md:28,1.0697850251335546,1.0698462434159455,centered mean and normal z n=500
+8a.issue,replicates,replicates,0,1,1,results/t646/table.md:28,0.0,0.0,exact
+8a.strict,replicates,replicates,0,0,1,results/t646/table.md:28,0.0,0.0,exact
+8b.excess,+0.082,0.0816988640446563,0.0005,0,1,results/t646/table.md:29,0.0,0.0,exact
+8b.z,16.1,16.104298116629394,2.941528088272422,0,1,results/t646/table.md:29,0.5110870767295922,0.5112224739086428,normal z n=500
+8b.r,+0.92,0.9201232575602746,0.005,0,1,results/t646/table.md:29,0.0,0.0,exact
+8b.correlation_z,8.2,8.191712401016195,1.5377857483439612,0,1,results/t646/table.md:29,0.2631349463678285,0.2628766860354157,normal z n=500
+8b.issue,replicates,replicates,0,1,1,results/t646/table.md:29,0.0,0.0,exact
+8b.strict,replicates,replicates,0,0,1,results/t646/table.md:29,0.0,0.0,exact
+8c.A_percent,+3.2,3.1845430611523007,0.05,0,1,results/t646/table.md:30,0.0,0.0,exact
+8c.A_p,0.0205,0.02048975512243878,0.01797198093012294,0,1,results/t646/table.md:30,0.00316857617866448,0.0031678008978991462,sign flips n=2000
+8c.B_percent,-0.0,-0.02882802151616959,0.05,0,1,results/t646/table.md:30,0.0,0.0,exact
+8c.B_p,0.96,0.9600199900049975,0.02978412537021261,0,1,results/t646/table.md:30,0.004381780460041331,0.004380731034644903,sign flips n=2000
+8c.issue,replicates,replicates,0,1,1,results/t646/table.md:30,0.0,0.0,exact
+8c.strict,replicates,replicates,0,0,1,results/t646/table.md:30,0.0,0.0,exact
+9a.z,6.90,6.898693306223926,1.6313163994473532,0,1,results/t646/table.md:31,0.28749483860102837,0.28749483860102837,normal z n=300
+9a.issue,replicates,replicates,0,1,1,results/t646/table.md:31,0.0,0.0,exact
+9a.strict,replicates,replicates,0,0,1,results/t646/table.md:31,0.0,0.0,exact
+9b.z,4.96,4.961767420564366,1.1965062945313987,0,1,results/t646/table.md:32,0.21063054517240196,0.21063054517240196,normal z n=300
+9b.issue,weaker,weaker,0,1,1,results/t646/table.md:32,0.0,0.0,exact
+9b.strict,weaker,weaker,0,0,1,results/t646/table.md:32,0.0,0.0,exact
+9c.z,5.48,5.476929824762098,1.3113283978207741,0,1,results/t646/table.md:33,0.23092841713890686,0.23092841713890686,normal z n=300
+9c.issue,replicates,replicates,0,1,1,results/t646/table.md:33,0.0,0.0,exact
+9c.strict,replicates,replicates,0,0,1,results/t646/table.md:33,0.0,0.0,exact
+9d.z,11.9,11.871540841725796,2.8109996446385246,0,1,results/t646/table.md:34,0.4880803928943872,0.4880803928943872,normal z and count mean n=300
+9d.oe,1.18,1.180596142606663,0.011249692200005323,0,1,results/t646/table.md:34,0.0011047999337381095,0.0011047999337381095,normal z and count mean n=300
+9d.issue,replicates,replicates,0,1,1,results/t646/table.md:34,0.0,0.0,exact
+9d.strict,replicates,replicates,0,0,1,results/t646/table.md:34,0.0,0.0,exact
+9e.z,1.0,1.0057762774437358,0.45077165037918726,0,1,results/t646/table.md:35,0.07084708792261188,0.07084708792261188,normal z and count mean n=300
+9e.oe,0.94,0.943372598782799,0.008717713594548983,0,1,results/t646/table.md:35,0.0006572051233037501,0.0006572051233037501,normal z and count mean n=300
+9e.issue,replicates,replicates,0,1,1,results/t646/table.md:35,0.0,0.0,exact
+9e.strict,replicates,replicates,0,0,1,results/t646/table.md:35,0.0,0.0,exact
+10a.A_lock,0.779,0.7794318524370658,0.014006182359656701,0,1,results/t646/table.md:36,0.0023875782836138447,0.0023875782836138447,window mean n=200
+10a.B_lock,0.811,0.8111978666097013,0.018685492302539197,0,1,results/t646/table.md:36,0.003214771231585307,0.003214771231585307,window mean n=200
+10a.issue,replicates,replicates,0,1,1,results/t646/table.md:36,0.0,0.0,exact
+10a.strict,replicates,replicates,0,0,1,results/t646/table.md:36,0.0,0.0,exact
+10b.A_swaps,0.0080,0.008047995317529998,5e-05,0,1,results/t646/table.md:37,0.0,0.0,exact
+10b.B_swaps,0.0085,0.00847457627118644,5e-05,0,1,results/t646/table.md:37,0.0,0.0,exact
+10b.issue,replicates,replicates,0,1,1,results/t646/table.md:37,0.0,0.0,exact
+10b.strict,replicates,replicates,0,0,1,results/t646/table.md:37,0.0,0.0,exact
+10c.rate,0.925,0.9252136752136753,0.0005,0,1,results/t646/table.md:38,0.0,0.0,exact
+10c.low,0.909,0.9091880341880342,0.005461687536870704,0,1,results/t646/table.md:38,0.0008771107258625132,0.0008771107258625132,empirical matched quantiles n=2000
+10c.high,0.952,0.9519230769230769,0.004364762505781966,0,1,results/t646/table.md:38,0.0006831999438784854,0.0006831999438784854,empirical matched quantiles n=2000
+10c.issue,replicates,replicates,0,1,1,results/t646/table.md:38,0.0,0.0,exact
+10c.strict,replicates,replicates,0,0,1,results/t646/table.md:38,0.0,0.0,exact
+11b.F,+0.217,0.21720473430200807,0.0005,0,1,results/t646/table.md:40,0.0,0.0,exact
+11b.low,+0.179,0.18355800252184248,0.007559900246925381,0,1,results/t646/table.md:40,0.0012480258347753795,0.0012480258347753795,empirical page bootstrap n=1000
+11b.high,+0.254,0.2508254691247938,0.006267737830911493,0,1,results/t646/table.md:40,0.0010196016330859263,0.0010196016330859263,empirical page bootstrap n=1000
+11b.issue,replicates,replicates,0,1,1,results/t646/table.md:40,0.0,0.0,exact
+11b.strict,replicates,replicates,0,0,1,results/t646/table.md:40,0.0,0.0,exact
+11c.e,+0.054,0.05353060970112823,0.0005,0,1,results/t646/table.md:41,0.0,0.0,exact
+11c.low,-0.019,-0.019108918673156807,0.016374247192911286,0,1,results/t646/table.md:41,0.0028061969590847716,0.0028061969590847716,empirical page bootstrap n=1000
+11c.high,+0.130,0.12802187312442914,0.016726479564067642,0,1,results/t646/table.md:41,0.0028684634336342907,0.0028684634336342907,empirical page bootstrap n=1000
+11c.issue,replicates,replicates,0,1,1,results/t646/table.md:41,0.0,0.0,exact
+11c.strict,replicates,replicates,0,0,1,results/t646/table.md:41,0.0,0.0,exact
+11d.E,+0.000,0.0003675590057719364,0.0005,0,1,results/t646/table.md:42,0.0,0.0,exact
+11d.low,-0.000,-0.00034896036418981377,0.0006210220190284757,0,1,results/t646/table.md:42,2.139387258198063e-05,2.139387258198063e-05,empirical page bootstrap n=1000
+11d.high,+0.002,0.0015940412878138045,0.000885407642942379,0,1,results/t646/table.md:42,6.813108946141994e-05,6.813108946141994e-05,empirical page bootstrap n=1000
+11d.issue,replicates,replicates,0,1,1,results/t646/table.md:42,0.0,0.0,exact
+11d.strict,replicates,replicates,0,0,1,results/t646/table.md:42,0.0,0.0,exact
+11e.W,+0.003,0.003257328990228013,0.0005,0,1,results/t646/table.md:43,0.0,0.0,exact
+11e.low,+0.000,0.0,0.0005,0,1,results/t646/table.md:43,0.0,0.0,exact
+11e.high,+0.011,0.011320754716981131,0.0031193424538411914,0,1,results/t646/table.md:43,0.00046303870284022946,0.00046303870284022946,empirical page bootstrap n=1000
+11e.count,307,307,0.0,0,1,results/t646/table.md:43,0.0,0.0,exact
+11e.issue,replicates,replicates,0,1,1,results/t646/table.md:43,0.0,0.0,exact
+11e.strict,replicates,replicates,0,0,1,results/t646/table.md:43,0.0,0.0,exact
+11f.D,+0.014,0.01364520706173609,0.0005,0,1,results/t646/table.md:44,0.0,0.0,exact
+11f.low,-0.049,-0.048915833251437925,0.015432062190973577,0,1,results/t646/table.md:44,0.002639640608084168,0.002639640608084168,empirical page bootstrap n=1000
+11f.high,+0.072,0.07222846140813527,0.008433787246887807,0,1,results/t646/table.md:44,0.0014025086906914294,0.0014025086906914294,empirical page bootstrap n=1000
+11f.issue,replicates,replicates,0,1,1,results/t646/table.md:44,0.0,0.0,exact
+11f.strict,replicates,replicates,0,0,1,results/t646/table.md:44,0.0,0.0,exact
+L1.A_percent,38.6,38.58673481169037,0.43909206824637564,0,1,results/t646/table.md:45,0.0687824099907278,0.0687824099907278,paired opening counts n=2000
+L1.B_percent,44.1,44.09831291859507,0.2934103245492556,0,1,results/t646/table.md:45,0.04302927277489924,0.04302927277489924,paired opening counts n=2000
+L1.issue,replicates,replicates,0,1,1,results/t646/table.md:45,0.0,0.0,exact
+L1.strict,replicates,replicates,0,0,1,results/t646/table.md:45,0.0,0.0,exact
+L5.A_oe,1.139,1.1388787041962811,0.0005,0,1,results/t646/table.md:46,0.0,0.0,exact
+L5.A_p95,1.416,1.424104814321637,0.03685892541949342,0,1,results/t646/table.md:46,0.006427410680194933,0.006427410680194933,empirical chain quantile n=1000
+L5.B_oe,1.093,1.0927891608856939,0.0005,0,1,results/t646/table.md:46,0.0,0.0,exact
+L5.B_p95,1.171,1.1616236049334288,0.02671441225782052,0,1,results/t646/table.md:46,0.00463409716808116,0.00463409716808116,empirical chain quantile n=1000
+L5.issue,replicates,replicates,0,1,1,results/t646/table.md:46,0.0,0.0,exact
+L5.strict,replicates,replicates,0,0,1,results/t646/table.md:46,0.0,0.0,exact
+issue.testable,42,42,0.0,1,1,findings.csv:791,0.0,0.0,exact
+issue.replicate,38,38,0.0,1,1,findings.csv:791,0.0,0.0,exact
+issue.weaker,3,3,0.0,1,1,findings.csv:791,0.0,0.0,exact
+issue.contradict,0,0,0.0,1,1,findings.csv:791,0.0,0.0,exact
+issue.unresolved,1,1,0.0,1,1,findings.csv:791,0.0,0.0,exact
+issue.percent,90,90.47619047619048,0.5,1,1,findings.csv:791,0.0,0.0,exact
+issue.verdict,stands,stands,0,1,1,findings.csv:791,0.0,0.0,exact
+strict_row.testable,42,42,0.0,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_row.replicate,38,38,0.0,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_row.weaker,3,3,0.0,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_row.contradict,1,1,0.0,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_row.percent,90,90.47619047619048,0.5,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_row.verdict,in doubt,in doubt,0,0,1,results/t646/table.md:55,0.0,0.0,exact
+strict_finding.testable,36,36,0.0,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_finding.replicate,32,32,0.0,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_finding.weaker,3,3,0.0,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_finding.contradict,1,1,0.0,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_finding.percent,89,88.88888888888889,0.5,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_finding.verdict,in doubt,in doubt,0,0,1,results/t646/table.md:56,0.0,0.0,exact
+strict_item.testable,12,12,0.0,0,1,results/t646/table.md:57,0.0,0.0,exact
+strict_item.replicate,9,9,0.0,0,1,results/t646/table.md:57,0.0,0.0,exact
+strict_item.weaker,2,2,0.0,0,1,results/t646/table.md:57,0.0,0.0,exact
+strict_item.contradict,1,1,0.0,0,1,results/t646/table.md:57,0.0,0.0,exact
+strict_item.percent,75,75.0,0.5,0,1,results/t646/table.md:57,0.0,0.0,exact
+strict_item.verdict,in doubt,in doubt,0,0,1,results/t646/table.md:57,0.0,0.0,exact
+F790.2a.A_z,40.0,40.00275371173823,11.371555739462618,0,1,findings.csv:791,2.0013872092388736,2.0013872092388736,normal z n=200
+F790.2a.B_z,123.9,123.8549616183753,35.08375688388468,0,1,findings.csv:791,6.193151765758937,6.193151765758937,normal z n=200
+F790.6a.peak,.054,0.05351472982136585,0.004104522087132087,0,1,findings.csv:791,0.0006371955026869466,0.0006371955026869466,count ratio and normal z n=1000
+F790.6a.z,6.9,6.891293481184021,0.9403928384429399,0,1,findings.csv:791,0.1574960316960399,0.15730531752583793,count ratio and normal z n=1000
+F790.7b.A_R,.078,0.0779983783769008,0.006398936584688899,0,1,findings.csv:791,0.0010427945152057332,0.0010427945152057332,page excess n=20
+F790.8a.excess,.138,0.13804358260380628,0.001534187639256833,0,1,findings.csv:791,0.0001828202731844534,0.0001828202731844534,centered mean and normal z n=500
+F790.8a.z,33.8,33.801937585754025,6.101791119397576,0,1,findings.csv:791,1.0697850251335546,1.0698462434159455,centered mean and normal z n=500
+F790.9a.z,6.90,6.898693306223926,1.6313163994473532,0,1,findings.csv:791,0.28749483860102837,0.28749483860102837,normal z n=300
+F790.11b.F,.217,0.21720473430200807,0.0005,0,1,findings.csv:791,0.0,0.0,exact
+README.7b.A_R,.078,0.0779983783769008,0.006398936584688899,0,1,results/t646/README.md:23,0.0010427945152057332,0.0010427945152057332,page excess n=20
+README.7b.B_R,.069,0.06837854674411378,0.0031285987189623053,0,1,results/t646/README.md:23,0.0004646749947991295,0.0004646749947991295,page excess n=20
+README.1b.A_start,1,1,0.0,0,1,results/t646/README.md:24,0.0,0.0,exact
+README.1b.A_end,0,0,0.0,0,1,results/t646/README.md:24,0.0,0.0,exact
+README.1b.B_start,1,1,0.0,0,1,results/t646/README.md:24,0.0,0.0,exact
+README.1b.B_end,0,0,0.0,0,1,results/t646/README.md:24,0.0,0.0,exact
+README.1f.context,9,9,0.0,0,1,results/t646/README.md:25,0.0,0.0,exact
+README.1f.total,10,10,0.0,0,1,results/t646/README.md:25,0.0,0.0,exact
+README.9b.z,4.96,4.961767420564366,1.1965062945313987,0,1,results/t646/README.md:26,0.21063054517240196,0.21063054517240196,normal z n=300
+7b.jack_se,.016,0.015703027660053423,0.0005,0,1,results/t646/README.md:45,0.0,0.0,exact
+7b.A_threshold,.062,0.062,0.0005,0,1,results/t646/README.md:45,0.0,0.0,exact
+7b.threshold_distance,1.0,1.0188085204484933,0.05,0,1,findings.csv:791,0.0,0.0,exact

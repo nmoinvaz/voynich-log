@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import t1348_blind as blind
+import t1348_data as data
 
 STEPS="blind data slots marks junction links breaks openings placement layout finals echo".split()
 
@@ -35,9 +36,14 @@ def run(dl,root):
     for name in STEPS:
         mod=import_module("t1348_"+name)
         out=root/("blind" if name=="blind" else "review")
-        with patch.object(mod,"save",compare),patch.object(Path,"mkdir",return_value=None):
+        with (patch.object(data,"save",compare), patch.object(mod,"save",compare),
+              patch.object(Path,"mkdir",return_value=None)):
             mod.run(dl,out)
     expected={p for base in ("blind","review") for p in (root/base).glob("*.csv")}
+    import t1348_checks as checks
+    with patch.object(checks,"save",compare):
+        checks.run(root/"review",root)
+    expected.update(root/(name+".csv") for name in ("checks","calls","tally"))
     blind.require(seen==expected,"repeat coverage")
 
 
