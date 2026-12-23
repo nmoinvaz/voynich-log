@@ -1,0 +1,60 @@
+id,item,reading,published,mine,tolerance,result,failing_cases,note
+0.pages,text pages,ZL3b V0,226,226,exact,pass,,
+0.trans,page transitions,ZL3b V0,225,225,exact,pass,,
+0.joins,quire joins,ZL3b V0,17,17,exact,pass,,
+0.within,within-quire turns,ZL3b V0,208,208,exact,pass,,
+1.fexact,forward-only exact matches over all transitions,ZL3b V0,5,5,exact,pass,,
+1.fnear,forward-only within one edit over all transitions,ZL3b V0,25,25,exact,pass,,
+1.joinhit,forward matches at quire joins,ZL3b V0,0,0,exact,pass,,
+2.F,F carry-over matches,ZL3b V0,25,25,exact,pass,,
+2.R,R swapped matches,ZL3b V0,18,18,exact,pass,,
+2.D,D,ZL3b V0,7,7,exact,pass,,
+2.m,discordant turns,ZL3b V0,35,35,exact,pass,,
+2.need,D needed at p .05 (exact tail),ZL3b V0,11,11,exact,pass,,
+3.p,"p sampled, 10,000 draws, own seed",ZL3b V0,0.1530,0.1571,0.1422..0.1638,pass,,exact tail 0.1553; band 3 sqrt2 SE: 0.1377..0.1683
+3.pe,p exact binomial tail,ZL3b V0,0.1530,0.1553,0.1422..0.1638,pass,,
+0.pages,text pages,IT2a V0,225,225,exact,pass,,
+0.trans,page transitions,IT2a V0,224,224,exact,pass,,
+0.joins,quire joins,IT2a V0,17,17,exact,pass,,
+0.within,within-quire turns,IT2a V0,207,207,exact,pass,,
+2.F,F carry-over matches,IT2a V0,24,24,exact,pass,,
+2.R,R swapped matches,IT2a V0,18,18,exact,pass,,
+2.D,D,IT2a V0,6,6,exact,pass,,
+2.m,discordant turns,IT2a V0,36,36,exact,pass,,
+2.need,D needed at p .05 (exact tail),IT2a V0,12,12,exact,pass,,
+3.p,"p sampled, 10,000 draws, own seed",IT2a V0,0.2040,0.2009,0.1919..0.2161,pass,,exact tail 0.2025; band 3 sqrt2 SE: 0.1869..0.2211
+3.pe,p exact binomial tail,IT2a V0,0.2040,0.2025,0.1919..0.2161,pass,,
+0.groups,"[a:b] groups (all loci, all pages)",ZL3b V1,817,817,exact,pass,,f<n>r/v pages only: 784
+2.F,F carry-over matches,ZL3b V1,25,25,exact,pass,,
+2.R,R swapped matches,ZL3b V1,19,19,exact,pass,,
+2.D,D,ZL3b V1,6,6,exact,pass,,
+2.m,discordant turns,ZL3b V1,36,36,exact,pass,,
+2.need,D needed at p .05 (exact tail),ZL3b V1,12,12,exact,pass,,
+3.p,"p sampled, 10,000 draws, own seed",ZL3b V1,0.2060,0.1982,0.1939..0.2181,pass,,exact tail 0.2025; band 3 sqrt2 SE: 0.1888..0.2232
+3.pe,p exact binomial tail,ZL3b V1,0.2060,0.2025,0.1939..0.2181,pass,,
+4.plant,"5% plant called at .05 of 1,000 (sampled p)",ZL3b,996,994,991..1001,pass,,exact-tail calls 993; 3 sqrt2 SE band 988..1004; bar 800
+4.plantbar,plant bar,ZL3b,800,994,800..1000,pass,,
+5.scr,scramble called at .05 (bar at most 70),ZL3b,20,14,0..70,pass,,published 20; exact-tail calls 14
+6.rev,reversal flips D exactly,ZL3b,1,1,exact,pass,,"forward (25, 18, 7, 35) reversed (18, 25, -7, 35)"
+4.plant,"5% plant called at .05 of 1,000 (sampled p)",IT2a,964,964,947..981,pass,,exact-tail calls 968; 3 sqrt2 SE band 940..988; bar 800
+4.plantbar,plant bar,IT2a,800,964,800..1000,pass,,
+5.scr,scramble called at .05 (bar at most 70),IT2a,21,30,0..70,pass,,published 21; exact-tail calls 33
+6.rev,reversal flips D exactly,IT2a,1,1,exact,pass,,"forward (24, 18, 6, 36) reversed (18, 24, -6, 36)"
+7.latin_n,"Latin turns (all books, 200-word pages)",Latin,477,2571,exact,FAIL,,
+7.latin,Latin not called (D<=0 or p>.05),Latin,1,0,exact,FAIL,,D 32 p 0.0046 exact 0.0045
+7.timm_n,Timm turns,Timm,2692,2692,exact,pass,,
+7.timm,Timm D>0 and p<=.05 (published D +295),Timm,295,295,exact,pass,,p 0.0001 exact 0.0000 F 652 R 357
+8.joinF,quire joins F,ZL3b,0,0,exact,pass,,
+8.joinR,quire joins R,ZL3b,1,1,exact,pass,,
+8.off_n,within-page offset pairs,ZL3b,3423,2553,exact,FAIL,,
+8.off_D,within-page offset D,ZL3b,6,-1,exact,FAIL,,F 446 R 447
+8.off_p,within-page offset p,ZL3b,0.4300,0.5351,0.4145..0.4455,FAIL,,exact 0.5311
+8.joinF,quire joins F,IT2a,0,0,exact,pass,,
+8.joinR,quire joins R,IT2a,0,0,exact,pass,,
+8.off_n,within-page offset pairs,IT2a,3425,2530,exact,FAIL,,
+8.off_D,within-page offset D,IT2a,4,-16,exact,FAIL,,F 443 R 459
+8.off_p,within-page offset p,IT2a,0.4600,0.7417,0.4445..0.4755,FAIL,,exact 0.7482
+8.langA,ZL3b language A D,ZL3b,7,7,exact,pass,,
+8.langB_m,ZL3b language B discordant,ZL3b,12,12,exact,pass,,
+8.langB_D,ZL3b language B D,ZL3b,0,0,exact,pass,,
+8.langB_IT,IT2a language B D,IT2a,-3,-3,exact,pass,,

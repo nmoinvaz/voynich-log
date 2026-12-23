@@ -1,0 +1,16 @@
+step,plan_says,convention_used,source,effect_of_alternative,status
+Pages with text,plan: pages with text,a page has text when any locus type holds a word,reviewed reader; fitted first on page counts 226/225,"paragraph words only: 206 pages in both readings, F/R 26/17 ZL and 25/18 IT2a (my blind pass also lost pages: 207)",fitted
+Folio names,plan: header order,only f<n>r/v with an optional digit; fRos dropped,reviewed reader; page count 226 needs it,"all folios: ZL 227 pages, F/R 26/18",fitted
+Word tokens,plan: words are [a-z]+ after cleanup,"split on . and , only; keep a token only if it is wholly [a-z]+; tags removed without a gap; {x} keeps x; [a:b] takes a",reviewed reader; blind pass split on ' ? and read [a-z]+ runs,"runs: F/R 22/17 ZL, 23/17 IT2a (miss 25/18 and 24/18)",fitted
+Label words,plan: all label words,loci whose type starts with L,my blind default; unchanged,"L+C 30/22, L+R 29/19, L+C+R 31/22, none 21/16 (ZL)",blind
+Foot of a short last line,plan: last 3 words of the last paragraph line,"fewer than 3 words: take them all, never borrow",my blind default,borrowing from the line above: no change,blind
+Empty last paragraph line,plan silent,last paragraph line must hold a word,my blind default; reviewed reader drops empty lines,none,blind
+Edit distance,plan: equal or one edit apart,"Levenshtein 1 (insert, delete, substitute)",my blind default,adding adjacent transposition: no change (tested on the blind tokenizer),blind
+Minimum length,plan: both 4 or more letters,4,plan,3: F/R 27/19; 5: 11/9 (ZL),plan
+Quire and joins,plan: same $Q,header $Q,my blind default,"17 joins in both readings; joins F/R 0/1 ZL, 0/0 IT2a",blind
+Sign-flip draws,"plan: 10,000 draws","m discordant: 2*popcount(getrandbits(m))-m; p=(1+#>=D)/10,001",own stream Random('1114:p:<reading>:V<n>'),sampled p .1571 vs exact .1553 (ZL); .2009 vs .2025 (IT2a); published .153 and .204,blind
+Plant,"T827 plan: round(.05 x turns) eligible turns, a foot word over one of the first 3 words",10 turns; foot and first lists kept apart; every turn rescored on the changed pages; called = D>0 and sampled p<=.05,my blind reading,"calls 994 ZL (exact tail 993), 964 IT2a (968)",blind
+Scramble pool,T827 plan: random page q of the section and hand of p+1,"pool = all text pages with the $I and $H of p+1, quires mixed; q not p or p+1",my blind reading,calls 14 ZL and 30 IT2a vs published 20 and 21; bar is 70,blind
+Latin cut,"T827 plan: 40-word paragraphs, 5 per page, turns inside a book",books in file order until the page count reaches 400; words lowercase [a-z]+ after HTML unescape; no accent stripping,"reviewed code; blind pass used all books and NFKD (2,571 turns)",477 turns with the stop rule,fitted
+Within-page offset,"T827 plan: lines two apart in one paragraph, 3+ words each","lines i, i+1, i+2 of the page's words-bearing loci, all P, no @ or * marker on i+1 or i+2","reviewed code; <%>/<$> flags gave 2,553 pairs","IT2a 3,425 pairs and D +4 exact; ZL 3,414 pairs vs 3,423 published, D +11 vs +6 (unresolved, beside only)",fitted
+Newlines,none,data files have CRLF; read in text mode so CR is dropped,default Python reading,none seen,blind
