@@ -1,0 +1,173 @@
+name,T418,recount,tolerance,pass,deciding,source
+control uniform q,0.14,0.140000,0.005 (exact),yes,yes,results/t418b/t418b.md:3
+control uniform added_D_B,0.0186,0.018212,0.003157,yes,yes,results/t418b/t418b.md:3
+control none het A count,0,0,4.356849,yes,yes,results/t418b/t418b.md:7
+control none het B count,2,2,8.089466,yes,yes,results/t418b/t418b.md:7
+control none recipe count,2,2,8.089466,yes,yes,results/t418b/t418b.md:8
+control uniform recipe count,20,20,4.356849,yes,yes,results/t418b/t418b.md:9
+control uniform het A count,0,0,4.356849,yes,yes,results/t418b/t418b.md:10
+control uniform het B count,2,2,8.089466,yes,yes,results/t418b/t418b.md:10
+control herbal het B count,10,12,13.021981,yes,yes,results/t418b/t418b.md:11
+ZL A H pages,64,64,0.5 (exact),yes,yes,results/t418b/t418b.md:17
+ZL A H head,0.067,0.066772,0.0005 (exact),yes,yes,results/t418b/t418b.md:17
+ZL A H later,0.043,0.042799,0.0005 (exact),yes,yes,results/t418b/t418b.md:17
+ZL A H D,+0.0256,0.025572,5e-05 (exact),yes,yes,results/t418b/t418b.md:17
+ZL A H ci_lo,+0.0139,0.013607,0.001816,yes,yes,results/t418b/t418b.md:17
+ZL A H ci_hi,+0.0378,0.037767,0.002826,yes,yes,results/t418b/t418b.md:17
+ZL A H excess_p,0.0002,0.000200,0.000850,yes,yes,results/t418b/t418b.md:17
+ZL A P pages,15,15,0.5 (exact),yes,yes,results/t418b/t418b.md:18
+ZL A P head,0.049,0.048975,0.0005 (exact),yes,yes,results/t418b/t418b.md:18
+ZL A P later,0.039,0.039171,0.0005 (exact),yes,yes,results/t418b/t418b.md:18
+ZL A P D,+0.0070,0.007030,5e-05 (exact),yes,yes,results/t418b/t418b.md:18
+ZL A P ci_lo,-0.0101,-0.010705,0.002597,yes,yes,results/t418b/t418b.md:18
+ZL A P ci_hi,+0.0256,0.025044,0.002839,yes,yes,results/t418b/t418b.md:18
+ZL A P excess_p,0.2152,0.216957,0.032975,yes,yes,results/t418b/t418b.md:18
+ZL A S pages,2,2,0.5 (exact),yes,no,results/t418b/t418b.md:19
+ZL A S head,0.112,0.111968,0.0005 (exact),yes,no,results/t418b/t418b.md:19
+ZL A S later,0.071,0.070779,0.0005 (exact),yes,no,results/t418b/t418b.md:19
+ZL A S D,+0.0367,0.036713,5e-05 (exact),yes,no,results/t418b/t418b.md:19
+ZL A S ci_lo,-0.0226,-0.022636,0.000050,yes,no,results/t418b/t418b.md:19
+ZL A S ci_hi,+0.0961,0.096061,0.000050,yes,no,results/t418b/t418b.md:19
+ZL A S excess_p,0.2438,0.243951,0.034403,yes,no,results/t418b/t418b.md:19
+ZL A T pages,1,1,0.5 (exact),yes,no,results/t418b/t418b.md:20
+ZL A T head,0.027,0.027027,0.0005 (exact),yes,no,results/t418b/t418b.md:20
+ZL A T later,0.069,0.068660,0.0005 (exact),yes,no,results/t418b/t418b.md:20
+ZL A T D,-0.0416,-0.041633,5e-05 (exact),yes,no,results/t418b/t418b.md:20
+ZL A T ci_lo,-0.0416,-0.041633,0.000050,yes,no,results/t418b/t418b.md:20
+ZL A T ci_hi,-0.0416,-0.041633,0.000050,yes,no,results/t418b/t418b.md:20
+ZL A T excess_p,1.0000,1.000000,0.000850,yes,no,results/t418b/t418b.md:20
+ZL B B pages,19,19,0.5 (exact),yes,yes,results/t418b/t418b.md:21
+ZL B B head,0.056,0.055721,0.0005 (exact),yes,yes,results/t418b/t418b.md:21
+ZL B B later,0.036,0.035838,0.0005 (exact),yes,yes,results/t418b/t418b.md:21
+ZL B B D,+0.0145,0.014458,5e-05 (exact),yes,yes,results/t418b/t418b.md:21
+ZL B B ci_lo,-0.0021,-0.002455,0.001633,yes,yes,results/t418b/t418b.md:21
+ZL B B ci_hi,+0.0330,0.031062,0.001996,yes,yes,results/t418b/t418b.md:21
+ZL B B excess_p,0.0308,0.028394,0.013608,yes,yes,results/t418b/t418b.md:21
+ZL B H pages,23,23,0.5 (exact),yes,yes,results/t418b/t418b.md:22
+ZL B H head,0.066,0.065524,0.0005 (exact),yes,yes,results/t418b/t418b.md:22
+ZL B H later,0.048,0.047797,0.0005 (exact),yes,yes,results/t418b/t418b.md:22
+ZL B H D,+0.0154,0.015407,5e-05 (exact),yes,yes,results/t418b/t418b.md:22
+ZL B H ci_lo,-0.0028,-0.002616,0.002333,yes,yes,results/t418b/t418b.md:22
+ZL B H ci_hi,+0.0322,0.032467,0.002617,yes,yes,results/t418b/t418b.md:22
+ZL B H excess_p,0.0542,0.054789,0.018209,yes,yes,results/t418b/t418b.md:22
+ZL B S pages,23,23,0.5 (exact),yes,yes,results/t418b/t418b.md:23
+ZL B S head,0.043,0.043158,0.0005 (exact),yes,yes,results/t418b/t418b.md:23
+ZL B S later,0.040,0.039675,0.0005 (exact),yes,yes,results/t418b/t418b.md:23
+ZL B S D,+0.0026,0.002612,5e-05 (exact),yes,yes,results/t418b/t418b.md:23
+ZL B S ci_lo,-0.0070,-0.006674,0.001166,yes,yes,results/t418b/t418b.md:23
+ZL B S ci_hi,+0.0122,0.012672,0.002066,yes,yes,results/t418b/t418b.md:23
+ZL B S excess_p,0.3379,0.338332,0.037895,yes,yes,results/t418b/t418b.md:23
+ZL B C pages,2,2,0.5 (exact),yes,no,results/t418b/t418b.md:24
+ZL B C head,0.054,0.054412,0.0005 (exact),yes,no,results/t418b/t418b.md:24
+ZL B C later,0.038,0.037887,0.0005 (exact),yes,no,results/t418b/t418b.md:24
+ZL B C D,+0.0192,0.019164,5e-05 (exact),yes,no,results/t418b/t418b.md:24
+ZL B C ci_lo,+0.0042,0.004195,0.000050,yes,no,results/t418b/t418b.md:24
+ZL B C ci_hi,+0.0341,0.034132,0.000050,yes,no,results/t418b/t418b.md:24
+ZL B C excess_p,0.3319,0.343331,0.037879,yes,no,results/t418b/t418b.md:24
+ZL B T pages,5,5,0.5 (exact),yes,no,results/t418b/t418b.md:25
+ZL B T head,0.107,0.107187,0.0005 (exact),yes,no,results/t418b/t418b.md:25
+ZL B T later,0.076,0.076019,0.0005 (exact),yes,no,results/t418b/t418b.md:25
+ZL B T D,+0.0281,0.028130,5e-05 (exact),yes,no,results/t418b/t418b.md:25
+ZL B T ci_lo,-0.0277,-0.027658,0.011794,yes,no,results/t418b/t418b.md:25
+ZL B T ci_hi,+0.0839,0.081149,0.017955,yes,no,results/t418b/t418b.md:25
+ZL B T excess_p,0.1150,0.114177,0.025532,yes,no,results/t418b/t418b.md:25
+IT2a A H pages,65,65,0.5 (exact),yes,yes,results/t418b/t418b.md:26
+IT2a A H head,0.067,0.067270,0.0005 (exact),yes,yes,results/t418b/t418b.md:26
+IT2a A H later,0.044,0.043838,0.0005 (exact),yes,yes,results/t418b/t418b.md:26
+IT2a A H D,+0.0245,0.024528,5e-05 (exact),yes,yes,results/t418b/t418b.md:26
+IT2a A H ci_lo,+0.0143,0.013470,0.002380,yes,yes,results/t418b/t418b.md:26
+IT2a A H ci_hi,+0.0357,0.036072,0.001788,yes,yes,results/t418b/t418b.md:26
+IT2a A H excess_p,0.0002,0.000200,0.000850,yes,yes,results/t418b/t418b.md:26
+IT2a A P pages,15,15,0.5 (exact),yes,yes,results/t418b/t418b.md:27
+IT2a A P head,0.047,0.047401,0.0005 (exact),yes,yes,results/t418b/t418b.md:27
+IT2a A P later,0.037,0.037034,0.0005 (exact),yes,yes,results/t418b/t418b.md:27
+IT2a A P D,+0.0078,0.007839,5e-05 (exact),yes,yes,results/t418b/t418b.md:27
+IT2a A P ci_lo,-0.0104,-0.010407,0.003254,yes,yes,results/t418b/t418b.md:27
+IT2a A P ci_hi,+0.0266,0.026084,0.003772,yes,yes,results/t418b/t418b.md:27
+IT2a A P excess_p,0.1986,0.201960,0.032066,yes,yes,results/t418b/t418b.md:27
+IT2a A S pages,2,2,0.5 (exact),yes,no,results/t418b/t418b.md:28
+IT2a A S head,0.112,0.111968,0.0005 (exact),yes,no,results/t418b/t418b.md:28
+IT2a A S later,0.062,0.061689,0.0005 (exact),yes,no,results/t418b/t418b.md:28
+IT2a A S D,+0.0443,0.044288,5e-05 (exact),yes,no,results/t418b/t418b.md:28
+IT2a A S ci_lo,-0.0226,-0.022636,0.000050,yes,no,results/t418b/t418b.md:28
+IT2a A S ci_hi,+0.1112,0.111213,0.000050,yes,no,results/t418b/t418b.md:28
+IT2a A S excess_p,0.2462,0.246951,0.034531,yes,no,results/t418b/t418b.md:28
+IT2a A T pages,1,1,0.5 (exact),yes,no,results/t418b/t418b.md:29
+IT2a A T head,0.027,0.027027,0.0005 (exact),yes,no,results/t418b/t418b.md:29
+IT2a A T later,0.068,0.068461,0.0005 (exact),yes,no,results/t418b/t418b.md:29
+IT2a A T D,-0.0414,-0.041434,5e-05 (exact),yes,no,results/t418b/t418b.md:29
+IT2a A T ci_lo,-0.0414,-0.041434,0.000050,yes,no,results/t418b/t418b.md:29
+IT2a A T ci_hi,-0.0414,-0.041434,0.000050,yes,no,results/t418b/t418b.md:29
+IT2a A T excess_p,1.0000,1.000000,0.000850,yes,no,results/t418b/t418b.md:29
+IT2a B B pages,19,19,0.5 (exact),yes,yes,results/t418b/t418b.md:30
+IT2a B B head,0.057,0.056818,0.0005 (exact),yes,yes,results/t418b/t418b.md:30
+IT2a B B later,0.038,0.037533,0.0005 (exact),yes,yes,results/t418b/t418b.md:30
+IT2a B B D,+0.0154,0.015373,5e-05 (exact),yes,yes,results/t418b/t418b.md:30
+IT2a B B ci_lo,-0.0022,-0.001575,0.002528,yes,yes,results/t418b/t418b.md:30
+IT2a B B ci_hi,+0.0328,0.033787,0.002728,yes,yes,results/t418b/t418b.md:30
+IT2a B B excess_p,0.0310,0.033193,0.014150,yes,yes,results/t418b/t418b.md:30
+IT2a B H pages,24,24,0.5 (exact),yes,yes,results/t418b/t418b.md:31
+IT2a B H head,0.068,0.067799,0.0005 (exact),yes,yes,results/t418b/t418b.md:31
+IT2a B H later,0.049,0.048550,0.0005 (exact),yes,yes,results/t418b/t418b.md:31
+IT2a B H D,+0.0175,0.017465,5e-05 (exact),yes,yes,results/t418b/t418b.md:31
+IT2a B H ci_lo,-0.0001,-0.000631,0.002049,yes,yes,results/t418b/t418b.md:31
+IT2a B H ci_hi,+0.0335,0.034305,0.004013,yes,yes,results/t418b/t418b.md:31
+IT2a B H excess_p,0.0310,0.027195,0.013495,yes,yes,results/t418b/t418b.md:31
+IT2a B S pages,23,23,0.5 (exact),yes,yes,results/t418b/t418b.md:32
+IT2a B S head,0.045,0.044814,0.0005 (exact),yes,yes,results/t418b/t418b.md:32
+IT2a B S later,0.039,0.038518,0.0005 (exact),yes,yes,results/t418b/t418b.md:32
+IT2a B S D,+0.0050,0.004991,5e-05 (exact),yes,yes,results/t418b/t418b.md:32
+IT2a B S ci_lo,-0.0058,-0.005948,0.001959,yes,yes,results/t418b/t418b.md:32
+IT2a B S ci_hi,+0.0152,0.014418,0.001644,yes,yes,results/t418b/t418b.md:32
+IT2a B S excess_p,0.2170,0.218356,0.033063,yes,yes,results/t418b/t418b.md:32
+IT2a B C pages,2,2,0.5 (exact),yes,no,results/t418b/t418b.md:33
+IT2a B C head,0.054,0.054412,0.0005 (exact),yes,no,results/t418b/t418b.md:33
+IT2a B C later,0.033,0.033202,0.0005 (exact),yes,no,results/t418b/t418b.md:33
+IT2a B C D,+0.0233,0.023338,5e-05 (exact),yes,no,results/t418b/t418b.md:33
+IT2a B C ci_lo,+0.0125,0.012543,0.000050,yes,no,results/t418b/t418b.md:33
+IT2a B C ci_hi,+0.0341,0.034132,0.000050,yes,no,results/t418b/t418b.md:33
+IT2a B C excess_p,0.2521,0.253149,0.034811,yes,no,results/t418b/t418b.md:33
+IT2a B T pages,5,5,0.5 (exact),yes,no,results/t418b/t418b.md:34
+IT2a B T head,0.115,0.115153,0.0005 (exact),yes,no,results/t418b/t418b.md:34
+IT2a B T later,0.076,0.075872,0.0005 (exact),yes,no,results/t418b/t418b.md:34
+IT2a B T D,+0.0364,0.036406,5e-05 (exact),yes,no,results/t418b/t418b.md:34
+IT2a B T ci_lo,-0.0156,-0.015641,0.005642,yes,no,results/t418b/t418b.md:34
+IT2a B T ci_hi,+0.0948,0.089975,0.004353,NO,no,results/t418b/t418b.md:34
+IT2a B T excess_p,0.0690,0.070786,0.020447,yes,no,results/t418b/t418b.md:34
+ZL A Q,0.00418,0.004178,5e-06 (exact),yes,yes,results/t418b/t418b.md:38
+ZL A het_p,0.1762,0.166883,0.021374,yes,yes,results/t418b/t418b.md:38
+ZL B Q,0.00228,0.002282,5e-06 (exact),yes,yes,results/t418b/t418b.md:39
+ZL B het_p,0.4365,0.437856,0.028110,yes,yes,results/t418b/t418b.md:39
+IT2a A Q,0.00339,0.003394,5e-06 (exact),yes,yes,results/t418b/t418b.md:40
+IT2a A het_p,0.1948,0.185781,0.022253,yes,yes,results/t418b/t418b.md:40
+IT2a B Q,0.00205,0.002045,5e-06 (exact),yes,yes,results/t418b/t418b.md:41
+IT2a B het_p,0.4882,0.499250,0.028330,yes,yes,results/t418b/t418b.md:41
+F449 ZL A H D,+.026,0.025572,0.0005 (exact),yes,yes,findings.csv:450
+F449 IT2a A H D,+.025,0.024528,0.0005 (exact),yes,yes,findings.csv:450
+F449 ZL A H excess_p,.0002,0.000200,0.000850,yes,yes,findings.csv:450
+F449 IT2a A H excess_p,.0002,0.000200,0.000850,yes,yes,findings.csv:450
+F449 ZL A P D,+.007,0.007030,0.0005 (exact),yes,yes,findings.csv:450
+F449 IT2a A P D,+.008,0.007839,0.0005 (exact),yes,yes,findings.csv:450
+F449 ZL B H D,+.015,0.015407,0.0005 (exact),yes,yes,findings.csv:450
+F449 IT2a B H D,+.018,0.017465,0.0005 (exact),NO,yes,findings.csv:450
+F449 ZL B B D,+.015,0.014458,0.0005 (exact),NO,yes,findings.csv:450
+F449 ZL B S D,+.003,0.002612,0.0005 (exact),yes,yes,findings.csv:450
+F449 IT2a B S D,+.005,0.004991,0.0005 (exact),yes,yes,findings.csv:450
+F449 ZL B S excess_p,.34,0.338332,0.042874,yes,yes,findings.csv:450
+F449 IT2a B S excess_p,.22,0.218356,0.038095,yes,yes,findings.csv:450
+F449 ZL A het_p,.18,0.166883,0.026415,yes,yes,findings.csv:450
+F449 IT2a A het_p,.19,0.185781,0.027097,yes,yes,findings.csv:450
+F449 ZL B het_p,.44,0.437856,0.033072,yes,yes,findings.csv:450
+F449 IT2a B het_p,.49,0.499250,0.033281,yes,yes,findings.csv:450
+F449 control herbal het B count,10,12,13.021981,yes,yes,findings.csv:450
+bar none het A,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar none het B,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar none recipe,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar uniform recipe,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar uniform het A,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar uniform het B,pass,pass,exact,yes,yes,results/t418b/t418b.md
+bar herbal het B,pass,pass,exact,yes,yes,results/t418b/t418b.md
+controls,pass,pass,exact,yes,yes,results/t418b/t418b.md
+call heterogeneity A,same,same,exact,yes,yes,results/t418b/t418b.md
+call heterogeneity B,same,same,exact,yes,yes,results/t418b/t418b.md
+call recipes,not shown,not shown,exact,yes,yes,results/t418b/t418b.md

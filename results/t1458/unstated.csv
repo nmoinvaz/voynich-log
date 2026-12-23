@@ -1,0 +1,15 @@
+step,reviewed convention,own first reading,effect,source
+share unit,"glyph units; ch, sh, cth, ckh, cph, cfh count as one",letters a-z,"Large. Letters give ZL A H D .0220 against .0256 and head share .055 against .067",scripts/t413d_page_head.py:47
+unreadable words,"a word with any character outside a-z (?, @NNN;, apostrophe) is dropped",stripped to its letters,"Moves D by up to .0016 (ZL A P .0054 against .0070); no page count moves",scripts/t328_gap_junction.py:26
+paragraph start,<%> or the @ locator,<%> only,"ZL B B D .0141 against .0145; IT2a B B .0157 against .0154",scripts/t328_gap_junction.py:21
+page eligibility,first paragraph of the page has 2+ lines and so does one more,any two paragraphs of 2+ lines,"None on the tested sections",scripts/t413d_page_head.py:43
+later heads column,pooled over all later heads,mean of page means,"Column moves by up to .005 (ZL B B .036 against .041). D is the page mean of d in both, so D is not head minus later",scripts/t418b_head_by_section.py:100
+sections for IT2a,ZL page headers,ZL headers in the reviewed run; IT2a's own tried in effects.csv,None,scripts/anomaly_map.py:13
+tested sections,"fixed list: A H, P; B H, B, S",10 or more pages,"Same sections",scripts/t418b_head_by_section.py:33
+draw counts,"excess 5000, heterogeneity 10000, CI 2000",10000 each,"Draw noise only; excess p .0002 is the 5000-draw floor",scripts/t413d_page_head.py:24
+CI ends,sorted draws 50 and 1949 of 2000,2.5 and 97.5 percentiles,Draw noise only,scripts/t418b_head_by_section.py:101
+Latin words,"Bible folded as clean(): j to i, w to uu, k to c",accents stripped only,"Control counts and added D; not measured alone",scripts/t231_naibbe_hybrid.py:15
+pour,"every ZL line; 20 offsets len/20 apart, wrapping",lines of eligible pages; consecutive blocks,"Control counts; not measured alone",scripts/t418b_head_by_section.py:68
+plant pool,p/f word types,p/f word tokens,"Added D .0182 with types against .0206 with tokens at q .14",scripts/t418b_head_by_section.py:66
+plant rate,"smallest q in .02 steps whose added D over all B pages, untested sections too, reaches .017",q .14 fixed; tested sections,"Same q",scripts/t418b_head_by_section.py:71
+plant scope,first line of every page's first paragraph of 2+ lines,head line of each eligible page,"None on D; unused pages do not enter",scripts/t418a_recto_head.py:44

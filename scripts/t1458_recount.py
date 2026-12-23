@@ -238,4 +238,5 @@ def main():
                         f"{se:.6f}" if isinstance(se, float) else se))
 
 
-main()
+if __name__ == "__main__":
+    main()
