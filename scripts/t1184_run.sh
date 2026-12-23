@@ -7,7 +7,10 @@ out=$1 work=$2
 jobs="t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs"
 export TMPDIR="$work/tmp"
 mkdir -p "$TMPDIR"
-run() { scripts/t785_run.sh "$@"; echo "exit $? : t785_run.sh $*"; }
+run() {  # one job per call: t785_run.sh stops at the first job that fails
+    r=$1 o=$2; shift 2
+    for j in "$@"; do scripts/t785_run.sh "$r" "$o" "$j"; echo "exit $? : t785_run.sh $r $j"; done
+}
 for r in unpatched rare; do run "$r" "$out/$r" $jobs; done
 for r in unpatched-discard rare-discard; do run "$r" "$out/$r" t123 t127; done
 
