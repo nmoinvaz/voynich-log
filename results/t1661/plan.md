@@ -89,3 +89,27 @@ have no vote.
 Use one worker at niceness 10. Repeat reached stages and compare
 output bytes. Use ordered inputs. Check hash seeds 0–4 if hash
 order matters.
+
+## Forecast frozen before observed D
+
+Counts at 869de588. Null implementation at ca0be8af. The aligned
+sample contains 1618 lines. The agreed pool contains 5425 twin
+memberships. Coefficients for all memberships of a slot are summed
+before permutation. Subtracting .5 from every slot position cancels
+between the two means of each twin. Lines with no variation in the
+coefficient then contribute exactly zero. Written order was removed
+before the forecast.
+
+| Varying lines | Draws | Mean | Exact SD | Sample SD | 99th percentile |
+|---:|---:|---:|---:|---:|---:|
+| 1342 | 10000 | −.00005270 | .00649391 | .00655001 | .01489369 |
+
+| Shift | Passing | Forecast | Required | Outcome |
+|---:|---:|---:|---:|---|
+| +.035 | 9991 | .9991 | .97 | Proceed to control |
+
+The exact variance check uses the product of sums of squared
+deviations for coefficients and positions divided by inner length
+minus one, summed over lines. The forecast, based on shifting the
+null, does not replace the separate control. No real D has been
+examined.
