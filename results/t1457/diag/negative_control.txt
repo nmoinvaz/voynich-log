@@ -1,0 +1,7 @@
+deciding: 110 of 115 pass
+reported: 62 of 62 pass
+FAIL SCRATCH/neg/t421a.md:10 ZL A control call target FAIL own pass
+FAIL SCRATCH/neg/t421a.md:20 ZL A+B best four LL target y -9.23 r -9.58 l -10.08 m -10.19 own y -9.22 r -9.58 l -10.08 m -10.19
+FAIL SCRATCH/neg/t421a.md:20 ZL A+B support target 0.61 own 0.811
+FAIL SCRATCH/neg/t421a.md:21 ZL A reading target not scored (control failed) own behaves like y
+FAIL SCRATCH/neg/t421a.md:64 verdict A target not scorable (ZL fail, IT2a fail) own not scorable (ZL pass, IT2a fail)

@@ -1,0 +1,178 @@
+file:line,item,target,own,kind,tolerance,deciding,result
+results/t421a/t421a.md:9,ZL A+B n,86,86,exact,,yes,pass
+results/t421a/t421a.md:9,ZL A+B m plant,0.99,0.995,draw,0.033,yes,pass
+results/t421a/t421a.md:9,ZL A+B fit bar,-6.15,-6.238,draw,0.152,yes,pass
+results/t421a/t421a.md:9,ZL A+B other source m wins,0.01,0.020,draw,0.061,yes,pass
+results/t421a/t421a.md:9,ZL A+B true source named,0.90,0.920,draw,0.114,yes,pass
+results/t421a/t421a.md:9,ZL A+B own sign m wins,0.00,0.000,draw,0.025,yes,pass
+results/t421a/t421a.md:9,ZL A+B control call,pass,pass,exact,,yes,pass
+results/t421a/t421a.md:10,ZL A n,50,50,exact,,yes,pass
+results/t421a/t421a.md:10,ZL A m plant,0.92,0.840,draw,0.152,yes,pass
+results/t421a/t421a.md:10,ZL A fit bar,-6.54,-6.610,draw,0.148,yes,pass
+results/t421a/t421a.md:10,ZL A other source m wins,0.15,0.095,draw,0.122,yes,pass
+results/t421a/t421a.md:10,ZL A true source named,0.80,0.865,draw,0.142,yes,pass
+results/t421a/t421a.md:10,ZL A own sign m wins,0.10,0.120,draw,0.135,yes,pass
+results/t421a/t421a.md:10,ZL A control call,FAIL,pass,exact,,yes,FAIL
+results/t421a/t421a.md:11,ZL B n,36,36,exact,,yes,pass
+results/t421a/t421a.md:11,ZL B m plant,1.00,0.985,draw,0.045,yes,pass
+results/t421a/t421a.md:11,ZL B fit bar,-5.90,-5.989,draw,0.559,yes,pass
+results/t421a/t421a.md:11,ZL B other source m wins,0.00,0.020,draw,0.049,yes,pass
+results/t421a/t421a.md:11,ZL B true source named,0.81,0.810,draw,0.162,yes,pass
+results/t421a/t421a.md:11,ZL B own sign m wins,0.00,0.000,draw,0.025,yes,pass
+results/t421a/t421a.md:11,ZL B control call,pass,pass,exact,,yes,pass
+results/t421a/t421a.md:12,IT A+B n,53,53,exact,,yes,pass
+results/t421a/t421a.md:12,IT A+B m plant,0.95,0.940,draw,0.100,yes,pass
+results/t421a/t421a.md:12,IT A+B fit bar,-6.52,-6.599,draw,0.364,yes,pass
+results/t421a/t421a.md:12,IT A+B other source m wins,0.04,0.020,draw,0.061,yes,pass
+results/t421a/t421a.md:12,IT A+B true source named,0.90,0.930,draw,0.107,yes,pass
+results/t421a/t421a.md:12,IT A+B own sign m wins,0.12,0.105,draw,0.128,yes,pass
+results/t421a/t421a.md:12,IT A+B control call,pass,pass,exact,,yes,pass
+results/t421a/t421a.md:13,IT A n,31,31,exact,,yes,pass
+results/t421a/t421a.md:13,IT A m plant,0.62,0.600,draw,0.201,yes,pass
+results/t421a/t421a.md:13,IT A fit bar,-7.17,-7.148,draw,0.229,yes,pass
+results/t421a/t421a.md:13,IT A other source m wins,0.14,0.135,draw,0.142,yes,pass
+results/t421a/t421a.md:13,IT A true source named,0.81,0.820,draw,0.159,yes,pass
+results/t421a/t421a.md:13,IT A own sign m wins,0.66,0.660,draw,0.194,yes,pass
+results/t421a/t421a.md:13,IT A control call,FAIL,FAIL,exact,,yes,pass
+results/t421a/t421a.md:14,IT B n,22,22,exact,,yes,pass
+results/t421a/t421a.md:14,IT B m plant,0.98,0.970,draw,0.073,yes,pass
+results/t421a/t421a.md:14,IT B fit bar,-6.18,-6.160,draw,0.186,yes,pass
+results/t421a/t421a.md:14,IT B other source m wins,0.03,0.010,draw,0.045,yes,pass
+results/t421a/t421a.md:14,IT B true source named,0.85,0.885,draw,0.133,yes,pass
+results/t421a/t421a.md:14,IT B own sign m wins,0.01,0.010,draw,0.045,yes,pass
+results/t421a/t421a.md:14,IT B control call,pass,pass,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B n,86,86,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B best four LL,y -9.22 r -9.58 l -10.08 m -10.19,y -9.22 r -9.58 l -10.08 m -10.19,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B LL_m,-10.19,-10.19,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B winner,y,y,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B support,0.81,0.811,draw,0.075,yes,pass
+results/t421a/t421a.md:20,ZL A+B pen alone,y,y,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B first alone,r,r,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B len alone,y,y,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B crowd alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B reading,behaves like y,behaves like y,exact,,yes,pass
+results/t421a/t421a.md:20,ZL A+B m third or lower,>=3,4,exact,,yes,pass
+results/t421a/t421a.md:20,"ZL A+B falsification clause (another closer, support >= .80)",met,met,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A n,50,50,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A best four LL,y -9.01 r -10.50 m -10.78 l -10.82,y -9.01 r -10.50 m -10.78 l -10.82,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A LL_m,-10.78,-10.78,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A winner,y,y,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A support,1.00,1.000,draw,0.009,yes,pass
+results/t421a/t421a.md:21,ZL A pen alone,y,y,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A first alone,r,r,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A len alone,y,y,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A crowd alone,l,l,exact,,yes,pass
+results/t421a/t421a.md:21,ZL A reading,not scored (control failed),behaves like y,exact,,yes,FAIL
+results/t421a/t421a.md:21,ZL A m third or lower,>=3,3,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B n,36,36,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B best four LL,r -8.30 l -9.04 m -9.38 y -9.52,r -8.30 l -9.04 m -9.38 y -9.52,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B LL_m,-9.38,-9.38,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B winner,r,r,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B support,0.99,0.980,draw,0.030,yes,pass
+results/t421a/t421a.md:22,ZL B pen alone,r,r,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B first alone,r,r,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B len alone,r,r,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B crowd alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B reading,behaves like r,behaves like r,exact,,yes,pass
+results/t421a/t421a.md:22,ZL B m third or lower,>=3,3,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B n,53,53,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B best four LL,s -8.17 y -9.17 m -9.96 r -10.32,s -8.17 y -9.17 m -9.96 r -10.32,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B LL_m,-9.96,-9.96,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B winner,s,s,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B support,0.98,0.986,draw,0.026,yes,pass
+results/t421a/t421a.md:23,IT A+B pen alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B first alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B len alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B crowd alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B reading,behaves like s,behaves like s,exact,,yes,pass
+results/t421a/t421a.md:23,IT A+B m third or lower,>=3,3,exact,,yes,pass
+results/t421a/t421a.md:23,"IT A+B falsification clause (another closer, support >= .80)",met,met,exact,,yes,pass
+results/t421a/t421a.md:24,IT A n,31,31,exact,,yes,pass
+results/t421a/t421a.md:24,IT A best four LL,s -8.58 y -9.05 m -10.01 r -10.91,s -8.58 y -9.05 m -10.01 r -10.91,exact,,yes,pass
+results/t421a/t421a.md:24,IT A LL_m,-10.01,-10.01,exact,,yes,pass
+results/t421a/t421a.md:24,IT A winner,s,s,exact,,yes,pass
+results/t421a/t421a.md:24,IT A support,0.72,0.734,draw,0.084,yes,pass
+results/t421a/t421a.md:24,IT A pen alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:24,IT A first alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:24,IT A len alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:24,IT A crowd alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:24,IT A reading,not scored (control failed),not scored (control failed),exact,,yes,pass
+results/t421a/t421a.md:24,IT A m third or lower,>=3,3,exact,,yes,pass
+results/t421a/t421a.md:25,IT B n,22,22,exact,,yes,pass
+results/t421a/t421a.md:25,IT B best four LL,d -7.55 s -7.58 y -9.34 r -9.49,d -7.55 s -7.58 y -9.34 r -9.49,exact,,yes,pass
+results/t421a/t421a.md:25,IT B LL_m,-9.89,-9.89,exact,,yes,pass
+results/t421a/t421a.md:25,IT B winner,d,d,exact,,yes,pass
+results/t421a/t421a.md:25,IT B support,0.55,0.544,draw,0.094,yes,pass
+results/t421a/t421a.md:25,IT B pen alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:25,IT B first alone,d,d,exact,,yes,pass
+results/t421a/t421a.md:25,IT B len alone,s,s,exact,,yes,pass
+results/t421a/t421a.md:25,IT B crowd alone,m,m,exact,,yes,pass
+results/t421a/t421a.md:25,IT B reading,undecided,undecided,exact,,yes,pass
+results/t421a/t421a.md:25,IT B m third or lower,>=3,5,exact,,yes,pass
+results/t421a/t421a.md:31,split IT2a ends in g tokens,26,26,exact,,no,pass
+results/t421a/t421a.md:31,split IT2a ends in g LL_m,-10.38,-10.38,exact,,no,pass
+results/t421a/t421a.md:31,split IT2a ends in g best three,y -9.20 r -9.88 m -10.38,y -9.20 r -9.88 m -10.38,exact,,no,pass
+results/t421a/t421a.md:32,split IT2a ends in m tokens,24,24,exact,,no,pass
+results/t421a/t421a.md:32,split IT2a ends in m LL_m,-8.15,-8.15,exact,,no,pass
+results/t421a/t421a.md:32,split IT2a ends in m best three,r -7.64 l -7.68 m -8.15,r -7.64 l -7.68 m -8.15,exact,,no,pass
+results/t421a/t421a.md:33,split IT2a not aligned tokens,32,32,exact,,no,pass
+results/t421a/t421a.md:33,split IT2a not aligned LL_m,-11.62,-11.62,exact,,no,pass
+results/t421a/t421a.md:33,split IT2a not aligned best three,y -8.87 r -10.90 m -11.62,y -8.87 r -10.90 m -11.62,exact,,no,pass
+results/t421a/t421a.md:34,split IT2a other tokens,4,4,exact,,no,pass
+results/t421a/t421a.md:34,split IT2a other LL_m,-9.81,-9.81,exact,,no,pass
+results/t421a/t421a.md:34,split IT2a other best three,y -8.13 r -8.69 l -8.86,y -8.13 r -8.69 l -8.86,exact,,no,pass
+results/t421a/t421a.md:40,layout ZL A g,67,67,exact,,no,pass
+results/t421a/t421a.md:40,layout ZL A g final,50,50,exact,,no,pass
+results/t421a/t421a.md:40,layout ZL A m,340,340,exact,,no,pass
+results/t421a/t421a.md:40,layout ZL A m final,171,171,exact,,no,pass
+results/t421a/t421a.md:40,layout ZL A g/m,0.29,0.29,exact,,no,pass
+results/t421a/t421a.md:41,layout ZL B g,47,47,exact,,no,pass
+results/t421a/t421a.md:41,layout ZL B g final,36,36,exact,,no,pass
+results/t421a/t421a.md:41,layout ZL B m,565,565,exact,,no,pass
+results/t421a/t421a.md:41,layout ZL B m final,441,441,exact,,no,pass
+results/t421a/t421a.md:41,layout ZL B g/m,0.08,0.08,exact,,no,pass
+results/t421a/t421a.md:42,layout IT A g,41,41,exact,,no,pass
+results/t421a/t421a.md:42,layout IT A g final,31,31,exact,,no,pass
+results/t421a/t421a.md:42,layout IT A m,371,371,exact,,no,pass
+results/t421a/t421a.md:42,layout IT A m final,189,189,exact,,no,pass
+results/t421a/t421a.md:42,layout IT A g/m,0.16,0.16,exact,,no,pass
+results/t421a/t421a.md:43,layout IT B g,29,29,exact,,no,pass
+results/t421a/t421a.md:43,layout IT B g final,22,22,exact,,no,pass
+results/t421a/t421a.md:43,layout IT B m,599,599,exact,,no,pass
+results/t421a/t421a.md:43,layout IT B m final,467,467,exact,,no,pass
+results/t421a/t421a.md:43,layout IT B g/m,0.05,0.05,exact,,no,pass
+results/t421a/t421a.md:49,before ZL g tokens,86,86,exact,,no,pass
+results/t421a/t421a.md:49,before ZL g top six,e 0.17 l 0.14 a 0.14 o 0.12 d 0.10 # 0.10,e 0.17 l 0.14 a 0.14 o 0.12 d 0.10 # 0.10,exact,,no,pass
+results/t421a/t421a.md:50,before ZL m tokens,612,612,exact,,no,pass
+results/t421a/t421a.md:50,before ZL m top six,a 0.78 o 0.15 i 0.05 # 0.01 y 0.00 l 0.00,a 0.78 o 0.15 i 0.05 # 0.01 y 0.00 l 0.00,exact,,no,pass
+results/t421a/t421a.md:50,ZL m after a or o,89..93%,93%,exact,,yes,pass
+results/t421a/t421a.md:51,before ZL r tokens,348,348,exact,,no,pass
+results/t421a/t421a.md:51,before ZL r top six,a 0.53 o 0.34 i 0.05 # 0.02 l 0.02 y 0.02,a 0.53 o 0.34 i 0.05 # 0.02 l 0.02 y 0.02,exact,,no,pass
+results/t421a/t421a.md:52,before ZL y tokens,1581,1581,exact,,no,pass
+results/t421a/t421a.md:52,before ZL y top six,d 0.41 e 0.10 l 0.09 r 0.08 k 0.07 t 0.05,d 0.41 e 0.10 l 0.09 r 0.08 k 0.07 t 0.05,exact,,no,pass
+results/t421a/t421a.md:53,before ZL s tokens,138,138,exact,,no,pass
+results/t421a/t421a.md:53,before ZL s top six,# 0.26 l 0.25 o 0.17 e 0.07 a 0.06 y 0.06,# 0.26 l 0.25 o 0.17 e 0.07 a 0.06 y 0.06,exact,,no,pass
+results/t421a/t421a.md:54,before ZL l tokens,441,441,exact,,no,pass
+results/t421a/t421a.md:54,before ZL l top six,a 0.52 o 0.41 d 0.02 ch 0.01 y 0.01 n 0.00,a 0.52 o 0.41 d 0.02 ch 0.01 y 0.01 n 0.00,exact,,no,pass
+results/t421a/t421a.md:55,before ZL d tokens,103,103,exact,,no,pass
+results/t421a/t421a.md:55,before ZL d top six,o 0.27 l 0.19 y 0.15 # 0.12 e 0.11 ch 0.06,o 0.27 l 0.19 y 0.15 # 0.12 e 0.11 ch 0.06,exact,,no,pass
+results/t421a/t421a.md:56,before IT g tokens,53,53,exact,,no,pass
+results/t421a/t421a.md:56,before IT g top six,e 0.26 l 0.15 # 0.15 o 0.11 d 0.09 r 0.06,e 0.26 l 0.15 # 0.15 o 0.11 d 0.09 r 0.06,exact,,no,pass
+results/t421a/t421a.md:57,before IT m tokens,656,656,exact,,no,pass
+results/t421a/t421a.md:57,before IT m top six,a 0.73 o 0.16 i 0.06 # 0.01 l 0.01 d 0.01,a 0.73 o 0.16 i 0.06 # 0.01 l 0.01 d 0.01,exact,,no,pass
+results/t421a/t421a.md:57,IT m after a or o,89..93%,90%,exact,,yes,pass
+results/t421a/t421a.md:58,before IT r tokens,336,336,exact,,no,pass
+results/t421a/t421a.md:58,before IT r top six,a 0.54 o 0.33 i 0.04 l 0.03 # 0.02 y 0.01,a 0.54 o 0.33 i 0.04 l 0.03 # 0.02 y 0.01,exact,,no,pass
+results/t421a/t421a.md:59,before IT y tokens,1575,1575,exact,,no,pass
+results/t421a/t421a.md:59,before IT y top six,d 0.41 e 0.10 l 0.10 r 0.08 k 0.08 t 0.05,d 0.41 e 0.10 l 0.10 r 0.08 k 0.08 t 0.05,exact,,no,pass
+results/t421a/t421a.md:60,before IT s tokens,145,145,exact,,no,pass
+results/t421a/t421a.md:60,before IT s top six,# 0.24 l 0.23 o 0.21 e 0.07 a 0.06 y 0.06,# 0.24 l 0.23 o 0.21 e 0.07 a 0.06 y 0.06,exact,,no,pass
+results/t421a/t421a.md:61,before IT l tokens,441,441,exact,,no,pass
+results/t421a/t421a.md:61,before IT l top six,a 0.51 o 0.43 d 0.02 y 0.01 ch 0.01 r 0.01,a 0.51 o 0.43 d 0.02 y 0.01 ch 0.01 r 0.01,exact,,no,pass
+results/t421a/t421a.md:62,before IT d tokens,112,112,exact,,no,pass
+results/t421a/t421a.md:62,before IT d top six,o 0.28 l 0.18 # 0.13 y 0.12 e 0.12 ch 0.06,o 0.28 l 0.18 # 0.13 y 0.12 e 0.12 ch 0.06,exact,,no,pass
+results/t421a/t421a.md:64,verdict A+B,"undecided (ZL behaves like y, IT2a behaves like s)","undecided (ZL behaves like y, IT2a behaves like s)",exact,,yes,pass
+results/t421a/t421a.md:64,verdict A,"not scorable (ZL fail, IT2a fail)","not scorable (ZL pass, IT2a fail)",exact,,yes,FAIL
+results/t421a/t421a.md:64,verdict B,"undecided (ZL behaves like r, IT2a undecided)","undecided (ZL behaves like r, IT2a undecided)",exact,,yes,pass
+results/t421a/t421a.md:74,exploratory B aligned spots read m,13 of 21,13 of 21,exact,,no,pass
+results/t421a/t421a.md:74,exploratory A aligned spots read m,11 of 29,11 of 29,exact,,no,pass

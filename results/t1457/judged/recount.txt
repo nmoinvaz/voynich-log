@@ -1,0 +1,36 @@
+ZL A+B n=86 [y -9.22 r -9.58 l -10.08 m -10.19] LL_m -10.19 rank 4 win y (0.81) feat y r y m
+    plant 0.99 bar -6.24 (se 0.026) other 0.02 (true 0.92) own 0.00 pass True; behaves like y
+ZL A   n=50 [y -9.01 r -10.50 m -10.78 l -10.82] LL_m -10.78 rank 3 win y (1.00) feat y r y l
+    plant 0.84 bar -6.61 (se 0.025) other 0.10 (true 0.86) own 0.12 pass True; behaves like y
+ZL B   n=36 [r -8.30 l -9.04 m -9.38 y -9.52] LL_m -9.38 rank 3 win r (0.98) feat r r r m
+    plant 0.98 bar -5.99 (se 0.098) other 0.02 (true 0.81) own 0.00 pass True; behaves like r
+  layout A g 67/50 m 340/171 ratio 0.29
+  layout B g 47/36 m 565/441 ratio 0.08
+  before g 86 e 0.17 l 0.14 a 0.14 o 0.12 d 0.10 # 0.10
+  before m 612 a 0.78 o 0.15 i 0.05 # 0.01 y 0.00 l 0.00
+  before r 348 a 0.53 o 0.34 i 0.05 # 0.02 l 0.02 y 0.02
+  before y 1581 d 0.41 e 0.10 l 0.09 r 0.08 k 0.07 t 0.05
+  before s 138 # 0.26 l 0.25 o 0.17 e 0.07 a 0.06 y 0.06
+  before l 441 a 0.52 o 0.41 d 0.02 ch 0.01 y 0.01 n 0.00
+  before d 103 o 0.27 l 0.19 y 0.15 # 0.12 e 0.11 ch 0.06
+IT A+B n=53 [s -8.17 y -9.17 m -9.96 r -10.32] LL_m -9.96 rank 3 win s (0.99) feat s m s m
+    plant 0.94 bar -6.60 (se 0.063) other 0.02 (true 0.93) own 0.10 pass True; behaves like s
+IT A   n=31 [s -8.58 y -9.05 m -10.01 r -10.91] LL_m -10.01 rank 3 win s (0.73) feat s m s m
+    plant 0.60 bar -7.15 (se 0.040) other 0.14 (true 0.82) own 0.66 pass False; undecided
+IT B   n=22 [d -7.55 s -7.58 y -9.34 r -9.49] LL_m -9.89 rank 5 win d (0.54) feat s d s m
+    plant 0.97 bar -6.16 (se 0.032) other 0.01 (true 0.89) own 0.01 pass True; undecided
+  layout A g 41/31 m 371/189 ratio 0.16
+  layout B g 29/22 m 599/467 ratio 0.05
+  before g 53 e 0.26 l 0.15 # 0.15 o 0.11 d 0.09 r 0.06
+  before m 656 a 0.73 o 0.16 i 0.06 # 0.01 l 0.01 d 0.01
+  before r 336 a 0.54 o 0.33 i 0.04 l 0.03 # 0.02 y 0.01
+  before y 1575 d 0.41 e 0.10 l 0.10 r 0.08 k 0.08 t 0.05
+  before s 145 # 0.24 l 0.23 o 0.21 e 0.07 a 0.06 y 0.06
+  before l 441 a 0.51 o 0.43 d 0.02 y 0.01 ch 0.01 r 0.01
+  before d 112 o 0.28 l 0.18 # 0.13 y 0.12 e 0.12 ch 0.06
+  split g 26 LL_m -10.38 y -9.20 r -9.88 m -10.38
+  split m 24 LL_m -8.15 r -7.64 l -7.68 m -8.15
+  split none 32 LL_m -11.62 y -8.87 r -10.90 m -11.62
+  split other 4 LL_m -9.81 y -8.13 r -8.69 l -8.86
+  aligned spots {'A': {'all': 29, 'm': 11}, 'B': {'all': 21, 'm': 13}}
+closest winner margin 0.000173

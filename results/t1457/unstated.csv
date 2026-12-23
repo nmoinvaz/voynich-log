@@ -1,0 +1,20 @@
+step,adopted from the reviewed code,blind guess,effect of the other choice
+loader,"paragraph loci of f<n>r/v pages with $L A or B (fRos out); [a:b] takes a; {} letters kept; <-> splits",same but all pages kept,not toggled alone
+word filter,keep only a-z words (drops @nnn; ? and apostrophes),@nnn; kept as a glyph; apostrophes dropped,6 of 48 exact values change
+<~> mark,deleted (joins the two sides),splits the word,4 of 48
+pooled cell A+B,each g token scored under its own layout's models,one pooled model,8 of 48 (ZL A+B LL_m -10.19 to -10.73)
+candidates,">= 40 and >= twice the layout's g count; common to both layouts",>= 40 only,25 of 48
+glyph before closer,values under 5 reference tokens pooled as other,no pooling,12 of 48
+first glyph of a one-glyph word,#,# (stem-based),taking the closer itself changes 15 of 48
+length,"word length in glyphs, capped at 6",uncapped,12 of 48
+line word count,"bins <=5, 6-7, 8-9, 10+",raw count,13 of 48
+value set for smoothing,"all values in the layout's line-final tokens, plus other for glyph before",line-final values of the cell,not toggled
+smoothing and prior,"add-0.5, no class prior (script docstring)",same,not toggled
+bootstrap,"resample pages that hold g tokens; models fixed",resample all pages and refit,"support ZL B .98 to .93, IT A+B .99 to .96"
+other source,"one candidate common to the layouts, chosen uniformly per draw",one candidate large enough to give n words,not toggled
+own sign mix,"candidates but m, pooled per layout",same,none
+m plant pass bar,at least .80 (script docstring; not in the report),.80,none
+fit bar percentile,nearest order statistic,linear interpolation,"bar moves under .005 (ZL A+B -6.24 either way)"
+reading and verdict,"winner with support >= .80; same reading in both transcriptions",not guessed,needed for the Reading column
+IT2a split,"align pages with equal line counts, lines with equal word counts",not built,not toggled
+exploratory spot counts,aligned spots where IT2a ends in m or g,all aligned spots (first judged draft),"13 of 23 and 11 of 31 instead of 13 of 21 and 11 of 29"
