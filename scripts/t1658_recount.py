@@ -194,6 +194,7 @@ def score(toks, seed='', perms=PERMS):
     out.update(strat=pts(o['strat']), unstrat=pts(o['unstrat']),
                share=float(o['strat'] / o['unstrat']) if o['unstrat'] > 0 else None,
                null_mean_exact=pts(mean), null_sd_exact=pts(sd), unstrat_null_mean_exact=pts(umean))
+    out['positive'] = sum(Fraction(a, m) > Fraction(q - a, n - m) for n, m, q, a in strata.values())
     if seed:
         ge, m = permute(cells, strata, seed, perms)
         out.update(hits=ge, perms=perms, p=(1 + ge) / (perms + 1), null_mean_drawn=pts(m))

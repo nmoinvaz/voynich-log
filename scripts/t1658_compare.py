@@ -113,6 +113,14 @@ def main():
               ['forecast', 'added_gap'], PLAN)
         exact(conv, '-', 'no', 'IT2a needed gap', '3.01', f"{f['needed_gap']:.2f}", '| IT2a | 5.36 points |',
               ['forecast', 'needed_gap'], PLAN)
+        exact(conv, '-', 'no', 'IT2a strata with a positive gap, of 10', 10, a['positive'], '10 strata that hold',
+              ['all', 'positive'])
+        gaps = [c['strat'] for c in r['planted']]
+        mean = sum(gaps) / len(gaps)
+        var = sum((x - mean) ** 2 for x in gaps) / (len(gaps) - 1)
+        tol = 4 * math.sqrt(2 * var / len(gaps)) + .005
+        drawn(conv, '-', 'no', 'IT2a planted copies mean gap', 9.63, f'{mean:+.2f}', abs(mean - 9.63), tol,
+              'averages +9.63', ['planted_mean_gap'])
         for name, rd, pre, strat_t, unstrat_t, share_t, anchors in (
                 ('IT2a', r, [], 10.35, 11.54, '0.897', ('+10.35 stratified', '+11.54 unstratified', 'share 0.897')),
                 ('GC2a', r['gc2a'], ['gc2a'], 9.88, 10.79, '0.915', ('+9.88', '+10.79', '.915'))):
