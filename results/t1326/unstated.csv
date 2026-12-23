@@ -1,0 +1,17 @@
+step,reviewed_convention,first_pass_reading,pairs,openings,z_stripped,z_whole
+none (reviewed convention),,,553,3311,-0.592,-0.437
+paragraph boundary,"<%>, an @ locus or a new page starts one; <$> is ignored",<%> to <$>,553,3313,-0.549,-0.420
+fRos pages,left out by the page-name pattern,kept,554,3318,-0.488,-0.583
+mid-line vocabulary,"every word after the first, line-final included",words at neither end,573,3311,-0.368,-0.611
+without self pairs,plain shuffle within stratum; the check never fires across lines,no pair left in place,553,3311,-1.162,-1.376
+apostrophe,word dropped,"mark removed, word kept",561,3312,-0.745,-0.552
+<~> column break,"removed, words joined",breaks words,553,3311,-0.592,-0.437
+line with no readable word,"line removed, neighbors joined",openings beside it skipped,553,3310,-0.592,-0.437
+locus types,"every type starting with P, title lines included",same,,,,
+uncertain readings,"[x:y] reads x, {x} reads x, a word with ? or @nnn; is dropped",same,,,,
+glyph units,"cth ckh cph cfh ch sh, otherwise one letter",same,,,,
+vocabulary scope,one mid-line vocabulary per language,same,,,,
+last glyph of line i,taken from the last readable word,same,,,,
+one-pair strata,"kept, never moved",same,,,,
+pooled statistic,one MI over A and B pairs together,same,,,,
+seed and spread,"seed 5, population standard deviation","seed 1326, sample standard deviation",,,,
