@@ -1,0 +1,12 @@
+step,key,judged,other,short_lines,long_lines,rows_matching,m_final_short,m_final_long,dy_change,in_change,one_glyph_gain
+which loci are lines,loci,P,all,380,1359,11,7.63,23.62,-9.06,-8.84,13.97
+pages named without r or v (fRos),pages,rv,all,388,1353,15,7.47,23.50,-8.74,-8.69,13.61
+"uncertain space `,`",comma,split,join,454,1061,2,7.93,25.16,-8.90,-7.91,12.61
+drawing gap `<->`,gap,split,join,394,1312,9,8.63,23.70,-9.48,-8.37,14.03
+drawing gap `<~>`,tilde,join,split,378,1357,25,7.67,23.51,-9.10,-8.93,13.76
+alternative reading `[a:b]`,alt,first,last,376,1355,6,8.24,23.62,-8.75,-8.25,12.49
+letters inside `{...}`,braces,drop,keep,381,1341,11,7.87,23.56,-9.20,-8.68,13.50
+"words with `?`, `@NNN;` or `'`",bad,drop,keep,372,1367,9,7.80,23.56,-8.73,-8.74,13.27
+dropped words and line length,length,kept,all,372,1367,11,7.80,23.48,-9.00,-8.52,13.22
+mid-line includes the first word,mid,inner,notlast,378,1353,22,7.67,23.50,-9.12,-8.90,13.81
+mid-line includes the last word,mid,inner,notfirst,378,1353,22,7.67,23.50,-9.12,-8.90,13.81

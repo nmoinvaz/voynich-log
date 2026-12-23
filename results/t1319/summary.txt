@@ -1,0 +1,21 @@
+judged	33 of 33 match
+committed_reader	11 of 33 match
+blind	6 of 33 match
+judged: one-glyph gain 13.8112, 4.6862 if -dy words counted as one-glyph
+committed_reader: one-glyph gain 13.5021, 4.3022 if -dy words counted as one-glyph
+blind: one-glyph gain 12.8888, 4.5370 if -dy words counted as one-glyph
+exact ties in judged reading: []
+negative control: 66 of 66 shifted values fail
+loci=all	380/1359	11
+pages=all	388/1353	15
+comma=join	454/1061	2
+gap=join	394/1312	9
+tilde=split	378/1357	25
+alt=last	376/1355	6
+braces=keep	381/1341	11
+bad=keep	372/1367	9
+length=all	372/1367	11
+mid=notlast	378/1353	22
+mid=notfirst	378/1353	22
+committed: differs from results/t089.md
+before_t155: same as results/t089.md

@@ -1,0 +1,99 @@
+# T1319: independent recount of T089 (issue #922)
+
+**Verdict: supported**, under the loader T089 ran with. All 33 deciding values match.
+The committed `scripts/vx.py` does not reproduce them: it gives 11 of 33, because T155 changed it
+after T089 ran. If the judged convention should be the committed code, the verdict is refuted.
+
+## Deciding values
+
+| Value | Published | Loader as T089 ran (judged) | Committed loader | Blind pass |
+|---|---:|---:|---:|---:|
+| Short lines | 378 | 378 | 381 | 382 |
+| Long lines | 1,353 | 1,353 | 1,341 | 1,373 |
+| Line-final -m, short | 7.7% | 7.7% | 7.9% | 7.6% |
+| Line-final -m, long | 23.5% | 23.5% | 23.6% | 23.5% |
+| -dy change, points | -9.1 | -9.1 | -9.2 | -8.4 |
+| -in change, points | -8.9 | -8.9 | -8.7 | -8.6 |
+| One-glyph gain, points | 13.8 | 13.8 | 13.5 | 12.9 |
+| Mid-line -m, short and long | 0.5%, 0.6% | 0.5%, 0.6% | 0.5%, 0.6% | 0.5%, 0.6% |
+| Deciding rows matching | | 33 of 33 | 11 of 33 | 6 of 33 |
+
+Every row is in `checks.csv`. Each failing row lists the `ZL3b-n.txt` lines that differ from the
+judged reading. No value sits on a rounding tie.
+
+## Why the committed code differs
+
+T089 logged F086 before task T155 (F152) made `vx.lines` keep the letters inside `{...}`.
+Before that, it deleted them. `results/t792/README.md` records the change and the earlier pattern.
+
+`t1319_replay.py` runs T089's script unchanged with both statements:
+- earlier pattern: output is the same as `results/t089.md`;
+- committed: 381 short and 1,341 long lines, -m 7.9% to 23.6%.
+
+A concrete case is `ZL3b-n.txt:4924` (`f83r.1`), whose third word is `op{ch'}edy`.
+The committed loader keeps `opch'edy`, then drops it for the apostrophe, leaving 6 words (short).
+The earlier loader reads `opedy`, keeps it, and counts 7 words (neither group).
+
+This also explains F839's note that T747 got 7.9% and 23.6% with "cause not found".
+Deleting ligature letters is the reading T155 called wrong. The corrected reading moves the shares
+slightly and leaves F086's direction and its 10-point bar unchanged.
+
+`results/t792` did not flag F086: its bar is 2% of a position unit respelled, not a printed number
+moving.
+
+## Unstated steps
+
+Neither the report nor the task row states these. The last columns show the judged reading with
+that one step changed.
+
+| Step | Convention taken | Other reading | Short / long lines | Rows matching |
+|---|---|---|---:|---:|
+| Letters inside `{...}` | deleted (loader as T089 ran) | kept | 381 / 1,341 | 11 |
+| Words with `?`, `@NNN;`, `'` | dropped unless all a-z | kept | 372 / 1,367 | 9 |
+| Line length | counted after dropping | before dropping | 372 / 1,367 | 11 |
+| Which loci | paragraph (P) | all loci | 380 / 1,359 | 11 |
+| Page names | `f<n>r` or `f<n>v` (drops fRos) | all B pages | 388 / 1,353 | 15 |
+| Uncertain space `,` | splits words | joins | 454 / 1,061 | 2 |
+| Drawing gap `<->` | splits words | joins | 394 / 1,312 | 9 |
+| Drawing gap `<~>` | removed, so words join | splits | 378 / 1,357 | 25 |
+| Alternative `[a:b]` | first | last | 376 / 1,355 | 6 |
+| Mid-line words | all but first and last | all but last | 378 / 1,353 | 22 |
+| Mid-line words | all but first and last | all but first | 378 / 1,353 | 22 |
+
+Also taken from the reviewed code, not toggled:
+- B is the page header's `$L=B`; the edition is ZL3b (the issue names it).
+- Endings are tried as -dy, -in, -m, -y, -l/-r, other.
+- A share is over all words of that position and group. A change uses unrounded shares.
+
+"One-glyph endings" are the task row's y, m, l and r, apart from -dy. If -dy words also counted as
+one-glyph, the gain would be 4.7 points, under the 10-point bar. The task row names -dy separately,
+so this is not the intended reading.
+
+## How independent
+
+- The blind pass was written from `results/t089.md`, the T089 task row, F086 and the issue, then
+  pushed (commit `a923438a`) before any script of T089 or T087 was opened.
+- It matched 6 of 33 rows. The conventions then adopted came from the reviewed code.
+- The brace rule was chosen after a mismatch: the committed loader gave 381 and 1,341, so I looked
+  for a loader change. It rests on T155's record and the replay, not on the blind pass.
+- `plan.md` says "the reviewed code's" convention without naming a version.
+- Seen before the blind pass: F086's F196 caveat, F839's 7.9% and 23.6%, and rows F085, F876, F1379.
+- The toggles and the replay are my own checks, not part of the pre-set rule.
+
+## Checks
+
+- Negative control: each published value moved by one printed step fails, 66 of 66.
+- Two runs are byte-identical.
+- Not checked: the space-saving reading (F196 already corrects it), the page confound F086 lists,
+  and other transliterations.
+
+## Run
+
+```sh
+sh scripts/t1319_run.sh <voynich-research> <dl>/ivtff results/t1319
+```
+
+Python 3.10.0 standard library, one process, below-normal priority, about 12 s; exit 0.
+The replay imports T089's script and `vx.py`, which the recount and compare do not.
+`blind/values.json` is regenerated by the final script, so it lists conventions added later.
+Its counts match the pushed blind pass.
