@@ -41,6 +41,9 @@ P("# T1086 compared numbers and files", "", "## Files", "", "| File | Result | S
 P(f"| t576.json | {len(a)} values ({numbers} numbers), {len(diff)} differ; "
   f"bytes {'identical' if (OLD / 't576.json').read_bytes() == (REP / 't576.json').read_bytes() else 'differ (run order)'} | {check(not diff, 't576.json values')} |")
 for k in diff[:40]: P(f"| t576.json {k} | {a.get(k)!r} -> {b.get(k)!r} | NO |")
+tops = collections.Counter(k.split("/")[1] for k, v in a.items() if isinstance(v, (int, float)) and not isinstance(v, bool))
+P(*(f"| t576.json `{g}` | {n} numbers, {sum(k.split('/')[1] == g for k in diff)} differ | {'yes' if not any(k.split('/')[1] == g for k in diff) else 'NO'} |"
+    for g, n in tops.items()))
 for name in ("controls.md", "t576.md", "t576.svg", "run.log"):
     x, y = (OLD / name).read_text().splitlines(), (REP / name).read_text().splitlines()
     if x == y: P(f"| {name} | {len(x)} lines, byte-identical | yes |"); continue
