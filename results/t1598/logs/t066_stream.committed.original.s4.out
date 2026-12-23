@@ -1,0 +1,20 @@
+| Text | Cells | Spearman rho (across-space vs within-word preference) |
+|---|---:|---:|
+| Voynich A | 72 | +0.45 |
+| Voynich B | 72 | +0.62 |
+| Timm generator | 65 | +0.12 |
+| Latin | 193 | +0.09 |
+| Italian | 155 | -0.02 |
+| German | 225 | -0.04 |
+| Finnish | 119 | -0.02 |
+| Vietnamese | 139 | -0.18 |
+Voynich A: +0.45; exceeds every language (+0.09) by >= 0.2? True
+Voynich B: +0.62; exceeds every language (+0.09) by >= 0.2? True
+full	Voynich A	0.4534053636889832
+full	Voynich B	0.6157309151713937
+full	Timm generator	0.11962412587412588
+full	Latin	0.08934819187009241
+full	Italian	-0.018201153685024653
+full	German	-0.04014117151285293
+full	Finnish	-0.022005412334425295
+full	Vietnamese	-0.1777604003753519

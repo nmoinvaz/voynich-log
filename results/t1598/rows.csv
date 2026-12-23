@@ -1,0 +1,90 @@
+finding,script,quantity,logged,reproduced,average_rank,bar,call_as_logged,call_average_ranks,crosses,judged
+F062,t066_stream.py,rho Voynich A (73 cells; logged 73),+0.46,+0.459,+0.471,,,,,yes
+F062,t066_stream.py,rho Voynich B (72 cells; logged 72),+0.62,+0.622,+0.624,,,,,yes
+F062,t066_stream.py,rho Timm generator (65 cells; logged 65),+0.12,+0.120,+0.155,,,,,yes
+F062,t066_stream.py,rho Latin (193 cells; logged 193),+0.09,+0.089,+0.094,,,,,yes
+F062,t066_stream.py,rho Italian (155 cells; logged 155),-0.02,-0.018,+0.006,,,,,yes
+F062,t066_stream.py,rho German (225 cells; logged 225),-0.04,-0.040,-0.032,,,,,yes
+F062,t066_stream.py,rho Finnish (119 cells; logged 119),-0.02,-0.022,-0.022,,,,,yes
+F062,t066_stream.py,rho Vietnamese (139 cells; logged 139),-0.18,-0.178,-0.060,,,,,yes
+F062,t066_stream.py,Voynich A minus largest language,+0.37,+0.370,+0.378,>= .2,holds,holds,no,yes
+F062,t066_stream.py,Voynich B minus largest language,+0.53,+0.532,+0.531,>= .2,holds,holds,no,yes
+F062 (committed loader),t066_stream.py,rho Voynich A (72 cells; logged 73),+0.46,+0.453,+0.465,,,,,yes
+F062 (committed loader),t066_stream.py,rho Voynich B (72 cells; logged 72),+0.62,+0.616,+0.620,,,,,yes
+F062 (committed loader),t066_stream.py,rho Timm generator (65 cells; logged 65),+0.12,+0.120,+0.155,,,,,yes
+F062 (committed loader),t066_stream.py,rho Latin (193 cells; logged 193),+0.09,+0.089,+0.094,,,,,yes
+F062 (committed loader),t066_stream.py,rho Italian (155 cells; logged 155),-0.02,-0.018,+0.006,,,,,yes
+F062 (committed loader),t066_stream.py,rho German (225 cells; logged 225),-0.04,-0.040,-0.032,,,,,yes
+F062 (committed loader),t066_stream.py,rho Finnish (119 cells; logged 119),-0.02,-0.022,-0.022,,,,,yes
+F062 (committed loader),t066_stream.py,rho Vietnamese (139 cells; logged 139),-0.18,-0.178,-0.060,,,,,yes
+F062 (committed loader),t066_stream.py,Voynich A minus largest language,+0.37,+0.364,+0.372,>= .2,holds,holds,no,yes
+F062 (committed loader),t066_stream.py,Voynich B minus largest language,+0.53,+0.526,+0.527,>= .2,holds,holds,no,yes
+F185,t177_183.py,"rho Latin Bible, 120 pages in order (control, must drift) (120 pages)",+0.278,+0.278,+0.276,rho > .1 and p < .01,holds,holds,no,yes
+F185,t177_183.py,"p Latin Bible, 120 pages in order (control, must drift)",0.005,0.005,0.005,,,,,yes
+F185,t177_183.py,"rho Naibbe, 120 pages (control, must not) (120 pages)",+0.006,+0.006,+0.005,p >= .05,holds,holds,no,yes
+F185,t177_183.py,"p Naibbe, 120 pages (control, must not)",0.413,0.413,0.413,,,,,yes
+F185,t177_183.py,rho Voynich herbal A (51 pages),+0.198,+0.198,+0.190,rho > .1 and p < .01,holds,holds,no,yes
+F185,t177_183.py,p Voynich herbal A,0.005,0.005,0.005,,,,,yes
+F559,t487_sweep.py,Voynich A rho; p,+0.267; 0.005,+0.267..+0.268; 0.005,+0.262; 0.005,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,Voynich B rho; p,+0.254; 0.005,+0.254..+0.255; 0.005,+0.252..+0.253; 0.005,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0 rho, seeds 455-459",+0.039 +0.001 +0.021 +0.009 -0.022,+0.039 +0.001 +0.021 +0.009 -0.022..-0.021,+0.040 +0.001..+0.002 +0.020 +0.010 -0.022..-0.021,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0 seeds with rho >= .1 and p < .01,0,0,0,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0.05 rho, seeds 455-459",+0.048 +0.051 -0.007 +0.010 +0.030,+0.048..+0.049 +0.050 -0.007 +0.010 +0.030,+0.049 +0.051 -0.007 +0.013 +0.030,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0.05 seeds with rho >= .1 and p < .01,0,0,0,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0.1 rho, seeds 455-459",-0.015 -0.013 +0.115 +0.101 -0.038,-0.016..-0.015 -0.013 +0.114..+0.115 +0.101 -0.038,-0.012 -0.010..-0.009 +0.112..+0.113 +0.104..+0.105 -0.038,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0.1 seeds with rho >= .1 and p < .01,2,2,2,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0.2 rho, seeds 455-459",+0.064 +0.076 +0.101 -0.001 +0.090,+0.064..+0.065 +0.075 +0.100..+0.101 -0.001..-0.000 +0.090,+0.068 +0.069 +0.102 +0.002..+0.003 +0.090,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0.2 seeds with rho >= .1 and p < .01,1,1,1,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0.4 rho, seeds 455-459",+0.029 +0.084 +0.045 +0.088 +0.048,+0.028..+0.029 +0.084..+0.085 +0.045 +0.087..+0.088 +0.048..+0.049,+0.027 +0.079 +0.047 +0.088 +0.048,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0.4 seeds with rho >= .1 and p < .01,0,0,0,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,"r 0.7 rho, seeds 455-459",+0.027 +0.037 +0.099 +0.038 +0.027,+0.027 +0.037 +0.099..+0.100 +0.038 +0.027,+0.032 +0.035 +0.098 +0.036 +0.028,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 0.7 seeds with rho >= .1 and p < .01,0,0,0,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,"r 1.0 rho, seeds 455-459",+0.148 +0.043 +0.043 -0.009 -0.034,+0.148 +0.043 +0.043 -0.009 -0.034,+0.148 +0.038 +0.040 -0.010 -0.035,,,,,no (outside planned tolerance)
+F559,t487_sweep.py,r 1.0 seeds with rho >= .1 and p < .01,1,1,1,< 3,holds,holds,no,no (outside planned tolerance)
+F559,t487_sweep.py,control 4 passes,fails,fails,fails,logged fail,fails,fails,no,no (outside planned tolerance)
+F566,t498_sheet_mutate.py,Voynich A rho; p,+0.267; 0.005,+0.267; 0.005,+0.262; 0.005,,,,,yes
+F566,t498_sheet_mutate.py,Voynich B rho; p,+0.255; 0.005,+0.255; 0.005,+0.252; 0.005,,,,,yes
+F566,t498_sheet_mutate.py,control 1,pass,holds,holds,pass,holds,holds,no,yes
+F566,t498_sheet_mutate.py,control 2,pass,holds,holds,pass,holds,holds,no,yes
+F566,t498_sheet_mutate.py,control 3,pass,holds,holds,pass,holds,holds,no,yes
+F566,t498_sheet_mutate.py,control 4,pass,holds,holds,pass,holds,holds,no,yes
+F566,t498_sheet_mutate.py,progressive control r 0.05 rho,+0.122 +0.099 +0.077 +0.082 +0.093,+0.122 +0.099 +0.077 +0.082 +0.093,+0.115 +0.092 +0.069 +0.077 +0.085,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.05 seeds with rho > .15,0,0,0,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.1 rho,+0.297 +0.150 +0.173 +0.196 +0.235,+0.297 +0.150 +0.173 +0.196 +0.235,+0.324 +0.168 +0.193 +0.217 +0.255,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.1 seeds with rho > .15,4,4,5,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.2 rho,+0.303 +0.323 +0.318 +0.230 +0.349,+0.303 +0.323 +0.318 +0.230 +0.349,+0.416 +0.450 +0.455 +0.351 +0.451,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.2 seeds with rho > .15,5,5,5,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.4 rho,+0.190 +0.197 +0.162 +0.114 +0.271,+0.190 +0.197 +0.162 +0.114 +0.271,+0.324 +0.343 +0.314 +0.270 +0.409,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.4 seeds with rho > .15,4,4,5,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.7 rho,+0.110 +0.118 +0.091 +0.078 +0.186,+0.110 +0.118 +0.091 +0.078 +0.186,+0.252 +0.257 +0.234 +0.243 +0.323,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 0.7 seeds with rho > .15,1,1,5,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 1.0 rho,+0.014 +0.043 +0.108 +0.063 +0.101,+0.014 +0.043 +0.108 +0.063 +0.101,+0.173 +0.186 +0.253 +0.213 +0.237,,,,,yes
+F566,t498_sheet_mutate.py,progressive control r 1.0 seeds with rho > .15,0,0,5,,,,,yes
+F566,t498_sheet_mutate.py,r 0 A rho,+0.039 +0.001 +0.021 +0.009 -0.022,+0.039 +0.001 +0.021 +0.009 -0.022,+0.040 +0.002 +0.020 +0.010 -0.022,,,,,yes
+F566,t498_sheet_mutate.py,r 0 A seeds matching drift,0,0,0,,,,,yes
+F566,t498_sheet_mutate.py,r 0 B rho,+0.036 -0.006 +0.036 +0.076 -0.024,+0.036 -0.006 +0.036 +0.076 -0.024,+0.036 -0.006 +0.036 +0.080 -0.025,,,,,yes
+F566,t498_sheet_mutate.py,r 0 B seeds matching drift,0,0,0,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.05 rho,+0.161 +0.103 +0.145 +0.117 +0.134,+0.161 +0.103 +0.145 +0.117 +0.134,+0.154 +0.094 +0.135 +0.108 +0.125,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.05 seeds matching drift,5,5,4,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 0.05 median misses,6,6,6,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.1 rho,+0.193 +0.125 +0.117 +0.183 +0.126,+0.193 +0.125 +0.117 +0.183 +0.126,+0.198 +0.126 +0.114 +0.188 +0.124,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.1 seeds matching drift,5,5,5,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 0.1 median misses,6,6,6,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.2 rho,+0.281 +0.288 +0.281 +0.227 +0.295,+0.281 +0.288 +0.281 +0.227 +0.295,+0.325 +0.331 +0.312 +0.262 +0.325,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.2 seeds matching drift,5,5,5,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 0.2 median misses,7,7,7,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.4 rho,+0.257 +0.208 +0.309 +0.160 +0.264,+0.257 +0.208 +0.309 +0.160 +0.264,+0.365 +0.305 +0.394 +0.266 +0.365,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.4 seeds matching drift,5,5,5,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 0.4 median misses,8,8,8,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.7 rho,+0.180 +0.178 +0.253 +0.166 +0.206,+0.180 +0.178 +0.253 +0.166 +0.206,+0.319 +0.317 +0.353 +0.294 +0.335,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 0.7 seeds matching drift,5,5,5,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 0.7 median misses,8,8,8,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 1.0 rho,+0.103 +0.143 +0.149 +0.116 +0.143,+0.103 +0.143 +0.149 +0.116 +0.143,+0.242 +0.294 +0.284 +0.276 +0.280,,,,,yes
+F566,t498_sheet_mutate.py,grid A r 1.0 seeds matching drift,5,5,5,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,grid A r 1.0 median misses,8,8,8,,,,,yes
+F566,t498_sheet_mutate.py,chosen r,0.1,0.1,0.1,least median misses among matching r,holds,holds,no,yes
+F566,t498_sheet_mutate.py,held-out B rho,+0.112 +0.089 +0.058 +0.150 +0.133,+0.112 +0.089 +0.058 +0.150 +0.133,+0.119 +0.096 +0.062 +0.158 +0.141,,,,,yes
+F566,t498_sheet_mutate.py,held-out B seeds matching drift,3,3,3,>= 3 of 5,holds,holds,no,yes
+F566,t498_sheet_mutate.py,held-out B median misses,6,6,6,<= 4,fails,fails,no,yes
+F566,t498_sheet_mutate.py,chosen r on A median misses,6,6,6,<= 3,fails,fails,no,yes
+F566,t498_sheet_mutate.py,verdict,undecided,undecided,undecided,,undecided,undecided,no,yes

@@ -1,0 +1,23 @@
+finding,deciding_row,original,average,crosses,judged
+F062,Voynich A rho >= largest language + .2,holds,holds,no,yes
+F062,Voynich B rho >= largest language + .2,holds,holds,no,yes
+F185,"Latin Bible, 120 pages in order (control, must drift): rho > .1 and p < .01",holds,holds,no,yes
+F185,"Naibbe, 120 pages (control, must not): p >= .05",holds,holds,no,yes
+F185,Voynich herbal A: rho > .1 and p < .01,holds,holds,no,yes
+F559,"control 4: every r = 1 rho above every r = 0 rho, p < .01",fails,fails,no,no (outside planned tolerance)
+F559,no r has 3 of 5 seeds matching,holds,holds,no,no (outside planned tolerance)
+F566,control 1 passes,holds,holds,no,yes
+F566,control 2 passes,holds,holds,no,yes
+F566,control 3 passes,holds,holds,no,yes
+F566,control 4 passes,holds,holds,no,yes
+F566,grid A r 0.05 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,grid A r 0.1 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,grid A r 0.2 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,grid A r 0.4 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,grid A r 0.7 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,grid A r 1.0 seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,chosen r = .1,holds,holds,no,yes
+F566,held-out B seeds matching drift: >= 3 of 5,holds,holds,no,yes
+F566,held-out B median misses: <= 4,fails,fails,no,yes
+F566,chosen r on A median misses: <= 3,fails,fails,no,yes
+F566,verdict is undecided,holds,holds,no,yes

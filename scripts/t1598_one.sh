@@ -8,6 +8,7 @@ tag=$name.$loader.$ranks.s$seed
 dir=$work/pass$pass/$tag
 logs=$root/results/t1598/logs out=$root/results/t1598/out
 [ "$pass" = 1 ] || { logs=$dir/logs; out=$dir/kept; }
+[ ! -e "$dir" ] || { echo "work directory already used: $tag" >&2; exit 2; }
 mkdir -p "$dir/out" "$logs" "$out"
 args=()
 case $name in

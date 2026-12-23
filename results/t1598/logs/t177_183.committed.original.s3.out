@@ -1,0 +1,11 @@
+## T183: does the vocabulary drift across folios?
+
+| Text | Pages | Spearman rho (JS vs distance) | p |
+|---|---:|---:|---:|
+| Latin Bible, 120 pages in order (control, must drift) | 120 | +0.278 | 0.005 |
+| Naibbe, 120 pages (control, must not) | 120 | +0.006 | 0.413 |
+| Voynich herbal A | 51 | +0.198 | 0.005 |
+
+full	Latin Bible, 120 pages in order (control, must drift)	0.27767040720436775	0.004975124378109453
+full	Naibbe, 120 pages (control, must not)	0.0061874375943003785	0.4129353233830846
+full	Voynich herbal A	0.19832349047648962	0.004975124378109453
