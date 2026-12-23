@@ -1,0 +1,46 @@
+name,ZL_braces_kept,ZL_braces_deleted,IT_braces_kept,IT_braces_deleted
+runs,354,355,362,362
+pairs,62450,62803,65313,65313
+share_any,2.5%,2.6%,2.5%,2.5%
+share_opposite,0.9%,1.0%,0.9%,0.9%
+neighbor_1,daiin 40 5.8%,daiin 40 5.8%,daiin 42 6.0%,daiin 42 6.0%
+neighbor_2,chor 15 2.2%,chor 15 2.2%,chor 16 2.3%,chor 16 2.3%
+neighbor_3,s 12 1.8%,s 12 1.7%,cthol 12 1.7%,cthol 12 1.7%
+neighbor_4,shol 11 1.6%,shol 12 1.7%,cheol 12 1.7%,cheol 12 1.7%
+neighbor_5,or 11 1.6%,or 11 1.6%,shol 11 1.6%,shol 11 1.6%
+neighbor_6,ol 11 1.6%,ol 11 1.6%,or 10 1.4%,or 10 1.4%
+neighbor_7,cthol 10 1.5%,cthol 10 1.5%,ol 10 1.4%,ol 10 1.4%
+neighbor_8,cheol 10 1.5%,cheol 10 1.5%,s 9 1.3%,s 9 1.3%
+cthaiin_tokens,12,12,13,13
+cthaiin_share,0.03%,0.03%,0.04%,0.04%
+cthaiin_run_slots,3,3,3,3
+run_slots,684,687,699,699
+cthaiin_run_share,0.4%,0.4%,0.4%,0.4%
+A_cthaiin,12,12,13,13
+A_beside,3,3,3,3
+A_slots,535,538,543,543
+A_words,11194,11232,11081,11081
+A_expected,0.57,0.57,0.64,0.64
+A_p,0.0206,0.0207,0.0269,0.0269
+A_p3,0.021,0.021,0.027,0.027
+all_cthaiin,12,12,13,13
+all_beside,3,3,3,3
+all_slots,732,735,743,743
+all_words,34737,34820,34411,34411
+all_expected,0.25,0.25,0.28,0.28
+all_p,0.0022,0.0022,0.0030,0.0030
+all_p3,0.002,0.002,0.003,0.003
+abab_sites,5,5,5,5
+abab_list,"shol kaiin, cheor chey, d aiin, ol shey, chedy qol","shol kaiin, cheor chey, d aiin, ol shey, chedy qol","shol kaiin, s chy, cheor chey, ol shey, chedy qol","shol kaiin, s chy, cheor chey, ol shey, chedy qol"
+triple_sites,10,10,10,10
+triple_words,8,8,8,8
+triple_repeated,"chol 2, qokedy 2","chol 2, qokedy 2","chol 2, qokedy 2","chol 2, qokedy 2"
+triple_pairs_sharing,1 of 2,1 of 2,1 of 2,1 of 2
+chol_triples,f8v okcholksh | cthaiin; f47r cthaiin | chor,f8v okcholksh | cthaiin; f47r cthaiin | chor,f8v ksh | cthaiin; f47r cthaiin | chor,f8v ksh | cthaiin; f47r cthaiin | chor
+chol_triple_pages,f8v f47r,f8v f47r,f8v f47r,f8v f47r
+chol_triple_cthaiin,R L,R L,R L,R L
+leaves_abab,"[8, 30, 35, 75]","[8, 30, 35, 75]","[8, 15, 30, 75]","[8, 15, 30, 75]"
+leaves_triple,"[8, 14, 40, 47, 75, 76, 79, 86, 104, 108]","[8, 14, 40, 47, 75, 76, 79, 86, 104, 108]","[8, 40, 47, 75, 79, 81, 86, 89, 104, 108]","[8, 40, 47, 75, 79, 81, 86, 89, 104, 108]"
+leaves_both,"[8, 75]","[8, 75]","[8, 75]","[8, 75]"
+leaves_text,99,99,99,99
+chance_both,35%,35%,35%,35%

@@ -121,5 +121,6 @@ def report(name, lang, loci):
     out("chance_both", f"{100 * (1 - comb(n - len(a), len(b)) / comb(n, len(b))):.4f}")
 
 
-for name, file in (("ZL", "ZL3b-n.txt"), ("IT", "IT2a-n.txt")):
-    report(name, *load(Path(sys.argv[1]) / "ivtff" / file))
+if __name__ == "__main__":
+    for name, file in (("ZL", "ZL3b-n.txt"), ("IT", "IT2a-n.txt")):
+        report(name, *load(Path(sys.argv[1]) / "ivtff" / file))
