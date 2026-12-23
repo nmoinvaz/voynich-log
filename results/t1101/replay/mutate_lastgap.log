@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1101/scripts/t721_post.py", line 257, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1101/scripts/t721_post.py", line 116, in fixture
+    raise ValueError(f"last-before fixture differs: {last}")
+ValueError: last-before fixture differs: [('f1r', 'd', 'o'), ('f1r', 'C', 'q'), ('f2r', 'y', 'q')]

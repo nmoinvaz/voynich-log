@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1101/scripts/t721_post.py", line 257, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1101/scripts/t721_post.py", line 129, in fixture
+    raise ValueError(f"verdict fixture differs: {got}")
+ValueError: verdict fixture differs: ['untestable', 'run-start habit', 'margin habit', 'margin habit', 'mixed', 'margin habit', 'run-start habit']
