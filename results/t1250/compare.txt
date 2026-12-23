@@ -1,0 +1,126 @@
+# files
+beside.csv identical
+controls.csv identical
+controls_part0of4.csv identical
+controls_part1of4.csv identical
+controls_part2of4.csv identical
+controls_part3of4.csv identical
+controls_stretches.csv identical
+determinism.csv identical
+gates.csv identical
+gates_IT2a-A.csv identical
+gates_IT2a-B.csv identical
+gates_ZL3b-A.csv identical
+gates_ZL3b-B.csv identical
+scores.csv identical
+t916.svg identical
+verdict.txt identical
+# controls
+natural-called-quota-G 13 of 190 bar 9 FAIL
+redealt-called-quota-G 4 of 1900 bar 30 pass
+natural-called-quota-Q 24 of 190 bar 9 FAIL
+redealt-called-quota-Q 3 of 1900 bar 30 pass
+natural-called-quota-C 26 of 190 bar 9 FAIL
+redealt-called-quota-C 4 of 1900 bar 30 pass
+natural-called-quota-Y 31 of 190 bar 9 FAIL
+redealt-called-quota-Y 1 of 1900 bar 30 pass
+natural-called-quota-N 19 of 190 bar 9 FAIL
+redealt-called-quota-N 3 of 1900 bar 30 pass
+natural-called-quota-L 18 of 190 bar 9 FAIL
+redealt-called-quota-L 0 of 1900 bar 30 pass
+# gates
+A rows 72 {'pass': 46, 'FAIL': 0, 'info-FAIL': 26}
+B rows 72 {'pass': 72, 'FAIL': 0, 'info-FAIL': 0}
+IT2a-B quota plant called quota 998 to 1000
+IT2a-B re-dealt copy called quota 0 to 0
+IT2a-B re-dealt copy called even 976 to 984
+IT2a-B weak plant called quota 26 to 52
+IT2a-B cluster plant called clustered 999 to 1000
+IT2a-B contiguous-block plant called quota 0 to 0
+ZL3b-B quota plant called quota 997 to 999
+ZL3b-B re-dealt copy called quota 0 to 0
+ZL3b-B re-dealt copy called even 970 to 993
+ZL3b-B weak plant called quota 35 to 130
+ZL3b-B cluster plant called clustered 997 to 1000
+ZL3b-B contiguous-block plant called quota 0 to 0
+# reader
+{'cell': 'IT2a-A', 'lines_7plus': '879', 'interior_tokens': '4449', 'pages': '112', 'share_G': '0.123', 'share_Q': '0.120', 'share_C': '0.305', 'share_Y': '0.349', 'share_N': '0.138', 'share_L': '0.370'}
+{'cell': 'IT2a-B', 'lines_7plus': '2074', 'interior_tokens': '12669', 'pages': '82', 'share_G': '0.064', 'share_Q': '0.209', 'share_C': '0.259', 'share_Y': '0.471', 'share_N': '0.171', 'share_L': '0.290'}
+{'cell': 'ZL3b-A', 'lines_7plus': '891', 'interior_tokens': '4583', 'pages': '113', 'share_G': '0.125', 'share_Q': '0.115', 'share_C': '0.298', 'share_Y': '0.344', 'share_N': '0.137', 'share_L': '0.363'}
+{'cell': 'ZL3b-B', 'lines_7plus': '2058', 'interior_tokens': '12827', 'pages': '82', 'share_G': '0.068', 'share_Q': '0.205', 'share_C': '0.255', 'share_Y': '0.464', 'share_N': '0.169', 'share_L': '0.291'}
+# scores
+IT2a-A G R 1.0159 CI 0.9282 1.1012 p 0.63024 0.36986 even
+IT2a-A Q R 0.9857 CI 0.8931 1.0885 p 0.40926 0.59084 even
+IT2a-A C R 0.9781 CI 0.8779 1.0791 p 0.34887 0.65123 undecided
+IT2a-A Y R 1.1922 CI 1.0665 1.3302 p 0.99960 0.00050 clustered
+IT2a-A N R 1.0811 CI 0.9536 1.2006 p 0.92541 0.07469 even
+IT2a-A L R 1.1982 CI 1.0636 1.3273 p 0.99970 0.00040 clustered
+IT2a-A pooled R 1.0950 CI   p 0.99980  beside
+IT2a-B G R 1.0736 CI 0.9981 1.1550 p 0.98670 0.01340 even
+IT2a-B Q R 1.1566 CI 1.0948 1.2181 p 1.00000 0.00010 clustered
+IT2a-B C R 0.9116 CI 0.8617 0.9643 p 0.00170 0.99840 undecided
+IT2a-B Y R 1.1794 CI 1.1013 1.2645 p 1.00000 0.00010 clustered
+IT2a-B N R 1.0704 CI 0.9906 1.1511 p 0.98510 0.01500 even
+IT2a-B L R 1.0824 CI 1.0149 1.1533 p 0.99560 0.00450 even
+IT2a-B pooled R 1.0833 CI   p 1.00000  beside
+ZL3b-A G R 0.9958 CI 0.9123 1.0791 p 0.49205 0.50805 even
+ZL3b-A Q R 1.0005 CI 0.9078 1.0997 p 0.51925 0.48085 even
+ZL3b-A C R 0.9935 CI 0.8802 1.1072 p 0.46825 0.53185 even
+ZL3b-A Y R 1.2379 CI 1.1039 1.3715 p 1.00000 0.00010 clustered
+ZL3b-A N R 1.0933 CI 0.9685 1.2115 p 0.95320 0.04690 even
+ZL3b-A L R 1.1717 CI 1.0373 1.3015 p 0.99880 0.00130 clustered
+ZL3b-A pooled R 1.1034 CI   p 1.00000  beside
+ZL3b-B G R 1.1021 CI 1.0072 1.2037 p 0.99810 0.00200 even
+ZL3b-B Q R 1.1613 CI 1.0972 1.2224 p 1.00000 0.00010 clustered
+ZL3b-B C R 0.9055 CI 0.8587 0.9557 p 0.00050 0.99960 undecided
+ZL3b-B Y R 1.1833 CI 1.1087 1.2618 p 1.00000 0.00010 clustered
+ZL3b-B N R 1.0848 CI 1.0080 1.1596 p 0.99550 0.00460 even
+ZL3b-B L R 1.1130 CI 1.0474 1.1820 p 1.00000 0.00010 even
+ZL3b-B pooled R 1.0940 CI   p 1.00000  beside
+# bible B R over all classes
+stretches 95 min 0.745 max 1.8068 median 1.00055
+# generated
+texts 21 quota calls 0
+G quota 0 median 1.167 min 0.9999 max 1.2292
+Q quota 0 median 1.1 min 0.9529 max 1.2044
+C quota 0 median 1.1333 min 0.9781 max 1.2023
+Y quota 0 median 1.1718 min 0.919 max 1.2259
+N quota 0 median 1.1737 min 0.965 max 1.2474
+L quota 0 median 1.0681 min 0.885 max 1.1569
+pooled 0.9398 to 1.161
+# verse and paragraph-first removed
+dante G R 1.0006 even
+dante Q R 0.9833 even
+dante C R 1.1732 clustered
+dante Y R 1.0332 even
+dante N R 1.1600 clustered
+dante L R 0.9408 even
+dante pooled R 1.0535 
+IT2a-A paragraph-first lines removed G R 1.0390 even
+IT2a-A paragraph-first lines removed Q R 0.9752 undecided
+IT2a-A paragraph-first lines removed C R 0.9747 undecided
+IT2a-A paragraph-first lines removed Y R 1.1532 even
+IT2a-A paragraph-first lines removed N R 1.0724 even
+IT2a-A paragraph-first lines removed L R 1.1728 even
+IT2a-A paragraph-first lines removed pooled R 1.0798 
+IT2a-B paragraph-first lines removed G R 1.0808 even
+IT2a-B paragraph-first lines removed Q R 1.1546 clustered
+IT2a-B paragraph-first lines removed C R 0.9045 undecided
+IT2a-B paragraph-first lines removed Y R 1.1713 clustered
+IT2a-B paragraph-first lines removed N R 1.0748 even
+IT2a-B paragraph-first lines removed L R 1.0734 even
+IT2a-B paragraph-first lines removed pooled R 1.0787 
+ZL3b-A paragraph-first lines removed G R 1.0073 even
+ZL3b-A paragraph-first lines removed Q R 0.9928 undecided
+ZL3b-A paragraph-first lines removed C R 0.9962 undecided
+ZL3b-A paragraph-first lines removed Y R 1.2114 clustered
+ZL3b-A paragraph-first lines removed N R 1.0798 even
+ZL3b-A paragraph-first lines removed L R 1.1547 even
+ZL3b-A paragraph-first lines removed pooled R 1.0926 
+ZL3b-B paragraph-first lines removed G R 1.1083 even
+ZL3b-B paragraph-first lines removed Q R 1.1569 clustered
+ZL3b-B paragraph-first lines removed C R 0.8992 undecided
+ZL3b-B paragraph-first lines removed Y R 1.1788 clustered
+ZL3b-B paragraph-first lines removed N R 1.0865 even
+ZL3b-B paragraph-first lines removed L R 1.1041 even
+ZL3b-B paragraph-first lines removed pooled R 1.0897 
