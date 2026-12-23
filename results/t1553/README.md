@@ -31,7 +31,25 @@ The exact match means the convention chosen for each open step is the one the co
 | `python3.14 -I -B scripts/t1553_checks.py results/t1553/counts.json <scratch>/checks1.csv` | 0 |
 | the same, to checks2.csv, then `cmp` | 0, 0 |
 
-counts.json and runs.md are the first run's. The research checkout is at commit 816e49d. A run makes 48 texts in about 6 minutes on one process. No value depends on set or dict order: the two runs used randomized hash seeds and match byte for byte.
+counts.json and runs.md are the first run's. The research checkout is at commit 816e49d. A run makes 48 texts in about 6 minutes on one process.
+
+### Hash seeds
+
+One value depends on set order. `batterie.sens` loops over a set of word pairs while it draws random numbers, so sens_ordre_des_mots_ecart, one of the 13 S79 measures, changes with the hash seed. plan.md and an earlier version of this file said no value did. That was wrong: the two full runs matched because their outputs keep the missed measure names, not the measure's value.
+
+The test seeds, rerun under PYTHONHASHSEED 0 to 4 (hash.csv):
+
+| Test seed | sens over the 5 hash seeds | S79 interval | S79 misses |
+|---:|---|---|---:|
+| 12 | .0600 to .0657 | .1414 to .2438 | 9 |
+| 13 | .0805 to .0850 | .1414 to .2438 | 11 |
+| 14 | .1356 to .1383 | .1414 to .2438 | 10 |
+
+The miss counts are the same under all five, and the table rows are byte-identical. Seed 14 comes closest to the bar, .0031 below it. The verdict does not change. T285's miss counts carry the same dependence, since its code calls the same function.
+
+The command, run for each N from 0 to 4, exit 0 each time, with N = 0 repeated and compared with `cmp` (exit 0):
+
+`env -u PYTHONPATH PYTHONHASHSEED=N nice -n 10 python3.14 -P -s -B scripts/t1553_mix.py ~/Source/voynich-research /dev/null hash > <scratch>/hashN.txt`
 
 A first timing attempt stopped at import, before any count: the shared loaders read `sys.argv` when imported. t1553_mix.py now passes placeholder arguments during the import.
 

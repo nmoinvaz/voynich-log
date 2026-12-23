@@ -1,5 +1,5 @@
 """T1553: recount of T285, fallback words from the previous page with probability v, else the master list.
-Usage: t1553_mix.py RESEARCH OUT.json [time]"""
+Usage: t1553_mix.py RESEARCH OUT.json [time | hash]"""
 import inspect, json, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -64,6 +64,14 @@ def one(v, seed):
 
 if sys.argv[3:] == ["time"]:
     one(.9, 12)
+    sys.exit()
+
+if sys.argv[3:] == ["hash"]:  # batterie.sens draws in set order, so run this without -I and set PYTHONHASHSEED
+    for seed in TEST:
+        one(.9, seed)
+        r = out["runs"][f"0.9 {seed}"]
+        sens = B.mesurer(mix(.9)(mep, res, R, seed))["sens_ordre_des_mots_ecart"]
+        print(f"seed {seed}: sens {sens}, misses {len(r['misses'])}", flush=True)
     sys.exit()
 
 for v in GRID:
