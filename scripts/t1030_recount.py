@@ -37,8 +37,10 @@ def output(name, rows, verify):
         f.write_bytes(raw)
 
 
-def fields(body):
-    body = re.sub(r"<!.*?>|<@.*?>", "", body)
+def fields(body, keep_hand=False):
+    body = re.sub(r"<!.*?>", "", body)
+    if not keep_hand:
+        body = re.sub(r"<@.*?>", "", body)
     start = int("<%>" in body)
     body = body.replace("<->", ".")
     body = re.sub(r"<[%$~]>", "", body)
@@ -46,7 +48,7 @@ def fields(body):
     return start, re.split(r"[.,\s]+", body.translate(str.maketrans("", "", "{}'")).strip(" ., \t"))
 
 
-def parse(lines, table):
+def parse(lines, table, keep_hand=False):
     """Keep the last matching slot on a line, then group slots by context."""
     groups = {k: defaultdict(list) for k in CODES}
     pages = {}
@@ -61,7 +63,7 @@ def parse(lines, table):
         if not m:
             continue
         page = m[1]
-        start, parts = fields(m[2])
+        start, parts = fields(m[2], keep_hand)
         seen = {}
         for i, w in enumerate(parts):
             units = re.findall(r"@\d+;|.", w)
@@ -197,6 +199,113 @@ def gate(mutate):
     check("null mean", 0, sum(exact)/len(exact))
     check("null variance", 4, sum(x*x for x in exact)/len(exact))
     return result
+
+
+def design(raw, table, keep_hand):
+    groups, pages = parse(raw, table, keep_hand)
+    return {fam: Estimate(groups[fam]) for fam in CODES}, pages
+
+
+def stats(designs):
+    s = {name: d.score(d.obs) for name, d in designs.items()}
+    s["rare"] = math.fsum(s[k] for k in ("o", "y", "r"))
+    return s
+
+
+def simulated(designs, observed):
+    rng = random.Random(1030)
+    hits = Counter()
+    for _ in range(10000):
+        values = {f: d.simulate(rng) for f, d in designs.items()}
+        values["rare"] = math.fsum(values[k] for k in ("o", "y", "r"))
+        for f, x in values.items():
+            hits[f] += x >= observed[f]
+    rows = [["family", "S", "draws", "at_or_above", "p_plus_one"]]
+    for f, x in observed.items():
+        rows.append([f, f"{x:.12f}", 10000, hits[f], f"{(1+hits[f])/10001:.8f}"])
+    return rows
+
+
+def case_inventory(lines, passes):
+    rows = [["family", "file_line", "locus", "opening", "type", "left", "right",
+             "place", "start", "minority", "strip_size", "keep_size", "strip_K", "keep_K"]]
+    for f in CODES:
+        sets = [{k: slots for k, slots, _ in d[f].strata} for d in passes]
+        for k in sorted(set(sets[0]) | set(sets[1])):
+            a, b = (set(g.get(k, [])) for g in sets)
+            for word, flag, ln in sorted(a ^ b):
+                line = lines[ln-1]
+                rows.append([f, f"GC2a-n.txt:{ln}", line.split(">")[0][1:],
+                             line.partition(">")[2].strip().split(".")[0],
+                             word, k[2], k[3], k[4], k[5], flag, len(a), len(b),
+                             sum(t[1] for t in a), sum(t[1] for t in b)])
+    return rows
+
+
+def recount(folder, verify):
+    src = folder / "ivtff/GC2a-n.txt"
+    mapping = ROOT / "results/t442/t442b_tables.json"
+    table = json.loads(mapping.read_bytes())["GC"]
+    data = src.read_bytes()
+    digest = hashlib.sha256(data).hexdigest()
+    if not digest.startswith("b09570cb6c99"):
+        fail("unexpected GC2a edition")
+    raw = data.decode("latin-1").splitlines()
+    for f in CODES:
+        if set(c for c, v in table.items() if v == f) != {c for c in FAMILY if FAMILY[c][0] == f}:
+            fail("mapping inventory " + f)
+    quires = {}
+    for i, line in enumerate(raw, 1):
+        m = re.match(r"<(f\w+)>\s*<!.*?\$Q=(\w)", line)
+        if m:
+            quires[m[1]] = (m[2], i)
+    if "".join(dict.fromkeys(q for q, _ in quires.values())) != QUIRES:
+        fail("quire order")
+    first, pages = design(raw, table, False)
+    kept, other = design(raw, table, True)
+    if pages != other or set(pages) != set(quires):
+        fail("page inventory")
+    output("inputs.csv", [["file", "sha256"], [src.name, digest],
+                          [mapping.name, hashlib.sha256(mapping.read_bytes()).hexdigest()]], verify)
+    output("halves.csv", [["page", "quire", "half", "line"]] +
+           [[p, q, "AB"[pages[p]], ln] for p, (q, ln) in quires.items()], verify)
+    cases = case_inventory(raw, [first, kept])
+    output("cases.csv", cases, verify)
+    changed = {(r[0], r[2].split(".")[0], *r[5:9]) for r in cases[1:]}
+    summary = [["reading", "family", "mixed", "types", "covered", "variable", "strata", "S"]]
+    checks = [["reading", "decides", "family", "measure", "expected", "actual", "pass", "case"]]
+    def test(family, name, expected, observed):
+        passed = expected == observed
+        families = ("o", "y", "r") if family == "rare" else (family,)
+        detail = "" if passed else " ".join(r[1] for r in cases[1:] if r[0] in families)
+        checks.append([label, int(decides), family, name, expected, observed,
+                       int(passed), detail or ("" if passed else "see strata.csv")])
+    strata = [["reading", "family", "half", "page", "previous", "next", "place",
+               "paragraph_start", "n", "other", "distinct", "eligible", "lines"]]
+    for decides, label, designs in [(False, "strip_hand", first), (True, "keep_hand", kept)]:
+        obs = stats(designs)
+        for f, d in designs.items():
+            fields = (d.total, d.size, d.covered)
+            summary.append([label, f, *fields, len(d.weights), len(d.strata), f"{obs[f]:.12f}"])
+            for metric, target, n in zip(("mixed", "types", "covered"), EXPECTED[f], fields):
+                test(f, metric, target, n)
+            for key, slots, counts in d.strata:
+                if (f, *key[1:]) in changed:
+                    strata.append([label, f, "AB"[key[0]], *key[1:], len(slots),
+                                   sum(t[1] for t in slots), len(counts),
+                                   sum(w in d.index for w, _, _ in slots),
+                                   " ".join(str(i) for _, _, i in slots)])
+        test("rare", "mixed", 30378, sum(designs[k].total for k in ["o", "y", "r"]))
+        for f, target in (("sh", "-5.4"), ("rare", "13.3")):
+            test(f, "S", target, f"{obs[f]:.1f}")
+    output("counts.csv", summary, verify)
+    output("checks.csv", checks, verify)
+    output("strata.csv", strata, verify)
+    output("simulation.csv", simulated(kept, stats(kept)), verify)
+    print("supported" if all(row[6] for row in checks[1:] if row[1]) else "refuted")
+    for row in checks[1:]:
+        if not row[6]:
+            print(*row)
 
 def main():
     p = argparse.ArgumentParser()
