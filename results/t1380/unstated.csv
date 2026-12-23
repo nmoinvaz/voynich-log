@@ -1,0 +1,10 @@
+step,blind_reading,reviewed_convention,A_pairs_z1_zd_if_blind,B_pairs_z1_zd_if_blind
+word cleaning (with <~>),keep a-z letters of every word; <~> separates words,drop any word with a non a-z character; <~> is removed,910 8.35 3.86,1185 11.27 5.78
+paragraph start,<%> only,<%> or locator @ (4 loci have @ and no <%>),914 8.08 3.60,1185 9.99 4.97
+page change,a page end closes the paragraph,a page change starts a new group and keeps its first line (no case in the data),914 8.08 3.60,1180 9.78 5.44
+short paragraphs,all lines after the first enter the strata,paragraphs with fewer than 2 such lines are left out,914 8.00 3.44,1180 9.74 5.05
+edit distance unit,EVA letters,glyphs (cth ckh cph cfh ch sh count as one),952 8.78 3.92,1200 9.31 5.42
+null draws,"shuffle with seed 0","sample per stratum in first-seen order, seed 9 (manuscript) or the control seed",914 8.27 3.55,1180 10.02 5.27
+standard deviation,population,sample,914 8.08 3.60,1180 9.79 5.45
+braces,letters kept,"letters kept (committed loader); deleting them gives the other column of checks.csv",912 8.08 3.58,1185 10.28 5.47
+F321 scratch numbers,"T318 pairs unfiltered, T318 null (planned)","no code exists; post hoc they match T317 pairs with T317's within-paragraph shuffle",see checks.csv,see checks.csv

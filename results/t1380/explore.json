@@ -1,0 +1,62 @@
+{
+ "A": {
+  "cells": {
+   "o->q": {
+    "count": 73,
+    "expected_independent": 35.921225382932164,
+    "expected_shuffle": 36.396
+   },
+   "q->ch": {
+    "count": 26,
+    "expected_independent": 9.811816192560174,
+    "expected_shuffle": 12.012
+   },
+   "y->o": {
+    "count": 55,
+    "expected_independent": 29.54048140043764,
+    "expected_shuffle": 39.668
+   }
+  },
+  "inline_filtered": {
+   "d->q": 1.2294076192845003,
+   "o->q": 0.9999406482399236
+  },
+  "z": {
+   "first_to_first": 6.660387234552318,
+   "last_of_first_word": -0.7901972990174417,
+   "last_of_line": -2.0319232576509867,
+   "second_word": -0.1200546002050003,
+   "to_second_word": -1.2430922045588495
+  }
+ },
+ "B": {
+  "cells": {
+   "d->q": {
+    "count": 79,
+    "expected_independent": 43.21610169491525,
+    "expected_shuffle": 45.468
+   },
+   "q->ch": {
+    "count": 25,
+    "expected_independent": 8.22542372881356,
+    "expected_shuffle": 9.55
+   },
+   "q->sh": {
+    "count": 29,
+    "expected_independent": 11.44406779661017,
+    "expected_shuffle": 11.2
+   }
+  },
+  "inline_filtered": {
+   "d->q": 0.8466055488514771,
+   "o->q": 1.0270133659216985
+  },
+  "z": {
+   "first_to_first": 8.538441808234088,
+   "last_of_first_word": -0.8847072002333126,
+   "last_of_line": -0.6693156950922048,
+   "second_word": 1.056020517993705,
+   "to_second_word": 1.462152643062056
+  }
+ }
+}
