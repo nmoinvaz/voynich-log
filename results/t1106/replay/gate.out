@@ -1,0 +1,15 @@
+ZL match-half {'D': 183, 'L': 92, 'E1': 196} pass
+ZL match {'D': 200, 'L': 188, 'E1': 200} pass
+ZL nothing {'D': 5, 'L': 8, 'E1': 8} pass
+ZL drift {'D': 1, 'L': 180, 'E1': 200} pass
+ZL line {'D': 0, 'L': 181, 'E1': 200} pass
+ZL shorten {'D': 9, 'L': 0, 'E1': 9} pass
+ZL split {'D': 200, 'L': 9, 'E1': 200} pass
+IT match-half {'D': 183, 'L': 74, 'E1': 196} pass
+IT match {'D': 200, 'L': 177, 'E1': 200} pass
+IT nothing {'D': 10, 'L': 4, 'E1': 14} pass
+IT drift {'D': 0, 'L': 173, 'E1': 200} pass
+IT line {'D': 0, 'L': 177, 'E1': 200} pass
+IT shorten {'D': 10, 'L': 0, 'E1': 9} pass
+IT split {'D': 200, 'L': 5, 'E1': 200} pass
+gate pass
