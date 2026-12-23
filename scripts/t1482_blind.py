@@ -52,7 +52,7 @@ def strata(meta,words):
 
 def distance(a,b):
     n,m=sum(a.values()),sum(b.values())
-    sq=sum((a[w]/n-b[w]/m)**2 for w in a.keys()|b.keys())
+    sq=sum((a[w]/n-b[w]/m)**2 for w in sorted(a.keys()|b.keys()))
     return 1000*(sq-1/n-1/m)
 
 
