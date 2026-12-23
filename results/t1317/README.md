@@ -60,11 +60,11 @@ same way blind and in the reviewed code.
 ## Disagreements
 
 - The T410 task row says 1000 draws. The script uses 1000 for gap pairs and 200 for space pairs.
-- T328's `lines`, which T410 imports, deletes `<~>` without leaving a word break. All six marks in ZL3b
-  (`dl/ivtff/ZL3b-n.txt:1416-1422`, f34r) sit between two words with no other separator, so each pair
-  becomes one made-up word. With a break there, ZL gap z is 3.14 rather than 2.89 (exact, exploratory),
-  which crosses T410's threshold of 3 on ZL only. IT2a is unaffected, so T410's verdict stays
-  undecided.
+- T328's `lines`, which T410 imports, deletes `<~>` without leaving a word break, joining the words at
+  all six marks in ZL3b (`dl/ivtff/ZL3b-n.txt:1416-1422`, f34r). The join is logged (F963, F974,
+  F1110); its effect on T410 was not measured. With a break there, ZL gap z is 3.14 rather than 2.89
+  (exact, exploratory), which crosses T410's threshold of 3 on ZL only. IT2a is unaffected, so T410's
+  verdict stays undecided.
 
 ## How independent
 
