@@ -1,0 +1,13 @@
+step,reviewed_convention,alternative_value,deciding_fails_if_changed,A_gap_if_changed,B_gap_if_changed,call_if_changed
+word_filter,"only tokens of a-z are words; tokens with @ codes, ? or apostrophes are dropped before positions are set",False,38,2.7,7.3,undecided
+paragraph_bounds,"a paragraph opens at <%>, an @ locus or a new page; <$> does not close it",True,0,1.7,7.0,undecided
+tilde,<~> is deleted and does not separate words,True,2,1.7,7.0,undecided
+fRos,page fRos is left out,True,15,1.7,7.3,undecided
+second_word_line_length,a second word counts only if its first line has 3 or more words,2,16,1.9,7.0,undecided
+later_second_line_length,a second word of lines 2 on counts only if its line has 3 or more words,2,8,1.7,7.0,undecided
+position_3_on,first-line words at position 3 on leave out the last word,True,9,1.7,7.0,undecided
+braces,letters inside {...} are kept,drop,37,3.7,7.3,no spillover
+comma,a comma separates words,False,41,3.8,6.1,no spillover
+alternate_reading,[a:b] takes the first reading,1,27,1.7,6.2,undecided
+one_off_scope,one-off is counted over the paragraph words of the same language,True,24,2.7,6.1,undecided
+glyph_length,"ch, sh, cth, ckh, cph, cfh count as one glyph each",char,20,0.0,6.0,undecided
