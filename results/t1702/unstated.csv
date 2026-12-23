@@ -1,0 +1,7 @@
+step,recount_blind,reviewed_code,effect,taken
+calibration ratio,median of the 200 per-copy ratios (as T1669's report prints it),mean excess with keys over mean excess without,"ZL3b .816 against .805; IT2a .813 against .815; the q05 to q95 range printed beside it is of per-copy ratios",reviewed code (both pass the frozen tolerance)
+page sign of a plant,"random() < .5, pages that hold a twin token, sorted by id","choice((-1,1)), every page with a locus, file order","ZL3b forecast lowest and median 1.793 and 2.528 against 1.842 and 2.521; control range 2.044 to 3.056 against 2.231 to 3.006; gate counts unchanged",reviewed code for exact comparison; blind counts stand
+median of an even number of draws,mean of the two middle values,lower middle value (smallest with half at or below),"fourth decimal of medians; no printed README digit seen to change on the null",reviewed code
+calibration copy cells,"keyed cells held fixed, E and V remade per copy, a cell with V = 0 left out",the same,none between the two,shared
+calibration copy tokens,tokens kept by the keyed-stratum rule,the same,none between the two,shared
+braces in the loader,letters kept and braces removed,the same (T442 reader),none between the two,shared
