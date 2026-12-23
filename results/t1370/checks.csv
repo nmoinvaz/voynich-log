@@ -1,0 +1,27 @@
+name,source,T192,recount,tolerance,deciding,pass,braces_deleted_loader
+A pf_to_tk words,results/t184_192.md:68,201,201,exact,yes,yes,195
+A pf_to_tk share,results/t184_192.md:68,55.7,55.7,exact,yes,yes,57.4
+A pf_to_kt words,results/t184_192.md:69,201,201,exact,yes,yes,195
+A pf_to_kt share,results/t184_192.md:69,54.7,54.7,exact,yes,yes,56.4
+A tk_swap words,results/t184_192.md:70,338,338,exact,yes,yes,326
+A tk_swap share,results/t184_192.md:70,61.2,61.2,exact,yes,yes,63.8
+A tk_unchanged words,results/t184_192.md:71,338,338,exact,yes,yes,326
+A tk_unchanged share,results/t184_192.md:71,62.1,62.1,exact,yes,yes,63.8
+B pf_to_tk words,results/t184_192.md:72,590,590,exact,yes,yes,584
+B pf_to_tk share,results/t184_192.md:72,56.6,56.6,exact,yes,yes,58.0
+B pf_to_kt words,results/t184_192.md:73,590,590,exact,yes,yes,584
+B pf_to_kt share,results/t184_192.md:73,57.8,57.8,exact,yes,yes,58.9
+B tk_swap words,results/t184_192.md:74,1636,1636,exact,yes,yes,1632
+B tk_swap share,results/t184_192.md:74,73.2,73.2,exact,yes,yes,73.4
+B tk_unchanged words,results/t184_192.md:75,1636,1636,exact,yes,yes,1632
+B tk_unchanged share,results/t184_192.md:75,77.6,77.6,exact,yes,yes,77.9
+F194 A pf_to_tk share,findings.csv:195,55.7,55.7,exact,yes,yes,57.4
+F194 A pf_to_kt share,findings.csv:195,54.7,54.7,exact,yes,yes,56.4
+F194 B pf_to_tk share,findings.csv:195,56.6,56.6,exact,yes,yes,58.0
+F194 B pf_to_kt share,findings.csv:195,57.8,57.8,exact,yes,yes,58.9
+F194 A tk_swap share,findings.csv:195,61.2,61.2,exact,yes,yes,63.8
+F194 B tk_swap share,findings.csv:195,73.2,73.2,exact,yes,yes,73.4
+A call,findings.csv:195,not variant-like,not variant-like,exact,yes,yes,not variant-like
+"F194 A p,f swaps below unchanged t,k",findings.csv:195,yes,yes,exact,no,yes,yes
+B call,findings.csv:195,not variant-like,not variant-like,exact,yes,yes,not variant-like
+"F194 B p,f swaps below unchanged t,k",findings.csv:195,yes,yes,exact,no,yes,yes
