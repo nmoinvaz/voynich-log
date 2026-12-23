@@ -145,6 +145,7 @@ def redraw(out, zl):
                   for _ in range(100)]
         mean, sd = mean_sd(values)
         out(label, "R", f"{mean:.6f}", f"{sd / 10:.6f}", f"{sd:.6f}")
+        out(label, "draws", " ".join(f"{v:.6f}" for v in values))
         own = Group(runs(redrawn(latin, letter, dist, rate, random.Random(SEED)), letter))
         r, null_sd = own.share(rng, FULL_DRAWS)
         out(label, "R at T412b's redraw seed", f"{r:.6f}", f"{null_sd / math.sqrt(FULL_DRAWS):.6f}",
