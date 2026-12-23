@@ -185,6 +185,71 @@ def toy(mutate):
     return tests
 
 
+def run(verify):
+    data = Path(os.environ["DATA"]) / "ivtff"
+    pages = frame((data/"ZL3b-n.txt").read_text(encoding="utf-8").splitlines())
+    coverage = [("reading","page","labels","groups","sizes","A","B","expected_A","expected_B")]
+    tests = [("reading","arm","role","quantity","published_or_bar","recount","tolerance_or_bounds","pass")]
+    dist = [("reading","arm","score","ways","total","probability")]
+    scores = [("reading","arm","observed","exact_mean","exact_variance","exact_p",
+               "mean","sd","p","binom_low","binom_high","p_low","p_high")]
+
+    def check(arm, item, goal, got, limit="exact", passed=None):
+        tests.append((reading,arm,"beside" if arm=="B" else "deciding",item,goal,got,
+                      limit,got==goal if passed is None else passed))
+
+    for reading, labeled, targets in [
+        ("ZL3b", 17, [(8,1.545,"0.0002"),(0,.452,"1.0000")]),
+        ("IT2a", 16, [(8,1.538,"0.0003"),(0,.262,"1.0000")])]:
+        rows = (data/(reading+"-n.txt")).read_text(encoding="utf-8",errors="replace").splitlines()
+        by_page = groups(rows,pages)
+        check("A","diagram frame",23,len(by_page))
+        check("A","with labels",labeled,sum(bool(v) for v in by_page.values()))
+        if reading == "ZL3b":
+            check("A","groups",164,sum(map(len,by_page.values())))
+        page_laws = []
+        counts = [0,0]
+        for key, sizes in by_page.items():
+            n, k = sum(sizes),len(sizes)
+            obs = observed(sizes)
+            expected = ["",""]
+            if k:
+                pair = laws(n,k)
+                page_laws.append(pair)
+                for j in range(2):
+                    counts[j] += obs[j]
+                    expected[j] = summary(pair[j],0)[0]
+            coverage.append((reading,key,n,k," ".join(map(str,sizes)),*obs,*expected))
+        for j,(required,published,reported) in enumerate(targets):
+            arm = "AB"[j]
+            law = combine(ab[j] for ab in page_laws)
+            count = counts[j]
+            mean,var,p = summary(law,count)
+            total = sum(law.values())
+            for value,ways in sorted(law.items()):
+                dist.append((reading,arm,value,ways,total,F(ways,total)))
+            lo,hi = bounds(p)
+            lower,upper = rounded(lo),rounded(hi)
+            scores.append((reading,arm,count,mean,var,p,float(mean),sqrt(var),float(p),
+                           lo,hi,lower,upper))
+            check(arm,"observed",required,count)
+            tol = .0005 + 3*sqrt(var)/100
+            check(arm,"mean",published,float(mean),tol,abs(published-float(mean))<=tol)
+            check(arm,"published tail",reported,float(p),lower+" to "+upper,
+                  Decimal(lower)<=Decimal(reported)<=Decimal(upper))
+            if not j:
+                bar = F(167,10000) if reading=="ZL3b" else F(1,20)
+                check(arm,"exact tail",float(bar),float(p),"strictly below",p<bar)
+    for name,table in [("pages",coverage),("scores",scores),("distribution",dist),("checks",tests)]:
+        emit(name,table,verify)
+    misses = [row for row in tests[1:] if not row[-1]]
+    for row in misses:
+        print("miss",row)
+    if any(row[2]=="deciding" for row in misses):
+        raise SystemExit("refuted")
+    print("supported")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--toy", action="store_true")
@@ -198,3 +263,5 @@ if __name__ == "__main__":
     if args.mutate:
         raise RuntimeError("mutation escaped")
     emit("toy", cases, args.verify or not args.toy)
+    if not args.toy:
+        run(args.verify)
