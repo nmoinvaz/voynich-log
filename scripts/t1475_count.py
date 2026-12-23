@@ -5,7 +5,7 @@ FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 UNIT = re.compile(r"c[tkpf]h|[tkpf]")
 NPERM, NDRAW, NCTL = 500, 50, 100
 
-def load(path, loader):
+def load(path, loader, tilde=".", apostrophe=""):
     lang, lines = {}, []
     for raw in open(path, encoding="utf-8", errors="replace"):
         raw = raw.rstrip("\n")
@@ -19,11 +19,11 @@ def load(path, loader):
             continue
         page, text = m.group(1), m.group(3)
         text = re.sub(r"<![^>]*>", "", text)
-        text = text.replace("<->", ".").replace("<~>", ".")
+        text = text.replace("<->", ".").replace("<~>", tilde)
         text = re.sub(r"<[^>]*>", "", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
         text = re.sub(r"\{[^}]*\}", "", text) if loader == "drop" else re.sub(r"[{}]", "", text)
-        text = text.replace("'", "").replace(" ", "")
+        text = text.replace("'", apostrophe).replace(" ", "")
         lines.append((page, [w for w in re.split(r"[.,]", text) if w]))
     return lang, lines
 
@@ -140,4 +140,5 @@ def main():
                     out[f"{loader} {name} controls"] = controls(rows, f"1475 ctl {name}")
     print(json.dumps(out, indent=1))
 
-main()
+if __name__ == "__main__":
+    main()

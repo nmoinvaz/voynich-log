@@ -1,0 +1,14 @@
+step,reviewed convention,blind reading,effect (AB; ZL / IT2a),stated in report
+words with ? @ ' or capitals,dropped,kept,keeping them: PP pairs 24055 / 23983 against 23796 / 23917; z(BP) 3.87 / 4.14 against 3.76 / 4.13,no
+apostrophe words (part of the row above),dropped,apostrophe removed and word kept,ZL PP 23873 against 23796; IT2a none,no
+<~> in a line,"removed, joining the words",word break,ZL PP 23803 against 23796; IT2a none,no
+null and control pool,only words on lines with 2 or more counted words,all counted words,all words: z(BP) 3.43 / 3.71 against 3.76 / 4.13; ratio .755 / .830 against .760 / .843,no
+page names,"folio pages only, fRos left out",fRos kept,ZL PP 23805 against 23796; z(BP) 3.64 against 3.76,no
+letters in {...},kept,counted both ways,"deleted: ZL PP 23577 and BP 4825, ratio .862 against logged .78; IT2a unchanged",no
+what the mask covers,the whole gallows unit,the whole gallows unit,t or k only: BP pairs 5051 / 5152 against 5018 / 5115,no
+counted word and gallows units,"exactly one of t k p f cth ckh cph cfh, being t k cth ckh",docstring,none: same,partly (one gallows per word)
+"alternative readings, commas, <->",first reading; both break words,same,none: same,no
+pseudo-bench draw,real benches removed; plain words drawn per page up to the bench count; PP ratio from the rest,same,none: same,no
+shuffled-bench draw,bench identities shuffled within page; same null as the main test,same,none: same,no
+standard deviation and seeds,population SD; one stream seeded 4123,population SD; own seed per row,draw noise only,no
+control gates and decision rule,80% z >= 3; 95% |z| < 3; z >= 3 and ratio >= .5,docstring,none: same,no
