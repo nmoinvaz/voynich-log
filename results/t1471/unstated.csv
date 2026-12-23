@@ -1,0 +1,14 @@
+step,reviewed_code,plan_value,effect_of_plan_value
+loci,paragraph loci only (P types),all,11 of 12 statistics change; largest z change +0.17 (IT A S1 i)
+words,a word with anything but a-z (apostrophes too) is dropped,plan,2 of 12 unit counts change; 5 of 12 statistics change; largest z change -0.06 (ZL A S1 e)
+panels,foldout panels merge into one page per folio side; fRos is left out,separate,12 of 12 unit counts change; 12 of 12 statistics change; largest z change +0.23 (IT A S1 i); calls change (B S2: tied)
+runs,only words with exactly one run of the glyph are tokens,every,6 of 12 unit counts change; 10 of 12 statistics change; largest z change +0.42 (IT A S1 e); 1 of 12 control gates flip
+cap,run lengths are capped at 4,no cap,none
+sheets,"complete four-page sheets of one language by $F halves, every page 30+ words, central sheet left out, built from ZL for both transcriptions",plan,sheets A/B 19/15 -> 26/20; 8 of 12 unit counts change; 8 of 12 statistics change; largest z change +1.13 (ZL A S1 i); 4 of 12 control gates flip; calls change (B S1 e: undecided; B S1 i: undecided)
+s2pool,"S2 permutes i residuals over every qualifying i page, not only pages with both",common,largest z change -0.18 (IT A S2)
+floor,a planted length is kept within 1-4,False,2 of 12 control gates flip; calls change (B S1 e: undecided)
+plant,only pages of the listed sheets (S1) or qualifying pages (S2) are planted,all,2 of 12 control gates flip; calls change (B S1 e: undecided)
+ctl_perms,controls use 500 permutations (20 draws),5000,none
+neg_bar,"the negative control needs a share of 0.90, not 0.80",0.8,none
+not_tied,"not tied is z < 1, not z < 2",2,none
+hand_min,a hand is listed with 3 or more pages,0,8 hand lists change
