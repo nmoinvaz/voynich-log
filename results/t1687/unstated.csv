@@ -1,0 +1,9 @@
+step,T1679 convention,T1687 blind choice,effect
+Median of the null and of the forecast copies,"lower of the two middle values (t1663.py quantile, q = 50)",mean of the two,"null .998349 against .998378, forecast 2.876453 against 2.877081; judged under the lower median; no row changes"
+Planted draw within a stratum,"one Bernoulli per token, redrawn until the total is K",inverse CDF of Fisher's noncentral hypergeometric,same distribution; draws differ
+Page signs of a planted copy,"rng.choice((-1, 1)) for every page with a locus, with or without cells",rng.random() for pages with a token,draws only
+Null permutation,samples the B labels when K is more than half of N,always samples the A labels,draws only
+Seed of the section and hand reading,"random.Random(1679), a new generator",the same,none
+T1663 page scores,read from T1663's committed score JSON,recomputed with my own T1663 code,none; every printed Spearman value matches
+T1663 twin lists,results/t1607/pairs.json,derived from GC2a mid-line counts (T1672),none; the lists are equal
+Fewest pages for a correlation,3,no floor,none; every reported group has 15 or more
