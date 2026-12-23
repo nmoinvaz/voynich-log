@@ -1,0 +1,9 @@
+main exit 0 seconds 319
+cmp exit 0
+graph exit 0
+mutate=tie exit 1 : ValueError: ambiguous positions failed
+mutate=end exit 1 : ValueError: ending substitution failed
+mutate=tables exit 1 : ValueError: T709 tables failed to reproduce
+mutate=glyph exit 1 : ValueError: glyph grouping failed
+mutate=order exit 1 : ValueError: line membership failed
+mutate=zero exit 1 : ValueError: classification boundary failed
