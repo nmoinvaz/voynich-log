@@ -1,0 +1,26 @@
+file,quantity,target,target_at,mine,tolerance,deciding,result,kind,note
+IT2a,paragraphs,772,results/t1671/README.md:21,772,,yes,pass,exact,
+IT2a,paragraph x pair cells,532,results/t1678/README.md:41,532,,yes,pass,exact,
+IT2a,pages holding cells,62,results/t1678/README.md:42,62,,yes,pass,exact,
+IT2a,paragraphs holding cells,289,results/t1678/README.md:43,289,,yes,pass,exact,
+IT2a,twin memberships in cells,6940,results/t1678/README.md:44,6940,,yes,pass,exact,
+IT2a,twin memberships in strata,14092,results/t1678/README.md:45,14092,,yes,pass,exact,
+IT2a,mid-line twin tokens,9642,results/t1663/README.md:83,9642,,yes,pass,exact,
+IT2a,twin tokens in two pairs,4450,results/t1663/README.md:83,4450,,yes,pass,exact,
+GC2a,paragraph x pair cells,596,results/t1678/README.md:41,596,,yes,pass,exact,
+IT2a,twins ch/sh,19,"results/t1663/README.md:plan (19, 23, 25)",19,,yes,pass,exact,
+IT2a,twins o/qo,23,"results/t1663/README.md:plan (19, 23, 25)",23,,yes,pass,exact,
+IT2a,twins t/k,25,"results/t1663/README.md:plan (19, 23, 25)",25,,yes,pass,exact,
+IT2a,all: cells,532,results/t1678/README.md:51,532,,yes,pass,exact,
+IT2a,all: mean z2,1.277,results/t1678/README.md:51,1.277228,,yes,pass,exact,
+GC2a,all: cells,596,results/t1678/README.md:51,596,,yes,pass,exact,
+GC2a,all: mean z2,1.271,results/t1678/README.md:51,1.271345,,yes,pass,exact,
+IT2a,null 99th percentile,1.140,results/t1678/README.md:24,1.143684,0.01562,yes,pass,draw,SE 0.00267 each
+IT2a,"forecast above null 99th (of 1,000)",996,results/t1678/README.md:20,993,13.727245,yes,pass,draw,binomial SE
+IT2a,positive control above null 99th (of 20),20,results/t1678/README.md:21,20,4.356849,yes,pass,draw,pooled SE
+IT2a,unplanted arm above null 99th (of 20),2,results/t1678/README.md:22,0,7.015288,yes,pass,draw,pooled SE
+IT2a,gate forecast >= 970,pass,results/t1678/README.md:12,pass,,yes,pass,exact,
+IT2a,gate control >= 18,pass,results/t1678/README.md:13,pass,,yes,pass,exact,
+IT2a,all: p,.0001,results/t1678/README.md:51,0.0001,0.00045,yes,pass,draw,hits 0 of 10000; target hits 0; pooled
+IT2a,call,supported,results/t1678/README.md:3,supported,,yes,pass,exact,
+GC2a,all: p,.0001,results/t1678/README.md:51,0.0001,0.00045,yes,pass,draw,hits 0 of 10000; target hits 0; pooled

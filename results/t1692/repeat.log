@@ -1,0 +1,12 @@
+run A: PYTHONHASHSEED=1, run B: PYTHONHASHSEED=2 (bash scripts/t1692_run.sh DL WORK SEED), compared with cmp
+identical cells_IT2a.json sha256 252fba19708c1382
+identical cells_GC2a.json sha256 bb1bb866f1f04392
+identical null_IT2a.json sha256 b765a17abd00af30
+identical null_GC2a.json sha256 5aeb41108956f1ae
+identical plant_IT2a.json sha256 6c87b61f0f6a10a0
+identical plant_GC2a.json sha256 a2ff7485712ec367
+identical out/checks.csv sha256 681f0627993a14ec
+identical out/blind.csv sha256 f8d217f7d0217960
+identical out/summary.json sha256 c4f2259a5e848a79
+cells phase also under PYTHONHASHSEED 0, 3 and 4: identical to run A
+null_*.json (1.6 MB each) not committed; made again by scripts/t1692_run.sh in 38 s
