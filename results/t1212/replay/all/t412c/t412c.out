@@ -1,0 +1,23 @@
+## T412c: is the gallows inside a bench the same t/k choice as a plain gallows?
+
+Same-line word pairs, one gallows per word; agreement = same t/k; null permutes identities within (page, class), 500x; pairs equal once the gallows is masked dropped. D = O/E - 1.
+
+| Text | Pairs PP | D(PP) | z(PP) | Pairs BP | D(BP) | z(BP) | D(BP)/D(PP) | Pairs BB | D(BB) | z(BB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ZL AB | 22951 | +0.057 | 10.3 | 4885 | +0.053 | 4.3 | 0.94 | 367 | +0.076 | 1.9 |
+| ZL A | 4170 | +0.074 | 6.0 | 1731 | +0.036 | 1.7 | 0.49 | 229 | +0.051 | 1.0 |
+| ZL B | 18781 | +0.052 | 8.5 | 3154 | +0.062 | 4.1 | 1.19 | 138 | +0.113 | 1.5 |
+| IT AB | 23917 | +0.056 | 10.9 | 5115 | +0.048 | 4.0 | 0.85 | 389 | +0.080 | 2.0 |
+| IT A | 4525 | +0.069 | 5.5 | 1870 | +0.026 | 1.4 | 0.37 | 243 | +0.043 | 0.9 |
+| IT B | 19392 | +0.053 | 8.7 | 3245 | +0.061 | 4.1 | 1.15 | 146 | +0.156 | 2.3 |
+
+### Controls (A+B pooled)
+
+| Text | Pseudo-bench z(BP), median | Share z >= 3 | Pseudo D(BP)/D(PP), median | Shuffled-bench z(BP), median | Share \|z\| < 3 | Control |
+|---|---:|---:|---:|---:|---:|---|
+| ZL A+B | 4.3 | 0.90 | 1.01 | 0.8 | 1.00 | pass |
+| IT A+B | 4.3 | 0.90 | 0.91 | 0.5 | 1.00 | pass |
+
+Readings (A+B, by the rule): ZL same letter, IT2a same letter.
+
+Verdict: same letter.
