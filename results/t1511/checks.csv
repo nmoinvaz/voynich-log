@@ -1,0 +1,75 @@
+name,T639,recount,tolerance,deciding,pass
+ZL3b A expected q above ch,14.228,14.228,exact,yes,yes
+ZL3b A target,28,28,exact,yes,yes
+ZL3b A observed q above ch (T636),32,32,exact,no,yes
+ZL3b A expected q above ch (T636),14.228,14.228,exact,no,yes
+ZL3b A ordered completed,20,20,4.36,yes,yes
+ZL3b A ordered R1,6,6,12.09,yes,yes
+ZL3b A ordered R2,3,3,9.53,yes,yes
+ZL3b A ordered both,2,2,8.09,yes,yes
+ZL3b A ordered gate,fail,fail,"same, or count within tolerance",yes,yes
+ZL3b A cluster completed,20,20,4.36,yes,yes
+ZL3b A cluster R1,0,0,4.36,yes,yes
+ZL3b A cluster R2,0,0,4.36,yes,yes
+ZL3b A cluster both,0,0,4.36,yes,yes
+ZL3b A cluster gate,pass,pass,"same, or count within tolerance",yes,yes
+ZL3b B expected q above ch,10.890,10.890,exact,yes,yes
+ZL3b B target,22,22,exact,yes,yes
+ZL3b B observed q above ch (T636),31,31,exact,no,yes
+ZL3b B expected q above ch (T636),10.890,10.890,exact,no,yes
+ZL3b B ordered completed,20,20,4.36,yes,yes
+ZL3b B ordered R1,7,7,12.57,yes,yes
+ZL3b B ordered R2,1,1,6.01,yes,yes
+ZL3b B ordered both,1,1,6.01,yes,yes
+ZL3b B ordered gate,fail,fail,"same, or count within tolerance",yes,yes
+ZL3b B cluster completed,20,20,4.36,yes,yes
+ZL3b B cluster R1,0,0,4.36,yes,yes
+ZL3b B cluster R2,0,0,4.36,yes,yes
+ZL3b B cluster both,0,0,4.36,yes,yes
+ZL3b B cluster gate,pass,pass,"same, or count within tolerance",yes,yes
+IT2a A expected q above ch,13.531,13.531,exact,yes,yes
+IT2a A target,27,27,exact,yes,yes
+IT2a A observed q above ch (T636),31,31,exact,no,yes
+IT2a A expected q above ch (T636),13.531,13.531,exact,no,yes
+IT2a A ordered completed,20,20,4.36,yes,yes
+IT2a A ordered R1,5,5,11.45,yes,yes
+IT2a A ordered R2,2,2,8.09,yes,yes
+IT2a A ordered both,1,1,6.01,yes,yes
+IT2a A ordered gate,fail,fail,"same, or count within tolerance",yes,yes
+IT2a A cluster completed,20,20,4.36,yes,yes
+IT2a A cluster R1,0,0,4.36,yes,yes
+IT2a A cluster R2,1,1,6.01,yes,yes
+IT2a A cluster both,0,0,4.36,yes,yes
+IT2a A cluster gate,pass,pass,"same, or count within tolerance",yes,yes
+IT2a B expected q above ch,10.517,10.517,exact,yes,yes
+IT2a B target,21,21,exact,yes,yes
+IT2a B observed q above ch (T636),31,31,exact,no,yes
+IT2a B expected q above ch (T636),10.517,10.517,exact,no,yes
+IT2a B ordered completed,20,20,4.36,yes,yes
+IT2a B ordered R1,6,6,12.09,yes,yes
+IT2a B ordered R2,3,3,9.53,yes,yes
+IT2a B ordered both,0,0,4.36,yes,yes
+IT2a B ordered gate,fail,fail,"same, or count within tolerance",yes,yes
+IT2a B cluster completed,20,20,4.36,yes,yes
+IT2a B cluster R1,0,0,4.36,yes,yes
+IT2a B cluster R2,0,0,4.36,yes,yes
+IT2a B cluster both,0,0,4.36,yes,yes
+IT2a B cluster gate,pass,pass,"same, or count within tolerance",yes,yes
+F716 expected low,10.5,10.5,exact,yes,yes
+F716 expected high,14.2,14.2,exact,yes,yes
+F716 target low,21,21,exact,yes,yes
+F716 target high,28,28,exact,yes,yes
+F716 ordered R1 low,5,5,11.45,yes,yes
+F716 ordered R1 high,7,7,12.57,yes,yes
+F716 ordered R2 low,1,1,6.01,yes,yes
+F716 ordered R2 high,3,3,9.53,yes,yes
+F716 ordered both low,0,0,4.36,yes,yes
+F716 ordered both high,2,2,8.09,yes,yes
+F716 bar,18,18,exact,yes,yes
+F716 ZL3b A cluster called ordered,0,0,4.36,yes,yes
+F716 ZL3b B cluster called ordered,0,0,4.36,yes,yes
+F716 IT2a A cluster called ordered,0,0,4.36,yes,yes
+F716 IT2a B cluster called ordered,0,0,4.36,yes,yes
+outcome,control-failed,control-failed,exact,yes,yes
+manuscript contrasts,withheld,withheld,exact,yes,yes
+toy page matches all 960 restricted orders,yes,yes,exact,no,yes

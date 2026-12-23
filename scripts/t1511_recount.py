@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Recount of the T639 controls. See results/t1511/plan.md.
 
-Usage: python3 -I -B t1511_recount.py IVTFF_DIR
+Usage: python3 -I -B t1511_recount.py IVTFF_DIR [--revert=STEP,...] [--seed=N]
+
+Without options the reviewed code's conventions apply. --revert names steps to take back to the
+reading used in the blind pass: words, starts, pages, packing, stream, null, or all.
 """
 import math
 import random
@@ -14,9 +17,10 @@ DRAWS, TEXTS, ALPHA = 2000, 20, 0.01
 ROLES = ("only", "first", "last", "second", "middle")
 
 
-def load(path, keep_braces=True):
+def load(path, revert=frozenset()):
     """Return {section: [paragraph]}; a paragraph is [(page, opening)]."""
     out, page, lang, para = {"A": [], "B": []}, None, None, []
+    folio = r"f\w+" if "pages" in revert else r"f\d+[rv]\d?"
 
     def close():
         if para and lang in out:
@@ -24,26 +28,36 @@ def load(path, keep_braces=True):
         para.clear()
 
     for raw in open(path, encoding="utf-8", errors="replace"):
-        head = re.match(r"<(f\w+)>\s+<!(.*)>", raw)
+        head = re.match(rf"<({folio})>\s+<!(.*)>", raw)
         if head:
             close()
             page = head.group(1)
             found = re.search(r"\$L=(\w)", head.group(2))
             lang = found.group(1) if found else None
             continue
-        locus = re.match(r"<f\w+\.\w+,[@+*=&~/!]P\w>\s+(.*)", raw)
+        locus = re.match(rf"<({folio})\.\w+,([@+*=&~/!]?)P\w?>\s*(.*)", raw)
         if not locus:
             continue
-        text = locus.group(1).strip()
-        if "<%>" in text:
+        if locus.group(1) != page:
+            continue
+        text = locus.group(3).strip()
+        if "starts" in revert and "<%>" in text:
             close()
-        end = "<$>" in text
-        text = re.sub(r"<[^>]*>", " ", text)
+        if "starts" in revert:
+            start, end = "<%>" in text, "<$>" in text
+        else:
+            start, end = "<%>" in text or locus.group(2) == "@", False
+        text = text.replace("<->", " ")
+        text = re.sub(r"<[^>]*>", " " if "words" in revert else "", text)
         text = re.sub(r"@\d+;", "?", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-        text = re.sub(r"\{([^}]*)\}", r"\1" if keep_braces else "", text)
-        words = [w for w in re.split(r"[.,\s]+", text) if w]
+        text = re.sub(r"\{([^}]*)\}", r"\1", text)
+        words = [w for w in re.split(r"[.,\s]+", text.strip()) if w]
+        if "words" not in revert:
+            words = [w for w in words if re.fullmatch(r"[a-z]+", w)]
         if words:
+            if start:
+                close()
             m = re.match(r"cth|ckh|cph|cfh|ch|sh|.", words[0])
             para.append((page, m.group(0)))
         if end:
@@ -141,15 +155,18 @@ class Section:
                 math.fsum(w * expect(i, j, q, ch) for i, j, w in self.lagpairs[1]),
                 math.fsum(w * expect(i, j, q, ch) for i, j, w in self.lagpairs[2]))
 
-    def score(self, text, getters):
-        """Return [(value, p)] for R1 and R2; (None, None) without expectation."""
+    def score(self, text, getters, source=None):
+        """Return [(value, p)] for R1 and R2; (None, None) without expectation.
+
+        The null permutes source, or the text itself when no source is given.
+        """
         expected = self.expectations(text)
-        q = bytes([49 if o == "q" else 48 for o in text] + [48])
-        ch = bytes([49 if o == "ch" else 48 for o in text] + [48])
+        def flags(line, glyph):
+            return bytes([49 if o == glyph else 48 for o in line] + [48])
         identity = itemgetter(*self.layout)
         weights = [[self.weight[d][rp] for rp in self.shared] for d in (1, 2)]
 
-        def counts(getter):
+        def counts(getter, q, ch):
             top = int(bytes(getter(q)), 2)
             low = int(bytes(getter(ch)), 2)
             fwd = (top & (low << 1)).bit_count()
@@ -170,11 +187,13 @@ class Section:
             return (contrast(c[0], expected[0], c[1], expected[1]),
                     contrast(c[2], expected[2], c[3], expected[3]))
 
-        observed = values(counts(identity))
+        observed = values(counts(identity, flags(text, "q"), flags(text, "ch")))
         usable = (expected[0] > 0 and expected[1] > 0, expected[2] > 0 and expected[3] > 0)
         above = [0, 0]
+        shuffled = text if source is None else source
+        q, ch = flags(shuffled, "q"), flags(shuffled, "ch")
         for getter in getters:
-            drawn = values(counts(getter))
+            drawn = values(counts(getter, q, ch))
             for k in (0, 1):
                 above[k] += drawn[k] >= observed[k] - 1e-12
         return [(observed[k], (1 + above[k]) / (len(getters) + 1)) if usable[k]
@@ -205,7 +224,38 @@ class Section:
                 return None
         return text
 
-    def cluster(self, text, target, rng, attempts=2000):
+    def cluster(self, text, target, rng, attempts=2000, revert=frozenset()):
+        if "packing" in revert:
+            return self.cluster_prefix(text, target, rng, attempts)
+        marked = [o for o in text if o in ("q", "ch")]
+        rest = [o for o in text if o not in ("q", "ch")]
+        starts = [sum(self.lengths[:k]) for k in range(len(self.lengths))]
+        parts = [list(range(a, a + size)) for a, size in zip(starts, self.lengths)]
+        for _ in range(attempts):
+            rng.shuffle(parts)
+            rng.shuffle(marked)
+            budget = int(rng.random() * len(marked))
+            slots, unused = [], []
+            for part in parts:
+                if len(part) <= budget:
+                    slots += part
+                    budget -= len(part)
+                else:
+                    unused += part
+            if not slots:
+                continue
+            others = rest + marked[len(slots):]
+            rng.shuffle(others)
+            made = [None] * self.n
+            for s, o in zip(slots, marked):
+                made[s] = o
+            for s, o in zip(unused, others):
+                made[s] = o
+            if self.forward(made) == target:
+                return made
+        return None
+
+    def cluster_prefix(self, text, target, rng, attempts):
         marked = [o for o in text if o in ("q", "ch")]
         rest = [o for o in text if o not in ("q", "ch")]
         starts = [sum(self.lengths[:k]) for k in range(len(self.lengths))]
@@ -232,29 +282,51 @@ class Section:
         return None
 
 
-def cell(section):
-    rng = random.Random(639)
+def cell(section, revert=frozenset(), seed=639):
+    rng = random.Random(seed)
     getters = section.getters([section.shuffle(rng) for _ in range(DRAWS)])
     expected = section.expectations(section.text)[0]
     target = round(2 * expected)
     tally = {kind: {"completed": 0, "R1": 0, "R2": 0, "both": 0} for kind in ("ordered", "cluster")}
-    for _ in range(TEXTS):
+    def shuffled():
         order = section.shuffle(rng)
-        base = [section.text[i] for i in order]
-        made = {"ordered": section.plant(base, target, rng),
-                "cluster": section.cluster(base, target, rng)}
-        for kind, text in made.items():
-            if text is None:
-                continue
-            assert section.forward(text) == target
-            assert Counter(text) == Counter(section.text)
-            found = [value is not None and value > 0 and p < ALPHA
-                     for value, p in section.score(text, getters)]
-            t = tally[kind]
-            t["completed"] += 1
-            t["R1"] += found[0]
-            t["R2"] += found[1]
-            t["both"] += all(found)
+        return [section.text[i] for i in order]
+
+    def plant(base):
+        return section.plant(base, target, rng)
+
+    def cluster(base):
+        return section.cluster(base, target, rng, revert=revert)
+
+    def texts():
+        if "stream" in revert:
+            for _ in range(TEXTS):
+                base = shuffled()
+                yield "ordered", plant(base)
+                yield "cluster", cluster(base)
+        else:
+            bases = [shuffled() for _ in range(TEXTS)]
+            for kind, make in (("ordered", plant), ("cluster", cluster)):
+                for base in bases:
+                    yield kind, make(base)
+
+    for kind, text in texts():
+        if text is None:
+            continue
+        source = None
+        if kind == "ordered":
+            assert section.expectations(text) == section.expectations(section.text)
+            if "null" not in revert:
+                source = section.text
+        assert section.forward(text) == getattr(section, "observed", target)
+        assert Counter(text) == Counter(section.text)
+        found = [value is not None and value > 0 and p < ALPHA
+                 for value, p in section.score(text, getters, source)]
+        t = tally[kind]
+        t["completed"] += 1
+        t["R1"] += found[0]
+        t["R2"] += found[1]
+        t["both"] += all(found)
     return expected, target, tally
 
 
@@ -266,18 +338,22 @@ def anchors(section):
     return rows[0]
 
 
-def main(folder):
+def main(folder, revert, seed):
     print("reading section lines paragraphs observed expected target kind completed R1 R2 both")
     for reading in ("ZL3b", "IT2a"):
-        data = load(f"{folder}/{reading}-n.txt")
+        data = load(f"{folder}/{reading}-n.txt", revert)
         for name in "AB":
             section = Section(data[name])
             observed = anchors(section)[0]
-            expected, target, tally = cell(section)
+            expected, target, tally = cell(section, revert, seed)
             for kind, t in tally.items():
                 print(reading, name, section.n, len(section.lengths), observed, f"{expected:.3f}", target,
                       kind, t["completed"], t["R1"], t["R2"], t["both"], flush=True)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    options = dict(a[2:].split("=", 1) for a in sys.argv[2:])
+    steps = set(filter(None, options.get("revert", "").split(",")))
+    if "all" in steps:
+        steps = {"words", "starts", "pages", "packing", "stream", "null"}
+    main(sys.argv[1], frozenset(steps), int(options.get("seed", 639)))
