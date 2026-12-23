@@ -1,0 +1,34 @@
+finding,task,script,IT2a_arm,file_and_reader,marks_taken_as_gaps,first_gap_check,code_lines,class,readers_checked,note
+F337,T328,t328_gap_junction.py,yes,dl or repo IT2a-n.txt; t328 lines,<->,agree,"t328_gap_junction.py:12-28,89-90",own,t328.lines,IT2a path is argv; output results/t328_it2a.md
+F343,T343,t343_stem_columns.py,yes,IT2a by argv; t328 lines,<->,agree,"t343_stem_columns.py:8,21,64-65; t328_gap_junction.py:12-28",own,t328.lines,margin pairs do not use gaps
+F350,T348,t348_vertical_avoid.py,yes,IT2a by argv; t328 lines,<->,agree,"t348_vertical_avoid.py:13,36-37,61-62; t328_gap_junction.py:12-28",own,t328.lines,
+F353,T357,t357_null_audit.py,yes,IT2a by argv; t328 lines,<->,agree,"t357_null_audit.py:11,40-41,76-77; t328_gap_junction.py:12-28",own,t328.lines,
+F361,T339,t338_339.py,no,none (ZL3b-n.txt only),ZL <->,not applicable,"t338_339.py:18-38,96",none,,
+F382,T374,t374_end_knows.py,yes,IT2a by argv; t328 lines,<->,agree,"t374_end_knows.py:16,22-35,97-99",own,t328.lines,
+F383,T375,t375_final_forms.py,yes,IT2a by argv; t328 lines,<->,agree,"t375_final_forms.py:14-15,93-94",own,t328.lines,
+F389,T380,t380_reset_without_forms.py,yes,IT2a by argv; t328 lines,<->,agree,"t380_reset_without_forms.py:11,46-47",own,t328.lines,IT2a controls failed by the rule; values were computed
+F391,T375,t375_final_forms.py,yes,IT2a by argv; t328 lines,<->,agree,"t375_final_forms.py:14-15,93-94",own,t328.lines,
+F434,T410,t410_gap_split.py,yes,repo IT2a-n.txt; t328 lines,<->,agree,"t410_gap_split.py:18,29,59-61",own,t328.lines,
+F454,T389,t389_panel.py,no,none (ZL3b-n.txt only),ZL <->,not applicable,"t389_panel.py:15,40,60-64,256-261",none,,
+F462,T414,t414_boot.py,partial,items 4 6 8 9: t328 lines; items 1 2 3 5 7: t414_load.lines_any,<-> for items 4 6 8 9; space for 1 2 3 5 7,agree,"t414_boot.py:41-51,80-92,185-188; t414_load.py:20-33; t414_bh.py:53-54",mixed,t328.lines,lines_any replaces <-> with a period (t414_load.py:28) and returns no gap field
+F467,T414,t414_bh.py,yes,repo IT2a-n.txt; t328 lines,<->,agree,t414_bh.py:53-54; t328_gap_junction.py:20-26,own,t328.lines,item 8 stem part
+F478,T422,t422b_stem_squeeze.py,no,none (ZL3b-n.txt only),ZL <->,not applicable,t422b_stem_squeeze.py:99,none,,
+F496,T434,t434c_restart_after_stem.py; t434e_stem_asymmetry.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,"t434_load.py:17-38; t434c_restart_after_stem.py:48-60,156-157; t434e_stem_asymmetry.py:48-64,143-144",own,t434.vlines,
+F498,T434,t434c_restart_after_stem.py; t434e_stem_asymmetry.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,"t434_load.py:17-38; t434c_restart_after_stem.py:48-60,156-157; t434e_stem_asymmetry.py:48-64,143-144",own,t434.vlines,
+F507,T434,t434o_q_after_stem.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,t434_load.py:17-38; t434o_q_after_stem.py:94-95,own,t434.vlines,control-failed: IT2a controls ran; the manuscript was not scored
+F513,T439,t439c_stem_neighbors.py; t439d_fit_before_stem.py; t439c3_curve_ban.py; t439c2_pre_stem_checks.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,t434_load.py:17-38; t439c_stem_neighbors.py:176-177; t439d_fit_before_stem.py:71-72; t439c3_curve_ban.py:62-63; t439c2_pre_stem_checks.py:83-84,own,t434.vlines,
+F514,T439,t439c_stem_neighbors.py; t439d_fit_before_stem.py; t439c3_curve_ban.py; t439c2_pre_stem_checks.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,t434_load.py:17-38; t439c_stem_neighbors.py:176-177; t439d_fit_before_stem.py:71-72; t439c3_curve_ban.py:62-63; t439c2_pre_stem_checks.py:83-84,own,t434.vlines,
+F516,T439,t439c_stem_neighbors.py; t439d_fit_before_stem.py; t439c3_curve_ban.py; t439c2_pre_stem_checks.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,t434_load.py:17-38; t439c_stem_neighbors.py:176-177; t439d_fit_before_stem.py:71-72; t439c3_curve_ban.py:62-63; t439c2_pre_stem_checks.py:83-84,own,t434.vlines,
+F518,T439,t439c_stem_neighbors.py; t439d_fit_before_stem.py; t439c3_curve_ban.py; t439c2_pre_stem_checks.py,yes,repo IT2a-n.txt; t434_load.vlines,<->,agree,t434_load.py:17-38; t439c_stem_neighbors.py:176-177; t439d_fit_before_stem.py:71-72; t439c3_curve_ban.py:62-63; t439c2_pre_stem_checks.py:83-84,own,t434.vlines,
+F790,T646,t646_run.py; t646_score.py,no,none (IT2a is never swapped in),"ZL <->; on GC2a, gap loci from ZL or IT2a",not applicable,"t646_run.py:117-132,135-144; t646_score.py:264; t442_load.py:21-26",none,,IT2a only helps pick which GC2a lines get a mark; its text and mark positions are not used
+F809,T691,t691_hands.py,yes,dl IT2a-n.txt; t328 lines,<->,agree,"t691_hands.py:23,31-37; t389_panel.py:256-261",own,t328.lines,
+F818,T729,t729_marks.py,no,IT2a read only for word counts at ZL gap lines,ZL <->,not applicable,"t729_marks.py:20-28,40",none,,no IT2a gap pairs; T729 stopped at step 1
+F822,T732,t732_transfer.py,yes,dl IT2a-n.txt; token_words at ZL gap positions,ZL <->,not applicable,"t732_transfer.py:33-79,82-118,121-134",zl-positions,,
+F824,T736,t736_groups.py,yes,dl IT2a-n.txt; t721_post.reading_rows via t328 lines,<->,agree,"t736_groups.py:27,90-92; t721_post.py:140-145",own,t328.lines,
+F828,T738,t738_gaps.py,yes,dl IT2a-n.txt; t738 read and flags,<->,agree,"t738_gaps.py:26,36-87,199-214",own,t738.read+flags,also checked equal to t328 lines (t738_gaps.py:205-206)
+F829,T739,t739_gate.py,partial,regate: T736 IT2a units via reading_groups and t328 lines; T732 IT2a units at ZL positions,<-> for T736 units; ZL <-> for T732 units,agree,"t739_gate.py:165,174-190; t736_groups.py:90-92; t721_post.py:140-145",mixed,t328.lines,post hoc part of T739; its opener subsets use no gaps
+F833,T734,t734_rows.py; t734_panel.py; t734_joined.py,no,none for the gap quantity (IT2a used for T369 blocks only),"ZL <->; on GC2a, gap loci from ZL or IT2a",not applicable,t734_rows.py:50-67; t734_panel.py:31; t734_joined.py:162-164,none,,
+F840,T730,t730_nosplit.py,yes,dl IT2a-n.txt; t328 lines,<->,agree,"t730_nosplit.py:17,26,100-103",own,t328.lines,
+F855,T757,t757_rows.py,no,none (ZL variants only),ZL <->,not applicable,t757_rows.py:26-41,none,,
+F871,T779,t779_lead.py,yes,dl IT2a-n.txt; t328 lines and read_none,<->,agree,"t779_lead.py:24,37,87-116,429-433",own,t328.lines; t779.read_none,read_none takes pages with no language
+F876,T763,t763_units.py; t763_report.py,yes,repo IT2a-n.txt; t763 parse and standard,<->,agree,"t763_units.py:31-86,366-380; t763_report.py:153",own,t763.parse+standard; t763.parse+standard rare,asserted equal to t328 lines (t763_units.py:375)
