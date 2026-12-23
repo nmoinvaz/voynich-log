@@ -1,0 +1,20 @@
+check,logged,own,tolerance,pass,case
+"tokens A (committed loader, braces kept)",7072,7072,0,True,scripts/t130_133.py:19
+"tokens B (committed loader, braces kept)",17359,17359,0,True,scripts/t130_133.py:19
+tokens Latin (first 40000 Bible words),28750,28750,0,True,scripts/t177_183.py:90
+"tokens A (logged-time loader, braces deleted)",7072,7012,0,False,scripts/t130_133.py:19
+"tokens B (logged-time loader, braces deleted)",17359,17305,0,False,scripts/t130_133.py:19
+ratio A (committed loader),0.189,0.1903,0.0038,True,scripts/t177_183.py:97-98
+ratio A (committed loader) (plan assumption SE_t=SE_o),0.189,0.1903,0.0012,False,scripts/t177_183.py:97-98
+ratio B (committed loader),0.259,0.2588,0.0025,True,scripts/t177_183.py:97-98
+ratio B (committed loader) (plan assumption SE_t=SE_o),0.259,0.2588,0.0009,True,scripts/t177_183.py:97-98
+ratio Latin,0.346,0.3463,0.0013,True,scripts/t177_183.py:97-98
+ratio Latin (plan assumption SE_t=SE_o),0.346,0.3463,0.0007,True,scripts/t177_183.py:97-98
+"ratio A (logged-time loader, braces deleted)",0.189,0.1922,0.0038,True,scripts/t130_133.py:19
+"ratio A (logged-time loader, braces deleted) (plan assumption SE_t=SE_o)",0.189,0.1922,0.0012,False,scripts/t130_133.py:19
+"ratio B (logged-time loader, braces deleted)",0.259,0.2586,0.0026,True,scripts/t130_133.py:19
+"ratio B (logged-time loader, braces deleted) (plan assumption SE_t=SE_o)",0.259,0.2586,0.0010,True,scripts/t130_133.py:19
+bar = Latin/2,0.173,0.1732,0.0010,True,
+call: A above bar,True,True,,True,
+call: B above bar,True,True,,True,
+A minus bar (printed .016),0.016,0.0171,0.0013,True,
