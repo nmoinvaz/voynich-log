@@ -41,8 +41,9 @@ for old in sorted(OLD.rglob("*")):
         ok = k in a and k in b and same(u, v)
         if not ok:
             differ += 1
-            if type(u) in (int, float) and type(v) in (int, float):
-                worst = max(worst, abs(u - v) / max(abs(u), abs(v)))
+            if k in a and k in b and not rel.endswith(".svg"):
+                x, y = float(u), float(v)
+                worst = max(worst, abs(x - y) / max(abs(x), abs(y)))
         rows.append((rel, k, u, v, "yes" if ok else "NO"))
     files.append((rel, "identical" if bytes_same else "differs", len(keys), differ, worst))
 
@@ -57,7 +58,7 @@ for line in (OLD / "text_hashes.txt").read_text().split("\n"):
 
 (OUT / "compare.tsv").write_text("file\tkey\tT478\treplay\tequal\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows))
 md = ["| File | Bytes | Values compared | Differ | Largest relative difference |", "|---|---|---:|---:|---:|"]
-md += [f"| `{f}` | {s} | {n} | {d} | {w:.1e} |" if d else f"| `{f}` | {s} | {n} | 0 | - |" for f, s, n, d, w in files]
+md += [f"| `{f}` | {s} | {n} | {d} | {w:.1e} |" if w else f"| `{f}` | {s} | {n} | {d} | - |" for f, s, n, d, w in files]
 md += ["", f"Text hashes: {sum(hashes)} of {len(hashes)} match.", f"Values in compare.tsv: {len(rows)}."]
 (OUT / "compare.md").write_text("\n".join(md) + "\n")
 print("\n".join(md))
