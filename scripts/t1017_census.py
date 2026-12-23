@@ -6,8 +6,8 @@ import csv
 import io
 import re
 import subprocess
-import sys
 from collections import Counter, defaultdict
+from dataclasses import dataclass
 from functools import lru_cache
 from itertools import zip_longest
 from pathlib import Path
@@ -48,6 +48,10 @@ def source(p):
     return p.read_text()
 
 
+def fail(msg):
+    raise ValueError(msg)
+
+
 def task(p):
     if not p.stem.startswith("t"):
         return p.stem
@@ -80,6 +84,13 @@ def local(key):
         iv = SimpleNamespace(**local("442_iv"))
         env["spans"] = SimpleNamespace(iv=iv, line=lambda t: SimpleNamespace(
             stream=tuple(g for w in iv.tokens(t)[0] for g in w)))
+    if key in ("840_g", "872_g"):
+        env.update(original=SimpleNamespace(**local("409_lab")),
+                   require=lambda ok, msg: None if ok else fail(msg))
+    if key == "872_g":
+        env.update(Label=local("840_g")["Label"], base=SimpleNamespace(select=lambda rows: (rows,)))
+    classes = {"763_units": ("Line",), "809_s": ("Row", "Text"), "840_g": ("Label",)}
+    env.update(dataclass=dataclass, __name__=__name__)
     for node in mod.body:
         if isinstance(node, ast.Assign) and all(isinstance(t, ast.Name) for t in node.targets):
             if any(isinstance(n, ast.Call) and ast.unparse(n.func) not in
@@ -89,6 +100,8 @@ def local(key):
             if any(isinstance(n, ast.Name) and n.id in ("sys", "os", "Path", "__file__")
                    for n in ast.walk(node.value)):
                 continue
+        elif isinstance(node, ast.ClassDef) and node.name in classes.get(key, ()):
+            pass
         elif not (isinstance(node, ast.FunctionDef) and not node.decorator_list):
             continue
         try:
@@ -145,6 +158,10 @@ DIRECT = """
 813_v:43 runs 'all' flatten
 817_s:22 parse
 824_g:57 offsets - 1
+763_units:46 boundary
+809_s:67 boundary
+840_g:62 boundary
+872_g:47 boundary
 855_r:22 clean 'P'
 855_r:22 clean 'join_nofros'
 857_r:30 parse_words ''
@@ -200,6 +217,18 @@ DIRECT = """
 
 
 def project(key, spec, body):
+    if spec[0] == "boundary":
+        d = local(key)
+        line = LABEL + body
+        if key == "763_units":
+            return [w for _, w, _ in d["parse"]([HEAD, line])[0].words]
+        if key == "809_s":
+            return d["Text"]([HEAD, line]).words
+        if key == "840_g":
+            return d["parse"]([line.replace("@P0>", "@Lz>")])[0]["f1r", 1][0].pieces
+        if key == "872_g":
+            return d["parse"]([line])[1]["f1r", 1][0].pieces
+        raise ValueError(key)
     if spec[0].startswith("+"):
         return sensitivity(key, spec[0][1:], body)
     name, arg, take = (spec + ["-", "-"])[:3]
@@ -231,7 +260,6 @@ READ = """
 760_heads:33 sjsj P slots
 093_094:66 sjsj L plain
 726_lab:37 sjsj L slots
-763_units:46 sjsj P slots
 763_units:122 jjsj all plain
 788_forms:44 sjsj GC slots
 801_a:138 sjsj P plain
@@ -243,11 +271,6 @@ READ = """
 808_o:142 jjsj all plain
 808_o:149 sjsj P plain
 809_i:83 sjsj P slots
-809_s:67 sjsj P slots
-809_s:67 jjsj P fused-gap
-809_s:68 sjjj P join
-840_g:62 sjsj L slots
-872_g:47 sssj LP slots
 895_p:28 sssj P plain
 904_rep:19 sjsj L slots
 904_rep:116 sjsj L slots
@@ -317,7 +340,7 @@ def register():
     for item in DIRECT:
         tag, *spec = item.split()
         key, ln = tag.split(":")
-        scope = {"442_iv": "native", "810_reg": "register", "923_r": "PRCL",
+        scope = {"840_g": "L", "872_g": "LP", "442_iv": "native", "810_reg": "register", "923_r": "PRCL",
                  "955_r": "Cc", "949_r": "interior", "978_r": "interior", "978_c": "interior",
                  "800_p": "full", "857_r": "para", "813_v": "phrase"}.get(key, "P")
         if key == "855_r" and spec[-1] == "'P'":
@@ -457,7 +480,7 @@ def changed(reg, code, marks, delta):
         return [0]*4
     if mode == "read" and how not in ("plain", "pieces"):
         return [""]*4
-    if key in ("790_phrase", "817_s", "442_iv"):
+    if key == "790_phrase":
         return [""]*4
     def words(b):
         if mode == "reader" and key in ("435_zo", "451_la", "409_lab", "527_ring", "162_169"):
@@ -508,7 +531,9 @@ def inputs(folder):
 
 
 # Explicit alternate conventions are kept apart from the ordinary reader.
-VARIANTS = """810_reg:26 merge register
+VARIANTS = """809_s:67 fused-gap P
+809_s:68 join P
+810_reg:26 merge register
 857_r:30 V4 para
 857_r:37 V3 para
 858_r:26 gapjoin full
@@ -543,6 +568,8 @@ VARIANTS = """810_reg:26 merge register
 
 def sensitivity(key, opt, b):
     d = local(key)
+    if key == "809_s":
+        return d["Text"]([HEAD, LABEL + b], opt).words
     if key == "810_reg":
         return d["words_of"](b, opt)
     if key == "857_r":
@@ -608,12 +635,12 @@ USERS = """
 451_la 866_gate
 409_lab 807_units 840_gate 840_check 904_core
 442_iv 802_audit 811_run 819_gate 824_gate 832_gate 833_gate 841_gate 841_check 847_gate 847_check 852_gate 852_check 853_gate 853_check 860_check 862_gate 866_gate 866_inventory 873_gate 874_gate 880_gate 882_gate 897_gate 898_gate 899_gate 900_gate 904_gate 919_score 926_probe 937_gate 941_gate 948_gate 950_gate 954_gate 956_gate 956_score 962_gate 1007_gate
-527_ring 861_gate 861_check 904_repaired
-726_lab 904_repaired
+527_ring 883_later 861_gate 861_check 904_repaired
+726_lab 883_later 904_repaired
 760_heads 801_audit 888_gate
 763_units 807_branches 807_findings 807_units 809_map 866_inventory
 788_forms 930_forms
-790_phrase 805_strings 807_findings 813_variants 816_bar 816_pilot 824_gate
+790_phrase 883_later 805_strings 807_findings 813_variants 816_bar 816_pilot 824_gate
 vx 807_branches 904_core
 nulls_hapax_confirm 801_audit 822_wrap 926_probe 927_gate
 800_p 800_after
@@ -639,6 +666,11 @@ def consumers():
     for line in USERS:
         key, *items = line.split()
         uses[path(key)].update(lookup[t] for t in items)
+    for p in FILES:
+        if p.stem.startswith("t879_pilot_p") and ".load(" in source(p):
+            uses[path("865_a")].add(p)
+    for key in ("827", "828", "830", "831_sq", "834_m", "843_m", "848_b", "859_s"):
+        uses[path(key)].add(lookup["866_gate"])
     return uses
 
 
@@ -656,7 +688,7 @@ def ledger(rev):
 
 
 def variant(how):
-    return how.startswith("option ") or how in ("fused-gap", "join", "drop_comma")
+    return how.startswith("option ") or how in ("clean 'join_nofros'", "drop_comma")
 
 
 def mark_counts():
@@ -684,8 +716,19 @@ def analyze(folder, mutate):
     rows, inv, links, joint = [], [], [], []
     positions = []
     registry = list(register())
+    # Fail if a benchmark reader stops matching the fixed toy.
+    for key, expected in (("974_z", "jjsj"), ("865_a", "sssj"), ("894_r", "ssss")):
+        reg = next(row for row in registry if row[0] == key)
+        got = probe(key, *reg[-2:])
+        if mutate and key == "974_z":
+            got = "s" + got[1:]
+        if got != expected:
+            raise SystemExit(f"{path(key).name} fixture class mismatch: {got} != {expected}")
     owners = {path(reg[0]) for reg in registry}
     assert set(uses) <= owners
+    assert len(FROZEN) == 462 and len(FILES) == 474
+    assert len(texts) == 2 and sum(doc.count("<$>") for doc in texts.values()) == 1512
+    assert all(p in FILES or p in uses for p in owners)
     ids = {}
     for p in sorted(owners):
         ids[p] = set()
@@ -711,10 +754,6 @@ def analyze(folder, mutate):
         evidence = source(p).splitlines()[int(ln)-1].strip()
         assert evidence, (p, ln)
         code = probe(k, mode, spec)
-        if mutate and k == "974_z":
-            code = "s" + code[1:]
-        if k == "974_z" and code != "jjsj":
-            raise SystemExit("T974 fixture class mismatch at <->")
         assert set(code) <= set(NAMES)
         base, delta = effects(reg, code)
         method = "read" if mode == "read" else "fixture"
@@ -780,6 +819,19 @@ def summary(files):
                        number(lambda r: any(int(r[c]) for c in CELLS))])
     files["summary.csv"] = serialize(["scope", "parsers", "literal", "drawing_or_comma",
                                       "drawing", "comma", "nonzero"], groups)
+    results = defaultdict(lambda: defaultdict(set))
+    for row in table:
+        if "j" not in row["code"]:
+            continue
+        status = "option" if row["role"] == "option" else (
+            "dollar only" if "j" not in row["code"][:3] else
+            "nonzero" if any(int(row[c]) for c in CELLS) else "zero in A/B")
+        for f in row["findings"].split():
+            results[f][status].add(row["script"])
+    categories = ["nonzero", "zero in A/B", "dollar only", "option"]
+    files["exposure.csv"] = serialize(["finding", *categories],
+        [[f, *[" ".join(sorted(results[f][c])) for c in categories]]
+         for f in sorted(results, key=lambda f: int(f[1:]))])
     return groups
 
 
@@ -790,7 +842,8 @@ def main():
     ap.add_argument("--mutate", action="store_true")
     args = ap.parse_args()
     files = analyze(args.data, args.mutate)
-    summary(files)
+    groups = summary(files)
+    print("refuted" if groups[0][2] > 10 else "supported")
     for name, text in files.items():
         if args.verify:
             if (R/name).read_bytes() != text.encode():

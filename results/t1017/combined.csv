@@ -1,12 +1,12 @@
 script,code,method,file:line,frame,path,role,snapshot,ZL3b-A,ZL3b-B,IT2a-A,IT2a-B,base_ZL3b-A,base_ZL3b-B,base_IT2a-A,base_IT2a-B,findings
-t827_direction.py,jjsj,fixture,t827_direction.py:33,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F915
-t828_direction.py,jjsj,fixture,t828_direction.py:33,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F916
-t830_turnkind.py,jjsj,fixture,t830_turnkind.py:34,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F917
-t831_squares.py,jjsj,fixture,t831_squares.py:30,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F919
-t834_menzerath.py,jjsj,fixture,t834_menzerath.py:34,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F927
-t843_menzerath.py,jjsj,fixture,t843_menzerath.py:36,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F931
-t848_brevity.py,jjsj,fixture,t848_brevity.py:45,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F936
-t859_surprisal.py,jjsj,fixture,t859_surprisal.py:45,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F945 F955
+t827_direction.py,jjsj,fixture,t827_direction.py:33,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F915 F963
+t828_direction.py,jjsj,fixture,t828_direction.py:33,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F916 F963
+t830_turnkind.py,jjsj,fixture,t830_turnkind.py:34,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F917 F963
+t831_squares.py,jjsj,fixture,t831_squares.py:30,all,parse,reader,frozen,525,221,550,218,10937,23154,10798,22957,F919 F963
+t834_menzerath.py,jjsj,fixture,t834_menzerath.py:34,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F927 F963
+t843_menzerath.py,jjsj,fixture,t843_menzerath.py:36,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F931 F963
+t848_brevity.py,jjsj,fixture,t848_brevity.py:45,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F936 F963
+t859_surprisal.py,jjsj,fixture,t859_surprisal.py:45,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F945 F955 F963
 t865_alternation.py,sssj,fixture,t865_alternation.py:38,P,parse,reader,frozen,0,0,0,0,,,,,F1000 F1002 F1006 F1016 F1024 F1025 F1030 F1038 F1050 F1056 F1082 F959 F993 F994 F995 F996 F998 F999
 t918_run.py,sssj,fixture,t918_run.py:43,full,parse,reader,frozen,0,0,0,0,,,,,F1017 F1019 F1021 F1029
 t974_zipfshape.py,jjsj,fixture,t974_zipfshape.py:40,P,parse,reader,frozen,522,220,547,213,10672,22782,10534,22584,F1072
@@ -20,8 +20,8 @@ t328_gap_junction.py,sjsj,fixture,t328_gap_junction.py:20,P,reader,reader,shared
 t409_label_closers.py,sjsj,fixture,t409_label_closers.py:26,PRCL,reader,reader,shared,0,6,0,0,10930,23216,10976,22912,F1003 F897 F929
 t435_zodiac_room.py,jjsj,fixture,t435_zodiac_room.py:80,Lz,reader,reader,shared,0,0,0,0,0,0,0,0,F963
 t451_label_names.py,jjjj,fixture,t451_label_names.py:56,Lz,reader,reader,shared,0,0,0,0,0,0,0,0,F963
-t527_ring_label_order.py,sjsj,fixture,t527_ring_label_order.py:23,L,reader,reader,shared,0,0,0,0,268,331,266,189,F1003 F947
-t790_phrase.py,sjsj,fixture,t790_phrase.py:22,phrase,reader,reader,shared,0,6,0,0,11194,12176,11081,12124,F897 F898 F900 F909 F910
+t527_ring_label_order.py,sjsj,fixture,t527_ring_label_order.py:23,L,reader,reader,shared,0,0,0,0,268,331,266,189,F1003 F947 F980
+t790_phrase.py,sjsj,fixture,t790_phrase.py:22,phrase,reader,reader,shared,0,6,0,0,11194,12176,11081,12124,F897 F898 F900 F909 F910 F980
 t877_recount.py,sssj,fixture,t877_recount.py:38,full,reader,reader,frozen,0,0,0,0,,,,,F966
 t944_recount.py,sssj,fixture,t944_recount.py:28,P,reader,reader,frozen,0,0,0,0,,,,,F1045
 t442_ivtff.py,sssj,fixture,t442_ivtff.py:32,native,tokens - 0,reader,shared,0,0,0,0,,,,,F1003 F1007 F1023 F1031 F1035 F1037 F1040 F1042 F1049 F1052 F1102 F904 F910 F912 F921 F925 F926 F930 F934 F943 F944 F946 F953 F958 F960 F963 F964 F965 F982 F983 F988 F989
@@ -33,8 +33,12 @@ t810_register.py,sjsj,fixture,t810_register.py:24,register,words_of 'base',reade
 t813_variants.py,sjsj,fixture,t813_variants.py:43,phrase,runs 'all' flatten,reader,frozen,0,6,0,0,11194,12176,11081,12124,F900 F909 F913
 t817_spaces.py,sssj,fixture,t817_spaces.py:22,P,parse,reader,frozen,0,0,0,0,,,,,F907 F908 F914 F923
 t824_gate.py,sjsj,fixture,t824_gate.py:57,P,offsets - 1,reader,frozen,0,6,0,0,11194,22996,11081,22797,F910 F911
+t763_units.py,sjsj,fixture,t763_units.py:46,P,boundary,reader,shared,0,6,0,0,11261,23040,11081,22797,F897 F902 F963
+t809_slots.py,sjsj,fixture,t809_slots.py:67,P,boundary,reader,frozen,0,6,0,0,11337,23143,11133,22823,F902
+t840_gate.py,sjsj,fixture,t840_gate.py:62,L,boundary,reader,frozen,0,0,0,0,283,347,281,191,F1003 F929 F954
+t872_gate.py,sssj,fixture,t872_gate.py:47,LP,boundary,reader,frozen,0,0,0,0,,,,,F956
 t855_recount.py,sjsj,fixture,t855_recount.py:22,full,clean 'P',reader,frozen,0,6,0,0,11194,23033,11081,22797,F949
-t855_recount.py,jjsj,fixture,t855_recount.py:22,P,clean 'join_nofros',reader,frozen,522,220,547,213,10672,22782,10534,22584,F949
+t855_recount.py,jjsj,fixture,t855_recount.py:22,P,clean 'join_nofros',option,frozen,522,220,547,213,10672,22782,10534,22584,F949
 t857_recount.py,sjsj,fixture,t857_recount.py:30,para,parse_words '',reader,frozen,0,6,0,0,11194,23033,11081,22797,F951
 t858_recount.py,sssj,fixture,t858_recount.py:26,P,words_of 'base',reader,frozen,0,0,0,0,,,,,F952
 t868_recount.py,sssj,fixture,t868_recount.py:18,P,clean - str,reader,frozen,0,0,0,0,,,,,F973
@@ -84,6 +88,8 @@ t978_recount.py,sjsj,fixture,t978_recount.py:36,interior,words,reader,frozen,0,6
 t979_run.py,sssj,fixture,t979_run.py:35,P,clean,reader,frozen,0,0,0,0,,,,,F1065 F1091
 t991_recount.py,sssj,fixture,t991_recount.py:43,P,words_of,reader,frozen,0,0,0,0,,,,,F1088
 t1003_recount.py,jjsj,fixture,t1003_recount.py:41,P,voynich_words 'join',reader,frozen,522,220,547,213,10672,22782,10534,22584,F1086
+t809_slots.py,jjsj,fixture,t809_slots.py:67,P,option fused-gap,option,frozen,522,220,556,213,10815,22929,10577,22610,F902
+t809_slots.py,sjjj,fixture,t809_slots.py:68,P,option join,option,frozen,809,1637,0,0,10528,21512,11133,22823,F902
 t810_register.py,sjjj,fixture,t810_register.py:26,register,option merge,option,frozen,814,1649,0,0,10648,21726,11348,23175,F895 F899
 t857_recount.py,jjsj,fixture,t857_recount.py:30,para,option V4,option,frozen,522,220,547,213,10672,22819,10534,22584,F951
 t857_recount.py,sjjj,fixture,t857_recount.py:37,para,option V3,option,frozen,807,1639,0,0,10387,21400,11081,22797,F951
@@ -116,8 +122,7 @@ t967_recount.py,jjsj,fixture,t967_recount.py:48,P,option gaps,option,frozen,522,
 t967_recount.py,ssjj,fixture,t967_recount.py:57,P,option comma,option,frozen,807,1630,0,0,10387,21372,11081,22797,F1082
 t760_heads.py,sjsj,read,t760_heads.py:33,P,slots,reader,shared,0,6,0,0,11337,23143,11133,22823,F903 F972
 t093_094_145_146_148.py,sjsj,read,t093_094_145_146_148.py:66,L,plain,reader,shared,0,0,0,0,268,334,267,189,F1003
-t726_labels.py,sjsj,read,t726_labels.py:37,L,slots,reader,shared,0,0,0,0,283,347,281,191,F1003
-t763_units.py,sjsj,read,t763_units.py:46,P,slots,reader,shared,0,6,0,0,11337,23143,11133,22823,F897 F902 F963
+t726_labels.py,sjsj,read,t726_labels.py:37,L,slots,reader,shared,0,0,0,0,283,347,281,191,F1003 F980
 t763_units.py,jjsj,read,t763_units.py:122,all,plain,reader,shared,525,221,550,218,10937,23154,10798,22957,F897 F902 F963
 t788_forms.py,sjsj,read,t788_forms.py:44,GC,slots,reader,shared,0,6,0,0,11337,23182,11133,22823,F1027 F1028
 t801_audit.py,sjsj,read,t801_audit.py:138,P,plain,reader,frozen,0,6,0,0,11194,22996,11081,22797,F903
@@ -129,11 +134,6 @@ t807_units.py,jjsj,read,t807_units.py:127,P,pieces,reader,frozen,522,220,556,213
 t808_order.py,jjsj,read,t808_order.py:142,all,plain,reader,frozen,525,221,550,218,10937,23154,10798,22957,F896
 t808_order.py,sjsj,read,t808_order.py:149,P,plain,reader,frozen,0,6,0,0,11194,22996,11081,22797,F896
 t809_independent.py,sjsj,read,t809_independent.py:83,P,slots,reader,frozen,0,6,0,0,11337,23143,11133,22823,F902
-t809_slots.py,sjsj,read,t809_slots.py:67,P,slots,reader,frozen,0,6,0,0,11337,23143,11133,22823,F902
-t809_slots.py,jjsj,read,t809_slots.py:67,P,fused-gap,option,frozen,522,220,556,213,10815,22929,10577,22610,F902
-t809_slots.py,sjjj,read,t809_slots.py:68,P,join,option,frozen,809,1637,0,0,10528,21512,11133,22823,F902
-t840_gate.py,sjsj,read,t840_gate.py:62,L,slots,reader,frozen,0,0,0,0,283,347,281,191,F1003 F929 F954
-t872_gate.py,sssj,read,t872_gate.py:47,LP,slots,reader,frozen,0,0,0,0,,,,,F956
 t895_pilot.py,sssj,read,t895_pilot.py:28,P,plain,reader,frozen,0,0,0,0,,,,,F993 F994 F995 F996
 t904_repaired.py,sjsj,read,t904_repaired.py:19,L,slots,reader,frozen,0,0,0,0,283,347,281,191,F1003
 t904_repaired.py,sjsj,read,t904_repaired.py:116,L,slots,reader,frozen,0,0,0,0,283,347,281,191,F1003

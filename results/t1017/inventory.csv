@@ -177,7 +177,7 @@ t864_pilot_h.py,T864,"helper, downstream or no IVTFF tokenization",,F955,frozen
 t865_alternation.py,T865,parser,,F959,frozen
 t865_graph.py,T865,graph,,F959,frozen
 t866_audits.py,T866,audit or replay driver,,F963,frozen
-t866_gate.py,T866,consumer,t294_catchwords.py t322_stacked_margin.py t435_zodiac_room.py t442_ivtff.py t451_label_names.py t806_tie.py,F963,frozen
+t866_gate.py,T866,consumer,t294_catchwords.py t322_stacked_margin.py t435_zodiac_room.py t442_ivtff.py t451_label_names.py t806_tie.py t827_direction.py t828_direction.py t830_turnkind.py t831_squares.py t834_menzerath.py t843_menzerath.py t848_brevity.py t859_surprisal.py,F963,frozen
 t866_inventory.py,T866,consumer,t442_ivtff.py t763_units.py,F963,frozen
 t866_report.py,T866,audit or replay driver,,F963,frozen
 t866_score.py,T866,audit or replay driver,,F963,frozen
@@ -208,16 +208,16 @@ t878_recount.py,T878,parser,,F969,frozen
 t879_decomp.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
 t879_graph.py,T879,graph,,F998 F999 F1000,frozen
 t879_pilot_dec.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
-t879_pilot_p1.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p10.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p2.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p3.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p4.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p5.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p6.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p7.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
+t879_pilot_p1.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p10.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p2.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p3.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p4.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p5.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p6.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p7.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
 t879_pilot_p8.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
-t879_pilot_p9.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
+t879_pilot_p9.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
 t880_gate.py,T880,consumer,t442_ivtff.py,F964,frozen
 t880_score.py,T880,"helper, downstream or no IVTFF tokenization",,F964,frozen
 t881_graph.py,T881,graph,,F971,frozen
@@ -228,7 +228,7 @@ t883_comparison.py,T883,audit or replay driver,,F980,frozen
 t883_early.py,T883,audit or replay driver,,F980,frozen
 t883_gate.py,T883,audit or replay driver,,F980,frozen
 t883_inventory.py,T883,audit or replay driver,,F980,frozen
-t883_later.py,T883,audit or replay driver,,F980,frozen
+t883_later.py,T883,consumer,t527_ring_label_order.py t726_labels.py t790_phrase.py,F980,frozen
 t883_score.py,T883,audit or replay driver,,F980,frozen
 t884_reader.py,T884,ordinary text control,,F970,frozen
 t884_rerun.py,T884,ordinary text control,,F970,frozen
