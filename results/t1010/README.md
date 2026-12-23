@@ -66,6 +66,12 @@ outside the recount matched numpy's `random()` on three seeds.
 * #613 says the shuffle null is not needed. R is divided by its mean, so M was computed. No p call,
   plant or medieval witness was run.
 
+## How independent
+
+Pass 1 is the independent evidence: it was written from the plan, and it matches every count.
+Pass 2 is fitted. Its conventions and generator follow T953's code, so its match to four decimals
+shows that the code and the published numbers agree, not that a second method found them.
+
 ## What ran
 
 One process at below-normal priority, Python 3.10.0, standard library only. All runs exit 0.
