@@ -153,6 +153,99 @@ def emit(name, rows, verify):
         path.write_bytes(data)
 
 
+REFERENCE = {
+    'ZL3b': (3311, 196, 1321, 917, 461, 204, 408, 90.5, 56., 22.4, 8.7, 34.2, -.80, 20, 6, 2, 0),
+    'IT2a': (3277, 196, 1378, 922, 420, 161, 396, 93.1, 54.7, 18.5, 7.2, 30.9, -.80, 20, 2, 0, 0),
+}
+FIELDS = ['pairs', 'pages'] + [f'n{i}' for i in range(5)] + [f'E{i}' for i in range(5)] + [
+    'cut', 'complete', 'detected', 'false', 'testable']
+
+
+def margins(lines):
+    groups = defaultdict(list)
+    for key, a, b in pairs(lines):
+        groups[key].append((a, b))
+    sizes, means = [0]*5, [0.]*5
+    layout = []
+    for (i, page), endpoints in sorted(groups.items()):
+        upper, lower = zip(*endpoints)
+        sizes[i] += len(upper)
+        means[i] += expectation(upper, lower)
+        layout.append((i, upper, lower))
+    return sizes, means, layout, len({page for _, page in groups})
+
+
+def exchange(layout, rng, retain=False):
+    totals = [0]*5
+    nearest = []
+    for i, upper, lower in layout:
+        assigned = list(lower)
+        rng.shuffle(assigned)
+        totals[i] += points(upper, assigned)
+        if retain and not i:
+            nearest.append((upper, assigned))
+    return totals, nearest
+
+
+def simulate(name, lines, audit, trials):
+    sizes, means, layout, pages = margins(lines)
+    rng = Random(761)
+    draws = [exchange(layout, rng)[0] for _ in range(10000)]
+    for i, column in enumerate(zip(*draws)):
+        avg = fmean(column)
+        se = pstdev(column)/sqrt(len(column))
+        audit.append((name, i, sizes[i], means[i], avg, se, avg-means[i]))
+        if abs(avg-means[i]) > 4*se+1e-9:
+            raise ValueError(f'Exchange mean outside tolerance for {name} bin {i}')
+    null = sorted(trend(counts, means) for counts in draws)
+
+    def tail(r):
+        return (1+bisect_right(null, r+1e-12))/(1+len(null))
+
+    cut = max(r for r in null if tail(r) < .05)
+    copies = [exchange(layout, rng, True) for _ in range(20)]
+    detected = complete = noisy = 0
+    rate = min(1., 1.37*means[0]/sizes[0])
+    for j, (base, nearest) in enumerate(copies, 1):
+        plain = trend(base, means)
+        noisy += tail(plain) < .05
+        goal = sum(rng.random() < rate for _ in range(sizes[0]))
+        reached, done = plant(nearest, goal, rng)
+        raised = trend([reached]+base[1:], means)
+        hit = done and tail(raised) < .05
+        complete += done
+        detected += hit
+        trials.append((name, j, *base, plain, tail(plain), goal, reached, int(done),
+                       raised, tail(raised), int(hit)))
+    return (sum(sizes), pages, *sizes, *means, cut, complete, detected, noisy, int(detected >= 16))
+
+
+def run(verify):
+    directory = Path(os.environ.get('DATA', ROOT/'dl'))
+    sources = [('path_under_DATA', 'sha256')]
+    audit = [('reading', 'bin', 'pairs', 'exact', 'mean', 'mc_se', 'difference')]
+    trials = [('reading', 'trial', 'plain0', 'plain1', 'plain2', 'plain3', 'plain4',
+               'plain_rho', 'plain_p', 'goal', 'reached', 'complete', 'rho', 'p', 'detected')]
+    summaries = [('reading', *FIELDS)]
+    checks = [('reading', 'metric', 'published', 'recount', 'tolerance', 'status')]
+    for name, target in REFERENCE.items():
+        relative = Path('ivtff')/(name+'-n.txt')
+        raw = (directory/relative).read_bytes()
+        sources.append((str(relative), hashlib.sha256(raw).hexdigest()))
+        row = simulate(name, raw.decode('utf8').splitlines(), audit, trials)
+        summaries.append((name, *row))
+        print(name, row, flush=True)
+        for label, want, got in zip(FIELDS, target, row, strict=True):
+            tol = .05 if label.startswith('E') else .005 if label == 'cut' else 0
+            status = 'pass' if abs(got-want) <= tol else 'fail'
+            checks.append((name, label, want, got, tol, status))
+    for path, rows in [('inputs', sources), ('exchange', audit), ('trials', trials),
+                       ('controls', summaries), ('checks', checks)]:
+        emit(path, rows, verify)
+    if len(checks) != 35 or any(r[-1] != 'pass' for r in checks[1:]):
+        raise SystemExit('Refuted. See checks.csv')
+    print('Supported')
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
@@ -160,4 +253,6 @@ if __name__ == '__main__':
     parser.add_argument('--mutate', action='store_true')
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
-    emit('toy', toy(args.mutate), args.verify)
+    emit('toy', toy(args.mutate), True)
+    if not args.toy:
+        run(args.verify)
