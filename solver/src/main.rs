@@ -103,6 +103,19 @@ impl Problem {
 
 const EMPTY: i64 = i64::MIN;
 
+struct KMemo { v: Vec<f64>, w: usize }
+
+impl KMemo {
+    fn new(rows: usize, w: usize) -> Self { KMemo { v: vec![f64::NAN; rows * w], w } }
+    #[inline(always)]
+    fn get(&mut self, m: i64, b: usize, f: &impl Fn(i64, usize) -> f64) -> f64 {
+        if m <= 0 || m as usize >= self.w { return f(m, b); }
+        let e = &mut self.v[b * self.w + m as usize];
+        if e.is_nan() { *e = f(m, b); }
+        *e
+    }
+}
+
 #[inline(never)]
 fn windows(occ: &[u32], unit: &[i64], ok: &[bool], pw: &[usize], order: usize, dix: &mut [i64], touched: &mut Vec<usize>, out: &mut Vec<(u32, i64)>) {
     let mut next = 0;
@@ -395,7 +408,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let mut tv = vec![0f64; n];
             let mut ix = vec![0u32; n];
             for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
-            let mut klv: Vec<f64> = (0..na_).map(|x| klf(mass[x], x)).collect();
+            let mut km = KMemo::new(na_, p.cnt.iter().sum::<i64>() as usize + 1);
+            let mut klv: Vec<f64> = (0..na_).map(|x| km.get(mass[x], x, &klf)).collect();
             for _ in 0..moves {
                 let cur = temp;
                 temp *= cool;
@@ -429,7 +443,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     }
                     let d = dt - p.lambda * dk;
                     if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                        for x in 0..na_ { if delta[x] != 0 { mass[x] += delta[x]; klv[x] = klf(mass[x], x); } }
+                        for x in 0..na_ { if delta[x] != 0 { mass[x] += delta[x]; klv[x] = km.get(mass[x], x, &klf); } }
                         for m in lo..hi { let j = pj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
                         k[v0] = na;
                         k[v1] = nb;
@@ -464,7 +478,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let b = p.side[t] * a;
                 let (x0, x1) = if k[t] < c { (b + k[t], b + c) } else { (b + c, b + k[t]) };
                 let (e0, e1) = if k[t] < c { (-p.cnt[t], p.cnt[t]) } else { (p.cnt[t], -p.cnt[t]) };
-                let (k0, k1) = (klf(mass[x0] + e0, x0), klf(mass[x1] + e1, x1));
+                let (k0, k1) = (km.get(mass[x0] + e0, x0, &klf), km.get(mass[x1] + e1, x1, &klf));
                 let mut dk = 0.0;
                 dk += k0 - klv[x0];
                 dk += k1 - klv[x1];
