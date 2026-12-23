@@ -1,0 +1,8 @@
+step,code,code_does,plan_did,cells_changed,t641_checks_failing_without_it
+any_punctuation,scripts/t641_ordinary.py:60,"terminal punctuation is any Unicode P category, Tironian ⁊ included",only . ; : ! ? ·,34,30
+not_sign,scripts/t641_ordinary.py:56,¬ also marks a split word,hyphens and = only,0,0
+two_pilcrows,scripts/t641_ordinary.py:52,pilcrows are ¶ and ⁋,¶ ⁋ ⸿,0,0
+casefold_first,scripts/t641_ordinary.py:27,case fold before decomposing,"decompose, then case fold",0,0
+rng_sample,scripts/t641_ordinary.py:177,each line is shuffled with Random.sample,Random.shuffle on a copy,0,0
+skip_fros,scripts/nulls_hapax_confirm.py:20,the T632 reader's page pattern drops fRos,fRos read as section B,29,29
+drop_wordless_start,scripts/t325_oddity_screen.py:29,a paragraph mark on a line with no readable word is lost,the mark carries to the next line,0,0

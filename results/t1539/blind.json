@@ -1,0 +1,627 @@
+{
+ "inputs": {
+  "files": 162,
+  "hash_mismatches": 0,
+  "manifest_ok": true
+ },
+ "manuscripts": {
+  "L1": {
+   "lines": 414,
+   "first": 15,
+   "marked": 0,
+   "joined": 12,
+   "rare": 103,
+   "empty": 1,
+   "removed": 115,
+   "removed_percent": 28.82205513784461,
+   "later_kept": 398,
+   "gate": {
+    "eligible": 14,
+    "low_options": 0,
+    "high_options": 13,
+    "best_low_z": 4.886098683033192,
+    "low": null,
+    "high": null,
+    "flags": 0,
+    "found": 0
+   }
+  },
+  "L2": {
+   "lines": 609,
+   "first": 16,
+   "marked": 0,
+   "joined": 59,
+   "rare": 210,
+   "empty": 1,
+   "removed": 269,
+   "removed_percent": 45.36256323777403,
+   "later_kept": 592,
+   "gate": {
+    "eligible": 18,
+    "low_options": 3,
+    "high_options": 17,
+    "best_low_z": 5.938328379310803,
+    "low": "s",
+    "high": "e",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "L3": {
+   "lines": 430,
+   "first": 8,
+   "marked": 0,
+   "joined": 32,
+   "rare": 79,
+   "empty": 0,
+   "removed": 111,
+   "removed_percent": 26.303317535545023,
+   "later_kept": 422,
+   "gate": {
+    "eligible": 14,
+    "low_options": 0,
+    "high_options": 14,
+    "best_low_z": 4.914716527137047,
+    "low": null,
+    "high": null,
+    "flags": 0,
+    "found": 0
+   }
+  },
+  "L4": {
+   "lines": 598,
+   "first": 19,
+   "marked": 0,
+   "joined": 37,
+   "rare": 118,
+   "empty": 1,
+   "removed": 155,
+   "removed_percent": 26.77029360967185,
+   "later_kept": 578,
+   "gate": {
+    "eligible": 20,
+    "low_options": 1,
+    "high_options": 17,
+    "best_low_z": 5.060322697433683,
+    "low": "p",
+    "high": "s",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "L5": {
+   "lines": 418,
+   "first": 12,
+   "marked": 0,
+   "joined": 22,
+   "rare": 82,
+   "empty": 0,
+   "removed": 104,
+   "removed_percent": 25.61576354679803,
+   "later_kept": 406,
+   "gate": {
+    "eligible": 16,
+    "low_options": 0,
+    "high_options": 16,
+    "best_low_z": 4.472224621129684,
+    "low": null,
+    "high": null,
+    "flags": 0,
+    "found": 0
+   }
+  },
+  "L6": {
+   "lines": 460,
+   "first": 16,
+   "marked": 2,
+   "joined": 49,
+   "rare": 171,
+   "empty": 1,
+   "removed": 222,
+   "removed_percent": 50.0,
+   "later_kept": 443,
+   "gate": {
+    "eligible": 16,
+    "low_options": 0,
+    "high_options": 16,
+    "best_low_z": 4.678670050146739,
+    "low": null,
+    "high": null,
+    "flags": 0,
+    "found": 0
+   }
+  },
+  "L7": {
+   "lines": 432,
+   "first": 10,
+   "marked": 0,
+   "joined": 10,
+   "rare": 123,
+   "empty": 0,
+   "removed": 133,
+   "removed_percent": 31.51658767772512,
+   "later_kept": 422,
+   "gate": {
+    "eligible": 7,
+    "low_options": 0,
+    "high_options": 7,
+    "best_low_z": 4.816675701552976,
+    "low": null,
+    "high": null,
+    "flags": 0,
+    "found": 0
+   }
+  },
+  "F1": {
+   "lines": 5960,
+   "first": 131,
+   "marked": 0,
+   "joined": 692,
+   "rare": 885,
+   "empty": 9,
+   "removed": 1577,
+   "removed_percent": 27.05438325613313,
+   "later_kept": 5820,
+   "gate": {
+    "eligible": 21,
+    "low_options": 19,
+    "high_options": 21,
+    "best_low_z": 16.800864117189473,
+    "low": "s",
+    "high": "d",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "F2": {
+   "lines": 593,
+   "first": 25,
+   "marked": 1,
+   "joined": 46,
+   "rare": 104,
+   "empty": 0,
+   "removed": 151,
+   "removed_percent": 26.58450704225352,
+   "later_kept": 568,
+   "gate": {
+    "eligible": 11,
+    "low_options": 3,
+    "high_options": 11,
+    "best_low_z": 5.954817549274491,
+    "low": "d",
+    "high": "e",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "B1": {
+   "lines": 1000,
+   "first": 31,
+   "marked": 51,
+   "joined": 87,
+   "rare": 181,
+   "empty": 0,
+   "removed": 319,
+   "removed_percent": 32.92053663570692,
+   "later_kept": 969,
+   "gate": {
+    "eligible": 17,
+    "low_options": 8,
+    "high_options": 17,
+    "best_low_z": 7.500093408934232,
+    "low": "e",
+    "high": "l",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "B2": {
+   "lines": 1043,
+   "first": 21,
+   "marked": 282,
+   "joined": 4,
+   "rare": 85,
+   "empty": 4,
+   "removed": 371,
+   "removed_percent": 36.3013698630137,
+   "later_kept": 1018,
+   "gate": {
+    "eligible": 18,
+    "low_options": 7,
+    "high_options": 18,
+    "best_low_z": 7.261866751585191,
+    "low": "d",
+    "high": "e",
+    "flags": 0,
+    "found": 20
+   }
+  },
+  "B3": {
+   "lines": 1735,
+   "first": 66,
+   "marked": 9,
+   "joined": 140,
+   "rare": 457,
+   "empty": 0,
+   "removed": 606,
+   "removed_percent": 36.309167165967644,
+   "later_kept": 1669,
+   "gate": {
+    "eligible": 20,
+    "low_options": 12,
+    "high_options": 20,
+    "best_low_z": 9.435416714764997,
+    "low": "i",
+    "high": "s",
+    "flags": 0,
+    "found": 20
+   }
+  }
+ },
+ "voynich": {
+  "ZL3b": [
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "y",
+    "open": 231,
+    "total": 704,
+    "share": 32.8125,
+    "null": 14.624205933209767,
+    "z": 14.620905514659917
+   },
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "t",
+    "open": 132,
+    "total": 342,
+    "share": 38.59649122807018,
+    "null": 14.313678886950301,
+    "z": 13.236946262363265
+   },
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "ch",
+    "open": 79,
+    "total": 2143,
+    "share": 3.686420905272982,
+    "null": 14.131893140043731,
+    "z": -16.13391524389035
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "y",
+    "open": 228,
+    "total": 615,
+    "share": 37.073170731707314,
+    "null": 15.118619408648103,
+    "z": 16.299923148853555
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "t",
+    "open": 79,
+    "total": 254,
+    "share": 31.10236220472441,
+    "null": 14.273244304971957,
+    "z": 7.9094428394318
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "ch",
+    "open": 79,
+    "total": 1886,
+    "share": 4.188759278897137,
+    "null": 14.312495320612406,
+    "z": -14.687680934957895
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "y",
+    "open": 3,
+    "total": 89,
+    "share": 3.3707865168539324,
+    "null": 11.207753265854981,
+    "z": -2.4536154067492624
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "t",
+    "open": 53,
+    "total": 88,
+    "share": 60.22727272727273,
+    "null": 14.430387794024158,
+    "z": 12.647365430738033
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "ch",
+    "open": 0,
+    "total": 257,
+    "share": 0.0,
+    "null": 12.806540172913305,
+    "z": -6.788437144449361
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "y",
+    "open": 355,
+    "total": 972,
+    "share": 36.522633744855966,
+    "null": 11.454256477404625,
+    "z": 26.135015598004053
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "t",
+    "open": 246,
+    "total": 599,
+    "share": 41.068447412353926,
+    "null": 10.82055827486809,
+    "z": 24.536388361268344
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "ch",
+    "open": 61,
+    "total": 3375,
+    "share": 1.8074074074074074,
+    "null": 10.737196831758235,
+    "z": -18.50811247722552
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "y",
+    "open": 349,
+    "total": 844,
+    "share": 41.350710900473935,
+    "null": 11.711346841678596,
+    "z": 28.623907777755495
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "t",
+    "open": 139,
+    "total": 410,
+    "share": 33.90243902439025,
+    "null": 11.092572952649974,
+    "z": 15.215244119048815
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "ch",
+    "open": 59,
+    "total": 2919,
+    "share": 2.0212401507365536,
+    "null": 10.867294979711813,
+    "z": -17.047180839333862
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "y",
+    "open": 6,
+    "total": 128,
+    "share": 4.6875,
+    "null": 9.759066887973137,
+    "z": -1.9989260161348477
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "t",
+    "open": 107,
+    "total": 189,
+    "share": 56.613756613756614,
+    "null": 10.230473524124317,
+    "z": 21.420497374314674
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "ch",
+    "open": 2,
+    "total": 456,
+    "share": 0.43859649122807015,
+    "null": 9.904397503081714,
+    "z": -7.221925906328048
+   }
+  ],
+  "IT2a": [
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "y",
+    "open": 226,
+    "total": 688,
+    "share": 32.848837209302324,
+    "null": 14.998006188126146,
+    "z": 14.040949583552965
+   },
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "t",
+    "open": 133,
+    "total": 320,
+    "share": 41.5625,
+    "null": 14.612112256793363,
+    "z": 14.057313494589435
+   },
+   {
+    "section": "A",
+    "lines": "All",
+    "initial": "ch",
+    "open": 74,
+    "total": 2111,
+    "share": 3.505447655139744,
+    "null": 14.22317756586049,
+    "z": -16.379623735888693
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "y",
+    "open": 220,
+    "total": 593,
+    "share": 37.09949409780776,
+    "null": 15.440490521900665,
+    "z": 15.631118994222415
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "t",
+    "open": 75,
+    "total": 231,
+    "share": 32.467532467532465,
+    "null": 14.717665482769943,
+    "z": 7.852410613334683
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph later",
+    "initial": "ch",
+    "open": 73,
+    "total": 1842,
+    "share": 3.963083604777416,
+    "null": 14.369652970818215,
+    "z": -14.898676874435724
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "y",
+    "open": 6,
+    "total": 95,
+    "share": 6.315789473684211,
+    "null": 12.235972399407302,
+    "z": -1.8756613363103336
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "t",
+    "open": 58,
+    "total": 89,
+    "share": 65.1685393258427,
+    "null": 14.338148265775496,
+    "z": 14.046462152617472
+   },
+   {
+    "section": "A",
+    "lines": "Paragraph first",
+    "initial": "ch",
+    "open": 1,
+    "total": 269,
+    "share": 0.37174721189591076,
+    "null": 13.220174978752212,
+    "z": -6.876830110250843
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "y",
+    "open": 353,
+    "total": 939,
+    "share": 37.59318423855165,
+    "null": 11.825262951461035,
+    "z": 26.229577312264208
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "t",
+    "open": 249,
+    "total": 592,
+    "share": 42.060810810810814,
+    "null": 10.81357761045261,
+    "z": 25.16559135420915
+   },
+   {
+    "section": "B",
+    "lines": "All",
+    "initial": "ch",
+    "open": 57,
+    "total": 3332,
+    "share": 1.7106842737094838,
+    "null": 10.767481151634813,
+    "z": -18.622325887230392
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "y",
+    "open": 347,
+    "total": 811,
+    "share": 42.78668310727497,
+    "null": 12.045020673257419,
+    "z": 28.944494958037545
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "t",
+    "open": 137,
+    "total": 405,
+    "share": 33.82716049382716,
+    "null": 11.147167304574712,
+    "z": 14.96855550198518
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph later",
+    "initial": "ch",
+    "open": 56,
+    "total": 2875,
+    "share": 1.9478260869565218,
+    "null": 10.878175351218829,
+    "z": -17.080451327478045
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "y",
+    "open": 6,
+    "total": 128,
+    "share": 4.6875,
+    "null": 10.43289176101676,
+    "z": -2.227248733266464
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "t",
+    "open": 112,
+    "total": 187,
+    "share": 59.893048128342244,
+    "null": 10.091097256872658,
+    "z": 23.01358231582015
+   },
+   {
+    "section": "B",
+    "lines": "Paragraph first",
+    "initial": "ch",
+    "open": 1,
+    "total": 457,
+    "share": 0.2188183807439825,
+    "null": 10.071100793201449,
+    "z": -7.4375993082048995
+   }
+  ]
+ }
+}
