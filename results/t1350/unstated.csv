@@ -1,0 +1,11 @@
+step,convention taken from the reviewed code,blind reading,effect
+"which 21 texts","T652's admitted list; files per ID: F1 wauchier, B2 BnF fr 263, B3 both Lisboa folders, D1-D4 four Berlin shelfmarks, P1 Paris LL123, H ids per codex, V06/VA/VC Vienna folders","IDs guessed from language, blocks and lines","blind pass could name only part of the set; final blocks and lines match all 21"
+"split filter","F, B, P, H: drop the first token after a split mark, or if joining it to the previous line's last word gives a commoner word, or if it is unattested and the line above has no final punctuation; D and V: explicit marks and links only","split marks only","blind F1 6135 lines against 5951"
+"Herne selection","plain metadata workbook; paragraph regions; Middle Dutch; listed works per codex","all paragraph regions per codex, rich workbook","blind H1 12195 lines against 11626"
+"other block filters","Paris regions of at least 10 lines, no dummy id; Vienna marginalia skipped; ALTO main zones or untagged blocks; Berlin from the combined TEI file","per-file regions, main zones only","part of the blind line differences"
+"word and first letter","casefold, NFD, combining marks dropped, alphabetic runs","first alphabetic character of the first token, lowercased","small; not isolated"
+"Voynich paragraphs","Currier A then B pages with $L only; loci with no all-lowercase word dropped","all paragraph loci with %> and $> marks","blind 740 paragraphs, 4117 lines against 712, 4023"
+"Voynich opening classes","T658's fixed q ch sh o d y s t k p f other; bench gallows folded into k t p f","11 commonest signs, bench gallows kept apart","blind ZL3b 88 eligible, 7 excesses, 48 powered against 89, 10, 51 (together with the paragraph step)"
+"GC2a sign conversion","T442's GC table","GC2a not run","needed for the 7 replicated pairs"
+"how a pair is planted","arrangement drawn uniformly given the pair's total, other middle signs shuffled","20 shared shuffles, planted p replaced","none: both readings give the same powered count in all 21 texts (explore.log, exploratory)"
+"planted draws' random stream","Random(658) over all pairs; my sampler consumes it differently, so detections are replicates","same","per-pair detections differ by at most 4 of 20; no pair crosses 16"
