@@ -1,0 +1,66 @@
+# T1212 · Replay plan for T734
+
+Written before any replayed value. Full replay, no subset.
+
+## Code and inputs
+
+- Worktree of origin/main at fd373aea. T734's scripts and everything they import run unchanged.
+- Research checkout `~/Source/voynich-research` at 816e49d.
+- Data `~/Source/voynich-log/dl` and `dl/bible` ([inputs.sha256](inputs.sha256) for the three main readings).
+- Python 3.14.10. NumPy 2.5.5 from `uv run --no-project --with numpy`. T734 used a venv that
+  is no longer on this machine.
+- No T734 script calls the solver. The copy of the tree holds no `solver/`, so a call would fail.
+  Last solver commit: 73d38a1c. `VOYNICH_APPROX` is unset.
+
+## How it runs
+
+`t734_rows.py` writes into `results/t734/all/` and skips any job already marked done there. So
+`scripts/t1212_run.sh setup` extracts `scripts/` and `results/` into the untracked folder
+`results/t1212/tree`, leaving out `results/t734/all` and `t734.svg`. It links that copy's
+`results/t734/all` to `results/t1212/replay/all`. No script is patched and the committed
+`results/t734/` is never written.
+
+The other committed T734 files stay in the copy, since the scripts check against them:
+`t734_joined.py` stops unless its control output equals `control.md`.
+
+## Commands
+
+`scripts/t1212_run.sh <stream>`, two streams at most at once, `nice -n 10`, BLAS threads 1.
+`A` = `~/Source/voynich-research ~/Source/voynich-log/dl/bible scripts ~/Source/voynich-log/dl`.
+
+```sh
+# setup, then in parallel:
+# joined
+python3.14 -I -B scripts/t734_panel.py control          > archive.md
+python   -I -B scripts/t734_joined.py $A --control      > control.md
+python   -I -B scripts/t734_joined.py $A                > tables.md
+python   -I -B scripts/t734_joined.py $A --mutate={chain,mask,pair,edge}   # each must exit nonzero
+python3.14 -I -B scripts/t734_panel.py control --mutate=archive             # must exit nonzero
+# rows
+python   -I -B scripts/t734_rows.py $A all              # 37 historical jobs, one at a time
+# after, once both are done
+python3.14 -I -B scripts/t734_panel.py all              > panel.md
+python3.14 -I -B scripts/t734_panel.py all --mutate={archive,control}      # each must exit nonzero
+python3.14 -I -B scripts/t734_graph.py                  # on the replayed control.md and tables.md
+```
+
+`python` is the NumPy interpreter above. Seeds (368, 368-377), the twenty page blocks and every
+other draw are fixed in the old code.
+
+## Run time
+
+`scripts/t1212_probe.py`, printing times only: load 0.4 s, one seed of B 0.4 s. `tables` needs
+about 300 such calls plus five T369 runs, under 5 minutes. T646 logged 30 minutes for the same
+GC panel on a loaded machine. The whole replay should stay under 1 hour of one process.
+
+## Comparison and rule
+
+Byte comparison of every file under `results/t734/` that the scripts write: `archive.md`,
+`control.md`, `tables.md`, `panel.md`, `t734.svg` and `all/*/*`. Then every number in T734's
+README, in F833 and in the T734 task row. Files over 100 kB are not committed; their sha256 goes
+in `replay/texts.sha256`, compared against the committed copy.
+
+Verdict, as issue #815 fixes it: supported if every decisive number reproduces exactly, refuted if
+one differs, undecided if a script cannot run. The graph's footnote names the host, so a
+difference confined to it does not count. No T734 finding rests on a drift rho or p, so any such
+value is not decisive.
