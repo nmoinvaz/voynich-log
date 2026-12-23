@@ -1,0 +1,58 @@
+name,T108,recount,tolerance,deciding,pass
+bar_lag1,1.06,1.06,last printed digit,yes,pass
+bar_lag2,1.17,1.17,last printed digit,yes,pass
+bar_mean3_10,1.09,1.09,last printed digit,yes,pass
+voy_A_units,11232,11232,exact,yes,pass
+voy_A_lag1,1.25,1.25,last printed digit,yes,pass
+voy_A_lag2,1.38,1.38,last printed digit,yes,pass
+voy_A_mean3_10,1.28,1.28,last printed digit,yes,pass
+voy_A_pass,yes,yes,exact,yes,pass
+voy_B_units,23039,23039,exact,yes,pass
+voy_B_lag1,1.24,1.24,last printed digit,yes,pass
+voy_B_lag2,1.57,1.57,last printed digit,yes,pass
+voy_B_mean3_10,1.29,1.29,last printed digit,yes,pass
+voy_B_pass,yes,yes,exact,yes,pass
+word_units,600000,600000,exact,yes,pass
+word_lag1,2.19,2.19,last printed digit,yes,pass
+word_lag2,1.88,1.88,last printed digit,yes,pass
+word_mean3_10,1.56,1.56,last printed digit,yes,pass
+word_pass,yes,yes,exact,yes,pass
+word_m_units,600000,600000,exact,yes,pass
+word_m_lag1,0.80,0.80,last printed digit,yes,pass
+word_m_lag2,1.64,1.64,last printed digit,yes,pass
+word_m_mean3_10,1.50,1.50,last printed digit,yes,pass
+word_m_pass,no,no,exact,yes,pass
+neume_units,600000,600000,exact,yes,pass
+neume_lag1,2.57,2.57,last printed digit,yes,pass
+neume_lag2,2.15,2.15,last printed digit,yes,pass
+neume_mean3_10,1.46,1.46,last printed digit,yes,pass
+neume_pass,yes,yes,exact,yes,pass
+neume_m_units,600000,600000,exact,yes,pass
+neume_m_lag1,0.23,0.23,last printed digit,yes,pass
+neume_m_lag2,1.84,1.84,last printed digit,yes,pass
+neume_m_mean3_10,1.30,1.30,last printed digit,yes,pass
+neume_m_pass,no,no,exact,yes,pass
+F103_word_lag1,2.19,2.19,last printed digit,yes,pass
+F103_word_m_lag1,0.80,0.80,last printed digit,yes,pass
+F103_neume_lag1,2.57,2.57,last printed digit,yes,pass
+F103_neume_m_lag1,0.23,0.23,last printed digit,yes,pass
+F103_bar_lag1,1.06,1.06,last printed digit,yes,pass
+F103_word_m_lag2_above_bar,yes,yes,exact,yes,pass
+F103_word_m_mean3_10_above_bar,yes,yes,exact,yes,pass
+F103_neume_m_lag2_above_bar,yes,yes,exact,yes,pass
+F103_neume_m_mean3_10_above_bar,yes,yes,exact,yes,pass
+F103_unmerged_word_passes,yes,yes,exact,yes,pass
+F103_unmerged_neume_passes,yes,yes,exact,yes,pass
+call_recitation_artifact,supported,supported,exact,yes,pass
+T003_report_voy_A_lag1,1.25,1.25,last printed digit,no,pass
+T003_report_voy_A_lag2,1.38,1.38,last printed digit,no,pass
+T003_report_voy_A_mean3_10,1.28,1.28,last printed digit,no,pass
+T003_report_voy_B_lag1,1.24,1.24,last printed digit,no,pass
+T003_report_voy_B_lag2,1.57,1.57,last printed digit,no,pass
+T003_report_voy_B_mean3_10,1.29,1.29,last printed digit,no,pass
+T003_report_neume_lag1,2.57,2.57,last printed digit,no,pass
+T003_report_neume_lag2,2.15,2.15,last printed digit,no,pass
+T003_report_neume_mean3_10,1.47,1.46,last printed digit,no,fail
+T003_report_word_lag1,2.32,2.19,last printed digit,no,fail
+T003_report_word_lag2,1.96,1.88,last printed digit,no,fail
+T003_report_word_mean3_10,1.59,1.56,last printed digit,no,fail

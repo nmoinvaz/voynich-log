@@ -1,0 +1,12 @@
+step,reviewed_convention,other_reading,deciding_fails_if_reverted,values_changed
+skipped,"a character that is no note (bracket, ?, space) cuts a hyphen run in two","removed first, so the hyphens join",1,word_m lag2 1.64->1.63
+boundaries,a sung word is its notes run together,"syllable boundaries kept, as in the T003 row",8,word lag1 2.19->2.32; word lag2 1.88->1.95; word mean3_10 1.56->1.58; word_m lag1 0.80->0.74; word_m lag2 1.64->1.67; word_m mean3_10 1.50->1.52
+cap,"first 600,000 units in chant order",every unit of every chant,17,word units 600000->722018; word lag1 2.19->2.15; word lag2 1.88->1.84; word mean3_10 1.56->1.55; word_m units 600000->655060; word_m lag1 0.80->0.81; word_m lag2 1.64->1.62; neume units 600000->1961148; neume lag1 2.57->2.45; neume lag2 2.15->2.09; neume mean3_10 1.46->1.44; neume_m units 600000->1575380; neume_m lag2 1.84->1.85; neume_m mean3_10 1.30->1.29
+split_marks,"barlines 3 4 5, breaks 7 and 77 and mark 6 end a word and a neume",ignored,7,word lag1 2.19->2.07; word lag2 1.88->1.84; word mean3_10 1.56->1.61; word_m lag1 0.80->0.89; word_m mean3_10 1.50->1.54
+liquescent,only upper-case letters folded; ( ) and 8 ignored,"( ) A-S folded to pitches, 8 a note",0,none at printed precision
+folio,folio sorted by number then side; missing sequence last,folio sorted as text; missing sequence first,0,none at printed precision
+full_pages,short last page dropped,short last page kept,6,voy_A lag2 1.38->1.37; voy_B lag1 1.24->1.23; voy_B mean3_10 1.29->1.28
+braces,braces deleted with their letters,"braces removed, letters kept",9,voy_A units 11232->11194; voy_A mean3_10 1.28->1.29; voy_B units 23039->22996; voy_B lag2 1.57->1.54; voy_B mean3_10 1.29->1.27
+alpha_only,words of a-z only,any word without ?,8,voy_A units 11232->11285; voy_A lag2 1.38->1.40; voy_A mean3_10 1.28->1.29; voy_B units 23039->23082; voy_B mean3_10 1.29->1.28
+skip_fros,"page names fN r/v only, so fRos is skipped",every page with $L,6,voy_B units 23039->23076; voy_B lag2 1.57->1.56; voy_B mean3_10 1.29->1.27
+expectation,exact expectation of the page shuffle,one random shuffle,not run,sd of a ratio over 200 single shuffles: voy_A 0.1378 0.1589 0.0449; voy_B 0.1011 0.1264 0.0360; word 0.0351 0.0305 0.0087; word_m 0.0118 0.0215 0.0066; neume 0.0123 0.0102 0.0027; neume_m 0.0012 0.0093 0.0026
