@@ -1,0 +1,144 @@
+check,source,quantity,reading,got,expected,status,failing_cases
+M1,ZL3b,P lines,A,4130,4130,pass,0
+M1,ZL3b,starts/ends/@ loci,A,728/740/264,740/740/264,FAIL,12
+M2,ZL1b,P lines,A,4130,4130,pass,0
+M2,ZL1b,starts/ends/@ loci,A,0/717/264,0/717/264,pass,0
+M3,ZL1c,P lines,A,4130,4130,pass,0
+M3,ZL1c,starts/ends/@ loci,A,710/723/264,723/723/264,FAIL,13
+M4,ZL1r,P lines,A,4130,4130,pass,0
+M4,ZL1r,starts/ends/@ loci,A,700/711/264,711/711/264,FAIL,11
+M5,ZL2b,P lines,A,4130,4130,pass,0
+M5,ZL2b,starts/ends/@ loci,A,728/740/264,740/740/264,FAIL,12
+M6,ZL3a,P lines,A,4130,4130,pass,0
+M6,ZL3a,starts/ends/@ loci,A,728/740/264,740/740/264,FAIL,12
+M7,IT2a,P lines,A,4118,4118,pass,0
+M7,IT2a,starts/ends/@ loci,A,772/772/260,772/772/260,pass,0
+M8,GC2a,P lines,A,4130,4130,pass,0
+M8,GC2a,starts/ends/@ loci,A,775/775/264,775/775/264,pass,0
+M9,FG2a,P lines,A,3962,3962,pass,0
+M9,FG2a,starts/ends/@ loci,A,734/734/231,734/734/231,pass,0
+M10,CD2a,P lines,A,2175,2175,pass,0
+M10,CD2a,starts/ends/@ loci,A,236/236/136,236/236/136,pass,0
+R11,ZL1b,role changes,A,78,78,pass,0
+R12,ZL1b,missing role context,A,0,0,pass,0
+R13,ZL1b,lost links,A,4,4,pass,0
+R14,ZL1b,gained links,A,25,25,pass,0
+R15,ZL1c,role changes,A,44,42,FAIL,2
+R16,ZL1c,missing role context,A,0,0,pass,0
+R17,ZL1c,lost links,A,2,2,pass,0
+R18,ZL1c,gained links,A,15,14,FAIL,1
+R19,ZL1r,role changes,A,73,71,FAIL,2
+R20,ZL1r,missing role context,A,0,0,pass,0
+R21,ZL1r,lost links,A,2,2,pass,0
+R22,ZL1r,gained links,A,26,25,FAIL,1
+R23,ZL2b,role changes,A,0,0,pass,0
+R24,ZL2b,missing role context,A,0,0,pass,0
+R25,ZL2b,lost links,A,0,0,pass,0
+R26,ZL2b,gained links,A,0,0,pass,0
+R27,ZL3a,role changes,A,0,0,pass,0
+R28,ZL3a,missing role context,A,0,0,pass,0
+R29,ZL3a,lost links,A,0,0,pass,0
+R30,ZL3a,gained links,A,0,0,pass,0
+R31,IT2a,role changes,A,139,139,pass,0
+R32,IT2a,missing role context,A,3,15,FAIL,12
+R33,IT2a,lost links,A,46,46,pass,0
+R34,IT2a,gained links,A,12,12,pass,0
+R35,GC2a,role changes,A,139,139,pass,0
+R36,GC2a,missing role context,A,0,0,pass,0
+R37,GC2a,lost links,A,43,43,pass,0
+R38,GC2a,gained links,A,10,10,pass,0
+R39,FG2a,role changes,A,134,134,pass,0
+R40,FG2a,missing role context,A,45,213,FAIL,168
+R41,FG2a,lost links,A,44,44,pass,0
+R42,FG2a,gained links,A,12,12,pass,0
+R43,CD2a,role changes,A,212,212,pass,0
+R44,CD2a,missing role context,A,48,2003,FAIL,1955
+R45,CD2a,lost links,A,2,2,pass,0
+R46,CD2a,gained links,A,70,70,pass,0
+T47,IT2a,T658 paragraphs,A,743,712,FAIL,32
+T48,IT2a,T658 within-paragraph links,A,3386,3311,FAIL,32
+T49,IT2a,T658 lost links,A,45,45,pass,0
+T50,IT2a,T658 links missing,A,9,2,FAIL,32
+T51,IT2a,T658 paragraphs changed,A,62,62,pass,0
+T52,IT2a,T658 paragraphs missing,A,5,1,FAIL,32
+T53,GC2a,T658 paragraphs,A,743,712,FAIL,32
+T54,GC2a,T658 within-paragraph links,A,3386,3311,FAIL,32
+T55,GC2a,T658 lost links,A,43,41,FAIL,32
+T56,GC2a,T658 links missing,A,0,0,pass,0
+T57,GC2a,T658 paragraphs changed,A,26,25,FAIL,32
+T58,GC2a,T658 paragraphs missing,A,0,0,pass,0
+M59,ZL3b,P lines,C,4130,4130,pass,0
+M59,ZL3b,starts/ends/@ loci,C,740/740/264,740/740/264,pass,0
+M60,ZL1b,P lines,C,4130,4130,pass,0
+M60,ZL1b,starts/ends/@ loci,C,0/717/264,0/717/264,pass,0
+M61,ZL1c,P lines,C,4130,4130,pass,0
+M61,ZL1c,starts/ends/@ loci,C,723/723/264,723/723/264,pass,0
+M62,ZL1r,P lines,C,4130,4130,pass,0
+M62,ZL1r,starts/ends/@ loci,C,711/711/264,711/711/264,pass,0
+M63,ZL2b,P lines,C,4130,4130,pass,0
+M63,ZL2b,starts/ends/@ loci,C,740/740/264,740/740/264,pass,0
+M64,ZL3a,P lines,C,4130,4130,pass,0
+M64,ZL3a,starts/ends/@ loci,C,740/740/264,740/740/264,pass,0
+M65,IT2a,P lines,C,4118,4118,pass,0
+M65,IT2a,starts/ends/@ loci,C,772/772/260,772/772/260,pass,0
+M66,GC2a,P lines,C,4130,4130,pass,0
+M66,GC2a,starts/ends/@ loci,C,775/775/264,775/775/264,pass,0
+M67,FG2a,P lines,C,3962,3962,pass,0
+M67,FG2a,starts/ends/@ loci,C,734/734/231,734/734/231,pass,0
+M68,CD2a,P lines,C,2175,2175,pass,0
+M68,CD2a,starts/ends/@ loci,C,236/236/136,236/236/136,pass,0
+R69,ZL1b,role changes,C,78,78,pass,0
+R70,ZL1b,missing role context,C,0,0,pass,0
+R71,ZL1b,lost links,C,4,4,pass,0
+R72,ZL1b,gained links,C,25,25,pass,0
+R73,ZL1c,role changes,C,42,42,pass,0
+R74,ZL1c,missing role context,C,0,0,pass,0
+R75,ZL1c,lost links,C,2,2,pass,0
+R76,ZL1c,gained links,C,14,14,pass,0
+R77,ZL1r,role changes,C,71,71,pass,0
+R78,ZL1r,missing role context,C,0,0,pass,0
+R79,ZL1r,lost links,C,2,2,pass,0
+R80,ZL1r,gained links,C,25,25,pass,0
+R81,ZL2b,role changes,C,0,0,pass,0
+R82,ZL2b,missing role context,C,0,0,pass,0
+R83,ZL2b,lost links,C,0,0,pass,0
+R84,ZL2b,gained links,C,0,0,pass,0
+R85,ZL3a,role changes,C,0,0,pass,0
+R86,ZL3a,missing role context,C,0,0,pass,0
+R87,ZL3a,lost links,C,0,0,pass,0
+R88,ZL3a,gained links,C,0,0,pass,0
+R89,IT2a,role changes,C,139,139,pass,0
+R90,IT2a,missing role context,C,15,15,pass,0
+R91,IT2a,lost links,C,46,46,pass,0
+R92,IT2a,gained links,C,12,12,pass,0
+R93,GC2a,role changes,C,139,139,pass,0
+R94,GC2a,missing role context,C,0,0,pass,0
+R95,GC2a,lost links,C,43,43,pass,0
+R96,GC2a,gained links,C,10,10,pass,0
+R97,FG2a,role changes,C,134,134,pass,0
+R98,FG2a,missing role context,C,213,213,pass,0
+R99,FG2a,lost links,C,44,44,pass,0
+R100,FG2a,gained links,C,12,12,pass,0
+R101,CD2a,role changes,C,212,212,pass,0
+R102,CD2a,missing role context,C,2003,2003,pass,0
+R103,CD2a,lost links,C,2,2,pass,0
+R104,CD2a,gained links,C,70,70,pass,0
+T105,IT2a,T658 paragraphs,C,712,712,pass,0
+T106,IT2a,T658 within-paragraph links,C,3311,3311,pass,0
+T107,IT2a,T658 lost links,C,45,45,pass,0
+T108,IT2a,T658 links missing,C,2,2,pass,0
+T109,IT2a,T658 paragraphs changed,C,62,62,pass,0
+T110,IT2a,T658 paragraphs missing,C,1,1,pass,0
+T111,GC2a,T658 paragraphs,C,712,712,pass,0
+T112,GC2a,T658 within-paragraph links,C,3311,3311,pass,0
+T113,GC2a,T658 lost links,C,41,41,pass,0
+T114,GC2a,T658 links missing,C,0,0,pass,0
+T115,GC2a,T658 paragraphs changed,C,25,25,pass,0
+T116,GC2a,T658 paragraphs missing,C,0,0,pass,0
+I117,ZL3b,A/B lines,C,4024,4024,pass,0
+I118,ZL3b,E-heads,C,709,709,pass,0
+I119,ZL3b,L-heads,C,712,712,pass,0
+I120,ZL3b,ends,C,709,709,pass,0
+I121,ZL3b,E-pairs,C,3314,3314,pass,0
+I122,ZL3b,L-pairs,C,3311,3311,pass,0
+I123,ZL3b,1b raw selector flips,C,479,479,pass,0

@@ -1,0 +1,13 @@
+control,status
+precedence only/first/second/middle/last,pass
+two-line paragraph ends on last,pass
+split: role change at the cut and a lost link,pass
+join: gained link,pass
+"missing line: absent counted and neighbors lose context, no role change reported for them",pass
+"locator start used in S/L, not in E",pass
+E starts a paragraph after an end without a start mark,pass
+S ignores ends,pass
+"T658 membership: split paragraph changes, lost link counted",pass
+"T658 membership: absent member is missing, not changed",pass
+T658 no bridging of an omitted member,pass
+deliberate fault (second before last) is detected on a two-line paragraph,pass
