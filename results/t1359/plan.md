@@ -55,3 +55,9 @@ supported if every deciding value matches and the call follows; refuted if one f
 reviewed code's conventions, with the concrete case; undecided if a check cannot run.
 The blind pass is scored first and kept. Then T292's and T282's code is read, each unstated step
 is listed in unstated.csv, and the verdict is taken under the code's conventions.
+
+## Addendum, written after the first run stopped
+
+The first run stopped at a sheet whose curve had no pair: its quire holds no other pages of its
+language. No D, excess or bound had been printed; the page inventory by sheet had been listed.
+Added step: a sheet with an empty curve is left out. Nothing else changes.
