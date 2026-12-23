@@ -242,16 +242,17 @@ def main():
         above = sum(x >= row["s"] for x in draws[name])
         tail, every = exact_tail(lines, groups, edgesets[name], row["s"])
         for q in ("lines", "differ", "mobile", "pairs", "s"):
-            checks.append([name, q, PUBLISHED[name][q], row[q],
-                           "pass" if row[q] == PUBLISHED[name][q] else "FAIL"])
+            checks.append(["counts", name, q, PUBLISHED[name][q], row[q],
+                           "pass" if row[q] == PUBLISHED[name][q] else "FAIL", ""])
         for q, value in (("exact_mean", row["mean"]), ("sampled_mean", sampled)):
             ok = abs(value - Fraction(PUBLISHED[name]["mean"])) <= 1
-            checks.append([name, q, PUBLISHED[name]["mean"], f"{float(value):.4f}",
-                           "pass" if ok else "FAIL"])
+            checks.append(["counts", name, q, PUBLISHED[name]["mean"], f"{float(value):.4f}",
+                           "pass" if ok else "FAIL", ""])
         score.append([name, row["lines"], row["differ"], row["mobile"], row["pairs"], row["s"],
                       f"{float(row['mean']):.4f}", f"{float(sampled):.4f}", above,
                       f"{(1 + above) / (DRAWS + 1):.4f}", f"{float(Fraction(tail, every)):.6f}"])
-    write(out / "checks.csv", ["scope", "quantity", "published", "recount", "result"], checks)
+    write(out / "checks.csv",
+          ["kind", "scope", "quantity", "published", "recount", "result", "case"], checks)
     write(out / "score.csv", ["scope", "lines", "differ", "mobile", "pairs", "s", "exact_mean",
                               "sampled_mean", "draws_ge_s", "sampled_p", "exact_p"], score)
     write(out / "lines.csv", ["page", "number", "lang", "zl_glyphs", "bin", "flag", "zl_line",
@@ -262,7 +263,7 @@ def main():
     print("P loci", dict(total), "identical", sum(not r["flag"] for r in lines))
     for row in score:
         print(*row)
-    print("failed", [r for r in checks if r[4] == "FAIL"])
+    print("failed", [r for r in checks if r[5] == "FAIL"])
 
 
 if __name__ == "__main__":
