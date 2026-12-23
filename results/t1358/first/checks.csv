@@ -1,0 +1,34 @@
+name,file_line,T171,recount,tolerance,pass,deciding
+curve r at 0%,results/t170_176.md:15,-0.02,-0.0006,0.0938,yes,yes
+curve r at 10%,results/t170_176.md:16,0.01,0.0340,0.1120,yes,yes
+curve r at 25%,results/t170_176.md:17,0.13,0.1171,0.1131,yes,yes
+curve r at 50%,results/t170_176.md:18,0.35,0.3377,0.1598,yes,yes
+curve r at 75%,results/t170_176.md:19,0.64,0.6032,0.1740,yes,yes
+curve r at 100%,results/t170_176.md:20,1.06,1.0047,0.1602,yes,yes
+comma r,results/t170_176.md:22,0.27,0.2149,0.0132,no,yes
+comma share,results/t170_176.md:22,0.42,0.3620,0.1264,yes,yes
+bootstrap low,results/t170_176.md:22,0.42,0.3541,0.1154,yes,yes
+bootstrap high,results/t170_176.md:22,0.47,0.4301,0.1454,yes,yes
+one-only r,results/t170_176.md:22,0.27,0.2179,0.0216,no,yes
+one-only share,results/t170_176.md:22,0.41,0.3654,0.1240,yes,yes
+latin_0 excess mark,results/t162_169.md:23,0.041,0.0232,0.0465,yes,no
+latin_0 excess space,results/t162_169.md:23,0.031,0.0235,0.0168,yes,no
+latin_0 excess within,results/t162_169.md:23,0.604,0.5845,0.0268,yes,no
+control r at 0%,results/t162_169.md:23,0.02,-0.0006,0.0938,yes,no
+latin_100 excess mark,results/t162_169.md:24,0.606,0.5890,0.0873,yes,no
+latin_100 excess space,results/t162_169.md:24,0.031,0.0233,0.0136,yes,no
+latin_100 excess within,results/t162_169.md:24,0.604,0.5864,0.0277,yes,no
+control r at 100%,results/t162_169.md:24,1.0,1.0047,0.1602,yes,no
+comma excess mark,results/t162_169.md:25,0.517,0.4710,0.0057,no,no
+comma excess space,results/t162_169.md:25,0.161,0.1593,0.0134,yes,no
+comma excess within,results/t162_169.md:25,1.456,1.6095,0.0184,no,no
+one excess mark,results/t162_169.md:26,0.503,0.4768,0.0155,no,no
+one excess space,results/t162_169.md:26,0.173,0.1667,0.0238,yes,no
+one excess within,results/t162_169.md:26,1.417,1.5897,0.0516,no,no
+comma spots,results/t162_169.md:25,2420,2735,exact,no,yes
+one-only spots,results/t162_169.md:26,796,833,exact,no,yes
+Latin spots,results/t162_169.md:23,1500,1500,exact,yes,no
+"comma share follows, percent",results/t170_176.md:24,42,42,exact,yes,yes
+"comma share follows, 1e-12",results/t170_176.md:24,0.418514,0.418488,1e-12,no,no
+"one-only share follows, percent",results/t170_176.md:24,41,41,exact,yes,yes
+"one-only share follows, 1e-12",results/t170_176.md:24,0.407528,0.407575,1e-12,no,no
