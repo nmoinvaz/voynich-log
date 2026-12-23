@@ -1,0 +1,32 @@
+deciding 62/67; other 34/34
+FAIL ['latin A call', 'weaker', 'as mid-line', 'exact', True, False, 'as mid-line']
+FAIL ['control Latin A', 'fail', 'pass', 'exact', True, False, 'pass']
+FAIL ['controls overall', 'fail', 'pass', 'exact', True, False, 'fail']
+FAIL ['layout A verdict', 'control-failed', 'refuted', 'exact', True, False, 'control-failed']
+FAIL ['layout B verdict', 'control-failed', 'refuted', 'exact', True, False, 'control-failed']
+keep control Latin A {'fail': 15, 'pass': 5}
+keep control Latin B {'pass': 20}
+keep control swap A {'pass': 20}
+keep control swap B {'pass': 20}
+keep controls overall {'fail': 15, 'pass': 5}
+keep layout A verdict {'control-failed': 15, 'refuted': 5}
+keep layout B verdict {'control-failed': 15, 'refuted': 5}
+keep latin A z mean 2.001 sd 0.161 range 1.77..2.37
+keep latin A p5 mean 2.065 sd 0.175 range 1.75..2.40
+keep latin A ratio mean 0.504 sd 0.026 range 0.45..0.55
+keep latin B z mean 2.365 sd 0.239 range 1.78..2.83
+keep latin B p5 mean 1.027 sd 0.230 range 0.43..1.32
+keep latin B ratio mean 0.836 sd 0.062 range 0.72..0.95
+delete control Latin A {'fail': 2, 'pass': 18}
+delete control Latin B {'fail': 17, 'pass': 3}
+delete control swap A {'pass': 20}
+delete control swap B {'pass': 20}
+delete controls overall {'fail': 17, 'pass': 3}
+delete layout A verdict {'control-failed': 17, 'refuted': 3}
+delete layout B verdict {'control-failed': 17, 'refuted': 3}
+delete latin A z mean 3.208 sd 0.283 range 2.80..3.91
+delete latin A p5 mean 2.660 sd 0.276 range 1.94..3.09
+delete latin A ratio mean 0.711 sd 0.033 range 0.66..0.77
+delete latin B z mean 0.902 sd 0.103 range 0.72..1.10
+delete latin B p5 mean 1.116 sd 0.234 range 0.55..1.60
+delete latin B ratio mean 0.323 sd 0.040 range 0.26..0.44

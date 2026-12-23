@@ -1,0 +1,15 @@
+step not stated in the report or task rows,reviewed code convention,effect
+"words with characters outside a-z (?, apostrophe, @nnn;)",the whole word is dropped and its neighbours become a pair; the last word of a line is the last surviving word,keeping them with the odd characters stripped gives last pairs ZL A 1228 (1225) and IT2a A 1218 (1217); changes exact counts
+which pages count,"page names f<number>r/v only; the rosettes page fRos ($L=B, 11 running-text loci) is left out",the blind pass included it and got ZL B 1982 last pairs (1975); changes exact counts
+<~> and other <...> marks inside a line,"removed with no word break, so the words on both sides join; <-> is a drawing gap",splitting at <~> changes only ZL B mid pairs (15438 against 15432)
+letters inside {...},kept (braces removed); the code as logged already did this,deleting them gives ZL A 1226 last pairs; report values need them kept
+[a:b] readings,first reading,none seen
+glyph units,"cth ckh cph cfh ch sh, else one letter; Latin one letter",defines the junction and the length bands
+mid-line pairs,"0-based words k-1 -> k for 2 <= k <= n-2, from all lines of 3+ words including paragraph-last ones",matches the blind reading
+paragraph-last line,line holding <$>,none seen
+null sd and ratio,population sd; natural-log plug-in MI; median of 100 matched excesses,small
+percentiles,sorted[int(q*100)]: 6th and 96th smallest,the blind pass used the 95th smallest for the upper one
+matched sample,"per (page, band) without replacement, extra draws with replacement; empty cell takes any band of the page",draw-based values only
+Latin source text,"Latin.xml verses with ids b.X.n.n, diacritics stripped, w to uu, j to i, k to c, poured once in file order into the kept lines","Latin rows depend on it and on the line set: the blind pass, which differed in both, got Latin A z 5.81 (logged loader) and 3.32 (committed)"
+swap control,"each margin line swapped with probability .5 (not exactly half); donors are all same-page words of that length, the word itself included",swap rows are draw-based
+random stream,one Random(413) for all cells in order; Random(4131) for the swap,replaying it reproduces the logged values (exploratory); the recount uses its own seeds
