@@ -13,7 +13,18 @@ SHA = "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
 OUT = Path(__file__).resolve().parent.parent / "results/t1374"
 
 PRIMARY = dict(braces="keep", comma=True, gap=True, types="P", unread=True,
-               final_ends=False, first_mid=True, tokens=False)
+               final_ends=False, first_mid=True, tokens=False, tilde=True, rosettes=True, empty_stem=True)
+# the reviewed scripts' convention, read after the blind counts were pushed
+REVIEWED = dict(unread="az", tilde=False, rosettes=False, final_ends=True, empty_stem=False)
+READINGS = {
+    "reviewed_logged": dict(REVIEWED, braces="delete"),
+    "reviewed_committed": REVIEWED,
+}
+# each reviewed step taken back to the primary, on the logged-era reading
+BACK = {
+    "braces": "keep", "unread": True, "tilde": True, "rosettes": True,
+    "final_ends": False, "empty_stem": True,
+}
 VARIANTS = {
     "braces_deleted": dict(braces="delete"),
     "comma_joins": dict(comma=False),
@@ -36,6 +47,18 @@ T142 = {
 }
 
 
+# (step, reviewed convention, other convention, reading that takes it the other way)
+UNSTATED = [
+    ("letters inside {...}", "dropped, the loader when logged", "kept, the committed loader", "reviewed_committed"),
+    ("words not wholly a-z", "dropped before the line's last word is taken", "kept", "reviewed_logged_but_unread"),
+    ("fRos", "left out by the page-name pattern", "kept as a B page", "reviewed_logged_but_rosettes"),
+    ("<~>", "removed, joining the two words", "word break", "reviewed_logged_but_tilde"),
+    ("T146 line-final", "every line end, paragraph ends included", "paragraph ends excluded",
+     "reviewed_logged_but_final_ends"),
+    ("T146 bare am, ol, or", "no stem", "empty stem", "reviewed_logged_but_empty_stem"),
+]
+
+
 def lines(opt):
     """Yield (language, words, ends_paragraph) for each paragraph-text locus."""
     lang = None
@@ -51,6 +74,8 @@ def lines(opt):
         if not locus:
             sys.exit(f"unparsed line: {raw!r}")
         kind, text = locus.groups()
+        if not opt["rosettes"] and raw.startswith("<fRos"):
+            continue
         if kind[0] != "P" or lang not in ("A", "B"):
             continue
         if opt["types"] == "P01" and kind not in ("P0", "P1"):
@@ -58,7 +83,7 @@ def lines(opt):
         ends = "<$>" in text
         if not opt["gap"]:
             text = text.replace("<->", "")
-        text = text.replace("<->", ".").replace("<~>", ".")
+        text = text.replace("<->", ".").replace("<~>", "." if opt["tilde"] else "")
         text = re.sub(r"<[^>]*>", "", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
         if opt["braces"] == "delete":
@@ -68,7 +93,9 @@ def lines(opt):
         if not opt["comma"]:
             text = text.replace(",", "")
         words = [w for w in re.split(r"[.,\s]+", text) if w]
-        if not opt["unread"]:
+        if opt["unread"] == "az":
+            words = [w for w in words if re.fullmatch(r"[a-z]+", w)]
+        elif not opt["unread"]:
             words = [w for w in words if "?" not in w and "@" not in w]
         if words:
             yield lang, words, ends
@@ -105,7 +132,7 @@ def count(change):
         if end:
             seen.add(words[-1])
     for name, suffixes in (("am", ("am",)), ("ol_or", ("ol", "or"))):
-        stems = [w[:-2] for w in ends if w.endswith(suffixes)]
+        stems = [w[:-2] for w in ends if w.endswith(suffixes) and (opt["empty_stem"] or len(w) > 2)]
         if not opt["tokens"]:
             stems = sorted(set(stems))
         hit = [s for s in stems if s + "aiin" in seen or s + "ain" in seen]
@@ -154,12 +181,26 @@ def main():
         sys.exit("data hash differs")
     results = {"primary": count({})}
     results.update({name: count(change) for name, change in VARIANTS.items()})
+    results.update({name: count(change) for name, change in READINGS.items()})
+    judged = READINGS["reviewed_logged"]
+    for step, value in BACK.items():
+        results[f"reviewed_logged_but_{step}"] = count({**judged, step: value})
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "counts.json").write_text(json.dumps(results, indent=1) + "\n")
-    with open(OUT / "checks.csv", "w", newline="") as f:
+    for file, name in (("checks.csv", "reviewed_logged"), ("checks_committed.csv", "reviewed_committed"),
+                       ("checks_blind.csv", "primary")):
+        with open(OUT / file, "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(("name", "logged", "recount", "tolerance", "pass"))
+            w.writerows(checks(results[name]))
+    with open(OUT / "unstated.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(("name", "logged", "recount", "tolerance", "pass"))
-        w.writerows(checks(results["primary"]))
+        w.writerow(("step", "reviewed", "other", "rows failing the other way", "values the other way", "calls"))
+        for step, theirs, other, name in UNSTATED:
+            rows = checks(results[name])
+            bad = [r for r in rows if r[4] == "no"]
+            calls = "change" if any("call" in r[0] for r in bad) else "unchanged"
+            w.writerow((step, theirs, other, len(bad), "; ".join(f"{r[0]} {r[2]}" for r in bad) or "none", calls))
     for name, res in results.items():
         bad = [r for r in checks(res) if r[4] == "no"]
         print(f"{name}: {len(bad)} of {len(checks(res))} rows fail")

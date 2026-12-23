@@ -244,3 +244,63 @@ stems_as_tokens: 22 of 74 rows fail
   B -ol/-or with -aiin/-ain: logged 34, recount 123
   B -ol/-or share %: logged 52.3, recount 83.7
   B -ol/-or share: logged 0.5230769230769231, recount 0.8367346938775511
+reviewed_logged: 0 of 74 rows fail
+reviewed_committed: 5 of 74 rows fail
+  A cthy other count: logged 23, recount 22
+  A cthy ratio: logged 0.74, recount 0.77
+  A chor other count: logged 3, recount 4
+  A chor other share %: logged 0.2, recount 0.3
+  A chor ratio: logged 5.65, recount 4.24
+reviewed_logged_but_braces: 5 of 74 rows fail
+  A cthy other count: logged 23, recount 22
+  A cthy ratio: logged 0.74, recount 0.77
+  A chor other count: logged 3, recount 4
+  A chor other share %: logged 0.2, recount 0.3
+  A chor ratio: logged 5.65, recount 4.24
+reviewed_logged_but_unread: 15 of 74 rows fail
+  A daiin other count: logged 79, recount 78
+  A daiin other share %: logged 6.0, recount 5.9
+  A daiin ratio: logged 1.72, recount 1.74
+  A shy other count: logged 6, recount 5
+  A shy other share %: logged 0.5, recount 0.4
+  A shy ratio: logged 2.83, recount 3.39
+  B daiin other count: logged 20, recount 19
+  B daiin ratio: logged 1.26, recount 1.32
+  B -am stems: logged 138, recount 141
+  B -am share %: logged 47.1, recount 46.1
+  B -am share: logged 0.47101449275362317, recount 0.46099290780141844
+  B -ol/-or stems: logged 65, recount 66
+  B -ol/-or with -aiin/-ain: logged 34, recount 35
+  B -ol/-or share %: logged 52.3, recount 53.0
+  B -ol/-or share: logged 0.5230769230769231, recount 0.5303030303030303
+reviewed_logged_but_tilde: 0 of 74 rows fail
+reviewed_logged_but_rosettes: 11 of 74 rows fail
+  B chedy ratio: logged 1.92, recount 1.91
+  B shedy ratio: logged 4.19, recount 4.17
+  B chey ratio: logged 4.79, recount 4.77
+  B daiin other count: logged 20, recount 21
+  B daiin other share %: logged 1.0, recount 1.1
+  B daiin ratio: logged 1.26, recount 1.19
+  B qokeey ratio: logged 6.29, recount 6.26
+  B -ol/-or stems: logged 65, recount 66
+  B -ol/-or with -aiin/-ain: logged 34, recount 35
+  B -ol/-or share %: logged 52.3, recount 53.0
+  B -ol/-or share: logged 0.5230769230769231, recount 0.5303030303030303
+reviewed_logged_but_final_ends: 8 of 74 rows fail
+  B -am stems: logged 138, recount 128
+  B -am with -aiin/-ain: logged 65, recount 60
+  B -am share %: logged 47.1, recount 46.9
+  B -am share: logged 0.47101449275362317, recount 0.46875
+  B -ol/-or stems: logged 65, recount 48
+  B -ol/-or with -aiin/-ain: logged 34, recount 24
+  B -ol/-or share %: logged 52.3, recount 50.0
+  B -ol/-or share: logged 0.5230769230769231, recount 0.5
+reviewed_logged_but_empty_stem: 8 of 74 rows fail
+  B -am stems: logged 138, recount 139
+  B -am with -aiin/-ain: logged 65, recount 66
+  B -am share %: logged 47.1, recount 47.5
+  B -am share: logged 0.47101449275362317, recount 0.4748201438848921
+  B -ol/-or stems: logged 65, recount 66
+  B -ol/-or with -aiin/-ain: logged 34, recount 35
+  B -ol/-or share %: logged 52.3, recount 53.0
+  B -ol/-or share: logged 0.5230769230769231, recount 0.5303030303030303
