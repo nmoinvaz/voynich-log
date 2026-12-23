@@ -1,0 +1,140 @@
+{
+ "languages": {
+  "Finnish": {
+   "across_excess": 0.015131592996816434,
+   "across_expected": 0.034909730238921036,
+   "across_obs": 0.05004132323573747,
+   "across_pairs": 5999,
+   "across_se_o": 0.0,
+   "across_se_t": 0.0012381540457930603,
+   "replay": {
+    "across_excess": 0.013287026978642598,
+    "share": 0.7924693078853734,
+    "within_excess": 0.016766613982941152
+   },
+   "share": 0.855879840529262,
+   "share_se_o": 0.013110531807237029,
+   "share_se_t": 0.24317413131420376,
+   "verse_ends": 5999,
+   "verses": 6000,
+   "within_excess": 0.0176795763613959,
+   "within_expected_mean": 0.03799818664815356,
+   "within_full_excess": 0.018352730656505445,
+   "within_obs_mean": 0.055677763009549464,
+   "within_pairs": 101319,
+   "within_se_o": 0.0002708191468573703,
+   "within_se_t": 0.003976723087983028
+  },
+  "German": {
+   "across_excess": 0.039576334484264154,
+   "across_expected": 0.04499912494267571,
+   "across_obs": 0.08457545942693986,
+   "across_pairs": 5999,
+   "across_se_o": 0.0,
+   "across_se_t": 0.0013897964114208741,
+   "replay": {
+    "across_excess": 0.03992309124053355,
+    "share": 0.4663397746501485,
+    "within_excess": 0.08560944918430805
+   },
+   "share": 0.5260575584853915,
+   "share_se_o": 0.003311016791444069,
+   "share_se_t": 0.049329266303253114,
+   "verse_ends": 5999,
+   "verses": 6000,
+   "within_excess": 0.07523194723826629,
+   "within_expected_mean": 0.0542003550052326,
+   "within_full_excess": 0.07690475210201428,
+   "within_obs_mean": 0.1294323022434989,
+   "within_pairs": 130649,
+   "within_se_o": 0.0004735113801541381,
+   "within_se_t": 0.0068489878502031665
+  },
+  "Italian": {
+   "across_excess": 0.033688037584012134,
+   "across_expected": 0.052485144110245574,
+   "across_obs": 0.08617318169425771,
+   "across_pairs": 5999,
+   "across_se_o": 0.0,
+   "across_se_t": 0.0013065370389361008,
+   "replay": {
+    "across_excess": 0.033910039251782334,
+    "share": 0.3413725452509148,
+    "within_excess": 0.09933440671644482
+   },
+   "share": 0.37284350118681214,
+   "share_se_o": 0.002084445384458711,
+   "share_se_t": 0.034635081596433366,
+   "verse_ends": 5999,
+   "verses": 6000,
+   "within_excess": 0.09035436443649542,
+   "within_expected_mean": 0.05035370368850914,
+   "within_full_excess": 0.09559856696185913,
+   "within_obs_mean": 0.14070806812500453,
+   "within_pairs": 132259,
+   "within_se_o": 0.0005051415334204433,
+   "within_se_t": 0.007326515030495609
+  },
+  "Latin": {
+   "across_excess": 0.012557682988653014,
+   "across_expected": 0.037376088458824355,
+   "across_obs": 0.04993377144747737,
+   "across_pairs": 5999,
+   "across_se_o": 0.0,
+   "across_se_t": 0.0012263566108599373,
+   "replay": {
+    "across_excess": 0.012585985645335349,
+    "share": 0.6365714431122368,
+    "within_excess": 0.01977152098404178
+   },
+   "share": 0.41514967685327586,
+   "share_se_o": 0.004353505455823524,
+   "share_se_t": 0.07790309459052258,
+   "verse_ends": 5999,
+   "verses": 6000,
+   "within_excess": 0.030248567417508095,
+   "within_expected_mean": 0.038024326124757306,
+   "within_full_excess": 0.03075353678518237,
+   "within_obs_mean": 0.0682728935422654,
+   "within_pairs": 93996,
+   "within_se_o": 0.0003172043978960116,
+   "within_se_t": 0.004597260359390782
+  },
+  "Vietnamese": {
+   "across_excess": 0.04063863467535658,
+   "across_expected": 0.12620693874582203,
+   "across_obs": 0.16684557342117862,
+   "across_pairs": 5999,
+   "across_se_o": 0.0,
+   "across_se_t": 0.0019895500730884243,
+   "replay": {
+    "across_excess": 0.04025715102541538,
+    "share": 0.1984338814523154,
+    "within_excess": 0.20287438178791742
+   },
+   "share": 0.19691774557191885,
+   "share_se_o": 0.0007953924042693103,
+   "share_se_t": 0.01496006801079359,
+   "verse_ends": 5999,
+   "verses": 6000,
+   "within_excess": 0.20637365391995321,
+   "within_expected_mean": 0.16762417997767112,
+   "within_full_excess": 0.23171499726774353,
+   "within_obs_mean": 0.3739978338976243,
+   "within_pairs": 168724,
+   "within_se_o": 0.0008335868171377351,
+   "within_se_t": 0.0121218186554656
+  }
+ },
+ "options": {
+  "K": 5,
+  "R": 200,
+  "across": "all",
+  "norm": "none",
+  "sample_seed": 1,
+  "sub": "one",
+  "tokens": "letters",
+  "verses": 6000,
+  "vietnamese": "Vietnamese"
+ }
+}

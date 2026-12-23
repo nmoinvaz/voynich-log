@@ -1,6 +1,9 @@
-"""Blind recount of T058: edge MI excess within verses and across verse ends.
+"""Recount of T058: edge MI excess within verses and across verse ends.
 
 usage: t1599_recount.py DLDIR OUTDIR [--set key=value ...]
+
+Defaults are the reviewed code's conventions. The blind reading is
+--set tokens=letters --set norm=none. R=0 keeps only the replay of the reviewed draws.
 """
 import ctypes, json, math, os, random, re, statistics, sys, unicodedata
 import xml.etree.ElementTree as ET
@@ -9,11 +12,13 @@ from collections import Counter
 LANGS = ['Latin', 'Italian', 'Vietnamese', 'German', 'Finnish']
 OPTS = {
     'verses': 6000,
-    'tokens': 'letters',      # letters | split (whitespace, then drop non-letters)
-    'norm': 'none',           # none | NFC | NFD
+    'tokens': 'marks',        # marks (letter and mark runs) | letters | split (on whitespace)
+    'norm': 'NFC',            # none | NFC | NFD
     'vietnamese': 'Vietnamese',
     'across': 'all',          # all | chapter (both verses in one chapter)
     'K': 5,
+    'sub': 'one',             # one (a sample of the across count) | full
+    'sample_seed': 1,
     'R': 200,
 }
 
@@ -33,20 +38,22 @@ def words(text):
     if OPTS['tokens'] == 'split':
         out = (''.join(c for c in w if c.isalpha()) for w in text.split())
         return [w for w in out if w]
+    if OPTS['tokens'] == 'marks':
+        return ''.join(c if unicodedata.category(c)[0] in 'LM' else ' ' for c in text).split()
     return re.findall(r'[^\W\d_]+', text)
 
 
 def verses(dl, lang):
     name = OPTS['vietnamese'] if lang == 'Vietnamese' else lang
-    out = []
+    out, segs = [], 0
     for seg in ET.parse(os.path.join(dl, 'bible', name + '.xml')).iter('seg'):
         if seg.get('type') != 'verse':
             continue
+        segs += 1
         w = words(''.join(seg.itertext()))
-        if not w:
-            continue
-        out.append((seg.get('id', '').rsplit('.', 1)[0], w))
-        if len(out) == OPTS['verses']:
+        if w:
+            out.append((seg.get('id', '').rsplit('.', 1)[0], w))
+        if segs == OPTS['verses']:
             break
     return out
 
@@ -97,6 +104,12 @@ def shuffled_mean(pairs, k, rng):
     return total / k
 
 
+def mi_shuffled(pairs, seed):
+    second = [p[1] for p in pairs]
+    random.Random(seed).shuffle(second)
+    return mi([(p[0], y) for p, y in zip(pairs, second)])
+
+
 def measure(dl, lang):
     v = verses(dl, lang)
     within = [(l[-1], r[0]) for _, w in v for l, r in zip(w, w[1:])]
@@ -104,6 +117,16 @@ def measure(dl, lang):
               if OPTS['across'] == 'all' or ca == cb]
     n, K, R = len(across), OPTS['K'], OPTS['R']
     a_obs, a_emi = mi(across), emi(across)
+    sample = (within if OPTS['sub'] == 'full'
+              else random.Random(OPTS['sample_seed']).sample(within, n))
+    rw = mi(sample) - sum(mi_shuffled(sample, s) for s in range(K)) / K
+    ra = a_obs - sum(mi_shuffled(across, s) for s in range(K)) / K
+    replay = {'within_excess': rw, 'across_excess': ra, 'share': ra / rw}
+    base = {'verses': len(v), 'verse_ends': len(v) - 1, 'within_pairs': len(within),
+            'across_pairs': n, 'across_obs': a_obs, 'across_expected': a_emi,
+            'across_excess': a_obs - a_emi, 'replay': replay}
+    if not R:
+        return base
     a_reps, w_exact, w_reps, w_obs, w_emi = [], [], [], [], []
     for r in range(R):
         sample = random.Random(f'1599:{lang}:sample:{r}').sample(within, n)
@@ -117,14 +140,7 @@ def measure(dl, lang):
     across_x = a_obs - a_emi
     share = across_x / within_x
     within_se_o = statistics.stdev(w_exact) / math.sqrt(R)
-    return {
-        'verses': len(v),
-        'verse_ends': len(v) - 1,
-        'within_pairs': len(within),
-        'across_pairs': n,
-        'across_obs': a_obs,
-        'across_expected': a_emi,
-        'across_excess': across_x,
+    base.update({
         'across_se_t': statistics.stdev(a_reps),
         'across_se_o': 0.0,
         'within_obs_mean': statistics.fmean(w_obs),
@@ -136,7 +152,8 @@ def measure(dl, lang):
         'share': share,
         'share_se_t': statistics.stdev([a / w for a, w in zip(a_reps, w_reps)]),
         'share_se_o': abs(share) * within_se_o / within_x,
-    }
+    })
+    return base
 
 
 def main():
@@ -155,7 +172,11 @@ def main():
         f.write('\n')
     for l in LANGS:
         r = res['languages'][l]
-        print(f"{l:11s} ends {r['verse_ends']} within {r['within_excess']:+.4f} "
+        q = r['replay']
+        print(f"{l:11s} replay ends {r['verse_ends']} within {q['within_excess']:+.3f} "
+              f"across {q['across_excess']:+.3f} share {100 * q['share']:.0f}%")
+        if OPTS['R']:
+            print(f"{l:11s} ends {r['verse_ends']} within {r['within_excess']:+.4f} "
               f"across {r['across_excess']:+.4f} share {100 * r['share']:.1f}% "
               f"full-within {r['within_full_excess']:+.4f}")
 
