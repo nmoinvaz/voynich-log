@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1094/scripts/t660_gallows.py", line 171, in <module>
+    {"repro": lambda: repro(repo, dl, out), "gc": lambda: gc(repo, dl, out), "report": lambda: report(out)}[ARGS[6]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1094/scripts/t660_gallows.py", line 171, in <lambda>
+    {"repro": lambda: repro(repo, dl, out), "gc": lambda: gc(repo, dl, out), "report": lambda: report(out)}[ARGS[6]]()
+                      ~~~~~^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1094/scripts/t660_gallows.py", line 70, in repro
+    roles.fixture("self")
+    ~~~~~~~~~~~~~^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1094/scripts/t636_roles.py", line 145, in fixture
+    raise ValueError("restricted permutation mismatch")
+ValueError: restricted permutation mismatch
