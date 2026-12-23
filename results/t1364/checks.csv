@@ -1,0 +1,49 @@
+name,T136,recount,tolerance,deciding,pass,source,committed_code,blind
+T131 <=6 final lines,249,249,exact,yes,yes,results/t130_133.md:13,249,250
+T131 <=6 final -m %,6.8,6.8,exact,yes,yes,results/t130_133.md:13,6.8,6.8
+T131 <=6 other lines,157,157,exact,yes,yes,results/t130_133.md:13,159,161
+T131 <=6 other -m %,7.6,7.6,exact,yes,yes,results/t130_133.md:13,8.2,7.5
+T131 <=6 ratio,0.89,0.89,exact,yes,yes,results/t130_133.md:13,0.84,0.91
+T131 7-9 final lines,171,171,exact,yes,yes,results/t130_133.md:14,171,173
+T131 7-9 final -m %,7.6,7.6,exact,yes,yes,results/t130_133.md:14,7.6,7.5
+T131 7-9 other lines,537,537,exact,yes,yes,results/t130_133.md:14,546,521
+T131 7-9 other -m %,15.3,15.3,exact,yes,yes,results/t130_133.md:14,15.0,15.5
+T131 7-9 ratio,0.50,0.50,exact,yes,yes,results/t130_133.md:14,0.51,0.48
+T131 10+ final lines,55,55,exact,yes,yes,results/t130_133.md:15,55,56
+T131 10+ final -m %,16.4,16.4,exact,yes,yes,results/t130_133.md:15,16.4,16.1
+T131 10+ other lines,1298,1298,exact,yes,yes,results/t130_133.md:15,1286,1317
+T131 10+ other -m %,23.8,23.8,exact,yes,yes,results/t130_133.md:15,23.9,23.8
+T131 10+ ratio,0.69,0.69,exact,yes,yes,results/t130_133.md:15,0.69,0.67
+T136 <0.8 final lines,363,363,exact,yes,yes,results/t135_137.md:14,361,367
+T136 <0.8 final -m %,7.2,7.2,exact,yes,yes,results/t135_137.md:14,7.2,7.1
+T136 <0.8 other lines,122,122,exact,yes,yes,results/t135_137.md:14,121,117
+T136 <0.8 other -m %,12.3,12.3,exact,yes,yes,results/t135_137.md:14,14.0,12.0
+T136 <0.8 ratio,0.58,0.58,exact,yes,yes,results/t135_137.md:14,0.51,0.59
+T136 0.8-1.0 final lines,87,87,exact,yes,yes,results/t135_137.md:15,89,94
+T136 0.8-1.0 final -m %,13.8,13.8,exact,yes,yes,results/t135_137.md:15,12.4,12.8
+T136 0.8-1.0 other lines,552,552,exact,yes,yes,results/t135_137.md:15,562,759
+T136 0.8-1.0 other -m %,21.6,21.6,exact,yes,yes,results/t135_137.md:15,20.1,20.2
+T136 0.8-1.0 ratio,0.64,0.64,exact,yes,yes,results/t135_137.md:15,0.61,0.63
+T136 >1.0 final lines,25,25,exact,yes,yes,results/t135_137.md:16,25,18
+T136 >1.0 final -m %,4.0,4.0,exact,yes,yes,results/t135_137.md:16,8.0,5.6
+T136 >1.0 other lines,1318,1318,exact,yes,yes,results/t135_137.md:16,1308,1123
+T136 >1.0 other -m %,20.4,20.4,exact,yes,yes,results/t135_137.md:16,20.8,21.4
+T136 >1.0 ratio,0.20,0.20,exact,yes,yes,results/t135_137.md:16,0.38,0.26
+F129 <=6 ratio,0.89,0.89,exact,yes,yes,findings.csv:130,0.84,0.91
+F129 7-9 final -m %,7.6,7.6,exact,yes,yes,findings.csv:130,7.6,7.5
+F129 7-9 other -m %,15.3,15.3,exact,yes,yes,findings.csv:130,15.0,15.5
+F129 7-9 ratio,0.50,0.50,exact,yes,yes,findings.csv:130,0.51,0.48
+F129 10+ final -m %,16.4,16.4,exact,yes,yes,findings.csv:130,16.4,16.1
+F129 10+ other -m %,23.8,23.8,exact,yes,yes,findings.csv:130,23.9,23.8
+F129 10+ ratio,0.69,0.69,exact,yes,yes,findings.csv:130,0.69,0.67
+F134 <0.8 final -m %,7.2,7.2,exact,yes,yes,findings.csv:135,7.2,7.1
+F134 <0.8 other -m %,12.3,12.3,exact,yes,yes,findings.csv:135,14.0,12.0
+F134 0.8-1.0 final -m %,13.8,13.8,exact,yes,yes,findings.csv:135,12.4,12.8
+F134 0.8-1.0 other -m %,21.6,21.6,exact,yes,yes,findings.csv:135,20.1,20.2
+F134 >1.0 final lines,25,25,exact,yes,yes,findings.csv:135,25,18
+F134 >1.0 final -m %,4.0,4.0,exact,yes,yes,findings.csv:135,8.0,5.6
+F134 >1.0 other -m %,20.4,20.4,exact,yes,yes,findings.csv:135,20.8,21.4
+F134 lowest ratio,0.20,0.20,exact,yes,yes,findings.csv:135,0.38,0.26
+F134 highest ratio,0.64,0.64,exact,yes,yes,findings.csv:135,0.61,0.63
+T131 call,refuted,refuted,exact,yes,yes,findings.csv:130,refuted,refuted
+T136 call,refuted,refuted,exact,yes,yes,findings.csv:135,refuted,refuted

@@ -1,0 +1,11 @@
+lines 2467 final 475 fill_exactly_1 244
+T131 <=6 249 6.8 157 7.6 0.89
+T131 7-9 171 7.6 537 15.3 0.50
+T131 10+ 55 16.4 1298 23.8 0.69
+T136 <0.8 363 7.2 122 12.3 0.58
+T136 0.8-1.0 87 13.8 552 21.6 0.64
+T136 >1.0 25 4.0 1318 20.4 0.20
+calls {'T131': 'refuted', 'T136': 'refuted'}
+checks 48 failed 0
+failed with the committed code's braces 32
+failed in the blind pass 43
