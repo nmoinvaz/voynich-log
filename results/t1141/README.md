@@ -74,7 +74,7 @@ T406 set.
 | 20% rule denominator | words holding the symbol | occurrences of the symbol in 2+ symbol words | none; N-symbol strings identical |
 | Trailing `-` `=`, `[a]` without colon | stripped / left | dropped / read as `a` | none |
 | `{x}` | letters kept | letters kept | same; dropping the group would change ZL counts and the N set |
-| `<->` | ends adjacency | ends adjacency | same; ignoring it adds 400 to 700 pairs per text |
+| `<->` | ends adjacency | ends adjacency | same; ignoring it (from my blind set) adds about 730 pairs in ZL and 760 in IT2a |
 | Type use | counted over the row's own words | same | same |
 | Null group, draws, class rule | (page, class); 500; last symbol | same | same |
 
@@ -117,7 +117,7 @@ results/t1141/
 
 | Command | Exit | Time |
 |---|---:|---|
-| `python3 -I -B scripts/t1141_recount.py DL results/t1141/blind` | 0 | about 4 min |
+| `python3 -I -B scripts/t1141_recount.py DL results/t1141/blind` | 0 | a few minutes (not timed) |
 | `bash scripts/t1141_run.sh results/t1141/run` (recount with the T406 set, then compare) | 0 | 2 min 15 s |
 | same, second run into a scratch folder; `cmp` on the three files | 0, identical | 2 min 15 s |
 | `python3 -I -B scripts/t1141_toggles.py DL results/t1141/unstated.csv` | 0 | about 3 min |
