@@ -47,7 +47,7 @@ The middle planted copy is below the null 99th percentile. `GC2a` (exploratory) 
   floor of 2, leave 29 cells. The forecast gate caught this before any paragraph was scored.
 * The branch is based on `runs/i1266-t1663`, not `origin/main` as the issue says, on the
   coordinator's instruction.
-* The forecast ran from the agent's own shell, though it took 10 min 50 s for the two files. It
+* The forecast ran in the working shell, not detached, though it took 10 min 50 s for the two files. It
   finished with exit 0. The repeat ran detached.
 
 No other step of the plan had to change.
