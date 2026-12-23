@@ -1,0 +1,27 @@
+deciding,item,target,recount,result,where
+yes,A strata,8,8,pass,results/t162_169.md:3-7
+yes,A MH OR full,1.4973668853092226,1.509236862868284,fail,results/t162_169.md:9
+yes,A MH OR 3 dp (F164),1.497,1.509,fail,findings.csv:F164
+yes,A MH OR 2 dp (table),1.5,1.51,fail,results/t162_169.md:5-6
+yes,A OR below bar 1.5,True,False,fail,tasks.csv:T162
+no,A bootstrap lo,1.2699408067893223,1.2828,pass,tol 0.0409; results/t162_169.md:9
+no,A bootstrap hi,1.7999817037295214,1.807,pass,tol 0.0532; results/t162_169.md:9
+no,"A T156 opening o (n1,%1,n2,%2)","(259, 79.5, 1540, 74.5)","(256, 79.7, 1548, 74.4)",fail,results/t156_161.md:5-15
+no,"A T156 opening d (n1,%1,n2,%2)","(235, 92.8, 1402, 90.5)","(233, 92.7, 1405, 90.5)",fail,results/t156_161.md:5-15
+no,"A T156 opening y (n1,%1,n2,%2)","(216, 83.8, 397, 76.6)","(216, 83.8, 397, 76.6)",pass,results/t156_161.md:5-15
+no,"A T156 opening q (n1,%1,n2,%2)","(196, 84.2, 896, 77.6)","(194, 84.5, 901, 77.5)",fail,results/t156_161.md:5-15
+no,"A T156 pooled all openings (n1,%1,n2,%2)","(1295, 84.8, 9024, 77.1)","(1276, 85.0, 9192, 76.8)",fail,results/t156_161.md:5-15
+no,"A T156 ordinary-word share (all words, candidate)",80.6,77.8,fail,results/t156_161.md:5-15
+yes,B strata,10,10,pass,results/t162_169.md:3-7
+yes,B MH OR full,1.1515973457595519,1.1469636213339334,fail,results/t162_169.md:9
+yes,B MH OR 3 dp (F164),1.152,1.147,fail,findings.csv:F164
+yes,B MH OR 2 dp (table),1.15,1.15,pass,results/t162_169.md:5-6
+yes,B OR below bar 1.5,True,True,pass,tasks.csv:T162
+no,B bootstrap lo,1.0124549074416316,0.9855,pass,tol 0.0342; results/t162_169.md:9
+no,B bootstrap hi,1.3658975105120872,1.3331,pass,tol 0.0570; results/t162_169.md:9
+no,"B T156 opening d (n1,%1,n2,%2)","(369, 92.7, 1143, 92.7)","(369, 92.7, 1146, 92.8)",fail,results/t156_161.md:5-15
+no,"B T156 opening q (n1,%1,n2,%2)","(300, 92.7, 3832, 92.2)","(295, 92.5, 3840, 92.3)",fail,results/t156_161.md:5-15
+no,"B T156 opening y (n1,%1,n2,%2)","(299, 84.6, 503, 85.5)","(298, 84.6, 508, 85.6)",fail,results/t156_161.md:5-15
+no,"B T156 opening s (n1,%1,n2,%2)","(293, 94.2, 241, 94.2)","(293, 94.2, 241, 94.2)",pass,results/t156_161.md:5-15
+no,"B T156 pooled all openings (n1,%1,n2,%2)","(1912, 86.1, 19869, 75.0)","(1898, 86.1, 20037, 74.9)",fail,results/t156_161.md:5-15
+no,"B T156 ordinary-word share (all words, candidate)",86.7,75.9,fail,results/t156_161.md:5-15

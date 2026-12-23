@@ -1,0 +1,12 @@
+step flipped,A OR,A strata,A below 1.5,B OR,B strata,B below 1.5
+none (reviewed baseline),1.4974,8,True,1.1516,10,True
+paragraph start: blind rule (`<%>` or after `<$>` or page start),1.4974,8,True,1.1530,10,True
+unreadable tokens dropped before positions (reviewed) vs kept as positions,1.5092,8,False,1.1513,10,True
+loci with other markers (e.g. !) skipped (reviewed) vs read,1.4974,8,True,1.1516,10,True
+`<~>` deleted so neighbors join (reviewed) vs word break,1.4974,8,True,1.1458,10,True
+line with no readable word skipped (reviewed) vs kept,1.4974,8,True,1.1530,10,True
+letters inside {...} kept (reviewed) vs deleted (pre-T155 loader),1.4393,8,True,1.1444,10,True
+glyph units cth ckh cph cfh ch sh (reviewed) vs single letters,1.6220,7,False,2.7176,9,False
+vocabulary of mid-line words per language (reviewed) vs both languages pooled,1.5104,8,False,1.1938,10,True
+"all blind conventions together, braces kept",1.5092,8,False,1.1470,10,True
+"all blind conventions together, braces deleted",1.4288,8,True,1.1363,10,True

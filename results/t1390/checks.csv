@@ -1,0 +1,37 @@
+deciding,item,target,recount,result,where
+yes,A strata,8,8,pass,results/t162_169.md:3-7
+yes,A MH OR full,1.4973668853092226,1.4973668853092224,pass,results/t162_169.md:9
+yes,A MH OR 3 dp (F164),1.497,1.497,pass,findings.csv:F164
+yes,A MH OR 2 dp (table),1.5,1.5,pass,results/t162_169.md:5-6
+yes,A OR below bar 1.5,True,True,pass,tasks.csv:T162
+no,A bootstrap lo,1.2699408067893223,1.2713,pass,tol 0.1157; results/t162_169.md:9
+no,A bootstrap hi,1.7999817037295214,1.7826,pass,tol 0.0969; results/t162_169.md:9
+no,"A T156 opening o (n1,%1,n2,%2)","(259, 79.5, 1540, 74.5)","(259, 79.5, 1540, 74.5)",pass,results/t156_161.md:5-15
+no,A T156 opening o one-sided Fisher p,0.046,0.046,pass,results/t156_161.md:5-15
+no,"A T156 opening d (n1,%1,n2,%2)","(235, 92.8, 1402, 90.5)","(235, 92.8, 1402, 90.5)",pass,results/t156_161.md:5-15
+no,A T156 opening d one-sided Fisher p,0.16,0.16,pass,results/t156_161.md:5-15
+no,"A T156 opening y (n1,%1,n2,%2)","(216, 83.8, 397, 76.6)","(216, 83.8, 397, 76.6)",pass,results/t156_161.md:5-15
+no,A T156 opening y one-sided Fisher p,0.022,0.022,pass,results/t156_161.md:5-15
+no,"A T156 opening q (n1,%1,n2,%2)","(196, 84.2, 896, 77.6)","(196, 84.2, 896, 77.6)",pass,results/t156_161.md:5-15
+no,A T156 opening q one-sided Fisher p,0.023,0.023,pass,results/t156_161.md:5-15
+no,"A T156 pooled all openings (n1,%1,n2,%2)","(1295, 84.8, 9024, 77.1)","(1295, 84.8, 9024, 77.1)",pass,results/t156_161.md:5-15
+no,A T156 pooled one-sided Fisher p,5.4e-11,5.4e-11,pass,results/t156_161.md:5-15
+no,"A T156 ordinary-word share (all words, candidate)",80.6,80.6,pass,results/t156_161.md:5-15
+yes,B strata,10,10,pass,results/t162_169.md:3-7
+yes,B MH OR full,1.1515973457595519,1.1515973457595519,pass,results/t162_169.md:9
+yes,B MH OR 3 dp (F164),1.152,1.152,pass,findings.csv:F164
+yes,B MH OR 2 dp (table),1.15,1.15,pass,results/t162_169.md:5-6
+yes,B OR below bar 1.5,True,True,pass,tasks.csv:T162
+no,B bootstrap lo,1.0124549074416316,0.9823,pass,tol 0.0779; results/t162_169.md:9
+no,B bootstrap hi,1.3658975105120872,1.353,pass,tol 0.0867; results/t162_169.md:9
+no,"B T156 opening d (n1,%1,n2,%2)","(369, 92.7, 1143, 92.7)","(369, 92.7, 1143, 92.7)",pass,results/t156_161.md:5-15
+no,B T156 opening d one-sided Fisher p,0.57,0.57,pass,results/t156_161.md:5-15
+no,"B T156 opening q (n1,%1,n2,%2)","(300, 92.7, 3832, 92.2)","(300, 92.7, 3832, 92.2)",pass,results/t156_161.md:5-15
+no,B T156 opening q one-sided Fisher p,0.45,0.45,pass,results/t156_161.md:5-15
+no,"B T156 opening y (n1,%1,n2,%2)","(299, 84.6, 503, 85.5)","(299, 84.6, 503, 85.5)",pass,results/t156_161.md:5-15
+no,B T156 opening y one-sided Fisher p,0.67,0.67,pass,results/t156_161.md:5-15
+no,"B T156 opening s (n1,%1,n2,%2)","(293, 94.2, 241, 94.2)","(293, 94.2, 241, 94.2)",pass,results/t156_161.md:5-15
+no,B T156 opening s one-sided Fisher p,0.57,0.57,pass,results/t156_161.md:5-15
+no,"B T156 pooled all openings (n1,%1,n2,%2)","(1912, 86.1, 19869, 75.0)","(1912, 86.1, 19869, 75.0)",pass,results/t156_161.md:5-15
+no,B T156 pooled one-sided Fisher p,7.5e-31,7.5e-31,pass,results/t156_161.md:5-15
+no,"B T156 ordinary-word share (all words, candidate)",86.7,86.7,pass,results/t156_161.md:5-15
