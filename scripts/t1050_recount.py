@@ -108,10 +108,233 @@ def emit(name, rows, verify):
         target.write_bytes(data)
 
 
-if __name__ == '__main__':
+MASK32, MASK64, MASK128 = (2**n - 1 for n in (32, 64, 128))
+MULT = 0x2360ED051FC65DA44385DF649FCCF645
+
+
+def seed_pair(seed):
+    """Expand a 64-bit integer using the four-word SeedSequence pool."""
+    def fold(x):
+        x &= MASK32
+        return x ^ (x >> 16)
+
+    factor = 0x43B0D7E5
+
+    def stir(x):
+        nonlocal factor
+        value = x ^ factor
+        factor = (factor * 0x931E8875) & MASK32
+        return fold(value * factor)
+
+    pool = [stir((seed >> shift) & MASK32) for shift in range(0, 128, 32)]
+    for src in range(4):
+        for dst in range(4):
+            if dst != src:
+                pool[dst] = fold(0xCA01F9DD*pool[dst] - 0x4973F715*stir(pool[src]))
+    factor = 0x8B51F9DD
+    blocks = []
+    for x in pool * 2:
+        y = factor ^ x
+        factor = (factor * 0x58F38DED) & MASK32
+        blocks.append(fold(y * factor))
+    return [sum(v << shift for v, shift in zip(words, (64, 96, 0, 32)))
+            for words in (blocks[:4], blocks[4:])]
+
+
+def stream(seed):
+    a, b = seed_pair(seed)
+    inc = ((b << 1) + 1) & MASK128
+    state = ((a + inc) * MULT + inc) & MASK128
+    while True:
+        state = (state * MULT + inc) & MASK128
+        value = (state ^ (state >> 64)) & MASK64
+        rot = state >> 122
+        yield ((value >> rot) | (value << (64-rot))) & MASK64
+
+
+def words32(seed):
+    for v in stream(seed):
+        yield v & MASK32
+        yield v >> 32
+
+
+def index(draws, bound):
+    if bound == 1:
+        return 0
+    while True:
+        product = bound*next(draws)
+        if product & MASK32 >= (1 << 32) % bound:
+            return product >> 32
+
+
+def samples(n):
+    draws = words32(779)
+    for _ in range(2000):
+        row = [0]*n
+        for _ in range(n):
+            row[index(draws, n)] += 1
+        yield row
+
+
+def percentile(ordered, q):
+    if not ordered:
+        return math.nan
+    k, f = divmod(q*(len(ordered)-1), 1)
+    a = int(k)
+    return ordered[a]+f*(ordered[min(a+1, len(ordered)-1)]-ordered[a])
+
+
+class Corpus:
+    def __init__(self, name):
+        path = Path(os.environ['DATA'])/'ivtff'/(name+'-n.txt')
+        with path.open(encoding='utf-8') as f:
+            self.units, self.loci, rows = read(f)
+        self.total = Counter()
+        self.local = Counter()
+        self.choices = defaultdict(list)
+        self.control = []
+        for lang, page, word, near_gap in rows:
+            if lang != 'none':
+                self.total[word] += 1
+                self.local[page, word] += 1
+            self.choices[lang, len(word)].append((page, word))
+            if len(word) > 1 and word[0] in PREFIX and not near_gap:
+                self.control.append((lang, page, word))
+                self.choices[lang, word[0], len(word)].append((page, word))
+
+    def cell(self, lang, page, word):
+        n = self.total[word] - self.local[page, word]
+        return (lang, word[0], min(len(word), 6), bisect_right((1, 2, 5, 20), n))
+
+    def rest(self, page, word):
+        return math.log1p(self.total[word[1:]]-self.local[page, word[1:]])
+
+    def plant(self, kind, arm, copy):
+        draws = words32(779000 + (100 if arm == 'lexical' else 0) + copy)
+        planted = []
+        kept = retries = 0
+        for lang, page, word in self.units[kind]:
+            prefix = arm == 'prefix'
+            key = (lang, len(word)-1) if prefix else (lang, word[0], len(word))
+            pool = self.choices[key]
+            if not pool:
+                kept += 1
+            else:
+                for _ in range(50):
+                    other, candidate = pool[index(draws, len(pool))]
+                    if other != page:
+                        break
+                else:
+                    retries += 1
+                word = word[:1] + candidate if prefix else candidate
+            planted.append((lang, page, word))
+        return planted, kept, retries
+
+
+class Arm:
+    def __init__(self, corpus, kind):
+        self.c = corpus
+        self.kind = kind
+        records = corpus.control + corpus.units[kind]
+        pages = sorted({page for _, page, _ in records})
+        self.number = {p: j for j, p in enumerate(pages)}
+        self.weights = [[1]*len(pages)] + list(samples(len(pages)))
+        self.pool = defaultdict(list)
+        for lang, page, w in corpus.control:
+            cell = corpus.cell(lang, page, w)
+            self.pool[cell].append((self.number[page], corpus.rest(page, w)))
+        self.cache = {}
+
+    def counts(self):
+        obs = self.c.units[self.kind]
+        groups = Counter(self.c.cell(*x) for x in obs)
+        active = [n for key, n in groups.items() if n >= 2 and len(self.pool[key]) >= 5]
+        return (len(obs), len(self.c.control), len(self.number), len(active), sum(active))
+
+    def controls(self, key):
+        if key not in self.cache:
+            bypage = defaultdict(list)
+            for page, score in self.pool[key]:
+                bypage[page].append(score)
+            rows = [(p, len(v), math.fsum(v)) for p, v in bypage.items()]
+            profile = []
+            for weights in self.weights:
+                n = sum(weights[p]*m for p, m, _ in rows)
+                profile.append((n, sum(weights[p]*s for p, _, s in rows)))
+            self.cache[key] = profile
+        return self.cache[key]
+
+    def estimate(self, cases):
+        groups = defaultdict(list)
+        for lang, page, w in cases:
+            key = self.c.cell(lang, page, w)
+            if self.pool[key]:
+                groups[key].append((self.number[page], self.c.rest(page, w)))
+        profiles = [(obs, self.controls(k)) for k, obs in groups.items()]
+        values = []
+        for j, weights in enumerate(self.weights):
+            terms = []
+            for obs, ref in profiles:
+                m, pool = ref[j]
+                if m < 5:
+                    continue
+                n = total = 0
+                for page, s in obs:
+                    n += weights[page]
+                    total += weights[page]*s
+                if n >= 2:
+                    terms.append((n, total, m, pool))
+            values.append(contrast(terms))
+        defined = sorted(x for x in values[1:] if x is not None)
+        return values[0], percentile(defined, .025), percentile(defined, .975), len(defined)
+
+
+TARGET = {
+    ('ZL3b', 'label'): (61, 7271, 216, 9, 30, 20, 19, 1),
+    ('ZL3b', 'ring'): (12, 7271, 209, 1, 3, 9, 19, 1),
+    ('IT2a', 'label'): (59, 7226, 217, 7, 27, 20, 20, 0),
+    ('IT2a', 'ring'): (12, 7226, 210, 1, 2, 8, 20, 0),
+}
+FIELDS = ('units', 'pool', 'pages', 'strata', 'eligible', 'prefix_hit', 'lexical_hit', 'false_prefix')
+
+
+def controls(verify):
+    summary = [('file', 'kind', 'loci', 'readable', *FIELDS, 'gate', 'match')]
+    trials = [('file', 'kind', 'plant', 'copy', 'lower', 'upper', 'defined', 'call', 'kept', 'retry_limit')]
+    for name in ('ZL3b', 'IT2a'):
+        corpus = Corpus(name)
+        for kind in ('label', 'ring'):
+            arm = Arm(corpus, kind)
+            counts = arm.counts()
+            hits = Counter()
+            for plant in ('prefix', 'lexical'):
+                for i in range(20):
+                    draw, kept, retries = corpus.plant(kind, plant, i)
+                    _, lo, hi, defined = arm.estimate(draw)
+                    call = 'prefix' if lo > 0 else 'lexical' if hi >= 0 else 'below'
+                    hits[plant, call] += 1
+                    trials.append((name, kind, plant, i, f'{lo:.9f}', f'{hi:.9f}', defined, call, kept, retries))
+            a, b, c = hits['prefix', 'prefix'], hits['lexical', 'lexical'], hits['lexical', 'prefix']
+            outcome = 'pass' if a >= 16 and b >= 16 and c <= 4 else 'untestable'
+            actual = (*counts, a, b, c)
+            match = int(actual == TARGET[name, kind])
+            row = (name, kind, corpus.loci[kind], corpus.loci[kind+'_readable'], *actual, outcome, match)
+            summary.append(row)
+            print(row, flush=True)
+    emit('controls', summary, verify)
+    emit('trials', trials, verify)
+
+
+def main():
     p = argparse.ArgumentParser()
+    p.add_argument('step', choices=('toy', 'controls', 'all'), nargs='?', default='all')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--mutate', action='store_true')
-    opts = p.parse_args()
-    emit('toy', toy(opts.mutate), opts.verify)
-    print("Toy passed")
+    args = p.parse_args()
+    emit('toy', toy(args.mutate), True)
+    if args.step in ('controls', 'all'):
+        controls(args.verify)
+
+
+if __name__ == '__main__':
+    main()
