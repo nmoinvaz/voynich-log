@@ -43,7 +43,7 @@ def half_digit(s):
 
 def judged(DL, WT, OUT, opts=None, se=True):
     R.OPT.update(R.OPT.__class__(tilde="split", pages="rv", opening="first", ref_opening="readable", para="both",
-                                sec_reader="t632", ztilde="join"))
+                                sec_reader="t632", ztilde="join", boot="randrange", order="name"))
     if opts:
         R.OPT.update(opts)
     R.run(DL, WT, OUT, set() if se else {"--no-se"})
@@ -177,6 +177,9 @@ TOGGLES = [
     ("paragraph start = locus @ only", dict(para="at")),
     ("sample opening = first readable word", dict(opening="readable")),
     ("secondary uses the alignment reader (tilde split)", dict(sec_reader="t442")),
+    ("bootstrap draws pages with choices(range(n), k=n)", dict(boot="choices")),
+    ("pages in ZL file order, not name order", dict(order="file")),
+    ("file order and choices", dict(order="file", boot="choices")),
 ]
 
 
@@ -224,13 +227,23 @@ def main():
         p, s2 = sig(t)
         dp = [i for i, (a, b) in enumerate(zip(p, base_sig[0])) if a != b]
         ds = [i for i, (a, b) in enumerate(zip(s2, base_sig[1])) if a != b]
-        tog.append((name, len(dp), len(ds), t["rows"]["AB"]["decision"]))
+        bounds = " ".join("%s %+.3f %+.3f" % (k, t["rows"][k]["lo"], t["rows"][k]["hi"]) for k in ("A", "B", "AB"))
+        tog.append((name, len(dp), len(ds), t["rows"]["AB"]["decision"], bounds))
+        if name == "file order and choices":
+            same = []
+            for no, c in pub["Agreement and bootstrap interval in points"]:
+                r = t["rows"][c[0]]
+                same.append("%s low %s vs %s %s; high %s vs %s %s" % (c[0], "%+.3f" % r["lo"], c[7], "%+.3f" % r["lo"] == c[7],
+                                                                     "%+.3f" % r["hi"], c[8], "%+.3f" % r["hi"] == c[8]))
+            with open(os.path.join(OUT, "fitted.txt"), "w", encoding="utf8", newline=chr(10)) as f:
+                f.write("Fitted draw convention (pages in ZL file order, rng.choices(range(n), k=n), Random(653) per row):" + chr(10)
+                        + chr(10).join(same) + chr(10))
     for fn in os.listdir(os.path.join(OUT, "_toggle")):
         os.remove(os.path.join(OUT, "_toggle", fn))
     os.rmdir(os.path.join(OUT, "_toggle"))
     with open(os.path.join(OUT, "toggles.csv"), "w", encoding="utf8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["toggle", "primary_values_changed_of_%d" % len(base_sig[0]), "secondary_counts_changed_of_%d" % len(base_sig[1]), "pooled_decision"])
+        w.writerow(["toggle", "primary_values_changed_of_%d" % len(base_sig[0]), "secondary_counts_changed_of_%d" % len(base_sig[1]), "pooled_decision", "bounds"])
         for t in tog:
             w.writerow(t)
     print("checks %d, failing %d" % (len(rows), len(fails)))

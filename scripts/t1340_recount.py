@@ -14,7 +14,7 @@ try:
 except Exception:
     pass
 
-OPT = dict(tilde="split", pages="rv", opening="first", ref_opening="readable", para="both", sec_reader="t632", ztilde="join")
+OPT = dict(tilde="split", pages="rv", opening="first", ref_opening="readable", para="both", boot="randrange", order="name", sec_reader="t632", ztilde="join")
 TOK = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
 LOC = re.compile(r"^<(f[^>.\s]+)\.(\d+)([^,>]*),(.)(.)(.)>\s*(.*?)\s*$")
 HDR = re.compile(r"^<(f[^>.\s]+)>\s+<!(.*)>\s*$")
@@ -119,7 +119,8 @@ def agree_table(secmap, Z, I, G):
     cov = {s: Counter() for s in ("A", "B", "AB")}
     pages = {s: defaultdict(lambda: [0, 0, 0, 0]) for s in ("A", "B", "AB")}
     keptlines = []
-    for key in sorted(Z, key=lambda k: (k[0], k[1])):
+    keys = sorted(Z, key=lambda k: (k[0], k[1])) if OPT["order"] == "name" else list(Z)
+    for key in keys:
         sec = secmap[key[0]]
         zl = Z[key]
         il = I.get(key)
@@ -175,8 +176,9 @@ def boot_once(pagelist, rng, draws=2000):
     gaps = []
     for _ in range(draws):
         a = b = c = d = 0
-        for _i in range(P):
-            p = pagelist[rng.randrange(P)]
+        picks = rng.choices(range(P), k=P) if OPT["boot"] == "choices" else [rng.randrange(P) for _i in range(P)]
+        for i in picks:
+            p = pagelist[i]
             a += p[0]; b += p[1]; c += p[2]; d += p[3]
         gaps.append(100.0 * (a / b - c / d))
     gaps.sort()

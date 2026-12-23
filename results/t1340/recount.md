@@ -1,6 +1,6 @@
 # T1340 recount
 
-Options: `{"opening": "first", "pages": "rv", "para": "both", "ref_opening": "readable", "sec_reader": "t632", "tilde": "split", "ztilde": "join"}`
+Options: `{"boot": "randrange", "opening": "first", "order": "name", "pages": "rv", "para": "both", "ref_opening": "readable", "sec_reader": "t632", "tilde": "split", "ztilde": "join"}`
 
 ## Inventory
 
