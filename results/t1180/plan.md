@@ -36,3 +36,11 @@ The full replay is expected to take under 15 minutes. No subset is declared.
 Byte comparison of every file in `results/t754` except `plan.md` and `README.md`. Every number in `README.md` and F850
 is checked against the replayed JSON and tables. Fixture logs carry script paths in tracebacks, so they are compared
 with the paths normalized. The joined and random-join values are all z, SE, counts and ratios; none uses the hash-sensitive `js()` drift.
+
+## Amendment (during `gate ZL 0`)
+
+The 15 minute estimate was wrong: it extrapolated from the repro phase, which computes far fewer cells.
+One gate copy takes about 3 minutes on this loaded Mac, so the full replay will take about 2 hours.
+By then the first four ZL gate copies had been printed. No subset is chosen after seeing them; the full replay continues.
+The background run has a 50 minute cap that only stops the sequencing shell. The remaining phases are then
+run in the same order by `/private/tmp/claude-501/t1180_rest.sh`, which skips phases that have a done file.
