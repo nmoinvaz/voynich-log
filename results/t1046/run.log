@@ -1,0 +1,43 @@
+options {'bracket': 'first', 'brace': 'keep', 'apos': 'literal', 'fros': False, 'gccode': 'unknown', 'tag': 'gccode_unknown'}
+inventory 4024 {'A': 1557, 'B': 2467} ZL duplicate ids 0
+-- controls
+check lev 'kitten' 'sitting' | expected 3 | observed 3 | pass 
+check lev '' 'abc' | expected 3 | observed 3 | pass 
+check lev 'abc' 'abc' | expected 0 | observed 0 | pass 
+check lev 'flaw' 'lawn' | expected 2 | observed 2 | pass 
+check lev 'ab' 'ba' | expected 2 | observed 2 | pass 
+check lev routines disagree on 200 pairs | expected 0 | observed 0 | pass 
+check glyphs cthar | expected ('cth', 'a', 'r') | observed ('cth', 'a', 'r') | pass 
+check glyphs shckhy | expected ('sh', 'ckh', 'y') | observed ('sh', 'ckh', 'y') | pass 
+check glyphs across separators | expected ('cph', 'f', 'y') | observed ('cph', 'f', 'y') | pass 
+check code is one literal | expected ('o', '@164;', 'r') | observed ('o', '@164;', 'r') | pass 
+check GC units convert | expected ('ch', 'o', 'y') | observed ('ch', 'o', 'y') | pass 
+check toy missing/duplicate/short/eligible | expected (1, 1, 1, 3) | observed (1, 1, 1, 3) | pass 
+check toy swap: matched, swapped IDs | expected (1, 2) | observed (1, 2) | pass 
+self ZL {'missing': 0, 'duplicate': 0, 'short': 163, 'eligible': 3861} {'matched': 3861, 'tie': 0, 'swap': 0, 'flag': 0, 'other': 0}
+check self control: swaps and flags | expected 0 | observed 0 | pass 
+check self control: own number nearest or tied | expected 3861 | observed 3861 | pass 
+check mutation (first two IDs per page swapped) lowers matches | expected True | observed True | pass 
+mutation {'missing': 0, 'duplicate': 0, 'short': 164, 'eligible': 3860} {'matched': 3470, 'tie': 0, 'swap': 390, 'flag': 390, 'other': 390}
+-- scoring ZL3b vs IT
+check IT union IDs | expected 4024 | observed 4024 | pass 
+check IT missing | expected 1 | observed 1 | pass f106r.29@ZL3b-n.txt:7174
+check IT duplicate | expected 0 | observed 0 | pass 
+check IT short | expected 164 | observed 164 | pass 
+check IT eligible | expected 3859 | observed 3859 | pass 
+check IT own number is the unique nearest line | expected 3859 | observed 3859 | pass 
+check IT reciprocal swaps | expected 0 | observed 0 | pass 
+check IT flags | expected 0 | observed 0 | pass 
+check IT ties | expected 0 | observed 0 | pass 
+check IT nearest is another line | expected 0 | observed 0 | pass 
+-- scoring ZL3b vs GC
+check GC union IDs | expected 4024 | observed 4024 | pass 
+check GC missing | expected 0 | observed 0 | pass 
+check GC duplicate | expected 0 | observed 0 | pass 
+check GC short | expected 166 | observed 166 | pass 
+check GC eligible | expected 3858 | observed 3858 | pass 
+check GC own number is the unique nearest line | expected 3858 | observed 3858 | pass 
+check GC reciprocal swaps | expected 0 | observed 0 | pass 
+check GC flags | expected 0 | observed 0 | pass 
+check GC ties | expected 0 | observed 0 | pass 
+check GC nearest is another line | expected 0 | observed 0 | pass 
