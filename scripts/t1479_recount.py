@@ -1,5 +1,6 @@
-"""Recount of T412d and T412d2. Usage: t1479_recount.py DL OUT.json [--keep-braces] [--only-voynich]"""
-import json, math, random, re, sys, unicodedata
+"""Recount of T412d and T412d2. Usage: t1479_recount.py DL OUT.json [--keep-braces] [--only-voynich] [--reviewed [--delete-braces]]
+--reviewed applies the conventions of the reviewed code (results/t1479/unstated.csv)."""
+import html, json, math, random, re, sys, unicodedata
 from collections import Counter, defaultdict
 from itertools import combinations
 import xml.etree.ElementTree as ET
@@ -8,6 +9,11 @@ DL, OUT = sys.argv[1], sys.argv[2]
 KEEP = '--keep-braces' in sys.argv
 VONLY = '--only-voynich' in sys.argv
 DRAWS, HALVES, HDRAWS = 100, 200, 5
+REVIEWED = '--reviewed' in sys.argv
+if REVIEWED:
+    KEEP = '--delete-braces' not in sys.argv
+CTX = 40 if REVIEWED else 100
+GLYPH = re.compile('cth|ckh|cph|cfh|ch|sh|[a-z]')
 
 
 def load(name):
@@ -32,6 +38,35 @@ def load(name):
         words = [w for w in re.split(r'[.,\s]+', t) if re.fullmatch('[a-z]+', w)]
         lines.append((m.group(1), lang.get(m.group(1)), words))
     return lines
+
+
+def load_reviewed(name):
+    lines, lang = [], {}
+    for raw in open(f'{DL}/ivtff/{name}', encoding='utf-8'):
+        h = re.match(r'<(f\d+[rv]\d?)>\s.*\$L=([AB])', raw)
+        if h:
+            lang[h[1]] = h[2]
+            continue
+        m = re.match(r'<(f\d+[rv]\d?)\.\d+,[@+*=~&]?P\w?>\s*(.*)', raw)
+        if not m or m[1] not in lang:
+            continue
+        t = re.sub(r'\[([^:\]]*)(:[^\]]*)?\]', r'\1', m[2]).replace('<->', '.')
+        t = re.sub(r'<[^>]*>', '', t)
+        t = re.sub(r'\{([^}]*)\}', r'\1' if KEEP else '', t).replace(',', '.')
+        words = [tuple(GLYPH.findall(w)) for w in t.split('.') if re.fullmatch('[a-z]+', w)]
+        if words:
+            lines.append((m[1], lang[m[1]], words))
+    return lines
+
+
+def bible_reviewed(language):
+    raw = open(f'{DL}/bible/{language}.xml', encoding='utf-8').read()
+    words = []
+    for seg in re.findall(r"""<seg id=['"]b\.\w+\.\d+\.\d+['"][^>]*>(.*?)</seg>""", raw, flags=re.S):
+        words += re.findall(r'[^\W\d_]+', html.unescape(seg).lower())
+    words = (tuple(c for c in unicodedata.normalize('NFD', w.lower())
+                   if unicodedata.category(c).startswith('L')) for w in words)
+    return [w for w in words if w]
 
 
 def bible(language):
@@ -185,7 +220,7 @@ def shuffled(vals, grp, rng):
 
 def meansd(x):
     m = sum(x) / len(x)
-    return m, math.sqrt(sum((v - m) ** 2 for v in x) / (len(x) - 1))
+    return m, math.sqrt(sum((v - m) ** 2 for v in x) / (len(x) - (not REVIEWED)))
 
 
 def share(toks, draws, rng):
@@ -199,7 +234,7 @@ def share(toks, draws, rng):
     return (obs - m) / h, sd / math.sqrt(draws) / h
 
 
-def context(toks, ix, grp, rng):
+def context(toks, ix, grp, rng, draws):
     """excess I(value; X | frame) over shuffles inside grp"""
     vals = [t[2] for t in toks]
     keys = [(t[1], t[ix]) for t in toks]
@@ -208,7 +243,7 @@ def context(toks, ix, grp, rng):
     def cmi(v):
         return cond(frames, v) - cond(keys, v)
     obs = cmi(vals)
-    null = [cmi(shuffled(vals, grp, rng)) for _ in range(DRAWS)]
+    null = [cmi(shuffled(vals, grp, rng)) for _ in range(draws)]
     m, sd = meansd(null)
     return {'bits': obs - m, 'z': (obs - m) / sd if sd > 1e-12 else 0.0, 'sd': sd}
 
@@ -231,18 +266,95 @@ def measure(toks, key, free=False):
            'R': R, 'se_R': se, 'lo': R - 1.96 * sdh, 'hi': R + 1.96 * sdh, 'sdh': sdh}
     fg = groups([t[1] for t in toks])
     for name, ix in (('prev', 3), ('next', 4), ('page', 0)):
-        res[name] = context(toks, ix, fg, rng)
+        res[name] = context(toks, ix, fg, rng, CTX)
     sg = groups([(t[1], t[0]) for t in toks])
     res['movable'] = sum(map(len, sg)) / n
     for name, ix in (('prev2', 3), ('next2', 4)):
-        res[name] = context(toks, ix, sg, rng)
+        res[name] = context(toks, ix, sg, rng, DRAWS)
     z = max(res['prev']['z'], res['next']['z'])
     res['class'] = ('spelled' if R >= .5 else 'context-set' if z >= 4 else
                     'free stroke' if z < 3 else 'unclear')
     return res
 
 
-out = {'voynich': {}, 'natural': {}, 'picks': {}}
+def reviewed_switches():
+    """the same switches on tuples of glyph units (benched gallows, ch and sh are one unit)"""
+    def one(w, hit, mark):
+        ix = [i for i in range(len(w)) if hit(i)]
+        if len(ix) == 1:
+            i = ix[0]
+            return w[:i] + (mark,) + w[i + 1:], w[i]
+
+    def urun(g):
+        def fn(w):
+            ix = [i for i, u in enumerate(w) if u == g]
+            if ix and ix[-1] - ix[0] + 1 == len(ix):
+                return w[:ix[0]] + ('*',) + w[ix[-1] + 1:], str(min(len(ix), 4))
+        return fn
+
+    gal = {'t', 'k', 'p', 'f', 'cth', 'ckh', 'cph', 'cfh'}
+
+    def ugal(w):
+        r = one(w, lambda i: w[i] in gal, 'G')
+        if r and r[1] in ('k', 't'):
+            return r
+
+    def uq(w):
+        if w[:2] == ('q', 'o'):
+            return w[1:], 'q'
+        if w[0] == 'o':
+            return w, '-'
+
+    def ulr(w):
+        if len(w) >= 2 and w[-1] in ('l', 'r'):
+            return w[:-1], w[-1]
+
+    def ud(w):
+        if len(w) >= 3 and w[-2:] == ('d', 'y'):
+            return w[:-2] + ('y',), 'd'
+        if len(w) >= 2 and w[-1] == 'y':
+            return w, '-'
+
+    def ao(w):
+        return one(w, lambda i: w[i] in ('a', 'o') and i + 1 < len(w)
+                   and w[i + 1] in ('i', 'l', 'r', 'm', 'n', 's'), 'V')
+
+    return [('e-run', urun('e')), ('i-run', urun('i')), ('k/t', ugal),
+            ('ch/sh', lambda w: one(w, lambda i: w[i] in ('ch', 'sh'), 'B')), ('q before o', uq),
+            ('a/o before closer', ao), ('l/r last', ulr), ('d before final y', ud)]
+
+
+if REVIEWED:
+    load, bible, SWITCHES = load_reviewed, bible_reviewed, reviewed_switches()
+
+    def final(x, y):
+        return lambda w: (w[:-1], w[-1]) if len(w) >= 2 and w[-1] in (x, y) else None
+
+    def inside(x, y):
+        def fn(w):
+            ix = [i for i, u in enumerate(w[:-1]) if u in (x, y)]
+            if len(ix) == 1:
+                return w[:ix[0]] + ('#',) + w[ix[0] + 1:], w[ix[0]]
+        return fn
+
+    def pick(lines, make, letters, n):
+        frames = defaultdict(Counter)
+        for _, _, ws in lines:
+            for w in ws:
+                if make is final:
+                    if len(w) >= 2:
+                        frames[w[:-1]][w[-1]] += 1
+                else:
+                    for i in range(len(w) - 1):
+                        frames[w[:i] + ('#',) + w[i + 1:]][w[i]] += 1
+        score = Counter()
+        for c in frames.values():
+            if sum(c.values()) >= 10:
+                score.update(combinations(sorted(x for x, v in c.items() if v >= 2), 2))
+        top = score.most_common(n + 2)
+        return [k for k, _ in top[:n]], [[''.join(k), v] for k, v in top]
+
+out = {'voynich': {}, 'natural': {}, 'picks': {}, 'context_draws': CTX}
 zl = None
 for tr, name in (('ZL', 'ZL3b-n.txt'), ('IT', 'IT2a-n.txt')):
     lines = load(name)
@@ -273,6 +385,13 @@ if not VONLY:
                 out['natural'][lab] = measure(t, lab)
                 print(lab, len(t), flush=True)
                 if language == 'Latin' and kind == 'final' and k == 0:
-                    out['natural'][lab + ' free'] = measure(t, lab + ' free', free=True)
+                    if REVIEWED:  # the plant shuffles all tokens, then filters the frames
+                        every = tokens(lines, make(x, y))
+                        v = shuffled([a[2] for a in every], groups([a[0] for a in every]),
+                                     random.Random(f'{lab} plant'))
+                        planted = common([(a[0], a[1], b, a[3], a[4]) for a, b in zip(every, v)])
+                        out['natural'][lab + ' free'] = measure(planted, lab + ' free')
+                    else:
+                        out['natural'][lab + ' free'] = measure(t, lab + ' free', free=True)
 
 json.dump(out, open(OUT, 'w'), indent=1, sort_keys=True)

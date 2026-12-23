@@ -5,6 +5,7 @@ import csv, json, math, re, sys
 repo, src, dst = sys.argv[1:4]
 TR, TC, T2 = ([int(x) for x in sys.argv[4:7]] + [100, 100, 100])[:3] if len(sys.argv) > 4 else (100, 100, 100)
 own = json.load(open(src))
+OC = own.get('context_draws', 100)
 rows = []
 
 
@@ -31,10 +32,10 @@ def ztol(z, n):
     return math.sqrt((1 + z * z / 2) / n)
 
 
-def context(name, cell, res, tdraws, deciding):
+def context(name, cell, res, tdraws, deciding, n):
     bits, z = number(cell)
-    near(f'{name} bits', bits, res['bits'], res['sd'] / 10, 100 / tdraws, deciding)
-    near(f'{name} z', z, res['z'], ztol(res['z'], 100), 100 / tdraws, deciding)
+    near(f'{name} bits', bits, res['bits'], res['sd'] / math.sqrt(n), n / tdraws, deciding)
+    near(f'{name} z', z, res['z'], ztol(res['z'], n), n / tdraws, deciding)
 
 
 def class_ok(target, res):
@@ -42,7 +43,7 @@ def class_ok(target, res):
         return True
     z = [res[k]['z'] for k in ('prev', 'next')]
     top = max(z)
-    tol = 4 * ztol(top, 100) * math.sqrt(2)
+    tol = 4 * ztol(top, OC) * math.sqrt(2)
     near_cut = any(abs(top - c) <= tol for c in (3, 4))
     near_r = abs(res['R'] - .5) <= 4 * math.sqrt(2) * res['se_R']
     return near_cut or near_r
@@ -76,21 +77,24 @@ def table(path, two):
         exact(f'{tag} tokens', c[1], res['tokens'], dec)
         if two:
             near(f'{tag} movable', c[2], res['movable'], 0, 1, False)
-            context(f'{tag} prev', c[3], res['prev2'], T2, False)
-            context(f'{tag} next', c[4], res['next2'], T2, False)
+            context(f'{tag} prev', c[3], res['prev2'], T2, False, 100)
+            context(f'{tag} next', c[4], res['next2'], T2, False, 100)
             continue
         vals = [v.split() for v in c[2].split(', ')]
-        exact(f'{tag} value order', ' '.join(v[0] for v in vals), ' '.join(k for k, _ in res['values']))
+        # the report prints at most three values
+        exact(f'{tag} value order', ' '.join(v[0] for v in vals), ' '.join(k for k, _ in res['values'][:3]))
         got = dict(res['values'])
         for v, share in vals:
-            near(f'{tag} share {v}', share, got.get(v, 0), 0, 1)
+            # the planted shares depend on the draw
+            p = got.get(v, 0)
+            near(f'{tag} share {v}', share, p, math.sqrt(p * (1 - p) / res['tokens']) if 'free' in key else 0, 1)
         R, lo, hi = re.match(r'(-?[\d.]+) \((-?[\d.]+) to (-?[\d.]+)\)', c[3]).groups()
         near(f'{tag} R', R, res['R'], res['se_R'], 100 / TR)
         se = math.hypot(res['se_R'], 1.96 * res['sdh'] / math.sqrt(398))
         near(f'{tag} R low', lo, res['lo'], se, 100 / TR)
         near(f'{tag} R high', hi, res['hi'], se, 100 / TR)
         for i, part in enumerate(('prev', 'next', 'page')):
-            context(f'{tag} {part}', c[4 + i], res[part], TC, True)
+            context(f'{tag} {part}', c[4 + i], res[part], TC, True, OC)
         want = c[7]
         add(f'{tag} class', want, res['class'], 'threshold', True, class_ok(want, res))
 
@@ -169,6 +173,11 @@ def zspan(name, lang, sw, part, lo, hi):
         near(f'F446 T412d2 {name} {label}', text, got, ztol(got, 100), 100 / T2, False)
 
 
+for t in ('ZL', 'IT'):
+    for sw in ('q before o', 'ch/sh', 'a/o before closer', 'l/r last'):
+        z = nb(V[f'{t} A|{sw}'])
+        slack = 4 * ztol(z, 100) * math.sqrt(2)
+        add(f'F446 T412d2 {t} A {sw} z 2 to 5', '2..5', f'{z:.2f}', f'{slack:.4f}', False, 2 - slack <= z <= 5 + slack)
 zspan('B q prev', 'B', 'q before o', 'prev2', '26', '28')
 zspan('B l/r next', 'B', 'l/r last', 'next2', '19', '19')
 zspan('B a/o', 'B', 'a/o before closer', None, '7.7', '7.7')
