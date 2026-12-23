@@ -47,10 +47,10 @@ and p .265. IT2a had 3345 pairs, 228 / 212.9 and p .094. Near-length p was .004 
   the classes, and the upper glyph of y>o and y>d.
 * F851 (`findings.csv:852`, caveats): "equal-length split" and "ends of equal-length lines". The
   split is word counts differing by at most one.
-* `results/t759/plan.md`: says the simulated mean must match the exact total within four standard
+* `results/t759/plan.md:15`: says the simulated mean must match the exact total within four standard
   errors. `scripts/t759_ends.py:131` (`stat`) does not check it. The gate checks it for the primary
   rows. The recount checks every row, and all pass.
-* `results/t759/plan.md` and `t759.md` do not say that the units are limited to Currier A and B
+* `results/t759/plan.md:11` and `t759.md` do not say that the units are limited to Currier A and B
   pages outside fRos.
 * `results/t759/README.md:3`: "Gate: `gate_*.json`, committed before any score". The times suggest
   otherwise, though this is an inference. The gate commit 5d3e8a41 is at 04:53:32 and both scores
