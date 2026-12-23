@@ -1,6 +1,8 @@
 """T1142: independent recount of T430's junction test, standard library only.
 
-usage: t1142_recount.py DATA_DIR OUT_DIR [--runs N] [--set key=value ...]
+usage: t1142_recount.py DATA_DIR OUT_DIR [--runs N] [--reviewed] [--set key=value ...]
+
+Without flags it runs the blind defaults of plan.md; --reviewed takes T430's conventions.
 """
 import ctypes
 import math
@@ -30,7 +32,12 @@ DEFAULTS = {
     "gap": "cut",           # cut | cross
     "unsure": "keep",       # keep | drop (words that hold '?')
     "stratum": "last",      # last | page
+    "words": "any",         # any | az (drop other words, their neighbors pair) | cut (no pair)
+    "tilde": "gap",         # gap | join (<~> removed like any tag)
+    "pform": "plain",       # plain k/n | plus (k+1)/(n+1)
+    "q995": "interp",       # interp | index (sorted[int(.995 n)])
 }
+REVIEWED = {"words": "az", "tilde": "join", "pform": "plus", "q995": "index"}
 
 
 def parse(path, opt):
@@ -54,15 +61,20 @@ def parse(path, opt):
             continue
         lines += 1
         text = re.sub(r"<!.*?>", "", locus.group(4))
-        text = re.sub(r"<[-~]>", "|" if opt["gap"] == "cut" else ".", text)
+        gap = r"<->" if opt["tilde"] == "join" else r"<[-~]>"
+        text = re.sub(gap, "|" if opt["gap"] == "cut" else ".", text)
         text = re.sub(r"<.*?>", "", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-        text = re.sub(r"[{}']", "", text)
+        text = re.sub(r"[{}']" if opt["words"] == "any" else r"[{}]", "", text)
         if opt["comma"] == "join":
             text = text.replace(",", "")
         segments = []
         for part in text.split("|"):
             words = [w for w in re.split(r"[.,\s]+", part) if w]
+            if opt["words"] == "az":
+                words = [w for w in words if re.fullmatch(r"[a-z]+", w)]
+            if opt["words"] == "cut":
+                words = [w if re.fullmatch(r"[a-z]+", w) else "" for w in words]
             if opt["unsure"] == "drop":
                 words = [w for w in words if "?" not in w]
             segments.append([re.findall(r"@\d+;|cth|ckh|cph|cfh|ch|sh|.", w) for w in words])
@@ -70,6 +82,8 @@ def parse(path, opt):
         seen = 0
         for words in segments:
             for i in range(1, len(words)):
+                if not (words[i - 1] and words[i]):
+                    continue
                 last = seen + i == total - 1 and opt["stratum"] == "last"
                 pairs.append((page, last, words[i - 1][-1], words[i][0]))
             seen += len(words)
@@ -166,7 +180,7 @@ class Excess:
         return (sums[0] - sum(sums[1:]) / (self.fields - 1)) / self.n
 
 
-def one_run(data, name, run):
+def one_run(data, name, run, opt):
     """One reseeded replicate at T430's draw counts."""
     rng = random.Random(f"t1142:{name}:{run}")
     observed = data.table(data.right)
@@ -187,8 +201,10 @@ def one_run(data, name, run):
         draws = sorted(
             excess(random_partition(rng, sizes[0]), random_partition(rng, sizes[1])) / glyph
             for _ in range(PARTITIONS))
-        part.update(p=sum(s >= part["S"] for s in draws) / PARTITIONS,
-                    median=quantile(draws, .5), q995=quantile(draws, .995))
+        extra = int(opt["pform"] == "plus")
+        top = draws[int(.995 * PARTITIONS)] if opt["q995"] == "index" else quantile(draws, .995)
+        part.update(p=(sum(s >= part["S"] for s in draws) + extra) / (PARTITIONS + extra),
+                    median=quantile(draws, .5), q995=top)
         out[label] = part
     return out
 
@@ -227,6 +243,10 @@ def main():
     runs, opt = 40, dict(DEFAULTS)
     rest = args[2:]
     while rest:
+        if rest[0] == "--reviewed":
+            opt.update(REVIEWED)
+            rest = rest[1:]
+            continue
         flag, value, rest = rest[0], rest[1], rest[2:]
         if flag == "--runs":
             runs = int(value)
@@ -248,7 +268,7 @@ def main():
                 if c >= 20 or g in keep:
                     glyphs.append(f"{name},{side},{g},{c},{int(g in keep)}")
         if runs:
-            results = [one_run(data, name, r) for r in range(runs)]
+            results = [one_run(data, name, r, opt) for r in range(runs)]
             for label, key, value, se in summarize(results):
                 values.append(f"{name},{label},{key},{value:.7f},{se:.7f}")
     for fname, rows in (("counts.csv", counts), ("glyphs.csv", glyphs), ("values.csv", values)):
