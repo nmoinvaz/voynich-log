@@ -1,7 +1,8 @@
 """Build a V0 or V1 tree and run the five producers in it.
 
 Usage: t1576_wrap.py WORK SEED VARIANT STEP[,STEP...]
-VARIANT is V0 or V1. STEP is build, t294, t365, t679, t782, t789, x679, x782 or x789.
+VARIANT is V0 or V1. STEP is build, t294, t365, t679, t782, t789, x679, x782, x789 or probe679.
+probe679 runs T679 with the T658 column put back as archived.
 Producer outputs go to WORK/VARIANT/out, timings and exit codes to WORK/VARIANT/exits.csv.
 """
 import os
@@ -173,6 +174,9 @@ def step(tree, variant, seed, name):
         (tree / "out/x789").mkdir()
         for path in (tree / "results/t789").glob("[abc]-*.json"):
             shutil.copyfile(path, tree / "out/x789" / path.name)
+    elif name == "probe679":
+        shutil.copyfile(REPO / "results/t658/tables.md", tree / "results/t658/tables.md")
+        run(tree, variant, seed, name, "main", "t679_pairs.py", [*base, scripts, dl], "probe679.md")
     else:
         raise SystemExit(f"unknown step {name}")
 

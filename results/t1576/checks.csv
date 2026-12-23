@@ -271,6 +271,20 @@ report: V0 ZL single-pair control,infeasible,infeasible,exact,yes,yes,no,results
 report: V1 ZL single-pair control,0/20,0/20,exact,yes,yes,no,results/t822/README.md:44
 report: V1 ZL single-pair control at 1000,0/1000,0/1000,exact,yes,yes,no,results/t822/README.md:44
 report: largest change in the seven T658 counts,3,3,exact,yes,yes,no,results/t822/README.md:43
+F296 call,holds,holds,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F373 call,holds,holds,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F763 call,holds,holds,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F874 call,holds,holds,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F880 call,holds,holds,exact,yes,yes,yes,results/t822/verdicts.csv:11
+report: quire joins,17,17,exact,yes,yes,no,results/t822/README.md:40
+report: quire joins whose foot or first words move,5,6,exact,no,no,no,results/t822/README.md:40
+report: quire-join lines that change in t294.md (foot cut at 8 words),5,5,exact,yes,yes,no,results/t822/README.md:40
+report: T365 cells that change,1,1,exact,yes,yes,no,results/t822/README.md:42
+report: the changed T365 cell,"`shedy` (6%), 12% > `shedy` (6%), 11%","`shedy` (6%), 12% > `shedy` (6%), 11%",exact,yes,yes,no,results/t822/README.md:42
+report: IT2a T782 and T789 files that differ V0 to V1,0,0,exact,yes,yes,no,results/t822/README.md:19
+report: IT2a T679 lines that differ V0 to V1,0,0,exact,yes,yes,no,results/t822/README.md:20
+report: GC2a T679 lines that differ V0 to V1,0,0,exact,yes,yes,no,results/t822/README.md:20
+V1 logs and result files identical on rerun,26 of 26,26 of 26,exact,yes,yes,no,findings.csv:914
 reads of the other variant's ZL3b bytes or spawned processes,0,0,exact,yes,yes,no,results/t822/README.md
 V0 outputs byte-identical to the archive,25 of 25,25 of 25,exact,yes,yes,no,findings.csv:914
 byte-identical: V0 against results/t822,all,25 of 25,exact,yes,yes,no,findings.csv:914
@@ -278,3 +292,6 @@ byte-identical: V0 1000 draws against results/t822,all,8 of 8,exact,yes,yes,no,f
 byte-identical: V1 against results/t822,all,25 of 25,exact,yes,yes,no,findings.csv:914
 byte-identical: V1 1000 draws against results/t822,all,8 of 8,exact,yes,yes,no,findings.csv:914
 byte-identical: seed 0 against seed 1,all,53 of 53,exact,yes,yes,no,findings.csv:914
+byte-identical: seed 0 against seed 2,all,7 of 7,exact,yes,yes,no,findings.csv:914
+byte-identical: seed 0 against seed 3,all,7 of 7,exact,yes,yes,no,findings.csv:914
+byte-identical: seed 0 against seed 4,all,7 of 7,exact,yes,yes,no,findings.csv:914

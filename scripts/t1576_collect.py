@@ -14,6 +14,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 sys.path.insert(0, str(HERE))
 import t1576_v1 as v1  # noqa: E402
+import t294_catchwords as catch  # noqa: E402
 
 OUT = REPO / "results/t1576"
 T822 = REPO / "results/t822"
@@ -155,6 +156,17 @@ def reads(works):
     exact("reads of the other variant's ZL3b bytes or spawned processes", 0, len(bad), False, "results/t822/README.md")
 
 
+def exits(works):
+    """Exit code and seconds of every producer step."""
+    out = [["run", "variant", "hash_seed", "step", "exit", "seconds"]]
+    for label, work in works:
+        for variant in VARIANTS:
+            for line in (work / variant / "exits.csv").read_text(encoding="utf-8").splitlines():
+                out.append([label, *line.split(",")])
+    with open(OUT / "exits.csv", "w", newline="", encoding="utf-8") as f:
+        csv.writer(f, lineterminator="\n").writerows(out)
+
+
 def identity(work, others):
     """Byte comparisons with the archived files, with results/t822 and between runs."""
     out = [["comparison", "file", "identical"]]
@@ -196,6 +208,44 @@ def identity(work, others):
         hit[0] += same == "yes"
         hit[1] += 1
     return totals
+
+
+def quire_joins(tree):
+    """Foot and first words of each of the 17 quire joins, by T294's own loader and definitions."""
+    loci, headers, order = catch.loci(tree / "research")
+    pages = [p for p in order if loci.get(p)]
+    out = []
+    for page, after in zip(pages, pages[1:]):
+        if headers[page].get("Q") == headers[after].get("Q"):
+            continue
+        foot = [ws for t, ws in loci[page] if t.startswith("P")][-1:]
+        foot = (foot[0][-3:] if foot else []) + [w for t, ws in loci[page] if t.startswith("L") for w in ws]
+        out.append((foot, [w for t, ws in loci[after] if t.startswith("P") for w in ws][:3]))
+    return out
+
+
+def calls(f296, f373, f763, sets):
+    """Each finding's call under the rules in plan.md."""
+    n, q, r = (f296["V1"][k] for k in ("next", "quire", "random"))
+    out = {"F296": q[1] == 0 == q[2] and all(n[i] / n[0] > r[i] / r[0] for i in (1, 2))}
+    out["F373"] = f373["V0"] == f373["V1"]
+    seen = {v: {k: x["call"] for k, x in f763[v][0].items()} for v in VARIANTS}
+    out["F763"] = all(c[0] <= 1 and c[2] >= 18 for c in f763["V1"][1].values()) and seen["V0"] == seen["V1"]
+    t782 = {}
+    for v in VARIANTS:
+        overall = re.search(r"Overall: \*\*(.*)\*\*", (OUT / v / "t782/tables.md").read_text(encoding="utf-8"))[1]
+        t782[v] = overall, *(load(OUT / v / "t782" / f"gate_{r}.json")["testable"] for r in READINGS[:2])
+    out["F874"] = t782["V1"][1] and t782["V0"] == t782["V1"]
+    order = True
+    for v in VARIANTS:
+        for r in READINGS[:2]:
+            e = [sets[v][k, r]["tokens"]["all"] for k in "abc"]
+            d = [a["obs"] - a["null_mean"] for a in e]
+            order = order and d[0] > d[1] > d[2]
+        order = order and not any(sets[v][k, "ZL3b"]["tokens"]["all"]["p"] <= 0.0125
+                                  and sets[v][k, "ZL3b"]["gate"]["testable"] for k in "bc")
+    out["F880"] = order
+    return {k: "holds" if ok else "differs" for k, ok in out.items()}
 
 
 def main(work, again, comp, extra):
@@ -363,8 +413,41 @@ def main(work, again, comp, extra):
              max(abs(int(a) - int(b)) for a, b in counts.values()), "at most 3")):
         exact(f"report: {name}", target, got, False, readme(needle))
 
+    for finding, got in calls(f296, f373, f763, sets).items():
+        exact(f"{finding} call", verdicts[finding, "V1"]["call"], got, True, where(finding, "V1"))
+
+    joins = [quire_joins(work / v) for v in VARIANTS]
+    exact("report: quire joins", 17, len(joins[0]), False, readme("five quire"))
+    exact("report: quire joins whose foot or first words move", 5, sum(a != b for a, b in zip(*joins)), False,
+          readme("five quire"))
+    printed = [[x for x in (OUT / v / "t294.md").read_text(encoding="utf-8").splitlines() if x.startswith("- f")]
+               for v in VARIANTS]
+    exact("report: quire-join lines that change in t294.md (foot cut at 8 words)", 5,
+          sum(a != b for a, b in zip(*printed)), False, readme("five quire"))
+    cells = [[c.strip() for line in (OUT / v / "t365.md").read_text(encoding="utf-8").splitlines()
+              for c in line.split("|")] for v in VARIANTS]
+    moved = [(a, b) for a, b in zip(*cells) if a != b]
+    exact("report: T365 cells that change", 1, len(moved) + abs(len(cells[0]) - len(cells[1])), False,
+          readme("One cell changes"))
+    exact("report: the changed T365 cell", "`shedy` (6%), 12% > `shedy` (6%), 11%",
+          "; ".join(f"{a} > {b}" for a, b in moved), False, readme("One cell changes"))
+    names = [f"{t}_IT2a.json" for t in ("t782/score", "t782/gate", "t782/fa")] + [f"t789/{k}-IT2a.json" for k in "abc"]
+    differ = sum((OUT / "V0" / n).read_bytes() != (OUT / "V1" / n).read_bytes() for n in names)
+    exact("report: IT2a T782 and T789 files that differ V0 to V1", 0, differ, False, readme("IT2a has no brackets"))
+    for r in READINGS[1:]:
+        lines = [[x for x in (OUT / v / "t679.md").read_text(encoding="utf-8").splitlines() if r in x]
+                 for v in VARIANTS]
+        exact(f"report: {r} T679 lines that differ V0 to V1", 0,
+              sum(a != b for a, b in zip(*lines)) + abs(len(lines[0]) - len(lines[1])), False,
+              readme("GC2a also does not"))
+    files = [f"out/{p.relative_to(work / 'V1/out')}" for p in sorted((work / "V1/out").rglob("*"))
+             if p.is_file() and p.name not in ("input.csv", "t658_counts.csv", "t658_loader.txt")] + ["logs/t789.out"]
+    same = sum((work / "V1" / f).read_bytes() == (again / "V1" / f).read_bytes() for f in files)
+    exact("V1 logs and result files identical on rerun", "26 of 26", f"{same} of {len(files)}", False, f913)
+
     others = [("seed 1", again)] + [(f"seed {i + 2}", w) for i, w in enumerate(extra)]
     reads([("seed 0", work), *others, ("1000 draws", comp)])
+    exits([("seed 0", work), *others, ("1000 draws", comp)])
     totals = identity(work, others)
     for label, (same, n) in totals.items():
         if label == "V0 against archive":
