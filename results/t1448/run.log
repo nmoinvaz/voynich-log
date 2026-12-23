@@ -1,0 +1,7 @@
+exit 0, 16 s: python3 -I -B scripts/t1448_recount.py ../../voynich-log/dl results/t1448/raw/discard
+exit 0, 17 s: python3 -I -B scripts/t1448_recount.py ../../voynich-log/dl results/t1448/raw/keep --set brace=keep
+exit 0, 0 s: python3 -I -B scripts/t1448_compare.py results/t1448/raw/discard/recount.json results/t1448/raw/keep/recount.json results/t1448
+exit 0, 17 s: python3 -I -B scripts/t1448_recount.py ../../voynich-log/dl ~/scratch/x1
+exit 0, 16 s: python3 -I -B scripts/t1448_recount.py ../../voynich-log/dl ~/scratch/x2 --set brace=keep
+exit 0, 1 s: python3 -I -B scripts/t1448_compare.py ~/scratch/x1/recount.json ~/scratch/x2/recount.json ~/scratch/xc
+second runs (x1, x2) compared with cmp against raw/discard, raw/keep, checks.csv and tables.md: identical

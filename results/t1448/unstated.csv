@@ -1,0 +1,19 @@
+step,blind pass,adopted from reviewed code,effect on counts
+Voynich source file,dl/ivtff/ZL3b-n.txt,reviewed code reads the research checkout's copy; sha256 equal (bf5b6d4a...),none
+Brace letters,both toggles run,logged-era reading deletes {...} with its letters (t796_rerun.py DROP line); current keeps the letters,reproduces only under the logged-era reading; see README
+Gap marker <->,split nothing,becomes a word break,not isolated; blind pass gave 6.91 words per line for A against 7.2 with all steps
+Words kept,"letters and @NNN;",words fully [a-z]+ only; @NNN; words dropped,not isolated
+Voynich unit,EVA glyph tokens,same tokens: cth ckh cph cfh ch sh or one letter,none
+Voynich pairs,paragraph (blind) then same page,"same page: first word of a page has no line break, pairs = lines - pages",1443 and 2385 pairs
+Width scaling,none,"width = max(4, round(glyphs * Bible mean word length / Voynich mean glyphs per word))",wrapped line counts 5899/4713/3971/3190 -> 4486/4504/3422/3428
+Width unit,letters without spaces,letters without spaces; a word that overflows starts a new line; first word of a line is always placed,none
+Wrapped page length,none,a new page starts at the first line break after 210 words,141 pairs lost per text (lines - pages)
+Bible words,first 30000 words of the file,"seg elements in file order, html unescaped, lowercased, NFC, maximal runs of letters and marks (accents kept), cap 60000 words then first 30000",word list
+Bible unit,character,character tuple,none
+Last and first info classes,first/mid/last,first/mid/last; lines under 3 words skipped (blind skipped under 2),info values
+Shuffle baseline,200 shuffles,5 shuffles of the second members with seeds 0..4,kept values
+Within-line sample,random sample,"random.Random(seed).sample of within-line pairs, size = across-line pairs",kept values
+Kept seed (T110),1,wrap seed 1 and sample seed 1,single-wrap rows
+T116 seeds,"1..20 (plan guess)","0..19, sample seed = wrap seed",mean and percentiles
+T116 percentiles,linear interpolation (plan),"P10 = 3rd lowest, P90 = 3rd highest of 20 (order statistics)",printed whole percents; both reported
+Coupling kept,ratio of excess,ratio of across excess to within excess; None below 200 across pairs,none
