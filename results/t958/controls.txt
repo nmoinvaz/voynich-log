@@ -1,0 +1,29 @@
+== controls
+fixture PASS E before I x.e.y.z.i.x -> (1, 4, False, False) (1, 4, False, False) expected (1, 4, False, False)
+fixture PASS I before E x.i.y.z.e.x -> (4, 1, False, False) (4, 1, False, False) expected (4, 1, False, False)
+fixture PASS adjacent only x.e.i.x -> None None expected None
+fixture PASS one between x.e.y.i.x -> (1, 3, False, False) (1, 3, False, False) expected (1, 3, False, False)
+fixture PASS tie earliest E x.e.y.y.i.y.y.e.x -> (1, 4, False, False) (1, 4, False, False) expected (1, 4, False, False)
+fixture PASS longest wins over earlier E x.e.y.z.i.e.y.i.x -> (1, 7, False, False) (1, 7, False, False) expected (1, 7, False, False)
+fixture PASS tie I before and after E x.i.y.y.e.y.y.i.x -> (4, 1, False, False) (4, 1, False, False) expected (4, 1, False, False)
+fixture PASS first slot excluded e.y.y.i.x -> None None expected None
+fixture PASS last slot excluded x.i.y.y.e -> None None expected None
+fixture PASS gap between x.e.y.y<->i.y.x -> None None expected None
+fixture PASS gap does not hide in-segment pair x.e.y.i<->i.y.x -> (1, 3, False, False) (1, 3, False, False) expected (1, 3, False, False)
+fixture PASS farthest across segments x.e.y.i<->e.y.y.i.x -> (4, 7, False, False) (4, 7, False, False) expected (4, 7, False, False)
+fixture PASS two runs in word x.eaeb.y.i.x -> None None expected None
+fixture PASS e and i in word x.eil.y.i.x -> None None expected None
+fixture PASS unreadable keeps slot x.e.?.?.i.x -> (1, 4, False, False) (1, 4, False, False) expected (1, 4, False, False)
+fixture PASS unreadable not eligible x.e.y.i?.x -> None None expected None
+fixture PASS long runs x.eey.y.y.iiz.x -> (1, 4, True, True) (1, 4, True, True) expected (1, 4, True, True)
+fixture PASS comma splits x,e,y,z,i,x -> (1, 4, False, False) (1, 4, False, False) expected (1, 4, False, False)
+fixture PASS alternative first x.[ee:e]y.y.y.[i:ii]z.x -> (1, 4, True, False) (1, 4, True, False) expected (1, 4, True, False)
+fixture PASS brace apostrophe x.{e'e}y.y.y.{i'i}z.x -> (1, 4, True, True) (1, 4, True, True) expected (1, 4, True, True)
+null enumeration (40 random small strata sets): PASS
+selector agreement ZL lines 1462 disagreements 0
+strata by marker string vs by unit tuple ZL 794 794
+monte carlo (4000 exchanges, Random(958)) ZL mean X 305.97 exact E 306.03 MC upper p 0.1800 exact p 0.1798
+selector agreement IT lines 1481 disagreements 0
+strata by marker string vs by unit tuple IT 823 823
+monte carlo (4000 exchanges, Random(958)) IT mean X 314.97 exact E 315.06 MC upper p 0.3827 exact p 0.3838
+controls failed: 0

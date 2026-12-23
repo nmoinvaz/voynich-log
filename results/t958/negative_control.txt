@@ -1,0 +1,10 @@
+negative control: compare run against P0-only lines and shifted draws
+id,check,reading,published,recount,result,where
+ZL.lines,README/plan lines,ZL,1462,1432,FAIL,results/t943/README.md
+ZL.groups,README/plan groups,ZL,794,777,FAIL,results/t943/README.md
+ZL.variable,README/plan variable,ZL,88,87,FAIL,results/t943/README.md
+ZL.X,README/plan X,ZL,311,298,FAIL,results/t943/README.md
+ZL.crit,README/plan crit,ZL,315,303,FAIL,results/t943/README.md
+ZL.varlines,README/plan varlines,ZL,424,421,FAIL,results/t943/README.md
+ZL.varX,README/plan varX,ZL,100,98,FAIL,results/t943/README.md
+ZL.fixed,README/plan fixed,ZL,211,200,FAIL,results/t943/README.md
