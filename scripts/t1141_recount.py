@@ -14,6 +14,13 @@ CONV = dict(
     nsym_den="words",  # words | occ    (denominator of the 20% rule)
     typecount="row",   # row | file     (where type use >= 2 is counted)
     gap="break",       # break | keep   (<-> ends adjacency or is ignored)
+    apos="drop",       # drop | skip    (' removed from the word / word holding ' is unreadable)
+    trail="strip",     # strip | skip   (trailing - or = removed / word is unreadable)
+    locre="loose",     # loose | strict (P loci: any flag and suffix / flag [@+*=~&]? and P\w? only)
+    alt="colon",       # colon | any    ([a:b] only / also [a])
+    nsd="sample",      # sample | pop   (sd of the draws: n-1 or n)
+    join="string",     # string | glyphs (concatenate as strings / as glyph tuples, no re-merging of c+h, s+h)
+    exact="yes",       # yes | no       (exact permutation null; slow)
 )
 
 TOK = re.compile(r"cth|ckh|cph|cfh|ch|sh|@\d+;|[a-z]")
@@ -29,14 +36,18 @@ def set_priority():
 
 def clean_line(text, conv):
     text = re.sub(r"<!.*?>", "", text)
-    text = re.sub(r"<->", " GAP ", text) if conv["gap"] == "break" else re.sub(r"<->", "", text)
+    text = re.sub(r"<->", " GAP ", text) if conv["gap"] == "break" else re.sub(r"<->", ".", text)
     text = re.sub(r"<[^>]*>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+    if conv["alt"] == "colon":
+        text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+    else:
+        text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
     if conv["brace"] == "keep":
         text = re.sub(r"\{([^}]*)\}", r"\1", text)
     else:
         text = re.sub(r"\{[^}]*\}", "?", text)
-    text = text.replace("'", "")
+    if conv["apos"] == "drop":
+        text = text.replace("'", "")
     return text
 
 
@@ -45,7 +56,10 @@ def read_ivtff(path, conv):
     pages = []
     cur = None
     hdr = re.compile(r"^<(f[0-9A-Za-z]+)>\s+<!(.*)>")
-    loc = re.compile(r"^<(f[0-9A-Za-z]+)\.([0-9]+)[a-z]*,([-+=*@&~!%^]*)([A-Za-z]+)[0-9]*>\s*(.*)$")
+    if conv["locre"] == "strict":
+        loc = re.compile(r"^<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)(P\w?)>\s*(.*)$")
+    else:
+        loc = re.compile(r"^<(f[0-9A-Za-z]+)\.([0-9]+)[a-z]*,([-+=*@&~!%^]*)([A-Za-z]+)[0-9]*>\s*(.*)$")
     with open(path, encoding="utf-8") as fh:
         for raw in fh:
             raw = raw.rstrip("\r\n")
@@ -66,7 +80,8 @@ def read_ivtff(path, conv):
             text = clean_line(m.group(5), conv)
             words = []
             for tok in re.split(r"[.,\s]+", text):
-                tok = tok.rstrip("-=")
+                if conv["trail"] == "strip":
+                    tok = tok.rstrip("-=")
                 if not tok:
                     continue
                 if tok == "GAP":
@@ -147,8 +162,15 @@ def analyse(lines, conv, type_counts):
     return nset, pairs
 
 
-def joined_flag(l, r, tc):
-    return tc.get(l + r, 0) >= 2
+def make_joiner(tc, conv):
+    if conv["join"] == "string":
+        def J(l, r):
+            return tc.get(l + r, 0) >= 2
+    else:
+        def J(l, r):
+            w = l + r
+            return tc.get(w, 0) >= 2 and TOK.findall(w) == TOK.findall(l) + TOK.findall(r)
+    return J
 
 
 def groups_of(pairs):
@@ -158,7 +180,7 @@ def groups_of(pairs):
     return g
 
 
-def sampled_null(groups, tc, draws, seed):
+def sampled_null(groups, J, draws, seed):
     rng = random.Random(seed)
     keys = sorted(groups)
     lefts = {k: [l for l, r in groups[k]] for k in keys}
@@ -172,7 +194,7 @@ def sampled_null(groups, tc, draws, seed):
             rng.shuffle(rs)
             c = 0
             for l, r in zip(lefts[k], rs):
-                if tc.get(l + r, 0) >= 2:
+                if J(l, r):
                     c += 1
             cnt[k[0]] += c
         for c in "NC":
@@ -180,7 +202,7 @@ def sampled_null(groups, tc, draws, seed):
     return res
 
 
-def exact_null(groups, tc):
+def exact_null(groups, J):
     """mean and variance of joined fraction under uniform permutation within each group."""
     out = {}
     for cls in "NC":
@@ -202,7 +224,7 @@ def exact_null(groups, tc):
             for i in range(n):
                 ai = []
                 for j in range(n):
-                    v = 1 if tc.get(L[i] + R[j], 0) >= 2 else 0
+                    v = 1 if J(L[i], R[j]) else 0
                     ai.append(v)
                     row[i] += v
                     col[j] += v
@@ -239,15 +261,16 @@ def run(dl, outdir, conv, draws=500, quiet=False):
                         tc[item[0]] = tc.get(item[0], 0) + 1
             nset, pairs = analyse(lines, conv, tc)
             groups = groups_of(pairs)
-            samp = sampled_null(groups, tc, draws, f"t1141:{text}:{lang}") if draws else {"N": [], "C": []}
-            ex = exact_null(groups, tc)
+            J = make_joiner(tc, conv)
+            samp = sampled_null(groups, J, draws, f"t1141:{text}:{lang}") if draws else {"N": [], "C": []}
+            ex = exact_null(groups, J) if conv["exact"] == "yes" else {"N": (0.0, 0.0), "C": (0.0, 0.0)}
             for cls in "NC":
                 n = sum(1 for p in pairs if p[1] == cls)
-                k = sum(1 for p in pairs if p[1] == cls and joined_flag(p[2], p[3], tc))
+                k = sum(1 for p in pairs if p[1] == cls and J(p[2], p[3]))
                 d = samp[cls]
                 if d:
                     nm = statistics.fmean(d)
-                    sd = statistics.stdev(d)
+                    sd = statistics.pstdev(d) if conv["nsd"] == "pop" else statistics.stdev(d)
                 else:
                     nm, sd = float("nan"), float("nan")
                 results.append(dict(text=text, lang=lang, cls=cls, nsyms="".join(nset) if cls == "N" else "",
