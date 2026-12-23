@@ -103,6 +103,27 @@ impl Problem {
 
 const EMPTY: i64 = i64::MIN;
 
+#[inline(never)]
+fn windows(occ: &[u32], unit: &[i64], ok: &[bool], pw: &[usize], order: usize, dix: &mut [i64], touched: &mut Vec<usize>, out: &mut Vec<(u32, i64)>) {
+    let mut next = 0;
+    for &i in occ {
+        let (mut j, mut d) = (i as usize, 0);
+        while d < order && j < unit.len() {
+            if unit[j] != EMPTY {
+                if ok[j] {
+                    dix[j] += pw[d] as i64;
+                    if j >= next { touched.push(j); next = j + 1; }
+                }
+                d += 1;
+            }
+            j += 1;
+        }
+    }
+    out.clear();
+    for &j in touched.iter() { out.push((j as u32, dix[j])); dix[j] = 0; }
+    touched.clear();
+}
+
 struct Lattice {
     rate: f64,
     cands: Vec<Vec<Vec<i64>>>,
@@ -255,6 +276,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let nln = |n: i64| -> f64 { if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 } };
             let mut klv: Vec<f64> = (0..a).map(|x| lk(mass[x], dens[x])).collect();
             let mut dix = vec![0i64; ns];
+            let (mut cwin, mut cver, mut gver) = (vec![Vec::<(u32, i64)>::new(); p.nt], vec![0u32; p.nt], 1u32);
             let (mut touched, mut saved, mut newv, mut dn) = (Vec::<usize>::new(), Vec::<(u32, f64, bool)>::new(), Vec::<(u32, f64)>::new(), Vec::<(usize, i64)>::new());
             for _ in 0..moves {
                 let cur = temp;
@@ -318,6 +340,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                             occ[u].sort();
                         }
                         choice[w] = c as u8;
+                        gver += 1;
                         nok += dok;
                         score += d;
                         ts += dt;
@@ -330,26 +353,17 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     let c = rng.below(a);
                     if c == k[t] { continue; }
                     let dkey = c as i64 - k[t] as i64;
-                    for &i in &occ[t] {
-                        let (mut j, mut d) = (i as usize, 0);
-                        while d < p.order && j < ns {
-                            if unit[j] != EMPTY {
-                                if ok[j] {
-                                    dix[j] += dkey * pw[d] as i64;
-                                    if j >= next { touched.push(j); next = j + 1; }
-                                }
-                                d += 1;
-                            }
-                            j += 1;
-                        }
+                    if cver[t] != gver {
+                        windows(&occ[t], &unit, &ok, &pw, p.order, &mut dix, &mut touched, &mut cwin[t]);
+                        cver[t] = gver;
                     }
                     newv.clear();
                     let mut old = -0.0f64;
                     let mut new = -0.0f64;
-                    for &j in &touched {
+                    for &(j, w) in &cwin[t] {
+                        let j = j as usize;
                         old += tv[j];
-                        let q = (ix[j] as i64 + dix[j]) as usize;
-                        dix[j] = 0;
+                        let q = (ix[j] as i64 + dkey * w) as usize;
                         let v = p.lp[q];
                         new += v;
                         newv.push((q as u32, v));
@@ -368,7 +382,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         mass[x1] += e1;
                         klv[x0] = k0;
                         klv[x1] = k1;
-                        for (&j, &(x, v)) in touched.iter().zip(&newv) { ix[j] = x; tv[j] = v; }
+                        for (&(j, _), &(x, v)) in cwin[t].iter().zip(&newv) { ix[j as usize] = x; tv[j as usize] = v; }
                         k[t] = c;
                         score += d;
                         ts += dt;
