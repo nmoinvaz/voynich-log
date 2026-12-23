@@ -1,0 +1,15 @@
+script,kind,step,cpython_s,pypy_s,change_pct,identical,cause
+t920_recount,unchanged,"main run, 10,000 draws",416.9,140.2,-66.4,yes,
+t924_recount,unchanged,"one cell, ZL3b-B",43.0,22.6,-47.6,yes,
+t544_unit_spaces,unchanged,verdict texts,57.9,,,no,3.12 f-string syntax
+t544_unit_spaces,patched,verdict texts,53.8,48.7,-9.5,no,"set order, math.log2, float sum()"
+t543_own_model,unchanged,Italian texts,55.1,,,no,3.12 f-string syntax
+t543_own_model,patched,Italian texts,49.5,48.3,-2.4,no,"set order, math.log2, float sum()"
+t535_combined_edge,unchanged,full texts,52.0,,,no,3.12 f-string syntax
+t535_combined_edge,patched,full texts,46.1,44.5,-3.4,no,"set order, math.log2, float sum()"
+t533_edge_card,unchanged,verdict texts,46.7,,,no,3.12 f-string syntax
+t533_edge_card,patched,verdict texts,40.8,40.9,+0.3,no,"set order, math.log2, float sum()"
+t580_soft_cap_run_on,unchanged,verdict texts,40.0,,,no,3.12 f-string syntax
+t580_soft_cap_run_on,patched,verdict texts,36.9,38.9,+5.6,no,"set order, math.log2, float sum()"
+t524_one_cipher,unchanged,texts and scores,28.2,,,no,3.12 f-string syntax
+t524_one_cipher,patched,texts and scores,26.0,30.2,+16.4,no,"set order, math.log2, float sum()"
