@@ -40,3 +40,34 @@ Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 
 | grid | cell | B | 0.85 | 0.3 | 480 | 99.30% | 0 | 0 | 0 | 22,996 | 8.9% | 0 |
 | grid | cell | B | 0.85 | 0.3 | 481 | 99.28% | 0 | 0 | 0 | 22,996 | 9.0% | 0 |
 | grid | cell | B | 0.85 | 0.3 | 482 | 99.46% | 0 | 0 | 0 | 22,996 | 9.4% | 0 |
+
+Arm half: cells with all three readings at 99% or more: [(0.95, 0.1), (0.95, 0.3), (0.85, 0.1), (0.85, 0.3)]; with split share within 50% and edge in band on 2 of 3: [(0.95, 0.1), (0.85, 0.1)]; chosen: (0.95, 0.1).
+
+Arm cell: cells with all three readings at 99% or more: [(0.95, 0.1), (0.95, 0.3), (0.85, 0.1), (0.85, 0.3)]; with split share within 50% and edge in band on 2 of 3: [(0.85, 0.3)]; chosen: (0.85, 0.3).
+
+| Kind | Arm | Section | p_f | p_o | Seed | Recovered | Lines read with skips | Shared | Edges changed | Written words | 4+ half-units | Pairs split |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| verdict | half | B | 0.95 | 0.1 | 680 | 99.29% | 0 | 0 | 0 | 23,072 | 2.8% | 3,062 |
+| verdict | half | B | 0.95 | 0.1 | 681 | 99.27% | 0 | 0 | 0 | 23,061 | 2.7% | 3,088 |
+| verdict | half | B | 0.95 | 0.1 | 682 | 99.09% | 0 | 0 | 0 | 23,050 | 2.8% | 3,107 |
+| verdict | half | B | 0.95 | 0.1 | 683 | 99.26% | 0 | 0 | 0 | 23,057 | 3.0% | 3,104 |
+| verdict | half | B | 0.95 | 0.1 | 684 | 99.24% | 0 | 0 | 0 | 23,067 | 3.1% | 3,116 |
+| verdict | half | A | 0.95 | 0.1 | 680 | 99.14% | 0 | 0 | 0 | 11,229 | 3.3% | 1,494 |
+| verdict | half | A | 0.95 | 0.1 | 681 | 99.02% | 0 | 0 | 0 | 11,228 | 2.9% | 1,504 |
+| verdict | half | A | 0.95 | 0.1 | 682 | 99.08% | 0 | 0 | 0 | 11,226 | 3.4% | 1,503 |
+| verdict | half | A | 0.95 | 0.1 | 683 | 99.12% | 0 | 0 | 0 | 11,230 | 2.8% | 1,525 |
+| verdict | half | A | 0.95 | 0.1 | 684 | 99.14% | 0 | 0 | 0 | 11,230 | 3.3% | 1,507 |
+| verdict | cell | B | 0.85 | 0.3 | 680 | 99.39% | 0 | 0 | 0 | 22,996 | 8.9% | 0 |
+| verdict | cell | B | 0.85 | 0.3 | 681 | 99.29% | 0 | 0 | 0 | 22,996 | 8.6% | 0 |
+| verdict | cell | B | 0.85 | 0.3 | 682 | 99.30% | 0 | 0 | 0 | 22,996 | 8.6% | 0 |
+| verdict | cell | B | 0.85 | 0.3 | 683 | 99.32% | 0 | 0 | 0 | 22,996 | 8.9% | 0 |
+| verdict | cell | B | 0.85 | 0.3 | 684 | 99.18% | 0 | 0 | 0 | 22,996 | 9.3% | 0 |
+| verdict | cell | A | 0.85 | 0.3 | 680 | 99.15% | 0 | 0 | 0 | 11,194 | 9.3% | 0 |
+| verdict | cell | A | 0.85 | 0.3 | 681 | 99.16% | 0 | 0 | 0 | 11,194 | 8.6% | 0 |
+| verdict | cell | A | 0.85 | 0.3 | 682 | 99.11% | 0 | 0 | 0 | 11,194 | 8.6% | 0 |
+| verdict | cell | A | 0.85 | 0.3 | 683 | 99.18% | 0 | 0 | 0 | 11,194 | 8.7% | 0 |
+| verdict | cell | A | 0.85 | 0.3 | 684 | 99.12% | 0 | 0 | 0 | 11,194 | 9.0% | 0 |
+
+Arms with a verdict text read under 99%: none
+Verdict, half arm: undecided
+Verdict, cell arm: undecided
