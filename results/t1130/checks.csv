@@ -1,0 +1,45 @@
+check,target,actual,pass
+units,"['ckh', 'ch', 'sh', '@11;', '', '', 'o']","['ckh', 'ch', 'sh', '@11;', '', '', 'o']",True
+unknown,0,0,True
+all tiny phases,"[Fraction(5, 2), Fraction(3, 2), Fraction(7, 2), Fraction(9, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(5, 2), Fraction(1, 2)]","[Fraction(5, 2), Fraction(3, 2), Fraction(7, 2), Fraction(9, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(5, 2), Fraction(1, 2)]",True
+planted peak,24,24,True
+planted tail,True,True,True
+plant phases,1000,1000,True
+plant uniform,True,True,True
+plant power,True,True,True
+ZL3b frame,"['f70v1', 'f70v2', 'f71r', 'f71v', 'f72r1', 'f72r2', 'f72r3', 'f72v1', 'f72v2', 'f72v3', 'f73r', 'f73v']","['f70v1', 'f70v2', 'f71r', 'f71v', 'f72r1', 'f72r2', 'f72r3', 'f72v1', 'f72v2', 'f72v3', 'f73r', 'f73v']",True
+ZL3b f70v1,"(10, 5)","(10, 5)",True
+ZL3b f70v2,"(19, 10, 1)","(19, 10, 1)",True
+ZL3b f71r,"(10, 5)","(10, 5)",True
+ZL3b f71v,"(10, 5)","(10, 5)",True
+ZL3b f72r1,"(10, 5)","(10, 5)",True
+ZL3b f72r2,"(5, 15, 9)","(5, 15, 9)",True
+ZL3b f72r3,"(12, 11, 7)","(12, 11, 7)",True
+ZL3b f72v1,"(20, 10)","(20, 10)",True
+ZL3b f72v2,"(18, 12)","(18, 12)",True
+ZL3b f72v3,"(18, 12)","(18, 12)",True
+ZL3b f73r,"(4, 16, 10)","(4, 16, 10)",True
+ZL3b f73v,"(4, 16, 10)","(4, 16, 10)",True
+ZL3b fives,15,15,True
+ZL3b tens,8,8,True
+IT2a frame,"['f70v1', 'f70v2', 'f71r', 'f71v', 'f72r1', 'f72r2', 'f72r3', 'f72v1', 'f72v2', 'f72v3', 'f73r', 'f73v']","['f70v1', 'f70v2', 'f71r', 'f71v', 'f72r1', 'f72r2', 'f72r3', 'f72v1', 'f72v2', 'f72v3', 'f73r', 'f73v']",True
+IT2a f70v1,"(10, 5)","(10, 5)",True
+IT2a f70v2,"(19, 10, 1)","(19, 10, 1)",True
+IT2a f71r,"(10, 5)","(10, 5)",True
+IT2a f71v,"(10, 5)","(10, 5)",True
+IT2a f72r1,"(10, 5)","(10, 5)",True
+IT2a f72r2,"(5, 15, 9)","(5, 15, 9)",True
+IT2a f72r3,"(12, 11, 7)","(12, 11, 7)",True
+IT2a f72v1,"(20, 10)","(20, 10)",True
+IT2a f72v2,"(18, 12)","(18, 12)",True
+IT2a f72v3,"(18, 12)","(18, 12)",True
+IT2a f73r,"(4, 16, 10)","(4, 16, 10)",True
+IT2a f73v,"(4, 16, 10)","(4, 16, 10)",True
+IT2a fives,15,15,True
+IT2a tens,8,8,True
+ZL3b cluster sizes,"[4, 1, 1, 2]","[4, 1, 1, 2]",True
+ZL3b phases,1000,1000,True
+ZL3b uniform,True,True,True
+IT2a cluster sizes,"[4, 1, 1, 2]","[4, 1, 1, 2]",True
+IT2a phases,1000,1000,True
+IT2a uniform,True,True,True
