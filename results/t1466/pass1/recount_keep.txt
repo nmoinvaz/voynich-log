@@ -1,0 +1,46 @@
+## ZL loader=keep  pages O/R 42/23
+ later = pooled heads
+  init: O page 0.500 / O later 0.515 / R page 0.652 / R later 0.607  gap -0.015 lambda -6.34
+    seed 1: gap CI -0.197 to +0.159  lambda CI -14.56 to 15.34
+    seed 2: gap CI -0.190 to +0.170  lambda CI -16.69 to 20.49
+    seed 3: gap CI -0.188 to +0.159  lambda CI -14.79 to 15.27
+  count: O page 2.071 / O later 1.233 / R page 1.696 / R later 1.534  gap +0.838 lambda 0.36
+    seed 1: gap CI +0.314 to +1.320  lambda CI -0.08 to 0.96
+    seed 2: gap CI +0.322 to +1.319  lambda CI -0.10 to 1.00
+    seed 3: gap CI +0.355 to +1.340  lambda CI -0.08 to 0.89
+ later = mean of page means
+  init: O page 0.500 / O later 0.460 / R page 0.652 / R later 0.627  gap +0.040 lambda 4.18
+    seed 1: gap CI -0.144 to +0.216  lambda CI -21.04 to 27.18
+    seed 2: gap CI -0.140 to +0.224  lambda CI -23.25 to 34.89
+    seed 3: gap CI -0.143 to +0.216  lambda CI -31.40 to 25.86
+  count: O page 2.071 / O later 1.541 / R page 1.696 / R later 1.562  gap +0.530 lambda 0.04
+    seed 1: gap CI -0.044 to +1.068  lambda CI -2.32 to 1.71
+    seed 2: gap CI -0.029 to +1.089  lambda CI -2.52 to 2.38
+    seed 3: gap CI -0.027 to +1.073  lambda CI -2.20 to 1.60
+ O page: length 44.3  rest p/f share pooled 0.054 per-line-mean 0.053
+ O later: length 41.7  rest p/f share pooled 0.034 per-line-mean 0.032
+ R page: length 55.4  rest p/f share pooled 0.034 per-line-mean 0.034
+ R later: length 54.1  rest p/f share pooled 0.032 per-line-mean 0.032
+## IT2a loader=keep  pages O/R 43/23
+ later = pooled heads
+  init: O page 0.535 / O later 0.548 / R page 0.696 / R later 0.586  gap -0.013 lambda -2.89
+    seed 1: gap CI -0.188 to +0.154  lambda CI -9.52 to 11.35
+    seed 2: gap CI -0.175 to +0.162  lambda CI -10.25 to 9.08
+    seed 3: gap CI -0.184 to +0.161  lambda CI -15.16 to 10.11
+  count: O page 2.140 / O later 1.298 / R page 1.739 / R later 1.506  gap +0.841 lambda 0.25
+    seed 1: gap CI +0.345 to +1.334  lambda CI -0.32 to 0.77
+    seed 2: gap CI +0.328 to +1.365  lambda CI -0.33 to 0.73
+    seed 3: gap CI +0.304 to +1.350  lambda CI -0.33 to 0.75
+ later = mean of page means
+  init: O page 0.535 / O later 0.494 / R page 0.696 / R later 0.605  gap +0.041 lambda 2.72
+    seed 1: gap CI -0.145 to +0.217  lambda CI -15.50 to 16.28
+    seed 2: gap CI -0.134 to +0.223  lambda CI -13.18 to 14.60
+    seed 3: gap CI -0.136 to +0.220  lambda CI -12.16 to 17.02
+  count: O page 2.140 / O later 1.560 / R page 1.739 / R later 1.557  gap +0.580 lambda -0.00
+    seed 1: gap CI +0.032 to +1.131  lambda CI -2.10 to 1.09
+    seed 2: gap CI +0.028 to +1.147  lambda CI -1.88 to 1.04
+    seed 3: gap CI +0.001 to +1.125  lambda CI -2.57 to 1.15
+ O page: length 44.4  rest p/f share pooled 0.055 per-line-mean 0.054
+ O later: length 42.0  rest p/f share pooled 0.035 per-line-mean 0.034
+ R page: length 55.2  rest p/f share pooled 0.035 per-line-mean 0.035
+ R later: length 54.1  rest p/f share pooled 0.031 per-line-mean 0.031

@@ -1,0 +1,111 @@
+case,kind,deciding,target,own,result,location_or_detail
+Voynich ZL pages,exact,yes,42 / 23,42 / 23,pass,
+Voynich ZL init cells,exact,yes,0.548 / 0.515 / 0.652 / 0.607,0.548 / 0.515 / 0.652 / 0.607,pass,
+Voynich ZL init gap,exact,yes,+0.033,+0.033,pass,
+Voynich ZL init gap CI,draw interval end,yes,"(-0.143, 0.213)","(-0.153, 0.222)",pass,"lo -0.143 vs -0.153 (diff 0.010, tol 0.023); hi +0.213 vs +0.222 (diff 0.009, tol 0.029)"
+Voynich ZL init lambda,exact,yes,2.79,2.79,pass,
+Voynich ZL init lambda CI,draw interval end,yes,"(-11.33, 12.76)","(-10.77, 12.31)",pass,"lo -11.330 vs -10.770 (diff 0.560, tol 9.271); hi +12.760 vs +12.310 (diff 0.450, tol 9.079)"
+Voynich ZL init not usable,exact,yes,True,True,pass,
+Voynich ZL count cells,exact,yes,2.071 / 1.223 / 1.609 / 1.534,2.071 / 1.223 / 1.609 / 1.534,pass,
+Voynich ZL count gap,exact,yes,+0.848,+0.848,pass,
+Voynich ZL count gap CI,draw interval end,yes,"(0.298, 1.306)","(0.357, 1.323)",pass,"lo +0.298 vs +0.357 (diff 0.059, tol 0.085); hi +1.306 vs +1.323 (diff 0.017, tol 0.102)"
+Voynich ZL count lambda,exact,yes,0.37,0.37,pass,
+Voynich ZL count lambda CI,draw interval end,yes,"(-0.08, 0.95)","(-0.05, 0.9)",pass,"lo -0.080 vs -0.050 (diff 0.030, tol 0.118); hi +0.950 vs +0.900 (diff 0.050, tol 0.169)"
+Voynich ZL count not usable,exact,yes,False,False,pass,
+Voynich ZL reading,exact,yes,undecided,undecided,pass,
+Voynich IT2a pages,exact,yes,43 / 23,43 / 23,pass,
+Voynich IT2a init cells,exact,yes,0.558 / 0.548 / 0.696 / 0.586,0.558 / 0.548 / 0.696 / 0.586,pass,
+Voynich IT2a init gap,exact,yes,+0.010,+0.010,pass,
+Voynich IT2a init gap CI,draw interval end,yes,"(-0.167, 0.192)","(-0.166, 0.186)",pass,"lo -0.167 vs -0.166 (diff 0.001, tol 0.029); hi +0.192 vs +0.186 (diff 0.006, tol 0.029)"
+Voynich IT2a init lambda,exact,yes,3.79,3.79,pass,
+Voynich IT2a init lambda CI,draw interval end,yes,"(-12.16, 13.35)","(-6.83, 9.03)",pass,"lo -12.160 vs -6.830 (diff 5.330, tol 11.262); hi +13.350 vs +9.030 (diff 4.320, tol 6.895)"
+Voynich IT2a init not usable,exact,yes,True,True,pass,
+Voynich IT2a count cells,exact,yes,2.233 / 1.298 / 1.739 / 1.506,2.233 / 1.298 / 1.739 / 1.506,pass,
+Voynich IT2a count gap,exact,yes,+0.934,+0.934,pass,
+Voynich IT2a count gap CI,draw interval end,yes,"(0.416, 1.47)","(0.412, 1.459)",pass,"lo +0.416 vs +0.412 (diff 0.004, tol 0.102); hi +1.470 vs +1.459 (diff 0.011, tol 0.091)"
+Voynich IT2a count lambda,exact,yes,0.22,0.22,pass,
+Voynich IT2a count lambda CI,draw interval end,yes,"(-0.28, 0.65)","(-0.27, 0.65)",pass,"lo -0.280 vs -0.270 (diff 0.010, tol 0.124); hi +0.650 vs +0.650 (diff 0.000, tol 0.079)"
+Voynich IT2a count not usable,exact,yes,False,False,pass,
+Voynich IT2a reading,exact,yes,undecided,undecided,pass,
+"Latin, none plant, pour 1 pages",exact,no,42 / 23,42 / 23,pass,
+"Latin, none plant, pour 1 init cells",exact,no,0.143 / 0.175 / 0.304 / 0.229,0.143 / 0.175 / 0.304 / 0.229,pass,
+"Latin, none plant, pour 1 init gap",exact,no,-0.032,-0.032,pass,
+"Latin, none plant, pour 1 init gap CI",draw interval end,no,"(-0.163, 0.108)","(-0.162, 0.108)",pass,"lo -0.163 vs -0.162 (diff 0.001, tol 0.023); hi +0.108 vs +0.108 (diff 0.000, tol 0.029)"
+"Latin, none plant, pour 1 init lambda",exact,no,-1.70,-1.70,pass,
+"Latin, none plant, pour 1 init lambda CI",draw interval end,no,"(-12.75, 9.51)","(-11.27, 11.51)",pass,"lo -12.750 vs -11.270 (diff 1.480, tol 11.019); hi +9.510 vs +11.510 (diff 2.000, tol 8.219)"
+"Latin, none plant, pour 1 init not usable",exact,no,True,True,pass,
+"Latin, none plant, pour 1 count cells",exact,no,1.238 / 1.301 / 1.478 / 1.931,1.238 / 1.301 / 1.478 / 1.931,pass,
+"Latin, none plant, pour 1 count gap",exact,no,-0.063,-0.063,pass,
+"Latin, none plant, pour 1 count gap CI",draw interval end,no,"(-0.408, 0.309)","(-0.42, 0.301)",pass,"lo -0.408 vs -0.420 (diff 0.012, tol 0.080); hi +0.309 vs +0.301 (diff 0.008, tol 0.051)"
+"Latin, none plant, pour 1 count lambda",exact,no,-10.02,-10.02,pass,
+"Latin, none plant, pour 1 count lambda CI",draw interval end,no,"(-51.68, 48.13)","(-52.76, 49.02)",pass,"lo -51.680 vs -52.760 (diff 1.080, tol 48.586); hi +48.130 vs +49.020 (diff 0.890, tol 32.108)"
+"Latin, none plant, pour 1 count not usable",exact,no,True,True,pass,
+"Latin, none plant, pour 1 reading",exact,no,none usable,none usable,pass,
+"Latin, none plant, pour 2 pages",exact,no,42 / 23,42 / 23,pass,
+"Latin, none plant, pour 2 init cells",exact,no,0.119 / 0.214 / 0.043 / 0.122,0.119 / 0.214 / 0.043 / 0.122,pass,
+"Latin, none plant, pour 2 init gap",exact,no,-0.095,-0.095,pass,
+"Latin, none plant, pour 2 init gap CI",draw interval end,no,"(-0.202, 0.03)","(-0.207, 0.025)",pass,"lo -0.202 vs -0.207 (diff 0.005, tol 0.017); hi +0.030 vs +0.025 (diff 0.005, tol 0.029)"
+"Latin, none plant, pour 2 init lambda",exact,no,0.97,0.97,pass,
+"Latin, none plant, pour 2 init lambda CI",draw interval end,no,"(-3.1, 5.91)","(-2.9, 4.53)",pass,"lo -3.100 vs -2.900 (diff 0.200, tol 3.806); hi +5.910 vs +4.530 (diff 1.380, tol 2.879)"
+"Latin, none plant, pour 2 init not usable",exact,no,True,True,pass,
+"Latin, none plant, pour 2 count cells",exact,no,1.714 / 1.563 / 1.957 / 1.729,1.714 / 1.563 / 1.957 / 1.729,pass,
+"Latin, none plant, pour 2 count gap",exact,no,+0.151,+0.151,pass,
+"Latin, none plant, pour 2 count gap CI",draw interval end,no,"(-0.293, 0.634)","(-0.324, 0.619)",pass,"lo -0.293 vs -0.324 (diff 0.031, tol 0.085); hi +0.634 vs +0.619 (diff 0.015, tol 0.080)"
+"Latin, none plant, pour 2 count lambda",exact,no,1.10,1.10,pass,
+"Latin, none plant, pour 2 count lambda CI",draw interval end,no,"(-7.8, 9.57)","(-5.79, 9.38)",pass,"lo -7.800 vs -5.790 (diff 2.010, tol 7.636); hi +9.570 vs +9.380 (diff 0.190, tol 7.483)"
+"Latin, none plant, pour 2 count not usable",exact,no,True,True,pass,
+"Latin, none plant, pour 2 reading",exact,no,none usable,none usable,pass,
+Voynich ZL length,exact,yes,43.0 / 41.4 / 52.6 / 53.7,43.0 / 41.4 / 52.6 / 53.7,pass,
+Voynich ZL rest-of-line share,exact,yes,0.055 / 0.032 / 0.035 / 0.032,0.055 / 0.032 / 0.035 / 0.032,pass,
+Voynich IT2a length,exact,yes,44.2 / 42.0 / 55.0 / 54.1,44.2 / 42.0 / 55.0 / 54.1,pass,
+Voynich IT2a rest-of-line share,exact,yes,0.057 / 0.033 / 0.035 / 0.031,0.057 / 0.033 / 0.035 / 0.031,pass,
+"Latin, entry plant, pour 1 init O page",draw cell (planted),no,0.405,0.429,pass,diff 0.024 tol 0.430
+"Latin, entry plant, pour 1 init O later",exact (unplanted),no,0.175,0.175,pass,
+"Latin, entry plant, pour 1 init R page",draw cell (planted),no,0.652,0.652,pass,diff 0.000 tol 0.651
+"Latin, entry plant, pour 1 init R later",draw cell (planted),no,0.538,0.550,pass,diff 0.012 tol 0.142
+"Latin, entry plant, pour 1 count O page",draw cell (planted),no,2.548,2.405,pass,diff 0.143 tol 0.934
+"Latin, entry plant, pour 1 count O later",exact (unplanted),no,1.301,1.301,pass,
+"Latin, entry plant, pour 1 count R page",draw cell (planted),no,2.957,2.739,pass,diff 0.218 tol 1.437
+"Latin, entry plant, pour 1 count R later",draw cell (planted),no,3.179,3.103,pass,diff 0.076 tol 0.470
+"Latin, entry plant, pour 1 reading",call,yes,entry,entry,pass,
+"Latin, entry plant, pour 2 init O page",draw cell (planted),no,0.405,0.500,pass,diff 0.095 tol 0.380
+"Latin, entry plant, pour 2 init O later",exact (unplanted),no,0.214,0.214,pass,
+"Latin, entry plant, pour 2 init R page",draw cell (planted),no,0.391,0.391,pass,diff 0.000 tol 0.770
+"Latin, entry plant, pour 2 init R later",draw cell (planted),no,0.481,0.473,pass,diff 0.008 tol 0.153
+"Latin, entry plant, pour 2 count O page",draw cell (planted),no,2.857,2.738,pass,diff 0.119 tol 0.809
+"Latin, entry plant, pour 2 count O later",exact (unplanted),no,1.563,1.563,pass,
+"Latin, entry plant, pour 2 count R page",draw cell (planted),no,3.174,2.913,pass,diff 0.261 tol 1.624
+"Latin, entry plant, pour 2 count R later",draw cell (planted),no,3.156,3.099,pass,diff 0.057 tol 0.413
+"Latin, entry plant, pour 2 reading",call,yes,entry,entry,pass,
+"Latin, page-only plant, pour 1 init O page",draw cell (planted),no,0.405,0.429,pass,diff 0.024 tol 0.430
+"Latin, page-only plant, pour 1 init O later",exact (unplanted),no,0.175,0.175,pass,
+"Latin, page-only plant, pour 1 init R page",draw cell (planted),no,0.609,0.478,pass,diff 0.131 tol 0.606
+"Latin, page-only plant, pour 1 init R later",exact (unplanted),no,0.229,0.229,pass,
+"Latin, page-only plant, pour 1 count O page",draw cell (planted),no,2.548,2.405,pass,diff 0.143 tol 0.934
+"Latin, page-only plant, pour 1 count O later",exact (unplanted),no,1.301,1.301,pass,
+"Latin, page-only plant, pour 1 count R page",draw cell (planted),no,2.739,2.739,pass,diff 0.000 tol 1.036
+"Latin, page-only plant, pour 1 count R later",exact (unplanted),no,1.931,1.931,pass,
+"Latin, page-only plant, pour 1 reading",call,yes,undecided,undecided,pass,
+"Latin, page-only plant, pour 2 init O page",draw cell (planted),no,0.405,0.500,pass,diff 0.095 tol 0.380
+"Latin, page-only plant, pour 2 init O later",exact (unplanted),no,0.214,0.214,pass,
+"Latin, page-only plant, pour 2 init R page",draw cell (planted),no,0.652,0.522,pass,diff 0.130 tol 0.600
+"Latin, page-only plant, pour 2 init R later",exact (unplanted),no,0.122,0.122,pass,
+"Latin, page-only plant, pour 2 count O page",draw cell (planted),no,2.857,2.738,pass,diff 0.119 tol 0.809
+"Latin, page-only plant, pour 2 count O later",exact (unplanted),no,1.563,1.563,pass,
+"Latin, page-only plant, pour 2 count R page",draw cell (planted),no,3.565,3.304,pass,diff 0.261 tol 1.104
+"Latin, page-only plant, pour 2 count R later",exact (unplanted),no,1.729,1.729,pass,
+"Latin, page-only plant, pour 2 reading",call,yes,ordinary,ordinary,pass,
+entry plant reads entry /10,draw count over 10 pours,yes,10,10,pass,diff 0 tol 4.2
+none plant reads none usable /10,draw count over 10 pours,yes,10,10,pass,diff 0 tol 4.2
+page-only plant reads ordinary /10,draw count over 10 pours,yes,5,3,pass,diff 2 tol 9.3
+page-only plant reads undecided /10,draw count over 10 pours,yes,5,7,pass,diff 2 tol 9.3
+controls call: FAIL (page-only ordinary 5 < 8),call,yes,FAIL,FAIL,pass,
+overall call: control-failed,call,yes,control-failed,control-failed,pass,
+"Voynich ZL recipe later share = other later share, page head higher",exploratory,no,"(0.032, 0.032, 0.055)","(0.032, 0.032, 0.055)",pass,
+Voynich ZL count per line recipe later vs other later,exploratory,no,"(1.53, 1.22)","(1.53, 1.22)",pass,
+Voynich ZL recipe later lines about 30% longer,exploratory,no,~30%,29.7%,pass,
+Voynich ZL count lambda 0.37 (quarter to third of the way),exploratory,no,0.37,0.37,pass,
+"Voynich IT2a recipe later share = other later share, page head higher",exploratory,no,"(0.031, 0.033, 0.057)","(0.031, 0.033, 0.057)",pass,
+Voynich IT2a count per line recipe later vs other later,exploratory,no,"(1.51, 1.3)","(1.51, 1.3)",pass,
+Voynich IT2a recipe later lines about 30% longer,exploratory,no,~30%,28.8%,pass,
+Voynich IT2a count lambda 0.22 (quarter to third of the way),exploratory,no,0.22,0.22,pass,
