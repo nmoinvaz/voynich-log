@@ -1,0 +1,20 @@
+name,T086,recount,tolerance,pass,deciding,recount_with_benched,where
+A paragraph words,234,234,exact,yes,yes,234,results/t086_087.md:3
+A paragraph gallows share,82%,82%,whole percent,yes,yes,82%,results/t086_087.md:3
+B paragraph words,467,467,exact,yes,yes,467,results/t086_087.md:4
+B paragraph gallows share,87%,87%,whole percent,yes,yes,87%,results/t086_087.md:4
+A line words,1323,1323,exact,yes,yes,1323,results/t086_087.md:3
+A line gallows share,8%,8%,whole percent,yes,yes,8%,results/t086_087.md:3
+B line words,2000,2000,exact,yes,yes,2000,results/t086_087.md:4
+B line gallows share,10%,9%,whole percent,no,yes,10%,results/t086_087.md:4
+A mid gallows share,14%,7%,whole percent,no,yes,14%,results/t086_087.md:3
+B mid gallows share,6%,6%,whole percent,yes,yes,6%,results/t086_087.md:4
+F084 line range,8-10%,8-9%,whole percent,no,yes,8-10%,findings.csv:85
+F084 mid range,6-14%,6-7%,whole percent,no,yes,6-14%,findings.csv:85
+A paragraph share above line share,true,true,exact,yes,yes,true,findings.csv:85
+A paragraph share above mid share,true,true,exact,yes,yes,true,findings.csv:85
+B paragraph share above line share,true,true,exact,yes,yes,true,findings.csv:85
+B paragraph share above mid share,true,true,exact,yes,yes,true,findings.csv:85
+A other line starts below mid-line,true,false,exact,no,yes,true,findings.csv:85
+"A paragraph share, rare glyphs kept (T785)",83%,82%,whole percent,no,no,83%,findings.csv:85
+"B paragraph share, rare glyphs kept (T785)",87%,87%,whole percent,yes,no,87%,findings.csv:85
