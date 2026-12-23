@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1181/scripts/t758_odds.py", line 239, in <module>
+    main()
+    ~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1181/scripts/t758_odds.py", line 225, in main
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1181/scripts/t758_odds.py", line 71, in fixture
+    check(decision(both, ends((3, 2.5, 4), (2, 1.5, 2.8)), fault) == "length explains part", "above wins over overlap")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1181/scripts/t723_clean.py", line 29, in check
+    raise ValueError(label)
+ValueError: above wins over overlap
