@@ -115,7 +115,7 @@ One toggle each from the judged reading, with their failing rows (`variants/NAME
 | my Apicius/Macer reader | none |
 | my Liber iuratus reader | none |
 
-Dioscorides is the fragile row. Its excess ranges from -0.4 to +0.8 across tokenizations that all look reasonable, and only the reviewed one prints +0.9. Under letters-and-digits tokenization it reaches +3.9 to +4.1, because the notes carry long numerals. No other genre is above +1.0 in any reading I ran, and the call (no genre at +2.0) holds in every variant except the unfitted all-letters Dioscorides reading, which I did not judge.
+Dioscorides is the fragile row. Its excess ranges from -0.4 to +0.8 across tokenizations that all look reasonable, and only the reviewed one prints +0.9. In exploratory runs (not committed) all-letters tokenization with notes kept gave +3.2, and whitespace or alphanumeric tokens gave +3.9 to +4.1. No other genre is above +1.0 in any reading I ran, and the call (no genre at +2.0) holds in every variant except the exploratory whitespace and alphanumeric Dioscorides readings, which I did not judge.
 
 ## Blind reading
 
