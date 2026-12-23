@@ -1,0 +1,758 @@
+name,T450,recount,tolerance,pass,decides
+F546 fewest missed by a variant A,9,9,exact,yes,yes
+F546 most missed by a variant A,11,11,exact,yes,yes
+F546 no variant under plain Latin A,True,True,exact,yes,yes
+F546 every variant over Timm A,True,True,exact,yes,yes
+F546 fewest missed by a variant B,9,9,exact,yes,yes
+F546 most missed by a variant B,10,10,exact,yes,yes
+F546 no variant under plain Latin B,True,True,exact,yes,yes
+F546 every variant over Timm B,True,True,exact,yes,yes
+miss count A Timm,7,7,exact,yes,yes
+miss count A Bible plain,9,9,exact,yes,yes
+miss count A TableSeq,11,11,exact,yes,yes
+miss count A TableCol,11,11,exact,yes,yes
+miss count A TableRand,10,10,exact,yes,yes
+miss count A FigRot,9,9,exact,yes,yes
+miss count A FigRand,10,10,exact,yes,yes
+miss count B Timm,4,4,exact,yes,yes
+miss count B Bible plain,8,8,exact,yes,yes
+miss count B TableSeq,10,10,exact,yes,yes
+miss count B TableCol,10,10,exact,yes,yes
+miss count B TableRand,9,9,exact,yes,yes
+miss count B FigRot,10,10,exact,yes,yes
+miss count B FigRand,10,10,exact,yes,yes
+F546 edge MI TableSeq A,+0.29,0.292495,half last digit 0.005,yes,yes
+F546 edge MI Voynich A,+0.12,0.118689,half last digit 0.005,yes,yes
+F546 edge MI TableSeq B,+0.34,0.339824,half last digit 0.005,yes,yes
+F546 edge MI Voynich B,+0.23,0.225159,half last digit 0.005,yes,yes
+F546 end lock TableSeq A,0.36,0.359621,half last digit 0.005,yes,yes
+F546 end lock Voynich A,0.78,0.775126,half last digit 0.005,yes,yes
+F546 word-length CV A TableSeq,0.0,0.0,exact,yes,yes
+F546 word-length CV A TableCol,0.0,0.0,exact,yes,yes
+F546 word-length CV A TableRand,0.0,0.0,exact,yes,yes
+F546 word-length CV A FigRot,0.0,0.0,exact,yes,yes
+F546 word-length CV A FigRand,0.0,0.0,exact,yes,yes
+F546 wordmi many times too high A (cycling and column texts),> 3 times,28.0 times or more,over 3,yes,yes
+F546 near many times too high A (cycling and column texts),> 3 times,9.1 times or more,over 3,yes,yes
+F546 word-length CV B TableSeq,0.0,0.0,exact,yes,yes
+F546 word-length CV B TableCol,0.0,0.0,exact,yes,yes
+F546 word-length CV B TableRand,0.0,0.0,exact,yes,yes
+F546 word-length CV B FigRot,0.0,0.0,exact,yes,yes
+F546 word-length CV B FigRand,0.0,0.0,exact,yes,yes
+F546 wordmi many times too high B (cycling and column texts),> 3 times,20.9 times or more,over 3,yes,yes
+F546 near many times too high B (cycling and column texts),> 3 times,7.4 times or more,over 3,yes,yes
+F546 distinct table cells,816,816,exact,yes,yes
+F546 types per 10k TableSeq A,816,816,exact,yes,yes
+F546 types per 10k FigRot A,84,84,exact,yes,yes
+F546 types per 10k Voynich A,2966,2966,exact,yes,yes
+F546 types per 10k Voynich B,2307,2307,exact,yes,yes
+F546 columns assumed from column bcd,83,83,exact,yes,yes
+control 1 table reproduction passes,True,True,exact,yes,yes
+control 2 fails at 1e-9,False,False,exact,yes,yes
+control 2 differs on drift only A,drift,drift,exact,yes,yes
+control 2 drift gap A Voynich,"over 1e-9, under 1e-3",6.00e-06..5.67e-05,over 1e-9 and under 1e-3,yes,yes
+control 2 drift gap A Bible plain,"over 1e-9, under 1e-3",9.02e-07..2.13e-05,over 1e-9 and under 1e-3,yes,yes
+control 2 drift gap A Timm,"over 1e-9, under 1e-3",2.69e-05..1.00e-04,over 1e-9 and under 1e-3,yes,yes
+control 2 differs on drift only B,drift,drift,exact,yes,yes
+control 2 drift gap B Voynich,"over 1e-9, under 1e-3",4.49e-05..1.21e-04,over 1e-9 and under 1e-3,yes,yes
+control 2 drift gap B Bible plain,"over 1e-9, under 1e-3",1.28e-05..3.05e-05,over 1e-9 and under 1e-3,yes,yes
+control 2 drift gap B Timm,"over 1e-9, under 1e-3",6.16e-06..3.45e-05,over 1e-9 and under 1e-3,yes,yes
+findings.csv:547 F546 drift gap to T448 about 3e-5 (T450's largest),3.44e-05,6.35e-05..1.21e-04,hash-seed spread,yes,yes
+call as written,control-failed,control-failed,exact,yes,yes
+call with drift relaxed to 1e-3,refuted,refuted,exact,yes,yes
+res_A Voynich edge,0.1186888516347845,0.1186888516347845,1e-9,yes,no
+res_A Voynich R,0.08446725983068339,0.08446725983068339,1e-9,yes,no
+res_A Voynich reset,0.004943066178282843,0.004943066178282847,1e-9,yes,no
+res_A Voynich wordmi,0.060026772285273824,0.060026772285273824,1e-9,yes,no
+res_A Voynich near,0.24909707173417783,0.2490970717341776,1e-9,yes,no
+res_A Voynich oneedit,0.9989047097480832,0.9989047097480832,1e-9,yes,no
+res_A Voynich halves,0.18945267626447396,0.18945267626447396,1e-9,yes,no
+res_A.json:11 Voynich drift rho,0.267431071836846,0.2674556..0.2675221,hash-seed spread,yes,no
+res_A Voynich drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_A Voynich types,2966.0,2966.0,1e-9,yes,no
+res_A Voynich MF,0.7751262347739727,0.7751262347739727,1e-9,yes,no
+res_A Voynich CV,0.39014043765119377,0.39014043765119377,1e-9,yes,no
+res_A Voynich Rlast,0.4909597797989336,0.4909597797989336,1e-9,yes,no
+res_A Bible plain edge,0.04964940934316992,0.04964940934316992,1e-9,yes,no
+res_A Bible plain R,0.07424106989206215,0.07424106989206215,1e-9,yes,no
+res_A Bible plain reset,1.2018538722513947,1.2018538722513947,1e-9,yes,no
+res_A Bible plain wordmi,0.19729463802946698,0.19729463802946698,1e-9,yes,no
+res_A Bible plain near,-0.3301000303122158,-0.3301000303122158,1e-9,yes,no
+res_A Bible plain oneedit,0.5862726406101049,0.5862726406101049,1e-9,yes,no
+res_A Bible plain halves,0.29021323068973937,0.29021323068973937,1e-9,yes,no
+res_A.json:28 Bible plain drift rho,0.1826255928647758,0.1826091..0.1826499,hash-seed spread,yes,no
+res_A Bible plain drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_A Bible plain types,2649.0,2649.0,1e-9,yes,no
+res_A Bible plain MF,0.3529739458457811,0.3529739458457811,1e-9,yes,no
+res_A Bible plain CV,0.49179130791877235,0.49179130791877235,1e-9,yes,no
+res_A Bible plain Rlast,0.7503790513093683,0.7503790513093683,1e-9,yes,no
+res_A Pliny plain edge,0.06232744602795276,0.06232744602795276,1e-9,yes,no
+res_A Pliny plain R,0.09252447172139949,0.09252447172139949,1e-9,yes,no
+res_A Pliny plain reset,0.8713714466238699,0.8713714466238699,1e-9,yes,no
+res_A Pliny plain wordmi,0.16834635889790378,0.16834635889790378,1e-9,yes,no
+res_A Pliny plain near,-0.12272055199605714,-0.12272055199605714,1e-9,yes,no
+res_A Pliny plain oneedit,0.5459558823529411,0.5459558823529411,1e-9,yes,no
+res_A Pliny plain halves,0.1853792612515849,0.1853792612515849,1e-9,yes,no
+res_A.json:45 Pliny plain drift rho,0.4747769647050747,0.4738269..0.4748614,hash-seed spread,yes,no
+res_A Pliny plain drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_A Pliny plain types,4272.0,4272.0,1e-9,yes,no
+res_A Pliny plain MF,0.3270431452671872,0.3270431452671872,1e-9,yes,no
+res_A Pliny plain CV,0.4881865262376634,0.4881865262376634,1e-9,yes,no
+res_A Pliny plain Rlast,0.7569070882795784,0.7569070882795784,1e-9,yes,no
+res_A Timm edge,0.017859687574818442,0.017859687574818442,1e-9,yes,no
+res_A Timm R,0.01182515163548022,0.01182515163548022,1e-9,yes,no
+res_A Timm reset,2.2909785132183886,2.2909785132183886,1e-9,yes,no
+res_A Timm wordmi,0.05551842208382274,0.05551842208382274,1e-9,yes,no
+res_A Timm near,0.1523859868326205,0.15238598683262028,1e-9,yes,no
+res_A Timm oneedit,0.972972972972973,0.972972972972973,1e-9,yes,no
+res_A Timm halves,0.28077671383964514,0.28077671383964514,1e-9,yes,no
+res_A.json:62 Timm drift rho,0.08815064993011468,0.0881530..0.0882266,hash-seed spread,yes,no
+res_A Timm drift p,0.024875621890547265,0.024876..0.024876,hash-seed spread,yes,no
+res_A Timm types,2121.0,2121.0,1e-9,yes,no
+res_A Timm MF,0.715341094875045,0.715341094875045,1e-9,yes,no
+res_A Timm CV,0.3268176292118187,0.3268176292118187,1e-9,yes,no
+res_A Timm Rlast,0.5145585443493861,0.5145585443493861,1e-9,yes,no
+res_A TableSeq edge,0.2924952435524576,0.2924952435524576,1e-9,yes,no
+res_A TableSeq R,0.428244486670019,0.428244486670019,1e-9,yes,no
+res_A TableSeq reset,1.0836767386137816,1.0836767386137816,1e-9,yes,no
+res_A TableSeq wordmi,1.6780526521108334,1.6780526521108334,1e-9,yes,no
+res_A TableSeq near,2.7301184685625617,2.7301184685625617,1e-9,yes,no
+res_A TableSeq oneedit,1.0,1.0,1e-9,yes,no
+res_A TableSeq halves,0.28227864186286217,0.28227864186286217,1e-9,yes,no
+res_A.json:79 TableSeq drift rho,-0.03271408401141965,-0.0368702..-0.0337583,hash-seed spread,yes,no
+res_A TableSeq drift p,0.9601990049751243,0.960199..0.990050,hash-seed spread,yes,no
+res_A TableSeq types,816.0,816.0,1e-9,yes,no
+res_A TableSeq MF,0.35962059140582486,0.35962059140582486,1e-9,yes,no
+res_A TableSeq CV,0.0,0.0,1e-9,yes,no
+res_A TableSeq Rlast,0.23574389556231903,0.23574389556231903,1e-9,yes,no
+res_A TableCol edge,0.3535457968052065,0.3535457968052065,1e-9,yes,no
+res_A TableCol R,0.5154791970653505,0.5154791970653505,1e-9,yes,no
+res_A TableCol reset,1.0805861257752105,1.0805861257752105,1e-9,yes,no
+res_A TableCol wordmi,1.71215512053191,1.71215512053191,1e-9,yes,no
+res_A TableCol near,4.5432372505543235,4.543237250554321,1e-9,yes,no
+res_A TableCol oneedit,1.0,1.0,1e-9,yes,no
+res_A TableCol halves,0.29117319877379894,0.29117319877379894,1e-9,yes,no
+res_A.json:96 TableCol drift rho,-0.009616937351033108,-0.0099437..-0.0094373,hash-seed spread,yes,no
+res_A TableCol drift p,0.582089552238806,0.577114..0.587065,hash-seed spread,yes,no
+res_A TableCol types,816.0,816.0,1e-9,yes,no
+res_A TableCol MF,0.34981668860657383,0.34981668860657383,1e-9,yes,no
+res_A TableCol CV,0.0,0.0,1e-9,yes,no
+res_A TableCol Rlast,0.24920762897637946,0.24920762897637946,1e-9,yes,no
+res_A TableRand edge,0.00019551114120419915,0.00019551114120419915,1e-9,yes,no
+res_A TableRand R,0.00028610273899019287,0.00028610273899019287,1e-9,yes,no
+res_A TableRand reset,0.05003253418580068,0.05003253418580069,1e-9,yes,no
+res_A TableRand wordmi,-0.0006624511249784248,-0.0006624511249784248,1e-9,yes,no
+res_A TableRand near,0.06047114061361625,0.06047114061361625,1e-9,yes,no
+res_A TableRand oneedit,1.0,1.0,1e-9,yes,no
+res_A TableRand halves,0.2951850736441033,0.2951850736441033,1e-9,yes,no
+res_A.json:113 TableRand drift rho,-0.018125298686590706,-0.0176936..-0.0169754,hash-seed spread,yes,no
+res_A TableRand drift p,0.7512437810945274,0.746269..0.751244,hash-seed spread,yes,no
+res_A TableRand types,814.0,814.0,1e-9,yes,no
+res_A TableRand MF,0.3519340526140005,0.3519340526140005,1e-9,yes,no
+res_A TableRand CV,0.0,0.0,1e-9,yes,no
+res_A TableRand Rlast,0.25355702026696286,0.25355702026696286,1e-9,yes,no
+res_A FigRot edge,0.14448227228514254,0.14448227228514254,1e-9,yes,no
+res_A FigRot R,0.18231472036457597,0.18231472036457597,1e-9,yes,no
+res_A FigRot reset,0.8965069702385631,0.8965069702385631,1e-9,yes,no
+res_A FigRot wordmi,5.07957187139308,5.07957187139308,1e-9,yes,no
+res_A FigRot near,2.2657916324856444,2.2657916324856435,1e-9,yes,no
+res_A FigRot oneedit,1.0,1.0,1e-9,yes,no
+res_A FigRot halves,nan,nan,1e-9,yes,no
+res_A.json:130 FigRot drift rho,0.07765016558345932,0.0773196..0.0781726,hash-seed spread,yes,no
+res_A FigRot drift p,0.04975124378109453,0.049751..0.054726,hash-seed spread,yes,no
+res_A FigRot types,84.0,84.0,1e-9,yes,no
+res_A FigRot MF,0.6794829150176175,0.6794829150176175,1e-9,yes,no
+res_A FigRot CV,0.0,0.0,1e-9,yes,no
+res_A FigRot Rlast,0.22117016513511864,0.22117016513511864,1e-9,yes,no
+res_A FigRand edge,-0.0016276878897196953,-0.0016276878897196955,1e-9,yes,no
+res_A FigRand R,-0.0020642095757515203,-0.0020642095757515207,1e-9,yes,no
+res_A FigRand reset,5.599879950610586,5.599879950610592,1e-9,yes,no
+res_A FigRand wordmi,-0.009629322426678178,-0.009629322426678178,1e-9,yes,no
+res_A FigRand near,0.0003986487904157343,0.00039864879041551227,1e-9,yes,no
+res_A FigRand oneedit,1.0,1.0,1e-9,yes,no
+res_A FigRand halves,nan,nan,1e-9,yes,no
+res_A.json:147 FigRand drift rho,-0.006312599645987085,-0.0063459..-0.0062953,hash-seed spread,yes,no
+res_A FigRand drift p,0.5771144278606966,0.577114..0.577114,hash-seed spread,yes,no
+res_A FigRand types,84.0,84.0,1e-9,yes,no
+res_A FigRand MF,0.6845052684806707,0.6845052684806707,1e-9,yes,no
+res_A FigRand CV,0.0,0.0,1e-9,yes,no
+res_A FigRand Rlast,0.22176018715810566,0.22176018715810566,1e-9,yes,no
+res_B Voynich edge,0.22515945612678373,0.22515945612678373,1e-9,yes,no
+res_B Voynich R,0.13769470731126773,0.13769470731126773,1e-9,yes,no
+res_B Voynich reset,0.01359824275292117,0.01359824275292117,1e-9,yes,no
+res_B Voynich wordmi,0.08167558598277039,0.08167558598277039,1e-9,yes,no
+res_B Voynich near,0.293712521522294,0.293712521522294,1e-9,yes,no
+res_B Voynich oneedit,0.9972260748959778,0.9972260748959778,1e-9,yes,no
+res_B Voynich halves,0.25885378112066715,0.25885378112066715,1e-9,yes,no
+res_B.json:11 Voynich drift rho,0.25459945788916233,0.2544779..0.2546507,hash-seed spread,yes,no
+res_B Voynich drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_B Voynich types,2307.0,2307.0,1e-9,yes,no
+res_B Voynich MF,0.8135866467386323,0.8135866467386323,1e-9,yes,no
+res_B Voynich CV,0.3541482890945738,0.3541482890945738,1e-9,yes,no
+res_B Voynich Rlast,0.6148364689316379,0.6148364689316379,1e-9,yes,no
+res_B Bible plain edge,0.030626304949110648,0.030626304949110648,1e-9,yes,no
+res_B Bible plain R,0.04693540209692661,0.04693540209692661,1e-9,yes,no
+res_B Bible plain reset,1.0379669558768054,1.0379669558768054,1e-9,yes,no
+res_B Bible plain wordmi,0.10578083319407634,0.10578083319407634,1e-9,yes,no
+res_B Bible plain near,-0.37560817385663303,-0.37560817385663303,1e-9,yes,no
+res_B Bible plain oneedit,0.5862726406101049,0.5862726406101049,1e-9,yes,no
+res_B Bible plain halves,0.3150920050113041,0.3150920050113041,1e-9,yes,no
+res_B.json:28 Bible plain drift rho,0.18167521544656068,0.1816778..0.1816955,hash-seed spread,yes,no
+res_B Bible plain drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_B Bible plain types,2649.0,2649.0,1e-9,yes,no
+res_B Bible plain MF,0.33509337407255774,0.33509337407255774,1e-9,yes,no
+res_B Bible plain CV,0.4869788482666659,0.4869788482666659,1e-9,yes,no
+res_B Bible plain Rlast,0.7676897985336013,0.7676897985336013,1e-9,yes,no
+res_B Pliny plain edge,0.03413040840875026,0.03413040840875026,1e-9,yes,no
+res_B Pliny plain R,0.05467209839661483,0.05467209839661483,1e-9,yes,no
+res_B Pliny plain reset,0.5140258915627349,0.5140258915627349,1e-9,yes,no
+res_B Pliny plain wordmi,0.047563485223482437,0.047563485223482437,1e-9,yes,no
+res_B Pliny plain near,0.1622832203973814,0.1622832203973814,1e-9,yes,no
+res_B Pliny plain oneedit,0.6639276910435498,0.6639276910435498,1e-9,yes,no
+res_B Pliny plain halves,0.17423667391216646,0.17423667391216646,1e-9,yes,no
+res_B.json:45 Pliny plain drift rho,0.23348383558466818,0.2332963..0.2333869,hash-seed spread,no,no
+res_B Pliny plain drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_B Pliny plain types,4896.0,4896.0,1e-9,yes,no
+res_B Pliny plain MF,0.294290854879574,0.294290854879574,1e-9,yes,no
+res_B Pliny plain CV,0.4822663945354756,0.4822663945354756,1e-9,yes,no
+res_B Pliny plain Rlast,0.7220435320302312,0.7220435320302312,1e-9,yes,no
+res_B Timm edge,0.017657472876544768,0.017657472876544768,1e-9,yes,no
+res_B Timm R,0.011689453069718372,0.011689453069718372,1e-9,yes,no
+res_B Timm reset,1.5711547466840958,1.571154746684096,1e-9,yes,no
+res_B Timm wordmi,0.05590947834108615,0.05590947834108615,1e-9,yes,no
+res_B Timm near,0.225434664827858,0.225434664827858,1e-9,yes,no
+res_B Timm oneedit,0.972972972972973,0.972972972972973,1e-9,yes,no
+res_B Timm halves,0.2805557783495033,0.2805557783495033,1e-9,yes,no
+res_B.json:62 Timm drift rho,0.17404792805547908,0.1740108..0.1740714,hash-seed spread,yes,no
+res_B Timm drift p,0.004975124378109453,0.004975..0.004975,hash-seed spread,yes,no
+res_B Timm types,2121.0,2121.0,1e-9,yes,no
+res_B Timm MF,0.7147751215137356,0.7147751215137356,1e-9,yes,no
+res_B Timm CV,0.3268318552254524,0.3268318552254524,1e-9,yes,no
+res_B Timm Rlast,0.5136468409620971,0.5136468409620971,1e-9,yes,no
+res_B TableSeq edge,0.3398241291377724,0.3398241291377724,1e-9,yes,no
+res_B TableSeq R,0.49761643704237957,0.49761643704237957,1e-9,yes,no
+res_B TableSeq reset,1.153181827766186,1.153181827766186,1e-9,yes,no
+res_B TableSeq wordmi,1.7244453240111557,1.7244453240111557,1e-9,yes,no
+res_B TableSeq near,4.42567514057179,4.42567514057179,1e-9,yes,no
+res_B TableSeq oneedit,1.0,1.0,1e-9,yes,no
+res_B TableSeq halves,0.3002650177559173,0.3002650177559173,1e-9,yes,no
+res_B.json:79 TableSeq drift rho,-0.03627024146140246,-0.0366819..-0.0357957,hash-seed spread,yes,no
+res_B TableSeq drift p,0.9850746268656716,0.985075..0.985075,hash-seed spread,yes,no
+res_B TableSeq types,816.0,816.0,1e-9,yes,no
+res_B TableSeq MF,0.35920539140825936,0.35920539140825936,1e-9,yes,no
+res_B TableSeq CV,0.0,0.0,1e-9,yes,no
+res_B TableSeq Rlast,0.2501964191154035,0.2501964191154035,1e-9,yes,no
+res_B TableCol edge,0.36196157966133985,0.36196157966133985,1e-9,yes,no
+res_B TableCol R,0.5283131928791515,0.5283131928791515,1e-9,yes,no
+res_B TableCol reset,1.1767852841023112,1.1767852841023112,1e-9,yes,no
+res_B TableCol wordmi,1.7101523996792458,1.7101523996792458,1e-9,yes,no
+res_B TableCol near,6.54868743630003,6.548687436300032,1e-9,yes,no
+res_B TableCol oneedit,1.0,1.0,1e-9,yes,no
+res_B TableCol halves,0.3038910949986986,0.3038910949986986,1e-9,yes,no
+res_B.json:96 TableCol drift rho,-0.039617930393097,-0.0396830..-0.0392599,hash-seed spread,yes,no
+res_B TableCol drift p,0.9552238805970149,0.955224..0.955224,hash-seed spread,yes,no
+res_B TableCol types,816.0,816.0,1e-9,yes,no
+res_B TableCol MF,0.349620531124439,0.349620531124439,1e-9,yes,no
+res_B TableCol CV,0.0,0.0,1e-9,yes,no
+res_B TableCol Rlast,0.2628258455002553,0.2628258455002553,1e-9,yes,no
+res_B TableRand edge,0.00012154748501483088,0.00012154748501483131,1e-9,yes,no
+res_B TableRand R,0.00017774595364739197,0.0001777459536473926,1e-9,yes,no
+res_B TableRand reset,0.09496151604936376,0.09496151604936377,1e-9,yes,no
+res_B TableRand wordmi,0.0008977443751083669,0.0008977443751083669,1e-9,yes,no
+res_B TableRand near,0.0511786713159712,0.0511786713159712,1e-9,yes,no
+res_B TableRand oneedit,1.0,1.0,1e-9,yes,no
+res_B TableRand halves,0.3040675652618288,0.3040675652618288,1e-9,yes,no
+res_B.json:113 TableRand drift rho,-0.03157419798746019,-0.0327161..-0.0309797,hash-seed spread,yes,no
+res_B TableRand drift p,0.8955223880597015,0.890547..0.900498,hash-seed spread,yes,no
+res_B TableRand types,814.0,814.0,1e-9,yes,no
+res_B TableRand MF,0.35147428197300745,0.35147428197300745,1e-9,yes,no
+res_B TableRand CV,0.0,0.0,1e-9,yes,no
+res_B TableRand Rlast,0.2685301851012373,0.2685301851012373,1e-9,yes,no
+res_B FigRot edge,0.1456984369634786,0.1456984369634786,1e-9,yes,no
+res_B FigRot R,0.1839180548576993,0.1839180548576993,1e-9,yes,no
+res_B FigRot reset,1.027255361180845,1.027255361180845,1e-9,yes,no
+res_B FigRot wordmi,5.081550140245369,5.081550140245369,1e-9,yes,no
+res_B FigRot near,2.1815870021545947,2.1815870021545956,1e-9,yes,no
+res_B FigRot oneedit,1.0,1.0,1e-9,yes,no
+res_B FigRot halves,nan,nan,1e-9,yes,no
+res_B.json:130 FigRot drift rho,-0.0761546242046159,-0.0762819..-0.0761568,hash-seed spread,yes,no
+res_B FigRot drift p,0.9950248756218906,0.995025..0.995025,hash-seed spread,yes,no
+res_B FigRot types,84.0,84.0,1e-9,yes,no
+res_B FigRot MF,0.6799111008011062,0.6799111008011062,1e-9,yes,no
+res_B FigRot CV,0.0,0.0,1e-9,yes,no
+res_B FigRot Rlast,0.2236760122727855,0.2236760122727855,1e-9,yes,no
+res_B FigRand edge,-0.000466025830967908,-0.0004660258309679084,1e-9,yes,no
+res_B FigRand R,-0.0005889417104589244,-0.0005889417104589249,1e-9,yes,no
+res_B FigRand reset,-19.417954688603356,-19.417954688603356,1e-9,yes,no
+res_B FigRand wordmi,0.0001363378045465602,0.0001363378045465602,1e-9,yes,no
+res_B FigRand near,-0.006499967453667876,-0.006499967453667876,1e-9,yes,no
+res_B FigRand oneedit,1.0,1.0,1e-9,yes,no
+res_B FigRand halves,nan,nan,1e-9,yes,no
+res_B.json:147 FigRand drift rho,0.018022696813148917,0.0180464..0.0181208,hash-seed spread,yes,no
+res_B FigRand drift p,0.24378109452736318,0.238806..0.243781,hash-seed spread,yes,no
+res_B FigRand types,84.0,84.0,1e-9,yes,no
+res_B FigRand MF,0.6863873822216878,0.6863873822216878,1e-9,yes,no
+res_B FigRand CV,0.0,0.0,1e-9,yes,no
+res_B FigRand Rlast,0.22324458863662613,0.22324458863662613,1e-9,yes,no
+t450.md:18 A Voynich edge,+0.119,0.118689,half last digit 0.0005,yes,no
+t450.md:18 A Bible plain edge,+0.050,0.049649,half last digit 0.0005,yes,no
+t450.md:18 A Bible plain edge mark,✗,✗,exact,yes,no
+t450.md:18 A Pliny plain edge,+0.062,0.062327,half last digit 0.0005,yes,no
+t450.md:18 A Pliny plain edge mark,✗,✗,exact,yes,no
+t450.md:18 A Timm edge,+0.018,0.017860,half last digit 0.0005,yes,no
+t450.md:18 A Timm edge mark,✗,✗,exact,yes,no
+t450.md:18 A TableSeq edge,+0.292,0.292495,half last digit 0.0005,yes,no
+t450.md:18 A TableSeq edge mark,✗,✗,exact,yes,no
+t450.md:18 A TableCol edge,+0.354,0.353546,half last digit 0.0005,yes,no
+t450.md:18 A TableCol edge mark,✗,✗,exact,yes,no
+t450.md:18 A TableRand edge,+0.000,0.000196,half last digit 0.0005,yes,no
+t450.md:18 A TableRand edge mark,✗,✗,exact,yes,no
+t450.md:18 A FigRot edge,+0.144,0.144482,half last digit 0.0005,yes,no
+t450.md:18 A FigRot edge mark,✓,✓,exact,yes,no
+t450.md:18 A FigRand edge,-0.002,-0.001628,half last digit 0.0005,yes,no
+t450.md:18 A FigRand edge mark,✗,✗,exact,yes,no
+t450.md:19 A Voynich R,0.08,0.084467,half last digit 0.005,yes,no
+t450.md:19 A Bible plain R,0.07,0.074241,half last digit 0.005,yes,no
+t450.md:19 A Bible plain R mark,✓,✓,exact,yes,no
+t450.md:19 A Pliny plain R,0.09,0.092524,half last digit 0.005,yes,no
+t450.md:19 A Pliny plain R mark,✓,✓,exact,yes,no
+t450.md:19 A Timm R,0.01,0.011825,half last digit 0.005,yes,no
+t450.md:19 A Timm R mark,✗,✗,exact,yes,no
+t450.md:19 A TableSeq R,0.43,0.428244,half last digit 0.005,yes,no
+t450.md:19 A TableSeq R mark,✗,✗,exact,yes,no
+t450.md:19 A TableCol R,0.52,0.515479,half last digit 0.005,yes,no
+t450.md:19 A TableCol R mark,✗,✗,exact,yes,no
+t450.md:19 A TableRand R,0.00,0.000286,half last digit 0.005,yes,no
+t450.md:19 A TableRand R mark,✗,✗,exact,yes,no
+t450.md:19 A FigRot R,0.18,0.182315,half last digit 0.005,yes,no
+t450.md:19 A FigRot R mark,✗,✗,exact,yes,no
+t450.md:19 A FigRand R,-0.00,-0.002064,half last digit 0.005,yes,no
+t450.md:19 A FigRand R mark,✗,✗,exact,yes,no
+t450.md:20 A Voynich reset,0.00,0.004943,half last digit 0.005,yes,no
+t450.md:20 A Bible plain reset,1.20,1.201854,half last digit 0.005,yes,no
+t450.md:20 A Bible plain reset mark,✗,✗,exact,yes,no
+t450.md:20 A Pliny plain reset,0.87,0.871371,half last digit 0.005,yes,no
+t450.md:20 A Pliny plain reset mark,✗,✗,exact,yes,no
+t450.md:20 A Timm reset,2.29,2.290979,half last digit 0.005,yes,no
+t450.md:20 A Timm reset mark,✗,✗,exact,yes,no
+t450.md:20 A TableSeq reset,1.08,1.083677,half last digit 0.005,yes,no
+t450.md:20 A TableSeq reset mark,✗,✗,exact,yes,no
+t450.md:20 A TableCol reset,1.08,1.080586,half last digit 0.005,yes,no
+t450.md:20 A TableCol reset mark,✗,✗,exact,yes,no
+t450.md:20 A TableRand reset,0.05,0.050033,half last digit 0.005,yes,no
+t450.md:20 A TableRand reset mark,✓,✓,exact,yes,no
+t450.md:20 A FigRot reset,0.90,0.896507,half last digit 0.005,yes,no
+t450.md:20 A FigRot reset mark,✗,✗,exact,yes,no
+t450.md:20 A FigRand reset,5.60,5.599880,half last digit 0.005,yes,no
+t450.md:20 A FigRand reset mark,✗,✗,exact,yes,no
+t450.md:21 A Voynich wordmi,+0.060,0.060027,half last digit 0.0005,yes,no
+t450.md:21 A Bible plain wordmi,+0.197,0.197295,half last digit 0.0005,yes,no
+t450.md:21 A Bible plain wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A Pliny plain wordmi,+0.168,0.168346,half last digit 0.0005,yes,no
+t450.md:21 A Pliny plain wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A Timm wordmi,+0.056,0.055518,half last digit 0.0005,yes,no
+t450.md:21 A Timm wordmi mark,✓,✓,exact,yes,no
+t450.md:21 A TableSeq wordmi,+1.678,1.678053,half last digit 0.0005,yes,no
+t450.md:21 A TableSeq wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A TableCol wordmi,+1.712,1.712155,half last digit 0.0005,yes,no
+t450.md:21 A TableCol wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A TableRand wordmi,-0.001,-0.000662,half last digit 0.0005,yes,no
+t450.md:21 A TableRand wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A FigRot wordmi,+5.080,5.079572,half last digit 0.0005,yes,no
+t450.md:21 A FigRot wordmi mark,✗,✗,exact,yes,no
+t450.md:21 A FigRand wordmi,-0.010,-0.009629,half last digit 0.0005,yes,no
+t450.md:21 A FigRand wordmi mark,✗,✗,exact,yes,no
+t450.md:22 A Voynich near,+24.9%,24.909707,half last digit 0.05,yes,no
+t450.md:22 A Bible plain near,-33.0%,-33.010003,half last digit 0.05,yes,no
+t450.md:22 A Bible plain near mark,✗,✗,exact,yes,no
+t450.md:22 A Pliny plain near,-12.3%,-12.272055,half last digit 0.05,yes,no
+t450.md:22 A Pliny plain near mark,✗,✗,exact,yes,no
+t450.md:22 A Timm near,+15.2%,15.238599,half last digit 0.05,yes,no
+t450.md:22 A Timm near mark,✗,✗,exact,yes,no
+t450.md:22 A TableSeq near,+273.0%,273.011847,half last digit 0.05,yes,no
+t450.md:22 A TableSeq near mark,✗,✗,exact,yes,no
+t450.md:22 A TableCol near,+454.3%,454.323725,half last digit 0.05,yes,no
+t450.md:22 A TableCol near mark,✗,✗,exact,yes,no
+t450.md:22 A TableRand near,+6.0%,6.047114,half last digit 0.05,yes,no
+t450.md:22 A TableRand near mark,✗,✗,exact,yes,no
+t450.md:22 A FigRot near,+226.6%,226.579163,half last digit 0.05,yes,no
+t450.md:22 A FigRot near mark,✗,✗,exact,yes,no
+t450.md:22 A FigRand near,+0.0%,0.039865,half last digit 0.05,yes,no
+t450.md:22 A FigRand near mark,✗,✗,exact,yes,no
+t450.md:23 A Voynich oneedit,99.9%,99.890471,half last digit 0.05,yes,no
+t450.md:23 A Bible plain oneedit,58.6%,58.627264,half last digit 0.05,yes,no
+t450.md:23 A Bible plain oneedit mark,✗,✗,exact,yes,no
+t450.md:23 A Pliny plain oneedit,54.6%,54.595588,half last digit 0.05,yes,no
+t450.md:23 A Pliny plain oneedit mark,✗,✗,exact,yes,no
+t450.md:23 A Timm oneedit,97.3%,97.297297,half last digit 0.05,yes,no
+t450.md:23 A Timm oneedit mark,✓,✓,exact,yes,no
+t450.md:23 A TableSeq oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:23 A TableSeq oneedit mark,✓,✓,exact,yes,no
+t450.md:23 A TableCol oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:23 A TableCol oneedit mark,✓,✓,exact,yes,no
+t450.md:23 A TableRand oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:23 A TableRand oneedit mark,✓,✓,exact,yes,no
+t450.md:23 A FigRot oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:23 A FigRot oneedit mark,✓,✓,exact,yes,no
+t450.md:23 A FigRand oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:23 A FigRand oneedit mark,✓,✓,exact,yes,no
+t450.md:24 A Voynich halves,+0.189,0.189453,half last digit 0.0005,yes,no
+t450.md:24 A Bible plain halves,+0.290,0.290213,half last digit 0.0005,yes,no
+t450.md:24 A Bible plain halves mark,✗,✗,exact,yes,no
+t450.md:24 A Pliny plain halves,+0.185,0.185379,half last digit 0.0005,yes,no
+t450.md:24 A Pliny plain halves mark,✓,✓,exact,yes,no
+t450.md:24 A Timm halves,+0.281,0.280777,half last digit 0.0005,yes,no
+t450.md:24 A Timm halves mark,✗,✗,exact,yes,no
+t450.md:24 A TableSeq halves,+0.282,0.282279,half last digit 0.0005,yes,no
+t450.md:24 A TableSeq halves mark,✗,✗,exact,yes,no
+t450.md:24 A TableCol halves,+0.291,0.291173,half last digit 0.0005,yes,no
+t450.md:24 A TableCol halves mark,✗,✗,exact,yes,no
+t450.md:24 A TableRand halves,+0.295,0.295185,half last digit 0.0005,yes,no
+t450.md:24 A TableRand halves mark,✗,✗,exact,yes,no
+t450.md:24 A FigRot halves,nan,nan,exact,yes,no
+t450.md:24 A FigRot halves mark,✗,✗,exact,yes,no
+t450.md:24 A FigRand halves,nan,nan,exact,yes,no
+t450.md:24 A FigRand halves mark,✗,✗,exact,yes,no
+t450.md:25 A Voynich drift rho,0.27,0.2674556..0.2675221,hash-seed spread,yes,no
+t450.md:25 A Voynich drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:25 A Bible plain drift rho,0.18,0.1826091..0.1826499,hash-seed spread,yes,no
+t450.md:25 A Bible plain drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:25 A Bible plain drift mark,✓,✓,exact,yes,no
+t450.md:25 A Pliny plain drift rho,0.47,0.4738269..0.4748614,hash-seed spread,yes,no
+t450.md:25 A Pliny plain drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:25 A Pliny plain drift mark,✓,✓,exact,yes,no
+t450.md:25 A Timm drift rho,0.09,0.0881530..0.0882266,hash-seed spread,yes,no
+t450.md:25 A Timm drift p,0.025,0.024876..0.024876,hash-seed spread,yes,no
+t450.md:25 A Timm drift mark,✗,✗,exact,yes,no
+t450.md:25 A TableSeq drift rho,-0.03,-0.0368702..-0.0337583,hash-seed spread,yes,no
+t450.md:25 A TableSeq drift p,0.96,0.960199..0.990050,hash-seed spread,yes,no
+t450.md:25 A TableSeq drift mark,✗,✗,exact,yes,no
+t450.md:25 A TableCol drift rho,-0.01,-0.0099437..-0.0094373,hash-seed spread,yes,no
+t450.md:25 A TableCol drift p,0.582,0.577114..0.587065,hash-seed spread,yes,no
+t450.md:25 A TableCol drift mark,✗,✗,exact,yes,no
+t450.md:25 A TableRand drift rho,-0.02,-0.0176936..-0.0169754,hash-seed spread,yes,no
+t450.md:25 A TableRand drift p,0.751,0.746269..0.751244,hash-seed spread,yes,no
+t450.md:25 A TableRand drift mark,✗,✗,exact,yes,no
+t450.md:25 A FigRot drift rho,0.08,0.0773196..0.0781726,hash-seed spread,yes,no
+t450.md:25 A FigRot drift p,0.05,0.049751..0.054726,hash-seed spread,yes,no
+t450.md:25 A FigRot drift mark,✗,✗,exact,yes,no
+t450.md:25 A FigRand drift rho,-0.01,-0.0063459..-0.0062953,hash-seed spread,yes,no
+t450.md:25 A FigRand drift p,0.577,0.577114..0.577114,hash-seed spread,yes,no
+t450.md:25 A FigRand drift mark,✗,✗,exact,yes,no
+t450.md:26 A Voynich types,"2,966",2966.000000,half last digit 0.5,yes,no
+t450.md:26 A Bible plain types,"2,649",2649.000000,half last digit 0.5,yes,no
+t450.md:26 A Bible plain types mark,✓,✓,exact,yes,no
+t450.md:26 A Pliny plain types,"4,272",4272.000000,half last digit 0.5,yes,no
+t450.md:26 A Pliny plain types mark,✗,✗,exact,yes,no
+t450.md:26 A Timm types,"2,121",2121.000000,half last digit 0.5,yes,no
+t450.md:26 A Timm types mark,✗,✗,exact,yes,no
+t450.md:26 A TableSeq types,816,816.000000,half last digit 0.5,yes,no
+t450.md:26 A TableSeq types mark,✗,✗,exact,yes,no
+t450.md:26 A TableCol types,816,816.000000,half last digit 0.5,yes,no
+t450.md:26 A TableCol types mark,✗,✗,exact,yes,no
+t450.md:26 A TableRand types,814,814.000000,half last digit 0.5,yes,no
+t450.md:26 A TableRand types mark,✗,✗,exact,yes,no
+t450.md:26 A FigRot types,84,84.000000,half last digit 0.5,yes,no
+t450.md:26 A FigRot types mark,✗,✗,exact,yes,no
+t450.md:26 A FigRand types,84,84.000000,half last digit 0.5,yes,no
+t450.md:26 A FigRand types mark,✗,✗,exact,yes,no
+t450.md:27 A Voynich MF,0.775,0.775126,half last digit 0.0005,yes,no
+t450.md:27 A Bible plain MF,0.353,0.352974,half last digit 0.0005,yes,no
+t450.md:27 A Bible plain MF mark,✗,✗,exact,yes,no
+t450.md:27 A Pliny plain MF,0.327,0.327043,half last digit 0.0005,yes,no
+t450.md:27 A Pliny plain MF mark,✗,✗,exact,yes,no
+t450.md:27 A Timm MF,0.715,0.715341,half last digit 0.0005,yes,no
+t450.md:27 A Timm MF mark,✓,✓,exact,yes,no
+t450.md:27 A TableSeq MF,0.360,0.359621,half last digit 0.0005,yes,no
+t450.md:27 A TableSeq MF mark,✗,✗,exact,yes,no
+t450.md:27 A TableCol MF,0.350,0.349817,half last digit 0.0005,yes,no
+t450.md:27 A TableCol MF mark,✗,✗,exact,yes,no
+t450.md:27 A TableRand MF,0.352,0.351934,half last digit 0.0005,yes,no
+t450.md:27 A TableRand MF mark,✗,✗,exact,yes,no
+t450.md:27 A FigRot MF,0.679,0.679483,half last digit 0.0005,yes,no
+t450.md:27 A FigRot MF mark,✓,✓,exact,yes,no
+t450.md:27 A FigRand MF,0.685,0.684505,half last digit 0.0005,yes,no
+t450.md:27 A FigRand MF mark,✓,✓,exact,yes,no
+t450.md:28 A Voynich CV,0.390,0.390140,half last digit 0.0005,yes,no
+t450.md:28 A Bible plain CV,0.492,0.491791,half last digit 0.0005,yes,no
+t450.md:28 A Bible plain CV mark,✗,✗,exact,yes,no
+t450.md:28 A Pliny plain CV,0.488,0.488187,half last digit 0.0005,yes,no
+t450.md:28 A Pliny plain CV mark,✗,✗,exact,yes,no
+t450.md:28 A Timm CV,0.327,0.326818,half last digit 0.0005,yes,no
+t450.md:28 A Timm CV mark,✓,✓,exact,yes,no
+t450.md:28 A TableSeq CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:28 A TableSeq CV mark,✗,✗,exact,yes,no
+t450.md:28 A TableCol CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:28 A TableCol CV mark,✗,✗,exact,yes,no
+t450.md:28 A TableRand CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:28 A TableRand CV mark,✗,✗,exact,yes,no
+t450.md:28 A FigRot CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:28 A FigRot CV mark,✗,✗,exact,yes,no
+t450.md:28 A FigRand CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:28 A FigRand CV mark,✗,✗,exact,yes,no
+t450.md:29 A Voynich Rlast,0.491,0.490960,half last digit 0.0005,yes,no
+t450.md:29 A Bible plain Rlast,0.750,0.750379,half last digit 0.0005,yes,no
+t450.md:29 A Bible plain Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A Pliny plain Rlast,0.757,0.756907,half last digit 0.0005,yes,no
+t450.md:29 A Pliny plain Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A Timm Rlast,0.515,0.514559,half last digit 0.0005,yes,no
+t450.md:29 A Timm Rlast mark,✓,✓,exact,yes,no
+t450.md:29 A TableSeq Rlast,0.236,0.235744,half last digit 0.0005,yes,no
+t450.md:29 A TableSeq Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A TableCol Rlast,0.249,0.249208,half last digit 0.0005,yes,no
+t450.md:29 A TableCol Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A TableRand Rlast,0.254,0.253557,half last digit 0.0005,yes,no
+t450.md:29 A TableRand Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A FigRot Rlast,0.221,0.221170,half last digit 0.0005,yes,no
+t450.md:29 A FigRot Rlast mark,✗,✗,exact,yes,no
+t450.md:29 A FigRand Rlast,0.222,0.221760,half last digit 0.0005,yes,no
+t450.md:29 A FigRand Rlast mark,✗,✗,exact,yes,no
+t450.md:36 B Voynich edge,+0.225,0.225159,half last digit 0.0005,yes,no
+t450.md:36 B Bible plain edge,+0.031,0.030626,half last digit 0.0005,yes,no
+t450.md:36 B Bible plain edge mark,✗,✗,exact,yes,no
+t450.md:36 B Pliny plain edge,+0.034,0.034130,half last digit 0.0005,yes,no
+t450.md:36 B Pliny plain edge mark,✗,✗,exact,yes,no
+t450.md:36 B Timm edge,+0.018,0.017657,half last digit 0.0005,yes,no
+t450.md:36 B Timm edge mark,✗,✗,exact,yes,no
+t450.md:36 B TableSeq edge,+0.340,0.339824,half last digit 0.0005,yes,no
+t450.md:36 B TableSeq edge mark,✗,✗,exact,yes,no
+t450.md:36 B TableCol edge,+0.362,0.361962,half last digit 0.0005,yes,no
+t450.md:36 B TableCol edge mark,✗,✗,exact,yes,no
+t450.md:36 B TableRand edge,+0.000,0.000122,half last digit 0.0005,yes,no
+t450.md:36 B TableRand edge mark,✗,✗,exact,yes,no
+t450.md:36 B FigRot edge,+0.146,0.145698,half last digit 0.0005,yes,no
+t450.md:36 B FigRot edge mark,✗,✗,exact,yes,no
+t450.md:36 B FigRand edge,-0.000,-0.000466,half last digit 0.0005,yes,no
+t450.md:36 B FigRand edge mark,✗,✗,exact,yes,no
+t450.md:37 B Voynich R,0.14,0.137695,half last digit 0.005,yes,no
+t450.md:37 B Bible plain R,0.05,0.046935,half last digit 0.005,yes,no
+t450.md:37 B Bible plain R mark,✗,✗,exact,yes,no
+t450.md:37 B Pliny plain R,0.05,0.054672,half last digit 0.005,yes,no
+t450.md:37 B Pliny plain R mark,✗,✗,exact,yes,no
+t450.md:37 B Timm R,0.01,0.011689,half last digit 0.005,yes,no
+t450.md:37 B Timm R mark,✗,✗,exact,yes,no
+t450.md:37 B TableSeq R,0.50,0.497616,half last digit 0.005,yes,no
+t450.md:37 B TableSeq R mark,✗,✗,exact,yes,no
+t450.md:37 B TableCol R,0.53,0.528313,half last digit 0.005,yes,no
+t450.md:37 B TableCol R mark,✗,✗,exact,yes,no
+t450.md:37 B TableRand R,0.00,0.000178,half last digit 0.005,yes,no
+t450.md:37 B TableRand R mark,✗,✗,exact,yes,no
+t450.md:37 B FigRot R,0.18,0.183918,half last digit 0.005,yes,no
+t450.md:37 B FigRot R mark,✗,✗,exact,yes,no
+t450.md:37 B FigRand R,-0.00,-0.000589,half last digit 0.005,yes,no
+t450.md:37 B FigRand R mark,✗,✗,exact,yes,no
+t450.md:38 B Voynich reset,0.01,0.013598,half last digit 0.005,yes,no
+t450.md:38 B Bible plain reset,1.04,1.037967,half last digit 0.005,yes,no
+t450.md:38 B Bible plain reset mark,✗,✗,exact,yes,no
+t450.md:38 B Pliny plain reset,0.51,0.514026,half last digit 0.005,yes,no
+t450.md:38 B Pliny plain reset mark,✗,✗,exact,yes,no
+t450.md:38 B Timm reset,1.57,1.571155,half last digit 0.005,yes,no
+t450.md:38 B Timm reset mark,✗,✗,exact,yes,no
+t450.md:38 B TableSeq reset,1.15,1.153182,half last digit 0.005,yes,no
+t450.md:38 B TableSeq reset mark,✗,✗,exact,yes,no
+t450.md:38 B TableCol reset,1.18,1.176785,half last digit 0.005,yes,no
+t450.md:38 B TableCol reset mark,✗,✗,exact,yes,no
+t450.md:38 B TableRand reset,0.09,0.094962,half last digit 0.005,yes,no
+t450.md:38 B TableRand reset mark,✓,✓,exact,yes,no
+t450.md:38 B FigRot reset,1.03,1.027255,half last digit 0.005,yes,no
+t450.md:38 B FigRot reset mark,✗,✗,exact,yes,no
+t450.md:38 B FigRand reset,-19.42,-19.417955,half last digit 0.005,yes,no
+t450.md:38 B FigRand reset mark,✗,✗,exact,yes,no
+t450.md:39 B Voynich wordmi,+0.082,0.081676,half last digit 0.0005,yes,no
+t450.md:39 B Bible plain wordmi,+0.106,0.105781,half last digit 0.0005,yes,no
+t450.md:39 B Bible plain wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B Pliny plain wordmi,+0.048,0.047563,half last digit 0.0005,yes,no
+t450.md:39 B Pliny plain wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B Timm wordmi,+0.056,0.055909,half last digit 0.0005,yes,no
+t450.md:39 B Timm wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B TableSeq wordmi,+1.724,1.724445,half last digit 0.0005,yes,no
+t450.md:39 B TableSeq wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B TableCol wordmi,+1.710,1.710152,half last digit 0.0005,yes,no
+t450.md:39 B TableCol wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B TableRand wordmi,+0.001,0.000898,half last digit 0.0005,yes,no
+t450.md:39 B TableRand wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B FigRot wordmi,+5.082,5.081550,half last digit 0.0005,yes,no
+t450.md:39 B FigRot wordmi mark,✗,✗,exact,yes,no
+t450.md:39 B FigRand wordmi,+0.000,0.000136,half last digit 0.0005,yes,no
+t450.md:39 B FigRand wordmi mark,✗,✗,exact,yes,no
+t450.md:40 B Voynich near,+29.4%,29.371252,half last digit 0.05,yes,no
+t450.md:40 B Bible plain near,-37.6%,-37.560817,half last digit 0.05,yes,no
+t450.md:40 B Bible plain near mark,✗,✗,exact,yes,no
+t450.md:40 B Pliny plain near,+16.2%,16.228322,half last digit 0.05,yes,no
+t450.md:40 B Pliny plain near mark,✗,✗,exact,yes,no
+t450.md:40 B Timm near,+22.5%,22.543466,half last digit 0.05,yes,no
+t450.md:40 B Timm near mark,✓,✓,exact,yes,no
+t450.md:40 B TableSeq near,+442.6%,442.567514,half last digit 0.05,yes,no
+t450.md:40 B TableSeq near mark,✗,✗,exact,yes,no
+t450.md:40 B TableCol near,+654.9%,654.868744,half last digit 0.05,yes,no
+t450.md:40 B TableCol near mark,✗,✗,exact,yes,no
+t450.md:40 B TableRand near,+5.1%,5.117867,half last digit 0.05,yes,no
+t450.md:40 B TableRand near mark,✗,✗,exact,yes,no
+t450.md:40 B FigRot near,+218.2%,218.158700,half last digit 0.05,yes,no
+t450.md:40 B FigRot near mark,✗,✗,exact,yes,no
+t450.md:40 B FigRand near,-0.6%,-0.649997,half last digit 0.05,yes,no
+t450.md:40 B FigRand near mark,✗,✗,exact,yes,no
+t450.md:41 B Voynich oneedit,99.7%,99.722607,half last digit 0.05,yes,no
+t450.md:41 B Bible plain oneedit,58.6%,58.627264,half last digit 0.05,yes,no
+t450.md:41 B Bible plain oneedit mark,✗,✗,exact,yes,no
+t450.md:41 B Pliny plain oneedit,66.4%,66.392769,half last digit 0.05,yes,no
+t450.md:41 B Pliny plain oneedit mark,✗,✗,exact,yes,no
+t450.md:41 B Timm oneedit,97.3%,97.297297,half last digit 0.05,yes,no
+t450.md:41 B Timm oneedit mark,✓,✓,exact,yes,no
+t450.md:41 B TableSeq oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:41 B TableSeq oneedit mark,✓,✓,exact,yes,no
+t450.md:41 B TableCol oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:41 B TableCol oneedit mark,✓,✓,exact,yes,no
+t450.md:41 B TableRand oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:41 B TableRand oneedit mark,✓,✓,exact,yes,no
+t450.md:41 B FigRot oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:41 B FigRot oneedit mark,✓,✓,exact,yes,no
+t450.md:41 B FigRand oneedit,100.0%,100.000000,half last digit 0.05,yes,no
+t450.md:41 B FigRand oneedit mark,✓,✓,exact,yes,no
+t450.md:42 B Voynich halves,+0.259,0.258854,half last digit 0.0005,yes,no
+t450.md:42 B Bible plain halves,+0.315,0.315092,half last digit 0.0005,yes,no
+t450.md:42 B Bible plain halves mark,✓,✓,exact,yes,no
+t450.md:42 B Pliny plain halves,+0.174,0.174237,half last digit 0.0005,yes,no
+t450.md:42 B Pliny plain halves mark,✗,✗,exact,yes,no
+t450.md:42 B Timm halves,+0.281,0.280556,half last digit 0.0005,yes,no
+t450.md:42 B Timm halves mark,✓,✓,exact,yes,no
+t450.md:42 B TableSeq halves,+0.300,0.300265,half last digit 0.0005,yes,no
+t450.md:42 B TableSeq halves mark,✓,✓,exact,yes,no
+t450.md:42 B TableCol halves,+0.304,0.303891,half last digit 0.0005,yes,no
+t450.md:42 B TableCol halves mark,✓,✓,exact,yes,no
+t450.md:42 B TableRand halves,+0.304,0.304068,half last digit 0.0005,yes,no
+t450.md:42 B TableRand halves mark,✓,✓,exact,yes,no
+t450.md:42 B FigRot halves,nan,nan,exact,yes,no
+t450.md:42 B FigRot halves mark,✗,✗,exact,yes,no
+t450.md:42 B FigRand halves,nan,nan,exact,yes,no
+t450.md:42 B FigRand halves mark,✗,✗,exact,yes,no
+t450.md:43 B Voynich drift rho,0.25,0.2544779..0.2546507,hash-seed spread,yes,no
+t450.md:43 B Voynich drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:43 B Bible plain drift rho,0.18,0.1816778..0.1816955,hash-seed spread,yes,no
+t450.md:43 B Bible plain drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:43 B Bible plain drift mark,✓,✓,exact,yes,no
+t450.md:43 B Pliny plain drift rho,0.23,0.2332963..0.2333869,hash-seed spread,yes,no
+t450.md:43 B Pliny plain drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:43 B Pliny plain drift mark,✓,✓,exact,yes,no
+t450.md:43 B Timm drift rho,0.17,0.1740108..0.1740714,hash-seed spread,yes,no
+t450.md:43 B Timm drift p,0.005,0.004975..0.004975,hash-seed spread,yes,no
+t450.md:43 B Timm drift mark,✓,✓,exact,yes,no
+t450.md:43 B TableSeq drift rho,-0.04,-0.0366819..-0.0357957,hash-seed spread,yes,no
+t450.md:43 B TableSeq drift p,0.985,0.985075..0.985075,hash-seed spread,yes,no
+t450.md:43 B TableSeq drift mark,✗,✗,exact,yes,no
+t450.md:43 B TableCol drift rho,-0.04,-0.0396830..-0.0392599,hash-seed spread,yes,no
+t450.md:43 B TableCol drift p,0.955,0.955224..0.955224,hash-seed spread,yes,no
+t450.md:43 B TableCol drift mark,✗,✗,exact,yes,no
+t450.md:43 B TableRand drift rho,-0.03,-0.0327161..-0.0309797,hash-seed spread,yes,no
+t450.md:43 B TableRand drift p,0.896,0.890547..0.900498,hash-seed spread,yes,no
+t450.md:43 B TableRand drift mark,✗,✗,exact,yes,no
+t450.md:43 B FigRot drift rho,-0.08,-0.0762819..-0.0761568,hash-seed spread,yes,no
+t450.md:43 B FigRot drift p,0.995,0.995025..0.995025,hash-seed spread,yes,no
+t450.md:43 B FigRot drift mark,✗,✗,exact,yes,no
+t450.md:43 B FigRand drift rho,0.02,0.0180464..0.0181208,hash-seed spread,yes,no
+t450.md:43 B FigRand drift p,0.244,0.238806..0.243781,hash-seed spread,yes,no
+t450.md:43 B FigRand drift mark,✗,✗,exact,yes,no
+t450.md:44 B Voynich types,"2,307",2307.000000,half last digit 0.5,yes,no
+t450.md:44 B Bible plain types,"2,649",2649.000000,half last digit 0.5,yes,no
+t450.md:44 B Bible plain types mark,✓,✓,exact,yes,no
+t450.md:44 B Pliny plain types,"4,896",4896.000000,half last digit 0.5,yes,no
+t450.md:44 B Pliny plain types mark,✗,✗,exact,yes,no
+t450.md:44 B Timm types,"2,121",2121.000000,half last digit 0.5,yes,no
+t450.md:44 B Timm types mark,✓,✓,exact,yes,no
+t450.md:44 B TableSeq types,816,816.000000,half last digit 0.5,yes,no
+t450.md:44 B TableSeq types mark,✗,✗,exact,yes,no
+t450.md:44 B TableCol types,816,816.000000,half last digit 0.5,yes,no
+t450.md:44 B TableCol types mark,✗,✗,exact,yes,no
+t450.md:44 B TableRand types,814,814.000000,half last digit 0.5,yes,no
+t450.md:44 B TableRand types mark,✗,✗,exact,yes,no
+t450.md:44 B FigRot types,84,84.000000,half last digit 0.5,yes,no
+t450.md:44 B FigRot types mark,✗,✗,exact,yes,no
+t450.md:44 B FigRand types,84,84.000000,half last digit 0.5,yes,no
+t450.md:44 B FigRand types mark,✗,✗,exact,yes,no
+t450.md:45 B Voynich MF,0.814,0.813587,half last digit 0.0005,yes,no
+t450.md:45 B Bible plain MF,0.335,0.335093,half last digit 0.0005,yes,no
+t450.md:45 B Bible plain MF mark,✗,✗,exact,yes,no
+t450.md:45 B Pliny plain MF,0.294,0.294291,half last digit 0.0005,yes,no
+t450.md:45 B Pliny plain MF mark,✗,✗,exact,yes,no
+t450.md:45 B Timm MF,0.715,0.714775,half last digit 0.0005,yes,no
+t450.md:45 B Timm MF mark,✓,✓,exact,yes,no
+t450.md:45 B TableSeq MF,0.359,0.359205,half last digit 0.0005,yes,no
+t450.md:45 B TableSeq MF mark,✗,✗,exact,yes,no
+t450.md:45 B TableCol MF,0.350,0.349621,half last digit 0.0005,yes,no
+t450.md:45 B TableCol MF mark,✗,✗,exact,yes,no
+t450.md:45 B TableRand MF,0.351,0.351474,half last digit 0.0005,yes,no
+t450.md:45 B TableRand MF mark,✗,✗,exact,yes,no
+t450.md:45 B FigRot MF,0.680,0.679911,half last digit 0.0005,yes,no
+t450.md:45 B FigRot MF mark,✓,✓,exact,yes,no
+t450.md:45 B FigRand MF,0.686,0.686387,half last digit 0.0005,yes,no
+t450.md:45 B FigRand MF mark,✓,✓,exact,yes,no
+t450.md:46 B Voynich CV,0.354,0.354148,half last digit 0.0005,yes,no
+t450.md:46 B Bible plain CV,0.487,0.486979,half last digit 0.0005,yes,no
+t450.md:46 B Bible plain CV mark,✗,✗,exact,yes,no
+t450.md:46 B Pliny plain CV,0.482,0.482266,half last digit 0.0005,yes,no
+t450.md:46 B Pliny plain CV mark,✗,✗,exact,yes,no
+t450.md:46 B Timm CV,0.327,0.326832,half last digit 0.0005,yes,no
+t450.md:46 B Timm CV mark,✓,✓,exact,yes,no
+t450.md:46 B TableSeq CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:46 B TableSeq CV mark,✗,✗,exact,yes,no
+t450.md:46 B TableCol CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:46 B TableCol CV mark,✗,✗,exact,yes,no
+t450.md:46 B TableRand CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:46 B TableRand CV mark,✗,✗,exact,yes,no
+t450.md:46 B FigRot CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:46 B FigRot CV mark,✗,✗,exact,yes,no
+t450.md:46 B FigRand CV,0.000,0.000000,half last digit 0.0005,yes,no
+t450.md:46 B FigRand CV mark,✗,✗,exact,yes,no
+t450.md:47 B Voynich Rlast,0.615,0.614836,half last digit 0.0005,yes,no
+t450.md:47 B Bible plain Rlast,0.768,0.767690,half last digit 0.0005,yes,no
+t450.md:47 B Bible plain Rlast mark,✓,✓,exact,yes,no
+t450.md:47 B Pliny plain Rlast,0.722,0.722044,half last digit 0.0005,yes,no
+t450.md:47 B Pliny plain Rlast mark,✓,✓,exact,yes,no
+t450.md:47 B Timm Rlast,0.514,0.513647,half last digit 0.0005,yes,no
+t450.md:47 B Timm Rlast mark,✓,✓,exact,yes,no
+t450.md:47 B TableSeq Rlast,0.250,0.250196,half last digit 0.0005,yes,no
+t450.md:47 B TableSeq Rlast mark,✗,✗,exact,yes,no
+t450.md:47 B TableCol Rlast,0.263,0.262826,half last digit 0.0005,yes,no
+t450.md:47 B TableCol Rlast mark,✗,✗,exact,yes,no
+t450.md:47 B TableRand Rlast,0.269,0.268530,half last digit 0.0005,yes,no
+t450.md:47 B TableRand Rlast mark,✗,✗,exact,yes,no
+t450.md:47 B FigRot Rlast,0.224,0.223676,half last digit 0.0005,yes,no
+t450.md:47 B FigRot Rlast mark,✗,✗,exact,yes,no
+t450.md:47 B FigRand Rlast,0.223,0.223245,half last digit 0.0005,yes,no
+t450.md:47 B FigRand Rlast mark,✗,✗,exact,yes,no
+results/t450/REPORT.md:38 near range,273 to 655,218.2 to 654.9,half last digit,no,no
+results/t450/REPORT.md:38 wordmi range,1.7 to 5.1,1.7 to 5.1,half last digit,yes,no
+results/t450/REPORT.md:36 and findings.csv:547 types per 10k are 816 or 84,84 816,84 814 816,exact,no,no
+REPORT.md:39 only one-edit is matched by all,oneedit,oneedit,exact,yes,no
+REPORT.md results table Pliny plain A,9,9,exact,yes,no
+REPORT.md results table Pliny plain B,10,10,exact,yes,no
+findings.csv:547 F546 (F1230) drift gap up to 7.1e-5,7.1e-05,1.21e-04,half last digit 5e-7,no,no
+REPORT.md:38 Voynich CV A,0.39,0.390140,half last digit 0.005,yes,no
+REPORT.md:38 Voynich CV B,0.35,0.354148,half last digit 0.005,yes,no
+REPORT.md:38 Voynich word-pair MI A,0.06,0.060027,half last digit 0.005,yes,no
+REPORT.md:38 Voynich near-repeat A,25%,24.909707,half last digit 0.5,yes,no
+REPORT.md:38 Voynich word-pair MI B,0.08,0.081676,half last digit 0.005,yes,no
+REPORT.md:38 Voynich near-repeat B,29%,29.371252,half last digit 0.5,yes,no
+REPORT.md:38 TableRand edge MI A,0.000,0.000196,half last digit 0.0005,yes,no
+REPORT.md:38 no variant has drift A,,,exact,yes,no
+REPORT.md:37 TableSeq misses edge MI and end lock A,True,True,exact,yes,no
+REPORT.md:37 TableSeq matches halves A,False,False,exact,yes,no
+REPORT.md:37 only figure variants match end lock A,FigRot FigRand,FigRot FigRand,exact,yes,no
+results/t450/REPORT.md:37 FigRot end lock A,0.68,0.679483,half last digit 0.005,yes,no
+REPORT.md:42 FigRot halves undefined A,True,True,exact,yes,no
+results/t450/REPORT.md:37 FigRand end lock A,0.68,0.684505,half last digit 0.005,yes,no
+REPORT.md:42 FigRand halves undefined A,True,True,exact,yes,no
+REPORT.md:38 TableRand edge MI B,0.000,0.000122,half last digit 0.0005,yes,no
+REPORT.md:38 no variant has drift B,,,exact,yes,no
+REPORT.md:37 TableSeq misses edge MI and end lock B,True,True,exact,yes,no
+REPORT.md:37 TableSeq matches halves B,True,True,exact,yes,no
+REPORT.md:37 only figure variants match end lock B,FigRot FigRand,FigRot FigRand,exact,yes,no
+results/t450/REPORT.md:37 FigRot end lock B,0.68,0.679911,half last digit 0.005,yes,no
+REPORT.md:42 FigRot halves undefined B,True,True,exact,yes,no
+results/t450/REPORT.md:37 FigRand end lock B,0.68,0.686387,half last digit 0.005,no,no
+REPORT.md:42 FigRand halves undefined B,True,True,exact,yes,no
+REPORT.md:37 Voynich end lock B,0.81,0.813587,half last digit 0.005,yes,no
+REPORT.md:24 drift differs in 6 cells,6,6,exact,yes,no
+results/t450/REPORT.md:24 and scripts/t450_lull.py:127 rho moves about 1e-5 with the seed,about 1e-5,up to 1.7e-04,under 5e-5,no,no
+results/t450/REPORT.md:42 verdict unchanged if undefined halves: not a miss,refuted,undecided (FigRot A 8 vs plain 9),exact,no,no
+results/t450/REPORT.md:42 verdict unchanged if undefined halves: trait dropped for all texts,refuted,refuted (FigRot A 8 vs plain 8),exact,yes,no

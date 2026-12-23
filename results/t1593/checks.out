@@ -1,0 +1,9 @@
+decides=yes: 61 rows, 0 fail
+decides=no: 696 rows, 7 fail
+res_B.json:45 Pliny plain drift rho | 0.23348383558466818 | 0.2332963..0.2333869 | hash-seed spread | no | no
+results/t450/REPORT.md:38 near range | 273 to 655 | 218.2 to 654.9 | half last digit | no | no
+results/t450/REPORT.md:36 and findings.csv:547 types per 10k are 816 or 84 | 84 816 | 84 814 816 | exact | no | no
+findings.csv:547 F546 (F1230) drift gap up to 7.1e-5 | 7.1e-05 | 1.21e-04 | half last digit 5e-7 | no | no
+results/t450/REPORT.md:37 FigRand end lock B | 0.68 | 0.686387 | half last digit 0.005 | no | no
+results/t450/REPORT.md:24 and scripts/t450_lull.py:127 rho moves about 1e-5 with the seed | about 1e-5 | up to 1.7e-04 | under 5e-5 | no | no
+results/t450/REPORT.md:42 verdict unchanged if undefined halves: not a miss | refuted | undecided (FigRot A 8 vs plain 9) | exact | no | no
