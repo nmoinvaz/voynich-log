@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 131, in <module>
+    report(parser.parse_args().mutate)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 125, in report
+    controls(fault == "plant")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 87, in controls
+    verify((not ok if fault else ok) == panel.r4a(reader)["control"], "T380 controls")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+    raise ValueError(label)
+ValueError: T380 controls

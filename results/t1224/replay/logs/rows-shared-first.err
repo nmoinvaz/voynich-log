@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_rows.py", line 68, in <module>
+    run(sys.argv[:])
+    ~~~^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_rows.py", line 59, in run
+    runner.run(job, args)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_rows.py", line 65, in run
+    base.child(job, "GC", target, out)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t646_run.py", line 153, in child
+    runpy.run_path(sys.argv[0], run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t402_end_lock.py", line 97, in <module>
+    md.append(f"Gibberish samples with >= {N} words ({len(gib)}): median {statistics.median(gib.values()):.3f}; highest " + ", ".join(f"{k} {v:.3f}" for k, v in gs[:5]) + ".\n")
+                                                                          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/statistics.py", line 343, in median
+    raise StatisticsError("no median for empty data")
+statistics.StatisticsError: no median for empty data

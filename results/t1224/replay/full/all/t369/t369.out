@@ -1,0 +1,33 @@
+## T369: ending-to-ending link with near-copies removed, partners shuffled within page
+
+| Text | Layout | Pairs dropped (identical or one edit) | R end-end |
+|---|---|---:|---:|
+| Voynich | A | 5.4% | 0.037 |
+| Latin +0 | A | 0.5% | 0.076 |
+| Latin +40000 | A | 0.4% | 0.082 |
+| Latin +80000 | A | 0.5% | 0.119 |
+| Italian +0 | A | 1.4% | 0.123 |
+| Italian +40000 | A | 1.1% | 0.137 |
+| Italian +80000 | A | 0.6% | 0.232 |
+| German +0 | A | 0.5% | 0.115 |
+| German +40000 | A | 0.5% | 0.129 |
+| German +80000 | A | 0.2% | 0.158 |
+| T331 generator seed 7 | A | 2.8% | 0.026 |
+| T331 generator seed 8 | A | 2.9% | 0.032 |
+| T331 generator seed 9 | A | 2.7% | 0.020 |
+| Voynich | B | 4.4% | 0.059 |
+| Latin +0 | B | 0.3% | 0.069 |
+| Latin +40000 | B | 0.3% | 0.108 |
+| Latin +80000 | B | 0.3% | 0.103 |
+| Italian +0 | B | 1.5% | 0.111 |
+| Italian +40000 | B | 1.1% | 0.172 |
+| Italian +80000 | B | 0.9% | 0.178 |
+| German +0 | B | 0.5% | 0.111 |
+| German +40000 | B | 0.4% | 0.128 |
+| German +80000 | B | 0.3% | 0.146 |
+| T331 generator seed 7 | B | 2.4% | 0.029 |
+| T331 generator seed 8 | B | 2.5% | 0.032 |
+| T331 generator seed 9 | B | 2.3% | 0.036 |
+
+- Rule, fixed before the run: per layout, agreement-like if the Voynich ratio is >= the natural minimum / 1.5 and >= 2x the generator maximum; copy-driven if below 1.5x the generator maximum; else undecided.
+- Verdict: A copy-driven (Voynich 0.037, natural min 0.076, generator max 0.032); B undecided (Voynich 0.059, natural min 0.069, generator max 0.036)

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_coverage.py", line 44, in <module>
+    main(Path(sys.argv[1]) / runner.base.ZL, "--mutate=record" in sys.argv)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_coverage.py", line 35, in main
+    classify("<fExample.no-index,@P0>abc,def")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_coverage.py", line 19, in classify
+    verify(n == 0, "uncovered comma")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+    raise ValueError(label)
+ValueError: uncovered comma

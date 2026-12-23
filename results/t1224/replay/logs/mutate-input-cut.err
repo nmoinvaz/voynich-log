@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
+    inventory(Path(sys.argv[1]), Path(sys.argv[4]), Path(work), args.mutate)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 35, in inventory
+    fixture(fault)
+    ~~~~~~~^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 108, in fixture
+    verify(edit(src, "shared", {2 if fault == "cut" else 3})[0] == expected, "targeted chain")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+    raise ValueError(label)
+ValueError: targeted chain

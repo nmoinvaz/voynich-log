@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
+    inventory(Path(sys.argv[1]), Path(sys.argv[4]), Path(work), args.mutate)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 36, in inventory
+    previous.fixture(fault)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_joined.py", line 92, in fixture
+    raise ValueError("paired block calculation failed")
+ValueError: paired block calculation failed
