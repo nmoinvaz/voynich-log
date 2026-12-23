@@ -1,0 +1,11 @@
+step,reviewed_convention,other_reading,result_reviewed,result_other
+page distance,difference of $P page letters; lost leaves and foldout panels keep their letters,place among extant leaf sides,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.002 (-1.462 to -0.600), 24 below"
+D features,"T253 set: 14 glyph shares, 8 first, 6 last, 8 start pairs, 8 end pairs, 10 words, length","blind set: first, last and contained letters at 5-95% of words","30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.430 (-2.148 to -0.811), 24 below"
+curve language,pages of the tested sheet's quire and language only,not run,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below",not run
+D variance,variance of the two pages' words taken together,variance within pages,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.079 (-1.554 to -0.668), 26 below"
+word filter,words of a-z only; comma splits words; glyphs ch sh cth ckh cph cfh are one unit,keep other marks except ? and @,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.028 (-1.477 to -0.637), 26 below"
+innermost sheet,second recto directly follows first verso in $P,highest $B of the quire,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","29 sheets (17 A), excess -1.060 (-1.534 to -0.654), 25 below"
+curve pairs,all pairs not both on one tested sheet; focal pages paired with others stay in,no page of the focal sheet,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","24 sheets (16 A), excess -1.125 (-1.777 to -0.571), 19 below"
+absent distance,"nearest distance, the shorter on a tie",mean of both tied distances,"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.020 (-1.471 to -0.627), 26 below"
+empty curve,"sheet dropped without notice (34 eligible, 30 scored)",drop the sheet (same as reviewed),"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below",not run
+bootstrap,"random.Random(3), choices in sheet order, sorted[50] and sorted[1949]",random.Random(1359),"30 sheets (18 A), excess -1.027 (-1.481 to -0.633), 26 below","30 sheets (18 A), excess -1.027 (-1.492 to -0.633), 26 below"
