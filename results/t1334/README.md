@@ -57,6 +57,6 @@ contiguous windows across lines and pages, and pooling both counts from the wind
 ## Text slips
 
 - `results/t402/t402.md:3` and F426 do not say that only paragraph lines are counted. Only the
-  docstring at `scripts/t402_end_lock.py:8` says so.
+  docstring at `scripts/t402_end_lock.py:6` says so.
 - `results/t402/t402.md:32` reads "Verdict: see the group rows." and states no verdict. F426 says
   refuted.
