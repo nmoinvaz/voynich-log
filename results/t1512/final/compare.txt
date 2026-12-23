@@ -1,0 +1,25 @@
+words | Apicius | results/t048_055.md:3 | 7733 | 7733 | exact | pass
+excess | Apicius | results/t048_055.md:3 | +0.370 | +0.2 | 0.594 | pass
+words | Macer | results/t048_055.md:4 | 13967 | 13967 | exact | pass
+excess | Macer | results/t048_055.md:4 | -0.143 | -0.1 | 0.323 | pass
+words | Dioscorides | results/t048_055.md:5 | 30000 | 30000 | exact | pass
+excess | Dioscorides | results/t048_055.md:5 | +0.829 | +0.9 | 0.344 | pass
+words | Liber iuratus | results/t048_055.md:6 | 30000 | 30000 | exact | pass
+excess | Liber iuratus | results/t048_055.md:6 | +0.787 | +0.8 | 0.403 | pass
+words | Genealogies | results/t048_055.md:7 | 5209 | 5209 | exact | pass
+excess | Genealogies | results/t048_055.md:7 | -0.399 | -0.5 | 0.595 | pass
+words | Census lists | results/t048_055.md:8 | 3923 | 3923 | exact | pass
+excess | Census lists | results/t048_055.md:8 | -0.959 | -0.7 | 0.781 | pass
+words | Psalms | results/t048_055.md:9 | 2230 | 2230 | exact | pass
+excess | Psalms | results/t048_055.md:9 | -1.937 | -1.5 | 1.307 | pass
+words | Latin narrative | results/t048_055.md:10 | 30000 | 30000 | exact | pass
+excess | Latin narrative | results/t048_055.md:10 | -0.101 | -0.0 | 0.356 | pass
+real_share | Voynich A | results/t054.md:3 | 23.130 | 23.1 | printed digit | pass
+shuffled_share | Voynich A | results/t054.md:3 | 20.595 | 20.7 | 0.876 | pass
+excess | Voynich A | results/t054.md:3 | +2.536 | +2.4 | 0.876 | pass
+real_share | Voynich B | results/t054.md:4 | 23.604 | 23.6 | printed digit | pass
+shuffled_share | Voynich B | results/t054.md:4 | 20.870 | 20.8 | 0.682 | pass
+excess | Voynich B | results/t054.md:4 | +2.734 | +2.8 | 0.682 | pass
+call | no genre reaches the +2.0 bar | results/t048_055.md:11 | +0.829 max | < +2.0 | bar | pass
+call | Voynich A and B above the bar | results/t054.md:3-4 | +2.536 / +2.734 | >= +2.0 | bar | pass
+deciding rows 24, failing 0
