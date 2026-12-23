@@ -1,0 +1,152 @@
+c deciding=yes FAIL 89
+c deciding=yes pass 93
+c2 deciding=no FAIL 59
+c2 deciding=no pass 335
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | F | target +0.001 own +0.091 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | Sh | target +0.232 own -0.321 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | R | target 192.31 own -3.51 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | S2 | target +0.018 own +1.043 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | F2 | target +0.016 own +0.037 tol  deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | F lo | target -0.632 own -0.4219750906764615 tol 0.0995 deciding yes
+FAIL results/t418c/t418c.md:9 | Latin, no plant, pour 1 | F hi | target +0.586 own 0.7388184728876243 tol 0.0995 deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | F | target -0.620 own +0.086 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | Sh | target -0.311 own +0.213 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | R | target 0.50 own 2.48 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | S2 | target +0.014 own -0.527 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | F2 | target -0.103 own -0.029 tol  deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | F lo | target -1.029 own -0.6116495661352668 tol 0.1098 deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | F hi | target +0.039 own 0.6858729015720052 tol 0.1098 deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | R lo | target -0.61 own -8.07464803243477 tol 5.4060 deciding yes
+FAIL results/t418c/t418c.md:10 | Latin, no plant, pour 2 | R hi | target 2.47 own 9.368634787005249 tol 5.4060 deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | F | target +0.310 own +0.070 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | Sh | target -0.114 own -0.072 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | R | target -0.37 own -1.03 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | S2 | target -0.697 own +0.561 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | F2 | target +0.133 own +0.099 tol  deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | F lo | target -0.335 own -0.661578357730378 tol 0.1126 deciding yes
+FAIL results/t418c/t418c.md:11 | Latin, no plant, pour 3 | F hi | target +1.061 own 0.6502441331535034 tol 0.1126 deciding yes
+FAIL results/t418c/t418c.md:12 | Latin, margin plant, pour 1 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:12 | Latin, margin plant, pour 1 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:12 | Latin, margin plant, pour 1 | Sh (unplanted lines) | target +0.232 own -0.321 tol  deciding yes
+FAIL results/t418c/t418c.md:13 | Latin, margin plant, pour 2 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:13 | Latin, margin plant, pour 2 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:13 | Latin, margin plant, pour 2 | F (plant draws) | target -0.154 own 0.3744348944397251 tol 0.3190 deciding yes
+FAIL results/t418c/t418c.md:13 | Latin, margin plant, pour 2 | Sh (unplanted lines) | target -0.311 own +0.213 tol  deciding yes
+FAIL results/t418c/t418c.md:14 | Latin, margin plant, pour 3 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:14 | Latin, margin plant, pour 3 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:14 | Latin, margin plant, pour 3 | Sh (unplanted lines) | target -0.114 own -0.072 tol  deciding yes
+FAIL results/t418c/t418c.md:15 | Latin, form plant, pour 1 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:15 | Latin, form plant, pour 1 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:15 | Latin, form plant, pour 1 | Sh (plant draws) | target +0.539 own -0.01890756302521009 tol 0.2430 deciding yes
+FAIL results/t418c/t418c.md:16 | Latin, form plant, pour 2 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:16 | Latin, form plant, pour 2 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:16 | Latin, form plant, pour 2 | F (plant draws) | target -0.366 own 0.37844036982706686 tol 0.4233 deciding yes
+FAIL results/t418c/t418c.md:16 | Latin, form plant, pour 2 | Sh (plant draws) | target -0.057 own 0.49298446651387823 tol 0.2907 deciding yes
+FAIL results/t418c/t418c.md:17 | Latin, form plant, pour 3 | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:17 | Latin, form plant, pour 3 | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | nfull | target 742 own 743 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | nshort | target 88 own 87 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | nff | target 14 own 15 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | F | target -0.061 own +0.002 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | Sh | target -1.093 own -1.062 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | R | target 17.98 own -557.19 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | S2 | target -0.463 own -0.423 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | F2 | target -0.065 own -0.036 tol  deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | F lo | target -0.411 own -0.3412336620112614 tol 0.0559 deciding yes
+FAIL results/t418c/t418c.md:27 | Voynich ZL A | F hi | target +0.243 own 0.3133854791485709 tol 0.0559 deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | nfull | target 642 own 643 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | nshort | target 78 own 77 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | nff | target 12 own 13 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | F | target -0.041 own +0.033 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | Sh | target -1.091 own -1.056 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | R | target 26.84 own -31.52 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | S2 | target -0.953 own -0.869 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | F2 | target -0.066 own -0.022 tol  deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | F lo | target -0.377 own -0.3019333302297463 tol 0.0546 deciding yes
+FAIL results/t418c/t418c.md:28 | Voynich ZL, last words in m/g left out A | F hi | target +0.274 own 0.3340771422261313 tol 0.0546 deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | nfull | target 1348 own 1350 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | nshort | target 189 own 187 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | F | target +0.217 own +0.269 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | Sh | target -0.444 own -0.425 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | R | target -2.05 own -1.58 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | S2 | target -0.076 own -0.068 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | F2 | target +0.331 own +0.352 tol  deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | F hi | target +0.562 own 0.6519527555248237 tol 0.0568 deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | R lo | target -13.57 own -7.8693413185631576 tol 4.7687 deciding yes
+FAIL results/t418c/t418c.md:29 | Voynich ZL B | R hi | target 7.07 own 2.103877481065467 tol 4.7687 deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | nfull | target 1051 own 1053 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | nshort | target 176 own 174 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | nff | target 35 own 36 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | F | target +0.206 own +0.284 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | Sh | target -0.468 own -0.447 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | R | target -2.27 own -1.57 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | S2 | target -0.120 own -0.121 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | F2 | target +0.326 own +0.337 tol  deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | F hi | target +0.548 own 0.7406899308834018 tol 0.0641 deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | R lo | target -16.02 own -8.430119678319604 tol 4.7353 deciding yes
+FAIL results/t418c/t418c.md:30 | Voynich ZL, last words in m/g left out B | R hi | target 10.87 own 1.5081415789128347 tol 4.7353 deciding yes
+FAIL results/t418c2/t418c2.md:9 | ZL A, shuffled, none plant, run 1 N | lines | target 742 own 743 tol  deciding no
+FAIL results/t418c2/t418c2.md:9 | ZL A, shuffled, none plant, run 1 FF | lines | target 24 own 25 tol  deciding no
+FAIL results/t418c2/t418c2.md:9 | ZL A, shuffled, none plant, run 1 SF | lines | target 88 own 87 tol  deciding no
+FAIL results/t418c2/t418c2.md:10 | ZL A, shuffled, margin plant, run 1 N | lines | target 742 own 743 tol  deciding no
+FAIL results/t418c2/t418c2.md:10 | ZL A, shuffled, margin plant, run 1 FF | lines | target 24 own 25 tol  deciding no
+FAIL results/t418c2/t418c2.md:10 | ZL A, shuffled, margin plant, run 1 SF | lines | target 88 own 87 tol  deciding no
+FAIL results/t418c2/t418c2.md:11 | ZL A, shuffled, form plant, run 1 N | lines | target 742 own 743 tol  deciding no
+FAIL results/t418c2/t418c2.md:11 | ZL A, shuffled, form plant, run 1 FF | lines | target 24 own 25 tol  deciding no
+FAIL results/t418c2/t418c2.md:11 | ZL A, shuffled, form plant, run 1 SF | lines | target 88 own 87 tol  deciding no
+FAIL results/t418c2/t418c2.md:12 | ZL A, shuffled, continuation plant, run 1 N | lines | target 742 own 743 tol  deciding no
+FAIL results/t418c2/t418c2.md:12 | ZL A, shuffled, continuation plant, run 1 FF | lines | target 24 own 25 tol  deciding no
+FAIL results/t418c2/t418c2.md:12 | ZL A, shuffled, continuation plant, run 1 SF | lines | target 88 own 87 tol  deciding no
+FAIL results/t418c2/t418c2.md:13 | ZL B, shuffled, none plant, run 1 N | lines | target 1348 own 1350 tol  deciding no
+FAIL results/t418c2/t418c2.md:13 | ZL B, shuffled, none plant, run 1 FF | lines | target 64 own 63 tol  deciding no
+FAIL results/t418c2/t418c2.md:13 | ZL B, shuffled, none plant, run 1 SF | lines | target 212 own 210 tol  deciding no
+FAIL results/t418c2/t418c2.md:14 | ZL B, shuffled, margin plant, run 1 N | lines | target 1348 own 1350 tol  deciding no
+FAIL results/t418c2/t418c2.md:14 | ZL B, shuffled, margin plant, run 1 FF | lines | target 64 own 63 tol  deciding no
+FAIL results/t418c2/t418c2.md:14 | ZL B, shuffled, margin plant, run 1 SF | lines | target 212 own 210 tol  deciding no
+FAIL results/t418c2/t418c2.md:15 | ZL B, shuffled, form plant, run 1 N | lines | target 1348 own 1350 tol  deciding no
+FAIL results/t418c2/t418c2.md:15 | ZL B, shuffled, form plant, run 1 FF | lines | target 64 own 63 tol  deciding no
+FAIL results/t418c2/t418c2.md:15 | ZL B, shuffled, form plant, run 1 SF | lines | target 212 own 210 tol  deciding no
+FAIL results/t418c2/t418c2.md:16 | ZL B, shuffled, continuation plant, run 1 N | lines | target 1348 own 1350 tol  deciding no
+FAIL results/t418c2/t418c2.md:16 | ZL B, shuffled, continuation plant, run 1 FF | lines | target 64 own 63 tol  deciding no
+FAIL results/t418c2/t418c2.md:16 | ZL B, shuffled, continuation plant, run 1 SF | lines | target 212 own 210 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A N | lines | target 742 own 743 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A N | mean | target -0.04 own -0.01 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A N | lo | target -0.19 own -0.15858458040276224 tol 0.0296 deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A FF | lines | target 24 own 25 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A FF | mean | target -0.57 own -0.62 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A SF | lines | target 88 own 87 tol  deciding no
+FAIL results/t418c2/t418c2.md:32 | Voynich ZL A SF | mean | target -1.09 own -1.06 tol  deciding no
+FAIL results/t418c2/t418c2.md:33 | Voynich ZL A, 3-5 words N | lines | target 259 own 257 tol  deciding no
+FAIL results/t418c2/t418c2.md:33 | Voynich ZL A, 3-5 words N | mean | target -0.05 own -0.01 tol  deciding no
+FAIL results/t418c2/t418c2.md:33 | Voynich ZL A, 3-5 words N | lo | target -0.34 own -0.2790178571428572 tol 0.0475 deciding no
+FAIL results/t418c2/t418c2.md:33 | Voynich ZL A, 3-5 words SF | lines | target 79 own 78 tol  deciding no
+FAIL results/t418c2/t418c2.md:33 | Voynich ZL A, 3-5 words SF | mean | target -1.21 own -1.18 tol  deciding no
+FAIL results/t418c2/t418c2.md:34 | Voynich ZL A, 6-8 words N | lines | target 250 own 251 tol  deciding no
+FAIL results/t418c2/t418c2.md:34 | Voynich ZL A, 6-8 words N | mean | target -0.08 own -0.05 tol  deciding no
+FAIL results/t418c2/t418c2.md:34 | Voynich ZL A, 6-8 words FF | lines | target 8 own 9 tol  deciding no
+FAIL results/t418c2/t418c2.md:34 | Voynich ZL A, 6-8 words FF | mean | target -1.10 own -1.18 tol  deciding no
+FAIL results/t418c2/t418c2.md:34 | Voynich ZL A, 6-8 words FF | hi | target +0.05 own -0.23703703703703694 tol 0.1602 deciding no
+FAIL results/t418c2/t418c2.md:35 | Voynich ZL A, 9- words N | lines | target 233 own 235 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B N | lines | target 1348 own 1350 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B N | mean | target +0.37 own +0.38 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B FF | lines | target 64 own 63 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B FF | mean | target -0.19 own -0.18 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B SF | lines | target 212 own 210 tol  deciding no
+FAIL results/t418c2/t418c2.md:36 | Voynich ZL B SF | mean | target -0.48 own -0.47 tol  deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words N | lines | target 64 own 62 tol  deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words N | mean | target +0.42 own +0.54 tol  deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words N | hi | target +0.75 own 1.0024875621890548 tol 0.0809 deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words FF | lines | target 3 own 2 tol  deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words SF | lines | target 139 own 138 tol  deciding no
+FAIL results/t418c2/t418c2.md:37 | Voynich ZL B, 3-5 words SF | mean | target -0.45 own -0.43 tol  deciding no
+FAIL results/t418c2/t418c2.md:38 | Voynich ZL B, 6-8 words N | mean | target +0.32 own +0.31 tol  deciding no
+FAIL results/t418c2/t418c2.md:38 | Voynich ZL B, 6-8 words SF | lines | target 72 own 71 tol  deciding no
+FAIL results/t418c2/t418c2.md:38 | Voynich ZL B, 6-8 words SF | mean | target -0.58 own -0.60 tol  deciding no
+FAIL results/t418c2/t418c2.md:39 | Voynich ZL B, 9- words N | lines | target 1061 own 1065 tol  deciding no
+FAIL results/t418c2/t418c2.md:39 | Voynich ZL B, 9- words FF | mean | target -0.30 own -0.29 tol  deciding no
