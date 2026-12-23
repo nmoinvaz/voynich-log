@@ -1,0 +1,18 @@
+n,step,convention,source,other_reading
+1,Which pages count,only pages with a $L language (A or B),scripts/nulls_hapax_confirm.py:26,"keep the rest: paragraphs 740, lines 4118, eligible 89, excess 10, shortages kept 0, displaced 4"
+2,Paragraph start,"<%> or locus marker @, or a new page",scripts/nulls_hapax_confirm.py:23,"<%> and page only: paragraphs 709, lines 4023, eligible 89, excess 10, shortages kept 0, displaced 4"
+3,Opening word,first word made only of a-z; <-> splits words,scripts/nulls_hapax_confirm.py:25,"first token as is: paragraphs 712, lines 4024, eligible 90, excess 8, shortages kept 0, displaced 3"
+4,Braces,{x} kept as x; [a:b] read as a,scripts/nulls_hapax_confirm.py:24,"braces dropped: paragraphs 712, lines 4024, eligible 89, excess 11, shortages kept 0, displaced 3"
+5,GC2a alphabet,rendered to EVA with T442's table,scripts/t677_gate.py:35,"v101 read as is: paragraphs 636, eligible 50, excess 0"
+6,Paragraphs of 4 lines or fewer,no line moves,scripts/t658_screen.py:35,follows from first two and last staying
+7,Two-sided p above 1,capped at 1,scripts/t658_pairs.py:42,no BH pass changes
+8,Displacement,a shortage is hidden by an excess with smaller p sharing its upper or lower symbol; ties by class code,scripts/t658_pairs.py:71,excess counts do not depend on it
+9,Orientation-upper,"forward count, each paragraph's two-way total held",scripts/t658_pairs.py:274,not used by the verdict
+10,Planted count,1.7 x mean rounded half up; a count outside the null support is not found,scripts/t658_pairs.py:258,not measured
+11,Found,BH pass among all eligible pairs and observed above expected,scripts/t658_pairs.py:266,not measured
+12,Calls in shuffles,"every BH pass, excess or shortage",scripts/t677_gate.py:66,not measured
+13,Same-opening O/E,per language; adjacent same-page lines; expected sum c(c-1)/n per page,scripts/t677_score.py:52,four report columns follow it
+14,Poured layout,whole pages of ZL's lines that the stream covers; the page that overflows is dropped,scripts/t389_panel.py:137,sets lines and paragraphs of Apicius and Timm (re-cut)
+15,Panel paragraph,a start flag or a page change in T389's lines,scripts/t389_panel.py:175,stated in part by the plan
+16,Panel word streams,"per-text cleaning, sources and ciphers as in T389",scripts/t389_panel.py:109,classes and counts follow it
+17,Own-line pages,30 lines a page (Timm 29); Gibberish by its ____ and - marks,scripts/t389_panel.py:187,sets paragraphs and lines of stage 2
