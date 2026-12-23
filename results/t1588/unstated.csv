@@ -1,0 +1,14 @@
+step,reviewed code,effect
+page header pattern,"`f\d+[rv]\d?` only, so fRos is not read (t830_turnkind.py:30)","reading fRos gives ZL 226 pairs, not 225, and one more exact and one-edit match; found before the code was read, from the published counts"
+drawing marks <-> and <~>,deleted with every other <...> mark (t830_turnkind.py:34),"a word space instead: ZL one listed join word differs; IT2a F 23 and R 17, not 24 and 18 (loader.csv)"
+"{...} groups",letters kept (t830_turnkind.py:34),deleted: ZL T827/T828 values are missed with the other choices held (loader.csv)
+comma,read as a word break (t830_turnkind.py:34),deleted: ZL exact 4 and one-edit 22 (loader.csv)
+"word with ?, @n; or another non-letter",dropped whole (t830_turnkind.py:35),"cut into letter runs: ZL one-edit 22 (loader.csv)"
+input files,voynich-research/voynich_20261028/data (t830_turnkind.py:69),none: byte-identical to dl/ivtff (equal.csv)
+Latin cut,"by book, a book's trailing partial paragraph and page dropped, stop after the book that reaches 400 pages (t830_turnkind.py:154-166)","none: same pool as mine (equal.csv); one stream instead gives F 13 and R 9"
+Timm tokens and order,"split on white space, texts in file-name order (t830_turnkind.py:193)",none on matches (equal.csv); the order enters the sorted control sample
+control sample order,sampled indices sorted before the kind sequence is laid over (t830_turnkind.py:180),"calls, plan against code: Timm ZL 46 and 51, Latin 12 and 15; both pass"
+IT2a Timm control size,"167 pairs with the 166-long kind sequence cycled (t830_turnkind.py:177,180)","plan read 166: 61 calls; code convention 48; T830 30; both pass"
+Latin kind pattern,"alternating, flip first (t830_turnkind.py:199)",none found: same as the plan
+random-label plants,"labels shuffled per copy, then plant on the new kind (t830_turnkind.py:144)",none: same as the plan
+null draws,"numpy hypergeometric seeded from Random(f'830:{label}') (t830_turnkind.py:23-24,79)",streams not replayed; judged within 4 SE
