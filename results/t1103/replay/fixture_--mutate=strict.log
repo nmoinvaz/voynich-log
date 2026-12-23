@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1103/scripts/t759_ends.py", line 206, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1103/scripts/t759_ends.py", line 91, in fixture
+    raise ValueError(f"verdict fixture differs: {got}")
+ValueError: verdict fixture differs: ['untestable', 'pair', 'pair', 'do not pair', 'do not pair', 'do not pair', 'mixed', 'mixed']
