@@ -1,4 +1,4 @@
-"""Recount of T419d under the reviewed parse, with own random streams. Usage: T1468_recount.py DL OUT.csv"""
+"""Recount of T419d under the reviewed parse, with own random streams. Usage: t1468_recount.py DL OUT.csv"""
 import collections
 import csv
 import html

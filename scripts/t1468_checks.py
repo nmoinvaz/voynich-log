@@ -1,4 +1,4 @@
-"""Compare T419d's report, F460 and the T419d2 table with the recount. Usage: T1468_checks.py REPO RECOUNT.csv OUT.csv"""
+"""Compare T419d's report, F460 and the T419d2 table with the recount. Usage: t1468_checks.py REPO RECOUNT.csv OUT.csv"""
 import csv
 import math
 import pathlib

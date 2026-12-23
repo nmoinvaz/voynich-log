@@ -1,4 +1,4 @@
-"""Blind first pass of T1468. Usage: T1468_blind.py DL OUT.csv"""
+"""Blind first pass of T1468. Usage: t1468_blind.py DL OUT.csv"""
 import collections
 import csv
 import math

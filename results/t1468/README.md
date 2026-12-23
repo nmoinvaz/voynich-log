@@ -55,10 +55,10 @@ Python 3.14, standard library, one process at nice 10. <dl> is ~/Source/voynich-
 
 | Command | Exit |
 |---|---:|
-| python3.14 -I -B scripts/T1468_blind.py <dl> results/T1468/blind.csv | 0 |
-| python3.14 -I -B scripts/T1468_recount.py <dl> results/T1468/recount.csv (twice, cmp equal) | 0 |
-| python3.14 -I -B scripts/T1468_checks.py . results/T1468/recount.csv results/T1468/checks.csv (twice, cmp equal) | 0 |
-| python3.14 -I -B scripts/T1468_explore.py <dl> results/T1468/recount.csv > results/T1468/explore.txt | 0 |
+| python3.14 -I -B scripts/t1468_blind.py <dl> results/t1468/blind.csv | 0 |
+| python3.14 -I -B scripts/t1468_recount.py <dl> results/t1468/recount.csv (twice, cmp equal) | 0 |
+| python3.14 -I -B scripts/t1468_checks.py . results/t1468/recount.csv results/t1468/checks.csv (twice, cmp equal) | 0 |
+| python3.14 -I -B scripts/t1468_explore.py <dl> results/t1468/recount.csv > results/t1468/explore.txt | 0 |
 | python3.14 -I -B scripts/t419d_length_budget.py ~/Source/voynich-research <dl>/bible <scratch>/work <dl> <scratch>/t419d.md | 0 |
 
 The first run of the blind script stopped on a zero shuffle spread; the guard was added and it was

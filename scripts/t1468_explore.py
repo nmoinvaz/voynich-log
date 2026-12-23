@@ -1,4 +1,4 @@
-"""Exploratory, written after the results. Usage: T1468_explore.py DL RECOUNT.csv"""
+"""Exploratory, written after the results. Usage: t1468_explore.py DL RECOUNT.csv"""
 import collections
 import csv
 import math
@@ -9,7 +9,7 @@ import statistics
 import sys
 
 here = pathlib.Path(__file__).parent
-source = (here / 'T1468_recount.py').read_text().rsplit('\nmain()', 1)[0]
+source = (here / 't1468_recount.py').read_text().rsplit('\nmain()', 1)[0]
 exec(source)
 
 own = collections.defaultdict(dict)
