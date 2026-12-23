@@ -1,0 +1,244 @@
+row,reading,quantity,target,target_at,own,tolerance,deciding,result
+D1,primary,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,primary,T190 first-line share,6.6,results/t184_192.md:55,382/5936=6.4353%,last digit,no,FAIL
+D3,primary,T190 random line,4.8,results/t184_192.md:55,4.7666%,0.1159,no,pass
+D4,primary,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,primary,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,primary,T195 first-line share,5.1,results/t193_200.md:26,239/4833=4.9452%,last digit,no,FAIL
+D7,primary,T195 random line,4.3,results/t193_200.md:26,4.2934%,0.1133,no,pass
+D8,primary,T195 p,0.004,results/t193_200.md:26,0.0060,0.0183,no,pass
+D9,primary,T195 call p<0.01,0.004,results/t193_200.md:26,0.0060,call,no,pass
+D1,data_lines,paragraphs,711,results/t184_192.md:55,712,exact,no,FAIL
+D2,data_lines,T190 first-line share,6.6,results/t184_192.md:55,382/5936=6.4353%,last digit,no,FAIL
+D3,data_lines,T190 random line,4.8,results/t184_192.md:55,4.7342%,0.1147,no,pass
+D4,data_lines,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,data_lines,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,data_lines,T195 first-line share,5.1,results/t193_200.md:26,239/4836=4.9421%,last digit,no,FAIL
+D7,data_lines,T195 random line,4.3,results/t193_200.md:26,4.2540%,0.1127,no,pass
+D8,data_lines,T195 p,0.004,results/t193_200.md:26,0.0060,0.0183,no,pass
+D9,data_lines,T195 call p<0.01,0.004,results/t193_200.md:26,0.0060,call,no,pass
+D1,odd_strict,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,odd_strict,T190 first-line share,6.6,results/t184_192.md:55,374/5936=6.3005%,last digit,no,FAIL
+D3,odd_strict,T190 random line,4.8,results/t184_192.md:55,4.6805%,0.1144,no,FAIL
+D4,odd_strict,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,odd_strict,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,odd_strict,T195 first-line share,5.1,results/t193_200.md:26,234/4833=4.8417%,last digit,no,FAIL
+D7,odd_strict,T195 random line,4.3,results/t193_200.md:26,4.2189%,0.1121,no,pass
+D8,odd_strict,T195 p,0.004,results/t193_200.md:26,0.0100,0.0216,no,pass
+D9,odd_strict,T195 call p<0.01,0.004,results/t193_200.md:26,0.0100,call,no,pass
+D1,odd_per_language,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,odd_per_language,T190 first-line share,6.6,results/t184_192.md:55,397/5936=6.6880%,last digit,no,FAIL
+D3,odd_per_language,T190 random line,4.8,results/t184_192.md:55,4.8773%,0.1174,no,pass
+D4,odd_per_language,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,odd_per_language,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,odd_per_language,T195 first-line share,5.1,results/t193_200.md:26,251/4833=5.1935%,last digit,no,FAIL
+D7,odd_per_language,T195 random line,4.3,results/t193_200.md:26,4.3937%,0.1144,no,pass
+D8,odd_per_language,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,odd_per_language,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,first_word_kept,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,first_word_kept,T190 first-line share,6.6,results/t184_192.md:55,468/6649=7.0387%,last digit,no,FAIL
+D3,first_word_kept,T190 random line,4.8,results/t184_192.md:55,5.1042%,0.1134,no,FAIL
+D4,first_word_kept,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,first_word_kept,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,first_word_kept,T195 first-line share,5.1,results/t193_200.md:26,282/5158=5.4672%,last digit,no,FAIL
+D7,first_word_kept,T195 random line,4.3,results/t193_200.md:26,4.6189%,0.1111,no,FAIL
+D8,first_word_kept,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,first_word_kept,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,braces_deleted,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,braces_deleted,T190 first-line share,6.6,results/t184_192.md:55,363/5924=6.1276%,last digit,no,FAIL
+D3,braces_deleted,T190 random line,4.8,results/t184_192.md:55,4.5036%,0.1142,no,FAIL
+D4,braces_deleted,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,braces_deleted,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,braces_deleted,T195 first-line share,5.1,results/t193_200.md:26,234/4851=4.8237%,last digit,no,FAIL
+D7,braces_deleted,T195 random line,4.3,results/t193_200.md:26,4.0781%,0.1117,no,FAIL
+D8,braces_deleted,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,braces_deleted,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,comma_joins,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,comma_joins,T190 first-line share,6.6,results/t184_192.md:55,297/5099=5.8247%,last digit,no,FAIL
+D3,comma_joins,T190 random line,4.8,results/t184_192.md:55,4.3804%,0.1189,no,FAIL
+D4,comma_joins,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,comma_joins,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,comma_joins,T195 first-line share,5.1,results/t193_200.md:26,185/4123=4.4870%,last digit,no,FAIL
+D7,comma_joins,T195 random line,4.3,results/t193_200.md:26,3.9405%,0.1166,no,FAIL
+D8,comma_joins,T195 p,0.004,results/t193_200.md:26,0.0200,0.0279,no,pass
+D9,comma_joins,T195 call p<0.01,0.004,results/t193_200.md:26,0.0200,call,no,FAIL
+D1,pf_cut_recomputed,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,pf_cut_recomputed,T190 first-line share,6.6,results/t184_192.md:55,382/5936=6.4353%,last digit,no,FAIL
+D3,pf_cut_recomputed,T190 random line,4.8,results/t184_192.md:55,4.7666%,0.1159,no,pass
+D4,pf_cut_recomputed,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,pf_cut_recomputed,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,pf_cut_recomputed,T195 first-line share,5.1,results/t193_200.md:26,264/4833=5.4624%,last digit,no,FAIL
+D7,pf_cut_recomputed,T195 random line,4.3,results/t193_200.md:26,4.7964%,0.1176,no,FAIL
+D8,pf_cut_recomputed,T195 p,0.004,results/t193_200.md:26,0.0080,0.0200,no,pass
+D9,pf_cut_recomputed,T195 call p<0.01,0.004,results/t193_200.md:26,0.0080,call,no,pass
+D1,seed_2,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,seed_2,T190 first-line share,6.6,results/t184_192.md:55,382/5936=6.4353%,last digit,no,FAIL
+D3,seed_2,T190 random line,4.8,results/t184_192.md:55,4.7767%,0.1144,no,pass
+D4,seed_2,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,seed_2,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,seed_2,T195 first-line share,5.1,results/t193_200.md:26,239/4833=4.9452%,last digit,no,FAIL
+D7,seed_2,T195 random line,4.3,results/t193_200.md:26,4.2985%,0.1116,no,pass
+D8,seed_2,T195 p,0.004,results/t193_200.md:26,0.0060,0.0183,no,pass
+D9,seed_2,T195 call p<0.01,0.004,results/t193_200.md:26,0.0060,call,no,pass
+D1,draws_10000,paragraphs,711,results/t184_192.md:55,740,exact,no,FAIL
+D2,draws_10000,T190 first-line share,6.6,results/t184_192.md:55,382/5936=6.4353%,last digit,no,FAIL
+D3,draws_10000,T190 random line,4.8,results/t184_192.md:55,4.7667%,0.0972,no,pass
+D4,draws_10000,T190 p,0.002,results/t184_192.md:55,0.0001,0.0023,no,pass
+D5,draws_10000,T190 call p<0.01,0.002,results/t184_192.md:55,0.0001,call,no,pass
+D6,draws_10000,T195 first-line share,5.1,results/t193_200.md:26,239/4833=4.9452%,last digit,no,FAIL
+D7,draws_10000,T195 random line,4.3,results/t193_200.md:26,4.2934%,0.0954,no,pass
+D8,draws_10000,T195 p,0.004,results/t193_200.md:26,0.0046,0.0121,no,pass
+D9,draws_10000,T195 call p<0.01,0.004,results/t193_200.md:26,0.0046,call,no,pass
+D1,judged,paragraphs,711,results/t184_192.md:55,711,exact,yes,pass
+D2,judged,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,yes,pass
+D3,judged,T190 random line,4.8,results/t184_192.md:55,4.8479%,0.1127,yes,pass
+D4,judged,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,yes,pass
+D5,judged,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,yes,pass
+D6,judged,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,yes,pass
+D7,judged,T195 random line,4.3,results/t193_200.md:26,4.3654%,0.1112,yes,pass
+D8,judged,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,yes,pass
+D9,judged,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,yes,pass
+D1,code_as_run,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,code_as_run,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,code_as_run,T190 random line,4.8,results/t184_192.md:55,4.8263%,0.1142,no,pass
+D4,code_as_run,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,code_as_run,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,code_as_run,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,code_as_run,T195 random line,4.3,results/t193_200.md:26,4.3361%,0.1128,no,pass
+D8,code_as_run,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,code_as_run,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,code_null_seed_1400,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,code_null_seed_1400,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,code_null_seed_1400,T190 random line,4.8,results/t184_192.md:55,4.8175%,0.1104,no,pass
+D4,code_null_seed_1400,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,code_null_seed_1400,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,code_null_seed_1400,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,code_null_seed_1400,T195 random line,4.3,results/t193_200.md:26,4.3294%,0.1090,no,pass
+D8,code_null_seed_1400,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,code_null_seed_1400,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,judged_data_lines,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_data_lines,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_data_lines,T190 random line,4.8,results/t184_192.md:55,4.8226%,0.1128,no,pass
+D4,judged_data_lines,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_data_lines,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_data_lines,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_data_lines,T195 random line,4.3,results/t193_200.md:26,4.3323%,0.1130,no,pass
+D8,judged_data_lines,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_data_lines,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_cut_floor,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_cut_floor,T190 first-line share,6.6,results/t184_192.md:55,382/5923=6.4494%,last digit,no,FAIL
+D3,judged_cut_floor,T190 random line,4.8,results/t184_192.md:55,4.7806%,0.1120,no,pass
+D4,judged_cut_floor,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_cut_floor,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_cut_floor,T195 first-line share,5.1,results/t193_200.md:26,239/4823=4.9554%,last digit,no,FAIL
+D7,judged_cut_floor,T195 random line,4.3,results/t193_200.md:26,4.3042%,0.1106,no,pass
+D8,judged_cut_floor,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_cut_floor,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_seed_2,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_seed_2,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_seed_2,T190 random line,4.8,results/t184_192.md:55,4.8487%,0.1179,no,pass
+D4,judged_seed_2,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_seed_2,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_seed_2,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_seed_2,T195 random line,4.3,results/t193_200.md:26,4.3588%,0.1155,no,pass
+D8,judged_seed_2,T195 p,0.004,results/t193_200.md:26,0.0080,0.0200,no,pass
+D9,judged_seed_2,T195 call p<0.01,0.004,results/t193_200.md:26,0.0080,call,no,pass
+D1,judged_seed_3,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_seed_3,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_seed_3,T190 random line,4.8,results/t184_192.md:55,4.8534%,0.1186,no,pass
+D4,judged_seed_3,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_seed_3,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_seed_3,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_seed_3,T195 random line,4.3,results/t193_200.md:26,4.3704%,0.1157,no,pass
+D8,judged_seed_3,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_seed_3,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_draws_10000,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_draws_10000,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_draws_10000,T190 random line,4.8,results/t184_192.md:55,4.8322%,0.0975,no,pass
+D4,judged_draws_10000,T190 p,0.002,results/t184_192.md:55,0.0001,0.0023,no,pass
+D5,judged_draws_10000,T190 call p<0.01,0.002,results/t184_192.md:55,0.0001,call,no,pass
+D6,judged_draws_10000,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_draws_10000,T195 random line,4.3,results/t193_200.md:26,4.3514%,0.0963,no,pass
+D8,judged_draws_10000,T195 p,0.004,results/t193_200.md:26,0.0024,0.0120,no,pass
+D9,judged_draws_10000,T195 call p<0.01,0.004,results/t193_200.md:26,0.0024,call,no,pass
+D1,judged_pool_all_lines,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_pool_all_lines,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_pool_all_lines,T190 random line,4.8,results/t184_192.md:55,4.8348%,0.1134,no,pass
+D4,judged_pool_all_lines,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_pool_all_lines,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_pool_all_lines,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_pool_all_lines,T195 random line,4.3,results/t193_200.md:26,4.3495%,0.1133,no,pass
+D8,judged_pool_all_lines,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_pool_all_lines,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_one_line_paragraphs_kept,paragraphs,711,results/t184_192.md:55,712,exact,no,FAIL
+D2,judged_one_line_paragraphs_kept,T190 first-line share,6.6,results/t184_192.md:55,388/5936=6.5364%,last digit,no,FAIL
+D3,judged_one_line_paragraphs_kept,T190 random line,4.8,results/t184_192.md:55,4.8287%,0.1133,no,pass
+D4,judged_one_line_paragraphs_kept,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_one_line_paragraphs_kept,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_one_line_paragraphs_kept,T195 first-line share,5.1,results/t193_200.md:26,244/4836=5.0455%,last digit,no,FAIL
+D7,judged_one_line_paragraphs_kept,T195 random line,4.3,results/t193_200.md:26,4.3434%,0.1132,no,pass
+D8,judged_one_line_paragraphs_kept,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_one_line_paragraphs_kept,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_no_carry_over_pages,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_no_carry_over_pages,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_no_carry_over_pages,T190 random line,4.8,results/t184_192.md:55,4.8479%,0.1127,no,pass
+D4,judged_no_carry_over_pages,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_no_carry_over_pages,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_no_carry_over_pages,T195 first-line share,5.1,results/t193_200.md:26,244/4823=5.0591%,last digit,no,pass
+D7,judged_no_carry_over_pages,T195 random line,4.3,results/t193_200.md:26,4.3654%,0.1112,no,pass
+D8,judged_no_carry_over_pages,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_no_carry_over_pages,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_starts_pct_only,paragraphs,711,results/t184_192.md:55,709,exact,no,FAIL
+D2,judged_starts_pct_only,T190 first-line share,6.6,results/t184_192.md:55,388/5929=6.5441%,last digit,no,FAIL
+D3,judged_starts_pct_only,T190 random line,4.8,results/t184_192.md:55,4.8423%,0.1136,no,pass
+D4,judged_starts_pct_only,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_starts_pct_only,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_starts_pct_only,T195 first-line share,5.1,results/t193_200.md:26,244/4829=5.0528%,last digit,no,pass
+D7,judged_starts_pct_only,T195 random line,4.3,results/t193_200.md:26,4.3571%,0.1136,no,pass
+D8,judged_starts_pct_only,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_starts_pct_only,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_odd_per_language,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_odd_per_language,T190 first-line share,6.6,results/t184_192.md:55,397/5923=6.7027%,last digit,no,FAIL
+D3,judged_odd_per_language,T190 random line,4.8,results/t184_192.md:55,4.8808%,0.1143,no,pass
+D4,judged_odd_per_language,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_odd_per_language,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_odd_per_language,T195 first-line share,5.1,results/t193_200.md:26,251/4823=5.2042%,last digit,no,FAIL
+D7,judged_odd_per_language,T195 random line,4.3,results/t193_200.md:26,4.3977%,0.1126,no,pass
+D8,judged_odd_per_language,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,judged_odd_per_language,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,judged_odd_strict,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_odd_strict,T190 first-line share,6.6,results/t184_192.md:55,382/5923=6.4494%,last digit,no,FAIL
+D3,judged_odd_strict,T190 random line,4.8,results/t184_192.md:55,4.7806%,0.1120,no,pass
+D4,judged_odd_strict,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_odd_strict,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_odd_strict,T195 first-line share,5.1,results/t193_200.md:26,239/4823=4.9554%,last digit,no,FAIL
+D7,judged_odd_strict,T195 random line,4.3,results/t193_200.md:26,4.3042%,0.1106,no,pass
+D8,judged_odd_strict,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_odd_strict,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
+D1,judged_braces_deleted,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_braces_deleted,T190 first-line share,6.6,results/t184_192.md:55,369/5911=6.2426%,last digit,no,FAIL
+D3,judged_braces_deleted,T190 random line,4.8,results/t184_192.md:55,4.5552%,0.1077,no,FAIL
+D4,judged_braces_deleted,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_braces_deleted,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_braces_deleted,T195 first-line share,5.1,results/t193_200.md:26,239/4841=4.9370%,last digit,no,FAIL
+D7,judged_braces_deleted,T195 random line,4.3,results/t193_200.md:26,4.1155%,0.1073,no,FAIL
+D8,judged_braces_deleted,T195 p,0.004,results/t193_200.md:26,0.0020,0.0118,no,pass
+D9,judged_braces_deleted,T195 call p<0.01,0.004,results/t193_200.md:26,0.0020,call,no,pass
+D1,judged_comma_joins,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_comma_joins,T190 first-line share,6.6,results/t184_192.md:55,302/5086=5.9379%,last digit,no,FAIL
+D3,judged_comma_joins,T190 random line,4.8,results/t184_192.md:55,4.4556%,0.1144,no,FAIL
+D4,judged_comma_joins,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_comma_joins,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_comma_joins,T195 first-line share,5.1,results/t193_200.md:26,190/4113=4.6195%,last digit,no,FAIL
+D7,judged_comma_joins,T195 random line,4.3,results/t193_200.md:26,4.0058%,0.1128,no,FAIL
+D8,judged_comma_joins,T195 p,0.004,results/t193_200.md:26,0.0060,0.0183,no,pass
+D9,judged_comma_joins,T195 call p<0.01,0.004,results/t193_200.md:26,0.0060,call,no,pass
+D1,judged_pf_cut_recomputed,paragraphs,711,results/t184_192.md:55,711,exact,no,pass
+D2,judged_pf_cut_recomputed,T190 first-line share,6.6,results/t184_192.md:55,388/5923=6.5507%,last digit,no,pass
+D3,judged_pf_cut_recomputed,T190 random line,4.8,results/t184_192.md:55,4.8479%,0.1127,no,pass
+D4,judged_pf_cut_recomputed,T190 p,0.002,results/t184_192.md:55,0.0020,0.0085,no,pass
+D5,judged_pf_cut_recomputed,T190 call p<0.01,0.002,results/t184_192.md:55,0.0020,call,no,pass
+D6,judged_pf_cut_recomputed,T195 first-line share,5.1,results/t193_200.md:26,264/4823=5.4738%,last digit,no,FAIL
+D7,judged_pf_cut_recomputed,T195 random line,4.3,results/t193_200.md:26,4.8105%,0.1125,no,FAIL
+D8,judged_pf_cut_recomputed,T195 p,0.004,results/t193_200.md:26,0.0040,0.0165,no,pass
+D9,judged_pf_cut_recomputed,T195 call p<0.01,0.004,results/t193_200.md:26,0.0040,call,no,pass
