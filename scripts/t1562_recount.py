@@ -1,4 +1,5 @@
-"""T1562: independent recount of T387. Usage: t1562_recount.py DL RESEARCH OUT [--draws N] [--set k=v]"""
+"""T1562: independent recount of T387. Usage: t1562_recount.py DL RESEARCH OUT [--draws N] [--set k=v] [--only A,B]
+Defaults are the conventions taken from T387's script; --set picks an alternative."""
 import ctypes, html, json, os, random, re, statistics, sys, unicodedata
 import xml.etree.ElementTree as ET
 from array import array
@@ -7,8 +8,8 @@ from fractions import Fraction
 LAGS = range(1, 15)
 BUMP = range(4, 13)
 MACER = 'research/2026-11-18-opcheor-paralleles/latin'
-OPT = dict(braces='delete', alt='first', comma='split', apostrophe='drop', odd='drop',
-           gap='split', unit='char', mfinal='r', short='whole', pliny='20-27', pour='stop')
+OPT = dict(braces='keep', comma='split', tilde='join', pages='ab', unit='glyph', mfinal='long',
+           latin='t387', pliny='xml', pour='skip')
 
 
 def low_priority():
@@ -21,47 +22,47 @@ def low_priority():
 
 # ---------- Voynich ----------
 
-def clean(text):
-    text = re.sub(r'<!.*?>', '', text)
-    text = re.sub(r'<->|<~>', '.' if OPT['gap'] == 'split' else '', text)
-    text = re.sub(r'<[^>]*>', '', text)
-    text = re.sub(r'\[([^:\]]*)((?::[^:\]]*)*)\]', r'\1', text)
-    if OPT['braces'] == 'delete':
-        text = re.sub(r'\{[^}]*\}', '', text)
-    else:
-        text = text.replace('{', '').replace('}', '')
-    text = re.sub(r'@\d+;', '*', text)
-    if OPT['apostrophe'] == 'drop':
-        text = text.replace("'", '')
-    words = [w for w in re.split(r'[.,\s]+' if OPT['comma'] == 'split' else r'[.\s]+',
-                                 text.replace(',', '' if OPT['comma'] == 'join' else ',')) if w]
-    if OPT['odd'] == 'drop':
-        words = [w for w in words if re.fullmatch('[a-z]+', w)]
-    return words
+def units(word):
+    if OPT['unit'] == 'glyph':
+        return re.findall('cth|ckh|cph|cfh|ch|sh|[a-z]', word)
+    return list(word)
 
 
 def voynich(path):
-    """paragraphs as lists of words, lines as (page, words)"""
-    paras, lines, cur, page = [], [], [], None
-    with open(path, encoding='latin-1') as fh:
+    """paragraphs as lists of words, lines as (page, words); a word is a tuple of units"""
+    lang, paras, lines, cur = {}, [], [], []
+    with open(path, encoding='utf-8') as fh:
         for raw in fh:
-            m = re.match(r'<(f\w+)\.[^,>]+,.(.)[^>]*>\s*(.*)', raw.rstrip('\n'))
-            if not m or m.group(2) != 'P':
+            head = re.match(r'<(f\w+)>\s+<!(.*)>', raw)
+            if head:
+                lang[head[1]] = dict(re.findall(r'\$(\w)=(\w)', head[2])).get('L')
                 continue
-            pg, _, text = m.groups()
-            if pg != page or '<%>' in text:
-                if cur:
-                    paras.append(cur)
-                cur, page = [], pg
-            words = clean(text)
-            if words:
-                if OPT['mfinal'] == 'r' and words[-1].endswith('m'):
-                    words[-1] = words[-1][:-1] + 'r'
-                cur.extend(words)
-                lines.append((pg, words))
-            if '<$>' in text:
-                if cur:
-                    paras.append(cur)
+            m = re.match(r'<(f\w+)\.\d+,([@+*=~&]?)P\w?>\s*(.*)', raw)
+            if not m:
+                continue
+            page, mark, text = m.groups()
+            if OPT['pages'] == 'ab' and (lang.get(page) not in ('A', 'B') or not re.fullmatch(r'f\d+[rv]\d?', page)):
+                continue
+            text = re.sub(r'\[([^:\]]*)(?::[^\]]*)?\]', r'\1', text).replace('<->', '.')
+            if OPT['tilde'] == 'split':
+                text = text.replace('<~>', '.')
+            start, stop = '<%>' in text or mark == '@', '<$>' in text
+            text = re.sub(r'<[^>]*>', '', text)
+            text = re.sub(r'\{[^}]*\}', '', text) if OPT['braces'] == 'delete' else re.sub(r'\{([^}]*)\}', r'\1', text)
+            text = text.replace(',', '.' if OPT['comma'] == 'split' else '')
+            words = [tuple(units(w)) for w in text.strip().split('.') if re.fullmatch('[a-z]+', w)]
+            if not words:
+                continue
+            last = words[-1]
+            if OPT['mfinal'] != 'keep' and last[-1] == 'm' and (len(last) >= 2 or OPT['mfinal'] == 'all'):
+                words[-1] = last[:-1] + ('r',)
+            if start and cur:
+                paras.append(cur)
+                cur = []
+            cur = cur + words
+            lines.append((page, words))
+            if stop:
+                paras.append(cur)
                 cur = []
     if cur:
         paras.append(cur)
@@ -70,34 +71,59 @@ def voynich(path):
 
 # ---------- Latin ----------
 
+def latin_word(token):
+    text = ''.join(c for c in unicodedata.normalize('NFD', token) if unicodedata.category(c) != 'Mn').lower()
+    text = ''.join({'æ': 'ae', 'œ': 'oe', 'ð': 'd', 'þ': 'th', 'ł': 'l', 'ß': 'ss', 'ø': 'o'}.get(c, c) for c in text)
+    text = ''.join(c for c in text if c.isalpha())
+    if OPT['latin'] == 't387':
+        text = text.replace('w', 'uu').replace('j', 'i').replace('k', 'c')
+    return text
+
+
 def latin_words(text):
-    text = text.lower().replace('æ', 'ae').replace('œ', 'oe')
-    text = ''.join(c for c in unicodedata.normalize('NFD', text) if not unicodedata.combining(c))
-    return re.findall('[a-z]+', text)
+    return [w for w in (latin_word(t) for t in text.split()) if w]
 
 
 def regimen(dl):
-    digits = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+    with open(os.path.join(dl, 'regimen', 'pages.txt')) as fh:
+        names = fh.read().split()
     lines = []
-    for n in range(1, 105):
-        name = (digits[n // 36] if n >= 36 else '') + digits[n % 36]
-        with open(os.path.join(dl, 'regimen', '_P%s.HTM' % name), encoding='latin-1') as fh:
+    for name in names:
+        with open(os.path.join(dl, 'regimen', name), encoding='latin-1') as fh:
             s = fh.read()
-        s = s[s.index('<!--UTM:IT0'):s.index('<!--UTM:FT0')]
-        for p in re.findall(r'<p[ >].*?</p>|<p>.*?</p>', s, re.S):
-            words = latin_words(html.unescape(re.sub(r'<[^>]*>', '', p)))
+        for block in re.findall(r'<p>(.*?)</p>', s, re.S | re.I):
+            words = latin_words(html.unescape(re.sub(r'<[^>]+>', ' ', block)))
             if words:
                 lines.append(words)
     return lines
 
 
 def bible(dl):
-    root = ET.parse(os.path.join(dl, 'bible', 'Latin.xml')).getroot()
-    return [w for seg in root.iter() if seg.tag.endswith('seg') for w in latin_words(''.join(seg.itertext()))]
+    with open(os.path.join(dl, 'bible', 'Latin.xml'), encoding='utf-8') as fh:
+        raw = fh.read()
+    out = []
+    for seg in re.findall(r"""<seg id=['"]b\.\w+\.\d+\.\d+['"][^>]*>(.*?)</seg>""", raw, re.S):
+        out += latin_words(' '.join(re.findall(r'[^\W\d_]+', html.unescape(seg).lower())))
+    return out
 
 
 def pliny(dl):
-    root = ET.parse(os.path.join(dl, 'pliny', 'phi0978.phi001.perseus-lat2.xml')).getroot()
+    """(words, label of the part each word came from)"""
+    path = os.path.join(dl, 'pliny', 'phi0978.phi001.perseus-lat2.xml')
+    if OPT['pliny'] == 'xml':
+        with open(path, encoding='utf-8') as fh:
+            raw = fh.read()
+        raw = re.sub(r'<note.*?</note>', ' ', raw, flags=re.S)
+        marks = [(raw.index('<text'), 'front matter')] + [
+            (m.start(), 'book %s' % m[1]) for m in re.finditer(r'<div type="textpart" subtype="book" n="(\d+)">', raw)]
+        cuts = [(0, 'TEI header')] + marks + [(len(raw), None)]
+        words, labels = [], []
+        for (a, label), (b, _) in zip(cuts, cuts[1:]):
+            part = latin_words(html.unescape(re.sub(r'<[^>]+>', ' ', raw[a:b])))
+            words += part
+            labels += [label] * len(part)
+        return words, labels
+    root = ET.parse(path).getroot()
     first, last = (int(x) for x in OPT['pliny'].split('-'))
     out = []
 
@@ -113,42 +139,31 @@ def pliny(dl):
     for div in root.iter():
         if div.get('subtype') == 'book' and first <= int(div.get('n')) <= last:
             walk(div)
-    return latin_words(' '.join(out))
+    words = latin_words(' '.join(out))
+    return words, ['books ' + OPT['pliny']] * len(words)
 
 
 def macer(research):
-    with open(os.path.join(research, MACER, 'corpus.json'), encoding='utf-8') as fh:
-        words = [w for v in json.load(fh).values() for w in latin_words(' '.join(v))]
     with open(os.path.join(research, MACER, 'vers.tsv'), encoding='utf-8') as fh:
         rows = [r.rstrip('\n').split('\t') for r in fh]
-    return words, rows
+    return [w for w in (latin_words(r[-1]) for r in rows[1:]) if w], rows[0]
 
 
 def pour(words, shapes):
+    """paragraph shapes filled in order until a paragraph cannot be filled; 'skip' loses one word after each, as T387 does"""
     out, i = [], 0
     for n in shapes:
         if i + n > len(words):
-            if OPT['pour'] == 'partial' and i < len(words):
-                out.append(words[i:])
             break
         out.append(words[i:i + n])
-        i += n
+        i += n + (OPT['pour'] == 'skip')
     return out
 
 
 # ---------- measures ----------
 
-def units(word):
-    if OPT['unit'] == 'glyph':
-        return re.findall('cth|ckh|cph|cfh|ch|sh|.', word)
-    return list(word)
-
-
 def ending(word, L):
-    u = units(word)
-    if OPT['short'] == 'skip' and len(u) < L:
-        return None
-    return ''.join(u[-L:])
+    return tuple(word[-L:])
 
 
 class Text:
@@ -157,9 +172,8 @@ class Text:
         self.pid = [i for i, p in enumerate(paras) for _ in p]
         self.n = len(self.words)
         ids, table = {}, []
-        for j, w in enumerate(self.words):
-            e = ending(w, L)
-            table.append(ids.setdefault(e if e is not None else ('skip', j), len(ids)))
+        for w in self.words:
+            table.append(ids.setdefault(ending(w, L), len(ids)))
         assert len(ids) < 65536
         self.table = table
         ones = int.from_bytes(b'\x01\x00' * self.n, 'little')
@@ -246,32 +260,36 @@ def run_text(name, paras, ndraws, batch=200):
     return out
 
 
-def line_end(lines, L, rng, ndraws=200):
-    """lag-1 share of line-final words with the same ending; lines is a list of (page, words)"""
+def line_end(lines, L, rng, ndraws=2000, batch=200):
+    """share of consecutive lines whose last words share their ending, over the whole-text line-order shuffle"""
     ends = [ending(w[-1], L) for _, w in lines]
-    obs = sum(a == b and a is not None for a, b in zip(ends, ends[1:]))
+    obs = sum(a == b for a, b in zip(ends, ends[1:]))
     null = []
     s = ends[:]
     for _ in range(ndraws):
         rng.shuffle(s)
-        null.append(sum(a == b and a is not None for a, b in zip(s, s[1:])))
-    mean, sd = statistics.fmean(null), statistics.stdev(null)
+        null.append(sum(a == b for a, b in zip(s, s[1:])))
     counts = {}
     for e in ends:
         counts[e] = counts.get(e, 0) + 1
-    exact = sum(c * (c - 1) for e, c in counts.items() if e is not None) / len(ends)
-    return dict(lines=len(ends), obs=obs, mean=mean, sd=sd, ratio=obs / mean, ratio_exact=obs / exact,
-                z=(obs - mean) / sd)
+    exact = sum(c * (c - 1) for c in counts.values()) / len(ends)
+    parts = [null[i:i + batch] for i in range(0, ndraws, batch)]
+    sd = lambda xs: statistics.stdev(xs) if len(xs) > 1 else 0.0
+    zs = [(obs - statistics.fmean(p)) / statistics.pstdev(p) for p in parts]
+    return dict(lines=len(ends), obs=obs, ratio=obs / exact, ratio_se=sd(null) / exact ** 2 * obs / batch ** .5,
+                z=statistics.fmean(zs), z_se=sd(zs), batches=len(parts))
 
 
 def main(argv):
     low_priority()
     dl, research, out = argv[:3]
-    ndraws, rest = 2000, argv[3:]
+    ndraws, only, rest = 2000, None, argv[3:]
     while rest:
         flag, val, rest = rest[0], rest[1], rest[2:]
         if flag == '--draws':
             ndraws = int(val)
+        elif flag == '--only':
+            only = val.split(',')
         else:
             assert flag == '--set'
             key, v = val.split('=')
@@ -282,19 +300,29 @@ def main(argv):
     it, it_lines = voynich(os.path.join(dl, 'ivtff', 'IT2a-n.txt'))
     shapes = [len(p) for p in zl]
     reg = regimen(dl)
-    mac_words, mac_rows = macer(research)
-    mac_lines = [latin_words(r[-1]) for r in mac_rows[1:]]
-    latin = dict(Regimen=[w for l in reg for w in l], Bible=bible(dl), Pliny=pliny(dl), Macer=mac_words)
-    res = dict(options=dict(OPT), draws=ndraws, texts={}, line_end={},
-               source_words={k: len(v) for k, v in latin.items()},
-               macer_header=mac_rows[0], regimen_lines=len(reg), macer_lines=len(mac_lines))
-    for name, paras in [(n, pour(w, shapes)) for n, w in latin.items()] + [('ZL', zl), ('IT2a', it)]:
-        res['texts'][name] = run_text(name, paras, ndraws)
-        print(name, res['texts'][name]['words'], flush=True)
-    for name, lines in [('Regimen', [(None, l) for l in reg]), ('Macer', [(None, l) for l in mac_lines if l]),
-                        ('ZL', zl_lines), ('IT2a', it_lines)]:
-        for L in (2, 3):
-            res['line_end']['%s/%d' % (name, L)] = line_end(lines, L, random.Random('t1562:line:%s:%d' % (name, L)))
+    mac, mac_header = macer(research)
+    pli, pli_labels = pliny(dl)
+    latin = dict(Regimen=[w for l in reg for w in l], Bible=bible(dl), Pliny=pli,
+                 Macer=[w for l in mac for w in l])
+    poured = {n: pour([tuple(w) for w in words], shapes) for n, words in latin.items()}
+    used = {}
+    start = 0
+    for i, n in enumerate(shapes[:len(poured['Pliny'])]):
+        for label in pli_labels[start:start + n]:
+            used[label] = used.get(label, 0) + 1
+        start += n + (OPT['pour'] == 'skip')
+    res = dict(options=dict(OPT), draws=ndraws, texts={}, line_end={}, pliny_parts=used,
+               source_words={k: len(v) for k, v in latin.items()}, macer_header=mac_header,
+               regimen_lines=len(reg), macer_lines=len(mac))
+    for name, paras in list(poured.items()) + [('ZL', zl), ('IT2a', it)]:
+        if only is None or name in only:
+            res['texts'][name] = run_text(name, paras, ndraws)
+            print(name, res['texts'][name]['words'], flush=True)
+    if only is None:
+        for name, lines in [('Regimen', [(None, l) for l in reg]), ('Macer', [(None, l) for l in mac]),
+                            ('ZL', zl_lines), ('IT2a', it_lines)]:
+            for L in (2, 3):
+                res['line_end']['%s/%d' % (name, L)] = line_end(lines, L, random.Random('t1562:line:%s:%d' % (name, L)))
     with open(os.path.join(out, 'recount.json'), 'w', newline='\n') as fh:
         json.dump(res, fh, indent=1, sort_keys=True)
         fh.write('\n')
@@ -303,6 +331,7 @@ def main(argv):
             print('%-8s %6d L%d lag %2d B %+.3f z %.2f +-%.2f r1-3 %.2f %.2f %.2f' % (
                 name, t['words'], L, v['lag'], v['B'], v['z'], v['z_se'], v['r'][1], v['r'][2], v['r'][3]))
     print('lines', res['regimen_lines'], res['macer_lines'], res['source_words'])
+    print('pliny parts', used)
     for k, v in res['line_end'].items():
         print(k, v['lines'], '%.2f %.1f' % (v['ratio'], v['z']))
 
