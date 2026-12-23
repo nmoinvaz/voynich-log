@@ -17,17 +17,26 @@ from pathlib import Path
 LAGS = range(1, 11)
 SIZE = 12000
 
+# Defaults are the reviewed code's conventions; each alternative is run once beside them.
 DEFAULT = {
     "loci": "P",          # P | all
+    "pages": "rv",        # rv | all: rv leaves out pages such as fRos
     "comma": "split",     # split | join
-    "braces": "keep",     # keep | delete
+    "tilde": "join",      # join | break: what <~> does to the words around it
+    "braces": "delete",   # delete | keep
     "unreadable": "drop", # drop | keep
-    "sample": "first",    # first | full
+    "minpage": "12",      # pages with fewer tokens are left out of the rhythm test
+    "t1": "full",         # full | first 12,000 tokens
+    "t2": "first",
+    "t3": "full",
     "pairs": "page",      # page | stream
     "overlap": "jaccard", # jaccard | smaller
 }
+OTHERS = {"loci": "all", "pages": "all", "comma": "join", "tilde": "break", "braces": "keep",
+          "unreadable": "keep", "minpage": "0", "t1": "first", "t2": "full", "t3": "first",
+          "pairs": "stream", "overlap": "smaller"}
 
-PAGE = re.compile(r"^<(f[0-9A-Za-z]+)>")
+RV = re.compile(r"f[0-9]+[rv][0-9]?")
 LOCUS = re.compile(r"^<(f[0-9A-Za-z]+)\.([0-9a-z]+),[@+*=&~/!]([A-Z])[0-9a-z]>\s*(.*)$")
 
 
@@ -42,7 +51,9 @@ def below_normal():
 
 def words_of(text, opt):
     text = re.sub(r"<![^>]*>", "", text)
-    text = text.replace("<->", ".").replace("<~>", ".")
+    text = text.replace("<->", ".")
+    if opt["tilde"] == "break":
+        text = text.replace("<~>", ".")
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
     if opt["braces"] == "delete":
@@ -67,15 +78,17 @@ def read_lines(path, opt):
         page, locus, kind, text = m.groups()
         if opt["loci"] == "P" and kind != "P":
             continue
+        if opt["pages"] == "rv" and not RV.fullmatch(page):
+            continue
         found = words_of(text, opt)
         if found:
             lines.append((page, locus, found))
     return lines
 
 
-def take(lines, opt):
+def take(lines, how):
     """Cut the token stream to the sample, splitting the last line if needed."""
-    if opt["sample"] == "full":
+    if how == "full":
         return lines
     out, left = [], SIZE
     for page, locus, words in lines:
@@ -140,7 +153,7 @@ def drawn(pages, draws, opt):
 
 
 def rhythm(lines, draws, opt):
-    pages = by_page(lines)
+    pages = [p for p in by_page(lines) if len(p) >= int(opt["minpage"])]
     null = drawn(pages, draws, opt) if draws else None
     rows = {}
     for k in LAGS:
@@ -148,7 +161,8 @@ def rhythm(lines, draws, opt):
         exp = exact_expected(pages, k, opt)
         row = {"hits": hits, "pairs": pairs,
                "exact_expected": float(exp),
-               "exact_ratio": float(hits / exp)}
+               "exact_ratio": float(hits / exp),
+               "exact_fraction": "%d/%d" % (hits / exp).as_integer_ratio()}
         if draws:
             mean = sum(null[k]) / draws
             var = sum((x - mean) ** 2 for x in null[k]) / (draws - 1)
@@ -170,6 +184,13 @@ def reuse(lines):
             "share": 100 * sum(often) / total}
 
 
+def mean(pairs):
+    by_size = Counter()
+    for hit, size in pairs:
+        by_size[size] += hit
+    return sum(Fraction(h, s) for s, h in by_size.items()) / len(pairs)
+
+
 def drift(lines, opt):
     pages = {}
     for page, _, words in lines:
@@ -182,20 +203,24 @@ def drift(lines, opt):
                 continue
             a, b = sets[i], sets[j]
             size = len(a | b) if opt["overlap"] == "jaccard" else min(len(a), len(b))
-            (near if gap == 1 else far).append(len(a & b) / size)
-    near_mean, far_mean = sum(near) / len(near), sum(far) / len(far)
-    return {"near_pairs": len(near), "far_pairs": len(far), "near": near_mean,
-            "far": far_mean, "ratio": near_mean / far_mean}
+            (near if gap == 1 else far).append((len(a & b), size))
+    near_mean, far_mean = mean(near), mean(far)
+    return {"near_pairs": len(near), "far_pairs": len(far), "near": float(near_mean),
+            "far": float(far_mean), "ratio": float(near_mean / far_mean),
+            "ratio_fraction": "%d/%d" % (near_mean / far_mean).as_integer_ratio()}
 
 
 def measure(path, opt, draws):
     everything = read_lines(path, opt)
-    lines = take(everything, opt)
+    cut = {t: take(everything, opt[t]) for t in ("t1", "t2", "t3")}
+    t1_pages = by_page(cut["t1"])
     return {"options": opt, "draws": draws,
             "all_tokens": sum(len(w) for _, _, w in everything),
-            "pages": len(by_page(lines)), "lines": len(lines),
-            "last_locus": "%s.%s" % lines[-1][:2],
-            "T1": rhythm(lines, draws, opt), "T2": reuse(lines), "T3": drift(lines, opt)}
+            "pages": len(t1_pages),
+            "t1_pages_used": sum(len(p) >= int(opt["minpage"]) for p in t1_pages),
+            "t2_last_locus": "%s.%s" % cut["t2"][-1][:2],
+            "T1": rhythm(cut["t1"], draws, opt), "T2": reuse(cut["t2"]),
+            "T3": drift(cut["t3"], opt)}
 
 
 def main():
@@ -217,9 +242,7 @@ def main():
     result = {"data": path.name,
               "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
               "judged": measure(path, base, args.draws), "variants": {}}
-    others = {"loci": "all", "comma": "join", "braces": "delete", "unreadable": "keep",
-              "sample": "full", "pairs": "stream", "overlap": "smaller"}
-    for key, value in others.items():
+    for key, value in OTHERS.items():
         if base[key] != value:
             result["variants"][f"{key}={value}"] = measure(path, dict(base, **{key: value}), 0)
 
