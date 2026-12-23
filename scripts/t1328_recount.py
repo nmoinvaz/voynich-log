@@ -1,6 +1,7 @@
-"""Recount of T770. Usage: t1328_recount.py IVTFF_DIR OUT.json [--mode=blind]"""
+"""Recount of T770. Usage: t1328_recount.py IVTFF_DIR OUT.json [--mode=blind|reviewed]"""
 import bisect, json, os, random, re, sys
 
+CONVENTIONS = ('pages', 'tags', 'gap', 'room')
 PAIRS = {('y','o'),('y','d'),('o','q'),('d','q'),('s','q'),('q','ch'),('q','sh')}
 NAMES = ['y>o','y>d','o>q','d>q','s>q','q>ch','q>sh']
 SUCC = {}
@@ -16,14 +17,17 @@ def cls(w):
             return c
     return w[0] if w[0] in 'qodystkpf' else 'other'
 
-def words(text):
-    stems = []
+def words(text, opts):
     text = re.sub(r'<![^>]*>', '', text)
     text = re.sub(r'\[([^\]:]*)(:[^\]]*)?\]', r'\1', text)
     text = re.sub(r'\{([^}]*)\}', lambda m: '#' if '@' in m.group(1) else m.group(1), text)
     text = re.sub(r'@\d+;', '#', text)
     text = text.replace('<%>', '').replace('<$>', '')
-    text = re.sub(r'<[^>]*>', '|', text)
+    if 'tags' in opts:
+        text = text.replace('<->', '|')
+        text = re.sub(r'<[^>]*>', '', text).replace("'", '')
+    else:
+        text = re.sub(r'<[^>]*>', '|', text)
     out, stem = [], False
     for tok in re.split(r'([.,|\s])', text):
         if tok == '|':
@@ -33,7 +37,7 @@ def words(text):
             stem = False
     return out
 
-def paragraphs(path):
+def paragraphs(path, opts=()):
     paras, cur, page, lang = [], [], None, {}
     def close():
         if cur:
@@ -52,10 +56,12 @@ def paragraphs(path):
         m = re.match(r'<(f[^.>]+)\.[^,>]+,(.)(\w)[^>]*>\s*(.*)$', line)
         if not m or m.group(3) != 'P':
             continue
+        if 'pages' in opts and not (re.fullmatch(r'f\d+[rv]\d?', m.group(1)) and lang.get(m.group(1)) in ('A', 'B')):
+            continue
         page, text = m.group(1), m.group(4)
         if cur and cur[0][0] != page or '<%>' in text:
             close()
-        w = words(text)
+        w = words(text, opts)
         if w:
             cur.append((page, w))
         if '<$>' in text:
@@ -63,7 +69,7 @@ def paragraphs(path):
     close()
     return paras, lang
 
-def units_of(paras, lang, mode):
+def units_of(paras, lang, opts=()):
     n = dict(pairs=0, no_pair=0, no_second=0, lower_q=0, stem=0)
     units = []
     for page, lines in paras:
@@ -82,7 +88,8 @@ def units_of(paras, lang, mode):
                 n['lower_q'] += 1
                 continue
             second = readable[1]
-            n['stem'] += second[1]
+            upto = up.index(second)
+            n['stem'] += any(w[1] for w in up[1:upto + 1]) if 'gap' in opts else second[1]
             units.append(dict(page=page, lang=lang[page], u1=u1, u2=cls(second[0]),
                               u3=cls(readable[2][0]) if len(readable) > 2 else None,
                               low=cls(low[0][0])))
@@ -234,7 +241,7 @@ def per_pair(units, word):
         out[name] = [O, E]
     return out
 
-def gate(units):
+def gate(units, opts=()):
     n = len(units)
     st = strata(units, False)
     cst = strata(units, True)
@@ -279,7 +286,7 @@ def gate(units):
             i, j = rng.sample(s, 2)
             gain = (hit(ups[i], lows[j]) + hit(ups[j], lows[i])
                     - hit(ups[i], lows[i]) - hit(ups[j], lows[j]))
-            if gain > 0:
+            if 0 < gain <= (goal - total if 'room' in opts else 2):
                 lows[i], lows[j] = lows[j], lows[i]
                 total += gain
                 fails = 0
@@ -299,24 +306,38 @@ def gate(units):
     return dict(units=n, E=E, sd=sd, cut=cut, cut_pmf=pdist[cut], copies=COPIES,
                 goal=ms(goals), planted=ms(planted), **c)
 
+def quick(src, fn, opts):
+    paras, lang = paragraphs(os.path.join(src, fn), opts)
+    units, n = units_of(paras, lang, opts)
+    st = strata(units, False)
+    n['O'] = sum(hit(u['u2'], u['low']) for u in units)
+    n['E'] = round(sum(expect(units, 'u2', st)), 4)
+    n['E_class'] = round(sum(expect(units, 'u2', strata(units, True))), 4)
+    return n
+
 def main():
     src, out = sys.argv[1], sys.argv[2]
-    mode = 'blind'
-    for a in sys.argv[3:]:
-        mode = a.split('=')[1]
+    mode = sys.argv[3].split('=')[1] if len(sys.argv) > 3 else 'blind'
+    opts = CONVENTIONS if mode == 'reviewed' else ()
     res = {}
     for name, fn in READINGS.items():
-        paras, lang = paragraphs(os.path.join(src, fn))
-        units, counts = units_of(paras, lang, mode)
+        paras, lang = paragraphs(os.path.join(src, fn), opts)
+        units, counts = units_of(paras, lang, opts)
         r = dict(counts=counts)
         for w in ('u1', 'u2', 'u3'):
             r[w] = analyse(units, w)
             r[w + '_pairs'] = per_pair(units, w)
-        r['gate'] = gate(units)
+        r['gate'] = gate(units, opts)
+        if mode == 'reviewed':
+            r['single'] = {k: quick(src, fn, o) for k, o in [('blind', ())] + [(c, (c,)) for c in CONVENTIONS[:3]]}
+            r['without'] = {c: quick(src, fn, tuple(x for x in CONVENTIONS if x != c)) for c in CONVENTIONS[:3]}
+            g = gate(units, tuple(x for x in CONVENTIONS if x != 'room'))
+            r['without_room_gate'] = g
         res[name] = r
         print(name, counts, flush=True)
     with open(out, 'w') as f:
         json.dump(res, f, indent=1, sort_keys=True)
         f.write('\n')
 
-main()
+if __name__ == '__main__':
+    main()
