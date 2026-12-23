@@ -6,7 +6,7 @@ Issue #1240. A new test, not a recount. Measure only. Written 2026-12-23, before
 
 If each written line is a unit, Latin grammar alone may give twin words different places in the line. Prose broken at arbitrary points should show none.
 
-## Amendments, recorded 2026-12-23 10:20 PST, before any position is computed
+## Amendments, recorded 2026-12-23 10:18 PST, before any position is computed
 
 The coordinator made all three, after type counts and line lengths showed the issue's rule could not be run as written.
 
