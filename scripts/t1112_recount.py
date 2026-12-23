@@ -64,6 +64,8 @@ def emit(stem, rows, verify):
     csv.writer(buf, lineterminator='\n').writerows(rows)
     data = buf.getvalue().encode()
     path = OUT / (stem+'.csv')
+    if stem == 'toy' and any(not r[-1] for r in rows[1:]):
+        raise SystemExit(str([r for r in rows[1:] if not r[-1]]))
     if verify:
         if data != path.read_bytes():
             raise SystemExit('changed '+stem)
@@ -204,4 +206,4 @@ if __name__ == '__main__':
     parser.add_argument('--mutate', action='store_true')
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
-    emit('toy', toy(args.mutate), args.verify)
+    emit('toy', toy(args.mutate), args.verify or not args.toy)
