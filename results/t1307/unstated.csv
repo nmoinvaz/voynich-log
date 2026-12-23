@@ -1,0 +1,7 @@
+step,plan_reading,reviewed_convention,reviewed_code,effect_of_setting_back_alone
+horizontal place,EVA characters plus one per space,glyphs (ch sh cth ckh cph cfh are one) plus one per space,t348_vertical_avoid.py offsets; vx.glyphs,"ZL A+B peak .052 -> .030, z 6.8 -> 5.3; IT2a peak .052 -> .055; 36 of 59 fail"
+unreadable words,kept; pair dropped only if a first glyph is ?,"any word not all a-z is removed, with its width",t328_gap_junction.py lines,"ZL n 19984 -> 20109, peak .052 -> .048; 18 fail"
+lower word starts past the end of the upper line,no pair,upper line's last word is used,t348_vertical_avoid.py cover,"ZL n 19984 -> 19425, peak .052 -> .054; IT2a n 19328 -> 18881; 18 fail"
+null and meaning of class,"every word's first glyph permuted within page, fifth, first/middle/last","lower glyphs of the pairs at one offset permuted within page, fifth, parity of the lower line",t357_null_audit.py collect and oe,"ZL peak .052 -> .090, z 6.8 -> 8.7; IT2a peak .052 -> .091; 44 fail"
+which gaps exclude a line,any <-> or <~>,"<-> between two kept words only; <~> is removed and joins its neighbors",t328_gap_junction.py lines; t357_null_audit.py ok,no change in any value
+line with no kept word,breaks the chain,skipped so its neighbors pair,t328_gap_junction.py lines,no change in any value
