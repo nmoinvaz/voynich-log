@@ -1,0 +1,10 @@
+step,T138_convention,alternative,blind_choice,failing_deciding_values_under_alternative,calls_A,calls_B,first_failures
+braces,letters inside {...} deleted (loader as logged),keep,keep,11,none,-ey -in,table A -dy other; table A -dy other_share; table A -dy ratio
+unit,"ending is two glyph tokens, ch sh cth ckh cph cfh each one",character,character,6,none,-ey -in,table B -dy p_adj; table B -in p_adj; table B -ey p_adj
+short,one-glyph words stay in the totals,drop,drop,43,none,-ey -in,table A -in final_share; table A -in other_share; table A -in ratio
+unreadable,the line's word is its last readable word,lose_line,lose_line,38,none,-ey -in,table A -in final_share; table A -in other; table A -in other_share
+apostrophe,a word with an apostrophe counts as unreadable,strip,strip,8,none,-ey -in,table A -dy other; table A -dy p; table A -dy p_adj
+tilde,<~> joins the words on each side,split,split,0,none,-ey -in,
+ros,only pages named fNr or fNv are read,in,in,29,none,-ey -in,table B -dy final_share; table B -dy other; table B -dy ratio
+comma,a comma splits words,join,split,30,none,-ey -in,table A -in other; table A -in other_share; table A -in ratio
+reading,[a:b] takes the first reading,last,first,40,none,-ey -in,table B -dy final; table B -dy final_share; table B -dy other
