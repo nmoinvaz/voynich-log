@@ -1,0 +1,113 @@
+reading,row,quantity,order,expected,got,result,deciding,failing_case
+pass1 own conventions,R0,printed between-sheet passages T14,T14,81v>75r;82v>78r;83v>79r;84v>76r,81v>75r;82v>78r;83v>79r;84v>76r,match,yes,
+pass1 own conventions,R0,internal openings are partner leaves T14,T14,5,5,match,yes,
+pass1 own conventions,R0,leaves are 75-84 once T14,T14,yes,yes,match,yes,
+pass1 own conventions,R0,printed between-sheet passages T15,T15,80v>75r;82v>79r;83v>77r;84v>78r,80v>75r;82v>79r;83v>77r;84v>78r,match,yes,
+pass1 own conventions,R0,internal openings are partner leaves T15,T15,5,5,match,yes,
+pass1 own conventions,R0,leaves are 75-84 once T15,T15,yes,yes,match,yes,
+pass1 own conventions,R0,M pages are f75r..f84v in file order,now,yes,yes,match,yes,
+pass1 own conventions,R1,next-page pairs replaced of 225,ID,0,0,match,yes,
+pass1 own conventions,R2,quire-join pairs total,ID,17,17,match,yes,
+pass1 own conventions,R2,quire-join pairs replaced,ID,0,0,match,yes,
+pass1 own conventions,R6,F296 next page flag (>5%),ID,no,no,match,yes,
+pass1 own conventions,R6,F296 quire joins flag (>5%),ID,no,no,match,yes,
+pass1 own conventions,R1,next-page pairs replaced of 225,T14,10,10,match,yes,
+pass1 own conventions,R2,quire-join pairs total,T14,17,17,match,yes,
+pass1 own conventions,R2,quire-join pairs replaced,T14,2,2,match,yes,f73v>f75r;f84v>f85r1
+pass1 own conventions,R6,F296 next page flag (>5%),T14,no,no,match,yes,
+pass1 own conventions,R6,F296 quire joins flag (>5%),T14,yes,yes,match,yes,
+pass1 own conventions,R1,next-page pairs replaced of 225,T15,10,10,match,yes,
+pass1 own conventions,R2,quire-join pairs total,T15,17,17,match,yes,
+pass1 own conventions,R2,quire-join pairs replaced,T15,2,2,match,yes,f73v>f75r;f84v>f85r1
+pass1 own conventions,R6,F296 next page flag (>5%),T15,no,no,match,yes,
+pass1 own conventions,R6,F296 quire joins flag (>5%),T15,yes,yes,match,yes,
+pass1 own conventions,R3,sheets leaving sample,ID,0,0,match,yes,[]
+pass1 own conventions,R3,sheets leaving are M bifolios 1-4,ID,,,match,yes,
+pass1 own conventions,R3,sheets leaving sample,T14,4,4,match,yes,"[('M', '1'), ('M', '2'), ('M', '3'), ('M', '4')]"
+pass1 own conventions,R3,sheets leaving are M bifolios 1-4,T14,M1 M2 M3 M4,M1 M2 M3 M4,match,yes,
+pass1 own conventions,R3,sheets leaving sample,T15,4,4,match,yes,"[('M', '1'), ('M', '2'), ('M', '3'), ('M', '4')]"
+pass1 own conventions,R3,sheets leaving are M bifolios 1-4,T15,M1 M2 M3 M4,M1 M2 M3 M4,match,yes,
+pass1 own conventions,R3,sheets whose inner faces are consecutive in order,T14,5,5,match,yes,
+pass1 own conventions,R3,sheets whose inner faces are consecutive in order,T15,5,5,match,yes,
+pass1 own conventions,R4,F743 facing pairs in frame,orig,81,81,match,yes,
+pass1 own conventions,R4,F743 same-leaf pairs in frame,orig,86,86,match,yes,
+pass1 own conventions,R4,F743 facing replaced,ID,0,0,match,yes,[]
+pass1 own conventions,R4,F743 same-leaf replaced,ID,0,0,match,yes,[]
+pass1 own conventions,R4,M exterior joins in F743 facing sample,ID,0,0,match,yes,
+pass1 own conventions,R4,F743 facing replaced,T14,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+pass1 own conventions,R4,F743 same-leaf replaced,T14,0,0,match,yes,[]
+pass1 own conventions,R4,M exterior joins in F743 facing sample,T14,0,0,match,yes,
+pass1 own conventions,R4,F743 facing replaced,T15,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+pass1 own conventions,R4,F743 same-leaf replaced,T15,0,0,match,yes,[]
+pass1 own conventions,R4,M exterior joins in F743 facing sample,T15,0,0,match,yes,
+pass1 own conventions,R5,F877 exposed paragraph pairs (ZL),T14,0,0,match,yes,
+pass1 own conventions,R5,F877 exposed paragraph pairs (IT),T14,0,0,match,yes,
+pass1 own conventions,R5,F877 page content unchanged,T14,yes,yes,match,yes,
+pass1 own conventions,R5,F893 pages leaving their quire,T14,0,0,match,yes,
+pass1 own conventions,R5,F877 exposed paragraph pairs (ZL),T15,0,0,match,yes,
+pass1 own conventions,R5,F877 exposed paragraph pairs (IT),T15,0,0,match,yes,
+pass1 own conventions,R5,F877 page content unchanged,T15,yes,yes,match,yes,
+pass1 own conventions,R5,F893 pages leaving their quire,T15,0,0,match,yes,
+pass1 own conventions,R7,F198 frame size,orig,68,68,match,yes,
+pass1 own conventions,R7,F199 frame size,orig,23,23,match,yes,
+pass1 own conventions,R7,F270 frame size,orig,81,81,match,yes,
+pass1 own conventions,R7,F198 replaced,T14,9,9,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+pass1 own conventions,R7,F199 replaced,T14,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+pass1 own conventions,R7,F270 replaced,T14,10,10,match,yes,"[('f66v', 'f75r'), ('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+pass1 own conventions,R7,F198 replaced,T15,9,9,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+pass1 own conventions,R7,F199 replaced,T15,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+pass1 own conventions,R7,F270 replaced,T15,10,10,match,yes,"[('f66v', 'f75r'), ('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+pass1 own conventions,R7,F690 hand 2 leaves,orig,22,22,match,yes,
+pass1 own conventions,R7,F690 cuts,orig,15,15,match,yes,
+pass1 own conventions,R7,F690 cuts changed,T14,9,9,match,yes,"[10, 11, 12, 13, 14, 15, 16, 17, 18]"
+pass1 own conventions,R7,F690 cuts changed,T15,8,9,FAIL,yes,"scripts/t1279_recount.py (F690 block); ZL3b-n.txt:4593 f79v>f80r unchanged pair, membership differs"
+pass2 reviewed conventions,S296,readable pages (reviewed rule: any [a-z]+ word in any locus),orig,226,226,match,yes,
+pass2 reviewed conventions,S296,next readable pairs replaced,ID,0,0,match,yes,
+pass2 reviewed conventions,S296,quire transitions: total,ID,17,17,match,yes,
+pass2 reviewed conventions,S296,quire transitions replaced,ID,0,0,match,yes,
+pass2 reviewed conventions,S296,next readable pairs replaced,T14,10,10,match,yes,
+pass2 reviewed conventions,S296,quire transitions: total,T14,17,17,match,yes,
+pass2 reviewed conventions,S296,quire transitions replaced,T14,2,2,match,yes,
+pass2 reviewed conventions,S296,next readable pairs replaced,T15,10,10,match,yes,
+pass2 reviewed conventions,S296,quire transitions: total,T15,17,17,match,yes,
+pass2 reviewed conventions,S296,quire transitions replaced,T15,2,2,match,yes,
+pass2 reviewed conventions,S690,hand 2 B pages,orig,46,46,match,yes,
+pass2 reviewed conventions,S690,hand 2 leaves,orig,22,22,match,yes,
+pass2 reviewed conventions,S690,gap-identity cuts changed of 15,ID,0,0,match,yes,
+pass2 reviewed conventions,S690,split-membership cuts changed (separate frame),ID,,0,n/a,no,
+pass2 reviewed conventions,S690,gap-identity cuts changed of 15,T14,9,9,match,yes,
+pass2 reviewed conventions,S690,split-membership cuts changed (separate frame),T14,,8,n/a,no,
+pass2 reviewed conventions,S690,gap-identity cuts changed of 15,T15,8,8,match,yes,
+pass2 reviewed conventions,S690,split-membership cuts changed (separate frame),T15,,8,n/a,no,
+pass2 reviewed conventions,XF400,F400 hand 2 halves: changed of 46,T14,6,6,match,no,
+pass2 reviewed conventions,XF276,F276 B page groups of four: changed of 82,T14,18,18,match,no,
+pass2 reviewed conventions,XF292,F292 rank (A+B): changed of 177,T14,20,20,match,no,
+pass2 reviewed conventions,XF292,F292 first two (A+B): changed of 177,T14,,4,n/a,no,
+pass2 reviewed conventions,XF400,F400 hand 2 halves: changed of 46,T15,4,4,match,no,
+pass2 reviewed conventions,XF276,F276 B page groups of four: changed of 82,T15,13,13,match,no,
+pass2 reviewed conventions,XF292,F292 rank (A+B): changed of 177,T15,14,14,match,no,
+pass2 reviewed conventions,XF292,F292 first two (A+B): changed of 177,T15,,4,n/a,no,
+pass2 reviewed conventions,S879,eligible sheets,orig,26,26,match,yes,
+pass2 reviewed conventions,S879,sheets leaving (sequential),T14,4,4,match,yes,M1 M2 M3 M4
+pass2 reviewed conventions,S879,sheets leaving (sequential),T15,4,4,match,yes,M1 M2 M3 M4
+pass2 reviewed conventions,S877,same-page paragraph pairs lag 1 (ZL),orig,251,251,match,yes,
+pass2 reviewed conventions,S877,same-page paragraph pairs lag 2 (ZL),orig,,120,n/a,no,
+pass2 reviewed conventions,S743,facing (ZL): frame / replaced,ID,81,81,match,yes,
+pass2 reviewed conventions,S743,same leaf (ZL): frame / replaced,ID,86,86,match,yes,
+pass2 reviewed conventions,S743,facing (ZL): frame / replaced,T14,8,8,match,yes,
+pass2 reviewed conventions,S743,same leaf (ZL): frame / replaced,T14,0,0,match,yes,
+pass2 reviewed conventions,S743,facing (ZL): frame / replaced,T15,8,8,match,yes,
+pass2 reviewed conventions,S743,same leaf (ZL): frame / replaced,T15,0,0,match,yes,
+pass2 reviewed conventions,S893,B pages / slots (ZL),orig,"(59, 9425)","(59, 9425)",match,yes,
+pass2 reviewed conventions,S893,pages whose slot quire changes (ZL),T14+T15,0,0,match,yes,
+pass2 reviewed conventions,S877,same-page paragraph pairs lag 1 (IT),orig,282,282,match,yes,
+pass2 reviewed conventions,S743,facing (IT): frame / replaced,ID,81,81,match,yes,
+pass2 reviewed conventions,S743,same leaf (IT): frame / replaced,ID,86,86,match,yes,
+pass2 reviewed conventions,S743,facing (IT): frame / replaced,T14,8,8,match,yes,
+pass2 reviewed conventions,S743,same leaf (IT): frame / replaced,T14,0,0,match,yes,
+pass2 reviewed conventions,S743,facing (IT): frame / replaced,T15,8,8,match,yes,
+pass2 reviewed conventions,S743,same leaf (IT): frame / replaced,T15,0,0,match,yes,
+pass2 reviewed conventions,S893,B pages / slots (IT),orig,"(59, 9373)","(59, 9373)",match,yes,
+pass2 reviewed conventions,S893,pages whose slot quire changes (IT),T14+T15,0,0,match,yes,
+pass1 own conventions,R8,nested row with the same permutation: eligible M sheets turned central,T14,,0,n/a,no,central sheet 79-80
+pass1 own conventions,R8,nested row with the same permutation: eligible M sheets turned central,T15,,1,n/a,no,central sheet 78-81

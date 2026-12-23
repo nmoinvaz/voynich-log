@@ -1,0 +1,63 @@
+row,quantity,order,expected,got,result,deciding,case
+R0,printed between-sheet passages T14,T14,81v>75r;82v>78r;83v>79r;84v>76r,81v>75r;82v>78r;83v>79r;84v>76r,match,yes,
+R0,internal openings are partner leaves T14,T14,5,5,match,yes,
+R0,leaves are 75-84 once T14,T14,yes,yes,match,yes,
+R0,printed between-sheet passages T15,T15,80v>75r;82v>79r;83v>77r;84v>78r,80v>75r;82v>79r;83v>77r;84v>78r,match,yes,
+R0,internal openings are partner leaves T15,T15,5,5,match,yes,
+R0,leaves are 75-84 once T15,T15,yes,yes,match,yes,
+R0,M pages are f75r..f84v in file order,now,yes,yes,match,yes,
+R1,next-page pairs replaced of 225,ID,0,0,match,yes,
+R2,quire-join pairs total,ID,17,17,match,yes,
+R2,quire-join pairs replaced,ID,0,0,match,yes,
+R6,F296 next page flag (>5%),ID,no,no,match,yes,
+R6,F296 quire joins flag (>5%),ID,no,no,match,yes,
+R1,next-page pairs replaced of 225,T14,10,10,match,yes,
+R2,quire-join pairs total,T14,17,17,match,yes,
+R2,quire-join pairs replaced,T14,2,2,match,yes,f73v>f75r;f84v>f85r1
+R6,F296 next page flag (>5%),T14,no,no,match,yes,
+R6,F296 quire joins flag (>5%),T14,yes,yes,match,yes,
+R1,next-page pairs replaced of 225,T15,10,10,match,yes,
+R2,quire-join pairs total,T15,17,17,match,yes,
+R2,quire-join pairs replaced,T15,2,2,match,yes,f73v>f75r;f84v>f85r1
+R6,F296 next page flag (>5%),T15,no,no,match,yes,
+R6,F296 quire joins flag (>5%),T15,yes,yes,match,yes,
+R3,sheets leaving sample,ID,0,0,match,yes,[]
+R3,sheets leaving are M bifolios 1-4,ID,,,match,yes,
+R3,sheets leaving sample,T14,4,4,match,yes,"[('M', '1'), ('M', '2'), ('M', '3'), ('M', '4')]"
+R3,sheets leaving are M bifolios 1-4,T14,M1 M2 M3 M4,M1 M2 M3 M4,match,yes,
+R3,sheets leaving sample,T15,4,4,match,yes,"[('M', '1'), ('M', '2'), ('M', '3'), ('M', '4')]"
+R3,sheets leaving are M bifolios 1-4,T15,M1 M2 M3 M4,M1 M2 M3 M4,match,yes,
+R3,sheets whose inner faces are consecutive in order,T14,5,5,match,yes,
+R3,sheets whose inner faces are consecutive in order,T15,5,5,match,yes,
+R4,F743 facing pairs in frame,orig,81,81,match,yes,
+R4,F743 same-leaf pairs in frame,orig,86,86,match,yes,
+R4,F743 facing replaced,ID,0,0,match,yes,[]
+R4,F743 same-leaf replaced,ID,0,0,match,yes,[]
+R4,M exterior joins in F743 facing sample,ID,0,0,match,yes,
+R4,F743 facing replaced,T14,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+R4,F743 same-leaf replaced,T14,0,0,match,yes,[]
+R4,M exterior joins in F743 facing sample,T14,0,0,match,yes,
+R4,F743 facing replaced,T15,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+R4,F743 same-leaf replaced,T15,0,0,match,yes,[]
+R4,M exterior joins in F743 facing sample,T15,0,0,match,yes,
+R5,F877 exposed paragraph pairs (ZL),T14,0,0,match,yes,
+R5,F877 exposed paragraph pairs (IT),T14,0,0,match,yes,
+R5,F877 page content unchanged,T14,yes,yes,match,yes,
+R5,F893 pages leaving their quire,T14,0,0,match,yes,
+R5,F877 exposed paragraph pairs (ZL),T15,0,0,match,yes,
+R5,F877 exposed paragraph pairs (IT),T15,0,0,match,yes,
+R5,F877 page content unchanged,T15,yes,yes,match,yes,
+R5,F893 pages leaving their quire,T15,0,0,match,yes,
+R7,F198 frame size,orig,68,68,match,yes,
+R7,F199 frame size,orig,23,23,match,yes,
+R7,F270 frame size,orig,81,81,match,yes,
+R7,F198 replaced,T14,9,9,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+R7,F199 replaced,T14,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+R7,F270 replaced,T14,10,10,match,yes,"[('f66v', 'f75r'), ('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+R7,F198 replaced,T15,9,9,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+R7,F199 replaced,T15,8,8,match,yes,"[('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r')]"
+R7,F270 replaced,T15,10,10,match,yes,"[('f66v', 'f75r'), ('f75v', 'f76r'), ('f76v', 'f77r'), ('f77v', 'f78r'), ('f78v', 'f79r'), ('f80v', 'f81r'), ('f81v', 'f82r'), ('f82v', 'f83r'), ('f83v', 'f84r'), ('f84v', 'f85r1')]"
+R7,F690 hand 2 leaves,orig,22,22,match,yes,
+R7,F690 cuts,orig,15,15,match,yes,
+R7,F690 cuts changed,T14,9,9,match,yes,"[10, 11, 12, 13, 14, 15, 16, 17, 18]"
+R7,F690 cuts changed,T15,8,9,FAIL,yes,"[10, 11, 12, 13, 14, 15, 16, 17, 18]"
