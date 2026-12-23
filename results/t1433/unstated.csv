@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_reading,effect_of_blind_reading_alone
+braces,"letters inside {...} deleted, as the loader ran when logged","braces removed, letters kept",A initial top 6: ol 14 -> ol 13; A final top 5: cthy 26 -> cthy 25; B final top 2: oly 37 -> ol 36; B final top 3: ol 36 -> oly 36
+unreadable,a word with ? or @nnn; is removed before the edges are taken,it keeps its place and is not counted,A initial top 1: daiin 61 -> daiin 58; A initial top 3: or 20 -> or 18; A final top 1: daiin 101 -> daiin 100; A final top 6: dal 24 -> dam 24; B final top 6: daiin 26 -> dam 26
+minlen,lines with at least 3 words,lines with at least 2 words,A initial top 1: daiin 61 -> daiin 63; A final top 1: daiin 101 -> daiin 103; B final top 4: chedy 34 -> chedy 35
+drawing_gap,only <-> breaks words; <~> is deleted,<-> and <~> both break words,no checked value moves
+apostrophe,a word with an apostrophe is removed,"apostrophe stripped, word kept",A initial top 1: daiin 61 -> daiin 60; A final top 1: daiin 101 -> daiin 102
+capitals,a word with a capital letter is removed,lowercased,no checked value moves
+rosettes,page fRos is left out by the page-name pattern,fRos included as Currier B,B final top 2: oly 37 -> ol 37; B final top 3: ol 36 -> oly 37; B final top 6: daiin 26 -> daiin 27
+ties at 20th place,order of first appearance,same,rare count over any tie break: A initial: 5 to 6; A final: 3 to 3; B initial: 9 to 9; B final: 8 to 8
+examples shown,first 8 rare types by rank,same,B initial has 9 rare types; dchedy is not listed
+loci,paragraph (P) loci only,same,none
+rare test,count mid / all mid words < 0.2 x edge count / all edge words,same,none
