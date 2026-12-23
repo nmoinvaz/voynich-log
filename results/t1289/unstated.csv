@@ -1,0 +1,13 @@
+id,step,readings,values_moved,deciding_failures_under_blind_reading,case
+first_line,Which lines open a paragraph,"Blind: lines holding <%>. Reviewed: also every locus marked @, with or without <%>.",17,8,e.g. ZL3b-n latin K best share (c): 73% (0.725444) against 72%
+tilde,How <~> splits words,"Blind: word break. Reviewed: tag deleted, so the two sides join.",7,6,e.g. ZL3b-n latin K second share (s): 7% (0.074679) against 8%
+partners,Which glyphs may be swap partners,Blind: every other unit in the text. Reviewed: every other unit in body words.,0,0,
+control_text,Latin text and word cleaning for the control,"Blind: Vulgate, a-z runs only. Reviewed: accents stripped, ligatures split, j>i, k>c, w>uu.",0,0,"tokens, c, s: 852, 72%, 8% against 852, 72%, 8%"
+control_rate,Share of first-line c written K,"Blind: every c. Reviewed: each c with p = .8, Random(376). Makes the control figures draw-based.",3,2,"tokens, c, s: 1050, 73%, 9% against 852, 72%, 8%"
+control_units,Glyph units of the Latin control,Both: single letters.,0,0,
+weighting,Shares over tokens or types,Both: tokens.,0,0,
+body_seen_again,Attestation of a body word as written,Blind and reviewed: another body token. Stated only in F390's caveat.,0,0,
+ab_pages,Meaning of A+B,"Both: pages with $L=A or B, one pooled body list.",0,0,
+glyph_units,p and f inside cph and cfh,Both: cth ckh cph cfh ch sh are single units.,0,0,
+uncertain,"Comma, alternate reading, unreadable word","Both: comma splits, first reading kept, word dropped.",0,0,
+loci,Which loci count,Both: P* loci only.,0,0,
