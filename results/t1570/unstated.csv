@@ -1,0 +1,16 @@
+step,blind reading,reviewed code convention,where,effect
+compare8 definitions and agreement rule,not defined in any permitted report; see plan.md,taken from the code after the blind pass,scripts/compare8.py:46-56,decides every score
+chant pool and order,"chants with volpiano and manuscript text, file order","every chant with volpiano, sorted by source, folio, sequence",scripts/mx.py load,changes which chants are drawn; scores unchanged (effects.txt)
+"choosing the 1,659 chants","1,659 drawn with Random(1)","Random(1) shuffle, keep chants with 8 or more runs of 3+ hyphens until 30,000 runs",scripts/mx.py:128-140,moves word repeats and one-off by up to 0.2 and shares by about 1 point; scores unchanged (effects.txt)
+barlines and line breaks,only hyphen runs split words,3 4 5 6 7 77 also close a word,scripts/mx.py:64-98,"word count 22,057 blind against 27,778; symbols per unit 5.15 against 4.76"
+interval after missing music,previous note carried over,the first note after a 6 has no step,scripts/mx.py:100-126,"interval unit counts only; part of 27,778 against 27,533"
+notes written 8,kept,removed with 0 1 2,scripts/mx.py:69,none: no 8 in the sample
+units measured by compare8,all units,"first 20,000 units; edge excess, within MI, R and near use all",scripts/numeral_tables.py:98,scores unchanged; word repeats 2.39 against 2.37 (effects.txt)
+pair order,majority order of each adjacent pair,"best single symbol order over all pairs in a unit, symbols under 0.5% left out",scripts/slot_types.py:71-83; scripts/chord_order.py:14-42,blind 56/57/59/70% against 60/60/59/73% (effects.txt)
+two-way pairs,occurrences in pairs whose rarer order is 10% or more,"twice the rarer count over all adjacent pairs, symbols under 0.5% left out",scripts/neume_test.py prints,blind 100/99/100/99% against 88/87/82/60% (effects.txt)
+next word repeats,ratio to 20 within-chant shuffles,"pages of 300 units, expectation from page frequencies, no draws",scripts/repeat_screen.py:23-30,blind 1.10/0.81/1.55/1.24 against 2.37/1.19/2.65/1.49
+next word one-off,ratio to 20 within-chant shuffles,"pages of 300 units, 5 random partners per position, seed 0",scripts/numeral_tables.py near_ratio,blind 1.12/0.91/1.06/0.93 against 1.48/0.90/1.19/1.00
+agreement range,Voynich A to B widened 15% of each end,Voynich A to B widened 15% of the spread over 14 reference texts,scripts/compare8.py:48-51,same scores on the final values (effects.txt)
+Voynich text,"all loci, braced letters deleted","paragraph lines only, braced letters deleted at logging",scripts/repeat_screen.py:66-79; scripts/vx.py lines,"units 11,500 and 23,945 against 11,232 and 23,039"
+edge excess draws,20 shuffles,"5 within-chant shuffles, seeds 0 to 4",scripts/mx.py coupling,within the draw tolerance
+near-variant draws,5 shuffles,"5 shuffles, seeds 0 to 4",scripts/t095_100_battery.py:13-15,within the draw tolerance
