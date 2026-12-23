@@ -1,0 +1,13 @@
+step,code,alternative,n,A1 excess low high,B2 excess low high,B3 excess low high,B ranges overlap,effect
+none (code's convention),,,8970,0.1369 0.1335 0.1410,0.2605 0.2555 0.2655,0.2470 0.2416 0.2521,False,reference row
+locus types used,P,all,8989,0.1371 0.1339 0.1411,0.2590 0.2518 0.2648,0.2471 0.2421 0.2517,False,pairs 8989; no call changes
+letters inside braces,keep,delete,9004,0.1346 0.1311 0.1391,0.2610 0.2543 0.2663,0.2473 0.2410 0.2528,False,"pairs 9004, not 8970; no call changes"
+comma (uncertain space),space,join,8225,0.0966 0.0944 0.0993,0.2238 0.2182 0.2291,0.2014 0.1970 0.2072,False,pairs 8225; excess falls by .037 to .046
+word not all a-z: dropped and neighbors paired,drop,break,8896,0.1384 0.1338 0.1447,0.2624 0.2559 0.2716,0.2507 0.2465 0.2561,True,pairs 8896; B ranges overlap
+drawing gap <->,space,join,8448,0.1474 0.1441 0.1514,0.2685 0.2621 0.2750,0.2471 0.2422 0.2520,False,pairs 8448; A excess .147
+ch sh and benched gallows as one glyph,bench,letters,8970,0.1259 0.1225 0.1295,0.2480 0.2427 0.2535,0.2419 0.2369 0.2472,True,B ranges overlap; A and B2 excess fall by about .012
+fRos left out,out,in,8970,0.1369 0.1335 0.1410,0.2605 0.2555 0.2655,0.2470 0.2416 0.2521,False,none
+draw: n pairs without replacement,subset,choices,8970,0.1325 0.1153 0.1456,0.2613 0.2437 0.2772,0.2444 0.2275 0.2604,True,n pairs with replacement: B ranges overlap; range width about 3 to 4 times wider
+draw: n pairs without replacement,subset,pages,8970,0.1558 0.1366 0.1731,0.2719 0.2518 0.2950,0.2596 0.2437 0.2795,True,pages with replacement: B ranges overlap; excess rises by .011 to .019
+range ends: 2nd and 39th of 40,rank,linear,8970,0.1369 0.1334 0.1410,0.2605 0.2555 0.2655,0.2470 0.2415 0.2522,False,at most .0001
+groups need 1500 pairs,1500,any of 1000 to 8900,same,same groups,,,,none

@@ -1,0 +1,16 @@
+name,T176,blind,tolerance,pass
+A hand 1 pairs,8970,8949,exact,FAIL
+A hand 1 excess,0.137,0.155376,0.010422,FAIL
+A hand 1 range low,0.134,0.13857,0.015230,pass
+A hand 1 range high,0.142,0.177598,0.020706,FAIL
+B hand 2 pairs,8970,8949,exact,FAIL
+B hand 2 excess,0.261,0.275414,0.011661,FAIL
+B hand 2 range low,0.256,0.2543,0.035906,pass
+B hand 2 range high,0.268,0.298981,0.019383,FAIL
+B hand 3 pairs,8970,8949,exact,FAIL
+B hand 3 excess,0.246,0.260755,0.009760,FAIL
+B hand 3 range low,0.241,0.243927,0.015824,pass
+B hand 3 range high,0.252,0.285953,0.038045,pass
+B ranges do not overlap,True,False,exact,FAIL
+B hand 2 above A,True,True,exact,pass
+B hand 3 above A,True,True,exact,pass
