@@ -1,0 +1,14 @@
+PASS  synthetic L: same=3 diff=['fb'] unavailable=['fc', 'ff'] (planned 3, [fb], [fc, ff])
+PASS  synthetic H: same=3 diff=['fg'] unavailable=['fc', 'ff'] (planned 3, [fg], [fc, ff])
+PASS  synthetic duplicates: [('fg', 7)] (planned fg at line 7)
+PASS  synthetic headers parsed: ref 7 (planned 7), src 8 (planned 8)
+PASS  source ivtff/ZL3b-n.txt ok sha256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+PASS  source t1049_zl/ZL_ivtff_1b.txt ok sha256 dc431a67d0ee745c3776b3b5aa94a611cfd23b5be8eb3946acc5e0613a73dbb3
+PASS  source t1049_zl/ZL_ivtff_1c.txt ok sha256 ade34f94ecb3279abe84a7e931963d4d8d88a92faeb1518ef9ae409504264f2e
+PASS  source t1049_zl/ZL_ivtff_1r.txt ok sha256 1632f3269b8b79e813bd9904daf6589cf860b22fb88a9addb47e1dedde523467
+PASS  source t1049_zl/ZL_ivtff_2b.txt ok sha256 c7ffff9e1f3ecbec174e234c04f056b2bec14f8d722726c456f108e2c7060db5
+PASS  source t1049_zl/ZL3a-n.txt ok sha256 56419297682d338ff1a0a17f5ae251e3ee3e2c5bf05a62db04c5385ef30b36a2
+PASS  source ivtff/IT2a-n.txt ok sha256 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+PASS  source ivtff/CD2a-n.txt ok sha256 edc18e6de699c50d575925d4f469685ccbbe22c9755b9b8a3b002f83253cbde5
+PASS  self comparison ZL3b: L same=197 of 197, H same=226 of 226, no diff, none unavailable
+PASS  fault injection in 2b: L flip at f1r line 5 found as [('f1r', 5)]; H flip at f116v line 8502 found as [('f116v', 8502)]
