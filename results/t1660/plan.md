@@ -113,3 +113,24 @@ change the call. A drift does not identify its cause.
 One worker at niceness 10. Repeat every reached stage and
 compare bytes. Use sorted orders and explicit seeds. Check
 hash seeds 0–4 if unordered iteration affects any output.
+
+## Frozen null forecast and stopping decision
+
+Added after committing classes at f8425674 and the forecast code
+at db7c2bcd. No observed D, glyph coordinates or line HPOS values
+were calculated. The null uses sorted interior bags. Centering each
+slot at .5 leaves D unchanged because each cell's sign and letter
+weights sum to zero.
+
+| Varying lines | Draws | Mean | Sample SD | Exact permutation SD |
+|---:|---:|---:|---:|---:|
+| 661 | 10000 | −.000062632 | .019518606767329975 | .019525515217289725 |
+
+| Planted shift | Two-sided p bar | Passing | Forecast | Required |
+|---:|---:|---:|---:|---:|
+| +.03 | < .01 | 1529 | .1529 | .97 |
+
+Frozen refutation band [−.048796516918324935, +.048796516918324935].
+The power gate failed. Stop as control-failed without using the
+band on any manuscript measurement. Only repeat counts and null
+calculations for byte verification.
