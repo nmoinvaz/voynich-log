@@ -77,3 +77,14 @@ Every number in the two report tables, F122 and F123 decides, plus the calls:
 
 supported: every deciding value matches and the calls follow. refuted: one fails under the
 reviewed code's convention, with a concrete case. undecided: a check cannot run.
+
+## Changes before the counts were committed
+
+A two-draw trial run showed two faults in the parse above. Both are fixed from the data files
+alone, and both were made after seeing the trial's counts and real shares.
+
+- Dante: the text after the last verse holds a transcriber's character table (25 lines). Lines now
+  stop at its `- - -` rule, giving the poem's 14,233 verses.
+- Latin hymns: later hymns use `<OL>`, not `<UL>`, and nested `<UL>` cut earlier hymns short. A
+  hymn now runs from its title anchor (not the `3D` author anchors) to the next title or `<HR>`.
+  The title and the italic author are dropped. Lines split at `<BR>` and at source newlines.
