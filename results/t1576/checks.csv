@@ -1,0 +1,280 @@
+name,T822,recount,tolerance,pass,exact,deciding,source
+input sha256 ZL3b V0,bf5b6d4ac1e3a51b,bf5b6d4ac1e3a51b,exact,yes,yes,yes,results/t822/manifest.csv:2
+input sha256 ZL3b V1,3258d9176bf04dc1,3258d9176bf04dc1,exact,yes,yes,yes,results/t822/manifest.csv:3
+input sha256 IT2a,7f27a8b0feed8f6d,7f27a8b0feed8f6d,exact,yes,yes,yes,results/t822/manifest.csv:4
+input sha256 GC2a,b09570cb6c993bc2,b09570cb6c993bc2,exact,yes,yes,yes,results/t822/manifest.csv:5
+bracketed groups taken at the second branch,817,817,exact,yes,yes,yes,findings.csv:914
+F296 V0 quire pairs,17,17,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 quire exact matches,0,0,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 quire one-edit matches,0,0,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 next pairs,225,225,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 next exact matches,5,5,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 next one-edit matches,25,25,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 random pairs,4457,4457,exact,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 random exact matches,45/4457,45/4457,38.26 draws,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 random one-edit matches,286/4457,286/4457,93.05 draws,yes,yes,yes,results/t822/verdicts.csv:2
+F296 V0 next page over random exact,2.20,2.20,1.851228,yes,yes,yes,findings.csv:914
+F296 V0 next page over random one-edit,1.73,1.73,0.565055,yes,yes,yes,findings.csv:914
+F296 V1 quire pairs,17,17,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 quire exact matches,0,0,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 quire one-edit matches,0,0,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 next pairs,225,225,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 next exact matches,5,5,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 next one-edit matches,25,25,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 random pairs,4457,4457,exact,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 random exact matches,46/4457,46/4457,38.67 draws,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 random one-edit matches,289/4457,289/4457,93.50 draws,yes,yes,yes,results/t822/verdicts.csv:3
+F296 V1 next page over random exact,2.15,2.15,1.790249,yes,yes,yes,findings.csv:914
+F296 V1 next page over random one-edit,1.71,1.71,0.555831,yes,yes,yes,findings.csv:914
+F373 V0 AH start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 AH end,undecided,undecided,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 AP start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 AP end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BB start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BB end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BH start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BH end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BS start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V0 BS end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:4
+F373 V1 AH start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 AH end,undecided,undecided,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 AP start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 AP end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BB start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BB end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BH start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BH end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BS start,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 V1 BS end,refuted,refuted,exact,yes,yes,yes,results/t822/verdicts.csv:5
+F373 verdicts that differ V0 to V1,0,0,exact,yes,yes,yes,findings.csv:914
+F763 V0 ZL3b Raw share,0.041667,0.041667,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b Raw p,0.364864,0.364864,0.027232,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b Excess share,0.035804,0.035804,exact,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 ZL3b Excess p,0.260074,0.260074,0.024816,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 ZL3b Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 IT2a Raw share,0.039936,0.039936,exact,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 IT2a Raw p,0.341066,0.341066,0.026818,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 IT2a Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 IT2a Excess share,0.034604,0.034604,exact,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 IT2a Excess p,0.290971,0.290971,0.025695,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 IT2a Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 GC2a Raw share,0.049917,0.049917,exact,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 GC2a Raw p,0.030997,0.030997,0.009804,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 GC2a Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 GC2a Excess share,0.044705,0.044705,exact,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 GC2a Excess p,0.003900,0.003900,0.003526,yes,yes,no,results/t822/verdicts.csv:6
+F763 V0 GC2a Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 ZL3b controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 IT2a clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 IT2a planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 IT2a controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 GC2a clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 GC2a planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V0 GC2a controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:6
+F763 V1 ZL3b Raw share,0.041935,0.041935,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b Raw p,0.355364,0.355364,0.027076,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b Excess share,0.036415,0.036415,exact,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 ZL3b Excess p,0.216878,0.216878,0.023313,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 ZL3b Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 IT2a Raw share,0.039936,0.039936,exact,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 IT2a Raw p,0.341066,0.341066,0.026818,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 IT2a Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 IT2a Excess share,0.034604,0.034604,exact,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 IT2a Excess p,0.290971,0.290971,0.025695,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 IT2a Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 GC2a Raw share,0.049917,0.049917,exact,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 GC2a Raw p,0.030997,0.030997,0.009804,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 GC2a Raw call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 GC2a Excess share,0.044705,0.044705,exact,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 GC2a Excess p,0.003900,0.003900,0.003526,yes,yes,no,results/t822/verdicts.csv:7
+F763 V1 GC2a Excess call,spread,spread,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL3b controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 IT2a clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 IT2a planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 IT2a controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 GC2a clean controls called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 GC2a planted controls called,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 GC2a controls pass,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:7
+F763 V1 ZL raw share as F913 prints it,.0419,.0419,exact,yes,yes,yes,findings.csv:914
+F763 V1 ZL p as F913 prints it,.355,.355,0.027572,yes,yes,yes,findings.csv:914
+F874 V0 ZL3b excess,+0.0282,+0.0282,0.000971,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 ZL3b p,0.0434,0.0434,0.011576,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 ZL3b bar,0.0125,0.0125,exact,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 IT2a excess,+0.0328,+0.0328,0.000972,yes,yes,no,results/t822/verdicts.csv:8
+F874 V0 IT2a p,0.0246,0.0246,0.008812,yes,yes,no,results/t822/verdicts.csv:8
+F874 V0 IT2a bar,0.05,0.05,exact,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 overall call,undecided,undecided,exact,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 ZL3b plant at 3%,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 ZL3b random sets called,1/20,1/20,6.01 draws,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 ZL3b testable,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 IT2a plant at 3%,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 IT2a random sets called,4/20,4/20,10.62 draws,yes,yes,yes,results/t822/verdicts.csv:8
+F874 V0 IT2a testable,False,False,exact,yes,yes,yes,results/t822/verdicts.csv:8
+F880 V0 set a ZL3b excess,+0.02824,+0.02824,0.000926,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set a ZL3b p,0.04340,0.04340,0.011531,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set a ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set a IT2a excess,+0.03276,+0.03276,0.000927,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set a IT2a p,0.02460,0.02460,0.008767,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set a IT2a gate,fail,fail,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set b ZL3b excess,+0.02284,+0.02284,0.000951,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set b ZL3b p,0.08829,0.08829,0.016054,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set b ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set b IT2a excess,+0.02562,+0.02562,0.000938,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set b IT2a p,0.06419,0.06419,0.013870,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set b IT2a gate,fail,fail,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set c ZL3b excess,+0.01452,+0.01452,0.000979,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set c ZL3b p,0.19998,0.19998,0.022632,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set c ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 set c IT2a excess,+0.01656,+0.01656,0.000976,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set c IT2a p,0.16628,0.16628,0.021067,yes,yes,no,results/t822/verdicts.csv:10
+F880 V0 set c IT2a gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:10
+F880 V0 ZL3b excess falls a > b > c,True,True,exact,yes,yes,yes,results/t822/README.md:17
+F880 V0 IT2a excess falls a > b > c,True,True,exact,yes,yes,yes,results/t822/README.md:17
+F880 V0 ZL sets b or c reaching the bar,0,0,exact,yes,yes,yes,results/t822/README.md:17
+F874 V1 ZL3b excess,+0.0288,+0.0288,0.000969,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 ZL3b p,0.0413,0.0413,0.011306,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 ZL3b bar,0.0125,0.0125,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 IT2a excess,+0.0328,+0.0328,0.000972,yes,yes,no,results/t822/verdicts.csv:9
+F874 V1 IT2a p,0.0246,0.0246,0.008812,yes,yes,no,results/t822/verdicts.csv:9
+F874 V1 IT2a bar,0.05,0.05,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 overall call,undecided,undecided,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 ZL3b plant at 3%,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 ZL3b random sets called,0/20,0/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 ZL3b testable,True,True,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 IT2a plant at 3%,20/20,20/20,4.36 draws,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 IT2a random sets called,4/20,4/20,10.62 draws,yes,yes,yes,results/t822/verdicts.csv:9
+F874 V1 IT2a testable,False,False,exact,yes,yes,yes,results/t822/verdicts.csv:9
+F880 V1 set a ZL3b excess,+0.02876,+0.02876,0.000924,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set a ZL3b p,0.04130,0.04130,0.011261,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set a ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set a IT2a excess,+0.03276,+0.03276,0.000927,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set a IT2a p,0.02460,0.02460,0.008767,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set a IT2a gate,fail,fail,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set b ZL3b excess,+0.02432,+0.02432,0.000949,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set b ZL3b p,0.07599,0.07599,0.014995,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set b ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set b IT2a excess,+0.02562,+0.02562,0.000938,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set b IT2a p,0.06419,0.06419,0.013870,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set b IT2a gate,fail,fail,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set c ZL3b excess,+0.01618,+0.01618,0.000977,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set c ZL3b p,0.17348,0.17348,0.021425,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set c ZL3b gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 set c IT2a excess,+0.01656,+0.01656,0.000976,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set c IT2a p,0.16628,0.16628,0.021067,yes,yes,no,results/t822/verdicts.csv:11
+F880 V1 set c IT2a gate,pass,pass,exact,yes,yes,yes,results/t822/verdicts.csv:11
+F880 V1 ZL3b excess falls a > b > c,True,True,exact,yes,yes,yes,results/t822/README.md:17
+F880 V1 IT2a excess falls a > b > c,True,True,exact,yes,yes,yes,results/t822/README.md:17
+F880 V1 ZL sets b or c reaching the bar,0,0,exact,yes,yes,yes,results/t822/README.md:17
+F880 V1 set a excess as F913 prints it,+.0288,+.0288,0.000969,yes,yes,yes,findings.csv:914
+F880 V1 set a p as F913 prints it,.041,.041,0.011736,yes,yes,yes,findings.csv:914
+F880 V1 set b excess as F913 prints it,+.0243,+.0243,0.000994,yes,yes,yes,findings.csv:914
+F880 V1 set b p as F913 prints it,.076,.076,0.015490,yes,yes,yes,findings.csv:914
+F880 V1 set c excess as F913 prints it,+.0162,+.0162,0.001022,yes,yes,yes,findings.csv:914
+F880 V1 set c p as F913 prints it,.173,.173,0.021909,yes,yes,yes,findings.csv:914
+F874 V1 ZL excess as F913 prints it,+.0288,+.0288,0.000969,yes,yes,yes,findings.csv:914
+F874 V1 ZL p as F913 prints it,.0413,.0413,0.011306,yes,yes,yes,findings.csv:914
+T658 ZL3b count qC V0,63,63,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:2
+T658 ZL3b count qC V1,62,62,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:2
+T658 ZL3b count qH V0,52,52,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:3
+T658 ZL3b count qH V1,51,51,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:3
+T658 ZL3b count oq V0,130,130,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:4
+T658 ZL3b count oq V1,132,132,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:4
+T658 ZL3b count dq V0,119,119,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:5
+T658 ZL3b count dq V1,118,118,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:5
+T658 ZL3b count yo V0,94,94,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:6
+T658 ZL3b count yo V1,94,94,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:6
+T658 ZL3b count yd V0,114,114,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:7
+T658 ZL3b count yd V1,111,111,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:7
+T658 ZL3b count sq V0,75,75,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:8
+T658 ZL3b count sq V1,75,75,exact,yes,yes,yes,results/t822/t658_zl3b_counts.csv:8
+F874 V0 ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:2
+F874 V0 ZL3b gate 1000 draws random sets,10/1000,10/1000,18.30 draws,yes,yes,no,results/t822/companion.csv:2
+F874 V0 ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:2
+F874 V0 IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:3
+F874 V0 IT2a gate 1000 draws random sets,55/1000,55/1000,41.28 draws,yes,yes,no,results/t822/companion.csv:3
+F874 V0 IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:3
+F880 V0 set a ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:4
+F880 V0 set a ZL3b gate 1000 draws random sets,10/1000,10/1000,18.30 draws,yes,yes,no,results/t822/companion.csv:4
+F880 V0 set a ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:4
+F880 V0 set a IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:5
+F880 V0 set a IT2a gate 1000 draws random sets,55/1000,55/1000,41.28 draws,yes,yes,no,results/t822/companion.csv:5
+F880 V0 set a IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:5
+F880 V0 set b ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:6
+F880 V0 set b ZL3b gate 1000 draws random sets,10/1000,10/1000,18.30 draws,yes,yes,no,results/t822/companion.csv:6
+F880 V0 set b ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:6
+F880 V0 set b IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:7
+F880 V0 set b IT2a gate 1000 draws random sets,65/1000,65/1000,44.60 draws,yes,yes,no,results/t822/companion.csv:7
+F880 V0 set b IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:7
+F880 V0 set c ZL3b gate 1000 draws plant,867/1000,867/1000,61.24 draws,yes,yes,no,results/t822/companion.csv:8
+F880 V0 set c ZL3b gate 1000 draws random sets,12/1000,12/1000,19.98 draws,yes,yes,no,results/t822/companion.csv:8
+F880 V0 set c ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:8
+F880 V0 set c IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:9
+F880 V0 set c IT2a gate 1000 draws random sets,62/1000,62/1000,43.64 draws,yes,yes,no,results/t822/companion.csv:9
+F880 V0 set c IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:9
+F763 V0 ZL3b controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:10
+F763 V0 ZL3b controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:10
+F763 V0 ZL3b controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:10
+F763 V0 IT2a controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:11
+F763 V0 IT2a controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:11
+F763 V0 IT2a controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:11
+F763 V0 GC2a controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:12
+F763 V0 GC2a controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:12
+F763 V0 GC2a controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:12
+F874 V1 ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:13
+F874 V1 ZL3b gate 1000 draws random sets,9/1000,9/1000,17.39 draws,yes,yes,no,results/t822/companion.csv:13
+F874 V1 ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:13
+F874 V1 IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:14
+F874 V1 IT2a gate 1000 draws random sets,55/1000,55/1000,41.28 draws,yes,yes,no,results/t822/companion.csv:14
+F874 V1 IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:14
+F880 V1 set a ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:15
+F880 V1 set a ZL3b gate 1000 draws random sets,9/1000,9/1000,17.39 draws,yes,yes,no,results/t822/companion.csv:15
+F880 V1 set a ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:15
+F880 V1 set a IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:16
+F880 V1 set a IT2a gate 1000 draws random sets,55/1000,55/1000,41.28 draws,yes,yes,no,results/t822/companion.csv:16
+F880 V1 set a IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:16
+F880 V1 set b ZL3b gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:17
+F880 V1 set b ZL3b gate 1000 draws random sets,12/1000,12/1000,19.98 draws,yes,yes,no,results/t822/companion.csv:17
+F880 V1 set b ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:17
+F880 V1 set b IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:18
+F880 V1 set b IT2a gate 1000 draws random sets,65/1000,65/1000,44.60 draws,yes,yes,no,results/t822/companion.csv:18
+F880 V1 set b IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:18
+F880 V1 set c ZL3b gate 1000 draws plant,947/1000,947/1000,40.58 draws,yes,yes,no,results/t822/companion.csv:19
+F880 V1 set c ZL3b gate 1000 draws random sets,15/1000,15/1000,22.24 draws,yes,yes,no,results/t822/companion.csv:19
+F880 V1 set c ZL3b gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:19
+F880 V1 set c IT2a gate 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:20
+F880 V1 set c IT2a gate 1000 draws random sets,62/1000,62/1000,43.64 draws,yes,yes,no,results/t822/companion.csv:20
+F880 V1 set c IT2a gate 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:20
+F763 V1 ZL3b controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:21
+F763 V1 ZL3b controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:21
+F763 V1 ZL3b controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:21
+F763 V1 IT2a controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:22
+F763 V1 IT2a controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:22
+F763 V1 IT2a controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:22
+F763 V1 GC2a controls 1000 draws clean,0/1000,0/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:23
+F763 V1 GC2a controls 1000 draws plant,1000/1000,1000/1000,4.50 draws,yes,yes,no,results/t822/companion.csv:23
+F763 V1 GC2a controls 1000 draws passes,True,True,exact,yes,yes,no,results/t822/companion.csv:23
+"IT2a false-alarm rate at 1000 draws, range %",5.5 to 6.5,5.5 to 6.5,exact,yes,yes,no,findings.csv:914
+IT2a T782 gate false alarms of 20,4,4,exact,yes,yes,yes,findings.csv:914
+report: V0 ZL 400-set false alarms,5/400,5/400,13.07 draws,yes,yes,no,results/t822/README.md:46
+report: V1 ZL 400-set false alarms,2/400,2/400,8.48 draws,yes,yes,no,results/t822/README.md:46
+report: V0 ZL later edges,624,624,exact,yes,yes,no,results/t822/README.md:43
+report: V1 ZL later edges,620,620,exact,yes,yes,no,results/t822/README.md:43
+report: V1 o→q pool edges,126,126,exact,yes,yes,no,results/t822/README.md:43
+report: V1 single-pair plant size,124,124,exact,yes,yes,no,results/t822/README.md:44
+report: V0 ZL single-pair control,infeasible,infeasible,exact,yes,yes,no,results/t822/README.md:45
+report: V1 ZL single-pair control,0/20,0/20,exact,yes,yes,no,results/t822/README.md:44
+report: V1 ZL single-pair control at 1000,0/1000,0/1000,exact,yes,yes,no,results/t822/README.md:44
+report: largest change in the seven T658 counts,3,3,exact,yes,yes,no,results/t822/README.md:43
+reads of the other variant's ZL3b bytes or spawned processes,0,0,exact,yes,yes,no,results/t822/README.md
+V0 outputs byte-identical to the archive,25 of 25,25 of 25,exact,yes,yes,no,findings.csv:914
+byte-identical: V0 against results/t822,all,25 of 25,exact,yes,yes,no,findings.csv:914
+byte-identical: V0 1000 draws against results/t822,all,8 of 8,exact,yes,yes,no,findings.csv:914
+byte-identical: V1 against results/t822,all,25 of 25,exact,yes,yes,no,findings.csv:914
+byte-identical: V1 1000 draws against results/t822,all,8 of 8,exact,yes,yes,no,findings.csv:914
+byte-identical: seed 0 against seed 1,all,53 of 53,exact,yes,yes,no,findings.csv:914
