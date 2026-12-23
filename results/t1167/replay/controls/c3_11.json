@@ -1,0 +1,45 @@
+{
+ "seed": 11,
+ "pages relabeled": {
+  "section": 51,
+  "hand": 20
+ },
+ "S-H": {
+  "observed": -0.0183006,
+  "pairs": [
+   4090,
+   2360
+  ],
+  "null mean": -0.0148735,
+  "null q99": -0.00508555,
+  "p": 0.80082,
+  "undefined draws": 0
+ },
+ "S-X": {
+  "observed": 0.0645463,
+  "pairs": [
+   3876,
+   2899
+  ],
+  "null mean": 0.063573,
+  "null q99": 0.0649483,
+  "p": 0.0477952,
+  "undefined draws": 0
+ },
+ "H-U": {
+  "observed": 0.0402571,
+  "pairs": [
+   2616,
+   12802
+  ],
+  "null mean": 0.0369537,
+  "null q99": 0.0408282,
+  "p": 0.0264974,
+  "undefined draws": 0
+ },
+ "p < .05": {
+  "S-H": false,
+  "S-X": true,
+  "H-U": true
+ }
+}
