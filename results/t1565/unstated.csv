@@ -1,0 +1,14 @@
+step,convention taken (code read after the counts),effect
+Text cleaning,a bracket takes its first choice; letters in braces are kept; comma and <-> split words; only a-z words stay,"with brace letters deleted: A 11,232 words and B 23,043, not 11,194 and 22,996"
+Second drawing-gap mark <~>,"removed with the other tags, so the two words around it join","blind pass split there: f34r had 148 words, not 142"
+Inline tags such as <@H=3>,removed,"blind pass dropped the word after one: f115r had 458 words, not 459"
+Page ids,only f<number><r or v><number>; fRos is left out,fRos adds no page or word to B
+Word units,"glyphs, with ch sh cth ckh cph cfh as one","sets word length, halves, split points and end lock"
+The 12 traits,plan.md names another script's measures; t588.md and t581.md do not define them,"blind readings missed most values, for example one-edit 86% against 99.7%, halves .50 against .26, end lock .99 against .81 (B whole)"
+Edge trait against edge excess,the trait pairs words across line breaks within a page (5 shuffles); edge excess pairs within lines (20 shuffles),B whole +.225 against +.250
+One-edit trait,"types seen twice or more in the first 10,000 words",99.5% to 100.0% across sections and halves
+Types per 10k on short halves,"types times 10,000 over words, a linear scale","A half 2 is 3,862 from 3,418 words; B half 1 is 2,218 from 8,689 words (1,927 types)"
+Drift,"pages under 80 words are dropped, others cut to a random 80; 200 shuffles",p .109 on A half 2 against .005 on half 1
+Seeds,traits 448; edge shuffles 0-4; edge excess 0; page cut 5; page shuffles 6,other seeds would move the drawn values
+Hash seed,the page distance sums over a set; the logged run used 0,rho moves by at most .0007 over seeds 0-4; no printed value or flag changes
+Split share on a half,common words (5 or more) are counted within the half,halves read lower than the whole section
