@@ -1,0 +1,99 @@
+{
+ "arms": [
+  {
+   "arm": "shape effect +8",
+   "A": 175,
+   "B": 184,
+   "both": 167,
+   "runs": 200,
+   "bar": ">= 150",
+   "passed": true
+  },
+  {
+   "arm": "none",
+   "A": 15,
+   "B": 11,
+   "both": 5,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "word clustering",
+   "A": 57,
+   "B": 12,
+   "both": 7,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "page clustering",
+   "A": 8,
+   "B": 50,
+   "both": 4,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  },
+  {
+   "arm": "line clustering",
+   "A": 11,
+   "B": 13,
+   "both": 3,
+   "runs": 200,
+   "bar": "<= 20",
+   "passed": true
+  }
+ ],
+ "passed": true,
+ "beside": [
+  {
+   "arm": "correlated word",
+   "A": 192,
+   "B": 8,
+   "both": 8,
+   "runs": 200
+  },
+  {
+   "arm": "correlated page",
+   "A": 11,
+   "B": 200,
+   "both": 11,
+   "runs": 200
+  },
+  {
+   "arm": "correlated line",
+   "A": 200,
+   "B": 200,
+   "both": 200,
+   "runs": 200
+  }
+ ],
+ "glyphs": {
+  "2": 3152,
+  "!": 44,
+  "+": 87,
+  "3": 495,
+  "5": 378,
+  "%": 133
+ },
+ "units": {
+  "2": 2956,
+  "3": 459,
+  "5": 349,
+  "rare": 237
+ },
+ "informative": {
+  "A": [
+   2439,
+   797
+  ],
+  "B": [
+   2389,
+   729
+  ]
+ },
+ "ch_units": 8748,
+ "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f"
+}
