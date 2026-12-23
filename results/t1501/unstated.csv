@@ -1,0 +1,13 @@
+step,blind_choice,reviewed_convention,effect
+Dioscorides footnotes,removed,kept (tags stripped; note text stays),Deciding. Removed: 791 chapters; ratio 0.73 to 1.41; still under 2
+Dioscorides accents,kept,stripped,Ratio 0.73 to 1.06 with footnotes kept and 1.41 to 1.43 with them removed; under 2 either way
+Dioscorides chapter extent,"the whole chapter element, nested chapters included (an error)",from one chapter opening to the next,"Blind later share 5.1% and ratio 2.52 counted nested text twice; not a valid result"
+Dioscorides minimum chapter length,2 lines (11 words),20 words,829 chapters instead of 800; ratio unchanged at 0.73
+Dioscorides headings,removed,kept,None at two decimals
+Macer text,"source.wiki.gz, dl has no Macer file",research/2026-11-18-opcheor-paralleles/latin/vers.tsv,Same 77 notices; same values
+Macer j and v,kept,folded to i and u,Ratio 1.70 to 1.69; first share 28.07 to 27.85
+Voynich brace letters,kept,deleted by the loader as logged; kept by the committed loader,"Deciding. Kept: herbal 35.5/18.4/1.93, f58+ 30.2/14.4/2.09, all 27.5/13.0/2.11"
+Voynich words with other characters,only words with ? dropped,only words of a-z kept,"Herbal 35.55/17.93 against 34.96/17.62 (braces deleted)"
+Voynich transliteration,ZL3b-n.txt from dl,the research checkout copy of ZL3b-n.txt,Files are byte-identical
+Voynich pages,2 or more paragraph lines in each set,same,None
+Page-unique,"word type on no other page of the same set, pooled tokens",same,None
