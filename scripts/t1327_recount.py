@@ -1,4 +1,7 @@
-"""Seven-pair line-opening counts per quire, with power gate, trend and heterogeneity."""
+"""Seven-pair line-opening counts per quire, with power gate, trend and heterogeneity.
+
+Usage: t1327_recount.py blind|reviewed OUTFILE
+"""
 import json
 import math
 import random
@@ -28,8 +31,21 @@ def opening(text):
     return CLASSES.index(text[0]) if text[:1] in ("q", "o", "d", "y", "s") else K - 1
 
 
-def load(name):
-    """Pages in file order: (page, header variables, paragraphs of opening classes)."""
+def clean_opening(text):
+    """Opening of the first word that is wholly a-z, or None when the line has no such word."""
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text).replace("<->", ".")
+    text = re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", text)).replace(",", ".")
+    for word in text.split("."):
+        if re.fullmatch(r"[a-z]+", word):
+            return opening(word)
+    return None
+
+
+def load(name, conv=frozenset()):
+    """Pages in file order: (page, header variables, paragraphs of opening classes).
+
+    conv holds the reviewed code's conventions.
+    """
     pages, cur, par = [], None, None
     for line in (DATA / name).read_text(encoding="utf-8", errors="replace").splitlines():
         m = re.match(r"<(f[^.>,]+)>\s*(.*)$", line)
@@ -38,15 +54,23 @@ def load(name):
             pages.append(cur)
             par = None
             continue
-        m = re.match(r"<f[^>]*,.(\w)(\w)>\s*(.*)$", line)
-        if not m or m[1] != "P":
+        m = re.match(r"<f[^>]*,(.)(\w)(\w)>\s*(.*)$", line)
+        if not m or m[2] != "P":
             continue
-        text = m[3]
-        if par is None or "<%>" in text:
+        text = m[4]
+        if "fros" in conv and not re.fullmatch(r"f\d+[rv]\d?", cur[0]):
+            continue
+        if "lang" in conv and cur[1].get("L") not in ("A", "B"):
+            continue
+        first = clean_opening(text) if "words" in conv else opening(text)
+        if first is None:
+            continue
+        start = "<%>" in text or ("starts" in conv and m[1] == "@")
+        if par is None or start:
             par = []
             cur[2].append(par)
-        par.append(opening(text))
-        if "<$>" in text:
+        par.append(first)
+        if "<$>" in text and "starts" not in conv:
             par = None
     return pages
 
@@ -93,6 +117,34 @@ class Shuffler:
             out.append(q)
             t += total(q)
         return out, t
+
+    def plant_rising(self, rng, target):
+        """Only swaps that raise the total without passing the target."""
+        pars, t = self.draw(rng)
+        cache = {}
+        while t < target:
+            cand = []
+            for k, p in enumerate(pars):
+                if k not in cache:
+                    base = total(p)
+                    cache[k] = []
+                    for i in range(2, len(p) - 2):
+                        for j in range(i + 1, len(p) - 1):
+                            if p[i] == p[j]:
+                                continue
+                            q = p[:]
+                            q[i], q[j] = q[j], q[i]
+                            g = total(q) - base
+                            if g > 0:
+                                cache[k].append((q, g))
+                cand += [(k, q, g) for q, g in cache[k] if g <= target - t]
+            if not cand:
+                break
+            k, q, g = cand[rng.randrange(len(cand))]
+            pars[k] = q
+            cache.pop(k)
+            t += g
+        return t
 
     def plant(self, rng, target):
         pars, t = self.draw(rng)
@@ -208,14 +260,14 @@ def trend(reading, hand, rows):
     return out
 
 
-def run(reading, pages, quire_of, ratio):
+def run(reading, pages, quire_of, ratio, conv, zl_order):
     groups = {}
     for ordinal, (page, head, pars) in enumerate(pages, 1):
         hand = head.get("H")
         if hand not in ("1", "2", "3") or (hand == "1" and head.get("I") != "H"):
             continue
         q = quire_of[page]
-        g = groups.setdefault((hand, q), {"pars": [], "first": ordinal})
+        g = groups.setdefault((hand, q), {"pars": [], "first": zl_order[page] - 1 if "folio" in conv else ordinal})
         g["pars"] += pars
     rows = []
     for (hand, q), g in sorted(groups.items()):
@@ -236,7 +288,8 @@ def run(reading, pages, quire_of, ratio):
         cut = cut_of(null)
         target = round(ratio * e)
         rng = random.Random(key + "plant")
-        planted = [sh.plant(rng, target) for _ in range(20)]
+        plant = sh.plant_rising if "plant" in conv else sh.plant
+        planted = [plant(rng, target) for _ in range(20)]
         rng = random.Random(key + "false")
         false = sum(sh.draw(rng)[1] >= cut for _ in range(20))
         rng = random.Random(key + "cutrep")
@@ -265,17 +318,27 @@ def run(reading, pages, quire_of, ratio):
     return {"groups": rows, "hands": trends}
 
 
-def main():
-    zl = load("ZL3b-n.txt")
+ALL = ("words", "lang", "fros", "starts", "plant", "folio")
+
+
+def recount(conv):
+    zl = load("ZL3b-n.txt", conv)
     quire_of = {page: head["Q"] for page, head, _ in zl}
     every = [p for _, _, pars in zl for p in pars]
     pooled_e = exact(every, any_hit)
-    pooled_o = sum(map(total, every))
-    out = {"pooled_all_O": pooled_o, "pooled_all_E": pooled_e, "ratio": 647 / pooled_e}
-    out["ZL3b"] = run("ZL3b", zl, quire_of, out["ratio"])
-    out["IT2a"] = run("IT2a", load("IT2a-n.txt"), quire_of, out["ratio"])
-    dest = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "results/t1327/counts.json"
-    dest.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+    out = {"pooled_all_O": sum(map(total, every)), "pooled_all_E": pooled_e, "ratio": 647 / pooled_e}
+    order = {page: i for i, page in enumerate(quire_of, 1)}
+    out["ZL3b"] = run("ZL3b", zl, quire_of, out["ratio"], conv, order)
+    out["IT2a"] = run("IT2a", load("IT2a-n.txt", conv), quire_of, out["ratio"], conv, order)
+    return out
 
 
-main()
+def main():
+    mode = sys.argv[1]
+    conv = frozenset() if mode == "blind" else frozenset(ALL)
+    dest = Path(sys.argv[2])
+    dest.write_text(json.dumps(recount(conv), indent=1, sort_keys=True) + "\n")
+
+
+if __name__ == "__main__":
+    main()
