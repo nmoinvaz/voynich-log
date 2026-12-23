@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1014/scripts/t635_adjacent.py", line 110, in <module>
+    main(Path(sys.argv[1]), "--mutate=self" in sys.argv)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1014/scripts/t635_adjacent.py", line 85, in main
+    fixture(mutate)
+    ~~~~~~~^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1014/scripts/t635_adjacent.py", line 41, in fixture
+    raise ValueError("short-page enumeration mismatch")
+ValueError: short-page enumeration mismatch

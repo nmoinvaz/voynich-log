@@ -1,0 +1,11 @@
+# ZL gallows pairs by paragraph boundary, post hoc
+
+| Section | Pairs | Observed | Expected | O/E | Observed minus expected |
+|---|---|---:|---:|---:|---:|
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1014/scripts/t635_boundaries.py", line 44, in <module>
+    split(lang, "--mutate=position" in sys.argv)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1014/scripts/t635_boundaries.py", line 33, in split
+    raise ValueError("ZL boundary subtraction disagrees with enumeration")
+ValueError: ZL boundary subtraction disagrees with enumeration
