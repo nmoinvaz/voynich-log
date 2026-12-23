@@ -5,6 +5,7 @@ usage: t1527_checks.py RECOUNT_JSON TARGET_TABLES_MD OUT_CSV
 import csv
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -139,6 +140,14 @@ def main():
             out.draw(f'{name} trial {trial} {key}', row[key], cells[name]['trials'][trial - 1][index], sd, sd, 'no')
     for name in cells:
         out.exact(f'{name} trials per cell', '20', seen[name], yn[name.startswith('ZL3b')])
+
+    chart = re.findall(r'<title>(\S+) · (\d+)/20</title>', Path(sys.argv[2]).with_name('t670.svg').read_text())
+    if len(chart) != 12:
+        raise ValueError('chart marks')
+    for index, (name, value) in enumerate(chart):
+        key = ('Continuing-hits', 'Final-hits')[index % 2]
+        own = cells[name]['checks'][key]
+        out.draw(f'chart {name} {key}', value, own, *binomial_ses(int(value), own), yn[name.startswith('ZL3b')])
 
     with open(sys.argv[3], 'w', newline='') as handle:
         writer = csv.writer(handle, lineterminator='\n')

@@ -1,21 +1,31 @@
 """Recount the inventory, exact shuffle SD and planted detections of T670.
 
-usage: t1527_recount.py IVTFF_DIR OUT_JSON
+usage: t1527_recount.py IVTFF_DIR OUT_JSON [--code TABLES_JSON [--blind=STEP]]
+
+Without --code every unstated step takes the blind reading. With it each takes
+the reviewed code's convention, and --blind=STEP puts one step back.
+STEP is split, readable, tags, alphabet, bootstrap, blocks or pages.
 """
 import json
 import math
 import random
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 READINGS = (('ZL3b', 'ZL3b-n.txt'), ('IT2a', 'IT2a-n.txt'), ('GC2a', 'GC2a-n.txt'))
 
 
+STEPS = ('split', 'readable', 'tags', 'alphabet', 'bootstrap', 'blocks', 'pages')
+CODE = set()
+TABLE = {}
+
+
 def parse(path, gc):
     """Return paragraphs of Currier B and every word in the reading."""
-    paragraphs, vocab = [], set()
-    language, page, current = None, None, None
+    paragraphs, vocab = [], Counter()
+    language, page, current, previous = None, None, None, None
     for raw in path.read_text(encoding='latin-1').splitlines():
         if not raw or raw.startswith('#'):
             continue
@@ -26,18 +36,32 @@ def parse(path, gc):
             language = found.group(1) if found else None
             continue
         locus = re.match(r'<([^,>]+),.(\w)\w?>\s*(.*)', raw)
-        if not locus or locus.group(2) != 'P':
+        if not locus or locus.group(2) != 'P' or ('pages' in CODE and not re.match(r'<f\d+[rv]\d?\.', raw)):
             continue
         body = locus.group(3)
         start, end = '<%>' in body, '<$>' in body
-        body = re.sub(r'<![^>]*>|<%>|<\$>', '', body)
-        body = re.sub(r'<[^>]*>', '.', body)
+        body = re.sub(r'<![^>]*>|<@[^>]*>|<%>|<\$>', '', body)
+        if 'tags' in CODE:
+            body = re.sub(r'<->|<~>', '.', body)
+            body = re.sub(r'<[^>]*>', '', body)
+        else:
+            body = re.sub(r'<[^>]*>', '.', body)
         body = re.sub(r'\[([^:\]]*):[^\]]*\]', r'\1', body)
         body = body.replace('{', '').replace('}', '')
         words = [w for w in (x.strip() for x in re.split(r'[.,]', body)) if w]
-        vocab.update(w for w in words if '?' not in w)
+        if gc and 'alphabet' in CODE:
+            words = [''.join(TABLE.get(u, '?') for u in re.findall(r'@\d{3};|.', w)) for w in words]
+        if 'readable' in CODE:
+            words = [w if re.fullmatch('[a-z]+', w) or (gc and 'alphabet' not in CODE and '?' not in w) else '?'
+                     for w in words]
         if language != 'B':
+            if 'split' not in CODE:
+                vocab.update(w for w in words if '?' not in w)
             continue
+        vocab.update(w for w in (words[1:-1] if 'split' in CODE else words) if '?' not in w)
+        if 'blocks' in CODE:
+            start = start or '@P' in raw.split('>')[0] or page != previous
+            previous = None if end else page
         if start or current is None:
             current = []
             paragraphs.append(current)
@@ -48,10 +72,17 @@ def parse(path, gc):
 
 
 def length(word, gc):
-    if gc:
+    if gc and 'alphabet' not in CODE:
         return len(word)
     word = re.sub(r'@\d+;', '*', word).replace("'", '').lower()
     return len(re.sub(r'cth|ckh|cph|cfh|ch|sh', '*', word))
+
+
+def guessed(before, opener, vocab):
+    """The reviewed filter: a line's first word looks like the rest of the word before it."""
+    if '?' in opener or '?' in before:
+        return False
+    return vocab[before + opener] > vocab[opener] or not vocab[opener]
 
 
 def lines(paragraphs, vocab, gc, split):
@@ -61,6 +92,9 @@ def lines(paragraphs, vocab, gc, split):
         continuing, final, drop = [], None, False
         for index, (page, locus, words) in enumerate(paragraph):
             last = index == len(paragraph) - 1
+            if 'split' in CODE and split:
+                drop = bool(index and words and paragraph[index - 1][2]
+                            and guessed(paragraph[index - 1][2][-1], words[0], vocab))
             tokens = words[1:] if drop else words
             drop = False
             lengths = [length(w, gc) for w in tokens if '?' not in w]
@@ -69,7 +103,12 @@ def lines(paragraphs, vocab, gc, split):
                 kind = 'no_last'
             elif split and not last:
                 following = paragraph[index + 1][2]
-                if not following or '?' in following[0]:
+                if 'split' in CODE:
+                    if following and guessed(words[-1], following[0], vocab):
+                        kind = 'split'
+                    elif not following or '?' in following[0]:
+                        kind = 'unknown'
+                elif not following or '?' in following[0]:
                     kind = 'unknown'
                 elif tokens[-1] + following[0] in vocab:
                     kind, drop = 'split', True
@@ -128,8 +167,12 @@ def interval(rows):
     draws = []
     for _ in range(2000):
         total, count = 0.0, 0
-        for _ in blocks:
-            block = blocks[rng.randrange(len(blocks))]
+        if 'bootstrap' in CODE:
+            picks = rng.choices(range(len(blocks)), k=len(blocks))
+        else:
+            picks = [rng.randrange(len(blocks)) for _ in blocks]
+        for pick in picks:
+            block = blocks[pick]
             total += block[0]
             count += block[1]
         draws.append(total / count)
@@ -203,6 +246,10 @@ def cell(paragraphs, vocab, gc, split):
 
 def main():
     source, out = Path(sys.argv[1]), Path(sys.argv[2])
+    if '--code' in sys.argv:
+        TABLE.update(json.loads(Path(sys.argv[sys.argv.index('--code') + 1]).read_text())['GC'])
+        CODE.update(STEPS)
+        CODE.difference_update(a.split('=')[1] for a in sys.argv if a.startswith('--blind='))
     cells = {}
     for reading, name in READINGS:
         paragraphs, vocab = parse(source / name, reading == 'GC2a')

@@ -1,0 +1,8 @@
+step,blind reading,reviewed convention,deciding rows failing if only this step is blind (of 66),effect
+split filter,a line is split when its end joined to the next opening is a word anywhere; the next line then loses its opener,"the next line's opener is dropped, and the line before excluded, when the join is commoner than the opener among mid-line words of the same section or the opener never occurs mid-line (scripts/t663_lines.py:111, :86)",13,filtered matched paragraphs ZL 131 for 107; hits ZL 14 and 13; control still fails
+readable word,a word without ?,only a-z words; codes and apostrophes make a word unreadable (scripts/t653_agreement.py:19),20,filtered ZL 108 matched; hits 13 and 13; control still fails
+other inline tags,any <...> separates words,only <-> and <~> separate (scripts/t442_ivtff.py),0,none
+GC2a alphabet,each v101 character is one glyph,v101 mapped to EVA with results/t442/t442b_tables.json,1,GC2a matched 128 and 164 for 123 and 151
+bootstrap picks,randrange,choices (scripts/t670_match.py:90),0,some hit counts move within tolerance
+paragraph boundaries,<%> to <$>,also a new paragraph at a page change or an @ locus (scripts/t663_lines.py:86),14,ZL paragraphs 476 for 478
+rosette pages,all pages,"fRos is skipped: the page pattern needs f, digits and r or v (scripts/t442_ivtff.py:17-18); drops 4 ZL and GC2a paragraphs, none in IT2a",24,ZL paragraphs 482 for 478; filtered hits 13 and 9; control still fails
