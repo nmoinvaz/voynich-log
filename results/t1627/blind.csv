@@ -1,0 +1,53 @@
+value,logged,yours,tolerance,pass
+groups 0.004,33288,33288.00000,exact,yes
+edge MI excess 0.004,0.007,0.00767,0.0015,yes
+stream rho 0.004,-0.09,-0.01692,exact,no
+reuse excess pct 0.004,-0.5,-0.43619,0.5863,yes
+groups 0.02,33288,33288.00000,exact,yes
+edge MI excess 0.02,0.009,0.00888,0.0013,yes
+stream rho 0.02,-0.20,-0.11502,exact,no
+reuse excess pct 0.02,-0.4,-0.51250,0.3449,yes
+groups 0.05,33288,33288.00000,exact,yes
+edge MI excess 0.05,0.009,0.00912,0.0019,yes
+stream rho 0.05,-0.06,-0.07532,exact,no
+reuse excess pct 0.05,-0.5,-0.47885,0.3026,yes
+groups 0.10,33288,33288.00000,exact,yes
+edge MI excess 0.10,0.006,0.00548,0.0015,yes
+stream rho 0.10,-0.08,-0.07991,exact,yes
+reuse excess pct 0.10,-0.8,-0.63867,0.4040,yes
+lag1 minimum,0.43,0.44295,exact,no
+lag1 maximum,0.51,0.52414,exact,no
+lag2 0.004,0.75,0.75640,exact,no
+lag2 0.10,1.07,1.10889,exact,no
+Voynich A edge MI excess,0.118,0.13417,0.0027,no
+Voynich A stream rho,0.46,0.45320,exact,no
+Voynich A reuse excess pct,4.0,2.73148,0.5201,no
+Voynich A lag1,1.25,1.20087,exact,no
+Voynich B edge MI excess,0.226,0.24735,0.0022,no
+Voynich B stream rho,0.62,0.62052,exact,yes
+Voynich B reuse excess pct,2.8,2.76044,0.7445,yes
+Voynich B lag1,1.24,1.33305,exact,no
+lag1 0.004,,0.44295,,reported
+lag2 0.004,,0.75640,,reported
+cells 0.004,,100.00000,,reported
+lag1 0.02,,0.46651,,reported
+lag2 0.02,,0.82361,,reported
+cells 0.02,,100.00000,,reported
+lag1 0.05,,0.52414,,reported
+lag2 0.05,,0.78674,,reported
+cells 0.05,,101.00000,,reported
+lag1 0.10,,0.45711,,reported
+lag2 0.10,,1.10889,,reported
+cells 0.10,,99.00000,,reported
+gate edge < 0.089 0.004,yes,yes,,yes
+gate reuse < 2.0 0.004,yes,yes,,yes
+rho <= 0 0.004,yes,yes,,yes
+gate edge < 0.089 0.02,yes,yes,,yes
+gate reuse < 2.0 0.02,yes,yes,,yes
+rho <= 0 0.02,yes,yes,,yes
+gate edge < 0.089 0.05,yes,yes,,yes
+gate reuse < 2.0 0.05,yes,yes,,yes
+rho <= 0 0.05,yes,yes,,yes
+gate edge < 0.089 0.10,yes,yes,,yes
+gate reuse < 2.0 0.10,yes,yes,,yes
+rho <= 0 0.10,yes,yes,,yes
