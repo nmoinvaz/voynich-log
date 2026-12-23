@@ -1,0 +1,31 @@
+reading,lang,measure,target,own,deciding,result,tolerance,target_at,failing_case_at
+logged,A,lines,1557,1557,yes,match,exact,results/t106.md:3,
+logged,A,words_per_line,7.2,7.2,no,match,exact,results/t106.md:3,
+logged,A,across_pairs,1443,1443,yes,match,exact,results/t106.md:3,
+logged,A,first_info,2.5%,2.5%,no,match,exact,results/t106.md:3,
+logged,A,last_info,2.1%,2.1%,yes,match,exact,results/t106.md:3,
+logged,A,kept_seed1_code_convention,-9%,-9%,no,match,"exact (one draw, seed 1)",results/t106.md:3,
+logged,A,kept_independent_draws,-9%,-8%,yes,match,"|d|=0.0105 tol=0.0496 (4 sd, SEown 0.0004, SEtarget 0.0112, +.005)",results/t106.md:3,
+logged,B,lines,2467,2467,yes,match,exact,results/t106.md:4,
+logged,B,words_per_line,9.3,9.3,no,match,exact,results/t106.md:4,
+logged,B,across_pairs,2385,2385,yes,match,exact,results/t106.md:4,
+logged,B,first_info,3.9%,3.9%,no,match,exact,results/t106.md:4,
+logged,B,last_info,2.6%,2.6%,yes,match,exact,results/t106.md:4,
+logged,B,kept_seed1_code_convention,6%,6%,no,match,"exact (one draw, seed 1)",results/t106.md:4,
+logged,B,kept_independent_draws,6%,6%,yes,match,"|d|=0.0047 tol=0.0222 (4 sd, SEown 0.0001, SEtarget 0.0043, +.005)",results/t106.md:4,
+current,A,lines,1557,1557,no,match,exact,results/t106.md:3,
+current,A,words_per_line,7.2,7.2,no,match,exact,results/t106.md:3,
+current,A,across_pairs,1443,1443,no,match,exact,results/t106.md:3,
+current,A,first_info,2.5%,2.5%,no,match,exact,results/t106.md:3,
+current,A,last_info,2.1%,2.1%,no,match,exact,results/t106.md:3,
+current,A,kept_seed1_code_convention,-9%,-6%,no,differs,"exact (one draw, seed 1)",results/t106.md:3,results/t1431/run1/counts.csv:4 vs results/t106.md:3
+current,A,kept_independent_draws,-9%,-7%,no,match,"|d|=0.0197 tol=0.0440 (4 sd, SEown 0.0003, SEtarget 0.0098, +.005)",results/t106.md:3,
+current,B,lines,2467,2466,no,differs,exact,results/t106.md:4,results/t1431/run1/counts.csv:5 vs results/t106.md:4
+current,B,words_per_line,9.3,9.3,no,match,exact,results/t106.md:4,
+current,B,across_pairs,2385,2384,no,differs,exact,results/t106.md:4,results/t1431/run1/counts.csv:5 vs results/t106.md:4
+current,B,first_info,3.9%,3.9%,no,match,exact,results/t106.md:4,
+current,B,last_info,2.6%,2.6%,no,match,exact,results/t106.md:4,
+current,B,kept_seed1_code_convention,6%,7%,no,differs,"exact (one draw, seed 1)",results/t106.md:4,results/t1431/run1/counts.csv:5 vs results/t106.md:4
+current,B,kept_independent_draws,6%,8%,no,match,"|d|=0.0164 tol=0.0254 (4 sd, SEown 0.0002, SEtarget 0.0051, +.005)",results/t106.md:4,
+logged,A,call: last info >= 2.1% and kept <= 50%,true,"0.0213, -0.080",yes,match,"T106 rule, Voynich side",tasks.csv:107,
+logged,B,call: last info >= 2.1% and kept <= 50%,true,"0.0257, 0.065",yes,match,"T106 rule, Voynich side",tasks.csv:107,

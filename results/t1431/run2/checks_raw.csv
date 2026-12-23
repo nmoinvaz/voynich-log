@@ -1,0 +1,29 @@
+reading,lang,measure,target,own,match,tolerance
+logged,A,lines,1557,1557,True,exact
+logged,A,words_per_line,7.2,7.2,True,exact
+logged,A,across_pairs,1443,1443,True,exact
+logged,A,first_info,2.5%,2.5%,True,exact
+logged,A,last_info,2.1%,2.1%,True,exact
+logged,A,kept_seed1_code_convention,-9%,-9%,True,"exact (one draw, seed 1)"
+logged,A,kept_independent_draws,-9%,-8%,True,"|d|=0.0105 tol=0.0496 (4 sd, SEown 0.0004, SEtarget 0.0112, +.005)"
+logged,B,lines,2467,2467,True,exact
+logged,B,words_per_line,9.3,9.3,True,exact
+logged,B,across_pairs,2385,2385,True,exact
+logged,B,first_info,3.9%,3.9%,True,exact
+logged,B,last_info,2.6%,2.6%,True,exact
+logged,B,kept_seed1_code_convention,6%,6%,True,"exact (one draw, seed 1)"
+logged,B,kept_independent_draws,6%,6%,True,"|d|=0.0047 tol=0.0222 (4 sd, SEown 0.0001, SEtarget 0.0043, +.005)"
+current,A,lines,1557,1557,True,exact
+current,A,words_per_line,7.2,7.2,True,exact
+current,A,across_pairs,1443,1443,True,exact
+current,A,first_info,2.5%,2.5%,True,exact
+current,A,last_info,2.1%,2.1%,True,exact
+current,A,kept_seed1_code_convention,-9%,-6%,False,"exact (one draw, seed 1)"
+current,A,kept_independent_draws,-9%,-7%,True,"|d|=0.0197 tol=0.0440 (4 sd, SEown 0.0003, SEtarget 0.0098, +.005)"
+current,B,lines,2467,2466,False,exact
+current,B,words_per_line,9.3,9.3,True,exact
+current,B,across_pairs,2385,2384,False,exact
+current,B,first_info,3.9%,3.9%,True,exact
+current,B,last_info,2.6%,2.6%,True,exact
+current,B,kept_seed1_code_convention,6%,7%,False,"exact (one draw, seed 1)"
+current,B,kept_independent_draws,6%,8%,True,"|d|=0.0164 tol=0.0254 (4 sd, SEown 0.0002, SEtarget 0.0051, +.005)"

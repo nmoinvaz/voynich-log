@@ -1,0 +1,11 @@
+variant,lang,lines,words_per_line,across_pairs,first_info,last_info,kept_seed1
+baseline (reviewed convention),A,1557,7.2,1443,2.5%,2.1%,-9%
+baseline (reviewed convention),B,2467,9.3,2385,3.9%,2.6%,6%
+paragraph instead of page for across pairs,A,1557,7.2,1415,2.5%,2.1%,-8%
+paragraph instead of page for across pairs,B,2467,9.3,2356,3.9%,2.6%,8%
+<-> joins instead of splitting,A,1557,6.9,1443,2.8%,2.3%,-7%
+<-> joins instead of splitting,B,2467,9.3,2385,4.0%,2.6%,6%
+comma joins instead of splitting,A,1557,6.7,1443,2.7%,2.2%,-12%
+comma joins instead of splitting,B,2467,8.7,2385,4.3%,2.8%,7%
+keep words with ? ' @ marks,A,1557,7.3,1443,2.7%,2.2%,-6%
+keep words with ? ' @ marks,B,2467,9.4,2385,4.0%,2.6%,8%
