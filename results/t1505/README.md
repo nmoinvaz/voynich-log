@@ -78,4 +78,4 @@ python3 -B -I scripts/t1505_replicates.py ~/Source/voynich-log/dl ~/Source/voyni
   results/t1505/replicates.json results/t1505/recount.json results/t700
 ```
 
-Each ran twice with identical output (cmp). Standard library only. The recount takes about 3 minutes.
+Each ran twice with identical output (cmp). Standard library only. The recount takes a few minutes.
