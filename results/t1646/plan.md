@@ -3,6 +3,13 @@
 Issue #1249. A new test, not a recount. Measure only. Written and pushed before any position of any Latin
 or Greek text is read.
 
+## Note after the forecast, 2026-12-23 10:36 PST, before any position is read
+
+The forecast (`forecast.md`) puts the Vulgate at q = 0.8396, below 0.90, so its control is not run. "A text
+... is undecidable" below is about the prose texts. For the Vulgate a missed forecast or control has the
+one effect stated after it: a p above .05 cannot read as `refuted`. The Vulgate is still scored. Pliny
+(q = 0.5764) is scored as reported, with no control.
+
 ## Question
 
 If each written line is a unit of text, grammar may give one-letter twins (`eum`/`eam`) different places
