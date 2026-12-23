@@ -1,7 +1,7 @@
 step,blind reading,reviewed code convention,where,effect
 compare8 definitions and agreement rule,not defined in any permitted report; see plan.md,taken from the code after the blind pass,scripts/compare8.py:46-56,decides every score
 chant pool and order,"chants with volpiano and manuscript text, file order","every chant with volpiano, sorted by source, folio, sequence",scripts/mx.py load,changes which chants are drawn; scores unchanged (effects.txt)
-"choosing the 1,659 chants","1,659 drawn with Random(1)","Random(1) shuffle, keep chants with 8 or more runs of 3+ hyphens until 30,000 runs",scripts/mx.py:128-140,moves values in the second decimal or first percent; scores unchanged (effects.txt)
+"choosing the 1,659 chants","1,659 drawn with Random(1)","Random(1) shuffle, keep chants with 8 or more runs of 3+ hyphens until 30,000 runs",scripts/mx.py:128-140,moves word repeats and one-off by up to 0.2 and shares by about 1 point; scores unchanged (effects.txt)
 barlines and line breaks,only hyphen runs split words,3 4 5 6 7 77 also close a word,scripts/mx.py:64-98,"word count 22,057 blind against 27,778; symbols per unit 5.15 against 4.76"
 interval after missing music,previous note carried over,the first note after a 6 has no step,scripts/mx.py:100-126,"interval unit counts only; part of 27,778 against 27,533"
 notes written 8,kept,removed with 0 1 2,scripts/mx.py:69,none: no 8 in the sample
