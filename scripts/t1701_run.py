@@ -198,10 +198,12 @@ def passes_at():
     return next(h for h in range(PERMS + 1) if (1 + h) / (1 + PERMS) >= ALPHA)
 
 
-def judge(values, observed_arr, arrs):
-    """The pooled statistic and each class's, with p from the same arrangements."""
+def judge(values, observed_arr, arrs, breakdown=False):
+    """The pooled statistic and each class's, with p from the same arrangements.
+    A breakdown drops the arrangements that leave no class defined."""
     observed = pooled(values, observed_arr)
-    null = [pooled(values, arr) for arr in arrs]
+    used = [arr for arr in arrs if any(class_r(v, a) for v, a in zip(values, arr))] if breakdown else arrs
+    null = [pooled(values, arr) for arr in used]
     hits = sum(v >= observed - SLACK for v in null)
     ordered = sorted(null)
     per_class, weight = {}, 0
@@ -227,7 +229,8 @@ def judge(values, observed_arr, arrs):
             "r_consecutive": math.fsum(v["weight"] * v["r_consecutive"] for v in scored),
             "r_far": math.fsum(v["weight"] * v["r_far"] for v in scored), "consecutive_pairs": weight,
             "null_mean": math.fsum(null) / len(null), "null_q95": t1663.quantile(ordered, 95),
-            "null_q99": t1663.quantile(ordered, 99), "classes": per_class}, null
+            "null_q99": t1663.quantile(ordered, 99), "classes": per_class,
+            **({"kept": len(null)} if breakdown else {})}, null
 
 
 def z_of(cls, counts):
@@ -457,7 +460,7 @@ def fixed_pairs(s, values):
 
 
 def report(s, values, near=None, far=None):
-    return judge(values, *arrangements(s, near, far))
+    return judge(values, *arrangements(s, near, far), breakdown=near is not None)
 
 
 def run_score(dl, name, out):
