@@ -1,4 +1,8 @@
-"""T1539: recount of T641 from its reports. Usage: t1539_recount.py DL OUTDIR"""
+"""T1539: recount of T641. Usage: t1539_recount.py DL OUTDIR
+
+blind.json follows the plan. recount.json adds the conventions read in the reviewed code, and
+unstated.json drops one of them at a time.
+"""
 
 import hashlib
 import json
@@ -25,6 +29,8 @@ LATIN = {"L1", "L2", "L3", "L4", "L5", "L6", "L7", "B3"}
 HYPHENS = ("-", "‐", "‑", "⸗", "=")
 TERMINAL = (".", ";", ":", "!", "?", "·")
 PILCROWS = ("¶", "⁋", "⸿")
+CODE = ("any_punctuation", "not_sign", "two_pilcrows", "casefold_first", "rng_sample",
+        "skip_fros", "drop_wordless_start")
 NS = "{http://www.loc.gov/standards/alto/ns-v4#}"
 
 
@@ -39,9 +45,13 @@ def read_manifest(dl):
     return [name for _, name in entries if name.endswith(".xml")], info
 
 
-def tokens(text):
+def tokens(text, use):
+    if "casefold_first" in use:
+        text = text.casefold()
     plain = "".join(c for c in unicodedata.normalize("NFD", text)
-                    if not unicodedata.category(c).startswith("M")).casefold()
+                    if not unicodedata.category(c).startswith("M"))
+    if "casefold_first" not in use:
+        plain = plain.casefold()
     out, run = [], []
     for c in plain:
         if c.isalpha():
@@ -54,7 +64,7 @@ def tokens(text):
     return out
 
 
-def read_blocks(path):
+def read_blocks(path, use):
     root = ET.parse(path).getroot()
     labels = {t.get("ID"): t.get("LABEL") for t in root.iter(NS + "OtherTag")}
     for block in root.iter(NS + "TextBlock"):
@@ -66,16 +76,16 @@ def read_blocks(path):
             if labels.get(line.get("TAGREFS")) not in (None, "DefaultLine", "Main"):
                 continue
             text = " ".join(s.get("CONTENT", "") for s in line.iter(NS + "String")).strip()
-            words = tokens(text)
+            words = tokens(text, use)
             if words:
                 lines.append((text, words))
         yield lines
 
 
-def read_manuscripts(dl, names):
+def read_manuscripts(dl, names, use):
     blocks = {i: [] for i in IDS}
     for name in names:
-        blocks[FOLDERS[Path(name).parent.name]].extend(read_blocks(dl / name))
+        blocks[FOLDERS[Path(name).parent.name]].extend(read_blocks(dl / name, use))
     return blocks
 
 
@@ -88,24 +98,31 @@ def vocabularies(blocks):
     return vocab
 
 
-def split_filter(bs, vocab):
+def split_filter(bs, vocab, use):
+    hyphens = HYPHENS + (("¬",) if "not_sign" in use else ())
+    pilcrows = PILCROWS[:2] if "two_pilcrows" in use else PILCROWS
     counts = Counter()
     tested = []
     for block in bs:
         for i, (text, words) in enumerate(block):
             counts["lines"] += 1
-            if i == 0 or text.startswith(PILCROWS):
+            if i == 0 or text.startswith(pilcrows):
                 counts["first"] += 1
                 continue
             before_text, before = block[i - 1]
             head = words[0]
             joined = before[-1] + head
             reason = None
-            if before_text.rstrip().endswith(HYPHENS):
+            end = before_text.rstrip()
+            if "any_punctuation" in use:
+                terminal = unicodedata.category(end[-1]).startswith("P")
+            else:
+                terminal = end.endswith(TERMINAL)
+            if end.endswith(hyphens):
                 reason = "marked"
             elif vocab[joined] > 0 and vocab[head] < vocab[joined]:
                 reason = "joined"
-            elif vocab[head] == 0 and not before_text.rstrip().endswith(TERMINAL):
+            elif vocab[head] == 0 and not terminal:
                 reason = "rare"
             if reason:
                 counts[reason] += 1
@@ -208,7 +225,7 @@ def plant(lines, stats, pair):
     return is_low(opens[a], stats[a][1], stats[a][2]) and is_high(opens[b], stats[b][1], stats[b][2])
 
 
-def controls(tested):
+def controls(tested, use):
     stats = moments(tested)
     low, high, best, pair = feasibility(stats)
     rng = random.Random(641)
@@ -216,8 +233,11 @@ def controls(tested):
     for _ in range(20):
         shuffled = []
         for words in tested:
-            w = list(words)
-            rng.shuffle(w)
+            if "rng_sample" in use:
+                w = rng.sample(words, len(words))
+            else:
+                w = list(words)
+                rng.shuffle(w)
             shuffled.append(w)
         flags += voynich_sized(shuffled, stats)
         if pair:
@@ -227,19 +247,19 @@ def controls(tested):
             "high": pair[2] if pair else None, "flags": flags, "found": found}
 
 
-def manuscripts(dl):
+def manuscripts(dl, use):
     names, info = read_manifest(dl)
-    blocks = read_manuscripts(dl, names)
+    blocks = read_manuscripts(dl, names, use)
     vocab = vocabularies(blocks)
     rows = {}
     for ident in IDS:
-        counts, tested = split_filter(blocks[ident], vocab[ident in LATIN])
+        counts, tested = split_filter(blocks[ident], vocab[ident in LATIN], use)
         row = {k: counts[k] for k in ("lines", "first", "marked", "joined", "rare", "empty")}
         removed = row["marked"] + row["joined"] + row["rare"]
         row["removed"] = removed
         row["removed_percent"] = 100 * removed / (row["lines"] - row["first"])
         row["later_kept"] = len(tested)
-        row["gate"] = controls(tested)
+        row["gate"] = controls(tested, use)
         rows[ident] = row
     return info, rows
 
@@ -255,7 +275,7 @@ def clean(text, join):
     return paragraph, words
 
 
-def read_ivtff(path):
+def read_ivtff(path, use):
     """Lines as (section, paragraph first, words)."""
     page = section = None
     new = True
@@ -271,8 +291,12 @@ def read_ivtff(path):
         locus = re.match(r"<(f[^>.]+)\.[^,>]+,(.)(\w+)[^>]*>\s*(.*)", raw)
         if not locus or not locus.group(3).startswith("P"):
             continue
+        if "skip_fros" in use and locus.group(1) == "fRos":
+            continue
         paragraph, words = clean(locus.group(4), "")
-        new = new or locus.group(2) == "@" or paragraph
+        start = locus.group(2) == "@" or paragraph
+        if not (start and not words and "drop_wordless_start" in use):
+            new = new or start
         if not words:
             continue
         if section in ("A", "B"):
@@ -303,14 +327,41 @@ def voynich_rows(lines):
     return rows
 
 
+def recount(dl, use):
+    info, rows = manuscripts(dl, use)
+    voynich = {name: voynich_rows(read_ivtff(dl / f"ivtff/{name}-n.txt", use))
+               for name in ("ZL3b", "IT2a")}
+    return {"inputs": info, "manuscripts": rows, "voynich": voynich}
+
+
+def changed(a, b):
+    """Cells of a that differ from b."""
+    out = {}
+    for ident, row in a["manuscripts"].items():
+        other = b["manuscripts"][ident]
+        for key, value in row.items():
+            if key == "gate":
+                for k, v in value.items():
+                    if v != other["gate"][k]:
+                        out[f"{ident}.{k}"] = [v, other["gate"][k]]
+            elif value != other[key]:
+                out[f"{ident}.{key}"] = [value, other[key]]
+    for name, rows in a["voynich"].items():
+        for x, y in zip(rows, b["voynich"][name], strict=True):
+            for k, v in x.items():
+                if v != y[k]:
+                    out[f"{name}.{x['section']}.{x['lines']}.{x['initial']}.{k}"] = [v, y[k]]
+    return out
+
+
 def main():
     dl, out = Path(sys.argv[1]).expanduser(), Path(sys.argv[2])
-    info, rows = manuscripts(dl)
-    voynich = {name: voynich_rows(read_ivtff(dl / f"ivtff/{name}-n.txt"))
-               for name in ("ZL3b", "IT2a")}
-    result = {"inputs": info, "manuscripts": rows, "voynich": voynich}
     out.mkdir(parents=True, exist_ok=True)
-    (out / "recount.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
+    judged = recount(dl, frozenset(CODE))
+    ablation = {name: changed(recount(dl, frozenset(CODE) - {name}), judged) for name in CODE}
+    for file, result in (("blind.json", recount(dl, frozenset())), ("recount.json", judged),
+                         ("unstated.json", ablation)):
+        (out / file).write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":
