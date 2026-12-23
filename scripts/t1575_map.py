@@ -75,7 +75,7 @@ def tokens(text):
 
 def paragraph_loci(path, lang):
     for m in locus_lines(path):
-        if m[4].startswith("P") and m[1] in lang:
+        if m[4].startswith("P") and (lang is None or m[1] in lang):
             yield dict(page=m[1], num=int(m[2]), toks=tokens(m[5]),
                        start="<%>" in m[5] or m[3] == "@", end="<$>" in m[5])
 
@@ -128,12 +128,12 @@ def seven(lines):
                 oe=total / expected, counts=[obs[p] for p in PAIRS], exp_by_pair=[exp[p] for p in PAIRS])
 
 
-def map_check(dl, src, lang):
+def map_check(dl, src):
     T = table(src)
-    zl = {(l["page"], l["num"]): l for l in paragraph_loci(Path(dl) / "ivtff/ZL3b-n.txt", lang)}
+    zl = {(l["page"], l["num"]): l for l in paragraph_loci(Path(dl) / "ivtff/ZL3b-n.txt", None)}
     aligned = unmapped = agree8 = agree12 = 0
     confusion = Counter()
-    for l in paragraph_loci(Path(dl) / "ivtff" / NATIVE[src], lang):
+    for l in paragraph_loci(Path(dl) / "ivtff" / NATIVE[src], None):
         ref = zl.get((l["page"], l["num"]))
         if not ref or not l["toks"] or len(ref["toks"]) != len(l["toks"]) or not re.fullmatch("[a-z]+", ref["toks"][0]):
             continue
@@ -158,7 +158,7 @@ def recount(dl, src, served):
     srv, skipped, none = openers(list(paragraph_loci(served, lang)), served_class)
     words = [t for m in locus_lines(served) for t in tokens(m[5])]
     readable = [dict(l, toks=[t for t in l["toks"] if "?" not in t]) for l in paragraph_loci(served, lang)]
-    return dict(seven_native=seven(nat), seven_served=seven(srv), map_check=map_check(dl, src, lang),
+    return dict(seven_native=seven(nat), seven_served=seven(srv), map_check=map_check(dl, src),
                 openers=dict(lines=len(nat_loci), first_token_skipped=skipped, no_opener=none,
                              classes=dict(sorted(Counter(l["cls"] for l in srv).items()))),
                 loaders=seven(openers(readable, served_class)[0]),

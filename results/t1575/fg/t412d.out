@@ -1,0 +1,95 @@
+## T412d: spelled, context-set or free? A map of the switches inside the word
+
+Common frames only (>= 10 tokens). R as T412b; context = excess I(value; neighbor | frame), null shuffles values within frame.
+
+### Natural controls (Bible words in the Voynich's ZL lines)
+
+| Switch | Tokens (common frames) | Values | R frame share (95%) | Prev last glyph: bits (z) | Next first glyph: bits (z) | Page: bits (z) | Reading |
+|---|---:|---|---|---|---|---|---|
+| Latin final m/s | 6393 | m 0.52, s 0.48 | 0.675 (0.657 to 0.694) | +0.0722 (25.2) | +0.0163 (6.0) | +0.0394 (10.6) | spelled |
+| Latin final i/o | 2843 | i 0.62, o 0.38 | 0.442 (0.410 to 0.474) | +0.1792 (27.1) | +0.0404 (6.2) | +0.0395 (6.4) | context-set |
+| Latin final a/i | 2628 | i 0.66, a 0.34 | 0.614 (0.584 to 0.645) | +0.1051 (23.7) | +0.0229 (5.2) | +0.0286 (4.3) | spelled |
+| Latin inside i/o | 6970 | i 0.64, o 0.36 | 0.858 (0.843 to 0.872) | +0.0082 (7.4) | +0.0058 (3.8) | +0.0070 (3.0) | spelled |
+| Latin inside a/i | 7595 | i 0.58, a 0.42 | 0.904 (0.892 to 0.916) | +0.0048 (3.5) | +0.0063 (5.4) | +0.0100 (6.4) | spelled |
+| Italian final a/o | 8798 | o 0.55, a 0.45 | 0.640 (0.621 to 0.658) | +0.0813 (43.9) | +0.0555 (24.7) | +0.0342 (10.8) | spelled |
+| Italian final i/o | 9686 | i 0.51, o 0.49 | 0.786 (0.771 to 0.800) | +0.0567 (37.4) | +0.0187 (7.4) | +0.0296 (14.8) | spelled |
+| Italian final e/i | 9920 | e 0.51, i 0.49 | 0.743 (0.726 to 0.760) | +0.0440 (33.5) | +0.0481 (28.3) | +0.0275 (11.1) | spelled |
+| Italian inside a/e | 7212 | e 0.54, a 0.46 | 0.845 (0.830 to 0.859) | +0.0081 (6.9) | +0.0311 (22.8) | +0.0090 (4.2) | spelled |
+| Italian inside t/v | 2651 | t 0.76, v 0.24 | 0.834 (0.809 to 0.860) | +0.0111 (5.5) | +0.0123 (5.0) | +0.0230 (8.8) | spelled |
+| German final n/r | 8872 | n 0.56, r 0.44 | 0.719 (0.704 to 0.733) | +0.0231 (14.6) | +0.0236 (14.6) | +0.0342 (13.8) | spelled |
+| German final n/s | 6815 | n 0.74, s 0.26 | 0.742 (0.725 to 0.758) | +0.0299 (15.3) | +0.0293 (13.3) | +0.0159 (6.8) | spelled |
+| German final r/s | 5651 | r 0.68, s 0.32 | 0.595 (0.574 to 0.617) | +0.0265 (9.5) | +0.0470 (18.7) | +0.0320 (9.0) | spelled |
+| German inside a/e | 11350 | e 0.58, a 0.42 | 0.891 (0.879 to 0.903) | +0.0066 (7.6) | +0.0132 (14.3) | +0.0092 (8.3) | spelled |
+| German inside a/i | 14402 | i 0.55, a 0.45 | 0.893 (0.883 to 0.903) | +0.0099 (12.8) | +0.0093 (10.5) | +0.0153 (9.7) | spelled |
+| Latin final m/s, values shuffled within page (free plant) | 6393 | s 0.52, m 0.48 | 0.001 (-0.009 to 0.011) | -0.0036 (-0.7) | +0.0032 (0.6) | +0.0032 (0.6) | free stroke |
+
+Controls: agreement found in every language pass; free plant reads free stroke (pass).
+
+### Voynich
+
+#### ZL A
+
+| Switch | Tokens (common frames) | Values | R frame share (95%) | Prev last glyph: bits (z) | Next first glyph: bits (z) | Page: bits (z) | Reading |
+|---|---:|---|---|---|---|---|---|
+| e-run | 1186 | 1 0.69, 2 0.29, 3 0.02 | 0.175 (0.131 to 0.219) | -0.0188 (-1.9) | -0.0065 (-0.7) | -0.0028 (-0.2) | free stroke |
+| i-run | 1264 | 2 0.85, 1 0.14, 3 0.01 | 0.113 (0.047 to 0.178) | +0.0086 (1.3) | +0.0134 (1.5) | +0.0165 (1.6) | free stroke |
+| k/t | 1825 | k 0.57, t 0.43 | 0.017 (-0.005 to 0.039) | +0.0154 (1.7) | -0.0081 (-0.8) | +0.0275 (2.9) | free stroke |
+| ch/sh | 2807 | ch 0.70, sh 0.30 | 0.079 (0.054 to 0.104) | +0.0056 (0.9) | +0.0301 (4.3) | +0.0194 (2.2) | context-set |
+| q before o | 1496 | - 0.59, q 0.41 | 0.099 (0.067 to 0.130) | +0.0454 (4.3) | -0.0109 (-1.0) | +0.0265 (2.3) | context-set |
+| a/o before closer | 3921 | o 0.54, a 0.46 | 0.474 (0.414 to 0.533) | +0.0074 (1.8) | +0.0222 (4.3) | +0.0364 (8.2) | context-set |
+| l/r last | 2587 | l 0.55, r 0.45 | 0.036 (0.019 to 0.053) | +0.0165 (3.2) | +0.0321 (4.6) | +0.0290 (3.0) | context-set |
+| d before final y | 1860 | - 0.88, d 0.12 | 0.581 (0.499 to 0.663) | +0.0019 (0.4) | +0.0059 (1.2) | -0.0020 (-0.5) | spelled |
+
+#### ZL B
+
+| Switch | Tokens (common frames) | Values | R frame share (95%) | Prev last glyph: bits (z) | Next first glyph: bits (z) | Page: bits (z) | Reading |
+|---|---:|---|---|---|---|---|---|
+| e-run | 6911 | 1 0.66, 2 0.33, 3 0.02 | 0.199 (0.177 to 0.222) | +0.0071 (2.0) | +0.0071 (1.7) | +0.0365 (7.7) | free stroke |
+| i-run | 3347 | 2 0.87, 1 0.12, 3 0.00 | 0.315 (0.222 to 0.408) | +0.0066 (1.6) | +0.0052 (1.2) | +0.0527 (8.1) | free stroke |
+| k/t | 7205 | k 0.66, t 0.34 | 0.086 (0.070 to 0.102) | +0.0154 (5.6) | +0.0128 (4.3) | +0.0226 (5.2) | context-set |
+| ch/sh | 5634 | ch 0.64, sh 0.36 | 0.052 (0.037 to 0.068) | +0.0014 (0.3) | +0.0259 (5.8) | +0.0244 (3.9) | context-set |
+| q before o | 7018 | - 0.52, q 0.48 | 0.136 (0.115 to 0.156) | +0.1095 (36.2) | +0.0141 (4.5) | +0.0500 (9.7) | context-set |
+| a/o before closer | 7855 | a 0.72, o 0.28 | 0.484 (0.459 to 0.509) | +0.0193 (9.1) | +0.0087 (3.5) | +0.0367 (11.8) | context-set |
+| l/r last | 4691 | l 0.55, r 0.45 | 0.099 (0.081 to 0.117) | +0.0095 (2.7) | +0.0936 (20.7) | +0.0406 (6.3) | context-set |
+| d before final y | 7549 | d 0.55, - 0.45 | 0.205 (0.182 to 0.227) | +0.0064 (2.7) | +0.0229 (5.7) | +0.0352 (6.9) | context-set |
+
+#### IT A
+
+| Switch | Tokens (common frames) | Values | R frame share (95%) | Prev last glyph: bits (z) | Next first glyph: bits (z) | Page: bits (z) | Reading |
+|---|---:|---|---|---|---|---|---|
+| e-run | 1256 | 1 0.68, 2 0.29, 3 0.02 | 0.181 (0.142 to 0.220) | -0.0179 (-1.8) | -0.0169 (-1.6) | +0.0092 (0.7) | free stroke |
+| i-run | 1318 | 2 0.81, 1 0.17, 3 0.02 | 0.097 (0.051 to 0.143) | +0.0060 (0.6) | -0.0080 (-0.9) | +0.0120 (0.9) | free stroke |
+| k/t | 1894 | k 0.58, t 0.42 | 0.019 (-0.006 to 0.044) | +0.0152 (1.8) | -0.0093 (-1.1) | +0.0453 (4.6) | free stroke |
+| ch/sh | 2814 | ch 0.70, sh 0.30 | 0.084 (0.063 to 0.105) | +0.0047 (0.7) | +0.0359 (4.7) | +0.0167 (2.5) | context-set |
+| q before o | 1678 | - 0.60, q 0.40 | 0.090 (0.057 to 0.123) | +0.0364 (4.7) | -0.0121 (-1.2) | +0.0303 (2.9) | context-set |
+| a/o before closer | 4103 | o 0.55, a 0.45 | 0.446 (0.381 to 0.511) | +0.0136 (3.1) | +0.0236 (3.5) | +0.0501 (10.2) | unclear |
+| l/r last | 2756 | l 0.55, r 0.45 | 0.039 (0.022 to 0.055) | +0.0158 (2.3) | +0.0410 (5.3) | +0.0281 (3.1) | context-set |
+| d before final y | 1845 | - 0.88, d 0.12 | 0.569 (0.497 to 0.641) | +0.0031 (0.7) | +0.0031 (0.6) | +0.0018 (0.4) | spelled |
+
+#### IT B
+
+| Switch | Tokens (common frames) | Values | R frame share (95%) | Prev last glyph: bits (z) | Next first glyph: bits (z) | Page: bits (z) | Reading |
+|---|---:|---|---|---|---|---|---|
+| e-run | 6964 | 1 0.64, 2 0.33, 3 0.02 | 0.202 (0.180 to 0.225) | +0.0060 (1.8) | +0.0044 (1.1) | +0.0385 (8.1) | free stroke |
+| i-run | 3384 | 2 0.58, 1 0.40, 3 0.03 | 0.086 (0.059 to 0.112) | +0.0021 (0.5) | +0.0103 (1.5) | +0.1213 (14.5) | free stroke |
+| k/t | 7201 | k 0.66, t 0.34 | 0.087 (0.069 to 0.104) | +0.0147 (4.8) | +0.0131 (3.9) | +0.0287 (6.4) | context-set |
+| ch/sh | 5589 | ch 0.64, sh 0.36 | 0.053 (0.039 to 0.067) | +0.0001 (0.0) | +0.0263 (7.6) | +0.0285 (5.6) | context-set |
+| q before o | 7284 | - 0.53, q 0.47 | 0.136 (0.117 to 0.156) | +0.1067 (34.2) | +0.0160 (4.1) | +0.0476 (9.0) | context-set |
+| a/o before closer | 7998 | a 0.70, o 0.30 | 0.442 (0.411 to 0.473) | +0.0259 (11.2) | +0.0065 (3.1) | +0.0418 (10.6) | context-set |
+| l/r last | 4735 | l 0.53, r 0.47 | 0.092 (0.075 to 0.110) | +0.0065 (2.1) | +0.0966 (19.5) | +0.0448 (6.5) | context-set |
+| d before final y | 7695 | d 0.55, - 0.45 | 0.212 (0.186 to 0.238) | +0.0082 (3.2) | +0.0201 (5.1) | +0.0343 (7.2) | context-set |
+
+### Readings by switch
+
+| Switch | A (ZL / IT2a) | B (ZL / IT2a) | Verdict A | Verdict B |
+|---|---|---|---|---|
+| e-run | free stroke / free stroke | free stroke / free stroke | free stroke | free stroke |
+| i-run | free stroke / free stroke | free stroke / free stroke | free stroke | free stroke |
+| k/t | free stroke / free stroke | context-set / context-set | free stroke | context-set |
+| ch/sh | context-set / context-set | context-set / context-set | context-set | context-set |
+| q before o | context-set / context-set | context-set / context-set | context-set | context-set |
+| a/o before closer | context-set / unclear | context-set / context-set | undecided | context-set |
+| l/r last | context-set / context-set | context-set / context-set | context-set | context-set |
+| d before final y | spelled / spelled | context-set / context-set | spelled | context-set |
+
+Verdict: see the readings by switch.

@@ -113,3 +113,8 @@ Steps the report and task row leave open, taken as the reviewed code has them. L
 The first timed step split words at `<~>`, as the parse steps above say. FG2a's map check then gave 2,318 of 2,341
 against T742's 2,338 of 2,362. The cause is that step: T742's plan states that `<~>` is a join, not a gap. T742's
 reader now joins at `<~>`. The served file is unchanged, and `<~>` still counts for its gap flags, as in T646.
+
+## Second correction to the map check
+
+The join alone gives 2,314 of 2,337. The other cause is the `$L` filter, which I applied to the map check too.
+T742's plan states it for the count rows only. The map check now takes every page.
