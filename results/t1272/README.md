@@ -26,8 +26,8 @@ The CD2a lower bound is the closest call: 1.63 printed against 1.6442, tolerance
 
 ## First pass and unstated steps
 
-The counts under `plan.md` alone are in `counts_plan.json`, pushed in commit 3d56af34 before any
-T742 code was opened. FG2a matched at 636. CD2a read 428, ZL3b 648 and GC2a 645, with more rows in
+The counts under `plan.md` alone were pushed in commit 3d56af34, before any T742 code was opened.
+They are now `counts_plan.json`. FG2a matched at 636. CD2a read 428, ZL3b 648 and GC2a 645, with more rows in
 every reading. `unstated.csv` lists each step and `effects.csv` its effect alone.
 
 | Step | T742's code | Effect on the deciding numbers |
@@ -74,7 +74,8 @@ and `T=results/t442/t442b_tables.json`. O is `results/t1272`.
 
 | Command | Exit |
 |---|---|
-| `scripts/t1272_recount.py $D $T $O/counts_plan.json plan` | 0 |
+| At 3d56af34: `scripts/t1272_recount.py $D $T $O/counts.json > $O/recount.log` | 0 |
+| `scripts/t1272_recount.py $D $T <scratch>/plan.json plan` | 0 |
 | `scripts/t1272_recount.py $D $T $O/counts.json > $O/recount.log` | 0 |
 | `scripts/t1272_steps.py scripts $D $T $O/effects.csv` | 0 |
 | `scripts/t1272_checks.py "$PWD" $D $O/checks.csv > $O/checks.log` | 0 |
@@ -83,5 +84,5 @@ The last three ran twice; `counts.json`, `recount.log`, `effects.csv`, `checks.c
 `checks.log` are byte-identical (`cmp`). `t1272_checks.py` first exited 1, because T328's imports
 read `sys.argv`; the script now sets it.
 
-`counts_plan.json` and `recount_plan.log` come from the script at 3d56af34. The current script with
-`plan` gives the same values, plus the `cut_se` field added later.
+`counts_plan.json` and `recount_plan.log` are the first row's outputs, renamed. The current script
+with `plan` gives the same values, plus the `cut_se` field added later.
