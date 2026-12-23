@@ -1,0 +1,475 @@
+script,task,role,readers,findings,snapshot
+t1001_compare.py,T1001,outside transcription audit,,F1094,frozen
+t1001_run.py,T1001,outside transcription audit,,F1094,frozen
+t1001_time.py,T1001,outside transcription audit,,F1094,frozen
+t1003_recount.py,T1003,parser,,F1086,frozen
+t1004_compare.py,T1004,"helper, downstream or no IVTFF tokenization",,F1085,frozen
+t1004_one_worker.py,T1004,"helper, downstream or no IVTFF tokenization",,F1085,frozen
+t1004_run.sh,T1004,launcher or data,,F1085,frozen
+t1007_gate.py,T1007,consumer,t442_ivtff.py,F1102,later
+t1007_score.py,T1007,"helper, downstream or no IVTFF tokenization",,F1102,later
+t800_after.py,T800,consumer,t800_padding.py,F894,frozen
+t800_graph.py,T800,graph,,F894,frozen
+t800_padding.py,T800,parser,,F894,frozen
+t800_run.sh,T800,launcher or data,,F894,frozen
+t801_audit.py,T801,parser consumer,nulls_hapax_confirm.py t760_heads.py,F903,frozen
+t802_audit.py,T802,parser consumer,t328_gap_junction.py t442_ivtff.py,F904,frozen
+t803_audit.py,T803,"helper, downstream or no IVTFF tokenization",,F905,frozen
+t804_audit.py,T804,"helper, downstream or no IVTFF tokenization",,F906,frozen
+t805_report.py,T805,"helper, downstream or no IVTFF tokenization",,F898,frozen
+t805_strings.py,T805,consumer,t790_phrase.py,F898,frozen
+t806_graph.py,T806,graph,,F901,frozen
+t806_run.sh,T806,launcher or data,,F901,frozen
+t806_tie.py,T806,parser,,F901,frozen
+t807_branches.py,T807,parser consumer,t130_133.py t328_gap_junction.py t763_units.py vx.py,F897,frozen
+t807_findings.py,T807,parser consumer,t294_catchwords.py t763_units.py t790_phrase.py t807_branches.py,F897,frozen
+t807_units.py,T807,parser consumer,t409_label_closers.py t763_units.py t807_branches.py,F897,frozen
+t808_graph.py,T808,graph,,F896,frozen
+t808_order.py,T808,parser,,F896,frozen
+t809_audit.py,T809,consumer,t809_slots.py,F902,frozen
+t809_independent.py,T809,parser,,F902,frozen
+t809_map.py,T809,consumer,t763_units.py t809_slots.py,F902,frozen
+t809_slots.py,T809,parser,,F902,frozen
+t810_register.py,T810,parser,,F895,frozen
+t810_report.py,T810,"helper, downstream or no IVTFF tokenization",,F895,frozen
+t810_score.py,T810,consumer,t810_register.py,F895,frozen
+t811_mapcheck.py,T811,"helper, downstream or no IVTFF tokenization",,F912,frozen
+t811_run.py,T811,consumer,t442_ivtff.py,F912,frozen
+t811_run.sh,T811,launcher or data,,F912,frozen
+t811_table.py,T811,"helper, downstream or no IVTFF tokenization",,F912,frozen
+t812_far.py,T812,consumer,t810_register.py,F899,frozen
+t812_report.py,T812,"helper, downstream or no IVTFF tokenization",,F899,frozen
+t812_score.py,T812,consumer,t810_register.py,F899,frozen
+t813_report.py,T813,"helper, downstream or no IVTFF tokenization",,F900,frozen
+t813_variants.py,T813,parser consumer,t790_phrase.py,F900,frozen
+t814_gen.py,T814,outside transcription audit,,F918,frozen
+t814_seg.py,T814,outside transcription audit,,F918,frozen
+t814_stage1.py,T814,outside transcription audit,,F918,frozen
+t815_gate.py,T815,outside transcription audit,,F924,frozen
+t816_bar.py,T816,consumer,t790_phrase.py t813_variants.py,F909,frozen
+t816_graph.py,T816,graph,,F909,frozen
+t816_pilot.py,T816,consumer,t790_phrase.py,F909,frozen
+t816_summary.py,T816,"helper, downstream or no IVTFF tokenization",,F909,frozen
+t817_graph.py,T817,graph,,F907,frozen
+t817_run.sh,T817,launcher or data,,F907,frozen
+t817_spaces.py,T817,parser consumer,t806_tie.py,F907,frozen
+t818_audit.py,T818,"helper, downstream or no IVTFF tokenization",,F920,frozen
+t819_gate.py,T819,consumer,t442_ivtff.py,F921,frozen
+t819_report.py,T819,"helper, downstream or no IVTFF tokenization",,F921,frozen
+t819_run.sh,T819,launcher or data,,F921,frozen
+t820_batch.sh,T820,launcher or data,,F922,frozen
+t820_jobs.py,T820,"helper, downstream or no IVTFF tokenization",,F922,frozen
+t820_plant.py,T820,"helper, downstream or no IVTFF tokenization",,F922,frozen
+t820_report.py,T820,"helper, downstream or no IVTFF tokenization",,F922,frozen
+t820_run.sh,T820,launcher or data,,F922,frozen
+t821_graph.py,T821,graph,,F979,frozen
+t821_small.sh,T821,launcher or data,,F979,frozen
+t821_t389.sh,T821,launcher or data,,F979,frozen
+t821_t389_stage1_a.txt,T821,launcher or data,,F979,frozen
+t821_t389_stage1_b.txt,T821,launcher or data,,F979,frozen
+t821_t389_stage2_a.txt,T821,launcher or data,,F979,frozen
+t821_t389_stage2_b.txt,T821,launcher or data,,F979,frozen
+t821_t389b.sh,T821,launcher or data,,F979,frozen
+t821_t646.py,T821,audit or replay driver,,F979,frozen
+t821_wrap.py,T821,audit or replay driver,,F979,frozen
+t822_collect.py,T822,audit or replay driver,,F913,frozen
+t822_run.sh,T822,launcher or data,,F913,frozen
+t822_wrap.py,T822,consumer,nulls_hapax_confirm.py t813_variants.py,F913,frozen
+t823_graph.py,T823,graph,,F908,frozen
+t823_reset.py,T823,consumer,t806_tie.py t817_spaces.py,F908,frozen
+t823_run.sh,T823,launcher or data,,F908,frozen
+t823_where.py,T823,consumer,t817_spaces.py,F908,frozen
+t824_audit.py,T824,consumer,t824_gate.py,F910,frozen
+t824_gate.py,T824,parser consumer,t442_ivtff.py t790_phrase.py,F910,frozen
+t825_above.py,T825,consumer,t806_tie.py t817_spaces.py,F914,frozen
+t825_graph.py,T825,graph,,F914,frozen
+t825_run.sh,T825,launcher or data,,F914,frozen
+t826_gate.py,T826,"helper, downstream or no IVTFF tokenization",,F911,frozen
+t826_position.py,T826,consumer,t824_gate.py,F911,frozen
+t827_direction.py,T827,parser consumer,t294_catchwords.py,F915,frozen
+t828_direction.py,T828,parser consumer,t294_catchwords.py,F916,frozen
+t828_graph.py,T828,graph,,F916,frozen
+t829_after.py,T829,consumer,t806_tie.py,F923,frozen
+t829_graph.py,T829,graph,,F923,frozen
+t829_junction.py,T829,consumer,t806_tie.py t817_spaces.py,F923,frozen
+t829_run.sh,T829,launcher or data,,F923,frozen
+t830_turnkind.py,T830,parser consumer,t294_catchwords.py,F917,frozen
+t831_graph.py,T831,graph,,F919,frozen
+t831_squares.py,T831,parser,,F919,frozen
+t832_audit.py,T832,"helper, downstream or no IVTFF tokenization",,F925,frozen
+t832_gate.py,T832,consumer,t442_ivtff.py,F925,frozen
+t833_gate.py,T833,consumer,t442_ivtff.py,F926,frozen
+t833_score.py,T833,"helper, downstream or no IVTFF tokenization",,F926,frozen
+t834_menzerath.py,T834,parser,,F927,frozen
+t834_nullsd.py,T834,"helper, downstream or no IVTFF tokenization",,F927,frozen
+t835_chance.py,T835,consumer,t806_tie.py,F928,frozen
+t835_clumps.py,T835,consumer,t806_tie.py,F928,frozen
+t835_graph.py,T835,graph,,F928,frozen
+t835_run.sh,T835,launcher or data,,F928,frozen
+t836_callwords.py,T836,"helper, downstream or no IVTFF tokenization",,F939,frozen
+t837_audit.py,T837,"helper, downstream or no IVTFF tokenization",,F940,frozen
+t837_handcheck.py,T837,"helper, downstream or no IVTFF tokenization",,F940,frozen
+t837_summary.py,T837,"helper, downstream or no IVTFF tokenization",,F940,frozen
+t838_floors.py,T838,"helper, downstream or no IVTFF tokenization",,F941,frozen
+t839_check.py,T839,consumer,t806_tie.py,F942,frozen
+t839_rerun.py,T839,"helper, downstream or no IVTFF tokenization",,F942,frozen
+t840_check.py,T840,consumer,t409_label_closers.py t840_gate.py,F929,frozen
+t840_gate.py,T840,parser consumer,t409_label_closers.py,F929,frozen
+t840_score.py,T840,consumer,t840_gate.py,F929,frozen
+t841_check.py,T841,consumer,t442_ivtff.py,F930,frozen
+t841_gate.py,T841,consumer,t442_ivtff.py,F930,frozen
+t841_score.py,T841,"helper, downstream or no IVTFF tokenization",,F930,frozen
+t842_clumps.py,T842,consumer,t806_tie.py,F933,frozen
+t842_graph.py,T842,graph,,F933,frozen
+t842_run.sh,T842,launcher or data,,F933,frozen
+t843_beside_lines.py,T843,"helper, downstream or no IVTFF tokenization",,F931,frozen
+t843_graph.py,T843,graph,,F931,frozen
+t843_menzerath.py,T843,parser,,F931,frozen
+t843_nullsd.py,T843,"helper, downstream or no IVTFF tokenization",,F931,frozen
+t846_gate.py,T846,"helper, downstream or no IVTFF tokenization",,F932,frozen
+t847_check.py,T847,consumer,t442_ivtff.py,F934,frozen
+t847_gate.py,T847,consumer,t442_ivtff.py,F934,frozen
+t847_score.py,T847,"helper, downstream or no IVTFF tokenization",,F934,frozen
+t848_brevity.py,T848,parser,,F936,frozen
+t848_graph.py,T848,graph,,F936,frozen
+t849_calibrate.py,T849,"helper, downstream or no IVTFF tokenization",,F935,frozen
+t849_check.py,T849,"helper, downstream or no IVTFF tokenization",,F935,frozen
+t849_gate.py,T849,"helper, downstream or no IVTFF tokenization",,F935,frozen
+t849_score.py,T849,"helper, downstream or no IVTFF tokenization",,F935,frozen
+t850_check.py,T850,"helper, downstream or no IVTFF tokenization",,F937,frozen
+t850_gate.py,T850,"helper, downstream or no IVTFF tokenization",,F937,frozen
+t850_score.py,T850,"helper, downstream or no IVTFF tokenization",,F937,frozen
+t851_check.py,T851,consumer,t162_169.py,F938,frozen
+t851_gate.py,T851,consumer,t162_169.py,F938,frozen
+t852_check.py,T852,consumer,t442_ivtff.py,F943,frozen
+t852_gate.py,T852,consumer,t442_ivtff.py,F943,frozen
+t852_score.py,T852,"helper, downstream or no IVTFF tokenization",,F943,frozen
+t853_check.py,T853,consumer,t442_ivtff.py,F944,frozen
+t853_gate.py,T853,consumer,t442_ivtff.py,F944,frozen
+t853_score.py,T853,"helper, downstream or no IVTFF tokenization",,F944,frozen
+t854_carry.py,T854,consumer,t806_tie.py,F948,frozen
+t854_graph.py,T854,graph,,F948,frozen
+t854_run.sh,T854,launcher or data,,F948,frozen
+t854_stability.py,T854,consumer,t806_tie.py,F948,frozen
+t855_checks.py,T855,"helper, downstream or no IVTFF tokenization",,F949,frozen
+t855_recount.py,T855,parser,,F949,frozen
+t856_recount.py,T856,"metadata, length or first glyph only",,F950,frozen
+t857_beside.py,T857,"helper, downstream or no IVTFF tokenization",,F951,frozen
+t857_recount.py,T857,parser,,F951,frozen
+t858_compare.py,T858,"helper, downstream or no IVTFF tokenization",,F952,frozen
+t858_filter.py,T858,"helper, downstream or no IVTFF tokenization",,F952,frozen
+t858_recount.py,T858,parser,,F952,frozen
+t859_graph.py,T859,graph,,F945,frozen
+t859_surprisal.py,T859,parser,,F945,frozen
+t860_check.py,T860,consumer,t328_gap_junction.py t442_ivtff.py,F946,frozen
+t860_gate.py,T860,consumer,t328_gap_junction.py,F946,frozen
+t860_score.py,T860,"helper, downstream or no IVTFF tokenization",,F946,frozen
+t861_check.py,T861,consumer,t527_ring_label_order.py,F947,frozen
+t861_gate.py,T861,consumer,t527_ring_label_order.py,F947,frozen
+t861_score.py,T861,"helper, downstream or no IVTFF tokenization",,F947,frozen
+t862_gate.py,T862,consumer,t442_ivtff.py,F953,frozen
+t862_score.py,T862,"helper, downstream or no IVTFF tokenization",,F953,frozen
+t863_gate.py,T863,consumer,t840_gate.py,F954,frozen
+t863_score.py,T863,"helper, downstream or no IVTFF tokenization",,F954,frozen
+t864_curves.py,T864,consumer,t859_surprisal.py,F955,frozen
+t864_graph.py,T864,graph,,F955,frozen
+t864_pilot_h.py,T864,"helper, downstream or no IVTFF tokenization",,F955,frozen
+t865_alternation.py,T865,parser,,F959,frozen
+t865_graph.py,T865,graph,,F959,frozen
+t866_audits.py,T866,audit or replay driver,,F963,frozen
+t866_gate.py,T866,consumer,t294_catchwords.py t322_stacked_margin.py t435_zodiac_room.py t442_ivtff.py t451_label_names.py t806_tie.py t827_direction.py t828_direction.py t830_turnkind.py t831_squares.py t834_menzerath.py t843_menzerath.py t848_brevity.py t859_surprisal.py,F963,frozen
+t866_inventory.py,T866,consumer,t442_ivtff.py t763_units.py,F963,frozen
+t866_report.py,T866,audit or replay driver,,F963,frozen
+t866_score.py,T866,audit or replay driver,,F963,frozen
+t867_bframes.py,T867,consumer,t806_tie.py,F957,frozen
+t867_graph.py,T867,graph,,F957,frozen
+t867_run.sh,T867,launcher or data,,F957,frozen
+t867_squeeze.py,T867,consumer,t806_tie.py,F957,frozen
+t868_compare.py,T868,"helper, downstream or no IVTFF tokenization",,F973,frozen
+t868_recount.py,T868,parser,,F973,frozen
+t869_recount.py,T869,parser,,F974,frozen
+t870_checks.py,T870,"helper, downstream or no IVTFF tokenization",,F975,frozen
+t870_recount.py,T870,parser,,F975,frozen
+t871_recount.py,T871,parser,,F976,frozen
+t872_gate.py,T872,parser,,F956,frozen
+t873_gate.py,T873,consumer,t322_stacked_margin.py t442_ivtff.py,F958,frozen
+t874_gate.py,T874,consumer,t442_ivtff.py,F960,frozen
+t874_score.py,T874,"helper, downstream or no IVTFF tokenization",,F960,frozen
+t875_graph.py,T875,graph,,F961,frozen
+t875_head.py,T875,consumer,t806_tie.py,F961,frozen
+t875_run.sh,T875,launcher or data,,F961,frozen
+t875_scale.py,T875,consumer,t806_tie.py,F961,frozen
+t876_gate.py,T876,"helper, downstream or no IVTFF tokenization",,F962,frozen
+t876_score.py,T876,"helper, downstream or no IVTFF tokenization",,F962,frozen
+t877_noros.py,T877,"helper, downstream or no IVTFF tokenization",,F966,frozen
+t877_recount.py,T877,parser,,F966,frozen
+t878_diff.py,T878,"helper, downstream or no IVTFF tokenization",,F969,frozen
+t878_recount.py,T878,parser,,F969,frozen
+t879_decomp.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_graph.py,T879,graph,,F998 F999 F1000,frozen
+t879_pilot_dec.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p1.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p10.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p2.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p3.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p4.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p5.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p6.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p7.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t879_pilot_p8.py,T879,"helper, downstream or no IVTFF tokenization",,F998 F999 F1000,frozen
+t879_pilot_p9.py,T879,consumer,t865_alternation.py,F998 F999 F1000,frozen
+t880_gate.py,T880,consumer,t442_ivtff.py,F964,frozen
+t880_score.py,T880,"helper, downstream or no IVTFF tokenization",,F964,frozen
+t881_graph.py,T881,graph,,F971,frozen
+t881_order.py,T881,consumer,t806_tie.py,F971,frozen
+t881_run.sh,T881,launcher or data,,F971,frozen
+t882_gate.py,T882,consumer,t442_ivtff.py,F965,frozen
+t883_comparison.py,T883,audit or replay driver,,F980,frozen
+t883_early.py,T883,audit or replay driver,,F980,frozen
+t883_gate.py,T883,audit or replay driver,,F980,frozen
+t883_inventory.py,T883,audit or replay driver,,F980,frozen
+t883_later.py,T883,consumer,t527_ring_label_order.py t726_labels.py t790_phrase.py,F980,frozen
+t883_score.py,T883,audit or replay driver,,F980,frozen
+t884_reader.py,T884,ordinary text control,,F970,frozen
+t884_rerun.py,T884,ordinary text control,,F970,frozen
+t885_gate.py,T885,"metadata, length or first glyph only",,F967,frozen
+t885_score.py,T885,"metadata, length or first glyph only",,F967,frozen
+t886_gate.py,T886,"metadata, length or first glyph only",,F968,frozen
+t886_score.py,T886,"metadata, length or first glyph only",,F968,frozen
+t888_gate.py,T888,consumer,t760_heads.py,F972,frozen
+t888_score.py,T888,"helper, downstream or no IVTFF tokenization",,F972,frozen
+t889_order.py,T889,parser,,F978,frozen
+t890_pilot.py,T890,parser,,F977,frozen
+t890_run.py,T890,parser,,F977,frozen
+t891_checks.py,T891,"helper, downstream or no IVTFF tokenization",,F984,frozen
+t891_explore.py,T891,"helper, downstream or no IVTFF tokenization",,F984,frozen
+t891_explore2.py,T891,"helper, downstream or no IVTFF tokenization",,F984,frozen
+t891_recount.py,T891,parser,,F984,frozen
+t892_cases.py,T892,"helper, downstream or no IVTFF tokenization",,F985,frozen
+t892_compare.py,T892,"helper, downstream or no IVTFF tokenization",,F985,frozen
+t892_recount.py,T892,parser,,F985,frozen
+t893_controls.py,T893,"metadata, length or first glyph only",,F986,frozen
+t893_load.py,T893,"metadata, length or first glyph only",,F986,frozen
+t893_position.py,T893,"metadata, length or first glyph only",,F986,frozen
+t893_recount.py,T893,"metadata, length or first glyph only",,F986,frozen
+t894_compare.py,T894,"helper, downstream or no IVTFF tokenization",,F987,frozen
+t894_recount.py,T894,parser,,F987,frozen
+t895_lags.py,T895,parser consumer,t865_alternation.py,F993 F994 F995 F996,frozen
+t895_pilot.py,T895,parser,,F993 F994 F995 F996,frozen
+t895_run.py,T895,consumer,t865_alternation.py,F993 F994 F995 F996,frozen
+t896_restart.py,T896,parser,,F981,frozen
+t897_gate.py,T897,consumer,t442_ivtff.py,F982,frozen
+t897_score.py,T897,"helper, downstream or no IVTFF tokenization",,F982,frozen
+t898_gate.py,T898,consumer,t442_ivtff.py,F983,frozen
+t898_score.py,T898,"helper, downstream or no IVTFF tokenization",,F983,frozen
+t899_gate.py,T899,consumer,t442_ivtff.py,F988,frozen
+t899_score.py,T899,"helper, downstream or no IVTFF tokenization",,F988,frozen
+t900_gate.py,T900,consumer,t442_ivtff.py,F989,frozen
+t900_score.py,T900,"helper, downstream or no IVTFF tokenization",,F989,frozen
+t901_edges.py,T901,consumer,t806_tie.py,F1015,frozen
+t901_graph.py,T901,graph,,F1015,frozen
+t901_run.sh,T901,launcher or data,,F1015,frozen
+t902_corebreak.py,T902,parser,,F991,frozen
+t903_driver.py,T903,audit or replay driver,,F1012,frozen
+t903_gate.py,T903,audit or replay driver,,F1012,frozen
+t903_other.py,T903,audit or replay driver,,F1012,frozen
+t903_report.py,T903,audit or replay driver,,F1012,frozen
+t904_core.py,T904,consumer,t093_094_145_146_148.py t130_133.py t385_common.py t409_label_closers.py vx.py,F1003,frozen
+t904_gate.py,T904,consumer,t442_ivtff.py,F1003,frozen
+t904_repaired.py,T904,parser consumer,t527_ring_label_order.py t726_labels.py t840_gate.py,F1003,frozen
+t904_zodiac.py,T904,audit or replay driver,,F1003,frozen
+t905_recount.py,T905,parser,,F1008,frozen
+t905_sens.py,T905,"helper, downstream or no IVTFF tokenization",,F1008,frozen
+t905_toy.py,T905,"helper, downstream or no IVTFF tokenization",,F1008,frozen
+t906_compare.py,T906,"helper, downstream or no IVTFF tokenization",,F1009,frozen
+t906_controls.py,T906,"helper, downstream or no IVTFF tokenization",,F1009,frozen
+t906_recount.py,T906,parser,,F1009,frozen
+t907_checks.py,T907,"helper, downstream or no IVTFF tokenization",,F1010,frozen
+t907_recount.py,T907,parser,,F1010,frozen
+t907_sens.py,T907,"helper, downstream or no IVTFF tokenization",,F1010,frozen
+t908_compare.py,T908,"helper, downstream or no IVTFF tokenization",,F1011,frozen
+t908_controls.py,T908,"helper, downstream or no IVTFF tokenization",,F1011,frozen
+t908_recount.py,T908,parser,,F1011,frozen
+t909_recount.py,T909,parser,,F990,frozen
+t909_unstated.sh,T909,launcher or data,,F990,frozen
+t910_graph.py,T910,graph,,F1053 F1054,frozen
+t910_par.py,T910,consumer,t806_tie.py,F1053 F1054,frozen
+t910_run.sh,T910,launcher or data,,F1053 F1054,frozen
+t911_recount.py,T911,parser,,F992,frozen
+t911_unstated.sh,T911,launcher or data,,F992,frozen
+t912_graph.py,T912,graph,,F1002,frozen
+t912_pilot_free.py,T912,consumer,t865_alternation.py,F1002,frozen
+t912_template.py,T912,consumer,t865_alternation.py,F1002,frozen
+t913_above.py,T913,parser,,F997,frozen
+t913_hits.py,T913,"helper, downstream or no IVTFF tokenization",,F997,frozen
+t914_recount.py,T914,"metadata, length or first glyph only",,F1001,frozen
+t914_unstated.sh,T914,launcher or data,,F1001,frozen
+t915_recount.py,T915,parser,,F1004,frozen
+t915_unstated.sh,T915,launcher or data,,F1004,frozen
+t916_graph.py,T916,graph,,F1006,frozen
+t916_quota.py,T916,parser consumer,t865_alternation.py,F1006,frozen
+t917_gate.py,T917,"helper, downstream or no IVTFF tokenization",,F1005,frozen
+t918_pilot.py,T918,parser,,F1017,frozen
+t918_posthoc.py,T918,"helper, downstream or no IVTFF tokenization",,F1017,frozen
+t918_run.py,T918,parser,,F1017,frozen
+t919_gate.py,T919,"helper, downstream or no IVTFF tokenization",,F1007,frozen
+t919_noise.py,T919,"helper, downstream or no IVTFF tokenization",,F1007,frozen
+t919_score.py,T919,consumer,t442_ivtff.py,F1007,frozen
+t920_recount.py,T920,parser,,F1039,frozen
+t920_unstated.sh,T920,launcher or data,,F1039,frozen
+t921_burst.py,T921,consumer,t865_alternation.py,F1016,frozen
+t921_graph.py,T921,graph,,F1016,frozen
+t922_gate.py,T922,consumer,t328_gap_junction.py,F1013,frozen
+t922_score.py,T922,"helper, downstream or no IVTFF tokenization",,F1013,frozen
+t923_checks.py,T923,"helper, downstream or no IVTFF tokenization",,F1032,frozen
+t923_explore.py,T923,"helper, downstream or no IVTFF tokenization",,F1032,frozen
+t923_recount.py,T923,parser,,F1032,frozen
+t924_boot.py,T924,"helper, downstream or no IVTFF tokenization",,F1033,frozen
+t924_compare.py,T924,"helper, downstream or no IVTFF tokenization",,F1033,frozen
+t924_recount.py,T924,parser,,F1033,frozen
+t925_controls.py,T925,"helper, downstream or no IVTFF tokenization",,F1034,frozen
+t925_extra.py,T925,"helper, downstream or no IVTFF tokenization",,F1034,frozen
+t925_pass2.py,T925,parser,,F1034,frozen
+t925_recount.py,T925,parser,,F1034,frozen
+t925_score.py,T925,"helper, downstream or no IVTFF tokenization",,F1034,frozen
+t926_compare.py,T926,audit or replay driver,,F1035,frozen
+t926_control.py,T926,audit or replay driver,,F1035,frozen
+t926_mutant.py,T926,audit or replay driver,,F1035,frozen
+t926_probe.py,T926,consumer,nulls_hapax_confirm.py t442_ivtff.py,F1035,frozen
+t927_gate.py,T927,consumer,nulls_hapax_confirm.py t385_common.py,F1014,frozen
+t927_score.py,T927,"helper, downstream or no IVTFF tokenization",,F1014,frozen
+t928_graph.py,T928,graph,,F1024,frozen
+t928_leftnbr.py,T928,consumer,t865_alternation.py,F1024,frozen
+t929_gate.py,T929,"helper, downstream or no IVTFF tokenization",,F1018,frozen
+t929_score.py,T929,"helper, downstream or no IVTFF tokenization",,F1018,frozen
+t930_forms.py,T930,parser consumer,t788_forms.py,F1027 F1028,frozen
+t930_graph.py,T930,graph,,F1027 F1028,frozen
+t930_run.sh,T930,launcher or data,,F1027 F1028,frozen
+t931_gate.py,T931,"helper, downstream or no IVTFF tokenization",,F1020,frozen
+t931_score.py,T931,"helper, downstream or no IVTFF tokenization",,F1020,frozen
+t932_posthoc.py,T932,"helper, downstream or no IVTFF tokenization",,F1019,frozen
+t932_run.py,T932,consumer,t918_run.py,F1019,frozen
+t933_run.py,T933,consumer,t918_run.py,F1021,frozen
+t934_gate.py,T934,"metadata, length or first glyph only",,F1022,frozen
+t934_score.py,T934,"metadata, length or first glyph only",,F1022,frozen
+t935_same.py,T935,consumer,t913_above.py,F1043,frozen
+t936_graph.py,T936,graph,,F1025,frozen
+t936_repeat.py,T936,consumer,t865_alternation.py,F1025,frozen
+t937_gate.py,T937,consumer,t442_ivtff.py,F1023,frozen
+t937_score.py,T937,"helper, downstream or no IVTFF tokenization",,F1023,frozen
+t938_run.py,T938,consumer,t918_run.py,F1029,frozen
+t939_gate.py,T939,"metadata, length or first glyph only",,F1026,frozen
+t939_score.py,T939,"metadata, length or first glyph only",,F1026,frozen
+t940_graph.py,T940,graph,,F1030,frozen
+t940_slot.py,T940,consumer,t865_alternation.py,F1030,frozen
+t941_gate.py,T941,consumer,t442_ivtff.py,F1031,frozen
+t941_score.py,T941,"helper, downstream or no IVTFF tokenization",,F1031,frozen
+t942_graph.py,T942,graph,,F1038,frozen
+t942_hapax.py,T942,parser consumer,t865_alternation.py,F1038,frozen
+t942_medieval.py,T942,"helper, downstream or no IVTFF tokenization",,F1038,frozen
+t943_gate.py,T943,consumer,t806_tie.py,F1036,frozen
+t943_score.py,T943,"helper, downstream or no IVTFF tokenization",,F1036,frozen
+t944_recount.py,T944,parser,,F1045,frozen
+t945_bible.py,T945,"helper, downstream or no IVTFF tokenization",,F1046,frozen
+t945_checks.py,T945,"helper, downstream or no IVTFF tokenization",,F1046,frozen
+t945_order.py,T945,"helper, downstream or no IVTFF tokenization",,F1046,frozen
+t945_parse.py,T945,parser,,F1046,frozen
+t945_recount.py,T945,"helper, downstream or no IVTFF tokenization",,F1046,frozen
+t945_sens.py,T945,"helper, downstream or no IVTFF tokenization",,F1046,frozen
+t946_recount.py,T946,parser,,F1047,frozen
+t946_sensitivity.py,T946,parser,,F1047,frozen
+t946_z.py,T946,"helper, downstream or no IVTFF tokenization",,F1047,frozen
+t947_edges.py,T947,"helper, downstream or no IVTFF tokenization",,F1048,frozen
+t947_recount.py,T947,parser,,F1048,frozen
+t948_gate.py,T948,consumer,t442_ivtff.py,F1037,frozen
+t948_score.py,T948,"helper, downstream or no IVTFF tokenization",,F1037,frozen
+t949_graph.py,T949,graph,,F1059,frozen
+t949_run.py,T949,parser,,F1059,frozen
+t950_gate.py,T950,consumer,t442_ivtff.py,F1040,frozen
+t950_score.py,T950,"helper, downstream or no IVTFF tokenization",,F1040,frozen
+t951_explore.py,T951,"helper, downstream or no IVTFF tokenization",,F1056,frozen
+t951_run.py,T951,consumer,t865_alternation.py,F1056,frozen
+t952_recount.py,T952,"metadata, length or first glyph only",,F1041,frozen
+t952_unstated.sh,T952,launcher or data,,F1041,frozen
+t953_fill.py,T953,parser consumer,t865_alternation.py,F1050,frozen
+t953_graph.py,T953,graph,,F1050,frozen
+t954_gate.py,T954,consumer,t442_ivtff.py,F1042,frozen
+t954_score.py,T954,"helper, downstream or no IVTFF tokenization",,F1042,frozen
+t955_recount.py,T955,parser,,F1044,frozen
+t955_unstated.sh,T955,launcher or data,,F1044,frozen
+t956_gate.py,T956,consumer,t442_ivtff.py,F1049,frozen
+t956_score.py,T956,consumer,t442_ivtff.py,F1049,frozen
+t957_checks.py,T957,"helper, downstream or no IVTFF tokenization",,F1098,later
+t957_examples.py,T957,parser,,F1098,later
+t957_recount.py,T957,parser,,F1098,later
+t958_compare.py,T958,"helper, downstream or no IVTFF tokenization",,F1099,later
+t958_recount.py,T958,parser,,F1099,later
+t959_compare.py,T959,"helper, downstream or no IVTFF tokenization",,F1100,later
+t959_recount.py,T959,"helper, downstream or no IVTFF tokenization",,F1100,later
+t960_final.py,T960,"helper, downstream or no IVTFF tokenization",,F1101,later
+t960_recount.py,T960,parser,,F1101,later
+t960_sens.py,T960,"helper, downstream or no IVTFF tokenization",,F1101,later
+t961_recount.py,T961,parser,,F1051,frozen
+t961_unstated.sh,T961,launcher or data,,F1051,frozen
+t962_gate.py,T962,consumer,t442_ivtff.py,F1052,frozen
+t962_score.py,T962,"helper, downstream or no IVTFF tokenization",,F1052,frozen
+t963_scramble.py,T963,outside transcription audit,,F1055,frozen
+t964_extra.py,T964,"helper, downstream or no IVTFF tokenization",,F1073,frozen
+t964_recount.py,T964,parser,,F1073,frozen
+t964_unstated.sh,T964,launcher or data,,F1073,frozen
+t965_gate.py,T965,"metadata, length or first glyph only",,F1057,frozen
+t965_score.py,T965,"metadata, length or first glyph only",,F1057,frozen
+t966_scramble.py,T966,outside transcription audit,,F1096,frozen
+t967_checks.py,T967,"helper, downstream or no IVTFF tokenization",,F1082,frozen
+t967_recount.py,T967,parser,,F1082,frozen
+t967_reference.py,T967,consumer,t865_alternation.py,F1082,frozen
+t967_run.sh,T967,launcher or data,,F1082,frozen
+t967_unstated.py,T967,"helper, downstream or no IVTFF tokenization",,F1082,frozen
+t968_compare.py,T968,parser,,F1058,frozen
+t968_recount.py,T968,parser,,F1058,frozen
+t969_compare.py,T969,outside transcription audit,,F1061,frozen
+t969_run.py,T969,outside transcription audit,,F1061,frozen
+t969_time.py,T969,outside transcription audit,,F1061,frozen
+t970_compare.py,T970,"helper, downstream or no IVTFF tokenization",,F1062,frozen
+t970_one_worker.py,T970,"helper, downstream or no IVTFF tokenization",,F1062,frozen
+t970_run.sh,T970,launcher or data,,F1062,frozen
+t971_compare.py,T971,"helper, downstream or no IVTFF tokenization",,F1063,frozen
+t971_run.py,T971,"helper, downstream or no IVTFF tokenization",,F1063,frozen
+t972_compare.py,T972,"helper, downstream or no IVTFF tokenization",,F1077,frozen
+t972_run.sh,T972,launcher or data,,F1077,frozen
+t973_time.py,T973,"helper, downstream or no IVTFF tokenization",,F1064,frozen
+t974_graph.py,T974,graph,,F1072,frozen
+t974_zipfshape.py,T974,parser,,F1072,frozen
+t975_compare.py,T975,"metadata, length or first glyph only",,F1060,frozen
+t975_recount.py,T975,"metadata, length or first glyph only",,F1060,frozen
+t978_compare.py,T978,parser,,F1092,frozen
+t978_recount.py,T978,parser,,F1092,frozen
+t979_graph.py,T979,graph,,F1065,frozen
+t979_run.py,T979,parser,,F1065,frozen
+t980_compare.py,T980,"helper, downstream or no IVTFF tokenization",,F1070,frozen
+t980_run.py,T980,"helper, downstream or no IVTFF tokenization",,F1070,frozen
+t981_vitok.py,T981,"helper, downstream or no IVTFF tokenization",,F1067,frozen
+t982_smoke50.py,T982,consumer,t328_gap_junction.py,F1066,frozen
+t983_compare.py,T983,outside transcription audit,,F1069,frozen
+t983_replay.sh,T983,outside transcription audit,,F1069,frozen
+t983_run.py,T983,outside transcription audit,,F1069,frozen
+t983_time.py,T983,outside transcription audit,,F1069,frozen
+t985_compare.py,T985,"helper, downstream or no IVTFF tokenization",,F1081,frozen
+t986_compare.py,T986,outside transcription audit,,F1071,frozen
+t986_replay.sh,T986,outside transcription audit,,F1071,frozen
+t986_run.py,T986,outside transcription audit,,F1071,frozen
+t986_time.py,T986,outside transcription audit,,F1071,frozen
+t988_graph.py,T988,graph,,F1091,frozen
+t988_run.py,T988,consumer,t979_run.py,F1091,frozen
+t990_recount.py,T990,"helper, downstream or no IVTFF tokenization",,F1093,frozen
+t991_recount.py,T991,parser,,F1088,frozen
+t992_t395_slot_columns.py,T992,consumer,t328_gap_junction.py,F1075,frozen
+t993_compare.py,T993,"helper, downstream or no IVTFF tokenization",,F1076,frozen
+t993_run.sh,T993,launcher or data,,F1076,frozen
+t993_t667_graph.py,T993,graph,,F1076,frozen
+t998_compare.py,T998,"helper, downstream or no IVTFF tokenization",,F1095,frozen
+t998_f388.py,T998,consumer,t328_gap_junction.py,F1095,frozen
+t998_run.sh,T998,launcher or data,,F1095,frozen
+t998_t375_final_forms_686ca25c.py,T998,consumer,t328_gap_junction.py,F1095,frozen
+t999_fold_linelevel.py,T999,consumer,t328_gap_junction.py,F1084,frozen
+t999_run.sh,T999,launcher or data,,F1084,frozen
