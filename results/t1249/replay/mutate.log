@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1249/scripts/t882_gate.py", line 123, in <module>
+    if not gate():
+           ~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1249/scripts/t882_gate.py", line 89, in gate
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1249/scripts/t882_gate.py", line 74, in fixture
+    require((group,small) == ("kept",(1,2)), "second slot and bench")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1249/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: second slot and bench
