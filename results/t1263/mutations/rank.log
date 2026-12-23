@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 769, in <module>
+    sys.exit(main(sys.argv[1:]))
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 645, in main
+    logs = self_checks(mutate)
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 436, in self_checks
+    assert fast == direct, ("rank", vals)
+AssertionError: ('rank', [3, 3, 5, 1, 4, 2, 1, 2, 1, 3, 4, 2, 4, 5, 1, 5, 2, 1, 2, 4])

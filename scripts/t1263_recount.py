@@ -15,7 +15,7 @@ PAIRSET = {p: i for i, p in enumerate(PAIRS)}
 READINGS = ["ZL3b", "IT2a", "GC2a"]
 FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt", "GC2a": "GC2a-n.txt"}
 N_DRAWS = 10000
-CONV = {"atw": "keep", "pstart": "at", "lost": "carry", "gap": "split", "unit": "at"}
+CONV = {"atw": "keep", "pstart": "at", "lost": "drop", "gap": "dash", "words": "az", "poolorder": "first", "order": "langfirst", "unit": "at"}
 
 
 def lower_priority():
@@ -59,6 +59,8 @@ def split_words(text):
     text = text.replace("<%>", "").replace("<$>", "")
     if CONV["gap"] == "split":
         text = text.replace("<->", ".").replace("<~>", ".")
+    elif CONV["gap"] == "dash":
+        text = text.replace("<->", ".").replace("<~>", "")
     else:
         text = text.replace("<->", "").replace("<~>", "")
     text = ALT.sub(r"\1", text).replace("{", "").replace("}", "")
@@ -117,6 +119,9 @@ def load(path, gc_table=None):
                 if gc_table is not None:
                     r = render_gc(w, gc_table)
                 else:
+                    if CONV["words"] == "az" and not re.fullmatch(r"[a-z]+", w):
+                        stats["dropped"] += 1
+                        continue
                     r = None if ("?" in w or (CONV["atw"] == "drop" and "@" in w)) else w
                 if r is None:
                     stats["unreadable"] += 1
@@ -165,7 +170,8 @@ def build(pages):
     """Flatten into slots, pools and edges."""
     slots = []
     edges = []
-    for page, paras in pages.items():
+    seq = [(pg, ps) for lang in "AB" for pg, ps in pages.items() if ps[0][0]["sec"] == lang]         if CONV["order"] == "langfirst" else list(pages.items())
+    for page, paras in seq:
         for para in paras:
             rl = roles_for(len(para))
             base = len(slots)
@@ -220,6 +226,10 @@ class Layout:
         for k in keys:
             for pos, i in enumerate(self.members[k]):
                 self.gidx[i] = self.offset[k] + pos
+        first = {}
+        for s in slots:
+            first.setdefault(pool_key(s), len(first))
+        self.draw_keys = sorted(keys, key=lambda k: (k[0] if CONV["poolorder"] == "sectionfirst" else "", first[k])) if CONV["poolorder"] in ("first", "sectionfirst") else keys
         self.eA = [self.gidx[a] for a, b, c, sec in edges]
         self.eB = [self.gidx[b] for a, b, c, sec in edges]
         self.ecls = [c for a, b, c, sec in edges]
@@ -228,7 +238,8 @@ class Layout:
     def draw_perm(self, rng):
         """Global permutation list: slot at global index g takes sorted word at gp[g]."""
         gp = [0] * self.total
-        for off, n in zip(self.pool_off, self.pool_n):
+        for k in self.draw_keys:
+            off, n = self.offset[k], len(self.members[k])
             p = list(range(n))
             rng.shuffle(p)
             for j in range(n):
@@ -735,8 +746,9 @@ def full(out, data, draws, mutate):
                          "excess_p99": e99, "excess_upper": float(pe), "clean_calls": clean_calls,
                          "plant_calls": plant_calls, "single_calls": single_calls, "single_feasible": single_feas,
                          "plant_target": pl[0]["plant_target"], "single_target": pl[0]["single_target"],
-                         "capacity": pl[0]["single_capacity"], "sorted_tops": s_obs[::50],
-                         "rank_bands": rank_bands(s_obs)}
+                         "capacity": pl[0]["single_capacity"], "sorted_tops": s_obs, "sorted_excess": exs,
+                         "rank_bands": rank_bands(s_obs), "excess_bands": rank_bands(exs),
+                         "excess_ge": ge, "excess_near": near, "excess_n": len(exs)}
     open(os.path.join(out, "null.md"), "w", newline="\n", encoding="utf-8").write("\n".join(lines) + "\n")
     json.dump(summary, open(os.path.join(out, "summary.json"), "w", newline="\n"), indent=1, sort_keys=True)
     return 0

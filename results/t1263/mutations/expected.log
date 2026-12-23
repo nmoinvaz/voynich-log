@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 769, in <module>
+    sys.exit(main(sys.argv[1:]))
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 645, in main
+    logs = self_checks(mutate)
+  File "~/Source/voynich-log-wt/t1263/scripts/t1263_recount.py", line 424, in self_checks
+    assert Fraction(v, nperm) == ex.exact(*pr), ("expected", pr, Fraction(v, nperm), ex.exact(*pr))
+AssertionError: ('expected', ('b', 'm'), Fraction(2, 3), Fraction(1, 3))
