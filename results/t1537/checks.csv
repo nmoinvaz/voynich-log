@@ -1,0 +1,271 @@
+check,deciding,target_at,target,recount,tolerance,verdict
+inventory A GC2a lines,yes,results/t681/plan.md:50,829,829,0,pass
+inventory A GC2a paired,yes,results/t681/plan.md:50,829,829,0,pass
+inventory A GC2a readable,yes,results/t681/plan.md:50,642,642,0,pass
+inventory A GC2a same,yes,results/t681/plan.md:50,470,470,0,pass
+inventory A IT2a lines,no,results/t681/plan.md:51,829,829,0,pass
+inventory A IT2a paired,no,results/t681/plan.md:51,829,829,0,pass
+inventory A IT2a readable,no,results/t681/plan.md:51,760,760,0,pass
+inventory A IT2a same,no,results/t681/plan.md:51,491,491,0,pass
+inventory B GC2a lines,yes,results/t681/plan.md:52,1432,1432,0,pass
+inventory B GC2a paired,yes,results/t681/plan.md:52,1432,1432,0,pass
+inventory B GC2a readable,yes,results/t681/plan.md:52,1223,1223,0,pass
+inventory B GC2a same,yes,results/t681/plan.md:52,781,781,0,pass
+inventory B IT2a lines,no,results/t681/plan.md:53,1432,1432,0,pass
+inventory B IT2a paired,no,results/t681/plan.md:53,1432,1432,0,pass
+inventory B IT2a readable,no,results/t681/plan.md:53,1359,1359,0,pass
+inventory B IT2a same,no,results/t681/plan.md:53,829,829,0,pass
+self ZL3b on GC sample gaps,yes,results/t681/tables.md:5,9387,9387,0,pass
+self ZL3b on GC sample disagreements,yes,results/t681/tables.md:5,0,0,0,pass
+self ZL3b on IT sample gaps,yes,results/t681/tables.md:6,9953,9953,0,pass
+self ZL3b on IT sample disagreements,yes,results/t681/tables.md:6,0,0,0,pass
+self GC2a gaps,yes,results/t681/tables.md:7,10360,10360,0,pass
+self GC2a disagreements,yes,results/t681/tables.md:7,0,0,0,pass
+self IT2a gaps,yes,results/t681/tables.md:8,9825,9825,0,pass
+self IT2a disagreements,yes,results/t681/tables.md:8,0,0,0,pass
+trial 1 null OR,no,results/t681/tables.md:14,0.8152,0.8151645671259299,5e-05,pass
+trial 1 p,no,results/t681/tables.md:14,0.85161,0.8516148385161484,0.0201142,pass
+trial 1 moves,no,results/t681/tables.md:14,12,12,0,pass
+trial 1 plant OR,no,results/t681/tables.md:14,2.0477,2.04766451740904,5e-05,pass
+trial 1 plant p,no,results/t681/tables.md:14,0.00060,0.0005999400059994001,0.00139019,pass
+trial 2 null OR,no,results/t681/tables.md:15,0.9954,0.9954002762860963,5e-05,pass
+trial 2 p,no,results/t681/tables.md:15,0.50865,0.5086491350864913,0.028285,pass
+trial 2 moves,no,results/t681/tables.md:15,10,10,0,pass
+trial 2 plant OR,no,results/t681/tables.md:15,2.0336,2.0336147157622606,5e-05,pass
+trial 2 plant p,no,results/t681/tables.md:15,0.00090,0.0008999100089991,0.00170125,pass
+trial 3 null OR,no,results/t681/tables.md:16,0.8152,0.8151645671259299,5e-05,pass
+trial 3 p,no,results/t681/tables.md:16,0.85161,0.8516148385161484,0.0201142,pass
+trial 3 moves,no,results/t681/tables.md:16,12,12,0,pass
+trial 3 plant OR,no,results/t681/tables.md:16,2.0477,2.04766451740904,5e-05,pass
+trial 3 plant p,no,results/t681/tables.md:16,0.00060,0.0005999400059994001,0.00139019,pass
+trial 4 null OR,no,results/t681/tables.md:17,0.9057,0.9057294771602188,5e-05,pass
+trial 4 p,no,results/t681/tables.md:17,0.63194,0.6319368063193681,0.0272868,pass
+trial 4 moves,no,results/t681/tables.md:17,11,11,0,pass
+trial 4 plant OR,no,results/t681/tables.md:17,2.0273,2.0272969926276803,5e-05,pass
+trial 4 plant p,no,results/t681/tables.md:17,0.00090,0.0008999100089991,0.00170125,pass
+trial 5 null OR,no,results/t681/tables.md:18,1.0891,1.0890603248391582,5e-05,pass
+trial 5 p,no,results/t681/tables.md:18,0.32507,0.3250674932506749,0.0265017,pass
+trial 5 moves,no,results/t681/tables.md:18,9,9,0,pass
+trial 5 plant OR,no,results/t681/tables.md:18,2.0510,2.0509921320857862,5e-05,pass
+trial 5 plant p,no,results/t681/tables.md:18,0.00040,0.00039996000399960006,0.00113612,pass
+trial 6 null OR,no,results/t681/tables.md:19,0.8152,0.8151645671259299,5e-05,pass
+trial 6 p,no,results/t681/tables.md:19,0.85161,0.8516148385161484,0.0201142,pass
+trial 6 moves,no,results/t681/tables.md:19,12,12,0,pass
+trial 6 plant OR,no,results/t681/tables.md:19,2.0510,2.0509921320857862,5e-05,pass
+trial 6 plant p,no,results/t681/tables.md:19,0.00040,0.00039996000399960006,0.00113612,pass
+trial 7 null OR,no,results/t681/tables.md:20,0.6473,0.6473296530418846,5e-05,pass
+trial 7 p,no,results/t681/tables.md:20,0.95780,0.9578042195780422,0.0113776,pass
+trial 7 moves,no,results/t681/tables.md:20,14,14,0,pass
+trial 7 plant OR,no,results/t681/tables.md:20,2.0336,2.0336147157622606,5e-05,pass
+trial 7 plant p,no,results/t681/tables.md:20,0.00090,0.0008999100089991,0.00170125,pass
+trial 8 null OR,no,results/t681/tables.md:21,0.9954,0.995425011657035,5e-05,pass
+trial 8 p,no,results/t681/tables.md:21,0.48155,0.48155184481551844,0.02827,pass
+trial 8 moves,no,results/t681/tables.md:21,10,10,0,pass
+trial 8 plant OR,no,results/t681/tables.md:21,2.0378,2.0377997609538956,5e-05,pass
+trial 8 plant p,no,results/t681/tables.md:21,0.00090,0.0008999100089991,0.00170125,pass
+trial 9 null OR,no,results/t681/tables.md:22,0.7304,0.7304074724472811,5e-05,pass
+trial 9 p,no,results/t681/tables.md:22,0.91611,0.916108389161084,0.0156872,pass
+trial 9 moves,no,results/t681/tables.md:22,13,13,0,pass
+trial 9 plant OR,no,results/t681/tables.md:22,2.0411,2.04108944211369,5e-05,pass
+trial 9 plant p,no,results/t681/tables.md:22,0.00080,0.0007999200079992001,0.00160432,pass
+trial 10 null OR,no,results/t681/tables.md:23,1.2820,1.2819647466450201,5e-05,pass
+trial 10 p,no,results/t681/tables.md:23,0.14819,0.1481851814818518,0.020103,pass
+trial 10 moves,no,results/t681/tables.md:23,7,7,0,pass
+trial 10 plant OR,no,results/t681/tables.md:23,2.0434,2.043424340647934,5e-05,pass
+trial 10 plant p,no,results/t681/tables.md:23,0.00070,0.0006999300069993001,0.0015011,pass
+trial 11 null OR,no,results/t681/tables.md:24,0.9042,0.904152363017388,5e-05,pass
+trial 11 p,no,results/t681/tables.md:24,0.73833,0.7383261673832616,0.0248694,pass
+trial 11 moves,no,results/t681/tables.md:24,11,11,0,pass
+trial 11 plant OR,no,results/t681/tables.md:24,2.0477,2.04766451740904,5e-05,pass
+trial 11 plant p,no,results/t681/tables.md:24,0.00060,0.0005999400059994001,0.00139019,pass
+trial 12 null OR,no,results/t681/tables.md:25,1.3816,1.3815754679667815,5e-05,pass
+trial 12 p,no,results/t681/tables.md:25,0.09389,0.0938906109389061,0.0165047,pass
+trial 12 moves,no,results/t681/tables.md:25,6,6,0,pass
+trial 12 plant OR,no,results/t681/tables.md:25,2.0411,2.04108944211369,5e-05,pass
+trial 12 plant p,no,results/t681/tables.md:25,0.00080,0.0007999200079992001,0.00160432,pass
+trial 13 null OR,no,results/t681/tables.md:26,1.2837,1.2837415883418914,5e-05,pass
+trial 13 p,no,results/t681/tables.md:26,0.12669,0.12668733126687332,0.018821,pass
+trial 13 moves,no,results/t681/tables.md:26,7,7,0,pass
+trial 13 plant OR,no,results/t681/tables.md:26,2.0510,2.0509921320857862,5e-05,pass
+trial 13 plant p,no,results/t681/tables.md:26,0.00040,0.00039996000399960006,0.00113612,pass
+trial 14 null OR,no,results/t681/tables.md:27,0.9954,0.9953629034315035,5e-05,pass
+trial 14 p,no,results/t681/tables.md:27,0.57604,0.5760423957604239,0.0279603,pass
+trial 14 moves,no,results/t681/tables.md:27,10,10,0,pass
+trial 14 plant OR,no,results/t681/tables.md:27,2.0434,2.043424340647934,5e-05,pass
+trial 14 plant p,no,results/t681/tables.md:27,0.00070,0.0006999300069993001,0.0015011,pass
+trial 15 null OR,no,results/t681/tables.md:28,0.9954,0.9953848636683655,5e-05,pass
+trial 15 p,no,results/t681/tables.md:28,0.55014,0.5501449855014499,0.0281467,pass
+trial 15 moves,no,results/t681/tables.md:28,10,10,0,pass
+trial 15 plant OR,no,results/t681/tables.md:28,2.0378,2.0377997609538956,5e-05,pass
+trial 15 plant p,no,results/t681/tables.md:28,0.00090,0.0008999100089991,0.00170125,pass
+trial 16 null OR,no,results/t681/tables.md:29,1.0885,1.0885239442539953,5e-05,pass
+trial 16 p,no,results/t681/tables.md:29,0.35246,0.3524647535246475,0.0270299,pass
+trial 16 moves,no,results/t681/tables.md:29,9,9,0,pass
+trial 16 plant OR,no,results/t681/tables.md:29,2.0434,2.043424340647934,5e-05,pass
+trial 16 plant p,no,results/t681/tables.md:29,0.00070,0.0006999300069993001,0.0015011,pass
+trial 17 null OR,no,results/t681/tables.md:30,1.2830,1.2829660242000247,5e-05,pass
+trial 17 p,no,results/t681/tables.md:30,0.14329,0.14328567143285673,0.0198247,pass
+trial 17 moves,no,results/t681/tables.md:30,7,7,0,pass
+trial 17 plant OR,no,results/t681/tables.md:30,2.0477,2.04766451740904,5e-05,pass
+trial 17 plant p,no,results/t681/tables.md:30,0.00060,0.0005999400059994001,0.00139019,pass
+trial 18 null OR,no,results/t681/tables.md:31,0.9042,0.904152363017388,5e-05,pass
+trial 18 p,no,results/t681/tables.md:31,0.73833,0.7383261673832616,0.0248694,pass
+trial 18 moves,no,results/t681/tables.md:31,11,11,0,pass
+trial 18 plant OR,no,results/t681/tables.md:31,2.0510,2.0509921320857862,5e-05,pass
+trial 18 plant p,no,results/t681/tables.md:31,0.00040,0.00039996000399960006,0.00113612,pass
+trial 19 null OR,no,results/t681/tables.md:32,0.9042,0.904152363017388,5e-05,pass
+trial 19 p,no,results/t681/tables.md:32,0.73833,0.7383261673832616,0.0248694,pass
+trial 19 moves,no,results/t681/tables.md:32,11,11,0,pass
+trial 19 plant OR,no,results/t681/tables.md:32,2.0477,2.04766451740904,5e-05,pass
+trial 19 plant p,no,results/t681/tables.md:32,0.00060,0.0005999400059994001,0.00139019,pass
+trial 20 null OR,no,results/t681/tables.md:33,1.2806,1.2805786176418625,5e-05,pass
+trial 20 p,no,results/t681/tables.md:33,0.18388,0.18388161183881613,0.0219189,pass
+trial 20 moves,no,results/t681/tables.md:33,7,7,0,pass
+trial 20 plant OR,no,results/t681/tables.md:33,2.0378,2.0377997609538956,5e-05,pass
+trial 20 plant p,no,results/t681/tables.md:33,0.00090,0.0008999100089991,0.00170125,pass
+ZL vs GC lines,yes,results/t681/tables.md:41,1206,1206,0,pass
+ZL vs GC variable,yes,results/t681/tables.md:41,54,54,0,pass
+ZL vs GC target_d,yes,results/t681/tables.md:41,18,18,0,pass
+ZL vs GC other_d,yes,results/t681/tables.md:41,89,89,0,pass
+ZL vs GC other_gaps,yes,results/t681/tables.md:41,8181,8181,0,pass
+ZL vs GC OR,yes,results/t681/tables.md:41,1.4844,1.4844044570380917,5e-05,pass
+ZL vs GC p,yes,results/t681/tables.md:41,0.04970,0.0496950304969503,0.0122984,pass
+ZL plain lines,no,results/t681/tables.md:42,1044,1044,0,pass
+ZL plain variable,no,results/t681/tables.md:42,7,7,0,pass
+ZL plain target_d,no,results/t681/tables.md:42,3,3,0,pass
+ZL plain other_d,no,results/t681/tables.md:42,6,6,0,pass
+ZL plain other_gaps,no,results/t681/tables.md:42,6544,6544,0,pass
+ZL plain OR,no,results/t681/tables.md:42,3.0744,3.0744175040068904,5e-05,pass
+ZL plain p,no,results/t681/tables.md:42,0.35496,0.35496450354964504,0.0270732,pass
+GC vs ZL lines,no,results/t681/tables.md:43,1205,1205,0,pass
+GC vs ZL variable,no,results/t681/tables.md:43,274,274,0,pass
+GC vs ZL target_d,no,results/t681/tables.md:43,71,71,0,pass
+GC vs ZL other_d,no,results/t681/tables.md:43,519,519,0,pass
+GC vs ZL other_gaps,no,results/t681/tables.md:43,8661,8661,0,pass
+GC vs ZL OR,no,results/t681/tables.md:43,1.1538,1.1538258979233433,5e-05,pass
+GC vs ZL p,no,results/t681/tables.md:43,0.00010,9.999000099990002e-05,0.00040497,pass
+Earlier lines,no,results/t681/tables.md:44,1181,1181,0,pass
+Earlier variable,no,results/t681/tables.md:44,48,48,0,pass
+Earlier target_d,no,results/t681/tables.md:44,16,16,0,pass
+Earlier other_d,no,results/t681/tables.md:44,86,86,0,pass
+Earlier other_gaps,no,results/t681/tables.md:44,8009,8009,0,pass
+Earlier OR,yes,results/t681/tables.md:44,1.4132,1.413154522549926,5e-05,pass
+Earlier p,no,results/t681/tables.md:44,0.04500,0.044995500449955005,0.0117316,pass
+A lines,no,results/t681/tables.md:45,425,425,0,pass
+A variable,no,results/t681/tables.md:45,37,37,0,pass
+A target_d,no,results/t681/tables.md:45,16,16,0,pass
+A other_d,no,results/t681/tables.md:45,51,51,0,pass
+A other_gaps,no,results/t681/tables.md:45,2195,2195,0,pass
+A OR,yes,results/t681/tables.md:45,1.7046,1.7046112576903347,5e-05,pass
+A p,no,results/t681/tables.md:45,0.03480,0.0347965203479652,0.0103722,pass
+B lines,no,results/t681/tables.md:46,781,781,0,pass
+B variable,no,results/t681/tables.md:46,17,17,0,pass
+B target_d,no,results/t681/tables.md:46,2,2,0,pass
+B other_d,no,results/t681/tables.md:46,38,38,0,pass
+B other_gaps,no,results/t681/tables.md:46,5986,5986,0,pass
+B OR,yes,results/t681/tables.md:46,0.4967,0.4967436923257594,5e-05,pass
+B p,no,results/t681/tables.md:46,0.54625,0.5462453754624538,0.028168,pass
+ZL vs IT lines,no,results/t681/tables.md:47,1271,1271,0,pass
+ZL vs IT variable,no,results/t681/tables.md:47,157,157,0,pass
+ZL vs IT target_d,no,results/t681/tables.md:47,42,42,0,pass
+ZL vs IT other_d,no,results/t681/tables.md:47,246,246,0,pass
+ZL vs IT other_gaps,no,results/t681/tables.md:47,8671,8671,0,pass
+ZL vs IT OR,no,results/t681/tables.md:47,1.2547,1.254712620836203,5e-05,pass
+ZL vs IT p,no,results/t681/tables.md:47,0.00440,0.004399560043995601,0.00374898,pass
+ZL vs GC o cell a,no,results/t681/tables.md:57,2,2,0,pass
+ZL vs GC o cell b,no,results/t681/tables.md:57,29,29,0,pass
+ZL vs GC o cell c,no,results/t681/tables.md:57,31,31,0,pass
+ZL vs GC o cell d,no,results/t681/tables.md:57,204,204,0,pass
+ZL vs GC closer cell a,no,results/t681/tables.md:58,11,11,0,pass
+ZL vs GC closer cell b,no,results/t681/tables.md:58,1137,1137,0,pass
+ZL vs GC closer cell c,no,results/t681/tables.md:58,42,42,0,pass
+ZL vs GC closer cell d,no,results/t681/tables.md:58,7690,7690,0,pass
+ZL vs GC other cell a,no,results/t681/tables.md:59,5,5,0,pass
+ZL vs GC other cell b,no,results/t681/tables.md:59,22,22,0,pass
+ZL vs GC other cell c,no,results/t681/tables.md:59,16,16,0,pass
+ZL vs GC other cell d,no,results/t681/tables.md:59,198,198,0,pass
+ZL plain o cell a,no,results/t681/tables.md:60,0,0,0,pass
+ZL plain o cell b,no,results/t681/tables.md:60,24,24,0,pass
+ZL plain o cell c,no,results/t681/tables.md:60,1,1,0,pass
+ZL plain o cell d,no,results/t681/tables.md:60,120,120,0,pass
+ZL plain closer cell a,no,results/t681/tables.md:61,2,2,0,pass
+ZL plain closer cell b,no,results/t681/tables.md:61,1002,1002,0,pass
+ZL plain closer cell c,no,results/t681/tables.md:61,5,5,0,pass
+ZL plain closer cell d,no,results/t681/tables.md:61,6271,6271,0,pass
+ZL plain other cell a,no,results/t681/tables.md:62,1,1,0,pass
+ZL plain other cell b,no,results/t681/tables.md:62,15,15,0,pass
+ZL plain other cell c,no,results/t681/tables.md:62,0,0,0,pass
+ZL plain other cell d,no,results/t681/tables.md:62,147,147,0,pass
+GC vs ZL o cell a,no,results/t681/tables.md:63,5,5,0,pass
+GC vs ZL o cell b,no,results/t681/tables.md:63,27,27,0,pass
+GC vs ZL o cell c,no,results/t681/tables.md:63,141,141,0,pass
+GC vs ZL o cell d,no,results/t681/tables.md:63,205,205,0,pass
+GC vs ZL closer cell a,no,results/t681/tables.md:64,59,59,0,pass
+GC vs ZL closer cell b,no,results/t681/tables.md:64,1086,1086,0,pass
+GC vs ZL closer cell c,no,results/t681/tables.md:64,275,275,0,pass
+GC vs ZL closer cell d,no,results/t681/tables.md:64,7737,7737,0,pass
+GC vs ZL other cell a,no,results/t681/tables.md:65,7,7,0,pass
+GC vs ZL other cell b,no,results/t681/tables.md:65,21,21,0,pass
+GC vs ZL other cell c,no,results/t681/tables.md:65,103,103,0,pass
+GC vs ZL other cell d,no,results/t681/tables.md:65,200,200,0,pass
+Earlier o cell a,no,results/t681/tables.md:66,6,6,0,pass
+Earlier o cell b,no,results/t681/tables.md:66,25,25,0,pass
+Earlier o cell c,no,results/t681/tables.md:66,25,25,0,pass
+Earlier o cell d,no,results/t681/tables.md:66,194,194,0,pass
+Earlier closer cell a,no,results/t681/tables.md:67,10,10,0,pass
+Earlier closer cell b,no,results/t681/tables.md:67,1120,1120,0,pass
+Earlier closer cell c,no,results/t681/tables.md:67,40,40,0,pass
+Earlier closer cell d,no,results/t681/tables.md:67,7533,7533,0,pass
+Earlier other cell a,no,results/t681/tables.md:68,0,0,0,pass
+Earlier other cell b,no,results/t681/tables.md:68,20,20,0,pass
+Earlier other cell c,no,results/t681/tables.md:68,21,21,0,pass
+Earlier other cell d,no,results/t681/tables.md:68,196,196,0,pass
+A o cell a,no,results/t681/tables.md:69,2,2,0,pass
+A o cell b,no,results/t681/tables.md:69,18,18,0,pass
+A o cell c,no,results/t681/tables.md:69,19,19,0,pass
+A o cell d,no,results/t681/tables.md:69,108,108,0,pass
+A closer cell a,no,results/t681/tables.md:70,9,9,0,pass
+A closer cell b,no,results/t681/tables.md:70,379,379,0,pass
+A closer cell c,no,results/t681/tables.md:70,27,27,0,pass
+A closer cell d,no,results/t681/tables.md:70,1978,1978,0,pass
+A other cell a,no,results/t681/tables.md:71,5,5,0,pass
+A other cell b,no,results/t681/tables.md:71,12,12,0,pass
+A other cell c,no,results/t681/tables.md:71,5,5,0,pass
+A other cell d,no,results/t681/tables.md:71,58,58,0,pass
+B o cell a,no,results/t681/tables.md:72,0,0,0,pass
+B o cell b,no,results/t681/tables.md:72,11,11,0,pass
+B o cell c,no,results/t681/tables.md:72,12,12,0,pass
+B o cell d,no,results/t681/tables.md:72,96,96,0,pass
+B closer cell a,no,results/t681/tables.md:73,2,2,0,pass
+B closer cell b,no,results/t681/tables.md:73,758,758,0,pass
+B closer cell c,no,results/t681/tables.md:73,15,15,0,pass
+B closer cell d,no,results/t681/tables.md:73,5712,5712,0,pass
+B other cell a,no,results/t681/tables.md:74,0,0,0,pass
+B other cell b,no,results/t681/tables.md:74,10,10,0,pass
+B other cell c,no,results/t681/tables.md:74,11,11,0,pass
+B other cell d,no,results/t681/tables.md:74,140,140,0,pass
+ZL vs IT o cell a,no,results/t681/tables.md:75,3,3,0,pass
+ZL vs IT o cell b,no,results/t681/tables.md:75,27,27,0,pass
+ZL vs IT o cell c,no,results/t681/tables.md:75,69,69,0,pass
+ZL vs IT o cell d,no,results/t681/tables.md:75,192,192,0,pass
+ZL vs IT closer cell a,no,results/t681/tables.md:76,32,32,0,pass
+ZL vs IT closer cell b,no,results/t681/tables.md:76,1177,1177,0,pass
+ZL vs IT closer cell c,no,results/t681/tables.md:76,133,133,0,pass
+ZL vs IT closer cell d,no,results/t681/tables.md:76,8053,8053,0,pass
+ZL vs IT other cell a,no,results/t681/tables.md:77,7,7,0,pass
+ZL vs IT other cell b,no,results/t681/tables.md:77,25,25,0,pass
+ZL vs IT other cell c,no,results/t681/tables.md:77,44,44,0,pass
+ZL vs IT other cell d,no,results/t681/tables.md:77,180,180,0,pass
+exact p,yes,results/t681/tables.md:51,0.0479683,0.047968322169263194,5e-08,pass
+printed OR,yes,findings.csv:767,1.48,1.4844044570380917,0.005,pass
+printed p,yes,findings.csv:767,0.050,0.0496950304969503,0.012811,pass
+printed exact p,yes,findings.csv:767,0.048,0.047968322169263194,0.0005,pass
+printed variable lines,yes,findings.csv:767,54,54,0,pass
+printed A OR,yes,findings.csv:767,1.70,1.7046112576903347,0.005,pass
+printed B OR,yes,findings.csv:767,0.50,0.4967436923257594,0.005,pass
+printed Earlier OR,yes,findings.csv:767,1.41,1.413154522549926,0.005,pass
+README OR,yes,results/t681/README.md:10,1.4844,1.4844044570380917,5e-05,pass
+planted calls,yes,results/t681/tables.md:35,20,20,4.36,pass
+unplanted p<.01,yes,results/t681/tables.md:35,0,0,4.36,pass
+self disagreements all zero,yes,tasks.csv:682,0,0,0,pass
+call,yes,results/t681/tables.md:49,undecided,undecided,0,pass

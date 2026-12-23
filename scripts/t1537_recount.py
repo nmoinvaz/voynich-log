@@ -8,6 +8,7 @@ import json
 import random
 import re
 import sys
+from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
@@ -21,10 +22,13 @@ TRIALS = 20
 INF = float("inf")
 
 OPTS = {
+    "split": "counts",
+    "unseen": "split",
+    "nextfirst": "need",
+    "atstart": "yes",
     "braces": "keep",
     "tilde": "break",
-    "nextfirst": "need",
-    "split": "join",
+    "rng": "fresh",
 }
 
 PAGE = re.compile(r"^<(f\w+)>\s*(<!.*>)?\s*$")
@@ -43,29 +47,34 @@ def low_priority():
 
 
 def words_and_gaps(text, table):
-    """Words of a line and, for each gap between two of them, the set of separators there."""
-    text = re.sub(r"<!.*?>", "", text)
-    text = re.sub(r"<@.*?>", "", text)
-    text = text.replace("<%>", "").replace("<$>", "")
+    """Words of a line and the separator of each gap between two: '.', ',' or '-' for a break."""
     text = re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]", r"\1", text)
+    text = re.sub(r"<!.*?>|<@[^>]*>", "", text)
+    text = text.replace("<%>", "").replace("<$>", "")
+    text = re.sub(r"<(?!->|~>)[^>]*>", "", text)
     if OPTS["braces"] == "drop":
         text = re.sub(r"\{[^}]*\}", "", text)
     else:
         text = text.replace("{", "").replace("}", "")
     text = re.sub(r"\s+", "", text)
-    words, gaps, pending = [], [], set()
+    words, gaps, pending = [], [], ""
     for piece in SEP.split(text):
         if not piece:
             continue
         if SEP.fullmatch(piece):
-            pending.add(piece)
+            if piece == "<->" or (piece == "<~>" and OPTS["tilde"] == "break"):
+                pending = "-"
+            elif piece == "<~>":
+                pending = pending or "."
+            else:
+                pending = pending or piece
             continue
         if table is not None:
             piece = "".join(table.get(unit, "?") for unit in UNIT.findall(piece))
         if words:
             gaps.append(pending)
         words.append(piece)
-        pending = set()
+        pending = ""
     return words, gaps
 
 
@@ -90,43 +99,54 @@ def read(path, table):
         if not kind.startswith("P") or not re.fullmatch(r"f\d+[rv]\d?", page):
             continue
         words, gaps = words_and_gaps(text, table)
-        lines.append(dict(page=page, num=num, lang=lang.get(page), start="<%>" in text,
+        start = "<%>" in text or (locus.group(3) == "@" and OPTS["atstart"] == "yes")
+        lines.append(dict(page=page, num=num, lang=lang.get(page), start=start,
                           end="<$>" in text, words=words, gaps=gaps, at=number))
     return lines
 
 
+def blocks_of(lines):
+    """Paragraphs within a page: a new one after an end mark or at a start mark."""
+    blocks, previous = [], None
+    for line in lines:
+        if previous != line["page"] or line["start"]:
+            blocks.append([])
+        blocks[-1].append(line)
+        previous = None if line["end"] else line["page"]
+    return blocks
+
+
+def split_word(block, i, vocab):
+    """Whether line i's first word looks like the rest of a word broken across the line end."""
+    words = block[i]["words"]
+    if not i or not words or not readable(words[0]):
+        return False
+    earlier = block[i - 1]["words"]
+    if not earlier or not readable(earlier[-1]):
+        return False
+    joined = earlier[-1] + words[0]
+    if OPTS["split"] == "join":
+        return joined in vocab
+    return vocab[joined] > vocab[words[0]] or (OPTS["unseen"] == "split" and not vocab[words[0]])
+
+
 def filtered(lines):
     """Continuing lines with four or more readable words, split fragments removed."""
-    vocab = {s: set() for s in SECTIONS}
-    for line in lines:
-        if line["lang"] in vocab:
-            vocab[line["lang"]].update(w for w in line["words"][1:-1] if readable(w))
-    follower = {}
-    for here, after in zip(lines, lines[1:]):
-        if here["page"] == after["page"] and not here["end"] and not after["start"]:
-            follower[id(here)] = after
-    fragment, kept = set(), {s: [] for s in SECTIONS}
-    for line in lines:
-        after = follower.get(id(line))
-        if after is None or line["lang"] not in vocab:
-            continue
-        split = False
-        first = after["words"][0] if after["words"] else ""
-        if OPTS["nextfirst"] == "need" and not readable(first):
-            continue
-        if line["words"] and readable(line["words"][-1]) and readable(first):
-            joined = line["words"][-1] + first
-            if OPTS["split"] == "join":
-                split = joined in vocab[line["lang"]]
-            elif OPTS["split"] == "join-rare":
-                split = joined in vocab[line["lang"]] and not (
-                    line["words"][-1] in vocab[line["lang"]] and first in vocab[line["lang"]])
-        if split:
-            fragment.add(id(after))
-            continue
-        words = line["words"][1:] if id(line) in fragment else line["words"]
-        if sum(map(readable, words)) >= 4:
-            kept[line["lang"]].append(line)
+    kept = {s: [] for s in SECTIONS}
+    for section in SECTIONS:
+        own = [line for line in lines if line["lang"] == section]
+        vocab = Counter(w for line in own for w in line["words"][1:-1] if readable(w))
+        for block in blocks_of(own):
+            flags = [split_word(block, i, vocab) for i in range(len(block))]
+            for i, line in enumerate(block[:-1]):
+                words = line["words"][1:] if flags[i] else line["words"]
+                if not words or not readable(words[-1]) or flags[i + 1]:
+                    continue
+                after = block[i + 1]["words"]
+                if OPTS["nextfirst"] == "need" and not (after and readable(after[0])):
+                    continue
+                if sum(map(readable, words)) >= 4:
+                    kept[section].append(line)
     return kept
 
 
@@ -141,11 +161,6 @@ def boundaries(line):
         offset += len(GLYPH.findall(word))
         out.append((offset, gap))
     return out
-
-
-def breaks(gap):
-    marks = {"<->"} if OPTS["tilde"] == "join" else {"<->", "<~>"}
-    return bool(gap & marks)
 
 
 def match(kept, other):
@@ -185,14 +200,11 @@ def rows(pairs, reverse=False, plain=False, earlier=False):
         want = len(base["gaps"]) - (2 if earlier else 1)
         gaps, target = [], None
         for i, (offset, gap) in enumerate(boundaries(base)):
-            twin_gap = there.get(offset, set())
-            if breaks(gap) or breaks(twin_gap) or not gap & {".", ","}:
-                continue
-            if plain and "," in gap:
+            if gap not in ((".",) if plain else (".", ",")) or there.get(offset) == "-":
                 continue
             if i == want:
                 target = len(gaps)
-            gaps.append((klass(seq[offset - 1]), int(not twin_gap & {".", ","})))
+            gaps.append((klass(seq[offset - 1]), int(offset not in there)))
         if target is not None:
             out.append(dict(section=section, page=base["page"], num=base["num"],
                             at=zl["at"], other_at=twin["at"], gaps=gaps, target=target))
@@ -244,8 +256,11 @@ def exchange(rng, pools, fixed):
     return a, flags
 
 
+SHARED = random.Random(681)
+
+
 def null_draws(cells, pools, fixed):
-    rng = random.Random(681)
+    rng = random.Random(681) if OPTS["rng"] == "fresh" else SHARED
     seen, out = {}, []
     for _ in range(DRAWS):
         a, _ = exchange(rng, pools, fixed)
@@ -362,8 +377,8 @@ def main():
         "ZL vs IT": rows(pairs["IT"]),
     }
     same = {
-        "ZL on GC sample": rows([(s, z, z) for s, z, _ in pairs["GC"]]),
-        "ZL on IT sample": rows([(s, z, z) for s, z, _ in pairs["IT"]]),
+        "ZL3b on GC sample": rows([(s, z, z) for s, z, _ in pairs["GC"]]),
+        "ZL3b on IT sample": rows([(s, z, z) for s, z, _ in pairs["IT"]]),
         "GC2a": rows([(s, t, t) for s, _, t in pairs["GC"]]),
         "IT2a": rows([(s, t, t) for s, _, t in pairs["IT"]]),
     }

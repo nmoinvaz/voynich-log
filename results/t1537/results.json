@@ -1,0 +1,489 @@
+{
+ "options": {
+  "split": "counts",
+  "unseen": "split",
+  "nextfirst": "need",
+  "atstart": "yes",
+  "braces": "keep",
+  "tilde": "break",
+  "rng": "fresh"
+ },
+ "inventory": {
+  "GC": {
+   "A": {
+    "lines": 829,
+    "paired": 829,
+    "readable": 642,
+    "same": 470
+   },
+   "B": {
+    "lines": 1432,
+    "paired": 1432,
+    "readable": 1223,
+    "same": 781
+   }
+  },
+  "IT": {
+   "A": {
+    "lines": 829,
+    "paired": 829,
+    "readable": 760,
+    "same": 491
+   },
+   "B": {
+    "lines": 1432,
+    "paired": 1432,
+    "readable": 1359,
+    "same": 829
+   }
+  }
+ },
+ "self": {
+  "ZL3b on GC sample": {
+   "gaps": 9387,
+   "disagreements": 0
+  },
+  "ZL3b on IT sample": {
+   "gaps": 9953,
+   "disagreements": 0
+  },
+  "GC2a": {
+   "gaps": 10360,
+   "disagreements": 0
+  },
+  "IT2a": {
+   "gaps": 9825,
+   "disagreements": 0
+  }
+ },
+ "comparisons": {
+  "ZL vs GC": {
+   "lines": 1206,
+   "variable": 54,
+   "target_d": 18,
+   "other_d": 89,
+   "other_gaps": 8181,
+   "odds": 1.4844044570380917,
+   "hits": 496,
+   "p": 0.0496950304969503,
+   "exact_p": 0.047968322169263194,
+   "cells": {
+    "o": [
+     2,
+     29,
+     31,
+     204
+    ],
+    "closer": [
+     11,
+     1137,
+     42,
+     7690
+    ],
+    "other": [
+     5,
+     22,
+     16,
+     198
+    ]
+   },
+   "call": "undecided"
+  },
+  "ZL plain": {
+   "lines": 1044,
+   "variable": 7,
+   "target_d": 3,
+   "other_d": 6,
+   "other_gaps": 6544,
+   "odds": 3.0744175040068904,
+   "hits": 3549,
+   "p": 0.35496450354964504,
+   "exact_p": 0.35789871504157217,
+   "cells": {
+    "o": [
+     0,
+     24,
+     1,
+     120
+    ],
+    "closer": [
+     2,
+     1002,
+     5,
+     6271
+    ],
+    "other": [
+     1,
+     15,
+     0,
+     147
+    ]
+   },
+   "call": "none"
+  },
+  "GC vs ZL": {
+   "lines": 1205,
+   "variable": 274,
+   "target_d": 71,
+   "other_d": 519,
+   "other_gaps": 8661,
+   "odds": 1.1538258979233433,
+   "hits": 0,
+   "p": 9.999000099990002e-05,
+   "exact_p": 9.436213006038247e-05,
+   "cells": {
+    "o": [
+     5,
+     27,
+     141,
+     205
+    ],
+    "closer": [
+     59,
+     1086,
+     275,
+     7737
+    ],
+    "other": [
+     7,
+     21,
+     103,
+     200
+    ]
+   },
+   "call": "none"
+  },
+  "Earlier": {
+   "lines": 1181,
+   "variable": 48,
+   "target_d": 16,
+   "other_d": 86,
+   "other_gaps": 8009,
+   "odds": 1.413154522549926,
+   "hits": 449,
+   "p": 0.044995500449955005,
+   "exact_p": 0.04599283636107413,
+   "cells": {
+    "o": [
+     6,
+     25,
+     25,
+     194
+    ],
+    "closer": [
+     10,
+     1120,
+     40,
+     7533
+    ],
+    "other": [
+     0,
+     20,
+     21,
+     196
+    ]
+   },
+   "call": "undecided"
+  },
+  "A": {
+   "lines": 425,
+   "variable": 37,
+   "target_d": 16,
+   "other_d": 51,
+   "other_gaps": 2195,
+   "odds": 1.7046112576903347,
+   "hits": 347,
+   "p": 0.0347965203479652,
+   "exact_p": 0.03771300801951318,
+   "cells": {
+    "o": [
+     2,
+     18,
+     19,
+     108
+    ],
+    "closer": [
+     9,
+     379,
+     27,
+     1978
+    ],
+    "other": [
+     5,
+     12,
+     5,
+     58
+    ]
+   },
+   "call": "undecided"
+  },
+  "B": {
+   "lines": 781,
+   "variable": 17,
+   "target_d": 2,
+   "other_d": 38,
+   "other_gaps": 5986,
+   "odds": 0.4967436923257594,
+   "hits": 5462,
+   "p": 0.5462453754624538,
+   "exact_p": 0.5387246326573117,
+   "cells": {
+    "o": [
+     0,
+     11,
+     12,
+     96
+    ],
+    "closer": [
+     2,
+     758,
+     15,
+     5712
+    ],
+    "other": [
+     0,
+     10,
+     11,
+     140
+    ]
+   },
+   "call": "none"
+  },
+  "ZL vs IT": {
+   "lines": 1271,
+   "variable": 157,
+   "target_d": 42,
+   "other_d": 246,
+   "other_gaps": 8671,
+   "odds": 1.254712620836203,
+   "hits": 43,
+   "p": 0.004399560043995601,
+   "exact_p": 0.004106468276562293,
+   "cells": {
+    "o": [
+     3,
+     27,
+     69,
+     192
+    ],
+    "closer": [
+     32,
+     1177,
+     133,
+     8053
+    ],
+    "other": [
+     7,
+     25,
+     44,
+     180
+    ]
+   },
+   "call": "undecided"
+  }
+ },
+ "trials": [
+  {
+   "trial": 1,
+   "odds": 0.8151645671259299,
+   "p": 0.8516148385161484,
+   "moves": 12,
+   "plant_odds": 2.04766451740904,
+   "plant_p": 0.0005999400059994001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 2,
+   "odds": 0.9954002762860963,
+   "p": 0.5086491350864913,
+   "moves": 10,
+   "plant_odds": 2.0336147157622606,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 3,
+   "odds": 0.8151645671259299,
+   "p": 0.8516148385161484,
+   "moves": 12,
+   "plant_odds": 2.04766451740904,
+   "plant_p": 0.0005999400059994001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 4,
+   "odds": 0.9057294771602188,
+   "p": 0.6319368063193681,
+   "moves": 11,
+   "plant_odds": 2.0272969926276803,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 5,
+   "odds": 1.0890603248391582,
+   "p": 0.3250674932506749,
+   "moves": 9,
+   "plant_odds": 2.0509921320857862,
+   "plant_p": 0.00039996000399960006,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 6,
+   "odds": 0.8151645671259299,
+   "p": 0.8516148385161484,
+   "moves": 12,
+   "plant_odds": 2.0509921320857862,
+   "plant_p": 0.00039996000399960006,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 7,
+   "odds": 0.6473296530418846,
+   "p": 0.9578042195780422,
+   "moves": 14,
+   "plant_odds": 2.0336147157622606,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 8,
+   "odds": 0.995425011657035,
+   "p": 0.48155184481551844,
+   "moves": 10,
+   "plant_odds": 2.0377997609538956,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 9,
+   "odds": 0.7304074724472811,
+   "p": 0.916108389161084,
+   "moves": 13,
+   "plant_odds": 2.04108944211369,
+   "plant_p": 0.0007999200079992001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 10,
+   "odds": 1.2819647466450201,
+   "p": 0.1481851814818518,
+   "moves": 7,
+   "plant_odds": 2.043424340647934,
+   "plant_p": 0.0006999300069993001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 11,
+   "odds": 0.904152363017388,
+   "p": 0.7383261673832616,
+   "moves": 11,
+   "plant_odds": 2.04766451740904,
+   "plant_p": 0.0005999400059994001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 12,
+   "odds": 1.3815754679667815,
+   "p": 0.0938906109389061,
+   "moves": 6,
+   "plant_odds": 2.04108944211369,
+   "plant_p": 0.0007999200079992001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 13,
+   "odds": 1.2837415883418914,
+   "p": 0.12668733126687332,
+   "moves": 7,
+   "plant_odds": 2.0509921320857862,
+   "plant_p": 0.00039996000399960006,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 14,
+   "odds": 0.9953629034315035,
+   "p": 0.5760423957604239,
+   "moves": 10,
+   "plant_odds": 2.043424340647934,
+   "plant_p": 0.0006999300069993001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 15,
+   "odds": 0.9953848636683655,
+   "p": 0.5501449855014499,
+   "moves": 10,
+   "plant_odds": 2.0377997609538956,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 16,
+   "odds": 1.0885239442539953,
+   "p": 0.3524647535246475,
+   "moves": 9,
+   "plant_odds": 2.043424340647934,
+   "plant_p": 0.0006999300069993001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 17,
+   "odds": 1.2829660242000247,
+   "p": 0.14328567143285673,
+   "moves": 7,
+   "plant_odds": 2.04766451740904,
+   "plant_p": 0.0005999400059994001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 18,
+   "odds": 0.904152363017388,
+   "p": 0.7383261673832616,
+   "moves": 11,
+   "plant_odds": 2.0509921320857862,
+   "plant_p": 0.00039996000399960006,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 19,
+   "odds": 0.904152363017388,
+   "p": 0.7383261673832616,
+   "moves": 11,
+   "plant_odds": 2.04766451740904,
+   "plant_p": 0.0005999400059994001,
+   "found": true,
+   "false": false
+  },
+  {
+   "trial": 20,
+   "odds": 1.2805786176418625,
+   "p": 0.18388161183881613,
+   "moves": 7,
+   "plant_odds": 2.0377997609538956,
+   "plant_p": 0.0008999100089991,
+   "found": true,
+   "false": false
+  }
+ ],
+ "planted_found": 20,
+ "unplanted_false": 0
+}
