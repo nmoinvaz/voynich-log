@@ -1,0 +1,452 @@
+name,t719,recount,tolerance,pass,where
+ZL3b hand 1 junctions,8970,8970,exact,yes,results/t719/score_ZL3b_1.json
+ZL3b hand 1 words,10447,10447,exact,yes,results/t719/score_ZL3b_1.json
+F831 ZL3b hand 1 values equal to T690's,84,84,call,yes,findings.csv:832
+ZL3b hand 2 junctions,9546,9546,exact,yes,results/t719/score_ZL3b_2.json
+ZL3b hand 2 words,10773,10773,exact,yes,results/t719/score_ZL3b_2.json
+F831 ZL3b hand 2 values equal to T690's,84,84,call,yes,findings.csv:832
+ZL3b hand 3 junctions,9793,9793,exact,yes,results/t719/score_ZL3b_3.json
+ZL3b hand 3 words,10893,10893,exact,yes,results/t719/score_ZL3b_3.json
+F831 ZL3b hand 3 values equal to T690's,84,84,call,yes,findings.csv:832
+ZL3b hand 5 junctions,777,777,exact,yes,results/t719/score_ZL3b_5.json
+ZL3b hand 5 words,871,871,exact,yes,results/t719/score_ZL3b_5.json
+F831 ZL3b hand 5 values equal to T690's,84,84,call,yes,findings.csv:832
+ZL3b hand A-1 junctions,667,667,exact,yes,results/t719/score_ZL3b_A-1.json
+ZL3b hand A-1 words,747,747,exact,yes,results/t719/score_ZL3b_A-1.json
+F831 ZL3b hand A-1 values equal to T690's,84,84,call,yes,findings.csv:832
+ZL3b pooled A junctions,9637,9637,exact,yes,results/t719/repro.json
+ZL3b pooled B junctions,20530,20530,exact,yes,results/t719/repro.json
+IT2a hand 1 junctions,8872,8872,exact,yes,results/t719/score_IT2a_1.json
+IT2a hand 1 words,10349,10349,exact,yes,results/t719/score_IT2a_1.json
+F831 IT2a hand 1 values equal to T690's,84,84,call,yes,findings.csv:832
+IT2a hand 2 junctions,9476,9476,exact,yes,results/t719/score_IT2a_2.json
+IT2a hand 2 words,10704,10704,exact,yes,results/t719/score_IT2a_2.json
+F831 IT2a hand 2 values equal to T690's,84,84,call,yes,findings.csv:832
+IT2a hand 3 junctions,9676,9676,exact,yes,results/t719/score_IT2a_3.json
+IT2a hand 3 words,10775,10775,exact,yes,results/t719/score_IT2a_3.json
+F831 IT2a hand 3 values equal to T690's,84,84,call,yes,findings.csv:832
+IT2a hand 5 junctions,780,780,exact,yes,results/t719/score_IT2a_5.json
+IT2a hand 5 words,874,874,exact,yes,results/t719/score_IT2a_5.json
+F831 IT2a hand 5 values equal to T690's,84,84,call,yes,findings.csv:832
+IT2a hand A-1 junctions,652,652,exact,yes,results/t719/score_IT2a_A-1.json
+IT2a hand A-1 words,732,732,exact,yes,results/t719/score_IT2a_A-1.json
+F831 IT2a hand A-1 values equal to T690's,84,84,call,yes,findings.csv:832
+IT2a pooled A junctions,9524,9524,exact,yes,results/t719/repro.json
+IT2a pooled B junctions,20331,20331,exact,yes,results/t719/repro.json
+F831 ZL3b pooled A n equals T389's log,9637,9637,call,yes,findings.csv:832
+F831 ZL3b pooled A mi_z equals T389's log,33.30050330558991,33.30050330558991,call,yes,findings.csv:832
+F831 ZL3b pooled A same_oe equals T389's log,0.7338028688373465,0.7338028688373465,call,yes,findings.csv:832
+F831 ZL3b pooled A same_z equals T389's log,-6.787043965990061,-6.787043965990061,call,yes,findings.csv:832
+F831 ZL3b pooled B n equals T389's log,20530,20530,call,yes,findings.csv:832
+F831 ZL3b pooled B mi_z equals T389's log,102.23941684106141,102.23941684106141,call,yes,findings.csv:832
+F831 ZL3b pooled B same_oe equals T389's log,0.8002276509696724,0.8002276509696724,call,yes,findings.csv:832
+F831 ZL3b pooled B same_z equals T389's log,-6.759684803565187,-6.759684803565187,call,yes,findings.csv:832
+F831 ZL3b A mi T719's own offset within 4%,off target,0.0709,0.6586,yes,findings.csv:832
+F831 ZL3b A same T719's own offset within 4%,off target,0.0572,0.1319,yes,findings.csv:832
+F831 ZL3b B mi T719's own offset within 4%,off target,-0.8360,2.0483,yes,findings.csv:832
+F831 ZL3b B same T719's own offset within 4%,off target,-0.0627,0.1425,yes,findings.csv:832
+F831 IT2a A mi T719's own offset within 4%,off target,-0.5553,0.5930,yes,findings.csv:832
+F831 IT2a A same T719's own offset within 4%,off target,0.0924,0.1116,yes,findings.csv:832
+F831 IT2a B mi T719's own offset within 4%,off target,0.5599,2.0364,yes,findings.csv:832
+F831 IT2a B same T719's own offset within 4%,off target,0.0112,0.0897,yes,findings.csv:832
+F831 plan.md matches the hash listed before the gates,cd828f6a1d91f93d12cc248d066bb2ec265f267ce606408e4be2f6035743b8bf,cd828f6a1d91f93d12cc248d066bb2ec265f267ce606408e4be2f6035743b8bf,call,yes,results/t719/order.txt:1
+ZL3b calibration A mi planted,16.5,16.759,1.1486,yes,results/t719/t719.md:5
+ZL3b calibration A mi target,16.5,16.562,0.3928,yes,results/t719/t719.md:5
+ZL3b calibration A mi 10% rule,off target,0.1967,2.7486,yes,results/t719/t719.md:5
+ZL3b calibration A mi F831 within 4%,off target,0.1967,1.7549,yes,results/t719/t719.md:5
+ZL3b calibration A same planted,-3.24,-3.3116,0.6459,yes,results/t719/t719.md:5
+ZL3b calibration A same target,-3.30,-3.3223,0.2948,yes,results/t719/t719.md:5
+ZL3b calibration A same 10% rule,off target,0.0107,0.7355,yes,results/t719/t719.md:5
+ZL3b calibration A same F831 within 4%,off target,0.0107,0.5362,yes,results/t719/t719.md:5
+ZL3b calibration B mi planted,50.4,50.294,1.7806,yes,results/t719/t719.md:7
+ZL3b calibration B mi target,51.2,51.044,0.3217,yes,results/t719/t719.md:7
+ZL3b calibration B mi 10% rule,off target,-0.7495,6.8113,yes,results/t719/t719.md:7
+ZL3b calibration B mi F831 within 4%,off target,-0.7495,3.7487,yes,results/t719/t719.md:7
+ZL3b calibration B same planted,-3.63,-3.3233,0.8585,yes,results/t719/t719.md:7
+ZL3b calibration B same target,-3.56,-3.3371,0.3709,yes,results/t719/t719.md:7
+ZL3b calibration B same 10% rule,off target,0.0138,0.8595,yes,results/t719/t719.md:7
+ZL3b calibration B same F831 within 4%,off target,0.0138,0.6592,yes,results/t719/t719.md:7
+ZL3b mi verdict,shared,shared,call,yes,results/t719/t719.md:9
+ZL3b hand 1 mi lines,1477,1477,exact,yes,results/t719/t719.md:13
+ZL3b hand 1 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:13
+ZL3b hand 1 mi mi bar,1.85,1.4734,1.2018,yes,results/t719/t719.md:13
+ZL3b hand 1 mi gate,testable,testable,call,yes,results/t719/t719.md:13
+ZL3b hand 1 mi present,yes,yes,call,yes,results/t719/t719.md:13
+ZL3b hand 1 mi value,31.89,31.7459,5.4398,yes,results/t719/t719.md:13
+ZL3b hand 1 mi MI z,31.9,31.746,5.4848,yes,results/t719/t719.md:13
+ZL3b hand 1 mi screen O/E,0.72,0.7244,0.0111,yes,results/t719/t719.md:13
+ZL3b hand 1 mi same z,-7.1,-6.845,1.3551,yes,results/t719/t719.md:13
+ZL3b hand 2 mi lines,1227,1227,exact,yes,results/t719/t719.md:14
+ZL3b hand 2 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:14
+ZL3b hand 2 mi mi bar,1.29,1.6520,1.3861,yes,results/t719/t719.md:14
+ZL3b hand 2 mi gate,testable,testable,call,yes,results/t719/t719.md:14
+ZL3b hand 2 mi present,yes,yes,call,yes,results/t719/t719.md:14
+ZL3b hand 2 mi value,65.69,62.1892,8.2569,yes,results/t719/t719.md:14
+ZL3b hand 2 mi MI z,65.7,62.189,8.3019,yes,results/t719/t719.md:14
+ZL3b hand 2 mi screen O/E,0.74,0.7382,0.0109,yes,results/t719/t719.md:14
+ZL3b hand 2 mi same z,-6.5,-6.320,1.2260,yes,results/t719/t719.md:14
+ZL3b hand 3 mi lines,1100,1100,exact,yes,results/t719/t719.md:15
+ZL3b hand 3 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:15
+ZL3b hand 3 mi mi bar,2.21,1.6826,1.4759,yes,results/t719/t719.md:15
+ZL3b hand 3 mi gate,testable,testable,call,yes,results/t719/t719.md:15
+ZL3b hand 3 mi present,yes,yes,call,yes,results/t719/t719.md:15
+ZL3b hand 3 mi value,71.55,72.5673,10.2466,yes,results/t719/t719.md:15
+ZL3b hand 3 mi MI z,71.6,72.567,10.2916,yes,results/t719/t719.md:15
+ZL3b hand 3 mi screen O/E,0.83,0.8273,0.0124,yes,results/t719/t719.md:15
+ZL3b hand 3 mi same z,-4.3,-4.179,0.8047,yes,results/t719/t719.md:15
+ZL3b hand 5 mi lines,94,94,exact,yes,results/t719/t719.md:16
+ZL3b hand 5 mi mi plant found,20,19.95,1.4416,yes,results/t719/t719.md:16
+ZL3b hand 5 mi mi bar,1.38,1.4154,1.7313,yes,results/t719/t719.md:16
+ZL3b hand 5 mi gate,testable,testable,call,yes,results/t719/t719.md:16
+ZL3b hand 5 mi present,yes,yes,call,yes,results/t719/t719.md:16
+ZL3b hand 5 mi value,7.98,8.4401,1.1874,yes,results/t719/t719.md:16
+ZL3b hand 5 mi MI z,8.0,8.440,1.2324,yes,results/t719/t719.md:16
+ZL3b hand 5 mi screen O/E,0.96,0.9551,0.0208,yes,results/t719/t719.md:16
+ZL3b hand 5 mi same z,-0.4,-0.500,0.2529,yes,results/t719/t719.md:16
+ZL3b hand A-1 mi lines,80,80,exact,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi mi plant found,14,14.73,9.2121,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi mi bar,0.84,1.4839,1.1098,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi gate,untestable,untestable,call,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi present,yes,yes,call,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi value,8.73,8.6511,1.3458,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi MI z,8.7,8.651,1.3908,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi screen O/E,0.81,0.8144,0.0357,yes,results/t719/t719.md:17
+ZL3b hand A-1 mi same z,-1.2,-1.182,0.3885,yes,results/t719/t719.md:17
+ZL3b same verdict,shared,shared,call,yes,results/t719/t719.md:19
+ZL3b hand 1 same lines,1477,1477,exact,yes,results/t719/t719.md:23
+ZL3b hand 1 same same plant found,20,19.32,3.6183,yes,results/t719/t719.md:23
+ZL3b hand 1 same same bar,-0.92,-1.2359,1.1550,yes,results/t719/t719.md:23
+ZL3b hand 1 same gate,testable,testable,call,yes,results/t719/t719.md:23
+ZL3b hand 1 same present,yes,yes,call,yes,results/t719/t719.md:23
+ZL3b hand 1 same value,-7.13,-6.8454,1.3101,yes,results/t719/t719.md:23
+ZL3b hand 1 same MI z,31.9,31.746,5.4848,yes,results/t719/t719.md:23
+ZL3b hand 1 same screen O/E,0.72,0.7244,0.0111,yes,results/t719/t719.md:23
+ZL3b hand 1 same same z,-7.1,-6.845,1.3551,yes,results/t719/t719.md:23
+ZL3b hand 2 same lines,1227,1227,exact,yes,results/t719/t719.md:24
+ZL3b hand 2 same same plant found,17,15.73,9.9571,yes,results/t719/t719.md:24
+ZL3b hand 2 same same bar,-0.94,-1.3939,1.1331,yes,results/t719/t719.md:24
+ZL3b hand 2 same gate,testable,untestable,call,no,results/t719/t719.md:24
+ZL3b hand 2 same present,yes,yes,call,yes,results/t719/t719.md:24
+ZL3b hand 2 same value,-6.45,-6.3201,1.1810,yes,results/t719/t719.md:24
+ZL3b hand 2 same MI z,65.7,62.189,8.3019,yes,results/t719/t719.md:24
+ZL3b hand 2 same screen O/E,0.74,0.7382,0.0109,yes,results/t719/t719.md:24
+ZL3b hand 2 same same z,-6.5,-6.320,1.2260,yes,results/t719/t719.md:24
+ZL3b hand 3 same lines,1100,1100,exact,yes,results/t719/t719.md:25
+ZL3b hand 3 same same plant found,17,16.44,8.8966,yes,results/t719/t719.md:25
+ZL3b hand 3 same same bar,-1.67,-1.5201,1.4070,yes,results/t719/t719.md:25
+ZL3b hand 3 same gate,testable,testable,call,yes,results/t719/t719.md:25
+ZL3b hand 3 same present,yes,yes,call,yes,results/t719/t719.md:25
+ZL3b hand 3 same value,-4.35,-4.1786,0.7597,yes,results/t719/t719.md:25
+ZL3b hand 3 same MI z,71.6,72.567,10.2916,yes,results/t719/t719.md:25
+ZL3b hand 3 same screen O/E,0.83,0.8273,0.0124,yes,results/t719/t719.md:25
+ZL3b hand 3 same same z,-4.3,-4.179,0.8047,yes,results/t719/t719.md:25
+ZL3b hand 5 same lines,94,94,exact,yes,results/t719/t719.md:26
+ZL3b hand 5 same same plant found,4,6.34,7.3353,yes,results/t719/t719.md:26
+ZL3b hand 5 same same bar,-1.64,-1.5887,0.9574,yes,results/t719/t719.md:26
+ZL3b hand 5 same gate,untestable,untestable,call,yes,results/t719/t719.md:26
+ZL3b hand 5 same present,no,no,call,yes,results/t719/t719.md:26
+ZL3b hand 5 same value,-0.42,-0.5005,0.2079,yes,results/t719/t719.md:26
+ZL3b hand 5 same MI z,8.0,8.440,1.2324,yes,results/t719/t719.md:26
+ZL3b hand 5 same screen O/E,0.96,0.9551,0.0208,yes,results/t719/t719.md:26
+ZL3b hand 5 same same z,-0.4,-0.500,0.2529,yes,results/t719/t719.md:26
+ZL3b hand A-1 same lines,80,80,exact,yes,results/t719/t719.md:27
+ZL3b hand A-1 same same plant found,4,6.31,10.1763,yes,results/t719/t719.md:27
+ZL3b hand A-1 same same bar,-2.06,-1.4633,1.5083,yes,results/t719/t719.md:27
+ZL3b hand A-1 same gate,untestable,untestable,call,yes,results/t719/t719.md:27
+ZL3b hand A-1 same present,no,no,call,yes,results/t719/t719.md:27
+ZL3b hand A-1 same value,-1.15,-1.1816,0.3435,yes,results/t719/t719.md:27
+ZL3b hand A-1 same MI z,8.7,8.651,1.3908,yes,results/t719/t719.md:27
+ZL3b hand A-1 same screen O/E,0.81,0.8144,0.0357,yes,results/t719/t719.md:27
+ZL3b hand A-1 same same z,-1.2,-1.182,0.3885,yes,results/t719/t719.md:27
+ZL3b item verdict,shared,shared,call,yes,results/t719/t719.md:29
+ZL3b hand 1 item lines,1477,1477,exact,yes,results/t719/t719.md:33
+ZL3b hand 1 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:33
+ZL3b hand 1 item same plant found,20,19.32,3.6183,yes,results/t719/t719.md:33
+ZL3b hand 1 item mi bar,1.85,1.4734,1.2018,yes,results/t719/t719.md:33
+ZL3b hand 1 item same bar,-0.92,-1.2359,1.1550,yes,results/t719/t719.md:33
+ZL3b hand 1 item gate,testable,testable,call,yes,results/t719/t719.md:33
+ZL3b hand 1 item present,yes,yes,call,yes,results/t719/t719.md:33
+ZL3b hand 1 item MI z,31.9,31.746,5.4848,yes,results/t719/t719.md:33
+ZL3b hand 1 item screen O/E,0.72,0.7244,0.0111,yes,results/t719/t719.md:33
+ZL3b hand 1 item same z,-7.1,-6.845,1.3551,yes,results/t719/t719.md:33
+ZL3b hand 2 item lines,1227,1227,exact,yes,results/t719/t719.md:34
+ZL3b hand 2 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:34
+ZL3b hand 2 item same plant found,17,15.73,9.9571,yes,results/t719/t719.md:34
+ZL3b hand 2 item mi bar,1.29,1.6520,1.3861,yes,results/t719/t719.md:34
+ZL3b hand 2 item same bar,-0.94,-1.3939,1.1331,yes,results/t719/t719.md:34
+ZL3b hand 2 item gate,testable,untestable,call,no,results/t719/t719.md:34
+ZL3b hand 2 item present,yes,yes,call,yes,results/t719/t719.md:34
+ZL3b hand 2 item MI z,65.7,62.189,8.3019,yes,results/t719/t719.md:34
+ZL3b hand 2 item screen O/E,0.74,0.7382,0.0109,yes,results/t719/t719.md:34
+ZL3b hand 2 item same z,-6.5,-6.320,1.2260,yes,results/t719/t719.md:34
+ZL3b hand 3 item lines,1100,1100,exact,yes,results/t719/t719.md:35
+ZL3b hand 3 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:35
+ZL3b hand 3 item same plant found,17,16.44,8.8966,yes,results/t719/t719.md:35
+ZL3b hand 3 item mi bar,2.21,1.6826,1.4759,yes,results/t719/t719.md:35
+ZL3b hand 3 item same bar,-1.67,-1.5201,1.4070,yes,results/t719/t719.md:35
+ZL3b hand 3 item gate,testable,testable,call,yes,results/t719/t719.md:35
+ZL3b hand 3 item present,yes,yes,call,yes,results/t719/t719.md:35
+ZL3b hand 3 item MI z,71.6,72.567,10.2916,yes,results/t719/t719.md:35
+ZL3b hand 3 item screen O/E,0.83,0.8273,0.0124,yes,results/t719/t719.md:35
+ZL3b hand 3 item same z,-4.3,-4.179,0.8047,yes,results/t719/t719.md:35
+ZL3b hand 5 item lines,94,94,exact,yes,results/t719/t719.md:36
+ZL3b hand 5 item mi plant found,20,19.95,1.4416,yes,results/t719/t719.md:36
+ZL3b hand 5 item same plant found,4,6.34,7.3353,yes,results/t719/t719.md:36
+ZL3b hand 5 item mi bar,1.38,1.4154,1.7313,yes,results/t719/t719.md:36
+ZL3b hand 5 item same bar,-1.64,-1.5887,0.9574,yes,results/t719/t719.md:36
+ZL3b hand 5 item gate,untestable,untestable,call,yes,results/t719/t719.md:36
+ZL3b hand 5 item present,no,no,call,yes,results/t719/t719.md:36
+ZL3b hand 5 item MI z,8.0,8.440,1.2324,yes,results/t719/t719.md:36
+ZL3b hand 5 item screen O/E,0.96,0.9551,0.0208,yes,results/t719/t719.md:36
+ZL3b hand 5 item same z,-0.4,-0.500,0.2529,yes,results/t719/t719.md:36
+ZL3b hand A-1 item lines,80,80,exact,yes,results/t719/t719.md:37
+ZL3b hand A-1 item mi plant found,14,14.73,9.2121,yes,results/t719/t719.md:37
+ZL3b hand A-1 item same plant found,4,6.31,10.1763,yes,results/t719/t719.md:37
+ZL3b hand A-1 item mi bar,0.84,1.4839,1.1098,yes,results/t719/t719.md:37
+ZL3b hand A-1 item same bar,-2.06,-1.4633,1.5083,yes,results/t719/t719.md:37
+ZL3b hand A-1 item gate,untestable,untestable,call,yes,results/t719/t719.md:37
+ZL3b hand A-1 item present,no,no,call,yes,results/t719/t719.md:37
+ZL3b hand A-1 item MI z,8.7,8.651,1.3908,yes,results/t719/t719.md:37
+ZL3b hand A-1 item screen O/E,0.81,0.8144,0.0357,yes,results/t719/t719.md:37
+ZL3b hand A-1 item same z,-1.2,-1.182,0.3885,yes,results/t719/t719.md:37
+ZL3b hand 1 pages,112,112,exact,yes,results/t719/t719.md:45
+ZL3b hand 1 O,185,185,exact,yes,results/t719/t719.md:45
+ZL3b hand 1 exact E,255.7,255.7,exact,yes,results/t719/t719.md:45
+ZL3b hand 1 exact O/E,0.723,0.723,exact,yes,results/t719/t719.md:45
+ZL3b hand 2 pages,46,46,exact,yes,results/t719/t719.md:46
+ZL3b hand 2 O,182,182,exact,yes,results/t719/t719.md:46
+ZL3b hand 2 exact E,245.0,245.0,exact,yes,results/t719/t719.md:46
+ZL3b hand 2 exact O/E,0.743,0.743,exact,yes,results/t719/t719.md:46
+ZL3b hand 3 pages,28,28,exact,yes,results/t719/t719.md:47
+ZL3b hand 3 O,236,236,exact,yes,results/t719/t719.md:47
+ZL3b hand 3 exact E,286.5,286.5,exact,yes,results/t719/t719.md:47
+ZL3b hand 3 exact O/E,0.824,0.824,exact,yes,results/t719/t719.md:47
+ZL3b bootstrap 3-1 observed,+0.100,+0.100,exact,yes,results/t719/t719.md:51
+ZL3b bootstrap 3-1 low,-0.031,-0.03344,0.0142,yes,results/t719/t719.md:51
+ZL3b bootstrap 3-1 high,+0.225,0.22569,0.0097,yes,results/t719/t719.md:51
+ZL3b bootstrap 3-1 draws above 0,93.8,92.780,2.2334,yes,results/t719/t719.md:51
+ZL3b bootstrap 3-2 observed,+0.081,+0.081,exact,yes,results/t719/t719.md:52
+ZL3b bootstrap 3-2 low,-0.038,-0.04362,0.0128,yes,results/t719/t719.md:52
+ZL3b bootstrap 3-2 high,+0.194,0.19909,0.0129,yes,results/t719/t719.md:52
+ZL3b bootstrap 3-2 draws above 0,90.2,89.986,2.2542,yes,results/t719/t719.md:52
+ZL3b bootstrap 3-12 observed,+0.091,+0.091,exact,yes,results/t719/t719.md:53
+ZL3b bootstrap 3-12 low,-0.025,-0.02608,0.0115,yes,results/t719/t719.md:53
+ZL3b bootstrap 3-12 high,+0.198,0.19915,0.0112,yes,results/t719/t719.md:53
+ZL3b bootstrap 3-12 draws above 0,93.9,93.752,1.6405,yes,results/t719/t719.md:53
+IT2a calibration A mi planted,14.3,14.583,0.9744,yes,results/t719/t719.md:59
+IT2a calibration A mi target,14.8,14.919,0.4402,yes,results/t719/t719.md:59
+IT2a calibration A mi 10% rule,off target,-0.3363,2.3522,yes,results/t719/t719.md:59
+IT2a calibration A mi F831 within 4%,off target,-0.3363,1.4571,yes,results/t719/t719.md:59
+IT2a calibration A same planted,-2.70,-2.4220,0.7775,yes,results/t719/t719.md:59
+IT2a calibration A same target,-2.79,-2.7006,0.4592,yes,results/t719/t719.md:59
+IT2a calibration A same 10% rule,off target,0.2787,0.6375,yes,results/t719/t719.md:59
+IT2a calibration A same F831 within 4%,off target,0.2787,0.4754,yes,results/t719/t719.md:59
+IT2a calibration B mi planted,51.5,51.177,1.3805,yes,results/t719/t719.md:61
+IT2a calibration B mi target,50.9,51.239,0.4230,yes,results/t719/t719.md:61
+IT2a calibration B mi 10% rule,off target,-0.0615,6.5345,yes,results/t719/t719.md:61
+IT2a calibration B mi F831 within 4%,off target,-0.0615,3.4602,yes,results/t719/t719.md:61
+IT2a calibration B same planted,-2.23,-2.3500,0.5107,yes,results/t719/t719.md:61
+IT2a calibration B same target,-2.24,-2.2644,0.2677,yes,results/t719/t719.md:61
+IT2a calibration B same 10% rule,off target,-0.0856,0.5287,yes,results/t719/t719.md:61
+IT2a calibration B same F831 within 4%,off target,-0.0856,0.3928,yes,results/t719/t719.md:61
+IT2a mi verdict,shared,shared,call,yes,results/t719/t719.md:63
+IT2a hand 1 mi lines,1477,1477,exact,yes,results/t719/t719.md:67
+IT2a hand 1 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:67
+IT2a hand 1 mi mi bar,1.54,1.6717,1.7299,yes,results/t719/t719.md:67
+IT2a hand 1 mi gate,testable,testable,call,yes,results/t719/t719.md:67
+IT2a hand 1 mi present,yes,yes,call,yes,results/t719/t719.md:67
+IT2a hand 1 mi value,27.14,26.8204,4.8331,yes,results/t719/t719.md:67
+IT2a hand 1 mi MI z,27.1,26.820,4.8781,yes,results/t719/t719.md:67
+IT2a hand 1 mi screen O/E,0.77,0.7740,0.0130,yes,results/t719/t719.md:67
+IT2a hand 1 mi same z,-5.5,-5.467,0.9852,yes,results/t719/t719.md:67
+IT2a hand 2 mi lines,1228,1228,exact,yes,results/t719/t719.md:68
+IT2a hand 2 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:68
+IT2a hand 2 mi mi bar,1.09,1.4468,0.9149,yes,results/t719/t719.md:68
+IT2a hand 2 mi gate,testable,testable,call,yes,results/t719/t719.md:68
+IT2a hand 2 mi present,yes,yes,call,yes,results/t719/t719.md:68
+IT2a hand 2 mi value,57.22,59.4688,9.9238,yes,results/t719/t719.md:68
+IT2a hand 2 mi MI z,57.2,59.469,9.9688,yes,results/t719/t719.md:68
+IT2a hand 2 mi screen O/E,0.81,0.8111,0.0117,yes,results/t719/t719.md:68
+IT2a hand 2 mi same z,-4.9,-4.552,0.7851,yes,results/t719/t719.md:68
+IT2a hand 3 mi lines,1099,1099,exact,yes,results/t719/t719.md:69
+IT2a hand 3 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:69
+IT2a hand 3 mi mi bar,0.88,1.4651,1.1172,yes,results/t719/t719.md:69
+IT2a hand 3 mi gate,testable,testable,call,yes,results/t719/t719.md:69
+IT2a hand 3 mi present,yes,yes,call,yes,results/t719/t719.md:69
+IT2a hand 3 mi value,69.81,67.6323,9.7606,yes,results/t719/t719.md:69
+IT2a hand 3 mi MI z,69.8,67.632,9.8056,yes,results/t719/t719.md:69
+IT2a hand 3 mi screen O/E,0.94,0.9365,0.0142,yes,results/t719/t719.md:69
+IT2a hand 3 mi same z,-1.3,-1.468,0.3666,yes,results/t719/t719.md:69
+IT2a hand 5 mi lines,94,94,exact,yes,results/t719/t719.md:70
+IT2a hand 5 mi mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:70
+IT2a hand 5 mi mi bar,1.41,1.4985,1.1539,yes,results/t719/t719.md:70
+IT2a hand 5 mi gate,testable,testable,call,yes,results/t719/t719.md:70
+IT2a hand 5 mi present,yes,yes,call,yes,results/t719/t719.md:70
+IT2a hand 5 mi value,9.07,8.4140,1.2062,yes,results/t719/t719.md:70
+IT2a hand 5 mi MI z,9.1,8.414,1.2512,yes,results/t719/t719.md:70
+IT2a hand 5 mi screen O/E,0.93,0.9280,0.0266,yes,results/t719/t719.md:70
+IT2a hand 5 mi same z,-0.7,-0.825,0.3816,yes,results/t719/t719.md:70
+IT2a hand A-1 mi lines,80,80,exact,yes,results/t719/t719.md:71
+IT2a hand A-1 mi mi plant found,6,12.19,10.5534,yes,results/t719/t719.md:71
+IT2a hand A-1 mi mi bar,2.17,1.4222,1.2452,yes,results/t719/t719.md:71
+IT2a hand A-1 mi gate,untestable,untestable,call,yes,results/t719/t719.md:71
+IT2a hand A-1 mi present,yes,yes,call,yes,results/t719/t719.md:71
+IT2a hand A-1 mi value,8.32,8.5294,1.2009,yes,results/t719/t719.md:71
+IT2a hand A-1 mi MI z,8.3,8.529,1.2459,yes,results/t719/t719.md:71
+IT2a hand A-1 mi screen O/E,0.81,0.8140,0.0318,yes,results/t719/t719.md:71
+IT2a hand A-1 mi same z,-1.2,-1.214,0.3353,yes,results/t719/t719.md:71
+IT2a same verdict,untestable,untestable,call,yes,results/t719/t719.md:73
+IT2a hand 1 same lines,1477,1477,exact,yes,results/t719/t719.md:77
+IT2a hand 1 same same plant found,19,15.89,9.3932,yes,results/t719/t719.md:77
+IT2a hand 1 same same bar,-1.25,-1.4659,1.2971,yes,results/t719/t719.md:77
+IT2a hand 1 same gate,testable,untestable,call,no,results/t719/t719.md:77
+IT2a hand 1 same present,yes,yes,call,yes,results/t719/t719.md:77
+IT2a hand 1 same value,-5.49,-5.4668,0.9402,yes,results/t719/t719.md:77
+IT2a hand 1 same MI z,27.1,26.820,4.8781,yes,results/t719/t719.md:77
+IT2a hand 1 same screen O/E,0.77,0.7740,0.0130,yes,results/t719/t719.md:77
+IT2a hand 1 same same z,-5.5,-5.467,0.9852,yes,results/t719/t719.md:77
+IT2a hand 2 same lines,1228,1228,exact,yes,results/t719/t719.md:78
+IT2a hand 2 same same plant found,9,10.89,10.9110,yes,results/t719/t719.md:78
+IT2a hand 2 same same bar,-1.31,-1.1532,1.2331,yes,results/t719/t719.md:78
+IT2a hand 2 same gate,untestable,untestable,call,yes,results/t719/t719.md:78
+IT2a hand 2 same present,yes,yes,call,yes,results/t719/t719.md:78
+IT2a hand 2 same value,-4.94,-4.5515,0.7401,yes,results/t719/t719.md:78
+IT2a hand 2 same MI z,57.2,59.469,9.9688,yes,results/t719/t719.md:78
+IT2a hand 2 same screen O/E,0.81,0.8111,0.0117,yes,results/t719/t719.md:78
+IT2a hand 2 same same z,-4.9,-4.552,0.7851,yes,results/t719/t719.md:78
+IT2a hand 3 same lines,1099,1099,exact,yes,results/t719/t719.md:79
+IT2a hand 3 same same plant found,15,10.99,8.1138,yes,results/t719/t719.md:79
+IT2a hand 3 same same bar,-1.08,-1.3537,0.6666,yes,results/t719/t719.md:79
+IT2a hand 3 same gate,untestable,untestable,call,yes,results/t719/t719.md:79
+IT2a hand 3 same present,yes,yes,call,yes,results/t719/t719.md:79
+IT2a hand 3 same value,-1.26,-1.4683,0.3216,yes,results/t719/t719.md:79
+IT2a hand 3 same MI z,69.8,67.632,9.8056,yes,results/t719/t719.md:79
+IT2a hand 3 same screen O/E,0.94,0.9365,0.0142,yes,results/t719/t719.md:79
+IT2a hand 3 same same z,-1.3,-1.468,0.3666,yes,results/t719/t719.md:79
+IT2a hand 5 same lines,94,94,exact,yes,results/t719/t719.md:80
+IT2a hand 5 same same plant found,6,3.96,5.4600,yes,results/t719/t719.md:80
+IT2a hand 5 same same bar,-1.27,-1.3988,0.9442,yes,results/t719/t719.md:80
+IT2a hand 5 same gate,untestable,untestable,call,yes,results/t719/t719.md:80
+IT2a hand 5 same present,no,no,call,yes,results/t719/t719.md:80
+IT2a hand 5 same value,-0.68,-0.8247,0.3366,yes,results/t719/t719.md:80
+IT2a hand 5 same MI z,9.1,8.414,1.2512,yes,results/t719/t719.md:80
+IT2a hand 5 same screen O/E,0.93,0.9280,0.0266,yes,results/t719/t719.md:80
+IT2a hand 5 same same z,-0.7,-0.825,0.3816,yes,results/t719/t719.md:80
+IT2a hand A-1 same lines,80,80,exact,yes,results/t719/t719.md:81
+IT2a hand A-1 same same plant found,2,5.37,8.5171,yes,results/t719/t719.md:81
+IT2a hand A-1 same same bar,-2.05,-1.2642,1.1483,yes,results/t719/t719.md:81
+IT2a hand A-1 same gate,untestable,untestable,call,yes,results/t719/t719.md:81
+IT2a hand A-1 same present,no,no,call,yes,results/t719/t719.md:81
+IT2a hand A-1 same value,-1.16,-1.2144,0.2903,yes,results/t719/t719.md:81
+IT2a hand A-1 same MI z,8.3,8.529,1.2459,yes,results/t719/t719.md:81
+IT2a hand A-1 same screen O/E,0.81,0.8140,0.0318,yes,results/t719/t719.md:81
+IT2a hand A-1 same same z,-1.2,-1.214,0.3353,yes,results/t719/t719.md:81
+IT2a item verdict,untestable,untestable,call,yes,results/t719/t719.md:83
+IT2a hand 1 item lines,1477,1477,exact,yes,results/t719/t719.md:87
+IT2a hand 1 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:87
+IT2a hand 1 item same plant found,19,15.89,9.3932,yes,results/t719/t719.md:87
+IT2a hand 1 item mi bar,1.54,1.6717,1.7299,yes,results/t719/t719.md:87
+IT2a hand 1 item same bar,-1.25,-1.4659,1.2971,yes,results/t719/t719.md:87
+IT2a hand 1 item gate,testable,untestable,call,no,results/t719/t719.md:87
+IT2a hand 1 item present,yes,yes,call,yes,results/t719/t719.md:87
+IT2a hand 1 item MI z,27.1,26.820,4.8781,yes,results/t719/t719.md:87
+IT2a hand 1 item screen O/E,0.77,0.7740,0.0130,yes,results/t719/t719.md:87
+IT2a hand 1 item same z,-5.5,-5.467,0.9852,yes,results/t719/t719.md:87
+IT2a hand 2 item lines,1228,1228,exact,yes,results/t719/t719.md:88
+IT2a hand 2 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:88
+IT2a hand 2 item same plant found,9,10.89,10.9110,yes,results/t719/t719.md:88
+IT2a hand 2 item mi bar,1.09,1.4468,0.9149,yes,results/t719/t719.md:88
+IT2a hand 2 item same bar,-1.31,-1.1532,1.2331,yes,results/t719/t719.md:88
+IT2a hand 2 item gate,untestable,untestable,call,yes,results/t719/t719.md:88
+IT2a hand 2 item present,yes,yes,call,yes,results/t719/t719.md:88
+IT2a hand 2 item MI z,57.2,59.469,9.9688,yes,results/t719/t719.md:88
+IT2a hand 2 item screen O/E,0.81,0.8111,0.0117,yes,results/t719/t719.md:88
+IT2a hand 2 item same z,-4.9,-4.552,0.7851,yes,results/t719/t719.md:88
+IT2a hand 3 item lines,1099,1099,exact,yes,results/t719/t719.md:89
+IT2a hand 3 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:89
+IT2a hand 3 item same plant found,15,10.99,8.1138,yes,results/t719/t719.md:89
+IT2a hand 3 item mi bar,0.88,1.4651,1.1172,yes,results/t719/t719.md:89
+IT2a hand 3 item same bar,-1.08,-1.3537,0.6666,yes,results/t719/t719.md:89
+IT2a hand 3 item gate,untestable,untestable,call,yes,results/t719/t719.md:89
+IT2a hand 3 item present,yes,yes,call,yes,results/t719/t719.md:89
+IT2a hand 3 item MI z,69.8,67.632,9.8056,yes,results/t719/t719.md:89
+IT2a hand 3 item screen O/E,0.94,0.9365,0.0142,yes,results/t719/t719.md:89
+IT2a hand 3 item same z,-1.3,-1.468,0.3666,yes,results/t719/t719.md:89
+IT2a hand 5 item lines,94,94,exact,yes,results/t719/t719.md:90
+IT2a hand 5 item mi plant found,20,20.00,1.4416,yes,results/t719/t719.md:90
+IT2a hand 5 item same plant found,6,3.96,5.4600,yes,results/t719/t719.md:90
+IT2a hand 5 item mi bar,1.41,1.4985,1.1539,yes,results/t719/t719.md:90
+IT2a hand 5 item same bar,-1.27,-1.3988,0.9442,yes,results/t719/t719.md:90
+IT2a hand 5 item gate,untestable,untestable,call,yes,results/t719/t719.md:90
+IT2a hand 5 item present,no,no,call,yes,results/t719/t719.md:90
+IT2a hand 5 item MI z,9.1,8.414,1.2512,yes,results/t719/t719.md:90
+IT2a hand 5 item screen O/E,0.93,0.9280,0.0266,yes,results/t719/t719.md:90
+IT2a hand 5 item same z,-0.7,-0.825,0.3816,yes,results/t719/t719.md:90
+IT2a hand A-1 item lines,80,80,exact,yes,results/t719/t719.md:91
+IT2a hand A-1 item mi plant found,6,12.19,10.5534,yes,results/t719/t719.md:91
+IT2a hand A-1 item same plant found,2,5.37,8.5171,yes,results/t719/t719.md:91
+IT2a hand A-1 item mi bar,2.17,1.4222,1.2452,yes,results/t719/t719.md:91
+IT2a hand A-1 item same bar,-2.05,-1.2642,1.1483,yes,results/t719/t719.md:91
+IT2a hand A-1 item gate,untestable,untestable,call,yes,results/t719/t719.md:91
+IT2a hand A-1 item present,no,no,call,yes,results/t719/t719.md:91
+IT2a hand A-1 item MI z,8.3,8.529,1.2459,yes,results/t719/t719.md:91
+IT2a hand A-1 item screen O/E,0.81,0.8140,0.0318,yes,results/t719/t719.md:91
+IT2a hand A-1 item same z,-1.2,-1.214,0.3353,yes,results/t719/t719.md:91
+IT2a hand 1 pages,112,112,exact,yes,results/t719/t719.md:99
+IT2a hand 1 O,180,180,exact,yes,results/t719/t719.md:99
+IT2a hand 1 exact E,234.9,234.9,exact,yes,results/t719/t719.md:99
+IT2a hand 1 exact O/E,0.766,0.766,exact,yes,results/t719/t719.md:99
+IT2a hand 2 pages,46,46,exact,yes,results/t719/t719.md:100
+IT2a hand 2 O,189,189,exact,yes,results/t719/t719.md:100
+IT2a hand 2 exact E,232.3,232.3,exact,yes,results/t719/t719.md:100
+IT2a hand 2 exact O/E,0.814,0.814,exact,yes,results/t719/t719.md:100
+IT2a hand 3 pages,28,28,exact,yes,results/t719/t719.md:101
+IT2a hand 3 O,241,241,exact,yes,results/t719/t719.md:101
+IT2a hand 3 exact E,257.9,257.9,exact,yes,results/t719/t719.md:101
+IT2a hand 3 exact O/E,0.935,0.935,exact,yes,results/t719/t719.md:101
+IT2a bootstrap 3-1 observed,+0.168,+0.168,exact,yes,results/t719/t719.md:105
+IT2a bootstrap 3-1 low,+0.023,0.01927,0.0119,yes,results/t719/t719.md:105
+IT2a bootstrap 3-1 high,+0.314,0.30951,0.0162,yes,results/t719/t719.md:105
+IT2a bootstrap 3-1 draws above 0,98.7,98.614,0.8221,yes,results/t719/t719.md:105
+IT2a bootstrap 3-2 observed,+0.121,+0.121,exact,yes,results/t719/t719.md:106
+IT2a bootstrap 3-2 low,-0.016,-0.01980,0.0140,yes,results/t719/t719.md:106
+IT2a bootstrap 3-2 high,+0.253,0.25685,0.0127,yes,results/t719/t719.md:106
+IT2a bootstrap 3-2 draws above 0,95.8,95.436,1.5216,yes,results/t719/t719.md:106
+IT2a bootstrap 3-12 observed,+0.145,+0.145,exact,yes,results/t719/t719.md:107
+IT2a bootstrap 3-12 low,+0.013,0.01039,0.0147,yes,results/t719/t719.md:107
+IT2a bootstrap 3-12 high,+0.272,0.27175,0.0120,yes,results/t719/t719.md:107
+IT2a bootstrap 3-12 draws above 0,98.5,98.229,0.9961,yes,results/t719/t719.md:107
+ZL3b pooled A MI z,33.30,34.0362,5.8932,yes,results/t719/plan.md
+ZL3b pooled A same z,-6.79,-6.8825,1.1060,yes,results/t719/plan.md
+ZL3b pooled A screen O/E,0.734,0.72984,0.0075,yes,results/t719/plan.md
+ZL3b pooled B MI z,102.24,101.3145,13.7125,yes,results/t719/plan.md
+ZL3b pooled B same z,-6.76,-7.1708,1.1860,yes,results/t719/plan.md
+ZL3b pooled B screen O/E,0.800,0.79866,0.0058,yes,results/t719/plan.md
+IT2a pooled A MI z,29.78,29.4509,3.9832,yes,results/t719/plan.md
+IT2a pooled A same z,-5.31,-5.5513,0.7059,yes,results/t719/plan.md
+IT2a pooled B MI z,102.05,96.9453,11.9562,yes,results/t719/plan.md
+IT2a pooled B same z,-4.38,-4.2135,0.6137,yes,results/t719/plan.md
+F831 ZL3b hand 1 MI z,31.9,31.746,5.4848,yes,findings.csv:832
+F831 ZL3b hand 1 same z,-7.1,-6.845,1.3551,yes,findings.csv:832
+F831 ZL3b hand 1 O/E,0.72,0.7244,0.0111,yes,findings.csv:832
+F831 ZL3b hand 1 mi plant found,20,20.00,1.4416,yes,findings.csv:832
+F831 ZL3b hand 1 same plant found,20,19.32,3.6183,yes,findings.csv:832
+F831 ZL3b hand 2 MI z,65.7,62.189,8.3019,yes,findings.csv:832
+F831 ZL3b hand 2 same z,-6.5,-6.320,1.2260,yes,findings.csv:832
+F831 ZL3b hand 2 O/E,0.74,0.7382,0.0109,yes,findings.csv:832
+F831 ZL3b hand 2 mi plant found,20,20.00,1.4416,yes,findings.csv:832
+F831 ZL3b hand 2 same plant found,17,15.73,9.9571,yes,findings.csv:832
+F831 ZL3b hand 3 MI z,71.6,72.567,10.2916,yes,findings.csv:832
+F831 ZL3b hand 3 same z,-4.3,-4.179,0.8047,yes,findings.csv:832
+F831 ZL3b hand 3 O/E,0.83,0.8273,0.0124,yes,findings.csv:832
+F831 ZL3b hand 3 mi plant found,20,20.00,1.4416,yes,findings.csv:832
+F831 ZL3b hand 3 same plant found,17,16.44,8.8966,yes,findings.csv:832
+F831 IT2a hand 1 same z,-5.5,-5.467,0.9852,yes,findings.csv:832
+F831 IT2a hand 1 O/E,0.77,0.7740,0.0130,yes,findings.csv:832
+F831 IT2a hand 1 same plant found,19,15.89,9.3932,yes,findings.csv:832
+F831 IT2a hand 2 same z,-4.9,-4.552,0.7851,yes,findings.csv:832
+F831 IT2a hand 2 O/E,0.81,0.8111,0.0117,yes,findings.csv:832
+F831 IT2a hand 2 same plant found,9,10.89,10.9110,yes,findings.csv:832
+F831 IT2a hand 3 same z,-1.3,-1.468,0.3666,yes,findings.csv:832
+F831 IT2a hand 3 O/E,0.94,0.9365,0.0142,yes,findings.csv:832
+F831 IT2a hand 3 same plant found,15,10.99,8.1138,yes,findings.csv:832
