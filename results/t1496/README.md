@@ -59,8 +59,20 @@ The report and task rows leave these out. Each takes the reviewed code's convent
 | Bible markup inside a verse | read as words (Dutch, Italian; see F970) | stripped: .0035 |
 | Latin spelling | j to i, v to u | kept: .074 |
 | 19 languages | T848's list | not varied |
-| stretch starts | .05, .25, .45, .65, .85 of the word list; T864 takes the 2nd and 4th | see below |
+| stretch starts | .05, .25, .45, .65, .85 of the word list; T864 takes the 2nd and 4th | the other three: see below |
 | group summaries | `summary.csv` takes medians of 4-decimal values | unrounded: the 4-cell no-space median h3 prints 2.413, not 2.412 |
+
+## The stretches T864 did not use
+
+T864's 76 texts are two of five stretch starts per language and size. I also counted the other 114
+(`stretch024/`, exploratory, not part of the verdict).
+
+| word space | order 2 | order 3 | order 4 | order 5 |
+|---|---:|---:|---:|---:|
+| with | 0 | 16 | 97 | 1 |
+| without | 1 | 73 | 39 | 1 |
+
+The one natural text at order 2 is Croatian at start .45, A size, without the space (h2 - h3 -.021).
 
 ## Loader
 
