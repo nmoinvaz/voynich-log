@@ -1,0 +1,25 @@
+step,reading,edges,interrupted,intervening,edges_skipping_P,share
+plan reading,ZL3b,3780,35,42,38,0.926%
+plan reading,IT2a,3821,35,41,12,0.916%
++ paragraph start from <%> or @,ZL3b,3320,37,39,29,1.114%
++ paragraph start from <%> or @,IT2a,3327,37,38,11,1.112%
++ only pages with $L=A or $L=B,ZL3b,3253,37,39,29,1.137%
++ only pages with $L=A or $L=B,IT2a,3261,37,38,11,1.135%
++ drop fRos (folio names only),ZL3b,3248,37,39,28,1.139%
++ drop fRos (folio names only),IT2a,3261,37,38,11,1.135%
++ first lowercase word of the line,ZL3b,3311,38,39,1,1.148%
++ first lowercase word of the line,IT2a,3277,37,38,0,1.129%
+"+ [x] without colon, <~> dropped (reviewed convention)",ZL3b,3311,38,39,1,1.148%
+"+ [x] without colon, <~> dropped (reviewed convention)",IT2a,3277,37,38,0,1.129%
+reviewed + S1 a != b only,ZL3b,3064,35,35,1,1.142%
+reviewed + S1 a != b only,IT2a,3039,35,35,0,1.152%
+reviewed + S2 split paragraph at dropped lines,ZL3b,3310,38,39,0,1.148%
+reviewed + S2 split paragraph at dropped lines,IT2a,3277,37,38,0,1.129%
+reviewed + S3 [a:b] takes b,ZL3b,3311,38,39,1,1.148%
+reviewed + S3 [a:b] takes b,IT2a,3277,37,38,0,1.129%
+reviewed + S5 brace content removed,ZL3b,3312,38,39,0,1.147%
+reviewed + S5 brace content removed,IT2a,3277,37,38,0,1.129%
+reviewed + S6 (exploratory) = ends the paragraph,ZL3b,3278,15,16,1,0.458%
+reviewed + S6 (exploratory) = ends the paragraph,IT2a,3244,14,15,0,0.432%
+"reviewed + S7 (exploratory) = ends, * starts",ZL3b,3273,10,10,1,0.306%
+"reviewed + S7 (exploratory) = ends, * starts",IT2a,3239,9,9,0,0.278%
