@@ -41,3 +41,6 @@ The first run hit the 1 hour cap (exit 124) with seeds 980-983 done and 984 not.
 load (load average 230-470), not the script: the worker got a few CPU minutes in the hour. Its partial
 log and `controls.md` are kept in `replay_capped/`. The second run is the same command with
 `timeout 14400`. Scope, seeds and rule are unchanged.
+
+The second run was stopped about a minute after it started, before any output. It moves to the Mac
+mini: the same command from a worktree of this branch, writing to `replay/`.
