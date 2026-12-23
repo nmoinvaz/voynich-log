@@ -152,10 +152,92 @@ def emit(name, rows, verify):
         path.write_bytes(data)
 
 
+REFERENCE = {'ZL3b': (28, 209, 2584, 3343, 1.26, 1.13, 1.40, 4, 0, 0),
+             'IT2a': (28, 212, 2556, 3330, 1.25, 1.12, 1.39, 5, 0, 0)}
+FIELDS = ('pages', 'ring_units', 'mid_words', 'line_starts', 'plant', 'low', 'high',
+          'raised_calls', 'plain_calls', 'testable')
+
+
+def percentile(values, q):
+    x = q*(len(values)-1)
+    j = int(x)
+    return values[j]+(x-j)*(values[min(j+1, len(values)-1)]-values[j])
+
+
+def interval(rows, bits):
+    values = []
+    n = len(rows)
+    for _ in range(2000):
+        num = den = 0.
+        for _ in range(n):
+            a, b = rows[index(bits, n)]
+            num += a
+            den += b
+        if den:
+            values.append(num/den)
+    if not values:
+        return None, None, 2000
+    values.sort()
+    return percentile(values, .025), percentile(values, .975), 2000-len(values)
+
+
+def simulate(frame, multiplier, rng):
+    rows = []
+    for units, n, successes in frame:
+        q = multiplier*successes/(n-successes+multiplier*successes)
+        generated = sum(rng.random() < q for _ in range(units))
+        rows.append(terms(generated, units, successes, n))
+    return rows
+
+
+def recount(name, copies):
+    with (Path(os.environ['DATA'])/'ivtff'/(name+'-n.txt')).open(encoding='utf-8') as f:
+        pages = list(margins(f).values())
+    baseline = [terms(a, n, b, m) for _, n, a, m, b in pages if n and m]
+    frame = [(r, m, b) for r, _, _, m, b in pages if r and m]
+    plant = odds(baseline)
+    lo, hi, _ = interval(baseline, words32(766))
+    rng = Random(766)
+    bits = words32(766)
+    calls = {'plain': 0, 'raised': 0}
+    for arm, multiplier in [('plain', 1.), ('raised', plant)]:
+        for trial in range(20):
+            bands = simulate(frame, multiplier, rng)
+            lower, upper, dropped = interval(bands, bits)
+            hit = lower is not None and (upper < 1 if plant < 1 else lower > 1)
+            calls[arm] += hit
+            copies.append((name, arm, trial, lower, upper, dropped, int(hit)))
+    return (len(frame), sum(r[0] for r in frame), sum(r[1] for r in frame),
+            sum(p[1] for p in pages), plant, lo, hi, calls['raised'], calls['plain'],
+            int(calls['raised'] >= 16))
+
+
+def run(verify):
+    output = [('reading', *FIELDS)]
+    checks = [('reading', 'field', 'reference', 'actual', 'tolerance', 'status')]
+    copies = [('reading', 'arm', 'trial', 'low', 'high', 'dropped', 'detected')]
+    for name, target in REFERENCE.items():
+        actual = recount(name, copies)
+        output.append((name, *actual))
+        print(output[-1], flush=True)
+        for key, want, got in zip(FIELDS, target, actual):
+            tol = .005 if key in ('plant', 'low', 'high') else 0
+            match = got is not None and abs(want-got) <= tol
+            checks.append((name, key, want, got, tol, 'pass' if match else 'fail'))
+    emit('controls', output, verify)
+    emit('copies', copies, verify)
+    emit('checks', checks, verify)
+    if len(checks) != 21 or any(row[-1] != 'pass' for row in checks[1:]):
+        raise SystemExit('Recount mismatch. See checks.csv')
+    print('Supported')
+
+
 if __name__ == '__main__':
-    p = argparse.ArgumentParser()
-    p.add_argument('--verify', action='store_true')
-    p.add_argument('--mutate', action='store_true')
-    opts = p.parse_args()
-    emit('toy', toy(opts.mutate), opts.verify)
-    print("Toy passed")
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--toy', action='store_true')
+    parser.add_argument('--mutate', action='store_true')
+    parser.add_argument('--verify', action='store_true')
+    args = parser.parse_args()
+    emit('toy', toy(args.mutate), True)
+    if not args.toy:
+        run(args.verify)
