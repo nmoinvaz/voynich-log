@@ -1,0 +1,15 @@
+step,reviewed_code,changed_to,toggle,ZL_events,ZL_pairs,ZL_best_p,ZL_S,ZL_p,ZL_controls,IT2a_events,IT2a_pairs,IT2a_best_p,IT2a_S,IT2a_p,IT2a_controls
+(judged reading),,,,695,425,54,2.37,0.7844,pass,79,68,100,1.33,0.9741,FAIL
+Pages read,f<n>r/v pages only (no fRos),every page,pages_all,700,430,32,1.96,0.9042,pass,79,68,100,1.33,0.9741,FAIL
+Paragraph start,<%> or an @ locus,<%> or a new page,parastart_page,695,425,54,2.32,0.7864,pass,79,68,102,1.41,0.9721,FAIL
+Pair scope and shuffle unit,paragraph (the report states it for the shuffle),whole page,stream_page,695,663,58,5.38,0.0579,pass,81,111,22,1.37,0.9601,FAIL
+What counts as a character,"a-z, '?', @nnn; (no spaces)","every character, spaces included",chars_all,699,412,72,3.34,0.4431,pass,79,57,120,1.25,0.9421,FAIL
+Width of [a:b],length of the first reading,one character,alt_one,693,424,54,2.09,0.8703,pass,79,68,100,1.33,0.9741,FAIL
+Marks close together,within 2 characters on a line they are one event,each mark is an event,merge_0,737,605,56,2.13,0.8184,pass,124,349,84,1.62,0.8603,FAIL
+One-line paragraphs,dropped,kept,minlines_1,695,425,54,2.37,0.7844,pass,81,68,100,1.33,0.9741,FAIL
+Periods tried,even P from 20 to 120,every P,pstep_1,695,425,55,2.39,0.8024,pass,79,68,101,1.33,0.9780,FAIL
+Null mean in S,per P: max of R(P) / mean R(P),max R / mean of max R,norm_maxmean,695,425,120,1.03,0.3912,pass,79,68,110,1.02,0.3992,FAIL
+Moving a line's pattern,same relative place in the new line,same character offset,perm_offset,695,425,110,1.90,0.8922,pass,79,68,34,1.88,0.7844,FAIL
+Planted event count,each paragraph keeps its count,one total over the text,plant_total,695,425,54,2.37,0.7844,pass,79,68,100,1.33,0.9741,FAIL
+Dip cycle,"random phase, length sd 15%",fixed grid from the paragraph start,dip_grid,695,425,54,2.37,0.7844,pass,79,68,100,1.33,0.9741,FAIL
+Line-end plant,last 15% of the line,last 5 characters,lineend_chars5,695,425,54,2.37,0.7844,pass,79,68,100,1.33,0.9741,FAIL
