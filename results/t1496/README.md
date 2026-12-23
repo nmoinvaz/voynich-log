@@ -22,6 +22,9 @@ The likely cause of -.037 is a second rounding: 1.890 - 1.927, or -0.0365 rounde
 `checks.csv` lists every check with its file and line. Adding .001 to one h2 makes 4 checks fail.
 Timm and Naibbe rows are taken as printed.
 
+One slip in the plan: it calls the ten language rows of `pilot_output.txt` per-language medians. They are
+one stretch (A size, start .25) of every second language, and they were checked as that.
+
 ## Recounted Voynich curves
 
 | cell | h0 | h1 | h2 | h3 | h4 | h5 | h6 | min | h2 - h3 |
