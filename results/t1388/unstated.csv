@@ -1,0 +1,13 @@
+step,reviewed code convention,blind reading,effect
+brace letters,"deleted, as vx.lines read them when T060 was logged (T155 changed it)",both counted,kept loses 38 pairs in A and 42 in B; A pair 5 moves +.018 and fails its tolerance
+word filter,a word with any character outside a-z is dropped and its neighbors become adjacent,strip the character and keep the word,strip adds 83 pairs in A and 95 in B; moves a cell by up to .005
+glyph unit,cth ckh cph cfh ch sh count as one glyph (song_check.TOK),one EVA letter,letters move a cell by up to -.021 (A) and -.013 (B); counts unchanged
+page headers,only folios named f<number><r|v><digit> are read,any f page,any adds 26 pairs in B
+<~> drawing break,"removed with other tags, joining the two sides",word break,break adds 6 pairs in B
+position classes,"first pair wins, then last pair, then 2 3 4 5 and 6+ without the last",same,none
+sampling,"min(1000, n) pairs without replacement, seeds 0 to 4","same, own seeds","A pair 5 has 897 pairs, so each sample is the whole cell"
+shuffled value,"mean of 5 shuffles of the right glyphs, seeds 0 to 4 (t072_uncertain.excess)",1 shuffle,changes spread only
+language,$L of the page header; pages without it are skipped,same,none
+uncertain space,comma splits words,same,none
+alternative readings,first of [a:b],same,none
+MI and mean,plug-in MI in bits; unweighted mean of the 7 positions,same,none

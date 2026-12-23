@@ -1,0 +1,105 @@
+name,T060,recount,tolerance,deciding,pass
+A first pairs,1550,1550,exact,yes,pass
+A first excess,0.1200,0.1262,0.0266,yes,pass
+"A first excess, reviewed seeds",0.120,0.120,exact,no,pass
+A 2 pairs,1425,1425,exact,yes,pass
+A 2 excess,0.1490,0.1490,0.0257,yes,pass
+"A 2 excess, reviewed seeds",0.149,0.149,exact,no,pass
+A 3 pairs,1271,1271,exact,yes,pass
+A 3 excess,0.1220,0.1114,0.0227,yes,pass
+"A 3 excess, reviewed seeds",0.122,0.122,exact,no,pass
+A 4 pairs,1087,1087,exact,yes,pass
+A 4 excess,0.1170,0.1152,0.0149,yes,pass
+"A 4 excess, reviewed seeds",0.117,0.117,exact,no,pass
+A 5 pairs,897,897,exact,yes,pass
+A 5 excess,0.1140,0.1111,0.0108,yes,pass
+"A 5 excess, reviewed seeds",0.114,0.114,exact,no,pass
+A 6+ pairs,1931,1931,exact,yes,pass
+A 6+ excess,0.1630,0.1472,0.0341,yes,pass
+"A 6+ excess, reviewed seeds",0.163,0.163,exact,no,pass
+A last pairs,1514,1514,exact,yes,pass
+A last excess,0.1280,0.1312,0.0277,yes,pass
+"A last excess, reviewed seeds",0.128,0.128,exact,no,pass
+A F071 range min,0.1140,0.1111,0.0108,yes,pass
+A F071 range max,0.1630,0.1490,0.0341,yes,pass
+A max deviation %,25.00,17.02,17.13,yes,pass
+"A max deviation %, reviewed seeds",25,25,exact,no,pass
+A call: all within 30%,yes,yes,exact,yes,pass
+B first pairs,2452,2452,exact,yes,pass
+B first excess,0.2670,0.2754,0.0388,yes,pass
+"B first excess, reviewed seeds",0.267,0.267,exact,no,pass
+B 2 pairs,2405,2405,exact,yes,pass
+B 2 excess,0.2320,0.2302,0.0385,yes,pass
+"B 2 excess, reviewed seeds",0.232,0.232,exact,no,pass
+B 3 pairs,2325,2325,exact,yes,pass
+B 3 excess,0.1860,0.1958,0.0380,yes,pass
+"B 3 excess, reviewed seeds",0.186,0.186,exact,no,pass
+B 4 pairs,2206,2206,exact,yes,pass
+B 4 excess,0.2320,0.2232,0.0372,yes,pass
+"B 4 excess, reviewed seeds",0.232,0.232,exact,no,pass
+B 5 pairs,2061,2061,exact,yes,pass
+B 5 excess,0.2230,0.2209,0.0336,yes,pass
+"B 5 excess, reviewed seeds",0.223,0.223,exact,no,pass
+B 6+ pairs,6684,6684,exact,yes,pass
+B 6+ excess,0.2840,0.2780,0.0455,yes,pass
+"B 6+ excess, reviewed seeds",0.284,0.284,exact,no,pass
+B last pairs,2439,2439,exact,yes,pass
+B last excess,0.2620,0.2575,0.0373,yes,pass
+"B last excess, reviewed seeds",0.262,0.262,exact,no,pass
+B F071 range min,0.1860,0.1958,0.0380,yes,pass
+B F071 range max,0.2840,0.2780,0.0455,yes,pass
+B max deviation %,23.00,18.46,12.52,yes,pass
+"B max deviation %, reviewed seeds",23,23,exact,no,pass
+B call: all within 30%,yes,yes,exact,yes,pass
+A first pairs [committed loader],1550,1550,exact,no,pass
+A first excess [committed loader],0.1200,0.1303,0.0267,no,pass
+"A first excess, reviewed seeds [committed loader]",0.120,0.122,exact,no,FAIL
+A 2 pairs [committed loader],1425,1423,exact,no,FAIL
+A 2 excess [committed loader],0.1490,0.1465,0.0252,no,pass
+"A 2 excess, reviewed seeds [committed loader]",0.149,0.142,exact,no,FAIL
+A 3 pairs [committed loader],1271,1267,exact,no,FAIL
+A 3 excess [committed loader],0.1220,0.1134,0.0225,no,pass
+"A 3 excess, reviewed seeds [committed loader]",0.122,0.122,exact,no,pass
+A 4 pairs [committed loader],1087,1082,exact,no,FAIL
+A 4 excess [committed loader],0.1170,0.1206,0.0152,no,pass
+"A 4 excess, reviewed seeds [committed loader]",0.117,0.125,exact,no,FAIL
+A 5 pairs [committed loader],897,891,exact,no,FAIL
+A 5 excess [committed loader],0.1140,0.1291,0.0110,no,FAIL
+"A 5 excess, reviewed seeds [committed loader]",0.114,0.129,exact,no,FAIL
+A 6+ pairs [committed loader],1931,1910,exact,no,FAIL
+A 6+ excess [committed loader],0.1630,0.1522,0.0333,no,pass
+"A 6+ excess, reviewed seeds [committed loader]",0.163,0.150,exact,no,FAIL
+A last pairs [committed loader],1514,1514,exact,no,pass
+A last excess [committed loader],0.1280,0.1281,0.0275,no,pass
+"A last excess, reviewed seeds [committed loader]",0.128,0.127,exact,no,FAIL
+A F071 range min [committed loader],0.1140,0.1134,0.0110,no,pass
+A F071 range max [committed loader],0.1630,0.1522,0.0333,no,pass
+A max deviation % [committed loader],25.00,15.79,16.01,no,pass
+"A max deviation %, reviewed seeds [committed loader]",25,14,exact,no,FAIL
+A call: all within 30% [committed loader],yes,yes,exact,no,pass
+B first pairs [committed loader],2452,2452,exact,no,pass
+B first excess [committed loader],0.2670,0.2733,0.0388,no,pass
+"B first excess, reviewed seeds [committed loader]",0.267,0.266,exact,no,FAIL
+B 2 pairs [committed loader],2405,2405,exact,no,pass
+B 2 excess [committed loader],0.2320,0.2338,0.0387,no,pass
+"B 2 excess, reviewed seeds [committed loader]",0.232,0.233,exact,no,FAIL
+B 3 pairs [committed loader],2325,2325,exact,no,pass
+B 3 excess [committed loader],0.1860,0.1962,0.0381,no,pass
+"B 3 excess, reviewed seeds [committed loader]",0.186,0.186,exact,no,pass
+B 4 pairs [committed loader],2206,2204,exact,no,FAIL
+B 4 excess [committed loader],0.2320,0.2213,0.0368,no,pass
+"B 4 excess, reviewed seeds [committed loader]",0.232,0.249,exact,no,FAIL
+B 5 pairs [committed loader],2061,2058,exact,no,FAIL
+B 5 excess [committed loader],0.2230,0.2207,0.0341,no,pass
+"B 5 excess, reviewed seeds [committed loader]",0.223,0.230,exact,no,FAIL
+B 6+ pairs [committed loader],6684,6647,exact,no,FAIL
+B 6+ excess [committed loader],0.2840,0.2775,0.0472,no,pass
+"B 6+ excess, reviewed seeds [committed loader]",0.284,0.280,exact,no,FAIL
+B last pairs [committed loader],2439,2439,exact,no,pass
+B last excess [committed loader],0.2620,0.2580,0.0374,no,pass
+"B last excess, reviewed seeds [committed loader]",0.262,0.262,exact,no,pass
+B F071 range min [committed loader],0.1860,0.1962,0.0381,no,pass
+B F071 range max [committed loader],0.2840,0.2775,0.0472,no,pass
+B max deviation % [committed loader],23.00,18.29,12.76,no,pass
+"B max deviation %, reviewed seeds [committed loader]",23,24,exact,no,FAIL
+B call: all within 30% [committed loader],yes,yes,exact,no,pass
