@@ -1,0 +1,87 @@
+# T1465 second pass, braces: keep
+ZL: commas after locus 2749; lines 4024; scored gaps 19465 A 4834 B 14631; short paragraph-final gaps 825; pages 170
+IT2a: commas after locus 0; lines 4023; scored gaps 18836 A 4389 B 14447; short paragraph-final gaps 755; pages 169
+
+## Controls first, ZL, 10 runs, 500 page draws
+| Text | Gaps | rate mid / k2 / k1 | OR k1 (CI) | OR k2 (CI) | OR k1 hi / lo | hi/lo ratio (CI) | Reading |
+|---|---:|---|---|---|---|---|---|
+| T418d negative (pages pooled), run 1 | 19465 | 0.073 / 0.077 / 0.108 | 1.44 (1.21 to 1.70) | 1.00 (0.82 to 1.18) | 1.50 / 1.36 | 1.10 (0.78 to 1.68) | undecided |
+| T418d negative (pages pooled), run 2 | 19465 | 0.072 / 0.083 / 0.111 | 1.56 (1.28 to 1.83) | 1.15 (0.94 to 1.37) | 1.74 / 1.34 | 1.30 (0.95 to 1.84) | undecided |
+| T418d negative (pages pooled), run 3 | 19465 | 0.073 / 0.082 / 0.107 | 1.42 (1.19 to 1.69) | 1.10 (0.92 to 1.32) | 1.67 / 1.11 | 1.50 (1.08 to 2.18) | supported |
+| T418d negative (pages pooled), run 4 | 19465 | 0.072 / 0.076 / 0.114 | 1.62 (1.35 to 1.88) | 0.99 (0.84 to 1.18) | 1.89 / 1.34 | 1.42 (1.03 to 1.99) | supported |
+| T418d negative (pages pooled), run 5 | 19465 | 0.072 / 0.079 / 0.116 | 1.68 (1.40 to 1.99) | 1.07 (0.87 to 1.28) | 2.01 / 1.35 | 1.48 (1.10 to 2.16) | supported |
+| T418d negative (pages pooled), run 6 | 19465 | 0.073 / 0.080 / 0.106 | 1.39 (1.14 to 1.64) | 1.04 (0.86 to 1.23) | 1.58 / 1.19 | 1.32 (0.87 to 1.97) | undecided |
+| T418d negative (pages pooled), run 7 | 19465 | 0.072 / 0.081 / 0.111 | 1.54 (1.30 to 1.83) | 1.10 (0.94 to 1.31) | 1.77 / 1.29 | 1.38 (0.94 to 2.02) | undecided |
+| T418d negative (pages pooled), run 8 | 19465 | 0.072 / 0.079 / 0.115 | 1.66 (1.39 to 1.94) | 1.06 (0.89 to 1.23) | 1.86 / 1.44 | 1.29 (0.92 to 1.85) | undecided |
+| T418d negative (pages pooled), run 9 | 19465 | 0.072 / 0.083 / 0.109 | 1.50 (1.28 to 1.77) | 1.13 (0.94 to 1.36) | 1.73 / 1.24 | 1.39 (1.01 to 2.05) | supported |
+| T418d negative (pages pooled), run 10 | 19465 | 0.072 / 0.080 / 0.110 | 1.51 (1.26 to 1.80) | 1.08 (0.89 to 1.27) | 1.57 / 1.45 | 1.08 (0.75 to 1.56) | undecided |
+| T418d2 negative, run 1 | 19465 | 0.072 / 0.081 / 0.109 | 0.92 (0.74 to 1.17) | 1.15 (0.80 to 1.55) | 0.94 / 0.76 | 1.24 (0.69 to 2.28) | refuted |
+| T418d2 squeeze plant, run 1 | 19465 | 0.072 / 0.081 / 0.136 | 1.45 (1.18 to 1.84) | 1.15 (0.84 to 1.56) | 1.93 / 0.76 | 2.55 (1.48 to 4.78) | supported |
+| T418d2 position-only plant, run 1 | 19465 | 0.072 / 0.081 / 0.172 | 2.24 (1.80 to 2.84) | 1.15 (0.85 to 1.63) | 2.58 / 1.96 | 1.32 (0.83 to 2.09) | undecided |
+| T418d2 negative, run 2 | 19465 | 0.072 / 0.083 / 0.109 | 0.95 (0.74 to 1.26) | 1.12 (0.86 to 1.44) | 0.80 / 1.55 | 0.52 (0.29 to 0.98) | undecided |
+| T418d2 squeeze plant, run 2 | 19465 | 0.072 / 0.083 / 0.137 | 1.58 (1.26 to 1.99) | 1.12 (0.88 to 1.40) | 1.93 / 1.55 | 1.25 (0.67 to 2.20) | undecided |
+| T418d2 position-only plant, run 2 | 19465 | 0.072 / 0.083 / 0.160 | 1.91 (1.51 to 2.47) | 1.12 (0.86 to 1.49) | 1.53 / 3.63 | 0.42 (0.19 to 0.79) | undecided |
+| T418d2 negative, run 3 | 19465 | 0.073 / 0.080 / 0.108 | 0.96 (0.72 to 1.29) | 0.92 (0.71 to 1.18) | 1.01 / 0.87 | 1.16 (0.58 to 2.30) | undecided |
+| T418d2 squeeze plant, run 3 | 19465 | 0.073 / 0.080 / 0.142 | 1.65 (1.33 to 2.11) | 0.92 (0.68 to 1.21) | 2.46 / 0.87 | 2.84 (1.45 to 5.74) | supported |
+| T418d2 position-only plant, run 3 | 19465 | 0.073 / 0.080 / 0.157 | 1.98 (1.57 to 2.48) | 0.92 (0.67 to 1.19) | 1.82 / 3.09 | 0.59 (0.28 to 1.17) | undecided |
+| T418d2 negative, run 4 | 19465 | 0.072 / 0.080 / 0.112 | 1.13 (0.87 to 1.50) | 1.09 (0.80 to 1.45) | 1.35 / 1.34 | 1.01 (0.54 to 1.91) | undecided |
+| T418d2 squeeze plant, run 4 | 19465 | 0.072 / 0.080 / 0.147 | 1.91 (1.34 to 2.58) | 1.09 (0.82 to 1.40) | 2.99 / 1.34 | 2.23 (1.18 to 4.26) | supported |
+| T418d2 position-only plant, run 4 | 19465 | 0.072 / 0.080 / 0.179 | 2.79 (2.20 to 3.60) | 1.09 (0.84 to 1.42) | 3.05 / 3.68 | 0.83 (0.47 to 1.41) | undecided |
+| T418d2 negative, run 5 | 19465 | 0.072 / 0.085 / 0.110 | 0.96 (0.73 to 1.25) | 1.38 (1.06 to 1.81) | 0.96 / 0.78 | 1.23 (0.55 to 2.83) | undecided |
+| T418d2 squeeze plant, run 5 | 19465 | 0.072 / 0.085 / 0.135 | 1.39 (1.06 to 1.81) | 1.38 (1.06 to 1.84) | 1.70 / 0.78 | 2.18 (1.03 to 4.97) | supported |
+| T418d2 position-only plant, run 5 | 19465 | 0.072 / 0.085 / 0.169 | 2.16 (1.71 to 2.73) | 1.38 (1.08 to 1.74) | 2.29 / 1.80 | 1.27 (0.66 to 2.35) | undecided |
+| T418d2 negative, run 6 | 19465 | 0.072 / 0.079 / 0.112 | 1.07 (0.80 to 1.44) | 1.07 (0.82 to 1.37) | 1.14 / 0.82 | 1.39 (0.68 to 2.80) | undecided |
+| T418d2 squeeze plant, run 6 | 19465 | 0.072 / 0.079 / 0.146 | 1.80 (1.42 to 2.31) | 1.07 (0.82 to 1.35) | 2.47 / 0.82 | 3.03 (1.63 to 6.13) | supported |
+| T418d2 position-only plant, run 6 | 19465 | 0.072 / 0.079 / 0.174 | 2.26 (1.78 to 2.90) | 1.07 (0.82 to 1.37) | 2.29 / 2.37 | 0.96 (0.52 to 1.93) | undecided |
+| T418d2 negative, run 7 | 19465 | 0.074 / 0.079 / 0.104 | 0.73 (0.54 to 0.98) | 0.91 (0.69 to 1.25) | 0.60 / 1.24 | 0.49 (0.23 to 1.00) | refuted |
+| T418d2 squeeze plant, run 7 | 19465 | 0.074 / 0.079 / 0.139 | 1.38 (1.11 to 1.74) | 0.91 (0.66 to 1.21) | 1.78 / 1.24 | 1.44 (0.68 to 3.15) | undecided |
+| T418d2 position-only plant, run 7 | 19465 | 0.074 / 0.079 / 0.151 | 1.67 (1.28 to 2.18) | 0.91 (0.65 to 1.22) | 1.35 / 3.58 | 0.38 (0.17 to 0.70) | undecided |
+| T418d2 negative, run 8 | 19465 | 0.073 / 0.078 / 0.109 | 0.95 (0.68 to 1.28) | 0.86 (0.62 to 1.17) | 1.08 / 0.81 | 1.33 (0.69 to 2.69) | undecided |
+| T418d2 squeeze plant, run 8 | 19465 | 0.073 / 0.078 / 0.137 | 1.58 (1.22 to 2.01) | 0.86 (0.61 to 1.17) | 2.42 / 0.81 | 2.98 (1.62 to 6.02) | supported |
+| T418d2 position-only plant, run 8 | 19465 | 0.073 / 0.078 / 0.163 | 2.22 (1.76 to 2.88) | 0.86 (0.64 to 1.14) | 2.50 / 2.17 | 1.15 (0.56 to 2.20) | undecided |
+| T418d2 negative, run 9 | 19465 | 0.072 / 0.079 / 0.111 | 1.08 (0.79 to 1.41) | 0.93 (0.70 to 1.25) | 1.10 / 1.65 | 0.67 (0.32 to 1.29) | undecided |
+| T418d2 squeeze plant, run 9 | 19465 | 0.072 / 0.079 / 0.141 | 1.75 (1.34 to 2.25) | 0.93 (0.65 to 1.24) | 2.55 / 1.65 | 1.54 (0.83 to 2.81) | undecided |
+| T418d2 position-only plant, run 9 | 19465 | 0.072 / 0.079 / 0.169 | 2.54 (2.02 to 3.26) | 0.93 (0.67 to 1.25) | 2.94 / 4.10 | 0.72 (0.37 to 1.24) | undecided |
+| T418d2 negative, run 10 | 19465 | 0.073 / 0.078 / 0.106 | 0.87 (0.63 to 1.18) | 0.86 (0.65 to 1.10) | 0.78 / 0.87 | 0.90 (0.38 to 1.97) | refuted |
+| T418d2 squeeze plant, run 10 | 19465 | 0.073 / 0.078 / 0.133 | 1.47 (1.10 to 1.98) | 0.86 (0.63 to 1.11) | 1.81 / 0.87 | 2.08 (0.99 to 5.04) | undecided |
+| T418d2 position-only plant, run 10 | 19465 | 0.073 / 0.078 / 0.163 | 2.06 (1.61 to 2.62) | 0.86 (0.65 to 1.15) | 1.82 / 2.54 | 0.72 (0.38 to 1.26) | undecided |
+
+Supported out of 10 (ZL): T418d negative 4; T418d2 negative 0, squeeze plant 6, position-only plant 0
+
+## IT2a (no marks)
+| Text | Gaps | rate mid / k2 / k1 | OR k1 (CI) | OR k2 (CI) | OR k1 hi / lo | hi/lo ratio (CI) | Reading |
+|---|---:|---|---|---|---|---|---|
+| IT2a negative, run 1 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| IT2a squeeze plant, run 1 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| IT2a position-only plant, run 1 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| IT2a negative, run 2 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| IT2a squeeze plant, run 2 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| IT2a position-only plant, run 2 | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+IT2a supported out of 10: {'negative': 10, 'squeeze plant': 10, 'position-only plant': 10}
+
+## Extra control runs (labelled extra): 100 runs each, 200 page draws, page strata
+supported rate over 100 runs: negative 0.000, squeeze plant 0.620, position-only plant 0.000
+T418d negative (pages pooled), 150 draws: supported 6 of 30 runs
+
+## Voynich (ZL), 1000 page draws, page strata
+| Text | Gaps | rate mid / k2 / k1 | OR k1 (CI) | OR k2 (CI) | OR k1 hi / lo | hi/lo ratio (CI) | Reading |
+|---|---:|---|---|---|---|---|---|
+| Voynich ZL, A+B (scored) | 19465 | 0.070 / 0.076 / 0.130 | 2.24 (1.67 to 2.95) | 1.03 (0.77 to 1.32) | 2.44 / 1.87 | 1.30 (0.55 to 3.05) | undecided |
+| Voynich ZL, A | 4834 | 0.073 / 0.065 / 0.129 | 2.66 (1.39 to 5.31) | 0.80 (0.40 to 1.57) | 2.27 / 1.54 | 1.47 (0.26 to inf) | undecided |
+| Voynich ZL, B | 14631 | 0.069 / 0.080 / 0.130 | 2.16 (1.56 to 3.04) | 1.06 (0.78 to 1.41) | 2.49 / 1.93 | 1.29 (0.49 to 3.13) | undecided |
+SE_own of k1_hi over 5 seeds: 0.027 (mean 2.961)
+SE_own of k1_lo over 5 seeds: 0.030 (mean 1.692)
+SE_own of k2_hi over 5 seeds: 0.016 (mean 1.351)
+SE_own of k2_lo over 5 seeds: 0.010 (mean 0.775)
+SE_own of ratio_hi over 5 seeds: 0.151 (mean 2.973)
+SE_own of ratio_lo over 5 seeds: 0.011 (mean 0.554)
+short paragraph-final lines ZL: gaps 825, uncertain rate mid 0.098 k1 0.088, OR k1 (context strata) 1.12
+short paragraph-final lines IT2a: gaps 755, uncertain rate mid 0.000 k1 0.000, OR k1 (context strata) inf
+| Voynich IT2a, A+B (scored) | 18836 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| Voynich IT2a, A | 4389 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+| Voynich IT2a, B | 14447 | 0.000 / 0.000 / 0.000 | inf (inf to inf) | inf (inf to inf) | inf / inf | nan (inf to inf) | supported |
+
+Voynich ZL with pages pooled (T418d style), 500 draws
+| Text | Gaps | rate mid / k2 / k1 | OR k1 (CI) | OR k2 (CI) | OR k1 hi / lo | hi/lo ratio (CI) | Reading |
+|---|---:|---|---|---|---|---|---|
+| Voynich ZL pooled strata | 19465 | 0.070 / 0.076 / 0.130 | 2.09 (1.75 to 2.54) | 1.06 (0.89 to 1.23) | 2.40 / 1.77 | 1.36 (0.97 to 1.98) | undecided |

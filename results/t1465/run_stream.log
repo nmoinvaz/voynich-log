@@ -1,0 +1,24 @@
+# stream-matched with seeds 4184 (T418d) and 41842 (T418d2) read from the scripts
+T418d ZL negative run 1: OR k1 1.57 (1.31 to 1.87) k2 1.06 hi/lo 1.35 ratio 1.35 (0.93 to 2.02) undecided
+T418d ZL negative run 2: OR k1 1.51 (1.28 to 1.75) k2 1.08 hi/lo 1.24 ratio 1.24 (0.89 to 1.78) undecided
+T418d ZL negative run 3: OR k1 1.49 (1.25 to 1.75) k2 1.05 hi/lo 1.30 ratio 1.30 (0.88 to 1.87) undecided
+T418d ZL negative run 4: OR k1 1.45 (1.23 to 1.68) k2 1.08 hi/lo 1.42 ratio 1.42 (0.98 to 2.17) undecided
+T418d ZL negative run 5: OR k1 1.38 (1.16 to 1.60) k2 1.09 hi/lo 1.44 ratio 1.44 (1.11 to 2.04) supported
+T418d ZL negative run 6: OR k1 1.46 (1.23 to 1.71) k2 1.02 hi/lo 1.21 ratio 1.21 (0.90 to 1.83) undecided
+T418d ZL negative run 7: OR k1 1.52 (1.26 to 1.81) k2 1.01 hi/lo 1.16 ratio 1.16 (0.83 to 1.69) undecided
+T418d ZL negative run 8: OR k1 1.51 (1.29 to 1.78) k2 1.02 hi/lo 1.36 ratio 1.36 (1.01 to 1.95) supported
+T418d ZL negative run 9: OR k1 1.53 (1.32 to 1.80) k2 1.03 hi/lo 1.44 ratio 1.44 (1.06 to 2.08) supported
+T418d ZL negative run 10: OR k1 1.54 (1.33 to 1.78) k2 1.00 hi/lo 1.38 ratio 1.38 (0.97 to 1.96) undecided
+T418d negative: OR k1 range 1.38 to 1.57; supported 3 of 10
+T418d2 ZL negative run 1: rates 0.073 / 0.078 / 0.112 OR k1 1.05 (0.78 to 1.41) OR k2 0.96 (0.74 to 1.21) hi/lo 1.28 / 0.86 ratio 1.50 (0.85 to 2.79) undecided
+T418d2 ZL negative run 2: rates 0.071 / 0.086 / 0.111 OR k1 0.97 (0.72 to 1.23) OR k2 1.46 (1.11 to 1.89) hi/lo 1.05 / 0.96 ratio 1.09 (0.53 to 2.35) undecided
+T418d2 ZL squeeze plant run 1: rates 0.073 / 0.075 / 0.144 OR k1 1.68 (1.36 to 2.05) OR k2 0.83 (0.64 to 1.10) hi/lo 2.24 / 1.06 ratio 2.11 (0.93 to 4.72) undecided
+T418d2 ZL squeeze plant run 2: rates 0.073 / 0.083 / 0.135 OR k1 1.43 (1.12 to 1.83) OR k2 1.17 (0.88 to 1.51) hi/lo 1.88 / 1.00 ratio 1.88 (0.92 to 3.67) undecided
+T418d2 ZL position-only plant run 1: rates 0.073 / 0.077 / 0.169 OR k1 2.08 (1.66 to 2.67) OR k2 0.95 (0.69 to 1.26) hi/lo 2.40 / 3.42 ratio 0.70 (0.32 to 1.37) undecided
+T418d2 ZL position-only plant run 2: rates 0.072 / 0.083 / 0.159 OR k1 2.14 (1.68 to 2.63) OR k2 1.13 (0.87 to 1.40) hi/lo 1.79 / 3.25 ratio 0.55 (0.31 to 0.95) undecided
+T418d2 supported out of 10 (ZL): {'negative': 0, 'squeeze plant': 7, 'position-only plant': 0}
+
+Voynich rows on the continued stream (1000 draws)
+Voynich ZL A+B: gaps 19465 OR k1 2.24 (1.68 to 3.01) OR k2 1.03 (0.78 to 1.32) hi/lo 2.44 / 1.87 ratio 1.30 (0.56 to 2.91)
+Voynich ZL A: gaps 4834 OR k1 2.66 (1.40 to 5.82) OR k2 0.80 (0.40 to 1.63) hi/lo 2.27 / 1.54 ratio 1.47 (0.26 to inf)
+Voynich ZL B: gaps 14631 OR k1 2.16 (1.58 to 3.02) OR k2 1.06 (0.78 to 1.41) hi/lo 2.49 / 1.93 ratio 1.29 (0.53 to 3.12)
