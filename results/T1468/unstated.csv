@@ -1,0 +1,20 @@
+step,reviewed code's convention,blind pass,effect
+glyph units,"cth ckh cph cfh ch sh single, else one letter",same,none
+closing unit (T419b split),"([ao]?i*[nrlmsg]|y)$; words without one dropped","s and o alone closed a word; no g",ZL A M1 tokens 10296 vs 10193
+empty body,"kept, length 0, stratum last glyph empty",dropped,"natural M1 tokens, e.g. Latin A 9041 vs 11194"
+natural closing unit,"last aeiouy group plus what follows; empty body kept; no vowel dropped",body had to end in a non-vowel and be non-empty,as above
+paragraph lines,"loci of type P; language from the page header; <-> and . and , end words; <~> joins; {...} letters kept; first reading of [a:b]; words outside a-z dropped",<~> ended a word,none seen on tokens after the other fixes; the same loader was used when logged
+e-run and i-run,words with exactly one run of the glyph,longest run of any word,ZL A e tokens 2652 vs 2557
+run length cap,"min(4, length)",no cap,not measured apart
+strata edge marks,^ before and $ after the word,same,none
+natural text,"verses with id b.X.n.n, letters only after NFD, lower case",all seg elements after NFKD,not measured apart
+pour,"from the start of the Bible into ZL's lines, restarting for each layout; used for both editions",same,none
+doubled letter,"most (.)\1+ matches, counted per layout: Latin r, Italian l, German l","counted on the whole Bible: l for all three",Latin M2 changes letter
+natural M2 bar,the same natural M2 rows serve both the e-run and i-run calls,calls not made,sets the calls
+planted page mean,mean body+closing (or frame+run) length over the measure's own tokens,mean glyph length of all the page's words,planted values shift slightly
+planted choice,"two draws with replacement from the stratum pool; a tie keeps the first",same,none
+spread and z,population sd of 200 shuffles; a zero sd is replaced by 1e-9,sample sd; z 0 at zero sd,under 0.3% on z
+control draws,"one shuffle and one plant per cell, seed 4194 in one shared stream","one of each, own seeds",decides the shuffle-only gate
+failed control,"if either edition fails, the measure and layout read control-failed (not in the report or docstring)",calls not made,turns three verdicts in the recount
+T419d2 (not deciding),"bodies of 2+ units; M2b drops runs at the word start and adds the first glyph to the stratum",first glyph added without the 2+ limit,blind start-fixed tokens differ
+i-run means,no committed script computes them,"mean over words with one i-run, frame = word with the run removed",three of four do not reproduce
