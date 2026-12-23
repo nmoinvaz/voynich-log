@@ -69,3 +69,5 @@ an imported module reads" (findings.csv:957). That was true at d46fd33f. Commit 
 
 This reruns the same code on the same transliterations. It does not independently check the method.
 T872 stopped at its power gate, so no matched contrast exists to replay.
+
+The ZL3b-n.txt and IT2a-n.txt inputs have the SHA-256 values recorded in results/t840/gate.csv.
