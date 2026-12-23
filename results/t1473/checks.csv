@@ -170,6 +170,7 @@ filing,ruled,t384_ring_junction <$>,absent,join,0,0,0
 filing,t1017,t384_ring_junction net,absent,1,0,0,0
 filing,blind,t384_ring_junction net,absent,1,0,0,0
 filing,ruled,t384_ring_junction net,absent,1,0,0,0
+filing,ruled_paths,t384_ring_junction,absent,sjsj,0,0,0
 filing,t1017,t414_load <->,absent,space,0,0,0
 filing,blind,t414_load <->,space,space,0,0,1
 filing,ruled,t414_load <->,space,space,0,0,1
@@ -221,6 +222,7 @@ filing,ruled,"t451_label_names ,",join+space,join,0,0,0
 filing,t1017,t451_label_names net,0,0,0,0,1
 filing,blind,t451_label_names net,1,0,0,0,0
 filing,ruled,t451_label_names net,0,0,0,0,1
+filing,ruled_paths,t451_label_names,jjjj jjsj,jjjj,0,0,0
 filing,t1017,t456_replicate <->,absent,space,0,0,0
 filing,blind,t456_replicate <->,absent,space,0,0,0
 filing,ruled,t456_replicate <->,absent,space,0,0,0
@@ -236,6 +238,7 @@ filing,ruled,t456_replicate <$>,absent,join,0,0,0
 filing,t1017,t456_replicate net,absent,1,0,0,0
 filing,blind,t456_replicate net,absent,1,0,0,0
 filing,ruled,t456_replicate net,absent,1,0,0,0
+filing,ruled_paths,t456_replicate,absent,sjsj,0,0,0
 filing,t1017,t621_forms <->,absent,space,0,0,0
 filing,blind,t621_forms <->,space,space,0,0,1
 filing,ruled,t621_forms <->,space,space,0,0,1
@@ -266,6 +269,7 @@ filing,ruled,t638_marks <$>,absent,join,0,0,0
 filing,t1017,t638_marks net,absent,1,0,0,0
 filing,blind,t638_marks net,absent,1,0,0,0
 filing,ruled,t638_marks net,absent,1,0,0,0
+filing,ruled_paths,t638_marks,absent,sjsj,0,0,0
 filing,t1017,t726_labels <->,space,space,0,0,1
 filing,blind,t726_labels <->,absent,space,0,0,0
 filing,ruled,t726_labels <->,space,space,0,0,1
@@ -341,6 +345,7 @@ filing,ruled,t754_join <$>,absent,join,0,0,0
 filing,t1017,t754_join net,absent,1,0,0,0
 filing,blind,t754_join net,absent,1,0,0,0
 filing,ruled,t754_join net,absent,1,0,0,0
+filing,ruled_paths,t754_join,absent,sjjj sjsj,0,0,0
 filing,t1017,t760_heads net,1,1,0,0,1
 filing,blind,t760_heads net,0,1,0,0,0
 filing,ruled,t760_heads net,1,1,0,0,1
@@ -377,6 +382,7 @@ filing,ruled,t779_lead <$>,absent,join,0,0,0
 filing,t1017,t779_lead net,absent,0,0,0,0
 filing,blind,t779_lead net,absent,0,0,0,0
 filing,ruled,t779_lead net,absent,0,0,0,0
+filing,ruled_paths,t779_lead,absent,sjsj,0,0,0
 filing,t1017,t788_forms <->,space,space,0,0,1
 filing,blind,t788_forms <->,absent,space,0,0,0
 filing,ruled,t788_forms <->,space,space,0,0,1
@@ -452,6 +458,7 @@ filing,ruled,t857_recount <~>,join+space,join+space,0,0,1
 filing,t1017,"t857_recount ,",join+space,join+space,0,0,1
 filing,blind,"t857_recount ,",space,join+space,0,0,0
 filing,ruled,"t857_recount ,",join+space,join+space,0,0,1
+filing,ruled_paths,t857_recount,jjsj sjjj sjsj sssj,jjsj jssj sjjj sjsj,0,0,0
 filing,t1017,t895_lags <->,space,space,0,0,1
 filing,blind,t895_lags <->,absent,space,0,0,0
 filing,ruled,t895_lags <->,space,space,0,0,1
@@ -482,6 +489,7 @@ filing,ruled,t914_recount <$>,join,absent,0,0,0
 filing,t1017,t914_recount net,absent,absent,0,0,1
 filing,blind,t914_recount net,0,absent,0,0,0
 filing,ruled,t914_recount net,0,absent,0,0,0
+filing,ruled_paths,t914_recount,sssj,absent,0,0,0
 later,t1017,"t957_examples ,",space,space,0,0,1
 later,blind,"t957_examples ,",join+space,space,0,0,0
 later,ruled,"t957_examples ,",space,space,0,0,1
@@ -500,6 +508,7 @@ later,ruled,"t960_recount ,",space,join+space,0,0,0
 later,t1017,t960_recount net,0,1,0,0,0
 later,blind,t960_recount net,1,1,0,0,1
 later,ruled,t960_recount net,0,1,0,0,0
+later,ruled_paths,t960_recount,sssj,jjsj ssjj sssj,0,0,0
 filing,t1017,t968_compare <->,space,space,0,0,1
 filing,blind,t968_compare <->,absent,space,0,0,0
 filing,ruled,t968_compare <->,space,space,0,0,1
@@ -515,6 +524,22 @@ filing,ruled,t968_compare <$>,join,join,0,0,1
 filing,t1017,t968_compare net,1,1,0,0,1
 filing,blind,t968_compare net,absent,1,0,0,0
 filing,ruled,t968_compare net,1,1,0,0,1
+filing,native_vs_Lz,ZL3b-A t451 net,0,10,0,0,0
+filing,native_vs_Lz,ZL3b-B t451 net,0,0,0,0,1
+filing,native_vs_Lz,IT2a-A t451 net,0,3,0,0,0
+filing,native_vs_Lz,IT2a-B t451 net,0,0,0,0,1
+later,whole_vs_called,ZL3b-A t960 sssj,0,0,0,0,1
+later,whole_vs_called,ZL3b-B t960 sssj,0,0,0,0,1
+later,whole_vs_called,IT2a-A t960 sssj,0,0,0,0,1
+later,whole_vs_called,IT2a-B t960 sssj,0,0,0,0,1
+later,whole_vs_called,ZL3b-A t960 jjsj,522,522,0,0,1
+later,whole_vs_called,ZL3b-B t960 jjsj,220,220,0,0,1
+later,whole_vs_called,IT2a-A t960 jjsj,556,556,0,0,1
+later,whole_vs_called,IT2a-B t960 jjsj,213,213,0,0,1
+later,whole_vs_called,ZL3b-A t960 ssjj,809,809,0,0,1
+later,whole_vs_called,ZL3b-B t960 ssjj,1634,1631,0,0,0
+later,whole_vs_called,IT2a-A t960 ssjj,0,0,0,0,1
+later,whole_vs_called,IT2a-B t960 ssjj,0,0,0,0,1
 filing,primary,readers,120,124,2,1,0
 filing,change_from_t1017,readers,101,124,0,0,0
 filing,primary,any,119,123,2,1,0

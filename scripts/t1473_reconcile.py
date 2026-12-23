@@ -32,6 +32,12 @@ def totals(readers):
 
 
 def fixture(mutate):
+    probe="ab<->cd.ef<~>gh.ij,kl.mn<$>op"
+    for name,(_,codes) in ADDITIONS.items():
+        for code in codes.split():
+            require(count_fields(name,probe,code)==8-code.count("j"),name+" fixture")
+    require(count_fields("t960_recount",probe,"jjsj")==5,"drawing option")
+    require(count_fields("t960_recount",probe,"ssjj")==6,"comma option")
     toy = {"both":[("sjss",True),("ssjs",False),("sjss",True)],
            "terminal":[("sssj",False)], "drop":[("dddd",False)], "absent":[]}
     if mutate:
@@ -67,7 +73,7 @@ t093_094_145_146_148|62-68|t904_core.py:29-38 t193_200.py:13|The imported label_
 t726_labels|35-51,92-94,163-164|t883_later.py:109-115 t904_repaired.py:103-115|The first-class function builds a word list before selecting a glyph. Use the label frame.
 t788_forms|42-50|t930_forms.py:17,88|The GC loader splits commas. Use the audit files for its boundary rule.
 t802_audit|136-139,153-156||Both eligibility scans tokenize, even though they return locus IDs.
-t895_lags|15-23|t895_run.py:15 t865_alternation.py:38-40|Explicit comma removal precedes delegated parsing.
+t895_lags|15-23,26-28|t895_run.py:15 t865_alternation.py:38-40|Explicit comma removal precedes delegated parsing.
 t968_compare|218-230,235,260||The f115r comparison sets drop_comma and counts the unsplit field.
 t763_units|43-51,121-125||The index path strips the arrow that the paragraph path isolates.
 t807_findings|57-61||Only one branch protects the arrow before removing tags.
@@ -78,7 +84,7 @@ t957_examples|9-15,29-30||The only call leaves the comma switch at its split def
 t960_recount|10-13,16-37,41-54|t960_sens.py:6,10-26|The sensitivity caller explicitly changes both gap and comma settings in separate arms.
 t855_recount|20-29,109||comma_keep rejects the unsplit field inside clean. Record a drop on that path.
 t924_recount|30,39-47,77-82||V3 returns one comma-bearing field from words. The caller drops that field later.
-t914_recount|32-59|t760_heads.py:32-35|Prefix inspection after stripping leading marks never produces word fields. Exclude.
+t914_recount|32-59,91-96|t760_heads.py:32-35|Prefix inspection after stripping leading marks never produces word fields. Exclude.
 t760_heads|32-35||Splitting precedes first-word selection. The tilde changes the list only.
 t451_label_names|20-21,50-61,166-177|t866_gate.py:173-175|The actual in-range call requests Lz with default comma fusion. Native types and split option are separate.
 t790_phrase|9,14-27|t883_later.py:164-168|Adapt the probe to reach the page floor. Keep the floor on real pages.
@@ -306,7 +312,7 @@ def variants(rows,primary,old,blind,review,whole,shared):
     # Hold the separately tested first-word and caller choices fixed.
     alternative=dict(primary)
     for k in primary.keys() & whole.keys():
-        if k not in ("t451_label_names","t760_heads","t957_examples","t960_recount"):
+        if k not in ("t451_label_names","t760_heads","t957_examples"):
             nz = indicators(whole[k])[-1]
             alternative[k]=[(c,nz and "j" in c) for c,_ in primary[k]]
     yield "whole_cells",alternative
@@ -337,7 +343,8 @@ def run(data):
     archived=combined_rows(old,blind,post,audit_rows("compare"))
     for name,paths in review.items():
         require(marks(paths)==tuple(archived[name][m]["ruled"] for m in MARKS),"ruled "+name)
-    primary,detail=changes(rows,old,review,blind,inputs(data,True))
+    extended=inputs(data,True)
+    primary,detail=changes(rows,old,review,blind,extended)
     shared.update(primary.keys()-old.keys())
     notes=evidence()
     check_sources(notes,later)
@@ -379,12 +386,24 @@ def run(data):
                 check(scope,label,name+" net","absent"
                       if record[label+"_net"]=="" else str(record[label+"_net"]),
                       str(record["corrected_net"]) if record["corrected_net"]!="" else "absent")
+        if record["ruled"]!=record["corrected"]:
+            check(scope,"ruled_paths",name,record["ruled"],record["corrected"])
         if disputed:
             require(name in notes,"unreviewed "+name)
         record.update(disputed=" ".join(disputed),source=refs,ruling=reason,
                       measured_net_cells=detail.get(name,""))
         reconciled.append(record)
 
+    native=net(rows,"t451_label_names",("Lp","Lf","Ls"),"jjjj")
+    for cell,value in zip(CELLS,native):
+        check("filing","native_vs_Lz",cell+" t451 net",0,value)
+    for r in audit_rows("cells"):
+        if r["script"]!="t960_recount":
+            continue
+        code={"default":"sssj","option gap join":"jjsj","option no comma split":"ssjj"}[r["config"]]
+        cell=r["cell"].replace("_","-")
+        delta=net(extended,"t960_recount","P",code)[CELLS.index(cell)]
+        check("later","whole_vs_called",cell+" t960 "+code,int(r["net"]),delta)
     targets={"filing":(120,119,86,77,22,78),"full":(124,123,87,77,23,79)}
     original_counts={"filing":(101,100,69,60,21,62),"full":(105,104,70,60,22,63)}
     for scope in targets:
