@@ -25,7 +25,7 @@ Each command from the worktree root, under `nice -n 10`, Python 3.14.
 
 | Command | Exit | Note |
 |---|---|---|
-| `python3 -B scripts/t1262_recount.py results/t1262/own.json` | 0 | natural reading, committed before any reviewed code was read; two runs byte-identical |
+| `python3 -B scripts/t1262_recount.py --conv own results/t1262/own.json` | 0 | natural reading, committed before any reviewed code was read; two runs byte-identical |
 | `python3 -B scripts/t1262_recount.py results/t1262/recount.json` | 0 | reviewed convention; two runs byte-identical |
 | `python3 -B scripts/t1262_unstated.py > results/t1262/unstated.csv` | 0 | two runs byte-identical |
 | `python3 -B scripts/t1262_checks.py` | 0 | 439 checks, 4 failed (the one value, four places); two runs byte-identical |
