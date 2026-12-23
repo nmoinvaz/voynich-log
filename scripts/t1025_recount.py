@@ -1,10 +1,12 @@
 """Independent recount of T880. Usage: python3 -I -B t1025_recount.py DATA_IVTFF TABLES_JSON OUT"""
+import bisect
 import collections
 import ctypes
 import hashlib
 import itertools
 import json
 import math
+import random
 import re
 import sys
 from fractions import Fraction
@@ -14,18 +16,22 @@ FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt", "FG": "FG2a-n.txt", "CD": "CD2a
 LOCUS = re.compile(r"^<([^>.,]+)\.(\d+),([^>]+)>\s*(.*)$")
 GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|.")
 READABLE = re.compile(r"[a-z]+")
+# Reviewed code's choice for each step the plans leave unstated; False gives the blind choice.
+CONVENTIONS = {"folio_pages_only": True, "bare_brackets_resolved": True, "unit_wise_unreadable": True}
+FOLIO = re.compile(r"f\d+[rv]\d?")
 
 
-def words(text):
+def words(text, conv):
     text = re.sub(r"<!.*?>", "", text)
     text = re.sub(r"<[-~]>", ".", text)
     text = re.sub(r"<[^>]*>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+    colon = "?" if conv["bare_brackets_resolved"] else ""
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)" + colon + r"\]", r"\1", text)
     text = text.replace("{", "").replace("}", "")
     return [w for w in re.split(r"[.,]", text.strip()) if w]
 
 
-def render(word, table):
+def render(word, table, conv):
     if table is None:
         return word.lower()
     units = sorted(table, key=len, reverse=True)
@@ -35,24 +41,27 @@ def render(word, table):
             if word.startswith(u, i):
                 break
         else:
+            u = word[i]
+        eva = table.get(u, "?")
+        if eva == "?" and not conv["unit_wise_unreadable"]:
             return "?"
-        if table[u] == "?":
-            return "?"
-        out.append(table[u])
+        out.append(eva)
         i += len(u)
     return "".join(out).lower()
 
 
-def load(path, table):
+def load(path, table, conv):
     lines = {}
     with open(path, encoding="utf-8") as handle:
         for number, raw in enumerate(handle, 1):
             found = LOCUS.match(raw.rstrip("\r\n"))
             if not found or found[3][1] != "P":
                 continue
+            if conv["folio_pages_only"] and not FOLIO.fullmatch(found[1]):
+                continue
             key = (found[1], int(found[2]))
             assert key not in lines, (path, number)
-            lines[key] = ([render(w, table) for w in words(found[4])], number)
+            lines[key] = ([render(w, table, conv) for w in words(found[4], conv)], number)
     return lines
 
 
@@ -200,6 +209,28 @@ def side_rows(zl, it, older):
     return "/".join(str(row[k]) for k in ("positions", "zl", "it", "neither"))
 
 
+def draws(dists):
+    rng, drawn = random.Random(880), {}
+    for reader, (dist, cut) in dists.items():
+        for odds in (1, 4):
+            cdf = list(itertools.accumulate(dist.get(v, 0) * odds ** v for v in range(max(dist) + 1)))
+            drawn[reader, odds] = [bisect.bisect_right(cdf, rng.randrange(cdf[-1])) for _ in range(200)]
+    return drawn
+
+
+def differing(zl, it, older, other):
+    """Positions where the two renderings of an older file change a pooled side row."""
+    def side(x, y, z):
+        return "zl" if z == x else "it" if z == y else "neither"
+    for key in sorted(set(zl) & set(it) & set(older)):
+        a, b, c, d = zl[key][0], it[key][0], older[key][0], other[key][0]
+        if not len(a) == len(b) == len(c):
+            continue
+        for slot, (x, y, z, w) in enumerate(zip(a, b, c, d)):
+            if x != y and side(x, y, z) != side(x, y, w):
+                yield key, slot, side(x, y, z), side(x, y, w)
+
+
 def write(path, rows):
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         for row in rows:
@@ -213,10 +244,46 @@ def main(data, tables_path, out):
         kernel.SetPriorityClass.argtypes = [ctypes.c_void_p, ctypes.c_uint32]
         assert kernel.SetPriorityClass(kernel.GetCurrentProcess(), 0x4000)
     tables = json.loads(Path(tables_path).read_text(encoding="utf-8"))
-    loaded = {name: load(Path(data) / file, tables.get(name)) for name, file in FILES.items()}
-    zl, it = loaded["ZL"], loaded["IT"]
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
+    runs = {}
+    for name in (None, *CONVENTIONS):
+        conv = dict(CONVENTIONS)
+        if name:
+            conv[name] = False
+        runs[name] = evaluate(data, tables, conv)
+    checks, site_rows, margin_rows, loaded = runs[None]
+    write(out / "checks.csv", checks)
+    write(out / "sites.csv", site_rows)
+    write(out / "margins.csv", margin_rows)
+
+    effects = [("convention", "check", "reader", "reviewed", "blind", "decides")]
+    cases = [("convention", "check", "reader", "zl_case", "older_case", "slot", "reviewed", "blind")]
+    for name in CONVENTIONS:
+        other = runs[name]
+        changed = [(a, b) for a, b in zip(checks, other[0]) if a[3] != b[3]]
+        effects += [(name, a[0], a[1], a[3], b[3], a[5]) for a, b in changed] or [(name, "none", "", "", "", "")]
+    zl, it = loaded["ZL"], loaded["IT"]
+    blind_zl = runs["folio_pages_only"][3]["ZL"]
+    for key in sorted(set(blind_zl) - set(zl)):
+        cases.append(("folio_pages_only", "reference_unpaired", "both",
+                      f"{FILES['ZL']}:{blind_zl[key][1]}", "", "", "skipped", "unpaired"))
+    for reader in ("FG", "CD"):
+        other = runs["unit_wise_unreadable"][3][reader]
+        for key, slot, a, b in differing(zl, it, loaded[reader], other):
+            cases.append(("unit_wise_unreadable", "pooled_side_row", reader, f"{FILES['ZL']}:{zl[key][1]}",
+                          f"{FILES[reader]}:{loaded[reader][key][1]}", slot + 1, a, b))
+    write(out / "unstated.csv", effects)
+    write(out / "cases.csv", cases)
+    for row in checks[1:]:
+        print(row[4], row[5], row[0], row[1], str(row[2])[:16], str(row[3])[:16])
+    print(*effects, sep="\n")
+    print(collections.Counter(c[:3] for c in cases[1:]))
+
+
+def evaluate(data, tables, conv):
+    loaded = {name: load(Path(data) / file, tables.get(name), conv) for name, file in FILES.items()}
+    zl, it = loaded["ZL"], loaded["IT"]
 
     checks = [("check", "reader", "expected", "observed", "pass", "decides", "case")]
 
@@ -246,6 +313,7 @@ def main(data, tables_path, out):
                   "zl_more", "older_zl", "equal_glyphs")]
     margin_rows = [("reader", "subset", "page", "sites", "zl_more", "older_zl", "both")]
     no_removal = rank(total, by_page, disputes, collections.Counter(), remove_page=False)
+    dists = {}
     for reader, w in want.items():
         older = loaded[reader]
         kept, loss = sites(ranked, zl, older)
@@ -255,6 +323,7 @@ def main(data, tables_path, out):
         equal = [s for s in kept if s[4]]
         check("loss_equal_length", reader, w["equal_loss"], len(kept) - len(equal))
         full, part = score(kept), score(equal)
+        dists[reader] = (distribution(margins(kept).values()), full["cutoff"])
         check("sites", reader, w["sites"], full["sites"], True)
         check("common_matches", reader, w["common"], full["common"], True)
         check("share_2dp", reader, w["share"], fixed(full["share"], 2))
@@ -287,12 +356,12 @@ def main(data, tables_path, out):
             for page, row in sorted(margins(chosen).items()):
                 margin_rows.append((reader, subset, page) + row)
     check("control_toy_exhaustive", "both", True, toy_control())
-    write(out / "checks.csv", checks)
-    write(out / "sites.csv", site_rows)
-    write(out / "margins.csv", margin_rows)
-    for row in checks[1:]:
-        print(row[4].ljust(3), row[5].ljust(3), row[0], row[1], row[2][:16] if isinstance(row[2], str) else row[2],
-              str(row[3])[:16])
+    drawn = draws(dists)
+    for reader, uniform, tilted in (("FG", 6, 200), ("CD", 11, 199)):
+        for name, expected, odds in (("uniform", uniform, 1), ("tilted", tilted, 4)):
+            check(name + "_calls_of_200", reader, expected,
+                  sum(x >= dists[reader][1] for x in drawn[reader, odds]))
+    return checks, site_rows, margin_rows, loaded
 
 
 if __name__ == "__main__":
