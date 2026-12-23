@@ -2,7 +2,7 @@
 
 ## Verdict: supported
 
-All six Voynich values and all eight calls follow from the reviewed rules, under the
+All six Voynich values and all six calls follow from the reviewed rules, under the
 loader that ran when they were logged (letters inside `{...}` deleted). Both
 findings stay undecided. No deciding row fails.
 
