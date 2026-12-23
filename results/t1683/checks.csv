@@ -1,0 +1,77 @@
+id,role,value,target,own,tolerance,result
+pages.r,deciding,pages rectos,88,88,exact,pass
+pages.v,deciding,pages versos,85,85,exact,pass
+lines.r,deciding,lines rectos,1789,1789,exact,pass
+lines.v,deciding,lines versos,1615,1615,exact,pass
+twins.ch,deciding,twin pairs ch,15,15,exact,pass
+twins.o,deciding,twin pairs o,22,22,exact,pass
+twins.t,deciding,twin pairs t,24,24,exact,pass
+all.ch.Dr,checked,D rectos all.ch,0.0451,+0.0451,exact,pass
+all.ch.Dv,checked,D versos all.ch,0.0574,+0.0574,exact,pass
+all.ch.diff,checked,difference all.ch,0.0122,+0.0122,exact,pass
+all.ch.lo,checked,interval all.ch lo,-0.0225,-0.0196,0.0088,pass
+all.ch.hi,checked,interval all.ch hi,+0.0489,+0.0481,0.0088,pass
+all.o.Dr,checked,D rectos all.o,0.0535,+0.0535,exact,pass
+all.o.Dv,checked,D versos all.o,0.0155,+0.0155,exact,pass
+all.o.diff,deciding,difference all.o,-0.038,-0.0380,exact,pass
+all.o.lo,deciding,interval all.o lo,-0.0695,-0.0702,0.0077,pass
+all.o.hi,deciding,interval all.o hi,-0.0066,-0.0074,0.0077,pass
+all.t.Dr,checked,D rectos all.t,0.0401,+0.0401,exact,pass
+all.t.Dv,checked,D versos all.t,0.0451,+0.0451,exact,pass
+all.t.diff,checked,difference all.t,0.005,+0.0050,exact,pass
+all.t.lo,checked,interval all.t lo,-0.0369,-0.0342,0.0097,pass
+all.t.hi,checked,interval all.t hi,+0.0424,+0.0449,0.0097,pass
+all.all.diff,deciding,difference all.all,-0.009,-0.0090,exact,pass
+all.all.lo,deciding,interval all.all lo,-0.0286,-0.0278,0.0045,pass
+all.all.hi,deciding,interval all.all hi,+0.0079,+0.0102,0.0045,pass
+A.ch.Dr,checked,D rectos A.ch,-0.0099,-0.0099,exact,pass
+A.ch.Dv,checked,D versos A.ch,0.0466,+0.0466,exact,pass
+A.ch.diff,checked,difference A.ch,0.0565,+0.0565,exact,pass
+A.ch.lo,checked,interval A.ch lo,-0.0042,-0.0102,0.0150,pass
+A.ch.hi,checked,interval A.ch hi,+0.1181,+0.1168,0.0150,pass
+A.o.Dr,checked,D rectos A.o,0.0455,+0.0455,exact,pass
+A.o.Dv,checked,D versos A.o,0.0604,+0.0604,exact,pass
+A.o.diff,checked,difference A.o,0.015,+0.0150,exact,pass
+A.o.lo,checked,interval A.o lo,-0.0770,-0.0818,0.0194,pass
+A.o.hi,checked,interval A.o hi,+0.0816,+0.0786,0.0194,pass
+A.t.Dr,checked,D rectos A.t,0.022,+0.0220,exact,pass
+A.t.Dv,checked,D versos A.t,0.0531,+0.0531,exact,pass
+A.t.diff,checked,difference A.t,0.0311,+0.0311,exact,pass
+A.t.lo,checked,interval A.t lo,-0.0564,-0.0542,0.0191,pass
+A.t.hi,checked,interval A.t hi,+0.1001,+0.1059,0.0191,pass
+A.all.diff,checked,difference A.all,0.0325,+0.0325,exact,pass
+A.all.lo,checked,interval A.all lo,-0.0107,-0.0123,0.0095,pass
+A.all.hi,checked,interval A.all hi,+0.0664,+0.0637,0.0095,pass
+B.ch.Dr,checked,D rectos B.ch,0.0647,+0.0647,exact,pass
+B.ch.Dv,checked,D versos B.ch,0.0601,+0.0601,exact,pass
+B.ch.diff,checked,difference B.ch,-0.0047,-0.0047,exact,pass
+B.ch.lo,checked,interval B.ch lo,-0.0450,-0.0450,0.0103,pass
+B.ch.hi,checked,interval B.ch hi,+0.0387,+0.0371,0.0103,pass
+B.o.Dr,checked,D rectos B.o,0.0567,+0.0567,exact,pass
+B.o.Dv,checked,D versos B.o,0.0122,+0.0122,exact,pass
+B.o.diff,checked,difference B.o,-0.0445,-0.0445,exact,pass
+B.o.lo,checked,interval B.o lo,-0.0784,-0.0815,0.0079,pass
+B.o.hi,checked,interval B.o hi,-0.0141,-0.0117,0.0079,pass
+B.t.Dr,checked,D rectos B.t,0.0422,+0.0422,exact,pass
+B.t.Dv,checked,D versos B.t,0.0456,+0.0456,exact,pass
+B.t.diff,checked,difference B.t,0.0035,+0.0035,exact,pass
+B.t.lo,checked,interval B.t lo,-0.0424,-0.0424,0.0108,pass
+B.t.hi,checked,interval B.t hi,+0.0456,+0.0474,0.0108,pass
+B.all.diff,checked,difference B.all,-0.0168,-0.0168,exact,pass
+B.all.lo,checked,interval B.all lo,-0.0369,-0.0379,0.0050,pass
+B.all.hi,checked,interval B.all hi,+0.0035,+0.0036,0.0050,pass
+arm.planted,deciding,planted copies with interval excluding 0,20,20,4.36,pass
+arm.equal,deciding,equal copies with interval including 0,20,20,4.36,pass
+gate.planted,deciding,"own gate, planted >= 18 of 20",met,met,bar 18,pass
+gate.equal,deciding,"own gate, equal >= 18 of 20",met,met,bar 18,pass
+call,deciding,GC2a call under the plan,refuted,refuted,rule,pass
+mean.planted,checked,mean difference planted,+0.0435,+0.0402,0.0137,pass
+hw.planted,checked,mean half width planted,0.0190,0.0185,not judged,info
+mean.equal,checked,mean difference equal,+0.0002,-0.0022,0.0090,pass
+hw.equal,checked,mean half width equal,0.0192,0.0187,not judged,info
+forecast.planted,checked,forecast planted,0.985,0.985,formula,pass
+forecast.equal,checked,forecast equal,0.993,0.993,formula,pass
+sd.equal,checked,SD of equal copies (T1634: .0071),0.0071,0.0067,not judged,info
+repeat.run2,deciding,second run byte-identical (real.json and both control json and log),identical,identical,exact,pass
+repeat.hashseed,checked,real.json under PYTHONHASHSEED 0 to 4 identical to run1,identical,identical,exact,pass
+repeat.control.hs3,checked,control json and log under PYTHONHASHSEED 3 identical to run1,identical,identical,exact,pass
