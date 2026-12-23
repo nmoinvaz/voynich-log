@@ -1,6 +1,7 @@
 #!/bin/bash
 # Runs one step of each NAME under CPython and PyPy, times it, and compares every output.
 # Usage: t997_bench.sh SCRATCH REPS NAME...
+# A NAME ending in p runs that step with the patched copies.
 # Appends to SCRATCH/times.csv (name,interpreter,rep,seconds,exit) and SCRATCH/same.csv
 # (name,interpreter,rep,file,same as CPython rep 1).
 set -u
@@ -20,7 +21,7 @@ for name in "$@"; do
   # the old scripts run from a throwaway copy of the repo, so nothing lands in the checkout
   mkdir "$base/repo" || exit 1
   git -C "$repo" archive HEAD | tar -x -C "$base/repo"
-  cp "$repo/scripts/t997_step.py" "$base/repo/scripts/"
+  cp "$repo"/scripts/t997_*.py "$base/repo/scripts/"
 
   for rep in $(seq 1 "$reps"); do
     for interp in cpython pypy; do
@@ -32,6 +33,7 @@ for name in "$@"; do
       case $name in
         t920) cmd=(scripts/t920_recount.py "$dl" "$work/out") ;;
         t924) cmd=(scripts/t924_recount.py mc ZL3b-B V4); home=$work/home ;;
+        *p) cmd=(scripts/t997_patched.py "${name%p}" "$work/out") ;;
         *) cmd=(scripts/t997_step.py "$name" "$work/out") ;;
       esac
       python=$cpython
