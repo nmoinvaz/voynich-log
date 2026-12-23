@@ -118,14 +118,18 @@ def t661_law(seqs):
     return dist, observed_free
 
 
+def goal_mean(form, target, mean):
+    return (1.0 if form == "bin" else 0.3) * target
+
+
 def t661(seqs_by):
     res = {}
     for name, seqs in seqs_by.items():
         dist, r = t661_law(seqs)
         lo, hi, crit, N, target = r["min"], r["ceiling"], r["crit"], r["windows"], r["target"]
         null_hit = sum(v for k, v in dist.items() if k >= crit)
-        for form, share in (("bin", 1.0), ("weak", 0.3)):
-            pmf = binom_pmf(N, share * target / N)
+        for form in ("bin", "weak"):
+            pmf = binom_pmf(N, goal_mean(form, target, r["mean"]) / N)
             base = sum(pmf[crit:hi + 1]) + sum(pmf[:lo]) * null_hit
             res_p = {"p_" + form: base, "above_" + form: sum(pmf[hi + 1:])}
             r.update(res_p)
@@ -137,10 +141,10 @@ def t661(seqs_by):
         for k in keys:
             s += dist[k]
             cum.append(s)
-        for form, share in (("bin", 1.0), ("weak", 0.3)):
+        for form in ("bin", "weak"):
             hit = 0
             for _ in range(20):
-                g = binom_draw(rng, N, share * target / N)
+                g = binom_draw(rng, N, goal_mean(form, target, r["mean"]) / N)
                 if g < lo:
                     g = keys[min(bisect_left(cum, rng.random()), len(keys) - 1)]
                 hit += crit <= g <= hi
@@ -377,4 +381,5 @@ def main():
         print(part, "done", flush=True)
 
 
-main()
+if __name__ == "__main__":
+    main()
