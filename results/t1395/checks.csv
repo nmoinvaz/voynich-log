@@ -1,0 +1,29 @@
+name,T157,recount,tolerance,deciding,pass
+report table A: title words,203,203,exact,yes,pass
+report table A: splittable,50.7%,50.7%,printed digit,yes,pass
+report table A: matched mean,0.63,0.6304679802955665,0.014057664415619422,yes,pass
+report table A: draws beaten,0.0,0.0,0.020425357606468447,yes,pass
+report dict A: splittable,0.5073891625615764,0.5073891625615764,exact,no,pass
+report dict A: matched mean,0.6304679802955665,0.6304679802955665,0.014057664415619422,no,pass
+report dict A: draws beaten,0.0,0.0,0.020425357606468447,no,pass
+F159 A: splittable,50.7%,50.7%,printed digit,no,pass
+F159 A: matched mean,0.63,0.6304679802955665,0.014057664415619422,no,pass
+F159 A: draws beaten,0.0,0.0,0.020425357606468447,no,pass
+report table B: title words,443,443,exact,yes,pass
+report table B: splittable,51.2%,51.2%,printed digit,yes,pass
+report table B: matched mean,0.772,0.7722686230248307,0.00879638612003694,yes,pass
+report table B: draws beaten,0.0,0.0,0.020425357606468447,yes,pass
+report dict B: splittable,0.5124153498871332,0.5124153498871332,exact,no,pass
+report dict B: matched mean,0.7722686230248307,0.7722686230248307,0.00879638612003694,no,pass
+report dict B: draws beaten,0.0,0.0,0.020425357606468447,no,pass
+F159 B: splittable,51.2%,51.2%,printed digit,no,pass
+F159 B: matched mean,0.772,0.7722686230248307,0.00879638612003694,no,pass
+F159 B: draws beaten,0.0,0.0,0.020425357606468447,no,pass
+F159 later A: splittable (rare-glyph words kept),46.7%,46.7%,printed digit,no,pass
+F159 later A: matched mean (rare-glyph words kept),0.618,0.6177857142857143,0.012582250961439992,no,pass
+F159 later B: splittable (rare-glyph words kept),50.6%,50.6%,printed digit,no,pass
+F159 later B: matched mean (rare-glyph words kept),0.7709999999999999,0.7705280898876404,0.007984376432803017,no,pass
+task row wording A: matched mean (mid-line words only),0.6304679802955665,0.6458620689655173,0.012777302661639277,no,fail
+task row wording B: matched mean (mid-line words only),0.7722686230248307,0.7815011286681716,0.008415353594804593,no,fail
+call A: title share beats 99% of draws,refuted,refuted,exact,yes,pass
+call B: title share beats 99% of draws,refuted,refuted,exact,yes,pass
