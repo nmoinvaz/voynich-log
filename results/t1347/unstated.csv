@@ -1,0 +1,11 @@
+step,stated_in,reviewed_convention,blind_reading,effect
+glyph unit,plan.md through the item-2 code only,"cth ckh cph cfh ch sh are one glyph each",same,"letters as glyphs: pooled same z as read ZL -6.09 (-6.77), GC2a -8.30 (-8.91)"
+GC2a alphabet,plan.md:9,EVA rendering through the T442 table,v101 characters,"in v101 pooled MI z as read 68.20 (81.93), joined 53.35 (60.38)"
+unreadable words,plan.md:10 for joined groups only,"a word holding anything but a-z is dropped and its two neighbors become a pair, also as read",kept; pairs with ? at an edge left out,"kept: pooled MI z ZL 64.11 (67.77) as read, GC2a joined 67.54 (60.38); inventory counts depend on it"
+pages,not stated,"folio names f<digits><r or v>[digit] only, so the rosette foldout is left out",all pages with a language,"Currier B lines 2466 instead of 2478"
+null for both z values,not stated (T325 screen with T327 pairings),"second word permuted within its line and place class (second, middle, last), self pairs swapped away; in effect only middle words move",word order shuffled within the line,"without the place class: pooled MI z as read ZL 116.95 (67.77), GC2a 139.77 (81.93)"
+draws and SD,not stated,"200 draws, population SD, seeds 20 (A) and 1020 (B) reused for every variant and jackknife replicate",200 to 1000 draws,"z and the paired SE carry redraw noise"
+jackknife,"row says paired page jackknife as T734; plan.md:23 gives 20 blocks","20 blocks of pages dealt round robin in first-seen order; each replicate redraws its own 200 permutations",one page left out at a time with shared draws,"redraw noise is most of the SE: with shared draws ZL SE is 2.62 and 0.27 instead of 18.40 and 1.43 (exploratory)"
+pooling,plan.md:41,mean of the A and B z values,same,none
+random joins,"gate.md:3, plan.md:28","per line as many non-drawing gaps as it has commas, Random(754|reading|copy), 20 copies",same placement with other seeds,draw noise only
+shrink sign,plan.md:39,as-read magnitude minus joined magnitude,same,none
