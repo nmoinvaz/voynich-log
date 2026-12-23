@@ -1,0 +1,14 @@
+step,first reading,reviewed code,effect,where
+loader: pages and lines kept,every P locus of every page,pages outside f<number><r|v> (fRos) and lines with no a-z word are dropped,"ZL lines: hand 4 100 to 89, hand 2 1228 to 1227; no F or G value changes",scripts/t434_load.py
+F neighbour must be P0,settled before the blind commit on the T434b line counts,"full line = P0, clean, no gap, not final","without it ZL F n 2324 and F .2200, with it 2323 and .2185",scripts/t434b_last_word_fill.py
+paragraph boundary,<%> or a new page; end at <$>,<%> or locator @; end at <$>; same page,no n changes,scripts/t434_load.py
+words in poured lines,poured word count only,both the real line and the poured line need the minimum count,pour pair counts,scripts/t434a_lookahead.py
+clusters and interval ends,all pages; interpolated percentiles,pages with one row dropped; sorted draws int(.025n) and int(.975n)-1,interval ends move by about .001,scripts/t434a_lookahead.py
+pour width scale,source mean / line mean word length,"(source mean+1)/(line mean+1), source mean over the first 20000 words",draw values,scripts/t700_hands.py mix_pour
+threshold limit,"U(0, source mean+1)","U(0, 2(source mean+1))","lower threshold-pour F, moves bars and the F plant",scripts/t434a_lookahead.py pour
+Bible words,"accents stripped, all seg elements","verse segments only, accented letters kept",draw values,scripts/t434_load.py bible_words
+own-word stream,all plain words of the hand in file order,"words of clean P0 lines, shuffled once with one seed",moves every gate count,scripts/t700_hands.py Layout.own
+bar pours,poured into the hand lines,"poured over the whole reading, then cut to the hand",moves bars,scripts/t700_hands.py Layout
+bar draws,one draw,one draw per reading; the gate is counted against it,a high or low bar flips testable near 16 of 20,scripts/t700_hands.py Layout
+plant strength,"set per reading (error against plan.md), 10 steps of 20 draws",set on ZL only and used for IT2a; 9 steps of 8 draws; G target from the pooled bar,IT2a gate counts,scripts/t700_hands.py calibrate
+50-line floor,all P lines,committed code counts P0 lines and would skip hand 4; committed gate JSON counts all P lines and gates it,hand 4 rows exist only in the JSON; no call changes,scripts/t700_hands.py:385
