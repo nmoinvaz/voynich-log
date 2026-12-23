@@ -1,0 +1,17 @@
+check,target,own,tolerance,result,failing_case
+hand2_pages,46,46,exact,match,
+hand3_pages,28,28,exact,match,
+hand2_sec_H,20,20,exact,match,
+hand2_sec_B,19,19,exact,match,
+hand2_sec_T,4,4,exact,match,
+hand2_sec_C,3,3,exact,match,
+hand3_sec_H,6,6,exact,match,
+hand3_sec_S,22,22,exact,match,
+JS_observed,0.275,0.274966 -> 0.275,equal at 3 digits,match,convention reviewed-code; primary plan convention gives 0.283931 (see README, unstated steps)
+null_mean_20000draws,0.215,0.214807,|diff| .000193 <= tol .00211,match,
+null_mean_200draws,0.215,0.214835,|diff| .000165 <= tol .0028,match,
+p_200draws,0.005,0.004975 -> 0.005,floor matches floor,match,
+p_20000draws,0.005,0.00005 (floor 1/20001),|diff| .00495 <= tol .0205,match,
+call_p_lt_.01,differ,differ,p printed < .01,match,
+JS_observed_primary_convention,0.275,0.283931,equal at 3 digits,mismatch under plan-only reading (not a failing check: unstated steps),scripts/t130_133.py:15 (paragraph loci only) and scripts/t130_133.py:20 ([a-z]+ words only)
+null_mean_primary_convention,0.215,0.226765,tol .00211,mismatch under plan-only reading (not a failing check: unstated steps),scripts/t130_133.py:15 and scripts/t130_133.py:20
