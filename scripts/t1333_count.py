@@ -269,7 +269,7 @@ def reference(units, names):
 
 
 def run(dl, out, classifier=classify, group=chains, refs=reference,
-        exchange=exchanges, permuted=chain_draws, reader=parse):
+        exchange=exchanges, permuted=chain_draws, reader=parse, summarize=stats, interval_fn=bootstrap):
     out.mkdir(parents=True, exist_ok=False)
     files, inventory, units_out, page_rows, links = [], [], [], [], []
     scores, components, decisions = [], [], []
@@ -310,13 +310,13 @@ def run(dl, out, classifier=classify, group=chains, refs=reference,
                 components.append((name, mode, k, obs[k], exp[k], obs[k]/exp[k] if exp[k] else ""))
             O, E = map(sum, zip(*pages.values()))
             counts = sum(map(len, pairs.values())), len(pairs), O, E, O/E
-            interval = bootstrap(pages)
-            sims = stats(O, exchange(pairs))
+            interval = interval_fn(pages)
+            sims = summarize(O, exchange(pairs))
             scores.append((name, mode, "exchange", *counts, *interval, *sims))
             if mode in VARIANTS:
                 check(abs(sims[0]-E) <= 4*sims[3], "null expectation")
                 for strict in ([False, True] if mode == "primary" else [False]):
-                    other = stats(O, permuted(groups[mode], strict))
+                    other = summarize(O, permuted(groups[mode], strict))
                     scores.append((name, mode, "strict" if strict else "pooled",
                                    *counts, *interval, *other))
                     if mode == "primary" and not strict:

@@ -1,0 +1,13 @@
+step,source,reviewed_convention,effect
+locus header,scripts/t726_labels.py:30-52,"Allow a letter suffix on the number, optional marker from @+*=~& and a two-character type.",IT2a-n.txt:3842 f89v2.26 !Lf falls out. IT loci 5215 to 5214. Ring inventory unchanged.
+initial class,scripts/t658_screen.py:12-20,Class ckh cth cph cfh as k t p f.,No ring start changes class in either reading.
+continuation,scripts/t737_rings.py:30-53,In starts-only skip + before checking readability. In adjacent-only break on any nonring.,Blind order agrees. Starts-only 168 and 175 pairs. Adjacent 151 and 156.
+type switch,scripts/t737_rings.py:48-52,Split at every change of ring or circle subtype. Never bridge over another subtype.,ZL pairs 167 to 159 and hits 17 to 16. IT pairs 174 to 165 and hits 18 to 17. Removes ZL f67v2.11 to .13 across .12.
+singleton runs,scripts/t737_rings.py:68-98,Keep singletons in the inventory but exclude them before pooling.,With the reviewed shuffle alone and singletons included ZL mean 17.0059 and p .42266 become 17.0833 and .44016 on exclusion. IT stays 17.8565 and .39936. See review/audit.csv.
+chain shuffle,scripts/t737_rings.py:68-98,Use fresh copies in page encounter order and population SD.,Blind to reviewed pooled ZL p .42226 to .44016 including singleton change. Population SD scales sample SD by sqrt(9999/10000).
+exchange,scripts/t705_break.py:55-90,Sort pages and shuffle fresh copies including constant strata.,ZL p .43016 to .43296 and IT p .41186 to .40296. No change to observed or exact expected counts.
+bootstrap,scripts/t721_post.py:60-71,Sort page bundles. Omit resamples with zero expected count. Use an independent standard library generator.,Both primary intervals use all 2000 draws. IT opener comparison on ring pages retains 1482. Endpoint differences pass.
+same class,scripts/t737_rings.py:331-333,Suppress ratio for expected count below one.,Blind suppression agrees. Small cells retain counts and expectations.
+paragraph openers,scripts/t328_gap_junction.py:12-27 and scripts/t343_stem_columns.py:13-22,"Use A/B pages and first readable words on P lines. Reject breaks at @ or <%> on the later line or after <$>.",Ring-page opener pairs ZL 58 to 22 and IT 56 to 20. No ring score change.
+post-stem comparison,scripts/t721_post.py:35-50,Require both lines to have a readable restart after a drawing gap following the opener. Use the first such restart.,Resolved after blind commit. ZL 49 hits in 452 pairs and IT 50 in 465.
+label comparison,scripts/t726_labels.py:55-70,Require immediately adjacent labels with matching subtype and readable starts.,ZL label pairs 777 to 643 and IT 796 to 663. No ring score change.
