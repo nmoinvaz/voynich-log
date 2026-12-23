@@ -29,7 +29,7 @@ GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|@\d+;|.")
 OPTIONS = {
     "braces": "keep",      # letters inside {...}: keep | delete
     "classes": "types",    # rank class glyphs by: types | tokens
-    "calcells": "copy",    # calibration cells chosen by: copy (the copy's keyed V) | real
+    "calcells": "real",    # calibration cells: real (the keyed design's) | copy (the copy's V >= 2)
 }
 
 
@@ -306,7 +306,8 @@ def quantiles(vals, qs):
     return {str(q): s[min(len(s) - 1, max(0, math.ceil(q * len(s)) - 1))] for q in qs}
 
 
-QS = (0.005, 0.01, 0.015, 0.05, 0.09, 0.1, 0.46, 0.5, 0.54, 0.91, 0.95, 0.985, 0.99, 0.995)
+QS = (0.005, 0.01, 0.015, 0.05, 0.09, 0.1, 0.46, 0.48, 0.495, 0.5, 0.505, 0.52, 0.54, 0.91, 0.95, 0.985,
+      0.99, 0.995)
 
 
 def summary(vals):
@@ -321,7 +322,7 @@ def null(design, extra=None):
     obs = design.z2(design.O)
     seen = {g: sum(obs[i] for i in ix) / len(ix) for g, ix in groups.items()}
     dist = {g: [] for g in groups}
-    other = []
+    other = {g: [] for g in groups}
     for _ in range(PERMS):
         O = design.redeal(rng)
         z = design.z2(O)
@@ -329,13 +330,14 @@ def null(design, extra=None):
             dist[g].append(sum(map(z.__getitem__, ix)) / len(ix))
         if extra:
             z0 = design.z2(O, extra.Ef, extra.Vf)
-            other.append(sum(z0) / len(z0))
+            for g, ix in groups.items():
+                other[g].append(sum(map(z0.__getitem__, ix)) / len(ix))
     out = {}
     for g, ix in groups.items():
         hits = sum(s >= seen[g] - 1e-9 for s in dist[g])
         out[g] = dict(summary(dist[g]), cells=len(ix), stat=seen[g], hits=hits, p=(1 + hits) / (PERMS + 1),
                       near=sum(abs(s - seen[g]) < 1e-6 for s in dist[g]))
-    return out, dist["all"], other
+    return out, other
 
 
 def observed(design):
@@ -345,9 +347,10 @@ def observed(design):
 
 
 def cell_table(d, d0):
+    size = Counter((e[0], e[1]) for e in d.toks)
     out = []
     for i, (page, pair) in enumerate(d.names):
-        out.append({"page": page, "pair": pair, "lang": d.lang[i], "O": d.O[i], "E": str(d.E[i]),
+        out.append({"page": page, "pair": pair, "lang": d.lang[i], "tokens": size[page, pair], "O": d.O[i], "E": str(d.E[i]),
                     "V": str(d.V[i]), "z": (d.O[i] - d.Ef[i]) / math.sqrt(d.Vf[i]),
                     "E0": str(d0.E[i]), "V0": str(d0.V[i]), "z0": (d.O[i] - d0.Ef[i]) / math.sqrt(d0.Vf[i])})
     return out
@@ -395,24 +398,26 @@ def calibration(d, d0, o):
         labels = d0.planted_labels(rng)
         cells = margins(d.toks, keyed, labels)
         cells0 = margins(d.toks, d0.strata, labels)
-        names = [c for c in sorted(cells) if cells[c][2] >= 2] if o["calcells"] == "copy" else \
-            [c for c in d.names if cells[c][2] > 0]
-        both = []
-        for t in (cells, cells0):
-            both.append(sum((t[c][0] - float(t[c][1])) ** 2 / float(t[c][2]) for c in names) / len(names) - 1)
-        xs.append(both[0])
-        x0s.append(both[1])
-        ratios.append(both[0] / both[1])
+        if o["calcells"] == "copy":
+            names = names0 = [c for c in sorted(cells) if cells[c][2] >= 2]
+        else:
+            names, names0 = [c for c in d.names if cells[c][2] > 0], d.names
+        for t, use, into in ((cells, names, xs), (cells0, names0, x0s)):
+            into.append(sum((t[c][0] - float(t[c][1])) ** 2 / float(t[c][2]) for c in use) / len(use) - 1)
+        ratios.append(xs[-1] / x0s[-1])
         counts.append(len(names))
-    return {"copies": CALIB, "ratio": dict(summary(ratios), median=statistics.median(ratios)),
-            "x": statistics.median(xs), "x0": statistics.median(x0s), "cells": statistics.median(counts)}
+    return {"copies": CALIB, "ratio": summary(ratios), "x": summary(xs), "x0": summary(x0s),
+            "ratio_of_means": statistics.fmean(xs) / statistics.fmean(x0s),
+            "half_or_more": sum(r >= 0.5 for r in ratios) / CALIB,
+            "under_quarter": sum(r < 0.25 for r in ratios) / CALIB,
+            "cells_min": min(counts), "cells_max": max(counts)}
 
 
 def plant_gate(d, q99, seed, copies):
     rng = random.Random(seed)
     stats = [sum(d.z2(d.planted(rng))) / len(d.names) for _ in range(copies)]
-    return {"copies": copies, "above": sum(s > q99 for s in stats), "min": min(stats),
-            "median": statistics.median(stats), "max": max(stats), "near": sum(abs(s - q99) < 1e-6 for s in stats)}
+    return dict(summary(stats), copies=copies, above=sum(s > q99 for s in stats), min=min(stats),
+                near=sum(abs(s - q99) < 1e-6 for s in stats))
 
 
 def plain(toks):
@@ -421,14 +426,41 @@ def plain(toks):
     return d, observed(d)
 
 
-def run_file(lines, twins, o, singles):
+def neighbor_counts(lines, toks_all):
+    """Per side: glyph counts over distinct word types, and over the neighbors of every token entry."""
+    types = {w for _, _, _, ws in lines for w in ws if w is not None}
+    words = [dict(sorted(Counter(GLYPH.findall(w)[end] for w in types).items())) for end in (-1, 0)]
+    near = [Counter(), Counter()]
+    for side, glyph in toks_all:
+        near[side][glyph] += 1
+    return words, [dict(sorted(c.items())) for c in near]
+
+
+def neighbor_glyphs(lines, twins):
+    """(side, glyph or dropped) for both neighbors of every token entry."""
+    member = Counter(w for _, a, b in twins for w in (a, b))
+    for _, _, _, words in lines:
+        kept = [i for i, w in enumerate(words) if w is not None]
+        for p in kept[1:-1]:
+            for _ in range(member[words[p]]):
+                for side, (other, end) in enumerate(((words[p - 1], -1), (words[p + 1], 0))):
+                    yield side, "dropped" if other is None else GLYPH.findall(other)[end]
+
+
+def run_file(lines, twins, o, single_nulls):
     top = classes(lines, o)
     toks, info = entries(lines, twins, top)
     res = {"lines": len(lines), "info": info, "classes": {"prev": top[0], "next": top[1]},
            "classes_by_types": dict(zip(("prev", "next"), classes(lines, dict(o, classes="types")))),
            "classes_by_tokens": dict(zip(("prev", "next"), classes(lines, dict(o, classes="tokens"))))}
+    words, near = neighbor_counts(lines, neighbor_glyphs(lines, twins))
+    res["word_types"] = dict(zip(("prev", "next"), words))
+    res["tokens_by_glyph"] = dict(zip(("prev", "next"), near))
+    res["classes_by_neighbor_tokens"] = {
+        side: [g for g, _ in sorted(near[i].items(), key=lambda kv: (-kv[1], kv[0]))[:5]]
+        for i, side in enumerate(("prev", "next"))}
     designs = {}
-    for name in ("both", "prev", "next") if singles else ("both",):
+    for name in ("both", "prev", "next"):
         keys = KEYSETS[name]
         sub = same_tokens(toks, keys)
         d = Design(sub, keys)
@@ -444,21 +476,23 @@ def run_file(lines, twins, o, singles):
         res[name] = v
     d, d0 = designs["both"]
     res["cells"] = cell_table(d, d0)
-    keyed, _, alone = null(d, extra=d0)
+    keyed, alone = null(d, extra=d0)
     res["both"]["null"] = keyed
-    res["both"]["alone"] = dict(summary([s - 1 for s in alone]), draws=len(alone))
+    res["both"]["alone"] = {g: dict(summary([s - 1 for s in v]), draws=len(v)) for g, v in alone.items()}
     q99 = keyed["all"]["q"]["0.99"]
     res["forecast"] = plant_gate(d, q99, 16691, FORECAST)
     res["control"] = plant_gate(d, q99, 16692, CONTROL)
     res["calibration"] = calibration(d, d0, o)
-    unkeyed, _, _ = null(d0)
+    unkeyed, _ = null(d0)
     res["both"]["null0"] = unkeyed
-    for name in designs:
-        if name != "both":
+    if single_nulls:
+        for name in ("prev", "next"):
             res[name]["null"] = null(designs[name][0])[0]
+            res[name]["null0"] = null(designs[name][1])[0]
     all_toks, obs = plain(toks)
     res["t1663"] = {"tokens": len(toks), "cells": len(all_toks.names),
-                    "pages": len({p for p, _ in all_toks.names}), "groups": obs}
+                    "pages": len({p for p, _ in all_toks.names}), "groups": obs,
+                    "null": null(all_toks)[0]}
     g = res["both"]["groups"]["all"]
     p = keyed["all"]["p"]
     res["ratio_on_t1663_x0"] = g["x"] / obs["all"]["x"]
