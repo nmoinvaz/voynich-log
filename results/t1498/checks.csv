@@ -1,0 +1,33 @@
+check,file_line,logged,own,tolerance,seed_mean,seed_sd,seed_mean_verdict,deciding,verdict
+Latin verses,results/t117_122.md:21,4000,4000.0000,0.00,,,,yes,match
+Latin first,results/t117_122.md:21,0.3,0.3402,0.00,,,,no,match
+Latin last,results/t117_122.md:21,1.1,1.1400,0.00,,,,yes,match
+Latin kept,results/t117_122.md:21,45,44.6773,68.87,41.42,12.09,match,yes,match
+Latin cut,results/t117_122.md:21,72,72.2297,97.72,81.07,17.19,match,yes,match
+Italian verses,results/t117_122.md:22,4000,4000.0000,0.00,,,,yes,match
+Italian first,results/t117_122.md:22,0.6,0.5543,0.00,,,,no,match
+Italian last,results/t117_122.md:22,0.6,0.5812,0.00,,,,yes,match
+Italian kept,results/t117_122.md:22,32,31.8040,29.70,37.36,5.16,match,yes,match
+Italian cut,results/t117_122.md:22,114,113.5085,66.23,110.34,11.62,match,yes,match
+German verses,results/t117_122.md:23,4000,4000.0000,0.00,,,,yes,match
+German first,results/t117_122.md:23,1.2,1.2427,0.00,,,,no,match
+German last,results/t117_122.md:23,1.0,0.9847,0.00,,,,yes,match
+German kept,results/t117_122.md:23,122,121.9135,83.78,94.57,14.72,match,yes,match
+German cut,results/t117_122.md:23,135,135.2911,88.67,130.91,15.59,match,yes,match
+Finnish verses,results/t117_122.md:24,4000,4000.0000,0.00,,,,yes,match
+Finnish first,results/t117_122.md:24,1.4,1.4262,0.00,,,,no,match
+Finnish last,results/t117_122.md:24,1.0,1.0212,0.00,,,,yes,match
+Finnish kept,results/t117_122.md:24,43,43.0865,80.02,44.42,14.06,match,yes,match
+Finnish cut,results/t117_122.md:24,99,99.1491,146.57,124.11,25.82,match,yes,match
+Vietnamese verses,results/t117_122.md:25,3358,3358.0000,0.00,,,,yes,match
+Vietnamese first,results/t117_122.md:25,1.0,1.0034,0.00,,,,no,match
+Vietnamese last,results/t117_122.md:25,0.8,0.7982,0.00,,,,yes,match
+Vietnamese kept,results/t117_122.md:25,41,40.9100,37.33,42.12,6.51,match,yes,match
+Vietnamese cut,results/t117_122.md:25,112,112.0191,60.41,102.30,10.59,match,yes,match
+"pass both, printed digits",findings.csv:117,Latin+Finnish,Latin+Finnish,0,,,,yes,match
+"pass both, unrounded",findings.csv:117,Latin+Finnish,Latin+Finnish,0,,,,no,match
+"call, printed digits",findings.csv:117,undecided,undecided,0,,,,yes,match
+"call, unrounded",findings.csv:117,undecided,undecided,0,,,,yes,match
+kept range of 4 lowest,findings.csv:117,32-45,32-45,0,,,,yes,match
+last info range,findings.csv:117,0.6-1.1,0.6-1.1,0,,,,yes,match
+cut kept range,findings.csv:117,72-135,72-135,0,,,,yes,match
