@@ -1,0 +1,74 @@
+check,section,arm,value,published,mine,tolerance,result,deciding,note,file:line
+drawn,A,all,both.ratio,2.96,2.6322,0.3777,match,yes,z=+2.60,results/t219.md:10
+fixed seeds,A,all,both.ratio,2.96,2.9615,printed digits,match,no,,results/t219.md:10
+drawn,A,all,first.ratio,2.11,1.9933,0.2445,match,yes,z=+1.43,results/t219.md:10
+fixed seeds,A,all,first.ratio,2.11,2.1132,printed digits,match,no,,results/t219.md:10
+drawn,A,all,first2.ratio,2.76,2.4233,0.3832,match,yes,z=+2.64,results/t219.md:10
+fixed seeds,A,all,first2.ratio,2.76,2.7563,printed digits,match,no,,results/t219.md:10
+drawn,A,all,last.ratio,1.75,1.6559,0.1600,match,yes,z=+1.76,results/t219.md:10
+fixed seeds,A,all,last.ratio,1.75,1.7452,printed digits,match,no,,results/t219.md:10
+drawn,A,all,whole.excess,+0.057,0.0595,0.0080,match,yes,z=-0.96,results/t219.md:10
+fixed seeds,A,all,whole.excess,+0.057,0.0568,printed digits,match,no,,results/t219.md:10
+drawn,A,nocopy,both.ratio,2.08,2.0447,0.3592,match,yes,z=+0.30,results/t219.md:20
+fixed seeds,A,nocopy,both.ratio,2.08,2.0826,printed digits,match,no,,results/t219.md:20
+drawn,A,nocopy,first.ratio,1.67,1.6766,0.2221,match,yes,z=-0.09,results/t219.md:20
+fixed seeds,A,nocopy,first.ratio,1.67,1.6731,printed digits,match,no,,results/t219.md:20
+drawn,A,nocopy,first2.ratio,2.01,2.0215,0.3564,match,no,z=-0.10,results/t219.md:20
+fixed seeds,A,nocopy,first2.ratio,2.01,2.0099,printed digits,match,no,,results/t219.md:20
+drawn,A,nocopy,last.ratio,1.35,1.4046,0.1759,match,no,z=-0.93,results/t219.md:20
+fixed seeds,A,nocopy,last.ratio,1.35,1.3489,printed digits,match,no,,results/t219.md:20
+drawn,A,nocopy,whole.excess,+0.054,0.0516,0.0077,match,no,z=+0.93,results/t219.md:20
+fixed seeds,A,nocopy,whole.excess,+0.054,0.0540,printed digits,match,no,,results/t219.md:20
+drawn,B,all,both.ratio,2.37,2.2984,0.2379,match,yes,z=+0.90,results/t219.md:11
+fixed seeds,B,all,both.ratio,2.37,2.3731,printed digits,match,no,,results/t219.md:11
+drawn,B,all,first.ratio,1.83,1.8081,0.1463,match,yes,z=+0.45,results/t219.md:11
+fixed seeds,B,all,first.ratio,1.83,1.8319,printed digits,match,no,,results/t219.md:11
+drawn,B,all,first2.ratio,1.95,1.8709,0.2316,match,yes,z=+1.02,results/t219.md:11
+fixed seeds,B,all,first2.ratio,1.95,1.9492,printed digits,match,no,,results/t219.md:11
+drawn,B,all,last.ratio,1.41,1.3620,0.0929,match,yes,z=+1.55,results/t219.md:11
+fixed seeds,B,all,last.ratio,1.41,1.4095,printed digits,match,no,,results/t219.md:11
+drawn,B,all,whole.excess,+0.078,0.0799,0.0093,match,yes,z=-0.61,results/t219.md:11
+fixed seeds,B,all,whole.excess,+0.078,0.0780,printed digits,match,no,,results/t219.md:11
+drawn,B,nocopy,both.ratio,2.13,2.1907,0.2248,match,yes,z=-0.81,results/t219.md:21
+fixed seeds,B,nocopy,both.ratio,2.13,2.1272,printed digits,match,no,,results/t219.md:21
+drawn,B,nocopy,first.ratio,1.73,1.7638,0.1491,match,yes,z=-0.68,results/t219.md:21
+fixed seeds,B,nocopy,first.ratio,1.73,1.7314,printed digits,match,no,,results/t219.md:21
+drawn,B,nocopy,first2.ratio,1.57,1.6727,0.2108,match,no,z=-1.46,results/t219.md:21
+fixed seeds,B,nocopy,first2.ratio,1.57,1.5698,printed digits,match,no,,results/t219.md:21
+drawn,B,nocopy,last.ratio,1.31,1.3052,0.0911,match,no,z=+0.16,results/t219.md:21
+fixed seeds,B,nocopy,last.ratio,1.31,1.3095,printed digits,match,no,,results/t219.md:21
+drawn,B,nocopy,whole.excess,+0.079,0.0777,0.0084,match,no,z=+0.46,results/t219.md:21
+fixed seeds,B,nocopy,whole.excess,+0.079,0.0791,printed digits,match,no,,results/t219.md:21
+margin >= 0.3,A,all,both - first,0.85,0.6388,0.3,match,yes,se=0.0788; under 0.3 in 0/200 draws,results/t219.md:10
+margin >= 0.3,A,nocopy,both - first,0.41,0.3680,0.3,match,yes,se=0.0814; under 0.3 in 38/200 draws,results/t219.md:20
+margin >= 0.3,B,all,both - first,0.54,0.4903,0.3,match,yes,se=0.0516; under 0.3 in 0/200 draws,results/t219.md:11
+margin >= 0.3,B,nocopy,both - first,0.40,0.4269,0.3,match,yes,se=0.0472; under 0.3 in 1/200 draws,results/t219.md:21
+count,A,,words,11194,11194,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+count,A,,pairs.all,9637,9637,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+count,A,,pairs.nocopy,9034,9034,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+line words,A,,glyph tuples,1557,1557,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+replay,A,all,whole.excess,0.0568073842,0.0568073842,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,all,first.ratio,2.1132158962,2.1132158962,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,all,last.ratio,1.7451744115,1.7451744115,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,all,both.ratio,2.9615124131,2.9615124131,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,all,first2.ratio,2.7563271877,2.7563271877,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,nocopy,whole.excess,0.0539709811,0.0539709811,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,nocopy,first.ratio,1.6730774063,1.6730774063,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,nocopy,last.ratio,1.3488620762,1.3488620762,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,nocopy,both.ratio,2.0825779993,2.0825779993,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,A,nocopy,first2.ratio,2.0099097258,2.0099097258,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+count,B,,words,22996,22996,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+count,B,,pairs.all,20530,20530,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+count,B,,pairs.nocopy,19539,19539,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+line words,B,,glyph tuples,2466,2466,exact,match,yes,published column is the reviewed code,dl/ivtff/ZL3b-n.txt
+replay,B,all,whole.excess,0.0780234921,0.0780234921,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,all,first.ratio,1.8319175195,1.8319175195,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,all,last.ratio,1.4095443296,1.4095443296,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,all,both.ratio,2.3731449585,2.3731449585,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,all,first2.ratio,1.9492235280,1.9492235280,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,nocopy,whole.excess,0.0790945139,0.0790945139,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,nocopy,first.ratio,1.7314343723,1.7314343723,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,nocopy,last.ratio,1.3095409690,1.3095409690,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,nocopy,both.ratio,2.1271816063,2.1271816063,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+replay,B,nocopy,first2.ratio,1.5698200799,1.5698200799,1e-9,match,no,published column is the reviewed code,scripts/t219_core.py
+negative control,A B,all,char unit differs from replay,>0,8,,match,no,,
