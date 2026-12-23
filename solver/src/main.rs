@@ -280,6 +280,10 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     let (mut best, mut bestc, mut bestn) = ((f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0), Vec::new(), p.nsc);
     let na_ = a * p.ns;
     let mut delta = vec![0i64; na_];
+    let approx = std::env::var("VOYNICH_APPROX").unwrap_or_default();
+    let (f32m, lnu) = (approx.split(',').any(|x| x == "f32"), approx.split(',').any(|x| x == "lnu"));
+    let lp32: Vec<f32> = if f32m { p.lp.iter().map(|&v| v as f32).collect() } else { Vec::new() };
+    let lpv = |x: usize| -> f64 { if f32m { lp32[x] as f64 } else { p.lp[x] } };
     let noise: f64 = std::env::var("VOYNICH_INIT_NOISE").ok().and_then(|v| v.parse().ok()).unwrap_or(1e-3);
     for _ in 0..restarts {
         let mut k = vec![0usize; p.nt];
@@ -340,7 +344,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let (mut ix, mut tv, mut ok) = (vec![0u32; ns], vec![0f64; ns], vec![false; ns]);
             let mut nok = 0i64;
             for j in 0..ns {
-                if let Some(x) = p.window(&unit, &k, j) { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; nok += 1; }
+                if let Some(x) = p.window(&unit, &k, j) { ix[j] = x as u32; tv[j] = lpv(x); ok[j] = true; nok += 1; }
             }
             let (mut stot, mut dens) = (p.stot[0], den.clone());
             let lk = |m: i64, d: f64| -> f64 { if m > 0 { let m = m as f64; m * (m / d).ln() } else { 0.0 } };
@@ -377,7 +381,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     for &j in &touched {
                         dok -= ok[j] as i64;
                         match p.window(&unit, &k, j) {
-                            Some(x) => { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; dok += 1; }
+                            Some(x) => { ix[j] = x as u32; tv[j] = lpv(x); ok[j] = true; dok += 1; }
                             None => { tv[j] = 0.0; ok[j] = false; }
                         }
                         new += tv[j];
@@ -439,7 +443,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         let j = j as usize;
                         old += tv[j];
                         let q = (ix[j] as i64 + dkey * w) as usize;
-                        let v = p.lp[q];
+                        let v = lpv(q);
                         new += v;
                         newv.push((q as u32, v));
                     }
@@ -452,7 +456,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     dk += k0 - klv[x0];
                     dk += k1 - klv[x1];
                     let d = dt - p.lambda * dk;
-                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                    if d >= 0.0 || (if lnu { rng.unit().ln() * cur < d } else { rng.unit() < (d / cur).exp() }) {
                         mass[x0] += e0;
                         mass[x1] += e1;
                         klv[x0] = k0;
@@ -469,7 +473,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         } else if fast {  // no autokey: a type's occurrences share one letter, so a move adds dkey x a fixed weight to each window's index
             let mut tv = vec![0f64; n];
             let mut ix = vec![0u32; n];
-            for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
+            for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = lpv(x); } }
             let mut km = KMemo::new(na_, p.cnt.iter().sum::<i64>() as usize + 1);
             let mut klv: Vec<f64> = (0..na_).map(|x| km.get(mass[x], x, &klf)).collect();
             for _ in 0..moves {
@@ -490,7 +494,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         let j = pj[m] as usize;
                         old += tv[j];
                         let q = (ix[j] as i64 + d0 * pw0[m] as i64 + d1 * pw1[m] as i64) as usize;
-                        let v = p.lp[q];
+                        let v = lpv(q);
                         new += v;
                         nv[m - lo] = v;
                         ni[m - lo] = q as u32;
@@ -523,17 +527,29 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let (lo, hi) = (toff[t], toff[t + 1]);
                 let mut old = -0.0f64;
                 let mut new = -0.0f64;
-                for m in lo..hi {
-                    let j = tj[m] as usize;
-                    let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
-                    debug_assert!(j < n && q < p.lp.len() && m - lo < wmax);
-                    // SAFETY: tj holds positions below n, a window index stays below a^order, and no type has more than wmax windows
-                    unsafe {
-                        old += *tv.get_unchecked(j);
-                        let v = *p.lp.get_unchecked(q);
+                if f32m {
+                    for m in lo..hi {
+                        let j = tj[m] as usize;
+                        let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
+                        let v = lp32[q] as f64;
+                        old += tv[j];
                         new += v;
-                        *nv.get_unchecked_mut(m - lo) = v;
-                        *ni.get_unchecked_mut(m - lo) = q as u32;
+                        nv[m - lo] = v;
+                        ni[m - lo] = q as u32;
+                    }
+                } else {
+                    for m in lo..hi {
+                        let j = tj[m] as usize;
+                        let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
+                        debug_assert!(j < n && q < p.lp.len() && m - lo < wmax);
+                        // SAFETY: tj holds positions below n, a window index stays below a^order, and no type has more than wmax windows
+                        unsafe {
+                            old += *tv.get_unchecked(j);
+                            let v = *p.lp.get_unchecked(q);
+                            new += v;
+                            *nv.get_unchecked_mut(m - lo) = v;
+                            *ni.get_unchecked_mut(m - lo) = q as u32;
+                        }
                     }
                 }
                 let dt = new - old;
@@ -545,7 +561,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 dk += k0 - klv[x0];
                 dk += k1 - klv[x1];
                 let d = dt - p.lambda * dk;
-                if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                if d >= 0.0 || (if lnu { rng.unit().ln() * cur < d } else { rng.unit() < (d / cur).exp() }) {
                     mass[x0] += e0;
                     mass[x1] += e1;
                     klv[x0] = k0;
