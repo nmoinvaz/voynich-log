@@ -1,10 +1,10 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_end.py", line 85, in <module>
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_end.py", line 85, in <module>
     report(len(ARGS) > 1)
     ~~~~~~^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_end.py", line 75, in report
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_end.py", line 75, in report
     verify(isclose(direct, se, rel_tol=1e-12), "matched page error")
     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
     raise ValueError(label)
 ValueError: matched page error

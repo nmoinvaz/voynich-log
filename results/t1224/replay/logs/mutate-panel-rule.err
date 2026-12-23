@@ -1,15 +1,15 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 131, in <module>
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 131, in <module>
     report(parser.parse_args().mutate)
     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 92, in report
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 92, in report
     fixture(fault)
     ~~~~~~~^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 21, in fixture
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 21, in fixture
     verify(actual == [False, fault == "rule", True, True] and not removed("weaker", "contradicts"),
     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
            "dependence classification")
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
     raise ValueError(label)
 ValueError: dependence classification

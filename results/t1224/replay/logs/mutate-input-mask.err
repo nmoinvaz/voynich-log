@@ -1,10 +1,10 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
     inventory(Path(sys.argv[1]), Path(sys.argv[4]), Path(work), args.mutate)
     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 36, in inventory
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 36, in inventory
     previous.fixture(fault)
     ~~~~~~~~~~~~~~~~^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_joined.py", line 87, in fixture
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_joined.py", line 87, in fixture
     raise ValueError("selective mask failed")
 ValueError: selective mask failed

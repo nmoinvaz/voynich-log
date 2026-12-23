@@ -1,9 +1,9 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 84, in <module>
     inventory(Path(sys.argv[1]), Path(sys.argv[4]), Path(work), args.mutate)
     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 37, in inventory
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_input.py", line 37, in inventory
     baseline = panel.verify(fault == "archive")
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_panel.py", line 38, in verify
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t734_panel.py", line 38, in verify
     raise ValueError("original panel failed byte comparison")
 ValueError: original panel failed byte comparison

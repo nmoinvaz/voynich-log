@@ -1,15 +1,15 @@
 Traceback (most recent call last):
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 131, in <module>
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 131, in <module>
     report(parser.parse_args().mutate)
     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 96, in report
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 96, in report
     scores[variant] = inspect(ROOT / variant / "all", fault == "control")
                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 47, in inspect
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_panel.py", line 47, in inspect
     verify(result["call"] in CALLS and (result["call"] == "not testable") == (not result["control"]),
     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
            "invalid control status "+key)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
+  File "~/Source/voynich-log-wt/replay/t1224/results/t1224/tree/scripts/t757_edits.py", line 19, in verify
     raise ValueError(label)
 ValueError: invalid control status 7b
