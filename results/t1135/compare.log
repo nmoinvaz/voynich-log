@@ -1,0 +1,38 @@
+cmp t387.md: identical
+cmp run.log: identical
+cells: 276 old, 276 new, 0 differ
+Regimen bump z, L2: 3.9 | 3.9 | same
+Regimen bump z, L3: 7.0 | 7.0 | same
+Bible Latin bump z, L2: 0.7 | 0.7 | same
+Bible Latin bump z, L3: -0.2 | -0.2 | same
+Pliny bump z, L2: 2.4 | 2.4 | same
+Pliny bump z, L3: 4.9 | 4.9 | same
+Macer bump z, L2: 0.7 | 0.7 | same
+Macer bump z, L3: 2.4 | 2.4 | same
+Voynich ZL bump z, L2: 0.7 | 0.7 | same
+Voynich ZL bump z, L3: 1.5 | 1.5 | same
+IT2a bump z, L2: 2.9 | 2.9 | same
+IT2a bump z, L3: 4.7 | 4.7 | same
+Regimen bump lag, L2: 4 | 4 | same
+Regimen bump lag, L3: 4 | 4 | same
+Pliny bump lag, L2: 6 | 6 | same
+Pliny bump lag, L3: 6 | 6 | same
+Voynich ZL bump lag, L2: 9 | 9 | same
+Voynich ZL bump lag, L3: 10 | 10 | same
+IT2a bump lag, L2: 10 | 10 | same
+IT2a bump lag, L3: 10 | 10 | same
+usable L: none | none | same
+verdict: control-failed | control-failed | same
+Regimen lines: 397 | 397 | same
+Regimen words: 2,453 | 2,453 | same
+Voynich words (34k): 34k | 34k | same
+line-end ratio ZL, L3: 1.74 | 1.74 | same
+line-end ratio IT2a, L3: 1.64 | 1.64 | same
+line-end ratio Macer (F394 names no L; L2): 1.50 | 1.50 | same
+Voynich r(k) range, lags 1-12, both L: 1.00-1.12 | 0.98-1.12 | DIFF
+Regimen numbered chapters (SOURCE.md): 103 | 103 | same
+decisive: 22, differing 0
+Voynich ZL 2 lags 7-11 [1.0, 1.01, 1.05, 1.05, 1.04]
+Voynich ZL 3 lags 7-11 [0.99, 0.98, 1.06, 1.08, 1.07]
+Voynich IT2a 2 lags 7-11 [1.0, 1.01, 1.05, 1.06, 1.05]
+Voynich IT2a 3 lags 7-11 [0.99, 1.0, 1.07, 1.11, 1.06]
