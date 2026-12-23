@@ -40,7 +40,7 @@ def render(raw, table):
     return raw[:m.start(5)] + "".join(out)
 
 
-def parse(lines, how, rng=None):
+def parse(lines, how, rng=None, readable="[a-z]+"):
     """{language: paragraphs} and counts. A paragraph is (page, [line of glyph tuples])."""
     language, counts = {}, Counter()
     paras = {"A": [], "B": []}
@@ -67,7 +67,7 @@ def parse(lines, how, rng=None):
             cuts = set()
         groups = []
         for i, piece in enumerate(pieces):
-            glyphs = UNIT.findall(piece) if re.fullmatch("[a-z]+", piece) else [None]
+            glyphs = UNIT.findall(piece) if re.fullmatch(readable, piece) else [None]
             if i in cuts:
                 groups[-1].extend(glyphs)
             else:
@@ -90,7 +90,7 @@ def parse(lines, how, rng=None):
 class Table:
     """The adjacent pairs of some paragraphs, the second word of each to be permuted."""
 
-    def __init__(self, paras, glyph_ids):
+    def __init__(self, paras, glyph_ids, by_place=True):
         first_word, strata = [], {}
         second, firsts, seconds = [], [], []
         word = 0
@@ -100,7 +100,7 @@ class Table:
                 for k in range(n - 1):
                     j = k + 1
                     place = "last" if j == n - 1 else "second" if j == 1 else "mid"
-                    strata.setdefault((p, li, place), []).append(len(firsts))
+                    strata.setdefault((p, li, place if by_place else ""), []).append(len(firsts))
                     firsts.append(word + k)
                     seconds.append(word + j)
                     first_word.append(glyph_ids.setdefault(line[k][-1], len(glyph_ids)) * 256)
