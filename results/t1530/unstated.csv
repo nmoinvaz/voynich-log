@@ -1,0 +1,11 @@
+step,first_pass_reading,reviewed_convention,effect_first_pass_to_final
+line with no letters,counted as a physical line; non-blank lines stayed predecessors in Herne and ALTO,not a line: not counted and not a predecessor,"Herne and F1 split decisions; with the other split rules, H3 lines 2911 to 2912"
+first line of a block or line opening with a pilcrow,split filter applied when a previous line exists,exempt from the vocabulary split filter (T641 code),"split losses in H1 to H13; with the other split rules, H7 powered 29 to 30"
+split marks and end punctuation,marks - and =; punctuation . ! ? ; : and middle dot,marks - U+2010 U+2011 U+2E17 = U+00AC; any Unicode punctuation category,"F1 target p <= .05 count 63 to 61, H3 24 to 23"
+fold order,NFD then case fold,case fold then NFD,none seen
+Berlin forward word link,only prev attribute or hyphen mark,a next attribute on the previous line also marks the split (T652 code),"D3 marked 573 to 576, target p <= .05 count 11 to 12, powered 2 to 1"
+Berlin elements dropped,"expan, ex, note, del and pc; figure and running-head zones skipped","expan, note and del; every line of the surface",part of the D3 change above
+ZL3b pages,all pages with a Currier language in the page header,Currier A then B with folio names f<number><r or v> (fRos left out),"ZL3b paragraphs 716 to 712, lines 4035 to 4023, eligible 90 to 89, feasible 84 to 83"
+ZL3b words,"split at . , and spaces; words with ? skipped","split at . and , ; only words made of a to z",part of the ZL3b change above: powered 22 to 23 and BH excess 9 to 10
+ZL3b braces,both computed,contents kept,"braces deleted gives 4024 lines, 48 pairs with target p <= .05 and 11 excesses; kept braces reproduce the record"
+plant sampler,own uniform conditional sampler with Random(658),T658 sampler (not reused),draw stream differs; all detections within tolerance
