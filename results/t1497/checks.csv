@@ -1,0 +1,69 @@
+name,T048,recount,tolerance,deciding,pass
+apicius words,7733,7733,exact,yes,yes
+apicius exact ratio,0.20,0.20,exact,yes,yes
+apicius one-off ratio,0.58,0.58,0.179,yes,yes
+apicius excess within 10 (points),+0.2,+0.2,0.554,yes,yes
+apicius both in band,no,no,exact,yes,yes
+macer words,13967,13967,exact,yes,yes
+macer exact ratio,0.00,0.00,exact,yes,yes
+macer one-off ratio,0.88,0.88,0.451,yes,yes
+macer excess within 10 (points),-0.1,-0.1,0.312,yes,yes
+macer both in band,no,no,exact,yes,yes
+dioscorides words,30000,30000,exact,yes,yes
+dioscorides exact ratio,0.34,0.34,exact,yes,yes
+dioscorides one-off ratio,1.65,1.65,0.294,yes,yes
+dioscorides excess within 10 (points),+0.9,+0.9,0.362,yes,yes
+dioscorides both in band,no,no,exact,yes,yes
+iuratus words,30000,30000,exact,yes,yes
+iuratus exact ratio,0.05,0.05,exact,yes,yes
+iuratus one-off ratio,1.98,1.98,0.278,yes,yes
+iuratus excess within 10 (points),+0.8,+0.8,0.386,yes,yes
+iuratus both in band,no,no,exact,yes,yes
+genealogies words,5209,5209,exact,yes,yes
+genealogies exact ratio,0.16,0.16,exact,yes,yes
+genealogies one-off ratio,0.49,0.49,0.250,yes,yes
+genealogies excess within 10 (points),-0.5,-0.5,0.682,yes,yes
+genealogies both in band,no,no,exact,yes,yes
+census words,3923,3923,exact,yes,yes
+census exact ratio,0.00,0.00,exact,yes,yes
+census one-off ratio,0.09,0.09,0.069,yes,yes
+census excess within 10 (points),-0.7,-0.7,0.745,yes,yes
+census both in band,no,no,exact,yes,yes
+psalms words,2230,2230,exact,yes,yes
+psalms exact ratio,0.00,0.00,exact,yes,yes
+psalms one-off ratio,0.04,0.04,0.024,yes,yes
+psalms excess within 10 (points),-1.5,-1.5,1.213,yes,yes
+psalms both in band,no,no,exact,yes,yes
+narrative words,30000,30000,exact,yes,yes
+narrative exact ratio,0.05,0.05,exact,yes,yes
+narrative one-off ratio,0.33,0.33,0.063,yes,yes
+narrative excess within 10 (points),-0.0,-0.0,0.338,yes,yes
+narrative both in band,no,no,exact,yes,yes
+band repeats low,0.89,0.89,exact,yes,yes
+band one-off low,1.00,1.00,0.139,yes,yes
+band repeats high,1.60,1.60,exact,yes,yes
+band one-off high,1.70,1.70,0.182,yes,yes
+Voynich A excess (points),+2.4,+2.4,0.860,yes,yes
+Voynich B excess (points),+2.8,+2.8,0.595,yes,yes
+"band repeats low (braces kept, beside)",0.89,0.89,exact,no,yes
+"band one-off low (braces kept, beside)",1.00,1.04,0.118,no,yes
+"band repeats high (braces kept, beside)",1.60,1.60,exact,no,yes
+"band one-off high (braces kept, beside)",1.70,1.71,0.250,no,yes
+"Voynich A excess (points) (braces kept, beside)",+2.4,+2.5,0.824,no,yes
+"Voynich B excess (points) (braces kept, beside)",+2.8,+2.9,0.648,no,yes
+verdict call: genres with both ratios in band,0,0,exact,yes,yes
+F057 Apicius repeats,0.20,0.20,exact,yes,yes
+F057 Macer repeats,0.00,0.00,exact,yes,yes
+F057 Dioscorides repeats,0.34,0.34,exact,yes,yes
+F057 Liber iuratus repeats,0.05,0.05,exact,yes,yes
+F057 lists low,0.00,0.00,exact,yes,yes
+F057 lists high,0.16,0.16,exact,yes,yes
+F057 band low,0.89,0.89,exact,yes,yes
+F057 band high,1.60,1.60,exact,yes,yes
+F057 Dioscorides one-off,1.65,1.65,0.294,yes,yes
+F057 Liber iuratus one-off,1.98,1.98,0.278,yes,yes
+F057 Dioscorides one-off in band,yes,yes,exact,yes,yes
+F057 list text sizes (thousand words),2-5,2-5,exact,no,yes
+T048 row Voynich repeats ratio A,1.25,1.25,exact,no,yes
+T048 row Voynich one-off low,1.2,1.2,exact,no,yes
+T048 row Voynich one-off high,1.5,1.5,exact,no,yes
