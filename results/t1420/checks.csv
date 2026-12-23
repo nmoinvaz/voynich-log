@@ -1,0 +1,12 @@
+name,T203,recount,tolerance,pass,decides
+label o- types,380,380,exact,yes,yes
+"known after dropping o, labels",43.7%,43.7%,exact,yes,yes
+"known after dropping o, text length-matched",47.8%,47.8%,exact,yes,yes
+difference,-4.1%,-4.1%,exact,yes,yes
+"p, report table",0.9240,0.9425,0.0295,yes,yes
+"p, F205",0.92,0.9425,0.0344,yes,yes
+call,refuted,refuted,same call,yes,yes
+"Latin o added, difference",+43.0%,not recomputed,out of scope,taken as printed,no
+"Latin o added, p",0.0005,not recomputed,out of scope,taken as printed,no
+"Latin natural o-, difference",+0.2%,not recomputed,out of scope,taken as printed,no
+"Latin natural o-, p",0.40,not recomputed,out of scope,taken as printed,no
