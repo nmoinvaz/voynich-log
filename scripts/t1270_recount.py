@@ -1,4 +1,4 @@
-"""Recount of the line-final pair test. Usage: t1270_recount.py OUT.json [--data DIR] [--quick]"""
+"""Recount of the line-final pair test. Usage: t1270_recount.py OUT.json [--blind] [--quick]"""
 import json
 import math
 import random
@@ -15,50 +15,61 @@ READINGS = {'ZL3b': 'ZL3b-n.txt', 'IT2a': 'IT2a-n.txt'}
 LOCUS = re.compile(r'^<(f[0-9a-zA-Z]+)\.(\d+[a-z]?),(.)([A-Z])([0-9a-z])>\s*(.*)$')
 
 
-def readable_words(text):
+# parse steps the T759 plan leaves open, as the reviewed code (t328 loader, t658 classes) takes them
+CODE = {'language_pages_only': True, 'bridge_empty_lines': True, 'at_starts_paragraph': True,
+        'tilde_joins': True, 'bench_is_gallows': True,
+        'numbered_folios_only': True}
+BLIND = {k: False for k in CODE}
+GLYPH = re.compile('cth|ckh|cph|cfh|ch|sh|[a-z]')
+BENCH = {'ckh': 'k', 'cth': 't', 'cph': 'p', 'cfh': 'f', 'ch': 'C', 'sh': 'H'}
+
+
+def readable_words(text, rule):
     text = re.sub(r'<!.*?>', '', text)
-    text = re.sub(r'<->|<~>', '.', text)
+    text = re.sub(r'<->' if rule['tilde_joins'] else r'<->|<~>', '.', text)
     text = re.sub(r'<.*?>', '', text)
     text = re.sub(r'\[([^:\]]*):[^\]]*\]', r'\1', text)
     text = text.replace('{', '').replace('}', '').strip()
     return [w for w in re.split(r'[.,]', text) if re.fullmatch('[a-z]+', w)]
 
 
-def load(path):
-    lines = []
+def load(path, rule):
+    lines, language = [], set()
     for raw in path.read_text(encoding='latin-1').splitlines():
+        head = re.match(r'<(f[0-9a-zA-Z]+)>\s.*\$L=[AB]', raw)
+        if head:
+            language.add(head.group(1))
         m = LOCUS.match(raw)
         if m and m.group(4) == 'P':
-            text = m.group(6)
-            lines.append((m.group(1), readable_words(text), '<%>' in text, '<$>' in text))
+            page, text = m.group(1), m.group(6)
+            words = readable_words(text, rule)
+            if rule['numbered_folios_only'] and not re.fullmatch(r'f\d+[rv]\d?', page):
+                continue
+            if rule['language_pages_only'] and page not in language:
+                continue
+            if rule['bridge_empty_lines'] and not words:
+                continue
+            start = '<%>' in text or (rule['at_starts_paragraph'] and m.group(3) == '@')
+            lines.append((page, words, start, '<$>' in text))
     return lines
 
 
-def first_class(word):
-    if word.startswith('ch'):
-        return 'C'
-    if word.startswith('sh'):
-        return 'H'
-    return word[0] if word[0] in 'qodystkpf' else 'X'
+def classify(glyph, rule):
+    if glyph in ('ch', 'sh') or (rule['bench_is_gallows'] and glyph in BENCH):
+        return BENCH[glyph]
+    return glyph if glyph in set('qodystkpf') else 'X'
 
 
-def last_class(word):
-    if word.endswith('ch'):
-        return 'C'
-    if word.endswith('sh'):
-        return 'H'
-    return word[-1] if word[-1] in 'qodystkpf' else 'X'
-
-
-def unit_sets(lines):
+def unit_sets(lines, rule):
     sets = {'primary': {}, 'lastglyph': {}, 'near': {}, 'far': {}}
     for up, low in zip(lines, lines[1:]):
         if up[0] != low[0] or up[3] or low[2] or not up[1] or not low[1]:
             continue
-        first = (first_class(up[1][-1]), first_class(low[1][-1]))
+        glyphs = [GLYPH.findall(x[1][-1]) for x in (up, low)]
+        first = tuple(classify(g[0], rule) for g in glyphs)
+        last = tuple(classify(g[-1], rule) for g in glyphs)
         near = 'near' if abs(len(up[1]) - len(low[1])) <= 1 else 'far'
-        for name, unit in (('primary', first), (near, first),
-                           ('lastglyph', (last_class(up[1][-1]), last_class(low[1][-1])))):
+        for name, unit in (('primary', first), (near, first), ('lastglyph', last)):
             sets[name].setdefault(up[0], []).append(unit)
     return sets
 
@@ -178,14 +189,14 @@ def plant(table, goal, rng):
         up, low = pages[i]
         k = rng.randrange(len(up))
         g = gain(up, low, j, k)
-        if g > 0:
+        if 0 < g <= goal - total:
             low[j], low[k] = low[k], low[j]
             total += g
             misses = 0
         else:
             misses += 1
             if misses > 20000:
-                if not any(gain(u, l, a, b) > 0 for u, l in pages
+                if not any(0 < gain(u, l, a, b) <= goal - total for u, l in pages
                            for a in range(len(u)) for b in range(a)):
                     return total, False
                 misses = 0
@@ -224,9 +235,10 @@ def main():
     out = Path(sys.argv[1])
     data = Path.home() / 'Source/voynich-log/dl/ivtff'
     quick = '--quick' in sys.argv
+    rule = BLIND if '--blind' in sys.argv else CODE
     result = {}
     for name, filename in READINGS.items():
-        sets = {k: Table(v) for k, v in unit_sets(load(data / filename)).items()}
+        sets = {k: Table(v) for k, v in unit_sets(load(data / filename, rule), rule).items()}
         if quick:
             result[name] = {k: {'pairs': t.n, 'pages': len(t.pages), 'o': t.o, 'e': float(t.e)}
                             for k, t in sets.items()}
