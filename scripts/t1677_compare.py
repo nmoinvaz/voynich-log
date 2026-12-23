@@ -437,9 +437,8 @@ def variants(res, text, gc, out):
         rows.append(["as judged", trans, measure(lines, top)])
         old = r.load(text[trans], None, dict(base, braces="delete"))
         rows.append(["letters inside {...} deleted", trans, measure(old, r.classes(old, base))])
-        marked = sum("'" in row for row in text[trans].split("\n")
-                     if (m := r.LOCUS.match(row)) and m.group(3) in "@+" and m.group(4) == "P")
-        rows.append(["apostrophes dropped from words (both scripts do)", trans, f"{marked} paragraph loci hold one"])
+        marked = r.load(text[trans].replace("'", "`"), None, base)
+        rows.append(["apostrophes kept in words", trans, measure(marked, r.classes(marked, base))])
         rows.append(["classes ranked by all kept word tokens", trans, measure(lines, r.classes(lines, dict(
             base, classes="tokens")))])
     with open(os.path.join(out, "unstated.csv"), "w", encoding="utf-8", newline="") as fh:
