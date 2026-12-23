@@ -107,5 +107,5 @@ is the census exit code. It reads three committed files from `runs/i1210-t1607` 
 | `python3.14 -I -B scripts/t1676_run.py <dl> <scratch>/second` | 0 |
 | `cmp <scratch>/first/census.json <scratch>/second/census.json` | 0 |
 
-The two final runs are byte-identical. `census.json` here is theirs. Two earlier runs did not finish:
-one was stopped to mend (d) (exit 143), one was stopped from outside (exit 144).
+The two final runs are byte-identical. `census.json` here is theirs. Earlier runs were superseded.
+Three did not finish: two stopped to change the code (exit 143), one stopped from outside (exit 144).
