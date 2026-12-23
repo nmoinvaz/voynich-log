@@ -1,0 +1,105 @@
+name,T791,recount,tolerance,deciding,pass
+sh units (t791.md:3),4001,4001,exact,yes,pass
+ch units (t791.md:3),8748,8748,exact,yes,pass
+"units, shape 2 (README.md:11-16, F889)",2956,2956,exact,yes,pass
+"units, shape 3 (README.md:11-16, F889)",459,459,exact,yes,pass
+"units, shape 5 (README.md:11-16, F889)",349,349,exact,yes,pass
+"units, shape rare (README.md:11-16, F889)",237,237,exact,yes,pass
+informative words A (README.md:20-22),2439,2439,exact,yes,pass
+informative words B (README.md:20-22),2389,2389,exact,yes,pass
+informative words C (README.md:20-22),1378,1378,exact,yes,pass
+"sh codes the table maps (README.md:3, F889)",6,6,exact,yes,pass
+"control gap (README.md:3, t791.md:22, F889)",10.5,10.535,equal at 1 decimals,yes,pass
+"control p (README.md:24, t791.md:22, F889)",0.0001,0.00010,0.00030,yes,pass
+"gap against ch, shape 2 (t791.md:34-37, F889)",9.9,9.907,equal at 1 decimals,yes,pass
+"gap against ch, shape 3 (t791.md:34-37, F889)",13.4,13.419,equal at 1 decimals,yes,pass
+"gap against ch, shape 5 (t791.md:34-37, F889)",13.5,13.538,equal at 1 decimals,yes,pass
+"gap against ch, shape rare (t791.md:34-37, F889)",6.9,6.851,equal at 1 decimals,yes,pass
+statistic A (t791.md:28-30),3.728,3.72751,equal at 3 decimals,yes,pass
+p A (t791.md:28-30),0.2946,0.28667,0.01357,yes,pass
+"p A (README.md:3,20-22, F889)",0.295,0.28667,0.01357,yes,pass
+statistic B (t791.md:28-30),3.951,3.95050,equal at 3 decimals,yes,pass
+p B (t791.md:28-30),0.2767,0.27017,0.01332,yes,pass
+"p B (README.md:3,20-22, F889)",0.277,0.27017,0.01332,yes,pass
+statistic C (t791.md:28-30),5.983,5.98259,equal at 3 decimals,yes,pass
+p C (t791.md:28-30),0.1142,0.11159,0.00945,yes,pass
+"p C (README.md:3,20-22, F889)",0.114,0.11159,0.00945,yes,pass
+verdict refuted: B p > .05 (t791.md:39),True,True,exact,yes,pass
+"control passes: gap >= 5, p <= .001",True,True,exact,yes,pass
+"gate shape effect +8, A (t791.md gate table)",179,173,14.5,yes,pass
+"gate shape effect +8, B (t791.md gate table)",184,180,12.7,yes,pass
+"gate shape effect +8, C (t791.md gate table)",133,156,17.6,yes,FAIL
+"gate shape effect +8, AB (t791.md gate table)",171,162,16.6,yes,pass
+"gate shape effect +8, ABC (t791.md gate table)",127,138,19.6,yes,pass
+"gate shape effect +8, bar >= 150 on AB passes",True,True,exact,yes,pass
+"gate none, A (t791.md gate table)",14,10,9.2,yes,pass
+"gate none, B (t791.md gate table)",11,12,10.1,yes,pass
+"gate none, C (t791.md gate table)",8,7,7.8,yes,pass
+"gate none, AB (t791.md gate table)",4,4,5.9,yes,pass
+"gate none, ABC (t791.md gate table)",1,0,3.0,yes,pass
+"gate none, bar <= 20 on AB passes",True,True,exact,yes,pass
+"gate word clustering, A (t791.md gate table)",56,46,17.9,yes,pass
+"gate word clustering, B (t791.md gate table)",10,9,8.8,yes,pass
+"gate word clustering, C (t791.md gate table)",52,45,17.7,yes,pass
+"gate word clustering, AB (t791.md gate table)",5,1,3.0,yes,FAIL
+"gate word clustering, ABC (t791.md gate table)",2,1,3.0,yes,pass
+"gate word clustering, bar <= 20 on AB passes",True,True,exact,yes,pass
+"gate page clustering, A (t791.md gate table)",8,9,8.8,yes,pass
+"gate page clustering, B (t791.md gate table)",36,33,15.7,yes,pass
+"gate page clustering, C (t791.md gate table)",11,12,10.1,yes,pass
+"gate page clustering, AB (t791.md gate table)",3,4,5.9,yes,pass
+"gate page clustering, ABC (t791.md gate table)",1,0,3.0,yes,pass
+"gate page clustering, bar <= 20 on AB passes",True,True,exact,yes,pass
+"gate line clustering, A (t791.md gate table)",10,12,10.1,yes,pass
+"gate line clustering, B (t791.md gate table)",13,17,11.8,yes,pass
+"gate line clustering, C (t791.md gate table)",6,12,10.1,yes,pass
+"gate line clustering, AB (t791.md gate table)",3,6,7.2,yes,pass
+"gate line clustering, ABC (t791.md gate table)",1,1,3.0,yes,pass
+"gate line clustering, bar <= 20 on AB passes",True,True,exact,yes,pass
+"gate tied word, A (t791.md gate table)",191,188,10.1,yes,pass
+"gate tied word, B (t791.md gate table)",9,10,9.2,yes,pass
+"gate tied word, C (t791.md gate table)",181,185,11.2,yes,pass
+"gate tied word, AB (t791.md gate table)",8,10,9.2,yes,pass
+"gate tied word, ABC (t791.md gate table)",7,10,9.2,yes,pass
+"gate tied word, bar <= 20 on ABC passes",True,True,exact,yes,pass
+"gate tied page, A (t791.md gate table)",8,13,10.5,yes,pass
+"gate tied page, B (t791.md gate table)",200,200,3.0,yes,pass
+"gate tied page, C (t791.md gate table)",14,16,11.5,yes,pass
+"gate tied page, AB (t791.md gate table)",8,13,10.5,yes,pass
+"gate tied page, ABC (t791.md gate table)",2,4,5.9,yes,pass
+"gate tied page, bar <= 20 on ABC passes",True,True,exact,yes,pass
+"gate tied line, A (t791.md gate table)",200,200,3.0,yes,pass
+"gate tied line, B (t791.md gate table)",200,200,3.0,yes,pass
+"gate tied line, C (t791.md gate table)",7,4,5.9,yes,pass
+"gate tied line, AB (t791.md gate table)",200,200,3.0,yes,pass
+"gate tied line, ABC (t791.md gate table)",7,4,5.9,yes,pass
+"gate tied line, bar <= 20 on ABC passes",True,True,exact,yes,pass
+"first gate plant, A (plan.md:28-35)",175,173,14.5,no,pass
+"first gate plant, B (plan.md:28-35)",184,180,12.7,no,pass
+"first gate plant, AB (plan.md:28-35)",167,162,16.6,no,pass
+"first gate none, A (plan.md:28-35)",15,10,9.2,no,pass
+"first gate none, B (plan.md:28-35)",11,12,10.1,no,pass
+"first gate none, AB (plan.md:28-35)",5,4,5.9,no,pass
+"first gate word, A (plan.md:28-35)",57,46,17.9,no,pass
+"first gate word, B (plan.md:28-35)",12,9,8.8,no,pass
+"first gate word, AB (plan.md:28-35)",7,1,3.0,no,FAIL
+"first gate page, A (plan.md:28-35)",8,9,8.8,no,pass
+"first gate page, B (plan.md:28-35)",50,33,15.7,no,FAIL
+"first gate page, AB (plan.md:28-35)",4,4,5.9,no,pass
+"first gate line, A (plan.md:28-35)",11,12,10.1,no,pass
+"first gate line, B (plan.md:28-35)",13,17,11.8,no,pass
+"first gate line, AB (plan.md:28-35)",3,6,7.2,no,pass
+"first gate tied_word, A (plan.md:28-35)",192,188,10.1,no,pass
+"first gate tied_word, B (plan.md:28-35)",8,10,9.2,no,pass
+"first gate tied_word, AB (plan.md:28-35)",8,10,9.2,no,pass
+"first gate tied_page, A (plan.md:28-35)",11,13,10.5,no,pass
+"first gate tied_page, B (plan.md:28-35)",200,200,3.0,no,pass
+"first gate tied_page, AB (plan.md:28-35)",11,13,10.5,no,pass
+"first gate tied_line, A (plan.md:28-35)",200,200,3.0,no,pass
+"first gate tied_line, B (plan.md:28-35)",200,200,3.0,no,pass
+"first gate tied_line, AB (plan.md:28-35)",200,200,3.0,no,pass
+"line count, plant 1000 runs, C (plan.md:39)",652,792,38.5,no,FAIL
+"line count, plant 1000 runs, AB (plan.md:39)",875,827,35.9,no,FAIL
+"line count, plant 1000 runs, ABC (plan.md:39)",617,701,43.4,no,FAIL
+"line count, tied line 200 runs, C (plan.md:39)",16,4,5.9,no,FAIL
+"+8 on shape 3 alone, % found (README.md:45, F889)",49 to 64,A 54.4 B 67.1 C 44.1 AB 48.3 ABC 30.4,none: design not stated,no,not testable

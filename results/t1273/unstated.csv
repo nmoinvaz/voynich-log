@@ -1,0 +1,9 @@
+step,reviewed code,blind reading,effect
+"Must the next word be readable? (plan.md:9)","No: only the sh or ch word; q is its first unit being 4 (scripts/t791_shapes.py:53,56)","Yes","sh units 3,929 to 4,001, ch 8,565 to 8,749, control gap 10.28 to 10.53"
+"Hand tags <@..>","Kept, so the word joined to one is unreadable (t791_shapes.py:45)","Stripped","ch 8,749 to 8,748 (f115r.13); see the text slips"
+"<~> drawing gap","Removed, not a split (t791_shapes.py:45)","Split","none: GC2a has no <~>"
+"Informative words","Units in strata holding shape 2 and another, whatever q is (t791_shapes.py:114)","Units in strata holding both q outcomes and two classes","A 1,946 to 2,439, B 2,168 to 2,389, C 732 to 1,378; no effect on statistics"
+"3 df statistic","Sum of classes 3, 5, rare minus expectation, inverse of the shuffle covariance","Generalized Mantel-Haenszel","none: the same quantity"
+"Stored shuffles","Permutations of the q residuals within strata (t791_shapes.py:81,105)","Chi-square tail with fresh shuffles from .03 to .08","same null in distribution; 60 of 60 calls agree outside the band"
+"Tied arms","Four independent normals per group; q moves by the mean of 3, 5, rare minus 2, scaled to SD 1 (t791_shapes.py:162)","One normal shared by q and classes 3, 5, rare","tied word A 159 to 188, C 149 to 185; no bar outcome changes"
+"Clustering arms, cell share of 0 or 1","Share clipped to .02-.9 before the q log odds move (t791_shapes.py:165)","0 and 1 cells stay","small; not separated from the tied change and the parse"

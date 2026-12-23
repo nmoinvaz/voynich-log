@@ -1,4 +1,9 @@
-"""Recount of T791: sh shape against q-next in v101. Usage: t1273_recount.py score|gate OUT.json"""
+"""Recount of T791: sh shape against q-next in v101. Usage: t1273_recount.py score|gate OUT.json [CONVENTION...]
+
+With no convention named the blind reading of results/t1273/plan.md runs. next, tilde, tag, clip and tied
+switch on the matching convention of the reviewed code; reviewed switches on all five. lexsort, used after the
+results, moves the none and plant classes as the reviewed code does against its plan.
+diag runs only the plant and none arms and 2,000 runs of the word arm."""
 import bisect, collections, functools, hashlib, itertools, json, math, operator, random, re, sys
 from pathlib import Path
 
@@ -6,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = Path.home() / "Source/voynich-log/dl/ivtff/GC2a-n.txt"
 SH = {"2": 0, "3": 1, "5": 2, "%": 3, "+": 3, "!": 3}
 NSHUF, NRUN, NCHECK = 10000, 200, 60
+USE = set()
 ARMS = ("plant", "none", "word", "page", "line", "tied_word", "tied_page", "tied_line")
 
 
@@ -22,19 +28,19 @@ def load():
             continue
         page, num, text = m[1], int(m[2]), m[4]
         text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
-        text = text.replace("<->", ".").replace("<~>", ".")
-        text = re.sub(r"<[^>]*>", "", text).replace("{", "").replace("}", "")
+        text = text.replace("<->", ".").replace("<~>", "" if "tilde" in USE else ".").replace("'", "")
+        text = re.sub(r"<(?!@)[^>]*>" if "tag" in USE else r"<[^>]*>", "", text).replace("{", "").replace("}", "")
         words = [re.findall(r"@\d{3};|\S", w) for w in re.split(r"[.,]", text)]
         words = [w for w in words if w]
         eva = ["".join(table.get(u, "?") for u in w) for w in words]
         for i in range(len(words) - 1):
-            if "?" in eva[i] or "?" in eva[i + 1]:
+            if "?" in eva[i] or ("next" not in USE and "?" in eva[i + 1]):
                 continue
             codes = [u for u in words[i] if u in SH]
             if not codes and "1" not in words[i]:
                 continue
             u = dict(page=page, line=(page, num), sec=meta[page].get("I", ""), lang=meta[page].get("L", ""),
-                     word=eva[i], q=int(eva[i + 1].startswith("q")))
+                     word=eva[i], q=int(words[i + 1][0] == "4"))
             if codes:
                 u["k"] = SH[codes[0]]
                 u["frame"] = eva[i].replace("sh", "ch", 1)
@@ -156,6 +162,12 @@ def gap(sh, ch):
     return num / den, both
 
 
+def mixed(st, k):
+    """units, and units not of shape 2, in strata holding both shape 2 and another"""
+    keep = [s for s in st if 0 < sum(k[i] > 0 for i in s) < len(s)]
+    return [sum(map(len, keep)), sum(k[i] > 0 for s in keep for i in s)]
+
+
 def score():
     sh, ch = load()
     k = [u["k"] for u in sh]
@@ -175,7 +187,7 @@ def score():
     for name, key in KEYS.items():
         t = Test(strata(sh, key), k, q)
         b, _ = t.shuffle(random.Random("t1273 score " + name))
-        out[name] = {"informative": t.informative, "stat": t.stat, "p": (b + 1) / (NSHUF + 1),
+        out[name] = {"informative": t.informative, **({"mixed": mixed(strata(sh, key), k)} if USE else {}), "stat": t.stat, "p": (b + 1) / (NSHUF + 1),
                      "chi_p": t.chi_p()}
     return out
 
@@ -184,7 +196,7 @@ def expit(x):
     return 1 / (1 + math.exp(-x))
 
 
-def gate(only=None):
+def gate(diag=False):
     sh, _ = load()
     n = len(sh)
     k0 = [u["k"] for u in sh]
@@ -202,11 +214,16 @@ def gate(only=None):
     def draw(arm, rng):
         k, p = list(k0), list(share)
         if arm in ("none", "plant", "plant3"):
+            flat = []
             for s in st["A"]:
                 lab = [k0[i] for i in s]
                 rng.shuffle(lab)
-                for i, c in zip(s, lab):
-                    k[i] = c
+                flat += lab
+                if "lexsort" not in USE:
+                    for i, c in zip(s, lab):
+                        k[i] = c
+            if "lexsort" in USE:
+                k = flat
             if arm != "none":
                 hit = (1,) if arm == "plant3" else (1, 2, 3)
                 p = [min(1.0, p[i] + .08) if k[i] in hit else p[i] for i in range(n)]
@@ -216,13 +233,17 @@ def gate(only=None):
                 if tied:
                     z = rng.gauss(0, 1)
                     zk, zq = [0.0, z, z, z], z
+                    if "tied" in USE:
+                        zk = [rng.gauss(0, 1) for _ in range(4)]
+                        zq = (sum(zk[1:]) / 3 - zk[0]) * math.sqrt(3) / 2
                 else:
                     zk, zq = [rng.gauss(0, 1) for _ in range(4)], rng.gauss(0, 1)
                 w = [weight[c] * math.exp(zk[c]) for c in range(4)]
                 for i in s:
                     k[i] = rng.choices((0, 1, 2, 3), w)[0]
-                    if 0 < share[i] < 1:
-                        p[i] = expit(math.log(share[i] / (1 - share[i])) + zq)
+                    base = min(.9, max(.02, share[i])) if "clip" in USE else share[i]
+                    if 0 < base < 1:
+                        p[i] = expit(math.log(base / (1 - base)) + zq)
         return k, [int(rng.random() < p[i]) for i in range(n)]
 
     def call(arm, run, name, k, q, shuffled):
@@ -234,8 +255,8 @@ def gate(only=None):
         return b < NSHUF // 20, cp
 
     out = {"arms": {}, "shuffled_calls": 0}
-    for arm in ARMS + ("plant3",):
-        runs = 1000 if arm in ("plant", "plant3") else NRUN
+    for arm in ("plant", "none", "word") if diag else ARMS + ("plant3",):
+        runs = 1000 if arm in ("plant", "plant3") else 2000 if diag and arm == "word" else NRUN
         rows = []
         for run in range(runs):
             k, q = draw(arm, random.Random(f"t1273 gate {arm} {run}"))
@@ -253,6 +274,8 @@ def gate(only=None):
         out["arms"][arm] = counts
         print(arm, counts, file=sys.stderr, flush=True)
 
+    if diag:
+        return out
     rng = random.Random("t1273 check")
     agree = done = 0
     while done < NCHECK:
@@ -268,5 +291,8 @@ def gate(only=None):
 
 
 if __name__ == "__main__":
-    res = score() if sys.argv[1] == "score" else gate()
+    USE.update(sys.argv[3:])
+    if "reviewed" in USE:
+        USE.update(("next", "tilde", "tag", "clip", "tied"))
+    res = score() if sys.argv[1] == "score" else gate(sys.argv[1] == "diag")
     Path(sys.argv[2]).write_text(json.dumps(res, indent=1) + "\n")
