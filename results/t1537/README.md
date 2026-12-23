@@ -2,7 +2,8 @@
 
 **Supported.** T681's counts, odds ratios, p values and controls follow from its rule, and the call
 is undecided. All 270 checks pass, 39 of them deciding. The call rests on line rules that T681's
-report does not restate: two other split-line readings would call it crowding.
+report does not restate: a different split-word rule would call it crowding, and keeping lines before
+an unreadable opener would call it none.
 
 | Deciding value | T681 | Recount |
 |---|---:|---:|
@@ -79,6 +80,6 @@ The compare script also alters three of its own values and requires those checks
 
 - **Does the split rule find split words?** What: compare how often a flagged opener joins the
   previous line's last word into an attested word with the same share after shuffling line endings
-  within a section. Why: the rule removes about 450 lines and decides T681's call, and line openers
-  differ from inner words anyway (F715). Accept: the rule holds if the real share exceeds the
+  within a section. Why: its unseen-word clause alone removes 462 scored lines and decides T681's
+  call, and line openers differ from inner words anyway (F715). Accept: the rule holds if the real share exceeds the
   shuffled one at p < .01 over 10,000 shuffles, and fails otherwise. Depends on: T663, T681.
