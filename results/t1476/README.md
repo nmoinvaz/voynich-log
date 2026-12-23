@@ -24,7 +24,7 @@ took a bootstrap SE for percentiles, which is near zero when one token moves the
 
 ## What matched
 
-- All 10 cells: n, planted-slip naming share, the other 14 mean and percentile values, FAIL.
+- All 10 cells: n, planted-slip naming share, 78 of 80 mean and percentile values, FAIL.
 - Control outcome FAIL and verdict control-failed. All 10 cells miss the 80% naming bar.
 - F457: 56-60%, 57-71%, all 10 cells.
 - Exploratory: the whole Voynich table, the under-10 table and the alignment and placement table
