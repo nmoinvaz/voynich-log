@@ -238,7 +238,7 @@ def main():
             base = [res[c]['pairs'] for c in CELLS] + [res['Odometer']['pairs']]
             effect = 'pairs ZL A/ZL B/IT A/IT B/generators ' + '/'.join(map(str, base)) + ' -> ' + '/'.join(map(str, got))
         out.append([step, code, mine, effect])
-    out.append(['Generator seeds', 'one run, seed 396 shared by generators and nulls', '40 seeds', 'none on any label'])
+    out.append(['Generator seeds', 'one run, seed 396 shared by generators and nulls', '40 seeds', 'same labels; independent columns misses its band in 1 of 40 seeds'])
     with open(outdir / 'unstated.csv', 'w', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
         w.writerow(['step', 'reviewed code', 'blind reading', 'effect of the blind reading'])
