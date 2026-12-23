@@ -1,0 +1,13 @@
+step,convention_taken,alternative,number,taken,alternative_value
+GC2a forecast with no language page minimum (asked by the issue),minimum 3,no minimum,GC2a forecast copies p<.01 of 1000,264,264
+language page minimum (not in the task rule),minimum 3,"no minimum, |rho| clamped under 1",IT2a pooled rho,0.2393,0.7178
+language page minimum (not in the task rule),minimum 3,"no minimum, |rho| clamped under 1",IT2a two-sided p,0.6143,0.6143
+language page minimum (not in the task rule),minimum 3,"no minimum, |rho| clamped under 1",IT2a forecast copies p<.01 of 1000,1000,1000
+"language A in GC2a (recount's addition, forecast only)",A kept,B pages only,GC2a forecast copies p<.01 of 1000,264,1000
+Fisher z when |rho| is 1,atanh of dot/(nx ny) in floating point,rho clamped to 1-1e-16,GC2a forecast copies p<.01 of 1000,264,264
+null mean,tanh of the mean z,mean of rho,IT2a null mean,0.2816,0.2798
+two-sided p (T1686 plan's choice),twice the smaller tail,share at or beyond |rho|,IT2a p,0.6143,0.6935
+page order fed to the shuffles,page ids sorted,file order,IT2a p,0.6143,0.6061
+base odds of the rejection draw,intercept giving K expected,K/(N-K),IT2a forecast largest p,0.0076,0.0072
+standardizing words per line,population sd over all 55 scored pages,sample sd,IT2a forecast largest p,0.0076,0.011
+standardizing words per line,population sd over all 55 scored pages,B pages only,IT2a forecast largest p,0.0076,0.0002
