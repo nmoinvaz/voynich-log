@@ -1,0 +1,16 @@
+step,blind_choice,reviewed_code,file_line,effect
+running text,P loci,"P, R and C loci",scripts/t413a_label_own_page.py:48,adds circle and radius text; zodiac and astro pages gain running text
+word length,any,"text words 2+ EVA units (ch sh cth ckh cph cfh count as one), labels 3+",scripts/t409_label_closers.py:30 and scripts/t413a_label_own_page.py:49,drops single letters and two-unit labels
+apostrophe words,apostrophe removed,word dropped,scripts/t409_label_closers.py:28,drops a few words
+label types,all,only types seen 2+ times in running text,scripts/t413a_label_own_page.py:66,large: cuts labels to 436 (ZL) and 425 (IT2a)
+page floor,n > 0,label and pool pages need 10+ words,scripts/t413a_label_own_page.py:62,sends labels on short pages to the no-pool count
+window size,own page size; pools of pages at least as long,"min of the two page sizes, own page windowed too",scripts/t413a_label_own_page.py:70,keeps shorter pages in the pool
+L_txt tokens,all band matches averaged; band from all counts,"20 drawn tokens; types with 2+ other tokens; bands 0,-1,1,-2,2,-3,3",scripts/t413a_label_own_page.py:75,makes L_txt and R draw-based
+bootstrap,10000 draws,2000 draws,scripts/t413a_label_own_page.py:29,interval noise only
+Latin words,lowercase a-z,"marks stripped, ligatures split, w uu, j i, k c",scripts/t231_naibbe_hybrid.py:15,none of note
+Latin slots,P words,"P, R and C words",scripts/t413a_label_own_page.py:110,moves the pages' text
+Latin labels,a running token of another page,"a type with 2-20 tokens, drawn from a random same-type page",scripts/t413a_label_own_page.py:115,large: decides whether the 25% plant passes (sweep.csv)
+Latin label length,any,labels under 3 letters dropped after the draw,scripts/t413a_label_own_page.py:49,label counts differ per plant (874 869 873)
+call rule,supported R low > 1; refuted R high < 1,supported L_lab and R low > 1; refuted R high < 1.2,scripts/t413a_label_own_page.py:130,IT2a call rests on R high 1.23 against 1.2
+page metadata,each file's own headers,ZL headers for both transcriptions,scripts/t413a_label_own_page.py:137,none seen
+T413a2 draws,token of another page of the type,"type-filtered (2-20 tokens) token of any same-type page, own included",results/t413a/t413a2.md and scripts/t413a2_label_power.py,"section draw and plants differ; exploratory only"
