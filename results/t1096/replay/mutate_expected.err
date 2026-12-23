@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 328, in <module>
+    main(Path(sys.argv[1]), Path(sys.argv[4]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         next((x.split("=", 1)[1] for x in sys.argv if x.startswith("--mutate=")), ""))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 309, in main
+    checks(mutation)
+    ~~~~~~^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 224, in checks
+    raise ValueError("expected count fixture failed")
+ValueError: expected count fixture failed

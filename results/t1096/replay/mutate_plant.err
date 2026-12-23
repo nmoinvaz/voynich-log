@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 328, in <module>
+    main(Path(sys.argv[1]), Path(sys.argv[4]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         next((x.split("=", 1)[1] for x in sys.argv if x.startswith("--mutate=")), ""))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 309, in main
+    checks(mutation)
+    ~~~~~~^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 211, in checks
+    planted, affected = d.plant(d.original, [(0, 1), (1, 2)], mutation == "plant")
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1096/scripts/t1096_t679_pairs.py", line 128, in plant
+    raise ValueError("plant endpoints differ")
+ValueError: plant endpoints differ
