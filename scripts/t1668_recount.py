@@ -1,4 +1,8 @@
-"""Independent recount of T1661. Usage: t1668_recount.py DL_IVTFF TABLE_JSON OUTDIR"""
+"""Independent recount of T1661. Usage: t1668_recount.py DL_IVTFF TABLE_JSON OUTDIR
+
+null_blind.json holds the draws under the conventions fixed in plan.md. null.json and tables/ use the
+two draw-order conventions read afterwards from scripts/t1661_null.py.
+"""
 import csv
 import ctypes
 import hashlib
@@ -10,6 +14,7 @@ import re
 import sys
 from bisect import bisect_left
 from fractions import Fraction
+from operator import mul
 
 NAMES = ("ZL3b", "IT2a", "GC2a")
 FILES = {
@@ -148,6 +153,8 @@ def statistic(aligned, pairs, only_agreed):
     def pooled(selected):
         use = [r for r in selected if r["diff"] is not None]
         weight = sum(r["na"] + r["nb"] for r in use)
+        if not weight:
+            return None, 0
         return sum((r["na"] + r["nb"]) * r["diff"] for r in use) / weight, weight
 
     total, weight = pooled(rows)
@@ -197,26 +204,23 @@ def varying(slots):
     return out, exact_var
 
 
-def dot(c, p):
-    total = 0.0
-    for x, y in zip(c, p):
-        total += x * y
-    return total
-
-
-def draw_null(lines):
+def draw_null(lines, reviewed):
     rng = random.Random(SEED)
     shuffle = rng.shuffle
-    work = [(c[:], p) for c, p in lines]
-    out = []
-    for _ in range(DRAWS):
-        total = 0.0
-        for c, p in work:
-            c[:] = sorted(c)
-            shuffle(c)
-            for x, y in zip(c, p):
-                total += x * y
-        out.append(total)
+    out = [0.0] * DRAWS
+    if reviewed:
+        # all draws of one line before the next line
+        for c, p in lines:
+            for i in range(DRAWS):
+                x = c[:]
+                shuffle(x)
+                out[i] += math.fsum(map(mul, x, p))
+        return out
+    for i in range(DRAWS):
+        for c, p in lines:
+            x = c[:]
+            shuffle(x)
+            out[i] += math.fsum(map(mul, x, p))
     return out
 
 
@@ -233,7 +237,7 @@ def gains(lines):
     return total
 
 
-def plant(lines, p_move, k):
+def plant(lines, p_move, k, reviewed):
     rng = random.Random("%d:plant:%d" % (SEED, k))
     total = 0.0
     for c, pos in lines:
@@ -243,9 +247,9 @@ def plant(lines, p_move, k):
         rng.shuffle(at)
         for j in range(m // 2):
             hi = m - 1 - j
-            if c[j] != c[hi] and rng.random() < p_move and at[j] > at[hi]:
+            if (reviewed or c[j] != c[hi]) and rng.random() < p_move and at[j] > at[hi]:
                 at[j], at[hi] = at[hi], at[j]
-        total += dot(c, [pos[i] for i in at])
+        total += math.fsum(c[j] * pos[at[j]] for j in range(m))
     return total
 
 
@@ -302,6 +306,179 @@ def summary(aligned, pairs):
     return every, same, family, family_weights
 
 
+def null_stage(every, same, reviewed):
+    lines, exact_var = varying(same["slots"])
+    null = draw_null(lines, reviewed)
+    ordered = sorted(null)
+    mean = sum(null) / DRAWS
+    sd = math.sqrt(sum((x - mean) ** 2 for x in null) / (DRAWS - 1))
+    passing = sum(1 for x in null if (1 + tail(ordered, x + SHIFT)) / (DRAWS + 1) < 0.01)
+    total_gain = gains(lines)
+    p_move = SHIFT / total_gain
+    planted = []
+    if p_move <= 1:
+        for k in range(COPIES):
+            value = plant(lines, p_move, k, reviewed)
+            planted.append({"copy": k, "D": value, "hits": tail(ordered, value)})
+    observed = float(same["D"])
+    hits = tail(ordered, observed)
+    p = (1 + hits) / (DRAWS + 1)
+    share = same["D"] / every["D"] if every["D"] > 0 else None
+    passes = sum(1 for r in planted if (1 + r["hits"]) / (DRAWS + 1) < 0.01)
+    if p > 0.05 or (share is not None and share < Fraction(1, 4)):
+        call = "refuted"
+    elif p < 0.01 and share is not None and share >= Fraction(3, 4):
+        call = "supported"
+    else:
+        call = "mixed"
+    if passing < 0.97 * DRAWS or passes < 18:
+        call = "control-failed"
+    stats = {"varying_lines": len(lines), "draws": DRAWS, "mean": mean, "exact_sd": math.sqrt(exact_var),
+             "sample_sd": sd, "q99": ordered[math.ceil(0.99 * DRAWS) - 1], "forecast_passing": passing,
+             "gain_at_p1": total_gain, "p_move": p_move, "planted": planted, "planted_passes": passes,
+             "planted_mean": sum(r["D"] for r in planted) / len(planted), "observed": observed,
+             "hits": hits, "p": p, "share": show(share), "call": call}
+    return stats, null
+
+
+def save(folder, name, rows):
+    with open(os.path.join(folder, name), "w", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows(rows)
+
+
+def tables(folder, readings, pairs, aligned, clean, stats, null):
+    """The same quantities laid out like T1661's CSVs, for a cell by cell comparison."""
+    os.makedirs(folder, exist_ok=True)
+    order = ("IT2a", "ZL3b", "GC2a")
+    common = set.intersection(*(set(readings[n]) for n in order))
+    full = {}
+    for words, _, _ in readings["IT2a"].values():
+        for w in words[1:-1]:
+            full[w] = full.get(w, 0) + 1
+    lookup = {}
+    for t, (_, a, b) in enumerate(pairs):
+        lookup.setdefault(a, []).append((t, 0))
+        lookup.setdefault(b, []).append((t, 1))
+    counts, distinct, cells, split, forms, alts = {}, [0, 0], {}, {}, {}, {}
+
+    def bump(table, key):
+        table[key] = table.get(key, 0) + 1
+
+    inner = 0
+    for line in aligned:
+        n = len(line["IT2a"])
+        inner += n - 2
+        for j in range(1, n - 1):
+            words = [line[r][j] for r in order]
+            matches = lookup.get(words[0])
+            if not matches:
+                continue
+            same = len(set(words)) == 1
+            distinct[0 if same else 1] += 1
+            f = min(4, 5 * j // (n - 1)) + 1
+            if same:
+                odd = "equal"
+            elif len(set(words)) == 3:
+                odd = "three_way"
+            else:
+                odd = next(r for r, w in zip(order, words) if words.count(w) == 1)
+            for family in ["pooled", *sorted({pairs[t][0] for t, _ in matches})]:
+                bump(cells, (family, f, same))
+                bump(split, (family, f, odd))
+            for t, side in matches:
+                bump(counts, (t, side, same))
+                if same:
+                    continue
+                family, a, b = pairs[t]
+                for reader, w in zip(order, words):
+                    form = "first" if w == a else "partner" if w == b else "other"
+                    role = "split" if odd == "three_way" else "lone" if reader == odd else "majority"
+                    bump(forms, (family, f, reader, role, form))
+                    if role != "majority":
+                        bump(alts, (family, f, reader, role, a, b, words[0], w, form))
+
+    save(folder, "alignment.csv", [
+        ("IT2a", "ZL3b", "GC2a", "common", "unequal", "aligned", "no_drops", "inner", "distinct_agreed",
+         "distinct_disagreed"),
+        (*(len(readings[n]) for n in order), len(common), len(common) - len(aligned), len(aligned), len(clean),
+         inner, *distinct)])
+    twin_rows = [("family", "first", "partner", "full_first", "full_partner", "agree_first", "agree_partner",
+                  "differ_first", "differ_partner")]
+    for t, (family, a, b) in enumerate(pairs):
+        twin_rows.append((family, a, b, full[a], full[b],
+                          *(counts.get((t, side, same), 0) for same in (True, False) for side in (0, 1))))
+    save(folder, "twins.csv", twin_rows)
+    count_rows = [("family", "twins", "agreed", "disagreed", "all")]
+    for g in (*FAMILIES, "pooled"):
+        rows = [r for r in twin_rows[1:] if g in ("pooled", r[0])]
+        yes, no = sum(r[5] + r[6] for r in rows), sum(r[7] + r[8] for r in rows)
+        count_rows.append((g, len(rows), yes, no, yes + no))
+    save(folder, "counts.csv", count_rows)
+
+    score = [("sample", "family", "twins_all", "tokens_all", "D_all", "twins_agreed", "tokens_agreed",
+              "D_agreed", "share", "p", "call")]
+    detail = [("family", "first", "partner", "all_first", "all_partner", "all_D", "agreed_first",
+               "agreed_partner", "agreed_D")]
+    for name, part in (("aligned", aligned), ("no_drops", clean)):
+        for g in ("pooled", *FAMILIES):
+            selected = [p for p in pairs if g in ("pooled", p[0])]
+            both = []
+            for only in (False, True):
+                st = statistic(part, selected, only)
+                use = [r for r in st["rows"] if r["diff"] is not None]
+                both.append((len(use), st["weight"], float(st["D"])))
+            a, b = both
+            top = name == "aligned" and g == "pooled"
+            score.append((name, g, *a, *b, b[2] / a[2], stats["p"] if top else "", stats["call"] if top else ""))
+    every, agreed_st = (statistic(aligned, pairs, only) for only in (False, True))
+    for r, s in zip(every["rows"], agreed_st["rows"]):
+        detail.append((r["family"], r["a"], r["b"], r["na"], r["nb"], show(r["diff"]), s["na"], s["nb"],
+                       show(s["diff"])))
+    save(folder, "score.csv", score)
+    save(folder, "per_twin.csv", detail)
+
+    fifth = [("family", "fifth", "slots", "agree", "differ", "disagreement_rate", "IT2a", "ZL3b", "GC2a",
+              "three_way")]
+    for family in ("pooled", *FAMILIES):
+        for f in range(1, 6):
+            yes, no = cells.get((family, f, True), 0), cells.get((family, f, False), 0)
+            fifth.append((family, f, yes + no, yes, no, no / (yes + no) if yes + no else "",
+                          *(split.get((family, f, k), 0) for k in (*order, "three_way"))))
+    save(folder, "fifths.csv", fifth)
+    form_rows = [("family", "fifth", "reader", "role", "first", "partner", "other")]
+    for family in FAMILIES:
+        for f in range(1, 6):
+            for reader in order:
+                for role in ("lone", "majority", "split"):
+                    form_rows.append((family, f, reader, role, *(forms.get((family, f, reader, role, k), 0)
+                                                                 for k in ("first", "partner", "other"))))
+    save(folder, "forms.csv", form_rows)
+    save(folder, "alternatives.csv", [("family", "fifth", "reader", "role", "first", "partner", "IT", "given",
+                                       "form", "n"), *((*k, v) for k, v in sorted(alts.items()))])
+
+    ordered = sorted(null)
+    rows = [("index", "null", "shifted", "p", "pass")]
+    for i, d in enumerate(null):
+        p = (1 + tail(ordered, d + SHIFT)) / (DRAWS + 1)
+        rows.append((i, d, d + SHIFT, p, int(p < 0.01)))
+    save(folder, "null.csv", rows)
+    n_members = agreed_st["weight"]
+    hits = stats["forecast_passing"]
+    save(folder, "forecast.csv", [
+        ("varying_lines", "memberships", "draws", "mean", "exact_sd", "sample_sd", "q99", "shift", "hits",
+         "power", "pass"),
+        (stats["varying_lines"], n_members, DRAWS, stats["mean"], stats["exact_sd"], stats["sample_sd"],
+         stats["q99"], SHIFT, hits, hits / DRAWS, int(hits / DRAWS >= 0.97))])
+    rows = [("copy", "planted_D", "p", "pass")]
+    for r in stats["planted"]:
+        p = (1 + r["hits"]) / (DRAWS + 1)
+        rows.append((r["copy"], r["D"], p, int(p < 0.01)))
+    save(folder, "control.csv", rows)
+    save(folder, "gate.csv", [("capacity", "chance", "copies", "hits", "pass"),
+                              (stats["gain_at_p1"], stats["p_move"], COPIES, stats["planted_passes"],
+                               int(stats["planted_passes"] >= 18))])
+
+
 def main():
     below_normal()
     dl, table_path, out = sys.argv[1:4]
@@ -342,43 +519,16 @@ def main():
             w.writerow([line["key"][0], line["key"][1]] + [line["file_line"][x] for x in NAMES]
                        + [n, sum(agreed(line, i) for i in range(1, n - 1))])
 
-    lines, exact_var = varying(same["slots"])
-    null = draw_null(lines)
-    ordered = sorted(null)
-    mean = sum(null) / DRAWS
-    sd = math.sqrt(sum((x - mean) ** 2 for x in null) / (DRAWS - 1))
-    passing = sum(1 for x in null if (1 + tail(ordered, x + SHIFT)) / (DRAWS + 1) < 0.01)
-    stats = {"varying_lines": len(lines), "draws": DRAWS, "mean": mean, "exact_sd": math.sqrt(exact_var),
-             "sample_sd": sd, "q99": ordered[math.ceil(0.99 * DRAWS) - 1], "forecast_passing": passing}
-
-    total_gain = gains(lines)
-    p_move = SHIFT / total_gain
-    planted = []
-    if p_move <= 1:
-        for k in range(COPIES):
-            value = plant(lines, p_move, k)
-            planted.append({"copy": k, "D": value, "hits": tail(ordered, value)})
-    observed = float(same["D"])
-    hits = tail(ordered, observed)
-    p = (1 + hits) / (DRAWS + 1)
-    share = same["D"] / every["D"] if every["D"] > 0 else None
-    passes = sum(1 for r in planted if (1 + r["hits"]) / (DRAWS + 1) < 0.01)
-    if p > 0.05 or (share is not None and share < Fraction(1, 4)):
-        call = "refuted"
-    elif p < 0.01 and share is not None and share >= Fraction(3, 4):
-        call = "supported"
-    else:
-        call = "mixed"
-    if passing < 0.97 * DRAWS or passes < 18:
-        call = "control-failed"
-    stats.update({"gain_at_p1": total_gain, "p_move": p_move, "planted": planted, "planted_passes": passes,
-                  "planted_mean": sum(r["D"] for r in planted) / COPIES, "observed": observed,
-                  "hits": hits, "p": p, "share": show(share), "call": call})
-    with open(os.path.join(out, "null.json"), "w", newline="\n") as f:
-        json.dump(stats, f, indent=1, sort_keys=True)
-        f.write("\n")
+    blind = null_stage(every, same, False)[0]
+    stats, null = null_stage(every, same, True)
+    for name, obj in (("null_blind.json", blind), ("null.json", stats)):
+        with open(os.path.join(out, name), "w", newline="\n") as f:
+            json.dump(obj, f, indent=1, sort_keys=True)
+            f.write("\n")
+    tables(os.path.join(out, "tables"), readings, pairs, aligned, clean, stats, null)
     print(json.dumps({k: v for k, v in result.items() if k not in ("fifths", "forms")}, indent=1))
-    print(json.dumps({k: v for k, v in stats.items() if k != "planted"}, indent=1))
+    for obj in (blind, stats):
+        print(json.dumps({k: v for k, v in obj.items() if k != "planted"}, indent=1))
 
 
 if __name__ == "__main__":
