@@ -1,0 +1,37 @@
+name,source,t328,recount,tolerance,deciding,pass
+ZL gap_pairs,results/t328.md:3 findings.csv:338,732,732,exact,yes,pass
+ZL gap_A,results/t328.md:3 findings.csv:338,518,518,exact,yes,pass
+ZL gap_B,results/t328.md:3 findings.csv:338,214,214,exact,yes,pass
+ZL gap_pages,results/t328.md:3 findings.csv:338,106,106,exact,yes,pass
+ZL space_pool,results/t328.md:3,9476,9476,exact,no,pass
+ZL break_pool,results/t328.md:3,1348,1348,exact,no,pass
+ZL gap_z,results/t328.md:7 findings.csv:338,1.31,1.625,0.329,yes,pass
+ZL gap_oe,results/t328.md:7 findings.csv:338,0.98,0.97,exact,yes,FAIL
+ZL space_p5,results/t328.md:8 findings.csv:338,6.57,7.091,0.354,yes,FAIL
+ZL space_median,results/t328.md:8 findings.csv:338,9.10,9.584,0.433,yes,FAIL
+ZL space_oe,results/t328.md:8 findings.csv:338,0.54,0.55,exact,yes,FAIL
+ZL break_median,results/t328.md:9 findings.csv:338,2.00,2.014,0.230,yes,pass
+ZL break_p95,results/t328.md:9 findings.csv:338,3.36,3.274,0.377,yes,pass
+ZL break_oe,results/t328.md:9,0.92,0.92,exact,no,pass
+ZL control_pass,results/t328.md:11 findings.csv:338,True,True,exact,yes,pass
+ZL verdict,results/t328.md:12 findings.csv:338,refuted,refuted,exact,yes,pass
+IT gap_pairs,results/t328_it2a.md:3 findings.csv:338,769,769,exact,yes,pass
+IT gap_A,results/t328_it2a.md:3,556,556,exact,no,pass
+IT gap_B,results/t328_it2a.md:3,213,213,exact,no,pass
+IT gap_pages,results/t328_it2a.md:3,107,107,exact,no,pass
+IT space_pool,results/t328_it2a.md:3,9521,9521,exact,no,pass
+IT break_pool,results/t328_it2a.md:3,1279,1279,exact,no,pass
+IT gap_z,results/t328_it2a.md:7 findings.csv:338,1.18,1.023,0.274,yes,pass
+IT gap_oe,results/t328_it2a.md:7 findings.csv:338,0.93,0.92,exact,yes,FAIL
+IT space_p5,results/t328_it2a.md:8 findings.csv:338,6.09,6.533,0.547,yes,pass
+IT space_median,results/t328_it2a.md:8 findings.csv:338,8.68,8.710,0.520,yes,pass
+IT space_oe,results/t328_it2a.md:8,0.58,0.58,exact,no,pass
+IT break_median,results/t328_it2a.md:9 findings.csv:338,1.20,1.175,0.152,yes,pass
+IT break_p95,results/t328_it2a.md:9 findings.csv:338,2.86,2.669,0.409,yes,pass
+IT break_oe,results/t328_it2a.md:9,0.87,0.88,exact,no,FAIL
+IT control_pass,results/t328_it2a.md:11 findings.csv:338,True,True,exact,yes,pass
+IT verdict,results/t328_it2a.md:12,refuted,refuted,exact,no,pass
+"ZL smoke gap z, 50 shuffles",tasks.csv:329 findings.csv:338,1.67,,,no,not run
+ZL smoke space z,tasks.csv:329,~10,,,no,not run
+ZL smoke break z,tasks.csv:329,~2.5,,,no,not run
+"ZL committed script, 50 shuffles",tasks.csv:329 findings.csv:338,1.17,,,no,not run

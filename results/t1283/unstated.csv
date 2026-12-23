@@ -1,0 +1,11 @@
+step,blind reading,reviewed code (file:line),effect of the code's convention against the blind reading
+words kept,@nnn; is one glyph; a word with ? loses only the pair that touches it; apostrophes dropped,"t328_gap_junction.py:26 keeps only [a-z]+ words; a dropped word is skipped, so its neighbors pair up and a gap mark carries over","ZL gap pairs 733 to 732 (A 520 to 518, B 213 to 214); IT 759 to 769; ZL space pool 9577 to 9476; IT 9544 to 9521"
+short matched cells,without replacement; take what the cell has,"t328_gap_junction.py:80-81 falls back to the other right-last flag, then tops up with replacement","ZL break sample 553 to 732 pairs, 95th pct 0.81 to 3.27; IT 578 to 769, 0.27 to 2.67; both verdicts undecided to refuted"
+same-glyph expectation,marginal product over the pair set,"t328_gap_junction.py:61-71 mean of 200 within-(page, flag) shuffles",ZL gap O/E 1.01 to 0.97; IT 0.96 to 0.92; ZL space 0.52 to 0.55
+paragraph start,<%> only,t328_gap_junction.py:21 <%> or locator @,ZL none; IT break pool 1280 to 1279
+<~> mark,neither space nor gap,t328_gap_junction.py:22 removed like any tag,no value changes
+standard deviation in z,sample (n-1),t328_gap_junction.py:58 population (n),z changes by under 0.03
+percentile,linear interpolation,t328_gap_junction.py:85 element int(q*n); median is statistics.median,5th and 95th pct change by under 0.06
+reference pools,per matched cell; space O/E on gap pages,t328_gap_junction.py:92 pools cut to gap pages,none
+random stream,"fixed string seeds, one per quantity",t328_gap_junction.py:9 one Random(328) for everything,not followed: draws are independent by design
+"glyphs, commas, [a:b]",ch sh cth ckh cph cfh single; comma is a space; first alternative,"same (song_check.py:22; t328_gap_junction.py:20,22)",none
