@@ -1,0 +1,13 @@
+step,reading used,blind reading,effect
+which characters count as glyphs,only a-z after cleaning; ? and @nnn; codes are dropped,? and @nnn; count one each,"6 ZL and 4 IT2a labels differ; blind reading gives mean abs rho .3432/.3368, p .0075/.0118 (IT2a under the bar)"
+what a glyph is (the report says only 'glyphs'),"cth, ckh, cph, cfh, ch, sh or one letter",same,"counting EVA letters instead gives mean abs rho .3102/.2978, p .048/.088: not supported"
+word separators and benches,separators removed before benches are matched,benches not joined across separators,no label changes
+alternate readings and braces,first reading; braced letters kept,same,none
+where a ring starts and ends,each @Lz or new page; other locus types do not end it,same,ring sizes match; no alternative tried
+labels with no letter left,dropped from the ring,kept,none: 258 labels both ways
+control planting,each label with probability .5; position from 0; one generator seeded 432,exact random half; own seeds,10/10 flagged both ways; per-seed values differ by draw
+control shuffles,"2,000 (the script; report silent, docstring says 10,000x)","10,000",10/10 flagged both ways
+control pass condition,p < .05/3 only,p < .05/3 and mean abs rho >= .3,10/10 either way
+p formula and ties,"(1 + hits)/(1 + 10,000), >= with no slack",same with 1e-12 slack,IT2a glyph p identical with and without slack
+T432b nulls,"5,000 shuffles; runs continue across other locus types; 8-label filter before labels are dropped","not in the blind pass; final pass uses 10,000",all T432b rows match
+data copy,script reads voynich_20261028/data,dl/ivtff,files are byte identical

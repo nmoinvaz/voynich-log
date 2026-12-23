@@ -1,0 +1,13 @@
+control flagged 10 with mean abs rho bar too 10
+variant reviewed ZL changed 0 mean_abs 0.3502 signed 0.2172 rising 15 p 0.0052
+variant reviewed IT2a changed 0 mean_abs 0.3299 signed 0.2046 rising 15 p 0.0185
+variant keep_unreadable ZL changed 6 mean_abs 0.3432 signed 0.2102 rising 15 p 0.0075
+variant keep_unreadable IT2a changed 4 mean_abs 0.3368 signed 0.2027 rising 15 p 0.0118
+variant separators_split_benches ZL changed 0 mean_abs 0.3502 signed 0.2172 rising 15 p 0.0052
+variant separators_split_benches IT2a changed 0 mean_abs 0.3299 signed 0.2046 rising 15 p 0.0185
+variant eva_letters ZL changed 55 mean_abs 0.3102 signed 0.2075 rising 15 p 0.0478
+variant eva_letters IT2a changed 52 mean_abs 0.2978 signed 0.2023 rising 14 p 0.0881
+deciding 65 passed 63
+other 31 passed 31 not compared 20
+FAIL ['verdict', 'supported: glyphs', 'undecided', 'exact', 'yes', 'no']
+FAIL ['F488 IT2a signed mean', '0.21', '0.2046', '0.005', 'yes', 'no']
