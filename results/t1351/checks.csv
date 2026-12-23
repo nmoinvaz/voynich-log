@@ -1,0 +1,51 @@
+name,T159,recount,tolerance,pass,where
+"Latin (negative control), all: JS (line 46)",0.20720638228040555,0.20720638228039237,1e-12,yes,results/t156_161.md:46
+"Latin (negative control), all: null mean (line 46)",0.20885849367762213,0.209031,0.000713,yes,results/t156_161.md:46
+"Latin (negative control), all: p (line 46)",0.7711442786069652,0.840796,0.146346,yes,results/t156_161.md:46
+"Latin (negative control), all: JS (table)",0.207,0.207,exact,yes,results/t156_161.md:40
+"Latin (negative control), all: null mean (table)",0.209,0.209031,0.001213,yes,results/t156_161.md:40
+"Latin (negative control), all: p (table)",0.771,0.840796,0.146846,yes,results/t156_161.md:40
+"Latin (negative control), all: JS (F161)",0.207,0.207,exact,yes,findings.csv:162
+"Latin (negative control), all: null mean (F161)",0.209,0.209031,0.001213,yes,findings.csv:162
+"Latin (negative control), all: p (F161)",0.77,0.840796,0.151346,yes,findings.csv:162
+"Latin (negative control), all: call",not distinct,not distinct,p >= 0.05,yes,tasks.csv:160
+"Voynich A, all: JS (line 46)",0.4289840025291324,0.42898400252911706,1e-12,yes,results/t156_161.md:46
+"Voynich A, all: null mean (line 46)",0.3258743689486405,0.325810,0.002447,yes,results/t156_161.md:46
+"Voynich A, all: p (line 46)",0.004975124378109453,0.004975,both at floor,yes,results/t156_161.md:46
+"Voynich A, all: JS (table)",0.429,0.429,exact,yes,results/t156_161.md:41
+"Voynich A, all: null mean (table)",0.326,0.325810,0.002947,yes,results/t156_161.md:41
+"Voynich A, all: p (table)",0.005,0.004975,both at floor,yes,results/t156_161.md:41
+"Voynich A, all: JS (F161)",0.429,0.429,exact,yes,findings.csv:162
+"Voynich A, all: null mean (F161)",0.326,0.325810,0.002947,yes,findings.csv:162
+"Voynich A, all: p (F161)",0.005,0.004975,both at floor,yes,findings.csv:162
+"Voynich A, all: call",distinct,distinct,p < 0.01,yes,tasks.csv:160
+"Voynich A, no p or f: JS (line 46)",0.3827959432473119,0.3827959432473244,1e-12,yes,results/t156_161.md:46
+"Voynich A, no p or f: null mean (line 46)",0.3092645234593448,0.309213,0.002397,yes,results/t156_161.md:46
+"Voynich A, no p or f: p (line 46)",0.004975124378109453,0.004975,both at floor,yes,results/t156_161.md:46
+"Voynich A, no p or f: JS (table)",0.383,0.383,exact,yes,results/t156_161.md:42
+"Voynich A, no p or f: null mean (table)",0.309,0.309213,0.002897,yes,results/t156_161.md:42
+"Voynich A, no p or f: p (table)",0.005,0.004975,both at floor,yes,results/t156_161.md:42
+"Voynich A, no p or f: JS (F161)",0.383,0.383,exact,yes,findings.csv:162
+"Voynich A, no p or f: null mean (F161)",0.309,0.309213,0.002897,yes,findings.csv:162
+"Voynich A, no p or f: p (F161)",0.005,0.004975,both at floor,yes,findings.csv:162
+"Voynich A, no p or f: call",distinct,distinct,p < 0.01,yes,tasks.csv:160
+"Voynich B, all: JS (line 46)",0.32397846808248065,0.3239784680824852,1e-12,yes,results/t156_161.md:46
+"Voynich B, all: null mean (line 46)",0.23181208560164795,0.232088,0.001474,yes,results/t156_161.md:46
+"Voynich B, all: p (line 46)",0.004975124378109453,0.004975,both at floor,yes,results/t156_161.md:46
+"Voynich B, all: JS (table)",0.324,0.324,exact,yes,results/t156_161.md:43
+"Voynich B, all: null mean (table)",0.232,0.232088,0.001974,yes,results/t156_161.md:43
+"Voynich B, all: p (table)",0.005,0.004975,both at floor,yes,results/t156_161.md:43
+"Voynich B, all: JS (F161)",0.324,0.324,exact,yes,findings.csv:162
+"Voynich B, all: null mean (F161)",0.232,0.232088,0.001974,yes,findings.csv:162
+"Voynich B, all: p (F161)",0.005,0.004975,both at floor,yes,findings.csv:162
+"Voynich B, all: call",distinct,distinct,p < 0.01,yes,tasks.csv:160
+"Voynich B, no p or f: JS (line 46)",0.26866907910225357,0.26866907910226356,1e-12,yes,results/t156_161.md:46
+"Voynich B, no p or f: null mean (line 46)",0.21320096656532084,0.213496,0.001414,yes,results/t156_161.md:46
+"Voynich B, no p or f: p (line 46)",0.004975124378109453,0.004975,both at floor,yes,results/t156_161.md:46
+"Voynich B, no p or f: JS (table)",0.269,0.269,exact,yes,results/t156_161.md:44
+"Voynich B, no p or f: null mean (table)",0.213,0.213496,0.001914,yes,results/t156_161.md:44
+"Voynich B, no p or f: p (table)",0.005,0.004975,both at floor,yes,results/t156_161.md:44
+"Voynich B, no p or f: JS (F161)",0.269,0.269,exact,yes,findings.csv:162
+"Voynich B, no p or f: null mean (F161)",0.213,0.213496,0.001914,yes,findings.csv:162
+"Voynich B, no p or f: p (F161)",0.005,0.004975,both at floor,yes,findings.csv:162
+"Voynich B, no p or f: call",distinct,distinct,p < 0.01,yes,tasks.csv:160

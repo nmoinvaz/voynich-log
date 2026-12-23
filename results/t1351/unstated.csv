@@ -1,0 +1,9 @@
+step,plan,code,code_at,effect (rows: Latin/A all/A no p f/B all/B no p f)
+later_drops_first,lines 2 on keep every word,lines 2 on also drop their first word,scripts/t156_161.py:120,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2047/0.4346/0.3891/0.3306/0.2774
+latin,"700 paragraphs, letter runs","first 60,000 words, 1,499 paragraphs, letters and marks",scripts/t156_161.py:21-25,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2618/0.4290/0.3828/0.3240/0.2687
+az_words,drop words holding ?,keep only words of a-z,scripts/t130_133.py:20,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2072/0.4334/0.3883/0.3269/0.2714
+tilde_joins,<~> separates words,"<~> is removed, joining words",scripts/t130_133.py:19,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2072/0.4290/0.3828/0.3239/0.2686
+at_starts,<%> opens and <$> closes a paragraph,"a paragraph opens at <%>, an @ locator or a new page; <$> unused",scripts/t130_133.py:18; scripts/t156_161.py:17,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2072/0.4290/0.3828/0.3234/0.2681
+numbered_pages,every page with $L,only f<number> pages (no fRos),scripts/t130_133.py:13,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2072/0.4290/0.3828/0.3241/0.2686
+glyph_pf,drop words with the letter p or f,drop glyph p or f only; cph and cfh words stay,scripts/t156_161.py:113,JS 0.2072/0.4290/0.3828/0.3240/0.2687; with the plan's step 0.2072/0.4290/0.3703/0.3240/0.2624
+seed,Random(1351),"Random(4), one per row",scripts/t156_161.py:122,"null means 0.2090/0.3258/0.3092/0.2321/0.2135 with 1351, 0.2089/0.3259/0.3093/0.2318/0.2132 with 4; p 0.8408/0.0050/0.0050/0.0050/0.0050 and 0.7711/0.0050/0.0050/0.0050/0.0050; with 4 all 15 values on line 46 are within 2e-14"
