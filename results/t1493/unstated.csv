@@ -1,0 +1,11 @@
+step,reviewed_code,first_pass,reviewed_file_line,all,quire,hand,section,quire_section,runs4,effect
+(code convention),,,,5.69,3.89,4.82,4.10,3.92,3.68,reference
+variance center,each page against its group's pooled mean,each page against the mean of all B pages,scripts/t253_pages.py:35,5.69,1.75,2.88,2.10,1.68,1.47,decisive: the logged grouped values need the group mean
+feature list,"14 glyphs, 8 first, 6 last, 8 starts, 8 endings, 10 words, length","15, 8, 8, 10, 10, 20, length",scripts/t253_pages.py:22-28,5.11,3.51,4.24,3.88,3.46,3.22,up to -0.58
+glyph feature,mean over words of the glyph's share of the word,glyph's share of the page's glyphs,scripts/t253_pages.py:22,6.08,4.07,5.04,4.16,4.09,3.77,up to +0.39
+pages,"only f<number><r or v> names, so fRos is left out (82 pages)",fRos kept (83 pages),scripts/t130_133.py:13,5.79,3.90,4.82,4.06,3.90,3.37,runs4 -0.31 because every later block shifts
+markup,<~> joins two words; a word with ' is dropped,<~> splits; ' removed,scripts/t130_133.py:17-20,5.75,3.91,4.84,4.08,3.92,3.70,at most +0.06
+draws,"30 shuffles, Random(1) afresh for each grouping","2,000 shuffles",scripts/t274_decompose.py:17,5.81,3.89,4.86,4.12,3.96,3.64,replay of the logged draws
+page order,ZL file order,ZL file order,scripts/t274_decompose.py:26,,,,,,3.70,sorting by folio number moves 5 pages; 3.68 -> 3.70
+block start,first block starts at the first B page,same,scripts/t274_decompose.py:38,,,,,,3.39-4.03,range over the four possible starts
+median,mean of the two middle values when the count is even,same,scripts/t274_decompose.py:19,5.69,3.89,4.82,4.10,3.92,3.68,none
