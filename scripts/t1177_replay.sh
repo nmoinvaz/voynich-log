@@ -10,7 +10,7 @@ git -C "$repo" diff --exit-code HEAD -- voynich_20261028/data
 git diff --exit-code "$base" -- scripts/t748*.py results/t748
 work=$(mktemp -d)
 echo "Scratch $work"
-git archive "$base" scripts results/t748/sources.md | tar -x -C "$work"
+git archive "$base" scripts results/t663/tables.md results/t748/sources.md | tar -x -C "$work"
 old=$PWD/results/t748
 out=$PWD/results/t1177/replay
 test ! -e "$out"

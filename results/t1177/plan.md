@@ -48,3 +48,10 @@ Host information in the SVG cannot decide the result. Refute on a
 decisive difference. If the scripts cannot run, report what is missing
 and leave the replay undecided. Reproducing the tables cannot establish
 whether the transcribers copied one another.
+
+## Dependency correction before scoring
+
+The first invocation at `fc676815` exited 1 before the gate.
+`scripts/t667_length.py` line 13 loads `results/t663/tables.md` on
+import. Include that file from the same base in the scratch export.
+No T748 results are supplied. The scope, commands and rule stand.
