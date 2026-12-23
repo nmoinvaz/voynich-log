@@ -1,0 +1,15 @@
+step,source,convention,effect
+inventory,scripts/t638_marks.py:24,Numeric folio and panel P loci only. Use raw <%> for a mark.,Excludes 11 ZL Rosettes loci including four marked. Earlier counts reconcile only on the larger inventory.
+rare_bench,scripts/t638_marks.py:31,Accept c followed by a numeric rare sign even without a trailing h.,Three ZL lengths change. The f99v.37 block opening at ZL3b-n.txt:6355 raises marked gallows from 628 to 629. No D effect.
+apostrophes,scripts/t638_marks.py:34,Remove apostrophes before resolving compound glyphs.,Seven further ZL lengths change. No fixed-test classification changes.
+adjacency,scripts/t638_marks.py:83-86,Always accept * after P. Accept + for consecutive locus numbers and = for a numbering jump.,IT2a-n.txt:304 enters and IT2a-n.txt:4638 drops. Neither is marked. No net change to pair count or D.
+median,scripts/t638_marks.py:88-99,Remove the preceding P on the same page before every marked P even when no valid pair joins them.,Seven ZL and eleven IT lower lines switch short status at .8. All are unmarked. At .7 the marked f86v3.18 moves from full to short in both readings.
+cutoff,scripts/t638_marks.py:101-107,Compare 100 times the upper length with the integer percentage times the page median using strict less-than.,No further switches at the tested cutoffs.
+openings,scripts/t638_marks.py:110-116,Unknown lower openings leave the score only. An unreadable upper line still enters lengths and medians.,Two marked starts excluded in each reading. No page lacks the required three references.
+drawing,scripts/t638_marks.py:55,The sensitivity excludes an upper locus containing <-> after computing medians.,Counting <~> as well in the blind parse changed no drawing flags here.
+permutation,scripts/t638_marks.py:135-150,Skip fixed pages and shuffle each movable page list in place across replicates. Count inclusive hits.,Blind p .0846 becomes .0788 in ZL. IT p .9642 becomes .9658. The calls agree.
+mean,scripts/t638_marks.py:124-132,The printed permutation center is the exact expectation under the page hypergeometric law.,Exact means reproduce at printed precision. Sample means are checked separately under the planned Monte Carlo tolerance.
+bootstrap,scripts/t638_marks.py:153-161,Only pages contributing eligible marked starts enter choices. Reset seed and omit undefined draws.,Both fixed intervals agree with blind results. No fixed draw was undefined.
+transfer,scripts/t638_marks.py:286-288,Map marks to ZL by panel and numeric locus with missing marks false. Rebuild medians from transferred marks.,The IT-on-ZL comparison gives 107/135 and 317/374. No effect on the fixed rows.
+agreement,scripts/t638_marks.py:336-342,Compare agreement using ZL adjacency and opening status and ZL medians.,The neither-marked full count moves from 3083 to 3076. The literal intersection across all P loci is 724.
+decision,scripts/t638_marks.py:311-318,Combine the two calls. A disagreement already implies undecided.,ZL undecided and IT not leaning force undecided independently of any extra veto. Controls are outside the recount.
