@@ -49,7 +49,9 @@ tolerances. Both are computed, with SE_own the delete-one jackknife SE over my 2
 | strict | 3 × SE_own | coordinator brief |
 | issue | 4 × sqrt(2) × SE_own + half the last printed digit | issue #939, equal draw counts |
 
-If the two bands give different verdicts, I ask the coordinator before closing.
+The coordinator ruled on 2026-12-23 that the issue's band decides. The strict band is reported
+beside it and does not set the verdict. The ruling arrived after a 50-draw timing run and before
+the full count.
 
 ## Deciding rows
 
