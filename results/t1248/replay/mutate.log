@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1248/scripts/t1248_t873_gate.py", line 121, in <module>
+    if not gate():
+           ~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1248/scripts/t1248_t873_gate.py", line 89, in gate
+    fixture()
+    ~~~~~~~^^
+  File "~/Source/voynich-log-wt/replay/t1248/scripts/t1248_t873_gate.py", line 77, in fixture
+    require(sample(path, pages)[0] == {"f1r":[("P0", True), ("P1", False), ("P1", True)]},
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "starts, unreadable first or gaps")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1248/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: starts, unreadable first or gaps
+exit 1
