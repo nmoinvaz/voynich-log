@@ -1,6 +1,6 @@
 """T1155: compare the replay with results/t550, the grid texts at 6b9743d and row F634.
 Usage: PYTHONHASHSEED=0 python3.14 -P -s -B scripts/t1155_compare.py"""
-import hashlib, json, re, statistics, subprocess, sys
+import hashlib, json, re, statistics, subprocess, sys, tempfile
 from pathlib import Path
 sys.dont_write_bytecode = True
 W = Path(__file__).resolve().parent.parent
@@ -56,7 +56,7 @@ for kind in (".lines.jsonl", ".layout.json"):
 
 # the imported scripts read REPO BIBLES WORK DL from argv
 D = str(Path.home() / "Source/voynich-log/dl")
-sys.argv = ["t550", str(Path.home() / "Source/voynich-research"), D + "/bible", "/private/tmp/claude-501", D, str(NEW), D]
+sys.argv = ["t550", str(Path.home() / "Source/voynich-research"), D + "/bible", tempfile.gettempdir(), D, str(NEW), D]
 import t550_budget as B  # noqa: E402
 B.setup()
 for s in B.S_GRID:
