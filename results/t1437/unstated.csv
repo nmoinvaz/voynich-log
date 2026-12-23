@@ -1,0 +1,12 @@
+id,step,reviewed_convention,alternative,values_changed_of_55,calls_change
+U1,Latin source and length,"Vulgate Latin.xml, first 30000 words, NFC, runs of letters","first 40000 words",23,none
+U2,Short lines,"lines of fewer than 3 words dropped",keep lines of 2 words or more,8,none
+U3,Voynich glyph unit,"cth ckh cph cfh ch sh are single glyphs",single EVA letters,12,none
+U4,Ties in Spearman,"ordinal ranks in key order, ties not averaged",average ranks,34,none
+U5,Ties at the top-30 and top-20 cut and in key order,order of first appearance,alphabetical,31,none
+U6,Brace letters,"deleted (reader as it ran when logged, before T155)",kept (committed reader),8,none
+U7,T077 token floor,"10 tokens counted over line-initial and mid-line words only",count line-final words too,4,none
+U8,T077 minimum rests,rho is nan below 5 rests,rho from 2 rests,2,"T077 positive passes (rho -1.0, meaningless on 2 points)"
+U9,T077 empty rest,the bare words s and d count as one rest,drop the empty rest,4,none
+U10,T077 50% draw,"random.Random(4), one draw",200 seeds: 2 shared rests and nan in all,0,none
+U11,Paragraph lines and word filter,"ZL3b paragraph loci, first alternative, <-> and comma split, words of a-z only",not varied,,

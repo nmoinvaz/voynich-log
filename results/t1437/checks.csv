@@ -1,0 +1,59 @@
+name,source,logged,recount,committed_loader,tolerance,deciding,pass
+T075 positive words,results/t075.md,567,567,567,exact,yes,yes
+T075 positive rho_other,results/t075.md,+0.03,+0.03,+0.03,exact,yes,yes
+T075 positive rho_same,results/t075.md,+0.07,+0.07,+0.07,exact,yes,yes
+T075 positive diff,results/t075.md,-0.04,-0.04,-0.04,exact,yes,yes
+T075 plain words,results/t075.md,310,310,310,exact,yes,yes
+T075 plain rho_other,results/t075.md,-0.75,-0.75,-0.75,exact,yes,yes
+T075 plain rho_same,results/t075.md,+0.79,+0.79,+0.79,exact,yes,yes
+T075 plain diff,results/t075.md,-1.54,-1.54,-1.54,exact,yes,yes
+T075 A words,results/t075.md,91,91,91,exact,yes,yes
+T075 A rho_other,results/t075.md,+0.78,+0.78,+0.79,exact,yes,yes
+T075 A rho_same,results/t075.md,+0.81,+0.81,+0.79,exact,yes,yes
+T075 A diff,results/t075.md,-0.03,-0.03,-0.00,exact,yes,yes
+T075 B words,results/t075.md,305,305,305,exact,yes,yes
+T075 B rho_other,results/t075.md,+0.61,+0.61,+0.61,exact,yes,yes
+T075 B rho_same,results/t075.md,+0.55,+0.55,+0.55,exact,yes,yes
+T075 B diff,results/t075.md,+0.06,+0.06,+0.06,exact,yes,yes
+T076 positive words,results/t076.md,776,776,776,exact,yes,yes
+T076 positive rho_other,results/t076.md,-0.35,-0.35,-0.35,exact,yes,yes
+T076 positive rho_same,results/t076.md,+0.25,+0.25,+0.25,exact,yes,yes
+T076 positive diff,results/t076.md,-0.61,-0.61,-0.61,exact,yes,yes
+T076 plain words,results/t076.md,584,584,584,exact,yes,yes
+T076 plain rho_other,results/t076.md,-0.94,-0.94,-0.94,exact,yes,yes
+T076 plain rho_same,results/t076.md,+0.69,+0.69,+0.69,exact,yes,yes
+T076 plain diff,results/t076.md,-1.63,-1.63,-1.63,exact,yes,yes
+T076 A words,results/t076.md,168,168,168,exact,yes,yes
+T076 A rho_other,results/t076.md,+0.10,+0.10,+0.10,exact,yes,yes
+T076 A rho_same,results/t076.md,+0.34,+0.34,+0.34,exact,yes,yes
+T076 A diff,results/t076.md,-0.24,-0.24,-0.24,exact,yes,yes
+T076 B words,results/t076.md,442,442,441,exact,yes,yes
+T076 B rho_other,results/t076.md,-0.18,-0.18,-0.18,exact,yes,yes
+T076 B rho_same,results/t076.md,+0.56,+0.56,+0.56,exact,yes,yes
+T076 B diff,results/t076.md,-0.75,-0.75,-0.75,exact,yes,yes
+T077 positive rests,results/t077.md,2,2 (seed 4); mean 2.000,2,draws: mean 2.000 within 0.500,yes,yes
+T077 positive rho,results/t077.md,nan,nan,nan,nan matches nan; nan in 1.000 of 200 seeds,yes,yes
+T077 plain rests,results/t077.md,2,2,2,exact,yes,yes
+T077 plain rho,results/t077.md,nan,nan,nan,exact,yes,yes
+T077 A rests,results/t077.md,6,6,6,exact,yes,yes
+T077 A rho,results/t077.md,+0.83,+0.83,+0.60,exact,yes,yes
+T077 B rests,results/t077.md,7,7,7,exact,yes,yes
+T077 B rho,results/t077.md,+0.61,+0.61,+0.61,exact,yes,yes
+F073 T075 positive diff,findings.csv,-0.04,-0.04,-0.04,exact,yes,yes
+F073 T075 plain diff,findings.csv,-1.54,-1.54,-1.54,exact,yes,yes
+F073 T075 A diff,findings.csv,-0.03,-0.03,-0.00,exact,yes,yes
+F073 T075 B diff,findings.csv,+0.06,+0.06,+0.06,exact,yes,yes
+F074 T076 positive diff,findings.csv,-0.61,-0.61,-0.61,exact,yes,yes
+F074 T076 plain diff,findings.csv,-1.63,-1.63,-1.63,exact,yes,yes
+F074 T076 A diff,findings.csv,-0.24,-0.24,-0.24,exact,yes,yes
+F074 T076 B diff,findings.csv,-0.75,-0.75,-0.75,exact,yes,yes
+F075 T077 plain rests,findings.csv,2,2,2,exact,yes,yes
+F075 T077 A rho,findings.csv,+0.83,+0.83,+0.60,exact,yes,yes
+F075 T077 A rests,findings.csv,6,6,6,exact,yes,yes
+F075 T077 B rho,findings.csv,+0.61,+0.61,+0.61,exact,yes,yes
+F075 T077 B rests,findings.csv,7,7,7,exact,yes,yes
+F073 rho range low,findings.csv,0.55,0.55,0.55,exact,yes,yes
+F073 rho range high,findings.csv,0.81,0.81,0.79,exact,yes,yes
+T075 control call,findings.csv,control-failed,control-failed,control-failed,exact,yes,yes
+T076 control call,findings.csv,control-failed,control-failed,control-failed,exact,yes,yes
+T077 control call,findings.csv,control-failed,control-failed,control-failed,exact,yes,yes
