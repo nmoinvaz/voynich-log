@@ -1,0 +1,28 @@
+enum.counts: 2 checks, 1 failing
+enum.moments: 2 checks, 0 failing
+enum.toy: 1 checks, 0 failing
+enum.toy_drop_fails: 1 checks, 0 failing
+fixed: 12 checks, 9 failing
+fixed.verdict: 1 checks, 0 failing
+mc.mine: 12 checks, 0 failing
+mc.t611_1pct: 12 checks, 0 failing
+mc.t611_published: 12 checks, 3 failing
+null.analytic: 12 checks, 12 failing
+rows.count: 36 checks, 15 failing
+rows.null: 36 checks, 18 failing
+rows.share: 36 checks, 15 failing
+rows.z: 36 checks, 18 failing
+statement: 9 checks, 0 failing
+failing total: 91 opts: {'pages': 'rvd', 'tilde': 'split', 'dash': 'split', 'unread': 'any', 'carry': 'carry', 'ext': 'keep', 'brace': 'keep', 'comma': 'split'}
+toggle,value,rows_count_match_of_36,lines_ZL,lines_IT2a,enum_lines_ZL,enum_lines_IT2a
+primary,-,21,4024,4023,1832,1873
+pages,rv,0,3653,3652,1711,1753
+pages,all,21,4024,4023,1832,1873
+tilde,join,21,4024,4023,1833,1873
+dash,join,6,4024,4023,1980,2031
+unread,all,9,4024,4023,1816,1861
+unread,lead,9,4024,4023,1818,1864
+carry,lost,21,4024,4023,1832,1873
+ext,unreadable,22,4024,4023,1863,1873
+brace,drop,19,4024,4023,1837,1873
+comma,join,18,4024,4023,2178,1873
