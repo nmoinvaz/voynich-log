@@ -1,0 +1,31 @@
+name,T072,recount,tolerance,deciding,pass
+t072.md A clear pairs,793,793,exact,yes,yes
+t072.md A clear excess,0.113,0.0909,0.1000,yes,yes
+t072.md A clear R,0.08,0.065,0.076,yes,yes
+t072.md A uncertain pairs,793,793,exact,yes,yes
+t072.md A uncertain excess,0.479,0.4820,0.0279,yes,yes
+t072.md A uncertain R,0.34,0.344,0.025,yes,yes
+t072.md A ratio,4.2,5.30,5.86,yes,yes
+t072.md B clear pairs,1614,1614,exact,yes,yes
+t072.md B clear excess,0.221,0.2096,0.0770,yes,yes
+t072.md B clear R,0.14,0.129,0.052,yes,yes
+t072.md B uncertain pairs,1614,1614,exact,yes,yes
+t072.md B uncertain excess,0.581,0.5781,0.0151,yes,yes
+t072.md B uncertain R,0.36,0.354,0.014,yes,yes
+t072.md B ratio,2.6,2.76,1.06,yes,yes
+F067 A pairs each,793,793,exact,yes,yes
+F067 A clear excess,0.113,0.0909,0.1000,yes,yes
+F067 A uncertain excess,0.479,0.4820,0.0279,yes,yes
+F067 B pairs each,1614,1614,exact,yes,yes
+F067 B clear excess,0.221,0.2096,0.0770,yes,yes
+F067 B uncertain excess,0.581,0.5781,0.0151,yes,yes
+F067 ratio low,2.6,2.76,1.06,yes,yes
+F067 ratio high,4.2,5.30,5.86,yes,yes
+F067 uncertain R low,0.34,0.344,0.025,yes,yes
+F067 uncertain R high,0.36,0.354,0.014,yes,yes
+F067 clear R low,0.08,0.065,0.076,yes,yes
+F067 clear R high,0.14,0.129,0.052,yes,yes
+call A uncertain spaces stream-like (3x and >= 500),yes,yes,exact,yes,yes
+call B uncertain spaces stream-like (3x and >= 500),no,no,exact,yes,yes
+F067 status refuted (not stream-like in both),refuted,refuted,exact,yes,yes
+F067 B clear R above every language in t071.md,yes,yes,exact,no,yes

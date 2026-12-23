@@ -1,0 +1,20 @@
+step,change_from_reviewed_or_convention,where,effect,language,pairs,clear_excess,uncertain_excess,clear_R,uncertain_R,ratio
+reviewed,,scripts/t072_uncertain.py,,A,793,0.0909,0.4820,0.065,0.344,5.30
+reviewed,,scripts/t072_uncertain.py,,B,1614,0.2096,0.5781,0.129,0.354,2.76
+rosettes,paragraph lines of fRos (Currier B) included,scripts/t072_uncertain.py:20,,A,793,0.0909,0.4820,0.065,0.344,5.30
+rosettes,paragraph lines of fRos (Currier B) included,scripts/t072_uncertain.py:20,,B,1617,0.2087,0.5793,0.128,0.355,2.78
+braces,letters inside {} kept,scripts/t072_uncertain.py:24,,A,789,0.0918,0.4856,0.065,0.346,5.29
+braces,letters inside {} kept,scripts/t072_uncertain.py:24,,B,1611,0.2084,0.5831,0.127,0.357,2.80
+drawing_gap,<-> and <~> end the chain instead of <-> counting as a clear space and <~> as nothing,scripts/t072_uncertain.py:23-24,,A,793,0.0992,0.4820,0.071,0.344,4.86
+drawing_gap,<-> and <~> end the chain instead of <-> counting as a clear space and <~> as nothing,scripts/t072_uncertain.py:23-24,,B,1614,0.2127,0.5781,0.130,0.354,2.72
+odd_words,apostrophes dropped and @nnn; kept as a glyph instead of rejecting the word,scripts/t072_uncertain.py:28,,A,799,0.0882,0.4872,0.063,0.347,5.52
+odd_words,apostrophes dropped and @nnn; kept as a glyph instead of rejecting the word,scripts/t072_uncertain.py:28,,B,1623,0.2090,0.5781,0.128,0.354,2.77
+loci,all locus types instead of paragraph lines,scripts/t072_uncertain.py:20,,A,800,0.0910,0.4849,0.065,0.348,5.33
+loci,all locus types instead of paragraph lines,scripts/t072_uncertain.py:20,,B,1627,0.2090,0.5758,0.129,0.354,2.76
+glyphs,one character per glyph instead of ch sh cth ckh cph cfh,scripts/t072_uncertain.py:29 (scripts/song_check.py:22),,A,793,0.0831,0.4465,0.052,0.278,5.37
+glyphs,one character per glyph instead of ch sh cth ckh cph cfh,scripts/t072_uncertain.py:29 (scripts/song_check.py:22),,B,1614,0.2012,0.5527,0.112,0.308,2.75
+subsample,"one subsample of the clear pairs, seed 2",scripts/t072_uncertain.py:37,clear values are a single draw; see run.log for how often the 3x bar is met,,,,,,,
+shuffles,"baseline is the mean of 5 shuffles, seeds 0 to 4",scripts/t072_uncertain.py:10,covered by the tolerance,,,,,,,
+baseline,right-word first glyphs shuffled among the group's own pairs; T071 shuffles words within pages,scripts/t072_uncertain.py:11 (scripts/t045_separators.py:16),R here is not the same estimator as T071's; not quantified,,,,,,,
+within_mi,"within-word MI over all adjacent glyph pairs, not only the cells seen across spaces",scripts/t072_uncertain.py:31,one denominator per language for both groups,,,,,,,
+lines,pairs never cross a line; T071 joins the lines of a page,scripts/t072_uncertain.py:17,not quantified,,,,,,,

@@ -20,7 +20,7 @@ def mi(pairs):
     return sum(c / n * math.log2(c * n / (left[a] * right[b])) for (a, b), c in joint.items())
 
 
-def load(path, braces="keep", types="P", compound=True):
+def load(path, braces="keep", types="P", compound=True, gap="end", strict=False, numbered=False, tags=False):
     """Return {language: (clear pairs, uncertain pairs, within-word glyph pairs)}."""
     glyph = GLYPH if compound else re.compile(r"@\d+;|.")
     out = {k: ([], [], []) for k in "AB"}
@@ -36,15 +36,22 @@ def load(path, braces="keep", types="P", compound=True):
         locus = LOCUS.match(line)
         if not locus or lang is None or (types and locus[2] not in types):
             continue
-        text = re.sub(r"<[-~]>", "|", locus[3])
-        text = re.sub(r"<![^>]*>|<[%$]>", "", text)
+        if numbered and not re.fullmatch(r"f\d+[rv]\d?", locus[1]):
+            continue
+        if gap == "end":
+            text = re.sub(r"<[-~]>", "|", locus[3])
+        else:
+            text = locus[3].replace("<->", ".").replace("<~>", "")
+        text = re.sub(r"<[^>]*>" if tags else r"<![^>]*>|<[%$]>", "", text)
         text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
         text = re.sub(r"\{[^}]*\}", "", text) if braces == "delete" else re.sub(r"[{}]", "", text)
-        text = text.replace("'", "").replace(" ", "")
+        if not strict:
+            text = text.replace("'", "")
+        text = text.replace(" ", "")
         clear, unsure, within = out[lang]
         for chunk in text.split("|"):
             parts = re.split(r"([.,])", chunk)
-            words = [None if not w or "?" in w else glyph.findall(w) for w in parts[::2]]
+            words = [glyph.findall(w) if readable(w, strict) else None for w in parts[::2]]
             for w in words:
                 if w:
                     within.extend(zip(w, w[1:]))
@@ -52,6 +59,12 @@ def load(path, braces="keep", types="P", compound=True):
                 if left and right:
                     (clear if mark == "." else unsure).append((left[-1], right[0]))
     return out
+
+
+def readable(word, strict):
+    if strict:
+        return re.fullmatch(r"[a-z]+", word) is not None
+    return bool(word) and "?" not in word
 
 
 def draws(pairs, n, seed, count=D):
