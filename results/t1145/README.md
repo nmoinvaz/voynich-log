@@ -21,8 +21,8 @@ converges in 34 iterations and is stable against 1e-10 changes to the TF-IDF mat
 not: relative changes of 1e-16 to 1e-10 to the nndsvd start flip it between two solutions, with ARI against
 T457's topics of 1.0 in some draws and .9804 in others (`logs/c3_diag2.log`). Rounding differences between
 T457's macOS BLAS and this host's OpenBLAS are enough. The two solutions differ on a few pages (ARI .9804 between
-them) and score .2600 and .2492. The 19 other shuffles, and all 12 other NMF fits of C4 and C5, land on identical
-topics.
+them) and score .2600 and .2492. The other 19 C3 shuffles, all 40 C4 and C5 texts and all 160 generated texts land on
+identical topics and scores.
 
 ## What differed in the setup (no script was edited)
 
@@ -104,5 +104,5 @@ diagonal and one off it, so none was made.
 
 - The replay is the whole pipeline; no subset. It reuses T457's data sources, not independent ones.
 - Reproduction on one Linux host with the same library versions. A different scikit-learn or BLAS can move
-  other near-ties in the same way as shuffle 9; shuffle 9 is the only one of 60 NMF fits here that did.
+  other near-ties in the same way as shuffle 9; shuffle 9 is the only one of the 221 NMF fits here (Voynich 1, controls 60, arms 160) that did.
 - The older map file's .452 and the paper's claims were not replayed (no script of T457 computes them).
