@@ -1,0 +1,8 @@
+step,blind reading,reviewed code,effect,code
+pages,all paragraph loci,only pages with $L=A or B (t328 lines),"ZL 29348 to 28902 tokens, IT2a 29828 to 29373; ZL r -.5154 to -.5158, p .107 to .109; call unchanged",t328_gap_junction.py:16-27; t431_width_budget.py:32
+rosettes page,fRos read,left out (page names must be f<number><r or v>),29 ZL tokens in the blind pass,t328_gap_junction.py:16-18
+<~>,splits words,"removed, words joined","ZL 28906 to 28902 tokens; r -.5160 to -.5158",t328_gap_junction.py:22
+braces,"letters kept (deleted variant beside)",letters kept,"deleted: ZL 28911 tokens, r -.5093, p .116; the loader has not changed since the task was logged",t328_gap_junction.py:22
+p,hits / 1000,(1 + hits) / 1001,at most .001,t431_width_budget.py:69-70
+plant candidates,"closers shuffled in stratum, then two draws with replacement","two draws with replacement, no separate shuffle","same distribution; with the shuffle added seed 5 gives p .00999, so 1 of 10 flagged; control still fails",t431_width_budget.py:80-83
+random seed and order,own seeds,"Random(431), one stream: 10 plants, then ZL, IT2a, Naibbe, Timm","replaying it gives all 68 ZL, IT2a and plant table values exactly (exploratory)","t431_width_budget.py:26,88-95"
