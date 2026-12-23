@@ -1,0 +1,12 @@
+step,reviewed convention,effect of the other reading
+Macer source,"research/2026-11-18-opcheor-paralleles/latin/vers.tsv, last column; paragraph = notice","not tested; 2,269 rows and 2,192 across pairs match"
+Latin letters,"lowercase, j to i, v to u, runs of a-z","without folding, verse first info 1.49% against 1.2% logged: fails"
+Lines in edge info,only lines of 3 or more words,no change on Macer (no shorter line)
+8-word cuts,"whole word stream, 30 lines a page, pairs within a page","fixed by the 1,687 pairs (not tested otherwise)"
+Across and within pairs,"same notice; second member shuffled among pairs; MI real minus shuffled",stated only through T056
+Coupling draws,"one within subsample (seed 1) of the across count, 5 shuffles (seeds 0-4)","other seeds: sd 1.3 points verse, 19 points cuts; 20 subsamples and 100 shuffles gives 1.5% and 106%"
+Lines in Jaccard count,"only lines of 3 or more words; shuffles move all words","all lines: hymns 27 vs 2.18 (12.39x), A 1 vs 0.81 (1.24x, p .485), B 0 vs 1.28; call stays undecided"
+Shuffle seed and p,"seed 0, 100 shuffles, p = (1 + shuffles >= real) / 101","own seed: hymns 1.90, A 0.41, B 0.17; within tolerance"
+Hymn lines,"every <br> line of the whole page with 2 to 10 words, tags made spaces (391 lines)","verse lines only (342): 18 vs 2.37 (7.60x, p .010); control still passes"
+Voynich lines,"ZL3b P loci on f<number><r or v> pages (no rosettes), first reading of [a:b], words of a-z only",not tested
+Braces,"logged: {...} deleted; committed: kept","committed: A 1 vs 0.35 (2.86x, p .267), B 0 vs 0.11; the logged A row needs the deleting loader"

@@ -1,0 +1,48 @@
+name,target,recount,tolerance,deciding,pass
+t117_122.md T118 verse lines,2269,2269,exact,yes,pass
+t117_122.md T118 verse across pairs,2192,2192,exact,yes,pass
+t117_122.md T118 verse first info %,1.2,1.2,exact,yes,pass
+t117_122.md T118 verse last info %,1.1,1.1,exact,yes,pass
+t117_122.md T118 verse kept %,-1,1.5098,5.9956,yes,pass
+t117_122.md T118 cuts lines,1746,1746,exact,yes,pass
+t117_122.md T118 cuts across pairs,1687,1687,exact,yes,pass
+t117_122.md T118 cuts first info %,0.1,0.1,exact,yes,pass
+t117_122.md T118 cuts last info %,0.1,0.1,exact,yes,pass
+t117_122.md T118 cuts kept %,126,105.9861,56.5294,yes,pass
+F115 verse first info %,1.2,1.2,exact,yes,pass
+F115 verse last info %,1.1,1.1,exact,yes,pass
+F115 verse kept %,-1,1.5098,5.9956,yes,pass
+F115 cuts first info %,0.1,0.1,exact,yes,pass
+F115 cuts last info %,0.1,0.1,exact,yes,pass
+F115 cuts kept %,126,105.9861,56.5294,yes,pass
+t117_122.md T121 hymns pairs,22,22,exact,yes,pass
+t117_122.md T121 hymns shuffled,1.7,1.9000,0.9141,yes,pass
+t117_122.md T121 hymns ratio,13.17,11.5789,5.6444,yes,pass
+t117_122.md T121 hymns p,0.010,0.0099,0.0402,yes,pass
+t117_122.md T121 Voynich A pairs,1,1,exact,yes,pass
+t117_122.md T121 Voynich A shuffled,0.5,0.4100,0.4279,yes,pass
+t117_122.md T121 Voynich A ratio,2.17,2.4390,2.1329,yes,pass
+t117_122.md T121 Voynich A p,0.327,0.3267,0.2658,yes,pass
+t117_122.md T121 Voynich B pairs,0,0,exact,yes,pass
+t117_122.md T121 Voynich B shuffled,0.1,0.1700,0.3173,yes,pass
+t117_122.md T121 Voynich B ratio,0.00,0.0000,0.0050,yes,pass
+t117_122.md T121 Voynich B p,1.000,1.0000,0.0402,yes,pass
+F118 hymns pairs,22,22,exact,yes,pass
+F118 hymns shuffled,1.7,1.9000,0.9141,yes,pass
+F118 hymns ratio,13,11.5789,6.0984,yes,pass
+F118 hymns p,0.010,0.0099,0.0402,yes,pass
+F118 Voynich A pairs,1,1,exact,yes,pass
+F118 Voynich A shuffled,0.5,0.4100,0.4279,yes,pass
+F118 Voynich A ratio,2.17,2.4390,2.1329,yes,pass
+F118 Voynich A p,0.33,0.3267,0.2707,yes,pass
+F118 Voynich B pairs,0,0,exact,yes,pass
+F118 Voynich B shuffled,0.1,0.1700,0.3173,yes,pass
+T118 call,verse-like,verse-like,last >= 1.0% and kept <= 50%,yes,pass
+T121 hymn control,pass,pass,ratio >= 1.5 and p < 0.01,yes,pass
+T121 call,undecided,undecided,fixed rule,yes,pass
+committed reader Voynich A pairs,1,1,exact,no,pass
+committed reader Voynich A shuffled,0.5,0.2900,beside,no,n/a
+committed reader Voynich A p,,0.277,beside,no,n/a
+committed reader Voynich B pairs,0,0,exact,no,pass
+committed reader Voynich B shuffled,0.1,0.1200,beside,no,n/a
+committed reader Voynich B p,,1.000,beside,no,n/a
