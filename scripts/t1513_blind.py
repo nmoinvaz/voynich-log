@@ -81,15 +81,16 @@ def measure(name, tokens, units):
     print(f"{name},{len(tokens)},{len(types)},{100*p1:.1f},{100*begins:.1f},{rho:.2f},"
           f"{h/(mean*math.log2(k)):.2f},{k}")
 
-bible = latin()
-code = huffman(bible)
-timm = [w for l in open(TIMM, encoding="utf-8") if not l.startswith("#") for w in l.split()]
-print("text,tokens,types,p1_prefix_of,p1_begins_with,rho,efficiency,alphabet")
-for loader, keep in (("kept", True), ("deleted", False)):
-    for lang, words in voynich(keep).items():
-        n = len(words)
-        measure(f"Voynich {lang} braces {loader}", words, UNIT.findall)
-        if keep:
-            measure(f"Latin {lang}", bible[:n], list)
-            measure(f"Timm {lang}", timm[:n], UNIT.findall)
-            measure(f"Huffman {lang}", [code[w] for w in bible[:n]], list)
+if __name__ == "__main__":
+    bible = latin()
+    code = huffman(bible)
+    timm = [w for l in open(TIMM, encoding="utf-8") if not l.startswith("#") for w in l.split()]
+    print("text,tokens,types,p1_prefix_of,p1_begins_with,rho,efficiency,alphabet")
+    for loader, keep in (("kept", True), ("deleted", False)):
+        for lang, words in voynich(keep).items():
+            n = len(words)
+            measure(f"Voynich {lang} braces {loader}", words, UNIT.findall)
+            if keep:
+                measure(f"Latin {lang}", bible[:n], list)
+                measure(f"Timm {lang}", timm[:n], UNIT.findall)
+                measure(f"Huffman {lang}", [code[w] for w in bible[:n]], list)
