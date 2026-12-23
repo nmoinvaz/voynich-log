@@ -1,5 +1,7 @@
 """T1555: recount of the near-the-pen scribe with favorite variations.
-Usage: t1555_scribe.py OUT.json [trials]"""
+Usage: t1555_scribe.py OUT.json blind|code|pairs
+blind: the steps of plan.md. code: the reviewed code's conventions. pairs: code, but weights count
+distinct type pairs as the task row words it."""
 import collections, contextlib, io, json, math, random, sys, time
 from pathlib import Path
 
@@ -19,14 +21,15 @@ import fabriquer2 as F2  # noqa: E402
 L_BACK, P_PREV = 60, 0.8
 
 
-def weights():
+def weights(by_position):
     types = {w for p in B.voynich("ZL", "B") for l in p for w in l if w}
     out = []
     for a, b in F1.RETOUCHES:
         n = 0
         for x in types:
             s = "^" + x + "$"
-            made = {(s[:i] + b + s[i + len(a):]).replace("^", "").replace("$", "") for i in range(len(s)) if s.startswith(a, i)}
+            made = [(s[:i] + b + s[i + len(a):]).replace("^", "").replace("$", "") for i in range(len(s)) if s.startswith(a, i)]
+            if not by_position: made = set(made)
             n += sum(y != x and y in types for y in made)
         out.append(1 + n)
     return out
@@ -42,12 +45,13 @@ def edit(w, r, W):
     return w
 
 
-def near(n, r):
-    d = 1 + int(math.log(1 - r.random()) / math.log(1 - 1 / L_BACK))
-    return max(0, n - d)
+def near(n, r, mode):
+    if mode == "blind":
+        return max(0, n - 1 - int(math.log(1 - r.random()) / math.log(1 - 1 / L_BACK)))
+    return max(0, n - 1 - int(r.expovariate(1 / L_BACK)))
 
 
-def write_pages(layout, reserve, R, seed, W):
+def write_pages(layout, reserve, R, seed, W, mode):
     r = random.Random(seed); words = [w for w, _ in reserve]; freq = [n for _, n in reserve]; pages = []; prev = []
     for lines in layout:
         page = []; done = []; run = None
@@ -62,7 +66,7 @@ def write_pages(layout, reserve, R, seed, W):
                 elif line and u < R["haut"] + R["gauche"]:
                     src = line[-r.choice((1, 1, 2, 3)) if len(line) >= 3 else -1]; variant = True
                 elif done and u < R["haut"] + R["gauche"] + R["page"]:
-                    run = near(len(done), r); src = done[run]
+                    run = near(len(done), r, mode); src = done[run]
                 if src is None:
                     src = r.choice(prev) if prev and r.random() < P_PREV else r.choices(words, freq)[0]
                 w = src
@@ -103,36 +107,45 @@ def bars(r, v):
             "curve": all(abs(r["cv"][s] - v["cv"][s]) <= 0.10 for s in (24, 384, 6144))}
 
 
-def run(R, seed, shuffles, W, V):
-    mep, res, known = F2.section("B", R["reserve"]); pages = write_pages(mep, res, R, seed, W)
+def run(R, seed, shuffles, W, V, mode):
+    mep, res, known = F2.section("B", R["reserve"]); pages = write_pages(mep, res, R, seed, W, mode)
     B.N_MEL = shuffles; m = B.mesurer(pages); made = [w for p in pages for l in p for w in l]
     m["mots_existants"] = round(sum(w in known for w in made) / len(made), 4)
     m["formes_existantes"] = round(sum(w in known for w in set(made)) / len(set(made)), 4)
     inter = json.load(open(FAB / "INTERVALLES2.json"))["B"]; miss, dist = F2.note(m, inter)
     d = drift(f"seed {seed}", pages); held = bars(d, V)
+    if mode != "blind":
+        dist += abs(d["style"] - V["style"]) / V["style"] + abs(d["rise"] - V["rise"]) + sum(abs(d["cv"][s] - V["cv"][s]) for s in (24, 384, 6144))
     return {"seed": seed, "settings": R, "measures": m, "s79_missed": miss, "distance": dist,
             "drift": d, "held": held, "drift_missed": [k for k, ok in held.items() if not ok]}
 
 
+def score(e):
+    return len(e["s79_missed"]) + len(e["drift_missed"]), e["distance"]
+
+
 def main():
-    out, trials = Path(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 40
+    out, mode, trials = Path(sys.argv[1]), sys.argv[2], 40
+    assert mode in ("blind", "code", "pairs")
     mx.setup(str(REPO), str(HOME / "Source/voynich-log/dl"))
     assert not [m for m in sys.modules if m.startswith(("t286", "t287", "t289", "t290"))]
-    W = weights(); V = drift("Voynich B", B.voynich("ZL", "B"))
+    stated, placed = weights(False), weights(True); W = placed if mode == "code" else stated; V = drift("Voynich B", B.voynich("ZL", "B"))
     print(V["printed"], flush=True)
-    base = json.load(open(FAB / "REGLAGES.json")); rng = random.Random(20261220); log = []
+    base = json.load(open(FAB / "REGLAGES.json")); rng = random.Random(20261220 if mode == "blind" else 20261222); log = []
     for t in range(trials):
         start = time.time()
-        e = run(dict(base) if t == 0 else F2.varier(base, rng), 1, 8, W, V); e["trial"] = t; log.append(e)
+        start_from = base if mode == "blind" or not log else min(log, key=score)["settings"]
+        e = run(dict(base) if t == 0 else F2.varier(start_from, rng), 1, 8, W, V, mode); e["trial"] = t; log.append(e)
         print(t, len(e["s79_missed"]), len(e["drift_missed"]), round(e["distance"], 3), flush=True)
         print(f"trial {t}: {time.time() - start:.1f} s", file=sys.stderr, flush=True)
-    best = min(log, key=lambda e: (len(e["s79_missed"]) + len(e["drift_missed"]), e["distance"]))
-    tests = [run(best["settings"], s, 30, W, V) for s in (21, 22, 23)]
+    best = min(log, key=score)
+    tests = [run(best["settings"], s, 30 if mode == "blind" else 8, W, V, mode) for s in (21, 22, 23)]
     mean = sum(len(e["s79_missed"]) for e in tests) / 3
     counts = {k: sum(e["held"][k] for e in tests) for k in ("page style", "rise", "curve")}
     drift_ok = all(n >= 2 for n in counts.values())
     call = "supported" if drift_ok and mean <= 2 else "partial" if drift_ok and mean < 5.0 else "not supported"
-    res = {"weights": [[f"{a}>{b}", w] for (a, b), w in zip(F1.RETOUCHES, W)], "voynich": V, "trials": log,
+    named = lambda ws: [[f"{a}>{b}", w] for (a, b), w in zip(F1.RETOUCHES, ws)]
+    res = {"mode": mode, "weights": named(W), "weights_stated": named(stated), "weights_by_position": named(placed), "voynich": V, "trials": log,
            "best_trial": best["trial"], "best": best["settings"], "tests": tests, "mean_misses": mean,
            "held_counts": counts, "call": call}
     out.write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")

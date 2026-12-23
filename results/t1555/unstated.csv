@@ -1,0 +1,7 @@
+step,first pass,reviewed code,source,effect
+search moves,each trial varies REGLAGES.json,each trial varies the best trial so far,scripts/t290_favorites.py:54,changes the trials and the best setting
+search random seed,20261220 (S79's),20261222,scripts/t290_favorites.py:52,changes the trials and the best setting
+distance for ties,S79 distance,S79 distance plus drift distance,scripts/t290_favorites.py:51,can change the best setting among equal miss counts
+shuffles in the S79 measures on test seeds,30,8,scripts/t290_favorites.py:24,changes the test values of the shuffle-based measures
+distance to the copied word,max(0; n - 1 - floor(ln(1-u) / ln(1-1/60))),max(0; n - 1 - int(expovariate(1/60))),scripts/t286_near_pen.py:27,changes every draw after the first page copy
+hash seed for the word-order measure,0 to 4 reported,not recorded,research/2026-12-19-fabrication/batterie.py,see README

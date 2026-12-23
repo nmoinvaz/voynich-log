@@ -42,10 +42,12 @@ def main():
     def missed(prefix, t, o, line):
         add(f"{prefix} missed", " ".join(t) or "-", " ".join(o) or "-", "exact", False, t == o, line)
 
-    mine = dict(run["weights"])
+    mine, placed = dict(run["weights_stated"]), dict(run["weights_by_position"])
     theirs = [x.rsplit(" ", 1) for x in text[0].split(": ", 1)[1].split(", ")]
     for k, v in theirs:
         add(f"weight {k}", v, mine[k], "exact", True, int(v) == mine[k], 1)
+    for k, v in theirs:
+        add(f"weight {k} counted per position", v, placed[k], "exact", False, int(v) == placed[k], 1)
     add("number of weights", len(theirs), len(mine), "exact", True, len(theirs) == len(mine), 1)
 
     tests, trial = [], None
