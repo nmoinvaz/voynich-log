@@ -15,7 +15,9 @@ non-final lines of the glyphs before their last word. A sign-flip test on the di
 2. Page header `<fNx>` gives `$L`. Pages without `$L` are skipped.
 3. Keep loci whose type starts with P (P0, P1, Pt, Pb, Pc).
 4. `<%>` opens a paragraph and `<$>` closes it. A paragraph does not cross a page. The line holding
-   `<$>` is paragraph-final and is left out, both as a test line and as a comparison line.
+   `<$>` is paragraph-final and is left out, both as a test line and as a comparison line. A P locus
+   outside any `<%>`...`<$>` span belongs to no paragraph and is skipped.
+   (Added after the first script run stopped on such a line, before any count was produced.)
 5. `<->` and `<~>` become a word break. All other `<...>` markup is removed.
 6. `[a:b]` takes the first option. Braces and apostrophes are removed. `@nnn;` is one glyph. `?` is
    one glyph.
