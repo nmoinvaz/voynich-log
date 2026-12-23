@@ -14,7 +14,7 @@ no solver, no drift statistics. One process at nice 10. Research checkout 816e49
 | t720.svg | one footnote line naming the host: `AMD EPYC` originally, `Apple M5, 32 GB, macOS 27.0.1` here |
 | logs/diag.done, g10.done, stage1.done | not produced: job markers from the original driver, not written by any script |
 
-`plan.md` and `ORDER.md` are hand-written and were not regenerated. The other 45 compared files are byte-identical.
+`plan.md` and `ORDER.md` are hand-written and were not regenerated. The other 47 compared files are byte-identical.
 New here: logs for ctrl10, graph and the two report steps (the home path in graph.log is written as `~`).
 
 ## Numbers
