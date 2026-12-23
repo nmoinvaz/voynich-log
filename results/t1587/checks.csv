@@ -1,0 +1,70 @@
+name,source,T631,recount,tolerance,blind,deciding,pass
+ZL matched ends,results/t631/end.md,2581,2581,0,2558,yes,pass
+ZL m excess,results/t631/end.md,0.142,0.142059,0.00149365,0.160045,yes,pass
+ZL m z,results/t631/end.md; findings.csv:708,36.2,36.1681,6.52774,31.0271,yes,pass
+IT matched ends,results/t631/end.md,2588,2588,0,2585,yes,pass
+IT m excess,results/t631/end.md,0.152,0.152159,0.00163684,0.169381,yes,pass
+IT m z,results/t631/end.md; findings.csv:708,33.9,33.86,6.11592,32.2277,yes,pass
+ZL plant eligible,results/t631/t631.md; results/t631/README.md; findings.csv:708,299,299,74.2728,287,yes,pass
+ZL plant changed,results/t631/t631.md; results/t631/README.md; findings.csv:708,103,103,52.4287,99,yes,pass
+ZL plant in_matched,results/t631/t631.md,858,858,61.7224,867,yes,pass
+ZL plant in_unmatched,results/t631/t631.md,0,0,0.5,0,yes,pass
+ZL plant line_matched,results/t631/t631.md,418,418,76.3071,417,yes,pass
+ZL plant line_unmatched,results/t631/t631.md,3,3,0.5,3,yes,pass
+ZL plant share,results/t631/t631.md,0.3565,0.356459,0.130508,0.342926,yes,pass
+ZL plant share (F707),findings.csv:708,0.357,0.356459,0.130958,0.342926,yes,pass
+ZL plant reference,results/t631/t631.md,0.5405,0.540547,0.0804413,0.521918,yes,pass
+ZL plant reference (F707),findings.csv:708,0.541,0.540547,0.0808913,0.521918,yes,pass
+ZL plant share %,results/t631/README.md,35.65,35.6459,13.0508,34.2926,yes,pass
+ZL noplant share %,results/t631/README.md,16.83,16.8254,13.8274,17.9245,yes,pass
+ZL plant reference %,results/t631/README.md,54.05,54.0547,8.04413,52.1918,yes,pass
+ZL noplant reference %,results/t631/README.md,50.38,50.3791,7.83236,48.4773,yes,pass
+ZL noplant changed,results/t631/README.md,0,0,0,0,yes,pass
+ZL noplant eligible,results/t631/README.md,299,299,74.2728,287,yes,pass
+ZL plant p_adj,results/t631/README.md; findings.csv:708; results/t631/t631.md,1,1,0.5,1,yes,pass
+ZL noplant p_adj,results/t631/README.md,1,1,0.5,1,yes,pass
+ZL plant shuffled_tokens,results/t631/diagnosis.md,315,315,56.677,318,yes,pass
+ZL plant shuffled_none,results/t631/diagnosis.md,105,105,4.98283,105,yes,pass
+ZL plant shuffled_ch,results/t631/diagnosis.md,53,53,46.4368,57,yes,pass
+ZL plant changed_tokens,results/t631/diagnosis.md,103,103,52.4287,99,yes,pass
+ZL plant changed_none,results/t631/diagnosis.md,3,3,7.7233,4,yes,pass
+ZL plant changed_ch,results/t631/diagnosis.md,96,96,50.0459,86,yes,pass
+ZL gap negative with plant,results/t631/README.md,holds,holds,-,holds,yes,pass
+ZL gap negative with no plant,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+ZL all changed as hits below reference,results/t631/README.md,holds,holds,-,holds,yes,pass
+ZL most changed words match ch,results/t631/README.md,holds,holds,-,holds,yes,pass
+ZL about a third of already-y openings match nothing,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+ZL plant raises the opening share,results/t631/README.md,holds,holds,-,holds,yes,pass
+ZL gate: ch fails the pairing,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+IT plant eligible,results/t631/t631.md; results/t631/README.md; findings.csv:708,324,324,73.9326,300,yes,pass
+IT plant changed,results/t631/t631.md; results/t631/README.md; findings.csv:708,111,111,52.2832,103,yes,pass
+IT plant in_matched,results/t631/t631.md,916,916,65.3573,908,yes,pass
+IT plant in_unmatched,results/t631/t631.md,0,0,3.87236,0,yes,pass
+IT plant line_matched,results/t631/t631.md,437,437,77.8466,428,yes,pass
+IT plant line_unmatched,results/t631/t631.md,3,3,0.5,3,yes,pass
+IT plant share,results/t631/t631.md,0.3638,0.363844,0.141563,0.366822,yes,pass
+IT plant share (F707),findings.csv:708,0.364,0.363844,0.142013,0.366822,yes,pass
+IT plant reference,results/t631/t631.md,0.4909,0.490897,0.0813321,0.539308,yes,pass
+IT plant reference (F707),findings.csv:708,0.491,0.490897,0.0817821,0.539308,yes,pass
+IT plant share %,results/t631/README.md,36.38,36.3844,14.1563,36.6822,yes,pass
+IT noplant share %,results/t631/README.md,18.71,18.7117,15.7519,20.6154,yes,pass
+IT plant reference %,results/t631/README.md,49.09,49.0897,8.13321,53.9308,yes,pass
+IT noplant reference %,results/t631/README.md,44.18,44.1753,8.23839,48.3479,yes,pass
+IT noplant changed,results/t631/README.md,0,0,0,0,yes,pass
+IT noplant eligible,results/t631/README.md,324,324,73.9326,300,yes,pass
+IT plant p_adj,results/t631/README.md; findings.csv:708; results/t631/t631.md,1,1,0.5,1,yes,pass
+IT noplant p_adj,results/t631/README.md,1,1,0.5,1,yes,pass
+IT plant shuffled_tokens,results/t631/diagnosis.md,326,326,59.3785,325,yes,pass
+IT plant shuffled_none,results/t631/diagnosis.md,108,108,4.49395,109,yes,pass
+IT plant shuffled_ch,results/t631/diagnosis.md,61,61,55.3232,67,yes,pass
+IT plant changed_tokens,results/t631/diagnosis.md,111,111,52.2832,103,yes,pass
+IT plant changed_none,results/t631/diagnosis.md,2,2,7.39672,3,yes,pass
+IT plant changed_ch,results/t631/diagnosis.md,98,98,48.3914,90,yes,pass
+IT gap negative with plant,results/t631/README.md,holds,holds,-,holds,yes,pass
+IT gap negative with no plant,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+IT all changed as hits below reference,results/t631/README.md,holds,holds,-,holds,yes,pass
+IT most changed words match ch,results/t631/README.md,holds,holds,-,holds,yes,pass
+IT about a third of already-y openings match nothing,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+IT plant raises the opening share,results/t631/README.md,holds,holds,-,holds,yes,pass
+IT gate: ch fails the pairing,results/t631/README.md; findings.csv:708,holds,holds,-,holds,yes,pass
+call,results/t631/README.md; findings.csv:708,control-failed,control-failed,0,control-failed,yes,pass
