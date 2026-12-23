@@ -98,7 +98,7 @@ bad = [(L, c, k) for L in "AB" for c in ("Voynich", "Bible plain", "Timm") for k
 q("F546, REPORT", "on drift only, in 6 cells", f"{len(bad)} cells: {sorted({k for *_, k in bad})}", len(bad) == 6 and {k for *_, k in bad} == {"drift"})
 t448 = json.load(open("results/t448/t448.json"))
 gap = [abs(N[L][c]["drift"][0] - t448[L][c]["drift"][0]) for L in "AB" for c in ("Voynich", "Bible plain", "Timm")]
-q("REPORT", "drift rho differs from T448 by about 3e-5", f"largest {max(gap):.1e}", max(gap) < 5e-5)
+q("F546, REPORT", "drift rho differs from T448 by about 3e-5", f"largest {max(gap):.1e}", max(gap) < 5e-5)
 q("REPORT", "p values equal T448's in control 2", "6 cells", all(N[L][c]["drift"][1] == t448[L][c]["drift"][1] for L in "AB" for c in ("Voynich", "Bible plain", "Timm")))
 q("REPORT", "exploratory re-read passes", "True", "control 2 passes: True): refuted" in md)
 q("F546, REPORT", "verdict control-failed as written, refuted exploratively", "both lines", "Verdict (rule as written): control-failed" in md)

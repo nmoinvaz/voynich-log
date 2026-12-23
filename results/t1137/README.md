@@ -1,7 +1,8 @@
 # T1137: replay of T450
 
 **Verdict: refuted by the rule declared in plan.md. Three printed drift p values differ.** The cause is Python's hash seed.
-F546 reproduces in full: every miss count, match mark, control outcome and verdict line is unchanged.
+Every miss count, match mark, control outcome and verdict line is unchanged, as is every count and trait value F546 quotes.
+One F546 figure moved: its "about 3e-5" drift gap to T448 is up to 7.1e-5 here (drift rho, declared not decisive).
 
 plan.md declared every trait cell at printed precision decisive, and expected the same drift p. That expectation was wrong.
 Reading "decisive" as only the numbers T450's rule or F546 use would give supported. That choice was not made in advance, so it is not applied here.
@@ -31,7 +32,7 @@ The drift rule's outcome is the same under all 50 seeds for every text. Seed 1 r
 
 - "rho varies about 1e-5 with PYTHONHASHSEED": over 50 seeds the six control-2 cells span 5.2e-5 to 2.4e-4, and TableSeq A spans 5.1e-3.
   The 1e-3 tolerance of its exploratory re-read still holds for those six.
-- "drift rho differs by about 3e-5": true of T450's run (largest 3.4e-5). The replay's largest is 7.1e-5.
+- "drift rho differs by about 3e-5" (also in F546): true of T450's run (largest 3.4e-5). The replay's largest is 7.1e-5.
 - "near-repeat +273% to +655%": holds for TableSeq and TableCol. FigRot, also structured, is +227% / +218% in T450's own table.
 
 ## Commands
@@ -69,7 +70,7 @@ sources.md's two page hashes were not checked: the pages are not on this machine
 ## Every compared number
 
 compare.csv holds all 234 values of res_A.json and res_B.json at full precision; 30 are not bit-equal.
-Outside drift, the 9 unequal values (R, edge, reset) differ by at most 3.6e-15 relative (x86 vs arm64).
+Outside drift, the 9 unequal values (R, edge, reset) differ by at most 3.6e-15 relative (likely x86 vs arm64 libm; not tested).
 
 Printed values follow. A cell that changed is bold, as **T450 → replay**; all others are equal.
 
@@ -152,7 +153,7 @@ Printed values follow. A cell that changed is bold, as **T450 → replay**; all 
 | F546, REPORT | 816 distinct cells, 84 headings, 1,680 positions, BCTB in 7 columns, control 1 passes | control1.md | yes |
 | F546 | harness reproduction failed at 1e-9 | Passes: False | yes |
 | F546, REPORT | on drift only, in 6 cells | 6 cells: ['drift'] | yes |
-| REPORT | drift rho differs from T448 by about 3e-5 | largest 7.1e-05 | NO |
+| F546, REPORT | drift rho differs from T448 by about 3e-5 | largest 7.1e-05 | NO |
 | REPORT | p values equal T448's in control 2 | 6 cells | yes |
 | REPORT | exploratory re-read passes | True | yes |
 | F546, REPORT | verdict control-failed as written, refuted exploratively | both lines | yes |

@@ -16,7 +16,7 @@
 | F546, REPORT | 816 distinct cells, 84 headings, 1,680 positions, BCTB in 7 columns, control 1 passes | control1.md | yes |
 | F546 | harness reproduction failed at 1e-9 | Passes: False | yes |
 | F546, REPORT | on drift only, in 6 cells | 6 cells: ['drift'] | yes |
-| REPORT | drift rho differs from T448 by about 3e-5 | largest 7.1e-05 | NO |
+| F546, REPORT | drift rho differs from T448 by about 3e-5 | largest 7.1e-05 | NO |
 | REPORT | p values equal T448's in control 2 | 6 cells | yes |
 | REPORT | exploratory re-read passes | True | yes |
 | F546, REPORT | verdict control-failed as written, refuted exploratively | both lines | yes |
