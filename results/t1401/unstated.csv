@@ -1,0 +1,12 @@
+step,blind reading,reviewed convention (where),effect
+Latin and Italian texts,dl/bible Latin.xml and Italian.xml,"same (t177_183.py:74, slot_types.py:31-45)",none
+Voynich loci,"every locus, labels included",paragraph loci only (t130_133.py:15),"under reviewed: every locus gives types A 913, B 737; shares 99.8 and 99.9; A fails on share, B on count and share"
+brace letters,both loaders,kept (t130_133.py:19),deleting them gives A 100.0 (913) and B 727 types; neither matches
+drawing break <->,splits the word,splits the word (t130_133.py:17),"joining gives A 877, B 716 types; fails"
+comma,splits the word,splits the word (t130_133.py:19),"joining gives A 949, B 787 types; fails"
+Rosettes page,read if it has $L,skipped by the page pattern (t130_133.py:13),none: paragraph values unchanged
+glyph unit,cth ckh cph cfh ch sh are one glyph,same (song_check.py:22),"EVA characters give A 99.8, B 99.4; fails"
+neighbor,"any type in the 10,000 tokens",same (t177_183.py:80-84),none
+Greek text,body without footnotes,"all chapter text, footnotes included; preface dropped (t153_odd.py:43-52)",footnotes removed: 1009 types and 59.2; preface read: 1203 and 63.0; both fail
+Greek accents,kept,"stripped, Greek letters only (t153_odd.py:49-50)",kept: 1002 types and 53.5; fails
+Greek short chapters,not dropped,chapters of 5 words or fewer dropped (t153_odd.py:51),none
