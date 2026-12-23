@@ -62,7 +62,7 @@ code's reading. Under the other, the subset is 651 of 712 and F, R, D and both p
 
 - The first pass was committed (e179988f) before any script was opened.
 - Before it I read T651's write-ups and F729, and also the plans of T637, T643, T644 and T442 that T651 imports.
-- The conventions above were then read from t651, t644, t637, t632, t636, t385, t325, t442 and the line reader.
+- The conventions above were then read from t651, t644, t637, t632, t636, t385, t325, t442, nulls_hapax_confirm and song_check.
 - No reviewed script was imported or run. Both scripts here use the standard library only.
 - The GC conversion is T442's stored pooled table, used as input. It was not rederived.
 - T651's plant calibration is not part of the hypothesis and was not rerun.
