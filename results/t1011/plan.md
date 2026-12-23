@@ -72,3 +72,18 @@ README.md, with its counts.
 
 `results/t1011/checks.csv` (every check, failing cases with file:line), `results/t1011/README.md` (verdict,
 unstated-steps table, ladder log), `results/t1011/cells.json`. Two runs byte-identical, with and without `-I`.
+
+## Deviations (written after the first counts, before the final run)
+
+- The first counts-only runs found the plan's ladder insufficient. Two variants were added to it: (a) a paragraph
+  starts at `<%>` or marker `@`, (b) a paragraph starts at `<%>` only. The first start test read `<%>` only at the
+  very start of the text and missed `<!N><%>` in ZL3b. It was fixed to strip inline comments first.
+- Variant (b) with variant 7 (`@NNN;` words kept, as one letter `#`) matched IT2a and ZL3b A exactly and ZL3b B
+  in pages and paragraphs, not in words (22,289 against 22,295). The excess of these four cells was computed under
+  that reading, called R1, before any reviewed code was read.
+- Then `scripts/t910_par.py` and the parse it uses in `scripts/t806_tie.py` were read, as the issue allows after the
+  recount. Their unstated conventions are collected as reading R2: `<~>` is a gap like `<->`, whitespace splits
+  words, apostrophes and braces are removed, `@NNN;` codes stay distinct, and the rotation offset is
+  `randrange(1, n)`, never 0. The null's exact mean uses offsets 1..n-1 under R2.
+- Judged under R2 (the verdict rule above). R1 is reported beside it. The `--phase ladder` run logs every variant's
+  counts to `ladder.csv`.
