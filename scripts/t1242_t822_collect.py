@@ -33,10 +33,9 @@ def copy():
             (d / name).mkdir(exist_ok=True)
             for p in sorted((WORK / v / "tree/results" / name).iterdir()):
                 shutil.copy2(p, d / name / p.name)
-        if not (WORK / v / "out/f880x.log").exists():
-            continue
         c = OUT / "companion" / v
         c.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(WORK / v / "out/f763x.log", c / "t679_x1000.md")
         for r in ("ZL3b", "IT2a"):
             shutil.copy2(WORK / v / f"tree/results/t782x/gate_{r}.json", c / f"t782_gate_{r}_x1000.json")
         for p in sorted((WORK / v / "tree/results/t789x").iterdir()):
@@ -135,8 +134,6 @@ def main():
         w.writerow(["finding", "variant", "item", "bar_20_draws", "result_20", "bar_1000_draws", "result_1000", "passes_1000"])
         for v in ("V0", "V1"):
             c = OUT / "companion" / v
-            if not c.exists():
-                continue
             for res, tag in (("ZL3b", "t782_gate"), ("IT2a", "t782_gate")):
                 g20 = json.loads((OUT / v / "t782" / f"gate_{res}.json").read_text())
                 g = json.loads((c / f"t782_gate_{res}_x1000.json").read_text())
@@ -152,6 +149,14 @@ def main():
                     w.writerow(["F880", v, f"set {k} {res} gate", "plant>=16/20, false<=2/20",
                                 f"{g20['plant_hits']['0.03']}/20, {g20['false_hits']}/20", "plant>=800/1000, false<=100/1000",
                                 f"{g['plant_hits']['0.03']}/1000, {g['false_hits']}/1000", ok])
+            text = (c / "t679_x1000.md").read_text()
+            t20 = (OUT / v / "t679.md").read_text()
+            for res in ("ZL3b", "IT2a", "GC2a"):
+                a = re.search(rf"Formula calls for {res} · clean (\d+)/20, planted (\d+)/20", t20)
+                b = re.search(rf"Formula calls for {res} · clean (\d+)/1000, planted (\d+)/1000", text)
+                ok = int(b.group(1)) <= 50 and int(b.group(2)) >= 900
+                w.writerow(["F763", v, f"{res} controls", "clean<=1/20, plant>=18/20", f"{a.group(1)}/20, {a.group(2)}/20",
+                            "clean<=50/1000, plant>=900/1000", f"{b.group(1)}/1000, {b.group(2)}/1000", ok])
     inputs = {n: sha(WORK / v / p) for n, v, p in (("ZL3b V0", "V0", "repo/voynich_20261028/data/ZL3b-n.txt"),
                                                     ("ZL3b V1", "V1", "repo/voynich_20261028/data/ZL3b-n.txt"),
                                                     ("IT2a", "V1", "repo/voynich_20261028/data/IT2a-n.txt"),

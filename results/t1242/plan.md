@@ -51,3 +51,6 @@ The subset took 9 minutes, far under the estimate, so the parts marked "not run"
 1,000-draw companions are run too: T782 gates and T789 on V0, and T679 on V0 and V1. The same
 wrapper steps (`f874x-gate`, `f880x`, `f763x`), one process, in `scripts/t1242_companions.sh`.
 The declared subset and the decision rule stand; these add compared numbers.
+
+The addendum's steps all ran and exited 0, so nothing is left out of the companions. The collector's
+companion skips were then removed: `scripts/t1242_t822_collect.py` differs from T822's only in its output folder.
