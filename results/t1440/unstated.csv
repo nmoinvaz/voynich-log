@@ -1,0 +1,11 @@
+step,blind_choice,reviewed_convention,where,effect
+page names,every page header,page ids of the form f + number + r or v; drops the rosettes page (11 lines),scripts/fold.py:29,No change to any Voynich difference or 1st pct at four decimals
+glyph unit,one EVA letter,cth ckh cph cfh ch sh count as one glyph,scripts/fold.py:23,"Needed for the Voynich F1 and F3 cells (F1 pairs 78543 blind, 68355 reviewed). Alone, no call changes: Voynich 1st pct F1 -.0046 for -.0053, F3 -.0008 for -.0002"
+words with a mark outside a-z,marks deleted and the word kept,word keeps its place in the line but matches nothing and adds no glyphs,scripts/fold.py:40,"No call changes. Voynich 1st pct F2 -.0021 for -.0020, F3 -.0000 for -.0002"
+{...} letters,kept,deleted,scripts/fold.py:35,"Voynich F3 1st pct turns from -.0002 to +.0001 when kept (above 0 in 176 of 200 bootstrap seeds, against 17), which would call a pattern"
+Latin spelling,"ae and oe spelled out, accents stripped",v to u and j to i; any other character splits a word,scripts/fold.py:52-53,"No call changes. Plain Latin 1st pct F1 -.0126 for -.0138, F3 -.0085 for -.0081"
+distance null scope,"mean over the whole text, one value per mirror pair","comparisons inside the same unit, hits over comparisons",scripts/fold.py:96-100,No call changes. Voynich F2 difference +.0008 for -.0000
+position null scope,units of equal length in the whole text,other units of the same page; equal length in F1 only; front of one against back of the other,scripts/fold.py:101-105,"Voynich F3 1st pct turns from -.0002 to +.0014 over the whole text, which would call a pattern"
+planting,"each mirror pair with probability .15, one planted text per fold","15% of words of 4+ glyphs, of lines and of pages, one pair each; one text for all folds; seed 1",scripts/fold.py:59-80,"No call changes. Planted 1st pct +.0276 +.0430 +.0040 reviewed, +.1198 +.1384 +.1291 per pair: the reviewed control is far harder"
+bootstrap,pages with mirror pairs; null values fixed per mirror pair; index 10,all pages; nulls recomputed as hits over comparisons; seed 7; index 10,scripts/fold.py:141-145,Inside the draw tolerance
+page fold (not deciding),Jaccard; whole-text nulls,Jaccard; position null from the next page,scripts/fold.py:118-132,F4 cells match under this convention; F750 does not use them
