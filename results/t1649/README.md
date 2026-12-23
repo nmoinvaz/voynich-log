@@ -52,15 +52,15 @@ changes a count or a verdict. The two that touch the data:
 ## Where the recount departed from the stated rule
 
 T1632's plan states how a permutation is drawn: a sort of 56 random bits per unit. The recount used
-`random.shuffle` instead, against its own plan's silence on that step. Both draw uniform
+`random.shuffle` instead, and its own plan did not fix the method. Both draw uniform
 permutations, so only single draws differ.
 
 ## Independence
 
 * Before the counts were pushed (b399f1ea) I read what `plan.md` lists, and no t1632, t1606, t442 or
   t1600 script or log. I did not write T1632 or T1606.
-* Exposure: I rendered GC2a in T1619, T1633, T1635, T1636, T1642 and T1647 through T1607's code. My
-  memory index has one line on T1632's result and its page-share leak.
+* Exposure: I rendered GC2a in T1619, T1633, T1635, T1636, T1642 and T1647 through T1607's code. Before
+  starting I had also seen a one-line note of T1632's result and its page-share leak.
 * No rendering step came from memory. Reading `@NNN;` as one unit came from the data file, and `?`
   for an unmapped unit from T1606's plan.
 * The first `checks.csv`, in b399f1ea, failed 4 rows. Two were the `S B @` label. The check script now
