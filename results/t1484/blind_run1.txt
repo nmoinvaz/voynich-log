@@ -1,0 +1,109 @@
+== loader keep draws 200000 files 400 control_draws 2000
+rings 32 labels 363 unreadable 5
+tied 18
+equal_first 4 angle_locus_rho_first -0.106007
+equal_last 8 angle_locus_rho_last +0.337291
+equal_default 10 angle_locus_rho_default +0.373507
+test angle_first rings 32 labels 363 rho -0.004134 sd 0.055627 hits 188129 p 0.940645
+test angle_last rings 32 labels 363 rho +0.107430 sd 0.055369 hits 10377 p 0.051890
+test angle_default rings 32 labels 363 rho +0.094957 sd 0.055401 hits 17350 p 0.086755
+test locus_all rings 32 labels 363 rho +0.167106 sd 0.055557 hits 492 p 0.002465
+test locus_differ_default rings 22 labels 256 rho +0.172252 sd 0.065947 hits 1736 p 0.008685
+test angle_differ_default rings 22 labels 256 rho -0.052442 sd 0.066315 hits 86147 p 0.430738
+test angle_equal_default rings 10 labels 107 rho +0.109188 sd 0.101697 hits 56780 p 0.283904
+test locus_differ_fixed rings 28 labels 322 rho +0.152718 sd 0.058871 hits 1811 p 0.009060
+test angle_differ_fixed rings 28 labels 322 rho -0.040669 sd 0.058943 hits 98075 p 0.490378
+test angle_equal_fixed rings 4 labels 41 rho +0.278348 sd 0.165192 hits 18549 p 0.092750
+ring f69r Ro 22 22 -0.138196
+ring f69v Ri 28 28 +0.272455
+ring f70r1 Ri 9 9 +0.060652
+ring f70r1 Ri 6 6 +0.207020
+ring f70v2 Lz 18 19 -0.365100
+ring f70v2 Lz 10 10 -0.145644
+ring f70v1 Lz 10 10 +0.746525
+ring f70v1 Lz 5 5 -0.300000
+ring f71r Lz 10 10 +0.032325
+ring f71r Lz 5 5 +0.948683
+ring f71v Lz 10 10 +0.418511
+ring f71v Lz 5 5 -0.447214
+ring f72r1 Lz 10 10 -0.264647
+ring f72r1 Lz 5 5 +0.288675
+ring f72r2 Lz 5 5 -0.368932
+ring f72r2 Lz 15 15 -0.603597
+ring f72r2 Lz 9 9 -0.441894
+ring f72r3 Lz 12 12 +0.303620
+ring f72r3 Lz 10 11 -0.220193
+ring f72r3 Lz 7 7 +0.872872
+ring f72v3 Lz 18 18 -0.062867
+ring f72v3 Lz 12 12 +0.117456
+ring f72v2 Lz 18 18 -0.048187
+ring f72v2 Lz 12 12 -0.288829
+ring f72v1 Lz 18 20 -0.005461
+ring f72v1 Lz 10 10 -0.459238
+ring f73r Lz 4 4 +0.632456
+ring f73r Lz 16 16 -0.294515
+ring f73r Lz 10 10 +0.376608
+ring f73v Lz 4 4 +0.774597
+ring f73v Lz 16 16 -0.223241
+ring f73v Lz 9 10 +0.372678
+control plant none test angle found 6 of 400 share 0.0150
+control plant none test locus found 5 of 400 share 0.0125
+control plant angle test angle found 375 of 400 share 0.9375
+control plant angle test locus found 2 of 400 share 0.0050
+control plant locus test angle found 5 of 400 share 0.0125
+control plant locus test locus found 381 of 400 share 0.9525
+== loader drop draws 200000 files 400 control_draws 2000
+rings 32 labels 363 unreadable 5
+tied 18
+equal_first 4 angle_locus_rho_first -0.106007
+equal_last 8 angle_locus_rho_last +0.337291
+equal_default 10 angle_locus_rho_default +0.373507
+test angle_first rings 32 labels 363 rho -0.011484 sd 0.055620 hits 167131 p 0.835656
+test angle_last rings 32 labels 363 rho +0.105180 sd 0.055397 hits 11403 p 0.057020
+test angle_default rings 32 labels 363 rho +0.092707 sd 0.055383 hits 18859 p 0.094300
+test locus_all rings 32 labels 363 rho +0.175880 sd 0.055592 hits 282 p 0.001415
+test locus_differ_default rings 22 labels 256 rho +0.184766 sd 0.065962 hits 932 p 0.004665
+test angle_differ_default rings 22 labels 256 rho -0.062925 sd 0.066303 hits 68880 p 0.344403
+test angle_equal_default rings 10 labels 107 rho +0.109188 sd 0.101697 hits 56780 p 0.283904
+test locus_differ_fixed rings 28 labels 322 rho +0.162627 sd 0.058850 hits 1128 p 0.005645
+test angle_differ_fixed rings 28 labels 322 rho -0.048970 sd 0.058939 hits 81453 p 0.407268
+test angle_equal_fixed rings 4 labels 41 rho +0.278348 sd 0.165192 hits 18549 p 0.092750
+ring f69r Ro 22 22 -0.138196
+ring f69v Ri 28 28 +0.272455
+ring f70r1 Ri 9 9 +0.060652
+ring f70r1 Ri 6 6 +0.207020
+ring f70v2 Lz 18 19 -0.385075
+ring f70v2 Lz 10 10 -0.145644
+ring f70v1 Lz 10 10 +0.746525
+ring f70v1 Lz 5 5 -0.300000
+ring f71r Lz 10 10 +0.032325
+ring f71r Lz 5 5 +0.948683
+ring f71v Lz 10 10 +0.418511
+ring f71v Lz 5 5 -0.564288
+ring f72r1 Lz 10 10 -0.264647
+ring f72r1 Lz 5 5 +0.288675
+ring f72r2 Lz 5 5 -0.368932
+ring f72r2 Lz 15 15 -0.515685
+ring f72r2 Lz 9 9 -0.441894
+ring f72r3 Lz 12 12 +0.303620
+ring f72r3 Lz 10 11 -0.237809
+ring f72r3 Lz 7 7 +0.872872
+ring f72v3 Lz 18 18 -0.151044
+ring f72v3 Lz 12 12 +0.095583
+ring f72v2 Lz 18 18 -0.048187
+ring f72v2 Lz 12 12 -0.288829
+ring f72v1 Lz 18 20 -0.059868
+ring f72v1 Lz 10 10 -0.459238
+ring f73r Lz 4 4 +0.632456
+ring f73r Lz 16 16 -0.294515
+ring f73r Lz 10 10 +0.376608
+ring f73v Lz 4 4 +0.774597
+ring f73v Lz 16 16 -0.223241
+ring f73v Lz 9 10 +0.372678
+labels_differing_from_keep 8 [('f70v2', 3484), ('f71v', 3607), ('f72r2', 3673), ('f72r3', 3727), ('f72v3', 3757), ('f72v3', 3761), ('f72v3', 3774), ('f72v1', 3851)]
+control plant none test angle found 6 of 400 share 0.0150
+control plant none test locus found 5 of 400 share 0.0125
+control plant angle test angle found 367 of 400 share 0.9175
+control plant angle test locus found 1 of 400 share 0.0025
+control plant locus test angle found 6 of 400 share 0.0150
+control plant locus test locus found 379 of 400 share 0.9475

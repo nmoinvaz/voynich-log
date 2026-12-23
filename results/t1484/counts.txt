@@ -1,0 +1,100 @@
+== loader keep
+layout_same_without_at_split True
+test first rings 32 labels 363 rho -0.002008 p 0.972070 sd 0.055877 hits 194414
+test last rings 32 labels 363 rho 0.115217 p 0.039050 sd 0.055855 hits 7809
+test default rings 32 labels 363 rho 0.102639 p 0.065205 sd 0.055711 hits 13040
+test locus rings 32 labels 363 rho 0.164929 p 0.002770 sd 0.055592 hits 553
+test locus_differ_default rings 22 labels 256 rho 0.169198 p 0.010890 sd 0.066741 hits 2177
+test angle_differ_default rings 22 labels 256 rho -0.049983 p 0.453688 sd 0.066464 hits 90737
+test angle_equal_default rings 10 labels 107 rho 0.109188 p 0.283904 sd 0.101697 hits 56780
+test locus_differ_first rings 28 labels 322 rho 0.150119 p 0.010575 sd 0.059080 hits 2114
+test angle_differ_first rings 28 labels 322 rho -0.038615 p 0.513407 sd 0.059042 hits 102681
+test angle_equal_first rings 4 labels 41 rho 0.278348 p 0.092750 sd 0.165192 hits 18549
+ring f69r Ro labels 22 readable 22 rho -0.138196
+ring f69v Ri labels 28 readable 28 rho +0.272455
+ring f70r1 Ri labels 9 readable 9 rho +0.060652
+ring f70r1 Ri labels 6 readable 6 rho +0.207020
+ring f70v1 Lz labels 10 readable 10 rho +0.746525
+ring f70v1 Lz labels 5 readable 5 rho -0.300000
+ring f70v2 Lz labels 19 readable 18 rho -0.365100
+ring f70v2 Lz labels 10 readable 10 rho -0.145644
+ring f71r Lz labels 10 readable 10 rho +0.032325
+ring f71r Lz labels 5 readable 5 rho +0.948683
+ring f71v Lz labels 10 readable 10 rho +0.418511
+ring f71v Lz labels 5 readable 5 rho -0.447214
+ring f72r1 Lz labels 10 readable 10 rho -0.264647
+ring f72r1 Lz labels 5 readable 5 rho +0.288675
+ring f72r2 Lz labels 5 readable 5 rho -0.368932
+ring f72r2 Lz labels 15 readable 15 rho -0.603597
+ring f72r2 Lz labels 9 readable 9 rho -0.441894
+ring f72r3 Lz labels 12 readable 11 rho +0.293771
+ring f72r3 Lz labels 11 readable 10 rho -0.220193
+ring f72r3 Lz labels 7 readable 7 rho +0.872872
+ring f72v1 Lz labels 20 readable 17 rho +0.128032
+ring f72v1 Lz labels 10 readable 10 rho -0.459238
+ring f72v2 Lz labels 18 readable 18 rho -0.048187
+ring f72v2 Lz labels 12 readable 12 rho -0.288829
+ring f72v3 Lz labels 18 readable 17 rho -0.131026
+ring f72v3 Lz labels 12 readable 12 rho +0.117456
+ring f73r Lz labels 4 readable 4 rho +0.632456
+ring f73r Lz labels 16 readable 16 rho -0.294515
+ring f73r Lz labels 10 readable 10 rho +0.376608
+ring f73v Lz labels 4 readable 4 rho +0.774597
+ring f73v Lz labels 16 readable 16 rho -0.223241
+ring f73v Lz labels 10 readable 9 rho +0.372678
+control plant none test angle found 5 of 400 share 0.0125
+control plant none test locus found 3 of 400 share 0.0075
+control plant angle test angle found 381 of 400 share 0.9525
+control plant angle test locus found 4 of 400 share 0.0100
+control plant locus test angle found 2 of 400 share 0.0050
+control plant locus test locus found 386 of 400 share 0.9650
+== loader drop
+layout_same_without_at_split True
+test first rings 32 labels 363 rho -0.012670 p 0.820436 sd 0.055679 hits 164087
+test last rings 32 labels 363 rho 0.104321 p 0.060255 sd 0.055652 hits 12050
+test default rings 32 labels 363 rho 0.091812 p 0.098545 sd 0.055567 hits 19708
+test locus rings 32 labels 363 rho 0.173707 p 0.001810 sd 0.055551 hits 361
+test locus_differ_default rings 22 labels 256 rho 0.181698 p 0.005865 sd 0.066323 hits 1172
+test angle_differ_default rings 22 labels 256 rho -0.064825 p 0.328663 sd 0.066210 hits 65732
+test angle_equal_default rings 10 labels 107 rho 0.109188 p 0.283904 sd 0.101697 hits 56780
+test locus_differ_first rings 28 labels 322 rho 0.160130 p 0.006680 sd 0.058867 hits 1335
+test angle_differ_first rings 28 labels 322 rho -0.050429 p 0.393788 sd 0.058976 hits 78757
+test angle_equal_first rings 4 labels 41 rho 0.278348 p 0.092750 sd 0.165192 hits 18549
+ring f69r Ro labels 22 readable 22 rho -0.138196
+ring f69v Ri labels 28 readable 28 rho +0.272455
+ring f70r1 Ri labels 9 readable 9 rho +0.060652
+ring f70r1 Ri labels 6 readable 6 rho +0.207020
+ring f70v1 Lz labels 10 readable 10 rho +0.746525
+ring f70v1 Lz labels 5 readable 5 rho -0.300000
+ring f70v2 Lz labels 19 readable 18 rho -0.385075
+ring f70v2 Lz labels 10 readable 10 rho -0.145644
+ring f71r Lz labels 10 readable 10 rho +0.032325
+ring f71r Lz labels 5 readable 5 rho +0.948683
+ring f71v Lz labels 10 readable 10 rho +0.418511
+ring f71v Lz labels 5 readable 5 rho -0.564288
+ring f72r1 Lz labels 10 readable 10 rho -0.264647
+ring f72r1 Lz labels 5 readable 5 rho +0.288675
+ring f72r2 Lz labels 5 readable 5 rho -0.368932
+ring f72r2 Lz labels 15 readable 15 rho -0.515685
+ring f72r2 Lz labels 9 readable 9 rho -0.441894
+ring f72r3 Lz labels 12 readable 11 rho +0.293771
+ring f72r3 Lz labels 11 readable 10 rho -0.237809
+ring f72r3 Lz labels 7 readable 7 rho +0.872872
+ring f72v1 Lz labels 20 readable 18 rho -0.059868
+ring f72v1 Lz labels 10 readable 10 rho -0.459238
+ring f72v2 Lz labels 18 readable 18 rho -0.048187
+ring f72v2 Lz labels 12 readable 12 rho -0.288829
+ring f72v3 Lz labels 18 readable 18 rho -0.151044
+ring f72v3 Lz labels 12 readable 12 rho +0.095583
+ring f73r Lz labels 4 readable 4 rho +0.632456
+ring f73r Lz labels 16 readable 16 rho -0.294515
+ring f73r Lz labels 10 readable 10 rho +0.376608
+ring f73v Lz labels 4 readable 4 rho +0.774597
+ring f73v Lz labels 16 readable 16 rho -0.223241
+ring f73v Lz labels 10 readable 9 rho +0.372678
+control plant none test angle found 1 of 400 share 0.0025
+control plant none test locus found 5 of 400 share 0.0125
+control plant angle test angle found 374 of 400 share 0.9350
+control plant angle test locus found 2 of 400 share 0.0050
+control plant locus test angle found 6 of 400 share 0.0150
+control plant locus test locus found 382 of 400 share 0.9550

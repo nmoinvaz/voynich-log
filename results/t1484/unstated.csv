@@ -1,0 +1,11 @@
+step,convention in the reviewed code,blind choice,effect
+unreadable label,any word with a character outside a-z after cleaning (includes @nnn codes and apostrophes),only ? or an empty label,"8 unreadable against 5; rho first/last/default/locus -.0020/+.1152/+.1026/+.1649 against -.0041/+.1074/+.0950/+.1671; the logged values need the code convention"
+angle-against-locus rho weights,all labels of the ring,readable labels,-.108 against -.106
+angle order equals locus order,sort by (angle position; locus index) so equal angles count as equal order,position midrank equals index,none on the counts
+ring split,L runs also split at the @ mark; a page header ends a run,split on page or type only,none: same 32 rings and sizes
+readable subset,lengths and positions re-ranked over readable labels,same,none
+glyph units,cth ckh cph cfh ch sh count one each,same,none
+brace letters,kept (the loader committed with T527),kept (primary),none; deleting them fails 35 deciding rows
+planted trim rank,order by (angle position; locus index),midrank of position,control shares only
+null sd,root mean square of the null (not centered),centered sd,none at four decimals
+draws for descriptive rows,100000 (plan.md of T559 says 200000),200000,none beyond draw noise
