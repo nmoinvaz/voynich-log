@@ -20,7 +20,15 @@ BLIND = {
     "short_min": "3",
     "short_max": "6",
     "long_min": "10",
+    "pages": "all",     # all | rv (drop page names without r or v, such as fRos)
+    "tilde": "split",   # split | join
+    "braces": "keep",   # keep | drop the letters inside {...}
+    "alt": "first",     # first | last branch of [a:b]
+    "length": "kept",   # kept | all: whether dropped words still count toward line length
 }
+
+# T089's own choices where the report and task row are silent, read after the blind counts.
+JUDGED = dict(BLIND, pages="rv", tilde="join", bad="drop", braces="drop")
 
 
 def below_normal():
@@ -53,15 +61,20 @@ def loci(path):
 
 def words(text, conv):
     text = re.sub(r"<![^>]*>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    text = re.sub(r"<[-~]>", "." if conv["gap"] == "split" else "", text)
+    branch = 0 if conv["alt"] == "first" else -1
+    text = re.sub(r"\[([^\]]*)\]", lambda m: m.group(1).split(":")[branch], text)
+    text = text.replace("<->", "." if conv["gap"] == "split" else "")
+    text = text.replace("<~>", "." if conv["tilde"] == "split" else "")
     text = re.sub(r"<[^>]*>", "", text)
+    if conv["braces"] == "drop":
+        text = re.sub(r"\{[^}]*\}", "", text)
     text = text.replace("{", "").replace("}", "")
     text = text.replace(",", "." if conv["comma"] == "split" else "")
     found = [w for w in (p.strip() for p in text.split(".")) if w]
+    kept = found
     if conv["bad"] == "drop":
-        found = [w for w in found if re.fullmatch(r"[a-z']+", w)]
-    return found
+        kept = [w for w in found if re.fullmatch(r"[a-z]+", w)]
+    return kept, len(found if conv["length"] == "all" else kept)
 
 
 def ending(word):
@@ -79,8 +92,12 @@ def ending(word):
 def read_lines(dl, conv):
     path = os.path.join(dl, "ZL3b-n.txt")
     for number, page, lang, kind, text in loci(path):
+        if conv["pages"] == "rv" and not re.fullmatch(r"f\d+[rv]\d?", page):
+            continue
         if lang == "B" and (conv["loci"] == "all" or kind == "P"):
-            yield number, page, words(text, conv)
+            kept, size = words(text, conv)
+            if kept:
+                yield number, page, kept, size
 
 
 def count(lines, conv):
@@ -91,15 +108,15 @@ def count(lines, conv):
     n_lines = dict.fromkeys(GROUPS, 0)
     cells = {(g, p, e): 0 for g in GROUPS for p in POSITIONS for e in ENDINGS}
     members = []
-    for number, page, ws in lines:
-        if low <= len(ws) <= high:
+    for number, page, ws, size in lines:
+        if low <= size <= high:
             group = "short"
-        elif len(ws) >= long_min:
+        elif size >= long_min:
             group = "long"
         else:
             continue
         n_lines[group] += 1
-        members.append((number, page, group, len(ws), ws[-1], ending(ws[-1])))
+        members.append((number, page, group, size, ws[-1], ending(ws[-1])))
         cells[group, "final", ending(ws[-1])] += 1
         for w in ws[mid]:
             cells[group, "mid", ending(w)] += 1
@@ -153,8 +170,9 @@ def main():
     ap.add_argument("dl")
     ap.add_argument("out")
     ap.add_argument("--set", action="append", default=[], metavar="KEY=VALUE")
+    ap.add_argument("--judged", action="store_true")
     args = ap.parse_args()
-    conv = dict(BLIND)
+    conv = dict(JUDGED if args.judged else BLIND)
     for item in args.set:
         key, value = item.split("=", 1)
         if key not in conv:
