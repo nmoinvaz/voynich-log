@@ -77,10 +77,11 @@ def main():
     research = Path(a.research).resolve()
     fab = research / "research/2026-12-19-fabrication"
     sys.path.insert(0, str(HERE))
+    # the ledger loaders read four paths from sys.argv at import; mx.setup then sets the real ones
+    argv, sys.argv = sys.argv, [sys.argv[0], str(research), a.dl, "unused", a.dl]
     import mx
     mx.setup(str(research), str(Path(a.dl).resolve()))
     sys.path.insert(0, str(fab))
-    argv, sys.argv = sys.argv, [sys.argv[0]]
     import fabriquer as F1
     import fabriquer2 as F2
     import fabriquer3 as F3
