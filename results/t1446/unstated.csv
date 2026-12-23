@@ -1,0 +1,10 @@
+step,reviewed_code,blind_choice,effect_on_values,effect_on_call
+Dioscorides tokenizer,"runs of Greek letters only, so Latin apparatus in the kept footnotes is dropped","every letter run",12 of 16 change,none: 2 bands pass
+Dioscorides first chapter div (book 1 preface),dropped,kept,8 of 16 change,none
+Chapter-title name,"first word of each chapter, later-book prefaces included","first word outside footnotes, no preface",5 of 16 change for the preface part,none
+Short chapters,kept only with more than 5 words,kept if any word,none,none
+Chapter extent,"chapter start tag to the next one, so book headings and back matter are inside","the chapter element",4 of 16 change,none
+Brace letters,"kept, in paragraphs and labels",run both ways,8 of 16 change if paragraphs delete them (pre-T155),none
+"<~> in a locus",deleted so the two sides join,splits words,2 of 16 change,none
+Apostrophe,word dropped,apostrophe deleted and word kept,4 of 16 change,none
+Folios,f<number><r or v> only so fRos is left out,every page,9 of 16 change,none
