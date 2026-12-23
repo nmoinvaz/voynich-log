@@ -1,0 +1,9 @@
+step,reviewed_code,first_pass,effect
+"A line's class comes from its first all a-z word; a line with none is dropped",scripts/nulls_hapax_confirm.py:25-26,First token; an empty line is kept,"Decides the exact counts. First-token rule gives ZL D 39, -2, 1 and F 64 (not 40, -1, 3 and 63); IT2a D at two lines -2 (not -1). 29 ZL and 8 IT2a lines change class; 1 ZL line is dropped"
+Only pages named f<number><r or v> are read,"scripts/nulls_hapax_confirm.py:18,20",All pages,"fRos left out: ZL pairs 3318, 2603, 1952 become 3311, 2600, 1951; no D changes; IT2a unchanged"
+An @ locus also starts a paragraph,scripts/nulls_hapax_confirm.py:23,Only <%>,"ZL pairs 3314, 2605, 1958 become 3311, 2600, 1951 (709 to 712 paragraphs); IT2a 3279, 2563, 1916 become 3277, 2560, 1912; no D changes"
+<$> does not end a paragraph,scripts/t325_oddity_screen.py:30,<$> ends it,No effect with the other conventions on; alone it moves ZL pairs by 1 to 3
+<~> joins the two words,scripts/nulls_hapax_confirm.py:22-24,Splits them,No effect on any exact value
+All A paragraphs come before all B,scripts/t644_position.py:29,File order,Draw order only
+"Null draws run paragraph by paragraph, 5,000 block then 5,000 free shuffles, only where both glyphs occur",scripts/t644_position.py:104-118,Draw by draw over all paragraphs,"Draws only. Reviewed order gives every block, distance and omission p in tables.md exactly. My order gives 1 ZL block hit, not 0"
+Drift grid shuffles every paragraph holding both glyphs before drawing keys,"scripts/t644_position.py:167-168",Shuffle and keys paragraph by paragraph,"Draws only. Reviewed order gives the drift table exactly. My order picks IT2a strength .1, not .2 (mean D 12.94 against 12.87)"

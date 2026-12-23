@@ -1,0 +1,195 @@
+name,T644,recount,tolerance,pass,deciding,where,reviewed_draw_order
+ZL3b D1,40,40,0,yes,yes,findings.csv:728,
+ZL3b D2,-1,-1,0,yes,yes,findings.csv:728,
+ZL3b D3,3,3,0,yes,yes,findings.csv:728,
+ZL3b orientation p,2.0e-6,1.998829232e-06,5e-08,yes,yes,findings.csv:728,
+ZL3b block p,.0002,0.000399920016,0.00165,yes,yes,findings.csv:728,0.000199960008
+ZL3b block draws reaching D,0,1,8.498,yes,yes,findings.csv:728,0
+ZL3b orientation p < .001 without any one page,true,max 2.7e-05 (f49v),boolean,yes,yes,findings.csv:728,2.70004e-05
+ZL3b block p < .001 without any one page,true,max 0.0008 (f42v),boolean,yes,yes,findings.csv:728,0.00019996
+ZL3b orientation p < .001 without any one quire,true,max 0.000112 (M),boolean,yes,yes,findings.csv:728,0.000111811
+ZL3b block p < .001 without any one quire,true,max 0.0006 (F),boolean,yes,yes,findings.csv:728,0.00079984
+ZL3b o-q rate highest at one line,true,0.01631 -0.00615 -0.00051,boolean,yes,yes,findings.csv:728,
+ZL3b d-q rate highest at one line,true,0.01299 -0.00154 -0.00154,boolean,yes,yes,findings.csv:728,
+ZL3b ordered plants called,20,20,5.77,yes,yes,findings.csv:728,
+ZL3b drift largest mean D,14.1,14.048,1.292,yes,yes,findings.csv:728,14.132
+ZL3b drift controls called,0,0,5.77,yes,yes,findings.csv:728,
+ZL3b gates: ordered >= 18 and drift <= 1,true,20 and 0,boolean,yes,yes,findings.csv:728,
+ZL3b immediate-neighbor call,true,"orientation 2e-06, block 0.0004, rates 0.01208 -0.00038 0.00154",boolean,yes,yes,findings.csv:728,
+IT2a D1,39,39,0,yes,yes,findings.csv:728,
+IT2a D2,-1,-1,0,yes,yes,findings.csv:728,
+IT2a D3,-1,-1,0,yes,yes,findings.csv:728,
+IT2a orientation p,1.3e-6,1.305624982e-06,5e-08,yes,yes,findings.csv:728,
+IT2a block p,.0002,0.000199960008,0.001181,yes,yes,findings.csv:728,0.000199960008
+IT2a block draws reaching D,0,0,6.156,yes,yes,findings.csv:728,0
+IT2a orientation p < .001 without any one page,true,max 1.82e-05 (f49v),boolean,yes,yes,findings.csv:728,1.82265e-05
+IT2a block p < .001 without any one page,true,max 0.0008 (f37v),boolean,yes,yes,findings.csv:728,0.00019996
+IT2a orientation p < .001 without any one quire,true,max 4.12e-05 (M),boolean,yes,yes,findings.csv:728,4.12153e-05
+IT2a block p < .001 without any one quire,true,max 0.0008 (M),boolean,yes,yes,findings.csv:728,0.00039992
+IT2a o-q rate highest at one line,true,0.01739 -0.00781 0.00105,boolean,yes,yes,findings.csv:728,
+IT2a d-q rate highest at one line,true,0.01495 -0.00117 -0.00314,boolean,yes,yes,findings.csv:728,
+IT2a ordered plants called,20,20,5.77,yes,yes,findings.csv:728,
+IT2a drift largest mean D,12.8,12.942,1.377,yes,yes,findings.csv:728,12.784
+IT2a drift controls called,0,0,5.77,yes,yes,findings.csv:728,
+IT2a gates: ordered >= 18 and drift <= 1,true,20 and 0,boolean,yes,yes,findings.csv:728,
+IT2a immediate-neighbor call,true,"orientation 1.3e-06, block 0.0002, rates 0.01190 -0.00039 -0.00052",boolean,yes,yes,findings.csv:728,
+ZL3b drift 0.0 mean F (reviewed draw order),37.284,37.284,0.0005,yes,no,results/t644/tables.md:7,
+ZL3b drift 0.0 mean D,12.814,12.35,1.376,yes,no,results/t644/tables.md:7,12.814
+ZL3b chosen drift strength (reviewed draw order),0.1,0.1,0,yes,no,results/t644/tables.md:8,0.1
+ZL3b drift 0.1 mean F (reviewed draw order),36.558,36.558,0.0005,yes,no,results/t644/tables.md:8,
+ZL3b drift 0.1 mean D,14.132,14.048,1.243,yes,no,results/t644/tables.md:8,14.132
+ZL3b drift 0.2 mean F (reviewed draw order),33.658,33.658,0.0005,yes,no,results/t644/tables.md:9,
+ZL3b drift 0.2 mean D,13.506,13.436,1.118,yes,no,results/t644/tables.md:9,13.506
+ZL3b drift 0.3 mean F (reviewed draw order),29.954,29.954,0.0005,yes,no,results/t644/tables.md:10,
+ZL3b drift 0.3 mean D,12.034,12.24,1.027,yes,no,results/t644/tables.md:10,12.034
+ZL3b drift 0.4 mean F (reviewed draw order),26.258,26.258,0.0005,yes,no,results/t644/tables.md:11,
+ZL3b drift 0.4 mean D,10.480,10.554,0.8499,yes,no,results/t644/tables.md:11,10.48
+ZL3b drift 0.5 mean F (reviewed draw order),22.202,22.202,0.0005,yes,no,results/t644/tables.md:12,
+ZL3b drift 0.5 mean D,7.370,7.244,0.6515,yes,no,results/t644/tables.md:12,7.37
+ZL3b drift 0.6 mean F (reviewed draw order),19.514,19.514,0.0005,yes,no,results/t644/tables.md:13,
+ZL3b drift 0.6 mean D,3.908,3.852,0.4758,yes,no,results/t644/tables.md:13,3.908
+ZL3b drift 0.7 mean F (reviewed draw order),18.226,18.226,0.0005,yes,no,results/t644/tables.md:14,
+ZL3b drift 0.7 mean D,2.004,1.952,0.349,yes,no,results/t644/tables.md:14,2.004
+ZL3b drift 0.8 mean F (reviewed draw order),17.502,17.502,0.0005,yes,no,results/t644/tables.md:15,
+ZL3b drift 0.8 mean D,0.822,0.878,0.2352,yes,no,results/t644/tables.md:15,0.822
+ZL3b drift 0.9 mean F (reviewed draw order),17.102,17.102,0.0005,yes,no,results/t644/tables.md:16,
+ZL3b drift 0.9 mean D,0.194,0.2,0.1103,yes,no,results/t644/tables.md:16,0.194
+ZL3b drift 1.0 mean F (reviewed draw order),17.000,17,0.0005,yes,no,results/t644/tables.md:17,
+ZL3b drift 1.0 mean D,0.000,0,0.0005,yes,no,results/t644/tables.md:17,0
+IT2a drift 0.0 mean F (reviewed draw order),35.544,35.544,0.0005,yes,no,results/t644/tables.md:18,
+IT2a drift 0.0 mean D,10.970,11.17,1.336,yes,no,results/t644/tables.md:18,10.97
+IT2a drift 0.1 mean F (reviewed draw order),35.104,35.104,0.0005,yes,no,results/t644/tables.md:19,
+IT2a drift 0.1 mean D,12.582,12.942,1.327,yes,no,results/t644/tables.md:19,12.582
+IT2a chosen drift strength (reviewed draw order),0.2,0.2,0,yes,no,results/t644/tables.md:20,0.1
+IT2a drift 0.2 mean F (reviewed draw order),32.944,32.944,0.0005,yes,no,results/t644/tables.md:20,
+IT2a drift 0.2 mean D,12.784,12.872,1.181,yes,no,results/t644/tables.md:20,12.784
+IT2a drift 0.3 mean F (reviewed draw order),29.406,29.406,0.0005,yes,no,results/t644/tables.md:21,
+IT2a drift 0.3 mean D,11.582,11.81,1.031,yes,no,results/t644/tables.md:21,11.582
+IT2a drift 0.4 mean F (reviewed draw order),25.608,25.608,0.0005,yes,no,results/t644/tables.md:22,
+IT2a drift 0.4 mean D,9.668,9.84,0.7875,yes,no,results/t644/tables.md:22,9.668
+IT2a drift 0.5 mean F (reviewed draw order),21.698,21.698,0.0005,yes,no,results/t644/tables.md:23,
+IT2a drift 0.5 mean D,6.706,6.35,0.6093,yes,no,results/t644/tables.md:23,6.706
+IT2a drift 0.6 mean F (reviewed draw order),18.932,18.932,0.0005,yes,no,results/t644/tables.md:24,
+IT2a drift 0.6 mean D,3.196,2.948,0.4581,yes,no,results/t644/tables.md:24,3.196
+IT2a drift 0.7 mean F (reviewed draw order),17.434,17.434,0.0005,yes,no,results/t644/tables.md:25,
+IT2a drift 0.7 mean D,1.118,0.984,0.3299,yes,no,results/t644/tables.md:25,1.118
+IT2a drift 0.8 mean F (reviewed draw order),16.606,16.606,0.0005,yes,no,results/t644/tables.md:26,
+IT2a drift 0.8 mean D,-0.130,-0.176,0.2143,yes,no,results/t644/tables.md:26,-0.13
+IT2a drift 0.9 mean F (reviewed draw order),16.144,16.144,0.0005,yes,no,results/t644/tables.md:27,
+IT2a drift 0.9 mean D,-0.782,-0.814,0.1113,yes,no,results/t644/tables.md:27,-0.782
+IT2a drift 1.0 mean F (reviewed draw order),16.000,16,0.0005,yes,no,results/t644/tables.md:28,
+IT2a drift 1.0 mean D,-1.000,-1,0.0005,yes,no,results/t644/tables.md:28,-1
+ZL3b ordered controls orientation,20,20,5.77,yes,no,results/t644/tables.md:34,
+ZL3b ordered controls blocks,20,20,5.77,yes,no,results/t644/tables.md:34,
+ZL3b ordered controls distance,20,20,5.77,yes,no,results/t644/tables.md:34,
+ZL3b ordered controls joint,20,20,5.77,yes,no,results/t644/tables.md:34,
+ZL3b drift controls orientation,2,1,7.773,yes,no,results/t644/tables.md:35,
+ZL3b drift controls blocks,0,0,5.77,yes,no,results/t644/tables.md:35,
+ZL3b drift controls distance,8,11,13.1,yes,no,results/t644/tables.md:35,
+ZL3b drift controls joint,0,0,5.77,yes,no,results/t644/tables.md:35,
+IT2a ordered controls orientation,20,20,5.77,yes,no,results/t644/tables.md:36,
+IT2a ordered controls blocks,20,20,5.77,yes,no,results/t644/tables.md:36,
+IT2a ordered controls distance,20,20,5.77,yes,no,results/t644/tables.md:36,
+IT2a ordered controls joint,20,20,5.77,yes,no,results/t644/tables.md:36,
+IT2a drift controls orientation,2,1,7.773,yes,no,results/t644/tables.md:37,
+IT2a drift controls blocks,0,0,5.77,yes,no,results/t644/tables.md:37,
+IT2a drift controls distance,3,6,12.28,yes,no,results/t644/tables.md:37,
+IT2a drift controls joint,0,0,5.77,yes,no,results/t644/tables.md:37,
+ZL3b q-ch F1,63,63,0,yes,no,results/t644/tables.md:43,
+ZL3b q-ch D1,40,40,0,yes,no,results/t644/tables.md:43,
+ZL3b q-ch D2,-1,-1,0,yes,no,results/t644/tables.md:43,
+ZL3b q-ch D3,3,3,0,yes,no,results/t644/tables.md:43,
+ZL3b q-ch rate1,0.012081,0.01208094231,5e-07,yes,no,results/t644/tables.md:43,
+ZL3b q-ch rate2,-0.000385,-0.0003846153846,5e-07,yes,no,results/t644/tables.md:43,
+ZL3b q-ch rate3,0.001538,0.001537672988,5e-07,yes,no,results/t644/tables.md:43,
+ZL3b q-ch p-orient,1.998829e-06,1.998829232e-06,5e-13,yes,no,results/t644/tables.md:43,
+ZL3b q-ch p_block,0.00019996,0.000399920016,0.0016,yes,no,results/t644/tables.md:43,0.000199960008
+ZL3b q-ch p_distance2,0.7110578,0.7212557489,0.03587,yes,no,results/t644/tables.md:43,0.7110577884
+ZL3b q-ch p_distance3,0.3227355,0.3331333733,0.03771,yes,no,results/t644/tables.md:43,0.3227354529
+ZL3b o-q F1,130,130,0,yes,no,results/t644/tables.md:44,
+ZL3b o-q D1,54,54,0,yes,no,results/t644/tables.md:44,
+ZL3b o-q D2,-16,-16,0,yes,no,results/t644/tables.md:44,
+ZL3b o-q D3,-1,-1,0,yes,no,results/t644/tables.md:44,
+ZL3b o-q rate1,0.016309,0.01630927212,5e-07,yes,no,results/t644/tables.md:44,
+ZL3b o-q rate2,-0.006154,-0.006153846154,5e-07,yes,no,results/t644/tables.md:44,
+ZL3b o-q rate3,-0.000513,-0.0005125576627,5e-07,yes,no,results/t644/tables.md:44,
+ZL3b o-q p-orient,0.0001578861,0.0001578861064,5e-11,yes,no,results/t644/tables.md:44,
+ZL3b o-q p_block,0.00179964,0.00099980004,0.002528,yes,no,results/t644/tables.md:44,0.001799640072
+ZL3b o-q p_distance2,0.9960008,0.9978004399,0.003748,yes,no,results/t644/tables.md:44,0.9960007998
+ZL3b o-q p_distance3,0.7830434,0.7948410318,0.03231,yes,no,results/t644/tables.md:44,0.7830433913
+ZL3b d-q F1,119,119,0,yes,no,results/t644/tables.md:45,
+ZL3b d-q D1,43,43,0,yes,no,results/t644/tables.md:45,
+ZL3b d-q D2,-4,-4,0,yes,no,results/t644/tables.md:45,
+ZL3b d-q D3,-3,-3,0,yes,no,results/t644/tables.md:45,
+ZL3b d-q rate1,0.012987,0.01298701299,5e-07,yes,no,results/t644/tables.md:45,
+ZL3b d-q rate2,-0.001538,-0.001538461538,5e-07,yes,no,results/t644/tables.md:45,
+ZL3b d-q rate3,-0.001538,-0.001537672988,5e-07,yes,no,results/t644/tables.md:45,
+ZL3b d-q p-orient,0.001924014,0.001924014487,5e-10,yes,no,results/t644/tables.md:45,
+ZL3b d-q p_block,0.00219956,0.001599680064,0.003197,yes,no,results/t644/tables.md:45,0.002199560088
+ZL3b d-q p_distance2,0.9696061,0.9644071186,0.01482,yes,no,results/t644/tables.md:45,0.9696060788
+ZL3b d-q p_distance3,0.9658068,0.9690061988,0.01386,yes,no,results/t644/tables.md:45,0.9658068386
+IT2a q-ch F1,62,62,0,yes,no,results/t644/tables.md:46,
+IT2a q-ch D1,39,39,0,yes,no,results/t644/tables.md:46,
+IT2a q-ch D2,-1,-1,0,yes,no,results/t644/tables.md:46,
+IT2a q-ch D3,-1,-1,0,yes,no,results/t644/tables.md:46,
+IT2a q-ch rate1,0.011901,0.01190112908,5e-07,yes,no,results/t644/tables.md:46,
+IT2a q-ch rate2,-0.000391,-0.000390625,5e-07,yes,no,results/t644/tables.md:46,
+IT2a q-ch rate3,-0.000523,-0.0005230125523,5e-07,yes,no,results/t644/tables.md:46,
+IT2a q-ch p-orient,1.305625e-06,1.305624982e-06,5e-13,yes,no,results/t644/tables.md:46,
+IT2a q-ch p_block,0.00019996,0.000199960008,0.001131,yes,no,results/t644/tables.md:46,0.000199960008
+IT2a q-ch p_distance2,0.6720656,0.6644671066,0.03777,yes,no,results/t644/tables.md:46,0.6720655869
+IT2a q-ch p_distance3,0.5982803,0.599680064,0.0392,yes,no,results/t644/tables.md:46,0.5982803439
+IT2a o-q F1,134,134,0,yes,no,results/t644/tables.md:47,
+IT2a o-q D1,57,57,0,yes,no,results/t644/tables.md:47,
+IT2a o-q D2,-20,-20,0,yes,no,results/t644/tables.md:47,
+IT2a o-q D3,2,2,0,yes,no,results/t644/tables.md:47,
+IT2a o-q rate1,0.017394,0.01739395789,5e-07,yes,no,results/t644/tables.md:47,
+IT2a o-q rate2,-0.007812,-0.0078125,5e-07,yes,no,results/t644/tables.md:47,
+IT2a o-q rate3,0.001046,0.001046025105,5e-07,yes,no,results/t644/tables.md:47,
+IT2a o-q p-orient,0.0006669143,0.0006669143171,5e-11,yes,no,results/t644/tables.md:47,
+IT2a o-q p_block,0.0019996,0.001799640072,0.003391,yes,no,results/t644/tables.md:47,0.00199960008
+IT2a o-q p_distance2,0.9996001,0.99980004,0.001131,yes,no,results/t644/tables.md:47,0.99960008
+IT2a o-q p_distance3,0.6786643,0.6956608678,0.03681,yes,no,results/t644/tables.md:47,0.6786642671
+IT2a d-q F1,123,123,0,yes,no,results/t644/tables.md:48,
+IT2a d-q D1,49,49,0,yes,no,results/t644/tables.md:48,
+IT2a d-q D2,-3,-3,0,yes,no,results/t644/tables.md:48,
+IT2a d-q D3,-6,-6,0,yes,no,results/t644/tables.md:48,
+IT2a d-q rate1,0.014953,0.01495270064,5e-07,yes,no,results/t644/tables.md:48,
+IT2a d-q rate2,-0.001172,-0.001171875,5e-07,yes,no,results/t644/tables.md:48,
+IT2a d-q rate3,-0.003138,-0.003138075314,5e-07,yes,no,results/t644/tables.md:48,
+IT2a d-q p-orient,0.003222797,0.00322279679,5e-10,yes,no,results/t644/tables.md:48,
+IT2a d-q p_block,0.00119976,0.001199760048,0.002769,yes,no,results/t644/tables.md:48,0.001199760048
+IT2a d-q p_distance2,0.9830034,0.9812037592,0.01086,yes,no,results/t644/tables.md:48,0.9830033993
+IT2a d-q p_distance3,0.9926015,0.9954009198,0.005413,yes,no,results/t644/tables.md:48,0.9926014797
+ZL3b page groups (orientation),196,196,0,yes,no,results/t644/tables.md:54,
+"ZL3b largest orientation p without one page (T644 names f49v, recount f49v)",2.700044e-05,2.700044324e-05,5e-12,yes,no,results/t644/tables.md:54,
+ZL3b page groups (block),196,196,0,yes,no,results/t644/tables.md:55,
+"ZL3b largest block p without one page (T644 names f1r, recount f42v)",0.00019996,0.000799840032,0.002262,yes,no,results/t644/tables.md:55,0.000199960008
+ZL3b page groups (distance2),196,196,0,yes,no,results/t644/tables.md:56,
+"ZL3b largest distance2 p without one page (T644 names f32r, recount f77r)",0.7864427,0.7832433513,0.03296,yes,no,results/t644/tables.md:56,0.7864427115
+ZL3b page groups (distance3),196,196,0,yes,no,results/t644/tables.md:57,
+"ZL3b largest distance3 p without one page (T644 names f83v, recount f83v)",0.4379124,0.4453109378,0.03976,yes,no,results/t644/tables.md:57,0.4379124175
+ZL3b quire groups (orientation),14,14,0,yes,no,results/t644/tables.md:58,
+"ZL3b largest orientation p without one quire (T644 names M, recount M)",0.0001118106,0.000111810606,5e-11,yes,no,results/t644/tables.md:58,
+ZL3b quire groups (block),14,14,0,yes,no,results/t644/tables.md:59,
+"ZL3b largest block p without one quire (T644 names G, recount F)",0.00079984,0.000599880024,0.001959,yes,no,results/t644/tables.md:59,0.000799840032
+ZL3b quire groups (distance2),14,14,0,yes,no,results/t644/tables.md:60,
+"ZL3b largest distance2 p without one quire (T644 names A, recount A)",0.8528294,0.8466306739,0.02883,yes,no,results/t644/tables.md:60,0.8528294341
+ZL3b quire groups (distance3),14,14,0,yes,no,results/t644/tables.md:61,
+"ZL3b largest distance3 p without one quire (T644 names M, recount M)",0.6612677,0.6560687862,0.038,yes,no,results/t644/tables.md:61,0.6612677465
+IT2a page groups (orientation),196,196,0,yes,no,results/t644/tables.md:62,
+"IT2a largest orientation p without one page (T644 names f49v, recount f49v)",1.822645e-05,1.82264548e-05,5e-12,yes,no,results/t644/tables.md:62,
+IT2a page groups (block),196,196,0,yes,no,results/t644/tables.md:63,
+"IT2a largest block p without one page (T644 names f1r, recount f37v)",0.00019996,0.000799840032,0.002262,yes,no,results/t644/tables.md:63,0.000199960008
+IT2a page groups (distance2),196,196,0,yes,no,results/t644/tables.md:64,
+"IT2a largest distance2 p without one page (T644 names f40v, recount f32r)",0.7430514,0.7414517097,0.03503,yes,no,results/t644/tables.md:64,0.7430513897
+IT2a page groups (distance3),196,196,0,yes,no,results/t644/tables.md:65,
+"IT2a largest distance3 p without one page (T644 names f83v, recount f83v)",0.7164567,0.7120575885,0.03622,yes,no,results/t644/tables.md:65,0.7164567087
+IT2a quire groups (orientation),14,14,0,yes,no,results/t644/tables.md:66,
+"IT2a largest orientation p without one quire (T644 names M, recount M)",4.121532e-05,4.121532409e-05,5e-12,yes,no,results/t644/tables.md:66,
+IT2a quire groups (block),14,14,0,yes,no,results/t644/tables.md:67,
+"IT2a largest block p without one quire (T644 names G, recount M)",0.00039992,0.000799840032,0.002262,yes,no,results/t644/tables.md:67,0.000399920016
+IT2a quire groups (distance2),14,14,0,yes,no,results/t644/tables.md:68,
+"IT2a largest distance2 p without one quire (T644 names A, recount A)",0.8166367,0.8150369926,0.03106,yes,no,results/t644/tables.md:68,0.8166366727
+IT2a quire groups (distance3),14,14,0,yes,no,results/t644/tables.md:69,
+"IT2a largest distance3 p without one quire (T644 names M, recount M)",0.8806239,0.8860227954,0.02542,yes,no,results/t644/tables.md:69,0.8806238752
