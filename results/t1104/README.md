@@ -95,5 +95,5 @@ changed, so it reads and writes `results/t1104/replay`. `t1104_run.sh`,
   was not committed, so it was not rerun.
 - F857 also cites T819's binomial plant (18 and 19 of 20). That is T819's number and
   outside this replay.
-- Same machine family, data files and scripts: this shows the numbers reproduce, not
-  that the method is right.
+- The replay runs the same code on the same kind of machine (the graph's host footnote
+  matches). It shows the numbers reproduce, not that the method is right.
