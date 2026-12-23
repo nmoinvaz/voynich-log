@@ -1,0 +1,17 @@
+option,text,pairs,js_consecutive,js_random,p,breaks
+pairs=adjacent,A,119,0.822332,0.869424,0.004975,none
+pairs=adjacent,B,319,0.834416,0.889113,0.004975,pairs; JS consecutive
+gap=split,A,119,0.822332,0.869424,0.004975,none
+gap=split,B,350,0.836393,0.889066,0.004975,JS consecutive
+gap=join,A,119,0.836948,0.884140,0.004975,JS consecutive; JS random
+gap=join,B,349,0.837997,0.890421,0.004975,pairs; JS consecutive
+para=marks,A,119,0.822332,0.869424,0.004975,none
+para=marks,B,350,0.836375,0.889011,0.004975,JS consecutive
+braces=delete,A,119,0.820213,0.867050,0.004975,JS consecutive; JS random
+braces=delete,B,351,0.836597,0.888997,0.004975,pairs
+pages=all,A,119,0.822332,0.869424,0.004975,none
+pages=all,B,350,0.836506,0.889113,0.004975,none
+latin_page=4,Latin,1125,0.775545,0.865988,0.004975,pairs; JS consecutive
+per_draw=300,A,119,0.822332,0.869659,0.004975,none
+per_draw=300,B,350,0.836506,0.889121,0.004975,none
+per_draw=300,Latin,1200,0.773869,0.866308,0.004975,none

@@ -1,0 +1,29 @@
+{
+ "table": [
+  "## T189: do neighboring paragraphs share a topic?",
+  "",
+  "| Text | Consecutive pairs | JS consecutive | JS random (mean of 200 draws) | p |",
+  "|---|---:|---:|---:|---:|",
+  "| Latin 40-word paragraphs (control) | 1200 | 0.774 | 0.866 | 0.005 |",
+  "| Voynich A | 119 | 0.822 | 0.870 | 0.005 |",
+  "| Voynich B | 350 | 0.837 | 0.889 | 0.005 |",
+  ""
+ ],
+ "values": {
+  "Latin 40-word paragraphs (control)": [
+   0.773868627609,
+   0.866307090097,
+   0.004975124378
+  ],
+  "Voynich A": [
+   0.82233153992,
+   0.870002012498,
+   0.004975124378
+  ],
+  "Voynich B": [
+   0.836506321479,
+   0.889337564645,
+   0.004975124378
+  ]
+ }
+}

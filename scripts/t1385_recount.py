@@ -14,9 +14,12 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 
 OPTS = {
-    "gap": "split",        # split | join: <-> and <~>
+    "gap": "mixed",        # mixed: <-> splits, <~> joins | split | join: both
     "braces": "keep",      # keep | delete: {..}
-    "pairs": "adjacent",   # adjacent | kept: kept joins neighbors after short ones are removed
+    "pairs": "kept",       # kept joins neighbors after short ones are removed | adjacent
+    "pages": "rv",         # rv: f<n>r/v pages only | all: fRos too
+    "para": "start",       # start: opens at <%>, an @ locus or a new page | marks: <%> to <$>
+    "per_draw": "500",     # pairs in each random draw
     "latin_page": "5",     # paragraphs per Latin page
     "latin_pars": "1500",
 }
@@ -39,7 +42,8 @@ def words_of(text, opts):
         text = re.sub(r"\{[^}]*\}", "", text)
     else:
         text = text.replace("{", "").replace("}", "")
-    text = re.sub(r"<[-~]>", "." if opts["gap"] == "split" else "", text)
+    text = text.replace("<->", "" if opts["gap"] == "join" else ".")
+    text = text.replace("<~>", "." if opts["gap"] == "split" else "")
     text = re.sub(r"<[^>]*>", "", text)
     text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
     return [w for w in re.split(r"[.,\s]+", text) if re.fullmatch(r"[a-z]+", w)]
@@ -47,28 +51,36 @@ def words_of(text, opts):
 
 def voynich(path, opts):
     """Paragraphs as (language, page, words) in file order."""
-    pars, lang, open_par = [], {}, None
-    with open(path, encoding="utf-8", errors="strict") as f:
+    name = r"f\d+[rv]\d?" if opts["pages"] == "rv" else r"f[^.>]+"
+    pars, lang, open_par, last = [], {}, None, {}
+    with open(path, encoding="utf-8") as f:
         for line in f:
             line = line.rstrip("\r\n")
-            head = re.match(r"<(f[^.>]+)>\s+<!(.*)>", line)
+            head = re.match(rf"<({name})>\s+<!(.*)>", line)
             if head:
                 m = re.search(r"\$L=(\w)", head.group(2))
                 lang[head.group(1)] = m.group(1) if m else None
                 continue
-            loc = re.match(r"<(f[^.>]+)\.[^,>]*,.(.)[^>]*>\s*(.*)", line)
-            if not loc or loc.group(2) != "P":
+            loc = re.match(rf"<({name})\.\d+,([^>]?)P\w?>\s*(.*)", line)
+            if not loc:
                 continue
-            page, text = loc.group(1), loc.group(3)
-            if "<%>" in text or (open_par is not None and open_par[1] != page):
-                open_par = None
-            if "<%>" in text:
-                open_par = (lang[page], page, [])
-                pars.append(open_par)
-            if open_par is not None:
-                open_par[2].extend(words_of(text, opts))
-                if "<$>" in text:
+            page, mark, text = loc.groups()
+            code, words = lang.get(page), words_of(text, opts)
+            if opts["para"] == "marks":
+                if "<%>" in text or (open_par is not None and open_par[1] != page):
                     open_par = None
+                if "<%>" in text:
+                    open_par = (code, page, [])
+                    pars.append(open_par)
+                if open_par is not None:
+                    open_par[2].extend(words)
+                    if "<$>" in text:
+                        open_par = None
+            elif words:  # a line with no readable word is dropped, its start mark too
+                if "<%>" in text or mark == "@" or last.get(code, (None,))[0] != page:
+                    last[code] = (page, [])
+                    pars.append((code, page, last[code][1]))
+                last[code][1].extend(words)
     return pars
 
 
@@ -131,7 +143,8 @@ def measure(name, pars, opts, bound):
     }
     for draws in (200, 50):
         rng = random.Random(f"t1385:{name}:{draws}")
-        means = [math.fsum(rng.choices(cross, k=500)) / 500 for _ in range(draws)]
+        k = int(opts["per_draw"])
+        means = [math.fsum(rng.choices(cross, k=k)) / k for _ in range(draws)]
         mean = math.fsum(means) / draws
         sd = math.sqrt(math.fsum((m - mean) ** 2 for m in means) / (draws - 1))
         hits = sum(m <= obs for m in means)
@@ -140,7 +153,7 @@ def measure(name, pars, opts, bound):
             "hits": hits, "p": (hits + 1) / (draws + 1),
         }
     if bound:
-        out["chernoff_log10"] = chernoff_log10(cross, obs, 500)
+        out["chernoff_log10"] = chernoff_log10(cross, obs, int(opts["per_draw"]))
     return out
 
 
