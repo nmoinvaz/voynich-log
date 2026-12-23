@@ -4,7 +4,7 @@
 103 of 103 compared numbers and quotes match, and 7 of 7 prose claims hold.
 T623's own verdict stays undecided. This replay says nothing about what the labels mean.
 
-![Pharmacy and other label contrasts, T623 and replay](contrast.svg)
+![Label contrasts per reading and group in the replay of T623](contrast.svg)
 
 ## Commands
 

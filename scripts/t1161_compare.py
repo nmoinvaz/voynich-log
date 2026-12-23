@@ -94,7 +94,7 @@ out = f"""# T1161 · Does T623 reproduce on a replay of its own scripts?
 {sum(r[4] for r in rows)} of {len(rows)} compared numbers and quotes match, and {sum(ok for _, ok in claims)} of {len(claims)} prose claims hold.
 T623's own verdict stays undecided. This replay says nothing about what the labels mean.
 
-![Pharmacy and other label contrasts, T623 and replay](contrast.svg)
+![Label contrasts per reading and group in the replay of T623](contrast.svg)
 
 ## Commands
 
