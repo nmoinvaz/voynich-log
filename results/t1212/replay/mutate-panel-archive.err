@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_panel.py", line 110, in <module>
+    results = verify(args.mutate == "archive")
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_panel.py", line 38, in verify
+    raise ValueError("original panel failed byte comparison")
+ValueError: original panel failed byte comparison
