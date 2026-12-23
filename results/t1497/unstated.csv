@@ -1,0 +1,16 @@
+step,reviewed convention (judged),blind reading,effect
+texts and editions,"datatypes_screen.py, voces.py and vx.py loaders; Macer is voynich-research vers.tsv; ZL3b",same files (Macer found through a T081 script),none
+Latin spelling,"Apicius and Macer fold j to i and v to u; Bible and Liber iuratus do not",no folding,Macer one-off 0.99 blind vs 0.88
+Apicius page furniture,all tagged text is stripped to words including title and navigation; file read as latin-1,body without the navigation table,"7,658 words blind vs 7,733; exact 0.23 vs 0.20"
+Dioscorides footnotes and accents,everything after <text including footnotes; accents removed; Greek letters only,footnotes and headings dropped; accents kept,"exact 0.00 and one-off 0.45 blind vs 0.34 and 1.65"
+Liber iuratus text,whole file (voces.words_of): bracketed text and line-break marks removed,visible body text,one-off 2.82 blind vs 1.98
+Psalm chapters,"Latin.xml chapters 118, 119, 135 and 136","118 and 135 (first written as 119 and 136, which gave 175 words; fixed before the blind commit)","2,230 words vs 2,055; printed ratios and excess unchanged in kind (0.00, 0.04, -1.5)"
+ratio length cap,first 20000 words (slot_types.CAP) although the table prints up to 30000,whole stream,"Dioscorides 0.34 and 1.65; on 30,000 words 0.27 and 1.60"
+ratio pages,full 300-word pages only; the remainder is dropped,no pages,part of the blind differences
+exact null,expected repeats from each page's own word frequencies,whole-stream frequencies,part of the blind differences
+one-off null,"5 random words from the page per position, seed 0 (draw-based)",exact expectation,"Dioscorides one-off is inside 1.00-1.70 in 20 of 30 other seeds, Macer above 1.00 in 11 of 30; no both-in-band call changes"
+one-off unit,"edit distance over letters for genre texts, over glyphs (cth ckh cph cfh ch sh) for the band",letters,band ends
+excess,"300-word pages, look back inside the page, 5 shuffles with seeds 0-4",no pages; 100 shuffles,"Apicius +0.8 blind vs +0.2, Dioscorides -0.4 vs +0.9"
+band references,"14 references from compare8, 20000 words each, 15% of their spread",not computed,needed to rebuild the band
+Voynich loader for the band,repeat_screen.voynich_by_language (deletes {...}; this is the committed code),{...} letters kept,"with letters kept: one-off 1.04-1.71 instead of 1.00-1.70"
+Voynich excess,"not computed by T048: a typed string from T054, real folio pages, brace-deleting loader of the time",no pages; letters kept,"committed vx.lines keeps {...}: +2.5 and +2.9 instead of +2.4 and +2.8"
