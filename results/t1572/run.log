@@ -1,0 +1,10 @@
+blind rerun: exit 0, identical
+PYTHONHASHSEED=0 recount: exit 0
+PYTHONHASHSEED=1 recount: exit 0
+PYTHONHASHSEED=1 outputs: identical to seed 0
+PYTHONHASHSEED=2 recount: exit 0
+PYTHONHASHSEED=2 outputs: identical to seed 0
+PYTHONHASHSEED=3 recount: exit 0
+PYTHONHASHSEED=3 outputs: identical to seed 0
+PYTHONHASHSEED=4 recount: exit 0
+PYTHONHASHSEED=4 outputs: identical to seed 0

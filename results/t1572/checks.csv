@@ -1,0 +1,34 @@
+name,T097,recount,tolerance,deciding,pass
+chant sample chants,1659,1659,exact,yes,pass
+Voynich A units,11232,11232,exact,yes,pass
+Voynich A stream rho,+0.46,+0.46,2 decimals,yes,pass
+Voynich B units,23039,23039,exact,yes,pass
+Voynich B stream rho,+0.62,+0.62,2 decimals,yes,pass
+Timm generator units,10832,10832,exact,yes,pass
+Timm generator stream rho,+0.12,+0.12,2 decimals,yes,pass
+Latin units,30000,30000,exact,yes,pass
+Latin stream rho,+0.09,+0.09,2 decimals,yes,pass
+Italian units,30000,30000,exact,yes,pass
+Italian stream rho,-0.02,-0.02,2 decimals,yes,pass
+German units,30000,30000,exact,yes,pass
+German stream rho,-0.04,-0.04,2 decimals,yes,pass
+Finnish units,30000,30000,exact,yes,pass
+Finnish stream rho,-0.02,-0.02,2 decimals,yes,pass
+Vietnamese units,30000,30000,exact,yes,pass
+Vietnamese stream rho,-0.18,-0.18,2 decimals,yes,pass
+"Chant, word units",27778,27778,exact,yes,pass
+"Chant, word stream rho",+0.94,+0.94,2 decimals,yes,pass
+"Chant, syllable units",64531,64531,exact,yes,pass
+"Chant, syllable stream rho",+0.89,+0.89,2 decimals,yes,pass
+"Chant, neume units",72340,72340,exact,yes,pass
+"Chant, neume stream rho",+0.86,+0.86,2 decimals,yes,pass
+F094 rho chant word,+0.94,+0.94,2 decimals,yes,pass
+F094 rho chant syllable,+0.89,+0.89,2 decimals,yes,pass
+F094 rho chant neume,+0.86,+0.86,2 decimals,yes,pass
+F094 rho Voynich A,+0.46,+0.46,2 decimals,yes,pass
+F094 rho Voynich B,+0.62,+0.62,2 decimals,yes,pass
+F094 lowest language rho,-0.18,-0.18,2 decimals,yes,pass
+F094 highest language rho,+0.09,+0.09,2 decimals,yes,pass
+F094 rho Timm,+0.12,+0.12,2 decimals,yes,pass
+gate: chant word rho >= +0.30,shares,shares,exact,yes,pass
+F094 call,supported,supported,exact,yes,pass
