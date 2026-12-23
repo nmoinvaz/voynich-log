@@ -104,6 +104,28 @@ def fixture(frame, mark):
     return lines
 
 
+def committed(frame, mark, put):
+    """the committed fixture with one mark under test and the other three as dots"""
+    text = (ROOT / "results/t1017/fixture.txt").read_text().splitlines()
+    head, test, control = [s for s in text if not s.startswith("#")]
+    label, body = test.split("> ", 1)
+    start = body.startswith("<%>")
+    body = body[3 * start:]
+    for other in MARKS:
+        body = body.replace(other, put if other == mark else ".")
+    out = [head, f"{label}> {'<%>' if start else ''}{body}", control]
+    if frame[0] == "L":
+        out[1:] = [s.replace("@P0", "@" + ("Lz" if frame == "Lz" else "L0")).replace("+P0", "&" + ("Lz" if frame == "Lz" else "L0"))
+                   for s in out[1:]]
+    return out
+
+
+def classify(got, dot, abut):
+    if dot == abut:
+        return "unseen"
+    return "space" if got == dot else "join" if got == abut else "drop"
+
+
 def split_body(body, joined):
     for mark in joined:
         parts = re.split(r"(<[^>]*>)", body)
@@ -132,7 +154,7 @@ def child(name, scripts, work):
     sys.meta_path.insert(0, Finder(Path(scripts)))
     spec = load_specs()["R"][name]
     try:
-        module = __import__(name)
+        module = __import__(name.split("#")[0])
     except ModuleNotFoundError:
         module = None
     result = {}
@@ -150,9 +172,7 @@ def child(name, scripts, work):
             for mark, short in zip(MARKS, NAMES):
                 got = run("ZL3b", fixture(spec["frame"], mark))
                 detail[short] = [got, dot, abut]
-                classes[short] = ("space" if got == dot and dot != abut else
-                                  "join" if got == abut and dot != abut else
-                                  "unseen" if dot == abut else "drop")
+                classes[short] = classify(got, dot, abut)
             if (name, label) in KEPT:
                 classes["comma"] = "join"
             joined = [m for m, s in zip(MARKS, NAMES) if classes[s] == "join"]
@@ -163,7 +183,19 @@ def child(name, scripts, work):
                 cells[f"{n}_{lang}"] = [a, b]
         else:
             classes, cells = dict(MANUAL[name]), {f"{n}_{lang}": [None, None] for n, lang in CELLS}
-        result[label] = dict(classes=classes, cells=cells, detail=detail)
+        toy = {}
+        if name not in MANUAL:
+            for mark, short in zip(MARKS, NAMES):
+                try:
+                    toy[short] = classify(*[run("ZL3b", committed(spec["frame"], mark, x)) for x in (mark, ".", "")])
+                except Exception as error:
+                    toy[short] = type(error).__name__
+        marks = {}
+        for mark, short in zip(MARKS, NAMES):
+            if classes[short] == "join" and name not in MANUAL:
+                for n, lang in CELLS:
+                    marks[f"{short}|{n}_{lang}"] = run(n, cell_lines(n, lang, [mark])) - cells[f"{n}_{lang}"][0]
+        result[label] = dict(classes=classes, cells=cells, detail=detail, marks=marks, toy=toy)
     print(json.dumps(result))
 
 
@@ -171,6 +203,8 @@ def child(name, scripts, work):
 KEPT = {("t855_recount", "option comma_keep"), ("t924_recount", "option V3 comma")}
 # classes read from the source where no token count can show them
 MANUAL = {
+    # first word only; t726_labels.py:37-42
+    "t726_labels": {"<->": "space", "<~>": "join", "comma": "space", "<$>": "join"},
     # one glyph class of the first word; t914_recount.py:34,39,44
     "t914_recount": {"<->": "space", "<~>": "space", "comma": "space", "<$>": "join"},
     # first word only; t760_heads.py:33-35
@@ -180,7 +214,7 @@ MANUAL = {
 
 def git_scripts(commit, dest):
     dest.mkdir(parents=True)
-    tar = subprocess.run(["git", "-C", str(ROOT), "archive", commit, "scripts"], check=True, capture_output=True).stdout
+    tar = subprocess.run(["git", "-C", str(ROOT), "archive", commit, ":(glob)scripts/**/*.py"], check=True, capture_output=True).stdout
     subprocess.run(["tar", "-x", "-C", str(dest)], input=tar, check=True)
     return dest / "scripts"
 
@@ -197,7 +231,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="scratch_t1451_", dir=ROOT))
     trees = {False: git_scripts(SNAP, work / "snap"), True: git_scripts(LATER, work / "later")}
-    rows, cellrows, errors = [], [], []
+    rows, cellrows, errors, post, markrows, toyrows = [], [], [], [], [], []
     for name, spec in sorted(specs.items(), key=lambda x: (x[1]["shared"], x[1]["later"], x[0])):
         r = subprocess.run([sys.executable, "-I", "-B", __file__, "--child", name, str(trees[spec["later"]]), str(work)],
                            capture_output=True, text=True, timeout=600)
@@ -207,17 +241,25 @@ def main():
         res = json.loads(r.stdout.strip().split("\n")[-1])
         for config, v in res.items():
             diff = [k for k, (a, b) in v["cells"].items() if a != b]
-            rows.append([name, spec["cite"], "later" if spec["later"] else "snapshot",
+            (post if spec["post"] else rows).append([name, spec["cite"], "later" if spec["later"] else "snapshot",
                          "shared" if spec["shared"] else "range", spec["frame"],
                          "read" if name in MANUAL else spec["method"], config,
                          *[v["classes"][s] for s in NAMES], int(bool(diff)), " ".join(diff)])
+            for short, got in v["toy"].items():
+                toyrows.append([name, config, short, got, v["classes"][short], int(got == v["classes"][short])])
+            for key, net in v["marks"].items():
+                short, cell = key.split("|")
+                markrows.append([name, config, short, cell, net])
             for cell, (a, b) in v["cells"].items():
-                if a is not None:
+                if a is not None and not spec["post"]:
                     cellrows.append([name, config, cell, a, b, b - a])
         print(name, flush=True)
-    write(OUT / "census.csv", "script cite snapshot origin frame method config arrow tilde comma para_end "
-          "nonzero nonzero_cells".split(), rows)
+    header = "script cite snapshot origin frame method config arrow tilde comma para_end nonzero nonzero_cells".split()
+    write(OUT / "census.csv", header, rows)
+    write(OUT / "census_post.csv", header, post)
     write(OUT / "cells.csv", "script config cell tokens tokens_split net".split(), cellrows)
+    write(OUT / "cells_marks.csv", "script config mark cell net".split(), markrows)
+    write(OUT / "fixture.csv", "script config mark committed_fixture census agree".split(), toyrows)
     summary(rows)
     for e in errors:
         print("ERROR", *e)

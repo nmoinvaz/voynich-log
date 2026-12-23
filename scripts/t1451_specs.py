@@ -8,11 +8,11 @@ AZ = re.compile(r"[a-z]+")
 R = {}
 
 
-def reader(name, cite, frame="P", method="run", shared=False, later=False, note=""):
+def reader(name, cite, frame="P", method="run", shared=False, later=False, note="", post=False):
     def add(fn):
         configs = fn() if fn.__code__.co_argcount == 0 else {"default": fn}
         R[name] = dict(cite=cite, frame=frame, method=method, shared=shared, later=later,
-                       configs=configs, note=note)
+                       configs=configs, note=note, post=post)
         return fn
     return add
 
@@ -532,3 +532,56 @@ def _(m, c):
 
 
 shared("vx", "scripts/vx.py:27-41")(lambda m, c: (repo_call(m, c), sum(len(r["words"]) for r in m.lines()))[1])
+
+
+# added after T1017's census was opened; reported apart from the blind census
+def post(name, cite, frame="P", method="read", **kw):
+    return reader(name, cite, frame, method, post=True, **kw)
+
+
+def count_az(frame, f):
+    return lambda m, c: sum(len(az(f(t))) for t in bodies(c, frame))
+
+
+post("t763_units#catchwords", "scripts/t763_units.py:122-125", frame="all", shared=True)(
+    count_az("all", lambda t: re.split("[.,]", re.sub(r"\{([^}]*)\}", r"\1", re.sub(r"<[^>]*>", "", sub_brackets(t))))))
+post("t807_findings#foot", "scripts/t807_findings.py:57-61", frame="all")(
+    count_az("all", lambda t: standard(t, gap="<->").split(".")))
+post("t808_order#readable", "scripts/t808_order.py:141-143", frame="all",
+     note="feeds a page flag, not a count")(count_az("all", lambda t: standard(t, gap="<->").split(".")))
+line("t857_recount#V3", "scripts/t857_recount.py:37", lambda m, t: m.parse_words(t, "V3"), post=True)
+post("t093_094_145_146_148", "scripts/t093_094_145_146_148.py:62-68", frame="L", method="run", shared=True)(
+    lambda m, c: (repo_call(m, c), len(m.label_words()))[1])
+post("t726_labels", "scripts/t726_labels.py:35-42", frame="L", shared=True, note="first word only")(
+    lambda m, c: None)
+
+
+def gc_words(t):
+    t = re.sub(r"<[%$~]>", "", re.sub(r"<!.*?>", "", t)).replace("<->", ".")
+    return [w for w in re.split(r"[.,\s]+", re.sub(r"[{}']", "", re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", t))) if w]
+
+
+post("t788_forms", "scripts/t788_forms.py:42-46", shared=True)(
+    lambda m, c: sum(len(gc_words(t)) for t in bodies(c)))
+post("t802_audit", "scripts/t802_audit.py:136-139,153-156")(
+    count_az("P", lambda t: standard(t, gap=".GAP.").split(".")))
+
+
+@post("t968_compare", "scripts/t968_compare.py:225-229")
+def _():
+    def f(seps):
+        def g(m, c):
+            return sum(len([p for p in re.split(seps, re.sub(r"<[^>]*>|[{}\s]", "", re.sub(r"<->|<~>", ".",
+                        re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]", r"\1", re.sub(r"<!.*?>", "", t))))) if p])
+                       for t in bodies(c, "all"))
+        return g
+    return {"default": f(r"[.,]"), "option drop_comma": f(r"\.")}
+
+
+@post("t895_lags", "scripts/t895_lags.py:18-25", method="run")
+def _():
+    def f(m, c):
+        text = re.sub(r"(?m)^(<f[^>]*\.\d+,[^>]*>)(.*)$", lambda x: x[1] + x[2].replace(",", ""), c.text)
+        pages = m.R.T865.parse(text)[0]
+        return sum(len(line) for L in ("A", "B") for page in pages[L] for line in page)
+    return {"option join_commas": f}

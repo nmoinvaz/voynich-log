@@ -1,0 +1,12 @@
+script,cite,snapshot,origin,frame,method,config,arrow,tilde,comma,para_end,nonzero,nonzero_cells
+t802_audit,"scripts/t802_audit.py:136-139,153-156",snapshot,range,P,read,default,space,join,space,join,1,ZL3b_B
+t807_findings#foot,scripts/t807_findings.py:57-61,snapshot,range,all,read,default,join,join,space,join,1,ZL3b_A ZL3b_B IT2a_A IT2a_B
+t808_order#readable,scripts/t808_order.py:141-143,snapshot,range,all,read,default,join,join,space,join,1,ZL3b_A ZL3b_B IT2a_A IT2a_B
+t857_recount#V3,scripts/t857_recount.py:37,snapshot,range,P,run,default,space,join,join,join,1,ZL3b_A ZL3b_B
+t895_lags,scripts/t895_lags.py:18-25,snapshot,range,P,run,option join_commas,space,space,join,join,1,ZL3b_A ZL3b_B
+t968_compare,scripts/t968_compare.py:225-229,snapshot,range,P,read,default,space,space,space,join,0,
+t968_compare,scripts/t968_compare.py:225-229,snapshot,range,P,read,option drop_comma,space,space,join,join,1,ZL3b_A ZL3b_B
+t093_094_145_146_148,scripts/t093_094_145_146_148.py:62-68,snapshot,shared,L,run,default,space,join,space,join,0,
+t726_labels,scripts/t726_labels.py:35-42,snapshot,shared,L,read,default,space,join,space,join,0,
+t763_units#catchwords,scripts/t763_units.py:122-125,snapshot,shared,all,read,default,join,join,space,join,1,ZL3b_A ZL3b_B IT2a_A IT2a_B
+t788_forms,scripts/t788_forms.py:42-46,snapshot,shared,P,read,default,space,join,space,join,1,ZL3b_B
