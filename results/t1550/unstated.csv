@@ -1,0 +1,13 @@
+step,reviewed_convention,first_pass,effect
+chant sample,"20,000 of 63,628 Volpiano chants, random.Random(3).sample",all chants,"decides the chant count: 2,853; all chants give 9,293, ratio 1.013; sample seeds 0-19 give 2,849-2,987 chants, ratio 0.997-1.040; call unchanged"
+minimum lines,a chant or page needs 4 lines,2 lines,"at 2 lines: 11,773 chants, real 22.4%, ratio 1.010; A and B pages unchanged in this data"
+row order before sampling,"sorted by source, folio, sequence",not sampled,"file order: 2,946 chants, ratio 0.995, p .35; call unchanged"
+staff line break next to missing music (6),the gap mark outranks the break and the line does not split,6 ignored,"splitting there: 2,889 chants, ratio 1.019"
+page and column breaks,"77 and 777 split lines like 7",same,none
+first note,"first of 9 a-s (upper case folded), accidentals dropped; ) and ( not notes",) and ( read as notes,none on the T145 values
+p value,"(1 + draws at or below real) / 201, shuffle seed 7","same formula, seed 1550","draw-based; judged with seed 1550"
+Voynich text,"words with a mark outside a-z are dropped, so the next word opens the line",first glyph of the first word,"keeping them: A 4.6%, B 8.0%, ratios .38 and .56; A real share would then miss"
+Voynich page names,fRos pages left out by the folio pattern,kept,"with them: B 83 pages, ratio .579; B page count would then miss"
+braced letters,kept,kept,"deleting them: A 4.9%, B 8.1%, ratios .39 and .56"
+glyph units,"cth ckh cph cfh ch sh as one glyph",same,none
+Voynich unit,pages (the report's Chants column),pages,none
