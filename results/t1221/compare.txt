@@ -1,0 +1,47 @@
+checks by kind (total, failed): {"exact": [65, 0], "draw": [23, 0], "stream": [3, 0]}
+negative control (blind conventions): 16 of 88 fail
+  control FAIL first 60,000 words agree | results/t582/t582.md:3 | True | False
+  control FAIL arm a p5 | results/t582/t582.md:9 | -0.0086 | -0.024677
+  control FAIL arm a min | results/t582/t582.md:9 | -0.0106 | -0.030720
+  control FAIL control a passes | results/t582/t582.md:12 | True | False
+  control FAIL Voynich B jaccard across | results/t582/t582.md:19 | 0.1131 | 0.1136
+  control FAIL Voynich B drop | results/t582/t582.md:19 | +0.0061 | +0.0055
+  control FAIL verdict | results/t582/t582.md:23 | running-like | control-failed
+  control FAIL section B C pages | results/t582/t582.md:33 | 3 | 4
+  control FAIL plan Latin arm (a) seed 0 across | results/t582/plan.md:44 | 57 | 56
+  control FAIL plan Latin arm (a) seed 0 within | results/t582/plan.md:44 | 223 | 224
+  control FAIL plan Latin arm (b) seed 0 within | results/t582/plan.md:45 | 223 | 215
+  control FAIL F672 B drop and p | findings.csv:673 | only +.0061 across a paragraph start (p .63) | ['+.0055', '.63']
+  control FAIL F672 running range | findings.csv:673 | into B's layout (-.0086 to +.0179) | ['-.0247', '+.0250']
+  control FAIL F672 chapter range and count | findings.csv:673 | each paragraph (+.0295 to +.0580, detected on 20/20 | ['+.0364', '+.0659', 20]
+  control FAIL F672 B pairs and Jaccard | findings.csv:673 | B 58 across and 180 within pairs, Jaccard .1131 and .1192 | [58, 180, '.1136', '.1192']
+  control FAIL F672 running arm count | findings.csv:673 | running arm 2/20 | [4]
+sections present in the data but not in T582's table: ["A P {'pages': 16, 'across': 5, 'within': 0}"]
+independent draws, arm statistics (T582 value, mean and SD over 40 fresh sets, z):
+  a mean 0.0033 0.0008 0.0020 +1.22
+  a p5 -0.0086 -0.0127 0.0038 +1.08
+  a median 0.0033 0.0008 0.0023 +1.11
+  a p95 0.0179 0.0152 0.0041 +0.67
+  a min -0.0106 -0.0179 0.0052 +1.42
+  a max 0.0212 0.0197 0.0060 +0.24
+  a n05 2.0000 1.7500 1.1712 +0.21
+  a n01 1.0000 0.6000 0.8712 +0.46
+  b mean 0.0447 0.0449 0.0019 -0.10
+  b p5 0.0295 0.0334 0.0028 -1.34
+  b median 0.0431 0.0446 0.0026 -0.61
+  b p95 0.0580 0.0581 0.0041 -0.02
+  b min 0.0269 0.0299 0.0042 -0.72
+  b max 0.0663 0.0628 0.0063 +0.56
+  b n05 20.0000 20.0000 0.0000 +0.00
+  b n01 20.0000 20.0000 0.0000 +0.00
+independent draws, p with 200,000 shuffles under seed 1221:
+  B 0.6369 (T582 0.6342, difference -0.0027)
+  A 0.8801 (T582 0.8716, difference -0.0085)
+  B B 0.8133 (T582 0.8096, difference -0.0037)
+  B S 0.1539 (T582 0.1464, difference -0.0075)
+  B T 0.7341 (T582 0.7546, difference +0.0205)
+  A H 1.0000 (T582 1.0000, difference +0.0000)
+  A S 0.8801 (T582 0.8716, difference -0.0085)
+B drop inside arm a's P5-P95 in 40 of 40 fresh sets
+B drop inside arm b's P5-P95 in 0 of 40 fresh sets
+fresh sets with (a) clean: 27 of 40; with (b) showing a drop: 40 of 40
