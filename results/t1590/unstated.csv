@@ -1,0 +1,7 @@
+step,plan_text,t628_code,recount_before_reading,other_reading,effect_of_other_reading
+"Which text gives the expected count in a control",results/t628/plan.md:21-22,"scripts/t628_local_parts.py:55 the text being drawn",same,"the model's section counts","planted A 14.7% to 20.0%, ratio 1.24 to 1.69, B 1.88 to 1.71: the planted gate passes and the call would no longer be control-failed"
+"Index list between draws",results/t628/plan.md:16,"scripts/t628_local_parts.py:23 fresh list each draw",same,"one list reshuffled in place","ratios A 1.34, B 1.86; words shuffled A -11.1%: both gates fail, call unchanged"
+"Random(628) instance",results/t628/plan.md:16 and 29 (texts of one section share page orders),"scripts/t628_local_parts.py:20 fresh per text",same,"one instance across the six texts (breaks the shared page orders)","ratios A 1.29, B 1.92; words shuffled A -9.4%, B +5.0%: gates and call unchanged"
+"Rounding in expected < 5",results/t628/plan.md:21-22,"scripts/t628_local_parts.py:42-43 float product","exact integer comparison","either","none: every count is equal"
+"share_both (json field)",not defined,"scripts/t628_local_parts.py:50 one cut with both sides local",same (guessed),not sized,"none: reported only"
+"What the point check compares",results/t628/plan.md:19-20 (splits),"scripts/t628_local_parts.py:61-62 splits, one-offs and words","splits and one-offs, words through the curve cut",not sized,"none: no mismatch"
