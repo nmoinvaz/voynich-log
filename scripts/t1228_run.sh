@@ -3,12 +3,19 @@
 W=$(cd "$(dirname "$0")/.." && pwd)
 R=~/Source/voynich-research; D=~/Source/voynich-log/dl; S="$W/scripts"; OUT="$W/results/t1228/replay"
 cd "$R" || exit 1
+last=0
+save() { # commit and push finished outputs at most every 8 minutes
+  (( SECONDS - last < 480 )) && return
+  last=$SECONDS
+  git -C "$W" add results/t1228/replay && git -C "$W" commit -qm "Save T1228 replay progress" && git -C "$W" push -q origin runs/i831-t1228
+}
 run() { # script outdir tag phase args...
   local script=$1 out=$2 tag=$3; shift 3
   mkdir -p "$out"
   PYTHONHASHSEED=0 nice -n 10 uv run -q --no-project --python ~/.local/bin/python3.14 --with numpy python -P -s -B "$S/$script" . "$D/bible" "$S" "$D" "$out" "$@" > "$out/$tag.log" 2>&1
   local rc=$?
   echo "$tag exit $rc $(date +%T)" >> "$OUT/done.txt"
+  save
 }
 run t773_distance.py "$OUT" fixture fixture
 for m in lowgate nodmatch linecls d1flip plantall gateb plantflat; do run t773_distance.py "$OUT" "fixture_--mutate=$m" fixture --mutate=$m; done
