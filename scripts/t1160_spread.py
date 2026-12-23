@@ -41,6 +41,26 @@ def residuals(pages, key):
         yield letter, stdev(values)
 
 
+def definitions(pages, counts, n, slots):
+    out = csv.writer(sys.stdout, lineterminator="\n")
+    out.writerow(["measure", "definition", "sd_o", "sd_a", "sd_e", "sd_ratio"])
+    for pooled in (False, True):
+        floors = []
+        for letter, sizes in (("o", n), ("a", slots)):
+            p = (sum(c[letter] for c in counts) / sum(sizes) if pooled else
+                 mean(c[letter] / size for c, size in zip(counts, sizes)))
+            floors.append(sqrt(p * (1 - p) / mean(sizes)))
+        out.writerow(["binomial", "pooled" if pooled else "page mean", floors[0], "", "", floors[1]])
+    for mask in range(1, 8):
+        indices = [j for j in range(3) if (1 << j) & mask]
+        desc = "+".join(["start", "word", "glyph"][j] for j in indices)
+        for with_neighbors in (False, True):
+            def key(l, r, pos):
+                return ((l, r) if with_neighbors else ()) + tuple(pos[j] for j in indices)
+            values = [f"{s:.4f}" for _, s in residuals(pages, key)]
+            out.writerow(["neighbors+pos" if with_neighbors else "pos", desc, *values, ""])
+
+
 def main():
     repo, dl = Path(sys.argv[1]), Path(sys.argv[4])
     vx.setup(repo, dl)
@@ -51,6 +71,9 @@ def main():
     counts = [Counter(row[0] for row in page) for page in pages]
     n = list(map(len, pages))
     slots = [c["o"] + c["a"] for c in counts]
+    if sys.argv[-1] == "--definitions":
+        definitions(pages, counts, n, slots)
+        return
     rows = [[len(pages), sum(lengths)], [mean(lengths), min(lengths), max(lengths)]]
     floors = []
     for letter, sizes in (("o", n), ("a", n), ("a", slots)):
