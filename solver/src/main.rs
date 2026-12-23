@@ -19,7 +19,49 @@
 //! sum over type ids of n ln(n / M), n the id's tokens and M the known letters. Ids in a type with 2+ candidates must be known.
 //! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; score: "trigram_sum score".
 
+use std::alloc::{alloc, dealloc, Layout};
 use std::io::{self, Read, Write};
+use std::ops::Deref;
+
+/// The letter table. On Linux it is 2 MB aligned and marked for transparent huge pages, so random lookups miss the TLB less.
+struct Lp { ptr: *mut f64, len: usize, layout: Layout }
+
+#[cfg(target_os = "linux")]
+mod huge {
+    extern "C" { pub fn madvise(addr: *mut u8, len: usize, advice: i32) -> i32; }
+    pub const ALIGN: usize = 2 << 20;
+    pub const MADV_HUGEPAGE: i32 = 14;
+}
+
+impl Lp {
+    fn from_le_bytes(raw: &[u8]) -> Lp {
+        let len = raw.len() / 8;
+        #[cfg(target_os = "linux")]
+        let (align, size) = (huge::ALIGN, (raw.len().max(1) + huge::ALIGN - 1) / huge::ALIGN * huge::ALIGN);
+        #[cfg(not(target_os = "linux"))]
+        let (align, size) = (8, raw.len().max(8));
+        let layout = Layout::from_size_align(size, align).expect("layout");
+        // SAFETY: the layout has a nonzero size; every one of the len values is written before the table is read
+        let ptr = unsafe { alloc(layout) } as *mut f64;
+        assert!(!ptr.is_null(), "alloc lp");
+        #[cfg(target_os = "linux")]
+        unsafe { huge::madvise(ptr as *mut u8, size, huge::MADV_HUGEPAGE); }
+        for (i, b) in raw.chunks_exact(8).enumerate() {
+            // SAFETY: i < len and the allocation holds at least len values
+            unsafe { ptr.add(i).write(f64::from_le_bytes(b.try_into().unwrap())); }
+        }
+        Lp { ptr, len, layout }
+    }
+}
+
+impl Deref for Lp {
+    type Target = [f64];
+    fn deref(&self) -> &[f64] { unsafe { std::slice::from_raw_parts(self.ptr, self.len) } }
+}
+
+impl Drop for Lp {
+    fn drop(&mut self) { unsafe { dealloc(self.ptr as *mut u8, self.layout) } }
+}
 
 struct Rng(u64);
 
@@ -43,7 +85,7 @@ struct Problem {
     a: usize,
     order: usize,
     lambda: f64,
-    lp: Vec<f64>,
+    lp: Lp,
     q: Vec<f64>,
     toks: Vec<i64>,
     prev: Vec<i64>,
@@ -102,6 +144,56 @@ impl Problem {
 }
 
 const EMPTY: i64 = i64::MIN;
+
+struct KMemo { v: Vec<f64>, w: usize }
+
+impl KMemo {
+    fn new(rows: usize, w: usize) -> Self { KMemo { v: vec![f64::NAN; rows * w], w } }
+    #[inline(always)]
+    fn get(&mut self, m: i64, b: usize, f: &impl Fn(i64, usize) -> f64) -> f64 {
+        if m <= 0 || m as usize >= self.w { return f(m, b); }
+        let e = &mut self.v[b * self.w + m as usize];
+        if e.is_nan() { *e = f(m, b); }
+        *e
+    }
+}
+
+/// Marks the types whose window lists reach position p: those at p and at the units just before it.
+fn stale_before(unit: &[i64], fresh: &mut [bool], p: usize, order: usize) {
+    let (mut q, mut cnt) = (p, 0);
+    loop {
+        if unit[q] != EMPTY {
+            if q != p {
+                cnt += 1;
+                if cnt >= order { break; }
+            }
+            if unit[q] >= 0 { fresh[unit[q] as usize] = false; }
+        }
+        if q == 0 { break; }
+        q -= 1;
+    }
+}
+
+#[inline(never)]
+fn windows(occ: &[u32], unit: &[i64], ok: &[bool], pw: &[usize], order: usize, dix: &mut [i64], touched: &mut Vec<usize>, out: &mut Vec<(u32, i64)>) {
+    let mut next = 0;
+    for &i in occ {
+        let (mut j, mut d) = (i as usize, 0);
+        while d < order && j < unit.len() {
+            if unit[j] != EMPTY {
+                if ok[j] {
+                    dix[j] += pw[d] as i64;
+                    if j >= next { touched.push(j); next = j + 1; }
+                }
+                d += 1;
+            }
+            j += 1;
+        }
+    }
+    out.clear();
+    for &j in touched.iter() { out.push((j as u32, dix[j])); dix[j] = 0; }
+    touched.clear();
+}
 
 struct Lattice {
     rate: f64,
@@ -188,6 +280,10 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
     let (mut best, mut bestc, mut bestn) = ((f64::NEG_INFINITY, Vec::new(), Vec::new(), 0.0), Vec::new(), p.nsc);
     let na_ = a * p.ns;
     let mut delta = vec![0i64; na_];
+    let approx = std::env::var("VOYNICH_APPROX").unwrap_or_default();
+    let (f32m, lnu) = (approx.split(',').any(|x| x == "f32"), approx.split(',').any(|x| x == "lnu"));
+    let lp32: Vec<f32> = if f32m { p.lp.iter().map(|&v| v as f32).collect() } else { Vec::new() };
+    let lpv = |x: usize| -> f64 { if f32m { lp32[x] as f64 } else { p.lp[x] } };
     let noise: f64 = std::env::var("VOYNICH_INIT_NOISE").ok().and_then(|v| v.parse().ok()).unwrap_or(1e-3);
     for _ in 0..restarts {
         let mut k = vec![0usize; p.nt];
@@ -248,13 +344,14 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let (mut ix, mut tv, mut ok) = (vec![0u32; ns], vec![0f64; ns], vec![false; ns]);
             let mut nok = 0i64;
             for j in 0..ns {
-                if let Some(x) = p.window(&unit, &k, j) { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; nok += 1; }
+                if let Some(x) = p.window(&unit, &k, j) { ix[j] = x as u32; tv[j] = lpv(x); ok[j] = true; nok += 1; }
             }
             let (mut stot, mut dens) = (p.stot[0], den.clone());
             let lk = |m: i64, d: f64| -> f64 { if m > 0 { let m = m as f64; m * (m / d).ln() } else { 0.0 } };
             let nln = |n: i64| -> f64 { if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 } };
             let mut klv: Vec<f64> = (0..a).map(|x| lk(mass[x], dens[x])).collect();
             let mut dix = vec![0i64; ns];
+            let (mut cwin, mut fresh) = (vec![Vec::<(u32, i64)>::new(); p.nt], vec![false; p.nt]);
             let (mut touched, mut saved, mut newv, mut dn) = (Vec::<usize>::new(), Vec::<(u32, f64, bool)>::new(), Vec::<(u32, f64)>::new(), Vec::<(usize, i64)>::new());
             for _ in 0..moves {
                 let cur = temp;
@@ -284,7 +381,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     for &j in &touched {
                         dok -= ok[j] as i64;
                         match p.window(&unit, &k, j) {
-                            Some(x) => { ix[j] = x as u32; tv[j] = p.lp[x]; ok[j] = true; dok += 1; }
+                            Some(x) => { ix[j] = x as u32; tv[j] = lpv(x); ok[j] = true; dok += 1; }
                             None => { tv[j] = 0.0; ok[j] = false; }
                         }
                         new += tv[j];
@@ -318,6 +415,11 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                             occ[u].sort();
                         }
                         choice[w] = c as u8;
+                        for &(u, _) in &dn { fresh[u] = false; }
+                        for &t in &sl.of[w] {
+                            for j in sl.start[t]..sl.start[t + 1] { stale_before(&unit, &mut fresh, j, p.order); }
+                        }
+                        for &j in &touched { stale_before(&unit, &mut fresh, j, p.order); }
                         nok += dok;
                         score += d;
                         ts += dt;
@@ -330,27 +432,18 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     let c = rng.below(a);
                     if c == k[t] { continue; }
                     let dkey = c as i64 - k[t] as i64;
-                    for &i in &occ[t] {
-                        let (mut j, mut d) = (i as usize, 0);
-                        while d < p.order && j < ns {
-                            if unit[j] != EMPTY {
-                                if ok[j] {
-                                    dix[j] += dkey * pw[d] as i64;
-                                    if j >= next { touched.push(j); next = j + 1; }
-                                }
-                                d += 1;
-                            }
-                            j += 1;
-                        }
+                    if !fresh[t] {
+                        windows(&occ[t], &unit, &ok, &pw, p.order, &mut dix, &mut touched, &mut cwin[t]);
+                        fresh[t] = true;
                     }
                     newv.clear();
                     let mut old = -0.0f64;
                     let mut new = -0.0f64;
-                    for &j in &touched {
+                    for &(j, w) in &cwin[t] {
+                        let j = j as usize;
                         old += tv[j];
-                        let q = (ix[j] as i64 + dix[j]) as usize;
-                        dix[j] = 0;
-                        let v = p.lp[q];
+                        let q = (ix[j] as i64 + dkey * w) as usize;
+                        let v = lpv(q);
                         new += v;
                         newv.push((q as u32, v));
                     }
@@ -363,12 +456,12 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     dk += k0 - klv[x0];
                     dk += k1 - klv[x1];
                     let d = dt - p.lambda * dk;
-                    if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                    if d >= 0.0 || (if lnu { rng.unit().ln() * cur < d } else { rng.unit() < (d / cur).exp() }) {
                         mass[x0] += e0;
                         mass[x1] += e1;
                         klv[x0] = k0;
                         klv[x1] = k1;
-                        for (&j, &(x, v)) in touched.iter().zip(&newv) { ix[j] = x; tv[j] = v; }
+                        for (&(j, _), &(x, v)) in cwin[t].iter().zip(&newv) { ix[j as usize] = x; tv[j as usize] = v; }
                         k[t] = c;
                         score += d;
                         ts += dt;
@@ -380,8 +473,9 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         } else if fast {  // no autokey: a type's occurrences share one letter, so a move adds dkey x a fixed weight to each window's index
             let mut tv = vec![0f64; n];
             let mut ix = vec![0u32; n];
-            for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = p.lp[x]; } }
-            let mut klv: Vec<f64> = (0..na_).map(|x| klf(mass[x], x)).collect();
+            for j in 0..n { if p.ok[j] { let x = l[j + 1 - p.order..=j].iter().fold(0, |acc, &x| acc * a + x); ix[j] = x as u32; tv[j] = lpv(x); } }
+            let mut km = KMemo::new(na_, p.cnt.iter().sum::<i64>() as usize + 1);
+            let mut klv: Vec<f64> = (0..na_).map(|x| km.get(mass[x], x, &klf)).collect();
             for _ in 0..moves {
                 let cur = temp;
                 temp *= cool;
@@ -400,7 +494,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         let j = pj[m] as usize;
                         old += tv[j];
                         let q = (ix[j] as i64 + d0 * pw0[m] as i64 + d1 * pw1[m] as i64) as usize;
-                        let v = p.lp[q];
+                        let v = lpv(q);
                         new += v;
                         nv[m - lo] = v;
                         ni[m - lo] = q as u32;
@@ -415,7 +509,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     }
                     let d = dt - p.lambda * dk;
                     if d >= 0.0 || rng.unit() < (d / cur).exp() {
-                        for x in 0..na_ { if delta[x] != 0 { mass[x] += delta[x]; klv[x] = klf(mass[x], x); } }
+                        for x in 0..na_ { if delta[x] != 0 { mass[x] += delta[x]; klv[x] = km.get(mass[x], x, &klf); } }
                         for m in lo..hi { let j = pj[m] as usize; tv[j] = nv[m - lo]; ix[j] = ni[m - lo]; }
                         k[v0] = na;
                         k[v1] = nb;
@@ -433,29 +527,41 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 let (lo, hi) = (toff[t], toff[t + 1]);
                 let mut old = -0.0f64;
                 let mut new = -0.0f64;
-                for m in lo..hi {
-                    let j = tj[m] as usize;
-                    let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
-                    debug_assert!(j < n && q < p.lp.len() && m - lo < wmax);
-                    // SAFETY: tj holds positions below n, a window index stays below a^order, and no type has more than wmax windows
-                    unsafe {
-                        old += *tv.get_unchecked(j);
-                        let v = *p.lp.get_unchecked(q);
+                if f32m {
+                    for m in lo..hi {
+                        let j = tj[m] as usize;
+                        let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
+                        let v = lp32[q] as f64;
+                        old += tv[j];
                         new += v;
-                        *nv.get_unchecked_mut(m - lo) = v;
-                        *ni.get_unchecked_mut(m - lo) = q as u32;
+                        nv[m - lo] = v;
+                        ni[m - lo] = q as u32;
+                    }
+                } else {
+                    for m in lo..hi {
+                        let j = tj[m] as usize;
+                        let q = (ix[j] as i64 + dkey * tw[m] as i64) as usize;
+                        debug_assert!(j < n && q < p.lp.len() && m - lo < wmax);
+                        // SAFETY: tj holds positions below n, a window index stays below a^order, and no type has more than wmax windows
+                        unsafe {
+                            old += *tv.get_unchecked(j);
+                            let v = *p.lp.get_unchecked(q);
+                            new += v;
+                            *nv.get_unchecked_mut(m - lo) = v;
+                            *ni.get_unchecked_mut(m - lo) = q as u32;
+                        }
                     }
                 }
                 let dt = new - old;
                 let b = p.side[t] * a;
                 let (x0, x1) = if k[t] < c { (b + k[t], b + c) } else { (b + c, b + k[t]) };
                 let (e0, e1) = if k[t] < c { (-p.cnt[t], p.cnt[t]) } else { (p.cnt[t], -p.cnt[t]) };
-                let (k0, k1) = (klf(mass[x0] + e0, x0), klf(mass[x1] + e1, x1));
+                let (k0, k1) = (km.get(mass[x0] + e0, x0, &klf), km.get(mass[x1] + e1, x1, &klf));
                 let mut dk = 0.0;
                 dk += k0 - klv[x0];
                 dk += k1 - klv[x1];
                 let d = dt - p.lambda * dk;
-                if d >= 0.0 || rng.unit() < (d / cur).exp() {
+                if d >= 0.0 || (if lnu { rng.unit().ln() * cur < d } else { rng.unit() < (d / cur).exp() }) {
                     mass[x0] += e0;
                     mass[x1] += e1;
                     klv[x0] = k0;
@@ -566,7 +672,7 @@ fn main() {
     let lpfile = next().to_string();
     let n: usize = next().parse().unwrap();
     let raw = std::fs::read(&lpfile).expect("read lpfile");
-    let lp: Vec<f64> = raw.chunks_exact(8).map(|b| f64::from_le_bytes(b.try_into().unwrap())).collect();
+    let lp = Lp::from_le_bytes(&raw);
     assert_eq!(lp.len(), a.pow(order as u32), "lpfile size");
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
     let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
