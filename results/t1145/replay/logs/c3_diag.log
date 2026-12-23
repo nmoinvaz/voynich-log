@@ -1,0 +1,8 @@
+shuffle 9 differs on pages: 122 ARI old vs new topics 0.9804 ARI old 0.26 new 0.2492
+default max_iter=200: n_iter 34 same as new: True
+repeat gives same: True
+perturbed data by 1e-12 -> ARI vs unperturbed 1.0 ARI vs old 0.9804 pages differing 0
+perturbed data by 1e-10 -> ARI vs unperturbed 1.0 ARI vs old 0.9804 pages differing 0
+max_iter=20000: n_iter 34 ARI vs new 1.0 vs old 0.9804
+share of 20 shuffles that hit n_iter=200:
+0 of 20
