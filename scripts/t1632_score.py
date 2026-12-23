@@ -1,6 +1,6 @@
 """T1632: controls and score. The rules are in results/t1632/plan.md.
 
-Usage: t1632.py pos|neg|score DL OUTDIR FILE
+Usage: t1632_score.py pos|neg|score DL OUTDIR FILE
 """
 import json, random, re, sys
 from pathlib import Path

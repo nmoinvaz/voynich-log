@@ -43,7 +43,7 @@ def main():
     svg.line(seen, ymap(top * .5), seen, ymap(0), g.SERIES[1], 3)
     g.callout(svg, seen, ymap(top * .5), f"manuscript {score['ratio']:.2f}, p = {score['p']:.4f}", dx=-40, dy=-40)
     g.better_hint(svg, x, y, w, h, "axis", label="varies more")
-    bottom = g.footnote(svg, ["scripts/t1632.py, seed 1632, GC2a-n.txt rendered to EVA with the T442b table"],
+    bottom = g.footnote(svg, ["scripts/t1632_score.py, seed 1632, GC2a-n.txt rendered to EVA with the T442b table"],
                         g.host_specs(), [], y + h + 48, "https://github.com/nmoinvaz/voynich-log")
     (OUT / "t1632.svg").write_text(svg.finish(bottom))
     print("| Bin | permuted % | planted % |\n|---|---:|---:|")
