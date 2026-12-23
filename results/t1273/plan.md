@@ -64,3 +64,7 @@ supported if every deciding value matches; refuted if one fails under the readin
 ## Order
 
 Plan, then the blind first pass, each committed and pushed. Only then T791's and T788's code is read.
+
+## How the gate is computed (stated before any count)
+
+Applying 10,000 stored permutations to 4,800 simulated data sets is too slow in the standard library. So a gate call uses the 3 df chi-square tail of the same statistic, and runs 10,000 fresh shuffles only when that tail is between .03 and .08. The shortcut is checked against full shuffles on 60 runs outside the band. The score's p values use full shuffles.
