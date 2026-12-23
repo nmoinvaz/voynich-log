@@ -1,6 +1,6 @@
 """Compare the T551 replay with results/t551, the branch T551 saved its texts on, and F628.
 Usage (worktree root): python3 -I -B scripts/t1082_compare.py"""
-import csv, json, statistics, subprocess
+import csv, hashlib, json, statistics, subprocess
 from pathlib import Path
 
 OLD, NEW, REF = Path("results/t551"), Path("results/t1082/replay/t551"), "acc3afc"
@@ -24,9 +24,12 @@ a, b = (dict(leaves(json.loads((d / "t551.json").read_text()))) for d in (OLD, N
 differ = [k for k in a.keys() | b.keys() if a.get(k, "missing") != b.get(k, "missing")]
 check("t551.json values differing", f"0 of {len(a)}", f"{len(differ)} of {len(b)}")
 for k in differ[:20]: print("json", k, a.get(k), b.get(k))
-for n in ("t551.md", "controls.md", "t551.svg"):
+for n in ("t551.md", "controls.md"):
     check(n, "committed", "committed" if (OLD / n).read_bytes() == (NEW / n).read_bytes() else "differs")
-check("t551.log lines, order aside", *(f"{len(s)} lines, sorted hash {hash(tuple(s))}" for s in
+svg = [(d / "t551.svg").read_text().splitlines() for d in (OLD, NEW)]
+other = [(x, y) for x, y in zip(*svg) if x != y and "macOS" not in x]
+check("t551.svg lines differing beyond the host line", 0, len(other) + abs(len(svg[0]) - len(svg[1])))
+check("t551.log lines, order aside", *(f"{len(s)} lines, sha256 {hashlib.sha256(chr(10).join(s).encode()).hexdigest()[:12]}" for s in
       (sorted((d / "t551.log").read_text().splitlines()) for d in (OLD, NEW))))
 
 texts = sorted(p.name for p in NEW.iterdir() if p.name.endswith((".lines.jsonl", ".layout.json")))
@@ -56,7 +59,7 @@ check("F628 median misses, Latin / Italian", "2 / 2", f"{med(len(x['misses']) fo
 check("F628 halves missed", "9/10", f"{missed(ten, 'halves')}/10")
 split = [x["split"] for x in ten]
 medsplit = [med(x["split"] for x in xs) for xs in (latin, italian)]
-check("F628 split share, medians / Voynich", "16-18% vs 33.2%", f"{medsplit[0]:.0%}-{medsplit[1]:.0%} vs {V['split']:.1%}")
+check("F628 split share, medians / Voynich", "16-18% vs 33.2%", f"{medsplit[0] * 100:.0f}-{medsplit[1]:.0%} vs {V['split']:.1%}")
 for label, f, logged in (("near", lambda xs: pct(med(x["near"] for x in xs)), "-1.1% / +17.6% / +23.2% / +43.8%"),
                          ("types", types, "3,023 / 3,157 / 3,257 / 3,364")):
     check(f"F628 A fit h .1-.4, {label}", logged, " / ".join(f(get("bible", h, fit)) for h in (.1, .2, .3, .4)))
