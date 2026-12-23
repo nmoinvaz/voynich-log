@@ -1,0 +1,9 @@
+step,reviewed code,plan,effect of the plan's way (code value -> plan value)
+ab_pages,"only lines on pages with language A or B enter every text, Latin included",Latin poured over all paragraph lines,ZL3b-n latin pairs 454 -> 458; ZL3b-n latin top z 4.9 -> 5.5; ZL3b-n planted pairs 718 -> 725; ZL3b-n u/V z 9.8 -> 9.7; IT2a-n latin pairs 448 -> 457; IT2a-n latin top z 5.2 -> 5.1; IT2a-n planted pairs 711 -> 718; IT2a-n u/V z 9.8 -> 9.9
+page_names,"page names must be f<number>, so fRos is left out",every f page,ZL3b-n u/V z 9.8 -> 9.7; ZL3b-n A+B pairs 2586 -> 2592
+tilde,"<~> is deleted, joining the words",<~> breaks words,ZL3b-n u/V z 9.8 -> 10.0
+strict_words,a word with anything but a-z is dropped,apostrophes deleted and capitals lowercased,ZL3b-n latin top z 4.9 -> 5.0; ZL3b-n u/V z 9.8 -> 10.2
+gap_neighbors,no neighbor is counted across a <-> drawing gap,<-> is an ordinary word break,ZL3b-n u/V z 9.8 -> 9.9; IT2a-n latin top z 5.2 -> 5.3; IT2a-n k/t z 6.3 -> 6.4
+round_bins,frequency bin is the two rounded log2 counts,floor of log2,ZL3b-n latin top z 4.9 -> 5.2; ZL3b-n u/V z 9.8 -> 10.3; ZL3b-n k/t residual +0.048 -> +0.051; ZL3b-n k/t z 7.9 -> 8.4; IT2a-n latin top z 5.2 -> 5.4; IT2a-n u/V z 9.8 -> 10.1; IT2a-n k/t residual +0.038 -> +0.040; IT2a-n k/t z 6.3 -> 6.7
+latin_letters,"Latin words lose accents, w->uu, j->i, k->c (all Bible words)","a-z runs as written (first 60,000 words)",no change in the headline values
+plant_seed,"random.Random(378), one draw",seeds 0 to 19,planted rows are draw-based; seed 378 is replayed beside the 20 seeds

@@ -1,0 +1,30 @@
+ZL3b-n paragraph lines 4130 words 34863
+IT2a-n paragraph lines 4117 words 34411
+exit 0 : python3.14 -I -B scripts/t1592_count.py -> results/t1592
+checks 722 deciding 54 failed 0
+ZL3b-n seed 378 call (True, ['k/t'])
+ZL3b-n seeds 0-19 candidates Counter({'[]': 19, "['k/t']": 1})
+ZL3b-n l/r pairs 117 word-final 88 of which -ol/-or 50
+IT2a-n seed 378 call (True, [])
+IT2a-n seeds 0-19 candidates Counter({'[]': 20})
+IT2a-n l/r pairs 119 word-final 90 of which -ol/-or 51
+exit 0 : python3.14 -I -B scripts/t1592_recount.py -> results/t1592
+ZL3b-n paragraph lines 4130 words 34863
+IT2a-n paragraph lines 4117 words 34411
+exit 0 : python3.14 -I -B scripts/t1592_count.py -> <scratch>
+checks 722 deciding 54 failed 0
+ZL3b-n seed 378 call (True, ['k/t'])
+ZL3b-n seeds 0-19 candidates Counter({'[]': 19, "['k/t']": 1})
+ZL3b-n l/r pairs 117 word-final 88 of which -ol/-or 50
+IT2a-n seed 378 call (True, [])
+IT2a-n seeds 0-19 candidates Counter({'[]': 20})
+IT2a-n l/r pairs 119 word-final 90 of which -ol/-or 51
+exit 0 : python3.14 -I -B scripts/t1592_recount.py -> <scratch>
+cmp exit 0 : checks.csv
+cmp exit 0 : counts_IT2a-n.csv
+cmp exit 0 : counts_ZL3b-n.csv
+cmp exit 0 : recount_IT2a-n.csv
+cmp exit 0 : recount_ZL3b-n.csv
+cmp exit 0 : unstated.csv
+results/t1592/counts_IT2a-n.csv plan reading: z bar 7.45, k/t z 6.68, k/t candidate in 0/20 seeds
+results/t1592/counts_ZL3b-n.csv plan reading: z bar 7.14, k/t z 8.33, k/t candidate in 5/20 seeds
