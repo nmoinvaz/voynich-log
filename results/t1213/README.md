@@ -33,7 +33,9 @@ Not identical:
 | `done.gate_ZL3b.txt`, `done.gate_IT2a.txt` | clock time only |
 | `done.score_ZL3b.txt`, `done.score_IT2a.txt` | clock time; the original also lists a first run that exited 1 before the run that exited 0. Its log was overwritten, so the cause is not known. The replay passed on the first run |
 
-New in the replay: `done.fixture.txt`, `done.inventory.txt` and `done.report.txt` (the original folder also has no copy of the first two on this branch), and the two planted-fault logs, with the home path written as `~`.
+New in the replay: `done.fixture.txt`, `done.inventory.txt` and `done.report.txt` (T736 committed the first two at 3ea834d6, with times only, and they are not in its final folder), and the two planted-fault logs, with the home path written as `~`.
+
+`scripts/t736_groups.py` changed between the gate commit (3ea834d6) and the results commit (847a4616): `score` stopped computing p and an interval for groups that fail the gate. The gate code did not change, and the replay with the final script reproduces the gate files byte for byte. The likely reason for the first `score` exit 1 is section C, with expectation 0; this was not tested.
 
 ## Compared numbers (findings row F824)
 
