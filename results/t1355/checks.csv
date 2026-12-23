@@ -1,0 +1,10 @@
+row,check,target,own,tolerance,result,failing_case
+R1,hand-2 herbal B pages,20,20,exact,match,
+R2,hand-3 herbal B pages,6,6,exact,match,
+R3,word JS (bits),0.478,0.478471,round to 3 = 0.478,match,
+R4,null mean (exact over 230230 splits),0.425,0.424791,"4*SD/sqrt(200)+0.0005 = 0.0044",match,
+R5,p (200-draw seed 1355 k=0; exact p 0.000743),0.005,0.004975,"floor matches floor; exact p <= .01",match,
+R6,call differ if p<.01,differ,differ,exact p .000743 and 200-draw p .004975 both < .01,match,
+X1,replay of seed-5 shuffles with own counts: null mean,0.425,0.425327,printed 3 digits,match,
+X2,replay of seed-5 shuffles: p,0.005,0.004975,printed 3 digits,match,
+S1,"convention sensitivity: JS under my pre-set primary cell (all loci, only ?/@ words dropped)",0.478,0.481779,round to 3,mismatch (not the reviewed convention; not a failure),scripts/t130_133.py:20 (word filter re.fullmatch [a-z]+)

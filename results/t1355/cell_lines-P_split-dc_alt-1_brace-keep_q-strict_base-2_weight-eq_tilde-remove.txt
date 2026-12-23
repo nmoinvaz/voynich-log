@@ -1,0 +1,20 @@
+control JS(P,P)=0: pass
+control disjoint=1 bit: pass
+control symmetric: pass
+control fast==direct: pass
+control fast==direct tok/ln: pass
+cell: lines=P split=dc alt=1 brace=keep q=strict base=2 weight=eq tilde=remove
+hand2 pages 20  hand3 pages 6  tokens 2337/532
+observed JS 0.478471
+exact splits 230230  null mean 0.424791  sd 0.013738  max 0.500995
+exact p 171/230230 = 0.000743
+MC 20000 (seed 13550) mean 0.424777 sd 0.013725 SE 0.000097  k 13  p(1+k)/(N+1) 0.000700
+MC 200 (seed 1355) mean 0.424615 sd 0.012769 SE 0.000903  k 0  p(1+k)/(N+1) 0.004975  k/N 0.000000
+1000 replications of 200 draws from the exact null: at floor 859/1000; mean of means 0.424781, sd of means 0.000993
+
+R1 hand-2 pages target 20 own 20 -> match
+R2 hand-3 pages target 6 own 6 -> match
+R3 JS target 0.478 own 0.478471 -> match
+R4 null mean (exact; tol 0.0044) target 0.425 own 0.424791 -> match
+R5 p (200-draw k=0, exact 0.000743; tol-form True) target 0.005 own 0.004975 -> match
+R6 call p<.01 target differ own differ -> match
