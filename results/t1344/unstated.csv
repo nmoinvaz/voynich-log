@@ -1,0 +1,13 @@
+step,convention used,stated in T689,blind reading equals reviewed code,effect on values
+size-matched draw: how pages are picked,"shuffle the pool, add pages until the word count is reached or passed",no,yes,none: all 120 draws identical
+size-matched draw: generator,Random(689) restarted per reading and cell,seed only,yes,none
+size-matched draw: pool,"pages of the cell's language that have a hand, the cell's own hand included",partly,yes,none
+size-matched draw: page order when scored,file order,no,yes,none
+size-matched draw: what counts as positive,"the item's full rule (item 1: gain >= .30 and best cell a>=1, b>=1)",yes,yes,none
+leave one quire out: quire key,page header $Q,no,yes,none
+parse of the transliteration,"method code: P loci, first reading of [a:b], comma as word break, words of a-z only",by reference to T389,yes,none: counts exact
+glyph units,"cth ckh cph cfh ch sh, else one letter",by reference to T389,yes,none
+item 1: T219 sampling,"Random(2), 10 samples of 4000 pairs, 5 shuffles seeded 0-4","seed, pairs and draws",yes,none
+item 1: T225 pairs and shuffles,"equal and one-edit pairs dropped, 3 shuffles seeded 0-2, first maximum",near copies only,yes,none
+item 3: null,"100 shuffles within paragraph, place in line and held part; Random(3); first-given-rest drawn first; population SD",100 shuffles only,yes,none
+item 3: pairs,second word of two glyphs or more,no,yes,none
