@@ -1,0 +1,200 @@
+reading,decides,check,lang,item,target,own,result,own_ref,target_ref
+pass2_R_bracedrop,yes,count,A,adjacent pairs,559,559,match,results/t1428/pass2_R_bracedrop.csv:3,results/t049.md:2
+pass2_R_bracedrop,yes,count,A,far pairs,11872,11872,match,results/t1428/pass2_R_bracedrop.csv:3,results/t049.md:2
+pass2_R_bracedrop,yes,share adjacent,A,sub at start,39.0,39.0,match,results/t1428/pass2_R_bracedrop.csv:4,results/t049.md:6
+pass2_R_bracedrop,yes,share far,A,sub at start,35.9,35.9,match,results/t1428/pass2_R_bracedrop.csv:4,results/t049.md:6
+pass2_R_bracedrop,yes,ratio,A,sub at start,1.09,1.09,match,results/t1428/pass2_R_bracedrop.csv:4,results/t049.md:6
+pass2_R_bracedrop,yes,share adjacent,A,indel at start,20.0,20.0,match,results/t1428/pass2_R_bracedrop.csv:5,results/t049.md:7
+pass2_R_bracedrop,yes,share far,A,indel at start,22.8,22.8,match,results/t1428/pass2_R_bracedrop.csv:5,results/t049.md:7
+pass2_R_bracedrop,yes,ratio,A,indel at start,0.88,0.88,match,results/t1428/pass2_R_bracedrop.csv:5,results/t049.md:7
+pass2_R_bracedrop,yes,share adjacent,A,indel at mid,14.0,14.0,match,results/t1428/pass2_R_bracedrop.csv:6,results/t049.md:8
+pass2_R_bracedrop,yes,share far,A,indel at mid,13.5,13.5,match,results/t1428/pass2_R_bracedrop.csv:6,results/t049.md:8
+pass2_R_bracedrop,yes,ratio,A,indel at mid,1.03,1.03,match,results/t1428/pass2_R_bracedrop.csv:6,results/t049.md:8
+pass2_R_bracedrop,yes,"ratio (from rounded shares, flag)",A,indel at mid,1.03,1.04,info,results/t1428/pass2_R_bracedrop.csv:6,results/t049.md:8
+pass2_R_bracedrop,yes,share adjacent,A,sub at end,13.8,13.8,match,results/t1428/pass2_R_bracedrop.csv:7,results/t049.md:9
+pass2_R_bracedrop,yes,share far,A,sub at end,13.2,13.2,match,results/t1428/pass2_R_bracedrop.csv:7,results/t049.md:9
+pass2_R_bracedrop,yes,ratio,A,sub at end,1.04,1.04,match,results/t1428/pass2_R_bracedrop.csv:7,results/t049.md:9
+pass2_R_bracedrop,yes,"ratio (from rounded shares, flag)",A,sub at end,1.04,1.05,info,results/t1428/pass2_R_bracedrop.csv:7,results/t049.md:9
+pass2_R_bracedrop,yes,share adjacent,A,sub at mid,6.8,6.8,match,results/t1428/pass2_R_bracedrop.csv:8,results/t049.md:10
+pass2_R_bracedrop,yes,share far,A,sub at mid,7.1,7.1,match,results/t1428/pass2_R_bracedrop.csv:8,results/t049.md:10
+pass2_R_bracedrop,yes,ratio,A,sub at mid,0.96,0.96,match,results/t1428/pass2_R_bracedrop.csv:8,results/t049.md:10
+pass2_R_bracedrop,yes,share adjacent,A,indel at end,6.4,6.4,match,results/t1428/pass2_R_bracedrop.csv:9,results/t049.md:11
+pass2_R_bracedrop,yes,share far,A,indel at end,7.5,7.5,match,results/t1428/pass2_R_bracedrop.csv:9,results/t049.md:11
+pass2_R_bracedrop,yes,ratio,A,indel at end,0.86,0.86,match,results/t1428/pass2_R_bracedrop.csv:9,results/t049.md:11
+pass2_R_bracedrop,yes,"ratio (from rounded shares, flag)",A,indel at end,0.86,0.85,info,results/t1428/pass2_R_bracedrop.csv:9,results/t049.md:11
+pass2_R_bracedrop,yes,chi-square (5 df),A,2x6 table,4.3,4.3,match,results/t1428/pass2_R_bracedrop.csv:3,results/t049.md:2
+pass2_R_bracedrop,yes,row order,A,by adjacent share,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,match,results/t1428/pass2_R_bracedrop.csv:3,results/t049.md:2
+pass2_R_bracedrop,yes,call,A,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass2_R_bracedrop.csv:3,results/t049.md:2
+pass2_R_bracedrop,yes,count,B,adjacent pairs,850,850,match,results/t1428/pass2_R_bracedrop.csv:10,results/t049.md:13
+pass2_R_bracedrop,yes,count,B,far pairs,27540,27540,match,results/t1428/pass2_R_bracedrop.csv:10,results/t049.md:13
+pass2_R_bracedrop,yes,share adjacent,B,indel at start,28.4,28.4,match,results/t1428/pass2_R_bracedrop.csv:11,results/t049.md:17
+pass2_R_bracedrop,yes,share far,B,indel at start,25.3,25.3,match,results/t1428/pass2_R_bracedrop.csv:11,results/t049.md:17
+pass2_R_bracedrop,yes,ratio,B,indel at start,1.12,1.12,match,results/t1428/pass2_R_bracedrop.csv:11,results/t049.md:17
+pass2_R_bracedrop,yes,share adjacent,B,indel at mid,23.3,23.3,match,results/t1428/pass2_R_bracedrop.csv:12,results/t049.md:18
+pass2_R_bracedrop,yes,share far,B,indel at mid,24.3,24.3,match,results/t1428/pass2_R_bracedrop.csv:12,results/t049.md:18
+pass2_R_bracedrop,yes,ratio,B,indel at mid,0.96,0.96,match,results/t1428/pass2_R_bracedrop.csv:12,results/t049.md:18
+pass2_R_bracedrop,yes,share adjacent,B,sub at start,20.6,20.6,match,results/t1428/pass2_R_bracedrop.csv:13,results/t049.md:19
+pass2_R_bracedrop,yes,share far,B,sub at start,20.4,20.4,match,results/t1428/pass2_R_bracedrop.csv:13,results/t049.md:19
+pass2_R_bracedrop,yes,ratio,B,sub at start,1.01,1.01,match,results/t1428/pass2_R_bracedrop.csv:13,results/t049.md:19
+pass2_R_bracedrop,yes,share adjacent,B,sub at mid,15.9,15.9,match,results/t1428/pass2_R_bracedrop.csv:14,results/t049.md:20
+pass2_R_bracedrop,yes,share far,B,sub at mid,18.9,18.9,match,results/t1428/pass2_R_bracedrop.csv:14,results/t049.md:20
+pass2_R_bracedrop,yes,ratio,B,sub at mid,0.84,0.84,match,results/t1428/pass2_R_bracedrop.csv:14,results/t049.md:20
+pass2_R_bracedrop,yes,share adjacent,B,sub at end,9.1,9.1,match,results/t1428/pass2_R_bracedrop.csv:15,results/t049.md:21
+pass2_R_bracedrop,yes,share far,B,sub at end,7.9,7.9,match,results/t1428/pass2_R_bracedrop.csv:15,results/t049.md:21
+pass2_R_bracedrop,yes,ratio,B,sub at end,1.14,1.14,match,results/t1428/pass2_R_bracedrop.csv:15,results/t049.md:21
+pass2_R_bracedrop,yes,"ratio (from rounded shares, flag)",B,sub at end,1.14,1.15,info,results/t1428/pass2_R_bracedrop.csv:15,results/t049.md:21
+pass2_R_bracedrop,yes,share adjacent,B,indel at end,2.8,2.8,match,results/t1428/pass2_R_bracedrop.csv:16,results/t049.md:22
+pass2_R_bracedrop,yes,share far,B,indel at end,3.2,3.2,match,results/t1428/pass2_R_bracedrop.csv:16,results/t049.md:22
+pass2_R_bracedrop,yes,ratio,B,indel at end,0.88,0.88,match,results/t1428/pass2_R_bracedrop.csv:16,results/t049.md:22
+pass2_R_bracedrop,yes,chi-square (5 df),B,2x6 table,9.2,9.2,match,results/t1428/pass2_R_bracedrop.csv:10,results/t049.md:13
+pass2_R_bracedrop,yes,row order,B,by adjacent share,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,match,results/t1428/pass2_R_bracedrop.csv:10,results/t049.md:13
+pass2_R_bracedrop,yes,call,B,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass2_R_bracedrop.csv:10,results/t049.md:13
+pass2_R,no,count,A,adjacent pairs,559,550,FAIL,results/t1428/pass2_R.csv:3,results/t049.md:2
+pass2_R,no,count,A,far pairs,11872,11450,FAIL,results/t1428/pass2_R.csv:3,results/t049.md:2
+pass2_R,no,share adjacent,A,sub at start,39.0,38.0,FAIL,results/t1428/pass2_R.csv:4,results/t049.md:6
+pass2_R,no,share far,A,sub at start,35.9,35.7,FAIL,results/t1428/pass2_R.csv:4,results/t049.md:6
+pass2_R,no,ratio,A,sub at start,1.09,1.06,FAIL,results/t1428/pass2_R.csv:4,results/t049.md:6
+pass2_R,no,share adjacent,A,indel at start,20.0,20.4,FAIL,results/t1428/pass2_R.csv:5,results/t049.md:7
+pass2_R,no,share far,A,indel at start,22.8,22.4,FAIL,results/t1428/pass2_R.csv:5,results/t049.md:7
+pass2_R,no,ratio,A,indel at start,0.88,0.91,FAIL,results/t1428/pass2_R.csv:5,results/t049.md:7
+pass2_R,no,share adjacent,A,indel at mid,14.0,14.4,FAIL,results/t1428/pass2_R.csv:6,results/t049.md:8
+pass2_R,no,share far,A,indel at mid,13.5,13.8,FAIL,results/t1428/pass2_R.csv:6,results/t049.md:8
+pass2_R,no,ratio,A,indel at mid,1.03,1.04,FAIL,results/t1428/pass2_R.csv:6,results/t049.md:8
+pass2_R,no,share adjacent,A,sub at end,13.8,13.8,match,results/t1428/pass2_R.csv:7,results/t049.md:9
+pass2_R,no,share far,A,sub at end,13.2,13.3,FAIL,results/t1428/pass2_R.csv:7,results/t049.md:9
+pass2_R,no,ratio,A,sub at end,1.04,1.04,match,results/t1428/pass2_R.csv:7,results/t049.md:9
+pass2_R,no,share adjacent,A,sub at mid,6.8,7.1,FAIL,results/t1428/pass2_R.csv:8,results/t049.md:10
+pass2_R,no,share far,A,sub at mid,7.1,7.3,FAIL,results/t1428/pass2_R.csv:8,results/t049.md:10
+pass2_R,no,ratio,A,sub at mid,0.96,0.97,FAIL,results/t1428/pass2_R.csv:8,results/t049.md:10
+pass2_R,no,share adjacent,A,indel at end,6.4,6.4,match,results/t1428/pass2_R.csv:9,results/t049.md:11
+pass2_R,no,share far,A,indel at end,7.5,7.5,match,results/t1428/pass2_R.csv:9,results/t049.md:11
+pass2_R,no,ratio,A,indel at end,0.86,0.84,FAIL,results/t1428/pass2_R.csv:9,results/t049.md:11
+pass2_R,no,"ratio (from rounded shares, flag)",A,indel at end,0.86,0.85,info,results/t1428/pass2_R.csv:9,results/t049.md:11
+pass2_R,no,chi-square (5 df),A,2x6 table,4.3,2.9,FAIL,results/t1428/pass2_R.csv:3,results/t049.md:2
+pass2_R,no,row order,A,by adjacent share,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,match,results/t1428/pass2_R.csv:3,results/t049.md:2
+pass2_R,no,call,A,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass2_R.csv:3,results/t049.md:2
+pass2_R,no,count,B,adjacent pairs,850,844,FAIL,results/t1428/pass2_R.csv:10,results/t049.md:13
+pass2_R,no,count,B,far pairs,27540,27211,FAIL,results/t1428/pass2_R.csv:10,results/t049.md:13
+pass2_R,no,share adjacent,B,indel at start,28.4,28.3,FAIL,results/t1428/pass2_R.csv:11,results/t049.md:17
+pass2_R,no,share far,B,indel at start,25.3,25.3,match,results/t1428/pass2_R.csv:11,results/t049.md:17
+pass2_R,no,ratio,B,indel at start,1.12,1.12,match,results/t1428/pass2_R.csv:11,results/t049.md:17
+pass2_R,no,share adjacent,B,indel at mid,23.3,23.3,match,results/t1428/pass2_R.csv:12,results/t049.md:18
+pass2_R,no,share far,B,indel at mid,24.3,24.4,FAIL,results/t1428/pass2_R.csv:12,results/t049.md:18
+pass2_R,no,ratio,B,indel at mid,0.96,0.96,match,results/t1428/pass2_R.csv:12,results/t049.md:18
+pass2_R,no,"ratio (from rounded shares, flag)",B,indel at mid,0.96,0.95,info,results/t1428/pass2_R.csv:12,results/t049.md:18
+pass2_R,no,share adjacent,B,sub at start,20.6,20.6,match,results/t1428/pass2_R.csv:13,results/t049.md:19
+pass2_R,no,share far,B,sub at start,20.4,20.3,FAIL,results/t1428/pass2_R.csv:13,results/t049.md:19
+pass2_R,no,ratio,B,sub at start,1.01,1.02,FAIL,results/t1428/pass2_R.csv:13,results/t049.md:19
+pass2_R,no,"ratio (from rounded shares, flag)",B,sub at start,1.01,1.01,info,results/t1428/pass2_R.csv:13,results/t049.md:19
+pass2_R,no,share adjacent,B,sub at mid,15.9,15.9,match,results/t1428/pass2_R.csv:14,results/t049.md:20
+pass2_R,no,share far,B,sub at mid,18.9,19.0,FAIL,results/t1428/pass2_R.csv:14,results/t049.md:20
+pass2_R,no,ratio,B,sub at mid,0.84,0.84,match,results/t1428/pass2_R.csv:14,results/t049.md:20
+pass2_R,no,share adjacent,B,sub at end,9.1,9.0,FAIL,results/t1428/pass2_R.csv:15,results/t049.md:21
+pass2_R,no,share far,B,sub at end,7.9,7.8,FAIL,results/t1428/pass2_R.csv:15,results/t049.md:21
+pass2_R,no,ratio,B,sub at end,1.14,1.15,FAIL,results/t1428/pass2_R.csv:15,results/t049.md:21
+pass2_R,no,share adjacent,B,indel at end,2.8,2.8,match,results/t1428/pass2_R.csv:16,results/t049.md:22
+pass2_R,no,share far,B,indel at end,3.2,3.2,match,results/t1428/pass2_R.csv:16,results/t049.md:22
+pass2_R,no,ratio,B,indel at end,0.88,0.89,FAIL,results/t1428/pass2_R.csv:16,results/t049.md:22
+pass2_R,no,"ratio (from rounded shares, flag)",B,indel at end,0.88,0.88,info,results/t1428/pass2_R.csv:16,results/t049.md:22
+pass2_R,no,chi-square (5 df),B,2x6 table,9.2,9.2,match,results/t1428/pass2_R.csv:10,results/t049.md:13
+pass2_R,no,row order,B,by adjacent share,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,match,results/t1428/pass2_R.csv:10,results/t049.md:13
+pass2_R,no,call,B,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass2_R.csv:10,results/t049.md:13
+pass1_P0,no,count,A,adjacent pairs,559,559,match,results/t1428/pass1_P0.csv:3,results/t049.md:2
+pass1_P0,no,count,A,far pairs,11872,11638,FAIL,results/t1428/pass1_P0.csv:3,results/t049.md:2
+pass1_P0,no,share adjacent,A,sub at start,39.0,38.8,FAIL,results/t1428/pass1_P0.csv:4,results/t049.md:6
+pass1_P0,no,share far,A,sub at start,35.9,36.8,FAIL,results/t1428/pass1_P0.csv:4,results/t049.md:6
+pass1_P0,no,ratio,A,sub at start,1.09,1.06,FAIL,results/t1428/pass1_P0.csv:4,results/t049.md:6
+pass1_P0,no,"ratio (from rounded shares, flag)",A,sub at start,1.09,1.05,info,results/t1428/pass1_P0.csv:4,results/t049.md:6
+pass1_P0,no,share adjacent,A,indel at start,20.0,20.2,FAIL,results/t1428/pass1_P0.csv:5,results/t049.md:7
+pass1_P0,no,share far,A,indel at start,22.8,22.0,FAIL,results/t1428/pass1_P0.csv:5,results/t049.md:7
+pass1_P0,no,ratio,A,indel at start,0.88,0.92,FAIL,results/t1428/pass1_P0.csv:5,results/t049.md:7
+pass1_P0,no,share adjacent,A,indel at mid,14.0,14.0,match,results/t1428/pass1_P0.csv:6,results/t049.md:8
+pass1_P0,no,share far,A,indel at mid,13.5,13.4,FAIL,results/t1428/pass1_P0.csv:6,results/t049.md:8
+pass1_P0,no,ratio,A,indel at mid,1.03,1.04,FAIL,results/t1428/pass1_P0.csv:6,results/t049.md:8
+pass1_P0,no,share adjacent,A,sub at end,13.8,13.8,match,results/t1428/pass1_P0.csv:7,results/t049.md:9
+pass1_P0,no,share far,A,sub at end,13.2,13.1,FAIL,results/t1428/pass1_P0.csv:7,results/t049.md:9
+pass1_P0,no,ratio,A,sub at end,1.04,1.05,FAIL,results/t1428/pass1_P0.csv:7,results/t049.md:9
+pass1_P0,no,share adjacent,A,sub at mid,6.8,6.8,match,results/t1428/pass1_P0.csv:8,results/t049.md:10
+pass1_P0,no,share far,A,sub at mid,7.1,7.3,FAIL,results/t1428/pass1_P0.csv:8,results/t049.md:10
+pass1_P0,no,ratio,A,sub at mid,0.96,0.94,FAIL,results/t1428/pass1_P0.csv:8,results/t049.md:10
+pass1_P0,no,"ratio (from rounded shares, flag)",A,sub at mid,0.96,0.93,info,results/t1428/pass1_P0.csv:8,results/t049.md:10
+pass1_P0,no,share adjacent,A,indel at end,6.4,6.4,match,results/t1428/pass1_P0.csv:9,results/t049.md:11
+pass1_P0,no,share far,A,indel at end,7.5,7.5,match,results/t1428/pass1_P0.csv:9,results/t049.md:11
+pass1_P0,no,ratio,A,indel at end,0.86,0.86,match,results/t1428/pass1_P0.csv:9,results/t049.md:11
+pass1_P0,no,"ratio (from rounded shares, flag)",A,indel at end,0.86,0.85,info,results/t1428/pass1_P0.csv:9,results/t049.md:11
+pass1_P0,no,chi-square (5 df),A,2x6 table,4.3,2.6,FAIL,results/t1428/pass1_P0.csv:3,results/t049.md:2
+pass1_P0,no,row order,A,by adjacent share,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,match,results/t1428/pass1_P0.csv:3,results/t049.md:2
+pass1_P0,no,call,A,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass1_P0.csv:3,results/t049.md:2
+pass1_P0,no,count,B,adjacent pairs,850,896,FAIL,results/t1428/pass1_P0.csv:10,results/t049.md:13
+pass1_P0,no,count,B,far pairs,27540,27776,FAIL,results/t1428/pass1_P0.csv:10,results/t049.md:13
+pass1_P0,no,share adjacent,B,indel at start,28.4,27.1,FAIL,results/t1428/pass1_P0.csv:11,results/t049.md:17
+pass1_P0,no,share far,B,indel at start,25.3,25.1,FAIL,results/t1428/pass1_P0.csv:11,results/t049.md:17
+pass1_P0,no,ratio,B,indel at start,1.12,1.08,FAIL,results/t1428/pass1_P0.csv:11,results/t049.md:17
+pass1_P0,no,share adjacent,B,indel at mid,23.3,22.2,FAIL,results/t1428/pass1_P0.csv:13,results/t049.md:18
+pass1_P0,no,share far,B,indel at mid,24.3,24.0,FAIL,results/t1428/pass1_P0.csv:13,results/t049.md:18
+pass1_P0,no,ratio,B,indel at mid,0.96,0.93,FAIL,results/t1428/pass1_P0.csv:13,results/t049.md:18
+pass1_P0,no,share adjacent,B,sub at start,20.6,23.4,FAIL,results/t1428/pass1_P0.csv:12,results/t049.md:19
+pass1_P0,no,share far,B,sub at start,20.4,21.2,FAIL,results/t1428/pass1_P0.csv:12,results/t049.md:19
+pass1_P0,no,ratio,B,sub at start,1.01,1.11,FAIL,results/t1428/pass1_P0.csv:12,results/t049.md:19
+pass1_P0,no,"ratio (from rounded shares, flag)",B,sub at start,1.01,1.10,info,results/t1428/pass1_P0.csv:12,results/t049.md:19
+pass1_P0,no,share adjacent,B,sub at mid,15.9,15.7,FAIL,results/t1428/pass1_P0.csv:14,results/t049.md:20
+pass1_P0,no,share far,B,sub at mid,18.9,18.8,FAIL,results/t1428/pass1_P0.csv:14,results/t049.md:20
+pass1_P0,no,ratio,B,sub at mid,0.84,0.84,match,results/t1428/pass1_P0.csv:14,results/t049.md:20
+pass1_P0,no,share adjacent,B,sub at end,9.1,8.8,FAIL,results/t1428/pass1_P0.csv:15,results/t049.md:21
+pass1_P0,no,share far,B,sub at end,7.9,7.8,FAIL,results/t1428/pass1_P0.csv:15,results/t049.md:21
+pass1_P0,no,ratio,B,sub at end,1.14,1.13,FAIL,results/t1428/pass1_P0.csv:15,results/t049.md:21
+pass1_P0,no,share adjacent,B,indel at end,2.8,2.7,FAIL,results/t1428/pass1_P0.csv:16,results/t049.md:22
+pass1_P0,no,share far,B,indel at end,3.2,3.2,match,results/t1428/pass1_P0.csv:16,results/t049.md:22
+pass1_P0,no,ratio,B,indel at end,0.88,0.84,FAIL,results/t1428/pass1_P0.csv:16,results/t049.md:22
+pass1_P0,no,chi-square (5 df),B,2x6 table,9.2,10.7,FAIL,results/t1428/pass1_P0.csv:10,results/t049.md:13
+pass1_P0,no,row order,B,by adjacent share,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,indel at start>sub at start>indel at mid>sub at mid>sub at end>indel at end,FAIL,results/t1428/pass1_P0.csv:10,results/t049.md:13
+pass1_P0,no,call,B,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass1_P0.csv:10,results/t049.md:13
+pass1_P0_bracedrop,no,count,A,adjacent pairs,559,571,FAIL,results/t1428/pass1_P0_bracedrop.csv:3,results/t049.md:2
+pass1_P0_bracedrop,no,count,A,far pairs,11872,12056,FAIL,results/t1428/pass1_P0_bracedrop.csv:3,results/t049.md:2
+pass1_P0_bracedrop,no,share adjacent,A,sub at start,39.0,39.4,FAIL,results/t1428/pass1_P0_bracedrop.csv:4,results/t049.md:6
+pass1_P0_bracedrop,no,share far,A,sub at start,35.9,36.9,FAIL,results/t1428/pass1_P0_bracedrop.csv:4,results/t049.md:6
+pass1_P0_bracedrop,no,ratio,A,sub at start,1.09,1.07,FAIL,results/t1428/pass1_P0_bracedrop.csv:4,results/t049.md:6
+pass1_P0_bracedrop,no,share adjacent,A,indel at start,20.0,20.3,FAIL,results/t1428/pass1_P0_bracedrop.csv:5,results/t049.md:7
+pass1_P0_bracedrop,no,share far,A,indel at start,22.8,22.5,FAIL,results/t1428/pass1_P0_bracedrop.csv:5,results/t049.md:7
+pass1_P0_bracedrop,no,ratio,A,indel at start,0.88,0.90,FAIL,results/t1428/pass1_P0_bracedrop.csv:5,results/t049.md:7
+pass1_P0_bracedrop,no,share adjacent,A,indel at mid,14.0,13.5,FAIL,results/t1428/pass1_P0_bracedrop.csv:7,results/t049.md:8
+pass1_P0_bracedrop,no,share far,A,indel at mid,13.5,13.1,FAIL,results/t1428/pass1_P0_bracedrop.csv:7,results/t049.md:8
+pass1_P0_bracedrop,no,ratio,A,indel at mid,1.03,1.03,match,results/t1428/pass1_P0_bracedrop.csv:7,results/t049.md:8
+pass1_P0_bracedrop,no,share adjacent,A,sub at end,13.8,13.7,FAIL,results/t1428/pass1_P0_bracedrop.csv:6,results/t049.md:9
+pass1_P0_bracedrop,no,share far,A,sub at end,13.2,13.0,FAIL,results/t1428/pass1_P0_bracedrop.csv:6,results/t049.md:9
+pass1_P0_bracedrop,no,ratio,A,sub at end,1.04,1.05,FAIL,results/t1428/pass1_P0_bracedrop.csv:6,results/t049.md:9
+pass1_P0_bracedrop,no,share adjacent,A,sub at mid,6.8,6.7,FAIL,results/t1428/pass1_P0_bracedrop.csv:8,results/t049.md:10
+pass1_P0_bracedrop,no,share far,A,sub at mid,7.1,7.1,match,results/t1428/pass1_P0_bracedrop.csv:8,results/t049.md:10
+pass1_P0_bracedrop,no,ratio,A,sub at mid,0.96,0.94,FAIL,results/t1428/pass1_P0_bracedrop.csv:8,results/t049.md:10
+pass1_P0_bracedrop,no,share adjacent,A,indel at end,6.4,6.5,FAIL,results/t1428/pass1_P0_bracedrop.csv:9,results/t049.md:11
+pass1_P0_bracedrop,no,share far,A,indel at end,7.5,7.4,FAIL,results/t1428/pass1_P0_bracedrop.csv:9,results/t049.md:11
+pass1_P0_bracedrop,no,ratio,A,indel at end,0.86,0.87,FAIL,results/t1428/pass1_P0_bracedrop.csv:9,results/t049.md:11
+pass1_P0_bracedrop,no,"ratio (from rounded shares, flag)",A,indel at end,0.86,0.88,info,results/t1428/pass1_P0_bracedrop.csv:9,results/t049.md:11
+pass1_P0_bracedrop,no,chi-square (5 df),A,2x6 table,4.3,3.1,FAIL,results/t1428/pass1_P0_bracedrop.csv:3,results/t049.md:2
+pass1_P0_bracedrop,no,row order,A,by adjacent share,sub at start>indel at start>indel at mid>sub at end>sub at mid>indel at end,sub at start>indel at start>sub at end>indel at mid>sub at mid>indel at end,FAIL,results/t1428/pass1_P0_bracedrop.csv:3,results/t049.md:2
+pass1_P0_bracedrop,no,call,A,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass1_P0_bracedrop.csv:3,results/t049.md:2
+pass1_P0_bracedrop,no,count,B,adjacent pairs,850,901,FAIL,results/t1428/pass1_P0_bracedrop.csv:10,results/t049.md:13
+pass1_P0_bracedrop,no,count,B,far pairs,27540,28115,FAIL,results/t1428/pass1_P0_bracedrop.csv:10,results/t049.md:13
+pass1_P0_bracedrop,no,share adjacent,B,indel at start,28.4,27.2,FAIL,results/t1428/pass1_P0_bracedrop.csv:11,results/t049.md:17
+pass1_P0_bracedrop,no,share far,B,indel at start,25.3,25.1,FAIL,results/t1428/pass1_P0_bracedrop.csv:11,results/t049.md:17
+pass1_P0_bracedrop,no,ratio,B,indel at start,1.12,1.08,FAIL,results/t1428/pass1_P0_bracedrop.csv:11,results/t049.md:17
+pass1_P0_bracedrop,no,share adjacent,B,indel at mid,23.3,22.2,FAIL,results/t1428/pass1_P0_bracedrop.csv:13,results/t049.md:18
+pass1_P0_bracedrop,no,share far,B,indel at mid,24.3,23.9,FAIL,results/t1428/pass1_P0_bracedrop.csv:13,results/t049.md:18
+pass1_P0_bracedrop,no,ratio,B,indel at mid,0.96,0.93,FAIL,results/t1428/pass1_P0_bracedrop.csv:13,results/t049.md:18
+pass1_P0_bracedrop,no,share adjacent,B,sub at start,20.6,23.3,FAIL,results/t1428/pass1_P0_bracedrop.csv:12,results/t049.md:19
+pass1_P0_bracedrop,no,share far,B,sub at start,20.4,21.3,FAIL,results/t1428/pass1_P0_bracedrop.csv:12,results/t049.md:19
+pass1_P0_bracedrop,no,ratio,B,sub at start,1.01,1.09,FAIL,results/t1428/pass1_P0_bracedrop.csv:12,results/t049.md:19
+pass1_P0_bracedrop,no,share adjacent,B,sub at mid,15.9,15.8,FAIL,results/t1428/pass1_P0_bracedrop.csv:14,results/t049.md:20
+pass1_P0_bracedrop,no,share far,B,sub at mid,18.9,18.6,FAIL,results/t1428/pass1_P0_bracedrop.csv:14,results/t049.md:20
+pass1_P0_bracedrop,no,ratio,B,sub at mid,0.84,0.85,FAIL,results/t1428/pass1_P0_bracedrop.csv:14,results/t049.md:20
+pass1_P0_bracedrop,no,share adjacent,B,sub at end,9.1,8.9,FAIL,results/t1428/pass1_P0_bracedrop.csv:15,results/t049.md:21
+pass1_P0_bracedrop,no,share far,B,sub at end,7.9,7.9,match,results/t1428/pass1_P0_bracedrop.csv:15,results/t049.md:21
+pass1_P0_bracedrop,no,ratio,B,sub at end,1.14,1.12,FAIL,results/t1428/pass1_P0_bracedrop.csv:15,results/t049.md:21
+pass1_P0_bracedrop,no,"ratio (from rounded shares, flag)",B,sub at end,1.14,1.13,info,results/t1428/pass1_P0_bracedrop.csv:15,results/t049.md:21
+pass1_P0_bracedrop,no,share adjacent,B,indel at end,2.8,2.7,FAIL,results/t1428/pass1_P0_bracedrop.csv:16,results/t049.md:22
+pass1_P0_bracedrop,no,share far,B,indel at end,3.2,3.2,match,results/t1428/pass1_P0_bracedrop.csv:16,results/t049.md:22
+pass1_P0_bracedrop,no,ratio,B,indel at end,0.88,0.83,FAIL,results/t1428/pass1_P0_bracedrop.csv:16,results/t049.md:22
+pass1_P0_bracedrop,no,"ratio (from rounded shares, flag)",B,indel at end,0.88,0.84,info,results/t1428/pass1_P0_bracedrop.csv:16,results/t049.md:22
+pass1_P0_bracedrop,no,chi-square (5 df),B,2x6 table,9.2,9.9,FAIL,results/t1428/pass1_P0_bracedrop.csv:10,results/t049.md:13
+pass1_P0_bracedrop,no,row order,B,by adjacent share,indel at start>indel at mid>sub at start>sub at mid>sub at end>indel at end,indel at start>sub at start>indel at mid>sub at mid>sub at end>indel at end,FAIL,results/t1428/pass1_P0_bracedrop.csv:10,results/t049.md:13
+pass1_P0_bracedrop,no,call,B,"not adjacency-specific (chi2<20.515, ratios in .5-2)",not specific,not specific,match,results/t1428/pass1_P0_bracedrop.csv:10,results/t049.md:13
