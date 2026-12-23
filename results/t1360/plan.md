@@ -58,3 +58,8 @@ supported: every deciding row passes. refuted: a deciding row fails under T167's
 concrete case. undecided: a check cannot run. The blind pass is committed as it comes out. Where the
 reviewed code takes a different step, `unstated.csv` lists it with its effect and the verdict is judged
 under the reviewed convention.
+
+## Added after the first run stopped, before any count was printed
+
+Step 1: the headers mark one page's hand as `$H=@`; no page lacks `$H`. `@` is counted as the
+report's hand `?`.
