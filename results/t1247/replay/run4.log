@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t872_gate.py", line 12, in <module>
+    import t862_gate as exact
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t862_gate.py", line 13, in <module>
+    from t653_agreement import gc
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t653_agreement.py", line 12, in <module>
+    import t637_openings as gc
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t637_openings.py", line 17, in <module>
+    import t632_shares as shares
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t632_shares.py", line 13, in <module>
+    import t611_openings as old
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/t611_openings.py", line 10, in <module>
+    import scorecard
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/scorecard.py", line 7, in <module>
+    import mx, vx  # noqa: E402
+    ^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/mx.py", line 21, in <module>
+    import vx  # noqa: E402
+    ^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/vx.py", line 13, in <module>
+    import datatypes_screen as ds  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1247/scripts/datatypes_screen.py", line 39, in <module>
+    REPO, BIBLES, OUT, DL = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4])
+                                                                       ~~~~~~~~^^^
+IndexError: list index out of range
+real 0.21
+user 0.15
+sys 0.04
