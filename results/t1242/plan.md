@@ -44,3 +44,10 @@ Supported if every decisive number in the replayed scope reproduces exactly or t
 byte-identical; refuted if a decisive number differs; undecided if a script cannot run.
 Decisive numbers are those in F913 and the README's finding tables from the 20-draw runs, plus the
 replayed 1,000-draw bars. No producer here uses `t156_161.js()` drift.
+
+## Addendum, after the declared subset ran
+
+The subset took 9 minutes, far under the estimate, so the parts marked "not run" for the
+1,000-draw companions are run too: T782 gates and T789 on V0, and T679 on V0 and V1. The same
+wrapper steps (`f874x-gate`, `f880x`, `f763x`), one process, in `scripts/t1242_companions.sh`.
+The declared subset and the decision rule stand; these add compared numbers.
