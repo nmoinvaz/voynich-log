@@ -1,0 +1,10 @@
+step,reviewed code's convention,blind pass,effect
+distance,"top 100 words against the top 1,000 context words, window 3, PPMI, rows scaled to unit length, eigenvalues of P P^T divided by their sum, Euclidean distance (t044_ab_spectra.py)","normalized Laplacian of the top-100 adjacency network, mean absolute difference","decides every distance: blind matched 15/15 pair counts and 0/45 values"
+sections,"folio number: Bathing B f75-f84, Stars B f103 on; no language or illustration filter",page header $I and $L=B,"by header: Bathing B .0046 (logged .0041); Stars B unchanged"
+loci,paragraph loci only,all loci,"all loci: no change to any printed distance"
+loader,"text in {} deleted; first reading of [a:b]; commas and <-> split; words with any non a-z character dropped",braces kept,"braces kept: Bathing B .0040 (.0041), Stars B median .0049 (.0053), min .0023 (.0018), max .0062 (.0065)"
+chunk start,"from the first word, remainder dropped at the end",same,"remainder dropped at the start: Bathing B .0028, Stars B .0029, Timm .0065 (.0063 to .0116 becomes .0030 to .0113)"
+book cap,"first 8 chunks (20,000 words)",same (read off the 7 pairs),"no cap: 8 to 19 pairs, medians .0041 to .0068, language minimum .0022"
+book words,"verse text in NFC, lowercased, runs of letters and marks; Vietnamese.xml",same without NFC,not varied
+books,"GEN, PSA, ISA, JER; the task row says Psalms/Genesis",same four,"Psalms and Genesis only: language minimum and median range are unchanged"
+Timm words,"# lines skipped, split on white space, non a-z removed (no word has any)",same,none
