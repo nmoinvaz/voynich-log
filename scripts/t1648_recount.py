@@ -16,6 +16,7 @@ DIGEST = dict(GC2a="b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586
               IT2a="7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
               GC="688e8b0a90b685a3cf8fcdd086b96de4847e9b897b7415c5ac370e8f253bc45f")
 N = 1000
+REVIEW = '--review' in sys.argv
 
 
 def store(path,rows):
@@ -35,6 +36,20 @@ def source(path,key):
 
 
 def words(raw,table):
+    if REVIEW:
+        raw = re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]",r"\1",raw)
+        raw = re.sub(r"<![^>]*>|<@[^>]*>","",raw)
+        raw = re.sub(r"\{([^}]*)\}",r"\1",raw)
+        raw = re.sub(r"<[~-]>",".",raw)
+        raw = re.sub(r"<[^>]*>|\s","",raw)
+        out = []
+        for token in filter(bool,re.split("[.,]",raw)):
+            chunks = re.findall(r"@\d{3};|.",token)
+            w = "".join(table.get(x,"?") for x in chunks) if table else token
+            w = w.replace("'","")
+            # Carry native exclusion through rendering with a zero-width marker.
+            out.append(("\0" if "!" in token or "?" in token else "")+w)
+        return out
     raw = re.sub(r"<![^>]*>","",raw)
     raw = re.sub(r"<[~-]>",".",raw)
     raw = re.sub(r"<[^>]*>","",raw)
@@ -44,12 +59,14 @@ def words(raw,table):
 
 
 def width(w):
+    if REVIEW:
+        return len(re.findall(r"@\d{3};|c[tkpf]h|[cs]h|.",w.lstrip("\0")))
     return len(re.findall("c[tkpf]h|[cs]h|.",w))
 
 
 def middle(row):
     loc,ws = row
-    keep = [j for j,w in enumerate(ws) if "?" not in w and "!" not in w]
+    keep = [j for j,w in enumerate(ws) if "?" not in w and "!" not in w and not w.startswith("\0")]
     return keep[1:-1] if loc in ("@","+") and len(keep)>=4 else []
 
 
@@ -57,7 +74,8 @@ def load(data,key):
     table = {}
     if key=="GC2a":
         text = source(Path("results/t442/t442b_tables.json"),"GC")
-        table = str.maketrans(json.loads(text)["GC"])
+        mapping = json.loads(text)["GC"]
+        table = mapping if REVIEW else str.maketrans(mapping)
     raw = source(data/"ivtff"/(key+"-n.txt"),key)
     paras,block = [],None
     lang = "-"
@@ -67,7 +85,8 @@ def load(data,key):
             m = re.search(r"\$L=(\w)",line)
             lang = m[1] if m else "-"
             block = None
-        m = re.match(r"^<f\w+\.\d+,(.)P[^>]*>(.*)",line)
+        pattern = r"^<f\w+\.\d+,([@+*=~&/!]?)P\w?>(.*)" if REVIEW else r"^<f\w+\.\d+,(.)P[^>]*>(.*)"
+        m = re.match(pattern,line)
         if not m:
             continue
         loc,text = m.groups()
@@ -125,7 +144,7 @@ def shuffled(paras,seed):
         copy = []
         for row in block:
             loc,ws = row
-            js = middle(row)
+            js = middle(("+",ws)) if REVIEW else middle(row)
             changed = ws.copy()
             inside = [ws[j] for j in js]
             rng.shuffle(inside)
@@ -170,6 +189,24 @@ def flip(blocks,arm,seed):
     for block in blocks:
         for row in block:
             groups[row[1]].append(row)
+    if REVIEW:
+        rates = {}
+        for i,rows in groups.items():
+            rates[i] = (sum(r[2] for r in rows)/len(rows),sum(r[column] for r in rows)/len(rows))
+        for block in blocks:
+            for row in block:
+                p,center = rates[row[1]]
+                d = size*(row[column]-center)
+                u = rng.random()
+                chance = 0
+                if d>0 and not row[2]:
+                    chance = d/(1-p)
+                if d<0 and row[2]:
+                    chance = -d/p
+                assert 0<=chance<=1
+                if u<chance:
+                    row[2] ^= 1
+        return
     for i,rows in sorted(groups.items()):
         p = sum(row[2] for row in rows)/len(rows)
         center = sum(row[column] for row in rows)/len(rows)
@@ -241,14 +278,24 @@ def solve(packets,groups,within):
 
 def fit(blocks,pairs,mode="all",only=None,draws=N):
     groups = [p[0] for p in pairs]
-    packets = [packet(block,only) for block in blocks]
     within = mode=="twin"
+    if REVIEW and within:
+        by_id = defaultdict(list)
+        for chunk in blocks:
+            for _,i,_,r,c in chunk:
+                by_id[i].append((r,c))
+        centers = {i:(stats.mean(u),stats.mean(v)) for i,vals in by_id.items()
+                   for u,v in [zip(*vals)]}
+        blocks = [[(g,i,y,r-centers[i][0],c-centers[i][1]) for g,i,y,r,c in chunk]
+                  for chunk in blocks]
+        within = False
+    packets = [packet(block,only) for block in blocks]
     point = solve(packets,groups,within)
     rng = random.Random(1642)
     n = len(packets)
     slopes = []
     for _ in range(draws):
-        sample = rng.choices(packets,k=n)
+        sample = [packets[rng.randrange(n)] for _ in range(n)] if REVIEW else rng.choices(packets,k=n)
         slopes.append(solve(sample,groups,within))
     return point,slopes
 
@@ -311,6 +358,9 @@ def score(data,out):
 
 
 def verify(mutate):
+    if REVIEW:
+        assert width("@253;ch")==2
+        assert middle(("+",words("a.!a.1.b.c.d",{"!":"sh","1":"ch","a":"a","b":"b","c":"c","d":"d"})))==[2,3,4]
     assert width("chshcthckhcphcfh?")==7
     assert middle(("+",["a","?","b","c","d"]))==[2,3]
     test = [[(0,0,1,0.,0.),(0,0,0,1.,0.),(0,0,1,0.,1.),(0,0,0,1.,1.)]]
