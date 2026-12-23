@@ -53,9 +53,9 @@ Misses are expected where the three allowed files leave a step open.
 - R = link excess / within excess, mean over seeds 368–377.
 - Bootstrap: whole pages with replacement per section and class, `random.Random(709)` restarted per
   cell, same multiplicities for the three readings. 2.5% and 97.5% linear percentiles.
-  200 draws in the first pass, for cost.
+  2,000 draws.
 
-The judged pass takes T709's convention for every step left open, and 2,000 draws.
+The judged pass takes T709's convention for every step left open.
 
 ## Tolerances
 
