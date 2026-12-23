@@ -1,0 +1,11 @@
+step,code,blind_reading,other_choice_tried,with_code,with_other_choice
+Which characters a word may hold,"only a-z; @NNN;, apostrophe and capital words are dropped",drop only words with ?,letters_only,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2296 one-use, 31.8%; B 3314 one-use, 40.1%"
+The <~> mark,"deleted, so its two sides join",word break,tilde_joins,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2199 one-use, 33.2%; B 3225 one-use, 41.3%"
+The rosettes page fRos ($L=B),skipped: its name is not f<number><r or v>,kept in B,plain_pages_only,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2199 one-use, 33.2%; B 3233 one-use, 41.3%"
+Which loci,paragraph loci (P) only,same,all_loci,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2325 one-use, 33.2%; B 3296 one-use, 42.0%"
+Comma (doubtful space),splits words,same,comma_join,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2550 one-use, 30.7%; B 3853 one-use, 35.5%"
+Braced letters,kept,same,brace_delete,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2133 one-use, 35.7%; B 3179 one-use, 42.3%"
+Alternate readings [x:y],first reading,same,last_reading,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2203 one-use, 33.9%; B 3217 one-use, 41.2%"
+Glyph units,cth ckh cph cfh ch sh are one glyph,same,char_units,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2199 one-use, 33.2%; B 3229 one-use, 41.2%"
+May both parts be the same type,yes,same,distinct_parts,"A 2199 one-use, 33.2%; B 3229 one-use, 41.2%","A 2199 one-use, 33.1%; B 3229 one-use, 41.1%"
+Which examples are printed,"the six splitting types with the most glyphs, ties by first use",not chosen,none,see checks.csv,examples only; no count moves

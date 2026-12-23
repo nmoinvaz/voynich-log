@@ -1,0 +1,356 @@
+{
+ "code": {
+  "A": {
+   "tokens": 11194,
+   "types": 3198,
+   "once": 2199,
+   "split": 731,
+   "share_pct": 33.242382901318784,
+   "examples": [
+    "otoloaiin",
+    "dcheodaiin",
+    "qotodaiin",
+    "qokaiinos",
+    "qokalcheal",
+    "keeodaiin"
+   ]
+  },
+  "B": {
+   "tokens": 22996,
+   "types": 4757,
+   "once": 3229,
+   "split": 1330,
+   "share_pct": 41.18922266955714,
+   "examples": [
+    "oksheyqolkeey",
+    "qokcheodaiin",
+    "qokeeolchedy",
+    "qokeeylkain",
+    "okeeylkaiin",
+    "olkedykain"
+   ]
+  }
+ },
+ "brace_delete": {
+  "A": {
+   "tokens": 11232,
+   "types": 3128,
+   "once": 2133,
+   "split": 761,
+   "share_pct": 35.677449601500236,
+   "examples": [
+    "otoloaiin",
+    "dcheodaiin",
+    "qotodaiin",
+    "qokaiinos",
+    "qokalcheal",
+    "keeodaiin"
+   ]
+  },
+  "B": {
+   "tokens": 23039,
+   "types": 4710,
+   "once": 3179,
+   "split": 1345,
+   "share_pct": 42.308902170493866,
+   "examples": [
+    "oksheyqolkeey",
+    "qokcheodaiin",
+    "qokeeolchedy",
+    "qokeeylkain",
+    "okeeylkaiin",
+    "olkedykain"
+   ]
+  }
+ },
+ "steps": {
+  "Which characters a word may hold": {
+   "A": {
+    "tokens": 11300,
+    "types": 3298,
+    "once": 2296,
+    "split": 731,
+    "share_pct": 31.837979094076655,
+    "examples": [
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal",
+     "keeodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 23085,
+    "types": 4844,
+    "once": 3314,
+    "split": 1330,
+    "share_pct": 40.132770066385035,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  },
+  "The <~> mark": {
+   "A": {
+    "tokens": 11194,
+    "types": 3198,
+    "once": 2199,
+    "split": 731,
+    "share_pct": 33.242382901318784,
+    "examples": [
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal",
+     "keeodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 23002,
+    "types": 4754,
+    "once": 3225,
+    "split": 1331,
+    "share_pct": 41.27131782945737,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  },
+  "The rosettes page fRos ($L=B)": {
+   "A": {
+    "tokens": 11194,
+    "types": 3198,
+    "once": 2199,
+    "split": 731,
+    "share_pct": 33.242382901318784,
+    "examples": [
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal",
+     "keeodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 23033,
+    "types": 4765,
+    "once": 3233,
+    "split": 1335,
+    "share_pct": 41.292916795545935,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  },
+  "Which loci": {
+   "A": {
+    "tokens": 11462,
+    "types": 3350,
+    "once": 2325,
+    "split": 772,
+    "share_pct": 33.204301075268816,
+    "examples": [
+     "okeeoraiin",
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal"
+    ]
+   },
+   "B": {
+    "tokens": 23369,
+    "types": 4848,
+    "once": 3296,
+    "split": 1385,
+    "share_pct": 42.02063106796116,
+    "examples": [
+     "oksheyqolkeey",
+     "oteedaraiin",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin"
+    ]
+   }
+  },
+  "Comma (doubtful space)": {
+   "A": {
+    "tokens": 10387,
+    "types": 3521,
+    "once": 2550,
+    "split": 783,
+    "share_pct": 30.705882352941178,
+    "examples": [
+     "dorcholdaiin",
+     "otaiindaiin",
+     "qokoldaiiin",
+     "qotoldaiin",
+     "cholchotaiin",
+     "qokeolcheey"
+    ]
+   },
+   "B": {
+    "tokens": 21366,
+    "types": 5376,
+    "once": 3853,
+    "split": 1366,
+    "share_pct": 35.45289384894887,
+    "examples": [
+     "oksheyqolkeey",
+     "qokeorokeedy",
+     "olkeedylshedy",
+     "qokeedydaiin",
+     "qokeedylchedy",
+     "qokeedaroldy"
+    ]
+   }
+  },
+  "Braced letters": {
+   "A": {
+    "tokens": 11232,
+    "types": 3128,
+    "once": 2133,
+    "split": 761,
+    "share_pct": 35.677449601500236,
+    "examples": [
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal",
+     "keeodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 23039,
+    "types": 4710,
+    "once": 3179,
+    "split": 1345,
+    "share_pct": 42.308902170493866,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  },
+  "Alternate readings [x:y]": {
+   "A": {
+    "tokens": 11191,
+    "types": 3193,
+    "once": 2203,
+    "split": 747,
+    "share_pct": 33.908306854289606,
+    "examples": [
+     "qokeodaiin",
+     "qokeeodal",
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos"
+    ]
+   },
+   "B": {
+    "tokens": 22980,
+    "types": 4752,
+    "once": 3217,
+    "split": 1326,
+    "share_pct": 41.21852657755673,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  },
+  "Glyph units": {
+   "A": {
+    "tokens": 11194,
+    "types": 3198,
+    "once": 2199,
+    "split": 731,
+    "share_pct": 33.242382901318784,
+    "examples": [
+     "qokchocthor",
+     "kchochaiin",
+     "shorchaiin",
+     "dcheodaiin",
+     "qokalcheal",
+     "ocheodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 22996,
+    "types": 4757,
+    "once": 3229,
+    "split": 1330,
+    "share_pct": 41.18922266955714,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "cheolchcthy",
+     "qotolfchedy",
+     "oteeylshedy"
+    ]
+   }
+  },
+  "May both parts be the same type": {
+   "A": {
+    "tokens": 11194,
+    "types": 3198,
+    "once": 2199,
+    "split": 727,
+    "share_pct": 33.060482037289674,
+    "examples": [
+     "otoloaiin",
+     "dcheodaiin",
+     "qotodaiin",
+     "qokaiinos",
+     "qokalcheal",
+     "keeodaiin"
+    ]
+   },
+   "B": {
+    "tokens": 22996,
+    "types": 4757,
+    "once": 3229,
+    "split": 1326,
+    "share_pct": 41.065345308144934,
+    "examples": [
+     "oksheyqolkeey",
+     "qokcheodaiin",
+     "qokeeolchedy",
+     "qokeeylkain",
+     "okeeylkaiin",
+     "olkedykain"
+    ]
+   }
+  }
+ }
+}
