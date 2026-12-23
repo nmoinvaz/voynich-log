@@ -31,5 +31,6 @@ echo "two score runs identical exit $?" >> "$OUT/run.log"
 mv "$OUT/tables2.md" "$T/"
 step after "$OUT/after.md" scripts/t741_after.py "${A[@]}"
 cp "$OUT/after.md" results/t741/after.md
-step graph "$OUT/graph.txt" scripts/t741_graph.py
+# -I would hide data_graphs.py, which the graph script imports from its own folder
+SECONDS=0; nice -n 10 uv run -q --no-project --with numpy python -B scripts/t741_graph.py > "$OUT/graph.txt"; echo "graph exit $? ${SECONDS}s" >> "$OUT/run.log"
 cp results/t741/t741.svg "$OUT/t741.svg"

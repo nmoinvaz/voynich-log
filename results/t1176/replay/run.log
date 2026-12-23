@@ -1,0 +1,16 @@
+fixture exit 0 0s
+mutate=exclude exit 1 1s
+mutate=drop exit 1 0s
+mutate=position exit 1 1s
+mutate=sign exit 1 0s
+mutate=exchange exit 1 0s
+mutate=page exit 1 1s
+mutate=move exit 1 0s
+mutate=verdict exit 1 1s
+gate exit 0 3s
+score exit 0 16s
+score2 exit 0 17s
+two score runs identical exit 0
+after exit 0 122s
+graph exit 1 0s
+graph (rerun without -I) exit 0 0s
