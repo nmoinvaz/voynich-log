@@ -110,7 +110,7 @@ def pour(found, sizes, key, vowels=VOWELS):
     for page, n in sizes:
         pages.append((page, counts_of(found[a:a + n], vowels)))
         a += n
-    return [((key,), pages)]
+    return [((key, "-", "-"), pages)]
 
 
 def cremma(dl, superscript_breaks=False):
@@ -132,7 +132,8 @@ def selftest():
                               for n in range(19, 29))).split() == ["sax"] * 8
     assert vulgate_body("<seg id='b.GEN.1.1' type='verse'>sic &amp; so</seg>") == "sic & so"
     poured = pour(list("eeaiouee"), [("x", 3), ("y", 5)], "t")
-    assert poured == [(("t",), [("x", [2, 1, 0, 0, 0]), ("y", [2, 0, 1, 1, 1])])]
+    assert poured == [(("t", "-", "-"), [("x", [2, 1, 0, 0, 0]), ("y", [2, 0, 1, 1, 1])])]
+    assert L.score(poured, k=len(VOWELS), perms=10)["strata"][0]["section"] == "t"
     print("self-test passed")
 
 

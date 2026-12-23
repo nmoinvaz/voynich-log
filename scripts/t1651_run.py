@@ -102,7 +102,7 @@ def scored(strata, k=K):
 
 def merged(found, vowels):
     """Page strata counts for one manuscript."""
-    return [(name, [(page, T.counts_of(f, vowels)) for page, f in pages]) for name, pages in found]
+    return [((name, "-", "-"), [(page, T.counts_of(f, vowels)) for page, f in pages]) for name, pages in found]
 
 
 def a_against_rest(strata):
