@@ -1,0 +1,56 @@
+source,claim,logged,replay,equal
+order.txt,sha256 repro.json,8e488dedc9a1865f,8e488dedc9a1865f,True
+order.txt,sha256 expect.md,88dd9c9746059d36,88dd9c9746059d36,True
+order.txt,sha256 calib_IT2a_A_mi.json,b5cc266176fa2ab7,3a195c3bb56b091a,False
+order.txt,sha256 calib_IT2a_A_same.json,0957ba6b02509eb9,0957ba6b02509eb9,True
+order.txt,sha256 calib_IT2a_B_mi.json,96f8ac9f4154b859,ecee8e9b7e6a873a,False
+order.txt,sha256 calib_IT2a_B_same.json,cb47aa8c92d73baf,cb47aa8c92d73baf,True
+order.txt,sha256 calib_ZL3b_A_mi.json,aa478dbc844fe19a,abaf418a649aefaf,False
+order.txt,sha256 calib_ZL3b_A_same.json,fb2c14d02b4637d9,fb2c14d02b4637d9,True
+order.txt,sha256 calib_ZL3b_B_mi.json,cf9805dfd309df61,cf9805dfd309df61,True
+order.txt,sha256 calib_ZL3b_B_same.json,f979f4853cf7b6e8,f979f4853cf7b6e8,True
+order.txt,sha256 gate_IT2a_1.json,028a751eac2df004,688c41c1a7770665,False
+order.txt,sha256 gate_IT2a_2.json,41edba96bcf5f1b5,50e534a46d133fea,False
+order.txt,sha256 gate_IT2a_3.json,4d9b28bcb399bd7c,848bd942b97f1a8e,False
+order.txt,sha256 gate_IT2a_5.json,e94b09790cfcba3c,138e5fdd02677314,False
+order.txt,sha256 gate_IT2a_A-1.json,8e65f1ef3d1ca029,3de621316b65c8d2,False
+order.txt,sha256 gate_ZL3b_1.json,fd708506a63d7c4e,26219f35b0433f78,False
+order.txt,sha256 gate_ZL3b_2.json,b8e921d3aa9bbe83,fad0aec118aade77,False
+order.txt,sha256 gate_ZL3b_3.json,dd98e02f62b4b4d7,1c65fc0fa03ff75c,False
+order.txt,sha256 gate_ZL3b_5.json,6fb7638bdcf7d02c,0146e8d413647a24,False
+order.txt,sha256 gate_ZL3b_A-1.json,38d408cb0b844bde,13a818ca139a1918,False
+findings.csv F831,"ZL MI plant found /20, hands 1-3","20, 20, 20","20, 20, 20",True
+findings.csv F831,"ZL same-glyph plant found /20, hands 1-3","20, 17, 17","20, 17, 17",True
+findings.csv F831,"ZL MI z, hands 1-3","31.9, 65.7, 71.6","31.9, 65.7, 71.6",True
+findings.csv F831,"ZL same-glyph z, hands 1-3","-7.1, -6.5, -4.3","-7.1, -6.5, -4.3",True
+findings.csv F831,"ZL same-glyph O/E, hands 1-3",".72, .74, .83",".72, .74, .83",True
+findings.csv F831,"IT2a same-glyph z, hands 1-3","-5.5, -4.9, -1.3","-5.5, -4.9, -1.3",True
+findings.csv F831,"IT2a same-glyph O/E, hands 1-3",".77, .81, .94",".77, .81, .94",True
+findings.csv F831,"IT2a same-glyph plant found /20, hands 1-3","19, 9, 15","19, 9, 15",True
+findings.csv F831,all three ZL hands testable and past both bars,"yes, yes, yes","yes, yes, yes",True
+findings.csv F831,"ZL MI half, same-glyph half, item 2","shared, shared, shared","shared, shared, shared",True
+findings.csv F831,"IT2a MI half, same-glyph half, item 2","shared, untestable, untestable","shared, untestable, untestable",True
+findings.csv F831,IT2a hands testable on same-glyph half (of 1-3),1,1,True
+findings.csv F831,"hand 5 and A-1 untestable on same-glyph half, both readings",yes,yes,True
+findings.csv F831,pooled item 2 checks against T389 and T690,all true,all true,True
+findings.csv F831,cells whose unplanted bases equal T690's,10,1,False
+findings.csv F831,cells whose real values equal T690's,10,9,False
+findings.csv F831,8 calibrations within 4% of halfway,yes,yes,True
+plan.md calibration,"ZL3b A MI half, mix: logged, base, target, strength, planted, off",33.30 / -0.37 / 16.47 / 0.5259 / 16.54 / +0.4%,33.30 / -0.37 / 16.47 / 0.5259 / 16.54 / +0.4%,True
+plan.md calibration,"ZL3b A same-glyph half, q: logged, base, target, strength, planted, off",-6.79 / 0.19 / -3.30 / 0.2655 / -3.24 / +1.7%,-6.79 / 0.19 / -3.30 / 0.2655 / -3.24 / +1.7%,True
+plan.md calibration,"ZL3b B MI half, mix: logged, base, target, strength, planted, off",102.24 / 0.18 / 51.21 / 0.5820 / 50.37 / -1.6%,102.24 / 0.18 / 51.21 / 0.5820 / 50.37 / -1.6%,True
+plan.md calibration,"ZL3b B same-glyph half, q: logged, base, target, strength, planted, off",-6.76 / -0.37 / -3.56 / 0.1747 / -3.63 / -1.8%,-6.76 / -0.37 / -3.56 / 0.1747 / -3.63 / -1.8%,True
+plan.md calibration,"IT2a A MI half, mix: logged, base, target, strength, planted, off",29.78 / -0.13 / 14.82 / 0.5332 / 14.27 / -3.7%,29.78 / -0.13 / 14.82 / 0.5332 / 14.27 / -3.7%,True
+plan.md calibration,"IT2a A same-glyph half, q: logged, base, target, strength, planted, off",-5.31 / -0.27 / -2.79 / 0.2064 / -2.70 / +3.3%,-5.31 / -0.27 / -2.79 / 0.2064 / -2.70 / +3.3%,True
+plan.md calibration,"IT2a B MI half, mix: logged, base, target, strength, planted, off",102.05 / -0.23 / 50.91 / 0.6096 / 51.47 / +1.1%,102.05 / -0.23 / 50.91 / 0.6096 / 51.47 / +1.1%,True
+plan.md calibration,"IT2a B same-glyph half, q: logged, base, target, strength, planted, off",-4.38 / -0.10 / -2.24 / 0.1162 / -2.23 / +0.5%,-4.38 / -0.10 / -2.24 / 0.1162 / -2.23 / +0.5%,True
+plan.md expected detection,ZL3b 1,| ZL3b | 1 | 1.85 | 20 | -0.92 | 20 |,| ZL3b | 1 | 1.85 | 20 | -0.92 | 20 |,True
+plan.md expected detection,ZL3b 2,| ZL3b | 2 | 1.29 | 20 | -0.94 | 16 |,| ZL3b | 2 | 1.29 | 20 | -0.94 | 16 |,True
+plan.md expected detection,ZL3b 3,| ZL3b | 3 | 2.21 | 20 | -1.67 | 16 |,| ZL3b | 3 | 2.21 | 20 | -1.67 | 16 |,True
+plan.md expected detection,ZL3b 5,| ZL3b | 5 | 1.38 | 20 | -1.64 | 5 |,| ZL3b | 5 | 1.38 | 20 | -1.64 | 5 |,True
+plan.md expected detection,ZL3b A-1,| ZL3b | A-1 | 0.84 | 18 | -2.06 | 4 |,| ZL3b | A-1 | 0.84 | 18 | -2.06 | 4 |,True
+plan.md expected detection,IT2a 1,| IT2a | 1 | 1.54 | 20 | -1.25 | 17 |,| IT2a | 1 | 1.54 | 20 | -1.25 | 17 |,True
+plan.md expected detection,IT2a 2,| IT2a | 2 | 1.09 | 20 | -1.31 | 9 |,| IT2a | 2 | 1.09 | 20 | -1.31 | 9 |,True
+plan.md expected detection,IT2a 3,| IT2a | 3 | 0.88 | 20 | -1.08 | 14 |,| IT2a | 3 | 0.88 | 20 | -1.08 | 14 |,True
+plan.md expected detection,IT2a 5,| IT2a | 5 | 1.41 | 20 | -1.27 | 7 |,| IT2a | 5 | 1.41 | 20 | -1.27 | 7 |,True
+plan.md expected detection,IT2a A-1,| IT2a | A-1 | 2.17 | 9 | -2.05 | 2 |,| IT2a | A-1 | 2.17 | 9 | -2.05 | 2 |,True

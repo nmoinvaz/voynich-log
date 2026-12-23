@@ -1,0 +1,62 @@
+file,bytes,note
+boot_IT2a.json,identical,
+boot_ZL3b.json,identical,
+calib_IT2a_A_mi.json,DIFFERS,"1 of 31 lines differ, 31 replayed lines, first at line 7"
+calib_IT2a_A_same.json,identical,
+calib_IT2a_B_mi.json,DIFFERS,"4 of 36 lines differ, 36 replayed lines, first at line 7"
+calib_IT2a_B_same.json,identical,
+calib_ZL3b_A_mi.json,DIFFERS,"1 of 31 lines differ, 31 replayed lines, first at line 7"
+calib_ZL3b_A_same.json,identical,
+calib_ZL3b_B_mi.json,identical,
+calib_ZL3b_B_same.json,identical,
+expect.md,identical,
+gate_IT2a_1.json,DIFFERS,"8 of 480 lines differ, 480 replayed lines, first at line 136"
+gate_IT2a_2.json,DIFFERS,"9 of 480 lines differ, 480 replayed lines, first at line 90"
+gate_IT2a_3.json,DIFFERS,"6 of 480 lines differ, 480 replayed lines, first at line 14"
+gate_IT2a_5.json,DIFFERS,"3 of 480 lines differ, 480 replayed lines, first at line 313"
+gate_IT2a_A-1.json,DIFFERS,"5 of 480 lines differ, 480 replayed lines, first at line 136"
+gate_ZL3b_1.json,DIFFERS,"14 of 480 lines differ, 480 replayed lines, first at line 74"
+gate_ZL3b_2.json,DIFFERS,"13 of 480 lines differ, 480 replayed lines, first at line 28"
+gate_ZL3b_3.json,DIFFERS,"7 of 480 lines differ, 480 replayed lines, first at line 44"
+gate_ZL3b_5.json,DIFFERS,"2 of 480 lines differ, 480 replayed lines, first at line 198"
+gate_ZL3b_A-1.json,DIFFERS,"1 of 480 lines differ, 480 replayed lines, first at line 44"
+logs/boot-IT2a.log,identical,
+logs/boot-ZL3b.log,identical,
+logs/calib-IT2a-A-mi.log,identical,
+logs/calib-IT2a-A-same.log,identical,
+logs/calib-IT2a-B-mi.log,DIFFERS,"1 of 5 lines differ, 5 replayed lines, first at line 5"
+logs/calib-IT2a-B-same.log,identical,
+logs/calib-ZL3b-A-mi.log,identical,
+logs/calib-ZL3b-A-same.log,identical,
+logs/calib-ZL3b-B-mi.log,identical,
+logs/calib-ZL3b-B-same.log,identical,
+logs/gate-IT2a-1.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+logs/gate-IT2a-2.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+logs/gate-IT2a-3.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+"logs/gate-IT2a-5,A-1.log",DIFFERS,"2 of 42 lines differ, 42 replayed lines, first at line 21"
+logs/gate-ZL3b-1.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+logs/gate-ZL3b-2.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+logs/gate-ZL3b-3.log,DIFFERS,"1 of 21 lines differ, 21 replayed lines, first at line 21"
+"logs/gate-ZL3b-5,A-1.log",DIFFERS,"1 of 42 lines differ, 42 replayed lines, first at line 21"
+logs/score-IT2a.log,DIFFERS,"1 of 5 lines differ, 5 replayed lines, first at line 2"
+logs/score-ZL3b.log,identical,
+order.txt,not replayed,
+plan.md,not replayed,
+repro.json,identical,
+score_IT2a_1.json,identical,
+score_IT2a_2.json,DIFFERS,"2 of 25 lines differ, 25 replayed lines, first at line 9"
+score_IT2a_3.json,DIFFERS,"1 of 25 lines differ, 25 replayed lines, first at line 14"
+score_IT2a_5.json,identical,
+score_IT2a_A-1.json,identical,
+score_ZL3b_1.json,identical,
+score_ZL3b_2.json,identical,
+score_ZL3b_3.json,identical,
+score_ZL3b_5.json,identical,
+score_ZL3b_A-1.json,identical,
+superseded/boot-IT2a-selfpairs-missing.log,not replayed,
+superseded/boot-ZL3b-selfpairs-missing.log,not replayed,
+superseded/boot_IT2a.json,not replayed,
+superseded/boot_ZL3b.json,not replayed,
+t719.md,DIFFERS,"1 of 110 lines differ, 110 replayed lines, first at line 109"
+t719.svg,DIFFERS,"1 of 90 lines differ, 90 replayed lines, first at line 89"
+verdicts.json,identical,
