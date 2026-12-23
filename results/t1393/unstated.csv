@@ -1,0 +1,7 @@
+step,reviewed_convention,my_blind_reading,effect,source
+pages,"only f<number><r|v> pages; the Rosettes page (fRos) is skipped",every page,"labels 1199 to 1042 words (53.46% to 52.21% o); text 35075 to 35036 (20.50% to 20.48%)",scripts/vx.py:33; scripts/t093_094_145_146_148.py:64
+words,"only tokens made of a-z; tokens with ?, @NNN or an apostrophe are dropped",every non-empty token,"labels 1199 to 1159 (53.46% to 53.75%); text 35075 to 34780 (20.50% to 20.59%)",scripts/vx.py:38; scripts/t093_094_145_146_148.py:68
+<~>,"removed, so it joins the two sides",ends a word,"labels unchanged; text 35075 to 35069",scripts/vx.py:37; scripts/t093_094_145_146_148.py:67
+bootstrap,"200 draws, one Random(1) stream for labels then text, bounds s[5] and s[194]","10,000 binomial draws, bounds at 2.5% and 97.5%","bounds differ by at most 0.15 pp; a replay of the 200 draws gives the four printed bounds",scripts/t193_200.py:112
+braces,"{...} letters kept",kept,"same; deleting them gives 1013 label words and 34820 text words, which fails the counts",scripts/vx.py:37; scripts/t093_094_145_146_148.py:67
+data,voynich_20261028/data/ZL3b-n.txt in the research checkout,dl/ivtff/ZL3b-n.txt,none; the two files are byte-identical,scripts/vx.py:29; scripts/t093_094_145_146_148.py:63
