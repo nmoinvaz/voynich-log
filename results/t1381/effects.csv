@@ -1,0 +1,14 @@
+step swapped,Latin pairs,Latin ratio,A pairs,A ratio,B pairs,B ratio
+none (T188 as read),6803,1.110806,1443,-0.064845,2384,0.278880
+"word filter: keep every word, drop pairs holding ?",6726,1.175188,1436,0.017316,2363,0.282380
+<~> separates words,6803,1.110806,1443,-0.064845,2384,0.287223
+across pairs within a paragraph only,6803,1.110806,1323,-0.069483,1988,0.248229
+pages without a folio number kept,6798,1.082652,1443,-0.064845,2394,0.267459
+{...} deleted (loader before T155),6801,1.261782,1443,-0.087488,2385,0.255906
+widths in EVA letters,6042,1.107467,1443,-0.064845,2384,0.278880
+widths not scaled by 5.4/4.4,8350,1.061538,1443,-0.064845,2384,0.278880
+"Latin cut at 30,000 words",3323,1.065078,1443,-0.064845,2384,0.278880
+Latin blocks of 10 lines,6378,1.106171,1443,-0.064845,2384,0.278880
+one shuffle per draw,6803,1.116922,1443,-0.042227,2384,0.283991
+"widths from every line, last lines too",7206,1.041803,1443,-0.064845,2384,0.278880
+Latin widths drawn with seed 5,6791,1.161520,1443,-0.064845,2384,0.278880

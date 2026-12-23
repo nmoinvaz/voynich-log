@@ -1,0 +1,14 @@
+n,step the report and task row leave open,reviewed convention,source,blind plan,effect (ratios at 200 draws; as read: Latin 1.11 on 6803 pairs; A -.06 on 1443; B .28 on 2384)
+1,Which words are kept,"only words fully a-z are kept; others leave the line before pairing, so their neighbors join",scripts/t130_133.py:20,"keep all, drop pairs holding ?","A .02 on 1436; B .28 on 2363; Latin 1.18 on 6726"
+2,Drawing gap <~>,removed with the other inline tags; does not separate words,scripts/t130_133.py:19,separates words,B .29; A unchanged
+3,What counts across a line break,"consecutive lines on one page, paragraph breaks included",scripts/t184_192.py:94,within one paragraph,A -.07 on 1323; B .25 on 1988
+4,Which pages,only folio-numbered page names (fRos left out),"scripts/t130_133.py:13,15",any page name,B .27 on 2394; Latin 1.08 on 6798
+5,Braced glyphs,letters kept (loader since T155),scripts/t130_133.py:19,letters kept,"deleting them: Latin 1.26 on 6801; B .26 on 2385; does not reproduce the report"
+6,Unit of a Voynich line width,"EVA glyphs, with ch sh cth ckh cph cfh as one",scripts/song_check.py:22,words per line,EVA letters: Latin 1.11 on 6042
+7,How a width becomes a Latin line,greedy fill by letters up to a drawn width times 5.4/4.4,scripts/t184_192.py:83,copy each line's word count,unscaled: Latin 1.06 on 8350
+8,Which lines give widths,every paragraph line except the last,scripts/t184_192.py:90,all lines,all lines: Latin 1.04 on 7206
+9,Seed of the width draws,random.Random(4),scripts/t184_192.py:90,no draws,"seed 5: Latin 1.16 on 6791; the count 6803 is tied to seed 4"
+10,Latin length,"first 60000 words; the last unfinished line is dropped",scripts/t184_192.py:82,as many words as A plus B,30000 words: Latin 1.07 on 3323
+11,Latin paragraphs,blocks of 25 lines,scripts/t184_192.py:87,copy the Voynich paragraph shapes,blocks of 10: Latin 1.11 on 6378
+12,Shuffles per draw,"mean of 5 shuffles with seeds 0 to 4, after permuting or sampling the pairs",scripts/mx.py:213,one shuffle,one: Latin 1.12; A -.04; B .28
+13,MI unit,bits,scripts/mx.py:192,bits,none
