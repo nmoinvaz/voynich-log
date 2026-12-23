@@ -1,0 +1,18 @@
+step,blind_reading,reviewed_code,effect
+ZL copy,dl/ivtff/ZL3b-n.txt,voynich_20261028/data/ZL3b-n.txt in the voynich-research checkout,none (the two files are identical)
+words with characters outside a-z,strip the characters,drop the whole word,Voynich A 11315 -> 11232 units and B 23173 -> 23039
+brace letters,deleted,deleted when logged; kept by the committed loader (T796),A line share -9 -> -6 and B 6 -> 7 under the committed loader; verdict unchanged
+Voynich glyphs,single letters,cth ckh cph cfh ch sh are one symbol,within MI A 1.603 -> 1.401 and B 1.794 -> 1.631; excess A 0.122 -> 0.118 and B 0.238 -> 0.226
+shuffle unit and pair range for excess,shuffle in page; pairs inside lines,shuffle in page; pairs over the whole page including line breaks,part of the Voynich excess gap above
+shuffle draws,200,5 (seeds 0-4) for excess and for both break baselines,no excess or R moves past tolerance; all printed values reproduce exactly with the 5 seeds
+chant row order before sampling,CSV order,"sorted by source, folio and sequence",chant values change within the sample spread
+30k-word sample,30000 sung words with pitches; chants with 8 or more,hyphen runs of 3 or more in the raw string count as words for both limits,1794 chants and 30012 words -> 1659 chants and 27778 words; 90 sampled chants have fewer than 8 sung words
+sample seed,1,1,none
+page break 77,counts as a staff break,its own mark; in neither the staff-break nor the no-break set (319 marks),part of the syllable and neume staff-share gap (98 and 100 -> 79 and 80)
+staff break or barline inside a word,unit flags only,a break ends the word,syllable and neume break pairs equal the word pairs (2976 and 1338)
+barline and staff break together,counted in both,staff break only,barline pairs 1687 -> 1338
+missing music 6,ignored,its own mark in neither set,part of the pair count changes
+pitch 8,a pitch,dropped,none (no 8 in the sample)
+no-break sample for shares,"random draw, seed 1","random.Random(1).sample",none
+Timm text,dl/timm_gen generated_text.txt,voynich_phase6/data/timm_generated_text.txt with cth-type glyphs,context row only; 10920 -> 10832 units
+Bible words,runs of letters; first 30000,NFC runs of letters and marks; first 30000,context rows only
