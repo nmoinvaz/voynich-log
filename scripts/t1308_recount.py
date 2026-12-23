@@ -150,6 +150,8 @@ def run_w(text, ops, rng):
             draws["AB"][k].append(draws["A"][k][-1] + draws["B"][k][-1])
     out = {}
     for g, ps in same.items():
+        if not ps:
+            continue
         d = [dist(ops[a], ops[b]) for a, b in ps]
         n = len(d)
         D = summary(sum(d) / n, [x / n for x in draws[g][0]])
@@ -183,6 +185,8 @@ def run_g(text, ops, rng):
             draws["AB"][k].append(draws["A"][k][-1] + draws["B"][k][-1])
     out = {}
     for g, ps in groups.items():
+        if not ps:
+            continue
         obs = gs_counts(ops, ps)
         out[g] = {"G": summary(obs[0], draws[g][0]), "S": summary(obs[1], draws[g][1])}
     return out

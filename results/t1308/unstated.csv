@@ -1,0 +1,13 @@
+step,blind_reading,reviewed_convention,effect
+Words with ? @nnn; or an apostrophe,kept; the first word is the opening,"only words of a-z are kept; the opening is the first such word, and a line with none is dropped","keeping them gives 3312 pairs, 237 same-glyph, D 3.198 (reported 3311, 246, 3.154)"
+Glyph unit,"cth ckh cph cfh ch sh are one glyph each",same,"EVA characters would give 277 same-glyph, D 3.451"
+Paragraph start,"<%> or locus position @ or *","<%> or @ only, or a new page","* added gives 3306 pairs, 244 same-glyph, D 3.160"
+Paragraph end <$>,ends the paragraph,ignored,none
+<~> (line interrupted),breaks a word,dropped with the other tags,none on the counts
+Languages,all pages parsed once,paragraphs built per language; pages without $L=A or B left out,none seen
+Locus types,all P types,all P types,none
+Spread of the null,population sd,population sd,none
+Plant order and share,"random order; 50% is a random half","line order; each pair met is taken with probability equal to the share","swaps 34.4 and 67.1 blind, 39.4 and 76.4 reviewed (reported 34 and 77)"
+Plant donors,"any line of the same page, first glyph and line class",non-first lines of the same page and first glyph,same class as the blind reading since a second opening is never a first line
+Plant pairs without a donor,skipped,skipped,"100% plant leaves 20-27 of 88 close pairs (mean 23.2)"
+Negative control text,not run,"results/nulls/t331_{A,B}[_s8,_s9].json, key base",all six rows match
