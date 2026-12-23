@@ -1,0 +1,14 @@
+step,reviewed_convention,effect_when_changed
+pages without a $L A or B header,dropped (only lines whose page has $L=A/B and a numbered folio id),"keeping them changes 66 values incl. 6 token counts, e.g. ZL g 114 to 121, c 94 to 110, h 183 to 206; all cells still fail"
+commas,break words,"joining changes 60 values, e.g. ZL g S* .44 l to .38 y; all cells still fail"
+"alternates, gaps, non-letters","[a:b] reads a; <-> breaks, <~> does not; a word with ? @ or apostrophe is dropped",not toggled; taken from the code
+word counts under planting,the drawn words' counts are reduced before the attested test,"leaving counts changes 30 values, e.g. ZL g named .69 to .85, mark D .82 (.75) to .86 (.81); all cells still fail"
+two planted tokens in one word,each token is tested alone; the other position keeps the real glyph,sharing the new sign changes 10 slip values
+percentile,sorted[round(q*(N-1))],floor(qN) changes 3 values
+common units when more than 20 reach 200,first 20 by frequency (IT2a drops cph),using all 21 changes 18 IT2a values
+tie for best partner,first partner to score,frequency order changes 1 value (ZL g named)
+aligned spot,"same page, equal line count, lines paired in order, equal word count",dropping the line-count test changes 6 values
+same glyph there,equal word length and same glyph at the position,not toggled; taken from the code
+line and paragraph baselines,"weighted by glyph tokens, not by words",per word changes 5 values
+paragraph first line,<%> or locator @,not toggled; taken from the code
+draws,200 per cell from one Random(4191) shared by all cells,another seed moves tail percentiles by a grid step (seeds.csv)

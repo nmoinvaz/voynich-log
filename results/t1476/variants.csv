@@ -1,0 +1,10 @@
+variant,values_changed,n_changed,control_cells_passing,examples
+all pages kept,66,6,0,ZL g n 114 -> 121; ZL g S* 0.44 l -> 0.46 l; ZL g D 0.35 -> 0.37; ZL g aligned 69 -> 72
+comma joins words,60,1,0,ZL g S* 0.44 l -> 0.38 y; ZL g D 0.35 -> 0.27; ZL g aligned 69 -> 61; ZL g same 33 -> 29
+planting leaves counts,30,0,0,ZL g named 0.69 -> 0.85; ZL g slip 0.75 0.51 -> 0.79 0.52; ZL g mark 0.82 0.75 -> 0.86 0.81; ZL x named 0.61 -> 0.72
+percentile at floor(qN),3,0,0,ZL c letS 0.56 0.81 -> 0.56 0.82; IT g letS 0.60 0.81 -> 0.60 0.83; IT x letS 0.57 0.84 -> 0.57 0.88
+all common units,18,0,0,IT g slip 0.73 0.49 -> 0.74 0.47; IT g mark 0.81 0.74 -> 0.81 0.73; IT g letS 0.60 0.81 -> 0.58 0.84; IT g letD 0.56 0.86 -> 0.58 0.87
+ties by unit frequency,1,0,0,ZL g named 0.69 -> 0.68
+co-planted positions share the new sign,10,0,0,ZL g slip 0.75 0.51 -> 0.73 0.46; ZL x slip 0.77 0.53 -> 0.75 0.53; ZL b slip 0.76 0.53 -> 0.75 0.47; ZL c slip 0.74 0.52 -> 0.73 0.49
+pages aligned line by line without the line-count test,6,0,0,ZL g aligned 69 -> 70; ZL g same 33 -> 34; IT g aligned 36 -> 37; IT g same 33 -> 34
+baselines per word,5,0,0,ZL baseline lfirst 0.13 -> 0.12; ZL baseline para 0.21 -> 0.19; IT baseline lfirst 0.13 -> 0.12; IT baseline llast 0.11 -> 0.12
