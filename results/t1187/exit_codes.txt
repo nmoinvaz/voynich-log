@@ -1,0 +1,7 @@
+0  selftest  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay selftest
+0  gate_ZL3b  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay gate ZL3b
+0  gate_IT2a  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay gate IT2a
+0  control_ZL3b  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay control ZL3b
+0  control_IT2a  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay control IT2a
+0  score  python3.14 -I -B scripts/t790_phrase.py ~/Source/voynich-log/dl/ivtff ~/Source/voynich-log/dl results/t1187/replay score
+0  report  python3.14 -I -B scripts/t790_report.py results/t1187/replay
