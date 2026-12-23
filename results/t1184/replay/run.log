@@ -94,3 +94,39 @@ exit 0 : t785_run.sh rare t123
 exit 0 : t785_run.sh rare t127
 + for j in '"$@"'
 + scripts/t785_run.sh rare results/t1184/replay/rare t156
++ echo 'exit 0 : t785_run.sh rare t156'
+exit 0 : t785_run.sh rare t156
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t201
++ echo 'exit 0 : t785_run.sh rare t201'
+exit 0 : t785_run.sh rare t201
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t294
++ echo 'exit 0 : t785_run.sh rare t294'
+exit 0 : t785_run.sh rare t294
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t363
++ echo 'exit 0 : t785_run.sh rare t363'
+exit 0 : t785_run.sh rare t363
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t365
++ echo 'exit 0 : t785_run.sh rare t365'
+exit 0 : t785_run.sh rare t365
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t373
++ echo 'exit 0 : t785_run.sh rare t373'
+exit 0 : t785_run.sh rare t373
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t413f
++ echo 'exit 0 : t785_run.sh rare t413f'
+exit 0 : t785_run.sh rare t413f
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_ab_ends
++ echo 'exit 0 : t785_run.sh rare t386_ab_ends'
+exit 0 : t785_run.sh rare t386_ab_ends
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_abab
++ echo 'exit 0 : t785_run.sh rare t386_abab'
+exit 0 : t785_run.sh rare t386_abab
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t386_two_keys
