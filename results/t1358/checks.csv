@@ -1,0 +1,46 @@
+name,file_line,T171,recount,tolerance,pass,deciding
+curve r at 0%,results/t170_176.md:15,-0.02,-0.0034,0.0848,yes,yes
+curve r at 10%,results/t170_176.md:16,0.01,0.0277,0.0883,yes,yes
+curve r at 25%,results/t170_176.md:17,0.13,0.1139,0.1268,yes,yes
+curve r at 50%,results/t170_176.md:18,0.35,0.3341,0.1586,yes,yes
+curve r at 75%,results/t170_176.md:19,0.64,0.6123,0.1685,yes,yes
+curve r at 100%,results/t170_176.md:20,1.06,1.0027,0.2006,yes,yes
+comma r,results/t170_176.md:22,0.27,0.2739,0.0130,yes,yes
+comma share,results/t170_176.md:22,0.42,0.4337,0.1622,yes,yes
+bootstrap low,results/t170_176.md:22,0.42,0.4348,0.1613,yes,yes
+bootstrap high,results/t170_176.md:22,0.47,0.5033,0.1478,yes,yes
+one-only r,results/t170_176.md:22,0.27,0.2607,0.0207,yes,yes
+one-only share,results/t170_176.md:22,0.41,0.4186,0.1554,yes,yes
+latin_0 excess mark,results/t162_169.md:23,0.041,0.0235,0.0478,yes,no
+latin_0 excess space,results/t162_169.md:23,0.031,0.0255,0.0117,yes,no
+latin_0 excess within,results/t162_169.md:23,0.604,0.6045,0.0266,yes,no
+control r at 0%,results/t162_169.md:23,0.02,-0.0034,0.0848,yes,no
+latin_100 excess mark,results/t162_169.md:24,0.606,0.6059,0.1036,yes,no
+latin_100 excess space,results/t162_169.md:24,0.031,0.0255,0.0117,yes,no
+latin_100 excess within,results/t162_169.md:24,0.604,0.6045,0.0266,yes,no
+control r at 100%,results/t162_169.md:24,1.0,1.0027,0.2006,yes,no
+comma excess mark,results/t162_169.md:25,0.517,0.5167,0.0033,yes,no
+comma excess space,results/t162_169.md:25,0.161,0.1623,0.0127,yes,no
+comma excess within,results/t162_169.md:25,1.456,1.4559,0.0230,yes,no
+one excess mark,results/t162_169.md:26,0.503,0.5054,0.0065,yes,no
+one excess space,results/t162_169.md:26,0.173,0.1847,0.0244,yes,no
+one excess within,results/t162_169.md:26,1.417,1.4151,0.0342,yes,no
+comma spots,results/t162_169.md:25,2420,2420,exact,yes,yes
+one-only spots,results/t162_169.md:26,796,796,exact,yes,yes
+Latin spots,results/t162_169.md:23,1500,1500,exact,yes,no
+"comma share follows, percent",results/t170_176.md:24,42,42,exact,yes,yes
+"comma share follows, 1e-12",results/t170_176.md:24,0.418514,0.418488,1e-12,no,no
+"one-only share follows, percent",results/t170_176.md:24,41,41,exact,yes,yes
+"one-only share follows, 1e-12",results/t170_176.md:24,0.407528,0.407575,1e-12,no,no
+replay curve r at 0%,results/t170_176.md:24,-0.024659985142,-0.024659985142,1e-12,yes,no
+replay curve r at 10%,results/t170_176.md:24,0.009099693360,0.009099693360,1e-12,yes,no
+replay curve r at 25%,results/t170_176.md:24,0.128881762831,0.128881762831,1e-12,yes,no
+replay curve r at 50%,results/t170_176.md:24,0.345062376798,0.345062376798,1e-12,yes,no
+replay curve r at 75%,results/t170_176.md:24,0.641844974993,0.641844974993,1e-12,yes,no
+replay curve r at 100%,results/t170_176.md:24,1.058522486556,1.058522486556,1e-12,yes,no
+replay comma_share,results/t170_176.md:24,0.418514459385,0.418514459385,1e-12,yes,no
+replay boot_lo,results/t170_176.md:24,0.417809040967,0.417809040967,1e-12,yes,no
+replay boot_hi,results/t170_176.md:24,0.468672911391,0.468672911391,1e-12,yes,no
+replay one_share,results/t170_176.md:24,0.407528275396,0.407528275396,1e-12,yes,no
+replay comma r,results/t162_169.md:30,0.274577458803,0.274577458803,1e-12,yes,no
+replay one-only r,results/t162_169.md:30,0.265140712013,0.265140712013,1e-12,yes,no
