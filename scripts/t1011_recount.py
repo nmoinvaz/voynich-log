@@ -293,17 +293,30 @@ def main():
             ref = f"results/t910/REPORT.md:{where[(reading, lang)]}"
             for k in ("pages", "paras", "words"):
                 rows.append([rname, f"{reading}:{lang}", k, r["margins"][k], r["counts"][k],
-                             "ok" if r["counts"][k] == r["margins"][k] else "FAIL", ref])
+                             "ok" if r["counts"][k] == r["margins"][k] else "FAIL", ref, ""])
             rows.append([rname, f"{reading}:{lang}", "excess_pct_sampled_null", r["reported_excess"],
-                         r["excess_sampled_pct"], "ok" if r["excess_sampled_pct"] == r["reported_excess"] else "FAIL", ref])
+                         r["excess_sampled_pct"], "ok" if r["excess_sampled_pct"] == r["reported_excess"] else "FAIL", ref, ""])
             rows.append([rname, f"{reading}:{lang}", "excess_pct_exact_null", r["reported_excess"],
-                         r["excess_exact_pct"], "beside", ref])
+                         r["excess_exact_pct"], "beside", ref, ""])
+    for row in rows:
+        if row[0] == "R1" and row[5] == "FAIL":
+            cell = row[1]
+            if row[2] == "excess_pct_sampled_null":
+                row[7] = "R1 draw stream differs from T910 (offset 0 allowed); see README"
+                continue
+            fname = FILES[cell.split(":")[0]]
+            a1 = {p["name"]: p for p in res["R1"]["cells"][cell]["pages_detail"]}
+            a2 = {p["name"]: p for p in res["R2"]["cells"][cell]["pages_detail"]}
+            diffs = [f"dl/ivtff/{fname}:{a2[n]['head']} {n} sizes {a1[n]['sizes']} -> {a2[n]['sizes']}"
+                     for n in a2 if n in a1 and a1[n]["sizes"] != a2[n]["sizes"]]
+            diffs += [f"dl/ivtff/{fname}:{a2[n]['head']} {n} absent in R1" for n in a2 if n not in a1]
+            row[7] = "; ".join(diffs)
     with open(os.path.join(a.out, "cells.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(res, fh, indent=1, sort_keys=True)
         fh.write("\n")
     with open(os.path.join(a.out, "checks.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
-        w.writerow(["reading", "cell", "quantity", "reported", "recount", "result", "reported_at"])
+        w.writerow(["reading", "cell", "quantity", "reported", "recount", "result", "reported_at", "case"])
         w.writerows(rows)
     for row in rows:
         print(",".join(str(x) for x in row))
