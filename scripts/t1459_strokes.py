@@ -11,6 +11,7 @@ from statistics import fmean, pstdev, stdev
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from t1459_blind import headers, parse, require, standard, write
 
+MIN_HALF, POWER_BAR, Z_BAR = 5, .80, 2
 GRID = (.05, .075, .10, .125, .15, .20, .25, .30)
 NOBS, NSIM, NPOWER, NCAL, NEXTRA = 2000, 300, 50, 20, 200
 
@@ -90,7 +91,7 @@ class Runs:
             if mapping and shift is None:
                 pg = mapping[pg]
             values[pg if whole else (pg,h)].append(n-means[k])
-        return {p:fmean(v) for p,v in values.items() if len(v)>=(10 if whole else 5)}
+        return {p:fmean(v) for p,v in values.items() if len(v)>=(10 if whole else MIN_HALF)}
 
 
 def blocks(pages,info):
@@ -164,14 +165,14 @@ def trials(e,i,info,rng,share,n,tag,detail):
         positive.append(pos)
         detail.append(dict(**tag,draw=k+1,negative=neg,positive=pos))
     result = dict(**tag,share=share,draws=n,permutations=NSIM)
-    for key,seq,hits in [("neg",negative,sum(x<2 for x in negative)),
-                         ("pos",positive,sum(x>=2 for x in positive))]:
+    for key,seq,hits in [("neg",negative,sum(x<Z_BAR for x in negative)),
+                         ("pos",positive,sum(x>=Z_BAR for x in positive))]:
         p = hits/n
         margin = 1.96*math.sqrt(p*(1-p)/n)
         result.update({key:p,key+"_hits":hits,key+"_mean":fmean(seq),
                        key+"_se":stdev(seq)/math.sqrt(n),key+"_lo":max(0,p-margin),
                        key+"_hi":min(1,p+margin)})
-    result["gate"] = "pass" if result["neg"]>=.90 and result["pos"]>=.80 else "FAIL"
+    result["gate"] = "pass" if result["neg"]>=.90 and result["pos"]>=POWER_BAR else "FAIL"
     print(tag,share,result["neg"],result["pos"],result["gate"],flush=True)
     return result
 
