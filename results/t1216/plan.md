@@ -26,3 +26,10 @@ process on a loaded machine. Cap: 60 minutes.
 
 Every file in results/t743/ byte for byte, and every number in t743.md and in findings row F847.
 No script imports t156_161.py drift, and T743 reports no drift rho or p. No solver.
+
+## Correction after the first launch
+
+The first scratch tree held only the result folders named in T743's scripts. Imported modules also read other folders
+(`results/t442`), so `hand2`, `regate` and `task t707` stopped with FileNotFoundError. That launch was stopped and no
+number from it is used. The wrapper now clones the whole committed tree without `results/t743` (notes.md excepted) and
+stops at the first failing phase. It runs in `/private/tmp/claude-501/t1216_tree2`.
