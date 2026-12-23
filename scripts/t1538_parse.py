@@ -51,14 +51,15 @@ def glen(words):
 def rings(pages, mode='all_clocked'):
     out = []
     for page, loci in pages:
-        def key(l):
-            k = l['type'] if l['type'][:1] in 'LR' else None
-            if mode == 'clock_breaks' and not CLOCK.match(l['text']):
-                return None
-            return k
-        for k, grp in groupby(loci, key):
-            grp = list(grp)
-            if k and len(grp) >= 4 and all(CLOCK.match(l['text']) for l in grp):
+        grps = []
+        for l in loci:
+            prev = grps[-1][-1] if grps else None
+            split = prev is None or prev['type'] != l['type'] or (l['type'][0] == 'L' and l['mark'] == '@')
+            if split or (mode == 'clock_breaks' and not (CLOCK.match(l['text']) and CLOCK.match(prev['text']))):
+                grps.append([])
+            grps[-1].append(l)
+        for grp in grps:
+            if grp[0]['type'][0] in 'LR' and len(grp) >= 4 and all(CLOCK.match(l['text']) for l in grp):
                 out.append(grp)
     return out
 
