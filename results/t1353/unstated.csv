@@ -1,0 +1,14 @@
+step,judged_value,alternative,A_pairs,A_hits,A_shuf_pct,A_ratio,A_failing,B_pairs,B_hits,B_shuf_pct,B_ratio,B_failing,all_match
+(judged reading),-,-,1064,61,13.82,0.415,-,1380,137,15.39,0.645,-,yes
+minpara,4,0,1089,62,13.59,0.419,pairs,1512,161,15.66,0.680,"pairs,real,ratio",no
+minpara,4,3,1089,62,13.59,0.419,pairs,1512,161,15.66,0.680,"pairs,real,ratio",no
+null,para,page,1064,61,15.10,0.380,"shuffled,ratio",1380,137,16.71,0.594,"shuffled,ratio",no
+words,az,any,1064,60,13.92,0.405,"real,ratio",1380,138,15.46,0.647,real,no
+pages,folio,all,1064,61,13.82,0.415,-,1382,137,15.42,0.643,pairs,no
+start,pct+@,pct,1064,61,13.82,0.415,-,1385,137,15.39,0.643,pairs,no
+start,pct+@,marker3,1064,61,13.82,0.415,-,1375,135,15.45,0.635,"pairs,real",no
+nested,single,loop,1064,61,13.82,0.415,-,1380,137,15.39,0.645,-,yes
+tilde,join,gap,1064,61,13.82,0.415,-,1380,137,15.39,0.645,-,yes
+braces,discard,keep,1064,60,13.77,0.409,real,1379,142,15.54,0.663,"pairs,real,ratio",no
+braces,discard,dropword,1064,61,13.81,0.415,-,1379,142,15.51,0.664,"pairs,real,ratio",no
+glyph,tok,char,1064,74,15.12,0.460,"real,shuffled,ratio",1380,150,16.80,0.647,"real,shuffled",no

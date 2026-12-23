@@ -1,0 +1,10 @@
+logged-era (braces discarded) | A | pairs 1064 hits 61 real 5.7331% | judged shuffled 13.82% (SE 0.060) | exact null 13.791% (15572183927/112918085280) | 20 seeds 13.67-13.91% | reviewed seed 9 stream 13.78% ratio 0.416 p 0.0050
+  20000 draws: null mean 146.89 sd 9.63, real 61, z -8.92, draws <= real 0
+logged-era (braces discarded) | B | pairs 1380 hits 137 real 9.9275% | judged shuffled 15.39% (SE 0.061) | exact null 15.418% (1086725845589/7048560519000) | 20 seeds 15.28-15.53% | reviewed seed 9 stream 15.47% ratio 0.642 p 0.0050
+  20000 draws: null mean 212.78 sd 10.86, real 137, z -6.98, draws <= real 0
+committed code (braces kept) | A | pairs 1064 hits 60 real 5.6391% | judged shuffled 13.77% (SE 0.060) | exact null 13.742% (15517512947/112918085280) | 20 seeds 13.63-13.86% | reviewed seed 9 stream 13.73% ratio 0.411 p 0.0050
+  20000 draws: null mean 146.36 sd 9.61, real 60, z -8.99, draws <= real 0
+committed code (braces kept) | B | pairs 1379 hits 142 real 10.2973% | judged shuffled 15.54% (SE 0.052) | exact null 15.584% (1097648364119/7043452866450) | 20 seeds 15.50-15.71% | reviewed seed 9 stream 15.62% ratio 0.659 p 0.0050
+  20000 draws: null mean 215.04 sd 10.93, real 142, z -6.68, draws <= real 0
+call (ratio <= 0.8 and p < .01 in A or B): logged-era (braces discarded): habit; committed code (braces kept): habit
+all deciding values match: logged-era (braces discarded) A: True; logged-era (braces discarded) B: True; committed code (braces kept) A: False; committed code (braces kept) B: False
