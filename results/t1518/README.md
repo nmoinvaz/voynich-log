@@ -23,7 +23,8 @@ states the rule.
 ## Unstated steps
 
 unstated.csv lists them with their effect. toggles.csv switches one reviewed convention at a
-time. The call holds under each switch.
+time. Each hand's shortening stays at 5% or more under each switch. Ranges were not
+computed for the switches.
 
 - Only pages tagged `$L=B` count. This drops f58r, f58v (tagged A), f65r, f65v and f116v
   (untagged) from hand 3.
