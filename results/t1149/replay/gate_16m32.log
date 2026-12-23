@@ -1,0 +1,30 @@
+gate None None Latin B: acc 0.062
+gate None None Italian B: acc 0.120
+## T470: long and short signs on blind word halves
+
+### Gate, 32 restarts x 16,000,000 moves, order 4
+
+| Language | Symbols | Long tokens | Letters read | Exact symbols | Solved score | Truth score | Solve wall s | Solve CPU s |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Latin | 42 | 24% | 0.062 | 0.021 | -3.260 | -2.183 | 153 | 153 |
+| Italian | 42 | 19% | 0.120 | 0.079 | -3.178 | -2.117 | 154 | 154 |
+
+- Latin endings et um us is it in em am nt es; pairs er qu te ti tu en re ra di on
+- Italian endings re to no la di ti il ra ro li; pairs er on an or co te el de io se
+- Latin decode: `.dab.sadaliiaeinan.baraetersatsaessammicisisimeociteneaeiahieadatsosmsivadsadaeriturpiantiav.raeesat`
+- Italian decode: `ian.ialelesil.cedacapoieameidaaitanuterisaieeesiigarevermaaelataaesimeaneimeasimaeeceameraiisi..sesa`
+
+### Gate, 8 restarts x 4,000,000 moves, order 4
+
+| Language | Symbols | Long tokens | Letters read | Exact symbols | Solved score | Truth score | Solve wall s | Solve CPU s |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Latin | 42 | 24% | 0.121 | 0.106 | -3.280 | -2.183 | 8 | 8 |
+| Italian | 42 | 19% | 0.173 | 0.150 | -3.179 | -2.117 | 8 | 8 |
+
+- Latin endings et um us is it in em am nt es; pairs er qu te ti tu en re ra di on
+- Italian endings re to no la di ti il ra ro li; pairs er on an or co te el de io se
+- Latin decode: `.ini.iquipieasicipe.acutetuasiesiaeciaeaiasaiaenasluasialiaemiciataaasameabedaevumescidci.oaseacoass`
+- Italian decode: `ieti.ieraamosav.cemececeatestiealaralaidesusanaasseaimailesnaaimeieaasisisleanestacaasloamennaami..s`
+
+Verdict: control-failed (best 0.173 < 0.6 at both settings). The other languages, the Voynich and Timm's text were not run.
+
