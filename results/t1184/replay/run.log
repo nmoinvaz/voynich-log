@@ -61,3 +61,36 @@ exit 0 : t785_run.sh unpatched t386_ab_ends
 exit 0 : t785_run.sh unpatched t386_abab
 + for j in '"$@"'
 + scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_two_keys
++ echo 'exit 0 : t785_run.sh unpatched t386_two_keys'
+exit 0 : t785_run.sh unpatched t386_two_keys
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_galen_slot
++ echo 'exit 0 : t785_run.sh unpatched t386_galen_slot'
+exit 0 : t785_run.sh unpatched t386_galen_slot
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_planet_cycle
++ echo 'exit 0 : t785_run.sh unpatched t386_planet_cycle'
+exit 0 : t785_run.sh unpatched t386_planet_cycle
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_copy_runs
++ echo 'exit 0 : t785_run.sh unpatched t386_copy_runs'
+exit 0 : t785_run.sh unpatched t386_copy_runs
++ for r in unpatched rare
++ run rare results/t1184/replay/rare t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs
++ r=rare
++ o=results/t1184/replay/rare
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t086
++ echo 'exit 0 : t785_run.sh rare t086'
+exit 0 : t785_run.sh rare t086
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t123
++ echo 'exit 0 : t785_run.sh rare t123'
+exit 0 : t785_run.sh rare t123
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t127
++ echo 'exit 0 : t785_run.sh rare t127'
+exit 0 : t785_run.sh rare t127
++ for j in '"$@"'
++ scripts/t785_run.sh rare results/t1184/replay/rare t156
