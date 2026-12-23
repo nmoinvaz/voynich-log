@@ -1,0 +1,63 @@
+name,T496,recount,tolerance,pass,deciding,blind,claim_at
+herbal B pages,32,32,exact,yes,yes,32,findings.csv:586
+hand 2 pages,20,20,exact,yes,yes,20,findings.csv:586
+hands 3 and 5 pages,12,12,exact,yes,yes,12,findings.csv:586
+sd of per-page o rate,0.022,0.022,same 3 decimals,yes,yes,0.022,findings.csv:586
+sd of per-page a rate,0.029,0.029,same 3 decimals,yes,yes,0.029,findings.csv:586
+"detected (min p < .005) at 0%, of 20",0,0,4.36,yes,yes,0,findings.csv:586
+"frequency p < .01 at 0%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"bigram p < .01 at 0%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"min p < .05 at 0%, of 20",1,1,6.01,yes,no,1,results/t496/control.json:1
+"detected (min p < .005) at 1%, of 20",0,0,4.36,yes,yes,0,findings.csv:586
+"frequency p < .01 at 1%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"bigram p < .01 at 1%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"min p < .05 at 1%, of 20",1,1,6.01,yes,no,1,results/t496/control.json:1
+"detected (min p < .005) at 2%, of 20",0,0,4.36,yes,yes,0,findings.csv:586
+"frequency p < .01 at 2%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"bigram p < .01 at 2%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"min p < .05 at 2%, of 20",1,1,6.01,yes,no,1,results/t496/control.json:1
+"detected (min p < .005) at 5%, of 20",0,0,4.36,yes,yes,1,findings.csv:586
+"frequency p < .01 at 5%, of 20",0,0,4.36,yes,no,1,results/t496/control.json:1
+"bigram p < .01 at 5%, of 20",0,0,4.36,yes,no,0,results/t496/control.json:1
+"min p < .05 at 5%, of 20",2,2,8.09,yes,no,4,results/t496/control.json:1
+"detected (min p < .005) at 10%, of 20",0,0,4.36,yes,yes,3,findings.csv:586
+"frequency p < .01 at 10%, of 20",1,1,6.01,yes,no,4,results/t496/control.json:1
+"bigram p < .01 at 10%, of 20",1,1,6.01,yes,no,0,results/t496/control.json:1
+"min p < .05 at 10%, of 20",10,10,13.15,yes,no,6,results/t496/control.json:1
+"detected (min p < .005) at 20%, of 20",13,15,12.02,yes,yes,16,findings.csv:586
+"frequency p < .01 at 20%, of 20",17,18,8.84,yes,no,18,results/t496/control.json:1
+"bigram p < .01 at 20%, of 20",4,4,10.62,yes,no,4,results/t496/control.json:1
+"min p < .05 at 20%, of 20",20,20,4.36,yes,no,20,results/t496/control.json:1
+negative control passes,True,True,exact,yes,yes,True,findings.csv:586
+positive control passes,False,False,exact,yes,yes,False,findings.csv:586
+sections with two or more of hands 2/3/5 in B,H,H T,exact,NO,yes,H T,findings.csv:586 and results/t496/plan.md:16
+quires of hand 3 herbal B pages,Q,Q,exact,yes,yes,Q,findings.csv:586
+call,control-failed,control-failed,exact,yes,yes,control-failed,findings.csv:586
+"plan table pages, section/hand H/2",20,20,exact,yes,no,20,results/t496/plan.md
+"plan table pages, section/hand H/3",6,6,exact,yes,no,6,results/t496/plan.md
+"plan table pages, section/hand H/5",6,6,exact,yes,no,6,results/t496/plan.md
+"plan table pages, section/hand B/2",19,19,exact,yes,no,19,results/t496/plan.md
+"plan table pages, section/hand T/2",4,4,exact,yes,no,4,results/t496/plan.md:12
+"plan table pages, section/hand T/5",1,1,exact,yes,no,1,results/t496/plan.md:12
+"plan table pages, section/hand C/2",3,3,exact,yes,no,3,results/t496/plan.md
+"plan table pages, section/hand S/3",22,22,exact,yes,no,22,results/t496/plan.md
+"plan table pages, section/hand S/@",1,1,exact,yes,no,1,results/t496/plan.md
+median_p_freq at 0%,0.64262,0.64432,reported only,yes,no,0.60719,results/t496/control.json:1
+median_p_bigram at 0%,0.58552,0.58002,reported only,yes,no,0.76439,results/t496/control.json:1
+median_p_freq at 1%,0.56472,0.56512,reported only,yes,no,0.61502,results/t496/control.json:1
+median_p_bigram at 1%,0.57702,0.57147,reported only,yes,no,0.74751,results/t496/control.json:1
+median_p_freq at 2%,0.62122,0.62152,reported only,yes,no,0.61952,results/t496/control.json:1
+median_p_bigram at 2%,0.57772,0.57197,reported only,yes,no,0.70819,results/t496/control.json:1
+median_p_freq at 5%,0.45428,0.45478,reported only,yes,no,0.43238,results/t496/control.json:1
+median_p_bigram at 5%,0.46618,0.45473,reported only,yes,no,0.59177,results/t496/control.json:1
+median_p_freq at 10%,0.14044,0.13989,reported only,yes,no,0.10892,results/t496/control.json:1
+median_p_bigram at 10%,0.24884,0.24169,reported only,yes,no,0.23639,results/t496/control.json:1
+median_p_freq at 20%,0.00310,0.00170,reported only,yes,no,0.00117,results/t496/control.json:1
+median_p_bigram at 20%,0.03350,0.03395,reported only,yes,no,0.03120,results/t496/control.json:1
+"per-draw p values over 4 SE, of 240",0,0,worst 2.9 SE,yes,no,other draws,results/t496/control.json:1
+page_sd.log: glyphs per page,472.03125,472.03125,last digit,yes,no,,results/t496/page_sd.log
+page_sd.log: mean o rate,0.1205,0.1205,last digit,yes,no,,results/t496/page_sd.log
+page_sd.log: mean a rate,0.0946,0.0946,last digit,yes,no,,results/t496/page_sd.log
+page_sd.log: 5% shift,0.0060,0.0060,last digit,yes,no,,results/t496/page_sd.log
+page_sd.log: 5% shift in sd of o,0.27,0.27,last digit,yes,no,,results/t496/page_sd.log
+page_sd.log: 5% shift in sd of a,0.21,0.21,last digit,yes,no,,results/t496/page_sd.log
