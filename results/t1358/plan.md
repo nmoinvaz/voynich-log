@@ -7,10 +7,9 @@ Written and pushed before any count.
 T171 section of results/t170_176.md, T164-T165 section of results/t162_169.md, task rows T164, T165,
 T171 and finding F173. Nothing of t170_176.py, t162_169.py, their imports or T171's logs.
 
-Exposure: an earlier session on this line of work (T1351) read t156_161.py, t130_133.py zl_lines and
-vx.py. That context was cleared. Notes kept from earlier tasks, seen today while setting up, state
-reader conventions of t130_133.zl_lines and t328_gap_junction.lines. None of T171's code is
-remembered. The parse below is this recount's own.
+Exposure: during T1351 the same runner read t156_161.py, t130_133.py zl_lines and vx.py. Notes from
+earlier tasks, seen today while setting up, state reader conventions of t130_133.zl_lines and
+t328_gap_junction.lines. None of T171's code is remembered. The parse below is this recount's own.
 
 ## Data
 
