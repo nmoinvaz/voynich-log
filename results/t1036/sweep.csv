@@ -1,0 +1,42 @@
+variant,parent,other,parent_lines,eligible,affected,slots,diff,starts,matches_published
+blind default,,,,,,,,,yes
+"<-> and <~> removed, words not split",T653,IT2a,1577,1030,3,7533,14,11,no
+"<-> and <~> removed, words not split",T653,GC2a,1577,990,13,7196,51,38,no
+"<-> and <~> removed, words not split",T709,IT2a,1647,1058,3,7634,14,11,no
+"<-> and <~> removed, words not split",T709,GC2a,1647,1007,13,7213,51,38,no
+"',' does not split words",T653,IT2a,1862,1118,0,8128,0,0,no
+"',' does not split words",T653,GC2a,1862,887,1,6177,3,2,no
+"',' does not split words",T709,IT2a,2078,1192,0,8556,0,0,no
+"',' does not split words",T709,GC2a,2078,904,1,6194,3,2,no
+[a:b] takes the last reading,T653,IT2a,1871,1189,3,8826,11,8,no
+[a:b] takes the last reading,T653,GC2a,1871,1114,5,8188,28,23,no
+[a:b] takes the last reading,T709,IT2a,1960,1219,3,8933,11,8,no
+[a:b] takes the last reading,T709,GC2a,1960,1131,5,8213,28,23,no
+{xy} ligature word unreadable,T653,IT2a,1866,1178,3,8751,14,11,no
+{xy} ligature word unreadable,T653,GC2a,1866,1135,5,8370,28,23,no
+{xy} ligature word unreadable,T709,IT2a,1960,1206,3,8848,14,11,no
+{xy} ligature word unreadable,T709,GC2a,1960,1152,5,8387,28,23,no
+apostrophe allowed in a word,T653,IT2a,1876,1221,3,9097,14,11,yes
+apostrophe allowed in a word,T653,GC2a,1876,1162,6,8592,31,25,yes
+apostrophe allowed in a word,T709,IT2a,1960,1251,3,9213,14,11,yes
+apostrophe allowed in a word,T709,GC2a,1960,1179,6,8609,31,25,yes
+<@H=n> tags left in the text,T653,IT2a,1876,1221,3,9097,14,11,yes
+<@H=n> tags left in the text,T653,GC2a,1876,1162,6,8592,31,25,yes
+<@H=n> tags left in the text,T709,IT2a,1960,1251,3,9213,14,11,yes
+<@H=n> tags left in the text,T709,GC2a,1960,1179,6,8609,31,25,yes
+tokenizer without bench gallows,T653,IT2a,1876,1221,3,9097,14,11,yes
+tokenizer without bench gallows,T653,GC2a,1876,1162,6,8592,31,25,yes
+tokenizer without bench gallows,T709,IT2a,1960,1251,3,9213,14,11,yes
+tokenizer without bench gallows,T709,GC2a,1960,1179,6,8609,31,25,yes
+tokenizer one glyph per letter,T653,IT2a,1876,1221,3,9097,14,11,yes
+tokenizer one glyph per letter,T653,GC2a,1876,1162,6,8592,31,25,yes
+tokenizer one glyph per letter,T709,IT2a,1960,1251,3,9213,14,11,yes
+tokenizer one glyph per letter,T709,GC2a,1960,1179,6,8609,31,25,yes
+T653 without the readable-first-word rule,T653,IT2a,1937,1233,3,9194,14,11,no
+T653 without the readable-first-word rule,T653,GC2a,1937,1162,6,8592,31,25,yes
+T653 without the readable-first-word rule,T709,IT2a,1960,1251,3,9213,14,11,yes
+T653 without the readable-first-word rule,T709,GC2a,1960,1179,6,8609,31,25,yes
+whitespace inside a line dropped,T653,IT2a,1876,1221,3,9097,14,11,yes
+whitespace inside a line dropped,T653,GC2a,1876,1162,6,8592,31,25,yes
+whitespace inside a line dropped,T709,IT2a,1960,1251,3,9213,14,11,yes
+whitespace inside a line dropped,T709,GC2a,1960,1179,6,8609,31,25,yes

@@ -13,6 +13,7 @@ DEFAULT = {
     "tok": r"cth|ckh|cph|cfh|ch|sh|[a-z]",
     "section": "zl",        # ZL page $L
     "need_open": True,      # T653 needs readable first slot
+    "ws": "keep",           # whitespace inside a line: keep (makes the word unreadable) or drop
 }
 
 LOCRE = re.compile(r"^<(f\d+[rv]\d*)\.(\d+),([@+*=&-])(P\w)>\s*(.*)$")
@@ -64,6 +65,8 @@ def words(text, cv):
         parts = m.group(1).split(":")
         return parts[0] if cv["alt"] == "first" else parts[-1]
     t = re.sub(r"\[([^\]]*)\]", alt, t)
+    if cv["ws"] == "drop":
+        t = re.sub(r"\s+", "", t)
     seps = r"[.,]" if cv["break_comma"] else r"\."
     return [w for w in re.split(seps, t) if w != ""]
 
