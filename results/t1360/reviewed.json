@@ -1,0 +1,113 @@
+{
+ "big": {
+  "hand": {
+   "draws": 100000,
+   "hits": 32,
+   "p": 0.00032999670003299966
+  },
+  "position": {
+   "draws": 100000,
+   "hits": 1539,
+   "p": 0.015399846001539985
+  },
+  "section": {
+   "draws": 100000,
+   "hits": 4,
+   "p": 4.999950000499995e-05
+  }
+ },
+ "hand": {
+  "chi_square": 53.95057140541024,
+  "draws": 500,
+  "groups": {
+   "1": {
+    "ligature": 135,
+    "words": 10447
+   },
+   "2": {
+    "ligature": 59,
+    "words": 10773
+   },
+   "3": {
+    "ligature": 65,
+    "words": 11685
+   },
+   "4": {
+    "ligature": 6,
+    "words": 502
+   },
+   "5": {
+    "ligature": 5,
+    "words": 871
+   },
+   "?": {
+    "ligature": 1,
+    "words": 459
+   }
+  },
+  "hits": 0,
+  "left_out_words": 0,
+  "p": 0.001996007984031936,
+  "pages": 206
+ },
+ "position": {
+  "chi_square": 9.957273657434484,
+  "draws": 500,
+  "groups": {
+   "first": {
+    "ligature": 17,
+    "words": 4118
+   },
+   "last": {
+    "ligature": 41,
+    "words": 4092
+   },
+   "mid": {
+    "ligature": 213,
+    "words": 26527
+   }
+  },
+  "hits": 11,
+  "left_out_words": 0,
+  "p": 0.023952095808383235,
+  "pages": 206
+ },
+ "section": {
+  "chi_square": 64.25959811768018,
+  "draws": 500,
+  "groups": {
+   "A": {
+    "ligature": 0,
+    "words": 279
+   },
+   "B": {
+    "ligature": 26,
+    "words": 6226
+   },
+   "C": {
+    "ligature": 8,
+    "words": 651
+   },
+   "H": {
+    "ligature": 131,
+    "words": 11430
+   },
+   "P": {
+    "ligature": 35,
+    "words": 2302
+   },
+   "S": {
+    "ligature": 63,
+    "words": 11567
+   },
+   "T": {
+    "ligature": 8,
+    "words": 2282
+   }
+  },
+  "hits": 0,
+  "left_out_words": 0,
+  "p": 0.001996007984031936,
+  "pages": 206
+ }
+}

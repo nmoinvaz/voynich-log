@@ -1,0 +1,53 @@
+name,source,T167,recount,tolerance,pass
+hand 1 words,results/t162_169.md:53,10447,10447,exact,yes
+hand 1 share %,results/t162_169.md:53,1.29,1.29,exact,yes
+hand 2 words,results/t162_169.md:54,10773,10773,exact,yes
+hand 2 share %,results/t162_169.md:54,0.55,0.55,exact,yes
+hand 3 words,results/t162_169.md:55,11685,11685,exact,yes
+hand 3 share %,results/t162_169.md:55,0.56,0.56,exact,yes
+hand 4 words,results/t162_169.md:56,502,502,exact,yes
+hand 4 share %,results/t162_169.md:56,1.20,1.20,exact,yes
+hand 5 words,results/t162_169.md:57,871,871,exact,yes
+hand 5 share %,results/t162_169.md:57,0.57,0.57,exact,yes
+hand ? words,results/t162_169.md:58,459,459,exact,yes
+hand ? share %,results/t162_169.md:58,0.22,0.22,exact,yes
+section B words,results/t162_169.md:60,6226,6226,exact,yes
+section B share %,results/t162_169.md:60,0.42,0.42,exact,yes
+section C words,results/t162_169.md:61,651,651,exact,yes
+section C share %,results/t162_169.md:61,1.23,1.23,exact,yes
+section H words,results/t162_169.md:62,11430,11430,exact,yes
+section H share %,results/t162_169.md:62,1.15,1.15,exact,yes
+section P words,results/t162_169.md:63,2302,2302,exact,yes
+section P share %,results/t162_169.md:63,1.52,1.52,exact,yes
+section S words,results/t162_169.md:64,11567,11567,exact,yes
+section S share %,results/t162_169.md:64,0.54,0.54,exact,yes
+section T words,results/t162_169.md:65,2282,2282,exact,yes
+section T share %,results/t162_169.md:65,0.35,0.35,exact,yes
+position first words,results/t162_169.md:67,4118,4118,exact,yes
+position first share %,results/t162_169.md:67,0.41,0.41,exact,yes
+position last words,results/t162_169.md:68,4092,4092,exact,yes
+position last share %,results/t162_169.md:68,1.00,1.00,exact,yes
+position mid words,results/t162_169.md:69,26527,26527,exact,yes
+position mid share %,results/t162_169.md:69,0.80,0.80,exact,yes
+hand chi-square printed,results/t162_169.md:59,54,54,exact,yes
+hand chi-square full,results/t162_169.md:72,53.950571405410244,53.95057140541024,relative 1e-9,yes
+hand p,results/t162_169.md:59,0.002,0.001996,0.008488,yes
+hand call p<.01,results/t162_169.md:59,True,True,same side,yes
+section chi-square printed,results/t162_169.md:66,64,64,exact,yes
+section chi-square full,results/t162_169.md:72,64.25959811768018,64.25959811768018,relative 1e-9,yes
+section p,results/t162_169.md:66,0.002,0.001996,0.008488,yes
+section call p<.01,results/t162_169.md:66,True,True,same side,yes
+position chi-square printed,results/t162_169.md:70,10,10,exact,yes
+position chi-square full,results/t162_169.md:72,9.957273657434488,9.957273657434484,relative 1e-9,yes
+position p,results/t162_169.md:70,0.014,0.023952,0.039181,yes
+position call p<.01,results/t162_169.md:70,False,False,same side,yes
+F169 hand 1 share %,findings.csv:170,1.29,1.29,exact,yes
+F169 hands 2 3 5 share % range,findings.csv:170,0.55-0.57,0.55-0.57,exact,yes
+F169 section P share %,findings.csv:170,1.52,1.52,exact,yes
+F169 section C share %,findings.csv:170,1.23,1.23,exact,yes
+F169 section H share %,findings.csv:170,1.15,1.15,exact,yes
+F169 section B share %,findings.csv:170,0.42,0.42,exact,yes
+F169 hand p,findings.csv:170,0.002,0.002,0.008488,yes
+F169 section p,findings.csv:170,0.002,0.002,0.008488,yes
+F169 position p,findings.csv:170,0.014,0.024,0.039181,yes
+F169 hand 1 twice as often as hands 2 3 5,findings.csv:170,about 2,2.25-2.36,at least 2,yes
