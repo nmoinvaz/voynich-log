@@ -60,5 +60,7 @@ The full list with effects is in `unstated.csv`. Those that change a printed val
    reshuffle of the slots. `scripts/t177_183.py:32`: the median of an even count is the
    upper middle value. Neither changes a printed value.
 
+    python3.14 -I -B scripts/t1399_notes.py ~/Source/voynich-log/dl/dioscorides/dioscorides.xml
+
 The footnote effect was first seen as a difference between the blind pass and the reviewed
 code. The footnote share was counted afterwards and is exploratory.
