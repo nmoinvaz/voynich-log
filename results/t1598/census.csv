@@ -1,0 +1,29 @@
+script,function,line,averages_ties,findings,rho_bar,call,inputs_can_tie,rerun,note
+scripts/scan.py,rank,17,not a rank correlation,"T002: F002 F723 F724 F725 F756",none (symbol order by count; no rank correlation),none rho-based,yes (symbol counts),no,cipher key search; skipped under the no-search rule too
+scripts/t066_stream.py,"rho, calls t063_two_processes.spearman and rank","9; t063 11",no,F062,Voynich rho above every one of 5 languages by >= .2,F062 supported,yes (cell ratios of counts),yes,T1584 reran it on a branch not merged into main
+scripts/t177_183.py,"ranks, spearman, drift","125, 130, 135",no,"F179-F185; rho only in F185",rho > .1 and p < .01,F185 supported,yes (folio distance has 50 values over 1275 pairs),yes,also reached through scorecard.drift
+scripts/t247_huffman.py,"ranks, spearman","24, 33",yes,F245,rho <= -.5 (with a second condition),F245 refuted,yes (lengths and counts),no,
+scripts/t299_nest.py,rank,66,not a rank correlation,F301,none (place of one arrangement among 60 by cost; not a rank correlation),F301 control-failed,yes (float costs; unlikely),no,
+scripts/t300_nest2.py,rank,66,not a rank correlation,F302,none (place of one arrangement among 60 by cost; not a rank correlation),F302 exploratory,yes (float costs; unlikely),no,
+scripts/t305_seriate.py,rho,102,no (no ties possible),F307,none for this function alone (permutation p),F307 refuted,no (two orderings),no,
+scripts/t384_memorized.py,rho,52,not a rank correlation,F395 F396 F397,none (ratio of two shares),F395 control-failed; F396 refuted; F397 control-failed,not applicable,no,
+scripts/t392_cv_language.py,rank,63,not a rank correlation,F408,none (languages sorted by JSD),F408 control-failed,not applicable,no,
+scripts/t432_zodiac_count.py,"ranks, rho",34,yes,F488,mean |rho| >= .3 and p < .0167,F488 supported,yes (stroke counts),no,
+scripts/t439b_paragraph_end_mass.py,rho,62,not a rank correlation,F512,none (ratio of two shares),F512 undecided,not applicable,no,
+scripts/t441d_brevity.py,ranks,69,yes,F529,see T441 (no rank bar in the task row),F529 control-failed,yes (lengths and counts),no,
+scripts/t487_sweep.py,"rho, calls scorecard.drift, then t177_183.drift",18,no (indirect),F559 (exploratory sweep only),rho >= .1 and p < .01 per seed (drift trait),F559 control-failed; its control comes from t487_sheet_revision.py,yes (page distance),yes,
+scripts/t498_sheet_mutate.py,"rhos, calls scorecard.drift, then t177_183.drift",89,no (indirect),F566,"control rho > .15 in 4 of 5 seeds; match = drift trait in 3 of 5",F566 undecided,yes (page distance),yes,
+scripts/t534_spelling_change.py,spearman,114,yes,F624,none (report only),F624 undecided,yes (shares),no,its input drift rho comes from scorecard.drift
+scripts/t563_inner_lift_rerun.py,"ranks, spearman",68,yes,F641,rho > .7 favored; < .3 refuted,F641 supported,yes (repeated doses),no,
+scripts/t571_y_to_q.py,"ranks, spearman",55,yes,F645,rho >= .8 (with a second condition),F645 undecided,yes (shares),no,also imported by t576
+scripts/t600_practice_hand.py,"ranks, spearman",18,yes,F683,rho >= .6 and p < .05; |rho| < .2 or < .3,F683 control-failed,yes (edge excess; unlikely),no,
+scripts/t614_practice_perm.py,rho_of,44,yes,F712,rho >= .4 and p < .05,F712 control-failed,yes (edge excess; unlikely),no,
+scripts/t702_rho.py,ranks,113,yes,F783,interval above .3 or including 0,F783 undecided,yes (log O/E of counts),no,
+scripts/t708_glance.py,"rho_interval, imported from t702_rho",20,yes,F796,interval above .3 or including 0,F796 undecided,yes (log O/E of counts),no,
+scripts/t712_quires.py,ranks,64,yes,F800,rho interval excluding 0,F800 supported,yes (bootstrap repeats),no,
+scripts/t716_room.py,spearman,141,yes,F806,none (beside),F806 undecided,yes (counts),no,
+scripts/t745_exchange.py,ranks,13,yes,F835,none (exploratory),F835 exploratory,yes (rates of counts),no,
+scripts/t761_trend.py,ranks,63,yes,F854,negative trend at p < .05,F854 undecided,yes (O/E),no,
+scripts/t765_len.py,ranks,63,yes,F857,by permutation p (see T765),F857 refuted,yes (lengths),no,
+scripts/t843_menzerath.py,avg_rank,76,yes,F931,"rho <= -.15, p <= .05, restricted rho <= -.075",F931 supported,yes (counts),no,
+scripts/t938_run.py,rank,52,yes,F1029,rho - 2se > .45,F1029 supported,yes (counts),no,
