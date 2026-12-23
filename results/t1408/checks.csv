@@ -1,0 +1,19 @@
+name,T135,recount,tolerance,deciding,pass,where
+A lines,897,897,exact,yes,pass,results/t135_137.md:5
+F133 A lines,897,897,exact,yes,pass,findings.csv:134
+A parity ratio,1.07,1.0904,0.1464,yes,pass,results/t135_137.md:5
+F133 A parity ratio,1.07,1.0904,0.1464,yes,pass,findings.csv:134
+A block ratio,1.70,1.7277,0.2290,yes,pass,results/t135_137.md:5
+F133 A block ratio,1.70,1.7277,0.2290,yes,pass,findings.csv:134
+A parity percentile,68,69.5,18.92,yes,pass,results/t135_137.md:5
+F133 A parity percentile,68,69.5,18.92,yes,pass,findings.csv:134
+B lines,2061,2061,exact,yes,pass,results/t135_137.md:6
+F133 B lines,2061,2061,exact,yes,pass,findings.csv:134
+B parity ratio,1.46,1.4775,0.1709,yes,pass,results/t135_137.md:6
+F133 B parity ratio,1.46,1.4775,0.1709,yes,pass,findings.csv:134
+B block ratio,2.33,2.3616,0.2702,yes,pass,results/t135_137.md:6
+F133 B block ratio,2.33,2.3616,0.2702,yes,pass,findings.csv:134
+B parity percentile,96,94.0,10.00,yes,pass,results/t135_137.md:6
+F133 B parity percentile,96,94.0,10.00,yes,pass,findings.csv:134
+"call: parity ratio below block ratio, A and B",yes,yes,exact,yes,pass,findings.csv:134
+T135 rule: alternation survives,no,no,exact,yes,pass,findings.csv:134

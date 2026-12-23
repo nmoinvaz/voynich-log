@@ -1,0 +1,14 @@
+step,where,alternative,effect of the alternative (seed 1408)
+"JS is taken over glyph counts, not over words",scripts/t135_137.py:15,whole words,"A 897 lines 1.004/1.038, B 2061 lines 0.994/1.008; failed: A parity ratio; A block ratio; B parity ratio; B block ratio; B parity percentile; call holds: yes"
+Glyphs: ch sh cth ckh cph cfh are one unit each,scripts/song_check.py:22,EVA letters,"A 897 lines 0.849/1.760, B 2061 lines 1.351/2.577; failed: A parity ratio; A parity percentile; call holds: yes"
+All glyphs of a word are counted,scripts/t135_137.py:15,first glyph only,"A 897 lines 0.917/1.662, B 2061 lines 2.409/2.111; failed: A parity ratio; A parity percentile; B parity ratio; B parity percentile; call holds: no"
+Letters inside {...} deleted (loader as logged),scripts/t130_133.py:19 as it ran then,braces kept (committed loader),"A 891 lines 1.001/1.726, B 2058 lines 1.576/2.198; failed: A lines; B lines; call holds: yes"
+Tokens with any character outside a-z are dropped,scripts/t130_133.py:20,keep them,"A 907 lines 1.271/1.726, B 2067 lines 1.377/2.073; failed: A lines; A parity ratio; A parity percentile; B lines; B block ratio; call holds: yes"
+The 7-word minimum applies after that filter,scripts/t135_137.py:14,count before the filter,"A 907 lines 1.117/1.703, B 2067 lines 1.418/2.264; failed: A lines; B lines; call holds: yes"
+A comma breaks words,scripts/t130_133.py:19,comma joins,"A 800 lines 1.205/1.557, B 1980 lines 0.870/2.114; failed: A lines; B lines; B parity ratio; B parity percentile; call holds: yes"
+A drawing gap <-> breaks words,scripts/t130_133.py:17,gap joins,"A 791 lines 0.970/1.327, B 2045 lines 1.345/2.873; failed: A lines; A block ratio; B lines; B block ratio; call holds: yes"
+Each word goes to a side by its own coin flip (seed 4),scripts/t135_137.py:23,shuffle parity labels within each line,"A 897 lines 1.122/1.777, B 2061 lines 1.452/2.320; failed: none; call holds: yes"
+"Block pairs start at the first kept word (positions 3-4, 5-6)",scripts/t135_137.py:22,none: the task row gives 3-4 vs 5-6; shifted by one as a check,"A 897 lines 1.090/1.133, B 2061 lines 1.478/1.568; failed: A block ratio; B block ratio; call holds: yes"
+All paragraph locus types on pages with $L A or B,scripts/t130_133.py:13-15,same as first pass,not toggled
+Percentile counts split values strictly below,scripts/t135_137.py:25,same as first pass,not toggled
+Block ratio uses the parity split's random mean,scripts/t135_137.py:25,same as first pass,not toggled
