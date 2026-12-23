@@ -20,6 +20,13 @@ run() {
                 return 1
             fi
         done
+        env PYTHONHASHSEED=$seed nice -n 10 python3.14 -B -s scripts/t1699_why.py "$name" "$dl" --out "$out" || return 1
+        if cmp "results/t1699/why_$name.json" "$out/why_$name.json"; then
+            echo "seed $seed why_$name same"
+        else
+            echo "seed $seed why_$name DIFFERS"
+            return 1
+        fi
     done
 }
 status=0
