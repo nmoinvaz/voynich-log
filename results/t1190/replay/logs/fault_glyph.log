@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<scratch>/fault/scripts/t807_units.py", line 216, in <module>
+    run(Path(args[1]),Path(args[4]),args[5] if len(args)>5 else "")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/fault/scripts/t807_units.py", line 201, in run
+    tests(fault)
+    ~~~~~^^^^^^^
+  File "<scratch>/fault/scripts/t807_units.py", line 111, in tests
+    check({f for n,k,s,f in update(x,y)}=={"word","final"},"glyph check")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/fault/scripts/t807_branches.py", line 26, in check
+    raise ValueError(msg)
+ValueError: glyph check
