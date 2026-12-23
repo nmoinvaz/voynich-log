@@ -34,3 +34,5 @@ step 0 t813_variants.py "$data" verify V0 V1 V2 V3 V4 || exit 1
 step 0 t813_report.py || exit 1
 step 1 t813_variants.py "$data" --mutate=gap || exit 1
 cp -R results/t813/. "$out/replay/"
+real=$(pwd -P)
+sed "s|$real|WORK|g;s|$PWD|WORK|g" "$out/stdout.log" > "$work/stdout.tmp" && cp "$work/stdout.tmp" "$out/stdout.log"
