@@ -110,9 +110,9 @@ tokens whose key letter equals the true letter. p2 accuracy is t618's `acc_all` 
 | p3 | none, f32, lnu, f32,lnu | -2.3518 | 0.3208 | -2.5055 to -2.1709 |
 
 All four flag settings give the same four numbers. With `lnu` every one of the 60 outputs is byte-identical to the baseline. With
-`f32` the score line differs by at most 6.4e-9 and the key is the same on all 60 runs. The anneal is cold (t0 0.01, t1 0.0005
-against score differences of order 1), so an f32 rounding error of about 3e-7 in a window value almost never flips an accept
-decision; this is a property of these temperatures and this table, not a proof for other settings. The accuracies are low because
+`f32` the score line differs by at most 6.4e-9 and the key lines are the same on all 60 runs. An f32 table changes a move's d by
+about 1e-6, so a flip of one accept decision is possible and would send the rest of that run down another path; none showed in 60
+runs. I did not look into why, so this does not show that f32 is safe at other settings or on other tables. The accuracies are low because
 these are the hard design cases (p1 and p3 are the T445 and sweep-default problems; p2 is the T580 text through the lattice).
 
 ## Deviations
