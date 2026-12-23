@@ -18,7 +18,8 @@ BLIND = {
     "pages": "all",        # all | rv (only f<n>r/v)
     "loci": "P",           # P | all
     "comma": "split",      # split | join
-    "drawing": "split",    # split | join
+    "drawing": "split",    # <-> split | join
+    "tilde": "split",      # <~> split | join
     "alt": "first",        # first | second
     "braces": "keep",      # keep | delete
     "badword": "drop",     # drop | strip | dropline
@@ -27,6 +28,9 @@ BLIND = {
     "single": "first",     # class of a one-word line: first | last
     "classes": "three",    # three | edge (edge against the rest)
 }
+# blind choices replaced by t101_104.py's where the report and task row are silent
+CODE = dict(BLIND, pages="rv", minwords=3, tilde="join")
+NAMED = {"blind": BLIND, "committed": CODE, "logged": dict(CODE, braces="delete")}
 
 HEADER = re.compile(r"<(f[^.>,]+)>\s*<!(.*)>")
 LOCUS = re.compile(r"<(f[^.>,]+)\.[^,>]+,[@+*=&~/!](.)[^>]*>\s*(.*)")
@@ -39,7 +43,8 @@ GLYPHS = {
 
 def words_of(text, opt):
     text = re.sub(r"<!.*?>", "", text)
-    text = re.sub(r"<->|<~>", "." if opt["drawing"] == "split" else "", text)
+    text = text.replace("<->", "." if opt["drawing"] == "split" else "")
+    text = text.replace("<~>", "." if opt["tilde"] == "split" else "")
     text = re.sub(r"<[^>]*>", "", text)
     pick = 1 if opt["alt"] == "first" else 2
     text = re.sub(r"\[([^\]:]*):([^\]]*)\]", lambda m: m.group(pick).split(":")[0], text)
@@ -53,10 +58,10 @@ def words_of(text, opt):
 
 
 def read_lines(path, opt):
-    """[(language, page, [word, ...])] with words already filtered."""
+    """[(language, page, [word, ...], file line number)] with words already filtered."""
     lang, out = {}, []
     with open(path, encoding="utf-8", errors="strict") as fh:
-        for raw in fh:
+        for number, raw in enumerate(fh, 1):
             raw = raw.rstrip("\r\n")
             head = HEADER.match(raw)
             if head:
@@ -80,7 +85,7 @@ def read_lines(path, opt):
             elif opt["badword"] == "dropline" and len(good) != len(words):
                 continue
             if len(good) >= opt["minwords"]:
-                out.append((lang[page], page, good))
+                out.append((lang[page], page, good, number))
     return out
 
 
@@ -102,7 +107,7 @@ def measure(lines, language, opt):
     pattern = GLYPHS[opt["glyphs"]]
     first, last = [], []
     n_lines = 0
-    for lg, _, words in lines:
+    for lg, _, words, _ in lines:
         if lg != language:
             continue
         n_lines += 1
@@ -121,10 +126,10 @@ def measure(lines, language, opt):
 
 
 def variants(base):
-    yield "judged", dict(base)
+    yield "base", dict(base)
     choices = {
         "pages": ["all", "rv"], "loci": ["P", "all"], "comma": ["split", "join"],
-        "drawing": ["split", "join"], "alt": ["first", "second"],
+        "drawing": ["split", "join"], "tilde": ["split", "join"], "alt": ["first", "second"],
         "braces": ["keep", "delete"], "badword": ["drop", "strip", "dropline"],
         "glyphs": ["compound", "chsh", "letter"], "minwords": [1, 2, 3],
         "single": ["first", "last"], "classes": ["three", "edge"],
@@ -146,7 +151,7 @@ def run(data, out, base):
             rows.append([name, language, n, words,
                          f"{100 * f[0]:.6f}", f"{100 * l[0]:.6f}",
                          f"{f[1]:.9f}", f"{f[2]:.9f}", f"{l[1]:.9f}", f"{l[2]:.9f}"])
-            if name == "judged":
+            if name == "base":
                 with open(os.path.join(out, f"cells_{language}.csv"), "w", newline="\n") as fh:
                     w = csv.writer(fh, lineterminator="\n")
                     w.writerow(["edge", "position", "symbol", "count"])
@@ -166,8 +171,10 @@ def run(data, out, base):
 
 
 def main(argv):
-    base = dict(BLIND)
-    for item in argv[2:]:
+    """argv: IVTFF_DIR OUTDIR [blind|committed|logged] [key=value ...]"""
+    items = argv[2:]
+    base = dict(NAMED[items.pop(0) if items and "=" not in items[0] else "blind"])
+    for item in items:
         key, value = item.split("=")
         base[key] = int(value) if key == "minwords" else value
     run(argv[0], argv[1], base)
