@@ -134,6 +134,37 @@ def main(args):
     datasets={r:read(r) for r in READINGS}
     require(False,args.verify)
     table("checks",tests,args.verify or not args.gate)
+    if not args.gate:
+        bypage=[("reading","page","parts","N","k","m","observed","min","max","mean","tail","compositions")]
+        dist=[("reading","tens","unforced","ways","p","upper_tail")]
+        results=[("reading","observed","forced_pages","minimum","maximum","mean","mean_unforced",
+                  "exact_tail","tail","call")]
+        for reading,pages in datasets.items():
+            pieces=[]
+            observed=forced=0
+            for key,seq in pages.items():
+                parts=list(map(len,seq))
+                n,k,m=sum(parts),len(parts),sum(x%5==0 for x in parts)
+                counts=law(n,k,m)
+                obs=parts.count(10)
+                if counts[obs]<1:
+                    raise ValueError("missing observed partition "+key)
+                pieces.append(counts)
+                observed+=obs
+                forced+=int(min(counts)>0)
+                bypage.append((reading,key,"+".join(map(str,parts)),n,k,m,obs,
+                               *facts(counts,obs),sum(counts.values())))
+            total=combine(pieces)
+            lo,hi,mean,p=facts(total,observed)
+            for t,ways in sorted(total.items()):
+                dist.append((reading,t,t-lo,ways,F(ways,sum(total.values())),facts(total,t)[3]))
+            results.append([reading,observed,forced,lo,hi,mean,mean-lo,p,float(p)])
+        call="supported" if all(row[-2]<=F(1,20) for row in results[1:]) else "undecided"
+        for row in results[1:]:
+            row.append(call)
+        for name,rows in [("pages",bypage),("distribution",dist),("scores",results)]:
+            table(name,rows,args.verify)
+        print(call)
 
 
 if __name__=="__main__":
