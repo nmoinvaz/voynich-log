@@ -18,7 +18,7 @@ Run from the worktree root on voynich-macmini-i480-me (python3.14), with `R=$HOM
 | `nice -n 10 python3.14 -I -B scripts/t1235_compare.py > results/t1235/compare.log` | 0 |
 | the compare on a scratch copy with `checks.json` L1 agree changed from 4005 to 4004 (expected to fail) | 1 |
 
-The audit took 0.18 s. The compare exited 1 twice before the run above, both from my own script: a crash on a table header, then the two cases under Notes read from the wrong place. No old file or replayed file changed between those runs.
+The audit took 0.18 s. The compare exited 1 twice before the run above. The first was a crash in my script on a table header. The second reported the two cases in Notes 1 and 2 as differences; I then pointed the script at `counts.csv` for the first and compared task numbers without the letter suffix for the second. No old file or replayed file changed between those runs.
 
 No replayed file is over 100 kB, so all three are committed and there is no `texts.sha256`.
 
@@ -121,7 +121,7 @@ Per-item table (T802 and replay values are the same where Equal is yes):
 | F790 | T646, no, - | 132/732 (junction) | same text | yes |
 | F809 | T691, yes, L1 | 132/732 (junction) | same text | yes |
 | F818 | T729, no, - | 149/452 (double) | same text | yes |
-| F822 | T732, "yes (at ZLs positions)", - | 42/172 (mapped) | same text | yes |
+| F822 | T732, yes (at ZL's positions), - | 42/172 (mapped) | same text | yes |
 | F824 | T736, yes, L1 | 149/452 (double) | same text | yes |
 | F828 | T738, yes, L1 | 78/407 (segment-last-A) | same text | yes |
 | F829 | T739, partly, - | 149/452 (double) | same text | yes |
