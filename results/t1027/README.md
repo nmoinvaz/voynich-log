@@ -52,7 +52,7 @@ gap .0046 against a 95% limit of .0136.
 - Fitted after the blind pass, and so not independent: ring numbering. T861 numbers rings by
   page-name sort; I numbered by file order. 8 of 32 rings carry different numbers. I compare
   after sorting mine the same way. No count changes.
-- The plan listed the checks, the 15 conventions to toggle, and the exact-tail option. Added
+- The plan listed the checks, the 10 conventions to toggle, and the exact-tail option. Added
   after the plan: the whitespace toggle, the ring-numbering row, the comparison of T861's stored
   draws with the exact null (C10b) and the multi-letter-final count (C14).
 
