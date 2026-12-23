@@ -1,0 +1,32 @@
+check,file_line,printed,recount,tolerance,verdict
+ZL A pairs,results/t403/t403.md:7,6783,6783,exact,pass
+ZL A sub,results/t403/t403.md:7,4094,4094,exact,pass
+ZL A ins,results/t403/t403.md:7,1855,1855,exact,pass
+ZL A del,results/t403/t403.md:7,780,780,exact,pass
+ZL A swap,results/t403/t403.md:7,54,54,exact,pass
+ZL A T,results/t403/t403.md:7,0.0080,0.007961,.00005,pass
+ZL B pairs,results/t403/t403.md:8,5628,5628,exact,pass
+ZL B sub,results/t403/t403.md:8,3259,3259,exact,pass
+ZL B ins,results/t403/t403.md:8,1574,1574,exact,pass
+ZL B del,results/t403/t403.md:8,748,748,exact,pass
+ZL B swap,results/t403/t403.md:8,47,47,exact,pass
+ZL B T,results/t403/t403.md:8,0.0084,0.008351,.00005,pass
+IT A pairs,results/t403/t403.md:9,6934,6934,exact,pass
+IT A sub,results/t403/t403.md:9,4187,4187,exact,pass
+IT A ins,results/t403/t403.md:9,1890,1890,exact,pass
+IT A del,results/t403/t403.md:9,801,801,exact,pass
+IT A swap,results/t403/t403.md:9,56,56,exact,pass
+IT A T,results/t403/t403.md:9,0.0081,0.008076,.00005,pass
+IT B pairs,results/t403/t403.md:10,5784,5784,exact,pass
+IT B sub,results/t403/t403.md:10,3365,3365,exact,pass
+IT B ins,results/t403/t403.md:10,1618,1618,exact,pass
+IT B del,results/t403/t403.md:10,751,751,exact,pass
+IT B swap,results/t403/t403.md:10,50,50,exact,pass
+IT B T,results/t403/t403.md:10,0.0086,0.008645,.00005,pass
+call: ZL A and B T <= highest plain T,results/t403/t403.md:19,0.0139,0.008351,exact,pass
+F427 ZL A T,findings.csv:428,.0080,0.007961,.00005,pass
+F427 ZL B T,findings.csv:428,.0084,0.008351,.00005,pass
+F427 IT A T,findings.csv:428,.0081,0.008076,.00005,pass
+F427 IT B T,findings.csv:428,.0086,0.008645,.00005,pass
+F427 ZL A pairs,findings.csv:428,6783,6783,exact,pass
+F427 ZL B pairs,findings.csv:428,5628,5628,exact,pass

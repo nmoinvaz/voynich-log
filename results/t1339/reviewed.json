@@ -1,0 +1,487 @@
+{
+ "cfg": {
+  "braces": "keep",
+  "comma": "split",
+  "gap": "arrow",
+  "loci": "P",
+  "odd": "drop",
+  "pages": "rv",
+  "pool": "all",
+  "reading": "first",
+  "symbols": "glyphs"
+ },
+ "letter_swaps": {
+  "ZL A": {
+   "bench_gallows": 74,
+   "swaps": 103
+  },
+  "ZL B": {
+   "bench_gallows": 27,
+   "swaps": 54
+  }
+ },
+ "rows": {
+  "IT A": {
+   "base": 329,
+   "del": 801,
+   "ins": 1890,
+   "pairs": 6934,
+   "sub": 4187,
+   "swap": 56,
+   "tokens": 10000,
+   "types": 3010
+  },
+  "IT B": {
+   "base": 313,
+   "del": 751,
+   "ins": 1618,
+   "pairs": 5784,
+   "sub": 3365,
+   "swap": 50,
+   "tokens": 10000,
+   "types": 2357
+  },
+  "ZL A": {
+   "base": 316,
+   "del": 780,
+   "ins": 1855,
+   "pairs": 6783,
+   "sub": 4094,
+   "swap": 54,
+   "tokens": 10000,
+   "types": 2966
+  },
+  "ZL B": {
+   "base": 311,
+   "del": 748,
+   "ins": 1574,
+   "pairs": 5628,
+   "sub": 3259,
+   "swap": 47,
+   "tokens": 10000,
+   "types": 2307
+  }
+ },
+ "toggles": {
+  "braces=drop": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1890,
+    "pairs": 6934,
+    "sub": 4187,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1618,
+    "pairs": 5784,
+    "sub": 3365,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 315,
+    "del": 778,
+    "ins": 1833,
+    "pairs": 6718,
+    "sub": 4054,
+    "swap": 53,
+    "tokens": 10000,
+    "types": 2885
+   },
+   "ZL B": {
+    "base": 312,
+    "del": 749,
+    "ins": 1572,
+    "pairs": 5630,
+    "sub": 3261,
+    "swap": 48,
+    "tokens": 10000,
+    "types": 2268
+   }
+  },
+  "comma=join": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1890,
+    "pairs": 6934,
+    "sub": 4187,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1618,
+    "pairs": 5784,
+    "sub": 3365,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 312,
+    "del": 744,
+    "ins": 1849,
+    "pairs": 6546,
+    "sub": 3901,
+    "swap": 52,
+    "tokens": 10000,
+    "types": 3427
+   },
+   "ZL B": {
+    "base": 305,
+    "del": 734,
+    "ins": 1557,
+    "pairs": 5520,
+    "sub": 3183,
+    "swap": 46,
+    "tokens": 10000,
+    "types": 2754
+   }
+  },
+  "gap=both": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1890,
+    "pairs": 6934,
+    "sub": 4187,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1618,
+    "pairs": 5784,
+    "sub": 3365,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 316,
+    "del": 780,
+    "ins": 1855,
+    "pairs": 6783,
+    "sub": 4094,
+    "swap": 54,
+    "tokens": 10000,
+    "types": 2966
+   },
+   "ZL B": {
+    "base": 311,
+    "del": 749,
+    "ins": 1576,
+    "pairs": 5633,
+    "sub": 3260,
+    "swap": 48,
+    "tokens": 10000,
+    "types": 2302
+   }
+  },
+  "gap=none": {
+   "IT A": {
+    "base": 312,
+    "del": 764,
+    "ins": 1813,
+    "pairs": 6543,
+    "sub": 3913,
+    "swap": 53,
+    "tokens": 10000,
+    "types": 3349
+   },
+   "IT B": {
+    "base": 307,
+    "del": 734,
+    "ins": 1582,
+    "pairs": 5642,
+    "sub": 3281,
+    "swap": 45,
+    "tokens": 10000,
+    "types": 2498
+   },
+   "ZL A": {
+    "base": 301,
+    "del": 730,
+    "ins": 1780,
+    "pairs": 6454,
+    "sub": 3893,
+    "swap": 51,
+    "tokens": 10000,
+    "types": 3269
+   },
+   "ZL B": {
+    "base": 307,
+    "del": 731,
+    "ins": 1562,
+    "pairs": 5519,
+    "sub": 3183,
+    "swap": 43,
+    "tokens": 10000,
+    "types": 2454
+   }
+  },
+  "loci=all": {
+   "IT A": {
+    "base": 328,
+    "del": 803,
+    "ins": 1891,
+    "pairs": 6969,
+    "sub": 4218,
+    "swap": 57,
+    "tokens": 10000,
+    "types": 3052
+   },
+   "IT B": {
+    "base": 315,
+    "del": 762,
+    "ins": 1630,
+    "pairs": 5870,
+    "sub": 3427,
+    "swap": 51,
+    "tokens": 10000,
+    "types": 2395
+   },
+   "ZL A": {
+    "base": 314,
+    "del": 773,
+    "ins": 1845,
+    "pairs": 6788,
+    "sub": 4118,
+    "swap": 52,
+    "tokens": 10000,
+    "types": 3009
+   },
+   "ZL B": {
+    "base": 312,
+    "del": 754,
+    "ins": 1586,
+    "pairs": 5682,
+    "sub": 3293,
+    "swap": 49,
+    "tokens": 10000,
+    "types": 2347
+   }
+  },
+  "odd=keep": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1899,
+    "pairs": 6989,
+    "sub": 4233,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3032
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1621,
+    "pairs": 5795,
+    "sub": 3374,
+    "swap": 49,
+    "tokens": 10000,
+    "types": 2366
+   },
+   "ZL A": {
+    "base": 312,
+    "del": 767,
+    "ins": 1840,
+    "pairs": 6753,
+    "sub": 4094,
+    "swap": 52,
+    "tokens": 10000,
+    "types": 3045
+   },
+   "ZL B": {
+    "base": 310,
+    "del": 746,
+    "ins": 1572,
+    "pairs": 5645,
+    "sub": 3280,
+    "swap": 47,
+    "tokens": 10000,
+    "types": 2347
+   }
+  },
+  "pages=all": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1890,
+    "pairs": 6934,
+    "sub": 4187,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1618,
+    "pairs": 5784,
+    "sub": 3365,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 316,
+    "del": 780,
+    "ins": 1855,
+    "pairs": 6783,
+    "sub": 4094,
+    "swap": 54,
+    "tokens": 10000,
+    "types": 2966
+   },
+   "ZL B": {
+    "base": 311,
+    "del": 748,
+    "ins": 1574,
+    "pairs": 5628,
+    "sub": 3259,
+    "swap": 47,
+    "tokens": 10000,
+    "types": 2307
+   }
+  },
+  "pool=nonbase": {
+   "IT A": {
+    "base": 329,
+    "del": 335,
+    "ins": 1424,
+    "pairs": 4448,
+    "sub": 2637,
+    "swap": 52,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 296,
+    "ins": 1163,
+    "pairs": 3570,
+    "sub": 2069,
+    "swap": 42,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 316,
+    "del": 331,
+    "ins": 1406,
+    "pairs": 4431,
+    "sub": 2644,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2966
+   },
+   "ZL B": {
+    "base": 311,
+    "del": 296,
+    "ins": 1122,
+    "pairs": 3420,
+    "sub": 1963,
+    "swap": 39,
+    "tokens": 10000,
+    "types": 2307
+   }
+  },
+  "reading=second": {
+   "IT A": {
+    "base": 329,
+    "del": 801,
+    "ins": 1890,
+    "pairs": 6934,
+    "sub": 4187,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 751,
+    "ins": 1618,
+    "pairs": 5784,
+    "sub": 3365,
+    "swap": 50,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 317,
+    "del": 784,
+    "ins": 1850,
+    "pairs": 6769,
+    "sub": 4079,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 2959
+   },
+   "ZL B": {
+    "base": 309,
+    "del": 753,
+    "ins": 1569,
+    "pairs": 5625,
+    "sub": 3255,
+    "swap": 48,
+    "tokens": 10000,
+    "types": 2315
+   }
+  },
+  "symbols=letters": {
+   "IT A": {
+    "base": 329,
+    "del": 716,
+    "ins": 1572,
+    "pairs": 5024,
+    "sub": 2625,
+    "swap": 111,
+    "tokens": 10000,
+    "types": 3010
+   },
+   "IT B": {
+    "base": 313,
+    "del": 691,
+    "ins": 1375,
+    "pairs": 4511,
+    "sub": 2389,
+    "swap": 56,
+    "tokens": 10000,
+    "types": 2357
+   },
+   "ZL A": {
+    "base": 316,
+    "del": 689,
+    "ins": 1545,
+    "pairs": 4919,
+    "sub": 2582,
+    "swap": 103,
+    "tokens": 10000,
+    "types": 2966
+   },
+   "ZL B": {
+    "base": 311,
+    "del": 692,
+    "ins": 1336,
+    "pairs": 4381,
+    "sub": 2299,
+    "swap": 54,
+    "tokens": 10000,
+    "types": 2307
+   }
+  }
+ }
+}

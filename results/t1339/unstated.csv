@@ -1,0 +1,11 @@
+reviewed_convention,alternative,failed_checks,call,ZL_A_pairs/swaps,ZL_B_pairs/swaps,IT_A_pairs/swaps,IT_B_pairs/swaps,ZL_A_T,ZL_B_T
+Paragraph (P) loci only,all loci,30,holds,6788/52,5682/49,6969/57,5870/51,0.0077,0.0086
+"Pages f<n>r/v only, so fRos is skipped",every page,0,holds,6783/54,5628/47,6934/56,5784/50,0.0080,0.0084
+A symbol is a glyph: cth ckh cph cfh ch sh or one letter,one EVA letter,31,fails,4919/103,4381/54,5024/111,4511/56,0.0209,0.0123
+A comma splits words,a comma joins,16,holds,6546/52,5520/46,6934/56,5784/50,0.0079,0.0083
+<-> splits words,<-> joins,28,holds,6454/51,5519/43,6543/53,5642/45,0.0079,0.0078
+<~> joins words,<~> splits,8,holds,6783/54,5633/48,6934/56,5784/50,0.0080,0.0085
+A word with any non a-z character is dropped,it is kept,25,holds,6753/52,5645/47,6989/56,5795/49,0.0077,0.0083
+"Base types are also variants, so two base types one edit apart count twice",only non-base variants,30,holds,4431/50,3420/39,4448/52,3570/42,0.0113,0.0114
+[a:b] takes the first reading,the second,16,holds,6769/56,5625/48,6934/56,5784/50,0.0083,0.0085
+{..} keeps its letters,the word is dropped,16,holds,6718/53,5630/48,6934/56,5784/50,0.0079,0.0085
