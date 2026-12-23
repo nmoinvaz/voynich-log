@@ -62,10 +62,15 @@ def findings():
         add("F405", f"c Delta, Voynich B, {t}", pa, pick("c_codenames", [f"| {t} | Voynich B |"], 6))
         add("F405", f"c' D, Voynich B, {t}", d, pick("cp_codenames", [f"| {t} | Voynich B |"], 5))
         add("F405", f"c' p, Voynich B, {t}", p, pick("cp_codenames", [f"| {t} | Voynich B |"], 6))
-    for t, bath, s, h in (("ZL", "13.7", "26", "29"), ("IT2a", "11.6", "27", "34")):
+    def within(f, what, lo, hi, got): out.append((f, what, f"{lo}-{hi}", got[0], got[1], lo <= round(float(got[0])) <= hi))
+
+    for t, bath in (("ZL", "13.7"), ("IT2a", "11.6")):
         add("F405", f"one-offs per 1,000, bath, {t}", bath, pick("c_codenames", [f"| {t} | B |"], 5))
-        add("F405", f"one-offs per 1,000, recipes (logged as 26-34), {t}", s, pick("c_codenames", [f"| {t} | S |"], 5))
-        add("F405", f"one-offs per 1,000, herbal (logged as 26-34), {t}", h, pick("c_codenames", [f"| {t} | H |"], 5))
+        within("F405", f"one-offs per 1,000, recipes, {t}", 26, 34, pick("c_codenames", [f"| {t} | S |"], 5))
+        within("F405", f"one-offs per 1,000, herbal, {t}", 26, 34, pick("c_codenames", [f"| {t} | H |"], 5))
+        for plant in ("nulls", "names"):
+            v, at = pick("cp_codenames", [f"| {t} | Control:", plant], 6)
+            out.append(("F405", f"c' p, planted {plant}, {t}", ">= .01", v, at, float(v) >= .01))
     for t, dh, dr in (("ZL", ".32", ".30"), ("IT2a", ".95", ".41")):
         add("F405", f"cx Delta hapax, first lines dropped, {t}", dh, pick("cx_explore", [f"| {t} | first lines dropped |"], 3))
         add("F405", f"cx Delta rare, first lines dropped, {t}", dr, pick("cx_explore", [f"| {t} | first lines dropped |"], 4))
@@ -75,8 +80,63 @@ def findings():
     for i, t in enumerate(("ZL", "IT2a")):
         plant, at = pick("b_jars", ["| Control +:"], 6, i); base, at2 = pick("b_jars", ["| Voynich S-B vs H-B"], 6, i)
         v = float(plant) - float(base)
-        out.append(("F404", f"positive plant gain (points, logged as 7-9), {t}", "7-9", f"{v:+.1f}", f"{at} minus {at2.split(':')[1]}", 7 <= v <= 9))
+        out.append(("F404", f"positive plant gain (points), {t}", "7-9", f"{v:+.1f}", f"{at} minus {at2.split(':')[1]}", 7 <= v <= 9))
     return out
+
+
+HEAD = """# T1037: replay of T385 on its committed scripts
+
+## Verdict
+
+**Supported.** T385 reproduces. All ten scripts ran unchanged and exited 0. Every line they wrote is identical to the same line in `results/t385/`.
+
+- Five files are byte-identical.
+- The other five differ only by lines that were added to `results/t385/` by hand (commits aa3a7c06 and 520c0aaa). No script prints them.
+- The verdicts of F403, F404 and F405 rest on numbers that all reproduce.
+
+## One error in the ledger
+
+F404 says the positive plant added "only 7-9 points". The gain is +8.0 (ZL) and **+6.4** (IT2a).
+
+| | ZL | IT2a |
+|---|---:|---:|
+| Plant effect, `b_jars.md:11` and `:28` | -3.9 | -7.1 |
+| Voynich effect, `b_jars.md:14` and `:31` | -11.9 | -13.5 |
+| Gain | +8.0 | +6.4 |
+
+- The values are the same in `results/t385/` and in the replay, so this is not a replay difference. The row was already off when it was logged.
+- It is not decisive. The control failed because the plant effect is under +10, and -3.9 and -7.1 both reproduce.
+- The cause is not known. nmoinvaz/voynich-log#29 says "about 8 points", which fits ZL only.
+- F404 is left as it is.
+
+## Hand-added numbers
+
+| Line in results/t385 | Numbers | Check |
+|---|---|---|
+| `bp_jars.md:14` | label set effects -7.3/-3.8, -14.3/-8.3, -12.3/-15.2, -8.2/-1.1 | all equal `bx_otherlabels.md` |
+| `c_codenames.md:9` | 74 of 434 high tokens (17%), X/df .92 planted and 2.11 real | all equal a new recount, `scripts/t1037_null_plant.py` |
+| `cp_codenames.md:5` | smoke run D +0.96, p .27 | not checked: no committed command makes it |
+| rule blocks in `a_lists.md`, `b_jars.md`, `c_codenames.md` | thresholds from #29 | not results |
+
+## Commands
+
+Run from the worktree root, with Python 3.14.10. `$V` is `~/Source/voynich-research` (816e49d) and `$L` is `~/Source/voynich-log/dl`.
+
+| Command | Exit |
+|---|---:|
+| `python3.14 -I -B scripts/t1037_timing.py $V $L/bible WORK $L` | 0 |
+| `scripts/t1037_run.sh WORK` | 0 |
+| `python3.14 -I -B scripts/t1037_null_plant.py $V $L/bible WORK $L` | 0 |
+| `python3.14 -I -B scripts/t1037_compare.py` (writes this file) | 0 |
+
+`t1037_run.sh` runs `python3.14 -I -B scripts/t385_<name>.py $V $L/bible WORK $L results/t1037/replay/<name>.md`, two at a time at nice -n 10:
+
+| Script | Exit | Seconds |
+|---|---:|---:|
+""" + "".join(f"| t385_{n} | {e.split('=')[1]} | {s.split('=')[1]} |\n" for n, e, s in
+              sorted(l.split() for l in Path("results/t1037/logs/exit_codes.txt").read_text().splitlines())) + """
+No old script was patched and no path fix or worker limit was needed. The plan expected 4 to 8 minutes of one process. The run took 165 s, summed over the scripts.
+"""
 
 
 if __name__ == "__main__":
@@ -100,11 +160,11 @@ if __name__ == "__main__":
                 if B[k]: new_only += 1; extra.append(f"| {name}.md:{k + 1} | replay only | | {len(nums(B[k]))} |")
         summary.append(f"| {name}.md | {'yes' if a.read_bytes() == b.read_bytes() else 'no'} | {same_n} | {old_only} | {new_only} |")
     F = findings()
-    md = ["# T1037 comparison (generated by scripts/t1037_compare.py)\n", "## Files\n",
+    md = [HEAD, "## Files\n",
           "| File | Byte-identical | Numbers on identical lines | Lines only in results/t385 | Lines only in the replay |", "|---|---|---:|---:|---:|", *summary,
           "\n## Findings rows against the replay\n", "| Finding | Quantity | Logged | Replay | Replay file:line | Match |", "|---|---|---:|---:|---|---|",
           *[f"| {f} | {w} | {l} | {v} | {at} | {'yes' if ok else 'NO'} |" for f, w, l, v, at, ok in F],
           "\n## Lines that differ\n", "| File:line | Side | T385 commit | Numbers on the line |", "|---|---|---|---:|", *extra,
           "\n## Every number on an identical line\n", "| T385 file:line | Replay line | Row | Numbers (same in both) |", "|---|---:|---|---|", *detail]
-    Path("results/t1037/compare.md").write_text("\n".join(md) + "\n")
+    Path("results/t1037/README.md").write_text("\n".join(md) + "\n")
     print("\n".join(md[:md.index("\n## Every number on an identical line\n")]))
