@@ -53,7 +53,7 @@ D is the drift on one side. The difference is versos minus rectos.
 | IT2a | Currier B | t/k | +0.0403 | +0.0541 | +0.0138 | -0.0316 to +0.0583 |
 | IT2a | Currier B | all three | - | - | -0.0161 | -0.0359 to +0.0039 |
 
-- o/qo drifts less on versos: -.0380 in GC2a, -.0415 in IT2a, and both intervals exclude 0. It comes from
+- o/qo drifts less on versos: -.0380 in GC2a, -.0415 in IT2a, and both intervals exclude 0. It shows in
   Currier B (-.0445 and -.0490). Currier A's value is positive, with a wide interval.
 - This is one of many intervals, none corrected for the number looked at. It was not predicted. It is a lead
   for a new test, not a result.
