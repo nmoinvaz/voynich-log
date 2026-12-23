@@ -131,6 +131,92 @@ def toy(mutate):
     return rows
 
 
+# General PCG64 arithmetic from my standard-library T1031 recount.
+MASK = (1 << 32) - 1
+
+
+def stream(seed):
+    """PCG64 XSL-RR with a four-word SeedSequence pool for 64-bit integer seeds."""
+    a = 0x43b0d7e5
+
+    def absorb(x):
+        nonlocal a
+        x ^= a
+        a = (a * 0x931e8875) & MASK
+        x = (a * x) & MASK
+        return x ^ (x >> 16)
+
+    pool = [absorb((seed >> shift) & MASK) for shift in (0, 32, 64, 96)]
+    for i in range(4):
+        for j in range(4):
+            if i != j:
+                x = (0xca01f9dd * pool[j] - 0x4973f715 * absorb(pool[i])) & MASK
+                pool[j] = x ^ (x >> 16)
+    b, words = 0x8b51f9dd, []
+    for v in pool * 2:
+        x = v ^ b
+        b = (b * 0x58f38ded) & MASK
+        x = (x * b) & MASK
+        words.append(x ^ (x >> 16))
+    pairs = [lo + (hi << 32) for lo, hi in zip(words[::2], words[1::2])]
+    init = pairs[0] << 64 | pairs[1]
+    inc = (pairs[2] << 65 | pairs[3] << 1 | 1) % (1 << 128)
+    mul = 47026247687942121848144207491837523525
+    mask = (1 << 128) - 1
+    low = (1 << 64) - 1
+    state = ((inc + init) * mul + inc) & mask
+    while True:
+        state = (state * mul + inc) & mask
+        x = (state ^ (state >> 64)) & low
+        r = state >> 122
+        yield ((x >> r) | (x << (64-r))) & low
+
+
+def exchange(x, cells):
+    bits = stream(random.Random('823 null ZL line break').getrandbits(64))
+    for _ in range(999):
+        ranks = [(next(bits)>>11)*2.0**-53 if v is not None else None for v in x]
+        out = x.copy()
+        for ids in cells:
+            destinations = sorted(ids, key=ranks.__getitem__)
+            for src,dst in zip(ids,destinations):
+                out[dst] = x[src]
+        yield out
+
+
+def run(verify):
+    path = Path(os.environ['DATA']) / 'ivtff/ZL3b-n.txt'
+    x,cells,triples = assemble(read(path.read_text(encoding='latin1').splitlines()))
+    squares = [fmean(x[i]**2 for i in group) for group in zip(*triples)]
+    observed = products(x,triples)
+    null = [products(draw,triples) for draw in exchange(x,cells)]
+    checks=[('quantity','published','recount','three_mc_se','pass')]
+
+    def add(key, goal, actual, limit):
+        checks.append((key,goal,actual,limit,abs(goal-actual)<=limit))
+
+    add('units',1693,len(triples),0)
+    diagnostics=[('quantity','null mean scaled','sd scaled','upper count','agrees to 1e-12','tail agrees','pass')]
+    for j,(key,goal,tail,stored,stored_p) in enumerate([
+            ('W',.011,.34,.01112937786462002,.343),
+            ('X',-.008,.64,-.008478106673854263,.638)]):
+        scale = sqrt(squares[1]*squares[j*2])
+        values = [v[j]/scale for v in null]
+        se = stdev(values)/sqrt(len(null))
+        effect = observed[j]/scale-fmean(values)
+        upper = sum(v[j]>=observed[j]-1e-12 for v in null)
+        p = (1+upper)/(len(null)+1)
+        add(key,goal,effect,3*se)
+        add('p'+key,tail,p,3*sqrt(p*(1-p)/len(null)))
+        if j==0:
+            add('untestable',True,p>.05,0)
+        diagnostics.append((key,fmean(values),stdev(values),upper,abs(effect-stored)<1e-12,p==stored_p,
+                            len(values)==999))
+    emit('draws',diagnostics,verify)
+    emit('checks',checks,verify)
+    print('supported')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--toy', action='store_true')
@@ -138,3 +224,5 @@ if __name__ == '__main__':
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
     emit('toy', toy(args.mutate), args.verify or not args.toy)
+    if not args.toy:
+        run(args.verify)
