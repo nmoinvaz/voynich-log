@@ -550,7 +550,7 @@ def cand_g(mid, pages, share, tau):
     pid = {p: i for i, p in enumerate(paras)}
     records = [("", {}, [])] * len(paras)
     for t in mid:
-        records[pid[t[6]]] = (pages[t[0]][0], pages[t[0]][1]["head"], [])
+        records[pid[t[6]]] = (f"{pages[t[0]][0]}|{t[6]}", pages[t[0]][1]["head"], [])
 
     cache = {}
 
@@ -579,7 +579,8 @@ def cand_g(mid, pages, share, tau):
             out.append(sum(t1663.statistics(design, groups, t1663.planted(design, prng))["all"] > cut
                            for _ in range(copies)) / copies)
         cells = design["cells"]
-        return out, {"cells": len(cells), "paragraphs": len({c["page"] for c in design["cells"]}) if cells else 0,
+        return out, {"cells": len(cells), "paragraphs": len({c["page"] for c in cells}),
+                     "pages": len({c["page"].split("|")[0] for c in cells}),
                      "tokens": sum(c["tokens"] for c in cells)}
 
     return world
@@ -693,7 +694,7 @@ def main():
         powers = [r[0][0] for r in runs]
         info = {"power": sum(powers) / 10, "power_low": min(powers), "power_high": max(powers),
                 "null": sum(r[0][1] for r in runs) / 10,
-                **{k: sum(r[1][k] for r in runs) / 10 for k in ("cells", "paragraphs", "tokens")}}
+                **{k: sum(r[1][k] for r in runs) / 10 for k in ("cells", "paragraphs", "pages", "tokens")}}
         info["plant97"] = bisect(lambda x: sum(world(i, [(x, 100)])[0][0] for i in range(5)) / 5, 0, 1.2, 6)
         note("g", info)
 
