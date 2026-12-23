@@ -8,14 +8,26 @@ FILES = {"ZL3b": "ZL3b-n.txt", "IT2a": "IT2a-n.txt"}
 REPS, DRAWS, BOOT, TRIALS = 20, 10000, 2000, 20
 
 
-def words(text):
-    text = re.sub(r"<!.*?>|<%>|<\$>", "", text).replace("<~>", ".")
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    text = re.sub(r"@\d+;", "?", text.replace("{", "").replace("}", ""))
-    return [w for w in re.split(r"[.,\s]+", text) if w]
+# conventions read from the reviewed code after the own counts were committed
+REVIEWED = {"lang": True, "alpha": True, "tilde": True, "bench": True, "atstart": True, "skipempty": True, "pageid": True,
+            "firstgap": True}
+OWN = {k: False for k in REVIEWED}
 
 
-def cls(word):
+def words(text, opts):
+    text = text.replace("<~>", "" if opts["tilde"] else ".")
+    text = re.sub(r"<!.*?>|<%>|<\$>", "", text)
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text).replace("{", "").replace("}", "")
+    if not opts["alpha"]:
+        text = re.sub(r"@\d+;", "?", text)
+    found = [w for w in re.split(r"[.,\s]+", text) if w]
+    return [w for w in found if re.fullmatch("[a-z]+", w)] if opts["alpha"] else found
+
+
+def cls(word, opts=OWN):
+    bench = re.match("c([ktpf])h", word)
+    if opts["bench"] and bench:
+        return bench.group(1)
     if word.startswith("ch"):
         return "C"
     if word.startswith("sh"):
@@ -25,43 +37,59 @@ def cls(word):
 
 def line_pairs(path, opts):
     """List of (page, upper line segments, lower line segments)."""
-    out, page, prev = [], None, None
+    out, page, prev, lang = [], None, None, set()
     for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
         if raw.startswith("#"):
             continue
         head = re.match(r"<([^.>,]+)>", raw)
         if head:
             page, prev = head.group(1), None
+            if re.search(r"\$L=[AB]", raw):
+                lang.add(page)
             continue
-        m = re.match(r"<([^.>]+)\.[^,>]+,.(\w)(\w)>\s*(.*)", raw)
-        if not m or m.group(2) != "P":
+        m = re.match(r"<([^.>]+)\.[^,>]+,(.)P\w?>\s*(.*)", raw)
+        if not m or (opts["lang"] and page not in lang):
             continue
-        text = m.group(4)
-        if "<%>" in text:
+        if opts["pageid"] and not re.fullmatch(r"f\d+[rv]\d?", page):
+            continue
+        text = m.group(3)
+        segs = [words(s, opts) for s in text.split("<->")]
+        if opts["skipempty"] and not any(segs):
+            continue
+        if "<%>" in text or (opts["atstart"] and m.group(2) == "@"):
             prev = None
-        segs = [words(s) for s in text.split("<->")]
         if prev is not None:
             out.append((page, prev, segs))
         prev = None if "<$>" in text else segs
     return out
 
 
-def split(segs):
-    return len(segs) > 1 and segs[0] and any(segs[1:]) and segs[1]
+def split(segs, opts):
+    """(last word before the first gap, first word after it), or None."""
+    if not opts["firstgap"]:
+        return (segs[0][-1], segs[1][0]) if len(segs) > 1 and segs[0] and segs[1] else None
+    before = None
+    for i, s in enumerate(segs):
+        if before and i and s:
+            return before, s[0]
+        if s:
+            before = s[-1]
+    return None
 
 
-def units(pairs):
+def units(pairs, opts):
     post, last, pages = [], [], set()
     for page, a, b in pairs:
-        if split(a) and split(b):
+        sa, sb = split(a, opts), split(b, opts)
+        if sa and sb:
             pages.add(page)
-            post.append((page, cls(a[1][0]), cls(b[1][0])))
-            last.append((page, cls(a[1][0]), cls(b[0][-1])))
+            post.append((page, cls(sa[1], opts), cls(sb[1], opts)))
+            last.append((page, cls(sa[1], opts), cls(sb[0], opts)))
     openers = []
     for page, a, b in pairs:
         wa, wb = [w for s in a for w in s], [w for s in b for w in s]
         if page in pages and wa and wb:
-            openers.append((page, cls(wa[0]), cls(wb[0])))
+            openers.append((page, cls(wa[0], opts), cls(wb[0], opts)))
     return {"post": post, "openers": openers, "last": last}
 
 
@@ -202,19 +230,25 @@ def gate(rows, name, planter):
 
 
 def fixture():
-    assert words("<%>ab,cd.[e:f]g.{c'h}@12;<!x.y>z<~>q<$>") == ["ab", "cd", "eg", "c'h?z", "q"]
+    text = "<%>ab,cd.[e:f]g.{c'h}@12;<!x.y>z<~>q<$>"
+    assert words(text, OWN) == ["ab", "cd", "eg", "c'h?z", "q"]
+    assert words(text, REVIEWED) == ["ab", "cd", "eg"]
     assert [cls(w) for w in ["chol", "shy", "cthy", "qo", "a"]] == ["C", "H", "X", "q", "X"]
+    assert cls("cthy", REVIEWED) == "t"
+    assert split([[], ["a"], ["b"]], REVIEWED) == ("a", "b") and split([[], ["a"], ["b"]], OWN) is None
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
+    ap.add_argument("--conv", choices=["own", "reviewed"], default="reviewed")
     ap.add_argument("--data", default=str(Path.home() / "Source/voynich-log/dl/ivtff"))
     args = ap.parse_args()
     fixture()
+    opts = OWN if args.conv == "own" else REVIEWED
     res = {}
     for name, f in FILES.items():
-        u = units(line_pairs(Path(args.data) / f, None))
+        u = units(line_pairs(Path(args.data) / f, opts), opts)
         res[name] = {k: score(v, f"{name}-{k}") for k, v in u.items()}
         res[name]["gate"] = gate(u["post"], name, plant)
     Path(args.out).write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")

@@ -36,3 +36,7 @@ ZL3b (primary) and IT2a (beside), from `~/Source/voynich-log/dl/ivtff`. Every nu
 Refuted if the post-stem seven-pair total is at or below its same-page expectation at p >= .05, or its O/E interval lies wholly below the same-page openers' O/E. Supported if every exact value matches, every draw-based value is within tolerance and neither refuting case holds. Undecided if a check cannot run. T721's own verdict table is also applied to the recount.
 
 Steps T721's plan leaves unstated are listed in `unstated.csv` after the counts are committed, and judged under the reviewed code's convention.
+
+## Correction, added after the counts
+
+"Read so far: issue #865" above is wrong: the issue body had not been displayed when this plan was written, and the decision rule in this plan is not the issue's. The issue's rule, which decides the verdict: supported if pair counts, totals and O/E match exactly and every draw-based value is within 3 Monte Carlo standard errors from the recount's own draws; refuted if one fails under the reviewed code's convention, with a concrete case; undecided if a check cannot run. The counting steps and tolerances above are unchanged.
