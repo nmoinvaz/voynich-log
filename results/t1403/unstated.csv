@@ -1,0 +1,11 @@
+step,convention_used,alternative_tried,effect_of_alternative,code
+brace letters,{...} dropped with its letters (loader as logged),keep letters (committed loader; blind pass),"A first 4.9->4.7, B first 8.1->8.3 (ratio .56->.58), A lastword 13.2->13.0 (1.22->1.21), B custos 7.5->7.6; calls hold",scripts/vx.py:37
+page length,pages with 4 or more kept lines,all pages,no printed value moves,scripts/t127_129_092.py:73
+Rosettes page,fRos skipped: header and locus patterns need f<digits><r|v>,include fRos (language B),"B custos 7.5->7.6, B lastword 8.3->8.4 (ratio 1.02->1.01); calls hold",scripts/vx.py:30
+which lines,paragraph loci (P) only; blind pass agreed,all loci,"A first 4.9->8.3, ratio .39->.62; all 6 tests move; calls hold",scripts/vx.py:33
+alternate readings,[a:b] takes a; blind pass agreed,take b,"A first 4.9->5.1, ratio .39->.41; calls hold",scripts/vx.py:36
+uncertain space,comma splits words; blind pass agreed,comma joins,"A first 4.9->4.8, B lastword 8.3->8.7; calls hold",scripts/vx.py:37
+rare glyph codes,words with @nnn; dropped; blind pass agreed,@nnn; kept as one glyph,"B first 8.1->8.0, A shuffled 12.3->12.2; calls hold",scripts/vx.py:38
+glyph units,ch sh cth ckh cph cfh are single glyphs; blind pass agreed,single EVA letters,"A first 4.9->5.8, B first 8.1->8.8; calls hold",scripts/song_check.py:22
+adjacent pairs,"consecutive lines of a page, across paragraph breaks; blind pass agreed",within paragraph only,"B custos ratio 1.11->1.26 (p .005), still below 1.5; calls hold",scripts/t127_129_092.py:13
+random seed,"7, restarted for each row; shuffled = mean of 200 shares; p = (1+draws >= real)/201",seed 1403 (blind pass),draw-based values move within tolerance; calls hold,scripts/t127_129_092.py:10

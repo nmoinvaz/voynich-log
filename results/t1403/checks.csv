@@ -1,0 +1,33 @@
+name,T127_T128,recount,tolerance,deciding,pass,committed_loader,committed_pass,source
+F124 A first real,4.9,4.851,0.000,yes,pass,4.712,fail,results/t127_129_092.md:5
+F124 A first shuffled,12.3,12.301,0.353,yes,pass,12.231,pass,results/t127_129_092.md:5
+F124 A first ratio,0.39,0.3944,0.0147,yes,pass,0.3853,pass,results/t127_129_092.md:5
+F124 A first p,1.000,1.00000,0.02043,yes,pass,1.00000,pass,results/t127_129_092.md:5
+F124 B first real,8.1,8.092,0.000,yes,pass,8.347,fail,results/t127_129_092.md:6
+F124 B first shuffled,14.4,14.409,0.299,yes,pass,14.451,pass,results/t127_129_092.md:6
+F124 B first ratio,0.56,0.5616,0.0147,yes,pass,0.5776,fail,results/t127_129_092.md:6
+F124 B first p,1.000,1.00000,0.02043,yes,pass,1.00000,pass,results/t127_129_092.md:6
+F125 A custos real,6.2,6.237,0.000,yes,pass,6.237,pass,results/t127_129_092.md:12
+F125 A custos shuffled,6.3,6.256,0.266,yes,pass,6.223,pass,results/t127_129_092.md:12
+F125 A custos ratio,1.00,0.9970,0.0395,yes,pass,1.0022,pass,results/t127_129_092.md:12
+F125 A custos p,0.567,0.56716,0.19869,yes,pass,0.54229,pass,results/t127_129_092.md:12
+F125 A lastword real,13.2,13.167,0.000,yes,pass,13.028,fail,results/t127_129_092.md:13
+F125 A lastword shuffled,10.8,10.795,0.349,yes,pass,10.791,pass,results/t127_129_092.md:13
+F125 A lastword ratio,1.22,1.2197,0.0388,yes,pass,1.2073,pass,results/t127_129_092.md:13
+F125 A lastword p,0.005,0.00498,0.02043,yes,pass,0.00498,pass,results/t127_129_092.md:13
+F125 B custos real,7.5,7.547,0.000,yes,pass,7.550,fail,results/t127_129_092.md:14
+F125 B custos shuffled,6.8,6.779,0.211,yes,pass,6.805,pass,results/t127_129_092.md:14
+F125 B custos ratio,1.11,1.1133,0.0314,yes,pass,1.1095,pass,results/t127_129_092.md:14
+F125 B custos p,0.050,0.04975,0.08758,yes,pass,0.04975,pass,results/t127_129_092.md:14
+F125 B lastword real,8.3,8.344,0.000,yes,pass,8.347,pass,results/t127_129_092.md:15
+F125 B lastword shuffled,8.2,8.196,0.248,yes,pass,8.206,pass,results/t127_129_092.md:15
+F125 B lastword ratio,1.02,1.0180,0.0295,yes,pass,1.0172,pass,results/t127_129_092.md:15
+F125 B lastword p,0.398,0.39801,0.19629,yes,pass,0.38806,pass,results/t127_129_092.md:15
+T127 call,refuted,refuted,exact,yes,pass,refuted,pass,findings.csv:125
+T128 call,undecided,undecided,exact,yes,pass,undecided,pass,findings.csv:126
+"F124 caveat A real, rare kept",4.9,4.851,0.000,no,pass,,,findings.csv:125
+"F124 caveat A shuffled, rare kept",12.2,12.158,0.354,no,pass,,,findings.csv:125
+"F124 caveat B real, rare kept",8.0,8.008,0.000,no,pass,,,findings.csv:125
+"F124 caveat B shuffled, rare kept",14.4,14.361,0.298,no,pass,,,findings.csv:125
+"F125 caveat A lastword ratio, braces kept",1.21,1.2073,0.0381,no,pass,,,findings.csv:126
+"F125 caveat A lastword p, braces kept",0.005,0.00498,0.02043,no,pass,,,findings.csv:126
