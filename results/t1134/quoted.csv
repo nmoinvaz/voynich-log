@@ -1,0 +1,37 @@
+source,item,rebuilt_from_replay,found_in_old_text
+README,breaching witnesses,on more than 5% of later lines in six of T652's 21 admitted manuscripts,1
+README,all Herne,All six belong to the Herne collection.,1
+README,highest share,H2 has the highest share.,1
+README,crossings,"No witness crosses the 1,000 retained-line threshold.",1
+README,table row H2,"| H2 | 1,335 | 124 | 9.29% | 1,327 | 1,320 |",1
+README,table row H3,"| H3 | 2,776 | 227 | 8.18% | 2,759 | 2,741 |",1
+README,table row H4,"| H4 | 6,438 | 340 | 5.28% | 6,427 | 6,417 |",1
+README,table row H5,"| H5 | 5,598 | 300 | 5.36% | 5,583 | 5,578 |",1
+README,table row H9,"| H9 | 1,580 | 106 | 6.71% | 1,577 | 1,575 |",1
+README,table row H11,"| H11 | 5,216 | 333 | 6.38% | 5,195 | 5,189 |",1
+README,H12,"It has 473 moves among 9,494 later lines, one below the largest passing count of 474.",1
+README,panel share,is 3.66%.,1
+README,First token to second,"| First token to second | 2,918 |",1
+README,Second token to first,| Second token to first | 84 |,1
+README,Loss of a one-token line,| Loss of a one-token line | 102 |,1
+README,Recovery of a one-token line,| Recovery of a one-token line | 1 |,1
+README,total moves,"| **Total moves** | **3,105** |",1
+README,reason change only,"| Same slot, different exclusion reason | 215 |",1
+README,cause keep to rare,"| Kept before, excluded as rare with own vocabulary | 2,584 |",1
+README,cause keep to joined,"| Kept before, excluded by the join comparison | 436 |",1
+README,cause joined to keep,"| Excluded by the join comparison before, now kept | 85 |",1
+README,explicit splits,"| Explicit split | 11,517 | 11,517 |",1
+README,Inferred join,"| Inferred join | 3,205 | 3,341 |",1
+README,Rare token excluded,"| Rare token excluded | 5,962 | 8,761 |",1
+README,Nonempty later lines,"| Nonempty later lines | 84,556 | 84,455 |",1
+README,denominator,"The denominator is 84,873 alphabetic physical later lines",1
+README,unchanged collections,"For each of those three collections, the two passes agreed on every line.",1
+README,explicit precedence,Explicit marks take precedence in both passes across the entire panel.,1
+README,join mutation,`ValueError: external join`,1
+F1018,finding,"more than 5% of later lines move in six of the 21 admitted witnesses, all from the Herne collection (H2 9.29%, H3 8.18%, H11 6.38%, H9 6.71%, H5 5.36%, H4 5.28%)",1
+F1018,moves,"3,105 moves over 84,873 physical later lines (3.66% of the panel): 2,918 first to second token, 84 second to first, 102 one-token losses, 1 recovery",1
+F1018,rare and H12,"2,584 kept to rare decisions; H12 473 of 9,494, one below the largest passing count; no witness crosses 1,000 retained lines",1
+F1018,gate,"native gate reproduces 21 witnesses and 84,556 later lines",1
+F736 caveat,T929 note,over 5% of later lines change their first retained token in six Herne witnesses (up to 9.3%),1
+T929 rule,admitted,Freeze T652's 21 admitted IDs,1
+T929 rule,selected total,"the selected later total 84,556",1

@@ -1,0 +1,10 @@
+== gate_verify: scripts/t929_gate.py ~/Source/voynich-research $DL/bible scripts $DL --verify
+exit 0 seconds 3
+== score_verify: scripts/t929_score.py ~/Source/voynich-research $DL/bible scripts $DL --verify
+exit 0 seconds 4
+== mutate_join: scripts/t929_gate.py ~/Source/voynich-research $DL/bible scripts $DL --mutate=join
+exit 1 seconds 1
+== gate_replay: scripts/t1134_run.py gate ~/Source/voynich-research $DL/bible scripts $DL
+exit 0 seconds 3
+== score_replay: scripts/t1134_run.py score ~/Source/voynich-research $DL/bible scripts $DL
+exit 0 seconds 4

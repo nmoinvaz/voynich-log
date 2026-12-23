@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1134/scripts/t929_gate.py", line 163, in <module>
+    gate()
+    ~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1134/scripts/t929_gate.py", line 106, in gate
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1134/scripts/t929_gate.py", line 96, in fixture
+    require((x,y)==(ref1,ref2),label)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1134/scripts/t929_gate.py", line 22, in require
+    raise ValueError(message)
+ValueError: external join
