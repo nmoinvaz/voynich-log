@@ -1,0 +1,39 @@
+item,logged,replayed,match
+t563.json `controls`: values equal,16,16,yes
+t563.json `runs`: values equal,2040,2036,NO
+t563.json `final`: values equal,8,8,yes
+t563.json `slot_controls`: values equal,1,1,yes
+t563.json `voynich`: values equal,60,59,NO
+t563.json `rho`: values equal,8,8,yes
+t563.json `verdict_t448_edge`: values equal,1,1,yes
+t563.json `verdict`: values equal,1,1,yes
+t563.json: paths only in the replay,0,0,yes
+"t563.md bytes (sha256, first 12)",51980153078c,51980153078c,yes
+"controls.md bytes (sha256, first 12)",ae13f7e5b896,ae13f7e5b896,yes
+"run.log lines, order ignored",67,67,yes
+"seed 780 text and layout files on main, identical",16,16,yes
+"text and layout files on sprite/t563 at c84f101, identical",80,80,yes
+F641 status (rule verdict `favored`),favored,favored,yes
+F641 rho B edge,.969,.969,yes
+F641 rho B R,.969,.969,yes
+F641 rho B split,.969,.969,yes
+F641 rho A edge,.969,.969,yes
+F641 rho A R,.969,.969,yes
+F641 rho A split,.969,.969,yes
+"F641 seed/section/measure series rising at every step, of 30",30,30,yes
+F641 B median edge,+.236/+.302/+.350/+.409,+.236/+.302/+.350/+.409,yes
+F641 B median R,.131/.169/.202/.243,.131/.169/.202/.243,yes
+F641 B median split %,21.9/29.4/34.6/40.7,21.9/29.4/34.6/40.7,yes
+F641 A median edge,+.118/+.195/+.253/+.326,+.118/+.195/+.253/+.326,yes
+F641 A median split %,14.7/20.8/26.4/35.0,14.7/20.8/26.4/35.0,yes
+F641 lowest reader %,98.97,98.97,yes
+F641 Voynich B edge (+.250),+.250,+.250,yes
+F641 Voynich B split % (41.2),41.2,41.2,yes
+F641 p_h with B median edge nearest Voynich (0 to .05),0 or .05,0.0,yes
+F641 p_h with B median split nearest Voynich,0.2,0.2,yes
+F641 B p_h .2 seed 780 edge excess,0.41082767539500226,0.41082767539500226,yes
+"F641 control B|0.0|680 byte-identical (lines, layout)","[True, True]","[True, True]",yes
+"F641 control A|0.0|680 byte-identical (lines, layout)","[True, True]","[True, True]",yes
+"F641 control B|0.1|750 byte-identical (lines, layout)","[True, True]","[True, True]",yes
+"F641 control A|0.1|750 byte-identical (lines, layout)","[True, True]","[True, True]",yes
+diff_vs_t562.txt equals a fresh diff of the two scripts,True,True,yes

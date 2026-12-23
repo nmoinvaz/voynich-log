@@ -11,3 +11,5 @@ Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 
    - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
    - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
    - 3. Shuffled floor: 28.5% against 86.6% (pass)
+
+5-6. Reader at least 98.5%, no shared spelling, no changed edge on all 40 texts: pass.
