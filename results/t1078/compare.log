@@ -1,0 +1,91 @@
+file | against | byte-identical
+A_seed590.layout.json | main | True
+A_seed590.lines.jsonl | main | True
+A_seed591.layout.json | main | True
+A_seed591.lines.jsonl | main | True
+A_seed592.layout.json | main | True
+A_seed592.lines.jsonl | main | True
+A_seed593.layout.json | main | True
+A_seed593.lines.jsonl | main | True
+A_seed594.layout.json | main | True
+A_seed594.lines.jsonl | main | True
+B_seed590.layout.json | main | True
+B_seed590.lines.jsonl | main | True
+B_seed591.layout.json | main | True
+B_seed591.lines.jsonl | main | True
+B_seed592.layout.json | main | True
+B_seed592.lines.jsonl | main | True
+B_seed593.layout.json | main | True
+B_seed593.lines.jsonl | main | True
+B_seed594.layout.json | main | True
+B_seed594.lines.jsonl | main | True
+controls.md | main | True
+r000_A_seed590.layout.json | 90fda9a | True
+r000_A_seed590.lines.jsonl | 90fda9a | True
+r000_A_seed591.layout.json | 90fda9a | True
+r000_A_seed591.lines.jsonl | 90fda9a | True
+r000_A_seed592.layout.json | 90fda9a | True
+r000_A_seed592.lines.jsonl | 90fda9a | True
+r000_A_seed593.layout.json | 90fda9a | True
+r000_A_seed593.lines.jsonl | 90fda9a | True
+r000_A_seed594.layout.json | 90fda9a | True
+r000_A_seed594.lines.jsonl | 90fda9a | True
+r000_B_seed590.layout.json | 90fda9a | True
+r000_B_seed590.lines.jsonl | 90fda9a | True
+r000_B_seed591.layout.json | 90fda9a | True
+r000_B_seed591.lines.jsonl | 90fda9a | True
+r000_B_seed592.layout.json | 90fda9a | True
+r000_B_seed592.lines.jsonl | 90fda9a | True
+r000_B_seed593.layout.json | 90fda9a | True
+r000_B_seed593.lines.jsonl | 90fda9a | True
+r000_B_seed594.layout.json | 90fda9a | True
+r000_B_seed594.lines.jsonl | 90fda9a | True
+t522_arm/A_seed590.layout.json | 90fda9a | True
+t522_arm/A_seed590.lines.jsonl | 90fda9a | True
+t522_arm/A_seed591.layout.json | 90fda9a | True
+t522_arm/A_seed591.lines.jsonl | 90fda9a | True
+t522_arm/A_seed592.layout.json | 90fda9a | True
+t522_arm/A_seed592.lines.jsonl | 90fda9a | True
+t522_arm/A_seed593.layout.json | 90fda9a | True
+t522_arm/A_seed593.lines.jsonl | 90fda9a | True
+t522_arm/A_seed594.layout.json | 90fda9a | True
+t522_arm/A_seed594.lines.jsonl | 90fda9a | True
+t522_arm/B_seed590.layout.json | 90fda9a | True
+t522_arm/B_seed590.lines.jsonl | 90fda9a | True
+t522_arm/B_seed591.layout.json | 90fda9a | True
+t522_arm/B_seed591.lines.jsonl | 90fda9a | True
+t522_arm/B_seed592.layout.json | 90fda9a | True
+t522_arm/B_seed592.lines.jsonl | 90fda9a | True
+t522_arm/B_seed593.layout.json | 90fda9a | True
+t522_arm/B_seed593.lines.jsonl | 90fda9a | True
+t522_arm/B_seed594.layout.json | 90fda9a | True
+t522_arm/B_seed594.lines.jsonl | 90fda9a | True
+t530.json | main | True
+t530.log | main | False
+t530.md | main | True
+t530.svg | main | False
+files 65, identical 63, differ ['t530.log', 't530.svg'], not replayed []
+t530.log sorted lines: 115 identical True
+t530.svg texts: 91 91 only old ['scripts/t530_edge_revisions.py  ·  Latin Bible, first 60,000 words  ·  Apple M5, 32 GB, macOS 27.0.1'] only new ['scripts/t530_edge_revisions.py  ·  Latin Bible, first 60,000 words  ·  Apple M5 Pro, 48 GB, macOS 27.2.1']
+t530.svg mark values: 60 identical True
+
+F600 quantity | A | B
+drift matched | 5 | 5
+median drift rho | +0.202 | +0.311
+Voynich drift rho | +0.267 | +0.255
+median edge excess | 0.120 | 0.239
+Voynich edge excess | 0.138 | 0.250
+r 0 edge excess | 0.124 | 0.237
+edge change against r 0 | -3.5% | +0.6%
+T522 edge change | -15.4% | -20.6%
+median split | 8.1% | 29.9%
+median near-repeat | -14.6% | -13.0%
+traits missed, range and median | 2-6 (4) | 2-3 (3)
+missed traits per seed | edge,R,wordmi,near,types,Rlast; edge,R,wordmi,near,types,Rlast; near,types; R,near,types,Rlast; edge,R,near,types | wordmi,near; wordmi,near,halves; wordmi,near,halves; wordmi,near,halves; wordmi,near,halves
+T448 edge trait matched | 2 | 5
+share of draws stuck | 21.0% | 22.0%
+lowest recovery 99.48% texts 30
+edge-changed entries, t530 0 shared 0
+T522 B 540 reproduced [True, True] verdict favored
+t530.json values 1349, numbers 986, unequal 0
+unrounded Voynich drift rho 0.26745781034443944 0.2545352028392144
