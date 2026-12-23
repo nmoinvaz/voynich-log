@@ -32,8 +32,8 @@ Values are A GC2a-ZL unless stated. "Logged" is F797 and results/t709/README.md.
 
 ## Disagreement with the text
 
-F797 gives the A agreeing-lines upper bound as +.032. results/t709/tables.md:40 and the replay
-(results/t1119/replay/tables.md:40) give +0.031453, which rounds to +.031. results/t709/README.md
+F797 gives the A agreeing-lines upper bound as +.032. results/t709/tables.md:48 and the replay
+(results/t1119/replay/tables.md:48) give +0.031453, which rounds to +.031. results/t709/README.md
 prints +.0315, and rounding that again gives +.032. The interval includes zero either way.
 
 ## Commands and exit codes
