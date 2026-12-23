@@ -1,0 +1,11 @@
+step,reviewed_convention,effect
+word measure,"t253 features of the stream itself (glyph shares, first and last glyph, first and last glyph pair, 10 top words, length), scaled by stream SD; squared differences pooled over features and pairs",decides every D; the blind guess (letter presence, median over letters) gave Voynich D 1.09 to 1.96; taking the median over the reviewed features gives 1.10 to 1.65 and turns the Voynich call to scale-free
+24-word blocks,"random 24-word windows starting at any word, not disjoint blocks",disjoint blocks give 1.09 to 1.72; calls unchanged
+pair draw seed,4 (row names seed 7 for the controls only),fresh seed 1439 turns the Voynich call to scale-free; 63 of 200 seeds do; ONE and MULTI never
+reader,"ZL3b P lines, first reading of [a:b], brace letters kept, comma splits, words outside a-z dropped, EVA benches as one glyph","deleting brace letters moves D by up to .02, the two-scale C from 126 and 3162 to 100 and 2512, MULTI D3072 to 1.10; calls unchanged at seed 4"
+page set,"page ids of the form f1r or f1r1, so the B rosette page fRos is left out",keeping it gives Voynich D 1.10 to 1.70, two-scale C 100 and 2512; call unchanged
+paragraph first line,first line holding a readable word of each paragraph (<%> or @ locus or new page),keeping first lines turns the Voynich call to scale-free
+fit weights and grids,"unit weights (all s have 3000 pairs); one-scale C in 10^(1 to 4.5), 71 steps; two-scale C1 10 to 1000 and C2 316 to 31623 with C2 > 2 C1",ONE two-scale C2 31623 sits at the grid's upper end
+scale-free slope rule,"difference of the split slopes against half the absolute mean of the two",none here
+ONE drift SD,1.4 (row gives SD 0.8 for MULTI only),SD 0.8 gives ONE D 1.01 to 1.11; still not scale-free
+controls,"German Bible from word 30000, first half, letters respaced 17/36 with seed 20261218; T241 B settings beta 1.5 gamma 1; T254 B habits; window centre 2.5 plus drifts; width scale from a seed-1 plain run; own word features per stream",needed to build ONE and MULTI; none of it is in the row
