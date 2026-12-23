@@ -60,7 +60,7 @@ search, gave 116 and 112.
 
 ## Text slips
 
-1. `results/t913/README.md:48` says "IT2a matches the filing". The filing (issue #516, T913 row)
+1. `results/t913/README.md:48` says "IT2a matches the filing". The filing (issue #516)
    gives one pair, 6,459 rare and 21,582 common, for ZL only. IT2a has 6,185 and 21,258.
 
 ## Notes
