@@ -1,0 +1,12 @@
+step,plan_primary,T194_code,code_at,effect
+glyph,benched: cth ckh cph cfh ch sh count one,same,scripts/song_check.py:22,none against primary; eva gives before A 36.4 B 49.3; runs gives A 30.2 B 41.8
+words that are not all a-z after cleaning (? @nnn; apostrophe),kept; each sign one glyph,"whole word dropped, so an earlier word becomes the last",scripts/t130_133.py:20,"not a listed option. Alone: A before 31.97 to 31.56, B n 386 to 383, B before 44.67 to 44.37, B p (2000 draws) .168 to .340"
+paragraph bounds,<%> to <$>; loci outside skipped,"new block at <%>, any @ locus or page change; <$> not read; last line of block dropped",scripts/t130_133.py:18; scripts/t156_161.py:17; scripts/t193_200.py:42,"B other lines 44.99 to 44.97 alone; with code's other steps 44.612 to 44.598 and p (2000 draws) .340 to .370; printed counts unchanged"
+lines under two words,kept as 0 glyphs,left out as test and comparison lines,scripts/t193_200.py:44-45,none
+comparison lines,all other non-final lines,same,scripts/t193_200.py:45,none; non-m only gives B n 361
+column mark <~>,word break,"removed, joining words",scripts/t130_133.py:19,none
+uncertain [a:b],first,same,scripts/t130_133.py:17,none; second gives n A 149 B 388
+comma,splits,same,scripts/t130_133.py:19,none; join gives before A 31.34 B 44.18
+change,ratio of means,same,scripts/t193_200.py:50,none; mean of ratios gives A +3.6%
+flip unit and sides,"line, two-sided",same,scripts/t193_200.py:47-49,none; paragraph or page units and one side match no p
+draws and seed,"10000, seed 1320","2000, random.Random(1)",scripts/t193_200.py:48,"under code convention my draws give A .0666 B .3660, both within tolerance"

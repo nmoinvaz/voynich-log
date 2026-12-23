@@ -1,0 +1,31 @@
+plan primary | <%> to <$> | keep | keep | break | 146 | 31.9726 | 31.2336 | 2.3660 | 0.0640 | 386 | 44.6684 | 44.9851 | -0.7040 | 0.1679
+T194 code | new at <%>, @ or page | drop | remove | join | 146 | 31.5616 | 30.8166 | 2.4178 | 0.0645 | 383 | 44.3681 | 44.5980 | -0.5155 | 0.3703
+plan, code's paragraphs | new at <%>, @ or page | keep | keep | break | 146 | 31.9726 | 31.2336 | 2.3660 | 0.0640 | 386 | 44.6684 | 44.9713 | -0.6736 | 0.1889
+code, plan's paragraphs | <%> to <$> | drop | remove | join | 146 | 31.5616 | 30.8166 | 2.4178 | 0.0645 | 383 | 44.3681 | 44.6119 | -0.5465 | 0.3403
+plan, code's odd words | <%> to <$> | drop | keep | break | 146 | 31.5616 | 30.8115 | 2.4347 | 0.0630 | 383 | 44.3681 | 44.6119 | -0.5465 | 0.3403
+code, plan's odd words | new at <%>, @ or page | keep | remove | join | 146 | 31.9726 | 31.2336 | 2.3660 | 0.0640 | 386 | 44.6684 | 44.9713 | -0.6736 | 0.1889
+plan, code's lines under two words | <%> to <$> | keep | remove | break | 146 | 31.9726 | 31.2336 | 2.3660 | 0.0640 | 386 | 44.6684 | 44.9851 | -0.7040 | 0.1679
+code, plan's lines under two words | new at <%>, @ or page | drop | keep | join | 146 | 31.5616 | 30.8115 | 2.4347 | 0.0630 | 383 | 44.3681 | 44.5980 | -0.5155 | 0.3703
+plan, code's column mark <~> | <%> to <$> | keep | keep | join | 146 | 31.9726 | 31.2336 | 2.3660 | 0.0640 | 386 | 44.6684 | 44.9851 | -0.7040 | 0.1679
+code, plan's column mark <~> | new at <%>, @ or page | drop | remove | break | 146 | 31.5616 | 30.8166 | 2.4178 | 0.0645 | 383 | 44.3681 | 44.5980 | -0.5155 | 0.3703
+A f24v.1 1032 plan only own 37 others 26.67 difference +10.33
+B f78r.7 4388 plan only own 38 others 26.52 difference +11.48
+A f89r1.20 5806 code only own 31 others 35.33 difference -4.33
+B f116r.1 8431 plan only own 42 others 46.00 difference -4.00
+B f116r.20 8461 plan only own 50 others 47.91 difference +2.09
+code convention, 10000 draws: 14 of 14 pass
+   A n 146 146 yes
+   A glyphs before 31.6 31.5616 yes
+   A other lines 30.8 30.8166 yes
+   A change % 2.4 2.4178 yes
+   A p 0.0645 0.0666 yes
+   B n 383 383 yes
+   B glyphs before 44.4 44.3681 yes
+   B other lines 44.6 44.5980 yes
+   B change % -0.5 -0.5155 yes
+   B p 0.3703 0.3660 yes
+   A change (F196) 2.4 2.4178 yes
+   A p (F196) 0.065 0.0666 yes
+   B change (F196) -0.5 -0.5155 yes
+   B p (F196) 0.37 0.3660 yes
+code paragraphs: 740 ending on a line without <$>: 4 f68r1.7 f84r.36 f84v.45 f84v.51
