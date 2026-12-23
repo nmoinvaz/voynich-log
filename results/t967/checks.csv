@@ -1,0 +1,36 @@
+variant,reading,check,expected,got,pass,expected_at,case
+reviewed,ZL3b,tokens,23002,23002,yes,results/t951/results.csv:2,
+reviewed,ZL3b,lines,2466,2466,yes,results/t951/results.csv:2,
+reviewed,ZL3b,N at filed 5 decimals,0.00861,0.00861,yes,results/t951/results.csv:2,
+reviewed,ZL3b,N to 4 figures,0.008605,0.008605,yes,results/t967/reference.csv:2,
+reviewed,ZL3b,shuffle mean within 5%,0.00930,0.00946,yes,results/t951/results.csv:2,
+reviewed,ZL3b,z within .5,-0.239,-0.281,yes,results/t951/results.csv:2,
+reviewed,IT2a,tokens,22797,22797,yes,results/t951/results.csv:3,
+reviewed,IT2a,lines,2466,2466,yes,results/t951/results.csv:3,
+reviewed,IT2a,N at filed 5 decimals,0.01017,0.01017,yes,results/t951/results.csv:3,
+reviewed,IT2a,N to 4 figures,0.01017,0.01017,yes,results/t967/reference.csv:3,
+reviewed,IT2a,shuffle mean within 5%,0.00911,0.00902,yes,results/t951/results.csv:3,
+reviewed,IT2a,z within .5,0.319,0.414,yes,results/t951/results.csv:3,
+first_recount,ZL3b,tokens,23002,23039,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5307
+first_recount,ZL3b,lines,2466,2477,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5307
+first_recount,ZL3b,N at filed 5 decimals,0.00861,0.00555,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5307; scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,ZL3b,N to 4 figures,0.008605,0.005548,no,results/t967/reference.csv:2,dl/ivtff/ZL3b-n.txt:5307; scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,ZL3b,shuffle mean within 5%,0.00930,0.00899,yes,results/t951/results.csv:2,
+first_recount,ZL3b,z within .5,-0.239,-1.125,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5307; scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5307
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5308
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5420
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5421
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5423
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5424
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5425
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5427
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5428
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5429
+first_recount,ZL3b,line the reviewed parser skips,,,no,results/t951/results.csv:2,dl/ivtff/ZL3b-n.txt:5430
+first_recount,IT2a,tokens,22797,22797,yes,results/t951/results.csv:3,
+first_recount,IT2a,lines,2466,2466,yes,results/t951/results.csv:3,
+first_recount,IT2a,N at filed 5 decimals,0.01017,0.00876,no,results/t951/results.csv:3,scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,IT2a,N to 4 figures,0.01017,0.008765,no,results/t967/reference.csv:3,scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,IT2a,shuffle mean within 5%,0.00911,0.00959,no,results/t951/results.csv:3,scripts/t865_alternation.py:42; scripts/t951_run.py:44
+first_recount,IT2a,z within .5,0.319,-0.299,no,results/t951/results.csv:3,scripts/t865_alternation.py:42; scripts/t951_run.py:44
