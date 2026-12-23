@@ -38,8 +38,20 @@ template types in a draw, and so to make `supported` harder to reach. It does no
 
 ## Order
 
-Checks, plants, Latin controls, gate. The manuscript is scored only if the gate passes.
+Checks, plants, Latin controls, gate. The control files are then pushed and reported on #887.
+Only after that, and only if the gate passed, is the manuscript scored. For this, `t1284_run.sh`
+takes a stage argument, `controls` or `score`, which T1282's script did not.
 
 ## Time estimate
 
-To be added after timing one test.
+One test (ZL3b plant 0, 20,000 exchanges) took 7.3 s on this 18-core Mac mini, at load 9.
+It reported 48 tested types and 0 hits for the planted word.
+
+| Part of one run | Tests | Wall time |
+|---|---:|---:|
+| Plants, both readings side by side | 40 | 3 min |
+| Macer and Dioscorides | 2 | 3 min |
+| Scoring, both readings side by side | 402 | 25 min |
+
+One run is about 31 min on 2 processes. The two runs go side by side on 4, so about 35 to 45 min
+in all. This is under 3 h, so the full run starts without asking.
