@@ -1,0 +1,13 @@
+step,blind choice,reviewed code convention,effect
+Word filter,"kept words with ? @nnn; digits and apostrophes (35,030 A+B words)","a word is kept only if it fullmatches [a-z]+ after cleaning (34,190 words)","decides the counts: blind Voynich B 41 (printed 40), Pliny A 20 (19), Pliny B 69 (71), Timm 116 (119); Timm pages 110 and 50 (printed 112 and 52)"
+Letters inside {..},"kept","kept (committed loader); the other loader deletes them","keep reproduces all 6 keyword counts and all 6 page counts; delete gives 28/18/72/41/72/122 (printed 29/19/75/40/71/119). The logged values follow the committed loader; no separate logged-loader reading is needed"
+Page order,"file order","sorted by (folio number, id); differs for f86v3/4/6 and f89v1/2 style foldout pieces","changes which pages the Timm and Pliny streams are cut into; effect not measured separately"
+Pliny letters,"lowercase [a-z]+ (78,503 words)","j to i and v to u, html unescape, [a-z]+ (78,499 words)","matches the 78,499 in dl/pliny/SOURCE.md"
+Cutting a stream into pages,"stop at the last full page","keep a partial last page, drop only empty pages","Timm A 112 pages and B 52 only under this convention"
+Variance in overdispersion,"around the global mean","around each group's own mean (language for the pooled table); the printed medians 4.4 and 3.3 reproduce only this way","blind glyph e 2.7 against printed 12.5; changed before reading the code, on the printed values"
+Residual overdispersion,"observed over permuted within language x hand x section groups, global mean","within-group deviation, observed over permuted within language x hand x section","glyph e residual 1.7 blind against 9.5 printed"
+Feature set,"12 glyphs, 8 starts, 8 ends, 8+8 two-glyph, 10 words, length","14 glyphs, 8 starts, 6 ends, 8+8 two-glyph, 10 words, length (55); glyph value = share of the word's glyphs; each text's features come from its own words","glyph rows differ blind: glyph e explained 32/31/41/56 against printed 29/27/39/56"
+Tie order in top lists,"alphabetical","order of first appearance","only changes which tied feature enters the list"
+Permutation counts,"400 draws per value","T253 ran 20 (keyword means, text medians) and 50 (pooled table); one shared random sequence per table","SE_target taken at 20 or 50 draws as the rule says. F254 and the task row say 50 permutations for the medians; the control script runs 20"
+Pages kept for the control medians,"all","pages with at least 30 words (Part 2 keeps every non-empty page)","none visible at these sizes"
+Section label,"$I","$I, hand $H, quire $Q, language $L from the page header","matches the printed shares"
