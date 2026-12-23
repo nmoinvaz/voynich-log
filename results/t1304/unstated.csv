@@ -1,0 +1,18 @@
+step,convention,source,toggle,gc2a_last,gc2a_one_earlier,gc2a_A,gc2a_B,zl_last,deciding_rows_broken
+split first word,"drop a non-first line's first word if previous last word + it is commoner than it, or it is never an inner word",t663_lines.boundary,keep split first words,1.382965,0.841175,1.327714,1.497093,2.118958,E3 E4 E7
+vocabulary pool,one vocabulary per language A and B,t680_spaces.read,one vocabulary for A and B,1.323653,0.844000,1.099474,1.529897,2.228136,E3 E4 E7
+vocabulary words,a line's first and last words are not counted,t680_spaces.read,vocabulary counts edge words,1.383091,0.841250,1.327835,1.497093,2.114798,E3 E4 E7
+next line,"a continuing line needs a kept, readable first word on the next line",t680_spaces.read,no next-line test,1.358913,0.832746,1.248547,1.499029,2.073384,E3 E4 E7
+four words,"counted after the split-word removal, readable words only",t680_spaces.read,no four-word minimum,1.324100,0.802071,1.104099,1.544173,2.288355,E3 E4 E7
+drawing gaps,<-> gaps are not counted,t680_spaces.gaps,count drawing gaps,1.334566,0.818225,1.082173,1.549551,2.309616,E7
+language,only pages with $L A or B,t680_spaces.read,add unlabelled pages,1.327285,0.811788,1.062506,1.536661,2.312209,E3 E4 E7
+alternatives,[a:b] reads a,t442_ivtff.clean_text,second alternative reading,1.334566,0.818225,1.082173,1.549551,2.278884,E7
+paragraph bounds,"<%>, @ and <$> split paragraphs as well as page changes","t442_ivtff.read, t680_spaces.read",page breaks only,1.361967,0.811599,1.011383,1.610872,2.207223,E3 E4 E7
+T418d2 length bins,"right word 1-2, 3-4, 5+ glyphs",t418d_margin_squeeze.lb,"T418d2: length bins 1-3, 4-5, 6+",,,,,2.208251,E6
+T418d2 first gap,left out,t418d_margin_squeeze.gaps,T418d2: keep the first gap,,,,,2.204241,E5 E6
+T418d2 drawing lines,a line with a drawing gap is left out whole,t418d_margin_squeeze.gaps,T418d2: keep lines with drawing gaps,,,,,2.194938,E5 E6
+T418d2 alternatives,[a:b] reads a,t418c_short_line_end.full_lines,T418d2: second alternative reading,,,,,2.362908,E5 E6
+v101 readability,the T442b pooled table also decides which GC2a words are readable (a-z only) and feeds the vocabulary,t680_spaces.read,not toggled,,,,,,
+left class,"the last glyph of the left word, ch sh cth ckh cph cfh counted as one",t680_spaces.gaps,not toggled,,,,,,
+p and percentiles,p = (1 + count >= observed) / (1 + draws); linear interpolation between order statistics,"t680_spaces.tail, report",not toggled,,,,,,
+draw order,"Random(680) per comparison, lines that can move, A before B (affects the replay only)",t680_spaces.Exchange,not toggled,,,,,,
