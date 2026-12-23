@@ -1,0 +1,28 @@
+case,expected,observed,tolerance,status
+T848 raw,-0.3545,-0.354530021914151,0.0005,pass
+T859 raw,-0.0189,-0.018897798162431846,0.0005,pass
+T865 raw,-0.1264,-0.12637770728271994,0.0005,pass
+T848 xml,-0.3601,-0.3601351169940165,0.0005,pass
+T859 xml,-0.0309,-0.030944847716308125,0.0005,pass
+T865 xml,-0.1233,-0.12329792219500753,0.0005,pass
+T848 Dutch markup,376,376,0,pass
+T859 Dutch markup,376,376,0,pass
+T848 Italian markup,72,72,0,pass
+T859 Italian markup,72,72,0,pass
+unchanged scrambles,1700,1700,0,pass
+unchanged copies,900,900,0,pass
+raw unique keys,200,200,0,pass
+raw total draws,1900,1900,0,pass
+raw row misses,0,0,0,pass
+raw supported,4,4,0,pass
+raw reversed,4,4,0,pass
+raw affected copies,100,100,0,pass
+raw plant reconciliation,97,97,0,pass
+raw plant,960,960,0,pass
+xml unique keys,200,200,0,pass
+xml total draws,1900,1900,0,pass
+xml supported,5,5,0,pass
+xml reversed,5,5,0,pass
+xml affected copies,100,100,0,pass
+xml plant reconciliation,100,100,0,pass
+xml plant,963,963,0,pass
