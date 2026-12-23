@@ -1,0 +1,43 @@
+row,target,own,tolerance,result,deciding,note
+twin pairs ch/sh,18,18,exact,pass,yes,
+twin pairs o/qo,23,23,exact,pass,yes,
+twin pairs t/k,22,22,exact,pass,yes,
+vertical pairs ch/sh,1386,1386,exact,pass,no,exact counts
+share ch/sh,0.5534,0.5534,exact,pass,no,printed digits
+vertical pairs o/qo,2090,2090,exact,pass,no,exact counts
+share o/qo,0.5746,0.5746,exact,pass,no,printed digits
+vertical pairs t/k,1659,1659,exact,pass,no,exact counts
+share t/k,0.5949,0.5949,exact,pass,no,printed digits
+vertical pairs pooled,5135,5135,exact,pass,yes,exact counts
+share pooled,0.5755,0.5755,exact,pass,yes,printed digits
+null mean pooled,0.5634,0.5633,0.00035,pass,yes,own n=1400000 draws
+excess pooled,0.0121,0.0122,0.00035,pass,yes,
+p pooled,0.0518,0.0496,0.00895,pass,yes,own SE 0.00018
+null mean ch/sh,0.545,0.5448,0.00035,pass,no,own n=1400000 draws
+excess ch/sh,0.0084,0.0086,0.00035,pass,no,
+p ch/sh,0.272,0.269,0.01836,pass,no,own SE 0.00037
+null mean o/qo,0.5543,0.5543,0.00035,pass,no,own n=1400000 draws
+excess o/qo,0.0204,0.0204,0.00035,pass,no,
+p o/qo,0.035,0.034,0.00788,pass,no,own SE 0.00015
+null mean t/k,0.5904,0.5904,0.00035,pass,no,own n=1400000 draws
+excess t/k,0.0045,0.0045,0.00035,pass,no,
+p t/k,0.362,0.361,0.01979,pass,no,own SE 0.00041
+call (IT2a pooled),refuted,mixed,exact,fail,yes,own p 0.0496 +- 0.0002 (1 SE); .05 is 2.1 SE away
+offset2 pairs ch/sh,1004,1004,exact,pass,no,
+offset2 excess ch/sh,0.0168,0.0169,0.00036,pass,no,own n=80000 draws
+offset2 p ch/sh,0.149,0.1479,0.01560,pass,no,
+offset2 pairs o/qo,1532,1532,exact,pass,no,
+offset2 excess o/qo,0.0428,0.0428,0.00036,pass,no,own n=80000 draws
+offset2 p o/qo,0.0006,0.0004,0.00152,pass,no,
+offset2 pairs t/k,1187,1187,exact,pass,no,
+offset2 excess t/k,-0.0105,-0.0102,0.00036,pass,no,own n=80000 draws
+offset2 p t/k,0.763,0.757,0.01856,pass,no,
+offset2 pairs pooled,3723,3723,exact,pass,no,
+offset2 excess pooled,0.0189,0.0191,0.00037,pass,no,own n=80000 draws
+offset2 p pooled,0.0127,0.0119,0.00478,pass,no,
+control planted passes (of 20),20,20,4.35685,pass,yes,pooled SE 0.0341; tolerance in counts
+control planted gate met,yes,yes,exact,pass,yes,
+control planted mean excess,0.0465,0.0414,0.00983,pass,no,own SD 0.0077
+control unplanted passes (of 20),0,0,4.35685,pass,yes,pooled SE 0.0341; tolerance in counts
+control unplanted gate met,yes,yes,exact,pass,yes,
+control unplanted mean excess,-0.0015,0.0035,0.00817,pass,no,own SD 0.0064
