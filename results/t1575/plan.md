@@ -107,3 +107,9 @@ under that loader and said so.
 
 Steps the report and task row leave open, taken as the reviewed code has them. Listed with their effects in
 `unstated.csv` once T811's code is read, after the row table is pushed.
+
+## Correction after the first map check
+
+The first timed step split words at `<~>`, as the parse steps above say. FG2a's map check then gave 2,318 of 2,341
+against T742's 2,338 of 2,362. The cause is that step: T742's plan states that `<~>` is a join, not a gap. T742's
+reader now joins at `<~>`. The served file is unchanged, and `<~>` still counts for its gap flags, as in T646.
