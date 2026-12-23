@@ -1,0 +1,40 @@
+id,reading,quantity,kind,target,own,tolerance,abs_diff,match,deciding,target_at,own_at
+c01,ZL3b,paragraphs,exact count,712,712,0.000000,0.000000,yes,yes,results/t661/README.md:32,results/t1329/reviewed/counts.md:18
+c02,ZL3b,order_can_change,exact count,147,147,0.000000,0.000000,yes,yes,results/t661/README.md:32,results/t1329/reviewed/counts.md:18
+c03,ZL3b,triple_can_change,exact count,45,45,0.000000,0.000000,yes,yes,results/t661/README.md:32,results/t1329/reviewed/counts.md:18
+c04,ZL3b,obs_triples,exact count,101,101,0.000000,0.000000,yes,yes,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c05,ZL3b,exact_mean,exact value,101.7772,101.777159,0.000050,0.000041,yes,yes,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c06,ZL3b,exact_p,exact value,0.641259,0.641259,0.000000,0.000000,yes,yes,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c07,ZL3b,shuffle_p,draws,0.633837,0.644736,0.027074,0.010899,yes,yes,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c08,ZL3b,obs_quads,exact count,8,8,0.000000,0.000000,yes,no,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c09,ZL3b,quad_mean,draws,6.995,7.015600,0.076230,0.020600,yes,no,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c10,ZL3b,quad_p,draws,0.342966,0.344466,0.026882,0.001500,yes,no,results/t661/README.md:13,results/t1329/reviewed/counts.md:18
+c11,ZL3b,plant_target,exact count,128,128,0.000000,0.000000,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:18
+c12,ZL3b,plant_excess_sd,exact value,7.419,7.418928,0.000500,0.000072,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:18
+c13,ZL3b,"obs_triples (F757, 2 decimals)",exact count,101,101,0.005000,0.000000,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:18
+c14,ZL3b,"exact_mean (F757, 2 decimals)",exact value,101.78,101.777159,0.005000,0.002841,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:18
+c15,ZL3b,"shuffle_p (F757, 2 decimals)",draws,0.63,0.644736,0.032073,0.014736,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:18
+c16,IT2a,paragraphs,exact count,746,746,0.000000,0.000000,yes,yes,results/t661/README.md:33,results/t1329/reviewed/counts.md:19
+c17,IT2a,order_can_change,exact count,143,143,0.000000,0.000000,yes,yes,results/t661/README.md:33,results/t1329/reviewed/counts.md:19
+c18,IT2a,triple_can_change,exact count,43,43,0.000000,0.000000,yes,yes,results/t661/README.md:33,results/t1329/reviewed/counts.md:19
+c19,IT2a,obs_triples,exact count,100,100,0.000000,0.000000,yes,yes,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c20,IT2a,exact_mean,exact value,99.6131,99.613056,0.000050,0.000044,yes,yes,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c21,IT2a,exact_p,exact value,0.513329,0.513329,0.000000,0.000000,yes,yes,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c22,IT2a,shuffle_p,draws,0.517248,0.512549,0.028276,0.004699,yes,yes,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c23,IT2a,obs_quads,exact count,8,8,0.000000,0.000000,yes,no,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c24,IT2a,quad_mean,draws,6.3857,6.396600,0.066840,0.010900,yes,no,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c25,IT2a,quad_p,draws,0.168383,0.173883,0.021440,0.005500,yes,no,results/t661/README.md:14,results/t1329/reviewed/counts.md:19
+c26,IT2a,plant_target,exact count,126,126,0.000000,0.000000,yes,no,results/t661/README.md:57,results/t1329/reviewed/counts.md:19
+c27,IT2a,plant_excess_sd,exact value,7.648,7.648077,0.000500,0.000077,yes,no,results/t661/README.md:57,results/t1329/reviewed/counts.md:19
+c28,IT2a,"obs_triples (F757, 2 decimals)",exact count,100,100,0.005000,0.000000,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:19
+c29,IT2a,"exact_mean (F757, 2 decimals)",exact value,99.61,99.613056,0.005000,0.003056,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:19
+c30,IT2a,"shuffle_p (F757, 2 decimals)",draws,0.52,0.512549,0.033275,0.007451,yes,no,findings.csv:758,results/t1329/reviewed/counts.md:19
+c31,ZL3b,call: exact_p > .05 (pairs only),call,>.05,0.641259,,,yes,yes,results/t661/README.md:19,results/t1329/reviewed/counts.md:18
+c32,ZL3b,call: shuffle_p > .05 (pairs only),call,>.05,0.644736,,,yes,yes,results/t661/README.md:19,results/t1329/reviewed/counts.md:18
+c33,ZL3b,call: not runs (p < .01 fails),call,>=.01,0.641259,,,yes,yes,results/t661/README.md:19,results/t1329/reviewed/counts.md:18
+c34,ZL3b,pairs_only_detected <= 1/20,control,,,,,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:18
+c35,ZL3b,plant_detected >= 18/20,control,,,,,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:18
+c36,ZL3b,own controls pass,control,,,,,yes,no,results/t1329/plan.md,results/t1329/reviewed/counts.md:18
+c37,IT2a,pairs_only_detected <= 1/20,control,,,,,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:19
+c38,IT2a,plant_detected >= 18/20,control,,,,,yes,no,results/t661/README.md:56,results/t1329/reviewed/counts.md:19
+c39,IT2a,own controls pass,control,,,,,yes,no,results/t1329/plan.md,results/t1329/reviewed/counts.md:19
