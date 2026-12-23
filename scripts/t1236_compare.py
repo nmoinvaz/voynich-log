@@ -23,7 +23,7 @@ for rep in map(Path, sys.argv[2:]):
               f"rows {len(x)}/{len(y)} cells {cells}/{sum(len(r) for r in y)} differing {len(diff)}")
         for d in diff:
             print("  ", d)
-    if not (rep / "audit.csv").is_file():
+    if not (rep / "counts.csv").is_file():
         continue
     audit = {r["finding"]: r for r in csv.DictReader(open(rep / "audit.csv", newline=""))}
     counts = list(csv.DictReader(open(rep / "counts.csv", newline="")))

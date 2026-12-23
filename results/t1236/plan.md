@@ -33,3 +33,11 @@ changed number. The decisive scope is therefore arm `f894`. It cuts an input, no
 
 Decisive: the class counts and members (26 items; 14, 2, 3, 1, 0, 5, 1) and the numbers F905
 states. Verdict by the issue's rule.
+
+## Amendment 1, after the first run of the three arms
+
+* Arm `f894` stopped on `missing file tasks.csv`: the script also cites that root file and the
+  wrapper did not link it (`replay/f894-try1.log`; its partial audit.csv was discarded). The
+  wrapper now links it. `b02a3d4a` extracts it too.
+* Arm `b02a3d4a` stopped because the findings.csv of that commit already holds a later
+  refutation, F900. New arm `b02a3d4a-f894`: the same inputs, findings.csv cut after F894.
