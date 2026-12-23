@@ -1,0 +1,48 @@
+id,text,quantity,target,own,tolerance,result,target_ref,own_ref
+C1-Latin,Latin,shuffled-verse across excess ~ 0,0,0.0003,0.0056,pass,results/t1548/plan.md:Controls,results/t1548/controls.md
+C1-Italian,Italian,shuffled-verse across excess ~ 0,0,0.0002,0.0054,pass,results/t1548/plan.md:Controls,results/t1548/controls.md
+C1-Vietnamese,Vietnamese,shuffled-verse across excess ~ 0,0,-0.0003,0.0063,pass,results/t1548/plan.md:Controls,results/t1548/controls.md
+C1-German,German,shuffled-verse across excess ~ 0,0,-0.0014,0.0052,pass,results/t1548/plan.md:Controls,results/t1548/controls.md
+C1-Finnish,Finnish,shuffled-verse across excess ~ 0,0,-0.0006,0.0048,pass,results/t1548/plan.md:Controls,results/t1548/controls.md
+V-Latin-count,Latin,verse ends,5999,5999,0,pass,results/t058.md:3,results/t1548/values.md
+V-Latin-within,Latin,within excess,0.02,0.0302,0.0192,pass,results/t058.md:3,results/t1548/values.md
+V-Latin-across,Latin,across excess,0.013,0.0125,0.0058,pass,results/t058.md:3,results/t1548/values.md
+V-Latin-share,Latin,share %,64,42.5541,34.2847,pass,results/t058.md:3,results/t1548/values.md
+V-Italian-count,Italian,verse ends,5999,5999,0,pass,results/t058.md:4,results/t1548/values.md
+V-Italian-within,Italian,within excess,0.099,0.0908,0.0308,pass,results/t058.md:4,results/t1548/values.md
+V-Italian-across,Italian,across excess,0.034,0.0337,0.006,pass,results/t058.md:4,results/t1548/values.md
+V-Italian-share,Italian,share %,34,37.3956,14.9803,pass,results/t058.md:4,results/t1548/values.md
+V-Vietnamese-count,Vietnamese,verse ends,5999,5999,0,pass,results/t058.md:5,results/t1548/values.md
+V-Vietnamese-within,Vietnamese,within excess,0.203,0.2061,0.0511,pass,results/t058.md:5,results/t1548/values.md
+V-Vietnamese-across,Vietnamese,across excess,0.04,0.0407,0.0083,pass,results/t058.md:5,results/t1548/values.md
+V-Vietnamese-share,Vietnamese,share %,20,19.8109,6.8082,pass,results/t058.md:5,results/t1548/values.md
+V-German-count,German,verse ends,5999,5999,0,pass,results/t058.md:6,results/t1548/values.md
+V-German-within,German,within excess,0.086,0.074,0.0285,pass,results/t058.md:6,results/t1548/values.md
+V-German-across,German,across excess,0.04,0.0396,0.0057,pass,results/t058.md:6,results/t1548/values.md
+V-German-share,German,share %,47,53.9563,22.7948,pass,results/t058.md:6,results/t1548/values.md
+V-Finnish-count,Finnish,verse ends,5999,5999,0,pass,results/t058.md:7,results/t1548/values.md
+V-Finnish-within,Finnish,within excess,0.017,0.0179,0.0175,pass,results/t058.md:7,results/t1548/values.md
+V-Finnish-across,Finnish,across excess,0.013,0.0151,0.005,pass,results/t058.md:7,results/t1548/values.md
+V-Finnish-share,Finnish,share %,79,89.9641,105.8058,pass,results/t058.md:7,results/t1548/values.md
+CALL-1,all,only Vietnamese mean share < 30%,True,True,,pass,results/t058.md:3-7,results/t1548/values.md
+CALL-2,all,T058 rule (languages below 30% explain the Voynich) not met,refuted,refuted,,pass,tasks.csv:59,results/t1548/values.md
+"Y-A[rev,discard]-wcount",A,within pairs,9675,9675,0,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,discard]-acount",A,across pairs,1443,1443,0,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,discard]-within",A,within excess,0.119,0.1303,0.0755,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,discard]-across",A,across excess,-0.01,-0.0082,0.0133,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,discard]-share",A,share %,-9,-6.4441,11.3668,pass,results/t056.md:3,results/t1548/grid.md
+"Y-B[rev,discard]-wcount",B,within pairs,20572,20572,0,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,discard]-acount",B,across pairs,2385,2385,0,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,discard]-within",B,within excess,0.25,0.248,0.0649,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,discard]-across",B,across excess,0.016,0.0199,0.0089,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,discard]-share",B,share %,6,8.0709,4.5831,pass,results/t056.md:4,results/t1548/grid.md
+"Y-A[rev,keep]-wcount",A,within pairs,9675,9637,0,info,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,keep]-acount",A,across pairs,1443,1443,0,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,keep]-within",A,within excess,0.119,0.1323,0.0732,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,keep]-across",A,across excess,-0.01,-0.0069,0.0135,pass,results/t056.md:3,results/t1548/grid.md
+"Y-A[rev,keep]-share",A,share %,-9,-5.3405,11.0203,pass,results/t056.md:3,results/t1548/grid.md
+"Y-B[rev,keep]-wcount",B,within pairs,20572,20530,0,info,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,keep]-acount",B,across pairs,2385,2384,0,info,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,keep]-within",B,within excess,0.25,0.2489,0.0662,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,keep]-across",B,across excess,0.016,0.0193,0.0087,pass,results/t056.md:4,results/t1548/grid.md
+"Y-B[rev,keep]-share",B,share %,6,7.7779,4.3208,pass,results/t056.md:4,results/t1548/grid.md
