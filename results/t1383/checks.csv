@@ -1,0 +1,22 @@
+name,target,recount,seeded_replay,tolerance,pass,source
+T178 Latin wrapped paragraphs,300,300,300,exact,pass,results/t177_183.md:16
+T178 Latin wrapped ratio (F180),0.73,0.694767,0.727208,0.118620,pass,results/t177_183.md:16
+T178 Dante paragraphs,4753,4753,4753,exact,pass,results/t177_183.md:17
+T178 Dante ratio (F180),1.00,0.996725,0.996725,exact,pass,results/t177_183.md:17
+T178 A paragraphs,232,232,232,exact,pass,results/t177_183.md:18
+T178 A ratio (F180),0.66,0.656689,0.656689,exact,pass,results/t177_183.md:18
+T178 B paragraphs,417,417,417,exact,pass,results/t177_183.md:19
+T178 B ratio (F180),0.63,0.631909,0.631909,exact,pass,results/t177_183.md:19
+T181 JS A vs B,0.0942,0.094430,0.094229,0.003612,pass,results/t177_183.md:48
+T181 JS A halves,0.0054,0.005326,0.005418,0.001459,pass,results/t177_183.md:49
+T181 JS B halves,0.0049,0.004523,0.004934,0.001331,pass,results/t177_183.md:50
+T181 JS Latin vs Italian,0.1788,0.178782,0.178782,exact,pass,results/t177_183.md:51
+T181 JS Latin halves,0.0161,0.016148,0.016148,exact,pass,results/t177_183.md:52
+F183 JS A vs B,0.094,0.094430,0.094229,0.004062,pass,findings.csv:184
+F183 JS Latin vs Italian,0.179,0.178782,0.178782,exact,pass,findings.csv:184
+F183 JS Latin halves,0.016,0.016148,0.016148,exact,pass,findings.csv:184
+call: A ratio <= 0.75,true,true,,,pass,
+call: B ratio <= 0.75,true,true,,,pass,
+call: Latin control <= 0.75 (mean),true,true,,,pass,
+call: Dante control >= 0.9,true,true,,,pass,
+"call: JS(A,B) >= half JS(Latin,Italian) (mean)",true,true,,,pass,

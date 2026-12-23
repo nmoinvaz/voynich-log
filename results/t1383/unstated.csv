@@ -1,0 +1,13 @@
+step,blind_choice,reviewed_code,effect_of_blind_choice
+glyph unit,EVA letters,cth ckh cph cfh ch sh count as one,A_ratio 0.6567->0.6513; B_ratio 0.6319->0.6387; latin_ratio 0.7272->0.7259; js_A_B 0.0942->0.0843; js_A_halves 0.0054->0.0035; js_B_halves 0.0049->0.0033
+words with ? or @ codes,strip the marks,drop the word,A_ratio 0.6567->0.6584; B_ratio 0.6319->0.6308; latin_ratio 0.7272->0.7276; words 11194->11330; js_A_B 0.0942->0.0948; js_A_halves 0.0054->0.0055; js_B_halves 0.0049->0.0047; js_latin_italian 0.1788->0.1787; js_latin_halves 0.0161->0.0159
+<~> gap,word break,"removed, joining the words",js_A_B 0.0942->0.0949; js_B_halves 0.0049->0.0047
+paragraph bounds,<%> to <$>,"<%>, an @ locus or a new page; <$> unused",B_paragraphs 417->416; B_ratio 0.6319->0.6334; latin_ratio 0.7272->0.7587
+braces (sensitivity),"deleted, as in an older loader",letters kept,A_ratio 0.6567->0.6580; B_ratio 0.6319->0.6308; latin_ratio 0.7272->0.7408; words 11194->11232; js_A_B 0.0942->0.0941; js_A_halves 0.0054->0.0051; js_B_halves 0.0049->0.0044; js_latin_italian 0.1788->0.1787; js_latin_halves 0.0161->0.0162
+Latin width pool,paragraphs of 3+ lines,all paragraphs,latin_ratio 0.7272->0.6986
+Latin width draw,one per line,one per chapter,latin_ratio 0.7272->0.6709
+Latin width scale,none,times 5.4/4.4,latin_ratio 0.7272->0.7098
+Dante grouping,stanzas,consecutive triples from line 2,dante_paragraphs 4753->4714; dante_ratio 0.9967->1.0096
+T181 sample and halves,"first n words, contiguous halves","random sample, seed 3",js_A_B 0.0942->0.1044; js_A_halves 0.0054->0.0484; js_B_halves 0.0049->0.0179
+pair boundaries,inside words only,with ^ and $,js_A_B 0.0942->0.1209; js_A_halves 0.0054->0.0077; js_B_halves 0.0049->0.0068; js_latin_italian 0.1788->0.1579; js_latin_halves 0.0161->0.0199
+Latin and Italian tokens,split on spaces,runs of letters and marks,js_latin_italian 0.1788->0.1791
