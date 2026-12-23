@@ -1,0 +1,90 @@
+{
+ "conv": {
+  "bracket": "first",
+  "unreadable": "first",
+  "para_locus": "P",
+  "gallows": "pfktG",
+  "langs": "any",
+  "rare": "no",
+  "tags": "bang",
+  "pct": "interp",
+  "ext": "unreadable"
+ },
+ "toy": [
+  [
+   "units",
+   "1",
+   "1"
+  ],
+  [
+   "unit (upper,lower)",
+   "('o', 'd')",
+   "('o', 'd')"
+  ],
+  [
+   "control pairs",
+   "[('y', 'o'), ('d', 'ch')]",
+   "[('y', 'o'), ('d', 'ch')]"
+  ],
+  [
+   "break count",
+   "4",
+   "4"
+  ],
+  [
+   "head not gallows",
+   "1",
+   "1"
+  ],
+  [
+   "previous one line",
+   "1",
+   "1"
+  ],
+  [
+   "new one line",
+   "1",
+   "1"
+  ]
+ ],
+ "ZL3b": {
+  "drops": {
+   "same-page breaks": 532,
+   "no paragraph mark": 2,
+   "head not a gallows": 92,
+   "previous has one line": 0,
+   "new has one line": 0,
+   "upper unreadable": 0,
+   "line 2 unreadable": 2
+  },
+  "units": 436,
+  "by_language": {
+   "?": 3,
+   "A": 97,
+   "B": 336
+  }
+ },
+ "IT2a": {
+  "drops": {
+   "same-page breaks": 566,
+   "no paragraph mark": 0,
+   "head not a gallows": 116,
+   "previous has one line": 8,
+   "new has one line": 4,
+   "upper unreadable": 0,
+   "line 2 unreadable": 2
+  },
+  "units": 436,
+  "by_language": {
+   "?": 3,
+   "A": 97,
+   "B": 336
+  }
+ }
+}
+ZL3b across O=58 E=57.48 ratio=1.009 p=0.4997 int=0.878-1.132 cut=65
+ZL3b control n=2079 O=491 E=302.7 ratio=1.622 p=0.0001
+ZL3b gate {'copies': 20, 'completed': 20, 'detected': 18, 'goal_mean': 76.35, 'planted_mean': 76.35, 'exact_detect_prob_per_copy': 0.9644411428880165, 'exact_prob_16_of_20': 0.9994370441668712, 'p_binom': 0.1806026456978292, 'passes': True}
+IT2a across O=59 E=58.22 ratio=1.013 p=0.4704 int=0.893-1.133 cut=65
+IT2a control n=2069 O=493 E=303.7 ratio=1.623 p=0.0001
+IT2a gate {'copies': 20, 'completed': 19, 'detected': 19, 'goal_mean': 79.5, 'planted_mean': 79.05, 'exact_detect_prob_per_copy': 0.9730309420756861, 'exact_prob_16_of_20': 0.999842457263038, 'p_binom': 0.1829247499442454, 'passes': True}
