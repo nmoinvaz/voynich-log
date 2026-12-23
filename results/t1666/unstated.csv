@@ -1,0 +1,15 @@
+n,step,my_choice,their_code,changes_a_number
+1,GC codes written @NNN;,read as ? (word dropped; one glyph),pending,pending
+2,raw characters with no entry in the GC table,read as ?,pending,pending
+3,order of GC rendering and the ? ! ' word rules,render first then apply the rules,pending,pending
+4,paragraph marks,a P locus with <%> opens and <$> closes; text outside is left out; a page header closes,pending,pending
+5,kept words and r,index and count over words without ? or !,pending,pending
+6,which paragraphs count in g,every P paragraph of the page,pending,pending
+7,first line,the line that carries <%>,pending,pending
+8,t/k twin,a word with exactly one character t (cth included) against the same word with k,pending,pending
+9,rows of a twin with one form only in a sample,kept in the fit,pending,pending
+10,page bootstrap,rng.choices over pages with rows in the subset; a new Random(1647) for each fit,pending,pending
+11,copy,all lines of every paragraph shuffled with their locators; one generator in file order; paragraph generator separate,pending,pending
+12,plant,p and mean of x per twin over the copy's rows; one uniform draw per row in file order,pending,pending
+13,copy numbers in seeds,0 to 19,pending,pending
+14,pages in a copy,only entering pages,pending,pending
