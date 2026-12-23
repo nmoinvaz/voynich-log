@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<scratch>/fault/scripts/t807_findings.py", line 366, in <module>
+    main(args[5] if len(args)>5 else "")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/fault/scripts/t807_findings.py", line 309, in main
+    checks(fault)
+    ~~~~~~^^^^^^^
+  File "<scratch>/fault/scripts/t807_findings.py", line 29, in checks
+    check(not flag(1,20) and flag(1,19 if fault!="cut" else 20) and not flag(0,0),"strict threshold")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/fault/scripts/t807_branches.py", line 26, in check
+    raise ValueError(msg)
+ValueError: strict threshold

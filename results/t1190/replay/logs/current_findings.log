@@ -1,0 +1,17 @@
+t1141_toggles:13: SyntaxWarning: "\w" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\w"? A raw string is also an option.
+t990_recount:356: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+t1141_toggles:13: SyntaxWarning: "\w" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\w"? A raw string is also an option.
+t990_recount:356: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+Traceback (most recent call last):
+  File "<scratch>/current/scripts/t807_findings.py", line 366, in <module>
+    main(args[5] if len(args)>5 else "")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/current/scripts/t807_findings.py", line 326, in main
+    for row,via,names,hit,tier,prior in trace():
+                                        ~~~~~^^
+  File "<scratch>/current/scripts/t807_findings.py", line 212, in trace
+    check(len(ledger)==894 and len(prefix)==151 and len(past)==852,"snapshot")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/current/scripts/t807_branches.py", line 26, in check
+    raise ValueError(msg)
+ValueError: snapshot
