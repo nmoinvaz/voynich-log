@@ -1,0 +1,13 @@
+judged             17 deciding rows,  0 fail 
+loci=all           17 deciding rows, 10 fail L2 L3 L5 L6 L8 L10 MAX TYPES SHARE OVL
+pages=all          17 deciding rows,  1 fail L7
+comma=join         17 deciding rows, 13 fail L2 L3 L4 L5 L6 L7 L8 L9 L10 MAX TYPES SHARE OVL
+tilde=break        17 deciding rows,  1 fail TYPES
+braces=keep        17 deciding rows,  8 fail L5 L7 L8 L9 L10 TYPES SHARE OVL
+unreadable=keep    17 deciding rows,  9 fail L2 L3 L5 L6 L8 L10 MAX TYPES SHARE
+minpage=0          17 deciding rows,  0 fail 
+t1=first           17 deciding rows, 10 fail L2 L3 L4 L5 L6 L7 L8 L9 L10 MAX
+t2=full            17 deciding rows,  4 fail N TYPES SHARE C2
+t3=first           17 deciding rows,  2 fail OVL C3
+pairs=stream       17 deciding rows, 10 fail L2 L3 L4 L5 L6 L7 L8 L9 L10 MAX
+overlap=smaller    17 deciding rows,  1 fail OVL

@@ -1,0 +1,904 @@
+{
+ "data": "ZL3b-n.txt",
+ "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "judged": {
+  "options": {
+   "loci": "P",
+   "comma": "split",
+   "braces": "keep",
+   "unreadable": "drop",
+   "sample": "first",
+   "pairs": "page",
+   "overlap": "jaccard"
+  },
+  "draws": 2000,
+  "all_tokens": 34780,
+  "pages": 126,
+  "lines": 1664,
+  "last_locus": "f75r.22",
+  "T1": {
+   "1": {
+    "hits": 105,
+    "pairs": 11874,
+    "exact_expected": 95.27040765535617,
+    "exact_ratio": 1.1021260702467126,
+    "mean_drawn": 95.331,
+    "ratio": 1.1014255593668376,
+    "se": 0.002367428868938756
+   },
+   "2": {
+    "hits": 105,
+    "pairs": 11748,
+    "exact_expected": 94.19372767825675,
+    "exact_ratio": 1.1147239055943818,
+    "mean_drawn": 93.958,
+    "ratio": 1.117520594308095,
+    "se": 0.0024464825284218417
+   },
+   "3": {
+    "hits": 107,
+    "pairs": 11622,
+    "exact_expected": 93.11704770115735,
+    "exact_ratio": 1.1490914138880082,
+    "mean_drawn": 92.9325,
+    "ratio": 1.1513733085841873,
+    "se": 0.002606776651465148
+   },
+   "4": {
+    "hits": 108,
+    "pairs": 11496,
+    "exact_expected": 92.04036772405793,
+    "exact_ratio": 1.173398180283133,
+    "mean_drawn": 92.0315,
+    "ratio": 1.173511243432955,
+    "se": 0.002614406939116742
+   },
+   "5": {
+    "hits": 131,
+    "pairs": 11370,
+    "exact_expected": 90.96368774695853,
+    "exact_ratio": 1.440135104948844,
+    "mean_drawn": 90.8555,
+    "ratio": 1.4418499705576435,
+    "se": 0.003301735970757904
+   },
+   "6": {
+    "hits": 110,
+    "pairs": 11244,
+    "exact_expected": 89.88700776985912,
+    "exact_ratio": 1.223758613498815,
+    "mean_drawn": 89.9695,
+    "ratio": 1.2226365601676124,
+    "se": 0.0027109409082381707
+   },
+   "7": {
+    "hits": 94,
+    "pairs": 11118,
+    "exact_expected": 88.81032779275971,
+    "exact_ratio": 1.0584354583101019,
+    "mean_drawn": 88.8695,
+    "ratio": 1.0577307175127575,
+    "se": 0.0023188486489088994
+   },
+   "8": {
+    "hits": 96,
+    "pairs": 10992,
+    "exact_expected": 87.7336478156603,
+    "exact_ratio": 1.094221001749618,
+    "mean_drawn": 87.663,
+    "ratio": 1.0951028370007871,
+    "se": 0.0024344776398966955
+   },
+   "9": {
+    "hits": 89,
+    "pairs": 10866,
+    "exact_expected": 86.65696783856089,
+    "exact_ratio": 1.0270380122900689,
+    "mean_drawn": 86.354,
+    "ratio": 1.0306413136623664,
+    "se": 0.002364891106103973
+   },
+   "10": {
+    "hits": 97,
+    "pairs": 10740,
+    "exact_expected": 85.58028786146149,
+    "exact_ratio": 1.1334385805879141,
+    "mean_drawn": 85.334,
+    "ratio": 1.1367098694541449,
+    "se": 0.002573187658380612
+   }
+  },
+  "T2": {
+   "tokens": 12000,
+   "types": 389,
+   "covered": 7937,
+   "share": 66.14166666666667
+  },
+  "T3": {
+   "near_pairs": 1538,
+   "far_pairs": 6178,
+   "near": 0.028296063134995986,
+   "far": 0.020069337661773063,
+   "ratio": 1.4099151457744779
+  }
+ },
+ "variants": {
+  "loci=all": {
+   "options": {
+    "loci": "all",
+    "comma": "split",
+    "braces": "keep",
+    "unreadable": "drop",
+    "sample": "first",
+    "pairs": "page",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 38622,
+   "pages": 122,
+   "lines": 1766,
+   "last_locus": "f67v1.14",
+   "T1": {
+    "1": {
+     "hits": 103,
+     "pairs": 11878,
+     "exact_expected": 96.57906391003021,
+     "exact_ratio": 1.0664837267003469,
+     "ratio": 1.0664837267003469,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 98,
+     "pairs": 11756,
+     "exact_expected": 95.52364172178387,
+     "exact_ratio": 1.0259240354909063,
+     "ratio": 1.0259240354909063,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 104,
+     "pairs": 11634,
+     "exact_expected": 94.46821953353752,
+     "exact_ratio": 1.1008993343319926,
+     "ratio": 1.1008993343319926,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 106,
+     "pairs": 11513,
+     "exact_expected": 93.41279734529118,
+     "exact_ratio": 1.1347481609846397,
+     "ratio": 1.1347481609846397,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 134,
+     "pairs": 11392,
+     "exact_expected": 92.35737515704484,
+     "exact_ratio": 1.4508857551673147,
+     "ratio": 1.4508857551673147,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 108,
+     "pairs": 11271,
+     "exact_expected": 91.3019529687985,
+     "exact_ratio": 1.1828881692914925,
+     "ratio": 1.1828881692914925,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 98,
+     "pairs": 11150,
+     "exact_expected": 90.24653078055215,
+     "exact_ratio": 1.0859143188373805,
+     "ratio": 1.0859143188373805,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 93,
+     "pairs": 11029,
+     "exact_expected": 89.19110859230581,
+     "exact_ratio": 1.0427048331140798,
+     "ratio": 1.0427048331140798,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 88,
+     "pairs": 10908,
+     "exact_expected": 88.13568640405947,
+     "exact_ratio": 0.9984604828124057,
+     "ratio": 0.9984604828124057,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 99,
+     "pairs": 10787,
+     "exact_expected": 87.08026421581313,
+     "exact_ratio": 1.1368821729186065,
+     "ratio": 1.1368821729186065,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 393,
+    "covered": 7911,
+    "share": 65.925
+   },
+   "T3": {
+    "near_pairs": 1644,
+    "far_pairs": 11167,
+    "near": 0.026131235515197297,
+    "far": 0.015453955982299023,
+    "ratio": 1.69090914618419
+   }
+  },
+  "comma=join": {
+   "options": {
+    "loci": "P",
+    "comma": "join",
+    "braces": "keep",
+    "unreadable": "drop",
+    "sample": "first",
+    "pairs": "page",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 32320,
+   "pages": 128,
+   "lines": 1760,
+   "last_locus": "f76r.36",
+   "T1": {
+    "1": {
+     "hits": 106,
+     "pairs": 11872,
+     "exact_expected": 86.49701396005003,
+     "exact_ratio": 1.2254758302865545,
+     "ratio": 1.2254758302865545,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 100,
+     "pairs": 11744,
+     "exact_expected": 85.50412749175076,
+     "exact_ratio": 1.1695341842959308,
+     "ratio": 1.1695341842959308,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 99,
+     "pairs": 11616,
+     "exact_expected": 84.5112410234515,
+     "exact_ratio": 1.1714417963940198,
+     "ratio": 1.1714417963940198,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 110,
+     "pairs": 11488,
+     "exact_expected": 83.51835455515224,
+     "exact_ratio": 1.3170757564118474,
+     "ratio": 1.3170757564118474,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 102,
+     "pairs": 11360,
+     "exact_expected": 82.52546808685298,
+     "exact_ratio": 1.2359820836478173,
+     "ratio": 1.2359820836478173,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 95,
+     "pairs": 11232,
+     "exact_expected": 81.53258161855372,
+     "exact_ratio": 1.1651783632272672,
+     "ratio": 1.1651783632272672,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 84,
+     "pairs": 11104,
+     "exact_expected": 80.53969515025446,
+     "exact_ratio": 1.04296396756022,
+     "ratio": 1.04296396756022,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 75,
+     "pairs": 10976,
+     "exact_expected": 79.54680868195521,
+     "exact_ratio": 0.9428410924675269,
+     "ratio": 0.9428410924675269,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 100,
+     "pairs": 10848,
+     "exact_expected": 78.55392221365595,
+     "exact_ratio": 1.2730109099837643,
+     "ratio": 1.2730109099837643,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 86,
+     "pairs": 10720,
+     "exact_expected": 77.56103574535669,
+     "exact_ratio": 1.1088041717538375,
+     "ratio": 1.1088041717538375,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 391,
+    "covered": 7401,
+    "share": 61.675
+   },
+   "T3": {
+    "near_pairs": 1632,
+    "far_pairs": 7919,
+    "near": 0.02452862350319005,
+    "far": 0.019196568142563472,
+    "ratio": 1.2777608643913863
+   }
+  },
+  "braces=delete": {
+   "options": {
+    "loci": "P",
+    "comma": "split",
+    "braces": "delete",
+    "unreadable": "drop",
+    "sample": "first",
+    "pairs": "page",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 34863,
+   "pages": 126,
+   "lines": 1660,
+   "last_locus": "f75r.18",
+   "T1": {
+    "1": {
+     "hits": 105,
+     "pairs": 11874,
+     "exact_expected": 95.35879643126475,
+     "exact_ratio": 1.1011045014151861,
+     "ratio": 1.1011045014151861,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 104,
+     "pairs": 11748,
+     "exact_expected": 94.27846544892499,
+     "exact_ratio": 1.1031151122876688,
+     "ratio": 1.1031151122876688,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 109,
+     "pairs": 11622,
+     "exact_expected": 93.19813446658524,
+     "exact_ratio": 1.1695513072644204,
+     "ratio": 1.1695513072644204,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 110,
+     "pairs": 11496,
+     "exact_expected": 92.11780348424548,
+     "exact_ratio": 1.194123131896136,
+     "ratio": 1.194123131896136,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 128,
+     "pairs": 11370,
+     "exact_expected": 91.03747250190573,
+     "exact_ratio": 1.4060144299076462,
+     "ratio": 1.4060144299076462,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 109,
+     "pairs": 11244,
+     "exact_expected": 89.95714151956597,
+     "exact_ratio": 1.2116881234636847,
+     "ratio": 1.2116881234636847,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 91,
+     "pairs": 11118,
+     "exact_expected": 88.8768105372262,
+     "exact_ratio": 1.0238891275456437,
+     "ratio": 1.0238891275456437,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 91,
+     "pairs": 10992,
+     "exact_expected": 87.79647955488645,
+     "exact_ratio": 1.036488028464864,
+     "ratio": 1.036488028464864,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 93,
+     "pairs": 10866,
+     "exact_expected": 86.71614857254669,
+     "exact_ratio": 1.0724646047004296,
+     "ratio": 1.0724646047004296,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 98,
+     "pairs": 10740,
+     "exact_expected": 85.63581759020693,
+     "exact_ratio": 1.1443809699927125,
+     "ratio": 1.1443809699927125,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 390,
+    "covered": 8010,
+    "share": 66.75
+   },
+   "T3": {
+    "near_pairs": 1534,
+    "far_pairs": 6120,
+    "near": 0.028053204774914183,
+    "far": 0.01975718004949515,
+    "ratio": 1.419899231805149
+   }
+  },
+  "unreadable=keep": {
+   "options": {
+    "loci": "P",
+    "comma": "split",
+    "braces": "keep",
+    "unreadable": "keep",
+    "sample": "first",
+    "pairs": "page",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 35075,
+   "pages": 126,
+   "lines": 1651,
+   "last_locus": "f75r.9",
+   "T1": {
+    "1": {
+     "hits": 102,
+     "pairs": 11874,
+     "exact_expected": 92.19216120471378,
+     "exact_ratio": 1.1063847366969497,
+     "ratio": 1.1063847366969497,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 100,
+     "pairs": 11748,
+     "exact_expected": 91.14697231583605,
+     "exact_ratio": 1.097129147126106,
+     "ratio": 1.097129147126106,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 102,
+     "pairs": 11622,
+     "exact_expected": 90.10178342695832,
+     "exact_ratio": 1.1320530639960869,
+     "ratio": 1.1320530639960869,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 107,
+     "pairs": 11496,
+     "exact_expected": 89.05659453808059,
+     "exact_ratio": 1.2014831754457758,
+     "ratio": 1.2014831754457758,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 119,
+     "pairs": 11370,
+     "exact_expected": 88.01140564920286,
+     "exact_ratio": 1.3520974823912248,
+     "ratio": 1.3520974823912248,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 106,
+     "pairs": 11244,
+     "exact_expected": 86.96621676032512,
+     "exact_ratio": 1.2188641054966334,
+     "ratio": 1.2188641054966334,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 92,
+     "pairs": 11118,
+     "exact_expected": 85.9210278714474,
+     "exact_ratio": 1.0707506914098817,
+     "ratio": 1.0707506914098817,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 90,
+     "pairs": 10992,
+     "exact_expected": 84.87583898256966,
+     "exact_ratio": 1.060372434356527,
+     "ratio": 1.060372434356527,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 90,
+     "pairs": 10866,
+     "exact_expected": 83.83065009369193,
+     "exact_ratio": 1.0735930104253397,
+     "ratio": 1.0735930104253397,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 91,
+     "pairs": 10740,
+     "exact_expected": 82.7854612048142,
+     "exact_ratio": 1.0992268289097615,
+     "ratio": 1.0992268289097615,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 385,
+    "covered": 7823,
+    "share": 65.19166666666666
+   },
+   "T3": {
+    "near_pairs": 1525,
+    "far_pairs": 6048,
+    "near": 0.027496380018901288,
+    "far": 0.019174547301166935,
+    "ratio": 1.43400412990339
+   }
+  },
+  "sample=full": {
+   "options": {
+    "loci": "P",
+    "comma": "split",
+    "braces": "keep",
+    "unreadable": "drop",
+    "sample": "full",
+    "pairs": "page",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 34780,
+   "pages": 207,
+   "lines": 4129,
+   "last_locus": "f116r.50",
+   "T1": {
+    "1": {
+     "hits": 293,
+     "pairs": 34573,
+     "exact_expected": 251.6298169248766,
+     "exact_ratio": 1.1644089066260155,
+     "ratio": 1.1644089066260155,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 352,
+     "pairs": 34366,
+     "exact_expected": 249.9996781874447,
+     "exact_ratio": 1.4080018124506446,
+     "ratio": 1.4080018124506446,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 314,
+     "pairs": 34159,
+     "exact_expected": 248.36953945001275,
+     "exact_ratio": 1.2642452077469675,
+     "ratio": 1.2642452077469675,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 341,
+     "pairs": 33952,
+     "exact_expected": 246.73940071258085,
+     "exact_ratio": 1.3820249178493405,
+     "ratio": 1.3820249178493405,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 299,
+     "pairs": 33745,
+     "exact_expected": 245.1092619751489,
+     "exact_ratio": 1.2198641438131985,
+     "ratio": 1.2198641438131985,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 309,
+     "pairs": 33538,
+     "exact_expected": 243.47912323771698,
+     "exact_ratio": 1.2691026478615695,
+     "ratio": 1.2691026478615695,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 291,
+     "pairs": 33331,
+     "exact_expected": 241.84898450028507,
+     "exact_ratio": 1.2032301917714152,
+     "ratio": 1.2032301917714152,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 261,
+     "pairs": 33124,
+     "exact_expected": 240.21884576285314,
+     "exact_ratio": 1.0865092585519383,
+     "ratio": 1.0865092585519383,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 264,
+     "pairs": 32917,
+     "exact_expected": 238.5887070254212,
+     "exact_ratio": 1.1065066879794576,
+     "ratio": 1.1065066879794576,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 300,
+     "pairs": 32710,
+     "exact_expected": 236.9585682879893,
+     "exact_ratio": 1.2660441112869691,
+     "ratio": 1.2660441112869691,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 34780,
+    "types": 894,
+    "covered": 26593,
+    "share": 76.46060954571593
+   },
+   "T3": {
+    "near_pairs": 3922,
+    "far_pairs": 41973,
+    "near": 0.031213963705173937,
+    "far": 0.025536820822020998,
+    "ratio": 1.2223120459167496
+   }
+  },
+  "pairs=stream": {
+   "options": {
+    "loci": "P",
+    "comma": "split",
+    "braces": "keep",
+    "unreadable": "drop",
+    "sample": "first",
+    "pairs": "stream",
+    "overlap": "jaccard"
+   },
+   "draws": 0,
+   "all_tokens": 34780,
+   "pages": 126,
+   "lines": 1664,
+   "last_locus": "f75r.22",
+   "T1": {
+    "1": {
+     "hits": 105,
+     "pairs": 11999,
+     "exact_expected": 96.07579332992258,
+     "exact_ratio": 1.092887150454557,
+     "ratio": 1.092887150454557,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 106,
+     "pairs": 11998,
+     "exact_expected": 95.80449902738957,
+     "exact_ratio": 1.1064198558117364,
+     "ratio": 1.1064198558117364,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 108,
+     "pairs": 11997,
+     "exact_expected": 95.53320472485657,
+     "exact_ratio": 1.130496985954243,
+     "ratio": 1.130496985954243,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 110,
+     "pairs": 11996,
+     "exact_expected": 95.26191042232357,
+     "exact_ratio": 1.1547112535570432,
+     "ratio": 1.1547112535570432,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 131,
+     "pairs": 11995,
+     "exact_expected": 94.99061611979057,
+     "exact_ratio": 1.3790835911075552,
+     "ratio": 1.3790835911075552,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 110,
+     "pairs": 11994,
+     "exact_expected": 94.71932181725758,
+     "exact_ratio": 1.1613258825081487,
+     "ratio": 1.1613258825081487,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 96,
+     "pairs": 11993,
+     "exact_expected": 94.44802751472457,
+     "exact_ratio": 1.0164320264394455,
+     "ratio": 1.0164320264394455,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 101,
+     "pairs": 11992,
+     "exact_expected": 94.17673321219158,
+     "exact_ratio": 1.0724517251244505,
+     "ratio": 1.0724517251244505,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 94,
+     "pairs": 11991,
+     "exact_expected": 93.90543890965857,
+     "exact_ratio": 1.0010069820389467,
+     "ratio": 1.0010069820389467,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 103,
+     "pairs": 11990,
+     "exact_expected": 93.63414460712558,
+     "exact_ratio": 1.1000260688253425,
+     "ratio": 1.1000260688253425,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 389,
+    "covered": 7937,
+    "share": 66.14166666666667
+   },
+   "T3": {
+    "near_pairs": 1538,
+    "far_pairs": 6178,
+    "near": 0.028296063134995986,
+    "far": 0.020069337661773063,
+    "ratio": 1.4099151457744779
+   }
+  },
+  "overlap=smaller": {
+   "options": {
+    "loci": "P",
+    "comma": "split",
+    "braces": "keep",
+    "unreadable": "drop",
+    "sample": "first",
+    "pairs": "page",
+    "overlap": "smaller"
+   },
+   "draws": 0,
+   "all_tokens": 34780,
+   "pages": 126,
+   "lines": 1664,
+   "last_locus": "f75r.22",
+   "T1": {
+    "1": {
+     "hits": 105,
+     "pairs": 11874,
+     "exact_expected": 95.27040765535617,
+     "exact_ratio": 1.1021260702467126,
+     "ratio": 1.1021260702467126,
+     "se": 0.0
+    },
+    "2": {
+     "hits": 105,
+     "pairs": 11748,
+     "exact_expected": 94.19372767825675,
+     "exact_ratio": 1.1147239055943818,
+     "ratio": 1.1147239055943818,
+     "se": 0.0
+    },
+    "3": {
+     "hits": 107,
+     "pairs": 11622,
+     "exact_expected": 93.11704770115735,
+     "exact_ratio": 1.1490914138880082,
+     "ratio": 1.1490914138880082,
+     "se": 0.0
+    },
+    "4": {
+     "hits": 108,
+     "pairs": 11496,
+     "exact_expected": 92.04036772405793,
+     "exact_ratio": 1.173398180283133,
+     "ratio": 1.173398180283133,
+     "se": 0.0
+    },
+    "5": {
+     "hits": 131,
+     "pairs": 11370,
+     "exact_expected": 90.96368774695853,
+     "exact_ratio": 1.440135104948844,
+     "ratio": 1.440135104948844,
+     "se": 0.0
+    },
+    "6": {
+     "hits": 110,
+     "pairs": 11244,
+     "exact_expected": 89.88700776985912,
+     "exact_ratio": 1.223758613498815,
+     "ratio": 1.223758613498815,
+     "se": 0.0
+    },
+    "7": {
+     "hits": 94,
+     "pairs": 11118,
+     "exact_expected": 88.81032779275971,
+     "exact_ratio": 1.0584354583101019,
+     "ratio": 1.0584354583101019,
+     "se": 0.0
+    },
+    "8": {
+     "hits": 96,
+     "pairs": 10992,
+     "exact_expected": 87.7336478156603,
+     "exact_ratio": 1.094221001749618,
+     "ratio": 1.094221001749618,
+     "se": 0.0
+    },
+    "9": {
+     "hits": 89,
+     "pairs": 10866,
+     "exact_expected": 86.65696783856089,
+     "exact_ratio": 1.0270380122900689,
+     "ratio": 1.0270380122900689,
+     "se": 0.0
+    },
+    "10": {
+     "hits": 97,
+     "pairs": 10740,
+     "exact_expected": 85.58028786146149,
+     "exact_ratio": 1.1334385805879141,
+     "ratio": 1.1334385805879141,
+     "se": 0.0
+    }
+   },
+   "T2": {
+    "tokens": 12000,
+    "types": 389,
+    "covered": 7937,
+    "share": 66.14166666666667
+   },
+   "T3": {
+    "near_pairs": 1538,
+    "far_pairs": 6178,
+    "near": 0.059792797146503436,
+    "far": 0.04469911810070423,
+    "ratio": 1.337672859938626
+   }
+  }
+ }
+}
