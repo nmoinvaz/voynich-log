@@ -1,0 +1,33 @@
+source,item,t859,replay,result
+README,"permutation null sd, A / B",.056 / .041,.056 / .041,same
+README,"interval sd, A / B",.068 / .048,.068 / .048,same
+README,plant-law per cell,"990, 981, 976, 981","990, 981, 976, 981",same
+README,plant-reverse per cell,"993, 988, 980, 969","993, 988, 980, 969",same
+README,scramble supported/reversed per cell,"2/4, 5/8, 1/1, 5/2","2/4, 5/8, 1/1, 5/2",same
+README,"refuted band reached, of 200","185, 200, 194, 200","185, 200, 194, 200",same
+"README, F945","swap exact, all four cells",pass,pass,same
+"README, F945","natural stretches called supported, of 190",0,0,same
+"README, F945",bar for supported stretches,152,152,same
+"README, F945","permuted false supported / reversed, of 1,900",4 / 4,4 / 4,same
+"README, F945","permuted plus reverse plant, of 1,000",979,979,same
+"README, F945",Bible median rho_c,-.090,-.090,same
+README,refuted bound,+.20,+.20,same
+README,size A: stretches,95,95,same
+"README, F945",size A: median rho_c,-.106,-.106,same
+README,size A: min,-.338,-.338,same
+README,size A: max,.104,.104,same
+README,size A: rho_c > 0,9,9,same
+README,size A: called reversed,29,29,same
+README,size B: stretches,95,95,same
+"README, F945",size B: median rho_c,-.072,-.072,same
+README,size B: min,-.233,-.233,same
+README,size B: max,.091,.091,same
+README,size B: rho_c > 0,22,22,same
+README,size B: called reversed,19,19,same
+F945,stretches called reversed,48,48,same
+README,lowest language mean,-.18 Spanish,-.18 Spanish,same
+README,highest language mean,0 Albanian,0 Albanian,same
+"README, F945",language means above 0,0,1,DIFFERS
+F945,plant-law range,976 to 990,976 to 990,same
+F945,plant-reverse range,969 to 993,969 to 993,same
+F945,largest scramble count,8,8,same
