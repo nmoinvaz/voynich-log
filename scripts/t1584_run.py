@@ -84,17 +84,19 @@ def check():
 
 
 def main():
-    if sys.argv[1] == "check":
+    args = sys.argv[1:]
+    sys.argv = [str(HERE / "t1584_run.py"), str(REPO), str(DL / "bible"), "x", str(DL)]
+    if args[0] == "check":
         check()
         return
-    reading, ranks, name = sys.argv[1:4]
+    reading, ranks, name = args
     assert reading in ("logged", "committed") and ranks in ("original", "average") and name in PRODUCERS
     if reading == "logged":
         sys.meta_path.insert(0, Finder())
     seen = {"calls": 0, "tied": 0}
     t063 = swap(ranks, seen)
     script = str(HERE / f"{name}.py")
-    sys.argv = [script, str(REPO), "x", "x", str(DL)]
+    sys.argv[0] = script
     if name == "t063_two_processes":
         tree = ast.parse((HERE / f"{name}.py").read_text(encoding="utf-8"))
         (block,) = [n for n in tree.body if isinstance(n, ast.If)]

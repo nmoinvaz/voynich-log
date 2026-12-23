@@ -19,9 +19,10 @@ Written before any run. Correction check on counting code. Recorded calls are no
   swapped module's.
 
 `scripts/t1584_all.py` runs the check, then every producer under both readings and both rankings
-with `PYTHONHASHSEED` 0 to 4. The two slow producers (t095_100_battery, t101_104) run seeds 0
-and 1 only: nothing on their rank path iterates a set. `scripts/t1584_rows.py` then compares the
-outputs across seeds and writes rows.csv and checks.csv.
+with `PYTHONHASHSEED` 0 to 4. `scripts/t1584_rows.py` then compares the outputs across seeds and
+writes rows.csv and checks.csv. A first draft ran seeds 0 and 1 for the two slower producers. They
+take about 10 s, so all five seeds are run. The draft also failed at import, because
+repeat_screen.py reads `sys.argv` when imported; the wrapper now sets it first. No count had run.
 
 Command for one run, from the worktree root:
 
