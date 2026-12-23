@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_reading,effect
+common word,"seen at least 5 times in the section (t540 analyze, t529 measure)",at least 2,"IT A split 452, top 2|4 9.6%, 3|5 8.9% (reviewed 294, 3|5 12.2%, 12.2%); IT B split 689, top 3|5 10.9%, 3|5 10.9% (reviewed 388, 3|5 17.7%, 17.7%); ZL A split 494, top 4|5 11.3%, 3|5 7.8% (reviewed 284, 3|5 12.3%, 12.3%); ZL B split 735, top 4|5 14.0%, 3|5 10.5% (reviewed 475, 3|5 15.5%, 15.5%)"
+slot numbers,"greedy left-to-right parse, no v4j push-right (t463_slots)",v4j push-right applied,"IT A split 294, top 3|5 12.2%, 3|5 12.2% (reviewed 294, 3|5 12.2%, 12.2%); IT B split 388, top 3|5 17.7%, 3|5 17.7% (reviewed 388, 3|5 17.7%, 17.7%); ZL A split 284, top 3|5 12.3%, 3|5 12.3% (reviewed 284, 3|5 12.3%, 12.3%); ZL B split 475, top 3|5 15.5%, 3|5 15.5% (reviewed 475, 3|5 15.5%, 15.5%)"
+cut and boundary units,glyphs cth|ckh|cph|cfh|ch|sh|letter (vx.glyphs); ee and ii are two glyphs sharing a slot,"slot-alphabet glyphs (ee, ii are one)","IT A split 294, top 3|5 12.2%, 3|5 12.2% (reviewed 294, 3|5 12.2%, 12.2%); IT B split 388, top 3|5 17.7%, 3|5 17.7% (reviewed 388, 3|5 17.7%, 17.7%); ZL A split 284, top 3|5 12.3%, 3|5 12.3% (reviewed 284, 3|5 12.3%, 12.3%); ZL B split 475, top 3|5 15.5%, 3|5 15.5% (reviewed 475, 3|5 15.5%, 15.5%)"
+token filter,only tokens made of a-z are words; others are dropped before counting (zl_lines),unreadable tokens counted in the token total,"token totals and readable % only; IT2a B 22,797 (blind 22,823)"
+pages and loci,P loci of pages named f<number><r|v><digit> with $L=A or B,P loci of any f page with $L,"none seen on regular one-off counts in IT2a (848, 1178)"
+split weighting,"one per word, shared equally among valid cuts",same,none
+p values,(draws at or above + 1) / 10001,same,none
+null percentiles,sorted draw at index 5000 and 9900,linear interpolation,under 0.3 point
+null expected share,mean over the draws,exact expectation,within 3 SE
+random joins,ordered pairs of common types whose join is not a type of the section; boundary after the first word's glyphs,"same, slot glyphs and push-right",follows from the three first rows
+planted controls,"5th-ranked pair, up to 450 joins, seed 5400+ord(section), p from 2000 draws (t540 main)",not run,nondeciding; reproduced in the second pass
