@@ -1,0 +1,41 @@
+group,row,deciding,target,own,tolerance,result,reviewed_location
+voynich A+B,sheets,yes,48,48,exact,PASS,sheet loop t304_parallel.py:103-111
+voynich A+B,tokens,yes,6049,6049,exact,PASS,pair_sum t304_parallel.py:63-66
+voynich A+B,near,yes,0.3269,0.326919,last printed digit,PASS,score t304_parallel.py:74-79
+voynich A+B,far,yes,0.3235,0.323548,last printed digit,PASS,far sample t304_parallel.py:114
+voynich A+B,diff,yes,0.0034,0.003370,last printed digit,PASS,score t304_parallel.py:74-79
+voynich A+B,ci_lo,yes,-0.0077,-0.007698,0.00240,PASS,score t304_parallel.py:77-79
+voynich A+B,ci_lo_printed_digits,no,-0.0077,-0.007698,same seed 11 stream,PASS,score t304_parallel.py:77-79
+voynich A+B,ci_hi,yes,0.0127,0.012696,0.00144,PASS,score t304_parallel.py:77-79
+voynich A+B,ci_hi_printed_digits,no,0.0127,0.012696,same seed 11 stream,PASS,score t304_parallel.py:77-79
+task row,A+B to 3 places,no,0.003 (-0.008 to 0.013),0.003 (-0.008 to 0.013),last printed digit,PASS,"tasks.csv T305, findings.csv F306"
+voynich A,sheets,yes,28,28,exact,PASS,sheet loop t304_parallel.py:103-111
+voynich A,tokens,yes,1146,1146,exact,PASS,pair_sum t304_parallel.py:63-66
+voynich A,near,yes,0.3173,0.317253,last printed digit,PASS,score t304_parallel.py:74-79
+voynich A,far,yes,0.3159,0.315937,last printed digit,PASS,far sample t304_parallel.py:114
+voynich A,diff,yes,0.0013,0.001316,last printed digit,PASS,score t304_parallel.py:74-79
+voynich A,ci_lo,no,-0.0109,-0.010879,0.00270,PASS,score t304_parallel.py:77-79
+voynich A,ci_lo_printed_digits,no,-0.0109,-0.010879,same seed 11 stream,PASS,score t304_parallel.py:77-79
+voynich A,ci_hi,no,0.0123,0.012262,0.00154,PASS,score t304_parallel.py:77-79
+voynich A,ci_hi_printed_digits,no,0.0123,0.012262,same seed 11 stream,PASS,score t304_parallel.py:77-79
+task row,A to 3 places,no,0.001,0.001,last printed digit,PASS,"tasks.csv T305, findings.csv F306"
+voynich B,sheets,yes,20,20,exact,PASS,sheet loop t304_parallel.py:103-111
+voynich B,tokens,yes,4903,4903,exact,PASS,pair_sum t304_parallel.py:63-66
+voynich B,near,yes,0.3292,0.329178,last printed digit,PASS,score t304_parallel.py:74-79
+voynich B,far,yes,0.3251,0.325146,last printed digit,PASS,far sample t304_parallel.py:114
+voynich B,diff,yes,0.0040,0.004032,last printed digit,PASS,score t304_parallel.py:74-79
+voynich B,ci_lo,no,-0.0084,-0.008425,0.00206,PASS,score t304_parallel.py:77-79
+voynich B,ci_lo_printed_digits,no,-0.0084,-0.008425,same seed 11 stream,PASS,score t304_parallel.py:77-79
+voynich B,ci_hi,no,0.0151,0.015104,0.00173,PASS,score t304_parallel.py:77-79
+voynich B,ci_hi_printed_digits,no,0.0151,0.015104,same seed 11 stream,PASS,score t304_parallel.py:77-79
+task row,B to 3 places,no,0.004,0.004,last printed digit,PASS,"tasks.csv T305, findings.csv F306"
+call,Voynich A+B call,yes,not supported,not supported,rule,PASS,main t304_parallel.py:131
+call,A+B CI includes 0 over 20 seeds,no,20/20,20/20,count,PASS,main t304_parallel.py:131
+control FILLER,printed near - far vs printed diff,no,0.0010,0.0010,rounding 0.0001,PASS,main t304_parallel.py:127
+control FILLER,diff inside its printed CI,no,yes,yes,printed,PASS,main t304_parallel.py:127
+control PLANTED,printed near - far vs printed diff,no,-0.1128,-0.1127,rounding 0.0001,PASS,main t304_parallel.py:127
+control PLANTED,diff inside its printed CI,no,yes,yes,printed,PASS,main t304_parallel.py:127
+control FILLER,gate: CI includes 0 (margin in SE of an endpoint),yes,includes 0,"includes 0, margin 31 SE",4 SE,PASS,main t304_parallel.py:129
+control PLANTED,gate: CI upper end below 0 (margin in SE of an endpoint),yes,below 0,"upper -0.1060, margin 522 SE",4 SE,PASS,main t304_parallel.py:129
+stand-in control,null CI includes 0,no,includes 0,-0.0048..+0.0106,rule,PASS,scripts/t1490_checks.py standin
+stand-in control,planted CI below 0,no,below 0,-0.0808..-0.0553,rule,PASS,scripts/t1490_checks.py standin

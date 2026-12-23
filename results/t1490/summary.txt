@@ -1,0 +1,27 @@
+## recount under the reviewed code conventions, loader B (braces keep letters), seed 11 plus 19 more
+A+B sheets=48 tokens=6049 near=0.326919 far=0.323548 diff=+0.0034 ci=-0.0077..+0.0127 far_units=5097
+A+B endpoint SE over 20 seeds: lo 0.00041 hi 0.00025; seed means lo -0.0070 hi +0.0131
+A sheets=28 tokens=1146 near=0.317253 far=0.315937 diff=+0.0013 ci=-0.0109..+0.0123 far_units=2770
+A endpoint SE over 20 seeds: lo 0.00047 hi 0.00026; seed means lo -0.0101 hi +0.0122
+B sheets=20 tokens=4903 near=0.329178 far=0.325146 diff=+0.0040 ci=-0.0084..+0.0151 far_units=2327
+B endpoint SE over 20 seeds: lo 0.00036 hi 0.00030; seed means lo -0.0084 hi +0.0157
+A+B CI includes 0 in 20 of 20 seeds
+## controls, taken as printed (the reports do not define the scribe text)
+FILLER CI -0.0078..+0.0088, bootstrap sd about 0.00423, endpoint SE about 0.00025
+PLANTED CI -0.1193..-0.1060, bootstrap sd about 0.00339, endpoint SE about 0.00020
+Scribe controls not rebuilt: T286 and T287 reports name S79 fabriquer2 and REGLAGES.json settings but not the generator.
+## unstated steps flipped one at a time from the reviewed conventions (A+B; seed 11)
+loader=A (brace letters deleted)           sheets=48 tokens=6093 near=0.3269 far=0.3234 diff=+0.0035 ci=-0.0068..+0.0130
+merge=no (sub-pages f85r1.. kept apart)    sheets=48 tokens=6609 near=0.3288 far=0.3239 diff=+0.0050 ci=-0.0053..+0.0136
+wf=any (any word without ?)                sheets=48 tokens=6049 near=0.3268 far=0.3235 diff=+0.0033 ci=-0.0078..+0.0127
+lines=all (empty lines count)              sheets=48 tokens=6049 near=0.3268 far=0.3235 diff=+0.0033 ci=-0.0078..+0.0127
+start=marker (@ or * only)                 sheets=48 tokens=7595 near=0.3243 far=0.3175 diff=+0.0068 ci=-0.0042..+0.0153
+tilde=sep (<~> splits words)               sheets=48 tokens=6052 near=0.3269 far=0.3235 diff=+0.0034 ci=-0.0077..+0.0127
+topties=text (ties by spelling)            sheets=48 tokens=6022 near=0.3279 far=0.3241 diff=+0.0037 ci=-0.0078..+0.0142
+sheetF=no (no leaf-letter filter)          sheets=48 tokens=6049 near=0.3269 far=0.3235 diff=+0.0034 ci=-0.0077..+0.0127
+far=all (every far pair)                   sheets=48 tokens=6049 near=0.3269 far=0.3229 diff=+0.0040 ci=-0.0066..+0.0135
+dir=both (a to b and b to a)               sheets=48 tokens=12287 near=0.3277 far=0.3235 diff=+0.0041 ci=-0.0054..+0.0121
+ciseed=1490                                sheets=48 tokens=6049 near=0.3269 far=0.3235 diff=+0.0034 ci=-0.0069..+0.0129
+## stand-in controls on the real Voynich pages (exploratory)
+shuffled heights within page (null)      sheets=48 tokens=6049 near=0.3287 far=0.3245 diff=+0.0043 ci=-0.0048..+0.0106
+in-step plant, sd 0.1 (positive)         sheets=48 tokens=6049 near=0.2593 far=0.3255 diff=-0.0662 ci=-0.0808..-0.0553
