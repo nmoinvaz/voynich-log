@@ -21,7 +21,9 @@ DEFAULTS = {
     "code": "unit",  # unit | chars
     "comma": "space",  # space | join (IT2a and T806 readings)
     "tilde": "gap",  # gap | space
-    "edgegap": "yes",  # does a gap at a line's end bar the word beside it
+    "edgegap": "no",  # does a gap at a line's end bar the word beside it
+    "emptied": "unread",  # unread | vanish: a word with nothing left once marks are dropped
+    "space": "sep",  # sep | drop: whitespace inside the text
     "unread": "keep",  # keep | remove
     "parfirst": "tag",  # tag | firstline
     "cell": "page-first-par",  # page-first-par | page-first | page
@@ -51,11 +53,10 @@ def clean(text, opt):
     text = text.replace("<->", "|").replace("<~>", "|" if opt["tilde"] == "gap" else ".")
     text = re.sub(r"<[^>]*>", "", text)
     pick = 0 if opt["alt"] == "first" else -1
-    text = re.sub(r"\[([^\]]*)\]", lambda m: m.group(1).split(":")[pick], text)
-    text = text.replace("{", "").replace("}", "")
-    if opt["apos"] == "drop":
-        text = text.replace("'", "")
-    return re.sub(r"\s", "", text)
+    text = re.sub(r"\[([^\]]*)\]", lambda m: m.group(1).split(":")[pick] or "'", text)
+    if opt["space"] == "drop":
+        return re.sub(r"\s", "", text)
+    return text.strip()
 
 
 def split_line(text, join, opt):
@@ -63,12 +64,18 @@ def split_line(text, join, opt):
     if join:
         text = text.replace(",", "")
     words, seps, pending = [], [], ""
-    for part in re.split(r"([.,|]+)", text):
+    drop = r"[{}']" if opt["apos"] == "drop" else r"[{}]"
+    for part in re.split(r"([.,|\s]+)", text):
         if not part:
             continue
-        if part[0] in ".,|":
+        if re.match(r"[.,|\s]", part):
             pending += part
             continue
+        part = re.sub(drop, "", part)
+        if not part:
+            if opt["emptied"] == "vanish":
+                continue
+            part = "?"
         if opt["unread"] == "remove" and "?" in part:
             continue
         words.append(part)
@@ -127,8 +134,9 @@ class Table:
                 if i < 2 or i > n - 2 or "?" in word:
                     continue
                 before, after = seps[i], seps[i + 1]
-                if opt["edgegap"] == "no" and i == n - 1:
-                    after = ""
+                if opt["edgegap"] == "no":
+                    before = before if i else ""
+                    after = after if i < n - 1 else ""
                 if before == "|" or after == "|":
                     continue
                 index[i] = len(self.x)
