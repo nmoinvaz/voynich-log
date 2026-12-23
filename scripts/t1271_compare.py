@@ -65,10 +65,15 @@ def judge(res, table, reading, sec, name, text):
         return r[name], "draw", 3 * r[name + "_sd"] + half
     if name in ("p", "mi_p"):
         return r[name], "draw", 3 * math.sqrt(r[name] * (1 - r[name]) / draws) + half
+    if table == "second" and name in ("expected", "oe") and f"{r[name]:.{places(text)}f}" != text:
+        se = r["same_sd"] / math.sqrt(draws)
+        if name == "oe":
+            se *= r["same"] / r["expected"] ** 2
+        return r[name], "draw (reviewed code)", 3 * se + half
     if name == "mi":
         return r[name], "exact", half
     if name == "mi_expected":
-        return r[name], "draw", None
+        return r[name], "draw", 3 * r["mi_sd"] / math.sqrt(draws) + half
     return r[name], "exact", half
 
 
@@ -110,6 +115,31 @@ def call(res, reading):
     return ("first glyph only" if pa >= .05 and pb >= .05 else "mixed"), passed
 
 
+def readme_rows(res):
+    """Numbers that only the README states; line numbers are README.md's."""
+    zl, it = res["ZL3b"], res["IT2a"]
+    cells = [
+        (34, "ZL3b", "AB", "pairs differing as written", "92", zl["written_differs"]),
+        (34, "IT2a", "AB", "pairs differing as written", "27", it["written_differs"]),
+        (50, "ZL3b", "A", "upper line opens paragraph, percent", "18", 100 * zl["shares"]["A"]["upper_first"]),
+        (50, "ZL3b", "B", "upper line opens paragraph, percent", "24", 100 * zl["shares"]["B"]["upper_first"]),
+    ]
+    rows = [{
+        "where": f"results/t765/README.md:{line}", "table": "text", "reading": reading, "section": sec,
+        "quantity": name, "published": text, "mine": f"{mine:.6g}", "kind": "exact", "tolerance": "0.5",
+        "verdict": "match" if abs(mine - int(text)) <= .5 else "fail", "decides": "no",
+    } for line, reading, sec, name, text, mine in cells]
+    for sec, word, share in (("A", "a third", 1 / 3), ("B", "a sixth", 1 / 6)):
+        mine = zl["shares"][sec]["stuck"]
+        rows.append({
+            "where": "results/t765/README.md:48", "table": "text", "reading": "ZL3b", "section": sec,
+            "quantity": "openers with no different partner", "published": word, "mine": f"{mine:.6g}",
+            "kind": "rounded in words", "tolerance": "0.02",
+            "verdict": "match" if abs(mine - share) <= .02 else "fail", "decides": "no",
+        })
+    return rows
+
+
 def main(md, recount, out):
     res = json.loads(Path(recount).read_text(encoding="utf-8"))
     cells = list(published(md))
@@ -125,6 +155,7 @@ def main(md, recount, out):
             "mine": got + ("" if passed else " (gate failed)"), "kind": "exact", "tolerance": "",
             "verdict": "match" if got == want and passed else "fail", "decides": "yes",
         })
+    rows += readme_rows(res)
     with open(out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()

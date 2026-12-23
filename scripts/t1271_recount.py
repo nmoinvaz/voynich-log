@@ -14,9 +14,16 @@ from fractions import Fraction
 from operator import mul
 from pathlib import Path
 
+# Defaults are the reviewed code's conventions; BLIND is the first pass's guess.
 CONV = {
-    "gap": "split",  # <-> and <~>: split words, or join
+    "tilde": "join",     # <~>: join its neighbors, or split them
+    "braces": "keep",    # {..}: keep the letters, or drop the word
+    "atstart": "on",     # an @ locus also starts a paragraph
+    "empty": "drop",     # a line with no kept word: drop it, so its neighbors pair, or keep it
+    "movable": "both",   # movable stratum: two lengths above and below, or below only
 }
+BLIND = {"tilde": "split", "braces": "drop", "atstart": "off", "empty": "keep", "movable": "lower"}
+UNIT = re.compile(r"\{[^}]*\}|@\d+;|cth|ckh|cph|cfh|ch|sh|[a-z]|\?")
 CLASSES = ["q", "ch", "sh", "o", "d", "y", "s", "t", "k", "p", "f", "other"]
 BENCH = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
 GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|.")
@@ -33,15 +40,25 @@ def low_priority():
         k.SetPriorityClass(k.GetCurrentProcess(), 0x4000)
 
 
+def units(word):
+    """A word as written, as glyph units; a rare-glyph code is one unit."""
+    text = re.sub(r"\{([^}@]*)\}", r"\1", word).replace("'", "")
+    found = UNIT.findall(text)
+    assert "".join(found) == text, f"unread characters in {word!r}"
+    return found
+
+
 def words_of(body, written):
-    body = re.sub(r"<!.*?>", "", body)
-    body = re.sub(r"<->|<~>", "." if CONV["gap"] == "split" else "", body)
+    """The line's words as glyph lists."""
+    body = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", body).replace("<->", ".")
+    body = body.replace("<~>", "." if CONV["tilde"] == "split" else "")
     body = re.sub(r"<[^>]*>", "", body)
-    body = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", body)
-    out = [w for w in re.split(r"[.,\s]+", body) if w]
+    if not written and CONV["braces"] == "keep":
+        body = re.sub(r"\{([^}]*)\}", r"\1", body)
+    out = [w.strip() for w in re.split(r"[.,]", body)]
     if written:
-        return out
-    return [w for w in out if re.fullmatch(r"[a-z]+", w)]
+        return [u for u in (units(w) for w in out if w) if u]
+    return [GLYPH.findall(w) for w in out if re.fullmatch(r"[a-z]+", w)]
 
 
 def load(path, written=False):
@@ -57,15 +74,19 @@ def load(path, written=False):
         m = LOCUS.match(raw)
         if not m:
             continue
-        name, kind, body = m.group(1), m.group(4), m.group(6)
+        name, marker, kind, body = m.group(1), m.group(3), m.group(4), m.group(6)
         if kind != "P" or not re.fullmatch(r"f\d+[rv]\d?", name):
             continue
         section = meta.get(name, {}).get("L")
         if section not in ("A", "B"):
             continue
+        words = words_of(body, written)
+        if not words and CONV["empty"] == "drop":
+            continue
         if not pages or pages[-1][0] != name:
             pages.append((name, section, []))
-        pages[-1][2].append((no, "<%>" in body, "<$>" in body, words_of(body, written)))
+        starts = "<%>" in body or (CONV["atstart"] == "on" and marker == "@")
+        pages[-1][2].append((no, starts, "<$>" in body, words))
     return pages
 
 
@@ -85,9 +106,9 @@ def pairs_of(pages):
         for up, low in zip(lines, lines[1:]):
             if low[1] or up[2] or not up[3] or not low[3]:
                 continue
-            u, v = glyphs(up[3][0]), glyphs(low[3][0])
+            u, v = up[3][0], low[3][0]
             out[section].append({
-                "page": name, "line": low[0], "x": len(u), "y": len(v),
+                "page": name, "line": low[0], "x": len(u), "y": len(v), "up": tuple(u), "low": tuple(v),
                 "c1": klass(v[0]),
                 "x2": klass(u[1]) if len(u) > 1 else None,
                 "y2": klass(v[1]) if len(v) > 1 else None,
@@ -125,7 +146,7 @@ class Test:
             xs, ys = [a for a, _ in s], [b for _, b in s]
             self.expect += Fraction(sum(xs) * sum(ys), len(s))
             best += sum(map(mul, sorted(xs), sorted(ys)))
-            if len(set(ys)) > 1:
+            if len(set(ys)) > 1 and (len(set(xs)) > 1 or CONV["movable"] == "lower"):
                 self.n_movable += len(s)
             if len(set(ys)) > 1 and len(set(xs)) > 1:
                 self.movable.append((xs, ys))
@@ -339,9 +360,12 @@ def second(pairs, seed, draws):
         dist = new
         total *= math.factorial(len(s))
     assert sum(dist) == total
+    mean = sum(m * w for m, w in enumerate(dist)) / total
+    assert abs(mean - float(expect)) < 1e-9
+    spread = math.sqrt(sum((m - mean) ** 2 * (w / total) for m, w in enumerate(dist)))
 
     def mi(joint, n, mx, my):
-        return sum(c / n * math.log2(c * n / (mx[a] * my[b])) for (a, b), c in joint.items())
+        return sum(c / n * math.log(c * n / (mx[a] * my[b])) for (a, b), c in joint.items())
 
     n = len(ps)
     mx, my = Counter(p["x2"] for p in ps), Counter(p["y2"] for p in ps)
@@ -357,8 +381,8 @@ def second(pairs, seed, draws):
         sims.append(mi(joint, n, mx, my))
     return {
         "pairs": n, "same": obs, "expected": float(expect), "oe": obs / float(expect),
-        "p": sum(dist[obs:]) / total,
-        "mi": seen, "mi_expected": sum(sims) / draws,
+        "p": sum(dist[obs:]) / total, "p_exact": f"{sum(dist[obs:])}/{total}", "same_sd": spread,
+        "mi": seen, "mi_expected": sum(sims) / draws, "mi_sd": mean_sd(sims)[1],
         "mi_p": (1 + sum(v >= seen - 1e-12 for v in sims)) / (1 + draws),
     }
 
@@ -384,11 +408,28 @@ def shares(pages, pairs):
     return out
 
 
+def toggles(data):
+    """Effect of each convention on pairs, movable pairs, Spearman and excess."""
+    base = dict(CONV)
+    for name, value in [(None, None), *BLIND.items()]:
+        CONV.update(base)
+        if name:
+            CONV[name] = value
+        row = [f"{name}={value}" if name else "reviewed"]
+        for reading in ("ZL3b", "IT2a"):
+            pairs = pairs_of(load(Path(data) / f"{reading}-n.txt"))
+            for sec in "AB":
+                t = Test(pairs[sec], key_main)
+                row.append(f"{reading} {sec} {t.n}/{t.n_movable} {t.rho(t.obs):+.4f} {t.excess(t.obs):+.4f}")
+        print("; ".join(row))
+    CONV.update(base)
+
+
 def run(data, out, quick):
     res = {}
-    main_draws, batches, boot, copies, beside = 40000, 20, 2000, 2000, 10000
+    main_draws, batches, boot, copies, beside, few = 40000, 20, 2000, 2000, 10000, 8
     if quick:
-        main_draws, batches, boot, copies, beside = 2000, 2, 200, 100, 500
+        main_draws, batches, boot, copies, beside, few = 2000, 2, 200, 100, 500, 2
     for reading in ("ZL3b", "IT2a"):
         path = Path(data) / f"{reading}-n.txt"
         pages = load(path)
@@ -402,10 +443,11 @@ def run(data, out, quick):
             r["main"] = score(ps, key_main, seed, main_draws, batches, boot)
             r["gate"] = gate(ps, seed, main_draws, copies)
             r["rho_check"] = second_formula(ps)
+            assert abs(r["rho_check"] - r["main"]["rho"]) < 1e-12
             r["second"] = second(ps, seed, beside)
-            r["page"] = score(ps, key_page, seed + ":page", beside, 1, boot)
-            r["two"] = score(ps, key_two, seed + ":two", beside, 1, boot)
-            r["written"] = score(written[sec], key_main, seed + ":written", beside, 1, boot)
+            r["page"] = score(ps, key_page, seed + ":page", beside, few, boot)
+            r["two"] = score(ps, key_two, seed + ":two", beside, few, boot)
+            r["written"] = score(written[sec], key_main, seed + ":written", beside, few, boot)
             print(reading, sec, r["main"]["pairs"], r["main"]["movable"],
                   f"{r['main']['excess']:+.4f}", f"p={r['main']['p']:.4f}",
                   f"q={r['gate']['q']:.3f}", flush=True)
@@ -418,18 +460,21 @@ def run(data, out, quick):
 
 def differing(a, b):
     def bag(pairs):
-        return Counter((sec, p["page"], p["line"], p["x"], p["y"], p["c1"])
-                       for sec, ps in pairs.items() for p in ps)
+        return Counter((p["page"], p["up"], p["low"]) for ps in pairs.values() for p in ps)
     return sum((bag(b) - bag(a)).values())
 
 
 def fixture():
-    pages = [("f1r", "A", [(1, True, False, ["daiin", "x"]), (2, False, False, ["chol"]),
-                           (3, False, True, ["qokeey"]), (4, True, False, ["shol"]),
-                           (5, False, False, ["o"])]),
-             ("f1v", "A", [(6, False, False, ["cthy"])])]
+    def line(no, start, end, word):
+        return no, start, end, [glyphs(word)]
+    pages = [("f1r", "A", [line(1, True, False, "daiin"), line(2, False, False, "chol"),
+                           line(3, False, True, "qokeey"), line(4, True, False, "shol"),
+                           line(5, False, False, "o")]),
+             ("f1v", "A", [line(6, False, False, "cthy")])]
     ps = pairs_of(pages)["A"]
     assert [(p["line"], p["x"], p["y"]) for p in ps] == [(2, 5, 3), (3, 3, 6), (5, 3, 1)], ps
+    assert words_of("<%>[cth:x]y.{ch}o,a<~>b<->d?<$>", False) == [["cth", "y"], ["ch", "o"], ["a", "b"]]
+    assert words_of("@152;ol.d?", True) == [["@152;", "o", "l"], ["d", "?"]]
     assert glyphs("cthy") == ["cth", "y"] and klass("cth") == "t" and klass("e") == "other"
     assert doubled_ranks([3, 1, 3, 2]) == {1: 2, 2: 4, 3: 7}
     toy = [{"page": "p", "x": x, "y": y, "c1": "o"} for x, y in ((1, 1), (2, 3), (3, 2), (4, 4))]
@@ -450,6 +495,9 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     quick = "--quick" in args
     args = [a for a in args if a != "--quick"]
+    if "--blind" in args:
+        CONV.update(BLIND)
+        args.remove("--blind")
     while "--set" in args:
         i = args.index("--set")
         name, value = args[i + 1].split("=")
@@ -458,5 +506,7 @@ if __name__ == "__main__":
         del args[i:i + 2]
     if args == ["--fixture"]:
         fixture()
+    elif args[0] == "--toggles":
+        toggles(args[1])
     else:
         run(args[0], args[1], quick)

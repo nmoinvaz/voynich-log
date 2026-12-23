@@ -1,0 +1,16 @@
+step,reviewed_convention,source,first_pass_guess,effect
+braced letters {..},keep the letters,scripts/t328_gap_junction.py:22,drop the word,"ZL A movable 882 to 884, Spearman +.0208 to +.0108, excess -.0193 to -.0200"
+<~> inside a line,removed so the neighbors join,scripts/t328_gap_junction.py:22,split,none
+@ locus marker,starts a paragraph as <%> does,scripts/t328_gap_junction.py:21,<%> only,"B pairs 1990 to 1988 (ZL), 1975 to 1973 (IT2a)"
+line with no kept word,dropped so its neighbors pair,scripts/t328_gap_junction.py:27,kept and unpaired,ZL B pairs 1987 to 1988
+movable pair,stratum has two or more lengths both above and below,scripts/t765_len.py:81,two or more below only,"movable 952/1696/918/1685 to 884/1661/848/1650"
+word separators,. and , only,scripts/t328_gap_junction.py:24,also whitespace,none seen
+pages,f<n>r/v with $L A or B (fRos out),scripts/t328_gap_junction.py:16,same,-
+glyphs and classes,cth ckh cph cfh ch sh else one letter; 12 classes,scripts/vx.py:74 and scripts/t658_screen.py:19,same,-
+plant,random movable pair and partner in its stratum; swap when it raises rho,scripts/t765_len.py:116,same,-
+excess needed,95th percentile of the null less the exact mean,scripts/t765_len.py:177,same,-
+highest possible,an excess over the exact mean,scripts/t765_len.py:181,same,-
+bootstrap,a page drawn twice is two pages; linear percentiles,scripts/t765_len.py:142,same,-
+second glyph expected and MI expected,means of 10000 draws not exact values,scripts/t765_len.py:215,exact expected,see checks.csv rows marked draw (reviewed code)
+words as written,apostrophe removed; rare-glyph code is one unit; braces kept,scripts/t762_rerun.py:27,all words kept as spelled,beside table only
+mutual information,natural logarithm,scripts/t328_gap_junction.py:44,bits,"the four beside MI values read 1.443 times high in bits; p unchanged"
