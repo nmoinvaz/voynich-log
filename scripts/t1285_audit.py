@@ -11,7 +11,7 @@ DESIGNS = ("fixed", "binomial", "midp")
 
 
 def fields(line):
-    return LINES[line-1].strip("|").split(" | ")
+    return LINES[line-1].strip("| ").split(" | ")
 
 
 def numbers(text):
