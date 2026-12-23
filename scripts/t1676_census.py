@@ -694,7 +694,7 @@ def main():
         info = {"power": sum(powers) / 10, "power_low": min(powers), "power_high": max(powers),
                 "null": sum(r[0][1] for r in runs) / 10,
                 **{k: sum(r[1][k] for r in runs) / 10 for k in ("cells", "paragraphs", "tokens")}}
-        info["plant97"] = bisect(lambda x: sum(world(i, [(x, 100)])[0][0] for i in range(5)) / 5, .6, 3, 6)
+        info["plant97"] = bisect(lambda x: sum(world(i, [(x, 100)])[0][0] for i in range(5)) / 5, 0, 1.2, 6)
         note("g", info)
 
     (out / "census.json").write_text(json.dumps(result, indent=1, sort_keys=True) + "\n", encoding="utf-8")
