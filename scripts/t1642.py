@@ -19,8 +19,8 @@ import t1600  # noqa: E402
 FILES = {"GC2a": "GC2a-n.txt", "IT2a": "IT2a-n.txt"}
 CLASSES, LABEL = t1600.GLYPH_PAIRS, t1600.LABEL
 SEED, BOOTSTRAPS, COPIES, MIN_LINES, MIN_PAIRS, BAR = 1642, 1000, 20, 3, 5, 18
-BAND, PLANT = 0.02, 0.04
-ARMS = (("planted_c", "c", PLANT), ("planted_r", "r", PLANT), ("planted_r_large", "r", 0.12))
+BAND, PLANT_C, PLANT_R = 0.03, 0.0528, 0.04
+ARMS = (("planted_c", "c", PLANT_C), ("planted_r", "r", PLANT_R), ("planted_r_large", "r", 0.12))
 
 
 def load(raw_lines, table):
@@ -303,7 +303,7 @@ def run_pairs(dl, out):
         md += [f"## {name}", "",
                f"{len(used):,} of {len(paras):,} paragraphs, {data[name]['lines']:,} lines, "
                f"{sum(counts.values()):,} mid-line tokens, {n:,} twin rows.", "",
-               f"Expected SE of b_c from the counts alone: {se:.4f}. The +{PLANT:.2f} plant is {PLANT / se:.2f} SE. "
+               f"Expected SE of b_c from the counts alone: {se:.4f}. A +{PLANT_R:.2f} effect is {PLANT_R / se:.2f} SE. "
                f"The expected half-width of the 95% interval is {1.96 * se:.4f}.", ""]
         for g in CLASSES:
             md += [f"### {LABEL[g]}: {len(lists[g])} twin pairs", "", "| A | B | A tokens | B tokens |",
@@ -354,7 +354,7 @@ def run_control(dl, out):
         wanted = "excludes 0" if var == "c" else "includes 0"
         deciding = arm != "planted_r_large"
         result = ("passes" if a["passes"] >= BAR else "**fails**") if deciding else "not deciding"
-        md.append(f"| {arm} | +{delta:.2f} in {var} | {a['mean_b_r']:+.4f} | {a['mean_b_c']:+.4f} | {wanted} | "
+        md.append(f"| {arm} | +{delta:.4f} in {var} | {a['mean_b_r']:+.4f} | {a['mean_b_c']:+.4f} | {wanted} | "
                   f"{a['passes']} | {BAR if deciding else '-'} | {result} |")
     md += ["", f"Gate: **{'passes' if gate else 'control-failed'}**."]
     for arm, _, _ in ARMS:
@@ -446,7 +446,7 @@ def check():
     row = {"c_low": 0.01, "c_high": 0.05, "r_low": 0.05}
     assert verdict(row) == "supported"
     assert verdict({**row, "c_low": -0.01, "c_high": 0.015}) == "refuted"
-    assert verdict({**row, "c_low": -0.03, "c_high": 0.015}) == "mixed"
+    assert verdict({**row, "c_low": -0.035, "c_high": 0.015}) == "mixed"
     assert verdict({**row, "c_low": -0.05, "c_high": -0.01}) == "mixed"
     print("check passed")
 

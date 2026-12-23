@@ -8,6 +8,25 @@ began. No decoding: positions of words are measured.
 Written and pushed before any value it judges. "Choice" marks a step the issue leaves open. The code is
 `scripts/t1642.py`.
 
+## Amendment, 2026-12-23 10:21 PST
+
+The coordinator ordered it, before any b_r or b_c of the real GC2a or IT2a was computed. Reason: at the
+expected SE of 0.0137, the +.04 plant misses its bar as often as it meets it, and `refuted` cannot be
+reached (see Power below).
+
+| Item | As pushed in a056802e | Now |
+|---|---|---|
+| Plant size in c | +.04 | +.0528 |
+| `refuted` band for b_c | -.02 to +.02 | -.03 to +.03 |
+
+The r-only control and everything else stand. The text below is updated to match.
+
+The control run had already started under the pushed rule when the order arrived. It was stopped. It had
+written no file, and its printed output (b_c of planted shuffled copies) was not read.
+
+**The new size.** The smallest with a forecast power of at least 97% per copy: (1.960 + 1.881) x SE, with
+SE = 0.013732 from `pairs.json`, is 0.052741, rounded up to 0.0528.
+
 ## What has been seen
 
 - GC2a: T1607's mid-line D per pair, per Currier language and per hand. So b_r is expected to be above 0.
@@ -58,11 +77,11 @@ uncertain spaces split words, `'` is removed, and a word holding `?` or `!` is d
 - Copy: mid-line words shuffled within each line, edge words and dropped words staying put. Then lines
   shuffled within each paragraph.
 - Plant. *Choice:* within each twin pair, A and B labels of rows are flipped so that the chance of the A
-  form rises by 0.04 per unit of the variable. For d = 0.04 x (x - twin mean of x) and twin A share p, a B
-  row with d > 0 flips with chance d / (1 - p), an A row with d < 0 flips with chance -d / p. Words stay in
+  form rises by the plant size s per unit of the variable. For d = s x (x - twin mean of x) and twin A
+  share p, a B row with d > 0 flips with chance d / (1 - p), an A row with d < 0 flips with chance -d / p. Words stay in
   place, so r and c do not change. The paragraph's own mix of forms is mostly kept.
-- `planted_c`: 20 copies, plant in c. A copy counts if the b_c interval excludes 0. Bar: at least 18.
-- `planted_r`: 20 other copies, plant in r. A copy counts if the b_c interval includes 0. Bar: at least 18.
+- `planted_c`: 20 copies, plant of 0.0528 in c (amended). A copy counts if the b_c interval excludes 0. Bar: at least 18.
+- `planted_r`: 20 other copies, plant of 0.04 in r. A copy counts if the b_c interval includes 0. Bar: at least 18.
 - Seeds: `1642:<arm>:<k>` for a copy and `1642:<arm>:<k>:plant` for its plant.
 - Either bar missed is `control-failed`. No b_r or b_c of the real GC2a or IT2a is then computed.
 - *Choice, not deciding:* `planted_r_large`, a plant of 0.12 in r. The issue's +.04 is close to T1607's D,
@@ -76,7 +95,7 @@ uncertain spaces split words, `'` is removed, and a word holding `?` or `!` is d
 | a control bar missed | control-failed |
 | fewer than 5 twin pairs in any glyph pair | undecided |
 | b_c interval above 0 | supported: the forms build up through the paragraph |
-| b_c interval includes 0, lies within -.02 to +.02, and the b_r interval is above 0 | refuted: each line starts afresh |
+| b_c interval includes 0, lies within -.03 to +.03 (amended), and the b_r interval is above 0 | refuted: each line starts afresh |
 | anything else | mixed |
 
 *Choice:* the issue says "supported if the b_c interval excludes 0" and names it a build-up. An interval
@@ -86,15 +105,18 @@ A supported result would say the A share rises through a paragraph. It would not
 
 ## Power, from counts alone
 
-T1607's committed pair counts give 14,697 rows before the 3-line filter and an expected SE of b_c of about
-0.0134, taking the variance of c as 1/12. Two things follow before any position is read.
+This sample has 14,001 twin rows. From their type counts, taking the variance of c as 1/12, the expected
+SE of b_c is 0.0137 and the half-width of the 95% interval 0.0269.
 
-- The +.04 plant in c is about 3.0 SE. Expected power per copy is about 85%, so about 17 of 20. The bar of
-  18 is likely to be missed about as often as met, or more often.
-- The 95% interval has a half-width of about 0.026, wider than the band of 0.02. So `refuted` is out of
-  reach unless the real interval comes out much narrower than expected.
+| Forecast | Before the amendment | After |
+|---|---:|---:|
+| Power per `planted_c` copy | 83% | 97.0% |
+| Chance of at least 18 of 20 `planted_c` copies | under one half | 98% |
+| Chance of at least 18 of 20 `planted_r` copies | 92% | 92% |
+| Room for b_c inside the band | none | -.0031 to +.0031 |
+| Chance of `refuted` when the true b_c is 0 | 0 | about 18% |
 
-The rule is the issue's and stays as written.
+`refuted` is now reachable, but only for a b_c very close to 0. A true null lands in `mixed` more often.
 
 ## Reported, not deciding
 

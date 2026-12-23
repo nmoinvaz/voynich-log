@@ -6,7 +6,7 @@ Mid-line token counts in paragraphs of at least 3 lines. No position is read.
 
 685 of 775 paragraphs, 3,956 lines, 25,924 mid-line tokens, 14,001 twin rows.
 
-Expected SE of b_c from the counts alone: 0.0137. The +0.04 plant is 2.91 SE. The expected half-width of the 95% interval is 0.0269.
+Expected SE of b_c from the counts alone: 0.0137. A +0.04 effect is 2.91 SE. The expected half-width of the 95% interval is 0.0269.
 
 ### ch / sh: 19 twin pairs
 
@@ -94,7 +94,7 @@ Expected SE of b_c from the counts alone: 0.0137. The +0.04 plant is 2.91 SE. Th
 
 666 of 772 paragraphs, 3,934 lines, 24,641 mid-line tokens, 13,389 twin rows.
 
-Expected SE of b_c from the counts alone: 0.0141. The +0.04 plant is 2.84 SE. The expected half-width of the 95% interval is 0.0276.
+Expected SE of b_c from the counts alone: 0.0141. A +0.04 effect is 2.84 SE. The expected half-width of the 95% interval is 0.0276.
 
 ### ch / sh: 18 twin pairs
 
