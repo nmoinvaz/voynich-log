@@ -8,6 +8,6 @@ chant order and sample,"sorted by source, folio, sequence; first 600000 units","
 barlines and line or page breaks,end a word,"ignored: word q=.795 gives 1.31/1.68/1.50; neume almost unchanged"
 previous note,compared across units; reset at each chant,"carried across chants: word q=.795 1.23/1.67/1.46, neume q=.633 1.22/1.80/1.34"
 random merge,"one draw, seed 3","20 other seeds: matched q 0.792-0.808 (word), 0.633-0.636 (neume); both gates and both scores unchanged in 20 of 20"
-q search,"grid of 0.1 steps, then six halvings in the first bracket of lag 1 = 1.25",not varied; the logged q values reproduce only as the midpoint of the sixth halving
+q search,"grid of 0.1 steps, then six halvings in the first bracket of lag 1 = 1.25",not varied; the logged q values are the midpoint of the sixth halving
 widened by 15%,"15% of each bound (stated in F109's caveats, done by hand, not in the script)","15% of the range width: 1.35-1.60 and 1.28-1.29; all four chant values fall outside by less than 25%, so still undecided"
 q passed to T114,rounded to .795 and .633,none seen
