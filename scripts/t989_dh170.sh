@@ -7,7 +7,7 @@ W=$1; D=$2; R=$3; B=$4; PY=${PY:-python3}; mkdir -p "$B/bin" "$B/basesrc"
 git -C "$W" archive 71c3a35b solver | tar -x -C "$B/basesrc"
 (cd "$B/basesrc/solver" && cargo build --release -q) && cp "$B/basesrc/solver/target/release/anneal" "$B/bin/base"
 (cd "$W/solver" && cargo build --release -q) && cp "$W/solver/target/release/anneal" "$B/bin/new"
-shasum -a 256 "$B/bin/base" "$B/bin/new"; git -C "$W" log -1 --format='commit %H'
+{ sha256sum "$B/bin/base" "$B/bin/new" || shasum -a 256 "$B/bin/base" "$B/bin/new"; } 2>/dev/null; git -C "$W" log -1 --format='commit %H'
 export OMP_NUM_THREADS=1 PYTHONHASHSEED=0
 cd "$R"
 for p in p1 p2 p3; do
