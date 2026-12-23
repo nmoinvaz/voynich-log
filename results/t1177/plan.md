@@ -55,3 +55,8 @@ The first invocation at `fc676815` exited 1 before the gate.
 `scripts/t667_length.py` line 13 loads `results/t663/tables.md` on
 import. Include that file from the same base in the scratch export.
 No T748 results are supplied. The scope, commands and rule stand.
+
+The second invocation at `f11a3ac1` exited 1 during the gate.
+`scripts/t744_shared.py` line 61 requests the GC mapping through
+`scripts/t442_load.py` line 18. Export the committed
+`results/t442/t442b_tables.json` too. No comparison has run.
