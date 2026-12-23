@@ -1,0 +1,8 @@
+step,open in the files read before counting,recount convention,reviewed code,reviewed code takes,effect
+U1,what the previous page is,the previous generated page,scripts/t283_in_view.py:53,every word written on the previous page,none
+U2,how a word is drawn from it,uniform over its word tokens,scripts/t283_in_view.py:31,same,none
+U3,first page with no previous page,master list and no draw for v,scripts/t283_in_view.py:31,same (also stated in the T283 row),none
+U4,random stream for the v draw,"scribe's generator; random() then choice or choices",scripts/t283_in_view.py:31,same,none
+U5,what counts as a curve hit,"D(24), D(384) and D(6144) all within 0.10, unrounded",scripts/t285_mix.py:36,same,none
+U6,which Voynich value v* and the test compare to,this run's unrounded values,scripts/t285_mix.py:30,same,none
+U7,which seeds' misses are listed,test seeds at v*,scripts/t285_mix.py:33,same,none
