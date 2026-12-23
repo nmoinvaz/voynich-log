@@ -106,7 +106,7 @@ def bible():
     return {
         "genealogies": pick("1CH", range(1, 10)),
         "census": pick("NUM", (1, 2, 3, 7, 26)),
-        "psalms": pick("PSA", (119, 136)),
+        "psalms": pick("PSA", (118, 135)),
         "narrative": [w for _, _, s in seg for w in words(s)][:30000],
     }
 

@@ -16,8 +16,9 @@ The issue itself discloses that footnotes move the Dioscorides one-off ratio fro
 - Dioscorides: dl/dioscorides/dioscorides.xml body without note and head, first 30,000 words.
   The same with footnotes kept is also reported.
 - Liber iuratus: dl/magic/juratus.htm, visible text, first 30,000 words.
-- Bible: dl/bible/Latin.xml verses. Genealogies 1CH 1-9. Census NUM 1, 2, 3, 7, 26. Psalms PSA 119
-  and 136. Narrative: first 30,000 words from Genesis 1.
+- Bible: dl/bible/Latin.xml verses. Genealogies 1CH 1-9. Census NUM 1, 2, 3, 7, 26. Psalms: the long
+  acrostic psalm and the litany, which this Vulgate file numbers PSA 118
+  and 135 (Hebrew 119 and 136; fixed before the blind commit). Narrative: first 30,000 words from Genesis 1.
 - Voynich: dl/ivtff/ZL3b-n.txt, paragraph lines, Currier A and B apart, comments and markup removed,
   first reading of alternatives, words with unreadable signs dropped, comma splits like a period.
 
