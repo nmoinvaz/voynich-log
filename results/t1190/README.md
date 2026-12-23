@@ -5,8 +5,8 @@ T807 replays exactly. Its three scripts, unchanged, give all 15 CSV files byte f
 rounding slip was found. Full scope, no subset.
 
 This holds on the frozen ledger that T807 names (`48fab421`, 894 findings). On current
-origin/main, `t807_findings.py` stops at its own ledger-size check (`ValueError: snapshot`,
-`scripts/t807_findings.py:300`), so `counts.csv`, `flagged.csv`, `inventory.csv` and `scripts.csv`
+origin/main, `t807_findings.py` stops at its own ledger-size check (894 expected, 1,265 present; `ValueError: snapshot`,
+`scripts/t807_findings.py:212`), so `counts.csv`, `flagged.csv`, `inventory.csv` and `scripts.csv`
 cannot be rebuilt there without changing the script. The other 11 files are byte-identical on
 current origin/main too. The plan declared both trees before any output.
 
