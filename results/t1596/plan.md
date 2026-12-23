@@ -109,3 +109,19 @@ and a join. It stops if any code is wrong. Two runs must be byte-identical.
 - **refuted:** a count differs for a stated, concrete case, or the rule gives
   another result;
 - **undecided:** a check cannot run.
+
+## Sample result (written before any comparison with an earlier file)
+
+The gate is not met. An exploratory search over v101 readings and line filters, scored
+only on the published selection values, found no set that reaches all of them.
+
+The census therefore uses the nearest sample found, in `sample_rule.json`. It adds two
+corrections to the plan: v101 `#`, `R` and `Z` are unreadable, and lines with a GC2a high
+code are dropped. It gives 227 lines, 261 of 278 shared, 414 GC commas and 379 ZL commas,
+and the per-language and identical-cut counts. It misses the separator total (2,056 against
+2,064) and, with it, the four expected values (by at most 0.11).
+
+As planned, the verdict cannot be "supported".
+
+To show how far the counts depend on the choice, `near_rules.json` fixes five other near
+samples now. Each is counted the same way and reported in `near.csv`.

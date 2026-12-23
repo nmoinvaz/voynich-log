@@ -1,0 +1,8 @@
+[
+ {"name": "primary", "override": {"#": "?", "R": "?", "Z": "?"}, "drop": ["gc_high_code"]},
+ {"name": "no_braces", "override": {"*": "m", "Z": "?"}, "drop": ["zl_braces"]},
+ {"name": "no_pr", "override": {"#": "?", "B": "?", "R": "?", "Z": "?", "*": "m"}, "drop": ["gc_high_code", "type_Pr"]},
+ {"name": "no_alternative", "override": {"$": "?", "&": "?"}, "drop": ["gc_high_code", "zl_alternative", "zl_apostrophe"]},
+ {"name": "no_alternative_bx", "override": {"B": "?", "X": "?", "|": "?"}, "drop": ["gc_high_code", "zl_alternative", "zl_apostrophe"]},
+ {"name": "uncorrected", "override": {}, "drop": []}
+]
