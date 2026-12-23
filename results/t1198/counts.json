@@ -1,0 +1,618 @@
+{
+ "agreement": {
+  "all": 712,
+  "different": 57,
+  "dropped": 60,
+  "kept": 652,
+  "missing": 3
+ },
+ "brute_force_sequences": 3279,
+ "convention": {
+  "agree": "retained",
+  "alt": "first",
+  "end": "ignore",
+  "folio": "rv",
+  "lost_start": "merge",
+  "pages": "AB",
+  "read": "az",
+  "roles": "surviving",
+  "start": "mark+at",
+  "tilde": "join"
+ },
+ "dropped": [
+  [
+   "different",
+   "f1r",
+   23,
+   49
+  ],
+  [
+   "different",
+   "f1v",
+   7,
+   73
+  ],
+  [
+   "different",
+   "f2r",
+   10,
+   96
+  ],
+  [
+   "different",
+   "f3r",
+   8,
+   136
+  ],
+  [
+   "different",
+   "f4v",
+   8,
+   216
+  ],
+  [
+   "different",
+   "f6v",
+   10,
+   298
+  ],
+  [
+   "different",
+   "f7r",
+   3,
+   321
+  ],
+  [
+   "different",
+   "f7v",
+   4,
+   342
+  ],
+  [
+   "different",
+   "f7v",
+   7,
+   346
+  ],
+  [
+   "missing",
+   "f8r",
+   13,
+   372
+  ],
+  [
+   "different",
+   "f9r",
+   4,
+   422
+  ],
+  [
+   "different",
+   "f10r",
+   11,
+   472
+  ],
+  [
+   "different",
+   "f14r",
+   12,
+   582
+  ],
+  [
+   "different",
+   "f16r",
+   13,
+   667
+  ],
+  [
+   "different",
+   "f17r",
+   4,
+   703
+  ],
+  [
+   "different",
+   "f19r",
+   7,
+   801
+  ],
+  [
+   "different",
+   "f24r",
+   7,
+   1009
+  ],
+  [
+   "different",
+   "f25v",
+   7,
+   1078
+  ],
+  [
+   "different",
+   "f26r",
+   6,
+   1093
+  ],
+  [
+   "different",
+   "f26v",
+   4,
+   1110
+  ],
+  [
+   "different",
+   "f34r",
+   8,
+   1421
+  ],
+  [
+   "different",
+   "f34v",
+   1,
+   1438
+  ],
+  [
+   "different",
+   "f36r",
+   1,
+   1512
+  ],
+  [
+   "different",
+   "f37v",
+   3,
+   1577
+  ],
+  [
+   "different",
+   "f42r",
+   15,
+   1791
+  ],
+  [
+   "different",
+   "f44r",
+   7,
+   1891
+  ],
+  [
+   "different",
+   "f49r",
+   5,
+   2104
+  ],
+  [
+   "different",
+   "f49r",
+   13,
+   2113
+  ],
+  [
+   "different",
+   "f49v",
+   20,
+   2152
+  ],
+  [
+   "different",
+   "f76r",
+   16,
+   4153
+  ],
+  [
+   "different",
+   "f76v",
+   8,
+   4211
+  ],
+  [
+   "different",
+   "f76v",
+   24,
+   4229
+  ],
+  [
+   "different",
+   "f78r",
+   21,
+   4402
+  ],
+  [
+   "different",
+   "f79r",
+   11,
+   4493
+  ],
+  [
+   "different",
+   "f81v",
+   26,
+   4792
+  ],
+  [
+   "different",
+   "f82v",
+   13,
+   4875
+  ],
+  [
+   "different",
+   "f82v",
+   33,
+   4899
+  ],
+  [
+   "different",
+   "f83r",
+   5,
+   4928
+  ],
+  [
+   "different",
+   "f83r",
+   29,
+   4955
+  ],
+  [
+   "different",
+   "f83r",
+   32,
+   4959
+  ],
+  [
+   "different",
+   "f84r",
+   45,
+   5090
+  ],
+  [
+   "different",
+   "f84v",
+   9,
+   5112
+  ],
+  [
+   "different",
+   "f85r2",
+   10,
+   5233
+  ],
+  [
+   "different",
+   "f86v6",
+   13,
+   5494
+  ],
+  [
+   "different",
+   "f86v3",
+   5,
+   5599
+  ],
+  [
+   "different",
+   "f89v2",
+   17,
+   5893
+  ],
+  [
+   "different",
+   "f90v2",
+   1,
+   5980
+  ],
+  [
+   "different",
+   "f93v",
+   9,
+   6068
+  ],
+  [
+   "different",
+   "f99v",
+   37,
+   6355
+  ],
+  [
+   "different",
+   "f100v",
+   17,
+   6439
+  ],
+  [
+   "different",
+   "f103r",
+   43,
+   6743
+  ],
+  [
+   "different",
+   "f106r",
+   23,
+   7164
+  ],
+  [
+   "missing",
+   "f106r",
+   29,
+   7174
+  ],
+  [
+   "different",
+   "f113r",
+   19,
+   7983
+  ],
+  [
+   "missing",
+   "f114r",
+   3,
+   8131
+  ],
+  [
+   "different",
+   "f115r",
+   1,
+   8277
+  ],
+  [
+   "different",
+   "f115r",
+   11,
+   8293
+  ],
+  [
+   "different",
+   "f115v",
+   17,
+   8378
+  ],
+  [
+   "different",
+   "f116r",
+   12,
+   8448
+  ],
+  [
+   "different",
+   "f116r",
+   19,
+   8460
+  ]
+ ],
+ "gc_forward": [
+  "GC2a-n.txt:50",
+  "GC2a-n.txt:85",
+  "GC2a-n.txt:188",
+  "GC2a-n.txt:475",
+  "GC2a-n.txt:481",
+  "GC2a-n.txt:486",
+  "GC2a-n.txt:704",
+  "GC2a-n.txt:740",
+  "GC2a-n.txt:758",
+  "GC2a-n.txt:780",
+  "GC2a-n.txt:790",
+  "GC2a-n.txt:806",
+  "GC2a-n.txt:819",
+  "GC2a-n.txt:823",
+  "GC2a-n.txt:928",
+  "GC2a-n.txt:1038",
+  "GC2a-n.txt:1141",
+  "GC2a-n.txt:1170",
+  "GC2a-n.txt:1190",
+  "GC2a-n.txt:1197",
+  "GC2a-n.txt:1200",
+  "GC2a-n.txt:1346",
+  "GC2a-n.txt:1384",
+  "GC2a-n.txt:1404",
+  "GC2a-n.txt:1412",
+  "GC2a-n.txt:1436",
+  "GC2a-n.txt:1442",
+  "GC2a-n.txt:1448",
+  "GC2a-n.txt:1628",
+  "GC2a-n.txt:1640",
+  "GC2a-n.txt:1650",
+  "GC2a-n.txt:2809",
+  "GC2a-n.txt:2829",
+  "GC2a-n.txt:2917",
+  "GC2a-n.txt:2989",
+  "GC2a-n.txt:3059",
+  "GC2a-n.txt:3062",
+  "GC2a-n.txt:3065",
+  "GC2a-n.txt:3089",
+  "GC2a-n.txt:3103",
+  "GC2a-n.txt:3239",
+  "GC2a-n.txt:3279",
+  "GC2a-n.txt:3292",
+  "GC2a-n.txt:3355",
+  "GC2a-n.txt:3363",
+  "GC2a-n.txt:3492",
+  "GC2a-n.txt:3508",
+  "GC2a-n.txt:3603",
+  "GC2a-n.txt:3609",
+  "GC2a-n.txt:3873",
+  "GC2a-n.txt:4053",
+  "GC2a-n.txt:4112",
+  "GC2a-n.txt:4734",
+  "GC2a-n.txt:4739",
+  "GC2a-n.txt:5174",
+  "GC2a-n.txt:5358",
+  "GC2a-n.txt:5411",
+  "GC2a-n.txt:5594",
+  "GC2a-n.txt:5603",
+  "GC2a-n.txt:5639",
+  "GC2a-n.txt:5695",
+  "GC2a-n.txt:5796"
+ ],
+ "promotions": {
+  "both": 0,
+  "lower": 4,
+  "neither": 58,
+  "upper": 0
+ },
+ "rows": {
+  "GC2a d>q": {
+   "D1": 37,
+   "D2": -5,
+   "D3": -4,
+   "F": 115,
+   "R": 78,
+   "above": "d",
+   "below": "q",
+   "p_forward": "3.7288536e-06",
+   "p_orientation": "0.011330537",
+   "pairs1": 3271,
+   "pairs2": 2525,
+   "pairs3": 1858,
+   "paragraphs": 750,
+   "rate1": "0.0113115",
+   "rate2": "-0.0019802",
+   "rate3": "-0.0021529"
+  },
+  "GC2a o>q": {
+   "D1": 56,
+   "D2": -14,
+   "D3": -1,
+   "F": 128,
+   "R": 72,
+   "above": "o",
+   "below": "q",
+   "p_forward": "1.5784344e-09",
+   "p_orientation": "0.00063597241",
+   "pairs1": 3271,
+   "pairs2": 2525,
+   "pairs3": 1858,
+   "paragraphs": 750,
+   "rate1": "0.0171201",
+   "rate2": "-0.0055446",
+   "rate3": "-0.0005382"
+  },
+  "GC2a q>ch": {
+   "D1": 37,
+   "D2": 0,
+   "D3": 6,
+   "F": 62,
+   "R": 25,
+   "above": "q",
+   "below": "ch",
+   "p_forward": "6.7408361e-10",
+   "p_orientation": "2.0161227e-05",
+   "pairs1": 3271,
+   "pairs2": 2525,
+   "pairs3": 1858,
+   "paragraphs": 750,
+   "rate1": "0.0113115",
+   "rate2": "0.0000000",
+   "rate3": "0.0032293"
+  },
+  "ZL-agree d>q": {
+   "D1": 38,
+   "D2": -6,
+   "D3": 1,
+   "F": 100,
+   "R": 62,
+   "above": "d",
+   "below": "q",
+   "p_forward": "4.9881901e-07",
+   "p_orientation": "0.0020383138",
+   "pairs1": 2895,
+   "pairs2": 2244,
+   "pairs3": 1653,
+   "paragraphs": 652,
+   "rate1": "0.0131261",
+   "rate2": "-0.0026738",
+   "rate3": "0.0006050"
+  },
+  "ZL-agree o>q": {
+   "D1": 52,
+   "D2": -11,
+   "D3": -1,
+   "F": 111,
+   "R": 59,
+   "above": "o",
+   "below": "q",
+   "p_forward": "1.2067511e-08",
+   "p_orientation": "0.00090260354",
+   "pairs1": 2895,
+   "pairs2": 2244,
+   "pairs3": 1653,
+   "paragraphs": 652,
+   "rate1": "0.0179620",
+   "rate2": "-0.0049020",
+   "rate3": "-0.0006050"
+  },
+  "ZL-agree q>ch": {
+   "D1": 35,
+   "D2": 0,
+   "D3": 2,
+   "F": 52,
+   "R": 17,
+   "above": "q",
+   "below": "ch",
+   "p_forward": "5.2647759e-10",
+   "p_orientation": "2.5362716e-05",
+   "pairs1": 2895,
+   "pairs2": 2244,
+   "pairs3": 1653,
+   "paragraphs": 652,
+   "rate1": "0.0120898",
+   "rate2": "0.0000000",
+   "rate3": "0.0012099"
+  },
+  "ZL3b d>q": {
+   "D1": 43,
+   "D2": -4,
+   "D3": -3,
+   "F": 119,
+   "R": 76,
+   "above": "d",
+   "below": "q",
+   "p_forward": "2.7598842e-07",
+   "p_orientation": "0.0019240145",
+   "pairs1": 3311,
+   "pairs2": 2600,
+   "pairs3": 1951,
+   "paragraphs": 712,
+   "rate1": "0.0129870",
+   "rate2": "-0.0015385",
+   "rate3": "-0.0015377"
+  },
+  "ZL3b o>q": {
+   "D1": 54,
+   "D2": -16,
+   "D3": -1,
+   "F": 130,
+   "R": 76,
+   "above": "o",
+   "below": "q",
+   "p_forward": "5.278248e-10",
+   "p_orientation": "0.00015788611",
+   "pairs1": 3311,
+   "pairs2": 2600,
+   "pairs3": 1951,
+   "paragraphs": 712,
+   "rate1": "0.0163093",
+   "rate2": "-0.0061538",
+   "rate3": "-0.0005126"
+  },
+  "ZL3b q>ch": {
+   "D1": 40,
+   "D2": -1,
+   "D3": 3,
+   "F": 63,
+   "R": 23,
+   "above": "q",
+   "below": "ch",
+   "p_forward": "6.8256743e-12",
+   "p_orientation": "1.9988292e-06",
+   "pairs1": 3311,
+   "pairs2": 2600,
+   "pairs3": 1951,
+   "paragraphs": 712,
+   "rate1": "0.0120809",
+   "rate2": "-0.0003846",
+   "rate3": "0.0015377"
+  }
+ }
+}

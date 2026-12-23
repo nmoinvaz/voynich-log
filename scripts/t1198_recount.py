@@ -8,7 +8,10 @@ from fractions import Fraction
 from math import factorial, prod
 
 FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt", "GC": "GC2a-n.txt"}
-CONV = {"pages": "AB", "read": "az", "alt": "first", "gap": "split", "roles": "surviving"}
+# Judged conventions, the reviewed code's. FIRST holds the values used before reading it.
+CONV = {"pages": "AB", "read": "az", "alt": "first", "tilde": "join", "roles": "surviving",
+        "folio": "rv", "start": "mark+at", "end": "ignore", "lost_start": "merge", "agree": "retained"}
+FIRST = {"folio": "any", "tilde": "split", "start": "mark", "end": "close", "lost_start": "keep", "agree": "all"}
 PAIRS = (("q", "ch"), ("o", "q"), ("d", "q"))
 LOCUS = re.compile(r"<(f[^.>]+)\.(\d+),(.)(..)[^>]*>\s*(.*)")
 GLYPH = re.compile(r"ch|sh|cth|ckh|cph|cfh|.")
@@ -31,7 +34,9 @@ def gc_table():
 
 
 def words_of(text, conv):
-    text = re.sub(r"<->|<~>", "." if conv["gap"] == "split" else "", text)
+    text = text.replace("<->", ".")
+    if conv["tilde"] == "split":
+        text = text.replace("<~>", ".")
     text = re.sub(r"<[^>]*>", "", text)
     pick = 1 if conv["alt"] == "first" else 2
     text = re.sub(r"\[([^:\]]*):([^:\]]*)[^\]]*\]", lambda m: m.group(pick), text)
@@ -56,14 +61,14 @@ def render(word, table, conv):
 def load(dl, name, conv):
     """Paragraphs as lists of lines; a line is (page, locus, file line, first glyph, promoted)."""
     table = gc_table() if name == "GC" else None
-    paras, current, lang, page_seen = [], None, None, None
+    paras, current, lang, page_seen, pending = [], None, None, None, False
     with open(os.path.join(dl, "ivtff", FILES[name]), encoding="latin-1") as fh:
         for number, raw in enumerate(fh, 1):
             if raw.startswith("#"):
                 continue
             head = re.match(r"<(f[^.>]+)>\s*(<!.*>)?", raw)
             if head:
-                page_seen, current = head.group(1), None
+                page_seen, current, pending = head.group(1), None, False
                 found = re.search(r"\$L=(\w)", head.group(2) or "")
                 lang = found.group(1) if found else None
                 continue
@@ -74,21 +79,26 @@ def load(dl, name, conv):
             assert page == page_seen, (name, number)
             if conv["pages"] == "AB" and lang not in ("A", "B"):
                 continue
-            if "<%>" in text:
-                current = []
-                paras.append(current)
-            if current is None:
+            if conv["folio"] == "rv" and not re.fullmatch(r"f\d+[rv]\d?", page):
                 continue
+            start = "<%>" in text or (conv["start"] == "mark+at" and m.group(3) == "@")
             opening, promoted = None, False
             for position, word in enumerate(words_of(text, conv)):
                 eva = render(word, table, conv)
                 if eva:
                     opening, promoted = GLYPH.match(eva).group(), position > 0
                     break
-            current.append((page, locus, number, opening, promoted))
-            if "<$>" in text:
-                current = None
-    return paras
+            if opening is None and conv["lost_start"] == "merge":
+                start = False
+            if start or pending or (current is None and conv["end"] == "ignore" and opening):
+                pending = False
+                current = []
+                paras.append(current)
+            if current is not None:
+                current.append((page, locus, number, opening, promoted))
+                if "<$>" in text and conv["end"] == "close":
+                    current = None
+    return [p for p in paras if any(line[3] for line in p)]
 
 
 def classes(opening, pair):
@@ -187,7 +197,7 @@ def lines_by_key(paras):
     return {(line[0], line[1]): line for para in paras for line in para}
 
 
-def agreement(loaded, unpaged):
+def agreement(loaded, unpaged, conv):
     """ZL paragraphs on whose lines all three readings have the same q, ch or other class."""
     others = [lines_by_key(unpaged[n]) for n in ("IT", "GC")]
     kept, tally, dropped = [], {"all": 0, "missing": 0, "different": 0}, []
@@ -195,6 +205,8 @@ def agreement(loaded, unpaged):
         tally["all"] += 1
         missing = different = None
         for line in para:
+            if conv["agree"] == "retained" and not line[3]:
+                continue
             found = [line] + [o.get((line[0], line[1])) for o in others]
             if any(x is None or x[3] is None for x in found):
                 missing = missing or line
@@ -235,7 +247,7 @@ def forward_cases(paras, name):
 def recount(dl, conv):
     loaded = {n: load(dl, n, conv) for n in FILES}
     every = {n: load(dl, n, dict(conv, pages="all")) for n in FILES}
-    kept, tally, dropped = agreement(loaded, every)
+    kept, tally, dropped = agreement(loaded, every, conv)
     rows = {}
     for label, paras in (("ZL3b", loaded["ZL"]), ("GC2a", loaded["GC"]), ("ZL-agree", kept)):
         for pair in PAIRS:
