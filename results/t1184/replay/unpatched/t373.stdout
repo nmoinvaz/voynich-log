@@ -1,0 +1,16 @@
+## T373: does each herbal page open with its plant's name?
+
+Words cut to 5 letters. Page word: >= 2 times on the page, on <= 10% of other pages. Share of first words that are page words: the page's first word against its other paragraphs' first words; pages with >= 2 paragraphs; null: a random paragraph's first word plays the head (10000 draws).
+
+| Text | Pages | Page head | Other paragraph heads | Difference | z |
+|---|---:|---:|---:|---:|---:|
+| Pliny NH 20-27 | 87 | 0.230 | 0.021 | +0.209 | 4.1 |
+| Dioscorides (Greek) | 84 | 0.250 | 0.081 | +0.169 | 3.5 |
+| Macer (archive corpus) | 30 | 0.167 | 0.067 | +0.100 | 1.3 |
+| Latin Bible, 200-word chunks | 87 | 0.115 | 0.155 | -0.040 | -0.8 |
+| Voynich herbal A+B | 87 | 0.046 | 0.052 | -0.006 | -0.2 |
+| Voynich herbal A | 64 | 0.031 | 0.047 | -0.016 | -1.0 |
+| Voynich herbal B | 23 | 0.000 | 0.043 | -0.043 | -1.4 |
+| Voynich herbal A+B, leading gallows dropped | 87 | 0.023 | 0.061 | -0.038 | -1.6 |
+
+- Rule, fixed before the run: control-failed unless >= 2 of the 3 herbals reach z >= 3 and the Bible stays under z 2. Then Voynich herbal A+B: supported if z >= 3 and its difference is >= half the passing herbals' mean; refuted if z < 2; else undecided. A, B and dropped-gallows rows are descriptive.

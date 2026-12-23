@@ -1,0 +1,63 @@
+++ dirname scripts/t1184_run.sh
++ cd scripts/..
++ out=results/t1184/replay
++ work=/private/tmp/claude-501/t1184
++ jobs='t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs'
++ export TMPDIR=/private/tmp/claude-501/t1184/tmp
++ TMPDIR=/private/tmp/claude-501/t1184/tmp
++ mkdir -p /private/tmp/claude-501/t1184/tmp
++ for r in unpatched rare
++ run unpatched results/t1184/replay/unpatched t086 t123 t127 t156 t201 t294 t363 t365 t373 t413f t386_ab_ends t386_abab t386_two_keys t386_galen_slot t386_planet_cycle t386_copy_runs
++ r=unpatched
++ o=results/t1184/replay/unpatched
++ shift 2
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t086
++ echo 'exit 0 : t785_run.sh unpatched t086'
+exit 0 : t785_run.sh unpatched t086
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t123
++ echo 'exit 0 : t785_run.sh unpatched t123'
+exit 0 : t785_run.sh unpatched t123
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t127
++ echo 'exit 0 : t785_run.sh unpatched t127'
+exit 0 : t785_run.sh unpatched t127
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t156
++ echo 'exit 0 : t785_run.sh unpatched t156'
+exit 0 : t785_run.sh unpatched t156
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t201
++ echo 'exit 0 : t785_run.sh unpatched t201'
+exit 0 : t785_run.sh unpatched t201
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t294
++ echo 'exit 0 : t785_run.sh unpatched t294'
+exit 0 : t785_run.sh unpatched t294
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t363
++ echo 'exit 0 : t785_run.sh unpatched t363'
+exit 0 : t785_run.sh unpatched t363
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t365
++ echo 'exit 0 : t785_run.sh unpatched t365'
+exit 0 : t785_run.sh unpatched t365
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t373
++ echo 'exit 0 : t785_run.sh unpatched t373'
+exit 0 : t785_run.sh unpatched t373
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t413f
++ echo 'exit 0 : t785_run.sh unpatched t413f'
+exit 0 : t785_run.sh unpatched t413f
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_ab_ends
++ echo 'exit 0 : t785_run.sh unpatched t386_ab_ends'
+exit 0 : t785_run.sh unpatched t386_ab_ends
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_abab
++ echo 'exit 0 : t785_run.sh unpatched t386_abab'
+exit 0 : t785_run.sh unpatched t386_abab
++ for j in '"$@"'
++ scripts/t785_run.sh unpatched results/t1184/replay/unpatched t386_two_keys
