@@ -1,11 +1,12 @@
 """T1535: independent recount of T074 (two-syllable units of Latin, Italian, German on the 8 measures).
 
-Syllabifier written from results/t074.md and results/t042.md only (blind pass, rule in
-results/t1535/plan.md). Shared measure library: compare8, numeral_tables, slot_types.
-Use: python3 -I -B scripts/t1535_recount.py DL OUT   (DL = folder holding bible/ and ivtff/)
+Own syllabifier, written from results/t074.md and results/t042.md (blind pass, rule in
+results/t1535/plan.md), with four switches that move it to the conventions found in the reviewed code
+afterwards. Shared measure library: compare8, numeral_tables, slot_types.
+Use: python3 -X utf8 -I -B scripts/t1535_recount.py DL OUT [--reader blind|reviewed] [--toggles]
+     (DL = folder holding bible/ and ivtff/)
 """
 import csv
-import random
 import re
 import statistics
 import sys
@@ -16,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 DL = Path(sys.argv[1])
 OUT = Path(sys.argv[2])
+ARGS = sys.argv[3:]
 sys.argv = [sys.argv[0], str(REPO), str(DL / "bible"), str(OUT), str(DL)]
 sys.path.insert(0, str(HERE))
 
@@ -31,22 +33,33 @@ import slot_types as st  # noqa: E402
 
 LANGS = ("Latin", "Italian", "German")
 ATOMS = {
-    "Latin": ("qu", "ph", "th", "ch", "rh"),
-    "Italian": ("qu", "ch", "gh", "gn", "sc"),
-    "German": ("sch", "qu", "ch", "ph", "th", "ck"),
+    "Latin": ("ph", "th", "ch", "rh"),
+    "Italian": ("ch", "gh", "gn", "sc"),
+    "German": ("sch", "ch", "ph", "th", "ck"),
 }
 STOPS = {"Latin": "bcdfgpt", "Italian": "bcdfgpt", "German": "bcdfgkpt"}
 S_SET = "bcdfgmnpqtv"
-OPT = {"s_split": False}
+VOWLIST = {"Latin": "aeiouy", "Italian": "aeiouàèéìòùí", "German": "aeiouäöüy"}
+ONSET = re.compile(r"^([bcdfgkpt][lr]|qu|ch|th|ph|gn|sc|sch|st|sp|pf|tz|gl)$")
+BLIND = {"vow": "nfd", "qu": "atom", "table": "mine", "cap": "all"}
+REVIEWED = {"vow": "list", "qu": "vowel", "table": "rev", "cap": "40000"}
+OPT = dict(BLIND)
 
 
-def is_vowel(tok):
-    return len(tok) == 1 and unicodedata.normalize("NFD", tok)[0] in "aeiouy"
+def is_vowel(tok, lang):
+    if len(tok) != 1:
+        return False
+    if OPT["vow"] == "list":
+        return tok in VOWLIST[lang]
+    return unicodedata.normalize("NFD", tok)[0] in "aeiouy"
 
 
 def tokens(word, lang):
+    atoms = list(ATOMS[lang]) if OPT["table"] == "mine" else []
+    if OPT["qu"] == "atom":
+        atoms.append("qu")
+    atoms.sort(key=len, reverse=True)
     out, i, w = [], 0, "".join(word)
-    atoms = sorted(ATOMS[lang], key=len, reverse=True)
     while i < len(w):
         for a in atoms:
             if w.startswith(a, i):
@@ -60,6 +73,8 @@ def legal(onset, lang):
     n = len(onset)
     if n == 1:
         return True
+    if OPT["table"] == "rev":
+        return bool(ONSET.match("".join(onset)))
     if lang == "Latin" or lang == "German":
         return n == 2 and onset[0] in STOPS[lang] and onset[1] in "lr"
     if n == 2:
@@ -71,9 +86,9 @@ def syllables(word, lang):
     toks = tokens(word, lang)
     runs, i = [], 0
     while i < len(toks):
-        if is_vowel(toks[i]):
+        if is_vowel(toks[i], lang):
             j = i
-            while j < len(toks) and is_vowel(toks[j]):
+            while j < len(toks) and is_vowel(toks[j], lang):
                 j += 1
             runs.append((i, j)); i = j
         else:
@@ -95,6 +110,11 @@ def syllables(word, lang):
     return out
 
 
+def words_of(lang):
+    w = st.bible(lang)
+    return w if OPT["cap"] == "all" else w[:int(OPT["cap"])]
+
+
 def units_of(words, lang):
     units = []
     for w in words:
@@ -114,25 +134,23 @@ def report_rows():
     return rows
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    keys = c8.setup(REPO, DL)
-    rep = report_rows()
-    assert [syllables(list(w), "Latin") for w in ("principio", "creavit", "terram", "spiritus")] == [
-        ["prin", "ci", "pio"], ["crea", "vit"], ["ter", "ram"], ["spi", "ri", "tus"]]
-    lines, checks, md = [], [], []
+def evaluate(out, spread, keys, rep):
+    out and out.mkdir(parents=True, exist_ok=True)
+    counts, checks, md = [], [], []
     for L in LANGS:
-        words = st.bible(L)
+        words = words_of(L)
         units = units_of(words, L)
         used = [u for u in units if u][:st.CAP]
-        with open(OUT / f"units_{L.lower()}.txt", "w", encoding="utf-8", newline="\n") as f:
-            for u in used:
-                f.write("".join(u) + "\n")
+        if out:
+            with open(out / f"units_{L.lower()}.txt", "w", encoding="utf-8", newline="\n") as f:
+                for u in used:
+                    f.write("".join(u) + "\n")
+            with open(out / f"syllables_{L.lower()}.txt", "w", encoding="utf-8", newline="\n") as f:
+                for w in words[:40000]:
+                    f.write("-".join(syllables(w, L)) + "\n")
         m, ok = c8.score(units)
-        spread = [nt_.near_ratio(used, seed=s) for s in range(1, 21)]
-        sd = statistics.pstdev(spread)
-        n_syll = sum(len(syllables(w, L)) for w in words)
-        lines.append((L, len(words), n_syll, len(units), len(used), sd))
+        sd = statistics.pstdev([nt_.near_ratio(used, seed=s) for s in range(1, 21)]) if spread else float("nan")
+        counts.append((L, len(words), sum(len(syllables(w, L)) for w in words), len(units), len(used), sd))
         md.append(c8.row(f"{L}, two syllables per unit", m, ok))
         n, cells = rep[L]
         for k, cell in zip(keys, cells[:8]):
@@ -142,19 +160,45 @@ def main():
         mine = f"{len(ok)}/8"
         checks.append([L, "score", mine, cells[8], "match" if mine == cells[8] else "FAIL",
                        f"results/t074.md:{n}", ""])
-        checks.append([L, "near-ratio seed sd (seeds 1-20)", f"{sd:.6f}", "", "info", "", ""])
-    with open(OUT / "checks.csv", "w", encoding="utf-8", newline="") as f:
+    return counts, checks, md
+
+
+def write_csv(path, header, rows):
+    with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["language", "measure", "mine", "t074.md", "result", "case", "raw"])
-        w.writerows(checks)
-    with open(OUT / "counts.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["language", "words", "syllables", "units", "units_scored", "near_ratio_sd"])
-        for L, a, b, c, d, sd in lines:
-            w.writerow([L, a, b, c, d, f"{sd:.6f}"])
+        w.writerow(header); w.writerows(rows)
+
+
+def main():
+    reader = ARGS[ARGS.index("--reader") + 1] if "--reader" in ARGS else "blind"
+    keys = c8.setup(REPO, DL)
+    rep = report_rows()
+    OPT.update(BLIND if reader == "blind" else REVIEWED)
+    assert [syllables(list(w), "Latin") for w in ("principio", "creavit", "terram", "spiritus")] == [
+        ["prin", "ci", "pio"], ["crea", "vit"], ["ter", "ram"], ["spi", "ri", "tus"]]
+    if "--toggles" in ARGS:
+        rows = []
+        steps = [("blind", {}), ("vow=list", {"vow": "list"}), ("qu=vowel", {"qu": "vowel"}),
+                 ("table=rev", {"table": "rev"}), ("cap=40000", {"cap": "40000"}),
+                 ("vow+qu", {"vow": "list", "qu": "vowel"}),
+                 ("vow+qu+table", {"vow": "list", "qu": "vowel", "table": "rev"}),
+                 ("reviewed (all four)", dict(REVIEWED))]
+        for name, change in steps:
+            OPT.update(BLIND); OPT.update(change)
+            _, checks, _ = evaluate(None, False, keys, rep)
+            bad = [f"{c[0]} {c[1]}" for c in checks if c[4] == "FAIL"]
+            rows.append([name, len(bad), "; ".join(bad)])
+            print(name, len(bad), flush=True)
+        OUT.mkdir(parents=True, exist_ok=True)
+        write_csv(OUT / "toggles.csv", ["switches moved to the reviewed convention", "failing of 27", "failing cells"], rows)
+        return
+    counts, checks, md = evaluate(OUT, True, keys, rep)
+    write_csv(OUT / "checks.csv", ["language", "measure", "mine", "t074.md", "result", "case", "raw"], checks)
+    write_csv(OUT / "counts.csv", ["language", "words", "syllables", "units", "units_scored", "near_ratio_sd_seeds_1_20"],
+              [[a, b, c, d, e, f"{sd:.6f}"] for a, b, c, d, e, sd in counts])
     (OUT / "table.md").write_text(c8.header() + "\n".join(md) + "\n", encoding="utf-8", newline="\n")
     print((OUT / "table.md").read_text(encoding="utf-8"))
-    print(sum(1 for c in checks if c[4] == "FAIL"), "failing checks of", sum(1 for c in checks if c[4] != "info"))
+    print(sum(1 for c in checks if c[4] == "FAIL"), "failing checks of", len(checks))
 
 
 main()

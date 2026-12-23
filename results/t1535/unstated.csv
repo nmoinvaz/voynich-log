@@ -1,0 +1,15 @@
+step,my blind convention,reviewed convention (adopted for the judged run),effect on the 27 deciding values,effect on units
+onset table (where a consonant cluster is cut),per-language tables: stop+l/r; Italian s+consonant and s+stop+l/r; Latin and German s splits after s,"one table for all three languages: [bcdfgkpt][lr], qu, ch, th, ph, gn, sc, sch, st, sp, pf, tz, gl; longest of 3 or 2 letters, else 1",2 fail without it (Latin next word one-off 0.42 vs 0.43; Italian two-way pairs 53% vs 54%); 0 fail with it (toggle table=rev alone),"words differing in the first 40,000: 1482 Latin, 378 Italian, 548 German; unit lines differing in the first 20,000: 132, 24, 106"
+digraphs as single letters,"ch gh gn sc (Italian), ph th ch rh (Latin), sch ch ph th ck (German) never split",no atoms; a cluster is cut by the table only,moves with the onset table (one switch),e.g. Italian maschio: masc-hio vs ma-schio; German trockene: tro-cke-ne vs troc-ke-ne
+qu,one consonant,"q consonant, u a vowel (its qu entry in the table never matches)",none (toggle qu=vowel),not measured on its own
+vowel set,any letter whose NFD base is a e i o u y,Latin aeiouy; Italian aeiouàèéìòùí; German aeiouäöüy,none (toggle vow=list),not measured on its own
+word cut,"all 60,000 loaded words","first 40,000 words","none (toggle cap=40000); the first 20,000 units come from the first 15,000 words or fewer",none
+vowel runs,"maximal run is one nucleus, no hiatus split",same (regex [vowels]+),none,crea-vit in the report implies it
+consonants after the last vowel,stay with the last syllable,same (tail appended),none,none
+word with no vowel,one syllable,one syllable,none,none
+pairing,"syllables 1+2, 3+4, odd one alone, per word (stated by T074)",same,none,none
+unit symbols,"letters of the joined pair, no hyphen",same (list of letters),none,none
+loader and cut,"slot_types.bible: NFC, lower case, letters and marks; 20,000 unit cap in compare8",same shared library,none,none
+next word one-off draw,"numeral_tables.near_ratio, random.Random(0), fixed in the library",same,"bit-identical when units are identical (they are in the judged run); seed 1-20 sd 0.0106 Latin, 0.0083 Italian, 0.0152 German",none
+rounding edge,Italian two-way pairs 0.534849 prints 53%,0.535318 prints 54%,the report's 54% sits 0.0003 above the 53.5% rounding line,none
+Python,3.10.0 (system); sum() is not compensated before 3.12,same,none seen; recorded because compensated sums can flip thresholds,none
