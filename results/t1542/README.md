@@ -80,7 +80,8 @@ t051_uniformity, the t044 spectrum, the T110/T116, T421d, T055 or T074 code, or 
 The code is my own: a fresh IVTFF reader, a part-by-part DP, direct enumeration and integer
 convolution. I did not open any t1131, t1125, t495 or t482 script before the counts were pushed.
 I did read, before counting, the T1131 and T1125 issues, the reports of T1131, T1125, T495 and T482,
-the ledger rows and F1216, F1206 and F561. T1131's report prints its per-page tables, forced-page
+the ledger rows and F1216, F1206 and F561. After the counts were pushed I printed lines 1-75 of `scripts/t1131_recount.py` (imports, frame,
+reader) and nothing else from any reviewed script. T1131's report prints its per-page tables, forced-page
 count and expectations, so the targets were not blind; the toy checks and mutations were frozen in
 `plan.md` first and the targets were copied from those reports.
 
