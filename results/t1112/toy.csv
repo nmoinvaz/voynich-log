@@ -1,0 +1,11 @@
+check,expected,actual,pass
+coordinates,"[(0, 1), (2, 1), (4, 1), (6, 1), (8, 1), (10, 1), (12, 1), (14, None), (17, 1)]","[(0, 1), (2, 1), (4, 1), (6, 1), (8, 1), (10, 1), (12, 1), (14, None), (17, 1)]",True
+gap flags,"[False, True, True]","[False, True, True]",True
+eligible edges,2,2,True
+residuals,"[0, -1, 0, 0, 1, 0]","[0.0, -1.0, 0.0, 0.0, 1.0, 0.0]",True
+mean square,1.0,1.0,True
+inclusive boundaries,"(8, [0])","(8.0, [0])",True
+left plant,"(2.0, 0.01)","(2.0, 0.01)",True
+vertical plant,"(4.0, 0.01)","(4.0, 0.01)",True
+raw draw 0,0xa30febcfd9c2825f,0xa30febcfd9c2825f,True
+raw draw 3735928495,0x60d24054e17a0698,0x60d24054e17a0698,True
