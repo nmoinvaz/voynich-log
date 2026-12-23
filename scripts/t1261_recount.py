@@ -8,11 +8,16 @@ from collections import Counter, defaultdict
 
 READINGS = (("ZL", "ZL3b-n.txt"), ("IT2a", "IT2a-n.txt"))
 GLYPH = re.compile("cth|ckh|cph|cfh|ch|sh|.")
+# Steps T622's plan leaves open: False is the blind reading, True the reviewed code's.
+STEPS = ("unreadable_dropped", "intrusion_tilde_joins", "locus_at_opens_paragraph",
+         "lettered_pages_only", "crossfit_log_ratio", "plant_types_two_glyphs")
+REVIEWED = set()
+FOLD = {"of": lambda par: par % 2}
 
 
 def load(path):
     """B paragraph lines as dicts; a word of None is unreadable."""
-    lines, meta, page, first = [], {}, None, False
+    lines, meta, page, par, seen = [], {}, None, -1, None
     with open(path, encoding="latin-1") as fh:
         for raw in fh:
             raw = raw.rstrip("\n")
@@ -21,19 +26,31 @@ def load(path):
                 page = head.group(1)
                 meta = dict(re.findall(r"\$(\w)=(\w)", head.group(2)))
                 continue
-            loc = re.match(r"<(f\w+)\.\w+,.(\w)\w?>\s*(.*)", raw)
-            if not loc or loc.group(2) != "P" or meta.get("L") != "B":
+            loc = re.match(r"<(f\w+)\.\w+,(.)(\w)\w?>\s*(.*)", raw)
+            if not loc or loc.group(3) != "P" or meta.get("L") != "B":
                 continue
-            text = loc.group(3)
-            first = "<%>" in text
-            text = text.replace("<->", ".").replace("<~>", ".")
+            if "lettered_pages_only" in REVIEWED and not re.fullmatch(r"f\d+[rv]\d?", page):
+                continue
+            text = loc.group(4)
+            first = "<%>" in text or ("locus_at_opens_paragraph" in REVIEWED and loc.group(2) == "@")
+            text = text.replace("<->", ".")
+            if "intrusion_tilde_joins" not in REVIEWED:
+                text = text.replace("<~>", ".")
             text = re.sub(r"<[^>]*>", "", text)
             text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-            text = re.sub(r"[{}'\s]", "", text)
-            text = re.sub(r"@\d+;", "?", text)
-            words = [None if "?" in w else w for w in re.split(r"[.,]", text) if w]
-            if words:
-                lines.append({"page": page, "sec": meta.get("I"), "first": first, "words": words})
+            if "unreadable_dropped" in REVIEWED:
+                text = re.sub(r"[{}]", "", text)
+                words = [w for w in re.split(r"[.,]", text) if re.fullmatch("[a-z]+", w)]
+            else:
+                text = re.sub(r"[{}'\s]", "", text)
+                text = re.sub(r"@\d+;", "?", text)
+                words = [None if "?" in w else w for w in re.split(r"[.,]", text) if w]
+            if not words:
+                continue
+            if first or page != seen:
+                par, first, seen = par + 1, True, page
+            lines.append({"page": page, "sec": meta.get("I"), "first": first, "par": par,
+                          "words": words})
     return lines
 
 
@@ -71,16 +88,64 @@ def scorer(lines):
     return score
 
 
+def crossfit_scorer(lines):
+    """Sum of the three junction log ratios, from tables of the other half of the paragraphs."""
+    tables = []
+    for fold in (0, 1):
+        sides = {"left": Counter(), "right": Counter(), "bridge": Counter()}
+        for line in lines:
+            if FOLD["of"](line["par"]) not in (fold, None):
+                continue
+            w = [glyphs(x) if x else None for x in line["words"]]
+            for k in range(len(w) - 1):
+                if not (w[k] and w[k + 1]):
+                    continue
+                x, y = w[k][-1], w[k + 1][0]
+                sides["bridge"][x, y] += 1
+                if k + 1 <= len(w) - 2:
+                    sides["left"][y, x] += 1
+                if k >= 1:
+                    sides["right"][x, y] += 1
+        out = {}
+        for side, pairs in sides.items():
+            given, marginal = Counter(), Counter()
+            for (g, v), n in pairs.items():
+                given[g] += n
+                marginal[v] += n
+            out[side] = pairs, given, marginal, len(marginal), sum(marginal.values())
+        tables.append(out)
+
+    def ratio(table, g, v):
+        pairs, given, marginal, size, total = table
+        pm = (marginal[v] + 0.5) / (total + 0.5 * size)
+        pc = (pairs[g, v] + 0.5) / (given[g] + 0.5 * size) if given[g] else pm
+        return pc, pm
+
+    def score(l, w, r, par):
+        half = FOLD["of"](par)
+        t = tables[0 if half is None else 1 - half]
+        w = glyphs(w)
+        x, y = glyphs(l)[-1], glyphs(r)[0]
+        pxf, px = ratio(t["left"], w[0], x)
+        pyx, pyb = ratio(t["bridge"], x, y)
+        pyl, py = ratio(t["right"], w[-1], y)
+        return math.log(px / pxf) + math.log(pyx / pyb) + math.log(py / pyl)
+
+    return score
+
+
 def eligible(lines):
     """Exposure positions: mid-line, after the paragraph's first line, all three words readable."""
-    score = scorer(lines)
+    crossfit = "crossfit_log_ratio" in REVIEWED
+    score = crossfit_scorer(lines) if crossfit else scorer(lines)
     for line in lines:
         if line["first"]:
             continue
         w = line["words"]
         for i in range(1, len(w) - 1):
             if w[i - 1] and w[i] and w[i + 1]:
-                yield line["sec"], line["page"], w[i], score(w[i - 1], w[i], w[i + 1])
+                yield line["sec"], line["page"], w[i], score(w[i - 1], w[i], w[i + 1],
+                                                       *([line["par"]] if crossfit else []))
 
 
 class Exposure:
@@ -144,11 +209,14 @@ def shuffled(lines, rng):
 
 def plant(lines, rate, concentrated, rng):
     types = sorted({w for line in lines for w in line["words"] if w})
+    donors = types
+    if "plant_types_two_glyphs" in REVIEWED:
+        donors = [w for w in types if len(glyphs(w)) >= 2]
     body = sum(len(line["words"]) for line in lines if not line["first"])
     n = round(body * rate / (1 - rate))
     used, new = set(types), []
     while len(new) < n:
-        a, b = glyphs(rng.choice(types)), glyphs(rng.choice(types))
+        a, b = glyphs(rng.choice(donors)), glyphs(rng.choice(donors))
         word = "".join(a[:len(a) // 2] + b[len(b) // 2:])
         if word not in used:
             used.add(word)
@@ -171,8 +239,48 @@ def plant(lines, rate, concentrated, rng):
     return out, n
 
 
+def effects(data):
+    """Excess and counts when one step is switched back to the blind reading, or switched alone."""
+    print("base step reading eligible selected excess p".replace(" ", "\t"))
+    real = [s for s in STEPS if s != "plant_types_two_glyphs"]
+    cases = [("reviewed", "none", set(real))]
+    cases += [("reviewed", s, set(real) - {s}) for s in real]
+    cases += [("blind", "none", set())] + [("blind", s, {s}) for s in real]
+    for base, step, on in cases:
+        REVIEWED.clear()
+        REVIEWED.update(on)
+        for name, filename in READINGS:
+            r = analyze(load(os.path.join(data, filename)), 1, 1, "tie", "null")
+            print(base, step, name, r["eligible"], r["selected"], f"{r['excess']:.3f}",
+                  f"{r['p']:.3f}", sep="\t")
+
+
+def folds(data):
+    """Exploratory: the reviewed reading under other splits of the paragraphs for cross-fitting."""
+    REVIEWED.update(STEPS)
+    print("split reading excess p".replace(" ", "\t"))
+    texts = [(name, load(os.path.join(data, f))) for name, f in READINGS]
+    splits = [("parity", lambda par: par % 2),
+              ("none", lambda par: None)]
+    for k in range(200):
+        rng = random.Random(f"fold-{k}")
+        half = [rng.randrange(2) for _ in range(2000)]
+        splits.append((f"random-{k}", lambda par, half=half: half[par]))
+    for label, fold in splits:
+        FOLD["of"] = fold
+        for name, lines in texts:
+            r = analyze(lines, 1, 1, "tie", "null")
+            print(label, name, f"{r['excess']:.3f}", f"{r['p']:.3f}", sep="\t")
+
+
 def main():
     data = os.path.join(sys.argv[1], "ivtff")
+    if "--folds" in sys.argv:
+        return folds(data)
+    if "--effects" in sys.argv:
+        return effects(data)
+    if "--reviewed" in sys.argv:
+        REVIEWED.update(STEPS)
     real, ties, control = [], [], []
     for name, filename in READINGS:
         lines = load(os.path.join(data, filename))

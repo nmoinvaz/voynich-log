@@ -1,0 +1,537 @@
+name,source,T622,recount,tolerance,pass
+ZL 1 eligible,results/t622/t622.md:31,1261,1261,exact,yes
+ZL 1 selected,results/t622/t622.md:31,63,63,exact,yes
+ZL 1 excess,results/t622/t622.md:31,26.919,26.919,exact,yes
+ZL 1 p,results/t622/t622.md:31,0.006,0.005,0.0067,yes
+ZL 1 flag,results/t622/t622.md:31,True,True,same,yes
+ZL 1 eligible,findings.csv:696,1261,1261,exact,yes
+ZL 1 selected,findings.csv:696,63,63,exact,yes
+ZL 1 excess,findings.csv:696,26.9,26.9,exact,yes
+ZL 1 p,findings.csv:696,0.006,0.005,0.0067,yes
+ZL 2-4 eligible,results/t622/t622.md:32,1222,1222,exact,yes
+ZL 2-4 selected,results/t622/t622.md:32,61,61,exact,yes
+ZL 2-4 excess,results/t622/t622.md:32,8.711,8.711,exact,yes
+ZL 2-4 p,results/t622/t622.md:32,0.151,0.137,0.0326,yes
+ZL 2-4 flag,results/t622/t622.md:32,False,False,same,yes
+ZL 2-4 p,findings.csv:696,0.15,0.137,0.0326,yes
+IT2a 1 eligible,results/t622/t622.md:33,1290,1290,exact,yes
+IT2a 1 selected,results/t622/t622.md:33,64,64,exact,yes
+IT2a 1 excess,results/t622/t622.md:33,24.501,24.501,exact,yes
+IT2a 1 p,results/t622/t622.md:33,0.006,0.004,0.0060,yes
+IT2a 1 flag,results/t622/t622.md:33,True,True,same,yes
+IT2a 1 eligible,findings.csv:696,1290,1290,exact,yes
+IT2a 1 selected,findings.csv:696,64,64,exact,yes
+IT2a 1 excess,findings.csv:696,24.5,24.5,exact,yes
+IT2a 1 p,findings.csv:696,0.006,0.004,0.0060,yes
+IT2a 2-4 eligible,results/t622/t622.md:34,1231,1231,exact,yes
+IT2a 2-4 selected,results/t622/t622.md:34,62,62,exact,yes
+IT2a 2-4 excess,results/t622/t622.md:34,6.283,6.283,exact,yes
+IT2a 2-4 p,results/t622/t622.md:34,0.192,0.183,0.0367,yes
+IT2a 2-4 flag,results/t622/t622.md:34,False,False,same,yes
+IT2a 2-4 p,findings.csv:696,0.19,0.183,0.0367,yes
+ZL 0.03 cluster detections,results/t622/t622.md:14,20,20,2.05,yes
+ZL 0.03 cluster detections,findings.csv:696,20,20,2.05,yes
+ZL 0.03 cluster runs,results/t622/t622.md:14,20,20,exact,yes
+ZL 0.03 even detections,results/t622/t622.md:14,0,1,3.46,yes
+ZL 0.03 even detections,findings.csv:696,0,1,3.46,yes
+ZL 0.03 even runs,results/t622/t622.md:14,20,20,exact,yes
+ZL 3% gate,results/t622/t622.md:19,True,True,same,yes
+ZL swapped labels stop the gate,results/t622/t622.md:19,True,True,same,yes
+IT2a 0.03 cluster detections,results/t622/t622.md:15,20,20,2.05,yes
+IT2a 0.03 cluster detections,findings.csv:696,20,20,2.05,yes
+IT2a 0.03 cluster runs,results/t622/t622.md:15,20,20,exact,yes
+IT2a 0.03 even detections,results/t622/t622.md:15,0,0,2.05,yes
+IT2a 0.03 even detections,findings.csv:696,0,0,2.05,yes
+IT2a 0.03 even runs,results/t622/t622.md:15,20,20,exact,yes
+IT2a 3% gate,results/t622/t622.md:19,True,True,same,yes
+IT2a swapped labels stop the gate,results/t622/t622.md:19,True,True,same,yes
+ZL 0.01 cluster detections,results/t622/t622.md:16,17,18,4.34,yes
+ZL 0.01 cluster detections,findings.csv:696,17,18,4.34,yes
+ZL 0.01 cluster runs,results/t622/t622.md:16,20,20,exact,yes
+ZL 0.01 even detections,results/t622/t622.md:16,0,0,2.05,yes
+ZL 0.01 even runs,results/t622/t622.md:16,20,20,exact,yes
+IT2a 0.01 cluster detections,results/t622/t622.md:17,16,18,4.34,yes
+IT2a 0.01 cluster detections,findings.csv:696,16,18,4.34,yes
+IT2a 0.01 cluster runs,results/t622/t622.md:17,20,20,exact,yes
+IT2a 0.01 even detections,results/t622/t622.md:17,1,0,2.05,yes
+IT2a 0.01 even runs,results/t622/t622.md:17,20,20,exact,yes
+ZL 62200 0.03 even inserted,results/t622/controls.tsv:2,564,564,exact,yes
+ZL 62200 0.03 even eligible,results/t622/controls.tsv:2,1825,1825,exact,yes
+ZL 62200 0.03 even top,results/t622/controls.tsv:2,91,91,exact,yes
+ZL 62200 0.03 cluster inserted,results/t622/controls.tsv:3,564,564,exact,yes
+ZL 62200 0.03 cluster eligible,results/t622/controls.tsv:3,1825,1825,exact,yes
+ZL 62200 0.03 cluster top,results/t622/controls.tsv:3,91,91,exact,yes
+ZL 62200 0.01 even inserted,results/t622/controls.tsv:4,184,184,exact,yes
+ZL 62200 0.01 even eligible,results/t622/controls.tsv:4,1445,1445,exact,yes
+ZL 62200 0.01 even top,results/t622/controls.tsv:4,72,72,exact,yes
+ZL 62200 0.01 cluster inserted,results/t622/controls.tsv:5,184,184,exact,yes
+ZL 62200 0.01 cluster eligible,results/t622/controls.tsv:5,1445,1445,exact,yes
+ZL 62200 0.01 cluster top,results/t622/controls.tsv:5,72,72,exact,yes
+ZL 62201 0.03 even inserted,results/t622/controls.tsv:6,564,564,exact,yes
+ZL 62201 0.03 even eligible,results/t622/controls.tsv:6,1825,1825,exact,yes
+ZL 62201 0.03 even top,results/t622/controls.tsv:6,91,91,exact,yes
+ZL 62201 0.03 cluster inserted,results/t622/controls.tsv:7,564,564,exact,yes
+ZL 62201 0.03 cluster eligible,results/t622/controls.tsv:7,1825,1825,exact,yes
+ZL 62201 0.03 cluster top,results/t622/controls.tsv:7,91,91,exact,yes
+ZL 62201 0.01 even inserted,results/t622/controls.tsv:8,184,184,exact,yes
+ZL 62201 0.01 even eligible,results/t622/controls.tsv:8,1445,1445,exact,yes
+ZL 62201 0.01 even top,results/t622/controls.tsv:8,72,72,exact,yes
+ZL 62201 0.01 cluster inserted,results/t622/controls.tsv:9,184,184,exact,yes
+ZL 62201 0.01 cluster eligible,results/t622/controls.tsv:9,1445,1445,exact,yes
+ZL 62201 0.01 cluster top,results/t622/controls.tsv:9,72,72,exact,yes
+ZL 62202 0.03 even inserted,results/t622/controls.tsv:10,564,564,exact,yes
+ZL 62202 0.03 even eligible,results/t622/controls.tsv:10,1825,1825,exact,yes
+ZL 62202 0.03 even top,results/t622/controls.tsv:10,91,91,exact,yes
+ZL 62202 0.03 cluster inserted,results/t622/controls.tsv:11,564,564,exact,yes
+ZL 62202 0.03 cluster eligible,results/t622/controls.tsv:11,1825,1825,exact,yes
+ZL 62202 0.03 cluster top,results/t622/controls.tsv:11,91,91,exact,yes
+ZL 62202 0.01 even inserted,results/t622/controls.tsv:12,184,184,exact,yes
+ZL 62202 0.01 even eligible,results/t622/controls.tsv:12,1445,1445,exact,yes
+ZL 62202 0.01 even top,results/t622/controls.tsv:12,72,72,exact,yes
+ZL 62202 0.01 cluster inserted,results/t622/controls.tsv:13,184,184,exact,yes
+ZL 62202 0.01 cluster eligible,results/t622/controls.tsv:13,1445,1445,exact,yes
+ZL 62202 0.01 cluster top,results/t622/controls.tsv:13,72,72,exact,yes
+ZL 62203 0.03 even inserted,results/t622/controls.tsv:14,564,564,exact,yes
+ZL 62203 0.03 even eligible,results/t622/controls.tsv:14,1825,1825,exact,yes
+ZL 62203 0.03 even top,results/t622/controls.tsv:14,91,91,exact,yes
+ZL 62203 0.03 cluster inserted,results/t622/controls.tsv:15,564,564,exact,yes
+ZL 62203 0.03 cluster eligible,results/t622/controls.tsv:15,1825,1825,exact,yes
+ZL 62203 0.03 cluster top,results/t622/controls.tsv:15,91,91,exact,yes
+ZL 62203 0.01 even inserted,results/t622/controls.tsv:16,184,184,exact,yes
+ZL 62203 0.01 even eligible,results/t622/controls.tsv:16,1445,1445,exact,yes
+ZL 62203 0.01 even top,results/t622/controls.tsv:16,72,72,exact,yes
+ZL 62203 0.01 cluster inserted,results/t622/controls.tsv:17,184,184,exact,yes
+ZL 62203 0.01 cluster eligible,results/t622/controls.tsv:17,1445,1445,exact,yes
+ZL 62203 0.01 cluster top,results/t622/controls.tsv:17,72,72,exact,yes
+ZL 62204 0.03 even inserted,results/t622/controls.tsv:18,564,564,exact,yes
+ZL 62204 0.03 even eligible,results/t622/controls.tsv:18,1825,1825,exact,yes
+ZL 62204 0.03 even top,results/t622/controls.tsv:18,91,91,exact,yes
+ZL 62204 0.03 cluster inserted,results/t622/controls.tsv:19,564,564,exact,yes
+ZL 62204 0.03 cluster eligible,results/t622/controls.tsv:19,1825,1825,exact,yes
+ZL 62204 0.03 cluster top,results/t622/controls.tsv:19,91,91,exact,yes
+ZL 62204 0.01 even inserted,results/t622/controls.tsv:20,184,184,exact,yes
+ZL 62204 0.01 even eligible,results/t622/controls.tsv:20,1445,1445,exact,yes
+ZL 62204 0.01 even top,results/t622/controls.tsv:20,72,72,exact,yes
+ZL 62204 0.01 cluster inserted,results/t622/controls.tsv:21,184,184,exact,yes
+ZL 62204 0.01 cluster eligible,results/t622/controls.tsv:21,1445,1445,exact,yes
+ZL 62204 0.01 cluster top,results/t622/controls.tsv:21,72,72,exact,yes
+ZL 62205 0.03 even inserted,results/t622/controls.tsv:22,564,564,exact,yes
+ZL 62205 0.03 even eligible,results/t622/controls.tsv:22,1825,1825,exact,yes
+ZL 62205 0.03 even top,results/t622/controls.tsv:22,91,91,exact,yes
+ZL 62205 0.03 cluster inserted,results/t622/controls.tsv:23,564,564,exact,yes
+ZL 62205 0.03 cluster eligible,results/t622/controls.tsv:23,1825,1825,exact,yes
+ZL 62205 0.03 cluster top,results/t622/controls.tsv:23,91,91,exact,yes
+ZL 62205 0.01 even inserted,results/t622/controls.tsv:24,184,184,exact,yes
+ZL 62205 0.01 even eligible,results/t622/controls.tsv:24,1445,1445,exact,yes
+ZL 62205 0.01 even top,results/t622/controls.tsv:24,72,72,exact,yes
+ZL 62205 0.01 cluster inserted,results/t622/controls.tsv:25,184,184,exact,yes
+ZL 62205 0.01 cluster eligible,results/t622/controls.tsv:25,1445,1445,exact,yes
+ZL 62205 0.01 cluster top,results/t622/controls.tsv:25,72,72,exact,yes
+ZL 62206 0.03 even inserted,results/t622/controls.tsv:26,564,564,exact,yes
+ZL 62206 0.03 even eligible,results/t622/controls.tsv:26,1825,1825,exact,yes
+ZL 62206 0.03 even top,results/t622/controls.tsv:26,91,91,exact,yes
+ZL 62206 0.03 cluster inserted,results/t622/controls.tsv:27,564,564,exact,yes
+ZL 62206 0.03 cluster eligible,results/t622/controls.tsv:27,1825,1825,exact,yes
+ZL 62206 0.03 cluster top,results/t622/controls.tsv:27,91,91,exact,yes
+ZL 62206 0.01 even inserted,results/t622/controls.tsv:28,184,184,exact,yes
+ZL 62206 0.01 even eligible,results/t622/controls.tsv:28,1445,1445,exact,yes
+ZL 62206 0.01 even top,results/t622/controls.tsv:28,72,72,exact,yes
+ZL 62206 0.01 cluster inserted,results/t622/controls.tsv:29,184,184,exact,yes
+ZL 62206 0.01 cluster eligible,results/t622/controls.tsv:29,1445,1445,exact,yes
+ZL 62206 0.01 cluster top,results/t622/controls.tsv:29,72,72,exact,yes
+ZL 62207 0.03 even inserted,results/t622/controls.tsv:30,564,564,exact,yes
+ZL 62207 0.03 even eligible,results/t622/controls.tsv:30,1825,1825,exact,yes
+ZL 62207 0.03 even top,results/t622/controls.tsv:30,91,91,exact,yes
+ZL 62207 0.03 cluster inserted,results/t622/controls.tsv:31,564,564,exact,yes
+ZL 62207 0.03 cluster eligible,results/t622/controls.tsv:31,1825,1825,exact,yes
+ZL 62207 0.03 cluster top,results/t622/controls.tsv:31,91,91,exact,yes
+ZL 62207 0.01 even inserted,results/t622/controls.tsv:32,184,184,exact,yes
+ZL 62207 0.01 even eligible,results/t622/controls.tsv:32,1445,1445,exact,yes
+ZL 62207 0.01 even top,results/t622/controls.tsv:32,72,72,exact,yes
+ZL 62207 0.01 cluster inserted,results/t622/controls.tsv:33,184,184,exact,yes
+ZL 62207 0.01 cluster eligible,results/t622/controls.tsv:33,1445,1445,exact,yes
+ZL 62207 0.01 cluster top,results/t622/controls.tsv:33,72,72,exact,yes
+ZL 62208 0.03 even inserted,results/t622/controls.tsv:34,564,564,exact,yes
+ZL 62208 0.03 even eligible,results/t622/controls.tsv:34,1825,1825,exact,yes
+ZL 62208 0.03 even top,results/t622/controls.tsv:34,91,91,exact,yes
+ZL 62208 0.03 cluster inserted,results/t622/controls.tsv:35,564,564,exact,yes
+ZL 62208 0.03 cluster eligible,results/t622/controls.tsv:35,1825,1825,exact,yes
+ZL 62208 0.03 cluster top,results/t622/controls.tsv:35,91,91,exact,yes
+ZL 62208 0.01 even inserted,results/t622/controls.tsv:36,184,184,exact,yes
+ZL 62208 0.01 even eligible,results/t622/controls.tsv:36,1445,1445,exact,yes
+ZL 62208 0.01 even top,results/t622/controls.tsv:36,72,72,exact,yes
+ZL 62208 0.01 cluster inserted,results/t622/controls.tsv:37,184,184,exact,yes
+ZL 62208 0.01 cluster eligible,results/t622/controls.tsv:37,1445,1445,exact,yes
+ZL 62208 0.01 cluster top,results/t622/controls.tsv:37,72,72,exact,yes
+ZL 62209 0.03 even inserted,results/t622/controls.tsv:38,564,564,exact,yes
+ZL 62209 0.03 even eligible,results/t622/controls.tsv:38,1825,1825,exact,yes
+ZL 62209 0.03 even top,results/t622/controls.tsv:38,91,91,exact,yes
+ZL 62209 0.03 cluster inserted,results/t622/controls.tsv:39,564,564,exact,yes
+ZL 62209 0.03 cluster eligible,results/t622/controls.tsv:39,1825,1825,exact,yes
+ZL 62209 0.03 cluster top,results/t622/controls.tsv:39,91,91,exact,yes
+ZL 62209 0.01 even inserted,results/t622/controls.tsv:40,184,184,exact,yes
+ZL 62209 0.01 even eligible,results/t622/controls.tsv:40,1445,1445,exact,yes
+ZL 62209 0.01 even top,results/t622/controls.tsv:40,72,72,exact,yes
+ZL 62209 0.01 cluster inserted,results/t622/controls.tsv:41,184,184,exact,yes
+ZL 62209 0.01 cluster eligible,results/t622/controls.tsv:41,1445,1445,exact,yes
+ZL 62209 0.01 cluster top,results/t622/controls.tsv:41,72,72,exact,yes
+ZL 62210 0.03 even inserted,results/t622/controls.tsv:42,564,564,exact,yes
+ZL 62210 0.03 even eligible,results/t622/controls.tsv:42,1825,1825,exact,yes
+ZL 62210 0.03 even top,results/t622/controls.tsv:42,91,91,exact,yes
+ZL 62210 0.03 cluster inserted,results/t622/controls.tsv:43,564,564,exact,yes
+ZL 62210 0.03 cluster eligible,results/t622/controls.tsv:43,1825,1825,exact,yes
+ZL 62210 0.03 cluster top,results/t622/controls.tsv:43,91,91,exact,yes
+ZL 62210 0.01 even inserted,results/t622/controls.tsv:44,184,184,exact,yes
+ZL 62210 0.01 even eligible,results/t622/controls.tsv:44,1445,1445,exact,yes
+ZL 62210 0.01 even top,results/t622/controls.tsv:44,72,72,exact,yes
+ZL 62210 0.01 cluster inserted,results/t622/controls.tsv:45,184,184,exact,yes
+ZL 62210 0.01 cluster eligible,results/t622/controls.tsv:45,1445,1445,exact,yes
+ZL 62210 0.01 cluster top,results/t622/controls.tsv:45,72,72,exact,yes
+ZL 62211 0.03 even inserted,results/t622/controls.tsv:46,564,564,exact,yes
+ZL 62211 0.03 even eligible,results/t622/controls.tsv:46,1825,1825,exact,yes
+ZL 62211 0.03 even top,results/t622/controls.tsv:46,91,91,exact,yes
+ZL 62211 0.03 cluster inserted,results/t622/controls.tsv:47,564,564,exact,yes
+ZL 62211 0.03 cluster eligible,results/t622/controls.tsv:47,1825,1825,exact,yes
+ZL 62211 0.03 cluster top,results/t622/controls.tsv:47,91,91,exact,yes
+ZL 62211 0.01 even inserted,results/t622/controls.tsv:48,184,184,exact,yes
+ZL 62211 0.01 even eligible,results/t622/controls.tsv:48,1445,1445,exact,yes
+ZL 62211 0.01 even top,results/t622/controls.tsv:48,72,72,exact,yes
+ZL 62211 0.01 cluster inserted,results/t622/controls.tsv:49,184,184,exact,yes
+ZL 62211 0.01 cluster eligible,results/t622/controls.tsv:49,1445,1445,exact,yes
+ZL 62211 0.01 cluster top,results/t622/controls.tsv:49,72,72,exact,yes
+ZL 62212 0.03 even inserted,results/t622/controls.tsv:50,564,564,exact,yes
+ZL 62212 0.03 even eligible,results/t622/controls.tsv:50,1825,1825,exact,yes
+ZL 62212 0.03 even top,results/t622/controls.tsv:50,91,91,exact,yes
+ZL 62212 0.03 cluster inserted,results/t622/controls.tsv:51,564,564,exact,yes
+ZL 62212 0.03 cluster eligible,results/t622/controls.tsv:51,1825,1825,exact,yes
+ZL 62212 0.03 cluster top,results/t622/controls.tsv:51,91,91,exact,yes
+ZL 62212 0.01 even inserted,results/t622/controls.tsv:52,184,184,exact,yes
+ZL 62212 0.01 even eligible,results/t622/controls.tsv:52,1445,1445,exact,yes
+ZL 62212 0.01 even top,results/t622/controls.tsv:52,72,72,exact,yes
+ZL 62212 0.01 cluster inserted,results/t622/controls.tsv:53,184,184,exact,yes
+ZL 62212 0.01 cluster eligible,results/t622/controls.tsv:53,1445,1445,exact,yes
+ZL 62212 0.01 cluster top,results/t622/controls.tsv:53,72,72,exact,yes
+ZL 62213 0.03 even inserted,results/t622/controls.tsv:54,564,564,exact,yes
+ZL 62213 0.03 even eligible,results/t622/controls.tsv:54,1825,1825,exact,yes
+ZL 62213 0.03 even top,results/t622/controls.tsv:54,91,91,exact,yes
+ZL 62213 0.03 cluster inserted,results/t622/controls.tsv:55,564,564,exact,yes
+ZL 62213 0.03 cluster eligible,results/t622/controls.tsv:55,1825,1825,exact,yes
+ZL 62213 0.03 cluster top,results/t622/controls.tsv:55,91,91,exact,yes
+ZL 62213 0.01 even inserted,results/t622/controls.tsv:56,184,184,exact,yes
+ZL 62213 0.01 even eligible,results/t622/controls.tsv:56,1445,1445,exact,yes
+ZL 62213 0.01 even top,results/t622/controls.tsv:56,72,72,exact,yes
+ZL 62213 0.01 cluster inserted,results/t622/controls.tsv:57,184,184,exact,yes
+ZL 62213 0.01 cluster eligible,results/t622/controls.tsv:57,1445,1445,exact,yes
+ZL 62213 0.01 cluster top,results/t622/controls.tsv:57,72,72,exact,yes
+ZL 62214 0.03 even inserted,results/t622/controls.tsv:58,564,564,exact,yes
+ZL 62214 0.03 even eligible,results/t622/controls.tsv:58,1825,1825,exact,yes
+ZL 62214 0.03 even top,results/t622/controls.tsv:58,91,91,exact,yes
+ZL 62214 0.03 cluster inserted,results/t622/controls.tsv:59,564,564,exact,yes
+ZL 62214 0.03 cluster eligible,results/t622/controls.tsv:59,1825,1825,exact,yes
+ZL 62214 0.03 cluster top,results/t622/controls.tsv:59,91,91,exact,yes
+ZL 62214 0.01 even inserted,results/t622/controls.tsv:60,184,184,exact,yes
+ZL 62214 0.01 even eligible,results/t622/controls.tsv:60,1445,1445,exact,yes
+ZL 62214 0.01 even top,results/t622/controls.tsv:60,72,72,exact,yes
+ZL 62214 0.01 cluster inserted,results/t622/controls.tsv:61,184,184,exact,yes
+ZL 62214 0.01 cluster eligible,results/t622/controls.tsv:61,1445,1445,exact,yes
+ZL 62214 0.01 cluster top,results/t622/controls.tsv:61,72,72,exact,yes
+ZL 62215 0.03 even inserted,results/t622/controls.tsv:62,564,564,exact,yes
+ZL 62215 0.03 even eligible,results/t622/controls.tsv:62,1825,1825,exact,yes
+ZL 62215 0.03 even top,results/t622/controls.tsv:62,91,91,exact,yes
+ZL 62215 0.03 cluster inserted,results/t622/controls.tsv:63,564,564,exact,yes
+ZL 62215 0.03 cluster eligible,results/t622/controls.tsv:63,1825,1825,exact,yes
+ZL 62215 0.03 cluster top,results/t622/controls.tsv:63,91,91,exact,yes
+ZL 62215 0.01 even inserted,results/t622/controls.tsv:64,184,184,exact,yes
+ZL 62215 0.01 even eligible,results/t622/controls.tsv:64,1445,1445,exact,yes
+ZL 62215 0.01 even top,results/t622/controls.tsv:64,72,72,exact,yes
+ZL 62215 0.01 cluster inserted,results/t622/controls.tsv:65,184,184,exact,yes
+ZL 62215 0.01 cluster eligible,results/t622/controls.tsv:65,1445,1445,exact,yes
+ZL 62215 0.01 cluster top,results/t622/controls.tsv:65,72,72,exact,yes
+ZL 62216 0.03 even inserted,results/t622/controls.tsv:66,564,564,exact,yes
+ZL 62216 0.03 even eligible,results/t622/controls.tsv:66,1825,1825,exact,yes
+ZL 62216 0.03 even top,results/t622/controls.tsv:66,91,91,exact,yes
+ZL 62216 0.03 cluster inserted,results/t622/controls.tsv:67,564,564,exact,yes
+ZL 62216 0.03 cluster eligible,results/t622/controls.tsv:67,1825,1825,exact,yes
+ZL 62216 0.03 cluster top,results/t622/controls.tsv:67,91,91,exact,yes
+ZL 62216 0.01 even inserted,results/t622/controls.tsv:68,184,184,exact,yes
+ZL 62216 0.01 even eligible,results/t622/controls.tsv:68,1445,1445,exact,yes
+ZL 62216 0.01 even top,results/t622/controls.tsv:68,72,72,exact,yes
+ZL 62216 0.01 cluster inserted,results/t622/controls.tsv:69,184,184,exact,yes
+ZL 62216 0.01 cluster eligible,results/t622/controls.tsv:69,1445,1445,exact,yes
+ZL 62216 0.01 cluster top,results/t622/controls.tsv:69,72,72,exact,yes
+ZL 62217 0.03 even inserted,results/t622/controls.tsv:70,564,564,exact,yes
+ZL 62217 0.03 even eligible,results/t622/controls.tsv:70,1825,1825,exact,yes
+ZL 62217 0.03 even top,results/t622/controls.tsv:70,91,91,exact,yes
+ZL 62217 0.03 cluster inserted,results/t622/controls.tsv:71,564,564,exact,yes
+ZL 62217 0.03 cluster eligible,results/t622/controls.tsv:71,1825,1825,exact,yes
+ZL 62217 0.03 cluster top,results/t622/controls.tsv:71,91,91,exact,yes
+ZL 62217 0.01 even inserted,results/t622/controls.tsv:72,184,184,exact,yes
+ZL 62217 0.01 even eligible,results/t622/controls.tsv:72,1445,1445,exact,yes
+ZL 62217 0.01 even top,results/t622/controls.tsv:72,72,72,exact,yes
+ZL 62217 0.01 cluster inserted,results/t622/controls.tsv:73,184,184,exact,yes
+ZL 62217 0.01 cluster eligible,results/t622/controls.tsv:73,1445,1445,exact,yes
+ZL 62217 0.01 cluster top,results/t622/controls.tsv:73,72,72,exact,yes
+ZL 62218 0.03 even inserted,results/t622/controls.tsv:74,564,564,exact,yes
+ZL 62218 0.03 even eligible,results/t622/controls.tsv:74,1825,1825,exact,yes
+ZL 62218 0.03 even top,results/t622/controls.tsv:74,91,91,exact,yes
+ZL 62218 0.03 cluster inserted,results/t622/controls.tsv:75,564,564,exact,yes
+ZL 62218 0.03 cluster eligible,results/t622/controls.tsv:75,1825,1825,exact,yes
+ZL 62218 0.03 cluster top,results/t622/controls.tsv:75,91,91,exact,yes
+ZL 62218 0.01 even inserted,results/t622/controls.tsv:76,184,184,exact,yes
+ZL 62218 0.01 even eligible,results/t622/controls.tsv:76,1445,1445,exact,yes
+ZL 62218 0.01 even top,results/t622/controls.tsv:76,72,72,exact,yes
+ZL 62218 0.01 cluster inserted,results/t622/controls.tsv:77,184,184,exact,yes
+ZL 62218 0.01 cluster eligible,results/t622/controls.tsv:77,1445,1445,exact,yes
+ZL 62218 0.01 cluster top,results/t622/controls.tsv:77,72,72,exact,yes
+ZL 62219 0.03 even inserted,results/t622/controls.tsv:78,564,564,exact,yes
+ZL 62219 0.03 even eligible,results/t622/controls.tsv:78,1825,1825,exact,yes
+ZL 62219 0.03 even top,results/t622/controls.tsv:78,91,91,exact,yes
+ZL 62219 0.03 cluster inserted,results/t622/controls.tsv:79,564,564,exact,yes
+ZL 62219 0.03 cluster eligible,results/t622/controls.tsv:79,1825,1825,exact,yes
+ZL 62219 0.03 cluster top,results/t622/controls.tsv:79,91,91,exact,yes
+ZL 62219 0.01 even inserted,results/t622/controls.tsv:80,184,184,exact,yes
+ZL 62219 0.01 even eligible,results/t622/controls.tsv:80,1445,1445,exact,yes
+ZL 62219 0.01 even top,results/t622/controls.tsv:80,72,72,exact,yes
+ZL 62219 0.01 cluster inserted,results/t622/controls.tsv:81,184,184,exact,yes
+ZL 62219 0.01 cluster eligible,results/t622/controls.tsv:81,1445,1445,exact,yes
+ZL 62219 0.01 cluster top,results/t622/controls.tsv:81,72,72,exact,yes
+IT2a 62200 0.03 even inserted,results/t622/controls.tsv:82,555,555,exact,yes
+IT2a 62200 0.03 even eligible,results/t622/controls.tsv:82,1845,1845,exact,yes
+IT2a 62200 0.03 even top,results/t622/controls.tsv:82,92,92,exact,yes
+IT2a 62200 0.03 cluster inserted,results/t622/controls.tsv:83,555,555,exact,yes
+IT2a 62200 0.03 cluster eligible,results/t622/controls.tsv:83,1845,1845,exact,yes
+IT2a 62200 0.03 cluster top,results/t622/controls.tsv:83,92,92,exact,yes
+IT2a 62200 0.01 even inserted,results/t622/controls.tsv:84,181,181,exact,yes
+IT2a 62200 0.01 even eligible,results/t622/controls.tsv:84,1471,1471,exact,yes
+IT2a 62200 0.01 even top,results/t622/controls.tsv:84,74,74,exact,yes
+IT2a 62200 0.01 cluster inserted,results/t622/controls.tsv:85,181,181,exact,yes
+IT2a 62200 0.01 cluster eligible,results/t622/controls.tsv:85,1471,1471,exact,yes
+IT2a 62200 0.01 cluster top,results/t622/controls.tsv:85,74,74,exact,yes
+IT2a 62201 0.03 even inserted,results/t622/controls.tsv:86,555,555,exact,yes
+IT2a 62201 0.03 even eligible,results/t622/controls.tsv:86,1845,1845,exact,yes
+IT2a 62201 0.03 even top,results/t622/controls.tsv:86,92,92,exact,yes
+IT2a 62201 0.03 cluster inserted,results/t622/controls.tsv:87,555,555,exact,yes
+IT2a 62201 0.03 cluster eligible,results/t622/controls.tsv:87,1845,1845,exact,yes
+IT2a 62201 0.03 cluster top,results/t622/controls.tsv:87,92,92,exact,yes
+IT2a 62201 0.01 even inserted,results/t622/controls.tsv:88,181,181,exact,yes
+IT2a 62201 0.01 even eligible,results/t622/controls.tsv:88,1471,1471,exact,yes
+IT2a 62201 0.01 even top,results/t622/controls.tsv:88,74,74,exact,yes
+IT2a 62201 0.01 cluster inserted,results/t622/controls.tsv:89,181,181,exact,yes
+IT2a 62201 0.01 cluster eligible,results/t622/controls.tsv:89,1471,1471,exact,yes
+IT2a 62201 0.01 cluster top,results/t622/controls.tsv:89,74,74,exact,yes
+IT2a 62202 0.03 even inserted,results/t622/controls.tsv:90,555,555,exact,yes
+IT2a 62202 0.03 even eligible,results/t622/controls.tsv:90,1845,1845,exact,yes
+IT2a 62202 0.03 even top,results/t622/controls.tsv:90,92,92,exact,yes
+IT2a 62202 0.03 cluster inserted,results/t622/controls.tsv:91,555,555,exact,yes
+IT2a 62202 0.03 cluster eligible,results/t622/controls.tsv:91,1845,1845,exact,yes
+IT2a 62202 0.03 cluster top,results/t622/controls.tsv:91,92,92,exact,yes
+IT2a 62202 0.01 even inserted,results/t622/controls.tsv:92,181,181,exact,yes
+IT2a 62202 0.01 even eligible,results/t622/controls.tsv:92,1471,1471,exact,yes
+IT2a 62202 0.01 even top,results/t622/controls.tsv:92,74,74,exact,yes
+IT2a 62202 0.01 cluster inserted,results/t622/controls.tsv:93,181,181,exact,yes
+IT2a 62202 0.01 cluster eligible,results/t622/controls.tsv:93,1471,1471,exact,yes
+IT2a 62202 0.01 cluster top,results/t622/controls.tsv:93,74,74,exact,yes
+IT2a 62203 0.03 even inserted,results/t622/controls.tsv:94,555,555,exact,yes
+IT2a 62203 0.03 even eligible,results/t622/controls.tsv:94,1845,1845,exact,yes
+IT2a 62203 0.03 even top,results/t622/controls.tsv:94,92,92,exact,yes
+IT2a 62203 0.03 cluster inserted,results/t622/controls.tsv:95,555,555,exact,yes
+IT2a 62203 0.03 cluster eligible,results/t622/controls.tsv:95,1845,1845,exact,yes
+IT2a 62203 0.03 cluster top,results/t622/controls.tsv:95,92,92,exact,yes
+IT2a 62203 0.01 even inserted,results/t622/controls.tsv:96,181,181,exact,yes
+IT2a 62203 0.01 even eligible,results/t622/controls.tsv:96,1471,1471,exact,yes
+IT2a 62203 0.01 even top,results/t622/controls.tsv:96,74,74,exact,yes
+IT2a 62203 0.01 cluster inserted,results/t622/controls.tsv:97,181,181,exact,yes
+IT2a 62203 0.01 cluster eligible,results/t622/controls.tsv:97,1471,1471,exact,yes
+IT2a 62203 0.01 cluster top,results/t622/controls.tsv:97,74,74,exact,yes
+IT2a 62204 0.03 even inserted,results/t622/controls.tsv:98,555,555,exact,yes
+IT2a 62204 0.03 even eligible,results/t622/controls.tsv:98,1845,1845,exact,yes
+IT2a 62204 0.03 even top,results/t622/controls.tsv:98,92,92,exact,yes
+IT2a 62204 0.03 cluster inserted,results/t622/controls.tsv:99,555,555,exact,yes
+IT2a 62204 0.03 cluster eligible,results/t622/controls.tsv:99,1845,1845,exact,yes
+IT2a 62204 0.03 cluster top,results/t622/controls.tsv:99,92,92,exact,yes
+IT2a 62204 0.01 even inserted,results/t622/controls.tsv:100,181,181,exact,yes
+IT2a 62204 0.01 even eligible,results/t622/controls.tsv:100,1471,1471,exact,yes
+IT2a 62204 0.01 even top,results/t622/controls.tsv:100,74,74,exact,yes
+IT2a 62204 0.01 cluster inserted,results/t622/controls.tsv:101,181,181,exact,yes
+IT2a 62204 0.01 cluster eligible,results/t622/controls.tsv:101,1471,1471,exact,yes
+IT2a 62204 0.01 cluster top,results/t622/controls.tsv:101,74,74,exact,yes
+IT2a 62205 0.03 even inserted,results/t622/controls.tsv:102,555,555,exact,yes
+IT2a 62205 0.03 even eligible,results/t622/controls.tsv:102,1845,1845,exact,yes
+IT2a 62205 0.03 even top,results/t622/controls.tsv:102,92,92,exact,yes
+IT2a 62205 0.03 cluster inserted,results/t622/controls.tsv:103,555,555,exact,yes
+IT2a 62205 0.03 cluster eligible,results/t622/controls.tsv:103,1845,1845,exact,yes
+IT2a 62205 0.03 cluster top,results/t622/controls.tsv:103,92,92,exact,yes
+IT2a 62205 0.01 even inserted,results/t622/controls.tsv:104,181,181,exact,yes
+IT2a 62205 0.01 even eligible,results/t622/controls.tsv:104,1471,1471,exact,yes
+IT2a 62205 0.01 even top,results/t622/controls.tsv:104,74,74,exact,yes
+IT2a 62205 0.01 cluster inserted,results/t622/controls.tsv:105,181,181,exact,yes
+IT2a 62205 0.01 cluster eligible,results/t622/controls.tsv:105,1471,1471,exact,yes
+IT2a 62205 0.01 cluster top,results/t622/controls.tsv:105,74,74,exact,yes
+IT2a 62206 0.03 even inserted,results/t622/controls.tsv:106,555,555,exact,yes
+IT2a 62206 0.03 even eligible,results/t622/controls.tsv:106,1845,1845,exact,yes
+IT2a 62206 0.03 even top,results/t622/controls.tsv:106,92,92,exact,yes
+IT2a 62206 0.03 cluster inserted,results/t622/controls.tsv:107,555,555,exact,yes
+IT2a 62206 0.03 cluster eligible,results/t622/controls.tsv:107,1845,1845,exact,yes
+IT2a 62206 0.03 cluster top,results/t622/controls.tsv:107,92,92,exact,yes
+IT2a 62206 0.01 even inserted,results/t622/controls.tsv:108,181,181,exact,yes
+IT2a 62206 0.01 even eligible,results/t622/controls.tsv:108,1471,1471,exact,yes
+IT2a 62206 0.01 even top,results/t622/controls.tsv:108,74,74,exact,yes
+IT2a 62206 0.01 cluster inserted,results/t622/controls.tsv:109,181,181,exact,yes
+IT2a 62206 0.01 cluster eligible,results/t622/controls.tsv:109,1471,1471,exact,yes
+IT2a 62206 0.01 cluster top,results/t622/controls.tsv:109,74,74,exact,yes
+IT2a 62207 0.03 even inserted,results/t622/controls.tsv:110,555,555,exact,yes
+IT2a 62207 0.03 even eligible,results/t622/controls.tsv:110,1845,1845,exact,yes
+IT2a 62207 0.03 even top,results/t622/controls.tsv:110,92,92,exact,yes
+IT2a 62207 0.03 cluster inserted,results/t622/controls.tsv:111,555,555,exact,yes
+IT2a 62207 0.03 cluster eligible,results/t622/controls.tsv:111,1845,1845,exact,yes
+IT2a 62207 0.03 cluster top,results/t622/controls.tsv:111,92,92,exact,yes
+IT2a 62207 0.01 even inserted,results/t622/controls.tsv:112,181,181,exact,yes
+IT2a 62207 0.01 even eligible,results/t622/controls.tsv:112,1471,1471,exact,yes
+IT2a 62207 0.01 even top,results/t622/controls.tsv:112,74,74,exact,yes
+IT2a 62207 0.01 cluster inserted,results/t622/controls.tsv:113,181,181,exact,yes
+IT2a 62207 0.01 cluster eligible,results/t622/controls.tsv:113,1471,1471,exact,yes
+IT2a 62207 0.01 cluster top,results/t622/controls.tsv:113,74,74,exact,yes
+IT2a 62208 0.03 even inserted,results/t622/controls.tsv:114,555,555,exact,yes
+IT2a 62208 0.03 even eligible,results/t622/controls.tsv:114,1845,1845,exact,yes
+IT2a 62208 0.03 even top,results/t622/controls.tsv:114,92,92,exact,yes
+IT2a 62208 0.03 cluster inserted,results/t622/controls.tsv:115,555,555,exact,yes
+IT2a 62208 0.03 cluster eligible,results/t622/controls.tsv:115,1845,1845,exact,yes
+IT2a 62208 0.03 cluster top,results/t622/controls.tsv:115,92,92,exact,yes
+IT2a 62208 0.01 even inserted,results/t622/controls.tsv:116,181,181,exact,yes
+IT2a 62208 0.01 even eligible,results/t622/controls.tsv:116,1471,1471,exact,yes
+IT2a 62208 0.01 even top,results/t622/controls.tsv:116,74,74,exact,yes
+IT2a 62208 0.01 cluster inserted,results/t622/controls.tsv:117,181,181,exact,yes
+IT2a 62208 0.01 cluster eligible,results/t622/controls.tsv:117,1471,1471,exact,yes
+IT2a 62208 0.01 cluster top,results/t622/controls.tsv:117,74,74,exact,yes
+IT2a 62209 0.03 even inserted,results/t622/controls.tsv:118,555,555,exact,yes
+IT2a 62209 0.03 even eligible,results/t622/controls.tsv:118,1845,1845,exact,yes
+IT2a 62209 0.03 even top,results/t622/controls.tsv:118,92,92,exact,yes
+IT2a 62209 0.03 cluster inserted,results/t622/controls.tsv:119,555,555,exact,yes
+IT2a 62209 0.03 cluster eligible,results/t622/controls.tsv:119,1845,1845,exact,yes
+IT2a 62209 0.03 cluster top,results/t622/controls.tsv:119,92,92,exact,yes
+IT2a 62209 0.01 even inserted,results/t622/controls.tsv:120,181,181,exact,yes
+IT2a 62209 0.01 even eligible,results/t622/controls.tsv:120,1471,1471,exact,yes
+IT2a 62209 0.01 even top,results/t622/controls.tsv:120,74,74,exact,yes
+IT2a 62209 0.01 cluster inserted,results/t622/controls.tsv:121,181,181,exact,yes
+IT2a 62209 0.01 cluster eligible,results/t622/controls.tsv:121,1471,1471,exact,yes
+IT2a 62209 0.01 cluster top,results/t622/controls.tsv:121,74,74,exact,yes
+IT2a 62210 0.03 even inserted,results/t622/controls.tsv:122,555,555,exact,yes
+IT2a 62210 0.03 even eligible,results/t622/controls.tsv:122,1845,1845,exact,yes
+IT2a 62210 0.03 even top,results/t622/controls.tsv:122,92,92,exact,yes
+IT2a 62210 0.03 cluster inserted,results/t622/controls.tsv:123,555,555,exact,yes
+IT2a 62210 0.03 cluster eligible,results/t622/controls.tsv:123,1845,1845,exact,yes
+IT2a 62210 0.03 cluster top,results/t622/controls.tsv:123,92,92,exact,yes
+IT2a 62210 0.01 even inserted,results/t622/controls.tsv:124,181,181,exact,yes
+IT2a 62210 0.01 even eligible,results/t622/controls.tsv:124,1471,1471,exact,yes
+IT2a 62210 0.01 even top,results/t622/controls.tsv:124,74,74,exact,yes
+IT2a 62210 0.01 cluster inserted,results/t622/controls.tsv:125,181,181,exact,yes
+IT2a 62210 0.01 cluster eligible,results/t622/controls.tsv:125,1471,1471,exact,yes
+IT2a 62210 0.01 cluster top,results/t622/controls.tsv:125,74,74,exact,yes
+IT2a 62211 0.03 even inserted,results/t622/controls.tsv:126,555,555,exact,yes
+IT2a 62211 0.03 even eligible,results/t622/controls.tsv:126,1845,1845,exact,yes
+IT2a 62211 0.03 even top,results/t622/controls.tsv:126,92,92,exact,yes
+IT2a 62211 0.03 cluster inserted,results/t622/controls.tsv:127,555,555,exact,yes
+IT2a 62211 0.03 cluster eligible,results/t622/controls.tsv:127,1845,1845,exact,yes
+IT2a 62211 0.03 cluster top,results/t622/controls.tsv:127,92,92,exact,yes
+IT2a 62211 0.01 even inserted,results/t622/controls.tsv:128,181,181,exact,yes
+IT2a 62211 0.01 even eligible,results/t622/controls.tsv:128,1471,1471,exact,yes
+IT2a 62211 0.01 even top,results/t622/controls.tsv:128,74,74,exact,yes
+IT2a 62211 0.01 cluster inserted,results/t622/controls.tsv:129,181,181,exact,yes
+IT2a 62211 0.01 cluster eligible,results/t622/controls.tsv:129,1471,1471,exact,yes
+IT2a 62211 0.01 cluster top,results/t622/controls.tsv:129,74,74,exact,yes
+IT2a 62212 0.03 even inserted,results/t622/controls.tsv:130,555,555,exact,yes
+IT2a 62212 0.03 even eligible,results/t622/controls.tsv:130,1845,1845,exact,yes
+IT2a 62212 0.03 even top,results/t622/controls.tsv:130,92,92,exact,yes
+IT2a 62212 0.03 cluster inserted,results/t622/controls.tsv:131,555,555,exact,yes
+IT2a 62212 0.03 cluster eligible,results/t622/controls.tsv:131,1845,1845,exact,yes
+IT2a 62212 0.03 cluster top,results/t622/controls.tsv:131,92,92,exact,yes
+IT2a 62212 0.01 even inserted,results/t622/controls.tsv:132,181,181,exact,yes
+IT2a 62212 0.01 even eligible,results/t622/controls.tsv:132,1471,1471,exact,yes
+IT2a 62212 0.01 even top,results/t622/controls.tsv:132,74,74,exact,yes
+IT2a 62212 0.01 cluster inserted,results/t622/controls.tsv:133,181,181,exact,yes
+IT2a 62212 0.01 cluster eligible,results/t622/controls.tsv:133,1471,1471,exact,yes
+IT2a 62212 0.01 cluster top,results/t622/controls.tsv:133,74,74,exact,yes
+IT2a 62213 0.03 even inserted,results/t622/controls.tsv:134,555,555,exact,yes
+IT2a 62213 0.03 even eligible,results/t622/controls.tsv:134,1845,1845,exact,yes
+IT2a 62213 0.03 even top,results/t622/controls.tsv:134,92,92,exact,yes
+IT2a 62213 0.03 cluster inserted,results/t622/controls.tsv:135,555,555,exact,yes
+IT2a 62213 0.03 cluster eligible,results/t622/controls.tsv:135,1845,1845,exact,yes
+IT2a 62213 0.03 cluster top,results/t622/controls.tsv:135,92,92,exact,yes
+IT2a 62213 0.01 even inserted,results/t622/controls.tsv:136,181,181,exact,yes
+IT2a 62213 0.01 even eligible,results/t622/controls.tsv:136,1471,1471,exact,yes
+IT2a 62213 0.01 even top,results/t622/controls.tsv:136,74,74,exact,yes
+IT2a 62213 0.01 cluster inserted,results/t622/controls.tsv:137,181,181,exact,yes
+IT2a 62213 0.01 cluster eligible,results/t622/controls.tsv:137,1471,1471,exact,yes
+IT2a 62213 0.01 cluster top,results/t622/controls.tsv:137,74,74,exact,yes
+IT2a 62214 0.03 even inserted,results/t622/controls.tsv:138,555,555,exact,yes
+IT2a 62214 0.03 even eligible,results/t622/controls.tsv:138,1845,1845,exact,yes
+IT2a 62214 0.03 even top,results/t622/controls.tsv:138,92,92,exact,yes
+IT2a 62214 0.03 cluster inserted,results/t622/controls.tsv:139,555,555,exact,yes
+IT2a 62214 0.03 cluster eligible,results/t622/controls.tsv:139,1845,1845,exact,yes
+IT2a 62214 0.03 cluster top,results/t622/controls.tsv:139,92,92,exact,yes
+IT2a 62214 0.01 even inserted,results/t622/controls.tsv:140,181,181,exact,yes
+IT2a 62214 0.01 even eligible,results/t622/controls.tsv:140,1471,1471,exact,yes
+IT2a 62214 0.01 even top,results/t622/controls.tsv:140,74,74,exact,yes
+IT2a 62214 0.01 cluster inserted,results/t622/controls.tsv:141,181,181,exact,yes
+IT2a 62214 0.01 cluster eligible,results/t622/controls.tsv:141,1471,1471,exact,yes
+IT2a 62214 0.01 cluster top,results/t622/controls.tsv:141,74,74,exact,yes
+IT2a 62215 0.03 even inserted,results/t622/controls.tsv:142,555,555,exact,yes
+IT2a 62215 0.03 even eligible,results/t622/controls.tsv:142,1845,1845,exact,yes
+IT2a 62215 0.03 even top,results/t622/controls.tsv:142,92,92,exact,yes
+IT2a 62215 0.03 cluster inserted,results/t622/controls.tsv:143,555,555,exact,yes
+IT2a 62215 0.03 cluster eligible,results/t622/controls.tsv:143,1845,1845,exact,yes
+IT2a 62215 0.03 cluster top,results/t622/controls.tsv:143,92,92,exact,yes
+IT2a 62215 0.01 even inserted,results/t622/controls.tsv:144,181,181,exact,yes
+IT2a 62215 0.01 even eligible,results/t622/controls.tsv:144,1471,1471,exact,yes
+IT2a 62215 0.01 even top,results/t622/controls.tsv:144,74,74,exact,yes
+IT2a 62215 0.01 cluster inserted,results/t622/controls.tsv:145,181,181,exact,yes
+IT2a 62215 0.01 cluster eligible,results/t622/controls.tsv:145,1471,1471,exact,yes
+IT2a 62215 0.01 cluster top,results/t622/controls.tsv:145,74,74,exact,yes
+IT2a 62216 0.03 even inserted,results/t622/controls.tsv:146,555,555,exact,yes
+IT2a 62216 0.03 even eligible,results/t622/controls.tsv:146,1845,1845,exact,yes
+IT2a 62216 0.03 even top,results/t622/controls.tsv:146,92,92,exact,yes
+IT2a 62216 0.03 cluster inserted,results/t622/controls.tsv:147,555,555,exact,yes
+IT2a 62216 0.03 cluster eligible,results/t622/controls.tsv:147,1845,1845,exact,yes
+IT2a 62216 0.03 cluster top,results/t622/controls.tsv:147,92,92,exact,yes
+IT2a 62216 0.01 even inserted,results/t622/controls.tsv:148,181,181,exact,yes
+IT2a 62216 0.01 even eligible,results/t622/controls.tsv:148,1471,1471,exact,yes
+IT2a 62216 0.01 even top,results/t622/controls.tsv:148,74,74,exact,yes
+IT2a 62216 0.01 cluster inserted,results/t622/controls.tsv:149,181,181,exact,yes
+IT2a 62216 0.01 cluster eligible,results/t622/controls.tsv:149,1471,1471,exact,yes
+IT2a 62216 0.01 cluster top,results/t622/controls.tsv:149,74,74,exact,yes
+IT2a 62217 0.03 even inserted,results/t622/controls.tsv:150,555,555,exact,yes
+IT2a 62217 0.03 even eligible,results/t622/controls.tsv:150,1845,1845,exact,yes
+IT2a 62217 0.03 even top,results/t622/controls.tsv:150,92,92,exact,yes
+IT2a 62217 0.03 cluster inserted,results/t622/controls.tsv:151,555,555,exact,yes
+IT2a 62217 0.03 cluster eligible,results/t622/controls.tsv:151,1845,1845,exact,yes
+IT2a 62217 0.03 cluster top,results/t622/controls.tsv:151,92,92,exact,yes
+IT2a 62217 0.01 even inserted,results/t622/controls.tsv:152,181,181,exact,yes
+IT2a 62217 0.01 even eligible,results/t622/controls.tsv:152,1471,1471,exact,yes
+IT2a 62217 0.01 even top,results/t622/controls.tsv:152,74,74,exact,yes
+IT2a 62217 0.01 cluster inserted,results/t622/controls.tsv:153,181,181,exact,yes
+IT2a 62217 0.01 cluster eligible,results/t622/controls.tsv:153,1471,1471,exact,yes
+IT2a 62217 0.01 cluster top,results/t622/controls.tsv:153,74,74,exact,yes
+IT2a 62218 0.03 even inserted,results/t622/controls.tsv:154,555,555,exact,yes
+IT2a 62218 0.03 even eligible,results/t622/controls.tsv:154,1845,1845,exact,yes
+IT2a 62218 0.03 even top,results/t622/controls.tsv:154,92,92,exact,yes
+IT2a 62218 0.03 cluster inserted,results/t622/controls.tsv:155,555,555,exact,yes
+IT2a 62218 0.03 cluster eligible,results/t622/controls.tsv:155,1845,1845,exact,yes
+IT2a 62218 0.03 cluster top,results/t622/controls.tsv:155,92,92,exact,yes
+IT2a 62218 0.01 even inserted,results/t622/controls.tsv:156,181,181,exact,yes
+IT2a 62218 0.01 even eligible,results/t622/controls.tsv:156,1471,1471,exact,yes
+IT2a 62218 0.01 even top,results/t622/controls.tsv:156,74,74,exact,yes
+IT2a 62218 0.01 cluster inserted,results/t622/controls.tsv:157,181,181,exact,yes
+IT2a 62218 0.01 cluster eligible,results/t622/controls.tsv:157,1471,1471,exact,yes
+IT2a 62218 0.01 cluster top,results/t622/controls.tsv:157,74,74,exact,yes
+IT2a 62219 0.03 even inserted,results/t622/controls.tsv:158,555,555,exact,yes
+IT2a 62219 0.03 even eligible,results/t622/controls.tsv:158,1845,1845,exact,yes
+IT2a 62219 0.03 even top,results/t622/controls.tsv:158,92,92,exact,yes
+IT2a 62219 0.03 cluster inserted,results/t622/controls.tsv:159,555,555,exact,yes
+IT2a 62219 0.03 cluster eligible,results/t622/controls.tsv:159,1845,1845,exact,yes
+IT2a 62219 0.03 cluster top,results/t622/controls.tsv:159,92,92,exact,yes
+IT2a 62219 0.01 even inserted,results/t622/controls.tsv:160,181,181,exact,yes
+IT2a 62219 0.01 even eligible,results/t622/controls.tsv:160,1471,1471,exact,yes
+IT2a 62219 0.01 even top,results/t622/controls.tsv:160,74,74,exact,yes
+IT2a 62219 0.01 cluster inserted,results/t622/controls.tsv:161,181,181,exact,yes
+IT2a 62219 0.01 cluster eligible,results/t622/controls.tsv:161,1471,1471,exact,yes
+IT2a 62219 0.01 cluster top,results/t622/controls.tsv:161,74,74,exact,yes

@@ -1,0 +1,7 @@
+step,reviewed_code_convention,where,blind_reading,effect_when_only_this_step_reverts_to_blind
+E1 score,"ln P(x)/P(x|first w) + ln P(y|x)/P(y) + ln P(y)/P(y|last w), +0.5 smoothing, tables from the paragraphs of the other index parity (T622 plan names token_sides but not its formula or split)",scripts/nulls_hapax_explore.py:18,"log P(y|x) - log P(first w|x) - log P(y|last w), tables from all paragraphs","excess ZL 26.9 to 12.6 (p .066), IT2a 24.5 to 6.8 (p .195)"
+paragraph start,"<%>, any @ locus, or a new page",scripts/nulls_hapax_confirm.py:23,<%> only,"excess ZL 26.9 to 11.8 (p .083), IT2a 24.5 to 16.6 (p .026); 3 ZL and 2 IT2a lines change, which shifts the parity of later paragraphs"
+unreadable words,"any word not all a-z is removed and its neighbors become adjacent",scripts/nulls_hapax_confirm.py:25,"kept in place, no junction, not eligible","ZL 1256 eligible, excess 17.9 (p .028); IT2a 1287, 23.5 (p .009)"
+<~> mark,deleted with other tags so the two words join,scripts/nulls_hapax_confirm.py:24,word break,"ZL 1258 eligible, excess 26.95 (p .005); IT2a no change"
+page names,only fNr/fNv with an optional digit (fRos left out),scripts/nulls_hapax_confirm.py:18,all f pages,"ZL 1262 eligible, excess 26.9 (p .008); IT2a no change"
+donor types for planted words,only types of two glyphs or more,scripts/t622_pages.py:39,any type,controls only; not measured alone
