@@ -1,13 +1,13 @@
 """T1034: independent recount of T852.
 
 Usage: t1034_recount.py DL WT OUT [--sum=naive] [--precise] [--order=file] [--norefill]
-                        [--tail=ascending]
+                        [--tail=ascending] [--digits=N]
 
 T442b adds expected counts with sum(), which Python 3.12 changed to a compensated sum for floats.
 The default is that compensated sum, coded here so that 3.10 gives the same result. --sum=naive is
 plain left-to-right addition, as sum() does before 3.12. The count threshold applies to the summed
 expected count. Each table is also built with it applied to the exact number of occurrences.
---precise refits every table in 40-digit decimals.
+--precise refits every table in 40-digit decimals, or N digits with --digits.
 """
 import collections, csv, ctypes, hashlib, json, math, random, re, sys
 from decimal import Decimal, getcontext
@@ -191,7 +191,7 @@ def main():
     dl, wt, out = map(Path, sys.argv[1:4])
     opts = dict((a[2:].split("=") + ["1"])[:2] for a in sys.argv[4:])
     precise = "precise" in opts
-    getcontext().prec = 40
+    getcontext().prec = int(opts.get("digits", 40))
     add = naive if precise or opts.get("sum") == "naive" else compensated
     numbers = (Decimal(1), Decimal(0), Decimal("0.05"), Decimal("1e-7")) if precise else FLOATS
     out.mkdir(parents=True, exist_ok=True)

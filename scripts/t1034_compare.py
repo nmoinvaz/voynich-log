@@ -1,7 +1,9 @@
 """T1034: compare the recount with T852's published files.
 
 Usage: t1034_compare.py DL WT OUT
-Reads the recount's files in OUT (and OUT/precise), writes OUT/checks.csv.
+Reads the recount's files in OUT, OUT/naive, OUT/precise, OUT/precise60 and the two upstream
+refits, and writes OUT/checks.csv. 'pass' and 'FAIL' judge the reading T852 published. 'differs'
+marks where another reading of the same rule departs from it.
 """
 import collections, csv, json, sys
 from pathlib import Path
@@ -48,6 +50,16 @@ def states(text, quire, tables):
             kind = "same" if a_word == b_word else "loss" if not b else "gain" if not a else "spelling"
             out[q].append([page, str(num), str(j), str(int(a)), str(int(b)), kind])
     return out
+
+
+def differing(a, b):
+    """(quire, unit) pairs whose table entry differs."""
+    return [(q, u) for q in sorted(set(a) | set(b)) for u in sorted(set(a.get(q, {})) | set(b.get(q, {})))
+            if a.get(q, {}).get(u, "?") != b.get(q, {}).get(u, "?")]
+
+
+def keyed(changes):
+    return {(r["quire"], r["page"], r["locus"], r["word"]): r for r in changes}
 
 
 def main():
@@ -120,31 +132,42 @@ def main():
     check("README changed share", "0.409", f"{float(wanted[-1][7]):.3f}", "results/t852/README.md")
     check("1% call", True, totals["supported_one_percent"], "results/t852/README.md")
 
-    exact = totals["exact_count"]
-    for k in ("changed", "lost", "gained", "unreadable", "spelled"):
-        check("with the threshold on the exact count: " + k, totals[k], exact[k], "results/t1034/totals.json",
-              bad="differs")
-    lines = {tuple(r[:4]): n for n, r in enumerate(published, 2)}
-    for r in listed:
-        if r["under_exact_count"] == "0":
-            key = (r["quire"], r["page"], r["locus"], r["word"])
-            check("changed only by float rounding", "same", f"{r['kind']} {r['page']}.{r['locus']} word {r['word']}",
-                  f"results/t852/changes.csv:{lines[key]} dl/ivtff/{r['source']}", bad="differs")
+    naive_tables, naive_totals = load(out / "naive/tables.json"), load(out / "naive/totals.json")
+    precise_tables, precise_totals = load(out / "precise/tables.json"), load(out / "precise/totals.json")
     exact_tables = load(out / "tables_exact_count.json")
-    for n, r in enumerate(rows(t852 / "units.csv"), 2):
-        strict = exact_tables[r["quire"]].get(r["native"], "?")
-        if strict != r["omitted"]:
-            check(f"unit {r['native']} in fold {r['quire']} with the exact count", r["omitted"], strict,
-                  f"results/t852/units.csv:{n}", bad="differs")
+    up312, up310 = load(out / "upstream_py3.14.json"), load(out / "upstream_py3.10.json")
+    for name, a, b, where in (
+            ("upstream T442b on 3.14 against my tables", up312["tables"], tables, "upstream_py3.14.json"),
+            ("upstream T442b on 3.10 against my plain-sum tables", up310["tables"], naive_tables,
+             "upstream_py3.10.json"),
+            ("exact-count tables against plain-sum tables", exact_tables, naive_tables, "tables_exact_count.json"),
+            ("60-digit against 40-digit tables", load(out / "precise60/tables.json"), precise_tables,
+             "precise/tables.json")):
+        check(name + ": differing units", 0, len(differing(a, b)), "results/t1034/" + where)
+    for k in ("changed", "lost", "gained", "spelled"):
+        check("upstream T442b on 3.14: " + k, totals[k], up312[k], "results/t1034/upstream_py3.14.json")
+        check("upstream T442b on 3.10: " + k, naive_totals[k], up310[k], "results/t1034/upstream_py3.10.json")
 
-    precise = load(out / "precise/tables.json")
-    ptotals = load(out / "precise/totals.json")
-    check("40-digit refit: units differing from the exact-count tables", 0,
-          sum(precise[q].get(u, "?") != exact_tables[q].get(u, "?")
-              for q in set(precise) | set(exact_tables) for u in set(precise[q]) | set(exact_tables[q])),
-          "results/t1034/precise/tables.json")
-    for k in ("changed", "lost", "gained", "unreadable", "spelled"):
-        check("40-digit refit: " + k, exact[k], ptotals[k], "results/t1034/precise/totals.json")
+    unit_lines = {(r["quire"], r["native"]): n for n, r in enumerate(rows(t852 / "units.csv"), 2)}
+    change_lines = {(r["quire"], r["page"], r["number"], r["word"]): n
+                    for n, r in enumerate(rows(t852 / "changes.csv"), 2)}
+    published_keys = keyed(changes)
+    for name, folder, other_tables, other_totals in (
+            ("plain sum, as before Python 3.12", "naive", naive_tables, naive_totals),
+            ("40-digit comparisons", "precise", precise_tables, precise_totals)):
+        for k in ("changed", "lost", "gained", "unreadable", "spelled"):
+            check(f"{name}: {k}", totals[k], other_totals[k], f"results/t1034/{folder}/totals.json", bad="differs")
+        for q, u in differing(tables, other_tables):
+            line = unit_lines.get((q, u))
+            check(f"{name}: unit {u} in fold {q}", tables[q].get(u, "?"), other_tables[q].get(u, "?"),
+                  f"results/t852/units.csv:{line}" if line else f"results/t1034/{folder}/tables.json", bad="differs")
+        other = keyed(rows(out / folder / "changes.csv"))
+        check(f"{name}: changes T852 does not list", 0, len(set(other) - set(published_keys)),
+              f"results/t1034/{folder}/changes.csv", bad="differs")
+        for key in sorted(set(published_keys) - set(other)):
+            r = published_keys[key]
+            check(f"{name}: occurrence {r['page']}.{r['locus']} word {r['word']}", KIND[r["kind"]], "same",
+                  f"results/t852/changes.csv:{change_lines[key]} dl/ivtff/{r['source']}", bad="differs")
 
     broken = {q: [list(r) for r in v] for q, v in occurrences.items()}
     broken["C"][0][4] = str(1 - int(broken["C"][0][4]))
