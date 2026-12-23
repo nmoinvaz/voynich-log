@@ -1,0 +1,61 @@
+name,target,recount,tolerance,deciding,pass,braces_kept
+T044 same Latin,0.0230,0.0230,exact at 4 decimals,yes,pass,0.0230
+T044 same Italian,0.0223,0.0223,exact at 4 decimals,yes,pass,0.0223
+T044 same Finnish,0.0165,0.0165,exact at 4 decimals,yes,pass,0.0165
+T044 same German,0.0096,0.0096,exact at 4 decimals,yes,pass,0.0096
+T044 same Vietnamese,0.0207,0.0207,exact at 4 decimals,yes,pass,0.0207
+T044 same A,0.0029,0.0029,exact at 4 decimals,yes,pass,0.0029
+T044 same B,0.0040,0.0040,exact at 4 decimals,yes,pass,0.0044
+T044 Latin-Italian,0.0084,0.0084,exact at 4 decimals,yes,pass,0.0084
+T044 Italian-Finnish,0.0125,0.0125,exact at 4 decimals,yes,pass,0.0125
+T044 Latin-Finnish,0.0125,0.0125,exact at 4 decimals,yes,pass,0.0125
+T044 Italian-German,0.0172,0.0172,exact at 4 decimals,yes,pass,0.0172
+T044 Latin-German,0.0182,0.0182,exact at 4 decimals,yes,pass,0.0182
+T044 Finnish-German,0.0183,0.0183,exact at 4 decimals,yes,pass,0.0183
+T044 Italian-Vietnamese,0.0253,0.0253,exact at 4 decimals,yes,pass,0.0253
+T044 German-Vietnamese,0.0299,0.0299,exact at 4 decimals,yes,pass,0.0299
+T044 Latin-Vietnamese,0.0328,0.0328,exact at 4 decimals,yes,pass,0.0328
+T044 Finnish-Vietnamese,0.0340,0.0340,exact at 4 decimals,yes,pass,0.0340
+T044 A vs B,0.0056,0.0056,exact at 4 decimals,yes,pass,0.0056
+T044 A vs B min,0.0041,0.0041,exact at 4 decimals,yes,pass,0.0040
+T044 A vs B max,0.0072,0.0072,exact at 4 decimals,yes,pass,0.0073
+T050 same Latin,0.0230,0.0230,exact at 4 decimals,yes,pass,0.0230
+T050 same Italian,0.0223,0.0223,exact at 4 decimals,yes,pass,0.0223
+T050 same Finnish,0.0165,0.0165,exact at 4 decimals,yes,pass,0.0165
+T050 same German,0.0096,0.0096,exact at 4 decimals,yes,pass,0.0096
+T050 same Vietnamese,0.0207,0.0207,exact at 4 decimals,yes,pass,0.0207
+T050 same A,0.0029,0.0029,exact at 4 decimals,yes,pass,0.0029
+T050 same B,0.0040,0.0040,exact at 4 decimals,yes,pass,0.0044
+T050 Italian-German,0.0149,0.0149,exact at 4 decimals,yes,pass,0.0149
+T050 Latin-German,0.0161,0.0161,exact at 4 decimals,yes,pass,0.0161
+T050 Finnish-German,0.0174,0.0174,exact at 4 decimals,yes,pass,0.0174
+T050 Latin-Finnish,0.0216,0.0216,exact at 4 decimals,yes,pass,0.0216
+T050 Italian-Finnish,0.0234,0.0234,exact at 4 decimals,yes,pass,0.0234
+T050 Latin-Italian,0.0237,0.0237,exact at 4 decimals,yes,pass,0.0237
+T050 German-Vietnamese,0.0276,0.0276,exact at 4 decimals,yes,pass,0.0276
+T050 Italian-Vietnamese,0.0318,0.0318,exact at 4 decimals,yes,pass,0.0318
+T050 Latin-Vietnamese,0.0379,0.0379,exact at 4 decimals,yes,pass,0.0379
+T050 Finnish-Vietnamese,0.0386,0.0386,exact at 4 decimals,yes,pass,0.0386
+T050 A vs B,0.0055,0.0055,exact at 4 decimals,yes,pass,0.0056
+T050 same max,0.0230,0.0230,exact at 4 decimals,yes,pass,0.0230
+T050 cross min,0.0149,0.0149,exact at 4 decimals,yes,pass,0.0149
+F044 Latin halves,0.023,0.023,exact at 3 decimals,yes,pass,0.023
+F044 Italian halves,0.022,0.022,exact at 3 decimals,yes,pass,0.022
+F044 Finnish halves,0.017,0.017,exact at 3 decimals,yes,pass,0.017
+F044 Latin-Italian same passage,0.008,0.008,exact at 3 decimals,yes,pass,0.008
+F044 A halves,0.003,0.003,exact at 3 decimals,yes,pass,0.003
+F044 B halves,0.004,0.004,exact at 3 decimals,yes,pass,0.004
+F044 A vs B,0.006,0.006,exact at 3 decimals,yes,pass,0.006
+F044 Bible halves low,0.010,0.010,exact at 3 decimals,yes,pass,0.010
+F044 Bible halves high,0.023,0.023,exact at 3 decimals,yes,pass,0.023
+F045 same low,0.010,0.010,exact at 3 decimals,yes,pass,0.010
+F045 same high,0.023,0.023,exact at 3 decimals,yes,pass,0.023
+F045 cross low,0.015,0.015,exact at 3 decimals,yes,pass,0.015
+F045 cross high,0.039,0.039,exact at 3 decimals,yes,pass,0.039
+F045 A/A,0.003,0.003,exact at 3 decimals,yes,pass,0.003
+F045 B/B,0.004,0.004,exact at 3 decimals,yes,pass,0.004
+F045 A/B,0.006,0.006,exact at 3 decimals,yes,pass,0.006
+F045 cross min Italian/German,0.0149,0.0149,exact at 4 decimals,yes,pass,0.0149
+F045 same max Latin,0.0230,0.0230,exact at 4 decimals,yes,pass,0.0230
+T044 control,FAIL,FAIL,equal,yes,pass,FAIL
+T050 control,FAIL,FAIL,equal,yes,pass,FAIL

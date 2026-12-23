@@ -1,0 +1,12 @@
+step,reviewed_convention,code,blind_choice,effect
+network and spectrum,"each top word is a row of positive pointwise mutual information over the 1,000 most frequent words in a window of 3 each side; rows L2-normalized; eigenvalues of P P^T divided by their sum",t044_ab_spectra.py:13-26,"cosine of left and right neighbor counts among the top 100; normalized Laplacian","blind pass matched 0 of 38 report distance rows; both controls still failed"
+context words,1000,t044_ab_spectra.py:10,100,"at 100: 57 of 60 rows change"
+window,3,t044_ab_spectra.py:10,1,"at 2: 53 of 60 rows change"
+eigenvalues as shares,divided by their sum,t044_ab_spectra.py:26,none,"raw: 58 of 60 rows change"
+distance,Euclidean,t044_ab_spectra.py:29,mean absolute difference,"L1: 58 of 60 rows change"
+second Bible sample,words 30000-35500,t044_ab_spectra.py:36,words 30000-35500,"words 5500-11000: 33 of 60 rows change"
+second Voynich B sample,last 5500 words,t044_ab_spectra.py:38,words 5500-11000,"contiguous: 9 of 60 rows change"
+T050 cross pair,"mean of (X1,Y2) and (X2,Y1)",t050_ab_spectra_matched.py:19,"(X1,Y2) only","one direction: 14 of 60 rows change"
+T050 A vs B,"mean of (A1,B2) and (A2,B1)",t050_ab_spectra_matched.py:20,"mean of 4 pairs","4 pairs: 1 of 60 rows changes"
+Voynich word filter,"only words matching [a-z]+",repeat_screen.py:78,"drop words with ?","drop only ?: 9 of 60 rows change"
+brace groups,"{...} deleted",repeat_screen.py:77,both,"kept: 5 of 60 rows change; no call changes"
