@@ -1,0 +1,5 @@
+opts=[('alt', 0), ('base', 2), ('cap', 10), ('drop_q', True), ('later_skip', 0), ('ltok', 'ws'), ('para', 'pct'), ('renorm', True), ('split_comma', True), ('strict', False), ('unit', 'glyph'), ('weight', 'both')] draws=2000 seed=1357
+anomalies={'line_outside_para': 2, 'open_at_page_end': 2}
+Latin paras=1500 lines=7500 tokens=60000 first_tokens=10500 obs=0.2041 null_mean=0.2065 null_sd=0.0020 se=0.00004 ge=1758 p=0.8791
+Voynich A paras=234 lines=1557 tokens=11300 first_tokens=1698 obs=0.4274 null_mean=0.3445 null_sd=0.0059 se=0.00013 ge=0 p=0.0005
+Voynich B paras=475 lines=2457 tokens=23080 first_tokens=4305 obs=0.3184 null_mean=0.2457 null_sd=0.0034 se=0.00008 ge=0 p=0.0005
