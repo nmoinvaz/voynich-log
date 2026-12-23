@@ -1,0 +1,18 @@
+step,plan,reviewed code,effect (ZL A or Latin A: reviewed -> plan)
+closing unit,last unit plus the a/o/e/i run before it,[ao]?i*[nrlmsg] or y,"tokens 7553, bodies 72, closers 41, H 3.42, R 0.160 -> tokens 7537, bodies 57, closers 166, H 4.45, R 0.092"
+word with no closing unit,not foreseen: every word had one,"closer '-', body the whole word","tokens 7553, bodies 72, closers 41, H 3.42, R 0.160 -> dropped: tokens 7027, bodies 65, closers 40, H 3.30, R 0.123"
+empty body,left out,kept as a body,"tokens 7553, bodies 72, closers 41, H 3.42, R 0.160 -> tokens 6702, bodies 71, closers 37, H 3.27, R 0.155"
+natural split,final vowel run plus last letter,last vowel group and what follows; '-' if none,"tokens 6522, bodies 73, closers 124, H 5.61, R 0.470 -> tokens 4426, bodies 72, closers 97, H 5.53, R 0.524"
+natural letters,NFC letters of every <seg>,"verses with b.X.n.n ids, diacritics stripped","tokens 6522, bodies 73, closers 124, H 5.61, R 0.470 -> tokens 6545, bodies 73, closers 124, H 5.61, R 0.470"
+ZL word cleaning,"apostrophes removed, word kept; uncertain alternatives first reading",t328 lines: a word with an apostrophe is dropped,"tokens 7553, bodies 72, closers 41, H 3.42, R 0.160 -> tokens 7566, bodies 72, closers 41, H 3.42, R 0.160"
+Timm and Naibbe pages,29 file lines,300-word pages of 10-word lines,"Timm page z 27.3 -> 34.4, R 0.231 -> 0.230"
+classes for Q3,"greedy merging on I, re-run on 200 draws","3-class KL k-means, 20 restarts; 10 draws of 5 restarts",Q3 0.59 -> 0.58
+breadth,"distinct closers summed over bodies, over the draws' mean","expected distinct in 20 tokens (rarefaction), mean over bodies, one shuffle",breadth 0.72 -> 0.74
+null draws,200,"50 for R, 10 for Q3, 40 for the conditional columns",sampling noise only
+next-word column at line edges,tokens with no neighbor left out,kept with a '|' symbol,next bits +0.088 -> +0.066
+prev-word column at line edges,tokens with no neighbor left out,kept with a '|' symbol,prev bits +0.066 -> +0.053
+free plant,i.i.d. from all closers,shuffled within the page,R -0.002 -> 0.003
+half plant,each token redrawn with p .5,each shuffled closer taken with p .5,R 0.147 -> 0.149
+class plant,"3 k-means classes, each its own pooled closers","3 random body groups, closer types split into 3 equal masses",Q3 1.227 -> 1.152
+noclass plant,per body relabeling of its own closers,per body relabeling of a draw from all closers,Q3 0.402 -> 0.336
+control pass and reading,free R < .02; 'above the draws and below the lowest natural R',free R <= .05; 'free of the body' if R <= the half plant's R,same calls here
