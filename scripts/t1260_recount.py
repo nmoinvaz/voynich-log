@@ -262,4 +262,5 @@ def main():
         print(f"control {name}: {row['hits']}/{row['draws']}{extra}")
 
 
-main()
+if __name__ == '__main__':
+    main()
