@@ -1,0 +1,39 @@
+name,T317,recount,recount_seed1379,braces_deleted,tolerance,deciding,pass
+A pairs1 (t317.md and F320),914,914,914,912,exact,yes,pass
+A pairs2 (t317.md and F320),641,641,641,641,exact,yes,pass
+A mi1 (t317.md and F320),0.4339,0.4339,0.4339,0.4289,exact,yes,pass
+A mi2 (t317.md and F320),0.3880,0.3880,0.3880,0.3840,exact,yes,pass
+A z1 (t317.md and F320),6.62,6.62,6.50,6.47,1.197,yes,pass
+A zd (t317.md and F320),3.17,3.17,3.17,3.18,0.626,yes,pass
+B pairs1 (t317.md and F320),1180,1180,1180,1185,exact,yes,pass
+B pairs2 (t317.md and F320),786,786,786,785,exact,yes,pass
+B mi1 (t317.md and F320),0.4031,0.4031,0.4031,0.4092,exact,yes,pass
+B mi2 (t317.md and F320),0.3485,0.3485,0.3485,0.3533,exact,yes,pass
+B z1 (t317.md and F320),8.36,8.36,8.19,8.95,1.493,yes,pass
+B zd (t317.md and F320),4.22,4.22,4.33,4.46,0.820,yes,pass
+"call, judged (zd >= 3 in A or B)",supported,supported,,,exact,yes,pass
+"call, seed 1379 (zd >= 3 in A or B)",supported,supported,,,exact,yes,pass
+
+step,reviewed_convention,alternative,lang,pairs1,pairs2,mi1,mi2,z1,zd
+braces,keep,letters inside {...} deleted,A,912,641,0.4289,0.3840,6.47,3.18
+braces,keep,letters inside {...} deleted,B,1185,785,0.4092,0.3533,8.95,4.46
+words,alpha,"words with ? or @ codes kept, not dropped",A,909,631,0.4323,0.3809,6.63,3.41
+words,alpha,"words with ? or @ codes kept, not dropped",B,1183,785,0.4125,0.3545,9.23,4.52
+split,".,",comma does not split words,A,937,652,0.4300,0.3919,6.36,2.85
+split,".,",comma does not split words,B,1196,801,0.3975,0.3467,7.98,4.07
+start,mark_or_at,"only <%> opens a paragraph, not the @ locus marker",A,914,641,0.4339,0.3880,6.62,3.17
+start,mark_or_at,"only <%> opens a paragraph, not the @ locus marker",B,1185,793,0.4026,0.3502,8.20,4.14
+page,keep_first,first line also dropped where a page opens without a paragraph start,A,914,641,0.4339,0.3880,6.62,3.17
+page,keep_first,first line also dropped where a page opens without a paragraph start,B,1180,786,0.4031,0.3485,8.36,4.22
+end,ignore,<$> closes the paragraph,A,914,641,0.4339,0.3880,6.62,3.17
+end,ignore,<$> closes the paragraph,B,1180,786,0.4031,0.3485,8.36,4.22
+unit,glyph,"edit distance over EVA characters, not glyphs",A,952,656,0.4386,0.3911,6.72,3.33
+unit,glyph,"edit distance over EVA characters, not glyphs",B,1200,795,0.3986,0.3439,7.99,4.21
+seed,9,another shuffle seed (T317 uses 9),A,914,641,0.4339,0.3880,6.50,3.17
+seed,9,another shuffle seed (T317 uses 9),B,1180,786,0.4031,0.3485,8.19,4.33
+sd,sample,"population, not sample, standard deviation in z",A,914,641,0.4339,0.3880,6.63,3.18
+sd,sample,"population, not sample, standard deviation in z",B,1180,786,0.4031,0.3485,8.37,4.23
+
+A paragraphs 232 lines 1321 first glyphs 18
+B paragraphs 417 lines 1928 first glyphs 16
+pages opening without a paragraph start {'A': 0, 'B': 0}
