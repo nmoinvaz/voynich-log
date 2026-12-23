@@ -1,0 +1,9 @@
+step,T057_convention,plan_choice,effect_of_using_plan_choice
+braces,"reader as logged on 2026-12-18 deleted {...} with its letters (changed by T155 that day)",keep the letters,"pairs A 9,637 B 20,530; total MI A .166; 95 of 152 checks pass"
+unreadable words,"dropped from the line before pairing, so the words on either side are paired",no pair across the dropped word,"pairs A 9,627 B 20,516; 104 of 152 pass"
+apostrophe,a word holding ' is dropped,remove the mark and keep the word,"pairs A 9,689 B 20,581; 126 of 152 pass"
+most avoided list,"lowest observed/expected among seen cells with expected >= 40",lowest pointwise MI x count,"119 of 152 pass"
+rosette pages,"page pattern f\d+[rv]\d? leaves out fRos",all A and B pages,"B pairs 20,598; 135 of 152 pass"
+other inline tags,removed without splitting the word,split the word,"B pairs 20,578; 144 of 152 pass"
+letter case,words with capitals dropped,lowercase them,"no effect; 152 of 152 pass"
+line boundaries,pairs only inside a line,same,"pooling words by page, as T045 does, gives pairs A 11,118 B 22,957 and MI .144 / .238, which is T045's raw edge MI"
