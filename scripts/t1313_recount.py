@@ -8,36 +8,26 @@ from pathlib import Path
 
 GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|.")
 GALLOWS = {"k", "t", "p", "f", "cth", "ckh", "cph", "cfh"}
+RARE = ["d", "s", "y", "l", "r", "a", "e", "q", "sh", "ch", "i", "n", "m", "g", "x"]
 LOCUS = re.compile(r"^<(f\w+)\.(\w+),(.)(\w\w)>\s+(.*)$")
 CLOCK = re.compile(r"^<!(\d\d:\d\d)>")
 
 
 def parse(lines):
-    rings, run, key = [], [], None
-
-    def flush():
-        if len(run) >= 4:
-            rings.append({"page": key[0], "type": key[1], "labels": list(run)})
-        run.clear()
-
+    runs, key = [], None
     for line in lines:
-        if line.startswith("#"):
-            continue
         m = LOCUS.match(line.rstrip("\n"))
         if not m:
-            flush()
             continue
-        page, num, _, kind, text = m.groups()
-        clock = CLOCK.match(text)
-        if kind[0] not in "LR" or not clock:
-            flush()
-            continue
-        if (page, kind) != key:
-            flush()
+        page, num, mark, kind, text = m.groups()
+        if (page, kind) != key or kind[0] == "L" and mark == "@":
             key = (page, kind)
-        run.append({"locus": f"{page}.{num}", "clock": clock.group(1), "raw": text[clock.end():]})
-    flush()
-    return rings
+            runs.append({"page": page, "type": kind, "labels": []})
+        clock = CLOCK.match(text)
+        runs[-1]["labels"].append({"locus": f"{page}.{num}", "clock": clock and clock.group(1),
+                                   "raw": text[clock.end():] if clock else text})
+    return [r for r in runs if r["type"][0] in "LR" and len(r["labels"]) >= 4
+            and all(label["clock"] for label in r["labels"])]
 
 
 def clean(raw):
@@ -102,7 +92,7 @@ def trend(rings, draws, rng, field="len"):
         if abs(stat) >= bar:
             hits += 1
     mean = s1 / draws
-    return obs, mean, math.sqrt(max(s2 / draws - mean * mean, 0)), (hits + 1) / (draws + 1)
+    return obs, mean, math.sqrt(s2 / draws), (hits + 1) / (draws + 1)
 
 
 def commonest(ring):
@@ -150,9 +140,12 @@ def synthetic(rings, mode, rng):
     lines = []
     for number, ring in enumerate(rings):
         texts = [label["raw"] for label in ring["labels"]]
-        rng.shuffle(texts)
+        slots = [i for i, m in enumerate(ring["m"]) if m]
+        moved = [texts[i] for i in slots]
+        rng.shuffle(moved)
+        for i, raw in zip(slots, moved):
+            texts[i] = raw
         n = len(texts)
-        top = commonest(ring)
         for i, raw in enumerate(texts):
             words = clean(raw)
             readable = measure({"raw": raw}) is not None
@@ -162,8 +155,9 @@ def synthetic(rings, mode, rng):
                     if sum(map(len, glyphs)) > 1:
                         glyphs[-1].pop()
                 if mode == "open" and i == 0:
-                    assert "x" not in top
-                    glyphs[0][0] = "x"
+                    others = Counter(measure({"raw": t})["first"]
+                                     for t in texts[1:] if measure({"raw": t}))
+                    glyphs[0][0] = min(RARE, key=lambda g: (others[g], rng.random()))
                 raw = ".".join("".join(g) for g in glyphs if g)
             lines.append(f"<f{number + 1}r.{i + 1},&Lz> <!00:00>{raw}")
         lines.append("#")
@@ -220,7 +214,8 @@ def main():
     rng = random.Random(1313)
     for name, group, field in (("length", rings, "len"), ("zodiac", zodiac, "len"),
                                ("other", other, "len"), ("words", rings, "words")):
-        obs, mean, sd, p = trend(group, args.draws, rng, field)
+        draws = args.draws if name == "length" else args.draws // 2
+        obs, mean, sd, p = trend(group, draws, rng, field)
         out(f"{name}_rho", obs)
         out(f"{name}_null_mean", mean)
         out(f"{name}_null_sd", sd)
