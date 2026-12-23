@@ -26,7 +26,7 @@ and the code's draw passes them too.
 - Judged: 388/5,923 (T190) and 244/4,823 (T195). Other lines, first word excluded: 4.39% and
   4.24%. The reviewed code never computes these.
 - D2 has a thin margin. 6.5507% prints as 6.6%, and one odd word fewer would print 6.5%.
-- 10,000 draws: T190 p 0.0001 (0 hits), T195 p 0.0024. Seeds 2 and 3 give T195 p 0.008 and 0.006.
+- 10,000 draws: T190 p 0.0001 (0 hits), T195 p 0.0024. Seeds 2 and 3 give T195 p 0.008 and 0.004.
 
 ## Unstated steps
 
@@ -36,7 +36,7 @@ judged reading with only that step changed (checks.csv).
 | Step | Code's convention | Where | Alone |
 |---|---|---|---|
 | Top 5% cut | `sorted(scores)[int(.95 N)]` = 1.54, `>=`, all tokens, both languages; 1,737 of 34,190 odd | t184_192.py:125, t193_200.py:54 | 1,709th largest (1.55) or `>`: 6.4%, 5.0%. Per language: 6.7%, 5.2%. D2 and D6 fail |
-| Pages | Currier A and B, `f<n>r/v` names (no fRos) | t130_133.py:13, anomaly_map.py:36 | part of the blind reading |
+| Pages | Currier A and B, `f<n>r/v` names (no fRos) | t130_133.py:13, anomaly_map.py:36 | not varied alone |
 | Paragraph start | `<%>` or an `@` locus marker | t130_133.py:18 | `<%>` only: 709, 6.5%. D1, D2 fail |
 | Words | commas split, braces keep letters, `[a:b]` takes a, a-z only | t130_133.py:17-20 | braces deleted: 6.2%, 4.9%. Commas joining: 5.9%, 4.6% |
 | Paragraph over pages | a page with no start continues the last one | t184_192.py:128 | no change |
