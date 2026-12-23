@@ -10,6 +10,14 @@ The forecast (`forecast.md`) puts the Vulgate at q = 0.8396, below 0.90, so its 
 one effect stated after it: a p above .05 cannot read as `refuted`. The Vulgate is still scored. Pliny
 (q = 0.5764) is scored as reported, with no control.
 
+## Note on the Dioscorides, 2026-12-23 10:47 PST, before any D of a text is computed
+
+The coordinator confirmed that the Dioscorides on disk is Greek, and that the Latin in the file is its
+footnote apparatus. It stays a prose text, since the prose arm needs only arbitrary line breaks, and is
+read as **Greek prose**. T1637's loader drops the notes and keeps runs of Greek letters only, so no Latin
+letter is folded into it. Its committed class list is all Greek. The control was running when this was
+written.
+
 ## Question
 
 If each written line is a unit of text, grammar may give one-letter twins (`eum`/`eam`) different places
