@@ -72,4 +72,4 @@ above every language" agrees with results/t071.md (highest 0.09, Italian).
 
 The report calls its statistic T071's R, but the baseline and the pairs differ from T071's (rows
 `baseline` and `lines`). The T071 row's "(same pair cells)" has no counterpart in
-scripts/t071_stream_cut.py:10-11, which uses all within-word pairs.
+scripts/t071_stream_cut.py:9-10, which uses all within-word pairs.

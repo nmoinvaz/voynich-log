@@ -15,6 +15,6 @@ glyphs,one character per glyph instead of ch sh cth ckh cph cfh,scripts/t072_unc
 glyphs,one character per glyph instead of ch sh cth ckh cph cfh,scripts/t072_uncertain.py:29 (scripts/song_check.py:22),,B,1614,0.2012,0.5527,0.112,0.308,2.75
 subsample,"one subsample of the clear pairs, seed 2",scripts/t072_uncertain.py:37,clear values are a single draw; see run.log for how often the 3x bar is met,,,,,,,
 shuffles,"baseline is the mean of 5 shuffles, seeds 0 to 4",scripts/t072_uncertain.py:10,covered by the tolerance,,,,,,,
-baseline,right-word first glyphs shuffled among the group's own pairs; T071 shuffles words within pages,scripts/t072_uncertain.py:11 (scripts/t045_separators.py:16),R here is not the same estimator as T071's; not quantified,,,,,,,
+baseline,right-word first glyphs shuffled among the group's own pairs; T071 shuffles words within pages,scripts/t072_uncertain.py:11 (scripts/t045_separators.py:15),R here is not the same estimator as T071's; not quantified,,,,,,,
 within_mi,"within-word MI over all adjacent glyph pairs, not only the cells seen across spaces",scripts/t072_uncertain.py:31,one denominator per language for both groups,,,,,,,
 lines,pairs never cross a line; T071 joins the lines of a page,scripts/t072_uncertain.py:17,not quantified,,,,,,,
