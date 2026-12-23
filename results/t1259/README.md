@@ -59,7 +59,7 @@ previous line's last word gives a commoner word. It fires on 248, 248 and 200 of
 "opener" is the second written word.
 
 No switch makes a one-glyph unit rise, and `aiin` stays above 1.5 times its rate. "`aiin` alone carries the whole
-excess" is weaker. With the first word kept, `aiin` carries 90%, 92% and 97% of it.
+excess" is weaker. With the first word kept, `aiin` carries 90%, 92% and 96% of it.
 
 Other unstated steps, taken as the code has them and not switched:
 
