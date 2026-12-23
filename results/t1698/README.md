@@ -62,8 +62,7 @@ run. `score` was never run.
 - Nothing changed a bar. The forecast bar of 97% of 60 copies needed 59, and 52 came out.
 - The plan chose a simulated forecast on shuffled copies, as T1659's did. That sets the interval's width from
   the twin rows and pages and nothing else. The issue's wording ("from counts alone") could be read as a
-  closed-form forecast from the counts with no fits. Under that reading the answer would come from the same
-  rows and agree in direction, since the width is set by the same counts. No such formula was run.
+  closed-form forecast from the counts with no fits. No such formula was run.
 - The 21 twins with `aiin` in two of them is T1653's reading. T1679's 20-twin reading was planned as a
   sensitivity and was not reached.
 
