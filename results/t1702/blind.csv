@@ -1,0 +1,15 @@
+id,value,target,recount,tolerance,result
+D1,cells with keyed V >= 1,143,143,0,pass
+D2,x,2.780,2.78007,0.0005,pass
+D3,x0,3.576,3.57569,0.0005,pass
+D4,x / x0,.777,0.777493,0.0005,pass
+D5,p with keys,.0001,9.999e-05,0.000742664,pass
+D6,p0 without keys,.0001,9.999e-05,0.000742664,pass
+D7,keyed null 99th percentile,1.278,1.2777,0.0344117,pass
+D8,forecast copies above,1000 of 1000,1000,4.497,pass
+D9,control copies above,20 of 20,20,4.35685,pass
+D10,null arm copies above,0 of 20,0,4.35685,pass
+D11,calibration ratio,.805,0.81629,0.0412621,pass
+D12,"x / x0, e runs",.862,0.861974,0.0005,pass
+D13,"x / x0, i runs",.726,0.725856,0.0005,pass
+D14,IT2a x / x0,.774,0.774494,0.0005,pass
