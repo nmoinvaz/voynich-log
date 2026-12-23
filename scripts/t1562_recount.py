@@ -222,9 +222,7 @@ def score(obs, draws):
     r = {k: obs[k] / E[k] for k in LAGS}
     B, lag = best(r)
     null = [best({k: d[k] / E[k] for k in LAGS})[0] for d in draws]
-    mean = statistics.fmean(null)
-    return dict(r=r, B=B, lag=lag, z=(B - mean) / statistics.stdev(null),
-                zp=(B - mean) / statistics.pstdev(null))
+    return dict(r=r, B=B, lag=lag, zp=(B - statistics.fmean(null)) / statistics.pstdev(null))
 
 
 def run_text(name, paras, ndraws, batch=200):
@@ -254,8 +252,8 @@ def run_text(name, paras, ndraws, batch=200):
             obs=obs[L], expect={k: float(t.expect[k]) for k in LAGS}, r=r, B=B, lag=lag,
             r_se={k: statistics.stdev(d[k] for d in draws[L]) / float(t.expect[k]) / batch ** .5 for k in LAGS},
             r_first=parts[0]['r'], B_se=sd([p['B'] for p in parts]), B_first=parts[0]['B'],
-            z=statistics.fmean(p['z'] for p in parts), z_se=sd([p['z'] for p in parts]),
-            z_first=parts[0]['z'], z_first_pop=parts[0]['zp'], z_pooled=pooled['z'],
+            z=statistics.fmean(p['zp'] for p in parts), z_se=sd([p['zp'] for p in parts]),
+            z_first=parts[0]['zp'], z_pooled=pooled['zp'],
             lags=sorted({p['lag'] for p in parts}), batches=len(parts))
     return out
 

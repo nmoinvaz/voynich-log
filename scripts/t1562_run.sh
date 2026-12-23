@@ -23,14 +23,20 @@ done
 for t in 20-27 2-37 1-37; do
   run "$S/pliny=$t" --only Pliny --set pliny=$t
 done
+run "$S/pliny=20-27,pour=stop" --only Pliny --set pliny=20-27 --set pour=stop
 
 args=()
 for t in braces=delete comma=join tilde=split pages=all unit=char mfinal=keep mfinal=all latin=plain pour=stop; do
-  args+=("$t=$S/$t/recount.json")
+  args+=("$t@$S/$t/recount.json")
 done
 python3 -I -B scripts/t1562_compare.py --toggles "$S/base200/recount.json" "$O/toggles.csv" "${args[@]}"
 echo "toggles exit=$?"
 args=()
-for t in 20-27 2-37 1-37; do args+=("pliny=$t=$S/pliny=$t/recount.json"); done
+for t in 20-27 2-37 1-37 20-27,pour=stop; do args+=("pliny=$t@$S/pliny=$t/recount.json"); done
 python3 -I -B scripts/t1562_compare.py --toggles "$O/recount.json" "$O/pliny.csv" "${args[@]}"
 echo "pliny exit=$?"
+
+python3 -I -B scripts/t1562_compare.py results/t387/t387.md "$O/recount.json" "$O/checks.csv"
+echo "checks exit=$?"
+python3 -I -B scripts/t1562_compare.py results/t387/t387.md "$O/recount.json" "$S/mutated.csv" --mutate
+echo "negative control exit=$?"

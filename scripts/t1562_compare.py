@@ -1,6 +1,6 @@
 """T1562: check T387's report against the recount.
 Usage: t1562_compare.py REPORT.md RECOUNT.json OUT_CSV [--mutate]   (exit 1 when a deciding row fails)
-       t1562_compare.py --toggles BASE.json OUT_CSV NAME=RECOUNT.json ..."""
+       t1562_compare.py --toggles BASE.json OUT_CSV NAME@RECOUNT.json ..."""
 import csv, json, re, sys
 
 NAMES = {'Regimen': 'Regimen', 'Bible Latin': 'Bible', 'Pliny': 'Pliny', 'Macer': 'Macer',
@@ -102,16 +102,31 @@ def load(path):
         return json.load(fh)
 
 
+def verdict(texts):
+    """usable L and the call, by the gate and outcome rule of the T387 row"""
+    z = lambda t, L: texts[t]['L'][L]['z']
+    usable = [L for L in '23' if z('Regimen', L) >= 5 and z('Bible', L) < 3 and z('Pliny', L) < 3]
+    if not usable:
+        return usable, 'control-failed'
+    if any(all(z(t, L) >= 5 and 4 <= texts[t]['L'][L]['lag'] <= 12 for t in ('ZL', 'IT2a')) for L in usable):
+        return usable, 'supported'
+    if all(z(t, L) < 3 for L in usable for t in ('ZL', 'IT2a')):
+        return usable, 'refuted'
+    return usable, 'undecided'
+
+
 def toggles(argv):
     base, out, rows = load(argv[0]), argv[1], []
     for arg in argv[2:]:
-        label, path = arg.split('=', 1)
-        for text, t in load(path)['texts'].items():
+        label, path = arg.split('@', 1)
+        texts = load(path)['texts']
+        usable, call = verdict({**base['texts'], **texts})
+        for text, t in texts.items():
             for L, v in t['L'].items():
                 b = base['texts'][text]['L'][L]
                 rows.append(dict(toggle=label, text=text, L=L, words=t['words'], base_words=base['texts'][text]['words'],
                                  lag=v['lag'], base_lag=b['lag'], B='%.4f' % v['B'], base_B='%.4f' % b['B'],
-                                 z='%.2f' % v['z'], base_z='%.2f' % b['z']))
+                                 z='%.2f' % v['z'], base_z='%.2f' % b['z'], usable_L=' '.join(usable) or 'none', call=call))
     write(out, list(rows[0]), rows)
 
 
