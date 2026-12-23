@@ -50,3 +50,16 @@ differs. Undecided if a script cannot run. Run times and machine specs are not d
 
 Drift rho and p are not decisive: the scripts import `t156_161.js()`, which sums over a set, and F629 does not
 rest on drift. `PYTHONHASHSEED=0` should fix them.
+
+## Amendment 1, after the report step failed
+
+The first pass ran `t562_inner_lift_dose.py` to the end (exit 0), then `t562_report.py` stopped with `IndexError`
+(exit 1, `attempt1.log`). The report imports the run script, and through it `t518_slot_target.py`, which reads
+`sys.argv[6]` (SLOTDL) at import (line 15). The report's usage line lists only five arguments.
+
+The wrapper now passes SLOTDL as the report's sixth argument. The report does not use it. No script is changed, and
+only the report step is rerun:
+
+    sh scripts/t1201_run.sh WORK SLOTDL report
+
+Seeds, comparisons and the rule are unchanged.

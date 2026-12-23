@@ -1,0 +1,66 @@
+## T562 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+0. Final set from Voynich B words: b g l m n r u y (as T546).
+control ('A', 0.0, 680) {'identical': [True, True], 'recovered': 0.9915140273591467, 'then': 0.9915140273591467}
+control ('B', 0.0, 680) {'identical': [True, True], 'recovered': 0.993894521016061, 'then': 0.993894521016061}
+control ('A', 0.1, 750) {'identical': [True, True], 'recovered': 0.9923038728897716, 'then': 0.9923038728897716}
+control ('B', 0.1, 750) {'identical': [True, True], 'recovered': 0.9929948306681482, 'then': 0.9929948306681482}
+1. p_h 0.0, seed 680, section B, against `results/t546/cell/B_seed680`: lines byte-identical, layout byte-identical; reader 99.3895%, recorded 99.3895% (pass).
+1. p_h 0.0, seed 680, section A, against `results/t546/cell/A_seed680`: lines byte-identical, layout byte-identical; reader 99.1514%, recorded 99.1514% (pass).
+2. p_h 0.1, seed 750, section B, against `results/t557/between_B_seed750`: lines byte-identical, layout byte-identical; reader 99.2995%, recorded 99.2995% (pass).
+2. p_h 0.1, seed 750, section A, against `results/t557/between_A_seed750`: lines byte-identical, layout byte-identical; reader 99.2304%, recorded 99.2304% (pass).
+## Controls
+
+1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+3. Shuffled floor: 28.5% against 86.6% (pass)
+
+4. T518 classifier controls:
+   - 1. Zattera's concordance, eight cells equal to the published counts: True (pass)
+   - 2. T463's ZL3b regular shares (tokens/types): A 80.1/49.0, B 84.7/49.1 (pass)
+   - 3. Shuffled floor: 28.5% against 86.6% (pass)
+done A 0.0 770 {'rec': 0.9913, 'edge': 0.129, 'R': 0.064, 'split': 0.171, 'edge_t448': 0.095}
+done B 0.0 770 {'rec': 0.9931, 'edge': 0.232, 'R': 0.123, 'split': 0.225, 'edge_t448': 0.183}
+done A 0.05 770 {'rec': 0.9923, 'edge': 0.2, 'R': 0.11, 'split': 0.206, 'edge_t448': 0.165}
+done B 0.05 770 {'rec': 0.9923, 'edge': 0.305, 'R': 0.167, 'split': 0.296, 'edge_t448': 0.25}
+done A 0.1 770 {'rec': 0.9915, 'edge': 0.259, 'R': 0.146, 'split': 0.27, 'edge_t448': 0.22}
+done B 0.1 770 {'rec': 0.9925, 'edge': 0.344, 'R': 0.191, 'split': 0.344, 'edge_t448': 0.288}
+done A 0.2 770 {'rec': 0.9909, 'edge': 0.329, 'R': 0.188, 'split': 0.344, 'edge_t448': 0.286}
+done B 0.2 770 {'rec': 0.993, 'edge': 0.409, 'R': 0.231, 'split': 0.4, 'edge_t448': 0.353}
+done A 0.0 771 {'rec': 0.9911, 'edge': 0.112, 'R': 0.058, 'split': 0.17, 'edge_t448': 0.085}
+done B 0.0 771 {'rec': 0.9934, 'edge': 0.236, 'R': 0.128, 'split': 0.226, 'edge_t448': 0.185}
+done A 0.05 771 {'rec': 0.9916, 'edge': 0.204, 'R': 0.114, 'split': 0.211, 'edge_t448': 0.168}
+done B 0.05 771 {'rec': 0.9934, 'edge': 0.308, 'R': 0.173, 'split': 0.296, 'edge_t448': 0.252}
+done A 0.1 771 {'rec': 0.9919, 'edge': 0.251, 'R': 0.147, 'split': 0.28, 'edge_t448': 0.218}
+done B 0.1 771 {'rec': 0.993, 'edge': 0.348, 'R': 0.198, 'split': 0.344, 'edge_t448': 0.29}
+done A 0.2 771 {'rec': 0.9922, 'edge': 0.341, 'R': 0.194, 'split': 0.36, 'edge_t448': 0.291}
+done B 0.2 771 {'rec': 0.9939, 'edge': 0.42, 'R': 0.243, 'split': 0.41, 'edge_t448': 0.358}
+done A 0.0 772 {'rec': 0.9924, 'edge': 0.118, 'R': 0.065, 'split': 0.162, 'edge_t448': 0.092}
+done B 0.0 772 {'rec': 0.9934, 'edge': 0.228, 'R': 0.128, 'split': 0.225, 'edge_t448': 0.18}
+done A 0.05 772 {'rec': 0.9913, 'edge': 0.212, 'R': 0.122, 'split': 0.2, 'edge_t448': 0.174}
+done B 0.05 772 {'rec': 0.993, 'edge': 0.308, 'R': 0.177, 'split': 0.287, 'edge_t448': 0.251}
+done A 0.1 772 {'rec': 0.9929, 'edge': 0.249, 'R': 0.147, 'split': 0.272, 'edge_t448': 0.209}
+done B 0.1 772 {'rec': 0.9933, 'edge': 0.343, 'R': 0.201, 'split': 0.35, 'edge_t448': 0.287}
+done A 0.2 772 {'rec': 0.9918, 'edge': 0.333, 'R': 0.202, 'split': 0.344, 'edge_t448': 0.293}
+done B 0.2 772 {'rec': 0.9931, 'edge': 0.416, 'R': 0.247, 'split': 0.407, 'edge_t448': 0.359}
+done A 0.0 773 {'rec': 0.9909, 'edge': 0.106, 'R': 0.056, 'split': 0.172, 'edge_t448': 0.082}
+done B 0.0 773 {'rec': 0.9938, 'edge': 0.242, 'R': 0.13, 'split': 0.211, 'edge_t448': 0.189}
+done A 0.05 773 {'rec': 0.9915, 'edge': 0.203, 'R': 0.111, 'split': 0.222, 'edge_t448': 0.165}
+done B 0.05 773 {'rec': 0.9925, 'edge': 0.305, 'R': 0.173, 'split': 0.309, 'edge_t448': 0.252}
+done A 0.1 773 {'rec': 0.9914, 'edge': 0.251, 'R': 0.143, 'split': 0.292, 'edge_t448': 0.212}
+done B 0.1 773 {'rec': 0.9932, 'edge': 0.351, 'R': 0.201, 'split': 0.346, 'edge_t448': 0.295}
+done A 0.2 773 {'rec': 0.993, 'edge': 0.316, 'R': 0.183, 'split': 0.36, 'edge_t448': 0.274}
+done B 0.2 773 {'rec': 0.9938, 'edge': 0.42, 'R': 0.241, 'split': 0.427, 'edge_t448': 0.359}
+done A 0.0 774 {'rec': 0.9904, 'edge': 0.129, 'R': 0.069, 'split': 0.155, 'edge_t448': 0.099}
+done B 0.0 774 {'rec': 0.9933, 'edge': 0.232, 'R': 0.127, 'split': 0.212, 'edge_t448': 0.181}
+done A 0.05 774 {'rec': 0.9893, 'edge': 0.194, 'R': 0.11, 'split': 0.2, 'edge_t448': 0.158}
+done B 0.05 774 {'rec': 0.9914, 'edge': 0.294, 'R': 0.167, 'split': 0.3, 'edge_t448': 0.24}
+done A 0.1 774 {'rec': 0.9904, 'edge': 0.247, 'R': 0.143, 'split': 0.246, 'edge_t448': 0.206}
+done B 0.1 774 {'rec': 0.992, 'edge': 0.346, 'R': 0.202, 'split': 0.344, 'edge_t448': 0.293}
+done A 0.2 774 {'rec': 0.9919, 'edge': 0.308, 'R': 0.184, 'split': 0.34, 'edge_t448': 0.27}
+done B 0.2 774 {'rec': 0.9922, 'edge': 0.403, 'R': 0.237, 'split': 0.418, 'edge_t448': 0.347}
+
+5-6. Reader at least 99%, no shared spelling, no changed edge on all 40 texts: FAIL ['A|0.05|774'].
+verdict: control-failed
