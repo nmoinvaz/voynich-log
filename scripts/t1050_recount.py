@@ -301,11 +301,18 @@ FIELDS = ('units', 'pool', 'pages', 'strata', 'eligible', 'prefix_hit', 'lexical
 def controls(verify):
     summary = [('file', 'kind', 'loci', 'readable', *FIELDS, 'gate', 'match')]
     trials = [('file', 'kind', 'plant', 'copy', 'lower', 'upper', 'defined', 'call', 'kept', 'retry_limit')]
+    exceptions = [('file', 'kind', 'unit_index', 'page', 'plant', 'candidates', 'off_page')]
     for name in ('ZL3b', 'IT2a'):
         corpus = Corpus(name)
         for kind in ('label', 'ring'):
             arm = Arm(corpus, kind)
             counts = arm.counts()
+            for j, (lang, page, word) in enumerate(corpus.units[kind]):
+                for plant, key in [('prefix', (lang, len(word)-1)),
+                                   ('lexical', (lang, word[0], len(word)))]:
+                    pool = corpus.choices[key]
+                    if not any(other != page for other, _ in pool):
+                        exceptions.append((name, kind, j, page, plant, len(pool), 0))
             hits = Counter()
             for plant in ('prefix', 'lexical'):
                 for i in range(20):
@@ -323,17 +330,55 @@ def controls(verify):
             print(row, flush=True)
     emit('controls', summary, verify)
     emit('trials', trials, verify)
+    emit('candidates', exceptions, verify)
+
+
+def score(verify):
+    with (OUT/'controls.csv').open(newline='') as f:
+        rows = list(csv.DictReader(f))
+    if [(r['file'], r['kind']) for r in rows] != list(TARGET):
+        raise ValueError('Incomplete controls')
+    results = [('file', 'kind', 'quantity', 'reference', 'observed', 'tolerance', 'match')]
+    labels = [('file', 'D', 'lower', 'upper', 'defined', 'decision')]
+
+    def check(name, kind, key, expected, actual, tol=0):
+        passed = abs(expected-actual) <= tol
+        results.append((name, kind, key, expected, actual, tol, 'pass' if passed else 'fail'))
+
+    for r in rows:
+        name, kind = r['file'], r['kind']
+        for field, expected in zip(FIELDS, TARGET[name, kind]):
+            check(name, kind, field, expected, int(r[field]))
+        check(name, kind, 'testable', int(kind == 'label'), int(r['gate'] == 'pass'))
+        if kind != 'label' or r['gate'] != 'pass':
+            continue
+        c = Corpus(name)
+        arm = Arm(c, kind)
+        d, lo, hi, n = arm.estimate(c.units[kind])
+        reference = (.027, -.654, .766) if name == 'ZL3b' else (-.131, -.841, .535)
+        for key, expected, actual in zip(('D', 'lower', 'upper'), reference, (d, lo, hi)):
+            check(name, kind, key, expected, actual, .0005)
+        call = 'prefix' if lo > 0 else 'below' if hi < 0 else 'lexical'
+        labels.append((name, *(f'{v:.9f}' for v in (d, lo, hi)), n, call))
+        print(labels[-1])
+    emit('labels', labels, verify)
+    emit('checks', results, verify)
+    if any(row[-1] == 'fail' for row in results):
+        raise SystemExit('Refuted. See checks.csv')
+    print('Supported')
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument('step', choices=('toy', 'controls', 'all'), nargs='?', default='all')
+    p.add_argument('step', choices=('toy', 'controls', 'score', 'all'), nargs='?', default='all')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--mutate', action='store_true')
     args = p.parse_args()
     emit('toy', toy(args.mutate), True)
     if args.step in ('controls', 'all'):
         controls(args.verify)
+    if args.step in ('score', 'all'):
+        score(args.verify)
 
 
 if __name__ == '__main__':
