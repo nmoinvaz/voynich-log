@@ -1,0 +1,60 @@
+{
+ "sources": {
+  "Gaskell": {
+   "path": "gaskell/repo/data/gibberish_transcriptions.zip",
+   "sha256": "a4bfa58af956603ab6607227ad640e01cb695c7b492c6914488bd30f6d0aebbe"
+  },
+  "Naibbe": {
+   "path": "voynich_20261028/controls/generated/naibbe_ciphertext.txt",
+   "sha256": "0a513353388ab77af3650c2e9906bc8d5d9563f90bee3fa34ebc7f4089891f60"
+  },
+  "Timm glyph tables": {
+   "path": "timm_gen/repo/source/src/main/java/de/voynich/text/Glyph.java",
+   "sha256": "130222af0e736a79dbfa507b24d0a2d182169ece6899ea64ac9147fc11c5169e"
+  }
+ },
+ "template": {
+  "lines": 3840,
+  "mid_tokens": 27284,
+  "sha256": "b439ebee903b0359d67daa88c6e6e54712cf89f6f10a23f603dd9c5744e16600",
+  "types": 6082,
+  "words": 34964
+ },
+ "texts": {
+  "Gaskell": {
+   "lines": 1373,
+   "mid_tokens": 6727,
+   "sha256": "d69a294ce76f33ab933ed0e30d5d484fd54e7a4b2a6d144dde9c5cdab40ba182",
+   "types": 6491,
+   "words": 9473
+  },
+  "Naibbe": {
+   "lines": 3825,
+   "mid_tokens": 27152,
+   "sha256": "85f42c5d6112fd2b7ee62d8b3498a49d2824fd8ba5a07621d7d22a0e3f669f4c",
+   "types": 5635,
+   "words": 34802
+  },
+  "Timm": {
+   "lines": 3840,
+   "mid_tokens": 22917,
+   "sha256": "ae1ba74a171cf2aa925dfea82736cd9e511b957987ac0f19debfaf456586559b",
+   "types": 4345,
+   "words": 30597
+  },
+  "Timm poured": {
+   "lines": 3840,
+   "mid_tokens": 27284,
+   "sha256": "29e70a20be1a57c79da68afc67cc0118b02bfd5da8ae34a63a45498fe85b5810",
+   "types": 4512,
+   "words": 34964
+  },
+  "Timm uncut": {
+   "lines": 3840,
+   "mid_tokens": 29381,
+   "sha256": "6a8a81d07e90c52b1abc1ffaa96de682098bab68a377108efc4d083ec831fa9d",
+   "types": 4716,
+   "words": 37061
+  }
+ }
+}
