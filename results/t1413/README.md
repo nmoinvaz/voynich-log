@@ -33,7 +33,7 @@ Taken from the reviewed code. "Effect" is measured by switching only that step (
 | Loader | letters inside `{...}` deleted (also what the committed `chant_match.voynich_lines` does); T796 keep-letters reader gives counts 0 of 5 | decides (counts) |
 | Word filter | words fully a-z only; P loci only; `[a:b]` takes a; `<->` and `,` split; `<~>` and other tags join; `<!...>` comments dropped | decides (counts) |
 | Section bounds | by folio number: Herbal A f1 to f25 (A), Herbal B f26 to f57 (B), Bathing f75 to f84, Pharma f87 to f102 (A), Stars f103 up; Bathing and Stars take any language in code, language B gives the same numbers | counts decide; a bound of f24 for Herbal A fails the count (negative control), distances unchanged |
-| Sample | first 2,500 words of each section, no draws | decides: last 2,500 or the whole section move every distance (-.0050 to .038) |
+| Sample | first 2,500 words of each section, no draws | decides: last 2,500 or the whole section move every distance (max change .0050 for the last words, .038 for the whole section) |
 | Network | top 100 words by count; context = top 1,000 words; window +-3 words | decides: +-2, +-4, 500 or 2,000 context words, 99 top words all move all ten distances |
 | Weights | positive pointwise mutual information, each row scaled to unit length | not toggled |
 | Spectrum | eigenvalues of P P^T, sorted descending, divided by their sum | decides: without the division the values change by 1.7 |
