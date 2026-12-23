@@ -1,0 +1,21 @@
+## T403: a dyslexic scribe? Swapped neighbors among one-edit variants of common words
+
+First 10,000 tokens; base types >= 5 tokens; every type one edit from a base type.
+
+| Text | One-edit pairs | Substitution | Insertion | Deletion | Swapped neighbors | Swap share T |
+|---|---:|---:|---:|---:|---:|---:|
+| Voynich ZL A | 6559 | 3896 | 1828 | 780 | 55 | 0.0084 |
+| Voynich ZL B | 5569 | 3210 | 1559 | 748 | 52 | 0.0093 |
+| Voynich IT A | 6934 | 4187 | 1890 | 801 | 56 | 0.0081 |
+| Voynich IT B | 5784 | 3365 | 1618 | 751 | 50 | 0.0086 |
+| Latin | 1006 | 639 | 193 | 160 | 14 | 0.0139 |
+| Latin, dyslexic-style errors | 1650 | 869 | 355 | 296 | 130 | 0.0788 |
+| Italian | 1004 | 651 | 177 | 164 | 12 | 0.0120 |
+| Italian, dyslexic-style errors | 1858 | 1019 | 392 | 297 | 150 | 0.0807 |
+| German | 958 | 535 | 242 | 170 | 11 | 0.0115 |
+| German, dyslexic-style errors | 1906 | 966 | 460 | 329 | 151 | 0.0792 |
+| Timm & Schinner generator | 5436 | 3326 | 1431 | 633 | 46 | 0.0085 |
+
+Control (errors at least double T, to >= .03): pass. Lowest T with errors 0.0788; highest plain T 0.0139.
+
+Verdict: not dyslexic-like.

@@ -1,0 +1,25 @@
+## T386 test 9: copied runs from the line above (ZL3b-n.txt)
+
+Triples of consecutive lines in one paragraph: 2525. u = share of lower words found in the upper line; continuation c = share of matched lower words whose next word is the upper match's next word. K = c(line above) - c(two lines above).
+
+| Text | Model | Rate | u1 - u2 | K | K range over seeds |
+|---|---|---:|---:|---:|---|
+| Voynich, lines shuffled within page | plain |  | -0.0020 | +0.0031 |  |
+| Voynich, lines shuffled within page | G | 0.014 | +0.0093 | +0.0036 | -0.0017 to +0.0099 |
+| Voynich, lines shuffled within page | C | 0.040 | +0.0086 | +0.1141 | +0.1022 to +0.1301 |
+| Latin Bible in the Voynich's lines | plain |  | -0.0037 | -0.0277 |  |
+| Latin Bible in the Voynich's lines | G | 0.014 | +0.0076 | -0.0281 | -0.0329 to -0.0233 |
+| Latin Bible in the Voynich's lines | C | 0.041 | +0.0072 | +0.0548 | +0.0477 to +0.0687 |
+| German Bible in the Voynich's lines | plain |  | +0.0030 | -0.0197 |  |
+| German Bible in the Voynich's lines | G | 0.016 | +0.0148 | -0.0245 | -0.0276 to -0.0205 |
+| German Bible in the Voynich's lines | C | 0.042 | +0.0141 | +0.0370 | +0.0300 to +0.0523 |
+| Voynich (ZL3b-n.txt) | real | | +0.0108 | -0.0021 | 95% CI -0.0142 to +0.0087 |
+
+Voynich: u1 0.0805, u2 0.0696; continuation c1 0.0273 (1317 matched words), c2 0.0295 (1154).
+Run share estimate (K - G mean) / (C mean - G mean) on the shuffled-Voynich base: -0.05.
+Lower lines opening with the upper line's first two words: lag 1 1, lag 2 1; with its last two words: lag 1 1, lag 2 0.
+
+- Controls (each base: every C seed above every G seed, mean gap >= 3 x Voynich bootstrap SE 0.0059): Voynich, lines shuffled within page: pass, Latin Bible in the Voynich's lines: pass, German Bible in the Voynich's lines: pass
+- Threshold: midpoint of G and C means on the shuffled-Voynich base = +0.0588.
+- Rule, fixed before the run: supported if the Voynich's K CI excludes 0 and K >= the midpoint; refuted if the CI's upper bound is below the midpoint; else undecided. Both transcriptions.
+- Verdict: refuted: the line-above echo is not mainly copied runs

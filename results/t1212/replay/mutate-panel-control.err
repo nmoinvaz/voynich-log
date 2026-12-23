@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_panel.py", line 117, in <module>
+    report(results, args.mutate)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_panel.py", line 102, in report
+    control_detail(joined, mutation)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_panel.py", line 73, in control_detail
+    raise ValueError("T327 control reconstruction differs")
+ValueError: T327 control reconstruction differs

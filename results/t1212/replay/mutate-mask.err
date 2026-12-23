@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_joined.py", line 300, in <module>
+    main(parser.parse_args(prev.ARGS))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_joined.py", line 281, in main
+    fixture(args.mutate)
+    ~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1212/results/t1212/tree/scripts/t734_joined.py", line 87, in fixture
+    raise ValueError("selective mask failed")
+ValueError: selective mask failed
