@@ -1,0 +1,21 @@
+reading,language,check,target,own,tolerance,result,failing_cases
+logged-era (braces discarded),A,pairs,1064,1064,exact,match,
+logged-era (braces discarded),A,real,5.7%,5.7% (61/1064),exact at 1 decimal,match,
+logged-era (braces discarded),A,shuffled,13.8%,13.82%,+-0.39 points,match,
+logged-era (braces discarded),A,ratio,0.42,0.415,+-0.015,match,
+logged-era (braces discarded),A,p,floor .005,0.0050 (0 of 200 draws <= real),floor matches floor,match,
+logged-era (braces discarded),B,pairs,1380,1380,exact,match,
+logged-era (braces discarded),B,real,9.9%,9.9% (137/1380),exact at 1 decimal,match,
+logged-era (braces discarded),B,shuffled,15.5%,15.39%,+-0.40 points,match,
+logged-era (braces discarded),B,ratio,0.64,0.645,+-0.019,match,
+logged-era (braces discarded),B,p,floor .005,0.0050 (0 of 200 draws <= real),floor matches floor,match,
+committed code (braces kept),A,pairs,1064,1064,exact,match,
+committed code (braces kept),A,real,5.7%,5.6% (60/1064),exact at 1 decimal,FAIL,equal-glyph status differs at: ZL3b-n.txt:639-640; pair set differs (see pairs)
+committed code (braces kept),A,shuffled,13.8%,13.77%,+-0.39 points,match,
+committed code (braces kept),A,ratio,0.42,0.409,+-0.015,match,
+committed code (braces kept),A,p,floor .005,0.0050 (0 of 200 draws <= real),floor matches floor,match,
+committed code (braces kept),B,pairs,1380,1379,exact,FAIL,only in logged-era: ZL3b-n.txt:5156-5157;ZL3b-n.txt:5157-5158 | only in committed: ZL3b-n.txt:5156-5158
+committed code (braces kept),B,real,9.9%,10.3% (142/1379),exact at 1 decimal,FAIL,equal-glyph status differs at: ZL3b-n.txt:1420-1421;ZL3b-n.txt:4927-4928;ZL3b-n.txt:5111-5112;ZL3b-n.txt:5112-5113;ZL3b-n.txt:5113-5114;ZL3b-n.txt:5114-5115;ZL3b-n.txt:5598-5599; pair set differs (see pairs)
+committed code (braces kept),B,shuffled,15.5%,15.54%,+-0.34 points,match,
+committed code (braces kept),B,ratio,0.64,0.663,+-0.018,FAIL,
+committed code (braces kept),B,p,floor .005,0.0050 (0 of 200 draws <= real),floor matches floor,match,
