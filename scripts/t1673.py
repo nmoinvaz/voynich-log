@@ -18,6 +18,14 @@ import t1663 as base  # noqa: E402
 import t442_load  # noqa: E402
 
 GLYPHS = base.GLYPHS
+
+
+def lf_sha(path):
+    return base.hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+base.sha = lf_sha  # a Windows checkout turns committed files into CRLF; digests are of the LF text
+
 PERMS, NULL_SEED, FORECAST_SEED, CONTROL_SEED, ARM_SEED = 10000, 1673, 16731, 16732, 16733
 COPIES, NEED_COPIES, DRAWS, NEED_DRAWS, ARM = 1000, 970, 20, 18, 20
 MIN_V, MIN_LINES, MIN_CELLS = Fraction(1, 2), 3, 50
