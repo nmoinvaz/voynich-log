@@ -23,7 +23,7 @@ DEFAULT = {
     "pages": "rvd",     # rvd: f\d+[rv]\d? | rv: f\d+[rv] | all
     "tilde": "split",   # split | join
     "dash": "split",    # split | join
-    "unread": "any",    # any ? in word | all (only ?) | lead (starts with ?)
+    "unread": "any",    # any ? in word | all (only ?) | lead (starts with ?) | az (not [a-z]+)
     "carry": "carry",   # flag carries to next retained line | lost
     "ext": "keep",      # @NNN; kept as a readable unit | unreadable
     "brace": "keep",    # {x} -> x | drop
@@ -44,7 +44,7 @@ def lower_priority():
             pass
 
 
-HEAD = re.compile(r"^<(f\d+[rv]\d?)>\s+<!(.*)>\s*$")
+HEAD = re.compile(r"^<(f[^>.\s]+)>\s+<!(.*)>\s*$")
 LOCUS = re.compile(r"^<([^.>]+)\.([^,;>]+)[,;]([^>]*)>\s*(.*)$")
 PAGE_OK = {"rvd": re.compile(r"^f\d+[rv]\d?$"), "rv": re.compile(r"^f\d+[rv]$"), "all": re.compile(r".*")}
 ALT = re.compile(r"\[([^:\]]*)(?::[^\]]*)*\]")
@@ -78,6 +78,8 @@ def words_of(text, o):
         if o["unread"] == "all" and set(w) <= {"?"}:
             continue
         if o["unread"] == "lead" and w.startswith("?"):
+            continue
+        if o["unread"] == "az" and not re.fullmatch(r"[a-z]+", w):
             continue
         out.append(w)
     return out, para
@@ -158,11 +160,12 @@ def tally(lines):
 
 
 def rnd(fr, d):
-    """Exact decimal string of a Fraction rounded half away from zero to d places."""
+    """Exact decimal string of a Fraction rounded to d places, ties to even (as float formatting does)."""
     neg = fr < 0
     n = abs(fr) * 10 ** d
-    q = int(n + Fraction(1, 2)) if n.denominator != 1 else int(n)
-    q = (n.numerator * 2 + n.denominator) // (2 * n.denominator)
+    q, r = divmod(n.numerator, n.denominator)
+    if 2 * r > n.denominator or (2 * r == n.denominator and q % 2 == 1):
+        q += 1
     s = str(q).rjust(d + 1, "0")
     s = s[:-d] + "." + s[-d:] if d else s
     return ("-" if neg and q else "") + s
@@ -559,27 +562,31 @@ def main():
 
     # toggle sensitivity
     if do_toggles:
-        alts = {"pages": ["rv", "all"], "tilde": ["join"], "dash": ["join"], "unread": ["all", "lead"],
-                "carry": ["lost"], "ext": ["unreadable"], "brace": ["drop"], "comma": ["join"]}
-        rows = ["toggle,value,rows_count_match_of_36,lines_ZL,lines_IT2a,enum_lines_ZL,enum_lines_IT2a"]
+        allv = {"pages": ["rvd", "rv", "all"], "tilde": ["split", "join"], "dash": ["split", "join"],
+                "unread": ["any", "all", "lead", "az"], "carry": ["carry", "lost"], "ext": ["keep", "unreadable"],
+                "brace": ["keep", "drop"], "comma": ["split", "join"]}
+        alts = {k: [x for x in vs if x != opts[k]] for k, vs in allv.items()}
+        rows = ["toggle,value,count_rows_match_ZL_of_18,count_rows_match_IT2a_of_18,fixed_match_of_12,verdict,"
+                "lines_ZL,lines_IT2a,enum_lines_ZL,enum_lines_IT2a"]
         def score(o):
             cr = {}
             ls = {}
             for rname, fname in READINGS:
                 ls[rname] = parse(dl / "ivtff" / fname, o)
                 cr[rname] = tally(ls[rname])
-            m = 0
+            m = {"ZL3b": 0, "IT2a": 0}
             for sec, gname, g, rname, (op, tot, E, V) in table_rows(cr):
                 p = pub["rows"][(sec, gname, g, rname)]
-                m += (f"{op}/{tot}" == p[0])
+                m[rname] += (f"{op}/{tot}" == p[0])
+            fcs = fixed_comparisons(cr)
+            fm = sum(1 for gname, g, sec, change, same, ok in fcs
+                     if (sgn(change * 100, 2) + "%", str(same), str(ok)) == tuple(pub["fc"][(gname, g, sec)][:3]))
             ez = sum(1 for l in ls["ZL3b"] if len(l["cls"]) <= 8)
             ei = sum(1 for l in ls["IT2a"] if len(l["cls"]) <= 8)
-            return m, len(ls["ZL3b"]), len(ls["IT2a"]), ez, ei
-        rows.append("primary," + ",".join(["-"] + [str(x) for x in score(opts)]))
+            return m["ZL3b"], m["IT2a"], fm, comp_verdict(fcs), len(ls["ZL3b"]), len(ls["IT2a"]), ez, ei
+        rows.append("fitted base,-," + ",".join(str(x) for x in score(opts)))
         for k, vs in alts.items():
             for v in vs:
-                if opts[k] == v:
-                    continue
                 o2 = dict(opts)
                 o2[k] = v
                 rows.append(f"{k},{v}," + ",".join(str(x) for x in score(o2)))
