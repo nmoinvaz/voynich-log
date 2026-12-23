@@ -1,0 +1,25 @@
+name,target,recount,tolerance,deciding,pass
+hand 2 lines (t184_192.md),1051,1051,exact,yes,yes
+hand 2 shortening % (t184_192.md),+5.4,+5.4,exact,yes,yes
+hand 2 lower end % (t184_192.md),+3.2,+2.925,1.387,yes,yes
+hand 2 upper end % (t184_192.md),+7.7,+7.501,1.387,yes,yes
+hand 2 shortening % (F189),+5.4,+5.4,exact,yes,yes
+hand 2 lower end % (F189),+3.2,+2.925,1.387,yes,yes
+hand 2 upper end % (F189),+7.7,+7.501,1.387,yes,yes
+hand 2 call: shortening >= 5% and lower end > 0,yes,yes,exact,yes,yes
+hand 3 lines (t184_192.md),815,815,exact,yes,yes
+hand 3 shortening % (t184_192.md),+7.8,+7.8,exact,yes,yes
+hand 3 lower end % (t184_192.md),+5.5,+4.827,1.611,yes,yes
+hand 3 upper end % (t184_192.md),+10.4,+10.710,1.611,yes,yes
+hand 3 shortening % (F189),+7.8,+7.8,exact,yes,yes
+hand 3 lower end % (F189),+5.5,+4.827,1.611,yes,yes
+hand 3 upper end % (F189),+10.4,+10.710,1.611,yes,yes
+hand 3 call: shortening >= 5% and lower end > 0,yes,yes,exact,yes,yes
+bootstrap draws (F189),200,200,exact,no,yes
+T169 B line-final words,1975,1975,exact,no,yes
+T169 B final mean glyphs,4.28,4.28,exact,no,yes
+T169 B mid-line words,15900,15900,exact,no,yes
+T169 B mid mean glyphs,4.60,4.60,exact,no,yes
+T169 B shortening %,+6.9,+6.9,exact,no,yes
+T169 B lower end %,+5.5,+5.337,0.962,no,yes
+T169 B upper end %,+8.4,+8.417,0.962,no,yes

@@ -1,0 +1,16 @@
+step,reviewed_code,blind_pass,effect_hand2,effect_hand3,source
+transcription,ZL3b,same,none,none,scripts/t130_133.py zl_lines
+language filter,only pages tagged $L=B,all pages of the hand,none,with all pages 892 lines and +7.2% not 815 and +7.8%,scripts/t184_192.py t187
+page ids,numbered pages only (fRos left out),all pages,none,none,scripts/t130_133.py zl_lines
+locus type,paragraph loci,same,none,none,scripts/t130_133.py zl_lines
+paragraph-final lines,lines holding <$> left out,same,none,none,scripts/t184_192.py t187
+line length,at least 3 words,at least 2 words,with 2: 1055 lines and +5.4%,none,scripts/t184_192.py t187
+mid-line words,neither first nor last,same,none,none,scripts/t184_192.py t187
+unreadable words,dropped before first and last are chosen,dropped after,dropped after: +5.3% not +5.4%,dropped after: +7.5% not +7.8%,scripts/t130_133.py zl_lines
+drawing break <~>,removed so the two sides join,split,split: +5.4% (5.355 not 5.417),none,scripts/t130_133.py zl_lines
+words with other characters,whole word dropped,characters stripped unless ? * or @,stripped: +5.5%,stripped: +7.6%,scripts/t130_133.py zl_lines
+letters inside braces,kept,same (deleting also reported),deleted: +5.5%,deleted: +7.7%,scripts/t130_133.py zl_lines
+glyph units,cth ckh cph cfh ch sh are one each,same,none,none,scripts/song_check.py TOK
+bootstrap unit,lines resampled,same,none,none,scripts/t184_192.py t187
+range ends,6th and 195th of 200 sorted draws,interpolated 2.5 and 97.5 percentiles,draw-level,draw-level,scripts/t184_192.py t187
+bootstrap seed,"one generator seeded 2, hand 2 then hand 3",seed per hand,draw-level,draw-level,scripts/t184_192.py t187
