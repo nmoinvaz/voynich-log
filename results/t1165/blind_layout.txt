@@ -1,0 +1,7 @@
+Blind pass 1 (layout only), plan text only, before reading any reviewed script
+T575 plan: pages 82, paragraphs 478, tokens 22996, median 38, max 368
+gap-splits=True comma-splits=True: pages 82 paragraphs(<%> or first line) 476 tokens 23149 median 38.0 max 368
+gap-splits=False comma-splits=True: pages 82 paragraphs(<%> or first line) 476 tokens 22929 median 38.0 max 368
+gap-splits=True comma-splits=False: pages 82 paragraphs(<%> or first line) 476 tokens 21518 median 35.5 max 336
+Paragraph starts: <%> gives 475 and the page-first line gives 476; also starting at the two @P0 lines without <%> (f84r.37, f84v.46) gives 478.
+Tokens: no combination of comma/gap/bracket/brace/@NNN/?/apostrophe handling tried gives 22996 (nearest: 22929 with <-> joining, 23002 with all non-letter words dropped).
