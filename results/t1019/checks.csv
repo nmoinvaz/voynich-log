@@ -1,0 +1,53 @@
+pass_,cell,check,expected,got,result,target,case
+pass1,ZL3b-B,pages,83,83,pass,results/t918/reader.csv:2,
+pass1,ZL3b-B,tokens,23039,23039,pass,results/t918/reader.csv:2,
+pass1,ZL3b-B,types,4762,4762,pass,results/t918/reader.csv:2,
+pass1,ZL3b-B,fros,37,37,pass,results/t918/reader.csv:2,
+pass1,ZL3b-B,dropped,292,295,unstated-step,results/t918/reader.csv:2,P line on a page with no $L (first: dl/ivtff/ZL3b-n.txt:2667)
+pass1,ZL3b-B,gap,742,752,unstated-step,results/t918/reader.csv:2,P line on a page with no $L (first: dl/ivtff/ZL3b-n.txt:2667)
+pass1,ZL3b-B,comma,2443,2463,unstated-step,results/t918/reader.csv:2,P line on a page with no $L (first: dl/ivtff/ZL3b-n.txt:2667)
+pass1,ZL3b-B,groups,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 C4:1 H3:6 S3:22 SNone:1,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 C4:1 H3:6 S3:22 S@:1,unstated-step,results/t918/reader.csv:2,"page f115r has $H=@, labeled S@ not SNone (dl/ivtff/ZL3b-n.txt:8271)"
+pass1,IT2a-B,pages,82,82,pass,results/t918/reader.csv:3,
+pass1,IT2a-B,tokens,22797,22797,pass,results/t918/reader.csv:3,
+pass1,IT2a-B,types,4813,4813,pass,results/t918/reader.csv:3,
+pass1,IT2a-B,fros,0,0,pass,results/t918/reader.csv:3,
+pass1,IT2a-B,dropped,78,80,unstated-step,results/t918/reader.csv:3,P line on a page with no $L (first: dl/ivtff/IT2a-n.txt:1664)
+pass1,IT2a-B,gap,769,779,unstated-step,results/t918/reader.csv:3,P line on a page with no $L (first: dl/ivtff/IT2a-n.txt:1664)
+pass1,IT2a-B,comma,0,0,pass,results/t918/reader.csv:3,
+pass1,IT2a-B,groups,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 H3:6 S3:22 SNone:1,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 H3:6 S3:22 S@:1,unstated-step,results/t918/reader.csv:3,"page f115r has $H=@, labeled S@ not SNone (dl/ivtff/IT2a-n.txt:5302)"
+pass1,ZL3b-B,analysis types,412,412,pass,results/t918/results.csv:2,
+pass1,ZL3b-B,r to 4 decimals,0.0659,0.0659,pass,results/t918/results.csv:2,
+pass1,ZL3b-B,r to 3 decimals,0.066,0.066,pass,results/t918/results.csv:2,
+pass1,ZL3b-B,boundary tie at pair rank 40/41,none,pair40=13 pair41=13,info,"plan.md ""40 commonest glyph pairs""","plan defect, not a failing check"
+pass1,ZL3b-B,residuals of the 20 listed types (4 decimals),20/20,20/20,pass,results/t918/types.csv,
+pass1,IT2a-B,analysis types,424,424,pass,results/t918/results.csv:3,
+pass1,IT2a-B,r to 4 decimals,0.0133,0.0133,pass,results/t918/results.csv:3,
+pass1,IT2a-B,r to 3 decimals,0.013,0.013,pass,results/t918/results.csv:3,
+pass1,IT2a-B,boundary tie at pair rank 40/41,none,pair40=14 pair41=14,info,"plan.md ""40 commonest glyph pairs""","plan defect, not a failing check"
+pass1,IT2a-B,residuals of the 20 listed types (4 decimals),20/20,20/20,pass,results/t918/types.csv,
+pass2,ZL3b-B,pages,83,83,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,tokens,23039,23039,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,types,4762,4762,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,fros,37,37,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,dropped,292,292,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,gap,742,742,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,comma,2443,2443,pass,results/t918/reader.csv:2,
+pass2,ZL3b-B,groups,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 C4:1 H3:6 S3:22 SNone:1,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 C4:1 H3:6 S3:22 SNone:1,pass,results/t918/reader.csv:2,
+pass2,IT2a-B,pages,82,82,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,tokens,22797,22797,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,types,4813,4813,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,fros,0,0,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,dropped,78,78,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,gap,769,769,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,comma,0,0,pass,results/t918/reader.csv:3,
+pass2,IT2a-B,groups,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 H3:6 S3:22 SNone:1,H2:20 H5:6 T5:1 B2:19 T2:4 C2:3 H3:6 S3:22 SNone:1,pass,results/t918/reader.csv:3,
+pass2,ZL3b-B,analysis types,412,412,pass,results/t918/results.csv:2,
+pass2,ZL3b-B,r to 4 decimals,0.0659,0.0659,pass,results/t918/results.csv:2,
+pass2,ZL3b-B,r to 3 decimals,0.066,0.066,pass,results/t918/results.csv:2,
+pass2,ZL3b-B,boundary tie at pair rank 40/41,none,pair40=13 pair41=13,info,"plan.md ""40 commonest glyph pairs""","plan defect, not a failing check"
+pass2,ZL3b-B,residuals of the 20 listed types (4 decimals),20/20,20/20,pass,results/t918/types.csv,
+pass2,IT2a-B,analysis types,424,424,pass,results/t918/results.csv:3,
+pass2,IT2a-B,r to 4 decimals,0.0133,0.0133,pass,results/t918/results.csv:3,
+pass2,IT2a-B,r to 3 decimals,0.013,0.013,pass,results/t918/results.csv:3,
+pass2,IT2a-B,boundary tie at pair rank 40/41,none,pair40=14 pair41=14,info,"plan.md ""40 commonest glyph pairs""","plan defect, not a failing check"
+pass2,IT2a-B,residuals of the 20 listed types (4 decimals),20/20,20/20,pass,results/t918/types.csv,
