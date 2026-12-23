@@ -152,7 +152,7 @@ sequenceDiagram
 
 ### Current: a scribe enciphering Latin with revised tables (T509-T617)
 
-The scribe enciphers Latin with Naibbe-style tables: each letter or letter pair becomes a whole word, or a prefix half and a suffix half, drawn from a concentrated deck. At each quire he revises his tables, but never a spelling's first or last glyph (T530). Four times in ten he picks the table whose spelling is nearest one of his last five words (T533). A reader who holds the tables recovers the plaintext at 99% or more; our solver without them reads 7-13% (T587, F666). The scorecard is T448's 12 traits; lower is better.
+The scribe enciphers Latin with Naibbe-style tables: each letter or letter pair becomes a whole word, or a prefix half and a suffix half, drawn from a concentrated deck. At each quire he revises his tables, but never a spelling's first or last glyph (T530). Four times in ten he picks the table whose spelling is nearest one of his last five words (T533). A reader who holds the tables recovers the plaintext at 99% or more; our solver without them reads 7-13% (T587, F666). Alternating exact split sweeps with key annealing do no better: 13% on the tune cipher and 7% on two held-out ciphers, and on Pliny the wrong state outscores the true one (T845, F1176). The scorecard is T448's 12 traits; lower is better.
 
 Three limits. The chart that sends each ending to a table was picked on Voynich A, so A is not fully held out (T566, F639). On 27 trait rows it was never fitted to, the best pair of scribes meets 2 (T606, F687). No scribe of this kind makes the two leaves of a sheet as alike as the Voynich's (T617, F702).
 
