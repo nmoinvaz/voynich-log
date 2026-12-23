@@ -103,3 +103,21 @@ verdict. Mark a singular subgroup unavailable. Repeat reached
 stages and compare output bytes. Use fixed ordering, one process
 at niceness 10, and check hash seeds 0–4 if unordered iteration
 can matter. No change of threshold after any measured value.
+
+## Design-only forecast
+
+The counts and length distribution were committed at b056f90f.
+Each twin's first-form count was retained, but the assignment
+to individual rows was replaced before computing design errors.
+No observed response was fitted. No correction from an earlier
+fit enters these powers.
+
+| Reading | Median glyphs | Rows | Correlation | SE rel | SE abs | Power rel | Power abs |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| GC2a | 177 | 13028 | .60823 | .019140 | .007070 | .98678 | ≈1 |
+| IT2a | 179 | 12521 | .57782 | .019115 | .006336 | .98697 | ≈1 |
+
+The correlation is between relative and capped absolute position
+after removing class means. Both GC2a arms exceed .97. The
+absolute power rounds to one at machine precision. It is an
+approximation. Proceed to the separate planted controls only.
