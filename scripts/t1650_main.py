@@ -66,6 +66,25 @@ def power(se, size=PLANT):
     return n.cdf(size / se - z) + n.cdf(-size / se - z)
 
 
+def forecast(counts, lists, floor=MIN_PAIRS):
+    """Rows, SE and power of b_c from type counts, pooling the glyph pairs with at least floor twin pairs."""
+    lists = {g: v if len(v) >= floor else [] for g, v in lists.items()}
+    if not any(lists.values()):
+        return {"pooled": [], "rows": 0, "se": None, "power": 0.0}
+    rows, se = t1642.margin(counts, lists)
+    return {"pooled": [g for g in t1642.CLASSES if lists[g]], "rows": rows, "se": se, "power": power(se)}
+
+
+def readings(dl, name):
+    """Forecasts under other ways of reading the rule; none decides."""
+    paras = paragraphs(dl, name)
+    later, whole = t1642.mid_counts(later_lines(paras)), t1642.mid_counts(paras)
+    return {"floor of 5 twin pairs ignored": forecast(later, t1600.twins(later), floor=1),
+            "twins listed with first lines on": forecast(later, t1600.twins(whole)),
+            "first lines kept": forecast(whole, t1600.twins(whole)),
+            "first lines kept, floor ignored": forecast(whole, t1600.twins(whole), floor=1)}
+
+
 def run_forecast(dl, out):
     stored = json.loads((out / "pairs.json").read_text())
     needed = PLANT / (NormalDist().inv_cdf(0.975) + NormalDist().inv_cdf(POWER_BAR))
@@ -81,6 +100,7 @@ def run_forecast(dl, out):
         rows, se = t1642.margin(counts, lists)
         data["samples"][name] = {"rows": rows, "se": se, "power": power(se), "passes": power(se) >= POWER_BAR,
                                  "rows_needed": math.ceil(rows * (se / needed) ** 2)}
+    data["readings"] = {name: readings(dl, name) for name in SAMPLES}
     data["gate"] = data["samples"]["IT2a"]["passes"]
     t1600.dump(out, "forecast.json", data)
     md = ["# T1650 power forecast", "",
@@ -94,7 +114,15 @@ def run_forecast(dl, out):
         se = "-" if s["se"] is None else f"{s['se']:.4f}"
         md.append(f"| {name} | {role} | {s['rows']:,} | {se} | {s['power']:.1%} | {POWER_BAR:.0%} | "
                   f"{s.get('rows_needed', 0):,} |")
-    md += ["", f"Gate (IT2a): **{'passes' if data['gate'] else 'control-failed'}**."]
+    md += ["", f"Gate (IT2a): **{'passes' if data['gate'] else 'control-failed'}**.", "",
+           "## Other readings (not deciding)", "",
+           "| Sample | Reading | Glyph pairs pooled | Twin rows | Forecast SE | Share excluding 0 |",
+           "|---|---|---|---:|---:|---:|"]
+    for name in SAMPLES:
+        for label, r in data["readings"][name].items():
+            pooled = ", ".join(t1642.LABEL[g] for g in r["pooled"]) or "none"
+            se = "-" if r["se"] is None else f"{r['se']:.4f}"
+            md.append(f"| {name} | {label} | {pooled} | {r['rows']:,} | {se} | {r['power']:.1%} |")
     (out / "forecast.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 

@@ -1,0 +1,97 @@
+{
+ "gate": false,
+ "plant": 0.1,
+ "power_bar": 0.95,
+ "readings": {
+  "GC2a": {
+   "first lines kept": {
+    "pooled": [
+     "ch"
+    ],
+    "power": 0.5584568767270731,
+    "rows": 1132,
+    "se": 0.04746170926375535
+   },
+   "first lines kept, floor ignored": {
+    "pooled": [
+     "ch",
+     "o"
+    ],
+    "power": 0.6026753058910848,
+    "rows": 1282,
+    "se": 0.04504090294608451
+   },
+   "floor of 5 twin pairs ignored": {
+    "pooled": [
+     "ch",
+     "o"
+    ],
+    "power": 0.5201490376792545,
+    "rows": 949,
+    "se": 0.049741306206426104
+   },
+   "twins listed with first lines on": {
+    "pooled": [
+     "ch"
+    ],
+    "power": 0.5331361393154818,
+    "rows": 965,
+    "se": 0.048946642628572234
+   }
+  },
+  "IT2a": {
+   "first lines kept": {
+    "pooled": [
+     "ch"
+    ],
+    "power": 0.5380371125979593,
+    "rows": 1098,
+    "se": 0.04865282587247069
+   },
+   "first lines kept, floor ignored": {
+    "pooled": [
+     "ch",
+     "o",
+     "t"
+    ],
+    "power": 0.5806574668977482,
+    "rows": 1237,
+    "se": 0.04622157247402009
+   },
+   "floor of 5 twin pairs ignored": {
+    "pooled": [
+     "ch",
+     "o"
+    ],
+    "power": 0.4812667305213995,
+    "rows": 859,
+    "se": 0.052277894621391166
+   },
+   "twins listed with first lines on": {
+    "pooled": [
+     "ch"
+    ],
+    "power": 0.5098626448782629,
+    "rows": 925,
+    "se": 0.05038828568373634
+   }
+  }
+ },
+ "samples": {
+  "GC2a": {
+   "passes": false,
+   "power": 0.47948590382395473,
+   "rows": 818,
+   "rows_needed": 2919,
+   "se": 0.05240039464140893
+  },
+  "IT2a": {
+   "passes": false,
+   "power": 0.459735702878356,
+   "rows": 792,
+   "rows_needed": 2980,
+   "se": 0.05380117787478165
+  }
+ },
+ "se_needed": 0.027740654528877574
+}
