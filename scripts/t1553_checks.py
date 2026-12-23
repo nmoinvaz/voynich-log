@@ -112,6 +112,11 @@ for k in TEST:
                             ("rise above Voynich", C["runs"][k]["rise"] > V["rise"], C["runs"][k]["rise"] - V["rise"])):
         add(f"F287 direction, seed {seed} {label}", "yes", f"{ours:+.3f}", "sign", ok, False, f287)
 
+show = lambda m, x: f"{x:.0%}" if m == "share > 2" else f"{x:.{DIGITS.get(m, 2)}f}"
+cells = [(k, m) for k in T for m in T[k]]
+same = sum(show(m, T[k][m]) == show(m, values(C[k] if k in C else C["runs"][k])[m]) for k, m in cells)
+add("table cells identical at the printed digits", len(cells), same, "exact", same == len(cells), False, "results/t285.md:5")
+
 with open(sys.argv[2], "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["name", "T285", "recount", "tolerance", "pass", "deciding", "where"])
