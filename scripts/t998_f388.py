@@ -1,4 +1,4 @@
-"""Recompute F388's swap shares with the T375 and T376 functions. Usage: t998_f388.py REPO"""
+"""Recompute F388's swap shares with the T375 and T376 functions. Usage: t998_f388.py REPO x x DL (vx reads four arguments at import)"""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))

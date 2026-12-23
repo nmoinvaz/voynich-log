@@ -15,7 +15,7 @@ def read(name):
     d, side = {}, None
     for l in (NEW / name).read_text().splitlines():
         if m := re.match(r"### (End|Start) glyph \((\d+) line-edge tokens, (\d+) at stems; replication: gap vs line excess r (\S+), z (\S+)\)", l):
-            side = m[1].lower(); d[side, "r"], d[side, "repz"] = m[4].rstrip(","), m[5]
+            side = m[1].lower(); d[side, "vec r"], d[side, "repz"] = m[4].rstrip(","), m[5]
         elif m := re.match(r"\| `(\w+)` \| (\S+) \| (\S+) \| (\S+) \| (\S+) \|", l):
             d[side, m[1]] = m.groups()[1:]
         elif m := re.match(r"Undo `(\w+)` -> `(\w+)` on (\d+) .*mid-line (\d+)% as written, (\d+)% after.*\((.*)\)\.", l):
@@ -30,13 +30,13 @@ for row, t, v, label, key, i, logged in [
     *[("F383", "ZL3b-n", "first", f"stem {g} excess", ("end", g), 2, x) for g, x in (("r", "-0.054"), ("o", "-0.029"), ("n", "+0.035"), ("y", "+0.180"), ("m", "+0.007"))],
     ("F383", "ZL3b-n", "first", "stem r z", ("end", "r"), 3, "-5.8"), ("F383", "ZL3b-n", "first", "stem y z", ("end", "y"), 3, "2.7"),
     ("F383", "ZL3b-n", "first", "stem m z", ("end", "m"), 3, "2.6"),
-    ("F383", "ZL3b-n", "first", "vector r", ("end", "r"), None, "+0.74"), ("F383", "ZL3b-n", "first", "vector z", ("end", "repz"), None, "4.2"),
+    ("F383", "ZL3b-n", "first", "vector r", ("end", "vec r"), None, "+0.74"), ("F383", "ZL3b-n", "first", "vector z", ("end", "repz"), None, "4.2"),
     ("F383", "IT2a-n", "first", "vector z", ("end", "repz"), None, "4.8"),
     *[("F383", t, "first", f"undo {n}", ("undo", "m"), i, x) for t, vals in (("ZL3b-n", ("543", "56", "77")), ("IT2a-n", ("576", "56", "76")))
       for i, (n, x) in enumerate(zip(("words", "as written %", "after m->r %"), vals))],
     ("F383", "ZL3b-n", "first", "other partners %", ("undo", "m"), 3, "10"), ("F383", "IT2a-n", "first", "other partners %", ("undo", "m"), 3, "11"),
     *[("F383", "ZL3b-n", "first", f"start {g} excess", ("start", g), 0, x) for g, x in (("y", "+0.121"), ("s", "+0.093"), ("d", "+0.058"))],
-    ("F383", "ZL3b-n", "first", "start vector r", ("start", "r"), None, "+0.72"), ("F383", "ZL3b-n", "first", "start vector z", ("start", "repz"), None, "3.7"),
+    ("F383", "ZL3b-n", "first", "start vector r", ("start", "vec r"), None, "+0.72"), ("F383", "ZL3b-n", "first", "start vector z", ("start", "repz"), None, "3.7"),
     *[("F391", "ZL3b-n", "corrected", f"end {g} excess", ("end", g), 0, x) for g, x in
       (("m", "+0.142"), ("r", "-0.118"), ("l", "-0.049"), ("o", "-0.021"), ("y", "+0.018"), ("g", "+0.016"), ("d", "+0.011"), ("n", "+0.011"))],
     *[("F391", "ZL3b-n", "corrected", f"end {g} z", ("end", g), 1, x) for g, x in
@@ -47,6 +47,9 @@ for row, t, v, label, key, i, logged in [
     ("F391", "IT2a-n", "corrected", "stem m z", ("end", "m"), 3, "3.1"),
     ("F391", "ZL3b-n", "corrected", "undo as written %", ("undo", "m"), 1, "56"), ("F391", "ZL3b-n", "corrected", "undo m->r %", ("undo", "m"), 2, "77"),
     ("F391", "ZL3b-n", "corrected", "best other partner %", ("undo", "m"), (3, 0), "76"), ("F391", "ZL3b-n", "corrected", "non-form glyphs to r %", ("undo", "m"), (3, 1), "25"),
+    ("F391", "ZL3b-n", "first", "uncentered y excess", ("end", "y"), 0, "+0.148"),
+    *[("F388", "ZL3b-n", "first", f"end {g} excess", ("end", g), 0, x) for g, x in (("m", "+0.152"), ("r", "-0.088"), ("l", "-0.024"), ("o", "-0.024"), ("n", "+0.033"))],
+    ("F388", "ZL3b-n", "first", "end n z", ("end", "n"), 1, "4.0"),
 ]:
     d = V[t, v]; got = d[key]
     if isinstance(i, tuple): got = got[i[0]][i[1]]
