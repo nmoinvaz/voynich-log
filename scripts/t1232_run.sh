@@ -17,3 +17,4 @@ for r in ZL3b IT2a; do run scripts/t799_quire.py "$I" "$O" calibrate $r; done
 for r in ZL3b IT2a; do run scripts/t799_quire.py "$I" "$O" gate $r; done
 run scripts/t799_quire.py "$I" "$O" score
 run scripts/t799_report.py "$O"
+sed -i '' "s|$HOME|~|g" "$L"
