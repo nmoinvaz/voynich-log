@@ -1,0 +1,399 @@
+table,row,col,value
+agree,ZL|IT2a,Equal-count tokens,19755
+agree,ZL|IT2a,Identity,0.917
+agree,IT2a|ZL,Equal-count tokens,18299
+agree,IT2a|ZL,Identity,0.914
+control,GC,tokens,36703
+control,GC,unreadable,689
+loss,A|first,Lines,233
+loss,A|first,First,5/233
+loss,A|first,Rest,74/1714
+loss,A|first,Dropped,0
+loss,A|first,Promoted,5
+loss,A|later,Lines,1324
+loss,A|later,First,35/1324
+loss,A|later,Rest,240/8304
+loss,A|later,Dropped,1
+loss,A|later,Promoted,34
+loss,B|first,Lines,521
+loss,B|first,First,10/521
+loss,B|first,Rest,85/5066
+loss,B|first,Dropped,0
+loss,B|first,Promoted,10
+loss,B|later,Lines,1957
+loss,B|later,First,23/1957
+loss,B|later,Rest,201/17033
+loss,B|later,Dropped,2
+loss,B|later,Promoted,21
+loss,?|first,Lines,30
+loss,?|first,First,1/30
+loss,?|first,Rest,4/149
+loss,?|first,Dropped,0
+loss,?|first,Promoted,1
+loss,?|later,Lines,65
+loss,?|later,First,0/65
+loss,?|later,Rest,11/307
+loss,?|later,Dropped,0
+loss,?|later,Promoted,0
+share,A|All|y,Open / total,229/673
+share,A|All|y,GC share,34.027%
+share,A|All|y,Null share,14.689%
+share,A|All|y,z,+15.16
+share,A|All|y,ZL share,32.766%
+share,A|All|y,Change,+3.85%
+share,A|All|y,Pass,True
+extra,A|All|y,zl_null,14.591%
+extra,A|All|y,zl_open,231/705
+share,A|All|t,Open / total,134/331
+share,A|All|t,GC share,40.483%
+share,A|All|t,Null share,14.554%
+share,A|All|t,z,+13.81
+share,A|All|t,ZL share,38.776%
+share,A|All|t,Change,+4.40%
+share,A|All|t,Pass,True
+extra,A|All|t,zl_null,14.271%
+extra,A|All|t,zl_open,133/343
+share,A|All|ch,Open / total,82/2170
+share,A|All|ch,GC share,3.779%
+share,A|All|ch,Null share,14.018%
+share,A|All|ch,z,-15.96
+share,A|All|ch,ZL share,3.394%
+share,A|All|ch,Change,+11.35%
+share,A|All|ch,Pass,True
+extra,A|All|ch,zl_null,14.080%
+extra,A|All|ch,zl_open,73/2151
+share,A|Paragraph later|y,Open / total,225/592
+share,A|Paragraph later|y,GC share,38.007%
+share,A|Paragraph later|y,Null share,15.134%
+share,A|Paragraph later|y,z,+16.65
+share,A|Paragraph later|y,ZL share,37.073%
+share,A|Paragraph later|y,Change,+2.52%
+share,A|Paragraph later|y,Pass,True
+extra,A|Paragraph later|y,zl_null,15.095%
+extra,A|Paragraph later|y,zl_open,228/615
+share,A|Paragraph later|t,Open / total,81/244
+share,A|Paragraph later|t,GC share,33.197%
+share,A|Paragraph later|t,Null share,14.483%
+share,A|Paragraph later|t,z,+8.56
+share,A|Paragraph later|t,ZL share,31.102%
+share,A|Paragraph later|t,Change,+6.73%
+share,A|Paragraph later|t,Pass,True
+extra,A|Paragraph later|t,zl_null,14.230%
+extra,A|Paragraph later|t,zl_open,79/254
+share,A|Paragraph later|ch,Open / total,82/1913
+share,A|Paragraph later|ch,GC share,4.286%
+share,A|Paragraph later|ch,Null share,14.176%
+share,A|Paragraph later|ch,z,-14.50
+share,A|Paragraph later|ch,ZL share,3.858%
+share,A|Paragraph later|ch,Change,+11.10%
+share,A|Paragraph later|ch,Pass,True
+extra,A|Paragraph later|ch,zl_null,14.259%
+extra,A|Paragraph later|ch,zl_open,73/1892
+share,A|Paragraph first|y,Open / total,4/81
+share,A|Paragraph first|y,GC share,4.938%
+share,A|Paragraph first|y,Null share,11.439%
+share,A|Paragraph first|y,z,-1.93
+share,A|Paragraph first|y,ZL share,3.333%
+share,A|Paragraph first|y,Change,—
+share,A|Paragraph first|y,Pass,—
+extra,A|Paragraph first|y,zl_null,11.148%
+extra,A|Paragraph first|y,zl_open,3/90
+share,A|Paragraph first|t,Open / total,53/87
+share,A|Paragraph first|t,GC share,60.920%
+share,A|Paragraph first|t,Null share,14.751%
+share,A|Paragraph first|t,z,+12.59
+share,A|Paragraph first|t,ZL share,60.674%
+share,A|Paragraph first|t,Change,—
+share,A|Paragraph first|t,Pass,—
+extra,A|Paragraph first|t,zl_null,14.389%
+extra,A|Paragraph first|t,zl_open,54/89
+share,A|Paragraph first|ch,Open / total,0/257
+share,A|Paragraph first|ch,GC share,0.000%
+share,A|Paragraph first|ch,Null share,12.845%
+share,A|Paragraph first|ch,z,-6.81
+share,A|Paragraph first|ch,ZL share,0.000%
+share,A|Paragraph first|ch,Change,—
+share,A|Paragraph first|ch,Pass,—
+extra,A|Paragraph first|ch,zl_null,12.769%
+extra,A|Paragraph first|ch,zl_open,0/259
+share,B|All|y,Open / total,353/1002
+share,B|All|y,GC share,35.230%
+share,B|All|y,Null share,10.941%
+share,B|All|y,z,+26.15
+share,B|All|y,ZL share,36.364%
+share,B|All|y,Change,-3.12%
+share,B|All|y,Pass,True
+extra,B|All|y,zl_null,11.510%
+extra,B|All|y,zl_open,356/979
+share,B|All|t,Open / total,251/621
+share,B|All|t,GC share,40.419%
+share,B|All|t,Null share,10.446%
+share,B|All|t,z,+25.27
+share,B|All|t,ZL share,41.098%
+share,B|All|t,Change,-1.65%
+share,B|All|t,Pass,True
+extra,B|All|t,zl_null,10.792%
+extra,B|All|t,zl_open,247/601
+share,B|All|ch,Open / total,63/3542
+share,B|All|ch,GC share,1.779%
+share,B|All|ch,Null share,10.153%
+share,B|All|ch,z,-18.18
+share,B|All|ch,ZL share,1.831%
+share,B|All|ch,Change,-2.86%
+share,B|All|ch,Pass,True
+extra,B|All|ch,zl_null,10.712%
+extra,B|All|ch,zl_open,62/3386
+share,B|Paragraph later|y,Open / total,346/859
+share,B|Paragraph later|y,GC share,40.279%
+share,B|Paragraph later|y,Null share,11.191%
+share,B|Paragraph later|y,z,+28.80
+share,B|Paragraph later|y,ZL share,41.128%
+share,B|Paragraph later|y,Change,-2.06%
+share,B|Paragraph later|y,Pass,True
+extra,B|Paragraph later|y,zl_null,11.778%
+extra,B|Paragraph later|y,zl_open,350/851
+share,B|Paragraph later|t,Open / total,135/413
+share,B|Paragraph later|t,GC share,32.688%
+share,B|Paragraph later|t,Null share,10.824%
+share,B|Paragraph later|t,z,+14.91
+share,B|Paragraph later|t,ZL share,33.902%
+share,B|Paragraph later|t,Change,-3.58%
+share,B|Paragraph later|t,Pass,True
+extra,B|Paragraph later|t,zl_null,11.059%
+extra,B|Paragraph later|t,zl_open,139/410
+share,B|Paragraph later|ch,Open / total,61/2982
+share,B|Paragraph later|ch,GC share,2.046%
+share,B|Paragraph later|ch,Null share,10.330%
+share,B|Paragraph later|ch,z,-16.46
+share,B|Paragraph later|ch,ZL share,2.083%
+share,B|Paragraph later|ch,Change,-1.78%
+share,B|Paragraph later|ch,Pass,True
+extra,B|Paragraph later|ch,zl_null,10.843%
+extra,B|Paragraph later|ch,zl_open,61/2929
+share,B|Paragraph first|y,Open / total,7/143
+share,B|Paragraph first|y,GC share,4.895%
+share,B|Paragraph first|y,Null share,9.441%
+share,B|Paragraph first|y,z,-1.93
+share,B|Paragraph first|y,ZL share,4.688%
+share,B|Paragraph first|y,Change,—
+share,B|Paragraph first|y,Pass,—
+extra,B|Paragraph first|y,zl_null,9.729%
+extra,B|Paragraph first|y,zl_open,6/128
+share,B|Paragraph first|t,Open / total,116/208
+share,B|Paragraph first|t,GC share,55.769%
+share,B|Paragraph first|t,Null share,9.695%
+share,B|Paragraph first|t,z,+22.85
+share,B|Paragraph first|t,ZL share,56.545%
+share,B|Paragraph first|t,Change,—
+share,B|Paragraph first|t,Pass,—
+extra,B|Paragraph first|t,zl_null,10.220%
+extra,B|Paragraph first|t,zl_open,108/191
+share,B|Paragraph first|ch,Open / total,2/560
+share,B|Paragraph first|ch,GC share,0.357%
+share,B|Paragraph first|ch,Null share,9.209%
+share,B|Paragraph first|ch,z,-7.75
+share,B|Paragraph first|ch,ZL share,0.219%
+share,B|Paragraph first|ch,Change,—
+share,B|Paragraph first|ch,Pass,—
+extra,B|Paragraph first|ch,zl_null,9.866%
+extra,B|Paragraph first|ch,zl_open,1/457
+orig,A|All|y,Open / total,226/658
+orig,A|All|y,GC share,34.347%
+orig,A|All|y,Null share,14.678%
+orig,A|All|y,z,+15.26
+orig,A|All|y,ZL share,32.766%
+orig,A|All|y,Change,+4.82%
+orig,A|All|y,Pass,True
+orig,A|All|t,Open / total,134/326
+orig,A|All|t,GC share,41.104%
+orig,A|All|t,Null share,14.562%
+orig,A|All|t,z,+14.03
+orig,A|All|t,ZL share,38.776%
+orig,A|All|t,Change,+6.01%
+orig,A|All|t,Pass,True
+orig,A|All|ch,Open / total,66/2124
+orig,A|All|ch,GC share,3.107%
+orig,A|All|ch,Null share,13.936%
+orig,A|All|ch,z,-16.72
+orig,A|All|ch,ZL share,3.394%
+orig,A|All|ch,Change,-8.44%
+orig,A|All|ch,Pass,True
+orig,A|Paragraph later|y,Open / total,223/581
+orig,A|Paragraph later|y,GC share,38.382%
+orig,A|Paragraph later|y,Null share,15.128%
+orig,A|Paragraph later|y,z,+16.78
+orig,A|Paragraph later|y,ZL share,37.073%
+orig,A|Paragraph later|y,Change,+3.53%
+orig,A|Paragraph later|y,Pass,True
+orig,A|Paragraph later|t,Open / total,81/240
+orig,A|Paragraph later|t,GC share,33.750%
+orig,A|Paragraph later|t,Null share,14.485%
+orig,A|Paragraph later|t,z,+8.74
+orig,A|Paragraph later|t,ZL share,31.102%
+orig,A|Paragraph later|t,Change,+8.51%
+orig,A|Paragraph later|t,Pass,True
+orig,A|Paragraph later|ch,Open / total,66/1871
+orig,A|Paragraph later|ch,GC share,3.528%
+orig,A|Paragraph later|ch,Null share,14.084%
+orig,A|Paragraph later|ch,z,-15.32
+orig,A|Paragraph later|ch,ZL share,3.858%
+orig,A|Paragraph later|ch,Change,-8.57%
+orig,A|Paragraph later|ch,Pass,True
+orig,B|All|y,Open / total,352/998
+orig,B|All|y,GC share,35.271%
+orig,B|All|y,Null share,10.940%
+orig,B|All|y,z,+26.15
+orig,B|All|y,ZL share,36.364%
+orig,B|All|y,Change,-3.01%
+orig,B|All|y,Pass,True
+orig,B|All|t,Open / total,251/613
+orig,B|All|t,GC share,40.946%
+orig,B|All|t,Null share,10.448%
+orig,B|All|t,z,+25.55
+orig,B|All|t,ZL share,41.098%
+orig,B|All|t,Change,-0.37%
+orig,B|All|t,Pass,True
+orig,B|All|ch,Open / total,56/3508
+orig,B|All|ch,GC share,1.596%
+orig,B|All|ch,Null share,10.135%
+orig,B|All|ch,z,-18.45
+orig,B|All|ch,ZL share,1.831%
+orig,B|All|ch,Change,-12.82%
+orig,B|All|ch,Pass,True
+orig,B|Paragraph later|y,Open / total,345/856
+orig,B|Paragraph later|y,GC share,40.304%
+orig,B|Paragraph later|y,Null share,11.191%
+orig,B|Paragraph later|y,z,+28.78
+orig,B|Paragraph later|y,ZL share,41.128%
+orig,B|Paragraph later|y,Change,-2.00%
+orig,B|Paragraph later|y,Pass,True
+orig,B|Paragraph later|t,Open / total,135/410
+orig,B|Paragraph later|t,GC share,32.927%
+orig,B|Paragraph later|t,Null share,10.828%
+orig,B|Paragraph later|t,z,+15.02
+orig,B|Paragraph later|t,ZL share,33.902%
+orig,B|Paragraph later|t,Change,-2.88%
+orig,B|Paragraph later|t,Pass,True
+orig,B|Paragraph later|ch,Open / total,55/2953
+orig,B|Paragraph later|ch,GC share,1.863%
+orig,B|Paragraph later|ch,Null share,10.310%
+orig,B|Paragraph later|ch,z,-16.71
+orig,B|Paragraph later|ch,ZL share,2.083%
+orig,B|Paragraph later|ch,Change,-10.57%
+orig,B|Paragraph later|ch,Pass,True
+extra,A|All|ch,from_promotions,16/82
+extra,A|Paragraph later|ch,from_promotions,16/82
+extra,B|All|ch,from_promotions,7/63
+extra,B|Paragraph later|ch,from_promotions,6/61
+pairs,A|o|q,Observed,73
+pairs,A|o|q,Expected,35.868
+pairs,A|o|q,O/E,2.035
+pairs,A|o|q,Reverse O/E,1.134
+pairs,A|q|ch,Observed,31
+pairs,A|q|ch,Expected,12.802
+pairs,A|q|ch,O/E,2.422
+pairs,A|q|ch,Reverse O/E,1.217
+pairs,A|y|o,Observed,60
+pairs,A|y|o,Expected,37.977
+pairs,A|y|o,O/E,1.580
+pairs,A|y|o,Reverse O/E,0.972
+pairs,A|k|d,Observed,24
+pairs,A|k|d,Expected,10.474
+pairs,A|k|d,O/E,2.291
+pairs,A|k|d,Reverse O/E,1.307
+pairs,A|d|t,Observed,24
+pairs,A|d|t,Expected,13.316
+pairs,A|d|t,O/E,1.802
+pairs,A|d|t,Reverse O/E,1.368
+pairs,A|t|o,Observed,32
+pairs,A|t|o,Expected,20.839
+pairs,A|t|o,O/E,1.536
+pairs,A|t|o,Reverse O/E,1.628
+pairs,A|d|q,Observed,38
+pairs,A|d|q,Expected,26.359
+pairs,A|d|q,O/E,1.442
+pairs,A|d|q,Reverse O/E,0.933
+pairs,A|d|sh,Observed,25
+pairs,A|d|sh,Expected,13.202
+pairs,A|d|sh,O/E,1.894
+pairs,A|d|sh,Reverse O/E,0.815
+pairs,A|y|d,Observed,43
+pairs,A|y|d,Expected,34.191
+pairs,A|y|d,O/E,1.258
+pairs,A|y|d,Reverse O/E,0.793
+pairs,A|t|y,Observed,33
+pairs,A|t|y,Expected,23.043
+pairs,A|t|y,O/E,1.432
+pairs,A|t|y,Reverse O/E,0.958
+t635,A,All,1323
+t635,A,Unequal,1260
+t635,A,Unequal MI,0.39751
+t635,A,Null MI,0.31317
+t635,A,MI z,+7.226
+t635,A,Gallows pairs,10
+t635,A,Expected,23.458
+t635,A,O/E,0.426
+t635,A,Above 1.3 / 10,9
+mc,A,z_se,0.139355
+mc,A,mean_se,0.000251
+mc,A,z_min,6.977009
+mc,A,z_max,7.571725
+mc,A,z,7.225866
+mc,A,mean,0.313169
+mc,A,sd,0.011673
+pairs,B|d|q,Observed,77
+pairs,B|d|q,Expected,43.256
+pairs,B|d|q,O/E,1.780
+pairs,B|d|q,Reverse O/E,1.139
+pairs,B|q|ch,Observed,32
+pairs,B|q|ch,Expected,9.170
+pairs,B|q|ch,O/E,3.490
+pairs,B|q|ch,Reverse O/E,1.194
+pairs,B|p|o,Observed,59
+pairs,B|p|o,Expected,29.189
+pairs,B|p|o,O/E,2.021
+pairs,B|p|o,Reverse O/E,0.395
+pairs,B|q|sh,Observed,29
+pairs,B|q|sh,Expected,10.300
+pairs,B|q|sh,O/E,2.816
+pairs,B|q|sh,Reverse O/E,1.335
+pairs,B|o|q,Observed,55
+pairs,B|o|q,Expected,29.047
+pairs,B|o|q,O/E,1.893
+pairs,B|o|q,Reverse O/E,1.092
+pairs,B|y|d,Observed,64
+pairs,B|y|d,Expected,49.884
+pairs,B|y|d,O/E,1.283
+pairs,B|y|d,Reverse O/E,0.925
+pairs,B|s|p,Observed,14
+pairs,B|s|p,Expected,6.169
+pairs,B|s|p,O/E,2.269
+pairs,B|s|p,Reverse O/E,1.294
+pairs,B|p|d,Observed,62
+pairs,B|p|d,Expected,40.715
+pairs,B|p|d,O/E,1.523
+pairs,B|p|d,Reverse O/E,0.818
+pairs,B|p|y,Observed,56
+pairs,B|p|y,Expected,41.780
+pairs,B|p|y,O/E,1.340
+pairs,B|p|y,Reverse O/E,0.262
+pairs,B|s|q,Observed,55
+pairs,B|s|q,Expected,40.631
+pairs,B|s|q,O/E,1.354
+pairs,B|s|q,Reverse O/E,1.226
+t635,B,All,1955
+t635,B,Unequal,1784
+t635,B,Unequal MI,0.36757
+t635,B,Null MI,0.26422
+t635,B,MI z,+12.562
+t635,B,Gallows pairs,51
+t635,B,Expected,47.086
+t635,B,O/E,1.083
+t635,B,Above 1.3 / 10,9
+mc,B,z_se,0.205214
+mc,B,mean_se,0.000176
+mc,B,z_min,12.202449
+mc,B,z_max,13.064732
+mc,B,z,12.562239
+mc,B,mean,0.264219
+mc,B,sd,0.008227
