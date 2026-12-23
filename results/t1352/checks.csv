@@ -1,0 +1,57 @@
+where,name,T204,recount,tolerance,pass
+results/t201_205.md:39,latin as_ruled paragraphs,1499,1499,exact,True
+results/t201_205.md:39,latin as_ruled js,0.0009,0.0009,exact,True
+results/t201_205.md:39,latin as_ruled null_mean,0.0012,0.001169,0.000090,True
+results/t201_205.md:39,latin as_ruled p,0.990,1.000000,0.000500,False
+results/t201_205.md:40,latin size_matched paragraphs,1499,1499,exact,True
+results/t201_205.md:40,latin size_matched js,0.0009,0.0009,exact,True
+results/t201_205.md:40,latin size_matched null_mean,0.0012,0.001169,0.000090,True
+results/t201_205.md:40,latin size_matched p,0.990,1.000000,0.000500,False
+results/t201_205.md:41,apicius as_ruled paragraphs,1499,1499,exact,True
+results/t201_205.md:41,apicius as_ruled js,0.0597,0.0597,exact,True
+results/t201_205.md:41,apicius as_ruled null_mean,0.0012,0.001167,0.000090,True
+results/t201_205.md:41,apicius as_ruled p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:42,apicius size_matched paragraphs,1499,1499,exact,True
+results/t201_205.md:42,apicius size_matched js,0.0597,0.0597,exact,True
+results/t201_205.md:42,apicius size_matched null_mean,0.0012,0.001167,0.000090,True
+results/t201_205.md:42,apicius size_matched p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:43,voynich_a as_ruled paragraphs,232,232,exact,True
+results/t201_205.md:43,voynich_a as_ruled js,0.0285,0.0285,exact,True
+results/t201_205.md:43,voynich_a as_ruled null_mean,0.0090,0.009074,0.000332,True
+results/t201_205.md:43,voynich_a as_ruled p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:44,voynich_a size_matched paragraphs,232,232,exact,True
+results/t201_205.md:44,voynich_a size_matched js,0.0285,0.0285,exact,True
+results/t201_205.md:44,voynich_a size_matched null_mean,0.0101,0.010124,0.000363,True
+results/t201_205.md:44,voynich_a size_matched p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:45,voynich_b as_ruled paragraphs,417,417,exact,True
+results/t201_205.md:45,voynich_b as_ruled js,0.0198,0.0198,exact,True
+results/t201_205.md:45,voynich_b as_ruled null_mean,0.0055,0.005503,0.000257,True
+results/t201_205.md:45,voynich_b as_ruled p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:46,voynich_b size_matched paragraphs,417,417,exact,True
+results/t201_205.md:46,voynich_b size_matched js,0.0198,0.0198,exact,True
+results/t201_205.md:46,voynich_b size_matched null_mean,0.0059,0.005958,0.000264,True
+results/t201_205.md:46,voynich_b size_matched p,0.005,0.0050,floor 1/201,True
+findings.csv:207,F206 voynich_a as_ruled js,0.0285,0.0285,exact,True
+findings.csv:207,F206 voynich_a as_ruled null_mean,0.0090,0.009074,0.000332,True
+findings.csv:207,F206 voynich_b as_ruled js,0.0198,0.0198,exact,True
+findings.csv:207,F206 voynich_b as_ruled null_mean,0.0055,0.005503,0.000257,True
+findings.csv:207,F206 voynich_a as_ruled p,0.005,0.0050,floor 1/201,True
+findings.csv:207,F206 voynich_b as_ruled p,0.005,0.0050,floor 1/201,True
+findings.csv:207,F206 voynich_a size_matched null_mean,0.0101,0.010124,0.000363,True
+findings.csv:207,F206 voynich_b size_matched null_mean,0.0059,0.005958,0.000264,True
+findings.csv:207,F206 latin as_ruled js,0.0009,0.0009,exact,True
+findings.csv:207,F206 latin as_ruled null_mean,0.0012,0.001169,0.000090,True
+findings.csv:207,F206 latin as_ruled p,0.990,1.000000,0.000500,False
+findings.csv:207,F206 apicius as_ruled js,0.0597,0.0597,exact,True
+findings.csv:207,F206 apicius as_ruled p,0.005,0.0050,floor 1/201,True
+results/t201_205.md:39,latin p on reviewed seed 4,0.990,0.990,exact,True
+results/t201_205.md:40,latin p on reviewed seed 4,0.990,0.990,exact,True
+findings.csv:207,latin p on reviewed seed 4,0.990,0.990,exact,True
+tasks.csv:205,call latin as_ruled,p >= 0.05,1.0000,call,True
+tasks.csv:205,call latin size_matched,p >= 0.05,1.0000,call,True
+tasks.csv:205,call apicius as_ruled,p < 0.01,0.0050,call,True
+tasks.csv:205,call apicius size_matched,p < 0.01,0.0050,call,True
+tasks.csv:205,call voynich_a as_ruled,p < 0.01,0.0050,call,True
+tasks.csv:205,call voynich_a size_matched,p < 0.01,0.0050,call,True
+tasks.csv:205,call voynich_b as_ruled,p < 0.01,0.0050,call,True
+tasks.csv:205,call voynich_b size_matched,p < 0.01,0.0050,call,True

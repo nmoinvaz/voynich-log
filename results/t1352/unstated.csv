@@ -1,0 +1,10 @@
+step,reviewed_code,first_pass,effect_of_first_pass_choice
+what a glyph is,"ch, sh, cth, ckh, cph, cfh are single glyphs (pairs and word length)",each EVA letter,"voynich_a paragraphs 232 -> 232, JS 0.0285 -> 0.0224; voynich_b paragraphs 417 -> 417, JS 0.0198 -> 0.0175"
+"words with ?, @nnn;, apostrophes or capitals",word dropped unless all a-z,kept,"voynich_a paragraphs 232 -> 232, JS 0.0285 -> 0.0331; voynich_b paragraphs 417 -> 417, JS 0.0198 -> 0.0208"
+paragraph breaks,"new at <%>, an @ locus or a new page; <$> ignored",from <%> to <$>,"voynich_b paragraphs 417 -> 415, JS 0.0198 -> 0.0197"
+<~> in a line,"removed, joining the words",splits words,"voynich_b paragraphs 417 -> 417, JS 0.0198 -> 0.0198"
+lines with no usable word,dropped before the 3-line rule,counted as lines,none
+pages read,f<number><r|v> only,"all f pages, fRos included","voynich_b paragraphs 417 -> 419, JS 0.0198 -> 0.0197"
+Latin paragraphs,"first 60,000 Vulgate words, 5 lines of 8 words","one per Vulgate chapter, 8-word lines","latin paragraphs 1499 -> 1189, JS 0.0009 -> 0.0117; apicius paragraphs 1499 -> 1189, JS 0.0597 -> 0.0620"
+Apicius text,unnumbered <p> paragraphs of 6 or more words,all text outside head and script,"apicius paragraphs 1499 -> 1499, JS 0.0597 -> 0.0567"
+null seed,"random.Random(4), size cut on random.Random(5)",random.Random('1352:<row>'),"latin p 1.000 on own seed, 0.990 on seed 4"
