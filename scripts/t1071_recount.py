@@ -134,10 +134,86 @@ def emit(name, rows, verify):
         path.write_bytes(data)
 
 
+REFERENCE = {('ZL3b', 'A'): (27, 2), ('ZL3b', 'B'): (39, 4),
+             ('IT2a', 'A'): (34, 2), ('IT2a', 'B'): (48, 5)}
+
+
+def simulate(page, rng, raise_odds):
+    num = den = 0.0
+    for exposed, pool in page:
+        labels = pool.copy()
+        rng.shuffle(labels)
+        a = sum(labels[:exposed])
+        c = sum(labels[exposed:])
+        n = len(pool)
+        successes = a+c
+        if raise_odds and 0 < successes < n:
+            # p/(2+p) converts the baseline probability p to odds multiplied by 1.5.
+            chance = successes/(2*n+successes)
+            a += sum(rng.random() < chance for _ in range(exposed-a))
+        top, bottom = contributions(a, exposed-a, c, n-exposed-c)
+        num += top
+        den += bottom
+    return num, den
+
+
+def trial_set(pages):
+    sampler = Random(747)
+    n = len(pages)
+    draws = [sampler.choices(range(n), k=n) for _ in range(2000)]
+    rng = Random(747)
+    for raised in (True, False):
+        for trial in range(20):
+            synthetic = [simulate(page, rng, raised) for page in pages]
+            lo, hi, dropped = interval(synthetic, draws)
+            yield ('raised' if raised else 'plain', trial, lo, hi, dropped)
+
+
+def run(verify):
+    directory = Path(os.environ['REPO'])/'voynich_20261028'/'data'
+    copies = [('reading', 'section', 'arm', 'trial', 'low', 'high', 'dropped', 'called')]
+    checks = [('reading', 'section', 'check', 'expected', 'actual', 'status')]
+    summary = [('reading', 'section', 'pages', 'informative', 'raised', 'plain', 'plain_upper_below_1.5',
+                'testable')]
+    for reading in ('ZL3b', 'IT2a'):
+        with (directory/(reading+'-n.txt')).open(encoding='utf-8') as f:
+            headers, data = parse_pages(f)
+        if reading == 'ZL3b':
+            zl_language = headers
+        for section in ('A', 'B'):
+            sample = [matched(data[p]) for p in sorted(data) if zl_language.get(p) == section]
+            strata = sum(len(page) for page in sample)
+            calls = {'raised': 0, 'plain': 0}
+            narrow = 0
+            for arm, trial, lo, hi, dropped in trial_set(sample):
+                calls[arm] += lo > 1
+                narrow += arm == 'plain' and hi < 1.5
+                copies.append((reading, section, arm, trial, f'{lo:.10f}', f'{hi:.10f}', dropped,
+                               int(lo > 1)))
+            testable = int(calls['raised'] >= 16)
+            row = (reading, section, len(sample), strata, calls['raised'], calls['plain'], narrow, testable)
+            summary.append(row)
+            print(row, flush=True)
+            target_strata, target_hits = REFERENCE[reading, section]
+            for field, target, actual in [('strata', target_strata, strata),
+                                           ('raised', target_hits, calls['raised']),
+                                           ('plain', 0, calls['plain']),
+                                           ('testable', 0, testable)]:
+                checks.append((reading, section, field, target, actual, 'pass' if actual == target else 'fail'))
+    emit('controls', summary, verify)
+    emit('copies', copies, verify)
+    emit('checks', checks, verify)
+    if len(checks) != 17 or any(row[-1] != 'pass' for row in checks[1:]):
+        raise SystemExit('Recount mismatch. See checks.csv')
+    print('Supported')
+
+
 if __name__ == '__main__':
-    p = argparse.ArgumentParser()
-    p.add_argument('--verify', action='store_true')
-    p.add_argument('--mutate', action='store_true')
-    opts = p.parse_args()
-    emit('toy', toy(opts.mutate), opts.verify)
-    print("Toy passed")
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--toy', action='store_true')
+    parser.add_argument('--mutate', action='store_true')
+    parser.add_argument('--verify', action='store_true')
+    args = parser.parse_args()
+    emit('toy', toy(args.mutate), True)
+    if not args.toy:
+        run(args.verify)
