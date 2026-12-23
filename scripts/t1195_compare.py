@@ -56,8 +56,8 @@ def numbers():
     span = lambda g: f"{min(int(gates[c, g]['calls']) for c in CELLS)} to {max(int(gates[c, g]['calls']) for c in CELLS)}"
     mean_sd = lambda key, size: f"{statistics.mean(float(null[f'{r}-{size}'][key]) for r in ('IT2a', 'ZL3b')):.3f}"
     out = [
-        ("README", "permutation null sd, A / B", ".056 / .041", f"{mean_sd('perm_null_sd', 'A')} / {float(null['IT2a-B']['perm_null_sd']):.3f}"),
-        ("README", "interval sd, A / B", ".068 / .048", f"{mean_sd('boot_sd', 'A')} / {float(null['IT2a-B']['boot_sd']):.3f}"),
+        ("README", "permutation null sd, A / B", ".056 / .041", f"{mean_sd('perm_null_sd', 'A')} / {float(null['IT2a-B']['perm_null_sd']):.3f}".replace("0.", ".")),
+        ("README", "interval sd, A / B", ".068 / .048", f"{mean_sd('boot_sd', 'A')} / {float(null['IT2a-B']['boot_sd']):.3f}".replace("0.", ".")),
         ("README", "plant-law per cell", "990, 981, 976, 981", calls("plant-law")),
         ("README", "plant-reverse per cell", "993, 988, 980, 969", calls("plant-reverse")),
         ("README", "scramble supported/reversed per cell", "2/4, 5/8, 1/1, 5/2",

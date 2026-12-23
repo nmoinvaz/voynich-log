@@ -10,3 +10,10 @@
 0  gates_ref3  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay gates 3:ref
 0  controls0  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 0/4
 0  controls1  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 1/4
+0  controls2  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 2/4
+0  controls3  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay controls 3/4
+0  det_controls  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay/det controls 0/4
+0  det_gates  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay/det gates 0
+0  merge  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay merge
+1  score  python -I -B scripts/t859_surprisal.py ~/Source/voynich-research ~/Source/voynich-log/dl results/t1195/replay score
+0  graph  python -I -B scripts/t1195_graph.py
