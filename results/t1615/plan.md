@@ -68,7 +68,20 @@ right in their line (T1607). If the drift belongs to the line alone, line rank c
 
 ## Expected margin
 
-Added after the pair list and before the controls run.
+Added after the pair list (`pairs.md`) and before the controls run. No line rank of a token has been
+computed. The null SD is taken from token and line counts: the SD of a line rank times the root of the
+weighted 1/nA + 1/nB. It ignores types shared between pairs and words clustered in lines.
+
+| File | Pair | Twin pairs | Expected null q99 | Margin of the +.05 plant over it |
+|---|---|---:|---:|---:|
+| IT2a | ch / sh | 17 | +.023 | +.027 |
+| IT2a | o / qo | 23 | +.021 | +.029 |
+| IT2a | t / k | 23 | +.024 | +.026 |
+| ZL3b | ch / sh | 16 | +.023 | +.027 |
+| ZL3b | o / qo | 24 | +.021 | +.029 |
+| ZL3b | t / k | 22 | +.024 | +.026 |
+
+The margin is about 2.6 null SDs or more, so each gate should pass with 19 or 20 planted copies of 20.
 
 ## Runs
 
