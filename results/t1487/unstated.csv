@@ -1,0 +1,13 @@
+step,convention in the reviewed code,effect
+loci read,paragraph loci only; one locus is one line,fixes words and lines
+drawing marks,<-> separates words; <~> is deleted and joins its neighbors,splitting at <~> adds 6 words to B
+inline tags,every <...> tag is removed first,keeping <@H=3> loses 1 word in B
+pages,folio pages only; fRos is left out,adding fRos puts 37 words in B
+alternative readings,"[a:b] reads as a; words with an apostrophe, ? or @nnn; are dropped",keeping apostrophes adds 37 words to A
+brace contents,letters inside {...} are kept (committed loader),"deleting them: whole split one-offs 761 and 1,345, planted in-order O/E 1.23; same outcomes"
+glyphs,"cth ckh cph cfh ch sh are one glyph each; cuts fall between glyphs",fixes the splits
+random pages,each of the 20 draws shuffles a fresh page list (plan.md:33 says the indices are shuffled 20 times),"shuffling one list cumulatively changes the 4,000-word sums (A 5,298 against 5,288)"
+planting order,"Random(5940).sample over the spots (plan.md:42 says shuffled)","random.shuffle gives 1,494 one-offs, 313 against 257.5, O/E 1.22; within tolerance"
+expected shuffle,"Random(594).sample of each original line, 200 times",another shuffle call changes expected counts by draw noise
+several splits,multi counts split one-offs with more than one cut,matches 289 and 14
+planted-joins diagnostic,any cut of the joined word counts and not only the planted pair,"planted pair only: 73 against 68.9, O/E 1.06"

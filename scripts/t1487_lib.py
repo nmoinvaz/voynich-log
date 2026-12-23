@@ -100,19 +100,21 @@ def adjacent(one, found):
             sum(any(c[::-1] in found for c in cuts) for cuts in one.values()))
 
 
-def measure(lines, subsets, seed=594, shuffles=200):
+def measure(lines, subsets, seed=594, shuffles=200, how="sample"):
     """subsets: name -> split one-offs; returns observed and mean expected counts for each"""
     obs = {k: adjacent(v, pairs(lines)) for k, v in subsets.items()}
     total = {k: [0, 0] for k in subsets}
     square = {k: [0, 0] for k in subsets}
     wanted = {p for one in subsets.values() for cuts in one.values() for c in cuts for p in (c, c[::-1])}
     rng = random.Random(seed)
-    work = [list(x) for x in lines]
     for _ in range(shuffles):
         found = set()
-        for src, line in zip(lines, work):
-            line[:] = src
-            rng.shuffle(line)
+        for src in lines:
+            if how == "sample":
+                line = rng.sample(src, len(src))
+            else:
+                line = list(src)
+                rng.shuffle(line)
             found.update(p for p in zip(line, line[1:]) if p in wanted)
         for k, one in subsets.items():
             for j, v in enumerate(adjacent(one, found)):
@@ -127,13 +129,16 @@ def measure(lines, subsets, seed=594, shuffles=200):
     return out
 
 
-def plant(lines, seed=5940):
+def plant(lines, seed=5940, how="sample"):
     """join 2% of adjacent common pairs; returns lines, joined words, spots, joins"""
     count = Counter(w for line in lines for w in line)
     spots = [(n, i) for n, line in enumerate(lines) for i in range(len(line) - 1)
              if count[line[i]] >= 5 and count[line[i + 1]] >= 5]
-    order = list(spots)
-    random.Random(seed).shuffle(order)
+    if how == "sample":
+        order = random.Random(seed).sample(spots, len(spots))
+    else:
+        order = list(spots)
+        random.Random(seed).shuffle(order)
     goal, used, take = round(0.02 * len(spots)), set(), set()
     for n, i in order:
         if len(take) >= goal:
