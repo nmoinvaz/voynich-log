@@ -12,12 +12,10 @@ class NoDrop(list):
     def index(self, _): return 0
 
 
-class Pages(dict):
-    def __iter__(self): return iter(NoDrop(dict.keys(self)))
-
-
 # equal indexes never differ by 1, so no sheet is dropped as innermost
-allp = t.sheets(Pages(pages), hdr)
+t.list = NoDrop
+allp = t.sheets(pages, hdr)
+del t.list
 sizes = [n for s in allp for n in s["sizes"]]
 print(f"sheets before the innermost drop {len(allp)}, after {len(kept)}")
 print(f"page sizes min {min(sizes)} median {statistics.median(sizes):g} max {max(sizes)}")
