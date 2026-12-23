@@ -1,0 +1,282 @@
+{
+ "as the code": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.79253939756633,
+   "difference": -5.3633156532740855,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1702,
+   "p": 0.8510744627686156,
+   "call": "refuted"
+  }
+ },
+ "braces kept": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2935,
+   "baseline": 64.7359454855196,
+   "difference": 2.928725173163045,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 437,
+   "share": 74.37070938215103,
+   "base_tokens": 5008,
+   "baseline": 79.7723642172524,
+   "difference": -5.401654835101368,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1431260027150438,
+   "rho_m_words": 0.42015302974207086,
+   "rho_in_words": 0.05862026409971616,
+   "partial": 0.13080634408420516,
+   "low": 1712,
+   "p": 0.856071964017991,
+   "call": "refuted"
+  }
+ },
+ "<~> separates words": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5014,
+   "baseline": 79.81651376146789,
+   "difference": -5.387290017175644,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.42755769468098237,
+   "rho_in_words": 0.07364556337159077,
+   "partial": 0.12934139666890665,
+   "low": 1704,
+   "p": 0.8520739630184908,
+   "call": "refuted"
+  }
+ },
+ "all lines, not only 3+ words": {
+  "A": {
+   "m_tokens": 170,
+   "share": 67.6470588235294,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.5655370843989687,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.79253939756633,
+   "difference": -5.3633156532740855,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 74,
+   "rho_m_in": 0.18782673084042947,
+   "rho_m_words": 0.42279155868196966,
+   "rho_in_words": 0.09301740096260644,
+   "partial": 0.1645795066916746,
+   "low": 1810,
+   "p": 0.9050474762618691,
+   "call": "refuted"
+  }
+ },
+ "first word counts as mid-line": {
+  "A": {
+   "m_tokens": 167,
+   "share": 69.46107784431138,
+   "base_tokens": 3555,
+   "baseline": 64.0225035161744,
+   "difference": 5.43857432813698,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 75.34246575342466,
+   "base_tokens": 5762,
+   "baseline": 78.18465810482472,
+   "difference": -2.842192351400058,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1702,
+   "p": 0.8510744627686156,
+   "call": "refuted"
+  }
+ },
+ "four endings, no aiiin": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.77259126271693,
+   "difference": -5.343367518424685,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1702,
+   "p": 0.8510744627686156,
+   "call": "refuted"
+  }
+ },
+ "one-letter words count": {
+  "A": {
+   "m_tokens": 168,
+   "share": 67.85714285714286,
+   "base_tokens": 3021,
+   "baseline": 65.97153260509765,
+   "difference": 1.8856102520452112,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 442,
+   "share": 74.6606334841629,
+   "base_tokens": 5222,
+   "baseline": 80.60130218307162,
+   "difference": -5.940668698908723,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1702,
+   "p": 0.8510744627686156,
+   "call": "refuted"
+  }
+ },
+ "tied ranks averaged": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.79253939756633,
+   "difference": -5.3633156532740855,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.15415547558020481,
+   "rho_m_words": 0.4261575533261788,
+   "rho_in_words": 0.07395119196547813,
+   "partial": 0.13593929913210254,
+   "low": 1731,
+   "p": 0.8655672163918041,
+   "call": "refuted"
+  }
+ },
+ "-m shares permuted": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.79253939756633,
+   "difference": -5.3633156532740855,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1750,
+   "p": 0.8750624687656172,
+   "call": "refuted"
+  }
+ },
+ "seed 0 as the code": {
+  "A": {
+   "m_tokens": 167,
+   "share": 67.66467065868264,
+   "base_tokens": 2944,
+   "baseline": 65.08152173913044,
+   "difference": 2.583148919552201,
+   "call": "refuted"
+  },
+  "B": {
+   "m_tokens": 438,
+   "share": 74.42922374429224,
+   "base_tokens": 5013,
+   "baseline": 79.79253939756633,
+   "difference": -5.3633156532740855,
+   "call": "refuted"
+  },
+  "P": {
+   "pages": 73,
+   "rho_m_in": 0.1480932987782303,
+   "rho_m_words": 0.41993706034801925,
+   "rho_in_words": 0.07256571640133284,
+   "partial": 0.12994408601477755,
+   "low": 1708,
+   "p": 0.8540729635182409,
+   "call": "refuted"
+  }
+ }
+}

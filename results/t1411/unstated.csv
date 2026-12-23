@@ -1,0 +1,12 @@
+step,convention,source,effect_of_the_other_reading
+lines kept,only lines with 3 or more words (both tasks),scripts/t090_m_short.py:18; scripts/t091_page_tradeoff.py:17,"all lines: A -m tokens 170 (167); T091 74 pages (73), rho +.19, partial +.17 (+.13), p .905"
+mid-line words,first word of the line excluded,scripts/t090_m_short.py:19,"first word counted: A 69% vs 64%, baseline tokens 3,555; B 75% vs 78%, 5,762"
+-in endings,aiiin added to aiin ain iin in,scripts/t090_m_short.py:10,four endings: same shares; B baseline 79.77 (79.79); example form lists lose aiiin
+word length,-m and baseline words need 2 or more letters,scripts/t090_m_short.py:20 and 22,"one-letter words: A 168, baseline 3,021 at 66%; B 442, 5,222 at 81%"
+ties in Spearman,ranked by page order rather than averaged,scripts/t063_two_processes.py:12-15,"averaged: rho +.15, +.43, +.07, partial +.14, p .866"
+permutation,-in shares shuffled; lower tail; seed 0; 2000 draws,scripts/t091_page_tradeoff.py:22-24,-m shares shuffled p .875; seed 1411 p .851; seed 0 gives the logged .854
+letters in {...},deleted (loader when logged); the committed loader keeps them,scripts/vx.py:37; T796,"kept: baseline tokens 2,935 and 5,008, B -m 437, T091 rho +.14 and +.06 (+.15 and +.07)"
+<~>,removed so the two sides join into one word,scripts/vx.py:36-37,"separator: B baseline tokens 5,014, rho(m, words) +.43, p .852"
+attestation vocabulary,mid-line words of the same language,scripts/t090_m_short.py:15-21,not varied; the blind pass read it the same way
+text lines,paragraph loci only,scripts/vx.py:33,not varied; the blind pass read it the same way
+tokens,uncertain space splits; first alternative reading; tokens with other than a-z dropped,scripts/vx.py:36-38,not varied; the blind pass read it the same way

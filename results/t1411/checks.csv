@@ -1,0 +1,32 @@
+name,logged,recount,recount_braces_kept,tolerance,deciding,pass
+T090 A line-final -m tokens,167,167,167,exact,yes,yes
+T090 A share %,68,68,68,exact,yes,yes
+T090 A baseline tokens,2944,2944,2935,exact,yes,yes
+T090 A baseline %,65,65,65,exact,yes,yes
+T090 A difference pts,+3,+3,+3,exact,yes,yes
+T090 A call,refuted,refuted,refuted,exact,yes,yes
+T090 B line-final -m tokens,438,438,437,exact,yes,yes
+T090 B share %,74,74,74,exact,yes,yes
+T090 B baseline tokens,5013,5013,5008,exact,yes,yes
+T090 B baseline %,80,80,80,exact,yes,yes
+T090 B difference pts,-5,-5,-5,exact,yes,yes
+T090 B call,refuted,refuted,refuted,exact,yes,yes
+T091 pages,73,73,73,exact,yes,yes
+"T091 Spearman m, in",+0.15,+0.15,+0.14,exact,yes,yes
+"T091 Spearman m, words",+0.42,+0.42,+0.42,exact,yes,yes
+"T091 Spearman in, words",+0.07,+0.07,+0.06,exact,yes,yes
+T091 partial rho,+0.13,+0.13,+0.13,exact,yes,yes
+T091 one-sided p,0.854,0.851,0.856,0.0455,yes,yes
+T091 call,refuted,refuted,refuted,exact,yes,yes
+T090 A example dam,24 daiiin/daiin/dain,24 daiiin/daiin/dain,24 daiiin/daiin/dain,exact,no,yes
+T090 A example am,12 aiiin/aiin/ain,12 aiiin/aiin/ain,12 aiiin/aiin/ain,exact,no,yes
+T090 A example chom,6 choiin,6 choiin,6 choiin,exact,no,yes
+T090 A example dom,6 doaiin/doiin,6 doaiin/doiin,6 doaiin/doiin,exact,no,yes
+T090 A example cham,4 chaiin/chain/chiin,4 chaiin/chain/chiin,4 chaiin/chain/chiin,exact,no,yes
+T090 A example sam,4 saiiin/saiin/sain/siin,4 saiiin/saiin/sain/siin,4 saiiin/saiin/sain/siin,exact,no,yes
+T090 B example am,44 aiiin/aiin/ain/iin,44 aiiin/aiin/ain/iin,44 aiiin/aiin/ain/iin,exact,no,yes
+T090 B example dam,26 daiiin/daiin/dain,26 daiiin/daiin/dain,26 daiiin/daiin/dain,exact,no,yes
+T090 B example otam,24 otaiiin/otaiin/otain,24 otaiiin/otaiin/otain,24 otaiiin/otaiin/otain,exact,no,yes
+T090 B example qokam,19 qokaiiin/qokaiin/qokain,19 qokaiiin/qokaiin/qokain,19 qokaiiin/qokaiin/qokain,exact,no,yes
+T090 B example okam,18 okaiiin/okaiin/okain/okiin,18 okaiiin/okaiin/okain/okiin,18 okaiiin/okaiin/okain/okiin,exact,no,yes
+T090 B example om,10 oaiin/oain/oiin/oin,10 oaiin/oain/oiin/oin,10 oaiin/oain/oiin/oin,exact,no,yes
