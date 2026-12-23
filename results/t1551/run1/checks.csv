@@ -1,48 +1,48 @@
 row,check,published,mine,tol,ok,deciding,where,note
-R0,Voynich B row digits,5.71 / 96% / D / +0.25,equal,exact,True,True,results\t287.md:3 vs results/t1551/run1/ref.md:1,
+R0,Voynich B row digits,5.71 / 96% / D / +0.25,equal,exact,True,True,results/t287.md:3 vs results/t1551/run1/ref.md:1,
 R0,"control (rise >= .15, shuffled < .07)",PASS,PASS,,True,True,results/t1551/run1/ref.md:3,
-R1,chosen setting equals published best,trial 36,trial 32,exact,False,True,results\t287.md:85 vs results/t1551/run1/search.md,"published settings reproduced by stream seeds: {""20261220"": [], ""20261222"": [], ""1"": []}"
-R2,best trial S79 misses at seed 1,4,8,3.328,False,True,results\t287.md:76 vs results/t1551/run1/search.md,"four-seed values published [4, 5, 5, 5], mine [8, 9, 9, 9]"
-R2,best trial drift misses at seed 1,0,1,4.33,True,True,results\t287.md:76 vs results/t1551/run1/search.md,"four-seed values published [0, 0, 0, 1], mine [1, 3, 2, 2]"
-R3,test mean style (chosen),5.63,3.9302,0.9891,False,True,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [3.783, 3.655, 4.352]"
-info,test mean share (chosen),0.9533,0.8727,0.1169,True,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [0.836, 0.855, 0.927]"
-R3,test mean rise (chosen),0.2433,0.1607,0.089,True,True,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [0.152, 0.183, 0.147]"
-R3,test mean D24 (chosen),1.0633,1.0994,0.0604,True,True,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.113, 1.09, 1.095]"
-info,test mean D48 (chosen),1.1667,1.1704,0.0521,True,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.185, 1.167, 1.159]"
-info,test mean D96 (chosen),1.2867,1.2573,0.0901,True,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.246, 1.278, 1.248]"
-info,test mean D192 (chosen),1.4333,1.3115,0.0659,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.3, 1.326, 1.309]"
-R3,test mean D384 (chosen),1.51,1.3485,0.134,False,True,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.342, 1.332, 1.371]"
-info,test mean D768 (chosen),1.5933,1.4027,0.1116,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.398, 1.383, 1.427]"
-info,test mean D1536 (chosen),1.67,1.456,0.1221,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.438, 1.425, 1.505]"
-info,test mean D3072 (chosen),1.6867,1.4575,0.1359,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.422, 1.428, 1.522]"
-R3,test mean D6144 (chosen),1.7533,1.5093,0.1583,False,True,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.494, 1.515, 1.518]"
-info,test mean gm0 (chosen),10.4667,6.5639,1.6389,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [6.221, 6.963, 6.508]"
-info,test mean gm1 (chosen),3.6667,2.8217,1.3943,True,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [2.731, 2.696, 3.038]"
-info,test mean gm2 (chosen),9.2333,5.8107,2.2051,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [5.822, 5.719, 5.891]"
-info,test mean gm3 (chosen),2.8667,2.0007,0.6914,False,False,results\t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.761, 1.977, 2.264]"
-info,test mean style (published),5.63,3.825,0.9927,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [3.922, 3.413, 4.14]"
-info,test mean share (published),0.9533,0.8727,0.1511,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [0.836, 0.836, 0.945]"
-info,test mean rise (published),0.2433,0.1163,0.0917,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [0.126, 0.091, 0.132]"
-info,test mean D24 (published),1.0633,1.097,0.0981,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.121, 1.057, 1.113]"
-info,test mean D48 (published),1.1667,1.1809,0.048,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.18, 1.171, 1.192]"
-info,test mean D96 (published),1.2867,1.2473,0.0872,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.243, 1.234, 1.264]"
-info,test mean D192 (published),1.4333,1.3195,0.0872,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.334, 1.288, 1.337]"
-info,test mean D384 (published),1.51,1.3544,0.1335,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.355, 1.335, 1.374]"
-info,test mean D768 (published),1.5933,1.4154,0.1637,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.406, 1.365, 1.475]"
-info,test mean D1536 (published),1.67,1.4667,0.1481,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.476, 1.407, 1.518]"
-info,test mean D3072 (published),1.6867,1.4663,0.0562,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.483, 1.442, 1.474]"
-info,test mean D6144 (published),1.7533,1.4707,0.1825,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.48, 1.426, 1.506]"
-info,test mean gm0 (published),10.4667,5.4599,1.6257,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [5.055, 5.567, 5.758]"
-info,test mean gm1 (published),3.6667,2.9225,1.779,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [2.481, 2.81, 3.476]"
-info,test mean gm2 (published),9.2333,5.1403,3.4474,False,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [4.471, 4.493, 6.457]"
-info,test mean gm3 (published),2.8667,2.12,0.9598,True,False,results\t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [2.096, 1.756, 2.508]"
-R4,test mean S79 misses (chosen),5.0,9,0.05,False,True,results\t287.md:91 vs results/t1551/run1/test_chosen.md,"per-seed mine [9, 9, 9]"
-info,test mean S79 misses (published),5.0,5,2.359,True,False,results\t287.md:91 vs results/t1551/run1/test_published.md,"per-seed mine [5, 4, 6]"
-R5,drift bar page style held in >= 2/3 (chosen),3/3,1/3,same outcome (>= 2/3),False,True,results\t287.md:91 vs results/t1551/run1/test_chosen.md,
-R5,drift bar rise held in >= 2/3 (chosen),3/3,1/3,same outcome (>= 2/3),False,True,results\t287.md:91 vs results/t1551/run1/test_chosen.md,
-R5,drift bar curve held in >= 2/3 (chosen),2/3,0/3,same outcome (>= 2/3),False,True,results\t287.md:91 vs results/t1551/run1/test_chosen.md,
+R1,chosen setting equals published best,trial 36,trial 32,exact,False,True,results/t287.md:85 vs results/t1551/run1/search.md,"published settings reproduced by stream seeds: {""20261220"": [], ""20261222"": [], ""1"": []}"
+R2,best trial S79 misses at seed 1,4,8,3.328,False,True,results/t287.md:76 vs results/t1551/run1/search.md,"four-seed values published [4, 5, 5, 5], mine [8, 9, 9, 9]"
+R2,best trial drift misses at seed 1,0,1,4.33,True,True,results/t287.md:76 vs results/t1551/run1/search.md,"four-seed values published [0, 0, 0, 1], mine [1, 3, 2, 2]"
+R3,test mean style (chosen),5.63,3.9302,0.9891,False,True,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [3.783, 3.655, 4.352]"
+info,test mean share (chosen),0.9533,0.8727,0.1169,True,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [0.836, 0.855, 0.927]"
+R3,test mean rise (chosen),0.2433,0.1607,0.089,True,True,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [0.152, 0.183, 0.147]"
+R3,test mean D24 (chosen),1.0633,1.0994,0.0604,True,True,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.113, 1.09, 1.095]"
+info,test mean D48 (chosen),1.1667,1.1704,0.0521,True,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.185, 1.167, 1.159]"
+info,test mean D96 (chosen),1.2867,1.2573,0.0901,True,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.246, 1.278, 1.248]"
+info,test mean D192 (chosen),1.4333,1.3115,0.0659,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.3, 1.326, 1.309]"
+R3,test mean D384 (chosen),1.51,1.3485,0.134,False,True,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.342, 1.332, 1.371]"
+info,test mean D768 (chosen),1.5933,1.4027,0.1116,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.398, 1.383, 1.427]"
+info,test mean D1536 (chosen),1.67,1.456,0.1221,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.438, 1.425, 1.505]"
+info,test mean D3072 (chosen),1.6867,1.4575,0.1359,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.422, 1.428, 1.522]"
+R3,test mean D6144 (chosen),1.7533,1.5093,0.1583,False,True,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.494, 1.515, 1.518]"
+info,test mean gm0 (chosen),10.4667,6.5639,1.6389,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [6.221, 6.963, 6.508]"
+info,test mean gm1 (chosen),3.6667,2.8217,1.3943,True,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [2.731, 2.696, 3.038]"
+info,test mean gm2 (chosen),9.2333,5.8107,2.2051,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [5.822, 5.719, 5.891]"
+info,test mean gm3 (chosen),2.8667,2.0007,0.6914,False,False,results/t287.md:86-88 vs results/t1551/run1/test_chosen.md:1-3,"per-seed mine [1.761, 1.977, 2.264]"
+info,test mean style (published),5.63,3.825,0.9927,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [3.922, 3.413, 4.14]"
+info,test mean share (published),0.9533,0.8727,0.1511,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [0.836, 0.836, 0.945]"
+info,test mean rise (published),0.2433,0.1163,0.0917,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [0.126, 0.091, 0.132]"
+info,test mean D24 (published),1.0633,1.097,0.0981,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.121, 1.057, 1.113]"
+info,test mean D48 (published),1.1667,1.1809,0.048,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.18, 1.171, 1.192]"
+info,test mean D96 (published),1.2867,1.2473,0.0872,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.243, 1.234, 1.264]"
+info,test mean D192 (published),1.4333,1.3195,0.0872,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.334, 1.288, 1.337]"
+info,test mean D384 (published),1.51,1.3544,0.1335,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.355, 1.335, 1.374]"
+info,test mean D768 (published),1.5933,1.4154,0.1637,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.406, 1.365, 1.475]"
+info,test mean D1536 (published),1.67,1.4667,0.1481,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.476, 1.407, 1.518]"
+info,test mean D3072 (published),1.6867,1.4663,0.0562,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.483, 1.442, 1.474]"
+info,test mean D6144 (published),1.7533,1.4707,0.1825,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [1.48, 1.426, 1.506]"
+info,test mean gm0 (published),10.4667,5.4599,1.6257,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [5.055, 5.567, 5.758]"
+info,test mean gm1 (published),3.6667,2.9225,1.779,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [2.481, 2.81, 3.476]"
+info,test mean gm2 (published),9.2333,5.1403,3.4474,False,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [4.471, 4.493, 6.457]"
+info,test mean gm3 (published),2.8667,2.12,0.9598,True,False,results/t287.md:86-88 vs results/t1551/run1/test_published.md:1-3,"per-seed mine [2.096, 1.756, 2.508]"
+R4,test mean S79 misses (chosen),5.0,9,0.05,False,True,results/t287.md:91 vs results/t1551/run1/test_chosen.md,"per-seed mine [9, 9, 9]"
+info,test mean S79 misses (published),5.0,5,2.359,True,False,results/t287.md:91 vs results/t1551/run1/test_published.md,"per-seed mine [5, 4, 6]"
+R5,drift bar page style held in >= 2/3 (chosen),3/3,1/3,same outcome (>= 2/3),False,True,results/t287.md:91 vs results/t1551/run1/test_chosen.md,
+R5,drift bar rise held in >= 2/3 (chosen),3/3,1/3,same outcome (>= 2/3),False,True,results/t287.md:91 vs results/t1551/run1/test_chosen.md,
+R5,drift bar curve held in >= 2/3 (chosen),2/3,0/3,same outcome (>= 2/3),False,True,results/t287.md:91 vs results/t1551/run1/test_chosen.md,
 R6,call by the rule (chosen),partial,not,,False,True,results/t1551/run1/test_chosen.md,
-info,drift bar page style held in >= 2/3 (published),3/3,0/3,same outcome (>= 2/3),False,False,results\t287.md:91 vs results/t1551/run1/test_published.md,
-info,drift bar rise held in >= 2/3 (published),3/3,0/3,same outcome (>= 2/3),False,False,results\t287.md:91 vs results/t1551/run1/test_published.md,
-info,drift bar curve held in >= 2/3 (published),2/3,0/3,same outcome (>= 2/3),False,False,results\t287.md:91 vs results/t1551/run1/test_published.md,
+info,drift bar page style held in >= 2/3 (published),3/3,0/3,same outcome (>= 2/3),False,False,results/t287.md:91 vs results/t1551/run1/test_published.md,
+info,drift bar rise held in >= 2/3 (published),3/3,0/3,same outcome (>= 2/3),False,False,results/t287.md:91 vs results/t1551/run1/test_published.md,
+info,drift bar curve held in >= 2/3 (published),2/3,0/3,same outcome (>= 2/3),False,False,results/t287.md:91 vs results/t1551/run1/test_published.md,
 info,call by the rule (published),partial,not,,False,False,results/t1551/run1/test_published.md,

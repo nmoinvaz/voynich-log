@@ -86,11 +86,11 @@ def main():
     v = ref["voynich"]; pv = P["voy"]
     same = (f"{v['style']:.2f}" == f"{pv['style']:.2f}" and f"{v['share']:.0%}" == f"{pv['share']:.0%}" and [f"{x:.1f}" for x in v["gm"]] == [f"{x:.1f}" for x in pv["gm"]]
             and all(f"{v['cv'][str(s)]:.2f}" == f"{pv['cv'][s]:.2f}" for s in SEPS) and f"{v['rise']:+.2f}" == f"{pv['rise']:+.2f}")
-    add("R0", "Voynich B row digits", "5.71 / 96% / D / +0.25", "equal" if same else "differ", "exact", same, f"{PUB}:{P['lineno']['voy']} vs {runname}/ref.md:1")
+    add("R0", "Voynich B row digits", "5.71 / 96% / D / +0.25", "equal" if same else "differ", "exact", same, f"{PUB.as_posix()}:{P['lineno']['voy']} vs {runname}/ref.md:1")
     add("R0", "control (rise >= .15, shuffled < .07)", "PASS", "PASS" if ref["control"] else "FAIL", "", ref["control"], f"{runname}/ref.md:3")
     # R1 chosen setting
     eq = best["settings"] == P["best"]
-    add("R1", "chosen setting equals published best", f"trial {P['best_trial']}", f"trial {best['t']}", "exact", eq, f"{PUB}:{P['lineno']['best']} vs {runname}/search.md",
+    add("R1", "chosen setting equals published best", f"trial {P['best_trial']}", f"trial {best['t']}", "exact", eq, f"{PUB.as_posix()}:{P['lineno']['best']} vs {runname}/search.md",
         note=f"published settings reproduced by stream seeds: {json.dumps(stream['hits'])}")
     # R2 best trial score at seed 1, four-seed spreads
     pt = P["trials"][P["best_trial"]]
@@ -98,7 +98,7 @@ def main():
     my_miss = [len(best["s79"])] + [len(r["s79"]) for r in chosen["runs"]]; my_drift = [len(best["drift"])] + [len(r["drift"]) for r in chosen["runs"]]
     for nm, a, b in (("S79 misses", pub_miss, my_miss), ("drift misses", pub_drift, my_drift)):
         se = math.sqrt(sd(a) ** 2 + sd(b) ** 2); tol = 4 * se + 0.5
-        add("R2", f"best trial {nm} at seed 1", a[0], b[0], round(tol, 3), abs(a[0] - b[0]) <= tol, f"{PUB}:{P['lineno']['trial %d' % P['best_trial']]} vs {runname}/search.md", note=f"four-seed values published {a}, mine {b}")
+        add("R2", f"best trial {nm} at seed 1", a[0], b[0], round(tol, 3), abs(a[0] - b[0]) <= tol, f"{PUB.as_posix()}:{P['lineno']['trial %d' % P['best_trial']]} vs {runname}/search.md", note=f"four-seed values published {a}, mine {b}")
     # R3 test column means: chosen setting
     def compare(col, tag, deciding):
         res = []
@@ -108,7 +108,7 @@ def main():
             dk = deciding and key in {"style", "rise", "D24", "D384", "D6144"}
             ok = abs(mine - pub) <= tol
             add("R3" if dk else "info", f"test mean {key} ({tag})", round(pub, 4), round(mine, 4), round(tol, 4), ok,
-                f"{PUB}:{P['lineno']['tests_line'] - 5}-{P['lineno']['tests_line'] - 3} vs {runname}/test_{tag}.md:1-3", deciding=dk,
+                f"{PUB.as_posix()}:{P['lineno']['tests_line'] - 5}-{P['lineno']['tests_line'] - 3} vs {runname}/test_{tag}.md:1-3", deciding=dk,
                 note=f"per-seed mine {[round(x, 3) for x in b]}")
     compare(chosen, "chosen", True)
     if pubcol is not chosen: compare(pubcol, "published", False)
@@ -117,7 +117,7 @@ def main():
         if col is chosen and tag == "published": continue
         b = [len(r["s79"]) for r in col["runs"]]; a = P["miss"][0]; se = math.sqrt((sd(a) ** 2 + sd(b) ** 2) / 3); tol = 4 * se + 0.05
         add("R4" if dec else "info", f"test mean S79 misses ({tag})", P["miss"][1], round(statistics.mean(b), 3), round(tol, 3), abs(statistics.mean(b) - P["miss"][1]) <= tol,
-            f"{PUB}:{P['lineno']['tests_line']} vs {runname}/test_{tag}.md", deciding=dec, note=f"per-seed mine {b}")
+            f"{PUB.as_posix()}:{P['lineno']['tests_line']} vs {runname}/test_{tag}.md", deciding=dec, note=f"per-seed mine {b}")
     # R5 bars and R6 call
     def bars(col):
         n = [0, 0, 0]
@@ -129,7 +129,7 @@ def main():
         if col is chosen and tag == "published": continue
         nb = bars(col)
         for i, nm in enumerate(("page style", "rise", "curve")):
-            add("R5" if dec else "info", f"drift bar {nm} held in >= 2/3 ({tag})", f"{P['bars'][i]}/3", f"{nb[i]}/3", "same outcome (>= 2/3)", (nb[i] >= 2) == (P["bars"][i] >= 2), f"{PUB}:{P['lineno']['tests_line']} vs {runname}/test_{tag}.md", deciding=dec)
+            add("R5" if dec else "info", f"drift bar {nm} held in >= 2/3 ({tag})", f"{P['bars'][i]}/3", f"{nb[i]}/3", "same outcome (>= 2/3)", (nb[i] >= 2) == (P["bars"][i] >= 2), f"{PUB.as_posix()}:{P['lineno']['tests_line']} vs {runname}/test_{tag}.md", deciding=dec)
         mm = statistics.mean(len(r["s79"]) for r in col["runs"])
         call = "supported" if mm <= 2 and all(x >= 2 for x in nb) else "partial" if all(x >= 2 for x in nb) and mm < 9.3 else "not"
         add("R6" if dec else "info", f"call by the rule ({tag})", "partial", call, "", call == "partial", f"{runname}/test_{tag}.md", deciding=dec)

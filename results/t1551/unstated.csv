@@ -1,0 +1,8 @@
+step,report says,blind choice,reviewed code,effect
+Search stream,"seed 1, 40 trials from REGLAGES.json (no stream seed or walk rule given)",random.Random(20261220); varier(base) every trial,random.Random(20261222); varier on the best trial so far (greedy walk); trial 0 = base,"decides the chosen setting: blind trial 32, reviewed trial 36 (run1 vs run3)"
+Copy offset,"L 60 words back on average, geometric",1 + floor(ln(1-u)/ln(1-1/L)); redraw when it passes the page start,max(0; n-1-int(expovariate(1/L))): exponential offset clipped to the page start,"decides the test rows: published settings give style 3.83 and rise +0.12 with the blind offset, 5.63 and +0.24 with the reviewed one (attr_redraw_nmel8 vs attr_expo_nmel30)"
+Ranking tie-break,ties by summed distance (F2.note),F2.note distance only,F2.note distance plus relative page-style + rise + three curve distances,not isolated: run3 used the reviewed rule
+Null shuffles in the test,not stated,30 (S79 evaluer default),8 (B.N_MEL set once for search and test),"none: rows identical at 30 and 8 (attr_expo_nmel30 vs run3)"
+Previous-page fallback,"previous page with v 0.8, else master list",uniform over all words written on the previous page (split halves included),same,none: same rule
+fabriquer3 import,not stated,not imported,imported with fabriquer.retoucher restored,not isolated: run3 does not import it and matches
+Hash order,not stated,PYTHONHASHSEED 0; test repeated at 1-4,not handled,"none: rows and S79 miss lists identical at 0-4; sens_ordre_des_mots_ecart changes in the 3rd decimal"

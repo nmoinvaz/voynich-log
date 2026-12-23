@@ -1,0 +1,173 @@
+{
+ "settings": {
+  "haut": 0.013301853025000561,
+  "gauche": 0.058541988311086486,
+  "page": 0.32892691907481036,
+  "tel_quel": 0.5366996019084022,
+  "deux_retouches": 0.21820374076429747,
+  "marque_debut": 0.98,
+  "marque_fin": 0.3466925582439685,
+  "accord": 0.626016378321292,
+  "suite": 0.3169532607899566,
+  "coupure": 0.23628795930373034,
+  "reserve": 147
+ },
+ "nmel": 30,
+ "kw": {
+  "edge": "expo"
+ },
+ "runs": [
+  {
+   "seed": 21,
+   "s79": [
+    "fin_de_ligne_bits",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "drift": [],
+   "row": {
+    "style": 5.454314852130029,
+    "share": 0.9454545454545454,
+    "rise": 0.2112940480160419,
+    "gm": [
+     10.818329826860339,
+     4.254372667751769,
+     8.168868543582846,
+     3.035535198770459
+    ],
+    "cv": {
+     "24": 1.080949007463733,
+     "48": 1.172194586110096,
+     "96": 1.3085003350068884,
+     "192": 1.4215075321632673,
+     "384": 1.4811424409482234,
+     "768": 1.547741991037231,
+     "1536": 1.6476676780421662,
+     "3072": 1.6774184486498522,
+     "6144": 1.6924364889642654,
+     "12288": 1.7641342623979561
+    }
+   },
+   "measures": {
+    "mots": 23039,
+    "repetition_immediate_rapport": 1.333,
+    "ressemblance_voisins_ecart": 0.011,
+    "debut_de_ligne_bits": 0.2122,
+    "fin_de_ligne_bits": 0.0764,
+    "alignement_vertical_rapport": 1.54,
+    "suites_repetees_rapport": 3.805,
+    "sens_ordre_des_mots_ecart": 0.1457,
+    "types_par_mot": 0.3201,
+    "part_mots_uniques": 0.5859,
+    "longueur_moyenne": 5.278,
+    "entropie_signe_suivant_bits": 2.958,
+    "mots_existants": 0.38,
+    "formes_existantes": 0.0846
+   }
+  },
+  {
+   "seed": 22,
+   "s79": [
+    "suites_repetees_rapport",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "drift": [],
+   "row": {
+    "style": 5.582556462097196,
+    "share": 0.9636363636363636,
+    "rise": 0.27223019547316873,
+    "gm": [
+     9.761425916649847,
+     3.356058609833765,
+     9.950810563709148,
+     2.8460128030201703
+    ],
+    "cv": {
+     "24": 1.044563220775388,
+     "48": 1.1469344919801236,
+     "96": 1.2533524138203422,
+     "192": 1.4168589868814492,
+     "384": 1.47921519113752,
+     "768": 1.5953955918239127,
+     "1536": 1.6641734151308332,
+     "3072": 1.6887071281455803,
+     "6144": 1.7514453866106887,
+     "12288": 1.7462987434280293
+    }
+   },
+   "measures": {
+    "mots": 23039,
+    "repetition_immediate_rapport": 1.25,
+    "ressemblance_voisins_ecart": 0.0118,
+    "debut_de_ligne_bits": 0.2224,
+    "fin_de_ligne_bits": 0.0904,
+    "alignement_vertical_rapport": 1.519,
+    "suites_repetees_rapport": 5.132,
+    "sens_ordre_des_mots_ecart": 0.1469,
+    "types_par_mot": 0.3148,
+    "part_mots_uniques": 0.5853,
+    "longueur_moyenne": 5.313,
+    "entropie_signe_suivant_bits": 2.929,
+    "mots_existants": 0.3909,
+    "formes_existantes": 0.0935
+   }
+  },
+  {
+   "seed": 23,
+   "s79": [
+    "fin_de_ligne_bits",
+    "types_par_mot",
+    "entropie_signe_suivant_bits",
+    "mots_existants",
+    "formes_existantes"
+   ],
+   "drift": [
+    "curve"
+   ],
+   "row": {
+    "style": 5.858141918327596,
+    "share": 0.9454545454545454,
+    "rise": 0.2493107374623571,
+    "gm": [
+     10.82279381212294,
+     3.312116265766275,
+     9.548218051978791,
+     2.759881803873946
+    ],
+    "cv": {
+     "24": 1.065974279536308,
+     "48": 1.1751999551466645,
+     "96": 1.300707138222229,
+     "192": 1.455870036725282,
+     "384": 1.5729874616812702,
+     "768": 1.6258633531922733,
+     "1536": 1.7049542115747462,
+     "3072": 1.6895169840772988,
+     "6144": 1.8222981991436273,
+     "12288": 1.7178021014854767
+    }
+   },
+   "measures": {
+    "mots": 23039,
+    "repetition_immediate_rapport": 1.166,
+    "ressemblance_voisins_ecart": 0.0074,
+    "debut_de_ligne_bits": 0.2091,
+    "fin_de_ligne_bits": 0.0629,
+    "alignement_vertical_rapport": 1.481,
+    "suites_repetees_rapport": 3.662,
+    "sens_ordre_des_mots_ecart": 0.1661,
+    "types_par_mot": 0.3142,
+    "part_mots_uniques": 0.5846,
+    "longueur_moyenne": 5.285,
+    "entropie_signe_suivant_bits": 2.911,
+    "mots_existants": 0.3978,
+    "formes_existantes": 0.0944
+   }
+  }
+ ]
+}
