@@ -1,0 +1,90 @@
+{
+ "closest": "Timm",
+ "texts": {
+  "Gaskell": {
+   "ch": {
+    "D": null,
+    "outcome": "untestable",
+    "pairs": 0,
+    "pass": false
+   }
+  },
+  "Naibbe": {
+   "ch": {
+    "D": -0.001284079028219352,
+    "ahead": 2,
+    "checks": {
+     "above_q99": false,
+     "strata_sign": false,
+     "two_thirds": false
+    },
+    "mean_a": 0.5003530792388332,
+    "mean_b": 0.5011801714918793,
+    "outcome": "does not",
+    "p": 0.5634365634365635,
+    "pairs": 8,
+    "pass": false,
+    "q99": 0.02147801503875834,
+    "strata": -0.002386823121084214
+   }
+  },
+  "Timm": {
+   "ch": {
+    "D": 0.002438149182140846,
+    "ahead": 4,
+    "checks": {
+     "above_q99": false,
+     "strata_sign": true,
+     "two_thirds": true
+    },
+    "mean_a": 0.5012330340720172,
+    "mean_b": 0.4985656834079732,
+    "outcome": "does not",
+    "p": 0.41358641358641357,
+    "pairs": 6,
+    "pass": false,
+    "q99": 0.02034095508178713,
+    "strata": 0.00234204891117057
+   }
+  },
+  "Timm poured": {
+   "ch": {
+    "D": -0.008676043761797654,
+    "ahead": 2,
+    "checks": {
+     "above_q99": false,
+     "strata_sign": false,
+     "two_thirds": false
+    },
+    "mean_a": 0.5005883649162006,
+    "mean_b": 0.5087288906134244,
+    "outcome": "does not",
+    "p": 0.7992007992007992,
+    "pairs": 8,
+    "pass": false,
+    "q99": 0.021401135238964822,
+    "strata": -0.008483068431244927
+   }
+  },
+  "Timm uncut": {
+   "ch": {
+    "D": -0.00786195046744441,
+    "ahead": 3,
+    "checks": {
+     "above_q99": false,
+     "strata_sign": false,
+     "two_thirds": false
+    },
+    "mean_a": 0.49563451138125636,
+    "mean_b": 0.5030951136282019,
+    "outcome": "does not",
+    "p": 0.8061938061938062,
+    "pairs": 8,
+    "pass": false,
+    "q99": 0.020468910426714698,
+    "strata": -0.0075103572601694845
+   }
+  }
+ },
+ "verdict": "control-failed"
+}
