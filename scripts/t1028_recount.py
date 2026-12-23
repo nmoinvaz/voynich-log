@@ -26,6 +26,8 @@ DEFAULTS = {
     "page_mean": "eligible",  # eligible | all_b
     "sd": "weighted",         # weighted | plain
     "locus": "P",             # P | P0P1Pb
+    # A word that cleans to nothing. The blind pass skipped it; T875 keeps it as "?".
+    "empty_word": "placeholder",  # placeholder | skip
 }
 
 
@@ -53,13 +55,22 @@ def words_of(text, opt):
         text = re.sub(r"\[([^:\]]*)(?::[^\]]*)?\]", r"\1", text)
     else:
         text = re.sub(r"\[[^\]]*\]", "?", text)
-    text = re.sub(r"\{([^}]*)\}", r"\1" if opt["brace"] == "letters" else "?", text)
     if opt["entity"] != "unit":
         text = re.sub(r"@\d+;", "" if opt["entity"] == "drop" else "?", text)
-    if opt["apostrophe"] == "drop":
-        text = text.replace("'", "")
     text = text.replace(",", "." if opt["comma"] == "split" else "")
-    return [w for w in re.split(r"[.\s]+", text) if w]
+    words = []
+    for word in re.split(r"[.\s]+", text):
+        if not word:
+            continue
+        word = re.sub(r"\{([^}]*)\}", r"\1" if opt["brace"] == "letters" else "?", word)
+        word = re.sub(r"[{}]", "", word)
+        if opt["apostrophe"] == "drop":
+            word = word.replace("'", "")
+        if word:
+            words.append(word)
+        elif opt["empty_word"] == "placeholder":
+            words.append("?")
+    return words
 
 
 def units_of(word, opt):
