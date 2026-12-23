@@ -1,0 +1,36 @@
+step independent exit 0 seconds 0
+ZL3b unit counts ready
+IT2a unit counts ready
+Independent controls and frozen counts passed
+step audit exit 0 seconds 6
+894 findings, 1206 sources, 596 mapped rows, 0 flags
+step map_frozen exit 0 seconds 3
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_audit.py", line 193, in <module>
+    fixtures("--mutate=barrier" in sys.argv)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_slots.py", line 312, in fixtures
+    require([c[k] for k in ("native", "emitted", "false", "lost", "unknown_kept")] == [5,4,1,2,3],
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "repeated words or broken unknown barrier")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_slots.py", line 14, in require
+    raise ValueError(message)
+ValueError: repeated words or broken unknown barrier
+step mutate_barrier exit 1 seconds 0
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_independent.py", line 124, in <module>
+    check("--mutate=gap" in sys.argv)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_independent.py", line 59, in check
+    require(observed["gap"] == {(2, 4)} and not observed["T806"], "gap carried across omission")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1191/scripts/t809_independent.py", line 12, in require
+    raise ValueError(why)
+ValueError: gap carried across omission
+step mutate_gap exit 1 seconds 0
+t1141_toggles:13: SyntaxWarning: "\w" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\w"? A raw string is also an option.
+t990_recount:356: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+1266 findings, 1935 sources, 596 mapped rows, 0 flags
+step map_current exit 0 seconds 5
+all done
