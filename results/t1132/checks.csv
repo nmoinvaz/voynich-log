@@ -1,0 +1,24 @@
+id,check,expected,got,status,case
+T1,T784 without fRos: equal adjacent pairs / pairs,43/251,43/251,pass,results/t1132/counts_strict.csv
+T2,T784 with fRos: equal adjacent pairs / pairs,44/254,44/254,pass,results/t1132/counts_strict.csv
+T3,T784 pairs two apart without fRos (stored 120),120,120,pass,
+T4,T784 pages without / with fRos (stored 131),131/132,131/132,pass,
+T5,"hand cells 1/A and 2/B pairs/lag1 (stored 115/29, 115/14)",115/29;115/14,115/29;115/14,pass,
+T6,fRos adds 3 pairs and 1 equal pair; hand cells unchanged,3/1;same,3/1;same,pass,
+T7,fRos paragraph line counts,"2,2,3,4","2,2,3,4",pass,"ZL3b-n.txt:5307,5420,5423,5427"
+T8,stored base 2 pooled cutoff,43.45,43.45,pass,results/t784/score_ZL3b.json
+T9,"T784 call function, without fRos",page scale,page scale,pass,
+T10,"T784 call function, with fRos",untestable,untestable,pass,
+T11,44 present and 43 not present under base 2 cutoff 43.45,True/False,True/False,pass,
+T12,"with fRos, hands 1/A and 2/B stay below their base 2 bars",False/False,False/False,pass,
+T13,"base 1 pools (pages alone), stored 11 (2)",11 (2),11 (2),pass,
+T14,"base 2 pools (pages alone), stored 34 (10)",34 (10),34 (10),pass,
+T15,exact null mean base 1 within 2.0 of stored 30.9 (20 draws),True,True,pass,
+T16,exact null mean base 2 within 2.0 of stored 37.95 (20 draws),True,True,pass,
+C1a,T841 short paragraphs without fRos (stored 452),452,452,pass,
+C1b,T841 short paragraphs with fRos,456,456,pass,
+C1c,"empty interiors 0 / retained 258 / edges 1628, both samples",0/258/1628;0/258/1628,0/258/1628;0/258/1628,pass,
+C1d,"fRos adds 4 short paragraphs, none retained",4,4,pass,
+C1e,"retained paragraph keys (page, first locus) equal T841 paragraphs.csv",True,True,pass,results/t841/paragraphs.csv
+T17,"replay of T784 draws (seed 784, 20 bases): base 2 bar and null mean without fRos (stored 43.45, 37.95)",43.45/37.95,43.45/37.95,pass,results/t784/score_ZL3b.json
+T18,"replay base 1 bar and null mean without fRos (stored 37.5, 30.9)",37.5/30.9,37.5/30.9,pass,results/t784/score_ZL3b.json
