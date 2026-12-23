@@ -5,10 +5,12 @@ Standard library only. Nothing from the reviewed scripts is imported."""
 import csv, html, math, os, random, re, sys, unicodedata
 import xml.etree.ElementTree as ET
 
-SET = dict(brace="delete", loci="P", notes="keep", window="stream", lastpage="keep",
-           narrative="gen", voy_q="keep", edit="char", extra="100", skipjur="0", script="any", dtok="letters", gnorm="nfc", glower="1", granges="all", voy_at="keep")
+SET = dict(brace="delete", loci="P", notes="keep", window="page", lastpage="keep",
+           narrative="gen", voy_q="keep", edit="char", extra="100", skipjur="0", script="any", dtok="reviewed",
+           gnorm="nfc", glower="1", granges="all", voy_at="keep", lat="jv", jur="reviewed", voyl="reviewed", shuf="own")
 RESEARCH = "../../voynich-research/research/2026-11-18-opcheor-paralleles/latin/vers.tsv"
 PAGE = 300
+THORN = chr(0xfe)
 WIN = 10
 
 
@@ -62,6 +64,13 @@ def bible_words(verses, sel):
 
 
 def load_dioscorides(src, notes):
+    if SET["dtok"] == "reviewed":
+        t = rd(os.path.join(src, "dioscorides", "dioscorides.xml"))
+        if notes == "drop":
+            t = re.sub(r"<note[^>]*>.*?</note>", " ", t, flags=re.S)
+        t = html.unescape(re.sub(r"<[^>]*>", " ", t.split("<text", 1)[1]))
+        t = "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
+        return re.findall(r"[α-ως]+", t)
     if SET["dtok"].startswith("file"):
         raw = rd(os.path.join(src, "dioscorides", "dioscorides.xml"))
         if notes == "drop":
@@ -119,15 +128,40 @@ def load_dioscorides(src, notes):
     return words(txt)
 
 
+def az(text):
+    return re.findall(r"[a-z]+", text.casefold().replace("j", "i").replace("v", "u"))
+
+
+def jur_words(path):
+    with open(path, "rb") as f:
+        t = f.read().decode("latin-1")
+    t = re.sub(r"\[[^\]]*\]|<[^>]*>", " ", t.replace("-|", "").replace("-\n", ""))
+    t = html.unescape(t).casefold().replace(THORN + " e", "the")
+    return re.findall("[a-z" + THORN + "]+", t)
+
+
 def load_texts(dl, src):
     T = {}
     raw = [rd(os.path.join(src, "apicius", "apicius%d.shtml" % i)) for i in range(1, 6)]
-    T["Apicius"] = [w for s in raw for w in words(strip_html(s))]
+    if SET["lat"] == "jv":
+        T["Apicius"] = []
+        for i in range(1, 6):
+            with open(os.path.join(src, "apicius", "apicius%d.shtml" % i), "rb") as f:
+                t = f.read().decode("latin-1")
+            T["Apicius"] += az(html.unescape(re.sub(r"<[^>]*>", " ", t)))
+    else:
+        T["Apicius"] = [w for s in raw for w in words(strip_html(s))]
     rows = list(csv.reader(open(RESEARCH if os.path.exists(RESEARCH) else os.path.join(dl, "..", RESEARCH),
                                 encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
-    T["Macer"] = [w for r in rows[1:] for w in words(r[6])]
+    if SET["lat"] == "jv":
+        T["Macer"] = [w for r in rows[1:] for w in az(r[6])]
+    else:
+        T["Macer"] = [w for r in rows[1:] for w in words(r[6])]
     T["Dioscorides"] = load_dioscorides(src, SET["notes"])[:30000]
-    j = words(strip_html(rd(os.path.join(src, "magic", "juratus.htm"))))
+    if SET["jur"] == "reviewed":
+        j = jur_words(os.path.join(src, "magic", "juratus.htm"))
+    else:
+        j = words(strip_html(rd(os.path.join(src, "magic", "juratus.htm"))))
     k = int(SET["skipjur"])
     T["Liber iuratus"] = j[k:k + 30000]
     V = load_bible(dl)
@@ -161,7 +195,35 @@ LOC = re.compile(r"^<(f\d+[rv]\d*)\.(\d+)[^,>]*,([^>]*)>\s*(.*)$")
 HDR = re.compile(r"^<(f\d+[rv]\d*)>\s*<!(.*)>")
 
 
+def load_voynich_reviewed(dl):
+    lang, pg = {}, {}
+    for raw in open(os.path.join(dl, "ivtff", "ZL3b-n.txt"), encoding="utf-8"):
+        h = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
+        if h:
+            lang[h[1]] = h[2]
+            continue
+        m = re.match(r"<(f\d+[rv]\d?)\.(\d+),[@+*=~&]?P\w?>\s*(.*)", raw)
+        if not m:
+            continue
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", m[3]).replace("<->", ".")
+        t = re.sub(r"<[^>]*>", "", t)
+        if SET["brace"] == "delete":
+            t = re.sub(r"\{[^}]*\}", "", t)
+        else:
+            t = re.sub(r"\{([^}]*)\}", r"\1", t)
+        t = t.replace(",", ".")
+        ws = [w for w in t.split(".") if re.fullmatch(r"[a-z]+", w)]
+        if ws and lang.get(m[1]):
+            pg.setdefault((lang[m[1]], m[1]), []).extend(ws)
+    out = {"A": [], "B": []}
+    for (l, p), ws in pg.items():
+        out[l].append((p, ws))
+    return out
+
+
 def load_voynich(dl):
+    if SET["voyl"] == "reviewed":
+        return load_voynich_reviewed(dl)
     pages = {"A": [], "B": []}
     cur, lang = None, None
     for line in rd(os.path.join(dl, "ivtff", "ZL3b-n.txt")).splitlines():
@@ -251,12 +313,23 @@ def shuffled(ids, spans, seed):
     return out
 
 
+def shuffled_sample(ids, spans, seed):
+    rng = random.Random(seed)
+    out = list(ids)
+    for a, b in spans:
+        out[a:b] = rng.sample(out[a:b], b - a)
+    return out
+
+
 def measure(name, toks, spans, extra):
     types = sorted(set(toks))
     idx, rel = build_rel(types)
     ids = [idx[w] for w in toks]
     real = share(ids, rel, spans, SET["window"])
-    five = [share(shuffled(ids, spans, "1512:%s:%d" % (name, k)), rel, spans, SET["window"]) for k in range(1, 6)]
+    if SET["shuf"] == "reviewed":
+        five = [share(shuffled_sample(ids, spans, k), rel, spans, SET["window"]) for k in range(5)]
+    else:
+        five = [share(shuffled(ids, spans, "1512:%s:%d" % (name, k)), rel, spans, SET["window"]) for k in range(1, 6)]
     more = [share(shuffled(ids, spans, "1512:%s:%d" % (name, k)), rel, spans, SET["window"]) for k in range(6, 6 + extra)]
     m5 = sum(five) / 5
     mm = sum(more) / len(more) if more else float("nan")
