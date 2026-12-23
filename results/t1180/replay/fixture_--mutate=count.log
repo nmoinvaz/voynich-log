@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 286, in <module>
+    fixture(MUTATE)
+    ~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 125, in fixture
+    check(sizes == {2} and 3 not in drawn and set(drawn) == {1, 2, 4}, "random placement")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 32, in check
+    raise ValueError(what)
+ValueError: random placement

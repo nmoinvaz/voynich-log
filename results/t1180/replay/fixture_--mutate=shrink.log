@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 286, in <module>
+    fixture(MUTATE)
+    ~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 137, in fixture
+    check(call(two) == "readers' choice", "readers' choice")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1180/scripts/t754_join.py", line 32, in check
+    raise ValueError(what)
+ValueError: readers' choice
