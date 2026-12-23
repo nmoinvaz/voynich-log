@@ -1,0 +1,79 @@
+name,T348,recount,tolerance,pass,deciding,exact_null,plan_recount,plan_tolerance,plan_pass,source
+ZL3b-n openings all n,3311,3311,0,pass,yes,,3378,0,FAIL,results/t348_ZL3b-n.md:7
+ZL3b-n openings all oe,0.41,0.4158,0.0064,pass,yes,0.4158,0.4010,0.0063,FAIL,results/t348_ZL3b-n.md:7 findings.csv:351
+ZL3b-n openings all z,-16.7,-16.4817,1.1597,pass,yes,-16.5992,-17.1555,1.2047,pass,results/t348_ZL3b-n.md:7 findings.csv:351
+ZL3b-n openings half1 oe,0.37,0.3753,0.0068,pass,no,0.3752,0.3538,0.0992,pass,results/t348_ZL3b-n.md:7
+ZL3b-n openings half1 z,-12.3,-12.3934,0.8868,pass,no,-12.4857,-13.0486,2.0386,pass,results/t348_ZL3b-n.md:7
+ZL3b-n openings half2 oe,0.46,0.4564,0.0071,pass,no,0.4564,0.4489,0.0971,pass,results/t348_ZL3b-n.md:7
+ZL3b-n openings half2 z,-11.2,-11.0240,0.7956,pass,no,-10.9811,-11.3729,1.9771,pass,results/t348_ZL3b-n.md:7
+ZL3b-n postgap all n,452,452,0,pass,yes,,527,0,FAIL,results/t348_ZL3b-n.md:8
+ZL3b-n postgap all oe,0.60,0.6042,0.0092,pass,yes,0.6041,0.6471,0.0091,FAIL,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n postgap all z,-5.5,-5.4424,0.4272,pass,yes,-5.5183,-5.2792,0.4166,pass,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n postgap half1 oe,0.50,0.5049,0.0100,pass,yes,0.5051,0.6451,0.1711,pass,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n postgap half1 z,-4.8,-4.7343,0.3815,pass,yes,-4.7421,-3.5200,1.7727,pass,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n postgap half2 oe,0.70,0.7002,0.0116,pass,yes,0.6998,0.6486,0.1698,pass,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n postgap half2 z,-2.9,-3.0277,0.2742,pass,yes,-3.0434,-3.9668,1.7746,pass,results/t348_ZL3b-n.md:8 findings.csv:351
+ZL3b-n above all n,19984,19984,0,pass,yes,,20405,0,FAIL,results/t348_ZL3b-n.md:9 findings.csv:351
+ZL3b-n above all oe,1.11,1.1051,0.0066,pass,yes,1.1051,1.0924,0.0065,FAIL,results/t348_ZL3b-n.md:9 findings.csv:351
+ZL3b-n above all z,7.0,7.0773,0.5341,pass,yes,7.0717,6.2188,0.4778,FAIL,results/t348_ZL3b-n.md:9 findings.csv:351
+ZL3b-n above half1 oe,1.13,1.1308,0.0072,pass,no,1.1310,1.0815,0.0639,pass,results/t348_ZL3b-n.md:9
+ZL3b-n above half1 z,6.4,6.2687,0.4811,pass,no,6.2113,4.0665,3.0504,pass,results/t348_ZL3b-n.md:9
+ZL3b-n above half2 oe,1.08,1.0794,0.0072,pass,no,1.0793,1.1050,0.0638,pass,results/t348_ZL3b-n.md:9
+ZL3b-n above half2 z,3.7,3.7194,0.3169,pass,no,3.7840,4.7932,3.0508,pass,results/t348_ZL3b-n.md:9
+ZL3b-n index all n,18500,18500,0,pass,yes,,18963,0,FAIL,results/t348_ZL3b-n.md:10
+ZL3b-n index all oe,1.06,1.0590,0.0065,pass,yes,1.0592,1.0597,0.0065,pass,results/t348_ZL3b-n.md:10 findings.csv:351
+ZL3b-n index all z,4.0,3.8511,0.3252,pass,yes,3.8588,3.9684,0.3326,pass,results/t348_ZL3b-n.md:10 findings.csv:351
+ZL3b-n index half1 oe,1.08,1.0833,0.0073,pass,no,1.0835,1.0360,0.0591,pass,results/t348_ZL3b-n.md:10
+ZL3b-n index half1 z,3.8,3.7800,0.3207,pass,no,3.8258,1.7388,2.6096,pass,results/t348_ZL3b-n.md:10
+ZL3b-n index half2 oe,1.04,1.0348,0.0071,pass,no,1.0350,1.0863,0.0584,pass,results/t348_ZL3b-n.md:10
+ZL3b-n index half2 z,1.7,1.6200,0.1943,pass,no,1.6227,3.8702,2.6038,pass,results/t348_ZL3b-n.md:10
+ZL3b-n shift all n,19984,19984,0,pass,yes,,20405,0,FAIL,results/t348_ZL3b-n.md:11
+ZL3b-n shift all oe,1.02,1.0208,0.0065,pass,yes,1.0207,1.0209,0.0065,pass,results/t348_ZL3b-n.md:11 findings.csv:351
+ZL3b-n shift all z,1.3,1.3734,0.1822,pass,yes,1.3584,1.3797,0.1825,pass,results/t348_ZL3b-n.md:11 findings.csv:351
+ZL3b-n shift half1 oe,1.01,1.0066,0.0070,pass,no,1.0068,1.0103,0.0524,pass,results/t348_ZL3b-n.md:11
+ZL3b-n shift half1 z,0.4,0.3099,0.1471,pass,no,0.3182,0.5031,2.2654,pass,results/t348_ZL3b-n.md:11
+ZL3b-n shift half2 oe,1.04,1.0352,0.0071,pass,no,1.0348,1.0330,0.0517,pass,results/t348_ZL3b-n.md:11
+ZL3b-n shift half2 z,1.7,1.6384,0.1952,pass,no,1.6098,1.4739,2.2506,pass,results/t348_ZL3b-n.md:11
+IT2a-n openings all n,3277,3277,0,pass,yes,,3332,0,FAIL,results/t348_IT2a-n.md:7
+IT2a-n openings all oe,0.40,0.4032,0.0063,pass,yes,0.4032,0.4005,0.0063,pass,results/t348_IT2a-n.md:7 findings.csv:351
+IT2a-n openings all z,-17.2,-16.9841,1.1933,pass,no,-16.8703,-17.1689,1.2056,pass,results/t348_IT2a-n.md:7
+IT2a-n openings half1 oe,0.37,0.3741,0.0068,pass,no,0.3741,0.3742,0.0977,pass,results/t348_IT2a-n.md:7
+IT2a-n openings half1 z,-12.6,-12.5109,0.8946,pass,no,-12.4127,-12.8413,1.9904,pass,results/t348_IT2a-n.md:7
+IT2a-n openings half2 oe,0.43,0.4323,0.0070,pass,no,0.4323,0.4289,0.0970,pass,results/t348_IT2a-n.md:7
+IT2a-n openings half2 z,-11.6,-11.3598,0.8179,pass,no,-11.4386,-11.3799,1.9470,pass,results/t348_IT2a-n.md:7
+IT2a-n postgap all n,465,465,0,pass,yes,,541,0,FAIL,results/t348_IT2a-n.md:8
+IT2a-n postgap all oe,0.61,0.6125,0.0091,pass,yes,0.6121,0.6493,0.0090,FAIL,results/t348_IT2a-n.md:8 findings.csv:351
+IT2a-n postgap all z,-5.7,-5.5113,0.4317,pass,no,-5.5507,-5.3510,0.4213,pass,results/t348_IT2a-n.md:8
+IT2a-n postgap half1 oe,0.54,0.5431,0.0104,pass,no,0.5428,0.7127,0.1625,FAIL,results/t348_IT2a-n.md:8
+IT2a-n postgap half1 z,-4.3,-4.3811,0.3588,pass,no,-4.3665,-2.8507,1.7085,pass,results/t348_IT2a-n.md:8
+IT2a-n postgap half2 oe,0.67,0.6737,0.0110,pass,no,0.6732,0.5984,0.1641,pass,results/t348_IT2a-n.md:8
+IT2a-n postgap half2 z,-3.4,-3.4784,0.3019,pass,no,-3.4896,-4.6387,1.7339,pass,results/t348_IT2a-n.md:8
+IT2a-n above all n,19328,19328,0,pass,yes,,19614,0,FAIL,results/t348_IT2a-n.md:9
+IT2a-n above all oe,1.11,1.1132,0.0066,pass,yes,1.1132,1.1105,0.0065,pass,results/t348_IT2a-n.md:9 findings.csv:351
+IT2a-n above all z,7.4,7.6713,0.5733,pass,no,7.6078,7.5373,0.5644,pass,results/t348_IT2a-n.md:9
+IT2a-n above half1 oe,1.12,1.1172,0.0072,pass,no,1.1172,1.1019,0.0635,pass,results/t348_IT2a-n.md:9
+IT2a-n above half1 z,5.6,5.6352,0.4397,pass,no,5.5861,5.2287,3.0260,pass,results/t348_IT2a-n.md:9
+IT2a-n above half2 oe,1.11,1.1090,0.0073,pass,no,1.1091,1.1207,0.0634,pass,results/t348_IT2a-n.md:9
+IT2a-n above half2 z,4.7,5.0965,0.4048,pass,no,5.1698,5.4748,3.0218,pass,results/t348_IT2a-n.md:9
+IT2a-n index all n,18077,18077,0,pass,yes,,18343,0,FAIL,results/t348_IT2a-n.md:10
+IT2a-n index all oe,1.07,1.0742,0.0066,pass,yes,1.0739,1.0721,0.0066,pass,results/t348_IT2a-n.md:10 findings.csv:351
+IT2a-n index all z,5.0,4.8037,0.3859,pass,no,4.8234,4.7245,0.3808,pass,results/t348_IT2a-n.md:10
+IT2a-n index half1 oe,1.11,1.1084,0.0073,pass,no,1.1083,1.0751,0.0585,pass,results/t348_IT2a-n.md:10
+IT2a-n index half1 z,5.1,4.9683,0.3965,pass,no,5.0004,3.6471,2.6093,pass,results/t348_IT2a-n.md:10
+IT2a-n index half2 oe,1.04,1.0393,0.0072,pass,no,1.0389,1.0686,0.0583,pass,results/t348_IT2a-n.md:10
+IT2a-n index half2 z,1.8,1.7991,0.2035,pass,no,1.7942,2.9987,2.6039,pass,results/t348_IT2a-n.md:10
+IT2a-n shift all n,19328,19328,0,pass,yes,,19611,0,FAIL,results/t348_IT2a-n.md:11
+IT2a-n shift all oe,1.01,1.0110,0.0065,pass,yes,1.0110,1.0105,0.0065,pass,results/t348_IT2a-n.md:11 findings.csv:351
+IT2a-n shift all z,0.7,0.7141,0.1563,pass,no,0.7187,0.6899,0.1556,pass,results/t348_IT2a-n.md:11
+IT2a-n shift half1 oe,0.99,0.9867,0.0070,pass,no,0.9866,1.0186,0.0526,pass,results/t348_IT2a-n.md:11
+IT2a-n shift half1 z,-0.6,-0.6223,0.1536,pass,no,-0.6253,0.9048,2.2713,pass,results/t348_IT2a-n.md:11
+IT2a-n shift half2 oe,1.04,1.0362,0.0072,pass,no,1.0363,1.0009,0.0523,pass,results/t348_IT2a-n.md:11
+IT2a-n shift half2 z,1.7,1.6382,0.1952,pass,no,1.6659,0.0374,2.2640,pass,results/t348_IT2a-n.md:11
+ZL3b-n openings half1 O/E<=.5 and z<=-5,holds,0.3753 -12.39,,pass,yes,,,,,findings.csv:351
+ZL3b-n above half1 O/E>1,holds,1.1308,,pass,yes,,,,,findings.csv:351
+ZL3b-n openings half2 O/E<=.5 and z<=-5,holds,0.4564 -11.02,,pass,yes,,,,,findings.csv:351
+ZL3b-n above half2 O/E>1,holds,1.0794,,pass,yes,,,,,findings.csv:351
+IT2a-n openings half1 O/E<=.5 and z<=-5,holds,0.3741 -12.51,,pass,yes,,,,,findings.csv:351
+IT2a-n above half1 O/E>1,holds,1.1172,,pass,yes,,,,,findings.csv:351
+IT2a-n openings half2 O/E<=.5 and z<=-5,holds,0.4323 -11.36,,pass,yes,,,,,findings.csv:351
+IT2a-n above half2 O/E>1,holds,1.1090,,pass,yes,,,,,findings.csv:351
