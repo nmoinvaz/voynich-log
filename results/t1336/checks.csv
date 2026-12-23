@@ -1,0 +1,214 @@
+name,T635,recount,tolerance,pass,deciding,strict_tolerance,strict_pass,where
+IT2a A MI z,8.2,8.380,0.877,yes,yes,0.439,yes,findings.csv:711
+IT2a B MI z,11.8,11.678,1.123,yes,yes,0.569,yes,findings.csv:711
+IT2a A pairs over 1.3,10,10,exact,yes,yes,exact,yes,findings.csv:711
+IT2a B pairs over 1.3,10,10,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b A gallows O/E inside,.446,.446,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b B gallows O/E inside,1.070,1.070,exact,yes,yes,exact,yes,findings.csv:711
+IT2a A gallows O/E inside,.495,.495,exact,yes,yes,exact,yes,findings.csv:711
+IT2a B gallows O/E inside,1.063,1.063,exact,yes,yes,exact,yes,findings.csv:711
+"IT2a A gallows O/E inside, 2 places",.50,.50,exact,yes,yes,exact,yes,findings.csv:711
+"IT2a B gallows O/E inside, 2 places",1.06,1.06,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b B across observed,31,31,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b B across expected,101.5,101.5,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b B inside observed,52,52,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b B inside expected,48.6,48.6,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b A across observed,5,5,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b A across expected,26.9,26.9,exact,yes,yes,exact,yes,findings.csv:711
+ZL3b A all,1323,1323,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A unequal,1259,1259,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A unequal MI,0.40554,0.40554,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A null MI,0.32074,0.3205341,0.0013904,yes,no,0.0007347,yes,results/t635/t635.md:7
+ZL3b A MI z,+7.458,7.76362,0.76864,yes,no,0.40737,yes,results/t635/t635.md:7
+ZL3b A gallows pairs,10,10,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A gallows expected,22.440,22.440,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A gallows O/E,0.446,0.446,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b A pairs over 1.3,10,10,exact,yes,no,exact,yes,results/t635/t635.md:7
+ZL3b B all,1988,1988,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B unequal,1806,1806,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B unequal MI,0.36650,0.36650,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B null MI,0.26551,0.2654564,0.0010647,yes,no,0.0005620,yes,results/t635/t635.md:8
+ZL3b B MI z,+12.220,12.06394,1.04602,yes,no,0.55447,yes,results/t635/t635.md:8
+ZL3b B gallows pairs,52,52,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B gallows expected,48.604,48.604,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B gallows O/E,1.070,1.070,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b B pairs over 1.3,10,10,exact,yes,no,exact,yes,results/t635/t635.md:8
+ZL3b A o>q observed,77,77,exact,yes,no,exact,yes,results/t635/t635.md:12
+ZL3b A o>q expected,37.333,37.333,exact,yes,no,exact,yes,results/t635/t635.md:12
+ZL3b A o>q ratio,2.063,2.063,exact,yes,no,exact,yes,results/t635/t635.md:12
+ZL3b A o>q reverse,1.166,1.166,exact,yes,no,exact,yes,results/t635/t635.md:12
+ZL3b A q>ch observed,32,32,exact,yes,no,exact,yes,results/t635/t635.md:13
+ZL3b A q>ch expected,12.222,12.222,exact,yes,no,exact,yes,results/t635/t635.md:13
+ZL3b A q>ch ratio,2.618,2.618,exact,yes,no,exact,yes,results/t635/t635.md:13
+ZL3b A q>ch reverse,1.099,1.099,exact,yes,no,exact,yes,results/t635/t635.md:13
+ZL3b A y>o observed,60,60,exact,yes,no,exact,yes,results/t635/t635.md:14
+ZL3b A y>o expected,39.665,39.665,exact,yes,no,exact,yes,results/t635/t635.md:14
+ZL3b A y>o ratio,1.513,1.513,exact,yes,no,exact,yes,results/t635/t635.md:14
+ZL3b A y>o reverse,0.992,0.992,exact,yes,no,exact,yes,results/t635/t635.md:14
+ZL3b A k>d observed,25,25,exact,yes,no,exact,yes,results/t635/t635.md:15
+ZL3b A k>d expected,10.140,10.140,exact,yes,no,exact,yes,results/t635/t635.md:15
+ZL3b A k>d ratio,2.465,2.465,exact,yes,no,exact,yes,results/t635/t635.md:15
+ZL3b A k>d reverse,1.184,1.184,exact,yes,no,exact,yes,results/t635/t635.md:15
+ZL3b A d>t observed,23,23,exact,yes,no,exact,yes,results/t635/t635.md:16
+ZL3b A d>t expected,13.074,13.074,exact,yes,no,exact,yes,results/t635/t635.md:16
+ZL3b A d>t ratio,1.759,1.759,exact,yes,no,exact,yes,results/t635/t635.md:16
+ZL3b A d>t reverse,1.300,1.300,exact,yes,no,exact,yes,results/t635/t635.md:16
+ZL3b A t>o observed,34,34,exact,yes,no,exact,yes,results/t635/t635.md:17
+ZL3b A t>o expected,21.212,21.212,exact,yes,no,exact,yes,results/t635/t635.md:17
+ZL3b A t>o ratio,1.603,1.603,exact,yes,no,exact,yes,results/t635/t635.md:17
+ZL3b A t>o reverse,1.655,1.655,exact,yes,no,exact,yes,results/t635/t635.md:17
+ZL3b A d>q observed,39,39,exact,yes,no,exact,yes,results/t635/t635.md:18
+ZL3b A d>q expected,26.697,26.697,exact,yes,no,exact,yes,results/t635/t635.md:18
+ZL3b A d>q ratio,1.461,1.461,exact,yes,no,exact,yes,results/t635/t635.md:18
+ZL3b A d>q reverse,0.956,0.956,exact,yes,no,exact,yes,results/t635/t635.md:18
+ZL3b A d>sh observed,24,24,exact,yes,no,exact,yes,results/t635/t635.md:19
+ZL3b A d>sh expected,12.565,12.565,exact,yes,no,exact,yes,results/t635/t635.md:19
+ZL3b A d>sh ratio,1.910,1.910,exact,yes,no,exact,yes,results/t635/t635.md:19
+ZL3b A d>sh reverse,0.684,0.684,exact,yes,no,exact,yes,results/t635/t635.md:19
+ZL3b A y>d observed,45,45,exact,yes,no,exact,yes,results/t635/t635.md:20
+ZL3b A y>d expected,33.979,33.979,exact,yes,no,exact,yes,results/t635/t635.md:20
+ZL3b A y>d ratio,1.324,1.324,exact,yes,no,exact,yes,results/t635/t635.md:20
+ZL3b A y>d reverse,0.819,0.819,exact,yes,no,exact,yes,results/t635/t635.md:20
+ZL3b A t>y observed,33,33,exact,yes,no,exact,yes,results/t635/t635.md:21
+ZL3b A t>y expected,23.046,23.046,exact,yes,no,exact,yes,results/t635/t635.md:21
+ZL3b A t>y ratio,1.432,1.432,exact,yes,no,exact,yes,results/t635/t635.md:21
+ZL3b A t>y reverse,0.994,0.994,exact,yes,no,exact,yes,results/t635/t635.md:21
+ZL3b B d>q observed,80,80,exact,yes,no,exact,yes,results/t635/t635.md:22
+ZL3b B d>q expected,44.792,44.792,exact,yes,no,exact,yes,results/t635/t635.md:22
+ZL3b B d>q ratio,1.786,1.786,exact,yes,no,exact,yes,results/t635/t635.md:22
+ZL3b B d>q reverse,1.032,1.032,exact,yes,no,exact,yes,results/t635/t635.md:22
+ZL3b B q>ch observed,31,31,exact,yes,no,exact,yes,results/t635/t635.md:23
+ZL3b B q>ch expected,9.160,9.160,exact,yes,no,exact,yes,results/t635/t635.md:23
+ZL3b B q>ch ratio,3.384,3.384,exact,yes,no,exact,yes,results/t635/t635.md:23
+ZL3b B q>ch reverse,1.171,1.171,exact,yes,no,exact,yes,results/t635/t635.md:23
+ZL3b B p>o observed,61,61,exact,yes,no,exact,yes,results/t635/t635.md:24
+ZL3b B p>o expected,30.555,30.555,exact,yes,no,exact,yes,results/t635/t635.md:24
+ZL3b B p>o ratio,1.996,1.996,exact,yes,no,exact,yes,results/t635/t635.md:24
+ZL3b B p>o reverse,0.375,0.375,exact,yes,no,exact,yes,results/t635/t635.md:24
+ZL3b B q>sh observed,31,31,exact,yes,no,exact,yes,results/t635/t635.md:25
+ZL3b B q>sh expected,10.449,10.449,exact,yes,no,exact,yes,results/t635/t635.md:25
+ZL3b B q>sh ratio,2.967,2.967,exact,yes,no,exact,yes,results/t635/t635.md:25
+ZL3b B q>sh reverse,1.232,1.232,exact,yes,no,exact,yes,results/t635/t635.md:25
+ZL3b B o>q observed,53,53,exact,yes,no,exact,yes,results/t635/t635.md:26
+ZL3b B o>q expected,29.285,29.285,exact,yes,no,exact,yes,results/t635/t635.md:26
+ZL3b B o>q ratio,1.810,1.810,exact,yes,no,exact,yes,results/t635/t635.md:26
+ZL3b B o>q reverse,1.139,1.139,exact,yes,no,exact,yes,results/t635/t635.md:26
+ZL3b B y>d observed,69,69,exact,yes,no,exact,yes,results/t635/t635.md:27
+ZL3b B y>d expected,51.233,51.233,exact,yes,no,exact,yes,results/t635/t635.md:27
+ZL3b B y>d ratio,1.347,1.347,exact,yes,no,exact,yes,results/t635/t635.md:27
+ZL3b B y>d reverse,0.920,0.920,exact,yes,no,exact,yes,results/t635/t635.md:27
+ZL3b B s>p observed,14,14,exact,yes,no,exact,yes,results/t635/t635.md:28
+ZL3b B s>p expected,6.499,6.499,exact,yes,no,exact,yes,results/t635/t635.md:28
+ZL3b B s>p ratio,2.154,2.154,exact,yes,no,exact,yes,results/t635/t635.md:28
+ZL3b B s>p reverse,1.209,1.209,exact,yes,no,exact,yes,results/t635/t635.md:28
+ZL3b B p>d observed,63,63,exact,yes,no,exact,yes,results/t635/t635.md:29
+ZL3b B p>d expected,43.124,43.124,exact,yes,no,exact,yes,results/t635/t635.md:29
+ZL3b B p>d ratio,1.461,1.461,exact,yes,no,exact,yes,results/t635/t635.md:29
+ZL3b B p>d reverse,0.750,0.750,exact,yes,no,exact,yes,results/t635/t635.md:29
+ZL3b B p>y observed,62,62,exact,yes,no,exact,yes,results/t635/t635.md:30
+ZL3b B p>y expected,44.568,44.568,exact,yes,no,exact,yes,results/t635/t635.md:30
+ZL3b B p>y ratio,1.391,1.391,exact,yes,no,exact,yes,results/t635/t635.md:30
+ZL3b B p>y reverse,0.233,0.233,exact,yes,no,exact,yes,results/t635/t635.md:30
+ZL3b B s>q observed,56,56,exact,yes,no,exact,yes,results/t635/t635.md:31
+ZL3b B s>q expected,43.034,43.034,exact,yes,no,exact,yes,results/t635/t635.md:31
+ZL3b B s>q ratio,1.301,1.301,exact,yes,no,exact,yes,results/t635/t635.md:31
+ZL3b B s>q reverse,1.198,1.198,exact,yes,no,exact,yes,results/t635/t635.md:31
+IT2a A all,1304,1304,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A unequal,1243,1243,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A unequal MI,0.42237,0.42237,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A null MI,0.32656,0.3263372,0.0014549,yes,no,0.0007689,yes,results/t635/t635.md:37
+IT2a A MI z,+8.148,8.37983,0.82772,yes,no,0.43870,yes,results/t635/t635.md:37
+IT2a A gallows pairs,11,11,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A gallows expected,22.211,22.211,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A gallows O/E,0.495,0.495,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a A pairs over 1.3,10,10,exact,yes,no,exact,yes,results/t635/t635.md:37
+IT2a B all,1973,1973,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B unequal,1799,1799,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B unequal MI,0.38319,0.38319,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B null MI,0.27943,0.2794531,0.0011290,yes,no,0.0005961,yes,results/t635/t635.md:38
+IT2a B MI z,+11.813,11.67782,1.07361,yes,no,0.56910,yes,results/t635/t635.md:38
+IT2a B gallows pairs,51,51,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B gallows expected,47.980,47.980,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B gallows O/E,1.063,1.063,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a B pairs over 1.3,10,10,exact,yes,no,exact,yes,results/t635/t635.md:38
+IT2a A o>q observed,79,79,exact,yes,no,exact,yes,results/t635/t635.md:42
+IT2a A o>q expected,38.711,38.711,exact,yes,no,exact,yes,results/t635/t635.md:42
+IT2a A o>q ratio,2.041,2.041,exact,yes,no,exact,yes,results/t635/t635.md:42
+IT2a A o>q reverse,1.205,1.205,exact,yes,no,exact,yes,results/t635/t635.md:42
+IT2a A q>ch observed,31,31,exact,yes,no,exact,yes,results/t635/t635.md:43
+IT2a A q>ch expected,11.650,11.650,exact,yes,no,exact,yes,results/t635/t635.md:43
+IT2a A q>ch ratio,2.661,2.661,exact,yes,no,exact,yes,results/t635/t635.md:43
+IT2a A q>ch reverse,1.133,1.133,exact,yes,no,exact,yes,results/t635/t635.md:43
+IT2a A y>o observed,58,58,exact,yes,no,exact,yes,results/t635/t635.md:44
+IT2a A y>o expected,38.078,38.078,exact,yes,no,exact,yes,results/t635/t635.md:44
+IT2a A y>o ratio,1.523,1.523,exact,yes,no,exact,yes,results/t635/t635.md:44
+IT2a A y>o reverse,0.968,0.968,exact,yes,no,exact,yes,results/t635/t635.md:44
+IT2a A k>d observed,26,26,exact,yes,no,exact,yes,results/t635/t635.md:45
+IT2a A k>d expected,10.805,10.805,exact,yes,no,exact,yes,results/t635/t635.md:45
+IT2a A k>d ratio,2.406,2.406,exact,yes,no,exact,yes,results/t635/t635.md:45
+IT2a A k>d reverse,1.359,1.359,exact,yes,no,exact,yes,results/t635/t635.md:45
+IT2a A d>t observed,23,23,exact,yes,no,exact,yes,results/t635/t635.md:46
+IT2a A d>t expected,12.318,12.318,exact,yes,no,exact,yes,results/t635/t635.md:46
+IT2a A d>t ratio,1.867,1.867,exact,yes,no,exact,yes,results/t635/t635.md:46
+IT2a A d>t reverse,1.445,1.445,exact,yes,no,exact,yes,results/t635/t635.md:46
+IT2a A t>o observed,33,33,exact,yes,no,exact,yes,results/t635/t635.md:47
+IT2a A t>o expected,21.057,21.057,exact,yes,no,exact,yes,results/t635/t635.md:47
+IT2a A t>o ratio,1.567,1.567,exact,yes,no,exact,yes,results/t635/t635.md:47
+IT2a A t>o reverse,1.767,1.767,exact,yes,no,exact,yes,results/t635/t635.md:47
+IT2a A d>q observed,41,41,exact,yes,no,exact,yes,results/t635/t635.md:48
+IT2a A d>q expected,27.137,27.137,exact,yes,no,exact,yes,results/t635/t635.md:48
+IT2a A d>q ratio,1.511,1.511,exact,yes,no,exact,yes,results/t635/t635.md:48
+IT2a A d>q reverse,0.930,0.930,exact,yes,no,exact,yes,results/t635/t635.md:48
+IT2a A d>sh observed,24,24,exact,yes,no,exact,yes,results/t635/t635.md:49
+IT2a A d>sh expected,12.623,12.623,exact,yes,no,exact,yes,results/t635/t635.md:49
+IT2a A d>sh ratio,1.901,1.901,exact,yes,no,exact,yes,results/t635/t635.md:49
+IT2a A d>sh reverse,0.632,0.632,exact,yes,no,exact,yes,results/t635/t635.md:49
+IT2a A y>d observed,43,43,exact,yes,no,exact,yes,results/t635/t635.md:50
+IT2a A y>d expected,32.226,32.226,exact,yes,no,exact,yes,results/t635/t635.md:50
+IT2a A y>d ratio,1.334,1.334,exact,yes,no,exact,yes,results/t635/t635.md:50
+IT2a A y>d reverse,0.865,0.865,exact,yes,no,exact,yes,results/t635/t635.md:50
+IT2a A t>y observed,32,32,exact,yes,no,exact,yes,results/t635/t635.md:51
+IT2a A t>y expected,22.110,22.110,exact,yes,no,exact,yes,results/t635/t635.md:51
+IT2a A t>y ratio,1.447,1.447,exact,yes,no,exact,yes,results/t635/t635.md:51
+IT2a A t>y reverse,0.837,0.837,exact,yes,no,exact,yes,results/t635/t635.md:51
+IT2a B d>q observed,82,82,exact,yes,no,exact,yes,results/t635/t635.md:52
+IT2a B d>q expected,44.992,44.992,exact,yes,no,exact,yes,results/t635/t635.md:52
+IT2a B d>q ratio,1.823,1.823,exact,yes,no,exact,yes,results/t635/t635.md:52
+IT2a B d>q reverse,1.020,1.020,exact,yes,no,exact,yes,results/t635/t635.md:52
+IT2a B q>ch observed,31,31,exact,yes,no,exact,yes,results/t635/t635.md:53
+IT2a B q>ch expected,8.842,8.842,exact,yes,no,exact,yes,results/t635/t635.md:53
+IT2a B q>ch ratio,3.506,3.506,exact,yes,no,exact,yes,results/t635/t635.md:53
+IT2a B q>ch reverse,1.198,1.198,exact,yes,no,exact,yes,results/t635/t635.md:53
+IT2a B p>o observed,62,62,exact,yes,no,exact,yes,results/t635/t635.md:54
+IT2a B p>o expected,30.526,30.526,exact,yes,no,exact,yes,results/t635/t635.md:54
+IT2a B p>o ratio,2.031,2.031,exact,yes,no,exact,yes,results/t635/t635.md:54
+IT2a B p>o reverse,0.352,0.352,exact,yes,no,exact,yes,results/t635/t635.md:54
+IT2a B q>sh observed,32,32,exact,yes,no,exact,yes,results/t635/t635.md:55
+IT2a B q>sh expected,10.331,10.331,exact,yes,no,exact,yes,results/t635/t635.md:55
+IT2a B q>sh ratio,3.098,3.098,exact,yes,no,exact,yes,results/t635/t635.md:55
+IT2a B q>sh reverse,1.224,1.224,exact,yes,no,exact,yes,results/t635/t635.md:55
+IT2a B o>q observed,55,55,exact,yes,no,exact,yes,results/t635/t635.md:56
+IT2a B o>q expected,29.582,29.582,exact,yes,no,exact,yes,results/t635/t635.md:56
+IT2a B o>q ratio,1.859,1.859,exact,yes,no,exact,yes,results/t635/t635.md:56
+IT2a B o>q reverse,1.099,1.099,exact,yes,no,exact,yes,results/t635/t635.md:56
+IT2a B y>d observed,67,67,exact,yes,no,exact,yes,results/t635/t635.md:57
+IT2a B y>d expected,50.650,50.650,exact,yes,no,exact,yes,results/t635/t635.md:57
+IT2a B y>d ratio,1.323,1.323,exact,yes,no,exact,yes,results/t635/t635.md:57
+IT2a B y>d reverse,0.907,0.907,exact,yes,no,exact,yes,results/t635/t635.md:57
+IT2a B s>p observed,9,9,exact,yes,no,exact,yes,results/t635/t635.md:58
+IT2a B s>p expected,6.012,6.012,exact,yes,no,exact,yes,results/t635/t635.md:58
+IT2a B s>p ratio,1.497,1.497,exact,yes,no,exact,yes,results/t635/t635.md:58
+IT2a B s>p reverse,1.163,1.163,exact,yes,no,exact,yes,results/t635/t635.md:58
+IT2a B p>d observed,66,66,exact,yes,no,exact,yes,results/t635/t635.md:59
+IT2a B p>d expected,42.845,42.845,exact,yes,no,exact,yes,results/t635/t635.md:59
+IT2a B p>d ratio,1.540,1.540,exact,yes,no,exact,yes,results/t635/t635.md:59
+IT2a B p>d reverse,0.823,0.823,exact,yes,no,exact,yes,results/t635/t635.md:59
+IT2a B p>y observed,60,60,exact,yes,no,exact,yes,results/t635/t635.md:60
+IT2a B p>y expected,44.428,44.428,exact,yes,no,exact,yes,results/t635/t635.md:60
+IT2a B p>y ratio,1.350,1.350,exact,yes,no,exact,yes,results/t635/t635.md:60
+IT2a B p>y reverse,1.019,1.019,exact,yes,no,exact,yes,results/t635/t635.md:60
+IT2a B s>q observed,56,56,exact,yes,no,exact,yes,results/t635/t635.md:61
+IT2a B s>q expected,42.453,42.453,exact,yes,no,exact,yes,results/t635/t635.md:61
+IT2a B s>q ratio,1.319,1.319,exact,yes,no,exact,yes,results/t635/t635.md:61
+IT2a B s>q reverse,1.177,1.177,exact,yes,no,exact,yes,results/t635/t635.md:61
+call by T635's rule,partial,partial,exact,yes,yes,exact,yes,findings.csv:711
