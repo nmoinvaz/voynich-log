@@ -75,3 +75,21 @@ lists 79 languages without final forms, so its folder held far more. The wrapper
 `dl/bible-corpus/bibles` (108 XML, christos-c/bible-corpus at 44e5fca) as the Bible folder, the
 second argument of `A`. All 19 files in `dl/bible` are byte-identical to that copy. This is the only
 path fix. The partial `rows` output went to the Trash and every job runs again.
+
+## Amendment: gibberish samples
+
+Written after `rows` stopped in t402 (`statistics.median` of an empty list) with 24 jobs done, and
+after `tables` and the mutations had run. Of the replayed files compared by then, one line pair in
+`all/t419b/t419b.md` differed; all others were byte-identical.
+
+This machine has no `dl/gaskell/gib`, which `t402_end_lock.py` globs. `scripts/t1212_dl.sh` builds
+`results/t1212/dl`: links to every entry of `~/Source/voynich-log/dl`, plus the 38 samples from
+`data/gibberish_transcriptions.zip` of danielgaskell/voynich at d076a7d (sha256 as in
+`results/t458/sources.md`). The wrapper now passes that folder as the fourth argument of `A`. This is
+a second path fix. The 24 finished jobs are kept: each output is compared byte for byte with T734's.
+
+## Diagnosis: t419b
+
+`plant_none` in `t419b_paradigms.py` walks a set of strings, so its column follows Python's hash
+seed. `scripts/t1212_t419b_seeds.sh` reruns that one job under seeds 0 (twice) to 9. It is not part
+of the replay and changes no replayed file.
