@@ -411,6 +411,7 @@ def main():
             result["control"] = control(text, draws, sd)
             print("planted", result["control"]["planted"]["passes"], "unplanted",
                   result["control"]["unplanted"]["passes"], flush=True)
+    os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "counts.json"), "w", encoding="utf-8", newline="\n") as handle:
         json.dump(result, handle, indent=1, sort_keys=True)
         handle.write("\n")
