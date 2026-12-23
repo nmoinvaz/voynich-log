@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="682" viewBox="0 0 780 682" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="780" height="682" fill="#fcfcfb"/>
+<text x="16.0" y="22.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">T1686: run-length lean and page size go together only as far as sections do</text>
+<text x="16.0" y="38.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">IT2a, 53 Currier B pages. Spearman rho 0.239, two-sided p 0.61 with page size permuted within section.</text>
+<text x="748.0" y="58" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">bath section</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">recipe section</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">herbal</tspan><tspan dx="16" font-size="14" fill="#eda100">●</tspan><tspan dx="5" fill="#0b0b0b">text pages</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">cosmological</tspan></text>
+<line x1="70.0" y1="70.0" x2="70.0" y2="390.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="405.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">6</text>
+<line x1="258.6" y1="70.0" x2="258.6" y2="390.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="258.6" y="405.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">8</text>
+<line x1="447.1" y1="70.0" x2="447.1" y2="390.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="447.1" y="405.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="635.7" y1="70.0" x2="635.7" y2="390.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="635.7" y="405.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">12</text>
+<line x1="70.0" y1="363.3" x2="730.0" y2="363.3" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="367.3" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-5</text>
+<line x1="70.0" y1="230.0" x2="730.0" y2="230.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="234.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="70.0" y1="96.7" x2="730.0" y2="96.7" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="100.7" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="70.0" y1="390.0" x2="730.0" y2="390.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="70.0" x2="70.0" y2="390.0" stroke="#52514e" stroke-width="1"/>
+<text x="400.0" y="424.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">page size (mean words per full line)</text>
+<text x="39.2" y="230.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 39.2 230.0)">run-length score (z, above 0 = longer runs)</text>
+<line x1="70.0" y1="230.0" x2="730.0" y2="230.0" stroke="#52514e" stroke-width="1"/>
+<g><rect x="572.6" y="271.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f103r: 11.39 words per line, score -1.77</title></g>
+<g><rect x="515.9" y="269.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f103v: 10.79 words per line, score -1.68</title></g>
+<g><rect x="521.2" y="153.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f104r: 10.84 words per line, score +2.65</title></g>
+<g><rect x="602.8" y="87.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f104v: 11.71 words per line, score +5.15</title></g>
+<g><rect x="569.9" y="147.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f105r: 11.36 words per line, score +2.89</title></g>
+<g><rect x="559.5" y="93.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f105v: 11.25 words per line, score +4.91</title></g>
+<g><rect x="493.3" y="192.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f106r: 10.55 words per line, score +1.21</title></g>
+<g><rect x="547.7" y="149.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f106v: 11.12 words per line, score +2.83</title></g>
+<g><rect x="538.5" y="121.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f107r: 11.03 words per line, score +3.87</title></g>
+<g><rect x="499.9" y="179.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f107v: 10.62 words per line, score +1.70</title></g>
+<g><rect x="524.8" y="281.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f108r: 10.88 words per line, score -2.13</title></g>
+<g><rect x="560.0" y="174.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f108v: 11.26 words per line, score +1.89</title></g>
+<g><rect x="624.3" y="171.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f111r: 11.94 words per line, score +1.99</title></g>
+<g><rect x="593.8" y="367.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f111v: 11.61 words per line, score -5.34</title></g>
+<g><rect x="379.7" y="170.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f112r: 9.34 words per line, score +2.03</title></g>
+<g><rect x="400.0" y="132.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f112v: 9.56 words per line, score +3.47</title></g>
+<g><rect x="584.4" y="141.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f113r: 11.51 words per line, score +3.12</title></g>
+<g><rect x="580.3" y="109.4" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f113v: 11.47 words per line, score +4.32</title></g>
+<g><rect x="538.8" y="136.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f114r: 11.03 words per line, score +3.28</title></g>
+<g><rect x="425.9" y="132.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f114v: 9.83 words per line, score +3.46</title></g>
+<g><rect x="541.8" y="173.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f115r: 11.06 words per line, score +1.91</title></g>
+<g><rect x="432.8" y="216.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f115v: 9.91 words per line, score +0.31</title></g>
+<g><rect x="576.3" y="368.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>f116r: 11.43 words per line, score -5.39</title></g>
+<g><polygon points="195.7,238.3 202.2,244.8 195.7,251.3 189.2,244.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>f31r: 7.33 words per line, score -0.55</title></g>
+<g><polygon points="533.6,211.2 540.1,217.7 533.6,224.2 527.1,217.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>f39r: 10.92 words per line, score +0.46</title></g>
+<g><polygon points="673.4,209.7 679.9,216.2 673.4,222.7 666.9,216.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>f39v: 12.40 words per line, score +0.52</title></g>
+<g><polygon points="661.4,274.8 667.9,281.3 661.4,287.8 654.9,281.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>f43r: 12.27 words per line, score -1.92</title></g>
+<g><polygon points="429.7,251.4 436.2,263.4 423.2,263.4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/><title>f66r: 9.81 words per line, score -1.05</title></g>
+<g><circle cx="147.9" cy="364.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f75r: 6.83 words per line, score -5.04</title></g>
+<g><circle cx="270.9" cy="298.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f75v: 8.13 words per line, score -2.56</title></g>
+<g><polygon points="635.7,337.0 642.2,349.0 629.2,349.0" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/><title>f76r: 12.00 words per line, score -4.26</title></g>
+<g><circle cx="487.6" cy="181.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f76v: 10.43 words per line, score +1.84</title></g>
+<g><circle cx="266.2" cy="128.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f77r: 8.08 words per line, score +3.80</title></g>
+<g><circle cx="363.9" cy="260.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f77v: 9.12 words per line, score -1.14</title></g>
+<g><circle cx="178.8" cy="333.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f78r: 7.15 words per line, score -3.90</title></g>
+<g><circle cx="381.1" cy="289.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f78v: 9.30 words per line, score -2.24</title></g>
+<g><circle cx="392.1" cy="222.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f79r: 9.42 words per line, score +0.30</title></g>
+<g><circle cx="339.4" cy="242.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f79v: 8.86 words per line, score -0.47</title></g>
+<g><circle cx="468.1" cy="313.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f80r: 10.22 words per line, score -3.13</title></g>
+<g><circle cx="368.6" cy="293.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f80v: 9.17 words per line, score -2.38</title></g>
+<g><circle cx="127.2" cy="258.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f81r: 6.61 words per line, score -1.05</title></g>
+<g><circle cx="413.2" cy="249.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f81v: 9.64 words per line, score -0.74</title></g>
+<g><circle cx="361.1" cy="157.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f82r: 9.09 words per line, score +2.74</title></g>
+<g><circle cx="373.1" cy="289.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f82v: 9.21 words per line, score -2.24</title></g>
+<g><circle cx="153.8" cy="268.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f83r: 6.89 words per line, score -1.44</title></g>
+<g><circle cx="311.0" cy="185.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f83v: 8.56 words per line, score +1.66</title></g>
+<g><circle cx="499.2" cy="328.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f84r: 10.55 words per line, score -3.71</title></g>
+<g><circle cx="160.2" cy="351.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>f84v: 6.96 words per line, score -4.55</title></g>
+<g><polygon points="518.8,215.9 525.3,227.9 512.3,227.9" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/><title>f85r1: 10.76 words per line, score +0.29</title></g>
+<g><polygon points="299.9,140.9 304.3,140.9 304.3,145.2 308.6,145.2 308.6,149.6 304.3,149.6 304.3,153.9 299.9,153.9 299.9,149.6 295.6,149.6 295.6,145.2 299.9,145.2" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>f86v3: 8.46 words per line, score +3.10</title></g>
+<g><polygon points="467.1,177.5 473.6,189.5 460.6,189.5" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/><title>f86v5: 10.21 words per line, score +1.73</title></g>
+<g><polygon points="539.1,182.5 545.6,194.5 532.6,194.5" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/><title>f86v6: 10.98 words per line, score +1.54</title></g>
+<g><polygon points="478.6,281.4 485.1,287.9 478.6,294.4 472.1,287.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>f95v1: 10.33 words per line, score -2.17</title></g>
+<circle cx="147.9" cy="364.3" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="157.9" y1="363.6" x2="203.9" y2="360.3" stroke="#0b0b0b" stroke-width="1"/>
+<text x="207.9" y="364.3" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">bath: short lines, short runs</text>
+<circle cx="581.8" cy="373.8" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="571.9" y1="373.2" x2="511.8" y2="369.8" stroke="#0b0b0b" stroke-width="1"/>
+<text x="507.8" y="373.8" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">long lines, runs just as short</text>
+<g opacity="0.35"><line x1="748.0" y1="162.0" x2="748.0" y2="106.0" stroke="#52514e" stroke-width="2"/><polygon points="748.0,100.0 752.0,109.0 744.0,109.0" fill="#52514e"/><text x="748.0" y="124.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 748.0 131.0)">longer runs</text></g>
+<text x="16.0" y="466.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Observed rho against what section alone gives</text>
+<text x="16.0" y="482.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Line: 95% of 10,000 within-section permutations, tick at their mean. Dot: the observed rho.</text>
+<line x1="220.0" y1="500.0" x2="220.0" y2="620.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="220.0" y="635.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="365.7" y1="500.0" x2="365.7" y2="620.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="365.7" y="635.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="511.4" y1="500.0" x2="511.4" y2="620.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="511.4" y="635.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="657.1" y1="500.0" x2="657.1" y2="620.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="657.1" y="635.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="220.0" y1="620.0" x2="730.0" y2="620.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="214.0" y="624.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="220.0" y1="590.0" x2="730.0" y2="590.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="214.0" y="594.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="220.0" y1="560.0" x2="730.0" y2="560.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="214.0" y="564.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="220.0" y1="530.0" x2="730.0" y2="530.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="214.0" y="534.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="220.0" y1="500.0" x2="730.0" y2="500.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="214.0" y="504.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="220.0" y1="620.0" x2="730.0" y2="620.0" stroke="#52514e" stroke-width="1"/>
+<line x1="220.0" y1="500.0" x2="220.0" y2="620.0" stroke="#52514e" stroke-width="1"/>
+<text x="475.0" y="654.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">Spearman rho, pooled</text>
+<text x="202.0" y="560.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 202.0 560.0)">reading</text>
+<line x1="316.8" y1="515.0" x2="533.6" y2="515.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="425.2" y1="508.0" x2="425.2" y2="522.0" stroke="#0b0b0b" stroke-width="2"/>
+<g><circle cx="394.4" cy="515.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>run-length score (deciding): rho 0.239, p 0.614</title></g>
+<text x="174.0" y="519.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">run-length score (deciding)</text>
+<line x1="261.0" y1="545.0" x2="468.5" y2="545.0" stroke="#7a7668" stroke-width="4"/>
+<line x1="364.2" y1="538.0" x2="364.2" y2="552.0" stroke="#0b0b0b" stroke-width="2"/>
+<g><circle cx="387.7" cy="545.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>e runs only: rho 0.230, p 0.650</title></g>
+<text x="174.0" y="549.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">e runs only</text>
+<line x1="271.2" y1="575.0" x2="512.8" y2="575.0" stroke="#7a7668" stroke-width="4"/>
+<line x1="394.7" y1="568.0" x2="394.7" y2="582.0" stroke="#0b0b0b" stroke-width="2"/>
+<g><circle cx="320.8" cy="575.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>i runs only: rho 0.138, p 0.252</title></g>
+<text x="174.0" y="579.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">i runs only</text>
+<line x1="500.8" y1="605.0" x2="681.6" y2="605.0" stroke="#7a7668" stroke-width="4"/>
+<line x1="591.2" y1="598.0" x2="591.2" y2="612.0" stroke="#0b0b0b" stroke-width="2"/>
+<g><circle cx="566.4" cy="605.0" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>T1663 glyph-pair score: rho 0.475, p 0.651</title></g>
+<text x="174.0" y="609.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal">T1663 glyph-pair score</text>
+<text x="16.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">t1686.py at be1c9e51  ·  IVTFF IT2a-n  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="764" y="670" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
