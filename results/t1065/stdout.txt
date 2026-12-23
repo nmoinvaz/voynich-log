@@ -1,0 +1,10 @@
+loci 1028 882 excluded 1 1
+missing {'keys': 146, 'a': 156, 'b': 0, 'a_gain': 156, 'b_gain': 0, 'raw': 170, 'net': 156}
+duplicate {'keys': 0, 'a': 0, 'b': 0, 'a_gain': 0, 'b_gain': 0, 'raw': 0, 'net': 0}
+unreadable {'keys': 38, 'a': 14, 'b': 22, 'a_gain': 7, 'b_gain': 15, 'raw': -2, 'net': -8}
+different {'keys': 199, 'a': 252, 'b': 257, 'a_gain': 5, 'b_gain': 10, 'raw': -4, 'net': -5}
+identical {'keys': 645, 'a': 650, 'b': 666, 'a_gain': 8, 'b_gain': 24, 'raw': -11, 'net': -16}
+all {'keys': 1028, 'a': 1072, 'b': 945, 'a_gain': 176, 'b_gain': 49, 'raw': 153, 'net': 127}
+D -16 filter -5 raw -11
+nocomma identical 621 D -22 all net 105
+alllocators identical 645 D -16 all net 128
