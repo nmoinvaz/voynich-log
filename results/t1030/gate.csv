@@ -1,0 +1,18 @@
+check,expected,actual,pass
+two mixed strata,2,2,1
+mixed positions,12,12,1
+eligible spellings,"['alol', 'rlol']","['alol', 'rlol']",1
+covered,12,12,1
+one below cutoff,['rlol'],['rlol'],1
+both below cutoff,0,0,1
+clean markup,"(1, ['al', 'o', 'ol', 'al'])","(1, ['al', 'o', 'ol', 'al'])",1
+last duplicate wins,"[('alol', 1, 2)]","[('alol', 1, 2)]",1
+mean,3/2,3/2,1
+finite variance,9/20,9/20,1
+aligned,10,10.0,1
+reversed,-10,-10.0,1
+enumerated mean,3/2,3/2,1
+enumerated variance,9/20,9/20,1
+allocations,400,400,1
+null mean,0,0,1
+null variance,4,4,1

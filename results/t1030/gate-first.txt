@@ -1,0 +1,4 @@
+Synthetic run before manuscript access. Both gate and gate --mutate stopped here.
+check("below cutoff", 0, Estimate({k:v[1:] for k,v in groups["o"].items()}).size)
+gate failed at below cutoff: expected 0, got 1
+Only the first spelling dropped below three in both halves.
