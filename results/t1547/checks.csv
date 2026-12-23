@@ -1,0 +1,16 @@
+id,row,deciding,target,own_independent_recount,own_reviewed_conventions,tolerance_rule,result,failing_case
+1,Latin words rho,yes,+0.09,+0.09,+0.09,2 decimals,match,
+2,Latin words cells,yes,193,193,193,exact,match,
+3,Latin 4-letter blocks rho,yes,+0.99,+0.99,+0.99,2 decimals,match,
+4,Latin 4-letter blocks cells,yes,289,289 (short last block dropped),289 (39751 units incl. short last block),exact,match,
+5,Latin re-cut rho,yes,+0.99,0.9843 mean of 40 (perm sampler),0.9859 seed 1 (draw with replacement; 40-draw mean 0.9847 sd 0.0017),draw rule: 4*sqrt(SD^2+SD^2/40)+0.005,match,
+6,Latin re-cut cells,yes,266,262.3 mean sd 2.3 max 266,266 seed 1 (40-draw mean 262.7 sd 1.7 range 259-266),draw rule: 4*sqrt(SD^2+SD^2/40)+0.5,match,
+7,Latin syllables rho,yes,+0.14,+0.27 / +0.36 / +0.29 (3 own syllabifiers),+0.14 with ordinal ranks; +0.25 with tied ranks averaged,2 decimals,independent: unmatched (rule unstated); reviewed: match,scripts/t1547_recount.py:66 (own syllabifier); scripts/t063_two_processes.py:10-13 (ordinal ranks)
+8,Latin syllables cells,yes,252,254 / 269 / 250,252,exact,independent: unmatched (rule unstated); reviewed: match,scripts/t1547_recount.py:66 (own syllabifier)
+9,Voynich A words,yes (precondition),11232,11593 (all loci) / 11316 (paragraph loci only),11232 (brace letters deleted) / 11194 (brace letters kept),exact,independent: unmatched (loader unstated); reviewed logged loader: match,scripts/vx.py:37 (committed loader keeps brace letters; gives 11194)
+10,Voynich B words,yes (precondition),23039,23522 / 23334,23039 (deleted) / 22996 (kept),exact,independent: unmatched (loader unstated); reviewed logged loader: match,scripts/vx.py:37
+11,Voynich A rho,yes,+0.46,+0.49 (all loci); range +0.39 to +0.49 over 8 loaders,+0.46 (deleted) / +0.45 (kept); +0.47 with tied ranks averaged,2 decimals,independent: unmatched; reviewed logged loader: match,scripts/t1547_recount.py:128 (own loader); scripts/vx.py:37
+12,Voynich B rho,yes,+0.62,+0.59 (all loci); range +0.59 to +0.60,+0.62 (deleted) / +0.62 (kept),2 decimals,independent: unmatched; reviewed logged loader: match,scripts/vx.py:37
+13,Gate: re-cut >= +0.40,yes,true,true (all 40 draws),true (all 40 draws; min 0.9804),every draw reported,match,
+14,Call: rho is not a sign of melody,yes,supported,follows from row 13,follows from row 13,decision rule of T103 row,match,
+15,Hash seeds 0-4,yes,n/a,byte-identical,byte-identical,spread,match,
