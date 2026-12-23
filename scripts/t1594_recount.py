@@ -15,11 +15,13 @@ CONF = {
     "t632_tilde": "join",   # join | split
     "braces": "keep",       # keep | drop
     "comma": "split",       # split | join
-    "para": "tag",          # tag | at
+    "space": "drop",        # drop | split, alignment reader
+    "para": "code",         # code | tag
     "t632_open": "first_readable",  # first_readable | position1
     "order": "file",        # file | name
     "draw": "choices",      # choices | randrange
     "mix": "sample",        # sample | first_readable
+    "repl": "list",         # list | weighted
     "trials": "paired",     # paired | blocks
     "boot_seed": "653",
     "control_seed": "654",
@@ -43,7 +45,7 @@ def below_normal():
 def read(path):
     """[(page, number, language, marker, raw text)] for paragraph loci, in file order"""
     rows, lang = [], {}
-    for line in Path(path).read_text(encoding="latin-1").splitlines():
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
         m = LOCUS.match(line)
         if m:
             page, num, marker, kind, text = m.groups()
@@ -64,12 +66,14 @@ def words(text, tilde):
     text = re.sub(r"<!.*?>", "", text)
     text = text.replace("<->", ".").replace("<~>", "." if tilde == "split" else "")
     text = re.sub(r"<[^>]*>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
     if CONF["braces"] == "drop":
         text = re.sub(r"\{[^}]*\}", "", text)
     text = text.replace("{", "").replace("}", "")
     if CONF["comma"] == "join":
         text = text.replace(",", "")
+    if CONF["space"] == "drop":
+        text = re.sub(r"\s+", "", text)
     return [w for w in re.split(r"[.,\s]+", text) if w]
 
 
@@ -205,18 +209,35 @@ def mixes(inv, lines):
             first = next((glyph(w) for w in line["r"][0] if glyph(w)), None)
             if first:
                 mix[line["lang"]][first] += 1
+    if CONF["repl"] == "list":
+        # every occurrence, in line order
+        full = {s: [] for s in SECTIONS}
+        if CONF["mix"] == "sample":
+            for s, g in inv:
+                full[s].append(g[0])
+        else:
+            for line in lines:
+                first = next((glyph(w) for w in line["r"][0] if glyph(w)), None)
+                if first:
+                    full[line["lang"]].append(first)
+        return {s: (v, None) for s, v in full.items()}
     return {s: (list(c), list(c.values())) for s, c in mix.items()}
 
 
-def trial(inv, mix, positions, k, rng):
+def trial(inv, mix, positions, k, rng, cache):
     """gap in points after replacing k first glyphs among positions [(line, word)]"""
     new = {}
     for i, j in rng.sample(positions, k):
         section, glyphs = inv[i]
         names, weights = mix[section]
         old = glyphs[j]
-        keep = [(g, w) for g, w in zip(names, weights) if g != old]
-        new[i, j] = rng.choices([g for g, _ in keep], [w for _, w in keep])[0]
+        if CONF["repl"] == "list":
+            if (section, old) not in cache:
+                cache[section, old] = [g for g in names if g != old]
+            new[i, j] = rng.choice(cache[section, old])
+        else:
+            keep = [(g, w) for g, w in zip(names, weights) if g != old]
+            new[i, j] = rng.choices([g for g, _ in keep], [w for _, w in keep])[0]
     first = last = len(inv)
     for i, j in new:
         first -= j == 0
@@ -232,15 +253,15 @@ def control_positions(inv):
 
 def controls(inv, mix, rng, trials=20):
     opening, every = control_positions(inv)
-    k1, k2 = round(.05 * len(opening)), round(.05 * len(every))
-    a, b = [], []
+    k1, k2 = (len(opening) + 10) // 20, (len(every) + 10) // 20
+    a, b, cache = [], [], {}
     if CONF["trials"] == "paired":
         for _ in range(trials):
-            a.append(trial(inv, mix, opening, k1, rng))
-            b.append(trial(inv, mix, every, k2, rng))
+            a.append(trial(inv, mix, opening, k1, rng, cache))
+            b.append(trial(inv, mix, every, k2, rng, cache))
     else:
-        a = [trial(inv, mix, opening, k1, rng) for _ in range(trials)]
-        b = [trial(inv, mix, every, k2, rng) for _ in range(trials)]
+        a = [trial(inv, mix, opening, k1, rng, cache) for _ in range(trials)]
+        b = [trial(inv, mix, every, k2, rng, cache) for _ in range(trials)]
     return {"Opening": {"k": k1, "min": min(a), "max": max(a), "passes": sum(x <= -4 for x in a)},
             "All": {"k": k2, "min": min(b), "max": max(b), "passes": sum(abs(x) < 2 for x in b)}}
 
@@ -251,11 +272,17 @@ def t632_lines(raw_zl):
     for page, num, lang, marker, text in raw_zl:
         if lang not in SECTIONS:
             continue
-        start = ("<%>" in text) if CONF["para"] == "tag" else marker in "@*"
-        start = start or page not in seen
-        seen.add(page)
         w = words(text, CONF["t632_tilde"])
-        out.append((page, num, lang, start, [x for x in w if WORD.fullmatch(x)], w))
+        readable = [x for x in w if WORD.fullmatch(x)]
+        start = "<%>" in text or (CONF["para"] == "code" and marker == "@")
+        if CONF["para"] == "tag":
+            start = start or page not in seen
+            seen.add(page)
+        elif readable:
+            # a start mark on a line with no readable word is lost
+            start = start or (page, lang) not in seen
+            seen.add((page, lang))
+        out.append((page, num, lang, start, readable, w))
     return out
 
 
@@ -291,8 +318,10 @@ def run(dl):
     zl_first = sum(g[0] == g[0] for _, g in inv)
     res["self"] = {"lines": len(inv), "first": zl_first, "last": zl_first}
     res["controls"] = controls(inv, mixes(inv, lines), random.Random(int(CONF["control_seed"])))
-    res["gap_marks"] = sum(words(x["text"], "split") != words(x["text"], "join") for x in lines)
     t632 = t632_lines(raw["ZL"])
+    joined = {(x[0], x[1]): [glyph(w) for w in x[4]] for x in t632}
+    res["gap_marks"] = sum([glyph(w) for w in x["r"][0] if glyph(w)] != joined[x["page"], x["num"]]
+                           for x in lines)
     unanimous = {(x["page"], x["num"]) for x in lines if end_ok(x, 0) and agree(x, 0)}
     res["t632_all"] = shares(t632, None)
     res["t632_unanimous"] = shares(t632, unanimous)

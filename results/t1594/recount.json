@@ -1,0 +1,239 @@
+{
+ "conf": {
+  "pages": "rv",
+  "tilde": "split",
+  "t632_tilde": "join",
+  "braces": "keep",
+  "comma": "split",
+  "space": "drop",
+  "para": "code",
+  "t632_open": "first_readable",
+  "order": "file",
+  "draw": "choices",
+  "mix": "sample",
+  "repl": "list",
+  "trials": "paired",
+  "boot_seed": "653",
+  "control_seed": "654"
+ },
+ "coverage": {
+  "A": {
+   "zl": 1557,
+   "readable_start": 1494,
+   "fraction": 95.95375722543352,
+   "included": 808,
+   "both_in": 762,
+   "excluded": 749,
+   "both_out": 633
+  },
+  "B": {
+   "zl": 2467,
+   "readable_start": 2408,
+   "fraction": 97.6084312930685,
+   "included": 1068,
+   "both_in": 1020,
+   "excluded": 1399,
+   "both_out": 1272
+  },
+  "AB": {
+   "zl": 4024,
+   "readable_start": 3902,
+   "fraction": 96.96819085487077,
+   "included": 1876,
+   "both_in": 1782,
+   "excluded": 2148,
+   "both_out": 1905
+  }
+ },
+ "rows": {
+  "Included A": {
+   "pages": 111,
+   "lines": 762,
+   "single": 0,
+   "first": 758,
+   "last": 748,
+   "first_pct": 99.4750656167979,
+   "last_pct": 98.16272965879266,
+   "gap": 1.3123359580052494,
+   "low": 0.4092630041150734,
+   "high": 2.2528616672697632,
+   "call": "as reliable"
+  },
+  "Excluded A": {
+   "pages": 113,
+   "lines": 633,
+   "single": 6,
+   "first": 621,
+   "last": 470,
+   "first_pct": 98.10426540284361,
+   "last_pct": 74.24960505529226,
+   "gap": 23.85466034755134,
+   "low": 20.184569195262437,
+   "high": 27.56520945742869,
+   "call": "undecided"
+  },
+  "Unequal-multi A": {
+   "pages": 113,
+   "lines": 627,
+   "single": 0,
+   "first": 615,
+   "last": 465,
+   "first_pct": 98.08612440191388,
+   "last_pct": 74.16267942583733,
+   "gap": 23.923444976076556,
+   "low": 20.343493251173708,
+   "high": 27.63191575354769,
+   "call": "undecided"
+  },
+  "Included B": {
+   "pages": 82,
+   "lines": 1020,
+   "single": 0,
+   "first": 1007,
+   "last": 1001,
+   "first_pct": 98.72549019607843,
+   "last_pct": 98.13725490196079,
+   "gap": 0.5882352941176471,
+   "low": -0.5092695207785309,
+   "high": 1.8130659324278409,
+   "call": "as reliable"
+  },
+  "Excluded B": {
+   "pages": 82,
+   "lines": 1272,
+   "single": 14,
+   "first": 1252,
+   "last": 1006,
+   "first_pct": 98.42767295597484,
+   "last_pct": 79.0880503144654,
+   "gap": 19.339622641509433,
+   "low": 16.781120478190996,
+   "high": 21.973453827098112,
+   "call": "undecided"
+  },
+  "Unequal-multi B": {
+   "pages": 82,
+   "lines": 1258,
+   "single": 0,
+   "first": 1239,
+   "last": 994,
+   "first_pct": 98.48966613672496,
+   "last_pct": 79.01430842607313,
+   "gap": 19.475357710651828,
+   "low": 16.887389942939436,
+   "high": 22.204820504461917,
+   "call": "undecided"
+  },
+  "Included AB": {
+   "pages": 193,
+   "lines": 1782,
+   "single": 0,
+   "first": 1765,
+   "last": 1749,
+   "first_pct": 99.04601571268238,
+   "last_pct": 98.14814814814815,
+   "gap": 0.8978675645342312,
+   "low": 0.11030832479059541,
+   "high": 1.6977231466338578,
+   "call": "as reliable"
+  },
+  "Excluded AB": {
+   "pages": 195,
+   "lines": 1905,
+   "single": 20,
+   "first": 1873,
+   "last": 1476,
+   "first_pct": 98.32020997375328,
+   "last_pct": 77.48031496062993,
+   "gap": 20.83989501312336,
+   "low": 18.715871796377492,
+   "high": 23.029313984008063,
+   "call": "undecided"
+  },
+  "Unequal-multi AB": {
+   "pages": 195,
+   "lines": 1885,
+   "single": 0,
+   "first": 1854,
+   "last": 1459,
+   "first_pct": 98.35543766578249,
+   "last_pct": 77.40053050397879,
+   "gap": 20.954907161803714,
+   "low": 18.821159122944557,
+   "high": 23.158604058723785,
+   "call": "undecided"
+  }
+ },
+ "self": {
+  "lines": 3912,
+  "first": 3912,
+  "last": 3912
+ },
+ "controls": {
+  "Opening": {
+   "k": 196,
+   "min": -5.010224948875256,
+   "max": -4.959100204498977,
+   "passes": 20
+  },
+  "All": {
+   "k": 1668,
+   "min": -1.0224948875255624,
+   "max": 0.843558282208589,
+   "passes": 20
+  }
+ },
+ "gap_marks": 6,
+ "t632_all": {
+  "A y": [
+   228,
+   615
+  ],
+  "A t": [
+   79,
+   254
+  ],
+  "A ch": [
+   79,
+   1886
+  ],
+  "B y": [
+   349,
+   844
+  ],
+  "B t": [
+   138,
+   407
+  ],
+  "B ch": [
+   58,
+   2915
+  ]
+ },
+ "t632_unanimous": {
+  "A y": [
+   218,
+   583
+  ],
+  "A t": [
+   79,
+   248
+  ],
+  "A ch": [
+   66,
+   1811
+  ],
+  "B y": [
+   341,
+   821
+  ],
+  "B t": [
+   137,
+   398
+  ],
+  "B ch": [
+   55,
+   2844
+  ]
+ }
+}
