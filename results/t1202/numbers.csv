@@ -1,0 +1,38 @@
+number,old,replay,same
+texts byte-identical to ac2e4f5 (of 120),120,120,yes
+texts byte-identical to results/t571 (of 12),12,12,yes
+"t571.json differing values (of 1670, 1459 numeric)",0,0,yes
+controls.md byte-identical,True,True,yes
+t571.md byte-identical,True,True,yes
+run.log sorted lines identical (130 lines),True,True,yes
+t571.svg lines differing outside the host footer,0,0,yes
+"F645 B edge, y to gamma1",+0.240,+0.240,yes
+"F645 B edge, y to alpha",+0.166,+0.166,yes
+"F645 B edge, y to gamma2",+0.163,+0.163,yes
+"F645 B edge, y to beta2",+0.142,+0.142,yes
+"F645 B edge, y to beta3",+0.130,+0.130,yes
+"F645 B edge, y to beta1",+0.124,+0.124,yes
+F645 B order,gamma1 alpha gamma2 beta2 beta3 beta1,gamma1 alpha gamma2 beta2 beta3 beta1,yes
+F645 A order,gamma1 alpha gamma2 beta2 beta3 beta1,gamma1 alpha gamma2 beta2 beta3 beta1,yes
+"F645 A edge, highest",+0.121,+0.121,yes
+"F645 A edge, lowest",+0.065,+0.065,yes
+F645 Voynich B edge,+0.250,+0.250,yes
+"F645 other tables, lowest share of gamma1",52%,52%,yes
+"F645 other tables, highest share of gamma1",69%,69%,yes
+F645 alpha keeps,69%,69%,yes
+F645 gamma2 keeps,68%,68%,yes
+F645 rho B,+0.64,+0.64,yes
+F645 verdict,undecided,undecided,yes
+"t571.md gamma1 minus gamma2, bits",0.077,0.077,yes
+"F645 B median misses, gamma1",1,1,yes
+"F645 B median misses, the other five",3 3 3 3 3,3 3 3 3 3,yes
+"F645 reader, lowest of 60",99.17%,99.17%,yes
+F645 control byte-identical to T535,"[True, True]","[True, True]",yes
+F645 alpha B seed 840 misses,edge R wordmi,edge R wordmi,yes
+"q openings, alpha (whole, first half, both of 46)",16 3 19 46,16 3 19 46,yes
+"q openings, beta1 (whole, first half, both of 46)",1 2 3 46,1 2 3 46,yes
+"q openings, beta2 (whole, first half, both of 46)",1 3 4 46,1 3 4 46,yes
+"q openings, beta3 (whole, first half, both of 46)",0 3 3 46,0 3 3 46,yes
+"q openings, gamma1 (whole, first half, both of 46)",16 7 23 46,16 7 23 46,yes
+"q openings, gamma2 (whole, first half, both of 46)",1 1 2 46,1 1 2 46,yes
+"F645 gamma2 openings with o, of 46",24,24,yes
