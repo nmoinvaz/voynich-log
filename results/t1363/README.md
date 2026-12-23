@@ -25,7 +25,7 @@ Exit 0 twice; counts.json, checks.csv, unstated.csv and run.log are byte-identic
 Python standard library only; no reviewed script is imported or run.
 
 The blind first pass (commit 3d763545, `blind_recount.py.txt`, `blind_counts.json`, `blind_run.log`)
-also reached "supported", with A bursts and B undecided. It matched neither layout's values.
+also reached "supported", with A bursts and B undecided. Its values differ from T237 in both layouts.
 One earlier start of that script stopped with exit 1 before any count, on a wrong locus pattern.
 
 ### Unstated steps
