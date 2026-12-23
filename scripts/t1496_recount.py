@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""T1496: independent recount of T864's Voynich context depth curves.
-Usage: t1496_recount.py DL OUTDIR [--set key=value ...]
+"""T1496: independent recount of T864's context depth curves.
+Usage: t1496_recount.py DL OUTDIR [--set key=value ...] [--only voynich|bible]
+Defaults are the reviewed conventions for the steps T864's reports leave unstated.
 """
+import html
 import json
 import math
 import re
@@ -12,8 +14,14 @@ from pathlib import Path
 ORDERS = 7
 READINGS = (("ZL3b", "ZL3b-n.txt"), ("IT2a", "IT2a-n.txt"))
 OPTS = {"gap": "join", "tag": "join", "comma": "split", "brace": "keep", "alt": "first",
-        "pages": "all", "word": "whole", "start": "short", "vocab": "stream", "line": "space",
-        "loo": "all", "k": "1", "glyph": "chsh"}
+        "pages": "rv", "word": "whole", "start": "logged", "vocab": "stream", "line": "space",
+        "loo": "all", "k": "1", "glyph": "chsh",
+        "latin": "fold", "stretch": "13", "markup": "keep"}
+LANGS = ("Afrikaans Albanian Bulgarian Croatian Czech Dutch English Finnish French German Hungarian "
+         "Italian Latin Lithuanian Polish Portuguese Romanian Spanish Swedish").split()
+SIZES = {"A": 11200, "B": 23000}
+FRACS = (.05, .25, .45, .65, .85)
+SEG = re.compile(r"""<seg id=['"]b\.\w+\.\d+\.\d+['"][^>]*>(.*?)</seg>""", re.S)
 
 PAGE = re.compile(r"^<(f[0-9a-zA-Z]+)>\s*(.*)$")
 LOCUS = re.compile(r"^<(f[0-9a-zA-Z]+)\.[^,>]+,([^>]*)>\s*(.*)$")
@@ -81,11 +89,13 @@ def curve(s, o):
         first = ORDERS - 1
     else:
         first = 0
+    if start == "logged":
+        first = ORDERS - 1
     n_pos = len(s)
     prob = [1.0 / vocab] * n_pos
     out = []
     for n in range(ORDERS):
-        lo = {"skip_n": n, "skip_max": ORDERS - 1}.get(start, first)
+        lo = {"skip_n": n, "skip_max": ORDERS - 1, "logged": n}.get(start, first)
         ctxs = [s[max(0, i - n):i] for i in range(lo, n_pos)]
         grams = [s[max(0, i - n):i + 1] for i in range(lo, n_pos)]
         cc, cg = Counter(ctxs), Counter(grams)
@@ -94,7 +104,8 @@ def curve(s, o):
         for j, i in enumerate(range(lo, n_pos)):
             p = (cg[grams[j]] - own + k * prob[i]) / (cc[ctxs[j]] - own + k)
             prob[i] = p
-            logs.append(math.log2(p))
+            if start != "logged" or i >= first:
+                logs.append(math.log2(p))
         out.append(-math.fsum(logs) / len(logs))
     return out
 
@@ -116,6 +127,42 @@ def voynich(dl, o):
                 res[f"{reading}-{lang}-{'space' if spaced else 'nospace'}"] = dict(
                     summarize(curve(s, o)), lines=len(lines),
                     words=sum(map(len, lines)), symbols=len(s), vocab=len(set(s)))
+    return res
+
+
+def bible_words(path, lang, o):
+    words = []
+    for seg in SEG.findall(path.read_text(encoding="utf-8")):
+        if o["markup"] == "strip":
+            seg = re.sub(r"<[^>]*>", " ", seg)
+        found = re.findall(r"[^\W\d_]+", html.unescape(seg).lower())
+        if lang == "Latin" and o["latin"] == "fold":
+            found = [w.replace("j", "i").replace("v", "u") for w in found]
+        words += found
+    return words
+
+
+def stretches(words, n):
+    starts = (int(f * len(words)) for f in FRACS)
+    out = [words[a:a + n] for a in starts if a + n <= len(words)]
+    return out or ([words[:n]] if len(words) >= .9 * n else [])
+
+
+def bible(dl, o):
+    res = {}
+    for lang in LANGS:
+        words = bible_words(Path(dl) / "bible" / f"{lang}.xml", lang, o)
+        for size, n in SIZES.items():
+            cut = stretches(words, n)
+            for i in (int(c) for c in o["stretch"]):
+                if i >= len(cut):
+                    continue
+                for spaced in (True, False):
+                    s = (" " if spaced else "").join(cut[i]) + (" " if spaced else "")
+                    res[f"{lang}-{i}-{size}-{'space' if spaced else 'nospace'}"] = dict(
+                        summarize(curve(s, o)), lines=0, words=len(cut[i]), symbols=len(s),
+                        vocab=len(set(s)))
+        print("done", lang, file=sys.stderr, flush=True)
     return res
 
 
@@ -151,11 +198,16 @@ def table(res):
 def main():
     below_normal()
     dl, outdir = sys.argv[1], Path(sys.argv[2])
-    res = voynich(dl, options(sys.argv[3:]))
+    o = options(sys.argv[3:])
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     outdir.mkdir(parents=True, exist_ok=True)
-    (outdir / "voynich.csv").write_text(table(res), encoding="utf-8", newline="\n")
-    (outdir / "voynich.json").write_text(json.dumps(res, indent=1), encoding="utf-8", newline="\n")
-    print(table(res), end="")
+    for name, fn in (("voynich", voynich), ("bible", bible)):
+        if only in (None, name):
+            res = fn(dl, o)
+            (outdir / f"{name}.csv").write_text(table(res), encoding="utf-8", newline="\n")
+            (outdir / f"{name}.json").write_text(json.dumps(res, indent=1), encoding="utf-8",
+                                                 newline="\n")
+    print("ok")
 
 
 if __name__ == "__main__":

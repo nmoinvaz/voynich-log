@@ -1,0 +1,9 @@
+checks 2026, failed 2
+  results/t864/curves.csv: 1761, failed 0
+  results/t864/summary.csv: 72, failed 0
+  results/t864/README.md: 74, failed 1
+  results/t864/pilot_output.txt: 104, failed 0
+  findings.csv: 15, failed 1
+negative control (ZL3b-A h2 + .001): 4 failures
+closest value to a 4-decimal rounding edge: 7.05e-10
+smallest gap between the two lowest h_n: 0.000472
