@@ -51,7 +51,7 @@ From the worktree root, `DL=~/Source/voynich-log/dl`, each with `nice -n 10 pyth
 
 The blind scripts import `t1350_core.py`, whose block distribution was replaced during the blind
 run (a recursion that ran out of memory on large blocks). `blind.csv` comes from the replacement.
-The committed blind reader is unchanged since.
+Rerun with the final core, `blind.csv` is byte-identical.
 
 ## Text slips
 
