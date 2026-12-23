@@ -14,7 +14,8 @@ GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
 LOCUS = re.compile(r"^<([^.>]+)\.([^,>]+),([^A-Za-z])([A-Za-z])([^>]*)>\s*(.*)$")
 PAGEHDR = re.compile(r"^<(f[^.>]*)>")
 OPTS = dict(pages="rvk", types="P", unread="keep", npage="para2", flags="text", brace=True, compound=True,
-            endflag=True)
+            endflag=True, lang=False, atstart=False, firstok="first", ab=False, gapsplit=False)
+REVIEWED = dict(unread="drop", lang=True, atstart=True, firstok="readable", brace=False, ab=True, gapsplit=True, npage="any")
 
 
 def low_priority():
@@ -49,18 +50,29 @@ def f(a, b):
 
 def first_eva(text, table, o=OPTS):
     """EVA string of the line-initial token's first unit, '?' when unreadable, None for an empty line."""
-    t = re.sub(r"<![^>]*>", "", text)
+    t = text
+    if o["ab"]:
+        t = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"", t)
+    if o["gapsplit"]:
+        t = t.replace("<->", ".")
     t = re.sub(r"<[^>]*>", "", t)
     if o["brace"]:
         t = re.sub(r"\{[^}]*\}", "", t)
-    toks = [x for x in re.split(r"[.,]", t.strip()) if x]
-    if not toks:
-        return None
-    tok = toks[0]
-    u = tok[0]
-    if o["compound"] and tok[:2] in table and len(tok) >= 2:
-        u = tok[:2]
-    return table.get(u, "?")
+    else:
+        t = re.sub(r"\{([^}]*)\}", r"", t)
+    toks = ["".join(x.split()) for x in re.split(r"[.,]", t)]
+    toks = [x for x in toks if x]
+    best = None
+    for tok in toks:
+        u = tok[0]
+        if o["compound"] and tok[:2] in table:
+            u = tok[:2]
+        e = table.get(u, "?")
+        if best is None:
+            best = e
+        if o["firstok"] == "first" or e != "?":
+            return e
+    return best
 
 
 def first_unit(text, table, o=OPTS):
@@ -72,6 +84,8 @@ def read_lines(path, table, o=OPTS):
     """Returns list of (page, class, start, end) for loaded lines, page order of file."""
     lines = []
     page = None
+    lang = {}
+    raw_lines = []
     pat = {"rvk": r"^f\d+[rv]\d?$", "rv": r"^f\d+[rv]$", "all": r".*"}[o["pages"]]
     with open(path, encoding="latin-1", newline="") as fh:
         for raw in fh:
@@ -81,6 +95,9 @@ def read_lines(path, table, o=OPTS):
             h = PAGEHDR.match(raw)
             if h and not LOCUS.match(raw):
                 page = h.group(1)
+                hl = re.search(r"\$L=([AB])", raw)
+                if hl:
+                    lang[page] = hl.group(1)
                 continue
             m = LOCUS.match(raw)
             if not m:
@@ -91,7 +108,7 @@ def read_lines(path, table, o=OPTS):
             if o["types"] == "P" and typ != "P":
                 continue
             if o["flags"] == "text":
-                start, end = "<%>" in text, "<$>" in text
+                start, end = "<%>" in text or (o["atstart"] and mark == "@"), "<$>" in text
             else:
                 start, end = mark in "@*", rest.startswith("t")
             c = first_unit(text, table, o)
@@ -100,6 +117,8 @@ def read_lines(path, table, o=OPTS):
             if c == "u" and o["unread"] == "drop":
                 continue
             lines.append((pg, c, start, end))
+    if o["lang"]:
+        lines = [ln for ln in lines if ln[0] in lang]
     return lines
 
 

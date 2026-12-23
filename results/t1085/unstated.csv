@@ -1,0 +1,25 @@
+convention,reading,pairs,paragraphs,pages,E,T752 pairs,T752 paragraphs,T752 pages,counts exact,E within .05
+reviewed conventions (all on),FG2a,3190,729,194,458.629,3190,729,194,True,True
+reviewed conventions (all on),CD2a,1932,243,131,289.393,1932,243,131,True,True
+lang: pages need `$L=A|B` in the header,FG2a,3225,737,202,463.356,3190,729,194,False,False
+lang: pages need `$L=A|B` in the header,CD2a,1932,243,131,289.393,1932,243,131,True,True
+atstart: locus marker `@` starts a paragraph,FG2a,3193,726,194,457.695,3190,729,194,False,False
+atstart: locus marker `@` starts a paragraph,CD2a,1939,236,131,288.574,1932,243,131,False,False
+firstok: line class from first readable token,FG2a,3168,729,194,457.584,3190,729,194,False,False
+firstok: line class from first readable token,CD2a,1918,243,131,286.870,1932,243,131,False,False
+unread: line with no readable token is dropped,FG2a,3190,729,194,458.629,3190,729,194,True,True
+unread: line with no readable token is dropped,CD2a,1932,243,131,289.393,1932,243,131,True,True
+brace: `{x}` keeps its letters,FG2a,3190,729,194,458.629,3190,729,194,True,True
+brace: `{x}` keeps its letters,CD2a,1932,243,131,289.393,1932,243,131,True,True
+ab: `[a:b]` takes the first reading,FG2a,3190,729,194,458.629,3190,729,194,True,True
+ab: `[a:b]` takes the first reading,CD2a,1932,243,131,289.393,1932,243,131,True,True
+gapsplit: `<->` splits tokens,FG2a,3190,729,194,458.629,3190,729,194,True,True
+gapsplit: `<->` splits tokens,CD2a,1932,243,131,289.393,1932,243,131,True,True
+npage: paragraphs counted when one line long,FG2a,3190,702,194,458.629,3190,729,194,False,True
+npage: paragraphs counted when one line long,CD2a,1932,242,131,289.393,1932,243,131,False,True
+compound: FG units DZ HZ PZ FZ,FG2a,3190,729,194,458.629,3190,729,194,True,True
+compound: FG units DZ HZ PZ FZ,CD2a,1932,243,131,289.393,1932,243,131,True,True
+endflag: `<$>` ends a paragraph,FG2a,3190,729,194,458.629,3190,729,194,True,True
+endflag: `<$>` ends a paragraph,CD2a,1932,243,131,289.393,1932,243,131,True,True
+blind: all of the above off (blind first pass),FG2a,3228,708,202,458.612,3190,729,194,False,True
+blind: all of the above off (blind first pass),CD2a,1939,235,131,285.087,1932,243,131,False,False
