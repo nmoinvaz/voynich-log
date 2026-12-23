@@ -9,7 +9,7 @@ import re
 from bisect import bisect_left
 from collections import Counter, defaultdict
 from fractions import Fraction as F
-from itertools import permutations
+from itertools import permutations, islice
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -165,6 +165,166 @@ def gate(mutate):
     for seed, expected in [(0, 0xa30febcfd9c2825f), (0xdeadbeaf, 0x60d24054e17a0698)]:
         require(f"PCG64 {seed}", hex(expected), hex(next(stream(seed))))
     return checks
+
+
+def prepare(rows):
+    freq = Counter(w for _, line in rows for w in line)
+    names = sorted(w for w in freq if freq[w] >= 40)
+    ix = {w:i for i,w in enumerate(names)}
+    totals = [freq[w] for w in names]
+    layout = []
+    for _, line in rows:
+        m = len(line)
+        layout.append(([ix.get(w, -1) for w in line], [length(w) for w in line],
+                       [j/(m-1)-.5 for j in range(m)]))
+    return layout, totals
+
+
+def qvalue(totals, sums):
+    return 12*math.fsum(x*x/n for n, x in zip(totals, sums))
+
+
+def null_distribution(layout, totals, rng, held):
+    # Sorting keys within each block gives the permutation rank of each token.
+    # Slots that can never contribute still occupy their places in the stream.
+    blocks = []
+    offset = 0
+    fixed = [0.0]*len(totals)
+    for kinds, sizes, places in layout:
+        lengths = sorted(set(sizes)) if held else [None]
+        for length_key in lengths:
+            group = [i for i, n in enumerate(sizes) if not held or n == length_key]
+            relevant = [(j, kinds[i]) for j, i in enumerate(group) if kinds[i] >= 0]
+            if relevant:
+                if len(group) == 1:
+                    fixed[relevant[0][1]] += places[group[0]]
+                else:
+                    blocks.append((offset, len(group), relevant, [places[i] for i in group]))
+            offset += len(group)
+    out = []
+    for batch in range(10):
+        for _ in range(1000):
+            u = list(islice(rng, offset))
+            sums = fixed.copy()
+            for i, m, ids, points in blocks:
+                block = u[i:i+m]
+                for j, k in ids:
+                    x = block[j]
+                    sums[k] += points[sum(y < x for y in block)]
+            out.append(qvalue(totals, sums))
+        if batch in (0, 4, 9):
+            print("null", "held" if held else "plain", len(out), flush=True)
+    return sorted(out)
+
+
+def plant(layout, totals, b, random_keys, need_held):
+    sums = [0.0]*len(totals)
+    means = [0.0]*len(totals)
+    variances = [0.0]*len(totals)
+    for (kinds, sizes, places), keys in zip(layout, random_keys):
+        if max(kinds) < 0:
+            continue
+        order = sorted(range(len(keys)), key=lambda i: keys[i]-b*sizes[i])
+        for rank, i in enumerate(order):
+            if kinds[i] >= 0:
+                sums[kinds[i]] += places[rank]
+        if need_held:
+            for size in {sizes[i] for i, k in enumerate(kinds) if k >= 0}:
+                slots = [places[r] for r, i in enumerate(order) if sizes[i] == size]
+                m = len(slots)
+                mu = sum(slots)/m
+                v = sum((u-mu)**2 for u in slots)/m
+                hits = Counter(k for k, n in zip(kinds, sizes) if k >= 0 and n == size)
+                for k, c in hits.items():
+                    means[k] += c*mu
+                    if m > 1:
+                        variances[k] += c*(m-c)*v/(m-1)
+    held = qvalue(totals, means) + 12*sum(v/n for v, n in zip(variances, totals))
+    return qvalue(totals, sums), held
+
+
+def effect(q, e, n):
+    return math.sqrt(max(0, (q-e)/(12*n)))
+
+
+def replay(a, verify):
+    layout, totals = prepare(a)
+    n = sum(totals)
+    _, expected, _ = evaluate(a, 0)
+    e0, eh = map(float, expected)
+
+    def keys(rng):
+        return [list(islice(rng, len(sizes))) for _, sizes, _ in layout]
+
+    fixed = [keys(uniforms(f"IT2a-A:len:cal{k}")) for k in range(8)]
+    def calibration(b):
+        return sum(effect(plant(layout, totals, b, x, False)[0], e0, n) for x in fixed)/8
+    lo, hi = 0., 1.
+    for _ in range(16):
+        mid = (lo+hi)/2
+        if calibration(mid) < .07:
+            lo = mid
+        else:
+            hi = mid
+    b = (lo+hi)/2
+    avg = calibration(b)
+    print("length calibration", b, avg, flush=True)
+    rng = uniforms("null:IT2a-A")
+    plain = null_distribution(layout, totals, rng, False)
+    held = null_distribution(layout, totals, rng, True)
+    gen = uniforms("IT2a-A:length")
+    rows = [["copy", "Q", "held_E", "plain_d", "held_d", "plain_ge", "held_ge", "plain", "both"]]
+    for draw in range(1, 1001):
+        q, h = plant(layout, totals, b, keys(gen), True)
+        d0, dh = effect(q, e0, n), effect(q, h, n)
+        count0 = len(plain)-bisect_left(plain, q)
+        counth = len(held)-bisect_left(held, q-h+eh)
+        ok = d0 >= .03 and (count0+1)/10001 <= .0025
+        both = ok and dh >= .03 and (counth+1)/10001 <= .0025
+        rows.append([draw, f"{q:.9f}", f"{h:.9f}", f"{d0:.9f}", f"{dh:.9f}",
+                     count0, counth, int(ok), int(both)])
+    hits = [sum(row[j] for row in rows[1:]) for j in (-2, -1)]
+    save("plants.csv", rows, verify)
+    save("length.csv", [["cell", "lines", "types", "b", "calibration_d", "plain_E", "held_E",
+                         "plain_25th_high", "held_25th_high", "plain_calls", "both_calls"],
+                        ["IT2a-A", len(layout), len(totals), b, f"{avg:.9f}", f"{e0:.9f}",
+                         f"{eh:.9f}", f"{plain[-25]:.9f}", f"{held[-25]:.9f}", *hits]], verify)
+    return hits
+
+
+def review(data, verify):
+    scores = [["cell", "index", "lines", "tokens", "types", "covered", "Q", "plain_E",
+               "held_E", "plain_d", "held_d"]]
+    exact = [["cell", "index", "Q", "plain_E", "held_E"]]
+    checks = [["cell", "metric", "target", "got", "pass", "evidence"]]
+    inputs = [["file", "sha256"]]
+    for name, targets in [("IT2a", (.0378, .0265)), ("ZL3b", (.0410, .0287))]:
+        src = data/"ivtff"/(name+"-n.txt")
+        raw = src.read_bytes()
+        inputs.append([src.name, hashlib.sha256(raw).hexdigest()])
+        lines = raw.decode("utf-8").splitlines()
+        if name == "IT2a":
+            a = parse(lines, "A")
+        rows = parse(lines, "B")
+        for shift, method in enumerate(["endpoints", "literal"]):
+            q, (e0, eh), keep = evaluate(rows, shift)
+            total = sum(keep.values())
+            d = [effect(q, e, total) for e in [e0, eh]]
+            scores.append([name+"-B", method, len(rows), sum(len(ws) for _, ws in rows),
+                           len(keep), total, *(f"{float(x):.9f}" for x in [q, e0, eh, *d])])
+            exact.append([name+"-B", method, q, e0, eh])
+            print(*scores[-1], flush=True)
+            if shift == 0:
+                for metric, wanted, got in zip(["plain_d", "held_d"], targets, d):
+                    checks.append([name+"-B", metric, f"{wanted:.4f}", f"{got:.9f}",
+                                   int(abs(wanted-got) < .0005), "scores.csv:"+str(len(scores))])
+    save("inputs.csv", inputs, verify)
+    save("scores.csv", scores, verify)
+    save("rational.csv", exact, verify)
+    for title, expected, got in zip(["length_plain", "length_both"], (828, 41), replay(a, verify)):
+        checks.append(["IT2a-A", title, expected, got, int(expected == got), "length.csv:2"])
+    save("checks.csv", checks, verify)
+    print("supported" if all(c[-2] for c in checks[1:]) else "refuted", flush=True)
 
 def main():
     ap = argparse.ArgumentParser()
