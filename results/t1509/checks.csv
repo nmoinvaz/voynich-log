@@ -1,0 +1,256 @@
+name,source,T1294,recount,tolerance,pass,deciding
+ZL3b matched pairs,findings.csv:1377,9,9,exact,pass,yes
+ZL3b matched quire M hand 2 B,findings.csv:1377,4,4,exact,pass,yes
+ZL3b matched quire S hand 1 A,findings.csv:1377,1,1,exact,pass,yes
+ZL3b matched quire T hand 3 B,findings.csv:1377,4,4,exact,pass,yes
+ZL3b D,findings.csv:1377,.071,0.07115284236940761,3 decimals,pass,yes
+ZL3b draws at or above D,findings.csv:1377,1,1,8.500 hits,pass,yes
+ZL3b control detections of 20,findings.csv:1377,20,20,4.357 hits,pass,yes
+ZL3b control gate 16 of 20,findings.csv:1377,pass,20,at least 16,pass,yes
+ZL3b call,findings.csv:1377,supported,supported,exact,pass,yes
+IT2a matched pairs,findings.csv:1377,9,9,exact,pass,yes
+IT2a matched quire M hand 2 B,findings.csv:1377,4,4,exact,pass,yes
+IT2a matched quire S hand 1 A,findings.csv:1377,1,1,exact,pass,yes
+IT2a matched quire T hand 3 B,findings.csv:1377,4,4,exact,pass,yes
+IT2a D,findings.csv:1377,.077,0.07737064033693104,3 decimals,pass,yes
+IT2a draws at or above D,findings.csv:1377,0,0,4.500 hits,pass,yes
+IT2a control detections of 20,findings.csv:1377,20,20,4.357 hits,pass,yes
+IT2a control gate 16 of 20,findings.csv:1377,pass,20,at least 16,pass,yes
+IT2a call,findings.csv:1377,supported,supported,exact,pass,yes
+ZL3b D,results/t1294/README.md:38,0.0711528424,0.0711528424,10 decimals,pass,no
+ZL3b draws at or below D,results/t1294/README.md:38,19999,19999,6.157 hits,pass,no
+IT2a D,results/t1294/README.md:39,0.0773706403,0.0773706403,10 decimals,pass,no
+IT2a draws at or below D,results/t1294/README.md:39,20000,20000,4.500 hits,pass,no
+ZL3b positive contrasts,results/t1294/README.md:92,7,7,exact,pass,no
+ZL3b maximum pseudo-D,results/t1294/README.md:92,0.0742799082,0.0742799082,10 decimals,pass,no
+IT2a positive contrasts,results/t1294/README.md:93,8,8,exact,pass,no
+IT2a maximum pseudo-D,results/t1294/README.md:93,0.0807026390,0.0807026390,10 decimals,pass,no
+ZL3b quire M eligible/conjugates/matched/comparators,results/t1294/README.md:61,10/5/4/20,10/5/4/20,exact,pass,no
+ZL3b quire M matched folios,results/t1294/README.md:68,79-80 78-81 77-82 76-83,79-80 78-81 77-82 76-83,exact,pass,no
+ZL3b quire M unmatched folios,results/t1294/README.md:68,75-84,75-84,exact,pass,no
+ZL3b quire S eligible/conjugates/matched/comparators,results/t1294/README.md:62,4/2/1/2,4/2/1/2,exact,pass,no
+ZL3b quire S matched folios,results/t1294/README.md:69,100-101,100-101,exact,pass,no
+ZL3b quire S unmatched folios,results/t1294/README.md:69,99-102,99-102,exact,pass,no
+ZL3b quire T eligible/conjugates/matched/comparators,results/t1294/README.md:63,10/4/4/20,10/4/4/20,exact,pass,no
+ZL3b quire T matched folios,results/t1294/README.md:70,108-111 107-112 106-113 105-114,108-111 107-112 106-113 105-114,exact,pass,no
+ZL3b quire T unmatched folios,results/t1294/README.md:70,,,exact,pass,no
+IT2a quire M eligible/conjugates/matched/comparators,results/t1294/README.md:61,10/5/4/20,10/5/4/20,exact,pass,no
+IT2a quire M matched folios,results/t1294/README.md:68,79-80 78-81 77-82 76-83,79-80 78-81 77-82 76-83,exact,pass,no
+IT2a quire M unmatched folios,results/t1294/README.md:68,75-84,75-84,exact,pass,no
+IT2a quire S eligible/conjugates/matched/comparators,results/t1294/README.md:62,4/2/1/2,4/2/1/2,exact,pass,no
+IT2a quire S matched folios,results/t1294/README.md:69,100-101,100-101,exact,pass,no
+IT2a quire S unmatched folios,results/t1294/README.md:69,99-102,99-102,exact,pass,no
+IT2a quire T eligible/conjugates/matched/comparators,results/t1294/README.md:63,10/4/4/20,10/4/4/20,exact,pass,no
+IT2a quire T matched folios,results/t1294/README.md:70,108-111 107-112 106-113 105-114,108-111 107-112 106-113 105-114,exact,pass,no
+IT2a quire T unmatched folios,results/t1294/README.md:70,,,exact,pass,no
+pairs row 2,results/t1294/control/pairs.csv:2,ZL3b;M;1;2;B;1;8;1;79-80;75-76 76-77 77-78 78-79 80-81 81-82 82-83 83-84,ZL3b;M;1;2;B;1;8;1;79-80;75-76 76-77 77-78 78-79 80-81 81-82 82-83 83-84,exact,pass,no
+pairs row 3,results/t1294/control/pairs.csv:3,ZL3b;M;2;2;B;0;8;0;;75-77 76-78 77-79 78-80 79-81 80-82 81-83 82-84,ZL3b;M;2;2;B;0;8;0;;75-77 76-78 77-79 78-80 79-81 80-82 81-83 82-84,exact,pass,no
+pairs row 4,results/t1294/control/pairs.csv:4,ZL3b;M;3;2;B;1;6;1;78-81;75-78 76-79 77-80 79-82 80-83 81-84,ZL3b;M;3;2;B;1;6;1;78-81;75-78 76-79 77-80 79-82 80-83 81-84,exact,pass,no
+pairs row 5,results/t1294/control/pairs.csv:5,ZL3b;M;4;2;B;0;6;0;;75-79 76-80 77-81 78-82 79-83 80-84,ZL3b;M;4;2;B;0;6;0;;75-79 76-80 77-81 78-82 79-83 80-84,exact,pass,no
+pairs row 6,results/t1294/control/pairs.csv:6,ZL3b;M;5;2;B;1;4;1;77-82;75-80 76-81 78-83 79-84,ZL3b;M;5;2;B;1;4;1;77-82;75-80 76-81 78-83 79-84,exact,pass,no
+pairs row 7,results/t1294/control/pairs.csv:7,ZL3b;M;6;2;B;0;4;0;;75-81 76-82 77-83 78-84,ZL3b;M;6;2;B;0;4;0;;75-81 76-82 77-83 78-84,exact,pass,no
+pairs row 8,results/t1294/control/pairs.csv:8,ZL3b;M;7;2;B;1;2;1;76-83;75-82 77-84,ZL3b;M;7;2;B;1;2;1;76-83;75-82 77-84,exact,pass,no
+pairs row 9,results/t1294/control/pairs.csv:9,ZL3b;M;8;2;B;0;2;0;;75-83 76-84,ZL3b;M;8;2;B;0;2;0;;75-83 76-84,exact,pass,no
+pairs row 10,results/t1294/control/pairs.csv:10,ZL3b;M;9;2;B;1;0;0;75-84;,ZL3b;M;9;2;B;1;0;0;75-84;,exact,pass,no
+pairs row 11,results/t1294/control/pairs.csv:11,ZL3b;S;1;1;A;1;2;1;100-101;99-100 101-102,ZL3b;S;1;1;A;1;2;1;100-101;99-100 101-102,exact,pass,no
+pairs row 12,results/t1294/control/pairs.csv:12,ZL3b;S;2;1;A;0;2;0;;99-101 100-102,ZL3b;S;2;1;A;0;2;0;;99-101 100-102,exact,pass,no
+pairs row 13,results/t1294/control/pairs.csv:13,ZL3b;S;3;1;A;1;0;0;99-102;,ZL3b;S;3;1;A;1;0;0;99-102;,exact,pass,no
+pairs row 14,results/t1294/control/pairs.csv:14,ZL3b;T;1;3;B;1;8;1;108-111;103-104 104-105 105-106 106-107 107-108 111-112 112-113 113-114,ZL3b;T;1;3;B;1;8;1;108-111;103-104 104-105 105-106 106-107 107-108 111-112 112-113 113-114,exact,pass,no
+pairs row 15,results/t1294/control/pairs.csv:15,ZL3b;T;2;3;B;0;8;0;;103-105 104-106 105-107 106-108 107-111 108-112 111-113 112-114,ZL3b;T;2;3;B;0;8;0;;103-105 104-106 105-107 106-108 107-111 108-112 111-113 112-114,exact,pass,no
+pairs row 16,results/t1294/control/pairs.csv:16,ZL3b;T;3;3;B;1;6;1;107-112;103-106 104-107 105-108 106-111 108-113 111-114,ZL3b;T;3;3;B;1;6;1;107-112;103-106 104-107 105-108 106-111 108-113 111-114,exact,pass,no
+pairs row 17,results/t1294/control/pairs.csv:17,ZL3b;T;4;3;B;0;6;0;;103-107 104-108 105-111 106-112 107-113 108-114,ZL3b;T;4;3;B;0;6;0;;103-107 104-108 105-111 106-112 107-113 108-114,exact,pass,no
+pairs row 18,results/t1294/control/pairs.csv:18,ZL3b;T;5;3;B;1;4;1;106-113;103-108 104-111 105-112 107-114,ZL3b;T;5;3;B;1;4;1;106-113;103-108 104-111 105-112 107-114,exact,pass,no
+pairs row 19,results/t1294/control/pairs.csv:19,ZL3b;T;6;3;B;0;4;0;;103-111 104-112 105-113 106-114,ZL3b;T;6;3;B;0;4;0;;103-111 104-112 105-113 106-114,exact,pass,no
+pairs row 20,results/t1294/control/pairs.csv:20,ZL3b;T;7;3;B;1;2;1;105-114;103-112 104-113,ZL3b;T;7;3;B;1;2;1;105-114;103-112 104-113,exact,pass,no
+pairs row 21,results/t1294/control/pairs.csv:21,ZL3b;T;8;3;B;0;2;0;;103-113 104-114,ZL3b;T;8;3;B;0;2;0;;103-113 104-114,exact,pass,no
+pairs row 22,results/t1294/control/pairs.csv:22,ZL3b;T;9;3;B;0;1;0;;103-114,ZL3b;T;9;3;B;0;1;0;;103-114,exact,pass,no
+pairs row 23,results/t1294/control/pairs.csv:23,IT2a;M;1;2;B;1;8;1;79-80;75-76 76-77 77-78 78-79 80-81 81-82 82-83 83-84,IT2a;M;1;2;B;1;8;1;79-80;75-76 76-77 77-78 78-79 80-81 81-82 82-83 83-84,exact,pass,no
+pairs row 24,results/t1294/control/pairs.csv:24,IT2a;M;2;2;B;0;8;0;;75-77 76-78 77-79 78-80 79-81 80-82 81-83 82-84,IT2a;M;2;2;B;0;8;0;;75-77 76-78 77-79 78-80 79-81 80-82 81-83 82-84,exact,pass,no
+pairs row 25,results/t1294/control/pairs.csv:25,IT2a;M;3;2;B;1;6;1;78-81;75-78 76-79 77-80 79-82 80-83 81-84,IT2a;M;3;2;B;1;6;1;78-81;75-78 76-79 77-80 79-82 80-83 81-84,exact,pass,no
+pairs row 26,results/t1294/control/pairs.csv:26,IT2a;M;4;2;B;0;6;0;;75-79 76-80 77-81 78-82 79-83 80-84,IT2a;M;4;2;B;0;6;0;;75-79 76-80 77-81 78-82 79-83 80-84,exact,pass,no
+pairs row 27,results/t1294/control/pairs.csv:27,IT2a;M;5;2;B;1;4;1;77-82;75-80 76-81 78-83 79-84,IT2a;M;5;2;B;1;4;1;77-82;75-80 76-81 78-83 79-84,exact,pass,no
+pairs row 28,results/t1294/control/pairs.csv:28,IT2a;M;6;2;B;0;4;0;;75-81 76-82 77-83 78-84,IT2a;M;6;2;B;0;4;0;;75-81 76-82 77-83 78-84,exact,pass,no
+pairs row 29,results/t1294/control/pairs.csv:29,IT2a;M;7;2;B;1;2;1;76-83;75-82 77-84,IT2a;M;7;2;B;1;2;1;76-83;75-82 77-84,exact,pass,no
+pairs row 30,results/t1294/control/pairs.csv:30,IT2a;M;8;2;B;0;2;0;;75-83 76-84,IT2a;M;8;2;B;0;2;0;;75-83 76-84,exact,pass,no
+pairs row 31,results/t1294/control/pairs.csv:31,IT2a;M;9;2;B;1;0;0;75-84;,IT2a;M;9;2;B;1;0;0;75-84;,exact,pass,no
+pairs row 32,results/t1294/control/pairs.csv:32,IT2a;S;1;1;A;1;2;1;100-101;99-100 101-102,IT2a;S;1;1;A;1;2;1;100-101;99-100 101-102,exact,pass,no
+pairs row 33,results/t1294/control/pairs.csv:33,IT2a;S;2;1;A;0;2;0;;99-101 100-102,IT2a;S;2;1;A;0;2;0;;99-101 100-102,exact,pass,no
+pairs row 34,results/t1294/control/pairs.csv:34,IT2a;S;3;1;A;1;0;0;99-102;,IT2a;S;3;1;A;1;0;0;99-102;,exact,pass,no
+pairs row 35,results/t1294/control/pairs.csv:35,IT2a;T;1;3;B;1;8;1;108-111;103-104 104-105 105-106 106-107 107-108 111-112 112-113 113-114,IT2a;T;1;3;B;1;8;1;108-111;103-104 104-105 105-106 106-107 107-108 111-112 112-113 113-114,exact,pass,no
+pairs row 36,results/t1294/control/pairs.csv:36,IT2a;T;2;3;B;0;8;0;;103-105 104-106 105-107 106-108 107-111 108-112 111-113 112-114,IT2a;T;2;3;B;0;8;0;;103-105 104-106 105-107 106-108 107-111 108-112 111-113 112-114,exact,pass,no
+pairs row 37,results/t1294/control/pairs.csv:37,IT2a;T;3;3;B;1;6;1;107-112;103-106 104-107 105-108 106-111 108-113 111-114,IT2a;T;3;3;B;1;6;1;107-112;103-106 104-107 105-108 106-111 108-113 111-114,exact,pass,no
+pairs row 38,results/t1294/control/pairs.csv:38,IT2a;T;4;3;B;0;6;0;;103-107 104-108 105-111 106-112 107-113 108-114,IT2a;T;4;3;B;0;6;0;;103-107 104-108 105-111 106-112 107-113 108-114,exact,pass,no
+pairs row 39,results/t1294/control/pairs.csv:39,IT2a;T;5;3;B;1;4;1;106-113;103-108 104-111 105-112 107-114,IT2a;T;5;3;B;1;4;1;106-113;103-108 104-111 105-112 107-114,exact,pass,no
+pairs row 40,results/t1294/control/pairs.csv:40,IT2a;T;6;3;B;0;4;0;;103-111 104-112 105-113 106-114,IT2a;T;6;3;B;0;4;0;;103-111 104-112 105-113 106-114,exact,pass,no
+pairs row 41,results/t1294/control/pairs.csv:41,IT2a;T;7;3;B;1;2;1;105-114;103-112 104-113,IT2a;T;7;3;B;1;2;1;105-114;103-112 104-113,exact,pass,no
+pairs row 42,results/t1294/control/pairs.csv:42,IT2a;T;8;3;B;0;2;0;;103-113 104-114,IT2a;T;8;3;B;0;2;0;;103-113 104-114,exact,pass,no
+pairs row 43,results/t1294/control/pairs.csv:43,IT2a;T;9;3;B;0;1;0;;103-114,IT2a;T;9;3;B;0;1;0;;103-114,exact,pass,no
+leaf ZL3b f67,results/t1294/control/leaves.csv:2,ZL3b;67;I;1;1;a;f67r1 f67r2 f67v2 f67v1;2815 2848 2948 3007;200;167;33;False,ZL3b;67;I;1;1;a;f67r1 f67r2 f67v2 f67v1;2815 2848 2948 3007;200;167;33;False,exact,pass,no
+leaf ZL3b f68,results/t1294/control/leaves.csv:3,ZL3b;68;I;2;1;z;f68r1 f68r2 f68r3 f68v3 f68v2 f68v1;3052 3103 3155 3195 3232 3261;167;68;99;False,ZL3b;68;I;2;1;z;f68r1 f68r2 f68r3 f68v3 f68v2 f68v1;3052 3103 3155 3195 3232 3261;167;68;99;False,exact,pass,no
+leaf ZL3b f69,results/t1294/control/leaves.csv:4,ZL3b;69;J;1;1;a;f69r f69v;3283 3349;35;35;0;False,ZL3b;69;J;1;1;a;f69r f69v;3283 3349;35;35;0;False,exact,pass,no
+leaf ZL3b f70,results/t1294/control/leaves.csv:5,ZL3b;70;J;2;1;z;f70r1 f70r2 f70v2 f70v1;3389 3422 3454 3511;100;100;0;False,ZL3b;70;J;2;1;z;f70r1 f70r2 f70v2 f70v1;3389 3422 3454 3511;100;100;0;False,exact,pass,no
+leaf ZL3b f71,results/t1294/control/leaves.csv:6,ZL3b;71;K;1;1;a;f71r f71v;3544 3574;0;0;0;False,ZL3b;71;K;1;1;a;f71r f71v;3544 3574;0;0;0;False,exact,pass,no
+leaf ZL3b f72,results/t1294/control/leaves.csv:7,ZL3b;72;K;2;1;z;f72r1 f72r2 f72r3 f72v3 f72v2 f72v1;3615 3644 3694 3741 3787 3833;0;0;0;False,ZL3b;72;K;2;1;z;f72r1 f72r2 f72r3 f72v3 f72v2 f72v1;3615 3644 3694 3741 3787 3833;0;0;0;False,exact,pass,no
+leaf ZL3b f73,results/t1294/control/leaves.csv:8,ZL3b;73;L;1;1;a;f73r f73v;3881 3927;0;0;0;False,ZL3b;73;L;1;1;a;f73r f73v;3881 3927;0;0;0;False,exact,pass,no
+leaf ZL3b f75,results/t1294/control/leaves.csv:9,ZL3b;75;M;1;1;a;f75r f75v;3976 4041;741;418;323;True,ZL3b;75;M;1;1;a;f75r f75v;3976 4041;741;418;323;True,exact,pass,no
+leaf ZL3b f76,results/t1294/control/leaves.csv:10,ZL3b;76;M;2;2;b;f76r f76v;4130 4199;958;560;398;True,ZL3b;76;M;2;2;b;f76r f76v;4130 4199;958;560;398;True,exact,pass,no
+leaf ZL3b f77,results/t1294/control/leaves.csv:11,ZL3b;77;M;3;3;c;f77r f77v;4252 4314;642;321;321;True,ZL3b;77;M;3;3;c;f77r f77v;4252 4314;642;321;321;True,exact,pass,no
+leaf ZL3b f78,results/t1294/control/leaves.csv:12,ZL3b;78;M;4;4;d;f78r f78v;4374 4433;577;285;292;True,ZL3b;78;M;4;4;d;f78r f78v;4374 4433;577;285;292;True,exact,pass,no
+leaf ZL3b f79,results/t1294/control/leaves.csv:13,ZL3b;79;M;5;5;e;f79r f79v;4475 4535;737;382;355;True,ZL3b;79;M;5;5;e;f79r f79v;4475 4535;737;382;355;True,exact,pass,no
+leaf ZL3b f80,results/t1294/control/leaves.csv:14,ZL3b;80;M;6;5;v;f80r f80v;4593 4660;809;433;376;True,ZL3b;80;M;6;5;v;f80r f80v;4593 4660;809;433;376;True,exact,pass,no
+leaf ZL3b f81,results/t1294/control/leaves.csv:15,ZL3b;81;M;7;4;w;f81r f81v;4719 4760;460;210;250;True,ZL3b;81;M;7;4;w;f81r f81v;4719 4760;460;210;250;True,exact,pass,no
+leaf ZL3b f82,results/t1294/control/leaves.csv:16,ZL3b;82;M;8;3;x;f82r f82v;4798 4856;581;277;304;True,ZL3b;82;M;8;3;x;f82r f82v;4798 4856;581;277;304;True,exact,pass,no
+leaf ZL3b f83,results/t1294/control/leaves.csv:17,ZL3b;83;M;9;2;y;f83r f83v;4919 4990;591;336;255;True,ZL3b;83;M;9;2;y;f83r f83v;4919 4990;591;336;255;True,exact,pass,no
+leaf ZL3b f84,results/t1294/control/leaves.csv:18,ZL3b;84;M;10;1;z;f84r f84v;5034 5096;690;352;338;True,ZL3b;84;M;10;1;z;f84r f84v;5034 5096;690;352;338;True,exact,pass,no
+leaf ZL3b f85,results/t1294/control/leaves.csv:19,ZL3b;85;N;1;1;a;f85r1 f85r2;5161 5214;453;453;0;False,ZL3b;85;N;1;1;a;f85r1 f85r2;5161 5214;453;453;0;False,exact,pass,no
+leaf ZL3b f86,results/t1294/control/leaves.csv:20,ZL3b;86;N;2;1;z;f86v4 f86v6 f86v5 f86v3;5453 5476 5531 5582;1197;0;1197;False,ZL3b;86;N;2;1;z;f86v4 f86v6 f86v5 f86v3;5453 5476 5531 5582;1197;0;1197;False,exact,pass,no
+leaf ZL3b f99,results/t1294/control/leaves.csv:21,ZL3b;99;S;1;1;a;f99r f99v;6232 6303;304;158;146;True,ZL3b;99;S;1;1;a;f99r f99v;6232 6303;304;158;146;True,exact,pass,no
+leaf ZL3b f100,results/t1294/control/leaves.csv:22,ZL3b;100;S;2;2;b;f100r f100v;6366 6411;165;87;78;True,ZL3b;100;S;2;2;b;f100r f100v;6366 6411;165;87;78;True,exact,pass,no
+leaf ZL3b f101,results/t1294/control/leaves.csv:23,ZL3b;101;S;3;2;y;f101r f101v;6447 6471;406;224;182;True,ZL3b;101;S;3;2;y;f101r f101v;6447 6471;406;224;182;True,exact,pass,no
+leaf ZL3b f102,results/t1294/control/leaves.csv:24,ZL3b;102;S;4;1;z;f102r1 f102r2 f102v2 f102v1;6517 6543 6576 6627;519;237;282;True,ZL3b;102;S;4;1;z;f102r1 f102r2 f102v2 f102v1;6517 6543 6576 6627;519;237;282;True,exact,pass,no
+leaf ZL3b f103,results/t1294/control/leaves.csv:25,ZL3b;103;T;1;1;a;f103r f103v;6665 6763;974;522;452;True,ZL3b;103;T;1;1;a;f103r f103v;6665 6763;974;522;452;True,exact,pass,no
+leaf ZL3b f104,results/t1294/control/leaves.csv:26,ZL3b;104;T;2;2;b;f104r f104v;6842 6919;919;447;472;True,ZL3b;104;T;2;2;b;f104r f104v;6842 6919;919;447;472;True,exact,pass,no
+leaf ZL3b f105,results/t1294/control/leaves.csv:27,ZL3b;105;T;3;3;c;f105r f105v;6995 7058;774;376;398;True,ZL3b;105;T;3;3;c;f105r f105v;6995 7058;774;376;398;True,exact,pass,no
+leaf ZL3b f106,results/t1294/control/leaves.csv:28,ZL3b;106;T;4;4;d;f106r f106v;7122 7205;873;430;443;True,ZL3b;106;T;4;4;d;f106r f106v;7122 7205;873;430;443;True,exact,pass,no
+leaf ZL3b f107,results/t1294/control/leaves.csv:29,ZL3b;107;T;5;5;e;f107r f107v;7287 7373;948;486;462;True,ZL3b;107;T;5;5;e;f107r f107v;7287 7373;948;486;462;True,exact,pass,no
+leaf ZL3b f108,results/t1294/control/leaves.csv:30,ZL3b;108;T;6;6;f;f108r f108v;7457 7543;1070;490;580;True,ZL3b;108;T;6;6;f;f108r f108v;7457 7543;1070;490;580;True,exact,pass,no
+leaf ZL3b f111,results/t1294/control/leaves.csv:31,ZL3b;111;T;7;6;u;f111r f111v;7627 7710;1184;620;564;True,ZL3b;111;T;7;6;u;f111r f111v;7627 7710;1184;620;564;True,exact,pass,no
+leaf ZL3b f112,results/t1294/control/leaves.csv:32,ZL3b;112;T;8;5;v;f112r f112v;7794 7868;815;397;418;True,ZL3b;112;T;8;5;v;f112r f112v;7794 7868;815;397;418;True,exact,pass,no
+leaf ZL3b f113,results/t1294/control/leaves.csv:33,ZL3b;113;T;9;4;w;f113r f113v;7949 8038;1025;528;497;True,ZL3b;113;T;9;4;w;f113r f113v;7949 8038;1025;528;497;True,exact,pass,no
+leaf ZL3b f114,results/t1294/control/leaves.csv:34,ZL3b;114;T;10;3;x;f114r f114v;8123 8200;828;455;373;True,ZL3b;114;T;10;3;x;f114r f114v;8123 8200;828;455;373;True,exact,pass,no
+leaf ZL3b f115,results/t1294/control/leaves.csv:35,ZL3b;115;T;11;2;y;f115r f115v;8271 8348;867;459;408;False,ZL3b;115;T;11;2;y;f115r f115v;8271 8348;867;459;408;False,exact,pass,no
+leaf ZL3b f116,results/t1294/control/leaves.csv:36,ZL3b;116;T;12;1;z;f116r f116v;8425 8499;543;543;0;False,ZL3b;116;T;12;1;z;f116r f116v;8425 8499;543;543;0;False,exact,pass,no
+leaf IT2a f67,results/t1294/control/leaves.csv:37,IT2a;67;I;1;1;a;f67r1 f67r2 f67v2 f67v1;2815 2848 2948 3007;191;155;36;False,IT2a;67;I;1;1;a;f67r1 f67r2 f67v2 f67v1;2815 2848 2948 3007;191;155;36;False,exact,pass,no
+leaf IT2a f68,results/t1294/control/leaves.csv:38,IT2a;68;I;2;1;z;f68r1 f68r2 f68r3 f68v3 f68v2 f68v1;3052 3103 3155 3195 3232 3261;162;68;94;False,IT2a;68;I;2;1;z;f68r1 f68r2 f68r3 f68v3 f68v2 f68v1;3052 3103 3155 3195 3232 3261;162;68;94;False,exact,pass,no
+leaf IT2a f69,results/t1294/control/leaves.csv:39,IT2a;69;J;1;1;a;f69r f69v;3283 3349;36;36;0;False,IT2a;69;J;1;1;a;f69r f69v;3283 3349;36;36;0;False,exact,pass,no
+leaf IT2a f70,results/t1294/control/leaves.csv:40,IT2a;70;J;2;1;z;f70r1 f70r2 f70v2 f70v1;3389 3422 3454 3511;100;100;0;False,IT2a;70;J;2;1;z;f70r1 f70r2 f70v2 f70v1;3389 3422 3454 3511;100;100;0;False,exact,pass,no
+leaf IT2a f71,results/t1294/control/leaves.csv:41,IT2a;71;K;1;1;a;f71r f71v;3544 3574;0;0;0;False,IT2a;71;K;1;1;a;f71r f71v;3544 3574;0;0;0;False,exact,pass,no
+leaf IT2a f72,results/t1294/control/leaves.csv:42,IT2a;72;K;2;1;z;f72r1 f72r2 f72r3 f72v3 f72v2 f72v1;3615 3644 3694 3741 3787 3833;0;0;0;False,IT2a;72;K;2;1;z;f72r1 f72r2 f72r3 f72v3 f72v2 f72v1;3615 3644 3694 3741 3787 3833;0;0;0;False,exact,pass,no
+leaf IT2a f73,results/t1294/control/leaves.csv:43,IT2a;73;L;1;1;a;f73r f73v;3881 3927;0;0;0;False,IT2a;73;L;1;1;a;f73r f73v;3881 3927;0;0;0;False,exact,pass,no
+leaf IT2a f75,results/t1294/control/leaves.csv:44,IT2a;75;M;1;1;a;f75r f75v;3976 4041;743;422;321;True,IT2a;75;M;1;1;a;f75r f75v;3976 4041;743;422;321;True,exact,pass,no
+leaf IT2a f76,results/t1294/control/leaves.csv:45,IT2a;76;M;2;2;b;f76r f76v;4130 4199;946;546;400;True,IT2a;76;M;2;2;b;f76r f76v;4130 4199;946;546;400;True,exact,pass,no
+leaf IT2a f77,results/t1294/control/leaves.csv:46,IT2a;77;M;3;3;c;f77r f77v;4252 4314;640;315;325;True,IT2a;77;M;3;3;c;f77r f77v;4252 4314;640;315;325;True,exact,pass,no
+leaf IT2a f78,results/t1294/control/leaves.csv:47,IT2a;78;M;4;4;d;f78r f78v;4374 4433;579;287;292;True,IT2a;78;M;4;4;d;f78r f78v;4374 4433;579;287;292;True,exact,pass,no
+leaf IT2a f79,results/t1294/control/leaves.csv:48,IT2a;79;M;5;5;e;f79r f79v;4475 4535;743;389;354;True,IT2a;79;M;5;5;e;f79r f79v;4475 4535;743;389;354;True,exact,pass,no
+leaf IT2a f80,results/t1294/control/leaves.csv:49,IT2a;80;M;6;5;v;f80r f80v;4593 4660;809;431;378;True,IT2a;80;M;6;5;v;f80r f80v;4593 4660;809;431;378;True,exact,pass,no
+leaf IT2a f81,results/t1294/control/leaves.csv:50,IT2a;81;M;7;4;w;f81r f81v;4719 4760;463;207;256;True,IT2a;81;M;7;4;w;f81r f81v;4719 4760;463;207;256;True,exact,pass,no
+leaf IT2a f82,results/t1294/control/leaves.csv:51,IT2a;82;M;8;3;x;f82r f82v;4798 4856;573;275;298;True,IT2a;82;M;8;3;x;f82r f82v;4798 4856;573;275;298;True,exact,pass,no
+leaf IT2a f83,results/t1294/control/leaves.csv:52,IT2a;83;M;9;2;y;f83r f83v;4919 4990;594;336;258;True,IT2a;83;M;9;2;y;f83r f83v;4919 4990;594;336;258;True,exact,pass,no
+leaf IT2a f84,results/t1294/control/leaves.csv:53,IT2a;84;M;10;1;z;f84r f84v;5034 5096;683;346;337;True,IT2a;84;M;10;1;z;f84r f84v;5034 5096;683;346;337;True,exact,pass,no
+leaf IT2a f85,results/t1294/control/leaves.csv:54,IT2a;85;N;1;1;a;f85r1 f85r2;5161 5214;439;439;0;False,IT2a;85;N;1;1;a;f85r1 f85r2;5161 5214;439;439;0;False,exact,pass,no
+leaf IT2a f86,results/t1294/control/leaves.csv:55,IT2a;86;N;2;1;z;f86v4 f86v6 f86v5 f86v3;5453 5476 5531 5582;1185;0;1185;False,IT2a;86;N;2;1;z;f86v4 f86v6 f86v5 f86v3;5453 5476 5531 5582;1185;0;1185;False,exact,pass,no
+leaf IT2a f99,results/t1294/control/leaves.csv:56,IT2a;99;S;1;1;a;f99r f99v;6232 6303;309;162;147;True,IT2a;99;S;1;1;a;f99r f99v;6232 6303;309;162;147;True,exact,pass,no
+leaf IT2a f100,results/t1294/control/leaves.csv:57,IT2a;100;S;2;2;b;f100r f100v;6366 6411;168;92;76;True,IT2a;100;S;2;2;b;f100r f100v;6366 6411;168;92;76;True,exact,pass,no
+leaf IT2a f101,results/t1294/control/leaves.csv:58,IT2a;101;S;3;2;y;f101r f101v;6447 6471;382;208;174;True,IT2a;101;S;3;2;y;f101r f101v;6447 6471;382;208;174;True,exact,pass,no
+leaf IT2a f102,results/t1294/control/leaves.csv:59,IT2a;102;S;4;1;z;f102r1 f102r2 f102v2 f102v1;6517 6543 6576 6627;510;234;276;True,IT2a;102;S;4;1;z;f102r1 f102r2 f102v2 f102v1;6517 6543 6576 6627;510;234;276;True,exact,pass,no
+leaf IT2a f103,results/t1294/control/leaves.csv:60,IT2a;103;T;1;1;a;f103r f103v;6665 6763;971;522;449;True,IT2a;103;T;1;1;a;f103r f103v;6665 6763;971;522;449;True,exact,pass,no
+leaf IT2a f104,results/t1294/control/leaves.csv:61,IT2a;104;T;2;2;b;f104r f104v;6842 6919;896;438;458;True,IT2a;104;T;2;2;b;f104r f104v;6842 6919;896;438;458;True,exact,pass,no
+leaf IT2a f105,results/t1294/control/leaves.csv:62,IT2a;105;T;3;3;c;f105r f105v;6995 7058;760;370;390;True,IT2a;105;T;3;3;c;f105r f105v;6995 7058;760;370;390;True,exact,pass,no
+leaf IT2a f106,results/t1294/control/leaves.csv:63,IT2a;106;T;4;4;d;f106r f106v;7122 7205;870;421;449;True,IT2a;106;T;4;4;d;f106r f106v;7122 7205;870;421;449;True,exact,pass,no
+leaf IT2a f107,results/t1294/control/leaves.csv:64,IT2a;107;T;5;5;e;f107r f107v;7287 7373;943;488;455;True,IT2a;107;T;5;5;e;f107r f107v;7287 7373;943;488;455;True,exact,pass,no
+leaf IT2a f108,results/t1294/control/leaves.csv:65,IT2a;108;T;6;6;f;f108r f108v;7457 7543;1061;491;570;True,IT2a;108;T;6;6;f;f108r f108v;7457 7543;1061;491;570;True,exact,pass,no
+leaf IT2a f111,results/t1294/control/leaves.csv:66,IT2a;111;T;7;6;u;f111r f111v;7627 7710;1175;614;561;True,IT2a;111;T;7;6;u;f111r f111v;7627 7710;1175;614;561;True,exact,pass,no
+leaf IT2a f112,results/t1294/control/leaves.csv:67,IT2a;112;T;8;5;v;f112r f112v;7794 7868;809;394;415;True,IT2a;112;T;8;5;v;f112r f112v;7794 7868;809;394;415;True,exact,pass,no
+leaf IT2a f113,results/t1294/control/leaves.csv:68,IT2a;113;T;9;4;w;f113r f113v;7949 8038;999;518;481;True,IT2a;113;T;9;4;w;f113r f113v;7949 8038;999;518;481;True,exact,pass,no
+leaf IT2a f114,results/t1294/control/leaves.csv:69,IT2a;114;T;10;3;x;f114r f114v;8123 8200;809;447;362;True,IT2a;114;T;10;3;x;f114r f114v;8123 8200;809;447;362;True,exact,pass,no
+leaf IT2a f115,results/t1294/control/leaves.csv:70,IT2a;115;T;11;2;y;f115r f115v;8271 8348;843;444;399;False,IT2a;115;T;11;2;y;f115r f115v;8271 8348;843;444;399;False,exact,pass,no
+leaf IT2a f116,results/t1294/control/leaves.csv:71,IT2a;116;T;12;1;z;f116r f116v;8425 8499;537;537;0;False,IT2a;116;T;12;1;z;f116r f116v;8425 8499;537;537;0;False,exact,pass,no
+ZL3b plant 1 D,results/t1294/control/plants.csv:2,0.0869369314399347,0.0869369314399347,1e-10,pass,no
+ZL3b plant 1 words drawn/changed/detected,results/t1294/control/plants.csv:2,407/404/1,407/404/1,exact,pass,no
+ZL3b plant 2 D,results/t1294/control/plants.csv:3,0.08420977661955976,0.08420977661955976,1e-10,pass,no
+ZL3b plant 2 words drawn/changed/detected,results/t1294/control/plants.csv:3,396/394/1,396/394/1,exact,pass,no
+ZL3b plant 3 D,results/t1294/control/plants.csv:4,0.08498967957558465,0.08498967957558465,1e-10,pass,no
+ZL3b plant 3 words drawn/changed/detected,results/t1294/control/plants.csv:4,411/407/1,411/407/1,exact,pass,no
+ZL3b plant 4 D,results/t1294/control/plants.csv:5,0.08203269841318889,0.08203269841318889,1e-10,pass,no
+ZL3b plant 4 words drawn/changed/detected,results/t1294/control/plants.csv:5,402/400/1,402/400/1,exact,pass,no
+ZL3b plant 5 D,results/t1294/control/plants.csv:6,0.08699128160868254,0.08699128160868254,1e-10,pass,no
+ZL3b plant 5 words drawn/changed/detected,results/t1294/control/plants.csv:6,388/387/1,388/387/1,exact,pass,no
+ZL3b plant 6 D,results/t1294/control/plants.csv:7,0.07955721179267693,0.07955721179267693,1e-10,pass,no
+ZL3b plant 6 words drawn/changed/detected,results/t1294/control/plants.csv:7,371/367/1,371/367/1,exact,pass,no
+ZL3b plant 7 D,results/t1294/control/plants.csv:8,0.08368686857459233,0.08368686857459233,1e-10,pass,no
+ZL3b plant 7 words drawn/changed/detected,results/t1294/control/plants.csv:8,409/407/1,409/407/1,exact,pass,no
+ZL3b plant 8 D,results/t1294/control/plants.csv:9,0.08651178103468327,0.08651178103468327,1e-10,pass,no
+ZL3b plant 8 words drawn/changed/detected,results/t1294/control/plants.csv:9,390/388/1,390/388/1,exact,pass,no
+ZL3b plant 9 D,results/t1294/control/plants.csv:10,0.08035805787635314,0.08035805787635314,1e-10,pass,no
+ZL3b plant 9 words drawn/changed/detected,results/t1294/control/plants.csv:10,394/389/1,394/389/1,exact,pass,no
+ZL3b plant 10 D,results/t1294/control/plants.csv:11,0.08467880157742692,0.08467880157742692,1e-10,pass,no
+ZL3b plant 10 words drawn/changed/detected,results/t1294/control/plants.csv:11,385/384/1,385/384/1,exact,pass,no
+ZL3b plant 11 D,results/t1294/control/plants.csv:12,0.08898660916696574,0.08898660916696574,1e-10,pass,no
+ZL3b plant 11 words drawn/changed/detected,results/t1294/control/plants.csv:12,377/374/1,377/374/1,exact,pass,no
+ZL3b plant 12 D,results/t1294/control/plants.csv:13,0.08055150999833254,0.08055150999833254,1e-10,pass,no
+ZL3b plant 12 words drawn/changed/detected,results/t1294/control/plants.csv:13,393/390/1,393/390/1,exact,pass,no
+ZL3b plant 13 D,results/t1294/control/plants.csv:14,0.08332498781986081,0.08332498781986081,1e-10,pass,no
+ZL3b plant 13 words drawn/changed/detected,results/t1294/control/plants.csv:14,399/396/1,399/396/1,exact,pass,no
+ZL3b plant 14 D,results/t1294/control/plants.csv:15,0.08334103212272949,0.08334103212272949,1e-10,pass,no
+ZL3b plant 14 words drawn/changed/detected,results/t1294/control/plants.csv:15,399/398/1,399/398/1,exact,pass,no
+ZL3b plant 15 D,results/t1294/control/plants.csv:16,0.08876449810113951,0.08876449810113951,1e-10,pass,no
+ZL3b plant 15 words drawn/changed/detected,results/t1294/control/plants.csv:16,372/370/1,372/370/1,exact,pass,no
+ZL3b plant 16 D,results/t1294/control/plants.csv:17,0.08305002785016773,0.08305002785016773,1e-10,pass,no
+ZL3b plant 16 words drawn/changed/detected,results/t1294/control/plants.csv:17,373/371/1,373/371/1,exact,pass,no
+ZL3b plant 17 D,results/t1294/control/plants.csv:18,0.0845292630573187,0.0845292630573187,1e-10,pass,no
+ZL3b plant 17 words drawn/changed/detected,results/t1294/control/plants.csv:18,389/384/1,389/384/1,exact,pass,no
+ZL3b plant 18 D,results/t1294/control/plants.csv:19,0.08669832133464116,0.08669832133464116,1e-10,pass,no
+ZL3b plant 18 words drawn/changed/detected,results/t1294/control/plants.csv:19,400/397/1,400/397/1,exact,pass,no
+ZL3b plant 19 D,results/t1294/control/plants.csv:20,0.08219216973618498,0.08219216973618498,1e-10,pass,no
+ZL3b plant 19 words drawn/changed/detected,results/t1294/control/plants.csv:20,379/378/1,379/378/1,exact,pass,no
+ZL3b plant 20 D,results/t1294/control/plants.csv:21,0.08875992436997077,0.08875992436997077,1e-10,pass,no
+ZL3b plant 20 words drawn/changed/detected,results/t1294/control/plants.csv:21,412/411/1,412/411/1,exact,pass,no
+IT2a plant 1 D,results/t1294/control/plants.csv:22,0.09089315101064947,0.09089315101064947,1e-10,pass,no
+IT2a plant 1 words drawn/changed/detected,results/t1294/control/plants.csv:22,389/388/1,389/388/1,exact,pass,no
+IT2a plant 2 D,results/t1294/control/plants.csv:23,0.08516798740231495,0.08516798740231495,1e-10,pass,no
+IT2a plant 2 words drawn/changed/detected,results/t1294/control/plants.csv:23,379/377/1,379/377/1,exact,pass,no
+IT2a plant 3 D,results/t1294/control/plants.csv:24,0.08972399184691474,0.08972399184691474,1e-10,pass,no
+IT2a plant 3 words drawn/changed/detected,results/t1294/control/plants.csv:24,400/399/1,400/399/1,exact,pass,no
+IT2a plant 4 D,results/t1294/control/plants.csv:25,0.09315813042618959,0.09315813042618959,1e-10,pass,no
+IT2a plant 4 words drawn/changed/detected,results/t1294/control/plants.csv:25,406/402/1,406/402/1,exact,pass,no
+IT2a plant 5 D,results/t1294/control/plants.csv:26,0.09406394144557279,0.09406394144557279,1e-10,pass,no
+IT2a plant 5 words drawn/changed/detected,results/t1294/control/plants.csv:26,411/410/1,411/410/1,exact,pass,no
+IT2a plant 6 D,results/t1294/control/plants.csv:27,0.09448897596416463,0.09448897596416463,1e-10,pass,no
+IT2a plant 6 words drawn/changed/detected,results/t1294/control/plants.csv:27,388/386/1,388/386/1,exact,pass,no
+IT2a plant 7 D,results/t1294/control/plants.csv:28,0.08719780612388492,0.08719780612388492,1e-10,pass,no
+IT2a plant 7 words drawn/changed/detected,results/t1294/control/plants.csv:28,392/392/1,392/392/1,exact,pass,no
+IT2a plant 8 D,results/t1294/control/plants.csv:29,0.08598213701066985,0.08598213701066985,1e-10,pass,no
+IT2a plant 8 words drawn/changed/detected,results/t1294/control/plants.csv:29,384/381/1,384/381/1,exact,pass,no
+IT2a plant 9 D,results/t1294/control/plants.csv:30,0.09830234855177515,0.09830234855177515,1e-10,pass,no
+IT2a plant 9 words drawn/changed/detected,results/t1294/control/plants.csv:30,406/402/1,406/402/1,exact,pass,no
+IT2a plant 10 D,results/t1294/control/plants.csv:31,0.090120227196509,0.090120227196509,1e-10,pass,no
+IT2a plant 10 words drawn/changed/detected,results/t1294/control/plants.csv:31,396/393/1,396/393/1,exact,pass,no
+IT2a plant 11 D,results/t1294/control/plants.csv:32,0.08808563713865153,0.08808563713865153,1e-10,pass,no
+IT2a plant 11 words drawn/changed/detected,results/t1294/control/plants.csv:32,379/374/1,379/374/1,exact,pass,no
+IT2a plant 12 D,results/t1294/control/plants.csv:33,0.09104062535717833,0.09104062535717833,1e-10,pass,no
+IT2a plant 12 words drawn/changed/detected,results/t1294/control/plants.csv:33,369/368/1,369/368/1,exact,pass,no
+IT2a plant 13 D,results/t1294/control/plants.csv:34,0.09134190541177584,0.09134190541177584,1e-10,pass,no
+IT2a plant 13 words drawn/changed/detected,results/t1294/control/plants.csv:34,396/395/1,396/395/1,exact,pass,no
+IT2a plant 14 D,results/t1294/control/plants.csv:35,0.08783091262885137,0.08783091262885137,1e-10,pass,no
+IT2a plant 14 words drawn/changed/detected,results/t1294/control/plants.csv:35,398/394/1,398/394/1,exact,pass,no
+IT2a plant 15 D,results/t1294/control/plants.csv:36,0.08926661211747486,0.08926661211747486,1e-10,pass,no
+IT2a plant 15 words drawn/changed/detected,results/t1294/control/plants.csv:36,381/381/1,381/381/1,exact,pass,no
+IT2a plant 16 D,results/t1294/control/plants.csv:37,0.09602717080275475,0.09602717080275475,1e-10,pass,no
+IT2a plant 16 words drawn/changed/detected,results/t1294/control/plants.csv:37,397/394/1,397/394/1,exact,pass,no
+IT2a plant 17 D,results/t1294/control/plants.csv:38,0.08943619366646446,0.08943619366646446,1e-10,pass,no
+IT2a plant 17 words drawn/changed/detected,results/t1294/control/plants.csv:38,396/393/1,396/393/1,exact,pass,no
+IT2a plant 18 D,results/t1294/control/plants.csv:39,0.08801026065363265,0.08801026065363265,1e-10,pass,no
+IT2a plant 18 words drawn/changed/detected,results/t1294/control/plants.csv:39,408/408/1,408/408/1,exact,pass,no
+IT2a plant 19 D,results/t1294/control/plants.csv:40,0.09463701021548447,0.09463701021548447,1e-10,pass,no
+IT2a plant 19 words drawn/changed/detected,results/t1294/control/plants.csv:40,389/385/1,389/385/1,exact,pass,no
+IT2a plant 20 D,results/t1294/control/plants.csv:41,0.09105221337690478,0.09105221337690478,1e-10,pass,no
+IT2a plant 20 words drawn/changed/detected,results/t1294/control/plants.csv:41,397/392/1,397/392/1,exact,pass,no
+ZL3b contrast 79-80,results/t1294/contrasts.csv:2,0.8021219495;0.7210764739;0.8173940035;0.0810454756,0.8021219495;0.7210764739;0.8173940035;0.0810454756,1e-10,pass,no
+ZL3b contrast 78-81,results/t1294/contrasts.csv:3,0.8210793449;0.7054784863;0.7910115979;0.1156008585,0.8210793449;0.7054784863;0.7910115979;0.1156008585,1e-10,pass,no
+ZL3b contrast 77-82,results/t1294/contrasts.csv:4,0.8457784047;0.7215428898;0.7950284666;0.1242355149,0.8457784047;0.7215428898;0.7950284666;0.1242355149,1e-10,pass,no
+ZL3b contrast 76-83,results/t1294/contrasts.csv:5,0.8168818905;0.7278301268;0.7288372468;0.0890517637,0.8168818905;0.7278301268;0.7288372468;0.0890517637,1e-10,pass,no
+ZL3b contrast 100-101,results/t1294/contrasts.csv:6,0.5515525484;0.5538720255;0.6812781196;-0.0023194771,0.5515525484;0.5538720255;0.6812781196;-0.0023194771,1e-10,pass,no
+ZL3b contrast 108-111,results/t1294/contrasts.csv:7,0.7311769251;0.6416300408;0.7201490466;0.0895468844,0.7311769251;0.6416300408;0.7201490466;0.0895468844,1e-10,pass,no
+ZL3b contrast 107-112,results/t1294/contrasts.csv:8,0.6546259115;0.5657132237;0.6795006555;0.0889126879,0.6546259115;0.5657132237;0.6795006555;0.0889126879,1e-10,pass,no
+ZL3b contrast 106-113,results/t1294/contrasts.csv:9,0.7182993915;0.6451790172;0.6953487025;0.0731203743,0.7182993915;0.6451790172;0.6953487025;0.0731203743,1e-10,pass,no
+ZL3b contrast 105-114,results/t1294/contrasts.csv:10,0.6614336620;0.6802521629;0.7225457818;-0.0188185010,0.6614336620;0.6802521629;0.7225457818;-0.0188185010,1e-10,pass,no
+IT2a contrast 79-80,results/t1294/contrasts.csv:11,0.7960969029;0.7180780241;0.8197371983;0.0780188788,0.7960969029;0.7180780241;0.8197371983;0.0780188788,1e-10,pass,no
+IT2a contrast 78-81,results/t1294/contrasts.csv:12,0.8079579177;0.7037597171;0.8058648862;0.1041982006,0.8079579177;0.7037597171;0.8058648862;0.1041982006,1e-10,pass,no
+IT2a contrast 77-82,results/t1294/contrasts.csv:13,0.8385655145;0.6956593654;0.7947232509;0.1429061491,0.8385655145;0.6956593654;0.7947232509;0.1429061491,1e-10,pass,no
+IT2a contrast 76-83,results/t1294/contrasts.csv:14,0.8306774313;0.7260537917;0.7285790466;0.1046236396,0.8306774313;0.7260537917;0.7285790466;0.1046236396,1e-10,pass,no
+IT2a contrast 100-101,results/t1294/contrasts.csv:15,0.5481596943;0.5403716047;0.6450704000;0.0077880897,0.5481596943;0.5403716047;0.6450704000;0.0077880897,1e-10,pass,no
+IT2a contrast 108-111,results/t1294/contrasts.csv:16,0.7295712843;0.6293482817;0.7303343142;0.1002230026,0.7295712843;0.6293482817;0.7303343142;0.1002230026,1e-10,pass,no
+IT2a contrast 107-112,results/t1294/contrasts.csv:17,0.6514578067;0.5591212137;0.6833092654;0.0923365930,0.6514578067;0.5591212137;0.6833092654;0.0923365930,1e-10,pass,no
+IT2a contrast 106-113,results/t1294/contrasts.csv:18,0.7087043242;0.6305453171;0.6906882284;0.0781590071,0.7087043242;0.6305453171;0.6906882284;0.0781590071,1e-10,pass,no
+IT2a contrast 105-114,results/t1294/contrasts.csv:19,0.6422630490;0.6541808464;0.6851353234;-0.0119177974,0.6422630490;0.6541808464;0.6851353234;-0.0119177974,1e-10,pass,no
+sheet numbers run inward from 1,results/t1294/plan.md:27,35 leaves,35 leaves,exact,pass,no
