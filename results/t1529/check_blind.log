@@ -1,0 +1,12 @@
+deciding 42, failing 9; all rows 54, failing 11
+FAIL ['A pos1 real %', '4.9', '4.6', 'exact', '4.6', 'yes', 'fail']
+FAIL ['A pos1 ratio', '0.40', '0.3840', '0.0154', '0.384', 'yes', 'fail']
+FAIL ['A pos2 real %', '16.8', '16.7', 'exact', '16.7', 'yes', 'fail']
+FAIL ['A pos4 real %', '16.3', '16.0', 'exact', '16.0', 'yes', 'fail']
+FAIL ['A pos4 shuffled %', '15.2', '14.8027', '0.3805', '14.80', 'yes', 'fail']
+FAIL ['B pos2 real %', '19.8', '19.9', 'exact', '19.9', 'yes', 'fail']
+FAIL ['B pos3 real %', '18.5', '18.3', 'exact', '18.3', 'yes', 'fail']
+FAIL ['B pos4 real %', '19.5', '19.3', 'exact', '19.3', 'yes', 'fail']
+FAIL ['F135 A pos1 ratio', '0.40', '0.3840', '0.0154', '', 'yes', 'fail']
+FAIL ['row clause: positions 2-4 in 0.9-1.1 (recount)', 'all', 'B2=1.13', '', '', 'no', 'fail']
+FAIL ['row clause: positions 2-4 in 0.9-1.1 (T137 printed)', 'all', 'B2=1.13', '', '', 'no', 'fail']

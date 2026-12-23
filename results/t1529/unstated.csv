@@ -1,0 +1,16 @@
+step,reviewed_code_convention,blind_choice,effect
+transliteration,ZL3b (t130_133.py and vx.py read it),same,none
+Currier language,page header $L,same,none
+lines used,paragraph loci only,same,"all text loci: position 1 A 0.61, B 0.68 (from 0.40, 0.56); call unchanged"
+braces,logged-era reader deleted {..} and its letters; committed reader keeps them,letters kept,"committed reader: all 8 real shares move by up to 0.5 point and 11 of 42 deciding rows fail; call unchanged"
+word filter,only words made of a-z are kept (words with ? or @ codes dropped before positions are counted),all words kept,"real shares move by up to 0.3 point (6 of 8 at the printed digit); call unchanged"
+first glyph,"ch, sh, cth, ckh, cph, cfh count as one glyph",same,"first character only: real shares move by up to 4.9 points; position 1 A 0.43, B 0.57; call unchanged"
+pages used,pages with at least 4 lines,all pages,none
+paragraph-first lines,included (T130 drops them),included,"dropped: position 1 A 0.38, B 0.61; call unchanged"
+pairing across paragraphs,"pairs and shuffle run over the whole page, across paragraphs",same,"within paragraphs: position 1 A 0.45, B 0.75; call unchanged, B closer to the 0.8 bar"
+word position,counted from the line start after filtering; both lines must reach position k,same,none
+<-> and <~>,"<-> breaks a word; <~> is removed, joining the two sides",both break,none at the printed digit
+[x:y],first alternative,same,"second alternative: ratios move by up to 0.02"
+comma,word break,same,"joining at commas: ratios move by up to 0.08; call unchanged"
+rosette pages,fRos left out (page name pattern),included,"included: B pairs 2385 to 2395; no printed digit moves"
+draws and p,"200 shuffles of line order per page; p = (1 + draws <= real) / 201; seed = k",200 draws; same p; own seed,"under the reviewed seed all 32 table values come out at the printed digit (exploratory)"

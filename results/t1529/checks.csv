@@ -1,0 +1,55 @@
+name,t137,recount,tolerance,committed_loader,deciding,pass
+A pos1 real %,4.9,4.9,exact,4.7,yes,pass
+A pos1 shuffled %,12.2,12.2443,0.3788,12.18,yes,pass
+A pos1 ratio,0.40,0.3962,0.0156,0.387,yes,pass
+A pos1 p,0.005,0.0050,0.0204,0.005,yes,pass
+A pos2 real %,16.8,16.8,exact,16.6,yes,pass
+A pos2 shuffled %,16.9,16.9663,0.4016,16.87,yes,pass
+A pos2 ratio,0.99,0.9885,0.0255,0.982,yes,pass
+A pos2 p,0.433,0.4080,0.1979,0.353,yes,pass
+A pos3 real %,15.1,15.1,exact,15.3,yes,pass
+A pos3 shuffled %,15.4,15.4426,0.3598,15.31,yes,pass
+A pos3 ratio,0.98,0.9796,0.0247,0.998,yes,pass
+A pos3 p,0.383,0.3234,0.1913,0.488,yes,pass
+A pos4 real %,16.3,16.3,exact,15.8,yes,pass
+A pos4 shuffled %,15.2,15.0963,0.3801,14.80,yes,pass
+A pos4 ratio,1.08,1.0820,0.0287,1.067,yes,pass
+A pos4 p,0.910,0.9353,0.1072,0.900,yes,pass
+B pos1 real %,8.1,8.1,exact,8.3,yes,pass
+B pos1 shuffled %,14.3,14.4111,0.3192,14.46,yes,pass
+B pos1 ratio,0.56,0.5615,0.0155,0.577,yes,pass
+B pos1 p,0.005,0.0050,0.0204,0.005,yes,pass
+B pos2 real %,19.8,19.8,exact,19.9,yes,pass
+B pos2 shuffled %,17.4,17.4269,0.3255,17.50,yes,pass
+B pos2 ratio,1.13,1.1346,0.0229,1.135,yes,pass
+B pos2 p,1.000,1.0000,0.0204,1.000,yes,pass
+B pos3 real %,18.5,18.5,exact,18.4,yes,pass
+B pos3 shuffled %,17.5,17.4090,0.3357,17.40,yes,pass
+B pos3 ratio,1.06,1.0628,0.0224,1.058,yes,pass
+B pos3 p,0.940,0.9403,0.0954,0.920,yes,pass
+B pos4 real %,19.5,19.5,exact,19.4,yes,pass
+B pos4 shuffled %,17.7,17.6082,0.3260,17.69,yes,pass
+B pos4 ratio,1.10,1.1061,0.0223,1.096,yes,pass
+B pos4 p,1.000,0.9900,0.0349,0.985,yes,pass
+F135 A pos1 ratio,0.40,0.3962,0.0156,,yes,pass
+F135 A pos1 p,0.005,0.0050,0.0204,,yes,pass
+F135 B pos1 ratio,0.56,0.5615,0.0155,,yes,pass
+F135 B pos1 p,0.005,0.0050,0.0204,,yes,pass
+F135 A pos2-4 low ratio,0.98,0.9796,0.0247,,yes,pass
+F135 A pos2-4 high ratio,1.08,1.0820,0.0287,,yes,pass
+F135 B pos2-4 low ratio,1.06,1.0628,0.0224,,yes,pass
+F135 B pos2-4 high ratio,1.13,1.1346,0.0229,,yes,pass
+call: no position 2-4 avoids,none,none,,,yes,pass
+call: position 1 avoids,A or B,A B,,,yes,pass
+call: no position 2-4 avoids (committed loader),none,none,,,no,pass
+call: position 1 avoids (committed loader),A or B,A B,,,no,pass
+row clause: positions 2-4 in 0.9-1.1 (recount),all,B2=1.13 B4=1.11,,,no,fail
+row clause: positions 2-4 in 0.9-1.1 (T137 printed),all,B2=1.13,,,no,fail
+A pos1 pairs,not printed,1443,,1443,no,pass
+A pos2 pairs,not printed,1431,,1431,no,pass
+A pos3 pairs,not printed,1375,,1375,no,pass
+A pos4 pairs,not printed,1255,,1253,no,pass
+B pos1 pairs,not printed,2385,,2384,no,pass
+B pos2 pairs,not printed,2367,,2367,no,pass
+B pos3 pairs,not printed,2351,,2351,no,pass
+B pos4 pairs,not printed,2290,,2290,no,pass
