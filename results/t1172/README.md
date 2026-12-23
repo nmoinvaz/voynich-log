@@ -36,7 +36,7 @@ numbers come from. It does not hold for GC2a A, which changes -.040022
 | `joins control --mutate=threshold` | 1 | `strict threshold` |
 | `joins control --mutate=prior` | 1 | `T723 gate` |
 | `py scripts/t1172_t727_graph.py` | 0 | `replay/t727.svg`, `replay/graph.txt` |
-| `py scripts/t1172_compare.py > compare.md` | 0 | the table below, 113 rows, 1 `NO` (the wording limit) |
+| `py scripts/t1172_compare.py` | 0 | prints the table below, 113 rows, 1 `NO` (the wording limit) |
 
 The graph copy first ran before `replay/tables.md` had been written, because a
 shell filter in the run wrapper failed. It stopped with `missing contrast`,
