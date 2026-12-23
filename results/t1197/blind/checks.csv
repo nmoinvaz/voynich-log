@@ -1,0 +1,345 @@
+file:line,table,row,column,kind,t637,t1197,tolerance,status
+results/t637/t637.md:7,agree,ZL|IT2a,Equal-count tokens,exact,19719,19755,,FAIL
+results/t637/t637.md:7,agree,ZL|IT2a,Identity,exact,0.918,0.917,,FAIL
+results/t637/t637.md:8,agree,IT2a|ZL,Equal-count tokens,exact,18299,18299,,ok
+results/t637/t637.md:8,agree,IT2a|ZL,Identity,exact,0.914,0.914,,ok
+results/t637/t637.md:16,loss,?|first,Lines,exact,30,30,,ok
+results/t637/t637.md:16,loss,?|first,First,exact,1/30,1/30,,ok
+results/t637/t637.md:16,loss,?|first,Rest,exact,4/149,4/149,,ok
+results/t637/t637.md:16,loss,?|first,Dropped,exact,0,0,,ok
+results/t637/t637.md:16,loss,?|first,Promoted,exact,1,1,,ok
+results/t637/t637.md:17,loss,?|later,Lines,exact,65,65,,ok
+results/t637/t637.md:17,loss,?|later,First,exact,0/65,0/65,,ok
+results/t637/t637.md:17,loss,?|later,Rest,exact,11/307,11/307,,ok
+results/t637/t637.md:17,loss,?|later,Dropped,exact,0,0,,ok
+results/t637/t637.md:17,loss,?|later,Promoted,exact,0,0,,ok
+results/t637/t637.md:18,loss,A|first,Lines,exact,233,233,,ok
+results/t637/t637.md:18,loss,A|first,First,exact,5/233,5/233,,ok
+results/t637/t637.md:18,loss,A|first,Rest,exact,74/1714,74/1714,,ok
+results/t637/t637.md:18,loss,A|first,Dropped,exact,0,0,,ok
+results/t637/t637.md:18,loss,A|first,Promoted,exact,5,5,,ok
+results/t637/t637.md:19,loss,A|later,Lines,exact,1324,1324,,ok
+results/t637/t637.md:19,loss,A|later,First,exact,35/1324,35/1324,,ok
+results/t637/t637.md:19,loss,A|later,Rest,exact,240/8304,240/8304,,ok
+results/t637/t637.md:19,loss,A|later,Dropped,exact,1,1,,ok
+results/t637/t637.md:19,loss,A|later,Promoted,exact,34,34,,ok
+results/t637/t637.md:20,loss,B|first,Lines,exact,517,521,,FAIL
+results/t637/t637.md:20,loss,B|first,First,exact,9/517,10/521,,FAIL
+results/t637/t637.md:20,loss,B|first,Rest,exact,85/5056,85/5066,,FAIL
+results/t637/t637.md:20,loss,B|first,Dropped,exact,0,0,,ok
+results/t637/t637.md:20,loss,B|first,Promoted,exact,9,10,,FAIL
+results/t637/t637.md:21,loss,B|later,Lines,exact,1950,1957,,FAIL
+results/t637/t637.md:21,loss,B|later,First,exact,22/1950,23/1957,,FAIL
+results/t637/t637.md:21,loss,B|later,Rest,exact,199/17014,201/17033,,FAIL
+results/t637/t637.md:21,loss,B|later,Dropped,exact,2,2,,ok
+results/t637/t637.md:21,loss,B|later,Promoted,exact,20,21,,FAIL
+results/t637/t637.md:27,share,A|All|y,Open / total,exact,229/673,229/673,,ok
+results/t637/t637.md:27,share,A|All|y,GC share,exact,34.027%,34.027%,,ok
+results/t637/t637.md:27,share,A|All|y,Null share,exact,14.689%,14.689%,,ok
+results/t637/t637.md:27,share,A|All|y,z,exact,+15.16,+15.16,,ok
+results/t637/t637.md:27,share,A|All|y,ZL share,exact,32.812%,32.766%,,FAIL
+results/t637/t637.md:27,share,A|All|y,Change,exact,+3.70%,+3.85%,,FAIL
+results/t637/t637.md:27,share,A|All|y,Pass,exact,True,True,,ok
+results/t637/t637.md:28,share,A|All|t,Open / total,exact,134/331,134/331,,ok
+results/t637/t637.md:28,share,A|All|t,GC share,exact,40.483%,40.483%,,ok
+results/t637/t637.md:28,share,A|All|t,Null share,exact,14.554%,14.554%,,ok
+results/t637/t637.md:28,share,A|All|t,z,exact,+13.81,+13.81,,ok
+results/t637/t637.md:28,share,A|All|t,ZL share,exact,38.596%,38.776%,,FAIL
+results/t637/t637.md:28,share,A|All|t,Change,exact,+4.89%,+4.40%,,FAIL
+results/t637/t637.md:28,share,A|All|t,Pass,exact,True,True,,ok
+results/t637/t637.md:29,share,A|All|ch,Open / total,exact,82/2170,82/2170,,ok
+results/t637/t637.md:29,share,A|All|ch,GC share,exact,3.779%,3.779%,,ok
+results/t637/t637.md:29,share,A|All|ch,Null share,exact,14.018%,14.018%,,ok
+results/t637/t637.md:29,share,A|All|ch,z,exact,-15.96,-15.96,,ok
+results/t637/t637.md:29,share,A|All|ch,ZL share,exact,3.686%,3.394%,,FAIL
+results/t637/t637.md:29,share,A|All|ch,Change,exact,+2.51%,+11.35%,,FAIL
+results/t637/t637.md:29,share,A|All|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,Open / total,exact,225/592,225/592,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,GC share,exact,38.007%,38.007%,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,Null share,exact,15.134%,15.134%,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,z,exact,+16.65,+16.65,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,ZL share,exact,37.073%,37.073%,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,Change,exact,+2.52%,+2.52%,,ok
+results/t637/t637.md:30,share,A|Paragraph later|y,Pass,exact,True,True,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,Open / total,exact,81/244,81/244,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,GC share,exact,33.197%,33.197%,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,Null share,exact,14.483%,14.483%,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,z,exact,+8.56,+8.56,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,ZL share,exact,31.102%,31.102%,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,Change,exact,+6.73%,+6.73%,,ok
+results/t637/t637.md:31,share,A|Paragraph later|t,Pass,exact,True,True,,ok
+results/t637/t637.md:32,share,A|Paragraph later|ch,Open / total,exact,82/1913,82/1913,,ok
+results/t637/t637.md:32,share,A|Paragraph later|ch,GC share,exact,4.286%,4.286%,,ok
+results/t637/t637.md:32,share,A|Paragraph later|ch,Null share,exact,14.176%,14.176%,,ok
+results/t637/t637.md:32,share,A|Paragraph later|ch,z,exact,-14.50,-14.50,,ok
+results/t637/t637.md:32,share,A|Paragraph later|ch,ZL share,exact,4.189%,3.858%,,FAIL
+results/t637/t637.md:32,share,A|Paragraph later|ch,Change,exact,+2.33%,+11.10%,,FAIL
+results/t637/t637.md:32,share,A|Paragraph later|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,Open / total,exact,4/81,4/81,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,GC share,exact,4.938%,4.938%,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,Null share,exact,11.439%,11.439%,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,z,exact,-1.93,-1.93,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,ZL share,exact,3.371%,3.333%,,FAIL
+results/t637/t637.md:33,share,A|Paragraph first|y,Change,exact,—,—,,ok
+results/t637/t637.md:33,share,A|Paragraph first|y,Pass,exact,—,—,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,Open / total,exact,53/87,53/87,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,GC share,exact,60.920%,60.920%,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,Null share,exact,14.751%,14.751%,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,z,exact,+12.59,+12.59,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,ZL share,exact,60.227%,60.674%,,FAIL
+results/t637/t637.md:34,share,A|Paragraph first|t,Change,exact,—,—,,ok
+results/t637/t637.md:34,share,A|Paragraph first|t,Pass,exact,—,—,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,Open / total,exact,0/257,0/257,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,GC share,exact,0.000%,0.000%,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,Null share,exact,12.845%,12.845%,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,z,exact,-6.81,-6.81,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,ZL share,exact,0.000%,0.000%,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,Change,exact,—,—,,ok
+results/t637/t637.md:35,share,A|Paragraph first|ch,Pass,exact,—,—,,ok
+results/t637/t637.md:36,share,B|All|y,Open / total,exact,351/999,353/1002,,FAIL
+results/t637/t637.md:36,share,B|All|y,GC share,exact,35.135%,35.230%,,FAIL
+results/t637/t637.md:36,share,B|All|y,Null share,exact,10.900%,10.941%,,FAIL
+results/t637/t637.md:36,share,B|All|y,z,exact,+26.08,+26.15,,FAIL
+results/t637/t637.md:36,share,B|All|y,ZL share,exact,36.523%,36.364%,,FAIL
+results/t637/t637.md:36,share,B|All|y,Change,exact,-3.80%,-3.12%,,FAIL
+results/t637/t637.md:36,share,B|All|y,Pass,exact,True,True,,ok
+results/t637/t637.md:37,share,B|All|t,Open / total,exact,249/618,251/621,,FAIL
+results/t637/t637.md:37,share,B|All|t,GC share,exact,40.291%,40.419%,,FAIL
+results/t637/t637.md:37,share,B|All|t,Null share,exact,10.391%,10.446%,,FAIL
+results/t637/t637.md:37,share,B|All|t,z,exact,+25.18,+25.27,,FAIL
+results/t637/t637.md:37,share,B|All|t,ZL share,exact,41.008%,41.098%,,FAIL
+results/t637/t637.md:37,share,B|All|t,Change,exact,-1.75%,-1.65%,,FAIL
+results/t637/t637.md:37,share,B|All|t,Pass,exact,True,True,,ok
+results/t637/t637.md:38,share,B|All|ch,Open / total,exact,62/3537,63/3542,,FAIL
+results/t637/t637.md:38,share,B|All|ch,GC share,exact,1.753%,1.779%,,FAIL
+results/t637/t637.md:38,share,B|All|ch,Null share,exact,10.127%,10.153%,,FAIL
+results/t637/t637.md:38,share,B|All|ch,z,exact,-18.19,-18.18,,FAIL
+results/t637/t637.md:38,share,B|All|ch,ZL share,exact,1.780%,1.831%,,FAIL
+results/t637/t637.md:38,share,B|All|ch,Change,exact,-1.55%,-2.86%,,FAIL
+results/t637/t637.md:38,share,B|All|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:39,share,B|Paragraph later|y,Open / total,exact,344/856,346/859,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,GC share,exact,40.187%,40.279%,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,Null share,exact,11.144%,11.191%,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,z,exact,+28.74,+28.80,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,ZL share,exact,41.351%,41.128%,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,Change,exact,-2.81%,-2.06%,,FAIL
+results/t637/t637.md:39,share,B|Paragraph later|y,Pass,exact,True,True,,ok
+results/t637/t637.md:40,share,B|Paragraph later|t,Open / total,exact,134/411,135/413,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,GC share,exact,32.603%,32.688%,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,Null share,exact,10.779%,10.824%,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,z,exact,+14.86,+14.91,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,ZL share,exact,33.907%,33.902%,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,Change,exact,-3.84%,-3.58%,,FAIL
+results/t637/t637.md:40,share,B|Paragraph later|t,Pass,exact,True,True,,ok
+results/t637/t637.md:41,share,B|Paragraph later|ch,Open / total,exact,60/2979,61/2982,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,GC share,exact,2.014%,2.046%,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,Null share,exact,10.310%,10.330%,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,z,exact,-16.49,-16.46,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,ZL share,exact,1.990%,2.083%,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,Change,exact,+1.23%,-1.78%,,FAIL
+results/t637/t637.md:41,share,B|Paragraph later|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,Open / total,exact,7/143,7/143,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,GC share,exact,4.895%,4.895%,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,Null share,exact,9.441%,9.441%,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,z,exact,-1.93,-1.93,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,ZL share,exact,4.688%,4.688%,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,Change,exact,—,—,,ok
+results/t637/t637.md:42,share,B|Paragraph first|y,Pass,exact,—,—,,ok
+results/t637/t637.md:43,share,B|Paragraph first|t,Open / total,exact,115/207,116/208,,FAIL
+results/t637/t637.md:43,share,B|Paragraph first|t,GC share,exact,55.556%,55.769%,,FAIL
+results/t637/t637.md:43,share,B|Paragraph first|t,Null share,exact,9.621%,9.695%,,FAIL
+results/t637/t637.md:43,share,B|Paragraph first|t,z,exact,+22.79,+22.85,,FAIL
+results/t637/t637.md:43,share,B|Paragraph first|t,ZL share,exact,56.383%,56.545%,,FAIL
+results/t637/t637.md:43,share,B|Paragraph first|t,Change,exact,—,—,,ok
+results/t637/t637.md:43,share,B|Paragraph first|t,Pass,exact,—,—,,ok
+results/t637/t637.md:44,share,B|Paragraph first|ch,Open / total,exact,2/558,2/560,,FAIL
+results/t637/t637.md:44,share,B|Paragraph first|ch,GC share,exact,0.358%,0.357%,,FAIL
+results/t637/t637.md:44,share,B|Paragraph first|ch,Null share,exact,9.152%,9.209%,,FAIL
+results/t637/t637.md:44,share,B|Paragraph first|ch,z,exact,-7.71,-7.75,,FAIL
+results/t637/t637.md:44,share,B|Paragraph first|ch,ZL share,exact,0.440%,0.219%,,FAIL
+results/t637/t637.md:44,share,B|Paragraph first|ch,Change,exact,—,—,,ok
+results/t637/t637.md:44,share,B|Paragraph first|ch,Pass,exact,—,—,,ok
+results/t637/t637.md:52,orig,A|All|y,Open / total,exact,226/658,226/658,,ok
+results/t637/t637.md:52,orig,A|All|y,GC share,exact,34.347%,34.347%,,ok
+results/t637/t637.md:52,orig,A|All|y,Null share,exact,14.678%,14.678%,,ok
+results/t637/t637.md:52,orig,A|All|y,z,exact,+15.26,+15.26,,ok
+results/t637/t637.md:52,orig,A|All|y,ZL share,exact,32.812%,32.766%,,FAIL
+results/t637/t637.md:52,orig,A|All|y,Change,exact,+4.68%,+4.82%,,FAIL
+results/t637/t637.md:52,orig,A|All|y,Pass,exact,True,True,,ok
+results/t637/t637.md:53,orig,A|All|t,Open / total,exact,134/326,134/326,,ok
+results/t637/t637.md:53,orig,A|All|t,GC share,exact,41.104%,41.104%,,ok
+results/t637/t637.md:53,orig,A|All|t,Null share,exact,14.562%,14.562%,,ok
+results/t637/t637.md:53,orig,A|All|t,z,exact,+14.03,+14.03,,ok
+results/t637/t637.md:53,orig,A|All|t,ZL share,exact,38.596%,38.776%,,FAIL
+results/t637/t637.md:53,orig,A|All|t,Change,exact,+6.50%,+6.01%,,FAIL
+results/t637/t637.md:53,orig,A|All|t,Pass,exact,True,True,,ok
+results/t637/t637.md:54,orig,A|All|ch,Open / total,exact,66/2124,66/2124,,ok
+results/t637/t637.md:54,orig,A|All|ch,GC share,exact,3.107%,3.107%,,ok
+results/t637/t637.md:54,orig,A|All|ch,Null share,exact,13.936%,13.936%,,ok
+results/t637/t637.md:54,orig,A|All|ch,z,exact,-16.72,-16.72,,ok
+results/t637/t637.md:54,orig,A|All|ch,ZL share,exact,3.686%,3.394%,,FAIL
+results/t637/t637.md:54,orig,A|All|ch,Change,exact,-15.71%,-8.44%,,FAIL
+results/t637/t637.md:54,orig,A|All|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,Open / total,exact,223/581,223/581,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,GC share,exact,38.382%,38.382%,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,Null share,exact,15.128%,15.128%,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,z,exact,+16.78,+16.78,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,ZL share,exact,37.073%,37.073%,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,Change,exact,+3.53%,+3.53%,,ok
+results/t637/t637.md:55,orig,A|Paragraph later|y,Pass,exact,True,True,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,Open / total,exact,81/240,81/240,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,GC share,exact,33.750%,33.750%,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,Null share,exact,14.485%,14.485%,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,z,exact,+8.74,+8.74,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,ZL share,exact,31.102%,31.102%,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,Change,exact,+8.51%,+8.51%,,ok
+results/t637/t637.md:56,orig,A|Paragraph later|t,Pass,exact,True,True,,ok
+results/t637/t637.md:57,orig,A|Paragraph later|ch,Open / total,exact,66/1871,66/1871,,ok
+results/t637/t637.md:57,orig,A|Paragraph later|ch,GC share,exact,3.528%,3.528%,,ok
+results/t637/t637.md:57,orig,A|Paragraph later|ch,Null share,exact,14.084%,14.084%,,ok
+results/t637/t637.md:57,orig,A|Paragraph later|ch,z,exact,-15.32,-15.32,,ok
+results/t637/t637.md:57,orig,A|Paragraph later|ch,ZL share,exact,4.189%,3.858%,,FAIL
+results/t637/t637.md:57,orig,A|Paragraph later|ch,Change,exact,-15.79%,-8.57%,,FAIL
+results/t637/t637.md:57,orig,A|Paragraph later|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:58,orig,B|All|y,Open / total,exact,350/995,352/998,,FAIL
+results/t637/t637.md:58,orig,B|All|y,GC share,exact,35.176%,35.271%,,FAIL
+results/t637/t637.md:58,orig,B|All|y,Null share,exact,10.899%,10.940%,,FAIL
+results/t637/t637.md:58,orig,B|All|y,z,exact,+26.08,+26.15,,FAIL
+results/t637/t637.md:58,orig,B|All|y,ZL share,exact,36.523%,36.364%,,FAIL
+results/t637/t637.md:58,orig,B|All|y,Change,exact,-3.69%,-3.01%,,FAIL
+results/t637/t637.md:58,orig,B|All|y,Pass,exact,True,True,,ok
+results/t637/t637.md:59,orig,B|All|t,Open / total,exact,249/610,251/613,,FAIL
+results/t637/t637.md:59,orig,B|All|t,GC share,exact,40.820%,40.946%,,FAIL
+results/t637/t637.md:59,orig,B|All|t,Null share,exact,10.393%,10.448%,,FAIL
+results/t637/t637.md:59,orig,B|All|t,z,exact,+25.47,+25.55,,FAIL
+results/t637/t637.md:59,orig,B|All|t,ZL share,exact,41.008%,41.098%,,FAIL
+results/t637/t637.md:59,orig,B|All|t,Change,exact,-0.46%,-0.37%,,FAIL
+results/t637/t637.md:59,orig,B|All|t,Pass,exact,True,True,,ok
+results/t637/t637.md:60,orig,B|All|ch,Open / total,exact,56/3504,56/3508,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,GC share,exact,1.598%,1.596%,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,Null share,exact,10.121%,10.135%,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,z,exact,-18.42,-18.45,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,ZL share,exact,1.780%,1.831%,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,Change,exact,-10.24%,-12.82%,,FAIL
+results/t637/t637.md:60,orig,B|All|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:61,orig,B|Paragraph later|y,Open / total,exact,343/853,345/856,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,GC share,exact,40.211%,40.304%,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,Null share,exact,11.144%,11.191%,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,z,exact,+28.72,+28.78,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,ZL share,exact,41.351%,41.128%,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,Change,exact,-2.76%,-2.00%,,FAIL
+results/t637/t637.md:61,orig,B|Paragraph later|y,Pass,exact,True,True,,ok
+results/t637/t637.md:62,orig,B|Paragraph later|t,Open / total,exact,134/408,135/410,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,GC share,exact,32.843%,32.927%,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,Null share,exact,10.783%,10.828%,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,z,exact,+14.97,+15.02,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,ZL share,exact,33.907%,33.902%,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,Change,exact,-3.14%,-2.88%,,FAIL
+results/t637/t637.md:62,orig,B|Paragraph later|t,Pass,exact,True,True,,ok
+results/t637/t637.md:63,orig,B|Paragraph later|ch,Open / total,exact,55/2951,55/2953,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,GC share,exact,1.864%,1.863%,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,Null share,exact,10.303%,10.310%,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,z,exact,-16.69,-16.71,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,ZL share,exact,1.990%,2.083%,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,Change,exact,-6.33%,-10.57%,,FAIL
+results/t637/t637.md:63,orig,B|Paragraph later|ch,Pass,exact,True,True,,ok
+results/t637/t637.md:69,t635,A,All,exact,1323,1323,,ok
+results/t637/t637.md:69,t635,A,Unequal,exact,1260,1260,,ok
+results/t637/t637.md:69,t635,A,Unequal MI,exact,0.39751,0.39751,,ok
+results/t637/t637.md:69,t635,A,Null MI,draw,0.31338,0.313169,0.000753,ok
+results/t637/t637.md:69,t635,A,MI z,draw,+7.015,7.225866,0.418065,ok
+results/t637/t637.md:69,t635,A,Gallows pairs,exact,10,10,,ok
+results/t637/t637.md:69,t635,A,Expected,exact,23.458,23.458,,ok
+results/t637/t637.md:69,t635,A,O/E,exact,0.426,0.426,,ok
+results/t637/t637.md:69,t635,A,Above 1.3 / 10,exact,9,9,,ok
+results/t637/t637.md:70,t635,B,All,exact,1948,1955,,FAIL
+results/t637/t637.md:70,t635,B,Unequal,exact,1778,1784,,FAIL
+results/t637/t637.md:70,t635,B,Unequal MI,exact,0.36714,0.36757,,FAIL
+results/t637/t637.md:70,t635,B,Null MI,draw,0.26452,0.264219,0.000528,ok
+results/t637/t637.md:70,t635,B,MI z,draw,+12.695,12.562239,0.615642,ok
+results/t637/t637.md:70,t635,B,Gallows pairs,exact,51,51,,ok
+results/t637/t637.md:70,t635,B,Expected,exact,46.995,47.086,,FAIL
+results/t637/t637.md:70,t635,B,O/E,exact,1.085,1.083,,FAIL
+results/t637/t637.md:70,t635,B,Above 1.3 / 10,exact,9,9,,ok
+results/t637/t637.md:74,pairs,A|o|q,Observed,exact,73,73,,ok
+results/t637/t637.md:74,pairs,A|o|q,Expected,exact,35.868,35.868,,ok
+results/t637/t637.md:74,pairs,A|o|q,O/E,exact,2.035,2.035,,ok
+results/t637/t637.md:74,pairs,A|o|q,Reverse O/E,exact,1.134,1.134,,ok
+results/t637/t637.md:75,pairs,A|q|ch,Observed,exact,31,31,,ok
+results/t637/t637.md:75,pairs,A|q|ch,Expected,exact,12.802,12.802,,ok
+results/t637/t637.md:75,pairs,A|q|ch,O/E,exact,2.422,2.422,,ok
+results/t637/t637.md:75,pairs,A|q|ch,Reverse O/E,exact,1.217,1.217,,ok
+results/t637/t637.md:76,pairs,A|y|o,Observed,exact,60,60,,ok
+results/t637/t637.md:76,pairs,A|y|o,Expected,exact,37.977,37.977,,ok
+results/t637/t637.md:76,pairs,A|y|o,O/E,exact,1.580,1.580,,ok
+results/t637/t637.md:76,pairs,A|y|o,Reverse O/E,exact,0.972,0.972,,ok
+results/t637/t637.md:77,pairs,A|k|d,Observed,exact,24,24,,ok
+results/t637/t637.md:77,pairs,A|k|d,Expected,exact,10.474,10.474,,ok
+results/t637/t637.md:77,pairs,A|k|d,O/E,exact,2.291,2.291,,ok
+results/t637/t637.md:77,pairs,A|k|d,Reverse O/E,exact,1.307,1.307,,ok
+results/t637/t637.md:78,pairs,A|d|t,Observed,exact,24,24,,ok
+results/t637/t637.md:78,pairs,A|d|t,Expected,exact,13.316,13.316,,ok
+results/t637/t637.md:78,pairs,A|d|t,O/E,exact,1.802,1.802,,ok
+results/t637/t637.md:78,pairs,A|d|t,Reverse O/E,exact,1.368,1.368,,ok
+results/t637/t637.md:79,pairs,A|t|o,Observed,exact,32,32,,ok
+results/t637/t637.md:79,pairs,A|t|o,Expected,exact,20.839,20.839,,ok
+results/t637/t637.md:79,pairs,A|t|o,O/E,exact,1.536,1.536,,ok
+results/t637/t637.md:79,pairs,A|t|o,Reverse O/E,exact,1.628,1.628,,ok
+results/t637/t637.md:80,pairs,A|d|q,Observed,exact,38,38,,ok
+results/t637/t637.md:80,pairs,A|d|q,Expected,exact,26.359,26.359,,ok
+results/t637/t637.md:80,pairs,A|d|q,O/E,exact,1.442,1.442,,ok
+results/t637/t637.md:80,pairs,A|d|q,Reverse O/E,exact,0.933,0.933,,ok
+results/t637/t637.md:81,pairs,A|d|sh,Observed,exact,25,25,,ok
+results/t637/t637.md:81,pairs,A|d|sh,Expected,exact,13.202,13.202,,ok
+results/t637/t637.md:81,pairs,A|d|sh,O/E,exact,1.894,1.894,,ok
+results/t637/t637.md:81,pairs,A|d|sh,Reverse O/E,exact,0.815,0.815,,ok
+results/t637/t637.md:82,pairs,A|y|d,Observed,exact,43,43,,ok
+results/t637/t637.md:82,pairs,A|y|d,Expected,exact,34.191,34.191,,ok
+results/t637/t637.md:82,pairs,A|y|d,O/E,exact,1.258,1.258,,ok
+results/t637/t637.md:82,pairs,A|y|d,Reverse O/E,exact,0.793,0.793,,ok
+results/t637/t637.md:83,pairs,A|t|y,Observed,exact,33,33,,ok
+results/t637/t637.md:83,pairs,A|t|y,Expected,exact,23.043,23.043,,ok
+results/t637/t637.md:83,pairs,A|t|y,O/E,exact,1.432,1.432,,ok
+results/t637/t637.md:83,pairs,A|t|y,Reverse O/E,exact,0.958,0.958,,ok
+results/t637/t637.md:84,pairs,B|d|q,Observed,exact,77,77,,ok
+results/t637/t637.md:84,pairs,B|d|q,Expected,exact,43.256,43.256,,ok
+results/t637/t637.md:84,pairs,B|d|q,O/E,exact,1.780,1.780,,ok
+results/t637/t637.md:84,pairs,B|d|q,Reverse O/E,exact,1.139,1.139,,ok
+results/t637/t637.md:85,pairs,B|q|ch,Observed,exact,31,32,,FAIL
+results/t637/t637.md:85,pairs,B|q|ch,Expected,exact,9.079,9.170,,FAIL
+results/t637/t637.md:85,pairs,B|q|ch,O/E,exact,3.414,3.490,,FAIL
+results/t637/t637.md:85,pairs,B|q|ch,Reverse O/E,exact,1.194,1.194,,ok
+results/t637/t637.md:86,pairs,B|p|o,Observed,exact,59,59,,ok
+results/t637/t637.md:86,pairs,B|p|o,Expected,exact,29.189,29.189,,ok
+results/t637/t637.md:86,pairs,B|p|o,O/E,exact,2.021,2.021,,ok
+results/t637/t637.md:86,pairs,B|p|o,Reverse O/E,exact,0.395,0.395,,ok
+results/t637/t637.md:87,pairs,B|q|sh,Observed,exact,29,29,,ok
+results/t637/t637.md:87,pairs,B|q|sh,Expected,exact,10.300,10.300,,ok
+results/t637/t637.md:87,pairs,B|q|sh,O/E,exact,2.816,2.816,,ok
+results/t637/t637.md:87,pairs,B|q|sh,Reverse O/E,exact,1.335,1.335,,ok
+results/t637/t637.md:88,pairs,B|o|q,Observed,exact,55,55,,ok
+results/t637/t637.md:88,pairs,B|o|q,Expected,exact,29.047,29.047,,ok
+results/t637/t637.md:88,pairs,B|o|q,O/E,exact,1.893,1.893,,ok
+results/t637/t637.md:88,pairs,B|o|q,Reverse O/E,exact,1.099,1.092,,FAIL
+results/t637/t637.md:89,pairs,B|y|d,Observed,exact,64,64,,ok
+results/t637/t637.md:89,pairs,B|y|d,Expected,exact,49.884,49.884,,ok
+results/t637/t637.md:89,pairs,B|y|d,O/E,exact,1.283,1.283,,ok
+results/t637/t637.md:89,pairs,B|y|d,Reverse O/E,exact,0.925,0.925,,ok
+results/t637/t637.md:90,pairs,B|s|p,Observed,exact,14,14,,ok
+results/t637/t637.md:90,pairs,B|s|p,Expected,exact,6.169,6.169,,ok
+results/t637/t637.md:90,pairs,B|s|p,O/E,exact,2.269,2.269,,ok
+results/t637/t637.md:90,pairs,B|s|p,Reverse O/E,exact,1.294,1.294,,ok
+results/t637/t637.md:91,pairs,B|p|d,Observed,exact,62,62,,ok
+results/t637/t637.md:91,pairs,B|p|d,Expected,exact,40.715,40.715,,ok
+results/t637/t637.md:91,pairs,B|p|d,O/E,exact,1.523,1.523,,ok
+results/t637/t637.md:91,pairs,B|p|d,Reverse O/E,exact,0.818,0.818,,ok
+results/t637/t637.md:92,pairs,B|p|y,Observed,exact,56,56,,ok
+results/t637/t637.md:92,pairs,B|p|y,Expected,exact,41.780,41.780,,ok
+results/t637/t637.md:92,pairs,B|p|y,O/E,exact,1.340,1.340,,ok
+results/t637/t637.md:92,pairs,B|p|y,Reverse O/E,exact,0.262,0.262,,ok
+results/t637/t637.md:93,pairs,B|s|q,Observed,exact,55,55,,ok
+results/t637/t637.md:93,pairs,B|s|q,Expected,exact,40.631,40.631,,ok
+results/t637/t637.md:93,pairs,B|s|q,O/E,exact,1.354,1.354,,ok
+results/t637/t637.md:93,pairs,B|s|q,Reverse O/E,exact,1.226,1.226,,ok
+results/t442/t442b_map.md,control,GC,unreadable,exact,685,689,,FAIL
+results/t442/t442b_map.md,control,GC,tokens,exact,36663,36703,,FAIL
