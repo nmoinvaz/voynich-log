@@ -1,0 +1,91 @@
+
+ZL3b has 624 later edges. Plant 374 and separately 125 in o→q (capacity 124).
+
+## ZL3b · control trials
+
+| Trial | Clean | Clean-call | Affected | Plant | P99 | Plant-call | Single | P99 | Single-call |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0.03526 | spread | 375 | 0.61218 | 0.16987 | formula | — | — | infeasible |
+| 2 | 0.03686 | spread | 377 | 0.61538 | 0.17147 | formula | — | — | infeasible |
+| 3 | 0.04808 | spread | 377 | 0.61378 | 0.17308 | formula | — | — | infeasible |
+| 4 | 0.03365 | spread | 375 | 0.61218 | 0.17468 | formula | — | — | infeasible |
+| 5 | 0.03846 | spread | 377 | 0.61378 | 0.17468 | formula | — | — | infeasible |
+| 6 | 0.04327 | spread | 376 | 0.61218 | 0.17147 | formula | — | — | infeasible |
+| 7 | 0.03846 | spread | 374 | 0.61218 | 0.17468 | formula | — | — | infeasible |
+| 8 | 0.03846 | spread | 375 | 0.61058 | 0.17147 | formula | — | — | infeasible |
+| 9 | 0.04006 | spread | 376 | 0.61218 | 0.17147 | formula | — | — | infeasible |
+| 10 | 0.03686 | spread | 374 | 0.61058 | 0.17788 | formula | — | — | infeasible |
+| 11 | 0.03526 | spread | 375 | 0.61058 | 0.16987 | formula | — | — | infeasible |
+| 12 | 0.03846 | spread | 377 | 0.61538 | 0.17468 | formula | — | — | infeasible |
+| 13 | 0.04327 | spread | 376 | 0.61218 | 0.17468 | formula | — | — | infeasible |
+| 14 | 0.04167 | spread | 375 | 0.61378 | 0.17308 | formula | — | — | infeasible |
+| 15 | 0.03686 | spread | 374 | 0.61058 | 0.17147 | formula | — | — | infeasible |
+| 16 | 0.03365 | spread | 376 | 0.60897 | 0.17147 | formula | — | — | infeasible |
+| 17 | 0.04167 | spread | 375 | 0.61378 | 0.17308 | formula | — | — | infeasible |
+| 18 | 0.04167 | spread | 374 | 0.61378 | 0.17308 | formula | — | — | infeasible |
+| 19 | 0.04327 | spread | 375 | 0.61378 | 0.16987 | formula | — | — | infeasible |
+| 20 | 0.03686 | spread | 374 | 0.61218 | 0.17468 | formula | — | — | infeasible |
+
+Formula calls for ZL3b · clean 0/20, planted 20/20, single infeasible.
+
+
+IT2a has 626 later edges. Plant 376 and separately 125 in o→q (capacity 129).
+
+## IT2a · control trials
+
+| Trial | Clean | Clean-call | Affected | Plant | P99 | Plant-call | Single | P99 | Single-call |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0.04153 | spread | 377 | 0.61821 | 0.17412 | formula | 0.24601 | 0.09265 | spread |
+| 2 | 0.03674 | spread | 377 | 0.61502 | 0.17572 | formula | 0.23642 | 0.09265 | spread |
+| 3 | 0.03994 | spread | 380 | 0.61821 | 0.17732 | formula | 0.23962 | 0.09265 | spread |
+| 4 | 0.03195 | spread | 378 | 0.61342 | 0.17412 | formula | 0.23003 | 0.09265 | spread |
+| 5 | 0.03514 | spread | 378 | 0.61661 | 0.17412 | formula | 0.23323 | 0.09265 | spread |
+| 6 | 0.03514 | spread | 380 | 0.61661 | 0.17252 | formula | 0.23802 | 0.09265 | spread |
+| 7 | 0.03994 | spread | 378 | 0.61502 | 0.17252 | formula | 0.24601 | 0.09265 | spread |
+| 8 | 0.03834 | spread | 379 | 0.61502 | 0.17891 | formula | 0.23802 | 0.09265 | spread |
+| 9 | 0.03195 | spread | 377 | 0.61182 | 0.17572 | formula | 0.22843 | 0.09265 | spread |
+| 10 | 0.04153 | spread | 377 | 0.61182 | 0.17252 | formula | 0.23962 | 0.09425 | spread |
+| 11 | 0.03674 | spread | 377 | 0.61182 | 0.17572 | formula | 0.23323 | 0.09265 | spread |
+| 12 | 0.03674 | spread | 379 | 0.61661 | 0.17252 | formula | 0.23482 | 0.09265 | spread |
+| 13 | 0.03514 | spread | 376 | 0.61022 | 0.17252 | formula | 0.23323 | 0.09425 | spread |
+| 14 | 0.03834 | spread | 377 | 0.61182 | 0.17252 | formula | 0.23642 | 0.09265 | spread |
+| 15 | 0.03674 | spread | 377 | 0.61182 | 0.17412 | formula | 0.23642 | 0.09265 | spread |
+| 16 | 0.04153 | spread | 378 | 0.61502 | 0.17732 | formula | 0.24121 | 0.09265 | spread |
+| 17 | 0.03834 | spread | 378 | 0.61342 | 0.17572 | formula | 0.23802 | 0.09265 | spread |
+| 18 | 0.04633 | spread | 376 | 0.61022 | 0.17412 | formula | 0.24760 | 0.09265 | spread |
+| 19 | 0.03514 | spread | 377 | 0.61182 | 0.17891 | formula | 0.23163 | 0.09265 | spread |
+| 20 | 0.03834 | spread | 377 | 0.61022 | 0.17412 | formula | 0.23962 | 0.09265 | spread |
+
+Formula calls for IT2a · clean 0/20, planted 20/20, single 0/20.
+
+
+GC2a has 601 later edges. Plant 361 and separately 120 in o→q (capacity 121).
+
+## GC2a · control trials
+
+| Trial | Clean | Clean-call | Affected | Plant | P99 | Plant-call | Single | P99 | Single-call |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0.04825 | spread | 362 | 0.60899 | 0.16805 | formula | 0.24792 | 0.09484 | spread |
+| 2 | 0.03993 | spread | 361 | 0.60899 | 0.16473 | formula | 0.23627 | 0.09484 | spread |
+| 3 | 0.04493 | spread | 361 | 0.61065 | 0.16639 | formula | 0.24126 | 0.09484 | spread |
+| 4 | 0.03661 | spread | 363 | 0.61564 | 0.16805 | formula | 0.23627 | 0.09484 | spread |
+| 5 | 0.04493 | spread | 363 | 0.62063 | 0.16972 | formula | 0.24293 | 0.09484 | spread |
+| 6 | 0.03661 | spread | 363 | 0.61398 | 0.16140 | formula | 0.23461 | 0.09484 | spread |
+| 7 | 0.03494 | spread | 362 | 0.61398 | 0.17304 | formula | 0.23461 | 0.09484 | spread |
+| 8 | 0.04493 | spread | 362 | 0.61564 | 0.16805 | formula | 0.23794 | 0.09484 | spread |
+| 9 | 0.04160 | spread | 362 | 0.61231 | 0.16805 | formula | 0.23960 | 0.09484 | spread |
+| 10 | 0.03993 | spread | 362 | 0.61231 | 0.16972 | formula | 0.23960 | 0.09484 | spread |
+| 11 | 0.03993 | spread | 364 | 0.61897 | 0.17138 | formula | 0.24126 | 0.09484 | spread |
+| 12 | 0.03494 | spread | 362 | 0.61231 | 0.16639 | formula | 0.23295 | 0.09484 | spread |
+| 13 | 0.04160 | spread | 361 | 0.61065 | 0.16639 | formula | 0.23960 | 0.09484 | spread |
+| 14 | 0.03827 | spread | 361 | 0.60732 | 0.16473 | formula | 0.23461 | 0.09484 | spread |
+| 15 | 0.03661 | spread | 361 | 0.61065 | 0.16805 | formula | 0.23295 | 0.09484 | spread |
+| 16 | 0.04160 | spread | 361 | 0.61231 | 0.16639 | formula | 0.24626 | 0.09484 | spread |
+| 17 | 0.03993 | spread | 363 | 0.61564 | 0.16639 | formula | 0.24126 | 0.09484 | spread |
+| 18 | 0.03328 | spread | 361 | 0.61231 | 0.16972 | formula | 0.23295 | 0.09484 | spread |
+| 19 | 0.04992 | spread | 363 | 0.61398 | 0.16639 | formula | 0.24958 | 0.09484 | spread |
+| 20 | 0.04659 | spread | 364 | 0.61730 | 0.16805 | formula | 0.24626 | 0.09484 | spread |
+
+Formula calls for GC2a · clean 0/20, planted 20/20, single 0/20.
+
+wrote /Users/nathan/Source/voynich-log-wt/replay/t1113/results/t1113/replay/runs/t679_fixed819_seed8194.json
