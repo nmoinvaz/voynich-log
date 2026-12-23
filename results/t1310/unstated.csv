@@ -1,0 +1,49 @@
+step,reviewed_code,file,row,n,n_without,oe,oe_without,z,z_without,most_moved_group,group_z,group_z_without,deciding_fails_without
+language_pages,only pages f<n>r/v with $L=A or B are read,ZL3b-n,openings,3311,3385,0.4158,0.4118,-16.60,-16.94,half2,-10.98,-11.37,1
+language_pages,only pages f<n>r/v with $L=A or B are read,ZL3b-n,postgap,452,456,0.6041,0.5979,-5.52,-5.64,half2,-3.04,-4.35,5
+language_pages,only pages f<n>r/v with $L=A or B are read,ZL3b-n,above,19984,20268,1.1051,1.1032,7.07,6.99,half1,6.21,5.60,2
+language_pages,only pages f<n>r/v with $L=A or B are read,ZL3b-n,index,18500,18760,1.0592,1.0575,3.86,3.77,half1,3.83,3.38,1
+language_pages,only pages f<n>r/v with $L=A or B are read,ZL3b-n,shift,19984,20268,1.0207,1.0206,1.36,1.36,half2,1.61,1.56,1
+language_pages,only pages f<n>r/v with $L=A or B are read,IT2a-n,openings,3277,3343,0.4032,0.4006,-16.87,-17.14,half2,-11.44,-12.04,1
+language_pages,only pages f<n>r/v with $L=A or B are read,IT2a-n,postgap,465,469,0.6121,0.6061,-5.55,-5.67,half1,-4.37,-4.95,1
+language_pages,only pages f<n>r/v with $L=A or B are read,IT2a-n,above,19328,19587,1.1132,1.1123,7.61,7.60,half1,5.59,3.55,1
+language_pages,only pages f<n>r/v with $L=A or B are read,IT2a-n,index,18077,18315,1.0739,1.0739,4.82,4.85,half1,5.00,2.60,1
+language_pages,only pages f<n>r/v with $L=A or B are read,IT2a-n,shift,19328,19587,1.0110,1.0091,0.72,0.60,half2,1.67,-0.14,1
+locator_set,only loci with locator @ + * = ~ & are read,ZL3b-n,no row changes,,,,,,,,,,0
+locator_set,only loci with locator @ + * = ~ & are read,IT2a-n,no row changes,,,,,,,,,,0
+letter_words,a word with any character outside a-z is dropped,ZL3b-n,openings,3311,3303,0.4158,0.4020,-16.60,-16.97,half2,-10.98,-11.53,2
+letter_words,a word with any character outside a-z is dropped,ZL3b-n,postgap,452,453,0.6041,0.6006,-5.52,-5.59,half1,-4.74,-4.85,1
+letter_words,a word with any character outside a-z is dropped,ZL3b-n,above,19984,20109,1.1051,1.1015,7.07,6.84,half1,6.21,5.55,2
+letter_words,a word with any character outside a-z is dropped,ZL3b-n,index,18500,18691,1.0592,1.0615,3.86,4.02,half2,1.62,2.04,1
+letter_words,a word with any character outside a-z is dropped,ZL3b-n,shift,19984,20109,1.0207,1.0268,1.36,1.76,all,1.36,1.76,3
+letter_words,a word with any character outside a-z is dropped,IT2a-n,openings,3277,3263,0.4032,0.4036,-16.87,-16.85,half2,-11.44,-11.41,1
+letter_words,a word with any character outside a-z is dropped,IT2a-n,postgap,465,459,0.6121,0.6191,-5.55,-5.41,half2,-3.49,-3.34,1
+letter_words,a word with any character outside a-z is dropped,IT2a-n,above,19328,19343,1.1132,1.1126,7.61,7.57,half2,5.17,5.09,1
+letter_words,a word with any character outside a-z is dropped,IT2a-n,index,18077,18096,1.0739,1.0719,4.82,4.69,half1,5.00,4.73,1
+letter_words,a word with any character outside a-z is dropped,IT2a-n,shift,19328,19338,1.0110,1.0118,0.72,0.77,all,0.72,0.77,1
+tilde_joins,<~> joins the words on both sides,ZL3b-n,no row changes,,,,,,,,,,0
+tilde_joins,<~> joins the words on both sides,IT2a-n,no row changes,,,,,,,,,,0
+at_starts,"locator @ starts a paragraph, as <%> does",ZL3b-n,openings,3311,3313,0.4158,0.4156,-16.60,-16.61,half1,-12.49,-12.49,1
+at_starts,"locator @ starts a paragraph, as <%> does",ZL3b-n,above,19984,19991,1.1051,1.1050,7.07,7.07,half1,6.21,6.20,1
+at_starts,"locator @ starts a paragraph, as <%> does",ZL3b-n,index,18500,18507,1.0592,1.0592,3.86,3.86,half1,3.83,3.82,1
+at_starts,"locator @ starts a paragraph, as <%> does",ZL3b-n,shift,19984,19991,1.0207,1.0206,1.36,1.35,half1,0.32,0.30,1
+at_starts,"locator @ starts a paragraph, as <%> does",IT2a-n,openings,3277,3279,0.4032,0.4030,-16.87,-16.88,all,-16.87,-16.88,1
+at_starts,"locator @ starts a paragraph, as <%> does",IT2a-n,above,19328,19340,1.1132,1.1129,7.61,7.59,all,7.61,7.59,1
+at_starts,"locator @ starts a paragraph, as <%> does",IT2a-n,index,18077,18086,1.0739,1.0740,4.82,4.83,half2,1.79,1.80,1
+at_starts,"locator @ starts a paragraph, as <%> does",IT2a-n,shift,19328,19340,1.0110,1.0107,0.72,0.70,all,0.72,0.70,1
+first_gap_only,only the first block after a gap is a post-gap opening,ZL3b-n,postgap,452,519,0.6041,0.6661,-5.52,-5.01,half1,-4.74,-4.16,6
+first_gap_only,only the first block after a gap is a post-gap opening,IT2a-n,postgap,465,543,0.6121,0.6495,-5.55,-5.34,half1,-4.37,-4.08,2
+space_offsets,offsets count one per space; the shift wraps at length + 1,ZL3b-n,above,19984,19984,1.1051,1.0947,7.07,6.41,half1,6.21,5.19,2
+space_offsets,offsets count one per space; the shift wraps at length + 1,ZL3b-n,shift,19984,19984,1.0207,1.0175,1.36,1.15,all,1.36,1.15,0
+space_offsets,offsets count one per space; the shift wraps at length + 1,IT2a-n,above,19328,19328,1.1132,1.1095,7.61,7.38,half2,5.17,4.82,0
+space_offsets,offsets count one per space; the shift wraps at length + 1,IT2a-n,shift,19328,19328,1.0110,1.0095,0.72,0.63,all,0.72,0.63,0
+alternate_halves,shuffled pages alternate between the halves,ZL3b-n,openings,3311,3311,0.4158,0.4158,-16.60,-16.60,half1,-12.49,-10.87,0
+alternate_halves,shuffled pages alternate between the halves,ZL3b-n,postgap,452,452,0.6041,0.6041,-5.52,-5.52,half2,-3.04,-3.84,4
+alternate_halves,shuffled pages alternate between the halves,ZL3b-n,above,19984,19984,1.1051,1.1051,7.07,7.07,half2,3.78,4.88,0
+alternate_halves,shuffled pages alternate between the halves,ZL3b-n,index,18500,18500,1.0592,1.0592,3.86,3.86,half2,1.62,2.57,0
+alternate_halves,shuffled pages alternate between the halves,ZL3b-n,shift,19984,19984,1.0207,1.0207,1.36,1.36,half2,1.61,1.16,0
+alternate_halves,shuffled pages alternate between the halves,IT2a-n,openings,3277,3277,0.4032,0.4032,-16.87,-16.87,half1,-12.41,-11.12,0
+alternate_halves,shuffled pages alternate between the halves,IT2a-n,postgap,465,465,0.6121,0.6121,-5.55,-5.55,half1,-4.37,-3.66,0
+alternate_halves,shuffled pages alternate between the halves,IT2a-n,above,19328,19328,1.1132,1.1132,7.61,7.61,half1,5.59,6.16,0
+alternate_halves,shuffled pages alternate between the halves,IT2a-n,index,18077,18077,1.0739,1.0739,4.82,4.82,half2,1.79,3.36,0
+alternate_halves,shuffled pages alternate between the halves,IT2a-n,shift,19328,19328,1.0110,1.0110,0.72,0.72,half2,1.67,0.55,0
