@@ -2,7 +2,7 @@
 
 ## Verdict: refuted, on one value
 
-B's within-page ratio is filed as .048 (`results/t369.md:18`, `results/t369.md:32`,
+B's within-page ratio is filed as .048 (`results/t369.md:18`, `results/t369.md:33`,
 `findings.csv:378`). Under the reviewed conventions my recount gives .04922 (200 shuffles) and
 .04923 (2000). The gap is .0012 against a tolerance of .00089.
 
