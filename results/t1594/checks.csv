@@ -1,0 +1,215 @@
+where,item,deciding,kind,logged,own,diff,tolerance,result
+results/t654/tables.md:7,self first,yes,exact,3912,3912,0.000000,0.000000,pass
+results/t654/tables.md:7,self first total,yes,exact,3912,3912,0.000000,0.000000,pass
+results/t654/tables.md:7,self last,yes,exact,3912,3912,0.000000,0.000000,pass
+results/t654/tables.md:7,self last total,yes,exact,3912,3912,0.000000,0.000000,pass
+results/t654/tables.md:8,control Opening min,no,control,-5.010,-5.010225,0.000225,0.000500,pass
+results/t654/tables.md:8,control Opening max,no,control,-4.959,-4.959100,0.000100,0.104946,pass
+results/t654/tables.md:8,control Opening passes,yes,passes,20,20,0.000000,0.192842,pass
+results/t654/tables.md:9,control All min,no,control,-1.022,-1.022495,0.000495,1.464183,pass
+results/t654/tables.md:9,control All max,no,control,+0.844,0.843558,0.000442,1.498633,pass
+results/t654/tables.md:9,control All passes,yes,passes,20,20,0.000000,0.192842,pass
+results/t654/tables.md:19,coverage A zl,no,exact,1557,1557,0.000000,0.000000,pass
+results/t654/tables.md:19,coverage A readable_start,no,exact,1494,1494,0.000000,0.000000,pass
+results/t654/tables.md:19,coverage A fraction,no,decimal,95.954%,95.953757,0.000243,0.000500,pass
+results/t654/tables.md:19,coverage A included,no,exact,808,808,0.000000,0.000000,pass
+results/t654/tables.md:19,coverage A both_in,no,exact,762,762,0.000000,0.000000,pass
+results/t654/tables.md:19,coverage A excluded,no,exact,749,749,0.000000,0.000000,pass
+results/t654/tables.md:19,coverage A both_out,no,exact,633,633,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B zl,no,exact,2467,2467,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B readable_start,no,exact,2408,2408,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B fraction,no,decimal,97.608%,97.608431,0.000431,0.000500,pass
+results/t654/tables.md:20,coverage B included,no,exact,1068,1068,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B both_in,no,exact,1020,1020,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B excluded,no,exact,1399,1399,0.000000,0.000000,pass
+results/t654/tables.md:20,coverage B both_out,no,exact,1272,1272,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB zl,no,exact,4024,4024,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB readable_start,no,exact,3902,3902,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB fraction,no,decimal,96.968%,96.968191,0.000191,0.000500,pass
+results/t654/tables.md:21,coverage AB included,yes,exact,1876,1876,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB both_in,yes,exact,1782,1782,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB excluded,yes,exact,2148,2148,0.000000,0.000000,pass
+results/t654/tables.md:21,coverage AB both_out,yes,exact,1905,1905,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A pages,no,exact,111,111,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A lines,no,exact,762,762,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A first,no,exact,758,758,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A lines,no,exact,762,762,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A last,no,exact,748,748,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A lines,no,exact,762,762,0.000000,0.000000,pass
+results/t654/tables.md:27,Included A first_pct,no,decimal,99.475%,99.475066,0.000066,0.000500,pass
+results/t654/tables.md:27,Included A last_pct,no,decimal,98.163%,98.162730,0.000270,0.000500,pass
+results/t654/tables.md:27,Included A gap,no,decimal,+1.312,1.312336,0.000336,0.000500,pass
+results/t654/tables.md:27,Included A low,no,bound,+0.409,0.409263,0.000263,0.140400,pass
+results/t654/tables.md:27,Included A high,no,bound,+2.253,2.252862,0.000138,0.174299,pass
+results/t654/tables.md:27,Included A call,no,text,as reliable,as reliable,,,pass
+results/t654/tables.md:28,Included B pages,no,exact,82,82,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B lines,no,exact,1020,1020,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B first,no,exact,1007,1007,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B lines,no,exact,1020,1020,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B last,no,exact,1001,1001,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B lines,no,exact,1020,1020,0.000000,0.000000,pass
+results/t654/tables.md:28,Included B first_pct,no,decimal,98.725%,98.725490,0.000490,0.000500,pass
+results/t654/tables.md:28,Included B last_pct,no,decimal,98.137%,98.137255,0.000255,0.000500,pass
+results/t654/tables.md:28,Included B gap,no,decimal,+0.588,0.588235,0.000235,0.000500,pass
+results/t654/tables.md:28,Included B low,no,bound,-0.509,-0.509270,0.000270,0.206231,pass
+results/t654/tables.md:28,Included B high,no,bound,+1.813,1.813066,0.000066,0.237811,pass
+results/t654/tables.md:28,Included B call,no,text,as reliable,as reliable,,,pass
+results/t654/tables.md:29,Included AB pages,no,exact,193,193,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB lines,no,exact,1782,1782,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB first,no,exact,1765,1765,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB lines,no,exact,1782,1782,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB last,no,exact,1749,1749,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB lines,no,exact,1782,1782,0.000000,0.000000,pass
+results/t654/tables.md:29,Included AB first_pct,no,decimal,99.046%,99.046016,0.000016,0.000500,pass
+results/t654/tables.md:29,Included AB last_pct,no,decimal,98.148%,98.148148,0.000148,0.000500,pass
+results/t654/tables.md:29,Included AB gap,no,decimal,+0.898,0.897868,0.000132,0.000500,pass
+results/t654/tables.md:29,Included AB low,no,bound,+0.110,0.110308,0.000308,0.152039,pass
+results/t654/tables.md:29,Included AB high,no,bound,+1.698,1.697723,0.000277,0.148118,pass
+results/t654/tables.md:29,Included AB call,no,text,as reliable,as reliable,,,pass
+results/t654/tables.md:30,Excluded A pages,no,exact,113,113,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A lines,no,exact,633,633,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A single,no,exact,6,6,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A first,no,exact,621,621,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A lines,no,exact,633,633,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A last,no,exact,470,470,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A lines,no,exact,633,633,0.000000,0.000000,pass
+results/t654/tables.md:30,Excluded A first_pct,no,decimal,98.104%,98.104265,0.000265,0.000500,pass
+results/t654/tables.md:30,Excluded A last_pct,no,decimal,74.250%,74.249605,0.000395,0.000500,pass
+results/t654/tables.md:30,Excluded A gap,no,decimal,+23.855,23.854660,0.000340,0.000500,pass
+results/t654/tables.md:30,Excluded A low,no,bound,+20.185,20.184569,0.000431,0.674726,pass
+results/t654/tables.md:30,Excluded A high,no,bound,+27.565,27.565209,0.000209,0.666469,pass
+results/t654/tables.md:30,Excluded A call,no,text,undecided,undecided,,,pass
+results/t654/tables.md:31,Excluded B pages,no,exact,82,82,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B lines,no,exact,1272,1272,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B single,no,exact,14,14,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B first,no,exact,1252,1252,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B lines,no,exact,1272,1272,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B last,no,exact,1006,1006,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B lines,no,exact,1272,1272,0.000000,0.000000,pass
+results/t654/tables.md:31,Excluded B first_pct,no,decimal,98.428%,98.427673,0.000327,0.000500,pass
+results/t654/tables.md:31,Excluded B last_pct,no,decimal,79.088%,79.088050,0.000050,0.000500,pass
+results/t654/tables.md:31,Excluded B gap,no,decimal,+19.340,19.339623,0.000377,0.000500,pass
+results/t654/tables.md:31,Excluded B low,no,bound,+16.781,16.781120,0.000120,0.437259,pass
+results/t654/tables.md:31,Excluded B high,no,bound,+21.973,21.973454,0.000454,0.504496,pass
+results/t654/tables.md:31,Excluded B call,no,text,undecided,undecided,,,pass
+results/t654/tables.md:32,Excluded AB pages,yes,exact,195,195,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB lines,yes,exact,1905,1905,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB single,yes,exact,20,20,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB first,yes,exact,1873,1873,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB lines,yes,exact,1905,1905,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB last,yes,exact,1476,1476,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB lines,yes,exact,1905,1905,0.000000,0.000000,pass
+results/t654/tables.md:32,Excluded AB first_pct,yes,decimal,98.320%,98.320210,0.000210,0.000500,pass
+results/t654/tables.md:32,Excluded AB last_pct,yes,decimal,77.480%,77.480315,0.000315,0.000500,pass
+results/t654/tables.md:32,Excluded AB gap,yes,decimal,+20.840,20.839895,0.000105,0.000500,pass
+results/t654/tables.md:32,Excluded AB low,yes,bound,+18.716,18.715872,0.000128,0.336437,pass
+results/t654/tables.md:32,Excluded AB high,yes,bound,+23.029,23.029314,0.000314,0.311748,pass
+results/t654/tables.md:32,Excluded AB call,yes,text,undecided,undecided,,,pass
+results/t654/tables.md:33,Unequal-multi A pages,no,exact,113,113,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A lines,no,exact,627,627,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A first,no,exact,615,615,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A lines,no,exact,627,627,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A last,no,exact,465,465,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A lines,no,exact,627,627,0.000000,0.000000,pass
+results/t654/tables.md:33,Unequal-multi A first_pct,no,decimal,98.086%,98.086124,0.000124,0.000500,pass
+results/t654/tables.md:33,Unequal-multi A last_pct,no,decimal,74.163%,74.162679,0.000321,0.000500,pass
+results/t654/tables.md:33,Unequal-multi A gap,no,decimal,+23.923,23.923445,0.000445,0.000500,pass
+results/t654/tables.md:33,Unequal-multi A low,no,bound,+20.343,20.343493,0.000493,0.669325,pass
+results/t654/tables.md:33,Unequal-multi A high,no,bound,+27.632,27.631916,0.000084,0.690525,pass
+results/t654/tables.md:33,Unequal-multi A call,no,text,undecided,undecided,,,pass
+results/t654/tables.md:34,Unequal-multi B pages,no,exact,82,82,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B lines,no,exact,1258,1258,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B first,no,exact,1239,1239,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B lines,no,exact,1258,1258,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B last,no,exact,994,994,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B lines,no,exact,1258,1258,0.000000,0.000000,pass
+results/t654/tables.md:34,Unequal-multi B first_pct,no,decimal,98.490%,98.489666,0.000334,0.000500,pass
+results/t654/tables.md:34,Unequal-multi B last_pct,no,decimal,79.014%,79.014308,0.000308,0.000500,pass
+results/t654/tables.md:34,Unequal-multi B gap,no,decimal,+19.475,19.475358,0.000358,0.000500,pass
+results/t654/tables.md:34,Unequal-multi B low,no,bound,+16.887,16.887390,0.000390,0.444890,pass
+results/t654/tables.md:34,Unequal-multi B high,no,bound,+22.205,22.204821,0.000179,0.500554,pass
+results/t654/tables.md:34,Unequal-multi B call,no,text,undecided,undecided,,,pass
+results/t654/tables.md:35,Unequal-multi AB pages,no,exact,195,195,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB lines,no,exact,1885,1885,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB single,no,exact,0,0,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB first,no,exact,1854,1854,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB lines,no,exact,1885,1885,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB last,no,exact,1459,1459,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB lines,no,exact,1885,1885,0.000000,0.000000,pass
+results/t654/tables.md:35,Unequal-multi AB first_pct,no,decimal,98.355%,98.355438,0.000438,0.000500,pass
+results/t654/tables.md:35,Unequal-multi AB last_pct,no,decimal,77.401%,77.400531,0.000469,0.000500,pass
+results/t654/tables.md:35,Unequal-multi AB gap,no,decimal,+20.955,20.954907,0.000093,0.000500,pass
+results/t654/tables.md:35,Unequal-multi AB low,no,bound,+18.821,18.821159,0.000159,0.344637,pass
+results/t654/tables.md:35,Unequal-multi AB high,no,bound,+23.159,23.158604,0.000396,0.368903,pass
+results/t654/tables.md:35,Unequal-multi AB call,no,text,undecided,undecided,,,pass
+results/t654/tables.md:41,A y T632,no,decimal,37.073%,37.073171,0.000171,0.000500,pass
+results/t654/tables.md:41,A y unanimous open,no,exact,218,218,0.000000,0.000000,pass
+results/t654/tables.md:41,A y unanimous total,no,exact,583,583,0.000000,0.000000,pass
+results/t654/tables.md:41,A y share,no,decimal,37.393%,37.392796,0.000204,0.000500,pass
+results/t654/tables.md:41,A y change,no,decimal,+0.86%,0.862147,0.002147,0.005000,pass
+results/t654/tables.md:41,A y within 20%,no,text,yes,yes,,,pass
+results/t654/tables.md:42,A t T632,no,decimal,31.102%,31.102362,0.000362,0.000500,pass
+results/t654/tables.md:42,A t unanimous open,no,exact,79,79,0.000000,0.000000,pass
+results/t654/tables.md:42,A t unanimous total,no,exact,248,248,0.000000,0.000000,pass
+results/t654/tables.md:42,A t share,no,decimal,31.855%,31.854839,0.000161,0.000500,pass
+results/t654/tables.md:42,A t change,no,decimal,+2.42%,2.419355,0.000645,0.005000,pass
+results/t654/tables.md:42,A t within 20%,no,text,yes,yes,,,pass
+results/t654/tables.md:43,A ch T632,no,decimal,4.189%,4.188759,0.000241,0.000500,pass
+results/t654/tables.md:43,A ch unanimous open,no,exact,66,66,0.000000,0.000000,pass
+results/t654/tables.md:43,A ch unanimous total,no,exact,1811,1811,0.000000,0.000000,pass
+results/t654/tables.md:43,A ch share,no,decimal,3.644%,3.644395,0.000395,0.000500,pass
+results/t654/tables.md:43,A ch change,no,decimal,-13.00%,-12.995827,0.004173,0.005000,pass
+results/t654/tables.md:43,A ch within 20%,no,text,yes,yes,,,pass
+results/t654/tables.md:44,B y T632,no,decimal,41.351%,41.350711,0.000289,0.000500,pass
+results/t654/tables.md:44,B y unanimous open,no,exact,341,341,0.000000,0.000000,pass
+results/t654/tables.md:44,B y unanimous total,no,exact,821,821,0.000000,0.000000,pass
+results/t654/tables.md:44,B y share,no,decimal,41.535%,41.534714,0.000286,0.000500,pass
+results/t654/tables.md:44,B y change,no,decimal,+0.44%,0.444981,0.004981,0.005000,pass
+results/t654/tables.md:44,B y within 20%,no,text,yes,yes,,,pass
+results/t654/tables.md:45,B t T632,no,decimal,33.907%,33.906634,0.000366,0.000500,pass
+results/t654/tables.md:45,B t unanimous open,no,exact,137,137,0.000000,0.000000,pass
+results/t654/tables.md:45,B t unanimous total,no,exact,398,398,0.000000,0.000000,pass
+results/t654/tables.md:45,B t share,no,decimal,34.422%,34.422111,0.000111,0.000500,pass
+results/t654/tables.md:45,B t change,no,decimal,+1.52%,1.520283,0.000283,0.005000,pass
+results/t654/tables.md:45,B t within 20%,no,text,yes,yes,,,pass
+results/t654/tables.md:46,B ch T632,no,decimal,1.990%,1.989708,0.000292,0.000500,pass
+results/t654/tables.md:46,B ch unanimous open,no,exact,55,55,0.000000,0.000000,pass
+results/t654/tables.md:46,B ch unanimous total,no,exact,2844,2844,0.000000,0.000000,pass
+results/t654/tables.md:46,B ch share,no,decimal,1.934%,1.933896,0.000104,0.000500,pass
+results/t654/tables.md:46,B ch change,no,decimal,-2.81%,-2.805058,0.004942,0.005000,pass
+results/t654/tables.md:46,B ch within 20%,no,text,yes,yes,,,pass
+results/t654/README.md:13,Excluded AB lines,yes,exact,"1,905",1905,0.000000,0.000000,pass
+results/t654/README.md:13,Excluded AB first_pct,yes,decimal,98.32%,98.320210,0.000210,0.005000,pass
+results/t654/README.md:13,Excluded AB last_pct,yes,decimal,77.48%,77.480315,0.000315,0.005000,pass
+results/t654/README.md:13,Excluded AB gap,yes,decimal,+20.840,20.839895,0.000105,0.000500,pass
+results/t654/README.md:13,Excluded AB low,yes,bound,+18.716,18.715872,0.000128,0.336437,pass
+results/t654/README.md:13,Excluded AB high,yes,bound,+23.029,23.029314,0.000314,0.311748,pass
+results/t654/README.md:4,headline first share,yes,decimal,98.32,98.320210,0.000210,0.005000,pass
+results/t654/README.md:4,headline last share,yes,decimal,77.48,77.480315,0.000315,0.005000,pass
+results/t654/README.md:25,readable openings,no,exact,"3,902",3902,0.000000,0.000000,pass
+results/t654/README.md:25,ZL lines,no,exact,"4,024",4024,0.000000,0.000000,pass
+results/t654/README.md:26,readable fraction,no,decimal,96.97,96.968191,0.001809,0.005000,pass
+results/t654/README.md:26,eligible excluded lines,yes,exact,"1,905",1905,0.000000,0.000000,pass
+results/t654/README.md:26,excluded lines,yes,exact,"2,148",2148,0.000000,0.000000,pass
+results/t654/README.md:27,single-word lines,no,word,Twenty,20,,,pass
+results/t654/README.md:29,unequal-count gap,no,decimal,20.96,20.954907,0.005093,0.005000,FAIL
+results/t654/README.md:29,included eligible lines,no,exact,"1,782",1782,0.000000,0.000000,pass
+results/t654/README.md:30,included gap,no,decimal,0.90,0.897868,0.002132,0.005000,pass
+findings.csv:735,F734 first share,yes,decimal,98.32,98.320210,0.000210,0.005000,pass
+findings.csv:735,F734 first count,yes,exact,"1,873",1873,0.000000,0.000000,pass
+findings.csv:735,F734 lines,yes,exact,"1,905",1905,0.000000,0.000000,pass
+findings.csv:735,F734 last share,yes,decimal,77.48,77.480315,0.000315,0.005000,pass
+findings.csv:735,F734 gap,yes,decimal,20.84,20.839895,0.000105,0.005000,pass
+findings.csv:735,F734 low,yes,bound,18.72,18.715872,0.004128,0.340937,pass
+findings.csv:735,F734 high,yes,bound,23.03,23.029314,0.000686,0.316248,pass
+results/t654/plan.md,gate: included count is 1876,yes,gate,True,True,,,pass
+results/t654/plan.md,gate: included gap positive,yes,gate,True,True,,,pass
+results/t654/plan.md,gate: ZL self agreement perfect,yes,gate,True,True,,,pass
+results/t654/plan.md,gate: opening control 20/20,yes,gate,True,True,,,pass
+results/t654/plan.md,gate: all-position control >= 18/20,yes,gate,True,True,,,pass
+results/t654/plan.md,gate: call undecided,yes,gate,True,True,,,pass
