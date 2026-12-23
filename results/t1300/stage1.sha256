@@ -1,0 +1,12 @@
+538663573860c3e8b86df46f67d55e8ce07c29869c2addf56f3510cb3f1a114f  stage1_counts.csv
+0e6ca06314375b0db6fbeea6657c9be6c2174a788af22af57b7c803effe5a954  stage1_recount.md
+6442e43d531118ca2de30bd7eb112b548cc522e3495155e35c931803a59623aa  ../../scripts/t1300_recount.py
+Wed Dec 23 07:52:54 AM UTC 2026
+
+# first run, frozen before the reviewed code was opened (p column differed between runs: set order in the shuffle)
+538663573860c3e8b86df46f67d55e8ce07c29869c2addf56f3510cb3f1a114f  stage1_first_run_counts.csv
+0e6ca06314375b0db6fbeea6657c9be6c2174a788af22af57b7c803effe5a954  stage1_first_run_recount.md
+# deterministic rerun after sorting the label set (all columns but p unchanged)
+a5886ae4cd8934501d3cdd3614371b40dbc68dba9af8093b649bf9882e92b0b5  stage1_counts.csv
+64f89711a424f799e20b6a2206c62033e34036e2d9f7b63bf26ae99c9b47b417  stage1_recount.md
+0a1aee8f10d901196fe2d1ec854ce17355591cdca94534eb08823a9d74bd288a  ../../scripts/t1300_recount.py
