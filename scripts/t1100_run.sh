@@ -24,15 +24,15 @@ halves() {  # halves LOGNAME MODE ARGS...
 }
 if [ "$2" = one ]; then shift 2; halves "$@"; exit; fi
 
-both() { xargs -n 1 -P 2 -I {} sh -c 'sh scripts/t1100_run.sh "$W" one {}' || exit 1; }
+both() { xargs -P 2 -I {} sh -c 'sh scripts/t1100_run.sh "$W" one {}'; }
 
 halves repro repro
 for rd in ZL3b IT2a; do for l in A B; do for h in mi same; do
     echo "calib-$rd-$l-$h calib $rd $l $h"
-done; done; done | both
+done; done; done | both || exit 1
 step expect scripts/t719_expect.py "$OUT"
-for rd in ZL3b IT2a; do for c in 1 2 3 5,A-1; do echo "gate-$rd-$c gate $rd $c"; done; done | both
-for rd in ZL3b IT2a; do echo "score-$rd score $rd 1,2,3,5,A-1"; done | both
-for rd in ZL3b IT2a; do echo "boot-$rd boot $rd"; done | both
+for rd in ZL3b IT2a; do for c in 1 2 3 5,A-1; do echo "gate-$rd-$c gate $rd $c"; done; done | both || exit 1
+for rd in ZL3b IT2a; do echo "score-$rd score $rd 1,2,3,5,A-1"; done | both || exit 1
+for rd in ZL3b IT2a; do echo "boot-$rd boot $rd"; done | both || exit 1
 halves report report
 step graph scripts/t719_graph.py "$OUT"
