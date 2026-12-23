@@ -1,0 +1,14 @@
+step,first_choice,reviewed_code,where,in_t806_or_t817_plan,effect
+which words are counted,every word on a line,only the 3rd to the second-last word of a line,t806_tie.py:68-70,yes,"my choice put back: free D ZL -.0068, IT -.0043; held D ZL +.0001, IT +.0056"
+drawing gap,a plain space,no pair crosses it and the words beside it are dropped,"t806_tie.py:36-41, 68, 86-88",yes,"my choice put back: free D ZL -.0043, IT -.0035; held D ZL -.0014, IT +.0001"
+mean by place on the line,none taken off,mean at the same word position taken off in every draw,t806_tie.py:116-119,yes,"my choice put back: free D ZL -.0008, IT -.0002; held D ZL -.0005, IT -.0006"
+the three steps above together,,,t806_tie.py,yes,"free D ZL .0796, IT .0806 against .0967 and .0932; first pass had .0788 and .0784"
+form of E_k,Pearson r of raw lengths less its draw mean,"mean product of page-mean residuals less its draw mean, over the observed mean square",t806_tie.py:135-145,yes,not isolated; with the three steps off the two forms differ by at most .0022 in B
+markup edge cases,empty first reading dropped; units are letters,empty first reading becomes an apostrophe; any character is a unit,t806_tie.py:30-41,partly,not isolated; part of the .0022 above
+E1 in the D >= E1/2 rule,E1 of the free test,E1 of the same test,t829_junction.py:52-56,yes,"none on gate counts: 200, 0 and 0 both ways"
+certain spaces filter,every space between the two words certain,the same,t817_spaces.py:48-56,no,none
+placebo pairs,word i with word i+k two lines down,"the same, over counted words",t806_tie.py:89,yes,first pass p .29 and .41; convention .29 and .43
+how a weight plant is mixed and tuned,"own latent scores, 5 pilots","sqrt mix of shared and own scores, 40 pilots, E1 against a 200-draw null",t806_tie.py:155-212,partly,"none on gate counts; planted two-glyph D .046 and .052 in the first pass, .045 and .050 here"
+shortening size,slope of real B (.063 in ZL),"F771 slopes: ZL .045, IT2a .010",t806_tie.py:20,yes,none: 0 supported both ways
+junction plant chain,restarts at each line; draws from all page words; residual from page mean,restarts after any uncounted word; draws from counted page words; residual from page and position mean,"t829_junction.py:59-81, 92-94",no,"none on gate counts: free calls 200, held supports 0 both ways"
+draws per gate run,"19, then 99 above D .02 (plan.md, for one stdlib process)",999,"t829_junction.py:47-49, 142-148",no,kept my own; counts 200 and 0 sit far from their bars

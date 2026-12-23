@@ -1,0 +1,73 @@
+name,T829,recount,tolerance,pass,deciding,source
+ZL_B free D,0.097,0.0967,0.0015,yes,True,findings.csv:924 results/t829/README.md:15
+ZL_B free p,0.001,0.0010,0.0035,yes,False,findings.csv:924 results/t829/README.md:15
+ZL_B held D,0.043,0.0422,0.0013,yes,True,findings.csv:924 results/t829/README.md:15
+ZL_B held p,0.001,0.0010,0.0035,yes,True,findings.csv:924 results/t829/README.md:15
+ZL_B two D,0.019,0.0180,0.0011,yes,True,findings.csv:924 results/t829/README.md:15
+ZL_B two p,0.001,0.0020,0.0047,yes,False,findings.csv:924 results/t829/README.md:15
+ZL_B certain D,0.034,0.0339,0.0014,yes,True,findings.csv:924 results/t829/README.md:15
+ZL_B certain p,0.001,0.0010,0.0035,yes,False,findings.csv:924 results/t829/README.md:15
+IT_B free D,0.093,0.0934,0.0016,yes,True,findings.csv:924 results/t829/README.md:16
+IT_B free p,0.001,0.0010,0.0035,yes,False,findings.csv:924 results/t829/README.md:16
+IT_B held D,0.043,0.0431,0.0013,yes,True,findings.csv:924 results/t829/README.md:16
+IT_B held p,0.001,0.0010,0.0035,yes,True,findings.csv:924 results/t829/README.md:16
+IT_B two D,0.024,0.0236,0.0011,yes,True,findings.csv:924 results/t829/README.md:16
+IT_B two p,0.002,0.0010,0.0035,yes,False,findings.csv:924 results/t829/README.md:16
+IT_B certain D,0.043,0.0430,0.0013,yes,False,results/t829/README.md:16
+IT_B certain p,0.001,0.0010,0.0035,yes,False,results/t829/README.md:16
+ZL_A free D,0.066,0.0652,0.0023,yes,True,findings.csv:924 results/t829/README.md:17
+ZL_A free p,0.001,0.0010,0.0035,yes,False,findings.csv:924 results/t829/README.md:17
+ZL_A held D,0.033,0.0335,0.0019,yes,False,results/t829/README.md:17
+ZL_A held p,0.009,0.0090,0.0095,yes,False,results/t829/README.md:17
+ZL_A two D,0.025,0.0249,0.0016,yes,False,results/t829/README.md:17
+ZL_A two p,0.011,0.0130,0.0112,yes,False,results/t829/README.md:17
+ZL_A certain D,0.018,0.0172,0.0019,yes,False,results/t829/README.md:17
+ZL_A certain p,0.11,0.1290,0.0368,yes,False,results/t829/README.md:17
+IT_A free D,0.075,0.0760,0.0024,yes,False,results/t829/README.md:18
+IT_A free p,0.004,0.0010,0.0035,yes,False,results/t829/README.md:18
+IT_A held D,0.032,0.0314,0.0018,yes,False,results/t829/README.md:18
+IT_A held p,0.02,0.0070,0.0084,no,False,results/t829/README.md:18
+IT_A two D,0.032,0.0313,0.0016,yes,False,results/t829/README.md:18
+IT_A two p,0.001,0.0040,0.0065,yes,False,results/t829/README.md:18
+IT_A certain D,0.032,0.0310,0.0019,yes,False,results/t829/README.md:18
+IT_A certain p,0.02,0.0180,0.0131,yes,False,results/t829/README.md:18
+ZL held over free,0.44,0.4365,0.0144,yes,True,findings.csv:924 results/t829/README.md:23
+IT held over free,0.46,0.4620,0.0151,yes,True,findings.csv:924 results/t829/README.md:23
+ZL_B placebo D,0.005,0.0052,0.0014,yes,False,results/t829/README.md:38
+ZL_B placebo p,0.32,0.2890,0.0480,yes,True,findings.csv:924 results/t829/README.md:38
+IT_B placebo D,0.003,0.0017,0.0015,yes,False,results/t829/README.md:38
+IT_B placebo p,0.39,0.4330,0.0520,yes,True,findings.csv:924 results/t829/README.md:38
+ZL share that can move,0.86,0.8554,0.0050,yes,False,results/t829/README.md:38
+IT share that can move,0.86,0.8551,0.0050,yes,False,results/t829/README.md:38
+ZL held E2,0.002,0.0018,0.0013,yes,False,results/t829/README.md:63
+ZL held E3,-0.003,-0.0023,0.0013,yes,False,results/t829/README.md:63
+ZL gate match supported,200,200,2.9777,yes,True,findings.csv:924 results/t829/README.md:31
+ZL gate match held D,0.073,0.0721,0.0022,yes,False,results/t829/README.md:31
+IT gate match supported,200,200,2.9777,yes,True,findings.csv:924 results/t829/README.md:31
+IT gate match held D,0.077,0.0751,0.0024,yes,False,results/t829/README.md:31
+ZL gate junction supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:32
+ZL gate junction held D,0.001,0.0002,0.0022,yes,False,results/t829/README.md:32
+IT gate junction supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:32
+IT gate junction held D,-0.0,-0.0007,0.0023,yes,False,results/t829/README.md:32
+ZL gate nothing supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:33
+ZL gate nothing held D,0.001,0.0016,0.0023,yes,False,results/t829/README.md:33
+IT gate nothing supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:33
+IT gate nothing held D,-0.0,0.0016,0.0025,yes,False,results/t829/README.md:33
+ZL gate drift supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:34
+ZL gate drift held D,0.008,0.0081,0.0022,yes,False,results/t829/README.md:34
+IT gate drift supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:34
+IT gate drift held D,0.007,0.0080,0.0022,yes,False,results/t829/README.md:34
+ZL gate line supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:35
+ZL gate line held D,-0.001,0.0001,0.0023,yes,False,results/t829/README.md:35
+IT gate line supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:35
+IT gate line held D,-0.001,-0.0015,0.0024,yes,False,results/t829/README.md:35
+ZL gate shorten supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:36
+ZL gate shorten held D,-0.001,-0.0020,0.0023,yes,False,results/t829/README.md:36
+IT gate shorten supported,0,0,2.9777,yes,True,findings.csv:924 results/t829/README.md:36
+IT gate shorten held D,-0.0,0.0003,0.0024,yes,False,results/t829/README.md:36
+ZL gate junction free calls,200,200,2.9777,yes,False,results/t829/README.md:32
+ZL planted spread free D,0.096,0.0945,0.0026,yes,False,results/t829/README.md:48
+ZL planted spread two-glyph D,0.046,0.0452,0.0018,yes,True,findings.csv:924 results/t829/README.md:48
+IT gate junction free calls,200,200,2.9777,yes,False,results/t829/README.md:32
+IT planted spread free D,0.098,0.0962,0.0029,yes,False,results/t829/README.md:48
+IT planted spread two-glyph D,0.051,0.0497,0.0020,yes,True,findings.csv:924 results/t829/README.md:48
