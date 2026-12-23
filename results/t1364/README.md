@@ -21,8 +21,9 @@ rests on T155's record and on the exact reproduction, not on the blind pass.
 | fill 0.8-1.0 | 87, 13.8% | 552, 21.6% | .64 | 562, 20.1% | .61 |
 | fill > 1.0 | 25, 4.0% | 1,318, 20.4% | .20 | 1,308, 20.8% | .38 |
 
-The final-line columns are those of the reports. The committed code also moves two fill-band final
-counts and shares (checks.csv, `committed_code`).
+The final-line columns are those of the reports. With the committed code the word-count final
+columns are unchanged, but the fill-band ones read 361 and 7.2% under .8, 89 and 12.4% from .8 to
+1.0, and 25 and 8.0% over 1.0 (checks.csv, `committed_code`).
 
 ## Blind pass
 
@@ -79,5 +80,5 @@ t1364_explore.py was written after the results were seen. It tries 192 parse var
 gives all 30 table values.
 
 After the blind pass was pushed, `t130_133.zl_lines` was imported once to compare with the rebuild of
-the committed code: 2,466 lines each, no difference in page, line order or words. The reviewed
+the committed code: 2,466 lines each, no difference in page, paragraph-final flag or words. The reviewed
 scripts were not run end to end.
