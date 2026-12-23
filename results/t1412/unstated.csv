@@ -1,0 +1,12 @@
+step,reviewed convention,where,alternative tried,A share,B share,effect
+edit units,EVA letters,scripts/t054_selfcite.py:8-14,"glyphs (ch, sh, ckh, cth, cph, cfh as one)",29.34,26.97,both exact shares fail under glyphs
+lookback scope,same page only,scripts/t054_selfcite.py:18-21,continuous stream per language,23.89,23.87,both exact shares fail under a stream
+braces,letters deleted when logged,scripts/vx.py:37 (committed loader keeps them),letters kept,22.68,23.50,both exact shares fail with the committed loader
+comma,splits words like a period,scripts/vx.py:37,comma joins,19.84,21.40,both exact shares fail
+loci,paragraph (P) loci only,scripts/vx.py:33,all loci,22.95,23.62,A share prints 22.9
+alternative readings,first of [a:b],scripts/vx.py:36,last,22.94,23.61,A share prints 22.9
+apostrophe words,dropped,scripts/vx.py:38,apostrophe stripped,23.11,23.59,no change to printed shares
+<~> marker,removed without splitting,scripts/vx.py:37,splits words,23.13,23.61,no change to printed shares
+unreadable words,dropped so neighbors close up,scripts/vx.py:38,not tried,,,unknown
+share denominator,all tokens,scripts/t054_selfcite.py:19-22,not tried,,,over tokens with a relative the share is far higher
+shuffle,"rnd.sample per page, seeds 0-4, mean of 5",scripts/t054_selfcite.py:25 and scripts/vx.py:69-71,independent seed (1412),23.13,23.60,within tolerance; seeds 0-4 give the printed shuffled values and excesses

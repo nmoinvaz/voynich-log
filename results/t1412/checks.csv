@@ -1,0 +1,145 @@
+name,T054,recount,tolerance,deciding,pass,source
+logged loader A share,23.1,23.1303,prints equal,yes,yes,results/t054.md:3 findings.csv:49
+logged loader A shuffled,20.7,20.5929,0.509,yes,yes,results/t054.md:3 findings.csv:49
+logged loader A excess,2.4,2.5374,0.509,yes,yes,results/t054.md:3 findings.csv:49
+logged loader A excess at least half Timm,2.1,2.5374,call,yes,yes,results/t054.md:11
+logged loader A excess above every language,0.5,2.5374,call,yes,yes,results/t054.md:11
+logged loader A shuffled with seeds 0-4,20.7,20.6909,prints equal,no,yes,results/t054.md:3 findings.csv:49
+logged loader A excess with seeds 0-4,2.4,2.4395,prints equal,no,yes,results/t054.md:3 findings.csv:49
+logged loader A median,none printed,12,none,no,not scored,tasks.csv:55
+logged loader B share,23.6,23.6035,prints equal,yes,yes,results/t054.md:4 findings.csv:49
+logged loader B shuffled,20.8,20.6598,0.640,yes,yes,results/t054.md:4 findings.csv:49
+logged loader B excess,2.8,2.9437,0.640,yes,yes,results/t054.md:4 findings.csv:49
+logged loader B excess at least half Timm,2.1,2.9437,call,yes,yes,results/t054.md:12
+logged loader B excess above every language,0.5,2.9437,call,yes,yes,results/t054.md:12
+logged loader B shuffled with seeds 0-4,20.8,20.7822,prints equal,no,yes,results/t054.md:4 findings.csv:49
+logged loader B excess with seeds 0-4,2.8,2.8213,prints equal,no,yes,results/t054.md:4 findings.csv:49
+logged loader B median,none printed,19.0,none,no,not scored,tasks.csv:55
+committed loader A share,23.1,22.6818,prints equal,no,no,results/t054.md:3 findings.csv:49
+committed loader A shuffled,20.7,19.9196,1.101,no,yes,results/t054.md:3 findings.csv:49
+committed loader A excess,2.4,2.7622,1.101,no,yes,results/t054.md:3 findings.csv:49
+committed loader A excess at least half Timm,2.1,2.7622,call,no,yes,results/t054.md:11
+committed loader A excess above every language,0.5,2.7622,call,no,yes,results/t054.md:11
+committed loader A shuffled with seeds 0-4,20.7,20.1965,prints equal,no,no,results/t054.md:3 findings.csv:49
+committed loader A excess with seeds 0-4,2.4,2.4853,prints equal,no,no,results/t054.md:3 findings.csv:49
+committed loader A median,none printed,12.0,none,no,not scored,tasks.csv:55
+committed loader B share,23.6,23.4954,prints equal,no,no,results/t054.md:4 findings.csv:49
+committed loader B shuffled,20.8,20.4253,0.632,no,yes,results/t054.md:4 findings.csv:49
+committed loader B excess,2.8,3.0701,0.632,no,yes,results/t054.md:4 findings.csv:49
+committed loader B excess at least half Timm,2.1,3.0701,call,no,yes,results/t054.md:12
+committed loader B excess above every language,0.5,3.0701,call,no,yes,results/t054.md:12
+committed loader B shuffled with seeds 0-4,20.8,20.6427,prints equal,no,no,results/t054.md:4 findings.csv:49
+committed loader B excess with seeds 0-4,2.8,2.8527,prints equal,no,no,results/t054.md:4 findings.csv:49
+committed loader B median,none printed,19,none,no,not scored,tasks.csv:55
+units=glyphs A share,23.1,29.3447,prints equal,no,no,results/t054.md:3 findings.csv:49
+units=glyphs A shuffled,20.7,26.5491,0.577,no,no,results/t054.md:3 findings.csv:49
+units=glyphs A excess,2.4,2.7956,0.577,no,yes,results/t054.md:3 findings.csv:49
+units=glyphs A excess at least half Timm,2.1,2.7956,call,no,yes,results/t054.md:11
+units=glyphs A excess above every language,0.5,2.7956,call,no,yes,results/t054.md:11
+units=glyphs A shuffled with seeds 0-4,20.7,26.5865,prints equal,no,no,results/t054.md:3 findings.csv:49
+units=glyphs A excess with seeds 0-4,2.4,2.7582,prints equal,no,no,results/t054.md:3 findings.csv:49
+units=glyphs A median,none printed,10.0,none,no,not scored,tasks.csv:55
+units=glyphs B share,23.6,26.9673,prints equal,no,no,results/t054.md:4 findings.csv:49
+units=glyphs B shuffled,20.8,23.7996,0.699,no,no,results/t054.md:4 findings.csv:49
+units=glyphs B excess,2.8,3.1677,0.699,no,yes,results/t054.md:4 findings.csv:49
+units=glyphs B excess at least half Timm,2.1,3.1677,call,no,yes,results/t054.md:12
+units=glyphs B excess above every language,0.5,3.1677,call,no,yes,results/t054.md:12
+units=glyphs B shuffled with seeds 0-4,20.8,23.8248,prints equal,no,no,results/t054.md:4 findings.csv:49
+units=glyphs B excess with seeds 0-4,2.8,3.1425,prints equal,no,no,results/t054.md:4 findings.csv:49
+units=glyphs B median,none printed,17.0,none,no,not scored,tasks.csv:55
+loci=all A share,23.1,22.9478,prints equal,no,no,results/t054.md:3 findings.csv:49
+loci=all A shuffled,20.7,20.1652,0.649,no,yes,results/t054.md:3 findings.csv:49
+loci=all A excess,2.4,2.7826,0.649,no,yes,results/t054.md:3 findings.csv:49
+loci=all A excess at least half Timm,2.1,2.7826,call,no,yes,results/t054.md:11
+loci=all A excess above every language,0.5,2.7826,call,no,yes,results/t054.md:11
+loci=all A shuffled with seeds 0-4,20.7,20.2643,prints equal,no,no,results/t054.md:3 findings.csv:49
+loci=all A excess with seeds 0-4,2.4,2.6835,prints equal,no,no,results/t054.md:3 findings.csv:49
+loci=all A median,none printed,12.0,none,no,not scored,tasks.csv:55
+loci=all B share,23.6,23.6204,prints equal,no,yes,results/t054.md:4 findings.csv:49
+loci=all B shuffled,20.8,20.6757,0.456,no,yes,results/t054.md:4 findings.csv:49
+loci=all B excess,2.8,2.9446,0.456,no,yes,results/t054.md:4 findings.csv:49
+loci=all B excess at least half Timm,2.1,2.9446,call,no,yes,results/t054.md:12
+loci=all B excess above every language,0.5,2.9446,call,no,yes,results/t054.md:12
+loci=all B shuffled with seeds 0-4,20.8,20.7483,prints equal,no,no,results/t054.md:4 findings.csv:49
+loci=all B excess with seeds 0-4,2.8,2.8720,prints equal,no,no,results/t054.md:4 findings.csv:49
+loci=all B median,none printed,19.0,none,no,not scored,tasks.csv:55
+lookback=stream A share,23.1,23.8871,prints equal,no,no,results/t054.md:3 findings.csv:49
+lookback=stream A shuffled,20.7,21.5990,0.738,no,no,results/t054.md:3 findings.csv:49
+lookback=stream A excess,2.4,2.2881,0.738,no,yes,results/t054.md:3 findings.csv:49
+lookback=stream A excess at least half Timm,2.1,2.2881,call,no,yes,results/t054.md:11
+lookback=stream A excess above every language,0.5,2.2881,call,no,yes,results/t054.md:11
+lookback=stream A shuffled with seeds 0-4,20.7,21.6239,prints equal,no,no,results/t054.md:3 findings.csv:49
+lookback=stream A excess with seeds 0-4,2.4,2.2632,prints equal,no,no,results/t054.md:3 findings.csv:49
+lookback=stream A median,none printed,34,none,no,not scored,tasks.csv:55
+lookback=stream B share,23.6,23.8726,prints equal,no,no,results/t054.md:4 findings.csv:49
+lookback=stream B shuffled,20.8,20.9888,0.554,no,yes,results/t054.md:4 findings.csv:49
+lookback=stream B excess,2.8,2.8838,0.554,no,yes,results/t054.md:4 findings.csv:49
+lookback=stream B excess at least half Timm,2.1,2.8838,call,no,yes,results/t054.md:12
+lookback=stream B excess above every language,0.5,2.8838,call,no,yes,results/t054.md:12
+lookback=stream B shuffled with seeds 0-4,20.8,21.0947,prints equal,no,no,results/t054.md:4 findings.csv:49
+lookback=stream B excess with seeds 0-4,2.8,2.7779,prints equal,no,yes,results/t054.md:4 findings.csv:49
+lookback=stream B median,none printed,32.0,none,no,not scored,tasks.csv:55
+apostrophe=strip A share,23.1,23.1104,prints equal,no,yes,results/t054.md:3 findings.csv:49
+apostrophe=strip A shuffled,20.7,20.5122,0.573,no,yes,results/t054.md:3 findings.csv:49
+apostrophe=strip A excess,2.4,2.5983,0.573,no,yes,results/t054.md:3 findings.csv:49
+apostrophe=strip A excess at least half Timm,2.1,2.5983,call,no,yes,results/t054.md:11
+apostrophe=strip A excess above every language,0.5,2.5983,call,no,yes,results/t054.md:11
+apostrophe=strip A shuffled with seeds 0-4,20.7,20.7754,prints equal,no,no,results/t054.md:3 findings.csv:49
+apostrophe=strip A excess with seeds 0-4,2.4,2.3351,prints equal,no,no,results/t054.md:3 findings.csv:49
+apostrophe=strip A median,none printed,12,none,no,not scored,tasks.csv:55
+apostrophe=strip B share,23.6,23.5856,prints equal,no,yes,results/t054.md:4 findings.csv:49
+apostrophe=strip B shuffled,20.8,20.8695,0.557,no,yes,results/t054.md:4 findings.csv:49
+apostrophe=strip B excess,2.8,2.7161,0.557,no,yes,results/t054.md:4 findings.csv:49
+apostrophe=strip B excess at least half Timm,2.1,2.7161,call,no,yes,results/t054.md:12
+apostrophe=strip B excess above every language,0.5,2.7161,call,no,yes,results/t054.md:12
+apostrophe=strip B shuffled with seeds 0-4,20.8,20.6552,prints equal,no,no,results/t054.md:4 findings.csv:49
+apostrophe=strip B excess with seeds 0-4,2.8,2.9304,prints equal,no,no,results/t054.md:4 findings.csv:49
+apostrophe=strip B median,none printed,19,none,no,not scored,tasks.csv:55
+tilde=split A share,23.1,23.1303,prints equal,no,yes,results/t054.md:3 findings.csv:49
+tilde=split A shuffled,20.7,20.5929,0.509,no,yes,results/t054.md:3 findings.csv:49
+tilde=split A excess,2.4,2.5374,0.509,no,yes,results/t054.md:3 findings.csv:49
+tilde=split A excess at least half Timm,2.1,2.5374,call,no,yes,results/t054.md:11
+tilde=split A excess above every language,0.5,2.5374,call,no,yes,results/t054.md:11
+tilde=split A shuffled with seeds 0-4,20.7,20.6909,prints equal,no,yes,results/t054.md:3 findings.csv:49
+tilde=split A excess with seeds 0-4,2.4,2.4395,prints equal,no,yes,results/t054.md:3 findings.csv:49
+tilde=split A median,none printed,12,none,no,not scored,tasks.csv:55
+tilde=split B share,23.6,23.6103,prints equal,no,yes,results/t054.md:4 findings.csv:49
+tilde=split B shuffled,20.8,20.8149,0.744,no,yes,results/t054.md:4 findings.csv:49
+tilde=split B excess,2.8,2.7954,0.744,no,yes,results/t054.md:4 findings.csv:49
+tilde=split B excess at least half Timm,2.1,2.7954,call,no,yes,results/t054.md:12
+tilde=split B excess above every language,0.5,2.7954,call,no,yes,results/t054.md:12
+tilde=split B shuffled with seeds 0-4,20.8,20.5919,prints equal,no,no,results/t054.md:4 findings.csv:49
+tilde=split B excess with seeds 0-4,2.8,3.0184,prints equal,no,no,results/t054.md:4 findings.csv:49
+tilde=split B median,none printed,19.0,none,no,not scored,tasks.csv:55
+comma=join A share,23.1,19.8350,prints equal,no,no,results/t054.md:3 findings.csv:49
+comma=join A shuffled,20.7,17.4046,0.409,no,no,results/t054.md:3 findings.csv:49
+comma=join A excess,2.4,2.4305,0.409,no,yes,results/t054.md:3 findings.csv:49
+comma=join A excess at least half Timm,2.1,2.4305,call,no,yes,results/t054.md:11
+comma=join A excess above every language,0.5,2.4305,call,no,yes,results/t054.md:11
+comma=join A shuffled with seeds 0-4,20.7,17.5734,prints equal,no,no,results/t054.md:3 findings.csv:49
+comma=join A excess with seeds 0-4,2.4,2.2617,prints equal,no,no,results/t054.md:3 findings.csv:49
+comma=join A median,none printed,13.0,none,no,not scored,tasks.csv:55
+comma=join B share,23.6,21.4012,prints equal,no,no,results/t054.md:4 findings.csv:49
+comma=join B shuffled,20.8,18.3718,0.557,no,no,results/t054.md:4 findings.csv:49
+comma=join B excess,2.8,3.0294,0.557,no,yes,results/t054.md:4 findings.csv:49
+comma=join B excess at least half Timm,2.1,3.0294,call,no,yes,results/t054.md:12
+comma=join B excess above every language,0.5,3.0294,call,no,yes,results/t054.md:12
+comma=join B shuffled with seeds 0-4,20.8,18.3858,prints equal,no,no,results/t054.md:4 findings.csv:49
+comma=join B excess with seeds 0-4,2.8,3.0154,prints equal,no,no,results/t054.md:4 findings.csv:49
+comma=join B median,none printed,20.0,none,no,not scored,tasks.csv:55
+reading=last A share,23.1,22.9386,prints equal,no,no,results/t054.md:3 findings.csv:49
+reading=last A shuffled,20.7,20.5681,0.952,no,yes,results/t054.md:3 findings.csv:49
+reading=last A excess,2.4,2.3704,0.952,no,yes,results/t054.md:3 findings.csv:49
+reading=last A excess at least half Timm,2.1,2.3704,call,no,yes,results/t054.md:11
+reading=last A excess above every language,0.5,2.3704,call,no,yes,results/t054.md:11
+reading=last A shuffled with seeds 0-4,20.7,20.5378,prints equal,no,no,results/t054.md:3 findings.csv:49
+reading=last A excess with seeds 0-4,2.4,2.4007,prints equal,no,yes,results/t054.md:3 findings.csv:49
+reading=last A median,none printed,12.0,none,no,not scored,tasks.csv:55
+reading=last B share,23.6,23.6101,prints equal,no,yes,results/t054.md:4 findings.csv:49
+reading=last B shuffled,20.8,20.8252,0.252,no,yes,results/t054.md:4 findings.csv:49
+reading=last B excess,2.8,2.7849,0.252,no,yes,results/t054.md:4 findings.csv:49
+reading=last B excess at least half Timm,2.1,2.7849,call,no,yes,results/t054.md:12
+reading=last B excess above every language,0.5,2.7849,call,no,yes,results/t054.md:12
+reading=last B shuffled with seeds 0-4,20.8,20.6897,prints equal,no,no,results/t054.md:4 findings.csv:49
+reading=last B excess with seeds 0-4,2.8,2.9204,prints equal,no,no,results/t054.md:4 findings.csv:49
+reading=last B median,none printed,19.0,none,no,not scored,tasks.csv:55
