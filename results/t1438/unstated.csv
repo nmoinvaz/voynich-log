@@ -1,8 +1,7 @@
 step,reviewed_convention,code,blind_choice,effect
-network and spectrum,"each top word is a row of positive pointwise mutual information over the 1,000 most frequent words in a window of 3 each side; rows L2-normalized; eigenvalues of P P^T divided by their sum",t044_ab_spectra.py:13-26,"cosine of left and right neighbor counts among the top 100; normalized Laplacian","blind pass matched 0 of 39 distance rows; both controls still failed"
+network and spectrum,"each top word is a row of positive pointwise mutual information over the 1,000 most frequent words in a window of 3 each side; rows L2-normalized; eigenvalues of P P^T divided by their sum",t044_ab_spectra.py:13-26,"cosine of left and right neighbor counts among the top 100; normalized Laplacian","blind pass matched 0 of 38 report distance rows; both controls still failed"
 context words,1000,t044_ab_spectra.py:10,100,"at 100: 57 of 60 rows change"
 window,3,t044_ab_spectra.py:10,1,"at 2: 53 of 60 rows change"
-top words,"100 (stated); at 200 as a sensitivity check",t044_ab_spectra.py:10,100,"at 200: 50 of 60 rows change"
 eigenvalues as shares,divided by their sum,t044_ab_spectra.py:26,none,"raw: 58 of 60 rows change"
 distance,Euclidean,t044_ab_spectra.py:29,mean absolute difference,"L1: 58 of 60 rows change"
 second Bible sample,words 30000-35500,t044_ab_spectra.py:36,words 30000-35500,"words 5500-11000: 33 of 60 rows change"
