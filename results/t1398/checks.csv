@@ -1,0 +1,46 @@
+name,T062,recount,tolerance,pass,deciding,source,where
+line A share %,2.31,3.18,exact,False,yes,"same line, code conventions, {} deleted",results/t062.md:3
+line A shuffled share %,1.94,2.269,0.237,False,yes,"same line, code conventions, {} deleted",results/t062.md:3
+line A ratio,1.19,1.402,0.148,False,yes,"same line, code conventions, {} deleted",results/t062.md:3
+line B share %,1.49,1.87,exact,False,yes,"same line, code conventions, {} deleted",results/t062.md:4
+line B shuffled share %,0.91,1.228,0.140,False,yes,"same line, code conventions, {} deleted",results/t062.md:4
+line B ratio,1.64,1.526,0.172,True,yes,"same line, code conventions, {} deleted",results/t062.md:4
+line A above every language (1.12),True,True,exact,True,yes,ratio 1.402,results/t062.md:11
+line A within 25% of Timm (1.40),True,True,exact,True,yes,ratio 1.402,results/t062.md:11
+line B above every language (1.12),True,True,exact,True,yes,ratio 1.526,results/t062.md:12
+line B within 25% of Timm (1.40),True,True,exact,True,yes,ratio 1.526,results/t062.md:12
+"line, braces kept, A share %",2.31,3.18,exact,False,no,"same line, committed loader",results/t062.md:3
+"line, braces kept, A shuffled share %",1.94,2.287,0.234,False,no,"same line, committed loader",results/t062.md:3
+"line, braces kept, A ratio",1.19,1.389,0.144,False,no,"same line, committed loader",results/t062.md:3
+"line, braces kept, B share %",1.49,1.88,exact,False,no,"same line, committed loader",results/t062.md:4
+"line, braces kept, B shuffled share %",0.91,1.231,0.140,False,no,"same line, committed loader",results/t062.md:4
+"line, braces kept, B ratio",1.64,1.526,0.172,True,no,"same line, committed loader",results/t062.md:4
+8-word block A share %,2.31,2.31,exact,True,no,"code conventions, {} deleted",results/t062.md:3
+8-word block A shuffled share %,1.94,1.999,0.225,True,no,"code conventions, {} deleted",results/t062.md:3
+8-word block A ratio,1.19,1.155,0.132,True,no,"code conventions, {} deleted",results/t062.md:3
+"8-word block A shuffled share %, code's 10 seeds",1.94,1.94,exact,True,no,"code conventions, {} deleted",scripts/t062_burst.py:20
+"8-word block A ratio, code's 10 seeds",1.19,1.19,exact,True,no,"code conventions, {} deleted",scripts/t062_burst.py:20
+8-word block B share %,1.49,1.49,exact,True,no,"code conventions, {} deleted",results/t062.md:4
+8-word block B shuffled share %,0.91,0.948,0.124,True,no,"code conventions, {} deleted",results/t062.md:4
+8-word block B ratio,1.64,1.577,0.203,True,no,"code conventions, {} deleted",results/t062.md:4
+"8-word block B shuffled share %, code's 10 seeds",0.91,0.91,exact,True,no,"code conventions, {} deleted",scripts/t062_burst.py:20
+"8-word block B ratio, code's 10 seeds",1.64,1.64,exact,True,no,"code conventions, {} deleted",scripts/t062_burst.py:20
+committed script A share %,2.31,2.38,exact,False,no,T062's script and loader as committed,results/t062.md:3
+committed script A shuffled share %,1.94,2.05,exact,False,no,T062's script and loader as committed,results/t062.md:3
+committed script A ratio,1.19,1.16,exact,False,no,T062's script and loader as committed,results/t062.md:3
+committed script B share %,1.49,1.51,exact,False,no,T062's script and loader as committed,results/t062.md:4
+committed script B shuffled share %,0.91,0.87,exact,False,no,T062's script and loader as committed,results/t062.md:4
+committed script B ratio,1.64,1.73,exact,False,no,T062's script and loader as committed,results/t062.md:4
+blind A share %,2.31,3.26,exact,False,no,plan's own choices,results/t1398/blind.csv
+blind A ratio,1.19,1.452,none,,no,plan's own choices,results/t1398/blind.csv
+blind B share %,1.49,2.06,exact,False,no,plan's own choices,results/t1398/blind.csv
+blind B ratio,1.64,1.535,none,,no,plan's own choices,results/t1398/blind.csv
+F055 A ratio,1.19,1.402,see line rows,False,no,"same line, code conventions, {} deleted",findings.csv:56
+F055 B ratio,1.64,1.526,see line rows,True,no,"same line, code conventions, {} deleted",findings.csv:56
+F055 Timm generator ratio (out of scope),1.40,1.40,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 Latin ratio (out of scope),0.77,0.77,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 Italian ratio (out of scope),1.06,1.06,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 German ratio (out of scope),0.84,0.84,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 Finnish ratio (out of scope),1.12,1.12,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 Vietnamese ratio (out of scope),1.02,1.02,printed,not judged,no,"T062's script, not a recount",findings.csv:56
+F055 shuffles,10,10,exact,True,no,scripts/t062_burst.py:20,findings.csv:56
