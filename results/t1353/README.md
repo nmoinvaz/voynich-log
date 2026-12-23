@@ -17,7 +17,7 @@ Running the committed script on the same data prints A 1,064, 5.6%, 13.7%, .41 a
 
 - B pair set: lines 5156-5157 and 5157-5158 exist only under the logged-era reader; 5156-5158 exists only under the committed one. Line 5157 is `y{c'th}y`: with the letters kept the word fails `[a-z]+` and the line vanishes; discarded, it reads `yy`.
 - A real share: equal-glyph status differs at 639-640 (`{co}y` then `ytchor`: first glyph `y` when the braces are discarded, `c` when kept).
-- B real share: equal-glyph status differs at 1420-1421, 4927-4928, 5111-5112, 5112-5113, 5113-5114, 5114-5115, 5598-5599 (all begin `{ch'}` or `d{ch'}`).
+- B real share: equal-glyph status differs at 1420-1421, 4927-4928, 5111-5112, 5112-5113, 5113-5114, 5114-5115, 5598-5599 (each holds `{ch'}`).
 
 Full lists: checks.csv, compare/pairs_A.csv and compare/pairs_B.csv.
 
@@ -39,7 +39,7 @@ Judged reading is the logged-era one. Effect = what changes when only that step 
 
 | Step | Taken from the reviewed code | Alternative and effect |
 |---|---|---|
-| Paragraph rule | A paragraph with 4 or more lines contributes; its first line is dropped; pairs are adjacent lines inside the rest | Keep every paragraph tail (or 3+ lines, same result): pairs A 1,089, B 1,512; B real and ratio fail |
+| Paragraph rule | A paragraph with 4 or more lines contributes; its first line is dropped; pairs are adjacent lines inside the rest | Keep every paragraph tail (or 3+ lines, same result): pairs A 1,089, B 1,512; pairs fail, and B real and ratio fail |
 | Shuffle unit | Lines shuffle inside their paragraph run | Within page: shuffled share A 15.10%, B 16.71%; shuffled and ratio fail |
 | Word filter | A word counts only if it fully matches `[a-z]+`; a line with none vanishes | Keep any word: A hits 60, B 138; real fails in both |
 | Brace letters | Logged-era: letters inside `{..}` discarded (committed code keeps them) | Keep: B pairs 1,379, hits 142, A hits 60; fails. Drop whole word: B pairs 1,379, hits 142; fails |
@@ -52,7 +52,7 @@ Judged reading is the logged-era one. Effect = what changes when only that step 
 | p | (1 + draws <= real) / 201; a floor p is .005 | Not toggled |
 | Draw stream | Reviewed code seeds 9 and uses `random.sample` per run; mine seeds `1353:judged:A/B` | Reviewed stream replayed beside: A 13.78%, B 15.47% (logged-era) |
 
-Between toggles, the match is robust to nothing but the two no-change rows: the printed counts pin the paragraph rule, word filter, brace reader, page filter and start rule together.
+Only the `[a:b]` and `<~>` toggles leave the match intact. The printed counts pin the paragraph rule, word filter, brace reader, page filter and start rule together.
 
 ## Beside the judged numbers (logged-era reading)
 
