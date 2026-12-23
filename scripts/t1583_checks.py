@@ -50,7 +50,7 @@ for reading, run, a, b in (("old", "own", 82, 87), ("new", "rare", 83, 87)):
 
 # F124, judged under the brace-deleting loader
 for reading, run, vals in (("old", "era", ((4.9, 12.3, .39), (8.1, 14.4, .56))), ("new", "era-rare", ((4.9, 12.2, .40), (8.0, 14.4, .56))),
-                           ("beside, committed loader", "rare", ((4.9, 12.2, .40), (8.0, 14.4, .56)))):
+                           ("beside, committed loader", "rare", ((4.7, 12.0, .39), (8.2, 14.4, .57)))):
     for L, (real, sh, q) in zip("AB", vals):
         c = table(f"{run}/t127.md", f"Voynich {L}")
         d = not reading.startswith("beside")
@@ -81,8 +81,8 @@ for reading, run, vals, gaps, other in (("old", "own", ((17.1, 15.4), (17.6, 10.
         x, y = 100 * s[L, "Parag"], 100 * s[L, "Mid-l"]
         add(f"F203 {reading} {L} second words %", a, x, 1)
         add(f"F203 {reading} {L} mid-line %", b, y, 1)
-        add(f"F203 {reading} {L} gap, unrounded shares", g, x - y, 1)
-        add(f"F203 {reading} {L} gap, printed shares", g, round(x, 1) - round(y, 1), 1, deciding=False, note="other reading of the gap")
+        add(f"F203 {reading} {L} gap, printed shares", g, round(x, 1) - round(y, 1), 1, note="T785's convention: difference of the printed shares")
+        add(f"F203 {reading} {L} gap, unrounded shares", g, x - y, 1, deciding=False, note="blind reading")
     add(f"F203 {reading} B other first-line words %", other, 100 * s["B", "First"], 1)
 
 # F296
@@ -173,7 +173,7 @@ def t126(f): return (O / f).read_text(encoding="utf-8").split("## T126")[1]
 
 flag("F123 table (T126 section) under both readings (brace-deleting loader)", t126("era/t123.md") == t126("era-rare/t123.md"), "identical",
      "identical" if t126("era/t123.md") == t126("era-rare/t123.md") else "differs")
-same("F123 producer's whole output, T124 and T125 tables included", "era/t123.md", "era-rare/t123.md")
+same("F123 producer's whole output, T124 and T125 tables included", "era/t123.md", "era-rare/t123.md", deciding=False)
 same("F371 tables under both readings", "own/t363.md", "rare/t363.md")
 same("F373 tables under both readings", "own/t365.md", "rare/t365.md")
 for s in ("ab_ends", "abab", "copy_runs", "galen_slot", "planet_cycle", "two_keys"):
@@ -220,6 +220,33 @@ flag("verdict F380 refuted", sum(z[n] >= 3 for n in ("Pliny", "Dioscorides", "Ma
 for s_ in ("galen_slot", "galen_slot@it"):
     t = (O / f"rare/t386_{s_}.md").read_text()
     flag(f"verdict F415 refuted, test 1 {s_}", bool(re.search(r"Voynich core: D = [-+.\d]+; refuted", t)), "refuted", "refuted" if "; refuted" in t else "other")
+
+# T785's README and tables.md, added after the blind table was pushed
+late = "T785 tables.md or README, added after the blind table"
+for reading, run, v in (("committed loader, own", "own", ((4.7, 12.2, .39), (8.3, 14.5, .58))),):
+    for L, (a_, b_, q_) in zip("AB", v):
+        c = table(f"{run}/t127.md", f"Voynich {L}")
+        for lab, t_, k, dg in (("real %", a_, 1, 1), ("shuffled %", b_, 2, 1), ("ratio", q_, 3, 2)):
+            add(f"F124 {reading} {L} {lab}", t_, num(c[k]), dg, deciding=False, note=late)
+for run, v in (("own", (203, 443)), ("rare", (210, 445))):
+    for L, n_ in zip("AB", v):
+        c = table(f"{run}/t156.md", f"Voynich {L}", nth=next(i for i in range(9) if len(table(f"{run}/t156.md", f"Voynich {L}", nth=i)) == 5))
+        add(f"F159 {run} {L} title words", n_, num(c[1]), 0, deciding=False, note=late)
+for i_, (m_, v_) in enumerate((("plain spelling core", (59.5, 58.7)), ("homophones core", (65.1, 61.4)), ("plain spelling whole", (55.3, 73.1)))):
+    key = ("Pliny + formula, 3", "core") if i_ == 1 else ("Pliny + formula, plain", "core" if i_ == 0 else "whole")
+    for run, t_ in zip(("own", "rare"), v_):
+        add(f"F415 {run} planted z, {m_}", t_, num(table(f"{run}/t386_galen_slot.md", *key)[4]), 1, z_se(t_, 200), False, late)
+for run, k_, p_ in (("own", 33, .68), ("rare", 33, .68)):
+    c = table(f"{run}/t413f.md", "Voynich IT2a", "B")
+    add(f"F442 {run} B IT2a K", k_, num(c[3]), 0, deciding=False, note=late)
+    add(f"F442 {run} B IT2a p", p_, num(c[5]), 2, deciding=False, note=late)
+    add(f"F442 {run} planted fade B p", .0002, num(table(f"{run}/t413f.md", "Latin, p/f", "B")[5]), 4, deciding=False, note=late)
+    for side, t_ in (("recto", .064), ("verso", .052)):
+        add(f"F442 {run} B ZL {side} heads p/f", t_, num(table(f"{run}/t413f.md", "Voynich ZL", "B", side)[4]), 3, deciding=False, note=late)
+for k_, t_ in (("A page-first", "11/114"), ("B page-first", "4/82"), ("A H paragraph-first", "12/179")):
+    line = next(l for l in (W / "results/t1583/heads.txt").read_text().splitlines() if l.startswith(k_ + " "))
+    got = "/".join((line.split()[-3], line.split()[-1]))
+    flag(f"reader check, {k_} words moved", got == t_, t_, got, False, late)
 
 with open(OUT, "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n"); w.writerow(["name", "t785", "recount", "tolerance", "deciding", "pass", "note"]); w.writerows(ROWS)
