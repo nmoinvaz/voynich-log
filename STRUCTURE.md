@@ -103,7 +103,7 @@ Which part of the word the ending reaches (conditional z, T333–T335):
 The opening glyph as a key to its line (T326, combined z): Voynich words 3–5 1.02, words 6–8 0.06; a planted key 39.3; a planted k/t swap alone 10.5.
 
 Page-level facts that any model must also meet:
-- first lines are a display register (longer words, their own vocabulary; T159, T163, T204);
+- first lines are a display register (longer words, their own vocabulary; T159, T163, T204), though the Latin control used arbitrary blocks, and real Latin chapter openings differ too (T1352);
 - the space before a line's last word is squeezed at the margin: on held-out lines it is marked uncertain 2.6x as often as matched mid-line spaces (ZL only, since IT2a marks no uncertain spaces; T422b, F478); GC2a's own marks lean the same way, short of the registered bar (odds ratio 1.33, T680);
 - a page's first line is a stronger display line than later paragraph heads: 1.4–1.5x their share of `p`/`f` gallows (A .064 vs .044, B .058–.061 vs .041–.042; body lines .003), in the words after the big initial (exploratory); in B later heads stay level down the page, a step rather than a fade; A could not be scored (T413d, F440; T413f exploratory, F442);
 - paragraph last lines are short;
