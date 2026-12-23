@@ -33,7 +33,7 @@ Replayed values are read from score_*.json and gate_*.json.
 | IT2a post-stem O/E, interval, p | 1.47, 1.23-1.75, .0002 | 1.475, 1.231-1.751, .0002 | yes |
 | ZL3b openers total / expected | 225 / 125.8 | 225 / 125.75 | yes |
 | ZL3b openers O/E, interval | 1.79, 1.63-1.95 | 1.789, 1.633-1.949 | yes |
-| Opener interval contains post-stem comparison (1.30-1.88 holds 1.79) | yes | yes | yes |
+| Post-stem interval contains the openers' O/E 1.79 | yes | yes | yes |
 | ZL3b last-before total / expected | 51 / 51.3 | 51 / 51.33 | yes |
 | ZL3b last-before O/E, interval, p | .99, .81-1.16, .567 | .994, .807-1.165, .5673 | yes |
 | IT2a last-before total / expected / O/E | 52 / 50.4 / 1.03 | 52 / 50.36 / 1.033 | yes |
