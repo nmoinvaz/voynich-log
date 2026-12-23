@@ -1,0 +1,16 @@
+n,step,convention_taken,code,effect
+1,locus marker characters,"the reviewed regex accepts @ + = * & ~ but not /, so /L0 locus fRos.110 is never read",scripts/t495_decan_arcs.py:8,"one label: 1028 and not 1029; conflicts with the stated 'all label loci outside rings'"
+2,ring,"T517: consecutive loci of one type on a page, L runs split at @; 4+ loci, all clocked, type L or R",scripts/t517_ring_origin.py:21-28,none on the counts (my type-only grouping gave the same 32 rings)
+3,text cleaning,"drop clock tags, [a:b] to a, <-> to a split, drop other tags, braces kept with their letters, split on . and ,",scripts/t527_ring_label_order.py:20,deleting braced letters instead changes 22 arm rows
+4,unreadable label,any word with a character outside a-z or no word; the label keeps its position and is left out of the statistic,scripts/t527_ring_label_order.py:20,arm unreadable counts
+5,glyph count,cth ckh cph cfh ch sh count as one glyph each,scripts/song_check.py:22,label lengths
+6,ring locus inside a run,R1 breaks the run at it; R2 to R6 skip it,scripts/t560_nonring_labels.py:44-75,arm counts
+7,scored runs,only runs with 3+ readable labels,scripts/t560_nonring_labels.py:91,power
+8,weights,"each run weighs its readable label count; a run of one length adds 0 but stays in the denominator",scripts/t560_nonring_labels.py:94-113,power
+9,plant position,"rank among all labels of the run, unreadable included; loss amount x (1 - rank/(n-1)); fraction rounded by one draw; at least 1 glyph kept",scripts/t542_ring_angle.py:104,power
+10,step reading of the plant,amount 0.5 x (n - 1) with n counting unreadable labels,scripts/t560_nonring_labels.py:129,power
+11,synthetic file,readable labels permuted within the run into readable slots; unreadable ones keep their place,scripts/t560_nonring_labels.py:116,power and false alarms
+12,p value,"(1 + draws with |null| >= |obs| - 1e-12) / (draws + 1), two-sided",scripts/t560_nonring_labels.py:102,power and false alarms
+13,power-tested arms,150+ labels in runs of 4+,scripts/t560_nonring_labels.py:27,20 of 54 arms
+14,draw counts,"screen 150 files and 1000 draws; full and confirm 400 files and 2000 draws",scripts/t560_nonring_labels.py:191-206,tolerances
+15,full and confirm arms,"full = top 6 of the screen by +0.5 power; confirm = best full arm with false alarms <= .02, ties to more labels",scripts/t560_nonring_labels.py:197-205,D5 D6
