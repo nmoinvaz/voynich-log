@@ -1,0 +1,119 @@
+run,row,role,statistic,published,mine,tolerance,verdict,case
+blind,ZL A+B N,decisive,pairs,1816,1820,exact,FAIL,results/t1141/published.csv:2 (results/t406/t406.md:11)
+blind,ZL A+B N,decisive,joined,0.2120,387/1820=0.2126,format .4f equal,FAIL,results/t1141/published.csv:2 (results/t406/t406.md:11)
+blind,ZL A+B N,decisive,n_symbols,accfhchckhcphcthdefhikopqshtvz,accfhchckhcphcthdefhikopqshtvz,exact,pass,
+blind,ZL A+B N,secondary,null,0.1569,0.1580,0.00080,FAIL,results/t1141/published.csv:2 (results/t406/t406.md:11)
+blind,ZL A+B N,secondary,excess,+0.0551,+0.0546,0.00080,pass,
+blind,ZL A+B N,secondary,z,10.2,9.7,0.99,pass,
+blind,ZL A+B N,decisive,ratio,1.3512,1.3456,0.0071,pass,
+blind,ZL A+B N,decisive,ratio_issue,1.35,1.3456,0.0114,pass,
+blind,ZL A+B N,secondary,null_vs_exact,0.1569,0.1578,0.00083,FAIL,results/t1141/published.csv:2 (results/t406/t406.md:11)
+blind,ZL A+B N,secondary,ratio_vs_exact,1.3512,1.3479,0.0074,pass,
+blind,ZL A+B N,secondary,z_vs_exact,10.2,9.5,0.96,pass,
+blind,ZL A+B C,decisive,pairs,27619,27611,exact,FAIL,results/t1141/published.csv:3 (results/t406/t406.md:12)
+blind,ZL A+B C,decisive,joined,0.0515,1424/27611=0.0516,format .4f equal,FAIL,results/t1141/published.csv:3 (results/t406/t406.md:12)
+blind,ZL A+B C,secondary,null,0.0241,0.0241,0.00016,pass,
+blind,ZL A+B C,secondary,excess,+0.0274,+0.0275,0.00016,pass,
+blind,ZL A+B C,secondary,z,35.8,32.4,3.13,FAIL,results/t1141/published.csv:3 (results/t406/t406.md:12)
+blind,ZL A+B C,decisive,ratio,2.1369,2.1400,0.0166,pass,
+blind,ZL A+B C,decisive,ratio_issue,2.14,2.1400,0.0151,pass,
+blind,ZL A+B C,secondary,null_vs_exact,0.0241,0.0241,0.00016,pass,
+blind,ZL A+B C,secondary,ratio_vs_exact,2.1369,2.1404,0.0159,pass,
+blind,ZL A+B C,secondary,z_vs_exact,35.8,34.7,3.35,pass,
+blind,ZL A N,decisive,pairs,826,832,exact,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,decisive,joined,0.2010,166/832=0.1995,format .4f equal,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,decisive,n_symbols,accfhchckhcphcthdefhikopqshtvz,accfhchckhcphcthdefhikopqshtvz,exact,pass,
+blind,ZL A N,secondary,null,0.1586,0.1559,0.00121,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,secondary,excess,+0.0424,+0.0436,0.00121,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,secondary,z,5.1,5.0,0.55,pass,
+blind,ZL A N,decisive,ratio,1.2673,1.2797,0.0102,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,secondary,null_vs_exact,0.1586,0.1557,0.00120,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,secondary,ratio_vs_exact,1.2673,1.2817,0.0102,FAIL,results/t1141/published.csv:4 (results/t406/t406.md:13)
+blind,ZL A N,secondary,z_vs_exact,5.1,5.1,0.56,pass,
+blind,ZL A C,decisive,pairs,8293,8268,exact,FAIL,results/t1141/published.csv:5 (results/t406/t406.md:14)
+blind,ZL A C,decisive,joined,0.0352,292/8268=0.0353,format .4f equal,FAIL,results/t1141/published.csv:5 (results/t406/t406.md:14)
+blind,ZL A C,secondary,null,0.0178,0.0177,0.00022,pass,
+blind,ZL A C,secondary,excess,+0.0174,+0.0176,0.00022,FAIL,results/t1141/published.csv:5 (results/t406/t406.md:14)
+blind,ZL A C,secondary,z,13.7,13.7,1.35,pass,
+blind,ZL A C,decisive,ratio,1.9775,1.9969,0.0279,pass,
+blind,ZL A C,secondary,null_vs_exact,0.0178,0.0178,0.00022,pass,
+blind,ZL A C,secondary,ratio_vs_exact,1.9775,1.9879,0.0276,pass,
+blind,ZL A C,secondary,z_vs_exact,13.7,13.7,1.36,pass,
+blind,ZL B N,decisive,pairs,990,988,exact,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,decisive,joined,0.1758,175/988=0.1771,format .4f equal,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,decisive,n_symbols,accfhchckhcphcthdefhijkopqshtz,accfhchckhcphcthdefhijkopqshtz,exact,pass,
+blind,ZL B N,secondary,null,0.1203,0.1224,0.00111,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,secondary,excess,+0.0555,+0.0548,0.00111,pass,
+blind,ZL B N,secondary,z,7.4,6.9,0.72,pass,
+blind,ZL B N,decisive,ratio,1.4613,1.4476,0.0136,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,secondary,null_vs_exact,0.1203,0.1223,0.00106,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,secondary,ratio_vs_exact,1.4613,1.4481,0.0130,FAIL,results/t1141/published.csv:6 (results/t406/t406.md:15)
+blind,ZL B N,secondary,z_vs_exact,7.4,7.3,0.75,pass,
+blind,ZL B C,decisive,pairs,19326,19343,exact,FAIL,results/t1141/published.csv:7 (results/t406/t406.md:16)
+blind,ZL B C,decisive,joined,0.0477,922/19343=0.0477,format .4f equal,pass,
+blind,ZL B C,secondary,null,0.0202,0.0201,0.00016,pass,
+blind,ZL B C,secondary,excess,+0.0275,+0.0276,0.00016,pass,
+blind,ZL B C,secondary,z,30.7,32.8,3.16,pass,
+blind,ZL B C,decisive,ratio,2.3614,2.3738,0.0217,pass,
+blind,ZL B C,secondary,null_vs_exact,0.0202,0.0201,0.00017,pass,
+blind,ZL B C,secondary,ratio_vs_exact,2.3614,2.3693,0.0222,pass,
+blind,ZL B C,secondary,z_vs_exact,30.7,31.4,3.04,pass,
+blind,IT A+B N,decisive,pairs,1604,1600,exact,FAIL,results/t1141/published.csv:8 (results/t406/t406.md:17)
+blind,IT A+B N,decisive,joined,0.1128,182/1600=0.1138,format .4f equal,FAIL,results/t1141/published.csv:8 (results/t406/t406.md:17)
+blind,IT A+B N,decisive,n_symbols,accfhchckhcphcthdefhikopqshtz,accfhchckhcphcthdefhikopqshtz,exact,pass,
+blind,IT A+B N,secondary,null,0.0907,0.0909,0.00072,pass,
+blind,IT A+B N,secondary,excess,+0.0222,+0.0229,0.00072,pass,
+blind,IT A+B N,secondary,z,4.4,4.6,0.51,pass,
+blind,IT A+B N,decisive,ratio,1.2437,1.2514,0.0104,pass,
+blind,IT A+B N,decisive,ratio_issue,1.24,1.2514,0.0142,pass,
+blind,IT A+B N,secondary,null_vs_exact,0.0907,0.0907,0.00072,pass,
+blind,IT A+B N,secondary,ratio_vs_exact,1.2437,1.2543,0.0104,FAIL,results/t1141/published.csv:8 (results/t406/t406.md:17)
+blind,IT A+B N,secondary,z_vs_exact,4.4,4.7,0.51,pass,
+blind,IT A+B C,decisive,pairs,27482,27449,exact,FAIL,results/t1141/published.csv:9 (results/t406/t406.md:18)
+blind,IT A+B C,decisive,joined,0.0394,1082/27449=0.0394,format .4f equal,pass,
+blind,IT A+B C,secondary,null,0.0185,0.0185,0.00014,pass,
+blind,IT A+B C,secondary,excess,+0.0209,+0.0209,0.00014,pass,
+blind,IT A+B C,secondary,z,28.9,30.7,2.97,pass,
+blind,IT A+B C,decisive,ratio,2.1297,2.1267,0.0189,pass,
+blind,IT A+B C,decisive,ratio_issue,2.13,2.1267,0.0155,pass,
+blind,IT A+B C,secondary,null_vs_exact,0.0185,0.0185,0.00014,pass,
+blind,IT A+B C,secondary,ratio_vs_exact,2.1297,2.1315,0.0193,pass,
+blind,IT A+B C,secondary,z_vs_exact,28.9,29.7,2.88,pass,
+blind,IT A N,decisive,pairs,748,745,exact,FAIL,results/t1141/published.csv:10 (results/t406/t406.md:19)
+blind,IT A N,decisive,joined,0.1056,79/745=0.1060,format .4f equal,FAIL,results/t1141/published.csv:10 (results/t406/t406.md:19)
+blind,IT A N,decisive,n_symbols,accfhchckhcphcthdefhikopqshtz,accfhchckhcphcthdefhikopqshtz,exact,pass,
+blind,IT A N,secondary,null,0.1041,0.1041,0.00105,pass,
+blind,IT A N,secondary,excess,+0.0015,+0.0019,0.00105,pass,
+blind,IT A N,secondary,z,0.2,0.3,0.19,pass,
+blind,IT A N,decisive,ratio,1.0144,1.0183,0.0107,pass,
+blind,IT A N,secondary,null_vs_exact,0.1041,0.1037,0.00107,pass,
+blind,IT A N,secondary,ratio_vs_exact,1.0144,1.0228,0.0111,pass,
+blind,IT A N,secondary,z_vs_exact,0.2,0.3,0.19,pass,
+blind,IT A C,decisive,pairs,8220,8207,exact,FAIL,results/t1141/published.csv:11 (results/t406/t406.md:20)
+blind,IT A C,decisive,joined,0.0223,183/8207=0.0223,format .4f equal,pass,
+blind,IT A C,secondary,null,0.0119,0.0118,0.00018,pass,
+blind,IT A C,secondary,excess,+0.0104,+0.0105,0.00018,pass,
+blind,IT A C,secondary,z,10.4,10.5,1.06,pass,
+blind,IT A C,decisive,ratio,1.8739,1.8942,0.0336,pass,
+blind,IT A C,secondary,null_vs_exact,0.0119,0.0118,0.00019,pass,
+blind,IT A C,secondary,ratio_vs_exact,1.8739,1.8838,0.0348,pass,
+blind,IT A C,secondary,z_vs_exact,10.4,9.8,0.99,pass,
+blind,IT B N,decisive,pairs,856,855,exact,FAIL,results/t1141/published.csv:12 (results/t406/t406.md:21)
+blind,IT B N,decisive,joined,0.0841,72/855=0.0842,format .4f equal,FAIL,results/t1141/published.csv:12 (results/t406/t406.md:21)
+blind,IT B N,decisive,n_symbols,accfhchckhcphcthdefhikopqsht,accfhchckhcphcthdefhikopqsht,exact,pass,
+blind,IT B N,secondary,null,0.0543,0.0544,0.00082,pass,
+blind,IT B N,secondary,excess,+0.0298,+0.0298,0.00082,pass,
+blind,IT B N,secondary,z,5.1,5.2,0.56,pass,
+blind,IT B N,decisive,ratio,1.5488,1.5480,0.0242,pass,
+blind,IT B N,secondary,null_vs_exact,0.0543,0.0544,0.00086,pass,
+blind,IT B N,secondary,ratio_vs_exact,1.5488,1.5481,0.0253,pass,
+blind,IT B N,secondary,z_vs_exact,5.1,5.0,0.54,pass,
+blind,IT B C,decisive,pairs,19262,19242,exact,FAIL,results/t1141/published.csv:13 (results/t406/t406.md:22)
+blind,IT B C,decisive,joined,0.0369,711/19242=0.0370,format .4f equal,FAIL,results/t1141/published.csv:13 (results/t406/t406.md:22)
+blind,IT B C,secondary,null,0.0157,0.0158,0.00016,pass,
+blind,IT B C,secondary,excess,+0.0212,+0.0212,0.00016,pass,
+blind,IT B C,secondary,z,26.7,25.0,2.43,pass,
+blind,IT B C,decisive,ratio,2.3503,2.3441,0.0275,pass,
+blind,IT B C,secondary,null_vs_exact,0.0157,0.0157,0.00016,pass,
+blind,IT B C,secondary,ratio_vs_exact,2.3503,2.3525,0.0264,pass,
+blind,IT B C,secondary,z_vs_exact,26.7,27.1,2.62,pass,
