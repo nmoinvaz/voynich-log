@@ -1,0 +1,13 @@
+step,code convention,other reading,section Herbal ratio (code / other),section Recipes ratio (code / other),section Biological ratio (code / other),section p (code / other),hand lowest ratio (code / other),hand highest ratio (code / other),hand p (code / other)
+Brace letters,kept (committed loader),letters inside {...} deleted,1.2636 / 1.2610,1.3672 / 1.3592,1.2023 / 1.1977,0.0330 / 0.0310,1.2378 / 1.2103,1.3522 / 1.3455,0.0539 / 0.0719
+Page set,only pages with Currier language A or B,all pages with paragraph text,1.2636 / 1.2620,1.3672 / 1.3672,1.2023 / 1.2047,0.0330 / 0.0350,1.2378 / 1.2348,1.3522 / 1.3496,0.0539 / 0.0689
+Page names,"f<number> only, so fRos is left out",fRos kept,1.2636 / 1.2636,1.3672 / 1.3672,1.2023 / 1.2023,0.0330 / 0.0140,1.2378 / 1.2378,1.3522 / 1.3522,0.0539 / 0.0120
+Repeat window,within a line; shuffled words refill the line lengths,across lines,1.2636 / 1.1576,1.3672 / 1.2699,1.2023 / 1.1469,0.0330 / 0.0290,1.2378 / 1.1344,1.3522 / 1.2553,0.0539 / 0.0320
+<~> mark,"removed, joining the two sides",splits words,1.2636 / 1.2662,1.3672 / 1.3672,1.2023 / 1.2023,0.0330 / 0.0340,1.2378 / 1.2004,1.3522 / 1.3522,0.0539 / 0.0599
+Page value,log((obs+.005)/(exp+.005)); obs 0 kept,log(obs/exp); zero pages dropped,1.2636 / 1.2636,1.3672 / 1.3672,1.2023 / 1.2023,0.0330 / 0.0250,1.2378 / 1.2378,1.3522 / 1.3522,0.0539 / 0.0490
+Variance weights,words per page,one per page,1.2636 / 1.2636,1.3672 / 1.3672,1.2023 / 1.2023,0.0330 / 0.3087,1.2378 / 1.2378,1.3522 / 1.3522,0.0539 / 0.5445
+Small groups,"stay in the permutation, not printed",left out,1.2636 / 1.2636,1.3672 / 1.3672,1.2023 / 1.2023,0.0330 / 0.0240,1.2378 / 1.2378,1.3522 / 1.3522,0.0539 / 0.0559
+Group ratio,word-weighted obs over word-weighted exp,exp of mean page log,1.2636 / 1.1969,1.3672 / 1.3478,1.2023 / 1.1644,0.0330 / 0.0330,1.2378 / 1.1492,1.3522 / 1.2805,0.0539 / 0.0539
+Glyph units,ch sh cth ckh cph cfh as one,same as blind reading; no effect,,,,,,,
+Seeds,"Random(1) over pages in folio order, Random(4) for labels",own seeds; see tolerance columns,,,,,,,
+p form,(hits+1)/1001 with >=,same as blind reading; no effect,,,,,,,
