@@ -1,0 +1,32 @@
+step,reading,transcription,line tokens,stem tokens,m line excess,m line z,m stem z,y line excess,forms,call,effect
+reviewed convention,all steps below as the reviewed code has them,ZL3b-n,2581,577,+0.142,34.2,2.59,+0.018,m,undecided,reference
+reviewed convention,all steps below as the reviewed code has them,IT2a-n,2588,626,+0.152,35.7,2.94,+0.022,m,undecided,reference
+pages,only pages with a Currier $L=A or B header; switched: all pages,ZL3b-n,2640,586,+0.142,33.3,2.56,+0.018,m,undecided,"m line excess +0.000, m stem z -0.03"
+pages,only pages with a Currier $L=A or B header; switched: all pages,IT2a-n,2644,635,+0.153,33.8,2.83,+0.022,m,undecided,"m line excess +0.001, m stem z -0.11"
+unreadable words,"a word with ?, @nnn; or an apostrophe is removed, so its neighbour becomes last; switched: it keeps its place",ZL3b-n,2548,574,+0.144,34.6,2.60,+0.019,m,undecided,"m line excess +0.002, m stem z +0.01"
+unreadable words,"a word with ?, @nnn; or an apostrophe is removed, so its neighbour becomes last; switched: it keeps its place",IT2a-n,2585,618,+0.152,36.3,2.99,+0.022,m,undecided,"m line excess +0.000, m stem z +0.05"
+short words,words of one glyph (empty rest) are left out; switched: kept,ZL3b-n,2688,623,+0.138,33.6,2.52,+0.021,m,undecided,"m line excess -0.004, m stem z -0.07"
+short words,words of one glyph (empty rest) are left out; switched: kept,IT2a-n,2681,677,+0.149,35.7,2.87,+0.019,m,undecided,"m line excess -0.003, m stem z -0.08"
+mid-line,"end side: mid-line is any non-last word not before a gap, first words and words after a gap included; switched: those out",ZL3b-n,2546,569,+0.140,32.5,2.23,+0.014,m,undecided,"m line excess -0.002, m stem z -0.36"
+mid-line,"end side: mid-line is any non-last word not before a gap, first words and words after a gap included; switched: those out",IT2a-n,2560,619,+0.149,32.8,2.59,+0.017,m,undecided,"m line excess -0.003, m stem z -0.35"
+smoothing,expected share uses add-0.5 counts over all final glyphs; switched: plain counts,ZL3b-n,2581,577,+0.159,30.8,2.90,+0.023,m,undecided,"m line excess +0.017, m stem z +0.31"
+smoothing,expected share uses add-0.5 counts over all final glyphs; switched: plain counts,IT2a-n,2588,626,+0.170,32.3,3.28,+0.029,m,supported,"m line excess +0.018, m stem z +0.34, call becomes supported"
+null shuffle,"line-end, stem and mid-line words of one rest are shuffled together; switched: each position against mid-line only",ZL3b-n,2581,577,+0.142,34.4,4.10,+0.018,m,supported,"m line excess +0.000, m stem z +1.51, call becomes supported"
+null shuffle,"line-end, stem and mid-line words of one rest are shuffled together; switched: each position against mid-line only",IT2a-n,2588,626,+0.152,34.5,4.86,+0.022,m,supported,"m line excess -0.000, m stem z +1.91, call becomes supported"
+centering,excess is observed minus the null mean; switched: observed only,ZL3b-n,2581,577,+0.152,34.2,2.59,+0.148,m,undecided,"m line excess +0.010, m stem z +0.00"
+centering,excess is observed minus the null mean; switched: observed only,IT2a-n,2588,626,+0.161,35.7,2.94,+0.146,m,undecided,"m line excess +0.009, m stem z +0.00"
+comma,"the uncertain space ',' splits words; switched: joins them",ZL3b-n,2355,555,+0.139,31.1,2.49,+0.009,m,undecided,"m line excess -0.003, m stem z -0.10"
+comma,"the uncertain space ',' splits words; switched: joins them",IT2a-n,2588,626,+0.152,35.7,2.94,+0.022,m,undecided,"m line excess +0.000, m stem z +0.00"
+alternate readings,[a:b] takes the first reading; switched: the second,ZL3b-n,2590,574,+0.143,34.5,2.86,+0.019,m,undecided,"m line excess +0.001, m stem z +0.27"
+alternate readings,[a:b] takes the first reading; switched: the second,IT2a-n,2588,626,+0.152,35.7,2.94,+0.022,m,undecided,"m line excess +0.000, m stem z +0.00"
+stem pages,"every <-> counts as a stem, on any page type; switched: only on $I=H herbal pages",ZL3b-n,2581,511,+0.142,33.7,2.96,+0.017,m,undecided,"m line excess +0.000, m stem z +0.37"
+stem pages,"every <-> counts as a stem, on any page type; switched: only on $I=H herbal pages",IT2a-n,2591,536,+0.152,34.5,3.05,+0.021,m,supported,"m line excess -0.000, m stem z +0.10, call becomes supported"
+locus types,"all P loci are running text; labels, circle and radius text are out",both,,,,,,,,,same in the blind pass
+paragraph edges,end side drops the last word of a line with <$>; start side the first word of a line with <%> or locator @,both,,,,,,,,,end side as in the blind pass
+glyph units,"cth ckh cph cfh ch sh, otherwise one EVA letter",both,,,,,,,,,same in the blind pass
+stem word,the word before <-> (a skipped unreadable word passes the gap on); a line's last word is never a stem word,both,,,,,,,,,same in the blind pass apart from the carried gap
+null centre and sd,"500 draws, one seed; population sd",both,,,,,,,,,sample sd would change z by 0.1%
+replication,"r of the two observed excess vectors, not centred, over all final glyphs; null from the stem draws",both,,,,,,,,,see the gap vs line rows of checks.csv; not part of the verdict
+table rows,the 12 glyphs with the largest absolute line-edge excess,both,,,,,,,,,no effect on values
+pairing,"mean mid-line ending distribution of each word's rest without glyph a, line-edge minus mid-line a-words",both,,,,,,,,,exploratory; counts and top three match only under this definition
+joint call,no rule joins ZL and IT2a; F391 calls the pair undecided,both,,,,,,,,,"ZL undecided, IT2a supported"
