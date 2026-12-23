@@ -1,0 +1,53 @@
+check,reading,published,recount,rule,status,case
+count pairs,ZL3b,3314,3314,exact,pass,
+count nogap,ZL3b,2743,2743,exact,pass,
+count opener_unread,ZL3b,1,1,exact,pass,
+count restart_unread,ZL3b,0,0,exact,pass,
+count lower_unread,ZL3b,1,1,exact,pass,
+count units,ZL3b,569,569,exact,pass,
+count pages,ZL3b,104,104,exact,pass,
+count first,ZL3b,106,106,exact,pass,
+count split,ZL3b,451,451,exact,pass,
+control O,ZL3b,118,118,exact,pass,
+control E,ZL3b,66.6,66.6,one decimal,pass,
+control O/E,ZL3b,1.77,1.77,two decimals,pass,
+page O,ZL3b,92,92,exact,pass,
+page E,ZL3b,82.5,82.5,one decimal,pass,
+page O/E,ZL3b,1.12,1.12,two decimals,pass,
+page interval top,ZL3b,1.26,"1.2650 (seeds mean 1.2583, sd 0.0044)",within 3 MC SE of published value (rounded to 2 dp; half-width .005 allowed),pass,|diff|=0.0050=1.1 SE before rounding allowance; two-decimal strings differ (1.27 vs 1.26) results/t1108/summary_primary.json:ZL3b.restart_page.hi
+page p,ZL3b,0.062,"0.0650 (seeds mean 0.0651, sd 0.0024)",within 3 MC SE,pass,1.2 SE
+class O,ZL3b,92,92,exact,pass,
+class E,ZL3b,86.6,86.6,one decimal,pass,
+class O/E,ZL3b,1.06,1.06,two decimals,pass,
+class interval top,ZL3b,1.15,"1.1398 (seeds mean 1.1406, sd 0.0021)",within 3 MC SE of published value (rounded to 2 dp; half-width .005 allowed),pass,|diff|=0.0102=4.9 SE before rounding allowance; two-decimal strings differ (1.14 vs 1.15) results/t1108/summary_primary.json:ZL3b.restart_class.hi
+class p,ZL3b,0.053,"0.0506 (seeds mean 0.0505, sd 0.0019)",within 3 MC SE,pass,1.3 SE
+"page interval, T772's seed 772 and rank rule on my units",ZL3b,0.9712 to 1.2599,0.9712 to 1.2599,exact to 1e-9,pass,
+"class interval, T772's seed 772 and rank rule on my units",ZL3b,0.9894 to 1.1451,0.9894 to 1.1451,exact to 1e-9,pass,
+"page E, exact vs T772 score json",ZL3b,82.4751433207,82.4751433207,exact to 1e-9,pass,
+"class E, exact vs T772 score json",ZL3b,86.6333333333,86.6333333333,exact to 1e-9,pass,
+count pairs,IT2a,3279,3279,exact,pass,
+count nogap,IT2a,2701,2701,exact,pass,
+count opener_unread,IT2a,0,0,exact,pass,
+count restart_unread,IT2a,6,6,exact,pass,
+count lower_unread,IT2a,0,0,exact,pass,
+count units,IT2a,572,572,exact,pass,
+count pages,IT2a,102,102,exact,pass,
+count first,IT2a,111,111,exact,pass,
+count split,IT2a,459,459,exact,pass,
+control O,IT2a,119,119,exact,pass,
+control E,IT2a,67.1,67.1,one decimal,pass,
+control O/E,IT2a,1.77,1.77,two decimals,pass,
+page O,IT2a,92,92,exact,pass,
+page E,IT2a,81.8,81.8,one decimal,pass,
+page O/E,IT2a,1.12,1.12,two decimals,pass,
+page interval top,IT2a,1.28,"1.2797 (seeds mean 1.2801, sd 0.0037)",within 3 MC SE of published value (rounded to 2 dp; half-width .005 allowed),pass,|diff|=0.0003=0.1 SE before rounding allowance; two-decimal strings equal results/t1108/summary_primary.json:IT2a.restart_page.hi
+page p,IT2a,0.051,"0.0507 (seeds mean 0.0526, sd 0.0040)",within 3 MC SE,pass,0.1 SE
+class O,IT2a,92,92,exact,pass,
+class E,IT2a,86.1,86.1,one decimal,pass,
+class O/E,IT2a,1.07,1.07,two decimals,pass,
+class interval top,IT2a,1.14,"1.1446 (seeds mean 1.1465, sd 0.0023)",within 3 MC SE of published value (rounded to 2 dp; half-width .005 allowed),pass,|diff|=0.0046=2.0 SE before rounding allowance; two-decimal strings equal results/t1108/summary_primary.json:IT2a.restart_class.hi
+class p,IT2a,0.037,"0.0396 (seeds mean 0.0409, sd 0.0017)",within 3 MC SE,pass,1.5 SE
+"page interval, T772's seed 772 and rank rule on my units",IT2a,0.9715 to 1.2826,0.9715 to 1.2826,exact to 1e-9,pass,
+"class interval, T772's seed 772 and rank rule on my units",IT2a,0.9906 to 1.1432,0.9906 to 1.1432,exact to 1e-9,pass,
+"page E, exact vs T772 score json",IT2a,81.8281347737,81.8281347737,exact to 1e-9,pass,
+"class E, exact vs T772 score json",IT2a,86.1000000000,86.1000000000,exact to 1e-9,pass,
