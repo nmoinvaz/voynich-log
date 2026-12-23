@@ -1,0 +1,953 @@
+name,T412,recount,tolerance,deciding,pass
+T412d Latin final m/s tokens,6686,6887,exact,yes,FAIL
+T412d Latin final m/s value order,m s,m s,exact,yes,pass
+T412d Latin final m/s share m,0.51,0.5088,0.0050,yes,pass
+T412d Latin final m/s share s,0.49,0.4912,0.0050,yes,pass
+T412d Latin final m/s R,0.674,0.6717,0.0018,yes,FAIL
+T412d Latin final m/s R low,0.657,0.6537,0.0058,yes,pass
+T412d Latin final m/s R high,0.691,0.6897,0.0058,yes,pass
+T412d Latin final m/s prev bits,+0.0742,0.0744,0.0018,yes,pass
+T412d Latin final m/s prev z,29.8,24.6377,9.9213,yes,pass
+T412d Latin final m/s next bits,+0.0131,0.0187,0.0018,yes,FAIL
+T412d Latin final m/s next z,4.0,5.8901,2.4730,yes,pass
+T412d Latin final m/s page bits,+0.0401,0.0389,0.0019,yes,pass
+T412d Latin final m/s page z,13.5,11.8314,4.8162,yes,pass
+T412d Latin final m/s class,spelled,spelled,threshold,yes,pass
+T412d Latin final i/o tokens,2997,3052,exact,yes,FAIL
+T412d Latin final i/o value order,i o,i o,exact,yes,pass
+T412d Latin final i/o share i,0.62,0.6189,0.0050,yes,pass
+T412d Latin final i/o share o,0.38,0.3811,0.0050,yes,pass
+T412d Latin final i/o R,0.442,0.4404,0.0022,yes,pass
+T412d Latin final i/o R low,0.408,0.4119,0.0088,yes,pass
+T412d Latin final i/o R high,0.475,0.4689,0.0088,yes,pass
+T412d Latin final i/o prev bits,+0.1708,0.1777,0.0028,yes,FAIL
+T412d Latin final i/o prev z,34.6,36.1220,14.5099,yes,pass
+T412d Latin final i/o next bits,+0.0347,0.0355,0.0033,yes,pass
+T412d Latin final i/o next z,5.3,6.2351,2.6074,yes,pass
+T412d Latin final i/o page bits,+0.0387,0.0447,0.0042,yes,FAIL
+T412d Latin final i/o page z,6.5,6.1449,2.5722,yes,pass
+T412d Latin final i/o class,context-set,context-set,threshold,yes,pass
+T412d Latin final a/i tokens,2779,2942,exact,yes,FAIL
+T412d Latin final a/i value order,i a,i a,exact,yes,pass
+T412d Latin final a/i share i,0.65,0.6329,0.0050,yes,FAIL
+T412d Latin final a/i share a,0.35,0.3671,0.0050,yes,FAIL
+T412d Latin final a/i R,0.619,0.6382,0.0033,yes,FAIL
+T412d Latin final a/i R low,0.590,0.6094,0.0091,yes,FAIL
+T412d Latin final a/i R high,0.649,0.6671,0.0091,yes,FAIL
+T412d Latin final a/i prev bits,+0.0965,0.0948,0.0023,yes,pass
+T412d Latin final a/i prev z,26.2,24.0559,9.6890,yes,pass
+T412d Latin final a/i next bits,+0.0202,0.0210,0.0025,yes,pass
+T412d Latin final a/i next z,4.7,4.8144,2.0571,yes,pass
+T412d Latin final a/i page bits,+0.0279,0.0271,0.0032,yes,pass
+T412d Latin final a/i page z,5.1,4.9032,2.0912,yes,pass
+T412d Latin final a/i class,spelled,spelled,threshold,yes,pass
+T412d Latin inside i/o row,present,absent,exact,yes,FAIL
+T412d Latin inside a/u row,present,absent,exact,yes,FAIL
+T412d Italian final a/o tokens,9282,10014,exact,yes,FAIL
+T412d Italian final a/o value order,o a,o a,exact,yes,pass
+T412d Italian final a/o share o,0.55,0.5215,0.0050,yes,FAIL
+T412d Italian final a/o share a,0.45,0.4785,0.0050,yes,FAIL
+T412d Italian final a/o R,0.638,0.6519,0.0015,yes,FAIL
+T412d Italian final a/o R low,0.619,0.6319,0.0063,yes,FAIL
+T412d Italian final a/o R high,0.657,0.6720,0.0063,yes,FAIL
+T412d Italian final a/o prev bits,+0.0787,0.0747,0.0010,yes,FAIL
+T412d Italian final a/o prev z,40.0,42.6010,17.0998,yes,pass
+T412d Italian final a/o next bits,+0.0596,0.0594,0.0011,yes,pass
+T412d Italian final a/o next z,28.5,31.2321,12.5556,yes,pass
+T412d Italian final a/o page bits,+0.0320,0.0328,0.0016,yes,pass
+T412d Italian final a/o page z,10.8,11.9001,4.8435,yes,pass
+T412d Italian final a/o class,spelled,spelled,threshold,yes,pass
+T412d Italian final i/o tokens,10203,10909,exact,yes,FAIL
+T412d Italian final i/o value order,i o,i o,exact,yes,pass
+T412d Italian final i/o share i,0.51,0.5264,0.0050,yes,FAIL
+T412d Italian final i/o share o,0.49,0.4736,0.0050,yes,FAIL
+T412d Italian final i/o R,0.784,0.7839,0.0015,yes,pass
+T412d Italian final i/o R low,0.768,0.7700,0.0046,yes,pass
+T412d Italian final i/o R high,0.799,0.7979,0.0046,yes,pass
+T412d Italian final i/o prev bits,+0.0579,0.0540,0.0009,yes,FAIL
+T412d Italian final i/o prev z,47.7,34.0288,13.6733,yes,pass
+T412d Italian final i/o next bits,+0.0164,0.0185,0.0011,yes,FAIL
+T412d Italian final i/o next z,8.5,10.2491,4.1885,yes,pass
+T412d Italian final i/o page bits,+0.0274,0.0306,0.0011,yes,FAIL
+T412d Italian final i/o page z,10.6,16.1536,6.5362,yes,pass
+T412d Italian final i/o class,spelled,spelled,threshold,yes,pass
+T412d Italian final e/i tokens,10438,13071,exact,yes,FAIL
+T412d Italian final e/i value order,e i,e i,exact,yes,pass
+T412d Italian final e/i share e,0.51,0.5628,0.0050,yes,FAIL
+T412d Italian final e/i share i,0.49,0.4372,0.0050,yes,FAIL
+T412d Italian final e/i R,0.746,0.6616,0.0013,yes,FAIL
+T412d Italian final e/i R low,0.730,0.6445,0.0054,yes,FAIL
+T412d Italian final e/i R high,0.761,0.6787,0.0054,yes,FAIL
+T412d Italian final e/i prev bits,+0.0467,0.0391,0.0007,yes,FAIL
+T412d Italian final e/i prev z,29.2,32.4407,13.0386,yes,pass
+T412d Italian final e/i next bits,+0.0486,0.0600,0.0011,yes,FAIL
+T412d Italian final e/i next z,23.4,30.8987,12.4224,yes,pass
+T412d Italian final e/i page bits,+0.0213,0.0313,0.0014,yes,FAIL
+T412d Italian final e/i page z,8.2,12.8303,5.2132,yes,pass
+T412d Italian final e/i class,spelled,spelled,threshold,yes,pass
+T412d Italian inside a/e tokens,7660,7828,exact,yes,FAIL
+T412d Italian inside a/e value order,e a,e a,exact,yes,pass
+T412d Italian inside a/e share e,0.54,0.5434,0.0050,yes,pass
+T412d Italian inside a/e share a,0.46,0.4566,0.0050,yes,pass
+T412d Italian inside a/e R,0.847,0.8431,0.0017,yes,FAIL
+T412d Italian inside a/e R low,0.832,0.8274,0.0051,yes,pass
+T412d Italian inside a/e R high,0.861,0.8588,0.0051,yes,pass
+T412d Italian inside a/e prev bits,+0.0093,0.0081,0.0008,yes,FAIL
+T412d Italian inside a/e prev z,7.8,6.4284,2.6829,yes,pass
+T412d Italian inside a/e next bits,+0.0283,0.0283,0.0009,yes,pass
+T412d Italian inside a/e next z,18.9,19.1274,7.7219,yes,pass
+T412d Italian inside a/e page bits,+0.0085,0.0099,0.0014,yes,FAIL
+T412d Italian inside a/e page z,4.4,4.2741,1.8508,yes,pass
+T412d Italian inside a/e class,spelled,spelled,threshold,yes,pass
+T412d Italian inside t/v row,present,absent,exact,yes,FAIL
+T412d German final n/r tokens,9355,9541,exact,yes,FAIL
+T412d German final n/r value order,n r,n r,exact,yes,pass
+T412d German final n/r share n,0.57,0.5666,0.0050,yes,pass
+T412d German final n/r share r,0.43,0.4334,0.0050,yes,pass
+T412d German final n/r R,0.719,0.7191,0.0014,yes,pass
+T412d German final n/r R low,0.703,0.7026,0.0053,yes,pass
+T412d German final n/r R high,0.734,0.7356,0.0053,yes,pass
+T412d German final n/r prev bits,+0.0239,0.0235,0.0009,yes,pass
+T412d German final n/r prev z,15.1,15.5964,6.3141,yes,pass
+T412d German final n/r next bits,+0.0212,0.0208,0.0009,yes,pass
+T412d German final n/r next z,11.5,13.2339,5.3737,yes,pass
+T412d German final n/r page bits,+0.0343,0.0363,0.0015,yes,FAIL
+T412d German final n/r page z,15.6,14.1428,5.7353,yes,pass
+T412d German final n/r class,spelled,spelled,threshold,yes,pass
+T412d German final n/s tokens,7211,7448,exact,yes,FAIL
+T412d German final n/s value order,n s,n s,exact,yes,pass
+T412d German final n/s share n,0.74,0.7282,0.0050,yes,FAIL
+T412d German final n/s share s,0.26,0.2718,0.0050,yes,FAIL
+T412d German final n/s R,0.739,0.7474,0.0020,yes,FAIL
+T412d German final n/s R low,0.722,0.7316,0.0052,yes,FAIL
+T412d German final n/s R high,0.757,0.7632,0.0052,yes,FAIL
+T412d German final n/s prev bits,+0.0301,0.0307,0.0010,yes,pass
+T412d German final n/s prev z,16.1,17.7063,7.1551,yes,pass
+T412d German final n/s next bits,+0.0284,0.0248,0.0012,yes,FAIL
+T412d German final n/s next z,17.0,12.3141,5.0080,yes,pass
+T412d German final n/s page bits,+0.0185,0.0165,0.0015,yes,FAIL
+T412d German final n/s page z,8.0,6.5354,2.7246,yes,pass
+T412d German final n/s class,spelled,spelled,threshold,yes,pass
+T412d German final r/s tokens,5930,6143,exact,yes,FAIL
+T412d German final r/s value order,r s,r s,exact,yes,pass
+T412d German final r/s share r,0.68,0.6707,0.0050,yes,FAIL
+T412d German final r/s share s,0.32,0.3293,0.0050,yes,FAIL
+T412d German final r/s R,0.597,0.6049,0.0017,yes,FAIL
+T412d German final r/s R low,0.575,0.5848,0.0063,yes,FAIL
+T412d German final r/s R high,0.619,0.6251,0.0063,yes,pass
+T412d German final r/s prev bits,+0.0273,0.0286,0.0012,yes,FAIL
+T412d German final r/s prev z,11.7,14.0986,5.7177,yes,pass
+T412d German final r/s next bits,+0.0480,0.0408,0.0013,yes,FAIL
+T412d German final r/s next z,22.1,18.5570,7.4943,yes,pass
+T412d German final r/s page bits,+0.0324,0.0294,0.0022,yes,FAIL
+T412d German final r/s page z,7.5,7.8815,3.2529,yes,pass
+T412d German final r/s class,spelled,spelled,threshold,yes,pass
+T412d German inside a/e tokens,11903,12123,exact,yes,FAIL
+T412d German inside a/e value order,e a,e a,exact,yes,pass
+T412d German inside a/e share e,0.58,0.5809,0.0050,yes,pass
+T412d German inside a/e share a,0.42,0.4191,0.0050,yes,pass
+T412d German inside a/e R,0.889,0.8895,0.0013,yes,pass
+T412d German inside a/e R low,0.878,0.8781,0.0038,yes,pass
+T412d German inside a/e R high,0.899,0.9008,0.0038,yes,pass
+T412d German inside a/e prev bits,+0.0076,0.0073,0.0005,yes,pass
+T412d German inside a/e prev z,9.2,8.2209,3.3867,yes,pass
+T412d German inside a/e next bits,+0.0139,0.0137,0.0006,yes,pass
+T412d German inside a/e next z,14.5,13.6811,5.5516,yes,pass
+T412d German inside a/e page bits,+0.0115,0.0102,0.0009,yes,FAIL
+T412d German inside a/e page z,7.7,6.7241,2.7985,yes,pass
+T412d German inside a/e class,spelled,spelled,threshold,yes,pass
+T412d German inside a/i tokens,15150,15480,exact,yes,FAIL
+T412d German inside a/i value order,i a,i a,exact,yes,pass
+T412d German inside a/i share i,0.55,0.5548,0.0050,yes,pass
+T412d German inside a/i share a,0.45,0.4452,0.0050,yes,pass
+T412d German inside a/i R,0.892,0.8935,0.0012,yes,FAIL
+T412d German inside a/i R low,0.882,0.8837,0.0034,yes,pass
+T412d German inside a/i R high,0.903,0.9033,0.0034,yes,pass
+T412d German inside a/i prev bits,+0.0094,0.0092,0.0005,yes,pass
+T412d German inside a/i prev z,12.0,11.8881,4.8388,yes,pass
+T412d German inside a/i next bits,+0.0104,0.0101,0.0005,yes,pass
+T412d German inside a/i next z,13.9,11.7551,4.7859,yes,pass
+T412d German inside a/i page bits,+0.0150,0.0142,0.0008,yes,FAIL
+T412d German inside a/i page z,11.6,11.2556,4.5876,yes,pass
+T412d German inside a/i class,spelled,spelled,threshold,yes,pass
+T412d Latin final m/s free tokens,6686,6887,exact,yes,FAIL
+T412d Latin final m/s free value order,s m,m s,exact,yes,FAIL
+T412d Latin final m/s free share s,0.53,0.4912,0.0050,yes,FAIL
+T412d Latin final m/s free share m,0.47,0.5088,0.0050,yes,FAIL
+T412d Latin final m/s free R,0.001,-0.0009,0.0019,yes,FAIL
+T412d Latin final m/s free R low,-0.009,-0.0098,0.0034,yes,pass
+T412d Latin final m/s free R high,0.010,0.0080,0.0034,yes,pass
+T412d Latin final m/s free prev bits,-0.0091,0.0034,0.0027,yes,FAIL
+T412d Latin final m/s free prev z,-2.1,0.7158,0.6840,yes,FAIL
+T412d Latin final m/s free next bits,-0.0021,-0.0118,0.0030,yes,FAIL
+T412d Latin final m/s free next z,-0.4,-2.2735,1.1210,yes,FAIL
+T412d Latin final m/s free page bits,+0.0043,0.0073,0.0031,yes,pass
+T412d Latin final m/s free page z,0.6,1.3580,0.8343,yes,pass
+T412d Latin final m/s free class,free stroke,free stroke,threshold,yes,pass
+T412d ZL A|e-run tokens,1248,1282,exact,yes,FAIL
+T412d ZL A|e-run value order,1 2 3,1 2 3 4,exact,yes,FAIL
+T412d ZL A|e-run share 1,0.69,0.6841,0.0050,yes,FAIL
+T412d ZL A|e-run share 2,0.29,0.2902,0.0050,yes,pass
+T412d ZL A|e-run share 3,0.02,0.0250,0.0050,yes,pass
+T412d ZL A|e-run R,0.190,0.1879,0.0045,yes,pass
+T412d ZL A|e-run R low,0.147,0.1454,0.0132,yes,pass
+T412d ZL A|e-run R high,0.234,0.2304,0.0132,yes,pass
+T412d ZL A|e-run prev bits,-0.0182,-0.0160,0.0070,yes,pass
+T412d ZL A|e-run prev z,-2.1,-1.3033,0.8193,yes,pass
+T412d ZL A|e-run next bits,-0.0059,-0.0010,0.0058,yes,pass
+T412d ZL A|e-run next z,-0.5,-0.0978,0.6170,yes,pass
+T412d ZL A|e-run page bits,+0.0106,0.0095,0.0066,yes,pass
+T412d ZL A|e-run page z,1.0,0.8292,0.7057,yes,pass
+T412d ZL A|e-run class,free stroke,free stroke,threshold,yes,pass
+T412d ZL A|i-run tokens,1321,1329,exact,yes,FAIL
+T412d ZL A|i-run value order,2 1 3,2 1 3,exact,yes,pass
+T412d ZL A|i-run share 2,0.80,0.8036,0.0050,yes,pass
+T412d ZL A|i-run share 1,0.17,0.1746,0.0050,yes,pass
+T412d ZL A|i-run share 3,0.02,0.0218,0.0050,yes,pass
+T412d ZL A|i-run R,0.084,0.0818,0.0041,yes,pass
+T412d ZL A|i-run R low,0.041,0.0403,0.0128,yes,pass
+T412d ZL A|i-run R high,0.127,0.1234,0.0128,yes,pass
+T412d ZL A|i-run prev bits,+0.0153,0.0158,0.0048,yes,pass
+T412d ZL A|i-run prev z,1.8,1.8939,0.9954,yes,pass
+T412d ZL A|i-run next bits,-0.0013,0.0016,0.0043,yes,pass
+T412d ZL A|i-run next z,-0.2,0.2111,0.6220,yes,pass
+T412d ZL A|i-run page bits,+0.0182,0.0189,0.0060,yes,pass
+T412d ZL A|i-run page z,1.7,1.7989,0.9653,yes,pass
+T412d ZL A|i-run class,free stroke,free stroke,threshold,yes,pass
+T412d ZL A|k/t tokens,1908,1923,exact,yes,FAIL
+T412d ZL A|k/t value order,k t,k t,exact,yes,pass
+T412d ZL A|k/t share k,0.58,0.5809,0.0050,yes,pass
+T412d ZL A|k/t share t,0.42,0.4191,0.0050,yes,pass
+T412d ZL A|k/t R,0.028,0.0270,0.0042,yes,pass
+T412d ZL A|k/t R low,0.006,0.0028,0.0083,yes,pass
+T412d ZL A|k/t R high,0.050,0.0511,0.0083,yes,pass
+T412d ZL A|k/t prev bits,+0.0230,0.0250,0.0053,yes,pass
+T412d ZL A|k/t prev z,2.7,2.6704,1.2587,yes,pass
+T412d ZL A|k/t next bits,-0.0116,-0.0055,0.0055,yes,FAIL
+T412d ZL A|k/t next z,-1.2,-0.5669,0.6594,yes,pass
+T412d ZL A|k/t page bits,+0.0400,0.0379,0.0058,yes,pass
+T412d ZL A|k/t page z,4.2,3.7608,1.6572,yes,pass
+T412d ZL A|k/t class,free stroke,free stroke,threshold,yes,pass
+T412d ZL A|ch/sh tokens,2835,2865,exact,yes,FAIL
+T412d ZL A|ch/sh value order,ch sh,ch sh,exact,yes,pass
+T412d ZL A|ch/sh share ch,0.70,0.6981,0.0050,yes,pass
+T412d ZL A|ch/sh share sh,0.30,0.3019,0.0050,yes,pass
+T412d ZL A|ch/sh R,0.073,0.0690,0.0027,yes,FAIL
+T412d ZL A|ch/sh R low,0.049,0.0461,0.0074,yes,pass
+T412d ZL A|ch/sh R high,0.098,0.0919,0.0074,yes,pass
+T412d ZL A|ch/sh prev bits,+0.0083,0.0094,0.0035,yes,pass
+T412d ZL A|ch/sh prev z,1.2,1.5269,0.8825,yes,pass
+T412d ZL A|ch/sh next bits,+0.0361,0.0333,0.0037,yes,pass
+T412d ZL A|ch/sh next z,6.6,5.1649,2.1920,yes,pass
+T412d ZL A|ch/sh page bits,+0.0132,0.0172,0.0049,yes,pass
+T412d ZL A|ch/sh page z,1.9,1.9937,1.0278,yes,pass
+T412d ZL A|ch/sh class,context-set,context-set,threshold,yes,pass
+T412d ZL A|q before o tokens,1723,1746,exact,yes,FAIL
+T412d ZL A|q before o value order,- q,- q,exact,yes,pass
+T412d ZL A|q before o share -,0.61,0.6140,0.0050,yes,pass
+T412d ZL A|q before o share q,0.39,0.3860,0.0050,yes,pass
+T412d ZL A|q before o R,0.109,0.1121,0.0037,yes,pass
+T412d ZL A|q before o R low,0.080,0.0818,0.0097,yes,pass
+T412d ZL A|q before o R high,0.138,0.1424,0.0097,yes,pass
+T412d ZL A|q before o prev bits,+0.0413,0.0442,0.0054,yes,pass
+T412d ZL A|q before o prev z,5.1,4.7033,2.0145,yes,pass
+T412d ZL A|q before o next bits,-0.0093,-0.0043,0.0056,yes,pass
+T412d ZL A|q before o next z,-1.2,-0.4452,0.6431,yes,FAIL
+T412d ZL A|q before o page bits,+0.0268,0.0271,0.0061,yes,pass
+T412d ZL A|q before o page z,2.3,2.5398,1.2128,yes,pass
+T412d ZL A|q before o class,context-set,context-set,threshold,yes,pass
+T412d ZL A|a/o before closer tokens,4128,4147,exact,yes,FAIL
+T412d ZL A|a/o before closer value order,o a,o a,exact,yes,pass
+T412d ZL A|a/o before closer share o,0.54,0.5440,0.0050,yes,pass
+T412d ZL A|a/o before closer share a,0.46,0.4560,0.0050,yes,pass
+T412d ZL A|a/o before closer R,0.446,0.4443,0.0022,yes,pass
+T412d ZL A|a/o before closer R low,0.381,0.3749,0.0202,yes,pass
+T412d ZL A|a/o before closer R high,0.510,0.5137,0.0202,yes,pass
+T412d ZL A|a/o before closer prev bits,+0.0165,0.0155,0.0027,yes,pass
+T412d ZL A|a/o before closer prev z,3.7,3.2780,1.4780,yes,pass
+T412d ZL A|a/o before closer next bits,+0.0208,0.0208,0.0027,yes,pass
+T412d ZL A|a/o before closer next z,4.4,4.4254,1.9083,yes,pass
+T412d ZL A|a/o before closer page bits,+0.0459,0.0459,0.0033,yes,pass
+T412d ZL A|a/o before closer page z,8.7,8.0584,3.3226,yes,pass
+T412d ZL A|a/o before closer class,context-set,context-set,threshold,yes,pass
+T412d ZL A|l/r last tokens,2774,2869,exact,yes,FAIL
+T412d ZL A|l/r last value order,l r,l r,exact,yes,pass
+T412d ZL A|l/r last share l,0.55,0.5444,0.0050,yes,FAIL
+T412d ZL A|l/r last share r,0.45,0.4556,0.0050,yes,FAIL
+T412d ZL A|l/r last R,0.045,0.0475,0.0023,yes,FAIL
+T412d ZL A|l/r last R low,0.028,0.0308,0.0056,yes,pass
+T412d ZL A|l/r last R high,0.062,0.0642,0.0056,yes,pass
+T412d ZL A|l/r last prev bits,+0.0201,0.0209,0.0039,yes,pass
+T412d ZL A|l/r last prev z,3.5,3.0615,1.3989,yes,pass
+T412d ZL A|l/r last next bits,+0.0357,0.0328,0.0039,yes,pass
+T412d ZL A|l/r last next z,4.6,4.8650,2.0766,yes,pass
+T412d ZL A|l/r last page bits,+0.0319,0.0319,0.0054,yes,pass
+T412d ZL A|l/r last page z,5.0,3.3626,1.5091,yes,FAIL
+T412d ZL A|l/r last class,context-set,context-set,threshold,yes,pass
+T412d ZL A|d before final y tokens,1838,1988,exact,yes,FAIL
+T412d ZL A|d before final y value order,- d,- d,exact,yes,pass
+T412d ZL A|d before final y share -,0.88,0.8280,0.0050,yes,FAIL
+T412d ZL A|d before final y share d,0.12,0.1720,0.0050,yes,FAIL
+T412d ZL A|d before final y R,0.579,0.5162,0.0049,yes,FAIL
+T412d ZL A|d before final y R low,0.518,0.4664,0.0153,yes,FAIL
+T412d ZL A|d before final y R high,0.639,0.5660,0.0153,yes,FAIL
+T412d ZL A|d before final y prev bits,-0.0016,0.0200,0.0031,yes,FAIL
+T412d ZL A|d before final y prev z,-0.3,3.6570,1.6184,yes,FAIL
+T412d ZL A|d before final y next bits,+0.0055,0.0165,0.0027,yes,FAIL
+T412d ZL A|d before final y next z,1.2,3.4583,1.5445,yes,FAIL
+T412d ZL A|d before final y page bits,-0.0020,0.0062,0.0036,yes,FAIL
+T412d ZL A|d before final y page z,-0.5,0.9915,0.7409,yes,FAIL
+T412d ZL A|d before final y class,spelled,spelled,threshold,yes,pass
+T412d ZL B|e-run tokens,6991,7034,exact,yes,FAIL
+T412d ZL B|e-run value order,1 2 3,1 2 3 4,exact,yes,FAIL
+T412d ZL B|e-run share 1,0.64,0.6406,0.0050,yes,pass
+T412d ZL B|e-run share 2,0.34,0.3358,0.0050,yes,pass
+T412d ZL B|e-run share 3,0.02,0.0232,0.0050,yes,pass
+T412d ZL B|e-run R,0.204,0.2005,0.0018,yes,FAIL
+T412d ZL B|e-run R low,0.180,0.1787,0.0068,yes,pass
+T412d ZL B|e-run R high,0.227,0.2223,0.0068,yes,pass
+T412d ZL B|e-run prev bits,+0.0053,0.0052,0.0018,yes,pass
+T412d ZL B|e-run prev z,1.7,1.6809,0.9287,yes,pass
+T412d ZL B|e-run next bits,+0.0034,0.0028,0.0020,yes,pass
+T412d ZL B|e-run next z,0.8,0.7989,0.6997,yes,pass
+T412d ZL B|e-run page bits,+0.0354,0.0362,0.0027,yes,pass
+T412d ZL B|e-run page z,7.5,7.7851,3.2150,yes,pass
+T412d ZL B|e-run class,free stroke,free stroke,threshold,yes,pass
+T412d ZL B|i-run tokens,3385,3402,exact,yes,FAIL
+T412d ZL B|i-run value order,2 1 3,2 1 3 4,exact,yes,FAIL
+T412d ZL B|i-run share 2,0.58,0.5802,0.0050,yes,pass
+T412d ZL B|i-run share 1,0.39,0.3930,0.0050,yes,pass
+T412d ZL B|i-run share 3,0.03,0.0265,0.0050,yes,pass
+T412d ZL B|i-run R,0.082,0.0812,0.0021,yes,pass
+T412d ZL B|i-run R low,0.055,0.0533,0.0086,yes,pass
+T412d ZL B|i-run R high,0.109,0.1091,0.0086,yes,pass
+T412d ZL B|i-run prev bits,+0.0018,0.0014,0.0028,yes,pass
+T412d ZL B|i-run prev z,0.4,0.2825,0.6269,yes,pass
+T412d ZL B|i-run next bits,+0.0113,0.0130,0.0028,yes,pass
+T412d ZL B|i-run next z,2.0,2.6351,1.2462,yes,pass
+T412d ZL B|i-run page bits,+0.1262,0.1229,0.0049,yes,pass
+T412d ZL B|i-run page z,16.9,14.4190,5.8453,yes,pass
+T412d ZL B|i-run class,free stroke,free stroke,threshold,yes,pass
+T412d ZL B|k/t tokens,7210,7234,exact,yes,FAIL
+T412d ZL B|k/t value order,k t,k t,exact,yes,pass
+T412d ZL B|k/t share k,0.66,0.6642,0.0050,yes,pass
+T412d ZL B|k/t share t,0.34,0.3358,0.0050,yes,pass
+T412d ZL B|k/t R,0.089,0.0885,0.0016,yes,pass
+T412d ZL B|k/t R low,0.072,0.0716,0.0054,yes,pass
+T412d ZL B|k/t R high,0.106,0.1055,0.0054,yes,pass
+T412d ZL B|k/t prev bits,+0.0174,0.0182,0.0018,yes,pass
+T412d ZL B|k/t prev z,6.8,5.8719,2.4659,yes,pass
+T412d ZL B|k/t next bits,+0.0070,0.0077,0.0021,yes,pass
+T412d ZL B|k/t next z,2.0,2.1077,1.0653,yes,pass
+T412d ZL B|k/t page bits,+0.0286,0.0277,0.0027,yes,pass
+T412d ZL B|k/t page z,4.8,5.8652,2.4633,yes,pass
+T412d ZL B|k/t class,context-set,context-set,threshold,yes,pass
+T412d ZL B|ch/sh tokens,5556,5593,exact,yes,FAIL
+T412d ZL B|ch/sh value order,ch sh,ch sh,exact,yes,pass
+T412d ZL B|ch/sh share ch,0.65,0.6478,0.0050,yes,pass
+T412d ZL B|ch/sh share sh,0.35,0.3522,0.0050,yes,pass
+T412d ZL B|ch/sh R,0.049,0.0500,0.0019,yes,pass
+T412d ZL B|ch/sh R low,0.034,0.0353,0.0049,yes,pass
+T412d ZL B|ch/sh R high,0.065,0.0646,0.0049,yes,pass
+T412d ZL B|ch/sh prev bits,-0.0005,-0.0002,0.0022,yes,pass
+T412d ZL B|ch/sh prev z,-0.2,-0.0472,0.6160,yes,pass
+T412d ZL B|ch/sh next bits,+0.0282,0.0291,0.0025,yes,pass
+T412d ZL B|ch/sh next z,5.6,6.6979,2.7882,yes,pass
+T412d ZL B|ch/sh page bits,+0.0283,0.0276,0.0031,yes,pass
+T412d ZL B|ch/sh page z,4.6,5.1617,2.1908,yes,pass
+T412d ZL B|ch/sh class,context-set,context-set,threshold,yes,pass
+T412d ZL B|q before o tokens,7368,7410,exact,yes,FAIL
+T412d ZL B|q before o value order,- q,- q,exact,yes,pass
+T412d ZL B|q before o share -,0.53,0.5339,0.0050,yes,pass
+T412d ZL B|q before o share q,0.47,0.4661,0.0050,yes,pass
+T412d ZL B|q before o R,0.141,0.1403,0.0016,yes,pass
+T412d ZL B|q before o R low,0.121,0.1220,0.0058,yes,pass
+T412d ZL B|q before o R high,0.161,0.1585,0.0058,yes,pass
+T412d ZL B|q before o prev bits,+0.1054,0.1056,0.0014,yes,pass
+T412d ZL B|q before o prev z,34.6,43.1795,17.3310,yes,pass
+T412d ZL B|q before o next bits,+0.0159,0.0148,0.0020,yes,pass
+T412d ZL B|q before o next z,4.6,4.2786,1.8525,yes,pass
+T412d ZL B|q before o page bits,+0.0455,0.0435,0.0030,yes,pass
+T412d ZL B|q before o page z,8.7,8.4365,3.4717,yes,pass
+T412d ZL B|q before o class,context-set,context-set,threshold,yes,pass
+T412d ZL B|a/o before closer tokens,7968,7988,exact,yes,FAIL
+T412d ZL B|a/o before closer value order,a o,a o,exact,yes,pass
+T412d ZL B|a/o before closer share a,0.71,0.7078,0.0050,yes,pass
+T412d ZL B|a/o before closer share o,0.29,0.2922,0.0050,yes,pass
+T412d ZL B|a/o before closer R,0.455,0.4539,0.0017,yes,pass
+T412d ZL B|a/o before closer R low,0.428,0.4280,0.0080,yes,pass
+T412d ZL B|a/o before closer R high,0.481,0.4799,0.0080,yes,pass
+T412d ZL B|a/o before closer prev bits,+0.0220,0.0221,0.0013,yes,pass
+T412d ZL B|a/o before closer prev z,8.0,10.3614,4.2330,yes,pass
+T412d ZL B|a/o before closer next bits,+0.0071,0.0067,0.0015,yes,pass
+T412d ZL B|a/o before closer next z,2.5,2.5804,1.2270,yes,pass
+T412d ZL B|a/o before closer page bits,+0.0350,0.0354,0.0022,yes,pass
+T412d ZL B|a/o before closer page z,10.6,9.5196,3.8996,yes,pass
+T412d ZL B|a/o before closer class,context-set,context-set,threshold,yes,pass
+T412d ZL B|l/r last tokens,4677,4909,exact,yes,FAIL
+T412d ZL B|l/r last value order,l r,l r,exact,yes,pass
+T412d ZL B|l/r last share l,0.52,0.5227,0.0050,yes,pass
+T412d ZL B|l/r last share r,0.48,0.4773,0.0050,yes,pass
+T412d ZL B|l/r last R,0.097,0.0946,0.0018,yes,FAIL
+T412d ZL B|l/r last R low,0.079,0.0785,0.0052,yes,pass
+T412d ZL B|l/r last R high,0.115,0.1107,0.0052,yes,pass
+T412d ZL B|l/r last prev bits,+0.0032,0.0043,0.0021,yes,pass
+T412d ZL B|l/r last prev z,1.1,1.1749,0.7854,yes,pass
+T412d ZL B|l/r last next bits,+0.1046,0.1120,0.0027,yes,FAIL
+T412d ZL B|l/r last next z,18.7,24.2076,9.7496,yes,pass
+T412d ZL B|l/r last page bits,+0.0377,0.0408,0.0036,yes,pass
+T412d ZL B|l/r last page z,6.1,6.5562,2.7328,yes,pass
+T412d ZL B|l/r last class,context-set,context-set,threshold,yes,pass
+T412d ZL B|d before final y tokens,7684,7922,exact,yes,FAIL
+T412d ZL B|d before final y value order,d -,d -,exact,yes,pass
+T412d ZL B|d before final y share d,0.55,0.5533,0.0050,yes,pass
+T412d ZL B|d before final y share -,0.45,0.4467,0.0050,yes,pass
+T412d ZL B|d before final y R,0.213,0.1864,0.0014,yes,FAIL
+T412d ZL B|d before final y R low,0.189,0.1646,0.0068,yes,FAIL
+T412d ZL B|d before final y R high,0.236,0.2082,0.0068,yes,FAIL
+T412d ZL B|d before final y prev bits,+0.0091,0.0227,0.0014,yes,FAIL
+T412d ZL B|d before final y prev z,3.5,9.3671,3.8393,yes,FAIL
+T412d ZL B|d before final y next bits,+0.0202,0.0217,0.0017,yes,pass
+T412d ZL B|d before final y next z,5.7,7.2574,3.0075,yes,pass
+T412d ZL B|d before final y page bits,+0.0352,0.0435,0.0025,yes,FAIL
+T412d ZL B|d before final y page z,8.2,9.9532,4.0713,yes,pass
+T412d ZL B|d before final y class,context-set,context-set,threshold,yes,pass
+T412d IT A|e-run tokens,1256,1256,exact,yes,pass
+T412d IT A|e-run value order,1 2 3,1 2 3 4,exact,yes,FAIL
+T412d IT A|e-run share 1,0.68,0.6831,0.0050,yes,pass
+T412d IT A|e-run share 2,0.29,0.2930,0.0050,yes,pass
+T412d IT A|e-run share 3,0.02,0.0231,0.0050,yes,pass
+T412d IT A|e-run R,0.180,0.1804,0.0044,yes,pass
+T412d IT A|e-run R low,0.145,0.1406,0.0124,yes,pass
+T412d IT A|e-run R high,0.216,0.2201,0.0124,yes,pass
+T412d IT A|e-run prev bits,-0.0188,-0.0188,0.0057,yes,pass
+T412d IT A|e-run prev z,-1.8,-1.8705,0.9880,yes,pass
+T412d IT A|e-run next bits,-0.0182,-0.0082,0.0065,yes,FAIL
+T412d IT A|e-run next z,-1.8,-0.7217,0.6851,yes,FAIL
+T412d IT A|e-run page bits,+0.0114,0.0117,0.0066,yes,pass
+T412d IT A|e-run page z,1.0,1.0063,0.7443,yes,pass
+T412d IT A|e-run class,free stroke,free stroke,threshold,yes,pass
+T412d IT A|i-run tokens,1318,1318,exact,yes,pass
+T412d IT A|i-run value order,2 1 3,2 1 3,exact,yes,pass
+T412d IT A|i-run share 2,0.81,0.8073,0.0050,yes,pass
+T412d IT A|i-run share 1,0.17,0.1737,0.0050,yes,pass
+T412d IT A|i-run share 3,0.02,0.0190,0.0050,yes,pass
+T412d IT A|i-run R,0.097,0.0971,0.0044,yes,pass
+T412d IT A|i-run R low,0.053,0.0602,0.0117,yes,pass
+T412d IT A|i-run R high,0.142,0.1340,0.0117,yes,pass
+T412d IT A|i-run prev bits,+0.0076,0.0076,0.0044,yes,pass
+T412d IT A|i-run prev z,0.9,0.9809,0.7384,yes,pass
+T412d IT A|i-run next bits,-0.0089,-0.0048,0.0046,yes,pass
+T412d IT A|i-run next z,-1.0,-0.5977,0.6641,yes,pass
+T412d IT A|i-run page bits,+0.0147,0.0151,0.0059,yes,pass
+T412d IT A|i-run page z,1.4,1.4624,0.8637,yes,pass
+T412d IT A|i-run class,free stroke,free stroke,threshold,yes,pass
+T412d IT A|k/t tokens,1894,1894,exact,yes,pass
+T412d IT A|k/t value order,k t,k t,exact,yes,pass
+T412d IT A|k/t share k,0.58,0.5818,0.0050,yes,pass
+T412d IT A|k/t share t,0.42,0.4182,0.0050,yes,pass
+T412d IT A|k/t R,0.020,0.0201,0.0039,yes,pass
+T412d IT A|k/t R low,-0.004,-0.0035,0.0080,yes,pass
+T412d IT A|k/t R high,0.043,0.0437,0.0080,yes,pass
+T412d IT A|k/t prev bits,+0.0158,0.0151,0.0048,yes,pass
+T412d IT A|k/t prev z,1.9,1.8179,0.9713,yes,pass
+T412d IT A|k/t next bits,-0.0057,-0.0057,0.0057,yes,pass
+T412d IT A|k/t next z,-0.5,-0.5616,0.6587,yes,pass
+T412d IT A|k/t page bits,+0.0432,0.0435,0.0066,yes,pass
+T412d IT A|k/t page z,4.1,3.7618,1.6575,yes,pass
+T412d IT A|k/t class,free stroke,free stroke,threshold,yes,pass
+T412d IT A|ch/sh tokens,2814,2814,exact,yes,pass
+T412d IT A|ch/sh value order,ch sh,ch sh,exact,yes,pass
+T412d IT A|ch/sh share ch,0.70,0.6969,0.0050,yes,pass
+T412d IT A|ch/sh share sh,0.30,0.3031,0.0050,yes,pass
+T412d IT A|ch/sh R,0.084,0.0847,0.0026,yes,pass
+T412d IT A|ch/sh R low,0.060,0.0628,0.0071,yes,pass
+T412d IT A|ch/sh R high,0.109,0.1066,0.0071,yes,pass
+T412d IT A|ch/sh prev bits,+0.0049,0.0040,0.0035,yes,pass
+T412d IT A|ch/sh prev z,0.8,0.6535,0.6732,yes,pass
+T412d IT A|ch/sh next bits,+0.0339,0.0299,0.0036,yes,FAIL
+T412d IT A|ch/sh next z,4.6,4.7301,2.0248,yes,pass
+T412d IT A|ch/sh page bits,+0.0178,0.0191,0.0049,yes,pass
+T412d IT A|ch/sh page z,2.7,2.2506,1.1132,yes,pass
+T412d IT A|ch/sh class,context-set,context-set,threshold,yes,pass
+T412d IT A|q before o tokens,1678,1678,exact,yes,pass
+T412d IT A|q before o value order,- q,- q,exact,yes,pass
+T412d IT A|q before o share -,0.60,0.6037,0.0050,yes,pass
+T412d IT A|q before o share q,0.40,0.3963,0.0050,yes,pass
+T412d IT A|q before o R,0.089,0.0904,0.0033,yes,pass
+T412d IT A|q before o R low,0.056,0.0588,0.0099,yes,pass
+T412d IT A|q before o R high,0.123,0.1220,0.0099,yes,pass
+T412d IT A|q before o prev bits,+0.0353,0.0348,0.0052,yes,pass
+T412d IT A|q before o prev z,4.1,3.8122,1.6764,yes,pass
+T412d IT A|q before o next bits,-0.0114,-0.0069,0.0056,yes,pass
+T412d IT A|q before o next z,-1.3,-0.7022,0.6816,yes,pass
+T412d IT A|q before o page bits,+0.0262,0.0280,0.0060,yes,pass
+T412d IT A|q before o page z,2.6,2.6668,1.2574,yes,pass
+T412d IT A|q before o class,context-set,unclear,threshold,yes,pass
+T412d IT A|a/o before closer tokens,4103,4103,exact,yes,pass
+T412d IT A|a/o before closer value order,o a,o a,exact,yes,pass
+T412d IT A|a/o before closer share o,0.55,0.5523,0.0050,yes,pass
+T412d IT A|a/o before closer share a,0.45,0.4477,0.0050,yes,pass
+T412d IT A|a/o before closer R,0.446,0.4458,0.0020,yes,pass
+T412d IT A|a/o before closer R low,0.379,0.3811,0.0189,yes,pass
+T412d IT A|a/o before closer R high,0.512,0.5106,0.0189,yes,pass
+T412d IT A|a/o before closer prev bits,+0.0125,0.0134,0.0027,yes,pass
+T412d IT A|a/o before closer prev z,2.6,2.8253,1.3138,yes,pass
+T412d IT A|a/o before closer next bits,+0.0247,0.0185,0.0027,yes,FAIL
+T412d IT A|a/o before closer next z,4.5,3.9514,1.7287,yes,pass
+T412d IT A|a/o before closer page bits,+0.0503,0.0518,0.0030,yes,pass
+T412d IT A|a/o before closer page z,10.1,9.8754,4.0404,yes,pass
+T412d IT A|a/o before closer class,context-set,unclear,threshold,yes,pass
+T412d IT A|l/r last tokens,2756,2802,exact,yes,FAIL
+T412d IT A|l/r last value order,l r,l r,exact,yes,pass
+T412d IT A|l/r last share l,0.55,0.5446,0.0050,yes,FAIL
+T412d IT A|l/r last share r,0.45,0.4554,0.0050,yes,FAIL
+T412d IT A|l/r last R,0.039,0.0448,0.0026,yes,FAIL
+T412d IT A|l/r last R low,0.025,0.0271,0.0059,yes,pass
+T412d IT A|l/r last R high,0.054,0.0625,0.0059,yes,FAIL
+T412d IT A|l/r last prev bits,+0.0159,0.0140,0.0037,yes,pass
+T412d IT A|l/r last prev z,2.3,2.1882,1.0922,yes,pass
+T412d IT A|l/r last next bits,+0.0415,0.0358,0.0042,yes,FAIL
+T412d IT A|l/r last next z,6.4,4.9290,2.1011,yes,pass
+T412d IT A|l/r last page bits,+0.0273,0.0268,0.0050,yes,pass
+T412d IT A|l/r last page z,3.1,3.0766,1.4044,yes,pass
+T412d IT A|l/r last class,context-set,context-set,threshold,yes,pass
+T412d IT A|d before final y tokens,1845,1901,exact,yes,FAIL
+T412d IT A|d before final y value order,- d,- d,exact,yes,pass
+T412d IT A|d before final y share -,0.88,0.8196,0.0050,yes,FAIL
+T412d IT A|d before final y share d,0.12,0.1804,0.0050,yes,FAIL
+T412d IT A|d before final y R,0.569,0.5710,0.0053,yes,pass
+T412d IT A|d before final y R low,0.502,0.5171,0.0165,yes,pass
+T412d IT A|d before final y R high,0.636,0.6249,0.0165,yes,pass
+T412d IT A|d before final y prev bits,+0.0039,0.0269,0.0028,yes,FAIL
+T412d IT A|d before final y prev z,1.2,5.5049,2.3235,yes,FAIL
+T412d IT A|d before final y next bits,+0.0011,0.0059,0.0025,yes,FAIL
+T412d IT A|d before final y next z,0.2,1.3438,0.8303,yes,FAIL
+T412d IT A|d before final y page bits,+0.0020,0.0127,0.0035,yes,FAIL
+T412d IT A|d before final y page z,0.3,2.0761,1.0548,yes,FAIL
+T412d IT A|d before final y class,spelled,spelled,threshold,yes,pass
+T412d IT B|e-run tokens,6964,6964,exact,yes,pass
+T412d IT B|e-run value order,1 2 3,1 2 3 4,exact,yes,FAIL
+T412d IT B|e-run share 1,0.64,0.6433,0.0050,yes,pass
+T412d IT B|e-run share 2,0.33,0.3336,0.0050,yes,pass
+T412d IT B|e-run share 3,0.02,0.0230,0.0050,yes,pass
+T412d IT B|e-run R,0.202,0.2022,0.0019,yes,pass
+T412d IT B|e-run R low,0.179,0.1778,0.0076,yes,pass
+T412d IT B|e-run R high,0.226,0.2266,0.0076,yes,pass
+T412d IT B|e-run prev bits,+0.0069,0.0073,0.0019,yes,pass
+T412d IT B|e-run prev z,2.4,2.2462,1.1117,yes,pass
+T412d IT B|e-run next bits,+0.0046,0.0048,0.0021,yes,pass
+T412d IT B|e-run next z,1.1,1.3133,0.8220,yes,pass
+T412d IT B|e-run page bits,+0.0390,0.0403,0.0028,yes,pass
+T412d IT B|e-run page z,7.8,8.2394,3.3940,yes,pass
+T412d IT B|e-run class,free stroke,free stroke,threshold,yes,pass
+T412d IT B|i-run tokens,3384,3384,exact,yes,pass
+T412d IT B|i-run value order,2 1 3,2 1 3 4,exact,yes,FAIL
+T412d IT B|i-run share 2,0.58,0.5757,0.0050,yes,pass
+T412d IT B|i-run share 1,0.40,0.3983,0.0050,yes,pass
+T412d IT B|i-run share 3,0.03,0.0257,0.0050,yes,pass
+T412d IT B|i-run R,0.086,0.0851,0.0024,yes,pass
+T412d IT B|i-run R low,0.062,0.0606,0.0077,yes,pass
+T412d IT B|i-run R high,0.110,0.1095,0.0077,yes,pass
+T412d IT B|i-run prev bits,+0.0017,0.0024,0.0027,yes,pass
+T412d IT B|i-run prev z,0.4,0.5117,0.6516,yes,pass
+T412d IT B|i-run next bits,+0.0096,0.0128,0.0031,yes,FAIL
+T412d IT B|i-run next z,2.4,2.4074,1.1668,yes,pass
+T412d IT B|i-run page bits,+0.1218,0.1196,0.0048,yes,pass
+T412d IT B|i-run page z,13.3,14.2729,5.7871,yes,pass
+T412d IT B|i-run class,free stroke,free stroke,threshold,yes,pass
+T412d IT B|k/t tokens,7201,7201,exact,yes,pass
+T412d IT B|k/t value order,k t,k t,exact,yes,pass
+T412d IT B|k/t share k,0.66,0.6605,0.0050,yes,pass
+T412d IT B|k/t share t,0.34,0.3395,0.0050,yes,pass
+T412d IT B|k/t R,0.087,0.0867,0.0016,yes,pass
+T412d IT B|k/t R low,0.070,0.0695,0.0055,yes,pass
+T412d IT B|k/t R high,0.103,0.1039,0.0055,yes,pass
+T412d IT B|k/t prev bits,+0.0148,0.0142,0.0018,yes,pass
+T412d IT B|k/t prev z,4.2,4.6844,2.0073,yes,pass
+T412d IT B|k/t next bits,+0.0133,0.0128,0.0021,yes,pass
+T412d IT B|k/t next z,3.8,3.4754,1.5508,yes,pass
+T412d IT B|k/t page bits,+0.0298,0.0297,0.0029,yes,pass
+T412d IT B|k/t page z,7.7,5.8090,2.4415,yes,pass
+T412d IT B|k/t class,context-set,context-set,threshold,yes,pass
+T412d IT B|ch/sh tokens,5589,5589,exact,yes,pass
+T412d IT B|ch/sh value order,ch sh,ch sh,exact,yes,pass
+T412d IT B|ch/sh share ch,0.64,0.6438,0.0050,yes,pass
+T412d IT B|ch/sh share sh,0.36,0.3562,0.0050,yes,pass
+T412d IT B|ch/sh R,0.053,0.0533,0.0019,yes,pass
+T412d IT B|ch/sh R low,0.038,0.0388,0.0049,yes,pass
+T412d IT B|ch/sh R high,0.068,0.0678,0.0049,yes,pass
+T412d IT B|ch/sh prev bits,+0.0003,-0.0000,0.0023,yes,pass
+T412d IT B|ch/sh prev z,0.1,-0.0071,0.6157,yes,pass
+T412d IT B|ch/sh next bits,+0.0269,0.0254,0.0028,yes,pass
+T412d IT B|ch/sh next z,5.8,5.2086,2.2089,yes,pass
+T412d IT B|ch/sh page bits,+0.0273,0.0284,0.0029,yes,pass
+T412d IT B|ch/sh page z,3.7,5.5395,2.3369,yes,pass
+T412d IT B|ch/sh class,context-set,context-set,threshold,yes,pass
+T412d IT B|q before o tokens,7284,7284,exact,yes,pass
+T412d IT B|q before o value order,- q,- q,exact,yes,pass
+T412d IT B|q before o share -,0.53,0.5283,0.0050,yes,pass
+T412d IT B|q before o share q,0.47,0.4717,0.0050,yes,pass
+T412d IT B|q before o R,0.136,0.1362,0.0015,yes,pass
+T412d IT B|q before o R low,0.115,0.1165,0.0062,yes,pass
+T412d IT B|q before o R high,0.157,0.1558,0.0062,yes,pass
+T412d IT B|q before o prev bits,+0.1068,0.1069,0.0015,yes,pass
+T412d IT B|q before o prev z,33.5,40.3241,16.1896,yes,pass
+T412d IT B|q before o next bits,+0.0156,0.0169,0.0023,yes,pass
+T412d IT B|q before o next z,4.9,4.2076,1.8256,yes,pass
+T412d IT B|q before o page bits,+0.0473,0.0480,0.0031,yes,pass
+T412d IT B|q before o page z,9.5,8.8464,3.6335,yes,pass
+T412d IT B|q before o class,context-set,context-set,threshold,yes,pass
+T412d IT B|a/o before closer tokens,7998,7998,exact,yes,pass
+T412d IT B|a/o before closer value order,a o,a o,exact,yes,pass
+T412d IT B|a/o before closer share a,0.70,0.6999,0.0050,yes,pass
+T412d IT B|a/o before closer share o,0.30,0.3001,0.0050,yes,pass
+T412d IT B|a/o before closer R,0.442,0.4423,0.0017,yes,pass
+T412d IT B|a/o before closer R low,0.413,0.4128,0.0089,yes,pass
+T412d IT B|a/o before closer R high,0.472,0.4718,0.0089,yes,pass
+T412d IT B|a/o before closer prev bits,+0.0261,0.0253,0.0013,yes,pass
+T412d IT B|a/o before closer prev z,11.9,11.1902,4.5617,yes,pass
+T412d IT B|a/o before closer next bits,+0.0065,0.0064,0.0015,yes,pass
+T412d IT B|a/o before closer next z,2.5,2.5116,1.2029,yes,pass
+T412d IT B|a/o before closer page bits,+0.0409,0.0404,0.0021,yes,pass
+T412d IT B|a/o before closer page z,10.5,11.1333,4.5391,yes,pass
+T412d IT B|a/o before closer class,context-set,context-set,threshold,yes,pass
+T412d IT B|l/r last tokens,4735,4802,exact,yes,FAIL
+T412d IT B|l/r last value order,l r,l r,exact,yes,pass
+T412d IT B|l/r last share l,0.53,0.5269,0.0050,yes,pass
+T412d IT B|l/r last share r,0.47,0.4731,0.0050,yes,pass
+T412d IT B|l/r last R,0.092,0.0912,0.0021,yes,pass
+T412d IT B|l/r last R low,0.074,0.0735,0.0058,yes,pass
+T412d IT B|l/r last R high,0.111,0.1088,0.0058,yes,pass
+T412d IT B|l/r last prev bits,+0.0048,0.0077,0.0023,yes,FAIL
+T412d IT B|l/r last prev z,1.3,1.9389,1.0100,yes,pass
+T412d IT B|l/r last next bits,+0.0963,0.0977,0.0026,yes,pass
+T412d IT B|l/r last next z,20.1,21.8950,8.8263,yes,pass
+T412d IT B|l/r last page bits,+0.0446,0.0440,0.0032,yes,pass
+T412d IT B|l/r last page z,6.8,7.9218,3.2688,yes,pass
+T412d IT B|l/r last class,context-set,context-set,threshold,yes,pass
+T412d IT B|d before final y tokens,7695,7757,exact,yes,FAIL
+T412d IT B|d before final y value order,d -,d -,exact,yes,pass
+T412d IT B|d before final y share d,0.55,0.5594,0.0050,yes,FAIL
+T412d IT B|d before final y share -,0.45,0.4406,0.0050,yes,FAIL
+T412d IT B|d before final y R,0.213,0.1951,0.0015,yes,FAIL
+T412d IT B|d before final y R low,0.187,0.1726,0.0070,yes,FAIL
+T412d IT B|d before final y R high,0.239,0.2176,0.0070,yes,FAIL
+T412d IT B|d before final y prev bits,+0.0089,0.0200,0.0015,yes,FAIL
+T412d IT B|d before final y prev z,3.1,7.8953,3.2584,yes,FAIL
+T412d IT B|d before final y next bits,+0.0192,0.0207,0.0021,yes,pass
+T412d IT B|d before final y next z,6.1,5.7433,2.4160,yes,pass
+T412d IT B|d before final y page bits,+0.0357,0.0376,0.0025,yes,pass
+T412d IT B|d before final y page z,6.8,8.6045,3.5380,yes,pass
+T412d IT B|d before final y class,context-set,context-set,threshold,yes,pass
+T412d2 Latin final m/s tokens,6686,6887,exact,no,FAIL
+T412d2 Latin final m/s movable,0.57,0.5661,0.0050,no,pass
+T412d2 Latin final m/s prev bits,+0.0324,0.0354,0.0015,no,FAIL
+T412d2 Latin final m/s prev z,12.1,13.6774,5.5501,no,pass
+T412d2 Latin final m/s next bits,+0.0059,0.0081,0.0013,no,FAIL
+T412d2 Latin final m/s next z,3.3,3.6248,1.6064,no,pass
+T412d2 Latin final i/o tokens,2997,3052,exact,no,FAIL
+T412d2 Latin final i/o movable,0.61,0.6026,0.0050,no,FAIL
+T412d2 Latin final i/o prev bits,+0.1038,0.1015,0.0033,no,pass
+T412d2 Latin final i/o prev z,16.4,17.8145,7.1982,no,pass
+T412d2 Latin final i/o next bits,+0.0142,0.0146,0.0021,no,pass
+T412d2 Latin final i/o next z,3.2,3.9425,1.7254,no,pass
+T412d2 Latin final a/i tokens,2779,2942,exact,no,FAIL
+T412d2 Latin final a/i movable,0.58,0.5850,0.0050,no,pass
+T412d2 Latin final a/i prev bits,+0.0497,0.0493,0.0031,no,pass
+T412d2 Latin final a/i prev z,10.5,9.2459,3.7914,no,pass
+T412d2 Latin final a/i next bits,+0.0011,0.0088,0.0018,no,FAIL
+T412d2 Latin final a/i next z,0.3,2.8253,1.3138,no,FAIL
+T412d2 Latin inside i/o row,present,absent,exact,no,FAIL
+T412d2 Latin inside a/u row,present,absent,exact,no,FAIL
+T412d2 Italian final a/o tokens,9282,10014,exact,no,FAIL
+T412d2 Italian final a/o movable,0.67,0.6788,0.0050,no,FAIL
+T412d2 Italian final a/o prev bits,+0.0474,0.0446,0.0011,no,FAIL
+T412d2 Italian final a/o prev z,27.8,25.0391,10.0816,no,pass
+T412d2 Italian final a/o next bits,+0.0324,0.0349,0.0012,no,FAIL
+T412d2 Italian final a/o next z,16.8,17.4397,7.0488,no,pass
+T412d2 Italian final i/o tokens,10203,10909,exact,no,FAIL
+T412d2 Italian final i/o movable,0.69,0.6942,0.0050,no,pass
+T412d2 Italian final i/o prev bits,+0.0291,0.0268,0.0009,no,FAIL
+T412d2 Italian final i/o prev z,15.8,17.8123,7.1973,no,pass
+T412d2 Italian final i/o next bits,+0.0052,0.0074,0.0008,no,FAIL
+T412d2 Italian final i/o next z,3.9,5.3927,2.2800,no,pass
+T412d2 Italian final e/i tokens,10438,13071,exact,no,FAIL
+T412d2 Italian final e/i movable,0.72,0.7623,0.0050,no,FAIL
+T412d2 Italian final e/i prev bits,+0.0272,0.0239,0.0008,no,FAIL
+T412d2 Italian final e/i prev z,18.3,17.0059,6.8758,no,pass
+T412d2 Italian final e/i next bits,+0.0364,0.0484,0.0010,no,FAIL
+T412d2 Italian final e/i next z,20.0,29.0345,11.6776,no,pass
+T412d2 Italian inside a/e tokens,7660,7828,exact,no,FAIL
+T412d2 Italian inside a/e movable,0.62,0.6110,0.0050,no,FAIL
+T412d2 Italian inside a/e prev bits,+0.0031,0.0016,0.0006,no,FAIL
+T412d2 Italian inside a/e prev z,3.3,1.7208,0.9409,no,FAIL
+T412d2 Italian inside a/e next bits,+0.0150,0.0154,0.0009,no,pass
+T412d2 Italian inside a/e next z,8.9,10.0995,4.1292,no,pass
+T412d2 Italian inside t/v row,present,absent,exact,no,FAIL
+T412d2 German final n/r tokens,9355,9541,exact,no,FAIL
+T412d2 German final n/r movable,0.70,0.6902,0.0050,no,FAIL
+T412d2 German final n/r prev bits,+0.0111,0.0108,0.0009,no,pass
+T412d2 German final n/r prev z,8.1,7.0052,2.9086,no,pass
+T412d2 German final n/r next bits,+0.0111,0.0096,0.0009,no,FAIL
+T412d2 German final n/r next z,7.6,6.4154,2.6778,no,pass
+T412d2 German final n/s tokens,7211,7448,exact,no,FAIL
+T412d2 German final n/s movable,0.65,0.6425,0.0050,no,FAIL
+T412d2 German final n/s prev bits,+0.0112,0.0118,0.0012,no,pass
+T412d2 German final n/s prev z,6.4,5.7330,2.4119,no,pass
+T412d2 German final n/s next bits,+0.0152,0.0141,0.0009,no,FAIL
+T412d2 German final n/s next z,8.3,8.9749,3.6843,no,pass
+T412d2 German final r/s tokens,5930,6143,exact,no,FAIL
+T412d2 German final r/s movable,0.74,0.7296,0.0050,no,FAIL
+T412d2 German final r/s prev bits,+0.0145,0.0153,0.0011,no,pass
+T412d2 German final r/s prev z,8.2,7.9403,3.2761,no,pass
+T412d2 German final r/s next bits,+0.0289,0.0245,0.0013,no,FAIL
+T412d2 German final r/s next z,11.1,11.1577,4.5488,no,pass
+T412d2 German inside a/e tokens,11903,12123,exact,no,FAIL
+T412d2 German inside a/e movable,0.68,0.6720,0.0050,no,FAIL
+T412d2 German inside a/e prev bits,+0.0046,0.0046,0.0004,no,pass
+T412d2 German inside a/e prev z,6.7,6.8794,2.8593,no,pass
+T412d2 German inside a/e next bits,+0.0099,0.0097,0.0005,no,pass
+T412d2 German inside a/e next z,11.9,11.4267,4.6556,no,pass
+T412d2 German inside a/i tokens,15150,15480,exact,no,FAIL
+T412d2 German inside a/i movable,0.69,0.6851,0.0050,no,pass
+T412d2 German inside a/i prev bits,+0.0054,0.0050,0.0005,no,pass
+T412d2 German inside a/i prev z,8.5,7.0430,2.9234,no,pass
+T412d2 German inside a/i next bits,+0.0054,0.0053,0.0005,no,pass
+T412d2 German inside a/i next z,7.4,7.0325,2.9193,no,pass
+T412d2 ZL A|e-run tokens,1248,1282,exact,no,FAIL
+T412d2 ZL A|e-run movable,0.53,0.5257,0.0050,no,pass
+T412d2 ZL A|e-run prev bits,-0.0135,-0.0143,0.0043,no,pass
+T412d2 ZL A|e-run prev z,-1.8,-1.8884,0.9937,no,pass
+T412d2 ZL A|e-run next bits,-0.0082,-0.0051,0.0038,no,pass
+T412d2 ZL A|e-run next z,-1.0,-0.7636,0.6929,no,pass
+T412d2 ZL A|i-run tokens,1321,1329,exact,no,FAIL
+T412d2 ZL A|i-run movable,0.68,0.6840,0.0050,no,pass
+T412d2 ZL A|i-run prev bits,+0.0152,0.0139,0.0030,no,pass
+T412d2 ZL A|i-run prev z,2.8,2.6557,1.2535,no,pass
+T412d2 ZL A|i-run next bits,+0.0093,0.0103,0.0029,no,pass
+T412d2 ZL A|i-run next z,1.6,2.0247,1.0379,no,pass
+T412d2 ZL A|k/t tokens,1908,1923,exact,no,FAIL
+T412d2 ZL A|k/t movable,0.47,0.4670,0.0050,no,pass
+T412d2 ZL A|k/t prev bits,+0.0029,0.0042,0.0033,no,pass
+T412d2 ZL A|k/t prev z,0.5,0.7271,0.6861,no,pass
+T412d2 ZL A|k/t next bits,-0.0047,-0.0037,0.0037,no,pass
+T412d2 ZL A|k/t next z,-0.7,-0.5727,0.6603,no,pass
+T412d2 ZL A|ch/sh tokens,2835,2865,exact,no,FAIL
+T412d2 ZL A|ch/sh movable,0.59,0.5902,0.0050,no,pass
+T412d2 ZL A|ch/sh prev bits,+0.0040,0.0052,0.0026,no,pass
+T412d2 ZL A|ch/sh prev z,0.8,1.1799,0.7867,no,pass
+T412d2 ZL A|ch/sh next bits,+0.0199,0.0212,0.0027,no,pass
+T412d2 ZL A|ch/sh next z,3.7,4.5037,1.9382,no,pass
+T412d2 ZL A|q before o tokens,1723,1746,exact,no,FAIL
+T412d2 ZL A|q before o movable,0.53,0.5355,0.0050,no,FAIL
+T412d2 ZL A|q before o prev bits,+0.0223,0.0220,0.0036,no,pass
+T412d2 ZL A|q before o prev z,3.9,3.5435,1.5761,no,pass
+T412d2 ZL A|q before o next bits,-0.0127,-0.0056,0.0042,no,FAIL
+T412d2 ZL A|q before o next z,-1.7,-0.7667,0.6935,no,FAIL
+T412d2 ZL A|a/o before closer tokens,4128,4147,exact,no,FAIL
+T412d2 ZL A|a/o before closer movable,0.61,0.6118,0.0050,no,pass
+T412d2 ZL A|a/o before closer prev bits,+0.0075,0.0073,0.0018,no,pass
+T412d2 ZL A|a/o before closer prev z,2.7,2.3561,1.1492,no,pass
+T412d2 ZL A|a/o before closer next bits,+0.0076,0.0087,0.0018,no,pass
+T412d2 ZL A|a/o before closer next z,2.1,2.8041,1.3062,no,pass
+T412d2 ZL A|l/r last tokens,2774,2869,exact,no,FAIL
+T412d2 ZL A|l/r last movable,0.64,0.6413,0.0050,no,pass
+T412d2 ZL A|l/r last prev bits,+0.0117,0.0121,0.0030,no,pass
+T412d2 ZL A|l/r last prev z,2.8,2.3006,1.1302,no,pass
+T412d2 ZL A|l/r last next bits,+0.0256,0.0225,0.0028,no,FAIL
+T412d2 ZL A|l/r last next z,4.3,4.6618,1.9987,no,pass
+T412d2 ZL A|d before final y tokens,1838,1988,exact,no,FAIL
+T412d2 ZL A|d before final y movable,0.45,0.4819,0.0050,no,FAIL
+T412d2 ZL A|d before final y prev bits,-0.0022,0.0175,0.0019,no,FAIL
+T412d2 ZL A|d before final y prev z,-0.7,5.2408,2.2213,no,FAIL
+T412d2 ZL A|d before final y next bits,+0.0060,0.0161,0.0018,no,FAIL
+T412d2 ZL A|d before final y next z,1.9,5.2019,2.2063,no,FAIL
+T412d2 ZL B|e-run tokens,6991,7034,exact,no,FAIL
+T412d2 ZL B|e-run movable,0.77,0.7690,0.0050,no,pass
+T412d2 ZL B|e-run prev bits,+0.0032,0.0034,0.0014,no,pass
+T412d2 ZL B|e-run prev z,1.3,1.4031,0.8469,no,pass
+T412d2 ZL B|e-run next bits,+0.0005,0.0007,0.0018,no,pass
+T412d2 ZL B|e-run next z,0.2,0.2227,0.6227,no,pass
+T412d2 ZL B|i-run tokens,3385,3402,exact,no,FAIL
+T412d2 ZL B|i-run movable,0.84,0.8357,0.0050,no,pass
+T412d2 ZL B|i-run prev bits,+0.0057,0.0055,0.0017,no,pass
+T412d2 ZL B|i-run prev z,1.6,1.8478,0.9808,no,pass
+T412d2 ZL B|i-run next bits,+0.0073,0.0082,0.0023,no,pass
+T412d2 ZL B|i-run next z,1.6,2.0838,1.0574,no,pass
+T412d2 ZL B|k/t tokens,7210,7234,exact,no,FAIL
+T412d2 ZL B|k/t movable,0.76,0.7599,0.0050,no,pass
+T412d2 ZL B|k/t prev bits,+0.0124,0.0131,0.0014,no,pass
+T412d2 ZL B|k/t prev z,5.9,5.5190,2.3289,no,pass
+T412d2 ZL B|k/t next bits,+0.0043,0.0035,0.0017,no,pass
+T412d2 ZL B|k/t next z,1.3,1.1959,0.7908,no,pass
+T412d2 ZL B|ch/sh tokens,5556,5593,exact,no,FAIL
+T412d2 ZL B|ch/sh movable,0.72,0.7175,0.0050,no,pass
+T412d2 ZL B|ch/sh prev bits,+0.0000,0.0009,0.0017,no,pass
+T412d2 ZL B|ch/sh prev z,0.0,0.3039,0.6286,no,pass
+T412d2 ZL B|ch/sh next bits,+0.0194,0.0203,0.0018,no,pass
+T412d2 ZL B|ch/sh next z,5.3,6.4507,2.6916,no,pass
+T412d2 ZL B|q before o tokens,7368,7410,exact,no,FAIL
+T412d2 ZL B|q before o movable,0.81,0.8043,0.0050,no,FAIL
+T412d2 ZL B|q before o prev bits,+0.0851,0.0851,0.0018,no,pass
+T412d2 ZL B|q before o prev z,25.6,27.6363,11.1190,no,pass
+T412d2 ZL B|q before o next bits,+0.0077,0.0079,0.0015,no,pass
+T412d2 ZL B|q before o next z,3.0,3.0832,1.4068,no,pass
+T412d2 ZL B|a/o before closer tokens,7968,7988,exact,no,FAIL
+T412d2 ZL B|a/o before closer movable,0.78,0.7767,0.0050,no,pass
+T412d2 ZL B|a/o before closer prev bits,+0.0151,0.0150,0.0013,no,pass
+T412d2 ZL B|a/o before closer prev z,7.7,6.8373,2.8428,no,pass
+T412d2 ZL B|a/o before closer next bits,+0.0032,0.0030,0.0012,no,pass
+T412d2 ZL B|a/o before closer next z,1.6,1.4145,0.8501,no,pass
+T412d2 ZL B|l/r last tokens,4677,4909,exact,no,FAIL
+T412d2 ZL B|l/r last movable,0.78,0.7894,0.0050,no,FAIL
+T412d2 ZL B|l/r last prev bits,+0.0031,0.0031,0.0017,no,pass
+T412d2 ZL B|l/r last prev z,1.1,1.0813,0.7621,no,pass
+T412d2 ZL B|l/r last next bits,+0.0842,0.0918,0.0024,no,FAIL
+T412d2 ZL B|l/r last next z,18.7,21.7675,8.7753,no,pass
+T412d2 ZL B|d before final y tokens,7684,7922,exact,no,FAIL
+T412d2 ZL B|d before final y movable,0.75,0.7609,0.0050,no,FAIL
+T412d2 ZL B|d before final y prev bits,+0.0075,0.0190,0.0011,no,FAIL
+T412d2 ZL B|d before final y prev z,3.9,10.6074,4.3305,no,FAIL
+T412d2 ZL B|d before final y next bits,+0.0137,0.0142,0.0015,no,pass
+T412d2 ZL B|d before final y next z,5.2,5.4341,2.2961,no,pass
+T412d2 IT A|e-run tokens,1256,1256,exact,no,pass
+T412d2 IT A|e-run movable,0.54,0.5374,0.0050,no,pass
+T412d2 IT A|e-run prev bits,-0.0152,-0.0167,0.0043,no,pass
+T412d2 IT A|e-run prev z,-2.0,-2.2096,1.0994,no,pass
+T412d2 IT A|e-run next bits,-0.0056,-0.0022,0.0037,no,pass
+T412d2 IT A|e-run next z,-0.6,-0.3431,0.6321,no,pass
+T412d2 IT A|i-run tokens,1318,1318,exact,no,pass
+T412d2 IT A|i-run movable,0.68,0.6783,0.0050,no,pass
+T412d2 IT A|i-run prev bits,+0.0122,0.0123,0.0028,no,pass
+T412d2 IT A|i-run prev z,2.4,2.5386,1.2124,no,pass
+T412d2 IT A|i-run next bits,+0.0043,0.0057,0.0033,no,pass
+T412d2 IT A|i-run next z,0.7,0.9798,0.7382,no,pass
+T412d2 IT A|k/t tokens,1894,1894,exact,no,pass
+T412d2 IT A|k/t movable,0.46,0.4625,0.0050,no,pass
+T412d2 IT A|k/t prev bits,+0.0045,0.0046,0.0031,no,pass
+T412d2 IT A|k/t prev z,0.9,0.8588,0.7118,no,pass
+T412d2 IT A|k/t next bits,-0.0081,-0.0047,0.0036,no,pass
+T412d2 IT A|k/t next z,-1.2,-0.7417,0.6888,no,pass
+T412d2 IT A|ch/sh tokens,2814,2814,exact,no,pass
+T412d2 IT A|ch/sh movable,0.59,0.5892,0.0050,no,pass
+T412d2 IT A|ch/sh prev bits,+0.0048,0.0061,0.0023,no,pass
+T412d2 IT A|ch/sh prev z,1.2,1.4967,0.8736,no,pass
+T412d2 IT A|ch/sh next bits,+0.0212,0.0203,0.0026,no,pass
+T412d2 IT A|ch/sh next z,4.0,4.5686,1.9630,no,pass
+T412d2 IT A|q before o tokens,1678,1678,exact,no,pass
+T412d2 IT A|q before o movable,0.53,0.5346,0.0050,no,pass
+T412d2 IT A|q before o prev bits,+0.0213,0.0205,0.0037,no,pass
+T412d2 IT A|q before o prev z,3.6,3.1730,1.4396,no,pass
+T412d2 IT A|q before o next bits,-0.0092,-0.0028,0.0035,no,FAIL
+T412d2 IT A|q before o next z,-1.3,-0.4513,0.6438,no,FAIL
+T412d2 IT A|a/o before closer tokens,4103,4103,exact,no,pass
+T412d2 IT A|a/o before closer movable,0.62,0.6191,0.0050,no,pass
+T412d2 IT A|a/o before closer prev bits,+0.0062,0.0054,0.0016,no,pass
+T412d2 IT A|a/o before closer prev z,2.6,1.9631,1.0178,no,pass
+T412d2 IT A|a/o before closer next bits,+0.0143,0.0111,0.0018,no,FAIL
+T412d2 IT A|a/o before closer next z,4.5,3.6125,1.6018,no,pass
+T412d2 IT A|l/r last tokens,2756,2802,exact,no,FAIL
+T412d2 IT A|l/r last movable,0.66,0.6556,0.0050,no,pass
+T412d2 IT A|l/r last prev bits,+0.0094,0.0100,0.0022,no,pass
+T412d2 IT A|l/r last prev z,2.0,2.5886,1.2299,no,pass
+T412d2 IT A|l/r last next bits,+0.0283,0.0216,0.0030,no,FAIL
+T412d2 IT A|l/r last next z,5.1,4.1779,1.8143,no,pass
+T412d2 IT A|d before final y tokens,1845,1901,exact,no,FAIL
+T412d2 IT A|d before final y movable,0.45,0.4682,0.0050,no,FAIL
+T412d2 IT A|d before final y prev bits,-0.0027,0.0164,0.0021,no,FAIL
+T412d2 IT A|d before final y prev z,-0.9,4.6073,1.9778,no,FAIL
+T412d2 IT A|d before final y next bits,+0.0061,0.0054,0.0016,no,pass
+T412d2 IT A|d before final y next z,1.9,1.9378,1.0096,no,pass
+T412d2 IT B|e-run tokens,6964,6964,exact,no,pass
+T412d2 IT B|e-run movable,0.77,0.7658,0.0050,no,pass
+T412d2 IT B|e-run prev bits,+0.0032,0.0036,0.0014,no,pass
+T412d2 IT B|e-run prev z,1.2,1.5093,0.8773,no,pass
+T412d2 IT B|e-run next bits,+0.0002,-0.0002,0.0019,no,pass
+T412d2 IT B|e-run next z,0.1,-0.0549,0.6161,no,pass
+T412d2 IT B|i-run tokens,3384,3384,exact,no,pass
+T412d2 IT B|i-run movable,0.84,0.8419,0.0050,no,pass
+T412d2 IT B|i-run prev bits,+0.0013,0.0017,0.0020,no,pass
+T412d2 IT B|i-run prev z,0.4,0.5097,0.6513,no,pass
+T412d2 IT B|i-run next bits,+0.0089,0.0079,0.0028,no,pass
+T412d2 IT B|i-run next z,2.0,1.6475,0.9185,no,pass
+T412d2 IT B|k/t tokens,7201,7201,exact,no,pass
+T412d2 IT B|k/t movable,0.76,0.7603,0.0050,no,pass
+T412d2 IT B|k/t prev bits,+0.0093,0.0098,0.0013,no,pass
+T412d2 IT B|k/t prev z,4.0,4.3503,1.8798,no,pass
+T412d2 IT B|k/t next bits,+0.0059,0.0061,0.0019,no,pass
+T412d2 IT B|k/t next z,1.7,1.8771,0.9901,no,pass
+T412d2 IT B|ch/sh tokens,5589,5589,exact,no,pass
+T412d2 IT B|ch/sh movable,0.71,0.7134,0.0050,no,pass
+T412d2 IT B|ch/sh prev bits,-0.0004,-0.0005,0.0015,no,pass
+T412d2 IT B|ch/sh prev z,-0.2,-0.2022,0.6214,no,pass
+T412d2 IT B|ch/sh next bits,+0.0186,0.0184,0.0018,no,pass
+T412d2 IT B|ch/sh next z,6.4,5.7965,2.4366,no,pass
+T412d2 IT B|q before o tokens,7284,7284,exact,no,pass
+T412d2 IT B|q before o movable,0.81,0.8071,0.0050,no,pass
+T412d2 IT B|q before o prev bits,+0.0873,0.0880,0.0018,no,pass
+T412d2 IT B|q before o prev z,27.9,28.6485,11.5234,no,pass
+T412d2 IT B|q before o next bits,+0.0067,0.0065,0.0017,no,pass
+T412d2 IT B|q before o next z,2.3,2.2739,1.1211,no,pass
+T412d2 IT B|a/o before closer tokens,7998,7998,exact,no,pass
+T412d2 IT B|a/o before closer movable,0.78,0.7757,0.0050,no,pass
+T412d2 IT B|a/o before closer prev bits,+0.0161,0.0162,0.0011,no,pass
+T412d2 IT B|a/o before closer prev z,7.8,8.8903,3.6508,no,pass
+T412d2 IT B|a/o before closer next bits,+0.0007,0.0012,0.0013,no,pass
+T412d2 IT B|a/o before closer next z,0.3,0.5661,0.6593,no,pass
+T412d2 IT B|l/r last tokens,4735,4802,exact,no,FAIL
+T412d2 IT B|l/r last movable,0.78,0.7788,0.0050,no,pass
+T412d2 IT B|l/r last prev bits,+0.0026,0.0044,0.0016,no,FAIL
+T412d2 IT B|l/r last prev z,0.8,1.6138,0.9083,no,pass
+T412d2 IT B|l/r last next bits,+0.0795,0.0806,0.0024,no,pass
+T412d2 IT B|l/r last next z,19.0,19.1441,7.7285,no,pass
+T412d2 IT B|d before final y tokens,7695,7757,exact,no,FAIL
+T412d2 IT B|d before final y movable,0.76,0.7584,0.0050,no,pass
+T412d2 IT B|d before final y prev bits,+0.0079,0.0162,0.0012,no,FAIL
+T412d2 IT B|d before final y prev z,3.8,7.9585,3.2833,no,FAIL
+T412d2 IT B|d before final y next bits,+0.0125,0.0132,0.0014,no,pass
+T412d2 IT B|d before final y next z,4.6,5.4604,2.3062,no,pass
+T412d map A e-run,free stroke,free stroke,threshold,yes,pass
+T412d map B e-run,free stroke,free stroke,threshold,yes,pass
+T412d map A i-run,free stroke,free stroke,threshold,yes,pass
+T412d map B i-run,free stroke,free stroke,threshold,yes,pass
+T412d map A k/t,free stroke,free stroke,threshold,yes,pass
+T412d map B k/t,context-set,context-set,threshold,yes,pass
+T412d map A ch/sh,context-set,context-set,threshold,yes,pass
+T412d map B ch/sh,context-set,context-set,threshold,yes,pass
+T412d map A q before o,context-set,undecided,threshold,yes,pass
+T412d map B q before o,context-set,context-set,threshold,yes,pass
+T412d map A a/o before closer,context-set,undecided,threshold,yes,pass
+T412d map B a/o before closer,context-set,context-set,threshold,yes,pass
+T412d map A l/r last,context-set,context-set,threshold,yes,pass
+T412d map B l/r last,context-set,context-set,threshold,yes,pass
+T412d map A d before final y,spelled,spelled,threshold,yes,pass
+T412d map B d before final y,context-set,context-set,threshold,yes,pass
+T412d control agreement in every language,True,True,exact,yes,pass
+T412d control free plant,free stroke,free stroke,exact,yes,pass
+"F446 word share, most choices low",.02,0.0201,0.0084,yes,pass
+"F446 word share, most choices high",.21,0.2022,0.0064,yes,FAIL
+F446 a/o share IT A,.45,0.4458,0.0065,yes,pass
+F446 d share IT A,.57,0.5710,0.0098,yes,pass
+F446 a/o share IT B,.45,0.4423,0.0062,yes,FAIL
+F446 a/o share ZL A,.45,0.4443,0.0067,yes,pass
+F446 d share ZL A,.57,0.5162,0.0094,yes,FAIL
+F446 a/o share ZL B,.45,0.4539,0.0062,yes,pass
+F446 natural share low,.44,0.4404,0.0067,yes,pass
+F446 natural share high,.89,0.9047,0.0062,yes,FAIL
+F446 T412d2 B q prev low,26,27.6363,11.5690,no,pass
+F446 T412d2 B q prev high,28,28.6485,11.9734,no,pass
+F446 T412d2 B l/r next low,19,19.1441,8.1785,no,pass
+F446 T412d2 B l/r next high,19,21.7675,9.2253,no,pass
+F446 T412d2 B a/o low,7.7,6.8373,2.8428,no,pass
+F446 T412d2 B a/o high,7.7,8.8903,3.6508,no,pass
+F446 T412d2 B ch/sh low,5.3,5.7965,2.4366,no,pass
+F446 T412d2 B ch/sh high,6.4,6.4507,2.6916,no,pass
+F446 T412d2 B k/t low,4.0,4.3503,1.8798,no,pass
+F446 T412d2 B k/t high,5.9,5.5190,2.3289,no,pass
+F446 T412d2 B d low,4.6,7.9585,3.2833,no,FAIL
+F446 T412d2 B d high,5.2,10.6074,4.3305,no,FAIL
+F446 T412d2 ZL B e-run z <= 2,<= 2,1.40,bound,no,pass
+F446 T412d2 ZL B i-run z <= 2,<= 2,2.08,bound,no,pass
+F446 T412d2 IT B e-run z <= 2,<= 2,1.51,bound,no,pass
+F446 T412d2 IT B i-run z <= 2,<= 2,1.65,bound,no,pass

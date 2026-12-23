@@ -1,0 +1,12 @@
+step,reports say,reviewed code does,blind pass did,effect
+glyph units,"EVA glyphs not defined","cth ckh cph cfh ch sh are one unit in words, frames and neighbor glyphs",single EVA letters,"IT A l/r 2802 to 2756 tokens, d before y 1901 to 1845"
+minimum length,not stated,"l/r needs 2+ units; value d needs 3+ units, value - needs 2+, so a bare dy counts as no d",no minimum,"bare dy: 109 to 124 tokens a cell; dropping it moves A d before y R from .568/.581 to .573/.587 (exploratory)"
+braces,not stated,keeps the letters inside {...} (t328 loader as committed),deleted them,"ZL counts differ in every cell when deleted; 640 of 708 deciding rows match then"
+pages and loci,"common frames; layouts A and B","P loci of pages with $L=A or B and folio f<n>r/v; fRos dropped; <~> joins words",all pages with a language label; <~> splits,in the token differences above
+context draws,"not stated in T412d",40 (the T412b exploratory anatomy),100,"z noise; z tolerance uses 40"
+spread of the null,not stated,population SD,sample SD,1.3% on z at 40 draws
+line ends,not stated,one boundary mark on each side,two marks,none
+natural text,"Bible words poured into the ZL lines","verse segments, t392 norm, poured into A and B paragraph lines only",all paragraph lines,natural token counts
+pair choice,"frames >= 10 tokens holding both letters >= 2 times each","the 10 tokens count every letter in the frame; ties by first seen",the 10 counted the two letters only,"blind pass chose r/t for Italian inside; code gives t/v"
+free plant,"values shuffled within page","shuffles all tokens, then applies the frame filter",filtered first,"shares s .53 m .47, not the source pair's m .51 s .49"
+printed values,not stated,top three values only,all,none
