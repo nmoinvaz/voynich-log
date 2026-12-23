@@ -1,0 +1,26 @@
+voynich 1 label_types,results/t093_094_145_146_148.md:22,63,63,exact,yes,yes,64
+voynich 1 other_types,results/t093_094_145_146_148.md:22,4680,4680,exact,yes,yes,4553
+voynich 2-3 label_types,results/t093_094_145_146_148.md:23,70,70,exact,yes,yes,69
+voynich 2-3 other_types,results/t093_094_145_146_148.md:23,1074,1074,exact,yes,yes,1073
+voynich 2-3 other_pct,results/t093_094_145_146_148.md:23,98.4,98.4,exact,yes,yes,98.5
+voynich 4-9 label_types,results/t093_094_145_146_148.md:24,74,74,exact,yes,yes,73
+voynich 4-9 other_types,results/t093_094_145_146_148.md:24,530,530,exact,yes,yes,524
+voynich 10+ other_types,results/t093_094_145_146_148.md:25,348,348,exact,yes,yes,355
+F154 voynich 2-3 other_pct,findings.csv:155,98.4,98.4,exact,yes,yes,98.5
+dioscorides,tokenizer: every letter run, Latin apparatus included,12,2
+dioscorides,first chapter div (book 1 preface) kept,8,2
+dioscorides,later prefaces give no name,5,2
+dioscorides,chapters of 1-5 words kept,0,2
+dioscorides,book headings and back matter left out,4,2
+voynich,{...} letters deleted in paragraphs (pre-T155),8,0
+voynich,{...} letters deleted in paragraphs and labels,8,0
+voynich,<~> splits words,2,0
+voynich,apostrophes deleted, word kept,4,0
+voynich,fRos folios included,9,0
+checks 48, failing 0
+dioscorides reviewed 834 169889 70 0.0 17694 0.0 178 59.0 6595 71.2 295 83.4 3132 96.5 128 99.2 1751 100.0
+dioscorides blind 835 444358 52 0.0 16503 0.0 139 66.2 9783 84.4 233 85.0 6113 98.6 245 99.6 3638 100.0
+voynich pre_t155_reader 206 34820 64 0.0 4553 0.0 69 98.6 1073 98.5 73 100.0 524 100.0 140 100.0 355 100.0
+voynich committed_reader 206 34737 63 0.0 4680 0.0 70 98.6 1074 98.4 74 100.0 530 100.0 140 100.0 348 100.0
+voynich braces_deleted_everywhere 206 34820 64 0.0 4553 0.0 71 98.6 1071 98.5 74 100.0 523 100.0 142 100.0 353 100.0
+voynich blind_braces_kept 207 34863 77 0.0 4699 0.0 84 98.8 1066 98.4 81 100.0 526 100.0 148 100.0 341 100.0
