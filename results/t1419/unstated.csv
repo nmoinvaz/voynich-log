@@ -1,0 +1,11 @@
+step,T066_convention,blind_choice,A_under_T066,B_under_T066,A_with_other,B_with_other,effect
+glyph unit,cth ckh cph cfh ch sh and single letters,same (EVA also counted),73 +0.4589,72 +0.6216,59 +0.5697,67 +0.6323,EVA units change all four values; both calls hold
+loci,paragraph loci only,every locus type,73 +0.4589,72 +0.6216,73 +0.4739,72 +0.6218,A rho prints +0.47
+pages,numbered folios only (fRos left out),every page with $L,73 +0.4589,72 +0.6216,73 +0.4589,72 +0.6199,no printed change
+<~>,removed so the two words join,splits words,73 +0.4589,72 +0.6216,73 +0.4589,72 +0.6187,no printed change
+word filter,only a-z words kept (drops ? * @ and apostrophe),only ? and * dropped,73 +0.4589,72 +0.6216,73 +0.4497,72 +0.6201,A rho prints +0.45
+dropped word,neighbors are paired across it,no pair across it,73 +0.4589,72 +0.6216,73 +0.4575,72 +0.6206,no printed change
+ties in ranks,ordinal in order of first across-space occurrence,average rank,73 +0.4589,72 +0.6216,73 +0.4711,72 +0.6242,A rho prints +0.47
+cells listed,only pairs seen across a space,every end by start cell,73 +0.4589,72 +0.6216,73 +0.4739,72 +0.6168,count unchanged; rho moves only through tie order; A prints +0.47
+braces,logged loader deletes {...},both counted,73 +0.4589,72 +0.6216,72 +0.4534,72 +0.6157,A fails under the committed loader
+Timm text,voynich_phase6/data/timm_generated_text.txt cut every 8 words,not counted blind,65 +0.12,-,-,-,matches
