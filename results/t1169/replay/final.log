@@ -1,0 +1,32 @@
+## T575: topic breaks at paragraph starts, Latin in B's layout
+
+Parse: 1189 chapters; first 60,000 words equal vx.bible: True. Seed 0 of (a) reproduces T556's Latin B no-swap line: True.
+
+### Effect distributions (20 seeds; effect = JSD across minus within)
+
+| Arm | Mean | P5 | Median | P95 | Min | Max | p < .05 | p < .01 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| (a) running text | -0.0000 | -0.0048 | +0.0004 | +0.0051 | -0.0063 | +0.0055 | 1/20 | 1/20 |
+| (b) new chapter per paragraph | +0.0116 | +0.0043 | +0.0122 | +0.0175 | +0.0041 | +0.0184 | 12/20 | 9/20 |
+| (b2) one book per page, new chapter per paragraph (exploratory) | +0.0116 | +0.0034 | +0.0113 | +0.0212 | +0.0013 | +0.0239 | 13/20 | 10/20 |
+
+Control (a) clean (p > .05 on at least 18 of 20, i.e. p < .05 on at most 2): True (19/20)
+Control (b) shows a jump (p < .05 on at least 10 of 20): True (12/20)
+
+### Voynich B (ZL)
+
+| Text | Across pairs | Within pairs | JSD across | JSD within | Effect | p |
+|---|---:|---:|---:|---:|---:|---:|
+| Voynich B | 281 | 913 | 0.1988 | 0.1857 | +0.0132 | 0.0023 |
+
+Verdict: **explained by topic** (+0.0132 inside (b) P5-P95 [+0.0043, +0.0175])
+
+### Voynich B by section (descriptive)
+
+| Section | Pages | Across pairs | Within pairs | JSD across | JSD within | Effect | p |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| herbal (H) | 32 | 29 | 140 | 0.1995 | 0.1970 | +0.0025 | 0.2907 |
+| biological (B) | 19 | 61 | 426 | 0.1930 | 0.1770 | +0.0161 | 0.0996 |
+| stars (S) | 23 | 163 | 224 | 0.1945 | 0.1880 | +0.0064 | 0.0856 |
+| text (T) | 5 | 20 | 105 | 0.2219 | 0.1966 | +0.0253 | 0.0241 |
+| other (C) (C) | 3 | 8 | 18 | 0.2729 | 0.2108 | +0.0622 | 0.0448 |
