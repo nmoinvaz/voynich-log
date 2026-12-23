@@ -21,7 +21,7 @@ rests on this parse choice. F814's three observed counts move by at most one.
 | (iii) O/E, p | 1.16, .0581 | 1.16, .0581 | 1.17, .0510 |
 | (iii) exact p, no draws | not reported | .0560 | .0509 |
 | Same-glyph O/E, (i) (ii) (iii) | .60 .98 1.18 | .60 .98 1.18 | .59 .96 1.16 |
-| Openers O/E (interval) | 1.76 (1.55-1.98) | 1.76 (1.56-1.97) | 1.80 (1.59-2.01) |
+| Openers O/E (interval) | 1.76 (1.55-1.98) | 1.76 (1.56-1.97) | 1.80 (1.59-2.00) |
 
 IT2a under T724's conventions: 465 units on 90 pages, (i) 50 / 33.9, (ii) 35 / 39.2, (iii) 58 / 51.2,
 p .0003, .852, .102. All as reported.
@@ -34,8 +34,7 @@ was not in the plan and does not decide.
 
 `plan.md` (3cee9d49) and the first counts (6207f211, `recount.json`) were pushed before any
 `scripts/t724*` or parent-task file was opened. The first counts are unchanged. I hold no memory of
-T724's code. My auto-memory index, loaded at session start, carries one-line parser hints from other
-tasks.
+T724's code. My notes from earlier tasks carry one-line parser hints, none about T724.
 
 The first counts did not match: 457 units against 452. I then read T724's code and the helpers it
 imports, and added each difference to my script as a switch. Nothing is imported from them.
