@@ -1,0 +1,33 @@
+| File | sha256 (first 16) | Byte-identical |
+|---|---|---|
+| t392.md | 47e11b9eeee8415c | yes |
+| t392_explore.md | 58be83a1338dac91 | yes |
+| run.log | 7b0bab3715740e2f | yes |
+| explore.log | 30ee5aba9c235dee | yes |
+
+| Number | Stated | Replay | Match |
+|---|---|---|---|
+| full: own first | 77% | 77% | yes |
+| full: own top 3 | 86% | 86% | yes |
+| core: own first | 62% | 62% | yes |
+| core: own top 3 | 71% | 71% | yes |
+| full: own JSD q95 | .48 | .48 | yes |
+| Italian coded, own rank (full) | 39 | 39 | yes |
+| Spanish coded, own rank (full) | 19 | 19 | yes |
+| plain full: first / top 3 | 99% / 99% | 99% / 99% | yes |
+| plain core: first / top 3 | 99% / 100% | 99% / 100% | yes |
+| ZL A midline, 1st | French .186 | French .186 | yes |
+| IT A midline, 1st | French .201 | French .201 | yes |
+| ZL B midline, 1st | Lithuanian .283 | Lithuanian .283 | yes |
+| IT B midline, 1st | Lithuanian .287 | Lithuanian .287 | yes |
+| A nearest three (ZL midline) | French, Spanish, Esperanto | French, Spanish, Esperanto | yes |
+| B nearest two (ZL midline) | Lithuanian, Italian | Lithuanian, Italian | yes |
+| A core, 1st (ZL / IT2a) | French / French | French / French | yes |
+| B core top three, any order (ZL) | Cabecar-NT, Croatian, Romani-NT | Cabecar-NT, Croatian, Romani-NT | yes |
+| B core top three, any order (IT2a) | Cabecar-NT, Croatian, Romani-NT | Cabecar-NT, Croatian, Romani-NT | yes |
+| languages | 78 | 78 | yes |
+| held-out words each | 40000 | 40000 | yes |
+| Voynich units in the key | 28 | 28 | yes |
+| verdict cells control-failed | 4 | 4 | yes |
+
+22 numbers, 4 files, 0 differences
