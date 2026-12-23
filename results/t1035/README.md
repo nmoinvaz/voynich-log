@@ -1,6 +1,9 @@
-# T1035 · Independent recount of label word divisions
+# T1035 · Reimplementation of label word divisions
 
-**Supported.** All seven [recount checks](checks.csv) match [T840](../t840/README.md).
+**Same-runner disclosure.** I also ran T840. This is a fresh implementation
+by the original runner. Independent review requires a different reader.
+
+**Numerical reproduction supported.** All seven [recount checks](checks.csv) match [T840](../t840/README.md).
 The original division claim remains **refuted**. On labels with the same readable
 letters, IT2a has more eligible words. The difference goes in the opposite
 direction from the +64 needed to explain half the ZL surplus.
