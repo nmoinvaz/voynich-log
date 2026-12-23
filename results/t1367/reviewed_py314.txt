@@ -1,0 +1,12 @@
+## T168: do lone glyphs at line ends fill short lines?
+
+| Language | Lines ending in one glyph | Glyphs before it | Other lines, same paragraph | Change | p |
+|---|---:|---:|---:|---:|---:|
+| A | 63 | 26.1 | 25.2 | +3.6% | 0.2149 |
+| B | 44 | 46.5 | 43.1 | +7.8% | 0.0005 |
+
+T168 A raw: (0.03602873765066783, 0.21489255372313842, 63)
+T168 B raw: (0.07847403920492657, 0.0004997501249375312, 44)
+
+A: reviewed paragraphs 234, recount 234, differing 0
+B: reviewed paragraphs 478, recount 478, differing 0

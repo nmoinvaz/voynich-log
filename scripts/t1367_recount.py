@@ -1,4 +1,9 @@
-"""Independent recount of T168 from its report section, task row and F170."""
+"""Independent recount of T168.
+
+Usage: t1367_recount.py DATA_DIR OUT_DIR
+CODE holds the reviewed code's convention for each step the report leaves unstated. BLIND is the
+first pass. unstated.csv undoes one CODE convention at a time.
+"""
 import csv
 import ctypes
 import json
@@ -9,74 +14,127 @@ import sys
 from fractions import Fraction
 from pathlib import Path
 
-LOCUS = re.compile(r"^<(f[^.>]+)\.(\d+),[^A-Za-z]([A-Z])[^>]*>\s*(.*)$")
+CODE = {"pages": "quire", "paragraphs": "start_marks", "tilde": "join", "apostrophe": "drop_word",
+        "comma": "split", "braces": "keep", "empty_lines": "drop", "candidate_min_words": 2,
+        "other_min_words": 2, "glyphs": "units", "others": "all", "other_last_word": "removed",
+        "change": "ratio_of_means", "sides": 2}
+BLIND = dict(CODE, pages="all", paragraphs="open_close", tilde="split", apostrophe="remove",
+             candidate_min_words=1, other_min_words=1)
+VARIANTS = [
+    ("pages", "all", "Pages f<n>r/v only, so fRos is skipped"),
+    ("paragraphs", "open_close", "A paragraph opens at <%>, an @ locus or a new page; <$> is ignored"),
+    ("tilde", "split", "<~> is removed, joining the words on both sides"),
+    ("apostrophe", "remove", "A word with an apostrophe is dropped"),
+    ("comma", "join", "A comma splits words"),
+    ("braces", "delete", "Letters inside {...} are kept"),
+    ("empty_lines", "keep", "A line with no readable word is dropped before paragraphs are built"),
+    ("candidate_min_words", 1, "A candidate line needs at least two words"),
+    ("other_min_words", 1, "A comparison line needs at least two words"),
+    ("glyphs", "letters", "cth ckh cph cfh ch sh are one glyph each"),
+    ("others", "not_lone", "Comparison lines include other lines that end in a one-glyph word"),
+    ("other_last_word", "kept", "Comparison lines are counted without their last word"),
+    ("change", "mean_of_ratios", "Change is mean glyphs before over mean comparison, minus 1"),
+    ("sides", 1, "The sign-flip p is two-sided"),
+]
+UNITS = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
+LETTERS = re.compile(r"[a-z]")
+LOCUS = re.compile(r"^<(f[^.>]+)\.(\d+),([@+*=~&/!]?)P\w?>\s*(.*)$")
 PAGE = re.compile(r"^<(f[^.>]+)>\s*<!(.*)>")
-GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|[a-z]")
-WORD = re.compile(r"[a-z]+")
+QUIRE_PAGE = re.compile(r"f\d+[rv]\d?")
+DRAWS, SEED = 20000, 1367
 
 
-def clean(text):
+def words_of(text, conv):
     text = re.sub(r"<![^>]*>", "", text)
-    text = re.sub(r"<->|<~>", ".", text)
+    text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", text)
+    text = text.replace("<->", ".")
+    if conv["tilde"] == "split":
+        text = text.replace("<~>", ".")
     text = re.sub(r"<[^>]*>", "", text)
-    text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", text)
-    text = re.sub(r"[{}']", "", text)
-    return [w for w in re.split(r"[.,\s]+", text) if WORD.fullmatch(w)]
+    text = re.sub(r"\{([^}]*)\}", r"\1" if conv["braces"] == "keep" else "", text)
+    if conv["apostrophe"] == "remove":
+        text = text.replace("'", "")
+    text = text.replace(",", "." if conv["comma"] == "split" else "")
+    return [w for w in (part.strip() for part in text.split(".")) if re.fullmatch(r"[a-z]+", w)]
 
 
-def paragraphs(path):
-    """Yield (language, [(file line, locus, words)]) for each paragraph."""
-    lang, run = {}, []
-    with open(path, encoding="utf-8", errors="replace") as handle:
+def read_lines(path, conv):
+    lang = {}
+    with open(path, encoding="utf-8") as handle:
         for number, raw in enumerate(handle, 1):
             raw = raw.rstrip("\r\n")
             head = PAGE.match(raw)
             if head:
-                if run:
-                    yield lang.get(run[0][1].split(".")[0]), run
-                    run = []
-                found = re.search(r"\$L=(\w)", head.group(2))
-                lang[head.group(1)] = found.group(1) if found else None
+                found = re.search(r"\$L=([AB])", head.group(2))
+                if found and (conv["pages"] == "all" or QUIRE_PAGE.fullmatch(head.group(1))):
+                    lang[head.group(1)] = found.group(1)
                 continue
             locus = LOCUS.match(raw)
-            if not locus or locus.group(3) != "P":
+            if not locus or locus.group(1) not in lang:
                 continue
-            page, unit, text = locus.group(1), locus.group(2), locus.group(4)
-            if "<%>" in text and run:
-                yield lang.get(run[0][1].split(".")[0]), run
-                run = []
-            if "<%>" not in text and not run:
-                continue
-            run.append((number, f"{page}.{unit}", clean(text)))
-            if "<$>" in text:
-                yield lang.get(page), run
-                run = []
-    if run:
-        yield lang.get(run[0][1].split(".")[0]), run
+            page, unit, marker, text = locus.groups()
+            yield {"lang": lang[page], "page": page, "locus": f"{page}.{unit}", "number": number,
+                   "at": marker == "@", "open": "<%>" in text, "close": "<$>" in text,
+                   "words": words_of(text, conv)}
 
 
-def glyphs(words):
-    return sum(len(GLYPH.findall(w)) for w in words)
-
-
-def candidates(path):
-    rows = {"A": [], "B": []}
-    for lang, run in paragraphs(path):
-        if lang not in rows:
+def paragraphs(path, lang, conv):
+    out, current, page = [], None, None
+    for line in read_lines(path, conv):
+        if line["lang"] != lang or (conv["empty_lines"] == "drop" and not line["words"]):
             continue
-        inner = [line for line in run[:-1] if line[2]]
-        for line in inner:
-            number, locus, words = line
-            if len(GLYPH.findall(words[-1])) != 1:
+        if line["page"] != page:
+            current, page = None, line["page"]
+        if conv["paragraphs"] == "start_marks":
+            if current is None or line["open"] or line["at"]:
+                current = []
+                out.append(current)
+            current.append(line)
+        else:
+            if line["open"]:
+                current = []
+                out.append(current)
+            if current is not None:
+                current.append(line)
+                if line["close"]:
+                    current = None
+    return out
+
+
+def count(words, conv):
+    pattern = UNITS if conv["glyphs"] == "units" else LETTERS
+    return sum(len(pattern.findall(w)) for w in words)
+
+
+def candidates(path, lang, conv):
+    rows, tally = [], {"lone_lines": 0, "one_word": 0, "no_other_line": 0}
+    for para in paragraphs(path, lang, conv):
+        body = para[:-1]
+        for line in body:
+            words = line["words"]
+            if not words or count(words[-1:], conv) != 1:
                 continue
-            others = [glyphs(o[2][:-1]) for o in inner if o is not line]
+            tally["lone_lines"] += 1
+            if len(words) < conv["candidate_min_words"]:
+                tally["one_word"] += 1
+                continue
+            others = [o["words"] for o in body
+                      if o is not line and len(o["words"]) >= conv["other_min_words"]]
+            if conv["others"] == "not_lone":
+                others = [w for w in others if not w or count(w[-1:], conv) != 1]
             if not others:
+                tally["no_other_line"] += 1
                 continue
-            rows[lang].append((number, locus, glyphs(words[:-1]), Fraction(sum(others), len(others))))
-    return rows
+            if conv["other_last_word"] == "removed":
+                others = [w[:-1] for w in others]
+            other = Fraction(sum(count(w, conv) for w in others), len(others))
+            rows.append({"number": line["number"], "locus": line["locus"],
+                         "before": count(words[:-1], conv), "other": other})
+    return rows, tally
 
 
-def sign_flip(diffs, draws, seed):
+def sign_flip(diffs, draws, seed, sides):
+    """Count flips at least as extreme as the observed sum, in exact integer arithmetic."""
     scale = math.lcm(*(d.denominator for d in diffs))
     ints = [int(d * scale) for d in diffs]
     total = sum(ints)
@@ -84,21 +142,71 @@ def sign_flip(diffs, draws, seed):
     hits = 0
     for _ in range(draws):
         bits = rng.getrandbits(len(ints))
-        flipped = sum(v for i, v in enumerate(ints) if bits >> i & 1)
-        if abs(2 * flipped - total) >= abs(total):
-            hits += 1
+        flipped = 2 * sum(v for i, v in enumerate(ints) if bits >> i & 1) - total
+        if sides == 2:
+            hits += abs(flipped) >= abs(total)
+        else:
+            hits += flipped >= total if total >= 0 else flipped <= total
     return hits
 
 
-def summary(rows, draws, seed):
-    before = Fraction(sum(r[2] for r in rows), len(rows))
-    other = sum(r[3] for r in rows) / len(rows)
-    change = before / other - 1
-    hits = sign_flip([r[2] - r[3] for r in rows], draws, seed)
-    return {"lines": len(rows), "before": float(before), "other": float(other),
-            "change_pct": float(100 * change), "before_exact": str(before),
-            "other_exact": str(other), "change_exact": str(change),
-            "hits": hits, "draws": draws, "p": (hits + 1) / (draws + 1)}
+def reviewed_stream(diffs, sides):
+    """The reviewed code's draws (seed 1, 2,000, float sums) beside an exact recheck of each one."""
+    rng = random.Random(1)
+    floats = [float(d) for d in diffs]
+    real, exact = sum(floats) / len(floats), sum(diffs)
+    hits = exact_hits = disagree = 0
+    for _ in range(2000):
+        signs = [rng.choice((1, -1)) for _ in diffs]
+        value = sum(v * s for v, s in zip(floats, signs)) / len(floats)
+        flipped = sum(d if s == 1 else -d for d, s in zip(diffs, signs))
+        a = abs(value) >= abs(real) if sides == 2 else value >= real
+        b = abs(flipped) >= abs(exact) if sides == 2 else flipped >= exact
+        hits, exact_hits, disagree = hits + a, exact_hits + b, disagree + (a != b)
+    return {"hits": hits, "exact_hits": exact_hits, "disagreements": disagree,
+            "p": (hits + 1) / 2001}
+
+
+def summary(rows, lang, conv, stream):
+    before = Fraction(sum(r["before"] for r in rows), len(rows))
+    other = sum(r["other"] for r in rows) / len(rows)
+    if conv["change"] == "ratio_of_means":
+        change = before / other - 1
+    else:
+        usable = [r for r in rows if r["other"]]
+        change = sum(r["before"] / r["other"] for r in usable) / len(usable) - 1
+    diffs = [r["before"] - r["other"] for r in rows]
+    hits = sign_flip(diffs, DRAWS, f"{SEED}:{lang}", conv["sides"])
+    out = {"lines": len(rows), "before_exact": str(before), "other_exact": str(other),
+           "change_exact": str(change), "before": float(before), "other": float(other),
+           "change_pct": float(100 * change), "hits": hits, "draws": DRAWS,
+           "p": (hits + 1) / (DRAWS + 1)}
+    if stream:
+        out["reviewed_stream"] = reviewed_stream(diffs, conv["sides"])
+    return out
+
+
+def run(path, conv, stream=False):
+    result, rows = {}, {}
+    for lang in "AB":
+        rows[lang], tally = candidates(path, lang, conv)
+        result[lang] = summary(rows[lang], lang, conv, stream)
+        result[lang].update(tally)
+    return result, rows
+
+
+def paragraph_gap(path):
+    """Paragraphs that differ between the start-mark rule and the <%>..<$> rule."""
+    out = {}
+    for lang in "AB":
+        shapes = []
+        for rule in ("start_marks", "open_close"):
+            paras = paragraphs(path, lang, dict(CODE, paragraphs=rule))
+            shapes.append({tuple(line["number"] for line in p) for p in paras})
+        out[lang] = {"start_marks": len(shapes[0]), "open_close": len(shapes[1]),
+                     "only_start_marks": len(shapes[0] - shapes[1]),
+                     "first_lines_only_start_marks": sorted(p[0] for p in shapes[0] - shapes[1])}
+    return out
 
 
 def low_priority():
@@ -109,24 +217,41 @@ def low_priority():
         kernel.SetPriorityClass(kernel.GetCurrentProcess(), 0x4000)
 
 
+def write_json(path, value):
+    with open(path, "w", newline="\n") as handle:
+        json.dump(value, handle, indent=1, sort_keys=True)
+        handle.write("\n")
+
+
 def main(data, out):
     low_priority()
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    rows = candidates(Path(data) / "ZL3b-n.txt")
-    result = {lang: summary(rows[lang], 20000, f"1367:{lang}") for lang in rows}
-    with open(out / "recount.json", "w", newline="\n") as handle:
-        json.dump(result, handle, indent=1, sort_keys=True)
-        handle.write("\n")
+    path = Path(data) / "ZL3b-n.txt"
+    result, rows = run(path, CODE, stream=True)
+    write_json(out / "recount.json", result)
+    write_json(out / "paragraphs.json", paragraph_gap(path))
     with open(out / "lines.csv", "w", newline="") as handle:
         writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["language", "file_line", "locus", "glyphs_before", "comparison"])
         for lang in rows:
-            for number, locus, before, other in rows[lang]:
-                writer.writerow([lang, number, locus, before, other])
-    for lang, value in result.items():
-        print(lang, value["lines"], "%.4f %.4f %+.4f%% p=%.6f" % (
-            value["before"], value["other"], value["change_pct"], value["p"]))
+            for r in rows[lang]:
+                writer.writerow([lang, r["number"], r["locus"], r["before"], r["other"]])
+    with open(out / "unstated.csv", "w", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(["step", "code_reading", "undone_to", "language", "lines", "before", "other",
+                         "change_pct", "p"])
+        variants = [("(none)", "", "All code conventions", CODE)]
+        variants += [(k, text, v, dict(CODE, **{k: v})) for k, v, text in VARIANTS]
+        variants.append(("(all)", "", "Blind first pass", BLIND))
+        for step, text, value, conv in variants:
+            got = run(path, conv)[0]
+            for lang, r in got.items():
+                writer.writerow([step, text, value, lang, r["lines"], "%.4f" % r["before"],
+                                 "%.4f" % r["other"], "%+.4f" % r["change_pct"], "%.6f" % r["p"]])
+    for lang, r in result.items():
+        print(lang, r["lines"], "%.4f %.4f %+.4f%% p=%.6f" % (
+            r["before"], r["other"], r["change_pct"], r["p"]), r["reviewed_stream"])
 
 
 if __name__ == "__main__":
