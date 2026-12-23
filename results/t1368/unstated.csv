@@ -1,0 +1,15 @@
+step,alternative,pages,obs_diff,null_mean_200_seed8,p_200_seed8,obs_matches_0.0136,diff_cases
+page selection,all 95 herbal A pages,95,0.022573,0.000504,0.004975,no,dl/ivtff/ZL3b-n.txt:104 dl/ivtff/ZL3b-n.txt:178 dl/ivtff/ZL3b-n.txt:225 dl/ivtff/ZL3b-n.txt:242 dl/ivtff/ZL3b-n.txt:312 dl/ivtff/ZL3b-n.txt:332 dl/ivtff/ZL3b-n.txt:476 dl/ivtff/ZL3b-n.txt:492 dl/ivtff/ZL3b-n.txt:508 dl/ivtff/ZL3b-n.txt:526 dl/ivtff/ZL3b-n.txt:545 dl/ivtff/ZL3b-n.txt:564 dl/ivtff/ZL3b-n.txt:586 dl/ivtff/ZL3b-n.txt:626 dl/ivtff/ZL3b-n.txt:670 dl/ivtff/ZL3b-n.txt:692 dl/ivtff/ZL3b-n.txt:771 dl/ivtff/ZL3b-n.txt:789 dl/ivtff/ZL3b-n.txt:810 dl/ivtff/ZL3b-n.txt:895 dl/ivtff/ZL3b-n.txt:933 dl/ivtff/ZL3b-n.txt:1051 dl/ivtff/ZL3b-n.txt:1066 dl/ivtff/ZL3b-n.txt:1140 dl/ivtff/ZL3b-n.txt:1155 dl/ivtff/ZL3b-n.txt:1172 dl/ivtff/ZL3b-n.txt:1190 dl/ivtff/ZL3b-n.txt:1251 dl/ivtff/ZL3b-n.txt:1316 dl/ivtff/ZL3b-n.txt:1506 dl/ivtff/ZL3b-n.txt:1524 dl/ivtff/ZL3b-n.txt:1547 dl/ivtff/ZL3b-n.txt:1602 dl/ivtff/ZL3b-n.txt:1615 dl/ivtff/ZL3b-n.txt:1878 dl/ivtff/ZL3b-n.txt:2010 dl/ivtff/ZL3b-n.txt:2270 dl/ivtff/ZL3b-n.txt:2286 dl/ivtff/ZL3b-n.txt:2308 dl/ivtff/ZL3b-n.txt:2325 dl/ivtff/ZL3b-n.txt:5944 dl/ivtff/ZL3b-n.txt:5960 dl/ivtff/ZL3b-n.txt:5973 dl/ivtff/ZL3b-n.txt:6206
+page selection,words >= 79,51,0.013579,-0.000206,0.024876,yes,
+page selection,words >= 81,51,0.013579,-0.000206,0.024876,yes,
+page selection,words >= 100,18,0.027580,-0.002453,0.004975,no,dl/ivtff/ZL3b-n.txt:57 dl/ivtff/ZL3b-n.txt:79 dl/ivtff/ZL3b-n.txt:154 dl/ivtff/ZL3b-n.txt:201 dl/ivtff/ZL3b-n.txt:257 dl/ivtff/ZL3b-n.txt:412 dl/ivtff/ZL3b-n.txt:432 dl/ivtff/ZL3b-n.txt:455 dl/ivtff/ZL3b-n.txt:603 dl/ivtff/ZL3b-n.txt:647 dl/ivtff/ZL3b-n.txt:749 dl/ivtff/ZL3b-n.txt:832 dl/ivtff/ZL3b-n.txt:855 dl/ivtff/ZL3b-n.txt:978 dl/ivtff/ZL3b-n.txt:1025 dl/ivtff/ZL3b-n.txt:1118 dl/ivtff/ZL3b-n.txt:1207 dl/ivtff/ZL3b-n.txt:1228 dl/ivtff/ZL3b-n.txt:1345 dl/ivtff/ZL3b-n.txt:1452 dl/ivtff/ZL3b-n.txt:1476 dl/ivtff/ZL3b-n.txt:1569 dl/ivtff/ZL3b-n.txt:1921 dl/ivtff/ZL3b-n.txt:1941 dl/ivtff/ZL3b-n.txt:2030 dl/ivtff/ZL3b-n.txt:2226 dl/ivtff/ZL3b-n.txt:2249 dl/ivtff/ZL3b-n.txt:2366 dl/ivtff/ZL3b-n.txt:2462 dl/ivtff/ZL3b-n.txt:5662 dl/ivtff/ZL3b-n.txt:5991 dl/ivtff/ZL3b-n.txt:6055 dl/ivtff/ZL3b-n.txt:6185
+loci,"all locus types, not P only",51,0.013696,-0.000224,0.024876,no,
+word filter,no a-z filter,51,0.013418,-0.000205,0.024876,no,
+tags,a removed tag splits words,51,0.013579,-0.000206,0.024876,yes,
+page order,"file order, not folio number then name",51,0.013579,-0.000206,0.024876,yes,
+weights,equal weight per distance,51,0.016109,-0.000162,0.004975,no,
+weights,pair-weighted pooled means,51,0.014653,0.003060,0.024876,no,
+braces,letters in {...} deleted,51,0.011919,-0.000002,0.049751,no,
+braces,{...} dropped as a gap,51,0.012657,-0.000043,0.024876,no,
+JS log,natural log,51,0.009412,-0.000143,0.024876,no,
+shift set,0..n-1 (identity allowed),51,0.013579,0.000056,0.054726,yes,
