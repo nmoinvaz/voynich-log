@@ -1,0 +1,27 @@
+lengths {'voynich': 34820, 'macer': 13967, 'gazetteer': 14409} N 12000
+ratios {'voynich': 1.4218, 'macer': 1.1756, 'gazetteer': 1.5721} {'d_macer': 0.24622080496634302, 'd_gazetteer': 0.15032891875585275, 'call': 'fails'}
+full {'voynich': 1.2232, 'macer': 1.1842, 'gazetteer': 1.5708}
+windows (exploratory) {'holds': 0.95, 'fails': 0.05, 'undecided': 0.0} triples {'holds': 0.95, 'fails': 0.05, 'undecided': 0.0}
+ranges {'voynich': [1.1393980187477588, 1.421810974908372], 'macer': [1.1363929491932097, 1.206795747866616], 'gazetteer': [1.557745468334232, 1.5876491441631335]}
+adopted                                        1.4218 1.1756 1.5721 dM 0.2462 dG 0.1503 fails
+line at the limit left out                     1.4218 1.1758 1.5724 dM 0.2460 dG 0.1506 fails
+line at the limit kept whole                   1.4218 1.1756 1.5725 dM 0.2462 dG 0.1507 fails
+whole pages only                               1.4280 1.1752 1.5724 dM 0.2528 dG 0.1444 fails
+ratios rounded to 2 decimals before judging    1.4218 1.1756 1.5721 dM 0.2400 dG 0.1500 fails
+distance as absolute log ratio                 1.4218 1.1756 1.5721 dM 0.1902 dG 0.1005 fails
+no cut (T671 as run)                           1.2232 1.1842 1.5708 dM 0.0390 dG 0.3475 holds
+only the Voynich cut                           1.4218 1.1842 1.5708 dM 0.2376 dG 0.1489 fails
+Voynich reader braces=keep                     1.4131 1.1756 1.5721 dM 0.2375 dG 0.1591 fails
+Voynich reader tilde=break                     1.4199 1.1756 1.5721 dM 0.2443 dG 0.1522 fails
+Voynich reader comma=join                      1.2744 1.1756 1.5721 dM 0.0988 dG 0.2977 holds
+Voynich reader pages=all                       1.4218 1.1756 1.5721 dM 0.2462 dG 0.1503 fails
+Voynich reader loci=all                        1.6889 1.1756 1.5721 dM 0.5133 dG 0.1167 fails
+Voynich reader unreadable=keep                 1.4203 1.1756 1.5721 dM 0.2447 dG 0.1518 fails
+['full stream vs coords_result.md', 'voynich', '1.22', '1.22', 'pass', 'scripts/coords_result.md:11']
+['full stream vs coords_result.md', 'macer', '1.18', '1.18', 'pass', 'scripts/coords_result.md:12']
+['full stream vs coords_result.md', 'gazetteer', '1.57', '1.57', 'pass', 'scripts/coords_result.md:13']
+['first 12,000 vs T1444', 'voynich', '1.42', '1.42', 'pass', 'scripts/coords.py:72']
+['second reader and routine, cut', 'voynich', '1.4218109749', '1.4218109749', 'pass', 'scripts/t1454_second.py:32']
+['second routine, cut', 'macer', '1.1755901699', '1.1755901699', 'pass', 'scripts/t1454_second.py:57']
+['second routine, cut', 'gazetteer', '1.5721398937', '1.5721398937', 'pass', 'scripts/t1454_second.py:57']
+['frozen rule: Voynich nearer Macer than the gazetteer', 'voynich', 'dM 0.2462 < dG 0.1503 - .01', 'fails', 'fail', 'findings.csv:750']

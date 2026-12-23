@@ -1,0 +1,529 @@
+{
+ "sha256": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "vers.tsv": "0726ba2952ae857b68cd1bfc9bcaa3403c3d608e6725e7a46c175b88fc64b7eb"
+ },
+ "lengths": {
+  "voynich": 34820,
+  "macer": 13967,
+  "gazetteer": 14409
+ },
+ "N": 12000,
+ "ratios": {
+  "voynich": 1.421810974908372,
+  "macer": 1.175590169942029,
+  "gazetteer": 1.5721398936642248
+ },
+ "d_macer": 0.24622080496634302,
+ "d_gazetteer": 0.15032891875585275,
+ "call": "fails",
+ "full_stream": {
+  "voynich": 1.223225023307881,
+  "macer": 1.184222325259518,
+  "gazetteer": 1.5707520209304195
+ },
+ "exploratory": {
+  "shares": {
+   "holds": 0.95,
+   "fails": 0.05,
+   "undecided": 0.0
+  },
+  "ranges": {
+   "voynich": [
+    1.1393980187477588,
+    1.421810974908372
+   ],
+   "macer": [
+    1.1363929491932097,
+    1.206795747866616
+   ],
+   "gazetteer": [
+    1.557745468334232,
+    1.5876491441631335
+   ]
+  },
+  "all_triples": {
+   "holds": 0.95,
+   "fails": 0.05,
+   "undecided": 0.0
+  },
+  "windows": [
+   {
+    "window": 0,
+    "start": {
+     "voynich": 0,
+     "macer": 0,
+     "gazetteer": 0
+    },
+    "ratios": {
+     "voynich": 1.421810974908372,
+     "macer": 1.175590169942029,
+     "gazetteer": 1.5721398936642248
+    },
+    "d_macer": 0.24622080496634302,
+    "d_gazetteer": 0.15032891875585275,
+    "call": "fails"
+   },
+   {
+    "window": 1,
+    "start": {
+     "voynich": 1201,
+     "macer": 103,
+     "gazetteer": 126
+    },
+    "ratios": {
+     "voynich": 1.2160789940061736,
+     "macer": 1.1628606755590107,
+     "gazetteer": 1.5682435824783456
+    },
+    "d_macer": 0.05321831844716285,
+    "d_gazetteer": 0.352164588472172,
+    "call": "holds"
+   },
+   {
+    "window": 2,
+    "start": {
+     "voynich": 2402,
+     "macer": 207,
+     "gazetteer": 253
+    },
+    "ratios": {
+     "voynich": 1.1393980187477588,
+     "macer": 1.1607858148065089,
+     "gazetteer": 1.5692396805323816
+    },
+    "d_macer": 0.021387796058750075,
+    "d_gazetteer": 0.4298416617846228,
+    "call": "holds"
+   },
+   {
+    "window": 3,
+    "start": {
+     "voynich": 3603,
+     "macer": 310,
+     "gazetteer": 380
+    },
+    "ratios": {
+     "voynich": 1.1594345157401154,
+     "macer": 1.1496812304892892,
+     "gazetteer": 1.5664314331565607
+    },
+    "d_macer": 0.009753285250826194,
+    "d_gazetteer": 0.4069969174164454,
+    "call": "holds"
+   },
+   {
+    "window": 4,
+    "start": {
+     "voynich": 4804,
+     "macer": 414,
+     "gazetteer": 507
+    },
+    "ratios": {
+     "voynich": 1.1572147343596157,
+     "macer": 1.1423422222224333,
+     "gazetteer": 1.5753981653922249
+    },
+    "d_macer": 0.014872512137182436,
+    "d_gazetteer": 0.41818343103260913,
+    "call": "holds"
+   },
+   {
+    "window": 5,
+    "start": {
+     "voynich": 6005,
+     "macer": 517,
+     "gazetteer": 633
+    },
+    "ratios": {
+     "voynich": 1.172563322254993,
+     "macer": 1.1363929491932097,
+     "gazetteer": 1.57989810219514
+    },
+    "d_macer": 0.03617037306178328,
+    "d_gazetteer": 0.407334779940147,
+    "call": "holds"
+   },
+   {
+    "window": 6,
+    "start": {
+     "voynich": 7206,
+     "macer": 621,
+     "gazetteer": 760
+    },
+    "ratios": {
+     "voynich": 1.1845946488006347,
+     "macer": 1.1406810328910317,
+     "gazetteer": 1.5778090265551845
+    },
+    "d_macer": 0.043913615909602965,
+    "d_gazetteer": 0.3932143777545498,
+    "call": "holds"
+   },
+   {
+    "window": 7,
+    "start": {
+     "voynich": 8407,
+     "macer": 724,
+     "gazetteer": 887
+    },
+    "ratios": {
+     "voynich": 1.220868845100124,
+     "macer": 1.1513956888741068,
+     "gazetteer": 1.5876491441631335
+    },
+    "d_macer": 0.06947315622601713,
+    "d_gazetteer": 0.3667802990630096,
+    "call": "holds"
+   },
+   {
+    "window": 8,
+    "start": {
+     "voynich": 9608,
+     "macer": 828,
+     "gazetteer": 1014
+    },
+    "ratios": {
+     "voynich": 1.2315314997813265,
+     "macer": 1.1542622510435487,
+     "gazetteer": 1.5712474058341483
+    },
+    "d_macer": 0.07726924873777774,
+    "d_gazetteer": 0.33971590605282187,
+    "call": "holds"
+   },
+   {
+    "window": 9,
+    "start": {
+     "voynich": 10809,
+     "macer": 931,
+     "gazetteer": 1141
+    },
+    "ratios": {
+     "voynich": 1.186927519941645,
+     "macer": 1.1565783988861715,
+     "gazetteer": 1.565812764357557
+    },
+    "d_macer": 0.030349121055473383,
+    "d_gazetteer": 0.3788852444159121,
+    "call": "holds"
+   },
+   {
+    "window": 10,
+    "start": {
+     "voynich": 12010,
+     "macer": 1035,
+     "gazetteer": 1267
+    },
+    "ratios": {
+     "voynich": 1.194966099971568,
+     "macer": 1.1651307822979562,
+     "gazetteer": 1.5674417613988063
+    },
+    "d_macer": 0.029835317673611916,
+    "d_gazetteer": 0.3724756614272382,
+    "call": "holds"
+   },
+   {
+    "window": 11,
+    "start": {
+     "voynich": 13211,
+     "macer": 1138,
+     "gazetteer": 1394
+    },
+    "ratios": {
+     "voynich": 1.1775776642676181,
+     "macer": 1.1617679595689507,
+     "gazetteer": 1.5625652862725934
+    },
+    "d_macer": 0.01580970469866738,
+    "d_gazetteer": 0.38498762200497527,
+    "call": "holds"
+   },
+   {
+    "window": 12,
+    "start": {
+     "voynich": 14412,
+     "macer": 1242,
+     "gazetteer": 1521
+    },
+    "ratios": {
+     "voynich": 1.2088177925730805,
+     "macer": 1.1716845187413312,
+     "gazetteer": 1.557745468334232
+    },
+    "d_macer": 0.03713327383174936,
+    "d_gazetteer": 0.34892767576115147,
+    "call": "holds"
+   },
+   {
+    "window": 13,
+    "start": {
+     "voynich": 15613,
+     "macer": 1345,
+     "gazetteer": 1648
+    },
+    "ratios": {
+     "voynich": 1.2345813313677836,
+     "macer": 1.178444830152155,
+     "gazetteer": 1.5593517770006544
+    },
+    "d_macer": 0.05613650121562852,
+    "d_gazetteer": 0.32477044563287083,
+    "call": "holds"
+   },
+   {
+    "window": 14,
+    "start": {
+     "voynich": 16814,
+     "macer": 1449,
+     "gazetteer": 1775
+    },
+    "ratios": {
+     "voynich": 1.244769904990689,
+     "macer": 1.194799968075438,
+     "gazetteer": 1.5649244862948513
+    },
+    "d_macer": 0.04996993691525109,
+    "d_gazetteer": 0.3201545813041622,
+    "call": "holds"
+   },
+   {
+    "window": 15,
+    "start": {
+     "voynich": 18015,
+     "macer": 1552,
+     "gazetteer": 1901
+    },
+    "ratios": {
+     "voynich": 1.1999240987001434,
+     "macer": 1.206795747866616,
+     "gazetteer": 1.572033556340244
+    },
+    "d_macer": 0.006871649166472649,
+    "d_gazetteer": 0.3721094576401007,
+    "call": "holds"
+   },
+   {
+    "window": 16,
+    "start": {
+     "voynich": 19216,
+     "macer": 1656,
+     "gazetteer": 2028
+    },
+    "ratios": {
+     "voynich": 1.1694708973549415,
+     "macer": 1.1939142386280341,
+     "gazetteer": 1.5677391064072337
+    },
+    "d_macer": 0.024443341273092667,
+    "d_gazetteer": 0.3982682090522922,
+    "call": "holds"
+   },
+   {
+    "window": 17,
+    "start": {
+     "voynich": 20417,
+     "macer": 1759,
+     "gazetteer": 2155
+    },
+    "ratios": {
+     "voynich": 1.2033610650769055,
+     "macer": 1.2014352101743258,
+     "gazetteer": 1.564408406457259
+    },
+    "d_macer": 0.0019258549025797933,
+    "d_gazetteer": 0.36104734138035344,
+    "call": "holds"
+   },
+   {
+    "window": 18,
+    "start": {
+     "voynich": 21618,
+     "macer": 1863,
+     "gazetteer": 2282
+    },
+    "ratios": {
+     "voynich": 1.1775341661171437,
+     "macer": 1.1980924702880302,
+     "gazetteer": 1.561811920860095
+    },
+    "d_macer": 0.020558304170886554,
+    "d_gazetteer": 0.3842777547429512,
+    "call": "holds"
+   },
+   {
+    "window": 19,
+    "start": {
+     "voynich": 22820,
+     "macer": 1967,
+     "gazetteer": 2409
+    },
+    "ratios": {
+     "voynich": 1.2163056952683564,
+     "macer": 1.1950107649088537,
+     "gazetteer": 1.5741130472549993
+    },
+    "d_macer": 0.021294930359502695,
+    "d_gazetteer": 0.35780735198664293,
+    "call": "holds"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "name": "adopted",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.24622080496634302,
+   "d_gazetteer": 0.15032891875585275,
+   "call": "fails"
+  },
+  {
+   "name": "line at the limit left out",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.1758476822733983,
+    "gazetteer": 1.5724328082304835
+   },
+   "d_macer": 0.24596329263497374,
+   "d_gazetteer": 0.15062183332211143,
+   "call": "fails"
+  },
+  {
+   "name": "line at the limit kept whole",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5724711787728616
+   },
+   "d_macer": 0.24622080496634302,
+   "d_gazetteer": 0.15066020386448953,
+   "call": "fails"
+  },
+  {
+   "name": "whole pages only",
+   "ratios": {
+    "voynich": 1.4280216689754934,
+    "macer": 1.1752368977379015,
+    "gazetteer": 1.5724328082304835
+   },
+   "d_macer": 0.2527847712375919,
+   "d_gazetteer": 0.14441113925499005,
+   "call": "fails"
+  },
+  {
+   "name": "ratios rounded to 2 decimals before judging",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.24,
+   "d_gazetteer": 0.15000000000000013,
+   "call": "fails"
+  },
+  {
+   "name": "distance as absolute log ratio",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.1901610997167834,
+   "d_gazetteer": 0.10050628742062287,
+   "call": "fails"
+  },
+  {
+   "name": "no cut (T671 as run)",
+   "ratios": {
+    "voynich": 1.223225023307881,
+    "macer": 1.184222325259518,
+    "gazetteer": 1.5707520209304195
+   },
+   "d_macer": 0.03900269804836287,
+   "d_gazetteer": 0.3475269976225386,
+   "call": "holds"
+  },
+  {
+   "name": "only the Voynich cut",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.184222325259518,
+    "gazetteer": 1.5707520209304195
+   },
+   "d_macer": 0.23758864964885396,
+   "d_gazetteer": 0.1489410460220475,
+   "call": "fails"
+  },
+  {
+   "name": "Voynich reader braces=keep",
+   "ratios": {
+    "voynich": 1.413062948603727,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.23747277866169791,
+   "d_gazetteer": 0.15907694506049785,
+   "call": "fails"
+  },
+  {
+   "name": "Voynich reader tilde=break",
+   "ratios": {
+    "voynich": 1.419899231805149,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.24430906186312007,
+   "d_gazetteer": 0.1522406618590757,
+   "call": "fails"
+  },
+  {
+   "name": "Voynich reader comma=join",
+   "ratios": {
+    "voynich": 1.2744087142132887,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.09881854427125969,
+   "d_gazetteer": 0.2977311794509361,
+   "call": "holds"
+  },
+  {
+   "name": "Voynich reader pages=all",
+   "ratios": {
+    "voynich": 1.421810974908372,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.24622080496634302,
+   "d_gazetteer": 0.15032891875585275,
+   "call": "fails"
+  },
+  {
+   "name": "Voynich reader loci=all",
+   "ratios": {
+    "voynich": 1.68888240213935,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.513292232197321,
+   "d_gazetteer": 0.11674250847512524,
+   "call": "fails"
+  },
+  {
+   "name": "Voynich reader unreadable=keep",
+   "ratios": {
+    "voynich": 1.4203076289889136,
+    "macer": 1.175590169942029,
+    "gazetteer": 1.5721398936642248
+   },
+   "d_macer": 0.24471745904688458,
+   "d_gazetteer": 0.1518322646753112,
+   "call": "fails"
+  }
+ ]
+}

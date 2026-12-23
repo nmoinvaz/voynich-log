@@ -1,0 +1,9 @@
+check,text,expected,got,status,file_line
+full stream vs coords_result.md,voynich,1.22,1.22,pass,scripts/coords_result.md:11
+full stream vs coords_result.md,macer,1.18,1.18,pass,scripts/coords_result.md:12
+full stream vs coords_result.md,gazetteer,1.57,1.57,pass,scripts/coords_result.md:13
+"first 12,000 vs T1444",voynich,1.42,1.42,pass,scripts/coords.py:72
+"second reader and routine, cut",voynich,1.4218109749,1.4218109749,pass,scripts/t1454_second.py:32
+"second routine, cut",macer,1.1755901699,1.1755901699,pass,scripts/t1454_second.py:57
+"second routine, cut",gazetteer,1.5721398937,1.5721398937,pass,scripts/t1454_second.py:57
+frozen rule: Voynich nearer Macer than the gazetteer,voynich,dM 0.2462 < dG 0.1503 - .01,fails,fail,findings.csv:750
