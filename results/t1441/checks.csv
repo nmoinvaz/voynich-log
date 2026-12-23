@@ -1,0 +1,21 @@
+check,at,target,value,pass,deciding
+reader: ZL3b-n.txt in dl and research copy,voynich_20261028/data/ZL3b-n.txt:1,identical,identical,yes,no
+reader: pages where T1424 loader and vx.py differ,voynich_20261028/data/ZL3b-n.txt:1,0,0,yes,no
+"control, 5 shuffles, logged: A pages",results/t063.md:3,11,11,yes,no
+"control, 5 shuffles, logged: A rho",results/t063.md:3,-0.48,-0.48,yes,no
+"control, 5 shuffles, logged: A p",results/t063.md:3,0.135,0.135,yes,no
+"control, 5 shuffles, logged: B pages",results/t063.md:4,52,52,yes,no
+"control, 5 shuffles, logged: B rho",results/t063.md:4,-0.26,-0.26,yes,no
+"control, 5 shuffles, logged: B p",results/t063.md:4,0.060,0.060,yes,no
+"control, 5 shuffles, current: A pages",results/t1424/README.md:31,10,10,yes,no
+"control, 5 shuffles, current: A rho",results/t1424/README.md:31,-0.13,-0.13,yes,no
+"control, 5 shuffles, current: A p",results/t1424/README.md:31,0.726,0.726,yes,no
+"control, 5 shuffles, current: B pages",results/t1424/README.md:34,52,52,yes,no
+"control, 5 shuffles, current: B rho",results/t1424/README.md:34,-0.20,-0.20,yes,no
+"control, 5 shuffles, current: B p",results/t1424/README.md:34,0.157,0.157,yes,no
+"pass, current: A rho of the seed sets within .02",results/t063.md:3,<= 0.02,"0.0727 (-0.3455, -0.4182)",no,yes
+"pass, current: B rho of the seed sets within .02",results/t063.md:4,<= 0.02,"0.0205 (-0.2842, -0.2637)",no,yes
+"pass, current: seed sets give one call",results/t063.md:1,same,undecided / undecided,yes,yes
+"pass, logged: A rho of the seed sets within .02",results/t063.md:3,<= 0.02,"0.1091 (-0.4455, -0.5545)",no,no
+"pass, logged: B rho of the seed sets within .02",results/t063.md:4,<= 0.02,"0.0155 (-0.2766, -0.2611)",yes,no
+"pass, logged: seed sets give one call",results/t063.md:1,same,undecided / undecided,yes,no
