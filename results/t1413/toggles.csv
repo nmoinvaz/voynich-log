@@ -1,0 +1,14 @@
+toggle,meaning,counts matching,distances matching,max abs change vs primary,all deciding values match
+brace=keep,letters inside {...} kept (T796 reader) instead of deleted,0 of 5,3 of 10,0.000207,no
+tilde=split,<~> splits words instead of joining them,4 of 5,8 of 10,0.000063,no
+sample=last,"last 2,500 words of a section instead of the first",5 of 5,0 of 10,0.004979,no
+sample=all,"whole section instead of a 2,500-word sample",5 of 5,0 of 10,0.037899,no
+tie=alpha,ties at rank 100 and 1000 broken alphabetically instead of by first appearance,5 of 5,0 of 10,0.000753,no
+lfilter=strict,Bathing and Stars pages need language B,5 of 5,10 of 10,0.000000,yes
+win=2,context window +-2 instead of +-3,5 of 5,0 of 10,0.002178,no
+win=4,context window +-4 instead of +-3,5 of 5,0 of 10,0.001840,no
+ctx=500,"500 context words instead of 1,000",5 of 5,0 of 10,0.008546,no
+ctx=2000,"2,000 context words instead of 1,000",5 of 5,0 of 10,0.002358,no
+top=99,99 network words instead of 100,5 of 5,0 of 10,0.000376,no
+norm=none,spectrum not divided by its sum,5 of 5,0 of 10,1.695587,no
+herbA=24,NEGATIVE CONTROL: Herbal A bound f24 instead of f25,4 of 5,10 of 10,0.000000,no

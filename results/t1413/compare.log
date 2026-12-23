@@ -1,0 +1,16 @@
+primary 17 of 17 deciding values match; calls [True, True, True]
+brace=keep 0 3 0.00020713444309618245
+tilde=split 4 8 6.316071527781228e-05
+sample=last 5 0 0.0049791574400189515
+sample=all 5 0 0.03789890956721156
+tie=alpha 5 0 0.0007529349002063403
+lfilter=strict 5 10 0.0
+win=2 5 0 0.0021780855820654876
+win=4 5 0 0.0018398659388465938
+ctx=500 5 0 0.008545961063677339
+ctx=2000 5 0 0.002358077971148828
+top=99 5 0 0.00037621827811563924
+norm=none 5 0 1.6955865686444545
+herbA=24 4 10 0.0
+negative control fails as required
+[['counts equal', 'True'], ['max abs distance difference, reviewed numpy vs mine', '2.671e-16'], ['printed table identical', 'True']]
