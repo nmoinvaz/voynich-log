@@ -66,4 +66,4 @@ The counts support "this planted padding is not flagged at p < .01". The plant's
 plant strength. That near-even widths are the cause, or that no padding could be detected with this font (F486), is not
 tested by these runs.
 
-The control gate passes the tolerance rule: a flagged count of 0 has a tolerance of 3.7 seeds, far from the 9 needed.
+The control failure also holds under the tolerance rule: 0 flagged seeds carries a tolerance of 3.7, short of the 9 needed.
