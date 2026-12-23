@@ -1,0 +1,12 @@
+n,step,plan,T412b code,effect
+1,Which words count,every maximal run,only words with exactly one maximal run of the letter,"Runs: ZL A e 2557 (every run: 2748), German n 12281 (15647). R with every run: ZL A e .128 (code .138), IT A e .117 (.130), ZL B e .158 (.171), IT B e .161 (.174), Latin r .540 (.588); i cells move by .008 or less"
+2,Which lines are poured,all paragraph lines,paragraph lines of pages marked Currier A or B,Latin r 8347 runs (all pages: 8477); natural R moves by .0032 or less
+3,Bible normalization,"lowercase, accents kept, every seg","NFD with combining marks dropped, verse segs b.X.N.N",no run count changes; R moves by .001 or less
+4,Timm and Naibbe pages,Timm 29 lines; Naibbe poured into ZL lines,300-word pseudo-pages for both,Naibbe 15761 runs (plan 15744); R moves by .003 or less
+5,Agreement pairing,"lines matched by locus, words by difflib","lines of a page in order, only pages with equal line count and lines with equal word count","pairs e 7410 (plan 11279), i 3866 (5882); rates .0034 and .0184 (plan .0036 and .0179)"
+6,Counted bar,mean R over 100 half redraws,"R of one redraw, Random(4122)","bar .124 (mean .132). Under the mean, IT A e reads counted and verdict e A turns undecided. See calls.csv"
+7,Redraw length pool,r runs of every word,r runs of one-run words,half-redrawn mean R .132 (every run: .146)
+8,Interval recipe,"5 blocks of 100 half draws, 20 shuffles each","200 half draws, 5 shuffles each, population SD","one 200-draw estimate of the half-width: ZL A e .028 (20 shuffles .026), IT A i .050 (.040); all ends match under the code's recipe"
+9,Natural letters tested,the letters in the report's table,every letter with 400 or more doubled runs in the poured text,none: same letters
+10,Exploratory table,"500 shuffles, one-letter neighbors","40 shuffles, neighbor glyphs ch sh cth ckh cph cfh as one unit",not toggled alone; does not decide
+11,T412b2 common frames,"frames with 10 or more runs, every run",frames with 10 or more one-run words,"German n 9730 runs, R .630 (first pass 11854, .655)"
