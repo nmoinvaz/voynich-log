@@ -1,0 +1,20 @@
+step,code,other_reading,where,effect_with_other_reading,call
+rosettes,fRos left out (page pattern f<number><r|v>),kept,scripts/t130_133.py:15,voynich B 107 -> 108; latin B 65 -> 70; negatives 78 -> 74; planted 204 -> 203; linestyle 47 -> 42; rhyme B 47.4 -> 46.2; margin B -12.9 -> -12.6,control-failed
+tilde,"<~> deleted, so the words on both sides join",splits words,scripts/t130_133.py:19,voynich B 107 -> 111; latin B 65 -> 66; planted 204 -> 211; linestyle 47 -> 48; rhyme B 47.4 -> 48.7; margin B -12.9 -> -14.3,control-failed
+paragraph,"paragraph starts at <%>, an @ locus or a new page; <$> ignored",<%> to <$>,scripts/t325_oddity_screen.py:30,voynich B 107 -> 108; latin B 65 -> 66; negatives 78 -> 76; planted 204 -> 205; rhyme B 47.4 -> 45.7; margin B -12.9 -> -12.6,control-failed
+uppercase,words with capital letters dropped,lower-cased,scripts/t130_133.py:20,none on these values,control-failed
+hplace,"place in line is first, second, middle or last",no second,scripts/t325_oddity_screen.py:36,voynich A 59 -> 60; voynich B 107 -> 122; latin A 46 -> 49; latin B 65 -> 67; negatives 78 -> 66; planted 204 -> 221; linestyle 47 -> 43; rhyme A 41.5 -> 42.7; rhyme B 47.4 -> 50.3; margin A -8.4 -> -8.9; margin B -12.9 -> -11.9,control-failed
+lineclass,"line class is first, last or other line of the paragraph",first or not,scripts/t325_oddity_screen.py:37,voynich A 59 -> 65; voynich B 107 -> 120; latin A 46 -> 48; latin B 65 -> 72; negatives 78 -> 75; planted 204 -> 219; linestyle 47 -> 50; rhyme A 41.5 -> 41.6; rhyme B 47.4 -> 54.0; margin A -8.4 -> -9.3; margin B -12.9 -> -12.2,control-failed
+vplace,vertical place in paragraph is the line index capped at 4,exact index,scripts/t325_oddity_screen.py:53,voynich A 59 -> 56; latin A 46 -> 42; latin B 65 -> 64; negatives 78 -> 69; planted 204 -> 198; linestyle 47 -> 43; margin A -8.4 -> -8.8; margin B -12.9 -> -12.4,control-failed
+rankfrom,same-rank pairs start at the second word,from the first,scripts/t325_oddity_screen.py:57,negatives 78 -> 77; linestyle 47 -> 51,control-failed
+rankkey,same-rank stratum adds rank capped at 5 and a last-word flag,rank only,scripts/t325_oddity_screen.py:57,voynich A 59 -> 60; voynich B 107 -> 108; negatives 78 -> 80; planted 204 -> 206,control-failed
+selfpair,no self pair means not the first word itself; the next line's start may draw any word of the first line but that one,no word of the first line,scripts/t325_oddity_screen.py:90,voynich A 59 -> 58; latin A 46 -> 45; planted 204 -> 203,control-failed
+singletons,"strata of one pair are skipped, which changes no value",not skipped,scripts/t325_oddity_screen.py:74,none on these values,control-failed
+lencap,length capped at 7,uncapped,scripts/t325_oddity_screen.py:59,voynich B 107 -> 106; latin A 46 -> 45; latin B 65 -> 63; negatives 78 -> 79; planted 204 -> 203,control-failed
+nwcap,words per line capped at 14,uncapped,scripts/t325_oddity_screen.py:47,voynich A 59 -> 58; latin A 46 -> 45; negatives 78 -> 75; planted 204 -> 203; linestyle 47 -> 46,control-failed
+latinfold,"Latin v read as u and j as i, tags read as spaces",plain a-z,scripts/t223_solver3.py:20,latin B 65 -> 68,control-failed
+latinstart,"Latin B starts at word 60,000 and wraps",word 0,scripts/t325_oddity_screen.py:218,latin B 65 -> 63,control-failed
+latinletters,Latin words split into single letters,ch and sh as one glyph,scripts/t325_oddity_screen.py:168,none on these values,control-failed
+planted,planting swaps the last glyph; avoidance picks among the six commonest finals,whole words swapped,scripts/t325_oddity_screen.py:145,planted 204 -> 170; rhyme A 41.5 -> 44.3; rhyme B 47.4 -> 45.3; margin A -8.4 -> -9.8; margin B -12.9 -> -13.5,control-failed
+negative,"negatives shuffle within paragraph, place in line and line class",within paragraph,scripts/t325_oddity_screen.py:124,negatives 78 -> 58,control-failed
+linestyle,line-style shuffles only the middle words of each line,"first, middle and last places within the paragraph",scripts/t325_oddity_screen.py:134,linestyle 47 -> 23,control-failed
