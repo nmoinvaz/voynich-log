@@ -1,0 +1,22 @@
+pages.json identical
+voynich.json identical
+controls.json identical
+controls.md identical
+controls.log against run.log identical
+A half 1: 78 pages, 7776 words, quires [1, 3, 5, 7, 15, 17, 19], largest quire 1: 1513 = 19.46%
+A half 2: 36 pages, 3418 words, quires [2, 4, 6, 8], largest quire 2: 1041 = 30.46%
+B half 1: 38 pages, 8689 words, quires [5, 7, 13, 17], largest quire 13: 6786 = 78.10%
+B half 2: 44 pages, 14307 words, quires [4, 6, 8, 14, 20], largest quire 20: 10820 = 75.63%
+A 0 edgex +0.138 edgemi +0.119 R 0.084 wordmi +0.060 near +24.9% single 68.8% split 33.2% types 2,966 h2g 2.324 words 11194 drift +0.27/0.005
+A 1 edgex +0.139 edgemi +0.118 R 0.084 wordmi +0.063 near +23.5% single 69.1% split 26.7% types 3,175 h2g 2.309 words 7776 drift +0.29/0.005
+A 2 edgex +0.146 edgemi +0.121 R 0.084 wordmi +0.070 near +27.1% single 72.4% split 25.9% types 3,862 h2g 2.304 words 3418 drift +0.14/0.109
+A bands around half 1: wordmi 0.016 near 0.059 types 794
+A differ ['drift']
+B 0 edgex +0.250 edgemi +0.225 R 0.138 wordmi +0.082 near +29.4% single 67.9% split 41.2% types 2,307 h2g 2.090 words 22996 drift +0.25/0.005
+B 1 edgex +0.277 edgemi +0.236 R 0.134 wordmi +0.122 near +20.9% single 67.3% split 32.9% types 2,218 h2g 1.951 words 8689 drift +0.31/0.005
+B 2 edgex +0.240 edgemi +0.223 R 0.141 wordmi +0.063 near +35.7% single 68.5% split 31.9% types 2,916 h2g 2.138 words 14307 drift +0.21/0.005
+B bands around half 1: wordmi 0.031 near 0.052 types 554
+B differ ['wordmi', 'near', 'types']
+other direction A B ['1', '2']
+{'pass': False, 'reproduced': True, 'halves_agree': False, 'reader_pass': True, 'whole_agrees': True}
+control {'identical': [True, True], 'recovered': 0.9929345805085957, 'then': 0.9929345805085957, 'shared': 0, 'edges_changed': 0, 'over_cap': 0}
