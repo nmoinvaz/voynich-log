@@ -202,15 +202,63 @@ def controls(verify):
         raise SystemExit('Failed gate. Stop before measurement.')
 
 
+def score(verify):
+    with (OUT/'controls.csv').open(newline='') as f:
+        gates = {row['reading']: row for row in csv.DictReader(f)}
+    if set(gates) != {'ZL', 'GC'} or any(int(g['raised']) < 16 for g in gates.values()):
+        raise SystemExit('Missing or failed controls')
+    targets = {'ZL': (16, 0, 90, 1438, 1.447, 1.078, .369, .070, .669),
+               'GC': (17, 0, 133, 1190, 1.434, 1.107, .327, .095, .593)}
+    fields = ('raised', 'plain', 'final_marks', 'middle_marks', 'final_ratio', 'middle_ratio',
+              'difference', 'low', 'high')
+    table = [('reading', 'group', 'marks', 'expected', 'ratio_or_difference', 'low', 'high', 'omitted')]
+    checks = [('reading', 'check', 'expected', 'observed', 'tolerance', 'match')]
+    intervals = []
+    for name, pages in inputs():
+        gate = gates[name]
+        terms = []
+        for page in pages:
+            n, m, nf, nm = margins(page)
+            a, b = (sum(v for _, v, k in page if k == key) for key in ('final', 'middle'))
+            terms.append((a, expectation(n, m, nf), b, expectation(n, m, nm)))
+        bounds, invalid = paired(terms, selection(pages))
+        intervals.append(bounds)
+        final, ef, middle, em = map(sum, zip(*terms))
+        rf, rm = final/ef, middle/em
+        values = (int(gate['raised']), int(gate['plain']), final, middle, rf, rm, rf-rm, *bounds[2])
+        for j, (key, want, actual) in enumerate(zip(fields, targets[name], values)):
+            tol = 0 if j < 4 else .0005
+            checks.append((name, key, want, actual, tol, int(abs(want-actual) <= tol)))
+        for i, (label, marks, mean, est) in enumerate([
+                ('final', final, f'{ef:.9f}', rf), ('middle', middle, f'{em:.9f}', rm),
+                ('difference', '', '', rf-rm)]):
+            table.append((name, label, marks, mean, f'{est:.9f}', *(f'{x:.9f}' for x in bounds[i]), invalid))
+            print(table[-1])
+    if all(b[2][0] > 0 for b in intervals):
+        result = 'final-specific'
+    elif all(b[2][0] <= 0 <= b[2][1] and b[1][0] > 1 for b in intervals):
+        result = 'length-general'
+    else:
+        result = 'mixed'
+    checks.append(('both', 'decision', 'final-specific', result, '', int(result == 'final-specific')))
+    emit('estimates', table, verify)
+    emit('checks', checks, verify)
+    if len(checks) != 20 or not all(r[-1] for r in checks[1:]):
+        raise SystemExit('Recount mismatch. See checks.csv')
+    print('Supported')
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument('step', choices=('toy', 'controls', 'all'), nargs='?', default='all')
+    p.add_argument('step', choices=('toy', 'controls', 'score', 'all'), nargs='?', default='all')
     p.add_argument('--verify', action='store_true')
     p.add_argument('--mutate', action='store_true')
     args = p.parse_args()
     emit('toy', toy(args.mutate), True)
     if args.step in ('controls', 'all'):
         controls(args.verify)
+    if args.step in ('score', 'all'):
+        score(args.verify)
 
 
 if __name__ == '__main__':
