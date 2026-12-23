@@ -197,6 +197,6 @@ The commands behind each step are in `plan.md`. Steps as logged in `run.log`:
 | score_explore_IT2a | 0 | 54 |
 | report | 0 | 0 |
 
-The 20 gate cells inside the `gates` step all exited 0:
+The gate cells inside the `gates` step, from `replay/done_gate.txt`:
 
- of 20 cells, exit 0.
+20 of 20 cells, exit 0.
