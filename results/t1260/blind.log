@@ -1,0 +1,20 @@
+pages 32
+lines 377
+hand_quire {'2 D': 4, '2 E': 8, '2 F': 4, '2 G': 4, '3 Q': 6, '5 F': 4, '5 H': 2}
+classes ['g', 'l', 'm', 'n', 'r', 's', 'y']
+score o: gap ['-0.00909'] stat 0.9303 p 0.3421 z -0.095 (se 0.003)
+score a: gap ['+0.01185'] stat 1.0815 p 0.3068 z -0.008 (se 0.004)
+score erun: gap ['-0.00808'] stat 0.0716 p 0.7929 z -0.639 (se 0.002)
+score final: gap ['-0.00628', '+0.00666', '-0.01551', '+0.04682', '-0.00441', '+0.01821', '-0.03710'] stat 2.6380 p 0.9021 z -1.044 (se 0.003)
+control o 0.00: 4/200 shift +0.00000 sd 0.00000
+control o 0.10: 13/200 shift -0.01118 sd 0.00144
+control a 0.00: 2/200 shift +0.00000 sd 0.00000
+control a 0.10: 7/200 shift +0.01129 sd 0.00145
+control erun 0.00: 2/200 shift +0.00000 sd 0.00000
+control erun 0.10: 118/200 shift +0.10370 sd 0.01695
+control final 0.00: 2/200
+control final 0.10: 13/200
+control erun 0.15: 188/200 shift +0.15399 sd 0.01894
+control erun 0.20: 200/200 shift +0.20678 sd 0.02284
+control final 0.15: 30/200
+control final 0.20: 65/200

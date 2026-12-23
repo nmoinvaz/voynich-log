@@ -1,0 +1,29 @@
+pages 32
+lines 377
+hand_quire {'2 D': 4, '2 E': 8, '2 F': 4, '2 G': 4, '3 Q': 6, '5 F': 4, '5 H': 2}
+classes ['g', 'l', 'm', 'n', 'r', 's', 'y']
+score o: gap ['-0.00330'] stat 0.20400 p 0.65414 z -0.54004 (se 0.003)
+score a: gap ['+0.00094'] stat 0.12630 p 0.73862 z -0.63762 (se 0.003)
+score erun: gap ['-0.01512'] stat 0.21681 p 0.64865 z -0.55173 (se 0.002)
+score final: gap ['-0.00377', '+0.00628', '+0.01058', '-0.01175', '-0.00316', '+0.02048', '-0.00586'] stat 1.85670 p 0.95658 z -1.20624 (se 0.003)
+control o 0.00: 3/200 shift +0.00078 sd 0.00676
+control o 0.10: 27/200 shift -0.01176 sd 0.00664
+control a 0.00: 1/200 shift +0.00005 sd 0.00258
+control a 0.10: 186/200 shift +0.01224 sd 0.00301
+control erun 0.00: 2/200 shift +0.00152 sd 0.03061
+control erun 0.10: 107/200 shift +0.10432 sd 0.03469
+control final 0.00: 3/200
+control final 0.10: 25/200
+control erun 0.15: 185/200 shift +0.15528 sd 0.03492
+control erun 0.20: 199/200 shift +0.20758 sd 0.03900
+control final 0.15: 69/200
+control final 0.20: 136/200
+reviewed-seed shifts {'o': '-0.013617678473', 'a': '+0.012015461589', 'erun': '+0.096663697184'}
+undo words: lines 377 o -0.00326 p 0.658 a +0.00102 p 0.730 erun -0.01674 p 0.607 | o 0.10:24 a 0.10:185 erun 0.10:114 final 0.10:25
+undo tilde: lines 377 o -0.00356 p 0.630 a +0.00092 p 0.745 erun -0.01512 p 0.649 | o 0.10:26 a 0.10:186 erun 0.10:107 final 0.10:25
+undo compound: lines 377 o -0.00277 p 0.632 a +0.00099 p 0.717 erun -0.01615 p 0.605 | o 0.10:31 a 0.10:176 erun 0.10:122 final 0.10:22
+undo oa: lines 377 o -0.00972 p 0.364 a +0.01280 p 0.309 erun -0.01512 p 0.649 | o 0.10:13 a 0.10:10 erun 0.10:107 final 0.10:25
+undo erun: lines 377 o -0.00330 p 0.654 a +0.00094 p 0.739 erun -0.00878 p 0.786 | o 0.10:27 a 0.10:186 erun 0.10:112 final 0.10:25
+undo final: lines 377 o -0.00330 p 0.654 a +0.00094 p 0.739 erun -0.01512 p 0.649 | o 0.10:27 a 0.10:186 erun 0.10:107 final 0.10:11
+undo minn: lines 377 o -0.00433 p 0.558 a +0.00081 p 0.772 erun -0.02217 p 0.437 | o 0.10:22 a 0.10:194 erun 0.10:129 final 0.10:28
+undo shift: lines 377  | o 0.10:27 a 0.10:186 erun 0.10:107 final 0.10:25
