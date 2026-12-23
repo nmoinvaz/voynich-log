@@ -1,0 +1,109 @@
+check,expected,got,verdict,where
+input sha256 GC,b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f,b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f,pass,results/t852/sources.csv:2
+input sha256 ZL,bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc,bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc,pass,results/t852/sources.csv:3
+input sha256 IT2a,7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5,7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5,pass,results/t852/sources.csv:4
+inventory lines,4119,4119,pass,results/t852/inventory.csv:2
+inventory words,36663,36663,pass,results/t852/inventory.csv:2
+inventory untagged_lines,0,0,pass,results/t852/inventory.csv:2
+inventory untagged_words,0,0,pass,results/t852/inventory.csv:2
+inventory training,37541,37541,pass,results/t852/inventory.csv:2
+inventory sampled,15000,15000,pass,results/t852/inventory.csv:2
+inventory sample_sha256,04ba42fdd78bdaef1338d14b6a891b013bdf521a258cb87a961f0eb467c447c2,04ba42fdd78bdaef1338d14b6a891b013bdf521a258cb87a961f0eb467c447c2,pass,results/t852/inventory.csv:2
+panel map row count,227,227,pass,results/t852/panels.csv
+panel map differing rows,0,0,pass,results/t852/panels.csv
+full table units differing from the archived table,0,0,pass,results/t442/t442b_tables.json
+gate mapped,54,54,pass,results/t852/gate.csv:2
+gate words,36663,36663,pass,results/t852/gate.csv:2
+gate unreadable,685,685,pass,results/t852/gate.csv:2
+training pairs on a held-out quire,0,0,pass,results/t1034/folds.csv
+folds row count,18,18,pass,results/t852/folds.csv
+folds differing rows,0,0,pass,results/t852/folds.csv
+fold K with no words keeps the full table,True,True,pass,results/t1034/tables.json
+fold L with no words keeps the full table,True,True,pass,results/t1034/tables.json
+score row count,19,19,pass,results/t852/score.csv
+score differing rows,0,0,pass,results/t852/score.csv
+units row count,31,31,pass,results/t852/units.csv
+units differing rows,0,0,pass,results/t852/units.csv
+changes row count,150,150,pass,results/t852/changes.csv
+changes differing rows,0,0,pass,results/t852/changes.csv
+occurrence states A row count,1541,1541,pass,results/t852/folds/A.csv
+occurrence states A differing rows,0,0,pass,results/t852/folds/A.csv
+occurrence states B row count,1031,1031,pass,results/t852/folds/B.csv
+occurrence states B differing rows,0,0,pass,results/t852/folds/B.csv
+occurrence states C row count,1440,1440,pass,results/t852/folds/C.csv
+occurrence states C differing rows,0,0,pass,results/t852/folds/C.csv
+occurrence states D row count,1282,1282,pass,results/t852/folds/D.csv
+occurrence states D differing rows,0,0,pass,results/t852/folds/D.csv
+occurrence states E row count,1570,1570,pass,results/t852/folds/E.csv
+occurrence states E differing rows,0,0,pass,results/t852/folds/E.csv
+occurrence states F row count,1739,1739,pass,results/t852/folds/F.csv
+occurrence states F differing rows,0,0,pass,results/t852/folds/F.csv
+occurrence states G row count,1544,1544,pass,results/t852/folds/G.csv
+occurrence states G differing rows,0,0,pass,results/t852/folds/G.csv
+occurrence states H row count,1326,1326,pass,results/t852/folds/H.csv
+occurrence states H differing rows,0,0,pass,results/t852/folds/H.csv
+occurrence states I row count,365,365,pass,results/t852/folds/I.csv
+occurrence states I differing rows,0,0,pass,results/t852/folds/I.csv
+occurrence states J row count,142,142,pass,results/t852/folds/J.csv
+occurrence states J differing rows,0,0,pass,results/t852/folds/J.csv
+occurrence states M row count,7178,7178,pass,results/t852/folds/M.csv
+occurrence states M differing rows,0,0,pass,results/t852/folds/M.csv
+occurrence states N row count,1718,1718,pass,results/t852/folds/N.csv
+occurrence states N differing rows,0,0,pass,results/t852/folds/N.csv
+occurrence states O row count,1459,1459,pass,results/t852/folds/O.csv
+occurrence states O differing rows,0,0,pass,results/t852/folds/O.csv
+occurrence states Q row count,974,974,pass,results/t852/folds/Q.csv
+occurrence states Q differing rows,0,0,pass,results/t852/folds/Q.csv
+occurrence states S row count,1538,1538,pass,results/t852/folds/S.csv
+occurrence states S differing rows,0,0,pass,results/t852/folds/S.csv
+occurrence states T row count,11816,11816,pass,results/t852/folds/T.csv
+occurrence states T differing rows,0,0,pass,results/t852/folds/T.csv
+headline tagged words,36663,36663,pass,results/t852/README.md
+headline changed,150,150,pass,results/t852/README.md
+headline lost,41,41,pass,results/t852/README.md
+headline gained,109,109,pass,results/t852/README.md
+headline originally unreadable,685,685,pass,results/t852/README.md
+headline readable spelling changes,0,0,pass,results/t852/README.md
+README quire C,1440 58 0 1 16 17 1.181,1440 58 0 1 16 17 1.181,pass,results/t852/README.md
+README changed share,0.409,0.409,pass,results/t852/README.md
+1% call,True,True,pass,results/t852/README.md
+upstream T442b on 3.14 against my tables: differing units,0,0,pass,results/t1034/upstream_py3.14.json
+upstream T442b on 3.10 against my plain-sum tables: differing units,0,0,pass,results/t1034/upstream_py3.10.json
+exact-count tables against plain-sum tables: differing units,0,0,pass,results/t1034/tables_exact_count.json
+60-digit against 40-digit tables: differing units,0,0,pass,results/t1034/precise/tables.json
+upstream T442b on 3.14: changed,150,150,pass,results/t1034/upstream_py3.14.json
+upstream T442b on 3.10: changed,148,148,pass,results/t1034/upstream_py3.10.json
+upstream T442b on 3.14: lost,41,41,pass,results/t1034/upstream_py3.14.json
+upstream T442b on 3.10: lost,39,39,pass,results/t1034/upstream_py3.10.json
+upstream T442b on 3.14: gained,109,109,pass,results/t1034/upstream_py3.14.json
+upstream T442b on 3.10: gained,109,109,pass,results/t1034/upstream_py3.10.json
+upstream T442b on 3.14: spelled,0,0,pass,results/t1034/upstream_py3.14.json
+upstream T442b on 3.10: spelled,0,0,pass,results/t1034/upstream_py3.10.json
+"plain sum, as before Python 3.12: changed",150,148,differs,results/t1034/naive/totals.json
+"plain sum, as before Python 3.12: lost",41,39,differs,results/t1034/naive/totals.json
+"plain sum, as before Python 3.12: gained",109,109,pass,results/t1034/naive/totals.json
+"plain sum, as before Python 3.12: unreadable",685,685,pass,results/t1034/naive/totals.json
+"plain sum, as before Python 3.12: spelled",0,0,pass,results/t1034/naive/totals.json
+"plain sum, as before Python 3.12: unit V in fold O",?,ith,differs,results/t852/units.csv:27
+"plain sum, as before Python 3.12: changes T852 does not list",0,0,pass,results/t1034/naive/changes.csv
+"plain sum, as before Python 3.12: occurrence f89r1.19 word 3",loss,same,differs,results/t852/changes.csv:97 dl/ivtff/GC2a-n.txt:4096
+"plain sum, as before Python 3.12: occurrence f90v1.2 word 9",loss,same,differs,results/t852/changes.csv:99 dl/ivtff/GC2a-n.txt:4229
+40-digit comparisons: changed,150,140,differs,results/t1034/precise/totals.json
+40-digit comparisons: lost,41,39,differs,results/t1034/precise/totals.json
+40-digit comparisons: gained,109,101,differs,results/t1034/precise/totals.json
+40-digit comparisons: unreadable,685,685,pass,results/t1034/precise/totals.json
+40-digit comparisons: spelled,0,0,pass,results/t1034/precise/totals.json
+40-digit comparisons: unit * in fold N,g,?,differs,results/t852/units.csv:24
+40-digit comparisons: unit V in fold O,?,ith,differs,results/t852/units.csv:27
+40-digit comparisons: changes T852 does not list,0,0,pass,results/t1034/precise/changes.csv
+40-digit comparisons: occurrence f85r1.19 word 4,gain,same,differs,results/t852/changes.csv:85 dl/ivtff/GC2a-n.txt:3645
+40-digit comparisons: occurrence f85r1.27 word 9,gain,same,differs,results/t852/changes.csv:86 dl/ivtff/GC2a-n.txt:3653
+40-digit comparisons: occurrence f85r2.22 word 9,gain,same,differs,results/t852/changes.csv:87 dl/ivtff/GC2a-n.txt:3685
+40-digit comparisons: occurrence f86v3.5 word 7,gain,same,differs,results/t852/changes.csv:88 dl/ivtff/GC2a-n.txt:3943
+40-digit comparisons: occurrence f86v5.37 word 10,gain,same,differs,results/t852/changes.csv:92 dl/ivtff/GC2a-n.txt:3934
+40-digit comparisons: occurrence f86v5.8 word 11,gain,same,differs,results/t852/changes.csv:90 dl/ivtff/GC2a-n.txt:3905
+40-digit comparisons: occurrence f86v6.26 word 5,gain,same,differs,results/t852/changes.csv:94 dl/ivtff/GC2a-n.txt:3876
+40-digit comparisons: occurrence f86v6.33 word 14,gain,same,differs,results/t852/changes.csv:95 dl/ivtff/GC2a-n.txt:3883
+40-digit comparisons: occurrence f89r1.19 word 3,loss,same,differs,results/t852/changes.csv:97 dl/ivtff/GC2a-n.txt:4096
+40-digit comparisons: occurrence f90v1.2 word 9,loss,same,differs,results/t852/changes.csv:99 dl/ivtff/GC2a-n.txt:4229
+negative control: one altered state is caught,True,True,pass,results/t852/folds/C.csv
