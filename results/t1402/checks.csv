@@ -1,0 +1,138 @@
+task,value,file:line,logged,with notes kept,result
+T094,band 1: label types,results/t093_094_145_146_148.md:18,70,70,pass
+T094,band 1: label share,results/t093_094_145_146_148.md:18,0.0%,0.0%,pass
+T094,band 1: other types,results/t093_094_145_146_148.md:18,"17,694","17,694",pass
+T094,band 1: other share,results/t093_094_145_146_148.md:18,0.0%,0.0%,pass
+T094,band 2-3: label types,results/t093_094_145_146_148.md:19,178,178,pass
+T094,band 2-3: label share,results/t093_094_145_146_148.md:19,59.0%,59.0%,pass
+T094,band 2-3: other types,results/t093_094_145_146_148.md:19,"6,595","6,595",pass
+T094,band 2-3: other share,results/t093_094_145_146_148.md:19,71.2%,71.2%,pass
+T094,band 4-9: label types,results/t093_094_145_146_148.md:20,295,295,pass
+T094,band 4-9: label share,results/t093_094_145_146_148.md:20,83.4%,83.4%,pass
+T094,band 4-9: other types,results/t093_094_145_146_148.md:20,"3,132","3,132",pass
+T094,band 4-9: other share,results/t093_094_145_146_148.md:20,96.5%,96.5%,pass
+T094,band 10+: label types,results/t093_094_145_146_148.md:21,128,128,pass
+T094,band 10+: label share,results/t093_094_145_146_148.md:21,99.2%,99.2%,pass
+T094,band 10+: other types,results/t093_094_145_146_148.md:21,"1,751","1,751",pass
+T094,band 10+: other share,results/t093_094_145_146_148.md:21,100.0%,100.0%,pass
+T094,bands >= 10 points lower,results/t093_094_145_146_148.md:27,2,2,pass
+T153,Dioscorides: Title words,results/t153.md:21,834,834,pass
+T153,Dioscorides: Odd at title,results/t153.md:21,6.0%,6.0%,pass
+T153,Dioscorides: Odd elsewhere,results/t153.md:21,5.0%,5.0%,pass
+T153,Dioscorides: Hapax at title,results/t153.md:21,8.4%,8.4%,pass
+T153,Dioscorides: Hapax elsewhere,results/t153.md:21,10.5%,10.5%,pass
+T153,Dioscorides: p (odd enriched),results/t153.md:21,0.11,0.11,pass
+T154,Dioscorides: Pages,results/t154.md:32,834,834,pass
+T154,Dioscorides: Title word recurs on its page,results/t154.md:32,60.2%,60.2%,pass
+T177,Dioscorides: Pages,results/t177_183.md:8,352,352,pass
+T177,Dioscorides: Types >= 20 tokens,results/t177_183.md:8,280,280,pass
+T177,Dioscorides: Median pages found / expected,results/t177_183.md:8,0.89,0.89,pass
+T179,Dioscorides: Types (>= 2 tokens),results/t177_183.md:29,"1,249","1,249",pass
+T179,Dioscorides: With a neighbor,results/t177_183.md:29,62.2%,62.2%,pass
+T200,second words,results/t193_200.md:65,834,834,pass
+T200,second one-off share,results/t193_200.md:65,5.8%,5.8%,pass
+T200,other words,results/t193_200.md:65,"168,221","168,221",pass
+T200,other one-off share,results/t193_200.md:65,10.5%,10.5%,pass
+T215,tuning k=1 A: beta,results/t215.md:33,2,2,pass
+T215,tuning k=1 A: gamma,results/t215.md:33,3,3,pass
+T215,tuning k=1 A: Edge,results/t215.md:33,+0.140,+0.140,pass
+T215,tuning k=1 A: Near repeats,results/t215.md:33,+18.8%,+18.8%,pass
+T215,tuning k=1 B: beta,results/t215.md:34,3,3,pass
+T215,tuning k=1 B: gamma,results/t215.md:34,0,0,pass
+T215,tuning k=1 B: Edge,results/t215.md:34,+0.239,+0.239,pass
+T215,tuning k=1 B: Near repeats,results/t215.md:34,+24.0%,+24.0%,pass
+T215,tuning k=3 A: beta,results/t215.md:35,1.5,1.5,pass
+T215,tuning k=3 A: gamma,results/t215.md:35,0,0,pass
+T215,tuning k=3 A: Edge,results/t215.md:35,+0.133,+0.138,FAIL
+T215,tuning k=3 A: Near repeats,results/t215.md:35,-2.9%,+1.9%,FAIL
+T215,tuning k=3 B: beta,results/t215.md:36,2,2,pass
+T215,tuning k=3 B: gamma,results/t215.md:36,0,0,pass
+T215,tuning k=3 B: Edge,results/t215.md:36,+0.220,+0.224,FAIL
+T215,tuning k=3 B: Near repeats,results/t215.md:36,+11.2%,+14.4%,FAIL
+T215,"layout A, Edge MI excess: Dioscorides k=1",results/t215.md:42,+0.140 ✓,+0.140 ✓,pass
+T215,"layout A, R (edge / within-word): Dioscorides k=1",results/t215.md:43,0.11 ✗,0.11 ✗,pass
+T215,"layout A, Line reset (across / within): Dioscorides k=1",results/t215.md:44,0.08 ✓,0.08 ✓,pass
+T215,"layout A, Word-pair MI excess: Dioscorides k=1",results/t215.md:45,+0.063 ✓,+0.063 ✓,pass
+T215,"layout A, Near-repeat excess: Dioscorides k=1",results/t215.md:46,+20.3% ✓,+20.3% ✓,pass
+T215,"layout A, Types with a one-edit neighbor: Dioscorides k=1",results/t215.md:47,89.3% ✓,89.3% ✓,pass
+T215,"layout A, Halves MI / entropy: Dioscorides k=1",results/t215.md:48,+0.155 ✓,+0.155 ✓,pass
+T215,"layout A, Vocabulary drift (rho, p): Dioscorides k=1",results/t215.md:49,"+0.23, p 0.005 ✓","+0.23, p 0.005 ✓",pass
+T215,"layout A, Types per 10k tokens: Dioscorides k=1",results/t215.md:50,"4,311 ✗","4,311 ✗",pass
+T215,"layout A, Line-start same first glyph (ratio) (layout): Dioscorides k=1",results/t215.md:51,0.95 ✗,0.95 ✗,pass
+T215,"layout A, First-line word gain (glyphs) (layout): Dioscorides k=1",results/t215.md:52,-0.072 ✗,-0.072 ✗,pass
+T215,"layout A, Line-final shortening (layout): Dioscorides k=1",results/t215.md:53,-1.9% ✓,-1.9% ✓,pass
+T215,"layout A, Last-line fill (layout): Dioscorides k=1",results/t215.md:54,0.64 ✓,0.64 ✓,pass
+T215,"layout A, Core traits missed: Dioscorides k=1",results/t215.md:55,2,2,pass
+T215,"layout A, Edge MI excess: Dioscorides k=3",results/t215.md:42,+0.133 ✓,+0.138 ✓,FAIL
+T215,"layout A, R (edge / within-word): Dioscorides k=3",results/t215.md:43,0.11 ✗,0.12 ✗,FAIL
+T215,"layout A, Line reset (across / within): Dioscorides k=3",results/t215.md:44,0.02 ✓,-0.03 ✓,FAIL
+T215,"layout A, Word-pair MI excess: Dioscorides k=3",results/t215.md:45,+0.019 ✗,+0.017 ✗,FAIL
+T215,"layout A, Near-repeat excess: Dioscorides k=3",results/t215.md:46,-2.9% ✗,+8.0% ✗,FAIL
+T215,"layout A, Types with a one-edit neighbor: Dioscorides k=3",results/t215.md:47,78.9% ✓,77.9% ✓,FAIL
+T215,"layout A, Halves MI / entropy: Dioscorides k=3",results/t215.md:48,+0.108 ✗,+0.109 ✗,FAIL
+T215,"layout A, Vocabulary drift (rho, p): Dioscorides k=3",results/t215.md:49,"+0.15, p 0.005 ✓","+0.15, p 0.005 ✓",pass
+T215,"layout A, Types per 10k tokens: Dioscorides k=3",results/t215.md:50,"5,077 ✗","5,088 ✗",FAIL
+T215,"layout A, Line-start same first glyph (ratio) (layout): Dioscorides k=3",results/t215.md:51,1.05 ✗,0.97 ✗,FAIL
+T215,"layout A, First-line word gain (glyphs) (layout): Dioscorides k=3",results/t215.md:52,+0.086 ✗,+0.097 ✗,FAIL
+T215,"layout A, Line-final shortening (layout): Dioscorides k=3",results/t215.md:53,-1.2% ✓,-1.1% ✓,FAIL
+T215,"layout A, Last-line fill (layout): Dioscorides k=3",results/t215.md:54,0.67 ✓,0.69 ✓,FAIL
+T215,"layout A, Core traits missed: Dioscorides k=3",results/t215.md:55,5,5,pass
+T215,"layout B, Edge MI excess: Dioscorides k=1",results/t215.md:61,+0.239 ✓,+0.239 ✓,pass
+T215,"layout B, R (edge / within-word): Dioscorides k=1",results/t215.md:62,0.18 ✗,0.18 ✗,pass
+T215,"layout B, Line reset (across / within): Dioscorides k=1",results/t215.md:63,0.02 ✓,0.02 ✓,pass
+T215,"layout B, Word-pair MI excess: Dioscorides k=1",results/t215.md:64,+0.101 ✗,+0.101 ✗,pass
+T215,"layout B, Near-repeat excess: Dioscorides k=1",results/t215.md:65,+22.7% ✓,+22.7% ✓,pass
+T215,"layout B, Types with a one-edit neighbor: Dioscorides k=1",results/t215.md:66,88.2% ✓,88.2% ✓,pass
+T215,"layout B, Halves MI / entropy: Dioscorides k=1",results/t215.md:67,+0.189 ✗,+0.189 ✗,pass
+T215,"layout B, Vocabulary drift (rho, p): Dioscorides k=1",results/t215.md:68,"-0.01, p 0.721 ✗","-0.01, p 0.721 ✗",pass
+T215,"layout B, Types per 10k tokens: Dioscorides k=1",results/t215.md:69,"4,264 ✗","4,264 ✗",pass
+T215,"layout B, Line-start same first glyph (ratio) (layout): Dioscorides k=1",results/t215.md:70,1.04 ✗,1.04 ✗,pass
+T215,"layout B, First-line word gain (glyphs) (layout): Dioscorides k=1",results/t215.md:71,-0.025 ✗,-0.025 ✗,pass
+T215,"layout B, Line-final shortening (layout): Dioscorides k=1",results/t215.md:72,-3.8% ✗,-3.8% ✗,pass
+T215,"layout B, Last-line fill (layout): Dioscorides k=1",results/t215.md:73,0.58 ✓,0.58 ✓,pass
+T215,"layout B, Core traits missed: Dioscorides k=1",results/t215.md:74,5,5,pass
+T215,"layout B, Edge MI excess: Dioscorides k=3",results/t215.md:61,+0.220 ✓,+0.224 ✓,FAIL
+T215,"layout B, R (edge / within-word): Dioscorides k=3",results/t215.md:62,0.17 ✓,0.17 ✓,pass
+T215,"layout B, Line reset (across / within): Dioscorides k=3",results/t215.md:63,0.00 ✓,0.02 ✓,FAIL
+T215,"layout B, Word-pair MI excess: Dioscorides k=3",results/t215.md:64,+0.042 ✗,+0.042 ✗,pass
+T215,"layout B, Near-repeat excess: Dioscorides k=3",results/t215.md:65,+11.8% ✗,+14.6% ✗,FAIL
+T215,"layout B, Types with a one-edit neighbor: Dioscorides k=3",results/t215.md:66,81.6% ✓,80.1% ✓,FAIL
+T215,"layout B, Halves MI / entropy: Dioscorides k=3",results/t215.md:67,+0.159 ✗,+0.157 ✗,FAIL
+T215,"layout B, Vocabulary drift (rho, p): Dioscorides k=3",results/t215.md:68,"-0.02, p 0.806 ✗","-0.03, p 0.841 ✗",FAIL
+T215,"layout B, Types per 10k tokens: Dioscorides k=3",results/t215.md:69,"5,104 ✗","5,119 ✗",FAIL
+T215,"layout B, Line-start same first glyph (ratio) (layout): Dioscorides k=3",results/t215.md:70,1.00 ✗,1.01 ✗,FAIL
+T215,"layout B, First-line word gain (glyphs) (layout): Dioscorides k=3",results/t215.md:71,-0.070 ✗,-0.026 ✗,FAIL
+T215,"layout B, Line-final shortening (layout): Dioscorides k=3",results/t215.md:72,-2.9% ✗,-1.7% ✗,FAIL
+T215,"layout B, Last-line fill (layout): Dioscorides k=3",results/t215.md:73,0.60 ✓,0.58 ✓,FAIL
+T215,"layout B, Core traits missed: Dioscorides k=3",results/t215.md:74,5,5,pass
+T215,untuned misses k=1: A,results/t215.md:84,"2 (R, types)","2 (R, types)",pass
+T215,untuned misses k=1: B,results/t215.md:84,"5 (R, wordmi, halves, drift, types)","5 (R, wordmi, halves, drift, types)",pass
+T215,untuned misses k=1: Matches all 7 in both,results/t215.md:84,no,no,pass
+T215,untuned misses k=3: A,results/t215.md:85,"4 (R, wordmi, halves, types)","4 (R, wordmi, halves, types)",pass
+T215,untuned misses k=3: B,results/t215.md:85,"4 (wordmi, halves, drift, types)","4 (wordmi, halves, drift, types)",pass
+T215,untuned misses k=3: Matches all 7 in both,results/t215.md:85,no,no,pass
+T226,Control: model 4 coding Pliny 20-27: Greek Dioscorides,results/t226.md:5,+0.085,+0.085,pass
+T226,Control: model 4 coding Italian Bible: Greek Dioscorides,results/t226.md:6,+0.304,+0.304,pass
+T226,Control: no-plaintext twin: Greek Dioscorides,results/t226.md:7,-0.060,-0.060,pass
+T226,Voynich B stems: Greek Dioscorides,results/t226.md:8,+0.018,+0.018,pass
+T226,Voynich B cores: Greek Dioscorides,results/t226.md:9,+0.049,+0.049,pass
+T226,Voynich A stems: Greek Dioscorides,results/t226.md:10,+0.023,+0.023,pass
+T226,Control: model 4 coding Pliny 20-27: best model,results/t226.md:5,Italian Bible,Italian Bible,pass
+T226,Control: model 4 coding Italian Bible: best model,results/t226.md:6,Italian Bible,Italian Bible,pass
+T226,Control: no-plaintext twin: best model,results/t226.md:7,German Bible,German Bible,pass
+T226,Voynich B stems: best model,results/t226.md:8,German Bible,German Bible,pass
+T226,Voynich B cores: best model,results/t226.md:9,Italian Bible,Italian Bible,pass
+T226,Voynich A stems: best model,results/t226.md:10,Latin Bible,Latin Bible,pass
+T228,normalizer,results/t228.md:5,+0.151,+0.151,pass
+T228,Control: coded Pliny (want Latin): Greek Dioscorides,results/t228.md:9,0.48,0.48,pass
+T228,Control: coded Italian (want Italian): Greek Dioscorides,results/t228.md:10,1.84,1.84,pass
+T228,Control: coded German (want German): Greek Dioscorides,results/t228.md:11,1.18,1.18,pass
+T228,Voynich B stems: Greek Dioscorides,results/t228.md:12,0.07,0.07,pass
+T228,Voynich B cores: Greek Dioscorides,results/t228.md:13,0.31,0.31,pass
+T228,Voynich A stems: Greek Dioscorides,results/t228.md:14,0.23,0.23,pass
+T228,Control: coded Pliny (want Latin): top model,results/t228.md:9,Latin Pliny,Latin Pliny,pass
+T228,Control: coded Italian (want Italian): top model,results/t228.md:10,Latin Pliny,Latin Pliny,pass
+T228,Control: coded German (want German): top model,results/t228.md:11,Latin Pliny,Latin Pliny,pass
+T228,Voynich B stems: top model,results/t228.md:12,Italian Bible,Italian Bible,pass
+T228,Voynich B cores: top model,results/t228.md:13,Latin Pliny,Latin Pliny,pass
+T228,Voynich A stems: top model,results/t228.md:14,Greek Dioscorides,Greek Dioscorides,pass
