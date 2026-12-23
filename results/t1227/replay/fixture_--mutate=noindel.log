@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1227/scripts/t771_reuse.py", line 494, in <module>
+    fixture()
+    ~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1227/scripts/t771_reuse.py", line 432, in fixture
+    raise ValueError(f"one-edit pairs differ: {len(brute)} {len(fast)}")
+ValueError: one-edit pairs differ: 418 186
