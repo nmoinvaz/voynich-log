@@ -1,0 +1,55 @@
+$ python -I -B scripts/t826_position.py DATA
+reading,cell,pages,windows,X,distinct,T824_shared
+ZL3b,B,59,9425,120,54,89
+IT2a,B,59,9373,112,50,89
+ZL3b,A,114,8087,48,24,34
+IT2a,A,114,7974,40,20,34
+ZL3b,pooled,173,17512,195,91,
+IT2a,pooled,173,17347,172,80,
+reading,cell,occupied_pages,slots,strings,singleton_pages,mobile_slots,mobile_across_types,pairs,singleton_pairs,fixed_weight,variable_upper
+ZL3b,B,33,120,54,11,109,109,82,0,0,1
+IT2a,B,31,112,50,10,102,102,75,2,2/75,73/75
+ZL3b,A,31,48,24,17,29,29,24,2,1/12,11/12
+IT2a,A,30,40,20,22,14,14,20,5,1/4,3/4
+D,permutations,at_or_below
+3/40,2,2
+1/8,4,6
+3/8,4,10
+17/40,2,12
+exit 0 (1 s)
+$ python -I -B scripts/t826_gate.py DATA
+ZL3b negative 6
+ZL3b plant 78
+IT2a negative 3
+IT2a plant 71
+untestable
+exit 0 (13 s)
+$ python -I -B scripts/t826_gate.py DATA --verify
+ZL3b negative 6
+ZL3b plant 78
+IT2a negative 3
+IT2a plant 71
+untestable
+exit 0 (16 s)
+$ python -I -B scripts/t826_position.py DATA --mutate=weights
+Traceback (most recent call last):
+  File "<clone>/scripts/t826_position.py", line 209, in <module>
+    checks = toy(opt)
+  File "<clone>/scripts/t826_position.py", line 161, in toy
+    require(observed==expected,"exact pair weighting")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<clone>/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: exact pair weighting
+exit 1 (1 s)
+$ python -I -B scripts/t826_position.py DATA --mutate=ties
+Traceback (most recent call last):
+  File "<clone>/scripts/t826_position.py", line 209, in <module>
+    checks = toy(opt)
+  File "<clone>/scripts/t826_position.py", line 164, in toy
+    require(lower_tail(dist.elements(),trial,mutate)==2,"inclusive lower tail")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<clone>/scripts/t824_gate.py", line 27, in require
+    raise ValueError(message)
+ValueError: inclusive lower tail
+exit 1 (0 s)
