@@ -11,7 +11,7 @@ from collections import Counter
 SHA = "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
 CELLS = [(a, b) for a in range(3) for b in range(3)]
 BASE = dict(loci="P", comma="split", glyphs="units", near=1, unread="break", gap="split",
-            shuffle="pairs")
+            shuffle="pairs", folios="all")
 VARIANTS = {
     "primary": {},
     "all_loci": dict(loci="all"),
@@ -42,6 +42,8 @@ def read_pages(path, opt):
         head = re.match(r"<(f[^.>]+)>\s*(.*)", line)
         if head:
             lang = re.search(r"\$L=(\w)", head[2])
+            if opt["folios"] == "rv" and not re.fullmatch(r"f\d+[rv]\d?", head[1]):
+                lang = None
             page = [] if lang else None
             if lang:
                 sections[lang[1]].append(page)
