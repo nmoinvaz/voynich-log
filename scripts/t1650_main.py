@@ -79,7 +79,10 @@ def readings(dl, name):
     """Forecasts under other ways of reading the rule; none decides."""
     paras = paragraphs(dl, name)
     later, whole = t1642.mid_counts(later_lines(paras)), t1642.mid_counts(paras)
-    return {"floor of 5 twin pairs ignored": forecast(later, t1600.twins(later), floor=1),
+    stored = json.loads((ROOT / "results" / "t1642" / "pairs.json").read_text())[name]["pairs"]
+    wide = {g: [(a, b) for a, b, _, _ in stored[g] if later[a] + later[b]] for g in t1642.CLASSES}
+    return {"T1642's twin lists, not re-listed in A": forecast(later, wide),
+            "floor of 5 twin pairs ignored": forecast(later, t1600.twins(later), floor=1),
             "twins listed with first lines on": forecast(later, t1600.twins(whole)),
             "first lines kept": forecast(whole, t1600.twins(whole)),
             "first lines kept, floor ignored": forecast(whole, t1600.twins(whole), floor=1)}
