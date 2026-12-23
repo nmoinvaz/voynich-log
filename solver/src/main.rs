@@ -158,6 +158,22 @@ impl KMemo {
     }
 }
 
+/// Marks the types whose window lists reach position p: those at p and at the units just before it.
+fn stale_before(unit: &[i64], fresh: &mut [bool], p: usize, order: usize) {
+    let (mut q, mut cnt) = (p, 0);
+    loop {
+        if unit[q] != EMPTY {
+            if q != p {
+                cnt += 1;
+                if cnt >= order { break; }
+            }
+            if unit[q] >= 0 { fresh[unit[q] as usize] = false; }
+        }
+        if q == 0 { break; }
+        q -= 1;
+    }
+}
+
 #[inline(never)]
 fn windows(occ: &[u32], unit: &[i64], ok: &[bool], pw: &[usize], order: usize, dix: &mut [i64], touched: &mut Vec<usize>, out: &mut Vec<(u32, i64)>) {
     let mut next = 0;
@@ -331,7 +347,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
             let nln = |n: i64| -> f64 { if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 } };
             let mut klv: Vec<f64> = (0..a).map(|x| lk(mass[x], dens[x])).collect();
             let mut dix = vec![0i64; ns];
-            let (mut cwin, mut cver, mut gver) = (vec![Vec::<(u32, i64)>::new(); p.nt], vec![0u32; p.nt], 1u32);
+            let (mut cwin, mut fresh) = (vec![Vec::<(u32, i64)>::new(); p.nt], vec![false; p.nt]);
             let (mut touched, mut saved, mut newv, mut dn) = (Vec::<usize>::new(), Vec::<(u32, f64, bool)>::new(), Vec::<(u32, f64)>::new(), Vec::<(usize, i64)>::new());
             for _ in 0..moves {
                 let cur = temp;
@@ -395,7 +411,11 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                             occ[u].sort();
                         }
                         choice[w] = c as u8;
-                        gver += 1;
+                        for &(u, _) in &dn { fresh[u] = false; }
+                        for &t in &sl.of[w] {
+                            for j in sl.start[t]..sl.start[t + 1] { stale_before(&unit, &mut fresh, j, p.order); }
+                        }
+                        for &j in &touched { stale_before(&unit, &mut fresh, j, p.order); }
                         nok += dok;
                         score += d;
                         ts += dt;
@@ -408,9 +428,9 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                     let c = rng.below(a);
                     if c == k[t] { continue; }
                     let dkey = c as i64 - k[t] as i64;
-                    if cver[t] != gver {
+                    if !fresh[t] {
                         windows(&occ[t], &unit, &ok, &pw, p.order, &mut dix, &mut touched, &mut cwin[t]);
-                        cver[t] = gver;
+                        fresh[t] = true;
                     }
                     newv.clear();
                     let mut old = -0.0f64;
