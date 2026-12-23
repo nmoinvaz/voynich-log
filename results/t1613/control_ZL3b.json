@@ -1,0 +1,56 @@
+{
+ "dataset": "ZL3b",
+ "pairs": {
+  "ch/sh": {
+   "D": 0.0542,
+   "decidable": false,
+   "delta": 0.06209102296452329,
+   "feasible": true,
+   "null_mean": -0.0022315534191374776,
+   "planted_margin_over_q99": -0.00010159844542525359,
+   "planted_mean": 0.06093907214819919,
+   "planted_pass99": 12,
+   "q95": 0.04143711244644832,
+   "q99": 0.061040670593624446,
+   "tokens_A": 338,
+   "tokens_B": 130,
+   "unplanted_flag": false,
+   "unplanted_pass99": 0
+  },
+  "o/qo": {
+   "D": 0.0335,
+   "decidable": false,
+   "delta": 0.039341993384368834,
+   "feasible": true,
+   "null_mean": 0.002629886880362586,
+   "planted_margin_over_q99": -0.06241683167392407,
+   "planted_mean": 0.038643840035836784,
+   "planted_pass99": 0,
+   "q95": 0.07291266553662662,
+   "q99": 0.10106067170976085,
+   "tokens_A": 653,
+   "tokens_B": 36,
+   "unplanted_flag": false,
+   "unplanted_pass99": 2
+  },
+  "t/k": {
+   "D": 0.0389,
+   "decidable": false,
+   "delta": 0.04796236098081863,
+   "feasible": true,
+   "null_mean": 0.0033078724785807483,
+   "planted_margin_over_q99": -0.0013327554759255261,
+   "planted_mean": 0.04147721483814866,
+   "planted_pass99": 10,
+   "q95": 0.031036525739439713,
+   "q99": 0.042809970314074186,
+   "tokens_A": 484,
+   "tokens_B": 386,
+   "unplanted_flag": false,
+   "unplanted_pass99": 0
+  }
+ },
+ "plan_sha256": "04a440ebe72c23ec06a7c143c42f9bf9299feb9a41358de16dc0c60e56cdfcf2",
+ "ring_loci": 72,
+ "rings_used": 71
+}

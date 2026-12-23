@@ -1,0 +1,56 @@
+{
+ "dataset": "IT2a",
+ "pairs": {
+  "ch/sh": {
+   "D": 0.0542,
+   "decidable": false,
+   "delta": 0.06253091567305091,
+   "feasible": true,
+   "null_mean": -0.0021343764809682543,
+   "planted_margin_over_q99": -0.014206736482130056,
+   "planted_mean": 0.05335789470280994,
+   "planted_pass99": 6,
+   "q95": 0.04356862197731659,
+   "q99": 0.06756463118494,
+   "tokens_A": 322,
+   "tokens_B": 134,
+   "unplanted_flag": false,
+   "unplanted_pass99": 0
+  },
+  "o/qo": {
+   "D": 0.0335,
+   "decidable": false,
+   "delta": 0.03865825571665482,
+   "feasible": true,
+   "null_mean": 0.005507968034292372,
+   "planted_margin_over_q99": -0.10231452949317545,
+   "planted_mean": 0.008754499812226358,
+   "planted_pass99": 0,
+   "q95": 0.07860867794854787,
+   "q99": 0.1110690293054018,
+   "tokens_A": 645,
+   "tokens_B": 37,
+   "unplanted_flag": false,
+   "unplanted_pass99": 0
+  },
+  "t/k": {
+   "D": 0.0389,
+   "decidable": false,
+   "delta": 0.04799859141166962,
+   "feasible": true,
+   "null_mean": 0.0020005717466418994,
+   "planted_margin_over_q99": -0.0011883621010090398,
+   "planted_mean": 0.04076353882747812,
+   "planted_pass99": 7,
+   "q95": 0.03168828434887716,
+   "q99": 0.04195190092848716,
+   "tokens_A": 480,
+   "tokens_B": 376,
+   "unplanted_flag": false,
+   "unplanted_pass99": 0
+  }
+ },
+ "plan_sha256": "04a440ebe72c23ec06a7c143c42f9bf9299feb9a41358de16dc0c60e56cdfcf2",
+ "ring_loci": 72,
+ "rings_used": 71
+}
