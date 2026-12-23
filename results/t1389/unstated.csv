@@ -1,0 +1,11 @@
+step,reviewed convention,my blind plan,effect on the numbers,reviewed at
+Tie for the modal other-line glyph,smallest glyph by string order,glyph met first,A matches 70 -> 59 of 207 (33.8% -> 28.5%); B 89 -> 74; the largest effect,scripts/t138_141.py:46
+Letters inside {...},T141 logged with them deleted; committed loader keeps them,kept (committed reading),A 59 -> 60 matches (28.5% -> 29.0%); B 76 -> 78 (26.7% -> 27.4%); ratio A 1.22 -> 1.24 p .032 -> .018; B .95 -> .96,scripts/t130_133.py:19
+Words not matching [a-z]+ (a ? or @nnn; or apostrophe) dropped whole before the last word is taken,dropped,kept; a ? or @nnn; can be a last glyph,A 70 -> 69 matches; B 89 -> 92 at the blind tie rule,scripts/t130_133.py:20
+Paragraph boundaries,"a paragraph starts at <%>, at locus position @, or at a page change; <$> does not end it; lines before any marker form a paragraph",<%> starts and <$> or a page end ends; text before a start marker ignored,B units 285 -> 284 / 286 depending on the step; A unchanged,scripts/t138_141.py:19
+<~> drawing gap,dropped (words joined),space,none on counts,scripts/t130_133.py:19-20
+<-> drawing gap,word break,space,none,scripts/t130_133.py:17
+Language of a page,"header $L=A or B, page id f\d+[rv]\d?",$L of any page header,none on A; B 285 -> 284 in one blind step,scripts/t130_133.py:14
+Re-pairing,uniform shuffle of the final glyphs among the language's units (fixed points allowed); seed 6; mean of 1000,same with seed 1389,none beyond draw noise (A 23.46% vs 23.31%),scripts/t138_141.py:48
+p,(1 + draws with rate >= observed) / 1001,same,none,scripts/t138_141.py:50
+Units,paragraphs with >= 4 non-empty lines,same,none,scripts/t138_141.py:44

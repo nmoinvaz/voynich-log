@@ -1,0 +1,32 @@
+reading,role,lang,row,target,mine,tolerance,result,failing_at
+"reviewed convention, loader committed",diagnostic,A,units,207,207,0,pass,
+"reviewed convention, loader committed",diagnostic,A,match share %,28.499999999999996,28.9855,0.05,FAIL,scripts/t130_133.py:19
+"reviewed convention, loader committed",diagnostic,A,re-paired %,23.400000000000002,23.4246,0.517866,pass,
+"reviewed convention, loader committed",diagnostic,A,ratio,1.22,1.23739,0.0297148,pass,
+"reviewed convention, loader committed",diagnostic,A,p,0.032,0.014985,0.0275515,pass,
+"reviewed convention, loader committed",diagnostic,B,units,285,285,0,pass,
+"reviewed convention, loader committed",diagnostic,B,match share %,26.700000000000003,27.3684,0.05,FAIL,scripts/t130_133.py:19
+"reviewed convention, loader committed",diagnostic,B,re-paired %,28.199999999999996,28.5425,0.397759,pass,
+"reviewed convention, loader committed",diagnostic,B,ratio,0.95,0.958867,0.0166827,pass,
+"reviewed convention, loader committed",diagnostic,B,p,0.801,0.754246,0.0747707,pass,
+"reviewed convention, loader deleted",deciding,A,units,207,207,0,pass,
+"reviewed convention, loader deleted",deciding,A,match share %,28.499999999999996,28.5024,0.05,pass,
+"reviewed convention, loader deleted",deciding,A,re-paired %,23.400000000000002,23.4599,0.514388,pass,
+"reviewed convention, loader deleted",deciding,A,ratio,1.22,1.21494,0.0290497,pass,
+"reviewed convention, loader deleted",deciding,A,p,0.032,0.02997,0.0314962,pass,
+"reviewed convention, loader deleted",deciding,B,units,285,285,0,pass,
+"reviewed convention, loader deleted",deciding,B,match share %,26.700000000000003,26.6667,0.05,pass,
+"reviewed convention, loader deleted",deciding,B,re-paired %,28.199999999999996,28.1898,0.397659,pass,
+"reviewed convention, loader deleted",deciding,B,ratio,0.95,0.945968,0.0166664,pass,
+"reviewed convention, loader deleted",deciding,B,p,0.801,0.807193,0.0714965,pass,
+blind pass (plan.md parse),diagnostic,A,units,207,207,0,pass,
+blind pass (plan.md parse),diagnostic,A,match share %,28.5,33.8164,0.05,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,A,re-paired %,23.4,26.3,0.52065,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,A,ratio,1.22,1.2858,0.0280099,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,A,p,0.032,0.001998,0.0234678,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,B,units,285,284,0,FAIL,scripts/t138_141.py:19; scripts/t130_133.py:17-20
+blind pass (plan.md parse),diagnostic,B,match share %,26.7,30.9859,0.05,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,B,re-paired %,28.2,32.5648,0.409776,FAIL,scripts/t138_141.py:46; scripts/t130_133.py:20
+blind pass (plan.md parse),diagnostic,B,ratio,0.95,0.951516,0.0155123,pass,
+blind pass (plan.md parse),diagnostic,B,p,0.801,0.814186,0.0710052,pass,
+"call: not finalis-like, not refuted (undecided)",deciding,"A,B",call,undecided,undecided,,pass,

@@ -1,0 +1,21 @@
+variant,lang,row,target,mine,tolerance,result
+committed,A,units,207,207,0,pass
+committed,A,match share %,28.499999999999996,28.9855,0.05,FAIL
+committed,A,re-paired %,23.400000000000002,23.4246,0.517866,pass
+committed,A,ratio,1.22,1.23739,0.0297148,pass
+committed,A,p,0.032,0.014985,0.0275515,pass
+committed,B,units,285,285,0,pass
+committed,B,match share %,26.700000000000003,27.3684,0.05,FAIL
+committed,B,re-paired %,28.199999999999996,28.5425,0.397759,pass
+committed,B,ratio,0.95,0.958867,0.0166827,pass
+committed,B,p,0.801,0.754246,0.0747707,pass
+deleted,A,units,207,207,0,pass
+deleted,A,match share %,28.499999999999996,28.5024,0.05,pass
+deleted,A,re-paired %,23.400000000000002,23.4599,0.514388,pass
+deleted,A,ratio,1.22,1.21494,0.0290497,pass
+deleted,A,p,0.032,0.02997,0.0314962,pass
+deleted,B,units,285,285,0,pass
+deleted,B,match share %,26.700000000000003,26.6667,0.05,pass
+deleted,B,re-paired %,28.199999999999996,28.1898,0.397659,pass
+deleted,B,ratio,0.95,0.945968,0.0166664,pass
+deleted,B,p,0.801,0.807193,0.0714965,pass
