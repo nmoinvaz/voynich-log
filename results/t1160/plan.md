@@ -48,3 +48,15 @@ committed spread emitter was found. Inventory spread.log and distinguish
 original in-sample estimates from any checks derivable under the recorded
 definitions. Neither the historical timing nor exploratory spread decides.
 The final control and power tables decide. Record unexpected findings.
+
+## Pilot and scope decision
+
+The pilot exited 0. See [pilot.log](replay/pilot.log).
+
+| Quantity | Seconds |
+|---|---:|
+| One replicate | 0.107615 |
+| Projected total compute | 47.351 |
+| Including setup allowance | 347.351 |
+
+This is below one hour. Run the complete committed control and power commands above.
