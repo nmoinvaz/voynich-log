@@ -1,0 +1,10 @@
+step,switch,report,first_pass,reviewed_code,effect
+hand-1 line with no hand-2 line of the same length,nearest,"plan.md:54 says same word count; silent on 21 of 1477 lines, 17 of them in block 10",kept unchanged,nearest word count (the lower on a tie),"deciding: kept gives control 2 median +.388 (all other steps open) or +.370 (only this one), a fail; nearest gives +.624, a pass"
+edge excess,sample,"plan.md:42 names gates.edge_excess: within-line pairs, 20 shuffles, seed 0","MI in bits less its mean over 20 cumulative shuffles, Random(0)",same MI; each shuffle is a fresh sample of the second glyphs,"draws only: control 1 median -.018 or +.006, share .655 or .640"
+control 1 seed,seed,"plan.md:50 says Random(6001) (text slip, not an open step)",Random(6001),Random(60001),"draws only: control 1 share .620 or .640"
+page shuffle,cumulative,not stated,fresh copy of the binding order each draw,one list shuffled again each draw,"draws only: control 1 median +.030 or +.006, share .610 or .640"
+planted-arm generator,shared,plan.md:53 gives Random(6000) for the trend,one generator per arm,one generator shared by the line and word arms in turn,"draws only: control 2 median +.636 or +.624, block 10 +.188 or +.184"
+median and 95th percentile,percentile,not stated,mean of the two middle values; sorted[int(.95 n)],"sorted[n // 2]; sorted[int(.95 n) - 1]","control 2 median +.618 or +.624"
+line cleaning,none,plan.md:35-36 names t130_133.zl_lines,"a-z words only, braces kept, <~> deleted, [a:b] gives a, fRos left out (from earlier notes)",the same,none
+glyph units,none,not stated,bench and benched gallows one glyph (from earlier notes),the same,none
+block of a planted line,none,not stated,block of its first word,the same,none

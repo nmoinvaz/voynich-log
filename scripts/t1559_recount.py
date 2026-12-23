@@ -1,4 +1,7 @@
-"""Blind recount of T600's controls from results/t1559/plan.md. Usage: DL OUT"""
+"""Recount of T600's controls. Usage: DL OUT [STEP ...]
+
+With no STEP the parse of results/t1559/plan.md runs. Each STEP switches one open step to the
+reviewed code's convention; `reviewed` switches all of them."""
 import hashlib
 import itertools
 import json
@@ -13,6 +16,8 @@ SIZE = 1000
 DRAWS = 200
 SHUFFLES = 20
 GLYPH = re.compile("cth|ckh|cph|cfh|ch|sh|[a-z]")
+STEPS = ("seed", "cumulative", "sample", "percentile", "shared", "nearest")
+ON = set()
 
 
 def clean(text):
@@ -79,7 +84,10 @@ def edge_excess(block):
     null = []
     mixed = seconds[:]
     for _ in range(SHUFFLES):
-        rng.shuffle(mixed)
+        if "sample" in ON:
+            mixed = rng.sample(seconds, len(seconds))
+        else:
+            rng.shuffle(mixed)
         null.append(mutual_information(firsts, mixed))
     mean = sum(null) / SHUFFLES
     var = sum((x - mean) ** 2 for x in null) / (SHUFFLES - 1)
@@ -176,7 +184,11 @@ def summary(draws):
     """draws: one list of (excess, variance) per draw."""
     rhos = [rho([e for e, _ in d]) for d in draws]
     out = {"n": len(draws), "rhos": rhos}
-    for name, statistic in (("median", median), ("p5", quantile(.05)), ("p95", quantile(.95)), ("sd", pstdev)):
+    middle, high = median, quantile(.95)
+    if "percentile" in ON:
+        middle = lambda values: sorted(values)[len(values) // 2]
+        high = lambda values: sorted(values)[int(.95 * len(values)) - 1]
+    for name, statistic in (("median", middle), ("p5", quantile(.05)), ("p95", high), ("sd", pstdev)):
         out[name] = {"value": statistic(rhos), "se": bootstrap_se(rhos, statistic)}
     for name, test in (
         ("abs_lt_.3", lambda r: abs(r) < .3 - 1e-9),
@@ -203,6 +215,9 @@ def averaged(draws, pick):
 
 def main():
     dl, out = Path(sys.argv[1]), Path(sys.argv[2])
+    ON.update(STEPS if sys.argv[3:] == ["reviewed"] else sys.argv[3:])
+    if ON - set(STEPS):
+        sys.exit(f"unknown step: {sorted(ON - set(STEPS))}")
     out.mkdir(parents=True, exist_ok=True)
     source = dl / "ivtff" / "ZL3b-n.txt"
     pages = load(source)
@@ -229,10 +244,12 @@ def main():
     def measure(lines):
         return [edge_excess(b) for b in blocks(lines)]
 
-    rng = random.Random(6001)
+    rng = random.Random(60001 if "seed" in ON else 6001)
     draws = []
+    order = hands["1"][:]
     for _ in range(DRAWS):
-        order = hands["1"][:]
+        if "cumulative" not in ON:
+            order = hands["1"][:]
         rng.shuffle(order)
         draws.append(measure([line for page in order for line in page]))
     result["shuffle"] = summary(draws)
@@ -249,10 +266,19 @@ def main():
     def share(position):
         return .5 * min(position // SIZE, count - 1) / (count - 1)
 
+    if ON:
+        result["hand1_lines_without_a_same_length_hand2_line"] = [
+            {"words": len(line), "block": start // SIZE + 1}
+            for line, start in zip(first, starts)
+            if len(line) not in by_length
+        ]
+
     def by_line(rng):
         out = []
         for line, start in zip(first, starts):
             same = by_length.get(len(line))
+            if "nearest" in ON:
+                same = by_length[min(by_length, key=lambda k: (abs(k - len(line)), k))]
             out.append(rng.choice(same) if rng.random() < share(start) and same else line)
         return out
 
@@ -262,10 +288,22 @@ def main():
             for line, start in zip(first, starts)
         ]
 
-    for name, plant in (("planted_line", by_line), ("planted_word", by_word)):
-        rng = random.Random(6000)
-        draws = [measure(plant(rng)) for _ in range(DRAWS)]
+    arms = {"planted_line": by_line, "planted_word": by_word}
+    rngs = {name: random.Random(6000) for name in arms}
+    if "shared" in ON:
+        rngs = dict.fromkeys(arms, random.Random(6000))
+    planted = {name: [] for name in arms}
+    totals = {name: [] for name in arms}
+    for _ in range(DRAWS):
+        for name, plant in arms.items():
+            lines = plant(rngs[name])
+            totals[name].append(sum(map(len, lines)))
+            planted[name].append(measure(lines))
+    for name, draws in planted.items():
         result[name] = summary(draws)
+        if ON:
+            result[name]["words_per_draw"] = [min(totals[name]), max(totals[name])]
+            result[name]["blocks_per_draw"] = [min(map(len, draws)), max(map(len, draws))]
         result[name]["mean_edge_by_block"] = [averaged(draws, lambda d, b=b: [d[b]]) for b in range(count)]
 
     result["hand2_mean"] = averaged([measure(second)], lambda d: d)
