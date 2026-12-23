@@ -1,0 +1,50 @@
+name,T099,recount,tolerance,deciding,pass
+chant sample: chants,1659,1659,exact,yes,pass
+Voynich A: units,11232,11232,exact,yes,pass
+Voynich A: near-variant excess,2.8,2.7582,0.8530,yes,pass
+Voynich A: bunching,1.19,1.1869,0.1938,yes,pass
+Voynich B: units,23039,23039,exact,yes,pass
+Voynich B: near-variant excess,3.1,3.1425,0.6388,yes,pass
+Voynich B: bunching,1.64,1.6404,0.3038,yes,pass
+Timm generator: units,10832,10832,exact,yes,pass
+Timm generator: near-variant excess,4.1,4.0934,1.0134,yes,pass
+Timm generator: bunching,1.28,1.2846,0.1839,yes,pass
+Latin: units,30000,30000,exact,yes,pass
+Latin: near-variant excess,0.0,0.0020,0.3570,yes,pass
+Latin: bunching,0.75,0.7482,0.0884,yes,pass
+Italian: units,30000,30000,exact,yes,pass
+Italian: near-variant excess,0.5,0.5333,0.4319,yes,pass
+Italian: bunching,0.89,0.8915,0.1013,yes,pass
+German: units,30000,30000,exact,yes,pass
+German: near-variant excess,0.3,0.2740,0.4178,yes,pass
+German: bunching,0.81,0.8114,0.0912,yes,pass
+Finnish: units,30000,30000,exact,yes,pass
+Finnish: near-variant excess,0.5,0.4727,0.2265,yes,pass
+Finnish: bunching,0.98,0.9752,0.1179,yes,pass
+Vietnamese: units,30000,30000,exact,yes,pass
+Vietnamese: near-variant excess,0.1,0.1447,0.4391,yes,pass
+Vietnamese: bunching,0.87,0.8720,0.0867,yes,pass
+"Chant, word: units",27778,27785,exact,yes,fail
+"Chant, word: near-variant excess",0.2,0.1706,0.3498,yes,pass
+"Chant, word: bunching",0.85,0.8515,0.0825,yes,pass
+"Chant, syllable: units",64531,64532,exact,yes,fail
+"Chant, syllable: near-variant excess",-0.7,-0.6592,0.2779,yes,pass
+"Chant, syllable: bunching",0.6,0.5982,0.0749,yes,pass
+"Chant, neume: units",72340,72341,exact,yes,fail
+"Chant, neume: near-variant excess",-0.6,-0.5734,0.2936,yes,pass
+"Chant, neume: bunching",0.75,0.7506,0.0867,yes,pass
+"Voynich A: units, committed loader",11232,11194,exact,no,fail
+"Voynich A: near-variant excess, committed loader",2.8,2.7586,0.9068,no,pass
+"Voynich A: bunching, committed loader",1.19,1.1624,0.1842,no,pass
+"Voynich B: units, committed loader",23039,22996,exact,no,fail
+"Voynich B: near-variant excess, committed loader",3.1,3.1484,0.6739,no,pass
+"Voynich B: bunching, committed loader",1.64,1.7299,0.2762,no,pass
+F096 languages excess low,0.0,0.0,exact,no,pass
+F096 languages excess high,0.5,0.5,exact,no,pass
+F097 languages bunching low,0.75,0.75,exact,no,pass
+F097 languages bunching high,0.98,0.98,exact,no,pass
+"T054 Voynich A excess, EVA letters as units, same pages",2.4,2.4,exact,no,pass
+"T099 call, excess: every chant coding <= +0.5 (language-like)",True,True,exact,yes,pass
+"T099 call, excess_wide: every chant coding <= +0.5 (language-like)",True,True,exact,no,pass
+"T100 call, ratio: every chant coding <= 1.12 (not bunched)",True,True,exact,yes,pass
+"T100 call, ratio_wide: every chant coding <= 1.12 (not bunched)",True,True,exact,no,pass
