@@ -1,0 +1,10 @@
+n,step,T764_convention,first_pass,effect
+1,unit of the two-glyph minimum,ch sh cth ckh cph cfh are one glyph each,two EVA letters,ZL labels 1072 against 1074; GC 936 against 938; exact-interval calls the same
+2,header of fRos,"not read: T409 takes headers with f<number><r|v>, so fRos text and labels fall in a no-type pool",read,"145 of 1072 ZL labels are matched to fRos's own text, not to their illustration type; lower ends move; see exploratory runs"
+3,braced letters,"kept, braces removed (the only form T409's script has had)","deleted, as the issue's loader clause suggests",deleted gives ZL labels 1076 and share .923; calls the same
+4,drawing marks,<-> ends a word; <~> and other marks are removed and join their neighbors,every mark ends a word,6 marks on f34r; a few running-text words glued
+5,locator /,locus line skipped,read,"one ZL label, fRos.110"
+6,GC2a in EVA,"T442 pooled table rendering, gap marks added from ZL and IT2a",data file ivtff_eva/GC-eva.txt,the rendering equals the data file byte for byte under hash seeds 0-4; gap marks change no word
+7,pool fallback,"byL of the page, then all running text if empty",same,none
+8,interval ends and draws,one Random(409) per run; sorted positions 10 and 1989; labels in file order; ZL draws first,same,none
+9,cuts column,"bytes removed from the file, so commas removed",commas removed,none
