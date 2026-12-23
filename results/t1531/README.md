@@ -15,7 +15,7 @@
 
 ## Blind pass
 
-The first pass (blind.json, committed before any reviewed code was opened) gave 46 units on 45 pages
+The first pass (blind.json, committed before any reviewed code past its top docstring was opened) gave 46 units on 45 pages
 on ZL3b (45 on 43 on IT2a) and a reference of 204 against 206.9. It did not match. Both partners
 were still at or next to expectation, no plant completed and the call was the same. The differences
 come from the steps in unstated.csv, which the report and task row do not state. The deciding
