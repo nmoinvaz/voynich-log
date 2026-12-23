@@ -1,0 +1,24 @@
+reading,judged,case,genre,metric,target,own,tolerance,verdict,note
+stated,yes,results/t123_126.md:5,genre_h,chants,85,85,exact,match,
+stated,yes,results/t123_126.md:5,genre_h,pairs,7,9,exact,FAIL,
+stated,yes,results/t123_126.md:5,genre_h,kept,n/a,n/a,exact,match,"9 pairs, under the code's 200"
+stated,yes,results/t123_126.md:6,genre_a,chants,6965,6965,exact,match,
+stated,yes,results/t123_126.md:6,genre_a,pairs,5547,6385,exact,FAIL,
+stated,yes,results/t123_126.md:6,genre_a,kept,234,73.44,49.00,FAIL,target seeds 69.54; 95% 56 to 101
+stated,yes,results/t123_126.md:7,genre_r,chants,2275,2275,exact,match,
+stated,yes,results/t123_126.md:7,genre_r,pairs,1850,2138,exact,FAIL,
+stated,yes,results/t123_126.md:7,genre_r,kept,180,212.16,274.47,match,target seeds 187.71; 95% 122 to 403
+stated,yes,findings.csv:121,all,call undecided (hymn arm n/a),yes,yes,exact,match,
+stated,yes,findings.csv:121,all,no reset: antiphon and responsory both at least 80,yes,no,exact,FAIL,means 73.4 and 212.2
+code,no,results/t123_126.md:5,genre_h,chants,85,85,exact,match,
+code,no,results/t123_126.md:5,genre_h,pairs,7,7,exact,match,
+code,no,results/t123_126.md:5,genre_h,kept,n/a,n/a,exact,match,"7 pairs, under the code's 200"
+code,no,results/t123_126.md:6,genre_a,chants,6965,6965,exact,match,
+code,no,results/t123_126.md:6,genre_a,pairs,5547,5547,exact,match,
+code,no,results/t123_126.md:6,genre_a,kept,234,260.46,180.46,match,target seeds 233.84; 95% 191 to 372
+code,no,results/t123_126.md:7,genre_r,chants,2275,2275,exact,match,
+code,no,results/t123_126.md:7,genre_r,pairs,1850,1850,exact,match,
+code,no,results/t123_126.md:7,genre_r,kept,180,208.41,331.21,match,target seeds 180.43; 95% 115 to 463
+code,no,findings.csv:121,all,call undecided (hymn arm n/a),yes,yes,exact,match,
+code,no,findings.csv:121,all,no reset: antiphon and responsory both at least 80,yes,yes,exact,match,means 260.5 and 208.4
+control,no,results/t123_126.md:6,genre_a,planted wrong pairs and kept,2 failures,2 failures,exact,match,
