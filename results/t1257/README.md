@@ -21,7 +21,7 @@ IT2a has 11, as `results/t660/t660.md:10` prints and F1180 already records. Its 
 | A | page | GC2a | 10 | 20.141 | 0.497 | 0.00050 | 0.00052 | 0.00034 |
 
 "p (recount)" is the expected 2,000-draw p from 40,000 draws, as `plan.md` defines it. The nine other p values
-(B across, both pools, and B within by page) also match; see `run/checks.csv`. That file has no failing row.
+(B across, both pools, and B within by page) also match; see `checks.csv`. That file has no failing row.
 
 The exact values are line-pairs, O, E and O/E of both pool tables, the text-size table, the movable shares, the word
 identities (.918 of 19,719; .914 of 18,299) and the GC token count (36,663, 685 lost).
@@ -74,6 +74,7 @@ From the repository root, Python 3.10.0, one process at below-normal priority, a
 python3 -I -B scripts/t1257_recount.py DL . results/t1257/run
 python3 -I -B scripts/t1257_compare.py . results/t1257/run
 python3 -I -B scripts/t1257_compare.py . results/t1257/run --negative
+mv results/t1257/run/checks.csv results/t1257/checks.csv
 python3 -B scripts/t1257_toggles.py DL . results/t1257
 py -3.14 -I -B scripts/t1257_vs_t660.py DL . results/t1257/run RESEARCH
 ```
