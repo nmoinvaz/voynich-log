@@ -1,0 +1,12 @@
+step,reviewed_convention,blind_reading,effect_if_blind_reading
+at_starts,"every P locus marked @ also starts a paragraph, not only <%>",paragraphs start at <%> only,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 415 par, JS 0.01967, top5 0.1898, edge 0.2486"
+outside_tags,a paragraph runs to the next start or page change; <$> does not close it,<%> to <$>,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1908, edge 0.2483"
+skip_wordless,a line with no plain a-z word is dropped before the line count and loses its start mark,every locus line counts,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1908, edge 0.2483"
+numbered_pages,only pages named f<number><r|v> are read (fRos is left out),all pages with $L,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 419 par, JS 0.01974, top5 0.1915, edge 0.2487"
+tilde_joins,"<~> is deleted, joining the text on both sides, not a word break",word break,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1906, edge 0.2485"
+keep_empty_first,a paragraph whose first line or later lines are emptied by p/f removal stays in,such paragraphs left out,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1908, edge 0.2483; null A 0.1200/0.1593/0.1402 B 0.1405/0.1793/0.1628"
+null_any_line,the null may draw a later line emptied by p/f removal,only non-empty later lines,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1908, edge 0.2483; null A 0.1200/0.1593/0.1402 B 0.1405/0.1793/0.1628"
+upper_median,"the top-5 null median is the upper middle draw, sorted[500]",mean of the two middle draws,"A: 232 par, JS 0.02854, top5 0.3331, edge 0.2472 B: 417 par, JS 0.01983, top5 0.1908, edge 0.2483; null A 0.1200/0.1593/0.1402 B 0.1404/0.1793/0.1628"
+braces,{...} letters kept (reader as committed),both run,"deleted: A: 232 par, JS 0.02796, top5 0.3293, edge 0.2456 B: 417 par, JS 0.01972, top5 0.1911, edge 0.2494; null A 0.1312/0.1754/0.1498 B 0.1482/0.1884/0.1726"
+log_base,divergence in bits,same,none
+later_rate,the printed later rate is the length-reweighted one,same,none
