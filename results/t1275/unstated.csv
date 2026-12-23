@@ -1,0 +1,12 @@
+step,reviewed convention,effect
+null and pair test,"paragraph lines 1, 2 and last stay; the others are shuffled; exact conditional counts; two-sided p = 2 x smaller tail; BH .05",keeping only line 1 gives Voynich excess 14/13/12 instead of 10/7/8 (toggles.txt)
+pair set,ordered pairs of different classes only; same-opening pairs are never tested,blind pass also tested same-opening pairs; effect not isolated
+eligible pairs,exact expected count of at least 5; ZL3b's list of 89 is used for GC2a and IT2a,GC2a's own list has 91 pairs; excess stays 7
+power plant,"count set to 1.7 x expected rounded half up; uniform over shuffles with that count; 20 plants; called and above expected",blind pass gave seed 19 15 powered of 72 eligible; reviewed 13 of 64
+Voynich opening classes,"T658's fixed list q ch sh o d y s t k p f plus other, not the commonest line openings",commonest line openings (l in place of f) leave excess at 10/7/8; ZL3b eligible 86
+generator opening classes,"eleven commonest line openings (not word openings) of the text, benches merged, ties by name",none seen
+Voynich line parse,"first plain a-z word gives the opening; a line with none is dropped; only pages with a Currier language",ZL3b: 64 lines have a first word that is not plain a-z and take a later word or are dropped; effect on counts not isolated
+paragraph start,"<%> mark, @ locus, or a new page; built for language A then B",none isolated
+GC2a alphabet,T442b's GC table (results/t442/t442b_tables.json) renders v101 to EVA; unknown signs drop the word,needed to run GC2a
+same-opening and MI,"raw first glyph (cth, ckh, cph, cfh kept apart); all adjacent lines of a page; lines of a page shuffled","merging the bench gallows gives .386 for A, .577 for B and 1.029 for seed 19 instead of .387, .579 and 1.036"
+MI z,numpy generator seed 586 with 2000 shuffles,Python's generator gives A 17.02 (T686 16.15) and B 15.54 (15.05); both within 3 SE

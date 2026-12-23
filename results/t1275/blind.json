@@ -1,0 +1,185 @@
+{
+ "GC2a-n": {
+  "classes": [
+   "y",
+   "d",
+   "o",
+   "q",
+   "t",
+   "s",
+   "p",
+   "sh",
+   "ch",
+   "k",
+   "l"
+  ],
+  "eligible": 107,
+  "excess": 22,
+  "excess_pairs": [
+   "y>d",
+   "y>o",
+   "d>q",
+   "d>t",
+   "d>sh",
+   "o>q",
+   "o>t",
+   "o>s",
+   "q>y",
+   "q>sh",
+   "q>ch",
+   "q>other",
+   "t>y",
+   "t>o",
+   "s>q",
+   "s>p",
+   "p>o",
+   "sh>t",
+   "ch>t",
+   "k>d",
+   "other>y",
+   "other>o"
+  ],
+  "lines": 4130,
+  "units": 775
+ },
+ "IT2a-n": {
+  "classes": [
+   "d",
+   "y",
+   "o",
+   "q",
+   "s",
+   "t",
+   "p",
+   "sh",
+   "ch",
+   "k",
+   "l"
+  ],
+  "eligible": 104,
+  "excess": 18,
+  "excess_pairs": [
+   "d>q",
+   "d>t",
+   "d>sh",
+   "y>d",
+   "y>o",
+   "o>q",
+   "o>s",
+   "o>t",
+   "q>y",
+   "q>sh",
+   "q>ch",
+   "q>other",
+   "s>q",
+   "t>y",
+   "t>o",
+   "p>o",
+   "ch>o",
+   "k>d"
+  ],
+  "lines": 4118,
+  "units": 772
+ },
+ "ZL3b-n": {
+  "classes": [
+   "d",
+   "y",
+   "o",
+   "q",
+   "s",
+   "t",
+   "p",
+   "sh",
+   "ch",
+   "k",
+   "l"
+  ],
+  "clean": 0,
+  "eligible": 109,
+  "excess": 21,
+  "excess_pairs": [
+   "d>q",
+   "d>t",
+   "d>sh",
+   "d>l",
+   "y>d",
+   "y>o",
+   "o>q",
+   "o>s",
+   "o>t",
+   "q>y",
+   "q>sh",
+   "q>ch",
+   "s>q",
+   "s>p",
+   "t>y",
+   "t>o",
+   "p>o",
+   "sh>t",
+   "ch>o",
+   "ch>t",
+   "k>d"
+  ],
+  "lines": 4130,
+  "miz_A": {
+   "mi": 0.24469702482723926,
+   "z": 18.95493511070481
+  },
+  "miz_B": {
+   "mi": 0.16819087716244815,
+   "z": 18.940762938178633
+  },
+  "powered": 67,
+  "same_A": {
+   "below_shuffled": 0.24652250476821794,
+   "lines_shuffled": 0.3820991772739669,
+   "pairs": 1443
+  },
+  "same_B": {
+   "below_shuffled": 0.4649650846103454,
+   "lines_shuffled": 0.5620168168250997,
+   "pairs": 2395
+  },
+  "units": 742
+ },
+ "gen_sha256": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+ "seed19": {
+  "classes": [
+   "ch",
+   "o",
+   "a",
+   "d",
+   "k",
+   "p",
+   "y",
+   "q",
+   "t",
+   "sh",
+   "f"
+  ],
+  "clean": 20,
+  "eligible": 72,
+  "excess": 0,
+  "excess_pairs": [],
+  "lines": 1200,
+  "miz": {
+   "mi": 0.11839752337214651,
+   "z": 2.29465767756543
+  },
+  "powered": 15,
+  "same": {
+   "below_shuffled": 0.8548635960736679,
+   "lines_shuffled": 1.028889505444961,
+   "pairs": 1158
+  },
+  "stats": {
+   "line_len": 50.49,
+   "lines": 1200,
+   "types": 2228,
+   "word_len": 4.705,
+   "words": 10832
+  },
+  "units": 42
+ }
+}
