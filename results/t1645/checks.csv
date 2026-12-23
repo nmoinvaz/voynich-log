@@ -1,0 +1,101 @@
+name,T1607,recount,tolerance,pass,deciding,plan_only,plan_only_pass
+ch target,0.0542,0.054190,exact,yes,yes,0.054190,yes
+ch planted_mean_D,0.0548,0.054766,0.007561,yes,no,0.051380,yes
+ch q99,0.0169,0.016902,0.008908,yes,yes,0.018047,yes
+ch ratio,3.21,3.2062,1.6857,yes,no,3.0028,yes
+ch planted_pass,20,20,4.36,yes,yes,20,yes
+ch unplanted_pass,1,1,6.01,yes,yes,0,yes
+ch offset_pct,1.1,1.063,13.911,yes,no,-5.186,yes
+ch A,0.48,0.48030,exact,yes,yes,0.48030,yes
+ch B,0.427,0.42668,exact,yes,yes,0.42668,yes
+ch D,0.0567,0.056656,exact,yes,yes,0.056656,yes
+ch p,0.001,0.00100,0.00450,yes,yes,0.00100,yes
+ch strata,0.0563,0.056252,exact,yes,yes,0.056252,yes
+ch ahead,19/19,19/19,exact,yes,yes,19/19,yes
+ch bar,13,13,exact,yes,no,13,yes
+ch zl_D,0.0542,0.054190,exact,yes,no,0.054190,yes
+ch gate,passes,passes,exact,yes,yes,passes,yes
+ch result,passes,passes,exact,yes,yes,passes,yes
+ch reading star,passes,passes,exact,yes,no,passes,yes
+ch reading hold,passes,passes,exact,yes,no,passes,yes
+ch reading bang,passes,passes,exact,yes,no,passes,yes
+ch group currier A,passes,passes,exact,yes,no,passes,yes
+ch group currier A D above 0,yes,yes,exact,yes,no,yes,yes
+ch group currier B,passes,passes,exact,yes,no,passes,yes
+ch group currier B D above 0,yes,yes,exact,yes,no,yes,yes
+ch group hand 1,passes,passes,exact,yes,no,passes,yes
+ch group hand 1 D above 0,yes,yes,exact,yes,no,yes,yes
+ch group hand 2,passes,passes,exact,yes,no,passes,yes
+ch group hand 2 D above 0,yes,yes,exact,yes,no,yes,yes
+ch group hand 3,passes,passes,exact,yes,no,passes,yes
+ch group hand 3 D above 0,yes,yes,exact,yes,no,yes,yes
+ch group hand 4,fails,fails,exact,yes,no,fails,yes
+ch group hand 5,fails,fails,exact,yes,no,fails,yes
+ch group hand @,fails,fails,exact,yes,no,fails,yes
+o target,0.0335,0.033544,exact,yes,yes,0.033544,yes
+o planted_mean_D,0.0331,0.033147,0.010453,yes,no,0.033148,yes
+o q99,0.0189,0.018916,0.004668,yes,yes,0.016699,yes
+o ratio,1.77,1.7734,0.4386,yes,no,2.0088,yes
+o planted_pass,19,19,6.01,yes,yes,20,yes
+o unplanted_pass,0,0,4.36,yes,yes,0,yes
+o offset_pct,-1.2,-1.185,31.062,yes,no,-1.182,yes
+o A,0.527,0.52691,exact,yes,yes,0.52691,yes
+o B,0.492,0.49227,exact,yes,yes,0.49227,yes
+o D,0.0343,0.034314,exact,yes,yes,0.034314,yes
+o p,0.001,0.00100,0.00450,yes,yes,0.00100,yes
+o strata,0.0405,0.040534,exact,yes,yes,0.040534,yes
+o ahead,20/23,20/23,exact,yes,yes,20/23,yes
+o bar,16,16,exact,yes,no,16,yes
+o zl_D,0.0335,0.033544,exact,yes,no,0.033544,yes
+o gate,passes,passes,exact,yes,yes,passes,yes
+o result,passes,passes,exact,yes,yes,passes,yes
+o reading star,passes,passes,exact,yes,no,passes,yes
+o reading hold,passes,passes,exact,yes,no,passes,yes
+o reading bang,passes,passes,exact,yes,no,passes,yes
+o group currier A,fails,fails,exact,yes,no,fails,yes
+o group currier A D above 0,yes,yes,exact,yes,no,yes,yes
+o group currier B,passes,passes,exact,yes,no,passes,yes
+o group currier B D above 0,yes,yes,exact,yes,no,yes,yes
+o group hand 1,fails,fails,exact,yes,no,fails,yes
+o group hand 1 D above 0,yes,yes,exact,yes,no,yes,yes
+o group hand 2,passes,passes,exact,yes,no,passes,yes
+o group hand 2 D above 0,yes,yes,exact,yes,no,yes,yes
+o group hand 3,passes,passes,exact,yes,no,fails,yes
+o group hand 3 D above 0,yes,yes,exact,yes,no,yes,yes
+o group hand 4,fails,fails,exact,yes,no,fails,yes
+o group hand 5,fails,fails,exact,yes,no,fails,yes
+o group hand @,fails,fails,exact,yes,no,fails,yes
+t target,0.0389,0.038905,exact,yes,yes,0.038905,yes
+t planted_mean_D,0.0412,0.041173,0.011735,yes,no,0.037792,yes
+t q99,0.0185,0.018480,0.004190,yes,yes,0.019204,yes
+t ratio,2.11,2.1052,0.4756,yes,no,2.0259,yes
+t planted_pass,20,20,4.36,yes,yes,20,yes
+t unplanted_pass,0,0,4.36,yes,yes,0,yes
+t offset_pct,5.8,5.830,30.086,yes,no,-2.860,yes
+t A,0.55,0.55045,exact,yes,yes,0.55045,yes
+t B,0.5,0.49992,exact,yes,yes,0.49992,yes
+t D,0.0395,0.039499,exact,yes,yes,0.039499,yes
+t p,0.001,0.00100,0.00450,yes,yes,0.00100,yes
+t strata,0.0467,0.046701,exact,yes,yes,0.046701,yes
+t ahead,21/25,21/25,exact,yes,yes,21/25,yes
+t bar,17,17,exact,yes,no,17,yes
+t zl_D,0.0389,0.038905,exact,yes,no,0.038905,yes
+t gate,passes,passes,exact,yes,yes,passes,yes
+t result,passes,passes,exact,yes,yes,passes,yes
+t reading star,passes,passes,exact,yes,no,passes,yes
+t reading hold,passes,passes,exact,yes,no,passes,yes
+t reading bang,passes,passes,exact,yes,no,passes,yes
+t group currier A,fails,fails,exact,yes,no,fails,yes
+t group currier A D above 0,yes,yes,exact,yes,no,yes,yes
+t group currier B,passes,passes,exact,yes,no,passes,yes
+t group currier B D above 0,yes,yes,exact,yes,no,yes,yes
+t group hand 1,fails,fails,exact,yes,no,fails,yes
+t group hand 1 D above 0,yes,yes,exact,yes,no,yes,yes
+t group hand 2,fails,fails,exact,yes,no,fails,yes
+t group hand 2 D above 0,yes,yes,exact,yes,no,yes,yes
+t group hand 3,passes,passes,exact,yes,no,passes,yes
+t group hand 3 D above 0,yes,yes,exact,yes,no,yes,yes
+t group hand 4,fails,fails,exact,yes,no,fails,yes
+t group hand 5,fails,fails,exact,yes,no,fails,yes
+t group hand @,fails,fails,exact,yes,no,fails,yes
+overall call,supported,supported,exact,yes,yes,supported,yes

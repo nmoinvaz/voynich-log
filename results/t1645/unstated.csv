@@ -1,0 +1,14 @@
+step,plan_choice,code_convention,differs,effect
+null shuffle,shuffle each line's mid-line words,shuffle each line's mid-line positions,yes,q99 +.0180/+.0167/+.0192 becomes +.0169/+.0189/+.0185 (T1607's); no pair outcome changes; the o/qo hand 3 group goes from fails to passes
+calibration seeds,1600:cal:<pair>:<i>,1600:calibrate:<pair>:<i>,yes,p .2032/.1155/.1413 becomes .2013/.1141/.1412
+gate seeds,1600:plant and 1600:null,1600:planted and 1600:unplanted,yes,planted passes 20/20/20 become 20/19/20; unplanted 0/0/0 become 1/0/0; all gates pass both ways
+copy draw order,"shuffle every line, then plant",shuffle and plant one line at a time,yes,other draws; included in the gate seeds row
+plant draws,"one uniform per family word, then a choice",two uniforms per family word; target index int(pick * n),yes,other draws; unplanted copies also consume them
+A and B columns,mean over tokens of the distinct listed words,mean weighted by pair,yes,none: the printed and full values are equal
+unmarked groups,hand @ kept; pages without $L in no Currier group,both relabelled ? and Currier ? scored,yes,"one extra group, Currier ?, in score.md; it fails all three pairs; no README value changes"
+braces,"braces deleted, contents kept",same,no,none
+glyph count,on the rendered string,same,no,none
+length strata,distinct listed words of each side,same,no,none
+group null,"the file's 1,000 shuffles restricted to the group",same,no,none
+dropped words holding places,shuffled with the other mid-line words,same,no,none
+bisection result,midpoint of the last interval,same,no,none
