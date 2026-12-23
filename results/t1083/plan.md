@@ -44,3 +44,21 @@ r 0, the `full` and `replace` arms, the report and the exploratory step.
 
 Supported if every decisive number reproduces exactly or files are byte-identical. Refuted if a decisive number
 differs. Undecided if a script cannot run.
+
+## Amendment 1, after a first attempt stopped at control 2
+
+The first attempt (`sh scripts/t1083_run.sh WORK`, exit 1 after 4 s) stopped in T518's classifier control:
+`DL/t463_v4j/.../Interlinear_slot_ivtff_1.5.txt` is not on this Mac (`attempt1.log`). It had run control 1 only
+(T535 B seed 610 reproduced byte for byte). No T553 text was generated or scored.
+
+The missing input is a public repository that `results/t463/sources.md` pins. It is now SLOTDL, a scratch folder
+passed as a second argument:
+
+    sh scripts/t1083_run.sh WORK SLOTDL
+
+- `SLOTDL/t463_v4j`: https://github.com/mzattera/v4j at 04ceb6ed79bd52e225b8deec87529123e0dbf37f, sparse
+  checkout of the `Transcriptions` folder, read as data only.
+- `SLOTDL/ivtff`: a link to `~/Source/voynich-log/dl/ivtff`.
+- Hashes match `sources.md`: slot concordance cecdb092...1c59, EVA twin 345efcc4...419a, ZL3b-n.txt bf5b6d4a...afc.
+
+Commands, seeds, comparisons and the rule are unchanged. No script is patched.

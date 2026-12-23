@@ -1,0 +1,18 @@
+## T553 controls
+
+Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.
+
+1. Every pair weight 1 against T535 B seed 610: lines byte-identical, layout byte-identical. With pair counts the text differs.
+## Controls
+
+Traceback (most recent call last):
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1083/scripts/t553_h2_revisions.py", line 126, in <module>
+    res["slot_controls"] = SLOT.controls()
+                           ~~~~~~~~~~~~~^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1083/scripts/t518_slot_target.py", line 55, in controls
+    conc, _ = S.read_conc(SLOTDL / S.CONC_DIR / "Interlinear_slot_ivtff_1.5.txt", "slot")
+              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/voynich-log-wt/replay/t1083/scripts/t463_slots.py", line 99, in read_conc
+    for raw in open(path, encoding="latin-1"):
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/nathan/Source/voynich-log/dl/t463_v4j/eclipse/io.github.mzattera.v4j/src/main/resources/Transcriptions/Interlinear_slot_ivtff_1.5.txt'
