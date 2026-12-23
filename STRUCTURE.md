@@ -275,6 +275,39 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 | Is the junction a pen-stroke rule (the last stroke's exit sets the next word's first stroke)? Exit and entry classes from the EVA font's glyph shapes hold 30–34% of it vs 6–7% for random classes (p .02–.03, bar .005); a pure stroke rule would hold 100%. Exploratory: the class part sits on the entry side: keep the end glyph and class only the next word's first stroke, and three classes hold 58% (random 18%, p .002–.004); classing the end glyph adds nothing. After y the next word opens straight or tall (q, l, r, gallows); after n, r, s with a curve; after o, l, e with a gallows | T430, T437, F485, F492 | undecided at the bar; the end glyph seems to pick the next word's first stroke class (exploratory), the rest is glyph by glyph; with the rest of the next word fixed p is .008 / .013 (ZL / IT2a, bar .01, T439a, F511, undecided). On Glen Claston's independent transcription (GC2a) the entry side repeats (p .004) but T430 (p .041) and T439a (p .050) stay short; T439a depends partly on where each transcriber puts spaces (T442, F521–F523) |
 | Do zodiac ring labels count their place? They get longer in the transcriber's order along the ring (15 of 20 rings, signed rho +.22), not by clock angle (T559, refuted), and carry no stroke tally. The rise looks mostly like room (exploratory): a label is longer where its figure's neighbours stand farther apart (rho +.27, p .0002; +.58 with figure positions read from the images alone), because the scribe adds a short second word (`ar`, `am`, `al`, `dy`) in wide spots; order adds little once room is fixed (+.13 / +.11, p .03 / .07, ZL / IT2a) | T432, T435, T559, T569; F488, F491, F638, F651 | probably room; whose order it is cannot be tested with these transcriptions |
 
+## Ideas I proposed
+
+These decoding ideas came from me. I also asked that tests be framed as a 15th-century scribe's working process (flat sheets, sittings, a key on the desk, copying what is in view); the tests from T282 on follow that.
+
+| Idea | Result | Task |
+|---|---|---|
+| Each letter a remainder mod m with marks counting roll-overs, so the alphabet index is q·m + r (m = 6, "the number of man", or 7, "the number of heaven"; Greek for its letter numerals) | refuted: no better than a surrogate for m 6 and 7 with Latin, Greek or numeral targets, nor in a scan of m 2–9 or with glyph families as rows; the word-sum and choose-the-parsing variants failed their controls | T002 (F002, F723–F725, F756) |
+| A song: glyphs as melody | refuted: chant melody fails the two-way-step test (Voynich steps are one-way, balance .07–.11 vs chant .90) | T004 |
+| Glyphs as a 15th-century tablature, i and e runs as octave marks | refuted: balance .12–.27 vs chant letters .91 | T009 |
+| Each glyph a group of notes (a neume) | refuted: neume codings carry 1–5% place information and 62–84% two-way pairs; the Voynich 19–20% and 13–20% | T021 |
+| A word as one tablature event, or a chord read up a column | event: refuted, the Voynich needs 814–939 word types for 80% coverage; chord: undecided (A 83%, B 88% of pairs agree with one order; Latin 66%, a chord control 100%) | T023, T024 |
+| The absence of marks means something (a reciting tone) | control failed, so undecided | T010 |
+| Some letters are modifiers or markers | supported: `i` is a pure inner mark, the bench stroke `h` never starts a word, `q` only starts one, `n` and `m` only end one | T017 |
+| 21 glyphs match an alphabet's length "because that's all they had to work with" | refuted as melody dressed in a word frame: with the word-edge glyphs stripped, the core stays one-way (.08–.13) | T020 |
+| A spell book of magic | refuted: the voces magicae of the Liber iuratus repeat unlike the Voynich (near-repeat ratio 5.8 vs 1.2–1.5) | T008 |
+| Chant lyrics: which word is Lord, and a chant with Lord at the same places | the Lord profile failed its control; `ol` lines up with chant Lord words less often than chance; reading f103v as Custodi me Domine falls apart | T147–T150 |
+| Words that begin with tall letters open a text, as in a medieval book | half supported: paragraph-initial tall glyphs are not big initials on ordinary words, but tall `p` and `f` run through a paragraph's whole first line and nearly vanish after it, like a display first line | T154 (F150, F151) |
+| An available window of letters that shifts with use | control failed | T233 |
+| Each page starts the sliding window at its own offset | refuted: only a window about one table wide gives each page its own style, and it breaks 9–10 other traits | T254, T255 |
+| A shuffle filter, as in compression: every other word reversed | control failed (the parity test lacks power); `q` is never word-final, so words are not reversed | T238 |
+| The letters are backwards | refuted: backwards and mirrored words read no better than forward (solver share .18 and .08 vs .20, bar .5) | T398–T400 |
+| The real word is the difference between letters, which is why words start the same | refuted: a running-sum code spreads each glyph's successors far wider than the Voynich does | T243 |
+| A running cipher or a hash, since only a few words ever match | exploratory: running key and autokey raise word types and in-word letter-pair entropy (4.2–4.4 vs 2.10 bits); a per-word hash keeps word counts but has 4.42 | T676 |
+| A cylinder cipher | refuted: no page is a letter grid, and no cylinder restarts at each line (position effect V .08–.12 vs .65–.70); the word-sized-entry control failed | T307–T309 |
+| Coordinates on the earth | refuted: no same-word peak at any lag; the Voynich sits nearer Latin than a gazetteer | T671 |
+| A group of mirrors produced the cipher | refuted in words and lines: no mirror pattern beyond the nulls; the page fold could not be read (control failed) | T672 |
+| Base 60 | control failed: base-60 tables and Latin both fall inside the Voynich's range | T673 |
+| Vowels one-to-one in the cipher table and consonants not, so a scribe could write fast | refuted: merged consonants can't give the Voynich's low glyph entropy (best language 2.98 bits vs 2.09–2.32) | T394 |
+| Signs with long and short pronunciations, which is why so many words are the same length | refuted for `e` and `i` runs as doubled long vowels and for words written to a fixed spoken length; signs for two letters untested, since the solver can't read known text written that way | T438, T443, T470 |
+| Cipher tables for many languages | 538 of 540 language × scheme pairs fail, but only without a spelling habit: reusing the last homophone lets letter schemes pass (exploratory) | repeat screen, F544 |
+| A two-pass letter scramble: one key per line, then one per page | supported, barely: two passes add one-edit structure that neither pass gives alone (sort then swap in 3 of 3 Bibles), but no two-pass arm misses fewer core traits than plain text | T963 (gate failed), T966 (F1096) |
+| Marks as a multiplier; sorting all the words alphabetically | no ledger task found | — |
+
 ## Changelog
 
 - 2026-12-19: first version, through T337.
@@ -487,3 +520,4 @@ T335 is the first to match the join pattern in both sections (exploratory; the p
 - 2026-12-21: T532: several spellings per letter make near-repeats but cost coupling and split share; one spelling per table with the card habit (T525, T533) stays better (F602 caveat, F605). T447: shorter, more restarts solve more order-5 cases, all three Naibbe seeds at .90 (F603). T499 step 1: long-and-short signs read at .97-.99 in Latin and Italian at order 3 (F604); the 16-language Voynich run is under way.
 - 2026-12-21: T506/T507: T503's drift comes with the sheet narrowing quire by quire, which the Voynich does not show (F577); coining new forms on the sheet buys one-off words only by swelling the stock (F578). T510: an ending-to-core chart gives A too little word-to-word information (F576).
 - 2026-12-21: T505: a random row-to-row chart from suffix to next core adds too little word-to-word information to the walk (F573). T488: the banded repeat screen failed its control, so F001 still covers habit-free schemes only (F571).
+- 2026-12-23: added the table of decoding ideas I proposed and what became of each.
