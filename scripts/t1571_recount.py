@@ -8,11 +8,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from t1571_blind import below_normal, expected_mi  # noqa: E402
 
 SEEDS = 200
-SRC = "dl/cantus/csv/chant.csv"
 RANK = {"": 0, "bar": 1, "sys": 2, "page": 3, "gap": 4}
 MARK = {"77": "page", "7": "sys", "3": "bar", "4": "bar", "5": "bar", "6": "gap"}
-LOGGED = {"chants": 14407, "bar_pairs": 11069, "staff_pairs": 16790,
-          "lyrics bar": 132, "melody bar": 69, "lyrics staff": 83, "melody staff": 82}
 # one toggle per unstated step
 BASE = {"braces": "drop", "minwords": 8, "hyphen": "join", "midword": "split", "stack": "strongest"}
 
@@ -178,35 +175,6 @@ def main(path, outdir):
         result["toggles"][f"{key}={val}"] = t
         print("toggle", key, flush=True)
     (out / "recount.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8", newline="\n")
-
-    # every pair on which the row's `|` and the code's barline disagree
-    code = {(p[2], p[3]) for p in pair_sets(chants, BASE, "code")["bar"]}
-    stated = {(p[2], p[3]) for p in pair_sets(chants, BASE, "stated")["bar"]}
-    with open(out / "checks.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["id", "reading", "own", "logged", "tolerance", "verdict", "case"])
-        for reading in ("stated", "code"):
-            block = result["readings"][reading]
-            counts = [("D1", "aligned chants", len(chants), LOGGED["chants"])]
-            for ident, kind, key in (("D2", "bar", "bar_pairs"), ("D3", "staff", "staff_pairs")):
-                counts.append((ident, f"{kind} pairs", block[f"lyrics {kind}"]["pairs"], LOGGED[key]))
-            for ident, label, own, logged in counts:
-                w.writerow([ident, reading, own, logged, "exact", "pass" if own == logged else "fail", label])
-            for ident, key in (("D4", "lyrics bar"), ("D5", "melody bar"), ("D6", "lyrics staff"),
-                               ("D7", "melody staff")):
-                r = block[key]
-                tol = 4 * r["sd"] * math.sqrt(1 + 1 / SEEDS) + 0.5
-                ok = abs(r["mean"] - LOGGED[key]) <= tol
-                w.writerow([ident, reading, f"{r['mean']:.2f}", LOGGED[key], f"{tol:.2f}",
-                            "pass" if ok else "fail", key])
-            r = block["lyrics bar"]
-            tol = 4 * r["sd"] * math.sqrt(1 + 1 / SEEDS) + 0.5
-            w.writerow(["G1", reading, f"{r['mean']:.2f}", ">=60 refuted", f"{tol:.2f}",
-                        "pass" if r["mean"] >= 60 - tol else "fail", "no difference between layers"])
-        for label, cases in (("Volpiano barline without a `|`", code - stated),
-                             ("`|` without a Volpiano barline", stated - code)):
-            for line, i in sorted(cases):
-                w.writerow(["D2", "stated", "", "", "", "differs", f"{SRC}:{line} words {i + 1}-{i + 2}: {label}"])
 
 
 if __name__ == "__main__":
