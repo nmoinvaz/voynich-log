@@ -1,0 +1,18 @@
+step,convention taken,source,effect of the alternative (toggles.csv),status
+Pages in the inventory,"ZL pages named f<n>r/v with an optional digit and $L = A or B; fRos skipped",earlier-recount notes on the T632/T442 readers; published B line count 2467 needs it,"pages=all: B lines 2467 to 2478 and Missing 1 to 12; no other count changes; pooled call unchanged",fitted by match
+Line selection,"P locus of any position marker, matched across files by page and numeric line number",T653 plan (paragraph-text loci),none tried; every inventory count matched,blind
+Word separators,". , whitespace and <-> split a word; empty words dropped",blind (IVTFF reading),none tried; counts matched,blind
+Drawing-tilde tag,"<~> splits a word in the alignment reader; secondary shares use the T632 reader, where <~> is stripped (joins)",T653 README (names both readers),"alignment reader joining: 14 of 33 primary values and 4 of 24 secondary counts change; secondary under the splitting reader: 4 counts change (B y total 847 not 844)",stated in README
+Variant and doubt marks,"[a:b] takes a; {xy} keeps xy; <!...>, <%>, <$>, <@H=n> stripped",blind,none tried; counts matched,blind
+GC conversion,"each character or @nnn; is one unit; stored pooled table maps it; unmapped unit gives ?",T442 plan and the stored table,none tried; counts matched,blind
+Readable word,"entirely a-z after conversion (a ? ' @nnn; makes a word unreadable)",T653 plan ("as in T637"),none tried,stated
+First glyph,"cth|ckh|cph|cfh|ch|sh|single letter, first token only",T653 plan (T632 tokenizer),none tried,stated
+Equal-count line,"same nonzero count in all three, counted before the readable test; a line absent in IT2a or GC2a is Missing",T653 plan,none tried; Missing 0 / 1 matched,stated
+Readable-all coverage,"counted on every equal-count line; Used only on kept lines",blind (tables.md columns),none tried; counts matched,blind
+Page order and draw call in the bootstrap,"judged: pages in name order, draws by randrange; fitted: pages in ZL file order, rng.choices(range(n), k=n)",unstated in plan; fitted from scripts/t653_agreement.py after the recount,"judged bounds differ from the published ones by 0.011 to 0.042 point (tolerance 0.115 to 0.160); the fitted convention reproduces all six bounds to 3 decimals",fitted
+Percentile,linear interpolation between order statistics,T653 plan,none,stated
+Decision edge,"less reliable needs gap <= -5 and an interval above or below zero",T653 plan,none reached (pooled gap +1.148),stated
+Opening for the T632 reference shares,"first readable word of the line (promotes a later word when the first is unreadable)",T637 plan text; blind pass used the first word and missed 3 of 6 references (A ch 71/1886 not 79/1886; B y 348/844 not 349/844; B ch 55/2915 not 58/2915),"first-word reference: 3 of 24 secondary counts differ from tables.md",fitted
+Opening for the three samples,"position 1 only, readable in all three readings (no promotion)",T653 plan (positions fixed),"first readable word: 6 of 24 secondary counts differ",blind
+Later line,"no <%> on the line and locus marker not @ (the two give the same lines)",blind,"<%> only: no change; locus @ only: all 24 secondary counts change",blind
+Control sizes,"5% as (n+10)//20 in T653 and nearest integer here; same for n = 3939 and 33727 (197 and 1686)",T653 plan ("nearest integer"),none; the Any-position min and max gap differ (-0.865/+0.601 here, -0.836/+0.429 published) because the draws differ,descriptive only
