@@ -1,0 +1,11 @@
+step,reviewed code,code line,plan or other choice,judged values compared,of which outside tolerance,largest change,example
+loci: all types,paragraph loci only,scripts/t328_gap_junction.py:18,all locus types (plan),40,11,0.003876,ZL A last2 0.058745 vs 0.062
+fRos kept,page pattern leaves fRos out,scripts/t328_gap_junction.py:16,fRos kept (plan),40,1,0.000496,ZL B conforming 22056 vs 22020
+<~> splits words,"<~> removed with the other tags, so the two sides join",scripts/t328_gap_junction.py:22,split (plan),40,1,0.000319,ZL B conforming 22028 vs 22020
+first/last over conforming words only,all words of 4+ units,scripts/t397_slot_topic.py:70,conforming words only,40,1,0.002201,ZL B last2 0.038178 vs 0.036
+Timm # lines counted as text,# property lines skipped,scripts/t397_slot_topic.py:84,counted as text lines (plan),10,9,0.022444,Timm crust prefix 0.054480 vs 0.071
+two units joined to one string,the two units kept as a tuple,scripts/t397_slot_topic.py:44,joined string (blind run),40,0,0.000000,
+"Bible: whole file, accents kept","first 60000 words, accents stripped to a-z",scripts/t397_slot_topic.py:58-60,"whole file, accents kept (plan)",6,5,0.005161,Latin first2 0.052070 vs 0.056
+"Bible: first 60000 words, accents kept",accents stripped to a-z,scripts/t397_slot_topic.py:58,accents kept,6,3,0.006093,Italian first2 0.053351 vs 0.051
+"Bible: whole file, accents stripped",stops after the chapter that passes 60000 words,scripts/t397_slot_topic.py:60,whole file,6,6,0.005210,Latin first2 0.052070 vs 0.056
+plant exactly half per page,each non-empty core replaced with probability .5,scripts/t397_slot_topic.py:81,floor(n/2) per page (plan),8,0,0.048137,

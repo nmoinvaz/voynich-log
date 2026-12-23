@@ -1,0 +1,8 @@
+t1523_run.py t1523_counts > blind_loader.tsv: exit 0
+t1523_run.py t1523_recount voynich > blind_voynich.tsv: exit 0
+t1523_run.py t1523_recount bible > blind_bible.tsv: exit 0
+t1523_run.py t1523_replay > replay.tsv: exit 0
+t1523_run.py t1523_reviewed voynich > reviewed_voynich.tsv: exit 0
+t1523_run.py t1523_reviewed bible > reviewed_bible.tsv: exit 0
+t1523_run.py t1523_effects > effects.tsv: exit 0
+t1523_run.py t1523_checks <out> > checks.log: exit 0
