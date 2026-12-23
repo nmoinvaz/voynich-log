@@ -9,40 +9,61 @@ NAMES = [a + '>' + b for a, b in PAIRS]
 DRAWS = 10000
 
 
-def opening(text):
-    text = re.sub(r'<[^>]*>', '', text)
-    text = re.sub(r'\[([^:\]]*):[^\]]*\]', r'\1', text)
-    text = re.sub(r"@\d+;|[{}']", '', text)
-    text = text.strip().lstrip('.,')
-    if text[:2] in ('ch', 'sh'):
-        return text[:2]
-    return text[:1] if text[:1] and text[0] in 'odysq' else '-'
+# Steps T668 leaves unstated: False is the reviewed code's convention, True the blind first reading.
+STEPS = ('any_sign', 'no_language_filter', 'end_marker', 'no_at_start', 'all_page_names',
+         'start_kept_on_empty')
+TOKEN = re.compile(r'cth|ckh|cph|cfh|ch|sh|[a-z]')
+ALL_BLIND = ('any_sign', 'no_language_filter', 'end_marker', 'no_at_start', 'all_page_names',
+             'start_kept_on_empty', 'file_order')
 
 
-def load(name):
-    paras, cur, page, head = [], None, None, {}
-    with open(os.path.join(DATA, name), encoding='utf-8', errors='replace') as fh:
+def opening(text, any_sign):
+    text = re.sub(r'\[([^:\]]*)(?::[^\]]*)?\]', r'\1', text)
+    if not any_sign:
+        text = text.replace('<->', '.')
+        text = re.sub(r'\{([^}]*)\}', r'\1', re.sub(r'<[^>]*>', '', text)).replace(',', '.')
+        words = [w for w in text.split('.') if re.fullmatch('[a-z]+', w)]
+        if not words:
+            return None
+        first = TOKEN.match(words[0]).group()
+    else:
+        text = re.sub(r"<[^>]*>|@\d+;|[{}']", '', text).strip().lstrip('.,')
+        first = text[:2] if text[:2] in ('ch', 'sh') else text[:1]
+    return first if first in ('q', 'ch', 'sh', 'o', 'd', 'y', 's') else '-'
+
+
+def load(name, on=()):
+    page_re = r'f\w+' if 'all_page_names' in on else r'f\d+[rv]\d?'
+    paras, cur, head = [], None, {}
+    with open(os.path.join(DATA, name), encoding='utf-8') as fh:
         for raw in fh:
             raw = raw.rstrip('\n')
-            if raw.startswith('#'):
-                continue
-            m = re.match(r'<(f\w+)>\s', raw)
+            m = re.match(r'<(' + page_re + r')>\s*<!(.*)>', raw)
             if m:
-                page = m.group(1)
-                head[page] = dict(re.findall(r'\$(\w)=(\w)', raw))
+                head[m.group(1)] = dict(re.findall(r'\$(\w)=(\w+)', m.group(2)))
                 cur = None
                 continue
-            m = re.match(r'<(f\w+)\.[^,>]+,.(\w)\w*[^>]*>\s*(.*)', raw)
-            if not m or m.group(2) != 'P':
+            m = re.match(r'<(' + page_re + r')\.\d+,([@+*=~&/!]?)P\w?>\s*(.*)', raw)
+            if not m:
                 continue
-            text = m.group(3)
-            if cur is None or '<%>' in text:
-                cur = {'page': page, 'hand': head[page].get('H'), 'lang': head[page].get('L'), 'lines': []}
+            page, locator, text = m.groups()
+            lang = head.get(page, {}).get('L')
+            if 'no_language_filter' not in on and lang not in ('A', 'B'):
+                continue
+            start = '<%>' in text or (locator == '@' and 'no_at_start' not in on)
+            first = opening(text, 'any_sign' in on)
+            if first is None:
+                if start and 'start_kept_on_empty' in on:
+                    cur = None
+                continue
+            if start or cur is None or cur['page'] != page:
+                cur = {'page': page, 'hand': head[page].get('H'), 'lang': lang, 'lines': []}
                 paras.append(cur)
-            cur['lines'].append(opening(text))
-            if '<$>' in text:
+            cur['lines'].append(first)
+            if '<$>' in text and 'end_marker' in on:
                 cur = None
-    return paras
+    # the reviewed loader lists every Currier A paragraph before every B paragraph
+    return paras if 'file_order' in on else sorted(paras, key=lambda p: str(p['lang']))
 
 
 def observed(groups):
@@ -142,9 +163,10 @@ def hand_result(paras, gate):
 
 
 def main():
+    on = ALL_BLIND if "--blind" in sys.argv else ()
     out = {}
     for reading, name in (('ZL3b', 'ZL3b-n.txt'), ('IT2a', 'IT2a-n.txt'), ('ZL3b_davis', 'ZL3b-n.txt')):
-        paras = load(name)
+        paras = load(name, on)
         if reading == 'ZL3b_davis':
             for p in paras:
                 if p['page'] == 'f85r2':
@@ -155,6 +177,7 @@ def main():
         pooled = observed([p['lines'] for p in paras])
         out[reading] = {'hands': res, 'pooled': {n: pooled[k] for n, k in zip(NAMES, PAIRS)},
                         'pooled_E': sum(expected([p['lines'] for p in paras]).values())}
+        out[reading]['hand4_pages'] = sorted({p['page'] for p in sel['4']})
     json.dump(out, sys.stdout, indent=1, sort_keys=True)
     print()
 
