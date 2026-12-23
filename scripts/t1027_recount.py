@@ -21,7 +21,8 @@ BASE = dict(
     tokenizer="left",    # left | right | letter
     tie="num",           # num | str
     pages="all",         # all | rv_only (skip fRos)
-    brk="clock",         # clock: run breaks at a locus with no clock or other type | page_only
+    runrule="clock",     # clock: a locus without a clock ends the run | reviewed: it stays in the run and voids it; "@" on an L type starts a run
+    space="split",       # split: whitespace splits words | keep: only . , <-> split
 )
 
 LOCUS = re.compile(r"^<([^.>,]+)\.(\d+),(\S)(\S*?)>\s*(.*)$")
@@ -67,8 +68,8 @@ def clean(text, conv):
     t = re.sub(r"\{([^}]*)\}", r"\1", t)
     t = t.replace("<->", " ")
     t = re.sub(r"<[^>]*>", "", t)
-    words = [w for w in re.split(r"[.,\s]+", t) if w]
-    return words
+    sep = r"[.,\s]+" if conv["space"] == "split" else r"[.,]+"
+    return [w for w in re.split(sep, t.strip()) if w]
 
 
 def readable(words, conv):
@@ -118,23 +119,41 @@ def build_rings(loci, conv):
             rings.append(list(run))
         run.clear()
 
-    for L in loci:
-        if conv["pages"] == "rv_only" and not re.fullmatch(r"f\d+[rv]\d?", L["page"]):
-            flush()
-            continue
-        m = CLOCK.match(L["text"])
-        isring = m is not None and L["typ"][:1] in ("L", "R")
-        key = (L["page"], L["typ"] if conv["typekey"] == "type" else L["marker"] + L["typ"])
-        if conv["brk"] == "page_only":
-            isring = L["typ"][:1] in ("L", "R") and m is not None
-        if isring:
-            if run and run[-1]["key"] != key:
+    if conv["runrule"] == "reviewed":
+        cur = None
+        runs = []
+        for L in loci:
+            if conv["pages"] == "rv_only" and not re.fullmatch(r"f\d+[rv]\d?", L["page"]):
+                cur = None
+                continue
+            new = (cur is None or cur[0]["page"] != L["page"] or cur[0]["typ"] != L["typ"]
+                   or (L["typ"][:1] == "L" and L["marker"] == "@"))
+            if new:
+                cur = []
+                runs.append(cur)
+            cur.append(L)
+        for r in runs:
+            if len(r) >= 4 and r[0]["typ"][:1] in ("L", "R") and all(CLOCK.match(L["text"]) for L in r):
+                for L in r:
+                    c = CLOCK.match(L["text"])
+                    L["clock"] = angle_key(int(c.group(1)), int(c.group(2)), conv)
+                rings.append(list(r))
+    else:
+        for L in loci:
+            if conv["pages"] == "rv_only" and not re.fullmatch(r"f\d+[rv]\d?", L["page"]):
                 flush()
-            L = dict(L, key=key, clock=angle_key(int(m.group(1)), int(m.group(2)), conv))
-            run.append(L)
-        else:
-            flush()
-    flush()
+                continue
+            m = CLOCK.match(L["text"])
+            isring = m is not None and L["typ"][:1] in ("L", "R")
+            key = (L["page"], L["typ"] if conv["typekey"] == "type" else L["marker"] + L["typ"])
+            if isring:
+                if run and run[-1]["key"] != key:
+                    flush()
+                L = dict(L, key=key, clock=angle_key(int(m.group(1)), int(m.group(2)), conv))
+                run.append(L)
+            else:
+                flush()
+        flush()
     out = []
     for r in rings:
         if conv["tie"] == "num":
@@ -428,7 +447,8 @@ def main():
     for key, vals in [("typekey", ["type", "marker+type"]), ("clock12", ["mod", "raw"]),
                       ("bracket", ["first", "second"]), ("unreadable", ["non_az", "qmark_at"]),
                       ("tokenizer", ["left", "right", "letter"]), ("tie", ["num", "str"]),
-                      ("pages", ["all", "rv_only"]), ("brk", ["clock", "page_only"])]:
+                      ("pages", ["all", "rv_only"]), ("runrule", ["clock", "reviewed"]),
+                      ("space", ["split", "keep"])]:
         for v in vals:
             c = dict(BASE)
             c[key] = v

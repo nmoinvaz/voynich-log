@@ -1,0 +1,16 @@
+id,check,expected,observed,status,failing_cases_file_line
+C01,rings,32,32,pass,none
+C02,label positions,363,363,pass,none
+C03,unreadable positions,8,8,pass,none
+C04,edges removed,16,16,pass,none
+C05,eligible edges,347,347,pass,none
+C06,matching edges,108,108,pass,none
+C07,expectation to 1 decimal (T861 prints 105.550; exact fraction 37304651/353430),105.6,105.6 (105.550324),pass,none
+C08,"p from my stdlib 9,999 draws (seed 1027) vs published .3692 within .015",0.3692 +- .015,0.3713 (diff +0.0021; published SE 0.0048),pass,none
+C09,"exact upper-tail P(X >= 108) vs published .3692 within .015 (exact convolution of per-ring arrangement counts, no sampling)",0.3692 +- .015,"0.370788 (diff +0.0016, +0.33 published SE); exact P(X=108) 0.060034 vs published ties 0.0601",pass,none
+C10,"published rings, inventory, edges, slots, margins and source hash vs mine (32 + 32 + 347 + 363 + 136 rows)",no difference,0 differing rows,pass,none
+C10b,"published 9,999 draws vs exact null: mean, variance, max CDF gap (95% KS limit 0.0136)",consistent,mean 105.529 vs 105.550 (z -0.35); var 36.55 vs 36.68; KS 0.0046,pass,none
+C11,formula E and ring_poly vs brute force (all ordered pairs; full enumeration of arrangements on the 9 rings with m <= 8),0,0,pass,none
+C12,"negative controls change the numbers: bridging unreadable, dropping closing edge, one altered margin row in the comparison",each differs from the true result,"bridge 111 matches, no wrap 97, injected row flagged 1",pass,none
+C14,readable labels whose final glyph spans several letters (ch sh cth ckh cph cfh),report,0 of 355; last words ending in h: 0,pass,none
+C13,second recount run byte-identical,identical,identical,pass,none
