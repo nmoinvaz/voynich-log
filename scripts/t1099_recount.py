@@ -136,6 +136,89 @@ def emit(name, rows, verify):
         path.write_bytes(data)
 
 
+def read_pages(source, mapping):
+    hands = {row['folio']: row['hand'] for row in csv.DictReader(io.StringIO(mapping))}
+    headers, data = {}, defaultdict(list)
+    for line in source.splitlines():
+        head = re.match(r'<(f\d+[rv]\d?)>\s*<!(.*)>', line)
+        if head:
+            headers[head[1]] = dict(re.findall(r'\$(\w)=(\w+)', head[2]))
+            continue
+        m = re.match(r'<(f\d+[rv]\d?)\.\d+,[@+*=~&/!]?[A-Z]\w?>\s*(.*)', line)
+        if m:
+            text = re.sub(r'\[([^]]*)\]', lambda hit: hit[1].partition(':')[0], m[2])
+            plain = re.sub('<[^>]*>', '', text.replace('<->', '.'))
+            plain = re.sub(r'\{([^}]*)\}', r'\1', plain)
+            data[m[1]].extend(t for t in re.split('[.,]', plain) if re.fullmatch('[a-z]+', t))
+    aliases = {'f101r': 'f101r1', 'f101v': 'f101v2'}
+    ids = {p: hands[aliases.get(p,p)] for p in headers
+           if len(data[p]) >= 50 and aliases.get(p,p) in hands}
+    ranks = sorted(ids, key=lambda p: len(data[p]))
+    bands = {p: 3*i//len(ranks) for i,p in enumerate(ranks)}
+    pages = [Page(headers[p]['Q'], ids[p], headers[p]['I'], headers[p].get('L','-'), bands[p])
+             for p in ids]
+    return pages, [data[p] for p in ids]
+
+
+def compare(groups, pages, other, seed):
+    edges = groups['S']+groups[other]
+    labels, blocks = partition(pages, other)
+    actual = difference(edges, labels)
+    simulated = sorted(x for assignment in draws(labels, blocks, seed, 10000)
+                       if (x := difference(edges, assignment)) is not None)
+    if not simulated:
+        raise ValueError('No valid label permutations')
+    point = .99*(len(simulated)-1)
+    a = int(point)
+    q = simulated[a]+(point-a)*(simulated[min(a+1,len(simulated)-1)]-simulated[a])
+    upper = sum(x >= actual-1e-12 for x in simulated)
+    return actual, fmean(simulated), q, (1+upper)/10001, upper, 10000-len(simulated)
+
+
+def run(verify):
+    folder = Path(os.environ.get('DATA', ROOT/'dl'))
+    sources = [('path_under_DATA','sha256')]
+    inputs = []
+    for path in ('ivtff/ZL3b-n.txt','t457_topic/repo/nmf-notebooks/nmf_out/nmf_6_map.csv'):
+        raw = (folder/path).read_bytes()
+        sources.append((path, hashlib.sha256(raw).hexdigest()))
+        inputs.append(raw.decode('utf-8'))
+    pages, docs = read_pages(*inputs)
+    groups = links(pages, docs)
+    summaries = [('class','pairs','mean')]
+    nulls = [('gap','actual','null_mean','p99','p','upper_count','undefined')]
+    checks = [('unit','metric','target','recount','tolerance','status')]
+
+    def check(key, field, want, got, tol=0):
+        ok = abs(got-want) <= tol if tol else got == want
+        checks.append((key, field, want, got, tol, 'pass' if ok else 'fail'))
+
+    for key, n, expected in [('S',3839,.1296), ('H',2611,.1320), ('X',2936,.0655)]:
+        items = groups[key]
+        if len(items) < 200:
+            raise SystemExit('Insufficient pairs in '+key)
+        score = fmean(x for _,_,x in items)
+        summaries.append((key, len(items), score))
+        check(key, 'pairs', n, len(items))
+        check(key, 'mean', expected, score, .00005)
+    ps = []
+    for other, seed, ref in [('H', 656, (-.0023, -.0149, -.0048, .0021)),
+                             ('X', 657, (.0642, .0636, .0649, .148))]:
+        label = 'S-'+other
+        values = compare(groups, pages, other, seed)
+        nulls.append((label, *values))
+        ps.append(values[3])
+        for metric, want, got in zip(nulls[0][1:5], ref, values[:4], strict=True):
+            tol = .0005 if metric == 'p' and other == 'X' else .00005
+            check(label, metric, want, got, tol)
+    check('ZL', 'call', 'mixed', original_call(*ps))
+    for name, table in [('inputs',sources), ('means',summaries), ('nulls',nulls), ('checks',checks)]:
+        emit(name, table, verify)
+    print(len(pages), summaries[1:], nulls[1:], original_call(*ps), flush=True)
+    if len(checks) != 16 or any(row[-1] != 'pass' for row in checks[1:]):
+        raise SystemExit('Refuted. See checks.csv')
+    print('Supported')
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
@@ -143,4 +226,6 @@ if __name__ == '__main__':
     parser.add_argument('--mutate', action='store_true')
     parser.add_argument('--verify', action='store_true')
     args = parser.parse_args()
-    emit('toy', toy(args.mutate), args.verify)
+    emit('toy', toy(args.mutate), True)
+    if not args.toy:
+        run(args.verify)
