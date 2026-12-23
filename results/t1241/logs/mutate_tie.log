@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_summary.py", line 100, in <module>
+    checks("--mutate=tie" in sys.argv)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_summary.py", line 42, in checks
+    require(decision([a,b])=="supported" and decision([a,a])=="refuted","tie")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1241/scripts/t1241_bar.py", line 22, in require
+    raise ValueError(why)
+ValueError: tie
