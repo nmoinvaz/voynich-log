@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Recount of T422b. Usage: t1450_recount.py ZL_FILE OUT.json"""
+"""Recount of T422b. Usage: t1450_recount.py ZL_FILE OUT.json
+
+"blind" is the first pass, written before the reviewed code was read. "reviewed" takes the reviewed
+code's conventions for parsing, positions, shuffle pool and control draws (unstated.csv).
+"reviewed_drop" is the same with letters inside {} deleted (exploratory)."""
 import json
 import random
 import re
@@ -53,6 +57,76 @@ def parse(path, loader):
     return pages, lines
 
 
+LOCUS = re.compile(r"<(f\d+[rv]\d?)\.(\d+),([@+*=~&]?)P\w?>\s*(.*)")
+
+
+def parse_reviewed(path, loader, alt=()):
+    lang, rows = {}, []
+    with open(path, encoding="utf-8") as fh:
+        for raw in fh:
+            head = re.match(r"<(f\d+[rv]\d?)>\s.*\$L=([AB])", raw)
+            if head:
+                lang[head[1]] = head[2]
+                continue
+            loc = LOCUS.match(raw)
+            if not loc or loc[1] not in lang:
+                continue
+            text = re.sub(r"\[([^:\]]*)(:[^\]]*)?\]", r"\1", loc[4]).replace("<->", ".GAP.")
+            if "tilde" in alt:
+                text = text.replace("<~>", ".")
+            start, end = "<%>" in text or loc[3] == "@", "<$>" in text
+            text = re.sub(r"<[^>]*>", "", text)
+            text = re.sub(r"\{([^}]*)\}", "" if loader == "drop" else r"\1", text)
+            words, seps, sep, gap = [], [], "", False
+            for tok in re.split(r"([.,])", text):
+                if tok in (".", ","):
+                    if not (sep in ("gap", ".") and tok == ","):
+                        sep = "gap" if sep == "gap" else tok
+                elif tok == "GAP":
+                    sep = "gap" if words else ""
+                    gap = gap or bool(words)
+                elif tok:
+                    if words:
+                        seps.append("|" if sep == "gap" else sep)
+                    words.append(tok if "unread" in alt or re.fullmatch(r"[a-z]+", tok)
+                                 else None)
+                    sep = ""
+            if words:
+                rows.append([loc[1], start, end, gap, words, seps])
+    lines = []
+    for i, (page, start, end, gap, words, seps) in enumerate(rows):
+        final = end if "final" in alt else end or i == len(rows) - 1 or rows[i + 1][0] != page or rows[i + 1][1]
+        lines.append((page, final, gap, words, seps))
+    return lang, lines
+
+
+def spaces_reviewed(words, seps, gapline, final):
+    n = len(words)
+    out = []
+    for j in range(2, n):
+        i = j - 1
+        if words[i] is None or words[j] is None or seps[i] not in (".", ","):
+            continue
+        nxt = seps[j] if j + 1 < n else None
+        if not gapline:
+            pos = "k1" if j == n - 1 else "k2" if j == n - 2 else "ref"
+        elif j == n - 1:
+            pos = "k1m"
+        elif nxt == "|":
+            pos = "k1s"
+        elif j + 2 < n and seps[j + 1] == "|" and nxt in (".", ","):
+            pos = "k2s"
+        elif seps[i - 1] == "|":
+            pos = "kp"
+        elif j == n - 2 or final:
+            continue
+        else:
+            pos = "ref"
+        if pos != "k2" and not (final and (pos == "ref" or not gapline)):
+            out.append((pos, i))
+    return out
+
+
 def glyphs(word, cfg):
     return BENCH.findall(word) if cfg["units"] == "bench" else list(word)
 
@@ -99,7 +173,7 @@ def spaces(words, seps, gapline, cfg):
     return out
 
 
-def collect(data, cfg):
+def collect(data, cfg, reviewed=False):
     pages, lines = data
     out = []
     for page, final, gap, words, seps in lines:
@@ -107,7 +181,11 @@ def collect(data, cfg):
         if lang not in "AB":
             continue
         side = re.match(r"f\d+([rv])", page)
-        for pos, i in spaces(words, seps, gap, cfg):
+        if reviewed:
+            found = spaces_reviewed(words, seps, gap, final)
+        else:
+            found = spaces(words, seps, gap, cfg)
+        for pos, i in found:
             if final and (pos == "ref" or not gap):
                 continue
             left, right = words[i], words[i + 1]
@@ -175,7 +253,7 @@ def cell(focal, ref, seed, se=True):
     }
 
 
-def voynich(sp, seed="v"):
+def voynich(sp, seed="v", ref_nogap=()):
     nonfinal = [s for s in sp if not s["final"]]
     ref = [s for s in nonfinal if s["pos"] == "ref"]
     rows = {}
@@ -195,18 +273,19 @@ def voynich(sp, seed="v"):
     rows["long5"] = cell([s for s in pool if s["long"]], ref, f"{seed} long5")
     fine = {s["fine"] for s in nonfinal if s["pos"] == "k1s"}
     have = {s["fine"] for s in ref}
-    rows["fine strata"] = {"total": len(fine), "with_ref": len(fine & have)}
+    rows["fine strata"] = {"total": len(fine), "with_ref": len(fine & have),
+                           "with_ref_nogap_lines_only": len(fine & set(ref_nogap))}
     return rows
 
 
-def controls(sp):
+def controls(sp, shuffled=("ref", "k1m", "k1s"), ndraw=NBOOT):
     nonfinal = [s for s in sp if not s["final"]]
     pools = defaultdict(list)
     for s in nonfinal:
-        if s["pos"] in ("ref", "k1m", "k1s"):
+        if s["pos"] in shuffled:
             pools[s["key"]].append(s)
     used = {k: v for k, v in sorted(pools.items()) if any(s["pos"] != "ref" for s in v)}
-    pages = sorted({s["page"] for s in nonfinal if s["pos"] in ("ref", "k1m", "k1s")})
+    pages = sorted({s["page"] for s in nonfinal if s["pos"] in shuffled})
     res = {}
     for kind in ("negative", "doubled"):
         runs = {"k1m": [], "k1s": []}
@@ -219,7 +298,10 @@ def controls(sp):
                 rng.shuffle(marks)
                 for s, u in zip(v, marks):
                     t = {"page": s["page"], "key": s["key"], "u": u}
-                    (ref if s["pos"] == "ref" else focal[s["pos"]]).append(t)
+                    if s["pos"] == "ref":
+                        ref.append(t)
+                    elif s["pos"] in focal:
+                        focal[s["pos"]].append(t)
             for pos, f in focal.items():
                 if kind == "doubled":
                     r0 = sum(s["u"] for s in f) / len(f)
@@ -227,11 +309,11 @@ def controls(sp):
                         if not s["u"] and rng.random() < r0 / (1 - r0):
                             s["u"] = 1
                 num, den = per_page(strata(f, ref), pages)
-                lo, hi = boot(num, den, rng)
+                lo, hi = boot(num, den, rng, ndraw)
                 runs[pos].append([ratio(sum(num), sum(den)), lo, hi])
         for pos, v in runs.items():
             res[f"{kind} {pos}"] = {
-                "first3": v[:3],
+                "first10": v[:10],
                 "mean": [mean(x[i] for x in v) for i in range(3)],
                 "sd": [stdev(x[i] for x in v) for i in range(3)],
                 "of10": sum(x[1] > 1 for x in v[:10]),
@@ -243,9 +325,19 @@ def controls(sp):
 def main():
     path, out = sys.argv[1], sys.argv[2]
     result = {}
-    for loader in ("drop", "keep"):
-        sp = collect(parse(path, loader), BASE)
-        result[loader] = {"voynich": voynich(sp), "controls": controls(sp)}
+    for name, loader, reviewed in (("blind", "keep", False), ("blind_drop", "drop", False),
+                                   ("reviewed", "keep", True), ("reviewed_drop", "drop", True)):
+        data = (parse_reviewed if reviewed else parse)(path, loader)
+        sp = collect(data, BASE, reviewed)
+        nogap = (data[0], [x for x in data[1] if not x[2]])
+        ref_nogap = [s["fine"] for s in collect(nogap, BASE, reviewed)
+                     if s["pos"] == "ref" and not s["final"]]
+        if reviewed:
+            ctl = controls(sp, ("ref", "k1m", "k1s", "k2s", "kp"), NBOOT // 2)
+        else:
+            ctl = controls(sp)
+        result[name] = {"voynich": voynich(sp, "v", ref_nogap),
+                        "controls": ctl}
     with open(out, "w") as fh:
         json.dump(result, fh, indent=1, sort_keys=True)
         fh.write("\n")
