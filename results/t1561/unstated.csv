@@ -1,0 +1,13 @@
+n,step,my plan,T520's code,where,effect
+1,Cells with a small baseline,one cell; overall rate if unseen,"back off while the baseline holds under 20: full, (prev, next), (prev), overall; e-run: full, overall; final: full, (prev), overall",scripts/t520_line_hands.py:12 67-68 93,"own seeds, without backoff: oa detections .05/.09/.10 = 5/13/16 against 5/15/19; a sd .0074 against .0071"
+2,"Words holding ?, @ or an apostrophe",kept,dropped whole (letters a-z only),scripts/t130_133.py:20,"glyphs 15203 to 15105, o mean .1203 to .1205; own seeds oa .05/.09/.10 = 6/14/15 against 5/15/19"
+3,<~>,splits words,"removed, so the two words join",scripts/t130_133.py:19,oa .09 14 against 15; no other count of oa .05 .09 .10 moves
+4,Paragraph start,<%>,<%> or an @ locus,scripts/t130_133.py:18,none: 66 first lines either way
+5,"Glyphs and {...}",ch sh cth ckh cph cfh as one glyph; braces keep letters,the same,scripts/song_check.py:22 and scripts/t130_133.py:19,none
+6,Median of 20 p values,mean of the middle two,11th of 20,scripts/t520_line_hands.py:191,median columns only; no deciding row
+7,Plant seeds,a new 12-page set for each f,"the same 12-page set and flip seed per draw for every f and family, 520000+d and 52000+d",scripts/t520_line_hands.py:180-181,"with T520's seeds, 126 of 136 counts are equal and the rest differ by at most 2"
+8,Null draws,"20,000 from random.Random, ties within 1e-12 relative","20,000 from numpy default_rng(5201), ties within 1e-12 absolute",scripts/t520_line_hands.py:138 173,the likely source of the 10 unequal counts under T520's seeds (not isolated)
+9,Final planting,each line-final glyph drawn,lines already ending m are skipped,scripts/t520_line_hands.py:164,same planted text in law; not measured separately
+10,"pos in spread.log",glyph position in word,no script saved,results/t520/spread.log,"paragraph-first flag reproduces the pos rows; prev,next,pos is the full cell"
+11,"e in spread.log",e-run length,no script saved,results/t520/spread.log,the rows reproduce as the rate of the e glyph; as run length the sds are about .07 to .09
+12,Binomial sds in spread.log,sqrt(p(1-p)/mean count),no script saved,results/t520/spread.log:6-7,not reproduced: .0150 and .0495 against .0149 and .0496
