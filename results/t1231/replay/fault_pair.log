@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t1231_replay.py", line 22, in <module>
+    t798_spans.audit(Path(sys.argv[1]),sys.argv[2] if len(sys.argv)>2 else "")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_spans.py", line 67, in audit
+    test(fault)
+    ~~~~^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_spans.py", line 63, in test
+    check(interval(spans)==(-1,1) and interval(spans[:2])==(None,None),"paired pages")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 18, in check
+    raise ValueError(message)
+ValueError: paired pages

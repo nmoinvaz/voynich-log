@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 121, in <module>
+    _,_,moves = baseline(Path(sys.argv[1]),sys.argv[2] if len(sys.argv)>2 else "")
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 93, in baseline
+    fixture(fault)
+    ~~~~~~~^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 82, in fixture
+    check(not joint(a,c),"changed stream")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 18, in check
+    raise ValueError(message)
+ValueError: changed stream

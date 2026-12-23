@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 121, in <module>
+    _,_,moves = baseline(Path(sys.argv[1]),sys.argv[2] if len(sys.argv)>2 else "")
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 116, in baseline
+    check(len(expected)==51 and observed==expected,"T793 exact set")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Source/voynich-log-wt/replay/t1231/scripts/t798_controls.py", line 18, in check
+    raise ValueError(message)
+ValueError: T793 exact set
