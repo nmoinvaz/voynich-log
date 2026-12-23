@@ -1,0 +1,9 @@
+report exit=0 seconds=12 
+second exit=0 seconds=11 
+mutate-minimum exit=1 seconds=1 ValueError: line minimum failed
+mutate-retain exit=1 seconds=0 ValueError: first-third removal failed
+mutate-mean exit=1 seconds=0 ValueError: interior mean failed
+mutate-touch exit=1 seconds=0 ValueError: decision boundary failed
+mutate-tables exit=1 seconds=12 ValueError: T688 reproduction failed
+mutate-baseline exit=1 seconds=11 ValueError: first-third baseline failed
+graph exit=0 seconds=0 
