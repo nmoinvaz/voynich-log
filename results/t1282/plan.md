@@ -108,4 +108,10 @@ into two folders, then `cmp`.
 
 ## Time estimate
 
-To be added after the first timed step.
+First timed step, after the plan was pushed: ZL3b plant 0 took 0.36 s for one set of 1,000
+exchanges. It reported m = 48 tested types and 0 hits for the planted word. By premise point 2,
+a lone plant then has adjusted p near 48/1001 = .048, so a plant is found only when at least 5 types
+sit at the smallest p.
+
+Estimate: controls about 1 minute, scoring (only if the controls pass) about 3 minutes, both runs
+with 2 processes under 10 minutes.
