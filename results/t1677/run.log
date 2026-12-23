@@ -1,0 +1,54 @@
+# two runs of the blind script (PYTHONHASHSEED 0 and 4), then cmp of recount.json
+twins {'ch/sh': 19, 'o/qo': 23, 't/k': 25}
+ZL3b 3845 {'words': 9759, 'two_pair_words': 4444, 'entries': 14203, 'dropped_prev': 30, 'dropped_next': 24} 187 83 {'cells': 187, 'x': 1.9509524448563074, 'x0': 2.892213800220816, 'ratio': 0.674553328217767, 'V': 1286.0267136892553, 'V0': 1745.6138261585043, 'V_ratio': 0.7367189090838939} 9.999000099990002e-05 1000 20 supported
+IT2a 3833 {'words': 9642, 'two_pair_words': 4450, 'entries': 14092, 'dropped_prev': 14, 'dropped_next': 8} 191 87 {'cells': 191, 'x': 1.9348420577920842, 'x0': 2.636483298311927, 'ratio': 0.7338722983873687, 'V': 1338.7671002954905, 'V0': 1776.8657996686115, 'V_ratio': 0.7534430008980829} 9.999000099990002e-05 1000 20 supported
+seed 0 exit=0
+Wed, Dec 23, 2026 12:24:56 PM
+twins {'ch/sh': 19, 'o/qo': 23, 't/k': 25}
+ZL3b 3845 {'words': 9759, 'two_pair_words': 4444, 'entries': 14203, 'dropped_prev': 30, 'dropped_next': 24} 187 83 {'cells': 187, 'x': 1.9509524448563074, 'x0': 2.892213800220816, 'ratio': 0.674553328217767, 'V': 1286.0267136892553, 'V0': 1745.6138261585043, 'V_ratio': 0.7367189090838939} 9.999000099990002e-05 1000 20 supported
+IT2a 3833 {'words': 9642, 'two_pair_words': 4450, 'entries': 14092, 'dropped_prev': 14, 'dropped_next': 8} 191 87 {'cells': 191, 'x': 1.9348420577920842, 'x0': 2.636483298311927, 'ratio': 0.7338722983873687, 'V': 1338.7671002954905, 'V0': 1776.8657996686115, 'V_ratio': 0.7534430008980829} 9.999000099990002e-05 1000 20 supported
+seed 4 exit=0
+Wed, Dec 23, 2026 12:34:32 PM
+cmp=0
+# two full runs of the final scripts, their cmp, and the compare step with --mutate (must fail)
+0a3481bd
+twins {'ch/sh': 19, 'o/qo': 23, 't/k': 25}
+ZL3b 3845 {'words': 9759, 'two_pair_words': 4444, 'entries': 14203, 'dropped_prev': 30, 'dropped_next': 24} 187 83 {'cells': 187, 'x': 1.9509524448563074, 'x0': 2.892213800220816, 'ratio': 0.674553328217767, 'V': 1286.0267136892553, 'V0': 1745.6138261585043, 'V_ratio': 0.7367189090838939} 9.999000099990002e-05 1000 20 supported
+IT2a 3833 {'words': 9642, 'two_pair_words': 4450, 'entries': 14092, 'dropped_prev': 14, 'dropped_next': 8} 191 87 {'cells': 191, 'x': 1.9348420577920842, 'x0': 2.636483298311927, 'ratio': 0.7338722983873687, 'V': 1338.7671002954905, 'V0': 1776.8657996686115, 'V_ratio': 0.7534430008980829} 9.999000099990002e-05 1000 20 supported
+recount seed 0 exit=0
+Wed Dec 23 12:46:24 PST 2026
+rows 2943 {'deciding=no FAIL': 1, 'deciding=no match': 1677, 'deciding=no report': 67, 'deciding=yes match': 1198}
+FAIL ['results/t1669/README.md:42', 'ZL3b', 'x / x0 under calibration q05', True, False, 0, 'exact', 'no', 'FAIL']
+largest relative difference of a JSON float: 9.417275027175476e-16
+compare seed 0 exit=1
+Wed Dec 23 12:46:29 PST 2026
+twins {'ch/sh': 19, 'o/qo': 23, 't/k': 25}
+ZL3b 3845 {'words': 9759, 'two_pair_words': 4444, 'entries': 14203, 'dropped_prev': 30, 'dropped_next': 24} 187 83 {'cells': 187, 'x': 1.9509524448563074, 'x0': 2.892213800220816, 'ratio': 0.674553328217767, 'V': 1286.0267136892553, 'V0': 1745.6138261585043, 'V_ratio': 0.7367189090838939} 9.999000099990002e-05 1000 20 supported
+IT2a 3833 {'words': 9642, 'two_pair_words': 4450, 'entries': 14092, 'dropped_prev': 14, 'dropped_next': 8} 191 87 {'cells': 191, 'x': 1.9348420577920842, 'x0': 2.636483298311927, 'ratio': 0.7338722983873687, 'V': 1338.7671002954905, 'V0': 1776.8657996686115, 'V_ratio': 0.7534430008980829} 9.999000099990002e-05 1000 20 supported
+recount seed 4 exit=0
+Wed Dec 23 12:57:07 PST 2026
+rows 2943 {'deciding=no FAIL': 1, 'deciding=no match': 1677, 'deciding=no report': 67, 'deciding=yes match': 1198}
+FAIL ['results/t1669/README.md:42', 'ZL3b', 'x / x0 under calibration q05', True, False, 0, 'exact', 'no', 'FAIL']
+largest relative difference of a JSON float: 9.417275027175476e-16
+compare seed 4 exit=1
+Wed Dec 23 12:57:12 PST 2026
+cmp recount.json=0
+cmp checks.csv=0
+cmp unstated.csv=0
+rows 2943 {'deciding=no FAIL': 3, 'deciding=no match': 1675, 'deciding=no report': 67, 'deciding=yes FAIL': 9, 'deciding=yes match': 1189}
+FAIL ['results/t1669/README.md:20', 'ZL3b', 'x0', 2.892, 2.893213800220816, 0.0005, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/README.md:21', 'ZL3b', 'p', 0.0001, 0.06009399060093991, 0.009707191869090475, 'draw', 'yes', 'FAIL']
+FAIL ['results/t1669/README.md:21', 'ZL3b', 'hits of 10,000 as a share', 0.0, 0.06, 0.009657191869090476, 'draw', 'yes', 'FAIL']
+FAIL ['results/t1669/README.md:26', 'ZL3b', 'mean z2 without keys', 3.892, 3.893213800220816, 0.0005, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/README.md:42', 'ZL3b', 'x / x0 under calibration q05', True, False, 0, 'exact', 'no', 'FAIL']
+FAIL ['results/t1669/README.md:55', 'ZL3b', 'all p with keys', 0.0001, 0.06009399060093991, 0.009707191869090475, 'draw', 'no', 'FAIL']
+FAIL ['results/t1669/README.md:72', 'ZL3b', 'both key p', 0.0001, 0.06009399060093991, 0.009707191869090475, 'draw', 'no', 'FAIL']
+FAIL ['results/t1669/README.md:118', 'ZL3b', 'token entries', 14203, 14204, 0, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/cells_ZL3b.json:1512', 'ZL3b', 'mid_line_twin_tokens', 14203, 14204, 0, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/score_ZL3b.json:708', 'ZL3b', 'cell f101r ch z', -1.0994638252975601, -1.0994628252975602, 1.09946382529756e-12, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/score_ZL3b.json:1225', 'ZL3b', 'both, all x0', 2.892213800220816, 2.893213800220816, 2.892213800220816e-12, 'exact', 'yes', 'FAIL']
+FAIL ['results/t1669/score_ZL3b.json:1234', 'ZL3b', 'both, all p with_keys', 9.999000099990002e-05, 0.06009399060093991, 0.009657191869090476, 'draw', 'yes', 'FAIL']
+largest relative difference of a JSON float: 0.00034575590501765164
+mutate exit=1
+Wed Dec 23 12:57:13 PST 2026
+CHAIN2-DONE
