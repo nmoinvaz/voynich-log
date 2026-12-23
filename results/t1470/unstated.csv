@@ -1,0 +1,14 @@
+step,convention used (the reviewed code's),blind pass,effect
+letters inside {...},kept (t328_gap_junction.lines),run both ways,deleting them gives ZL all-B tokens 7345 e and 3697 i against 7295 and 3695; 5 exact rows fail; calls hold
+drawing marks <-> and <~>,<-> splits words; <~> is removed and joins them,both split,splitting at <~> adds 2 e and 1 i tokens in ZL all B and fails 6 exact rows; calls hold
+words with a character outside a-z,dropped whole,only words with ? dropped,no change in tokens or O/E
+uncertain readings and commas,[a:b] takes a; comma splits,same,none
+loci and pages,type P loci; pages f<number>r/v with $L=B; hand is $H in the same file; herbal is $I=H,same,none
+glyph units,ch sh cth ckh cph cfh are single units; a run is consecutive e or i units,EVA letters,none on the counts
+shuffles for the Voynich z,2000 (the report states only the 500 per plant draw),2000,none
+pass and s* bars,negative share >= .90; s* is the smallest s with share >= .80 (stated in the script docstring not the report),same,none
+frames after a plant,rates and mixed frames recomputed from the planted marks,same,none
+shuffle before a plant,redrawn within frame for every draw over the labelled pages,same,none
+z,null mean and population SD,sample SD,under .03% of z
+bound,mean planted hand 3 O/E at s* down and at s* up,same,none
+random stream,one generator seeded 4195 across all cells,seed 1470 with one stream per cell,draw values differ within tolerance

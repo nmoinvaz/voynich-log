@@ -10,7 +10,7 @@ FILES = {"ZL": "ZL3b-n.txt", "IT": "IT2a-n.txt"}
 CELLS = [(t, g, s) for t in ("ZL", "IT") for g in ("e", "i") for s in ("all B", "herbal B")]
 
 
-def read_pages(path, loader, gaps):
+def read_pages(path, loader, gaps, words_rule):
     pages, meta = {}, {}
     with open(path, encoding="utf-8", errors="replace") as fh:
         for line in fh:
@@ -23,8 +23,8 @@ def read_pages(path, loader, gaps):
             if not loc or loc[2] != "P":
                 continue
             text = loc[3]
-            text = text.replace("<->", "." if gaps == "space" else "")
-            text = text.replace("<~>", "." if gaps == "space" else "")
+            text = text.replace("<->", "" if gaps == "join" else ".")
+            text = text.replace("<~>", "." if gaps == "space" else "")  # "code": <-> splits, <~> joins
             text = re.sub(r"<[^>]*>", "", text)
             text = re.sub(r"\[([^\]:]*):[^\]]*\]", r"\1", text)
             if loader == "logged":
@@ -33,6 +33,8 @@ def read_pages(path, loader, gaps):
                 text = text.replace("{", "").replace("}", "")
             text = re.sub(r"@\d+;", "*", text)
             words = [w for w in re.split(r"[.,\s]+", text) if w and "?" not in w]
+            if words_rule == "letters":
+                words = [w for w in words if re.fullmatch(r"[a-z]+", w)]
             pages.setdefault(loc[1], []).extend(words)
     return pages, meta
 
@@ -152,13 +154,14 @@ def main():
     ap.add_argument("ivtff")
     ap.add_argument("out")
     ap.add_argument("--loader", default="logged", choices=("logged", "committed"))
-    ap.add_argument("--gaps", default="space", choices=("space", "join"))
+    ap.add_argument("--gaps", default="space", choices=("space", "join", "code"))
+    ap.add_argument("--words", default="no-query", choices=("no-query", "letters"))
     ap.add_argument("--nperm", type=int, default=2000)
     ap.add_argument("--draws", type=int, default=20)
     ap.add_argument("--plant-nperm", type=int, default=500)
     ap.add_argument("--seed", type=int, default=1470)
     a = ap.parse_args()
-    data = {k: read_pages(a.ivtff + "/" + v, a.loader, a.gaps) for k, v in FILES.items()}
+    data = {k: read_pages(a.ivtff + "/" + v, a.loader, a.gaps, a.words) for k, v in FILES.items()}
     cells = []
     for tr, glyph, labelset in CELLS:
         key = f"{a.seed}|{tr}|{glyph}|{labelset}"
