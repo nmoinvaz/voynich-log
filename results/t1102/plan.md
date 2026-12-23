@@ -46,3 +46,9 @@ Each step is capped at 10 minutes.
 - t725.svg has a footnote naming the machine. A difference confined to that line is not decisive.
 
 Verdict by the issue's rule.
+
+## Amendment before any score
+
+The first gate run was stopped at about 9.5 minutes, before its 10-minute cap: at load about 200 the niced process had
+received 33 s of CPU and printed nothing. The cap is raised to 3 hours per step. Commands, seeds and scope are
+unchanged.
