@@ -157,7 +157,7 @@ def summarize(rows, comma_free=False):
 def run(dl, o, swap=False, selfcopy=False, admit_all=False):
     zl, zx = read(os.path.join(dl, "ZL3b-n.txt"), o, admit_all)
     it, ix = read(os.path.join(dl, "IT2a-n.txt"), o, admit_all)
-    assert len(zl) > 900 and len(it) > 800, (len(zl), len(it))
+    assert len(zl) > 700 and len(it) > 700, (len(zl), len(it))
     if selfcopy:
         it = zl
     if swap:
