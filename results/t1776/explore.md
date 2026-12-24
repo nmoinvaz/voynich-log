@@ -93,3 +93,17 @@ Each Latin or Italian token is given one of n spellings of its word, chosen at r
 [exited with code 0]
 
 Two to four free spellings per word bring either language to the Voynich's link (.10 to .17) with a similar one-off share and somewhat more types. A plaintext with a smaller vocabulary than Latin's would match the type counts too. Random choice is the simplest case; the Voynich's choices also follow the previous word and the page.
+
+## Merge gain on the German Bible, raw and with planted edge spellings (power forecast for T1788)
+
+G is the link after the full merge (`cut(w, 9, 9)`) over the link before, on five disjoint 11,000-token runs, lines of 9 words. Planted spellings change the first or last letter of each word at random, n spellings per word, fixed per word. `python3 -B scripts/t1776_explore_plant_german.py "$PWD"`.
+
+| sample | raw G | planted n=2 G | planted n=3 G |
+|---|---:|---:|---:|
+| 0 | 0.648 | 1.276 | 2.095 |
+| 1 | 0.668 | 1.307 | 2.122 |
+| 2 | 0.689 | 1.280 | 2.444 |
+| 3 | 0.617 | 0.994 | 1.662 |
+| 4 | 0.633 | 1.088 | 1.834 |
+
+The raw gain varies by .07 over runs. Two planted edge spellings per word bring G to about 1.0 to 1.3 and three to 1.7 to 2.4, the range of the Voynich's IT2a values (B 1.64, A 1.93).
