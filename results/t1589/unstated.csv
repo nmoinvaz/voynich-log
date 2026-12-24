@@ -1,0 +1,42 @@
+step,reviewed convention,plan's reading,text,paragraphs,last JS,last p,first JS,first p
+glyphs,"word unit is the glyph, with cth ckh cph cfh ch sh as one",letters,ZL A,197 -> 197,0.3784 -> 0.3836,0.050 -> 0.024,0.4743 -> 0.4707,0.002 -> 0.002
+glyphs,"word unit is the glyph, with cth ckh cph cfh ch sh as one",letters,ZL B,403 -> 403,0.2680 -> 0.2659,0.006 -> 0.028,0.3459 -> 0.3400,0.002 -> 0.002
+glyphs,"word unit is the glyph, with cth ckh cph cfh ch sh as one",letters,IT A,207 -> 207,0.3710 -> 0.3705,0.487 -> 0.663,0.4924 -> 0.4849,0.002 -> 0.002
+glyphs,"word unit is the glyph, with cth ckh cph cfh ch sh as one",letters,IT B,400 -> 400,0.2702 -> 0.2691,0.048 -> 0.128,0.3559 -> 0.3482,0.002 -> 0.002
+cap10,length bins capped at 10,exact lengths,latin,600 -> 600,0.3170 -> 0.3167,0.928 -> 0.940,0.3264 -> 0.3263,0.242 -> 0.248
+cap10,length bins capped at 10,exact lengths,planted,600 -> 600,0.4050 -> 0.4046,0.002 -> 0.002,0.3459 -> 0.3460,0.048 -> 0.046
+cap10,length bins capped at 10,exact lengths,ZL A,197 -> 197,0.3784 -> 0.3784,0.050 -> 0.050,0.4743 -> 0.4740,0.002 -> 0.002
+cap10,length bins capped at 10,exact lengths,ZL B,403 -> 403,0.2680 -> 0.2672,0.006 -> 0.006,0.3459 -> 0.3458,0.002 -> 0.002
+cap10,length bins capped at 10,exact lengths,IT A,207 -> 207,0.3710 -> 0.3710,0.487 -> 0.485,0.4924 -> 0.4922,0.002 -> 0.002
+cap10,length bins capped at 10,exact lengths,IT B,400 -> 400,0.2702 -> 0.2694,0.048 -> 0.056,0.3559 -> 0.3559,0.002 -> 0.002
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",latin,600 -> 600,0.3170 -> 0.3197,0.928 -> 0.930,0.3264 -> 0.3254,0.242 -> 0.691
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",planted,600 -> 600,0.4050 -> 0.4641,0.002 -> 0.002,0.3459 -> 0.3382,0.048 -> 0.383
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",ZL A,197 -> 197,0.3784 -> 0.3480,0.050 -> 0.988,0.4743 -> 0.5195,0.002 -> 0.002
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",ZL B,403 -> 403,0.2680 -> 0.2587,0.006 -> 0.194,0.3459 -> 0.3797,0.002 -> 0.002
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",IT A,207 -> 207,0.3710 -> 0.3491,0.487 -> 0.996,0.4924 -> 0.5247,0.002 -> 0.002
+weights,a bin weighs both sides' words over all words; one-sided bins stay in the total,"target count, renormalized",IT B,400 -> 400,0.2702 -> 0.2599,0.048 -> 0.731,0.3559 -> 0.3915,0.002 -> 0.002
+at_start,any @ locus also opens a paragraph,only <%> opens one,latin,600 -> 600,0.3170 -> 0.3170,0.928 -> 0.938,0.3264 -> 0.3264,0.242 -> 0.273
+at_start,any @ locus also opens a paragraph,only <%> opens one,planted,600 -> 600,0.4050 -> 0.4050,0.002 -> 0.002,0.3459 -> 0.3453,0.048 -> 0.054
+at_start,any @ locus also opens a paragraph,only <%> opens one,ZL B,403 -> 403,0.2680 -> 0.2679,0.006 -> 0.006,0.3459 -> 0.3398,0.002 -> 0.002
+at_start,any @ locus also opens a paragraph,only <%> opens one,IT B,400 -> 399,0.2702 -> 0.2702,0.048 -> 0.044,0.3559 -> 0.3552,0.002 -> 0.002
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,latin,600 -> 600,0.3170 -> 0.3223,0.928 -> 0.717,0.3264 -> 0.3115,0.242 -> 1.000
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,planted,600 -> 600,0.4050 -> 0.4055,0.002 -> 0.002,0.3459 -> 0.3260,0.048 -> 1.000
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,ZL A,197 -> 197,0.3784 -> 0.3814,0.050 -> 0.014,0.4743 -> 0.4826,0.002 -> 0.002
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,ZL B,403 -> 403,0.2680 -> 0.2691,0.006 -> 0.002,0.3459 -> 0.3434,0.002 -> 0.002
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,IT A,207 -> 207,0.3710 -> 0.3718,0.487 -> 0.451,0.4924 -> 0.4903,0.002 -> 0.002
+drop_odd,a word with anything but a-z is dropped,non-letters stripped,IT B,400 -> 400,0.2702 -> 0.2704,0.048 -> 0.058,0.3559 -> 0.3555,0.002 -> 0.002
+splits,"split at . , and <-> only; <~> joins",<~> and white space split too,latin,600 -> 600,0.3170 -> 0.3231,0.928 -> 0.663,0.3264 -> 0.3363,0.242 -> 0.004
+splits,"split at . , and <-> only; <~> joins",<~> and white space split too,planted,600 -> 600,0.4050 -> 0.4089,0.002 -> 0.002,0.3459 -> 0.3517,0.048 -> 0.006
+splits,"split at . , and <-> only; <~> joins",<~> and white space split too,ZL B,403 -> 403,0.2680 -> 0.2675,0.006 -> 0.008,0.3459 -> 0.3458,0.002 -> 0.002
+lang_first,pages without $L dropped,kept in the Latin pour,latin,600 -> 614,0.3170 -> 0.3118,0.928 -> 0.880,0.3264 -> 0.3209,0.242 -> 0.156
+lang_first,pages without $L dropped,kept in the Latin pour,planted,600 -> 614,0.4050 -> 0.4002,0.002 -> 0.002,0.3459 -> 0.3414,0.048 -> 0.008
+sorted_pool,planted pool is the first 300 types in sorted order,300 drawn at random,planted,600 -> 600,0.4050 -> 0.4032,0.002 -> 0.002,0.3459 -> 0.3447,0.048 -> 0.044
+last_inner,paragraphs whose last line has no inner word are left out,the same: no difference,all,,,,,
+first_null,the first row's null takes random middle lines,the same: no difference,all,,,,,
+first_real,the observed first line is one subsample,the same: no difference,all,,,,,
+seeds,own seeds -> reviewed seeds (replay),not fixed,latin,600 -> 600,0.3170 -> 0.3170,0.928 -> 0.940,0.3264 -> 0.3298,0.242 -> 0.072
+seeds,own seeds -> reviewed seeds (replay),not fixed,planted,600 -> 600,0.4050 -> 0.4044,0.002 -> 0.002,0.3459 -> 0.3468,0.048 -> 0.018
+seeds,own seeds -> reviewed seeds (replay),not fixed,ZL A,197 -> 197,0.3784 -> 0.3784,0.050 -> 0.036,0.4743 -> 0.4908,0.002 -> 0.002
+seeds,own seeds -> reviewed seeds (replay),not fixed,ZL B,403 -> 403,0.2680 -> 0.2680,0.006 -> 0.002,0.3459 -> 0.3392,0.002 -> 0.002
+seeds,own seeds -> reviewed seeds (replay),not fixed,IT A,207 -> 207,0.3710 -> 0.3710,0.487 -> 0.485,0.4924 -> 0.4880,0.002 -> 0.002
+seeds,own seeds -> reviewed seeds (replay),not fixed,IT B,400 -> 400,0.2702 -> 0.2702,0.048 -> 0.030,0.3559 -> 0.3526,0.002 -> 0.002
