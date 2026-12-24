@@ -3,8 +3,9 @@
 **Verdict: supported.** T213 model 3 and T333 pass both A and B, at every
 statistic seed. No other model passes both.
 
-The pass does not show that the junction step causes it. No model was run with
-the junction off.
+The pass is weak evidence. Both passers weight the first glyph by the Voynich's
+own junction counts, and their in-word memory is below the Voynich's, which
+helps S. No model was run with the junction off.
 
 ![S against U_space ratio](space_memory.svg)
 
