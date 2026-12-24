@@ -1,0 +1,3 @@
+seed 0: env PYTHONHASHSEED=0 python3.14 -B -s scripts/t1796_score.py, exit 0
+seed 1: env PYTHONHASHSEED=1 python3.14 -B -s scripts/t1796_score.py, exit 0
+cmp seed 0 vs seed 1, json and md: exit 0
