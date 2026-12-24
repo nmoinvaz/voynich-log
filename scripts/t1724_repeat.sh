@@ -7,7 +7,7 @@ scratch=$2
 seed=${3:-1}
 mkdir -p "$scratch"
 status=0
-for phase in cells forecast search control score; do
+for phase in cells forecast search below control score; do
   made=(results/t1724/"${phase}"_*.json)
   [ -e "${made[0]}" ] || continue
   bash scripts/t1724_phase.sh "$phase" "$dl" "$scratch" "$seed" || status=1

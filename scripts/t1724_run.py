@@ -2,7 +2,7 @@
 
 Method: results/t1724/plan.md.
 
-Usage: t1724_run.py check | cells|forecast|search|control|score FILE DL [--out DIR]
+Usage: t1724_run.py check | cells|forecast|search|below|control|score FILE DL [--out DIR]
 Loader, twins, strata and redeal are T1663's and T1679's, page pairs and the five classes are
 T1701's, the swap contrast and the planted leans are T1715's, the planted redeal is T1674's.
 """
@@ -39,6 +39,7 @@ DRIFT_SEED, APART_SEED, NOISE_SEED = 17244, 17245, 17246
 COPIES, NEED_PAGE, NEED_DRIFT, DRAWS, NEED_DRAWS, SECONDS = 1000, 970, 950, 20, 18, 200
 SD, PHI = .6, .5
 SEARCH_SDS = tuple(k / 10 for k in range(7, 21))
+BELOW_SDS = tuple(k / 20 for k in range(1, 12))
 
 
 def pinned():
@@ -314,6 +315,13 @@ def run_search(dl, name, out):
     t1663.dump(out, f"search_{name}.json", search_record(committed(dl, name, out)))
 
 
+def run_below(dl, name, out):
+    """Outside the plan: the smallest page SD under .6 that gives 97%, after the page arm passed."""
+    if not t1663.load_json(out, f"forecast_{name}.json")["pass_page"]:
+        raise SystemExit(f"{name}: the page-effect arm failed, so the search goes upward")
+    t1663.dump(out, f"below_{name}.json", search_record(committed(dl, name, out), sds=BELOW_SDS))
+
+
 def control_record(s):
     masks = swaps(len(s["main"]["pairs"]))
     positive = copies_of(s, page_draw(s, CONTROL_SEED), DRAWS, masks, "full")
@@ -496,7 +504,7 @@ def main():
     if args == ["check"]:
         return check()
     phase, name, dl = args
-    {"cells": run_cells, "forecast": run_forecast, "search": run_search, "control": run_control,
+    {"cells": run_cells, "forecast": run_forecast, "search": run_search, "below": run_below, "control": run_control,
      "score": run_score}[phase](dl, name, out)
 
 
