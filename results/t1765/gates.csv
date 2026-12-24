@@ -1,0 +1,3 @@
+control,role,draws_true,draws,bar,result
+positive: every writer pair above Latin-Italian,gate,0,200,195,FAIL
+negative: one scribe split below every writer pair,not a gate,199,200,195,pass
