@@ -154,8 +154,7 @@ class Design:
                     for p in rng.sample(members, k):
                         out[p] += 1
                     continue
-                t = lean[c]
-                probs = [k / (k + (n - k) * math.exp(-t[p])) for p in members]
+                probs = tilted([lean[c][p] for p in members], k)
                 while True:
                     chosen = [p for p, q in zip(members, probs) if random_() < q]
                     if len(chosen) == k:
@@ -163,6 +162,16 @@ class Design:
                 for p in chosen:
                     out[p] += 1
         return self.z(counts)
+
+
+def tilted(leans, k):
+    """Bernoulli probabilities with odds exp(lean), shifted alike so their sum is near k.
+    A common shift leaves the draw conditional on the total unchanged."""
+    shift = math.log(k / (len(leans) - k)) - sum(leans) / len(leans)
+    for _ in range(6):
+        probs = [1 / (1 + math.exp(-t - shift)) for t in leans]
+        shift += max(-1, min(1, (k - sum(probs)) / sum(q * (1 - q) for q in probs)))
+    return [1 / (1 + math.exp(-t - shift)) for t in leans]
 
 
 class Places:
