@@ -1,12 +1,12 @@
 #!/bin/bash
-# usage: t1716_repeat.sh DL SCRATCH [LOG]
+# usage: [SEEDS=..] t1716_repeat.sh DL SCRATCH [LOG]
 # Remakes every committed output and compares it with results/t1716: all of them under hash seed 1,
 # the cheap ones also under 2-4. One process.
 set -u
 cd "$(dirname "$0")/.." || exit 1
 [ $# -ge 3 ] && exec >"$3" 2>&1
 failed=0
-for seed in 1 2 3 4; do
+for seed in ${SEEDS:-1 2 3 4}; do
     out=$2/seed$seed
     mkdir -p "$out"
     kinds="cells calibration control score"
