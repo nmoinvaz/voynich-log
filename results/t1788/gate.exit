@@ -1,0 +1,4 @@
+corpus hashes: exit 0
+seed 0: env PYTHONHASHSEED=0 nice -n 10 python3.14 -B -s scripts/t1788_gate.py, exit 0
+seed 1: env PYTHONHASHSEED=1 nice -n 10 python3.14 -B -s scripts/t1788_gate.py, exit 0
+cmp seed 0 vs seed 1, json and md: exit 0
