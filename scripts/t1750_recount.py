@@ -180,4 +180,5 @@ def main():
             print(lang, "plant", seed, n, len(got), len(flags) - len(got), show(flags))
         print(lang, "positives", hit, 12)
 
-main()
+if __name__ == "__main__":
+    main()
