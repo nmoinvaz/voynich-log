@@ -1,0 +1,9 @@
+t1769.py gate PYTHONHASHSEED=1 exit 0
+t1769.py control PYTHONHASHSEED=1 exit 0
+t1769.py score PYTHONHASHSEED=1 exit 0
+cmp gate.md exit 0
+cmp gate.json exit 0
+cmp control.md exit 0
+cmp control.json exit 0
+cmp score.md exit 0
+cmp score.json exit 0
