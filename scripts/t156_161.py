@@ -99,7 +99,7 @@ def t158():
 
 def js(a, b):
     na, nb = sum(a.values()), sum(b.values()); d = 0
-    for k in set(a) | set(b):
+    for k in sorted(set(a) | set(b)):
         p, q = a[k] / na, b[k] / nb; m = (p + q) / 2
         d += (p * math.log2(p / m) if p else 0) + (q * math.log2(q / m) if q else 0)
     return d / 2
