@@ -81,3 +81,10 @@ undefined, if two runs differ, or if an input hash differs from those above.
 Python 3.14 standard library, one process at `nice -n 10`. Each `t1780_run.sh` step runs twice,
 with `PYTHONHASHSEED` 0 and 1, and compares the outputs byte for byte. Sets are sorted before any
 seeded shuffle.
+
+## Result of the count
+
+An s exists for every pick seed in IT2a A and B (`count.md`). s is 0.944 to 0.947 in A and 0.899 to
+0.909 in B. Removal matches the edge merge: 63.17% in A, 60.05% in B. In ZL3b B the edge merge
+removes 59.04%, under the range; the thinned merge is matched to it all the same (not deciding).
+No link value of a thinned merge had been computed.
