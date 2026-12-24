@@ -1,0 +1,15 @@
+spread run1 exit 0
+spread run2 exit 0
+cmp spread 0
+main run2 exit 0
+cmp main 0
+hash 0 exit 0
+cmp hash 0 0
+hash 1 exit 0
+cmp hash 1 0
+hash 2 exit 0
+cmp hash 2 0
+hash 3 exit 0
+cmp hash 3 0
+hash 4 exit 0
+cmp hash 4 0

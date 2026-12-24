@@ -1,0 +1,12 @@
+step,reviewed_code_convention,blind_first_pass,effect
+distance D,"T282 Dist over T253 features; mean of squared standardized differences of the two lines",1 - cosine of glyph-bigram counts,"B delta -0.014 blind vs -0.029; A -0.016 vs -0.051"
+feature choice,"fit on every paragraph-line word of the text, short lines too; filler pooled over the three seeds",not applicable,part of D
+drawing interruption <->,splits words,removed so the two words join,"A lines 1025 blind vs 1082 (with the other loader steps); B 2206 vs 2204"
+words with other characters,word dropped,characters dropped and word kept,with the line above
+brace letters,kept (committed loader),both tried,"deleted gives B 2206/5563 and A 1087/745, which do not match; kept matches"
+line separation,positions among all paragraph lines of the page,same,none
+weighting and pooling,"same-pair count weights, sums pooled over all pages (the rule says per page)",same (from F298),"see explore.csv: equal page weights B -0.002 (-0.035 to 0.038)"
+interval,"2000 page draws, seed 3, sorted values 50 and 1949, all pages with a line included",seed 1,within draw noise
+filler scribe,"t289_fuse.fabriquer with BEST settings, L 60, v 0.8, reserve 147; reads ~/Source/voynich-research",placeholder copy-and-change scribe,"filler delta, lines and pairs exact only with the reviewed scribe"
+planted rewrite assignment,"sorted first characters (not glyphs) of each line, rule index mod 4; seed = scribe seed",sorted by glyph frequency,"lines beginning ch and cth share the rule of c"
+final y rewrite,words already ending dy are left alone,no exception,planted only

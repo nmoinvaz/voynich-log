@@ -1,0 +1,24 @@
+name,target,recount,tolerance,deciding,pass
+B_lines,2204,2204,exact,yes,yes
+B_pairs,5579,5579,exact,yes,yes
+B_delta,-0.029,-0.029410,last digit,yes,yes
+B_lo,-0.045,-0.044650,0.0030,yes,yes
+B_hi,-0.015,-0.014737,0.0035,yes,yes
+A_lines,1082,1082,exact,yes,yes
+A_pairs,733,733,exact,yes,yes
+A_delta,-0.051,-0.050960,last digit,yes,yes
+A_lo,-0.082,-0.081547,0.0047,yes,yes
+A_hi,-0.011,-0.011089,0.0058,yes,yes
+filler_lines,6612,6612,exact,yes,yes
+filler_pairs,14095,14095,exact,yes,yes
+filler_delta,-0.005,-0.005390,0.0202,yes,yes
+filler_lo,-0.012,-0.012208,0.0196,yes,yes
+filler_hi,0.002,0.001583,0.0205,yes,yes
+planted_lines,6612,6612,exact,yes,yes
+planted_pairs,14095,14095,exact,yes,yes
+planted_delta,-0.022,-0.022055,0.0170,yes,yes
+planted_lo,-0.029,-0.028874,0.0165,yes,yes
+planted_hi,-0.015,-0.015123,0.0180,yes,yes
+gate_filler_interval_includes_0,pass,-0.012208 to 0.001583,exact,yes,yes
+gate_planted_interval_below_0,pass,-0.015123,exact,yes,yes
+call_on_B,supported,supported,exact,yes,yes
