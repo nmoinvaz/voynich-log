@@ -274,7 +274,8 @@ def reading(manuscripts, z, lag, perms=p.PERMS):
     if r is None or not shuffled:
         return {**out, "r": r, "rho": None}
     median = statistics.median(shuffled)
-    return {**out, "r": r, "r_null_median": median, "rho": r - median}
+    return {**out, "r": r, "r_null_median": median, "rho": r - median,
+            "rho_null_q99": t.t1663.quantile(sorted(shuffled), 99) - median}
 
 
 def curve(manuscripts, z, lags=LAGS, perms=p.PERMS):
