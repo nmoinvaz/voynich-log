@@ -3,6 +3,17 @@
 Do languages gain word link when merged down by as many types as the Voynich? Measure only. This
 version is committed before any type count under the matched merge and before any link value.
 
+**Amendment** (coordinator message, after the type counts and before any link value; first version
+4df707ee):
+
+- The merge is confirmed: it drops the first and last symbol, then classes the rest.
+- Only Latin-script languages decide: at least 90% of the letters `split()` leaves are `a` to `z`.
+- The gate needs 40 of them in range, not 70 of all 77. The median and 95th percentile are theirs.
+- All 77 languages are reported beside, not deciding.
+
+The rule's text below is amended to match. "Letters" are those of the first 11,000 tokens. No
+language changes side if the whole text is used (`count.md`).
+
 ## Inputs and code
 
 - T1776 at 5b7bff98 and T1780 at 3bc0dc47. `t1776_lib`, `t1779_lib` and `t1780_lib` are imported
@@ -32,8 +43,7 @@ This is not T1780's merge, which kept the first and last glyph. The issue's text
 2. **Vowels.** `a e i o u y`, any Latin letter named "A/E/I/O/U/Y WITH ...", and dotless `ı`.
    T1768's `split()` already strips combining marks. `æ` and `œ` are "others".
 3. **Other scripts.** Their letters are none of the named ones, so every one is "others" and the
-   rest of a long word folds to one class. The rule is followed as written. A view over Latin-script
-   languages alone is reported, not deciding. A text is Latin script if over half its letters are.
+   rest of a long word folds to one class. They do not decide.
 4. **Which types.** The text's types in its first 11,000 tokens are sorted, then shuffled with
    `random.Random(seed)`, seeds 1781 to 1785. A type is merged everywhere or nowhere.
 5. **One target for every text.** Types are taken until 62.5% of them are removed, the middle of the
@@ -57,7 +67,7 @@ before any link value. Then `gate`, committed, then `score`.
 
 | Item | Bar |
 |---|---|
-| Languages reaching 60 to 65% | at least 70 of 77 |
+| Deciding languages reaching 60 to 65% | at least 40 |
 | IT2a A and B reach the range | every seed |
 | Planted Latin under the thinned matched merge | G at least 1.3 in 5 of 5 seeds |
 
@@ -68,25 +78,43 @@ Raw Latin under the same merge is printed beside the plant and is not judged. If
 
 ## Decision
 
-Over IT2a's median G in A and in B and the languages' median G:
+Over IT2a's median G in A and in B and the deciding languages' median G:
 
 | Verdict | Rule |
 |---|---|
-| supported (unlike languages at matched size) | A and B each above the languages' 95th percentile |
-| refuted | A or B at or below the languages' median |
+| supported (unlike languages at matched size) | A and B each above the deciding languages' 95th percentile |
+| refuted | A or B at or below the deciding languages' median |
 | undecided | anything else |
 
-Abstain: **undecided** if an IT2a G is undefined, if fewer than 70 languages have a G, if two runs
-differ, or if an input hash differs from those above.
+Abstain: **undecided** if an IT2a G is undefined, if fewer than 40 deciding languages have a G, if
+two runs differ, or if an input hash differs from those above.
 
 ## Not deciding
 
 - The Voynich under random classes, 5 seeds.
 - ZL3b under both merges.
-- Latin-script languages alone, and raw Latin.
+- All 77 languages, and raw Latin.
 
 ## Runs
 
 Python 3.14 standard library, one process at `nice -n 10`. Each `t1781_run.sh` step runs twice,
 with `PYTHONHASHSEED` 0 and 1, and compares the outputs byte for byte. Sets are sorted before any
 seeded shuffle.
+
+## Result of the count
+
+No link value had been computed (`count.md`). 65 of the 77 languages decide, and all 65 reach the
+range in every seed, as do IT2a A and B, ZL3b and the random classes. s is 0.66 to 0.67 for the
+Voynich.
+
+**Deciding (65):** Achuar-NT, Afrikaans, Aguaruna-NT, Albanian, Ashaninka-NT, Aukan-NT,
+Barasana-NT, Basque-NT, Cabecar-NT, Camsa-NT, Cebuano, Chamorro-PART, Creole, Croatian, Czech,
+Danish, Dinka-NT, Dutch, English, Esperanto, Estonian-PART, Ewe-NT, Finnish, French, Galela-NT,
+German, Hungarian, Icelandic, Indonesian, Jakalteko-NT, Kabyle-NT, Latvian-NT, Lithuanian,
+Malagasy, Manx-PART, Maori, Nahuatl-NT, Norwegian, Paite, Polish, Portuguese, Potawatomi-PART,
+Q'eqchi', Quichua-NT, Romani-NT, Romanian, Serbian, Shona, Shuar-NT, Slovak, Slovene, Somali,
+Spanish, Swahili-NT, Swedish, Tachelhit-NT, Tagalog, Turkish, Uma-NT, Vietnamese, Wolaytta-NT,
+Wolof-NT, Xhosa, Zarma, Zulu-NT.
+
+**Not deciding (12):** Akawaio-NT, Arabic, Armenian-PART, Bulgarian, Farsi, Greek, Hebrew,
+Lukpa-NT, Russian, Syriac-NT, Tuareg-PART, Ukranian-NT.

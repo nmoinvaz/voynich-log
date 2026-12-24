@@ -18,7 +18,7 @@ def seeds(lines, merge):
 langs = {}
 for name in counted["reach"]:
     lines = C.lines_of(name)
-    langs[name] = dict(seeds(lines, C.language_merge), latin_script=counted["languages"][name]["latin_script"])
+    langs[name] = dict(seeds(lines, C.language_merge), deciding=counted["languages"][name]["deciding"])
     assert all(c["share"] == counted["languages"][name]["seeds"][s]["share"] for s, c in langs[name]["seeds"].items())
     print(name, file=sys.stderr, flush=True)
 voynich = {k: seeds(vms[k], C.voynich_merge) for k in vms}
@@ -29,11 +29,11 @@ for k in vms:
     dealt[k] = dict(seeds=cells, median=None if None in g else statistics.median(g))
 
 
-def pool(latin_only=False):
-    return [v["median"] for v in langs.values() if v["median"] is not None and (v["latin_script"] or not latin_only)]
+def pool(deciding_only=True):
+    return [v["median"] for v in langs.values() if v["median"] is not None and (v["deciding"] or not deciding_only)]
 
 
-defined, latin = pool(), pool(True)
+defined, every = pool(), pool(False)
 undefined = [n for n, v in langs.items() if v["median"] is None]
 med, top = statistics.median(defined), T.p95(defined)
 result = C.verdict([voynich[k]["median"] for k in ("IT A", "IT B")], defined)
@@ -58,23 +58,23 @@ def above(g, values):
 head = ["| Text | Removed | Link before | Median link after | Median G | G over 5 seeds |",
         "|---|---:|---:|---:|---:|---|"]
 md = ["# T1781 scores\n", f"Verdict under the plan: **{result}**.\n",
-      f"Languages with a G: {len(defined)}. Undefined: {', '.join(undefined) or 'none'}. Median of their median G "
-      f"{med:.4f}; 95th percentile {top:.4f}.\n", "## Deciding: IT2a\n",
+      f"Deciding languages with a G: {len(defined)}. Undefined: {', '.join(undefined) or 'none'}. Median of their "
+      f"median G {med:.4f}; 95th percentile {top:.4f}.\n", "## Deciding: IT2a\n",
       "| Section | Median G | Above the 95th percentile | At or below the median | Languages at or above it |",
       "|---|---:|---|---|---:|"]
 for k in ("IT A", "IT B"):
     g = voynich[k]["median"]
     md.append(f"| {k} | {fmt(g)} | {'yes' if g > top else 'no'} | {'yes' if g <= med else 'no'} "
               f"| {above(g, defined)} of {len(defined)} |")
-md += ["\n## Latin-script languages only (not deciding)\n",
-       f"{len(latin)} languages. Median {statistics.median(latin):.4f}; 95th percentile {T.p95(latin):.4f}. "
-       + " ".join(f"{k}: {above(voynich[k]['median'], latin)} at or above." for k in ("IT A", "IT B")),
+md += ["\n## All languages in range (not deciding)\n",
+       f"{len(every)} languages. Median {statistics.median(every):.4f}; 95th percentile {T.p95(every):.4f}. "
+       + " ".join(f"{k}: {above(voynich[k]['median'], every)} at or above." for k in ("IT A", "IT B")),
        "\n## Voynich (ZL3b and the random classes are not deciding)\n", *head]
 md += [row(k, v) for k, v in voynich.items()]
 md += [row(f"{k}, random classes", v) for k, v in dealt.items()]
 ranked = sorted(langs, key=lambda n: (langs[n]["median"] is None, -(langs[n]["median"] or 0), n))
 md += ["\n## Languages in range, highest median G first\n", *head]
-md += [row(n + ("" if langs[n]["latin_script"] else " (not Latin script)"), langs[n]) for n in ranked]
+md += [row(n + ("" if langs[n]["deciding"] else " (not deciding)"), langs[n]) for n in ranked]
 C.write("score", dict(verdict=result, median=med, p95=top, undefined=undefined, voynich=voynich, dealt=dealt,
                       languages=langs), md)
 print("\n".join(md[:30]))

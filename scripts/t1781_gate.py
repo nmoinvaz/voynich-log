@@ -15,7 +15,9 @@ for s in C.PICKS:
                      planted_ok=planted["G"] is not None and planted["G"] >= C.N.BAR))
 passed = sum(r["planted_ok"] for r in rows)
 ok = passed == len(C.PICKS)
-md = ["# T1781 gate\n", f"Languages in range: {len(counted['reach'])} of 77 (needed {C.MINLANG}).\n",
+reach = sum(n in counted["reach"] for n in counted["deciding"])
+md = ["# T1781 gate\n",
+      f"Deciding languages in range: {reach} of {len(counted['deciding'])} (needed {C.MINLANG}).\n",
       "| Seed | Text | Removed | Link before | Link after | G | Bar | Result |", "|---:|---|---:|---:|---:|---:|---|---|"]
 for r in rows:
     for key, label, bar in (("planted", "planted Latin", "at least 1.3"), ("raw", "raw Latin", "not judged")):

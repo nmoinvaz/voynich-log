@@ -8,7 +8,8 @@ T, N = M.T, M.N
 OUT = T.ROOT / "results/t1781"
 PICKS = (1781, 1782, 1783, 1784, 1785)
 TARGET_NUM, TARGET_DEN = 5, 8  # 62.5%, the middle of the range
-MINLANG, DEAL = 70, 20000
+MINLANG, DEAL = 40, 20000
+AZ_MIN = .90  # a language decides if at least this share of its letters is a to z
 VOWELS = "aeiouy"
 
 
@@ -76,9 +77,10 @@ def lines_of(name):
     return T.nine(T.words_of(name))
 
 
-def latin_script(lines):
+def az_share(lines):
+    """Share of a language's letters, as split() leaves them, that are a to z."""
     letters = [c for l in T.take(lines) for w in l for c in w]
-    return sum(unicodedata.name(c, "").startswith("LATIN") for c in letters) / len(letters) > .5
+    return sum("a" <= c <= "z" for c in letters) / len(letters)
 
 
 def planted_latin(words, seed):
@@ -90,7 +92,7 @@ def glyphs_of(vms, edition):
 
 
 def verdict(voynich, langs):
-    """voynich: IT2a median G of A and B; langs: every defined language median G."""
+    """voynich: IT2a median G of A and B; langs: every defined median G of the deciding languages."""
     if any(g is None for g in voynich) or len(langs) < MINLANG: return "undecided"
     if all(g > T.p95(langs) for g in voynich): return "supported"
     if any(g <= T.statistics.median(langs) for g in voynich): return "refuted"
@@ -121,8 +123,9 @@ def self_test():
     long = [("q", c, "y") for c in "aoilrsnm"] + [("a", c) for c in "bcdfg"]  # 13 types, at most 7 removed
     p = pick([long], voynich_merge, 1781)
     assert p["k"] == 13 and p["share"] == 7 / 13 and not p["ok"]
-    assert latin_script([[("a", "b")]]) and not latin_script([[("а", "б")]])
+    assert az_share([[("a", "b")]]) == 1 and az_share([[("а", "б")]]) == 0
+    assert az_share([[tuple("abcdefghø")]]) == 8 / 9 and az_share([[tuple("abcdefghiø")]]) == AZ_MIN
     langs = [i / 100 for i in range(101)]
     assert verdict([.96, 1.0], langs) == "supported" and verdict([.96, .5], langs) == "refuted"
     assert verdict([.96, .9], langs) == "undecided" and verdict([None, 1.0], langs) == "undecided"
-    assert verdict([.96, 1.0], langs[:69]) == "undecided"
+    assert verdict([.96, 1.0], langs[:39]) == "undecided"
