@@ -1,0 +1,30 @@
+row,own,target,tolerance,pass
+pairs A acrostic,994,1028,0,fail
+MI A acrostic,0.4137,0.4298,0,fail
+null A acrostic,0.3409,0.3523,0.00286,fail
+z A acrostic,6.55,6.71,1.218,pass
+pairs B acrostic,1304,1345,0,fail
+MI B acrostic,0.3989,0.3843,0,fail
+null B acrostic,0.3138,0.309,0.00232,fail
+z B acrostic,9.49,7.7,1.571,fail
+pairs A telestich,812,839,0,fail
+MI A telestich,0.4071,0.4055,0,fail
+null A telestich,0.4057,0.4111,0.00323,fail
+z A telestich,0.11,-0.45,0.265,fail
+pairs B telestich,1050,1101,0,fail
+MI B telestich,0.4246,0.415,0,fail
+null B telestich,0.4202,0.4087,0.00259,fail
+z B telestich,0.44,0.65,0.277,pass
+planted z A clean acrostic,18.46,21.71,14.215,pass
+planted z A clean telestich,19.71,21.71,12.533,pass
+planted z A unch20 acrostic,8.46,10.84,10.565,pass
+planted z A unch20 telestich,9.78,12.52,10.111,pass
+planted z B clean acrostic,25.09,26.52,17.649,pass
+planted z B clean telestich,24.37,25.22,14.744,pass
+planted z B unch20 acrostic,12.57,13.01,15.945,pass
+planted z B unch20 telestich,12.37,10.96,11.941,pass
+planted gate all>=3,pass,pass,-,pass
+neg count>=3 acrostic,0/20,1/20,5.39,pass
+neg gate <=2/20 acrostic,0/20,<=2/20,-,pass
+neg count>=3 telestich,0/20,0/20,3.86,pass
+neg gate <=2/20 telestich,0/20,<=2/20,-,pass

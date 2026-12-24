@@ -1,0 +1,49 @@
+loader,row,own,target,tolerance,pass
+del,planted z A acrostic 0,20.42,21.71,-,z>=3
+del,planted z A acrostic 0.2,10.10,10.84,-,z>=3
+del,pairs A acrostic,1027,1028,0,fail
+del,MI A acrostic,0.4248,0.4298,0,fail
+del,null A acrostic,0.3474,0.3523,0.00292,fail
+del,z A acrostic,6.83,6.71,1.243,pass
+del,planted z B acrostic 0,26.11,26.52,-,z>=3
+del,planted z B acrostic 0.2,14.02,13.01,-,z>=3
+del,pairs B acrostic,1351,1345,0,fail
+del,MI B acrostic,0.3906,0.3843,0,fail
+del,null B acrostic,0.3096,0.309,0.00239,pass
+del,z B acrostic,8.75,7.7,1.501,pass
+del,planted z A telestich 0,20.42,21.71,-,z>=3
+del,planted z A telestich 0.2,12.29,12.52,-,z>=3
+del,pairs A telestich,842,839,0,fail
+del,MI A telestich,0.4013,0.4055,0,fail
+del,null A telestich,0.4045,0.4111,0.00318,fail
+del,z A telestich,-0.26,-0.45,0.266,pass
+del,planted z B telestich 0,24.63,25.22,-,z>=3
+del,planted z B telestich 0.2,12.42,10.96,-,z>=3
+del,pairs B telestich,1103,1101,0,fail
+del,MI B telestich,0.4214,0.415,0,fail
+del,null B telestich,0.4163,0.4087,0.00256,fail
+del,z B telestich,0.51,0.65,0.279,pass
+keep,planted z A acrostic 0,21.71,21.71,-,z>=3
+keep,planted z A acrostic 0.2,10.84,10.84,-,z>=3
+keep,pairs A acrostic,1028,1028,0,pass
+keep,MI A acrostic,0.4298,0.4298,0,pass
+keep,null A acrostic,0.3523,0.3523,0.00297,pass
+keep,z A acrostic,6.71,6.71,1.232,pass
+keep,planted z B acrostic 0,26.52,26.52,-,z>=3
+keep,planted z B acrostic 0.2,13.01,13.01,-,z>=3
+keep,pairs B acrostic,1345,1345,0,pass
+keep,MI B acrostic,0.3843,0.3843,0,pass
+keep,null B acrostic,0.3090,0.309,0.00252,pass
+keep,z B acrostic,7.70,7.7,1.406,pass
+keep,planted z A telestich 0,21.71,21.71,-,z>=3
+keep,planted z A telestich 0.2,12.52,12.52,-,z>=3
+keep,pairs A telestich,839,839,0,pass
+keep,MI A telestich,0.4055,0.4055,0,pass
+keep,null A telestich,0.4111,0.4111,0.00321,pass
+keep,z A telestich,-0.45,-0.45,0.270,pass
+keep,planted z B telestich 0,25.22,25.22,-,z>=3
+keep,planted z B telestich 0.2,10.96,10.96,-,z>=3
+keep,pairs B telestich,1101,1101,0,pass
+keep,MI B telestich,0.4150,0.415,0,pass
+keep,null B telestich,0.4087,0.4087,0.00247,pass
+keep,z B telestich,0.65,0.65,0.284,pass

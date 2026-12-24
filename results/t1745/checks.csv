@@ -1,0 +1,40 @@
+pass_scope,row,own,target,tolerance,result,source
+deciding,planted z A acrostic 0,21.71,21.71,-,pass,scripts/t1745_reviewed.py
+deciding,planted z A acrostic 0.2,10.84,10.84,-,pass,scripts/t1745_reviewed.py
+deciding,pairs A acrostic,1028,1028,0,pass,scripts/t1745_reviewed.py
+deciding,MI A acrostic,0.4298,0.4298,0,pass,scripts/t1745_reviewed.py
+deciding,null A acrostic,0.3523,0.3523,0.00297,pass,scripts/t1745_reviewed.py
+deciding,z A acrostic,6.71,6.71,1.232,pass,scripts/t1745_reviewed.py
+deciding,planted z B acrostic 0,26.52,26.52,-,pass,scripts/t1745_reviewed.py
+deciding,planted z B acrostic 0.2,13.01,13.01,-,pass,scripts/t1745_reviewed.py
+deciding,pairs B acrostic,1345,1345,0,pass,scripts/t1745_reviewed.py
+deciding,MI B acrostic,0.3843,0.3843,0,pass,scripts/t1745_reviewed.py
+deciding,null B acrostic,0.3090,0.309,0.00252,pass,scripts/t1745_reviewed.py
+deciding,z B acrostic,7.70,7.7,1.406,pass,scripts/t1745_reviewed.py
+deciding,planted z A telestich 0,21.71,21.71,-,pass,scripts/t1745_reviewed.py
+deciding,planted z A telestich 0.2,12.52,12.52,-,pass,scripts/t1745_reviewed.py
+deciding,pairs A telestich,839,839,0,pass,scripts/t1745_reviewed.py
+deciding,MI A telestich,0.4055,0.4055,0,pass,scripts/t1745_reviewed.py
+deciding,null A telestich,0.4111,0.4111,0.00321,pass,scripts/t1745_reviewed.py
+deciding,z A telestich,-0.45,-0.45,0.270,pass,scripts/t1745_reviewed.py
+deciding,planted z B telestich 0,25.22,25.22,-,pass,scripts/t1745_reviewed.py
+deciding,planted z B telestich 0.2,10.96,10.96,-,pass,scripts/t1745_reviewed.py
+deciding,pairs B telestich,1101,1101,0,pass,scripts/t1745_reviewed.py
+deciding,MI B telestich,0.4150,0.415,0,pass,scripts/t1745_reviewed.py
+deciding,null B telestich,0.4087,0.4087,0.00247,pass,scripts/t1745_reviewed.py
+deciding,z B telestich,0.65,0.65,0.284,pass,scripts/t1745_reviewed.py
+deciding,planted all printed A acrostic 0,"1044 0.6815 0.3340 21.71","1044 0.6815 0.334 21.71",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed A acrostic 0.2,"1033 0.5014 0.3371 10.84","1033 0.5014 0.3371 10.84",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed B acrostic 0,"1456 0.5708 0.2606 26.52","1456 0.5708 0.2606 26.52",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed B acrostic 0.2,"1420 0.4062 0.2602 13.01","1420 0.4062 0.2602 13.01",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed A telestich 0,"1044 0.6815 0.3340 21.71","1044 0.6815 0.334 21.71",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed A telestich 0.2,"1022 0.5151 0.3369 12.52","1022 0.5151 0.3369 12.52",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed B telestich 0,"1428 0.4604 0.2253 25.22","1428 0.4604 0.2253 25.22",0,pass,scripts/t1745_reviewed.py
+deciding,planted all printed B telestich 0.2,"1380 0.3483 0.2393 10.96","1380 0.3483 0.2393 10.96",0,pass,scripts/t1745_reviewed.py
+deciding,planted gate all 8 z>=3,pass,pass,-,pass,scripts/t1745_reviewed.py
+negative (stand-in scribe),neg count>=3 acrostic,0/20,1/20,5.39,pass,scripts/t1745_recount.py
+negative (stand-in scribe),neg gate <=2/20 acrostic,0/20,<=2/20,-,pass,scripts/t1745_recount.py
+negative (stand-in scribe),neg count>=3 telestich,0/20,0/20,3.86,pass,scripts/t1745_recount.py
+negative (stand-in scribe),neg gate <=2/20 telestich,0/20,<=2/20,-,pass,scripts/t1745_recount.py
+not run,negatives with the T310 scribe (max z 3.93 and 2.61),-,-,-,undecided (fabriquer modules in research/2026-12-19-fabrication absent),scripts/t316_acrostic.py:75
+not deciding,loader with braces deleted: pairs A acrostic,1027,1028,0,fail (not the loader that produced the logged values),scripts/t1745_reviewed.py
