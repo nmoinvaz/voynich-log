@@ -1,0 +1,62 @@
+row,quantity,mine,target,tolerance,result,source
+T850 IT2a parity0 (deciding),pages,12,12,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),paragraphs,18,18,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),pairs,112,112,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),S,2.911,2.911,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),E,3.832,3.832,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),reduction%,24.05,24.05,exact,pass,results/t850/README.md:13
+T850 IT2a parity0 (deciding),p,0.0001,0.0001,tol 0.00045,pass,results/t850/README.md:13
+T850 IT2a parity1 (descriptive),pages,12,12,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),paragraphs,17,17,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),pairs,100,100,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),S,2.930,2.930,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),E,3.591,3.591,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),reduction%,18.40,18.40,exact,pass,results/t850/README.md:15
+T850 IT2a parity1 (descriptive),p,0.0001,0.0001,tol 0.00045,pass,results/t850/README.md:15
+T850 ZL3b parity0 (deciding),pages,12,12,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),paragraphs,18,18,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),pairs,114,114,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),S,2.816,2.816,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),E,3.802,3.802,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),reduction%,25.93,25.93,exact,pass,results/t850/README.md:14
+T850 ZL3b parity0 (deciding),p,0.0001,0.0001,tol 0.00045,pass,results/t850/README.md:14
+T850 ZL3b parity1 (descriptive),pages,12,12,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),paragraphs,18,18,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),pairs,108,108,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),S,2.880,2.880,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),E,3.523,3.523,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),reduction%,18.27,18.27,exact,pass,results/t850/README.md:16
+T850 ZL3b parity1 (descriptive),p,0.0002,0.0001,tol 0.00062,pass,results/t850/README.md:16
+T850 gate IT2a independent,calls/100,4,2,tol 10.13 calls; bar <=10,pass,results/t850/README.md:13
+T850 gate IT2a one-step,calls/100,3,0,tol 8.38 calls; bar <=10,pass,results/t850/README.md:13
+T850 gate IT2a slow plant,calls/100,100,99,tol 6.10 calls; bar >=80,pass,results/t850/README.md:13
+T850 gate ZL3b independent,calls/100,0,4,tol 9.29 calls; bar <=10,pass,results/t850/README.md:14
+T850 gate ZL3b one-step,calls/100,1,0,tol 6.10 calls; bar <=10,pass,results/t850/README.md:14
+T850 gate ZL3b slow plant,calls/100,99,100,tol 6.10 calls; bar >=80,pass,results/t850/README.md:14
+T850 structure,no adjacent retained lines,1,1,exact,pass,results/t850/plan.md:0
+T841 ZL3b pooled,paragraphs,258,258,exact,pass,results/t841/README.md:14
+T841 ZL3b pooled,pairs,1628,1628,exact,pass,results/t841/README.md:14
+T841 ZL3b pooled,S,2.916,2.916,exact,pass,results/t841/README.md:14
+T841 ZL3b pooled,E,4.411,4.411,exact,pass,results/t841/README.md:14
+T841 ZL3b pooled,reduction%,33.89,33.89,exact,pass,results/t841/README.md:14
+T841 ZL3b pooled,short omitted,452,452,exact,pass,results/t841/README.md:0
+T841 ZL3b pooled,empty omitted,0,0,exact,pass,results/t841/README.md:0
+T849 ZL3b clear,pages,23,23,exact,pass,results/t849/README.md:29
+T849 ZL3b clear,paragraphs,47,47,exact,pass,results/t849/README.md:29
+T849 ZL3b clear,pairs,341,341,exact,pass,results/t849/README.md:29
+T849 ZL3b clear,S,2.692,2.692,exact,pass,results/t849/README.md:29
+T849 ZL3b clear,E,3.507,3.507,exact,pass,results/t849/README.md:29
+T849 ZL3b clear,reduction%,23.23,23.23,exact,pass,results/t849/README.md:29
+T841 IT2a pooled,paragraphs,258,258,exact,pass,results/t841/README.md:15
+T841 IT2a pooled,pairs,1588,1588,exact,pass,results/t841/README.md:15
+T841 IT2a pooled,S,2.938,2.936,exact,fail,results/t841/README.md:15
+T841 IT2a pooled,E,4.457,4.455,exact,fail,results/t841/README.md:15
+T841 IT2a pooled,reduction%,34.07,34.10,exact,fail,results/t841/README.md:15
+T841 IT2a pooled,short omitted,486,486,exact,pass,results/t841/README.md:0
+T841 IT2a pooled,empty omitted,0,0,exact,pass,results/t841/README.md:0
+T849 IT2a clear,pages,23,23,exact,pass,results/t849/README.md:33
+T849 IT2a clear,paragraphs,48,48,exact,pass,results/t849/README.md:33
+T849 IT2a clear,pairs,339,339,exact,pass,results/t849/README.md:33
+T849 IT2a clear,S,2.770,2.770,exact,pass,results/t849/README.md:33
+T849 IT2a clear,E,3.535,3.535,exact,pass,results/t849/README.md:33
+T849 IT2a clear,reduction%,21.65,21.65,exact,pass,results/t849/README.md:33
