@@ -74,3 +74,8 @@ those above.
 Python 3.14 standard library, one process at `nice -n 10`. `scripts/t1779_run.sh count`, then
 `gate`, then `score`. Each runs its step twice, with `PYTHONHASHSEED` 0 and 1, and compares the
 outputs byte for byte. The type counts use sets, and only their sizes are read.
+
+## Result of the count
+
+No merge is in range: (a) removes 25.6% and 25.7% of types in A and B, (b) 20.7% and 21.9%, (c)
+42.6% and 41.5% (`count.md`). **control-failed.** No gate or score run, and no link value.

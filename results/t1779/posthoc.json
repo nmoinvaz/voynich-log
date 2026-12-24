@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "side": "interior",
+   "merge": "drop the second and second-to-last glyphs",
+   "shares": {
+    "A": 0.4464064436183395,
+    "B": 0.451214809101427
+   }
+  },
+  {
+   "side": "interior",
+   "merge": "3 classes, then collapse equal neighbors",
+   "shares": {
+    "A": 0.6768897149938042,
+    "B": 0.6799074431160818
+   }
+  },
+  {
+   "side": "interior",
+   "merge": "one class for every interior glyph",
+   "shares": {
+    "A": 0.7419454770755887,
+    "B": 0.7539529502506749
+   }
+  },
+  {
+   "side": "interior",
+   "merge": "drop every interior glyph",
+   "shares": {
+    "A": 0.926270136307311,
+    "B": 0.9240262244504435
+   }
+  },
+  {
+   "side": "edge",
+   "merge": "twin step only",
+   "shares": {
+    "A": 0.1483890954151177,
+    "B": 0.174315464712688
+   }
+  },
+  {
+   "side": "edge",
+   "merge": "drop the first glyph",
+   "shares": {
+    "A": 0.3844485749690211,
+    "B": 0.3528731199382954
+   }
+  },
+  {
+   "side": "edge",
+   "merge": "drop the last glyph",
+   "shares": {
+    "A": 0.25216852540272616,
+    "B": 0.19051291939838022
+   }
+  },
+  {
+   "side": "edge",
+   "merge": "drop both ends",
+   "shares": {
+    "A": 0.5582403965303593,
+    "B": 0.5044350173544158
+   }
+  }
+ ]
+}
