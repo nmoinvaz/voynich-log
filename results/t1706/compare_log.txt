@@ -1,0 +1,21 @@
+IT2a (3833, 25726, []) GC2a (3840, 27284, [])
+e {'rho': 0.23012417352039993, 'p': 0.6495350464953504, 'q': 0.3247675232476752, 'p_absolute': 0.3247675232476752, 'null_mean_rho': 0.1979158169985899, 'null_mean_of_rho': 0.19679144492823739, 'sd': 0.07330991811418248, 'lo': 0.05628124496049024, 'hi': 0.34107402031930334, 'n': 53}
+i {'rho': 0.13830786305814047, 'p': 0.25177482251774824, 'q': 0.12588741125887412, 'p_absolute': 0.8745125487451255, 'null_mean_rho': 0.23974246742527522, 'null_mean_of_rho': 0.23785429010501147, 'sd': 0.0857470532599782, 'lo': 0.07026380944249977, 'hi': 0.40186117988559716, 'n': 52}
+t1663 {'rho': 0.4754878245444283, 'p': 0.6505349465053495, 'q': 0.32526747325267474, 'p_absolute': 0.6755324467553244, 'null_mean_rho': 0.5094828108907741, 'null_mean_of_rho': 0.5066266650540235, 'sd': 0.06365367884246616, 'lo': 0.38542170617642313, 'hi': 0.6336074826640864, 'n': 53}
+IT2a forecast {'p01': 1000, 'p05': 1000, 'p_max': 0.007599240075992401, 'rho_min': 0.5366069988711498, 'rho_median': 0.8034994355749073, 'rho_max': 0.9256571520722464}
+IT2a control {'p01': 20, 'p05': 20, 'p_max': 0.00019998000199980003, 'rho_min': 0.7459280761167554, 'rho_median': 0.8226898887276246, 'rho_max': 0.8889695210449927}
+IT2a null arm {'p01': 0, 'p05': 0, 'p_max': 0.8407159284071593, 'rho_min': -0.16602160941783586, 'rho_median': -0.04418642154491212, 'rho_max': 0.21391711014352527}
+GC2a forecast {'p01': 264, 'p05': 264, 'p_max': 0.43275672432756723, 'rho_min': 0.5799648391442048, 'rho_median': 0.7835658852429557, 'rho_max': 0.9877149190004705}
+unstated ('GC2a forecast with no language page minimum (asked by the issue)', 'minimum 3', 'no minimum', 'GC2a forecast copies p<.01 of 1000', 264, 264)
+unstated ('language page minimum (not in the task rule)', 'minimum 3', 'no minimum, |rho| clamped under 1', 'IT2a pooled rho', 0.2393, 0.7178)
+unstated ('language page minimum (not in the task rule)', 'minimum 3', 'no minimum, |rho| clamped under 1', 'IT2a two-sided p', 0.6143, 0.6143)
+unstated ('language page minimum (not in the task rule)', 'minimum 3', 'no minimum, |rho| clamped under 1', 'IT2a forecast copies p<.01 of 1000', 1000, 1000)
+unstated ("language A in GC2a (recount's addition, forecast only)", 'A kept', 'B pages only', 'GC2a forecast copies p<.01 of 1000', 264, 1000)
+unstated ('Fisher z when |rho| is 1', 'atanh of dot/(nx ny) in floating point', 'rho clamped to 1-1e-16', 'GC2a forecast copies p<.01 of 1000', 264, 264)
+unstated ('null mean', 'tanh of the mean z', 'mean of rho', 'IT2a null mean', 0.2816, 0.2798)
+unstated ("two-sided p (T1686 plan's choice)", 'twice the smaller tail', 'share at or beyond |rho|', 'IT2a p', 0.6143, 0.6935)
+unstated ('page order fed to the shuffles', 'page ids sorted', 'file order', 'IT2a p', 0.6143, 0.6061)
+unstated ('base odds of the rejection draw', 'intercept giving K expected', 'K/(N-K)', 'IT2a forecast largest p', 0.0076, 0.0072)
+unstated ('standardizing words per line', 'population sd over all 55 scored pages', 'sample sd', 'IT2a forecast largest p', 0.0076, 0.011)
+unstated ('standardizing words per line', 'population sd over all 55 scored pages', 'B pages only', 'IT2a forecast largest p', 0.0076, 0.0002)
+checks 74 deciding 14 failed []

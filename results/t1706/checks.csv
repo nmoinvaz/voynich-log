@@ -1,0 +1,75 @@
+number,deciding,target,own,tolerance,match,target_file
+IT2a kept lines,no,3833,3833,exact,yes,results/t1639/pairs.md
+IT2a mid-line tokens,no,25726,25726,exact,yes,results/t1639/pairs.md
+IT2a twin words with a count mismatch,no,0,0,exact,yes,
+IT2a pages with full lines whose line or word count differs,no,0,0,exact,yes,results/t1686/sizes_IT2a.json
+IT2a scored pages that differ,no,0,0,exact,yes,results/t1686/sizes_IT2a.json
+IT2a summed V differing by over 1e-9,no,0,0,exact,yes,results/t1686/sizes_IT2a.json
+GC2a kept lines,no,3840,3840,exact,yes,results/t1639/pairs.md
+GC2a mid-line tokens,no,27284,27284,exact,yes,results/t1639/pairs.md
+GC2a twin words with a count mismatch,no,0,0,exact,yes,
+GC2a pages with full lines whose line or word count differs,no,0,0,exact,yes,results/t1686/sizes_GC2a.json
+GC2a scored pages that differ,no,0,0,exact,yes,results/t1686/sizes_GC2a.json
+GC2a summed V differing by over 1e-9,no,0,0,exact,yes,results/t1686/sizes_GC2a.json
+IT2a cells,no,177,177,exact,yes,results/t1679/README.md
+IT2a pages with a cell,no,109,109,exact,yes,results/t1686/README.md
+IT2a pages under summed V 4,no,53,53,exact,yes,
+IT2a pages under 4 full lines,no,1,1,exact,yes,
+IT2a scored pages,no,55,55,exact,yes,
+IT2a scored pages in language A,no,2,2,exact,yes,
+GC2a scored pages in language A,no,4,4,exact,yes,
+pages in pooled rho,yes,53,53,exact,yes,results/t1686/score_IT2a.json
+pooled rho,yes,0.239,0.239316,0.0005,yes,results/t1686/README.md
+null mean rho,yes,0.282,0.281612,0.004814,yes,results/t1686/README.md
+two-sided p,yes,0.614,0.614339,0.052692,yes,results/t1686/README.md
+pooled rho to 1e-9,no,0.23931623931623935,0.23931623931623935,1e-09,yes,results/t1686/score_IT2a.json
+pooled p to 1e-9,no,0.6143385661433857,0.6143385661433857,1e-09,yes,results/t1686/score_IT2a.json
+pooled p_absolute to 1e-9,no,0.6935306469353064,0.6935306469353064,1e-09,yes,results/t1686/score_IT2a.json
+pooled null_mean_rho to 1e-9,no,0.28161213205800584,0.28161213205800584,1e-09,yes,results/t1686/score_IT2a.json
+pooled null_rho_2.5 to 1e-9,no,0.13288179325915175,0.13288179325915175,1e-09,yes,results/t1686/score_IT2a.json
+pooled null_rho_97.5 to 1e-9,no,0.43049508143847764,0.43049508143847764,1e-09,yes,results/t1686/score_IT2a.json
+e pages,no,53,53,exact,yes,results/t1686/README.md
+e rho,no,0.23,0.230124,0.0005,yes,
+e null mean rho,no,0.198,0.197916,0.004647,yes,
+e null 2.5%,no,0.056,0.056281,0.0005,yes,
+e null 97.5%,no,0.341,0.341074,0.0005,yes,
+e two-sided p,yes,0.65,0.649535,0.053481,yes,results/t1686/README.md
+i pages,no,52,52,exact,yes,results/t1686/README.md
+i rho,no,0.138,0.138308,0.0005,yes,
+i null mean rho,no,0.24,0.239742,0.005351,yes,
+i null 2.5%,no,0.07,0.070264,0.0005,yes,
+i null 97.5%,no,0.402,0.401861,0.0005,yes,
+i two-sided p,yes,0.252,0.251775,0.03803,yes,results/t1686/README.md
+t1663 pages,no,53,53,exact,yes,results/t1686/README.md
+t1663 rho,no,0.475,0.475488,0.0005,yes,
+t1663 null mean rho,no,0.509,0.509483,0.004101,yes,
+t1663 null 2.5%,no,0.385,0.385422,0.0005,yes,
+t1663 null 97.5%,no,0.634,0.633607,0.0005,yes,
+t1663 two-sided p,no,0.651,0.650535,0.053502,yes,results/t1686/README.md
+bath mean words per full line,no,8.6,8.642181,0.05,yes,
+bath mean run score,no,-1.3,-1.276394,0.05,yes,
+recipe mean words per full line,no,10.9,10.934601,0.05,yes,
+recipe mean run score,no,1.5,1.507972,0.05,yes,
+forecast copies p<.01,yes,1000,1000,4.5,yes,results/t1686/forecast_IT2a.json
+forecast gate,yes,pass,pass,exact,yes,
+control copies p<.01,yes,20,20,4.36,yes,results/t1686/control_IT2a.json
+control gate,yes,pass,pass,exact,yes,
+null arm copies p<.01,yes,0,0,4.36,yes,results/t1686/null_arm_IT2a.json
+null arm copies p<.05,no,0,0,exact,yes,
+forecast p_max to 1e-9,no,0.007599240075992401,0.007599240075992401,1e-09,yes,results/t1686/forecast_IT2a.json
+forecast rho_min to 1e-9,no,0.5366069988711498,0.5366069988711498,1e-09,yes,results/t1686/forecast_IT2a.json
+forecast rho_median to 1e-9,no,0.8034994355749073,0.8034994355749073,1e-09,yes,results/t1686/forecast_IT2a.json
+forecast rho_max to 1e-9,no,0.9256571520722464,0.9256571520722464,1e-09,yes,results/t1686/forecast_IT2a.json
+forecast largest p,no,0.0076,0.007599,5e-05,yes,
+control largest p,no,0.0002,0.0002,5e-05,yes,
+median planted rho,no,0.8,0.803499,0.005,yes,
+control draws differing by over 1e-9,no,0,0,exact,yes,results/t1686/control_IT2a.json
+null arm draws differing by over 1e-9,no,0,0,exact,yes,results/t1686/null_arm_IT2a.json
+GC2a forecast copies p<.01,yes,264,264,79.35,yes,results/t1686/forecast_GC2a.json
+GC2a forecast gate,yes,fail,fail,exact,yes,
+GC2a forecast p_max to 1e-9,no,0.43275672432756723,0.43275672432756723,1e-09,yes,results/t1686/forecast_GC2a.json
+GC2a forecast rho_min to 1e-9,no,0.5799648391442048,0.5799648391442048,1e-09,yes,results/t1686/forecast_GC2a.json
+GC2a forecast rho_median to 1e-9,no,0.7835658852429557,0.7835658852429557,1e-09,yes,results/t1686/forecast_GC2a.json
+GC2a forecast rho_max to 1e-9,no,0.9877149190004705,0.9877149190004705,1e-09,yes,results/t1686/forecast_GC2a.json
+GC2a share of permutations keeping the 4 A pages in order,no,0.16,0.1615,0.005,yes,results/t1686/gc2a_forecast_why.json
+call,yes,refuted,refuted,exact,yes,
