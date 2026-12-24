@@ -1,6 +1,6 @@
 #!/bin/sh
 # Run one step; size and forecast run as two processes and are then merged.
-# Usage: t1764_run.sh counts|size|forecast|control|score DL OUT SCRATCH
+# Usage: t1764_run.sh counts|size|forecast|bisect|control|score DL OUT SCRATCH
 set -eu
 phase=$1 dl=$2 out=$3 scratch=$4
 script=$(dirname "$0")/t1764_carry.py
@@ -18,7 +18,7 @@ size | forecast)
     wait "$second"
     run merge "$phase" "$out" "$scratch"
     ;;
-counts | control | score) run "$phase" "$dl" "$out" ;;
+counts | bisect | control | score) run "$phase" "$dl" "$out" ;;
 *)
     echo "unknown step: $phase" >&2
     exit 2

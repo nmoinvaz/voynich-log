@@ -7,6 +7,7 @@ Usage: t1764_carry.py check
        t1764_carry.py size DL OUT PART SCRATCH      then  t1764_carry.py merge size OUT SCRATCH
        t1764_carry.py forecast DL OUT PART SCRATCH  then  t1764_carry.py merge forecast OUT SCRATCH
        t1764_carry.py control DL OUT
+       t1764_carry.py bisect DL OUT              only after a forecast that missed
        t1764_carry.py score DL OUT
 """
 import hashlib
@@ -283,6 +284,31 @@ def merge(step, out, scratch):
     t.dump(out, f"{step}.json", data)
 
 
+def least_rho(power, low, high):
+    """The least lag-one value, to .01, at which power(rho) reaches NEED_COPIES, and every value tried.
+
+    `low` is a value that missed. None if `high` misses too."""
+    tried = [(high, power(high))]
+    if tried[0][1] < NEED_COPIES:
+        return None, tried
+    while round(high - low, 2) > 0.01:
+        mid = round((low + high) / 2, 2)
+        tried.append((mid, power(mid)))
+        low, high = (low, mid) if tried[-1][1] >= NEED_COPIES else (mid, high)
+    return high, tried
+
+
+def bisect(dl, out):
+    if t.load_json(out, "forecast.json")["pass"]:
+        raise SystemExit("the forecast passed")
+    corpus, contrast = committed(dl, out)
+    plant = corpus.planter()
+    rho, tried = least_rho(lambda r: copies_below(corpus, contrast, plant, r, FORECAST_SEED, COPIES, True),
+                           RHO, 0.99)
+    t.dump(out, "bisect.json", {"need": NEED_COPIES, "copies": COPIES, "lag_one_for_need": rho,
+                                "tried": [{"rho": r, "below_alpha": n} for r, n in tried]})
+
+
 def control(dl, out):
     p.gates(out, ("size", "forecast"))
     corpus, contrast = committed(dl, out)
@@ -403,6 +429,9 @@ def check():
     assert set(writer_leans(corpus)) == {"A/writer 1", "A/writer 2", "B/writer 1", "B/writer 2"}
     assert premise(corpus.books) == (200, 38)
     assert change_by_writers(corpus, z)["1-2"]["pairs"] == 38
+    rho, tried = least_rho(lambda r: 1000 if r >= 0.62 else 900, 0.43, 0.99)
+    assert rho == 0.62 and tried[0] == (0.99, 1000), (rho, tried)
+    assert least_rho(lambda r: 0, 0.43, 0.99) == (None, [(0.99, 0)])
     padded = Corpus(books_of(made_corpus(), ends=True))
     assert set(padded.tokens) == {30}
     print("check passed")
@@ -415,4 +444,4 @@ if __name__ == "__main__":
     elif phase in ("size", "forecast"):
         gate_part(phase, args[0], args[1], int(args[2]), args[3])
     else:
-        {"counts": counts, "merge": merge, "control": control, "score": score}[phase](*args)
+        {"counts": counts, "merge": merge, "control": control, "bisect": bisect, "score": score}[phase](*args)
