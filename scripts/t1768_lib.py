@@ -2,12 +2,16 @@
 import collections, hashlib, html, math, random, re, sys, unicodedata
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
+_HOME_DL = Path.home() / "Source/voynich-log/dl"
+# the shared modules read these paths from argv when imported
+_argv, sys.argv = sys.argv, [sys.argv[0], str(Path(__file__).parent.parent), str(_HOME_DL / "bible"), "unused", str(_HOME_DL)]
 import mx  # noqa: E402,F401
 from t227_228 import bible_u  # noqa: E402
 from t328_gap_junction import lines  # noqa: E402
 from t392_cv_language import SKIP, alphabetic, norm  # noqa: E402
+sys.argv = _argv
 
-DL = Path.home() / "Source/voynich-log/dl"
+DL = _HOME_DL
 BIBLES, OUT = DL / "bible", Path(__file__).resolve().parent.parent / "results/t1768"
 MINW, MINE, MINQ, MINLANG, BAR, SEED = 40000, 20, 30, 60, .40, 1768
 SEEN = ("Coptic-NT", "Latin")
