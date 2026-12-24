@@ -81,7 +81,7 @@ class Scribe:
     """The copying scribe of scripts/copyjunction.py, fed from the given pages only."""
 
     def __init__(self, mods, pages):
-        self.F1 = mods[0]
+        self.F1, self.pages = mods[0], pages
         mep = [[len([w for w in l if w]) for l in p] for p in pages]
         self.mep = [p for p in ([n for n in p if n] for p in mep) if len(p) >= 2]
         self.res = collections.Counter(w for p in pages for l in p for w in l if w).most_common(C.T287["reserve"])
@@ -92,14 +92,68 @@ class Scribe:
         for k in C.COPY_KEYS: R[k] = C.T287[k] * c
         return C.fabriquer(self.F1, mep or self.mep, self.res, R, seed, C.PREV, C.NEAR, self.J, beta)
 
+    def fit(self, beta, c, seeds=(1, 2), iters=6, damp=.7):
+        """Reweight the reserve until the scribe's word frequencies match its pages' (a fixed point of fitting).
+        Returns the total variation between the two over the reserve words, before and after."""
+        target = collections.Counter(w for p in self.pages for l in p for w in l if w)
+        N, words = sum(target.values()), [w for w, _ in self.res]
+        tv = []
+        for i in range(iters + 1):
+            out = collections.Counter(w for s in seeds for p in self.write(beta, c, s) for l in p for w in l if w)
+            M = sum(out.values())
+            tv.append(sum(abs(target[w] / N - out[w] / M) for w in words) / 2)
+            if i == iters: break
+            self.res = [(w, x * ((target[w] / N) / max(out[w] / M, .5 / M)) ** damp) for w, x in self.res]
+        return tv[0], tv[-1]
+
+
+def _from_memory():
+    """copyjunction.fabriquer with one change: the previous page's words start as prev0, not empty."""
+    import inspect
+    src = inspect.getsource(C.fabriquer)
+    a = "def fabriquer(F1, mise_en_page, reserve, R, graine, v, L=None, J=None, beta=0):"
+    b = "pages = []; prev = []"
+    assert src.count(a) == 1 and src.count(b) == 1
+    src = src.replace(a, a.replace("fabriquer(", "fabriquer_from(").replace("beta=0)", "beta=0, prev0=())"))
+    ns = dict(vars(C))
+    exec(src.replace(b, "pages = []; prev = list(prev0)"), ns)
+    return ns["fabriquer_from"]
+
+
+FROM = _from_memory()
+
+
+def continued(S, beta, c, seed, pages):
+    """Each even-numbered page written by the scribe with the real page before it as its memory and layout."""
+    R = dict(C.T287)
+    for k in C.COPY_KEYS: R[k] = C.T287[k] * c
+    out = []
+    for i in range(1, len(pages), 2):
+        before = pages[i - 1]
+        mep = [[n for n in (len([w for w in l if w]) for l in before) if n]]
+        words = [w for l in before for w in l if w]
+        out += FROM(S.F1, mep, S.res, R, seed * 1000 + i, C.PREV, C.NEAR, S.J, beta, prev0=words)
+    return out
+
+
+def cgap(mods, pages, beta, c, seeds):
+    """Continuation gap: bits per symbol on the even pages of a model trained on the scribe's continued pages,
+    less a model trained on the odd pages. The scribe reads only the odd pages."""
+    fit, test = halves(pages)
+    S, ref = Scribe(mods, fit), score(fit, test)
+    vals = [score(continued(S, beta, c, s, pages), test) - ref for s in seeds]
+    return statistics.mean(vals), max(vals) - min(vals), ref
+
 
 def score(train_pages, test_pages):
     return KN(symbols(lines_of(train_pages))).bits(symbols(lines_of(test_pages)))
 
 
-def gap(mods, fit, test, beta, c, seeds):
-    """Mean bits per symbol on the test pages of a model trained on the scribe's text, less the fit pages' own."""
+def gap(mods, fit, test, beta, c, seeds, refit=True):
+    """Mean bits per symbol on the test pages of a model trained on the scribe's text, less the fit pages' own.
+    With refit, the scribe's reserve is first fitted so its word frequencies match the fit pages'."""
     S, ref = Scribe(mods, fit), score(fit, test)
+    if refit: S.fit(beta, c)
     vals = [score(S.write(beta, c, s), test) - ref for s in seeds]
     return statistics.mean(vals), max(vals) - min(vals), ref
 
@@ -117,6 +171,12 @@ def selftest():
     total = sum(m.prob(w, h, V) for w in m.vocab | {"#"})
     assert abs(total - 1) < 1e-9, total
     print("KN sums to 1 over the vocabulary:", round(total, 12))
+    mods = C.setup()
+    S = Scribe(mods, manuscript(mods, "B")[:12])
+    R = dict(C.T287)
+    for b in (0, 2):
+        assert FROM(S.F1, S.mep, S.res, R, 5, C.PREV, C.NEAR, S.J, b) == S.write(b, 1, 5)
+    print("the memory variant with no memory writes what copyjunction.fabriquer writes, beta 0 and 2")
 
 
 if __name__ == "__main__":
