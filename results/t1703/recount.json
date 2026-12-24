@@ -1,0 +1,2020 @@
+{
+ "GC2a": {
+  "cells": {
+   "1/A/ch": {
+    "excess_points_drawn": 4.733814432989697,
+    "excess_points_exact": 4.707903780068728,
+    "expected_drawn": 67.4082,
+    "expected_exact": 67.43333333333334,
+    "hits": 281,
+    "observed": 72,
+    "p_drawn": 0.028197180281971802,
+    "p_exact": 0.02825825585530661,
+    "sd_drawn": 2.1548022554285757,
+    "sd_exact": 2.1548395145191983,
+    "units": 97
+   },
+   "1/A/o": {
+    "excess_points_drawn": -1.3337288135593268,
+    "excess_points_exact": -1.384180790960452,
+    "expected_drawn": 34.7869,
+    "expected_exact": 34.81666666666667,
+    "hits": 7273,
+    "observed": 34,
+    "p_drawn": 0.7273272672732727,
+    "p_exact": 0.73178723668307,
+    "sd_drawn": 2.1027335518319985,
+    "sd_exact": 2.1184325361588483,
+    "units": 59
+   },
+   "1/A/pooled": {
+    "excess_points_drawn": 1.4411764705882364,
+    "excess_points_exact": 1.4414996767937944,
+    "expected_drawn": 135.815,
+    "expected_exact": 135.81428571428572,
+    "hits": 2158,
+    "observed": 139,
+    "p_drawn": 0.21587841215878412,
+    "p_exact": 0.21607170410902915,
+    "sd_drawn": 3.43644802084949,
+    "sd_exact": 3.4186423943851234,
+    "units": 221
+   },
+   "1/A/tk": {
+    "excess_points_drawn": -0.8323076923076874,
+    "excess_points_exact": -0.8681318681318682,
+    "expected_drawn": 33.541,
+    "expected_exact": 33.56428571428572,
+    "hits": 7398,
+    "observed": 33,
+    "p_drawn": 0.7398260173982601,
+    "p_exact": 0.7487516534391534,
+    "sd_drawn": 1.6069595514511021,
+    "sd_exact": 1.598757666783026,
+    "units": 65
+   },
+   "1/B/ch": {
+    "excess_points_drawn": 2.2373809523809505,
+    "excess_points_exact": 2.2579021507592936,
+    "expected_drawn": 121.3015,
+    "expected_exact": 121.25840548340548,
+    "hits": 2014,
+    "observed": 126,
+    "p_drawn": 0.2014798520147985,
+    "p_exact": 0.20404419339455626,
+    "sd_drawn": 5.121913485212329,
+    "sd_exact": 5.122908535962393,
+    "units": 210
+   },
+   "1/B/o": {
+    "excess_points_drawn": -0.8987869520897026,
+    "excess_points_exact": -0.8874391150879729,
+    "expected_drawn": 552.8171,
+    "expected_exact": 552.705777719013,
+    "hits": 8212,
+    "observed": 544,
+    "p_drawn": 0.8212178782121787,
+    "p_exact": 0.8198860008690615,
+    "sd_drawn": 10.16481419357985,
+    "sd_exact": 10.061573000465284,
+    "units": 981
+   },
+   "1/B/pooled": {
+    "excess_points_drawn": 0.9911301859799764,
+    "excess_points_exact": 0.9988519853452951,
+    "expected_drawn": 1217.216,
+    "expected_exact": 1217.0540738673092,
+    "hits": 907,
+    "observed": 1238,
+    "p_drawn": 0.0907909209079092,
+    "p_exact": 0.08568092343448813,
+    "sd_drawn": 15.026694380335275,
+    "sd_exact": 14.950204114602085,
+    "units": 2097
+   },
+   "1/B/tk": {
+    "excess_points_drawn": 2.738057395143483,
+    "excess_points_exact": 2.749460191513172,
+    "expected_drawn": 543.1932,
+    "expected_exact": 543.0898906648906,
+    "hits": 66,
+    "observed": 568,
+    "p_drawn": 0.0066993300669933005,
+    "p_exact": 0.006281964285572594,
+    "sd_drawn": 9.828208064545668,
+    "sd_exact": 9.799446920961241,
+    "units": 906
+   },
+   "1/all/ch": {
+    "excess_points_drawn": 3.020390879478831,
+    "excess_points_exact": 3.0320069000850762,
+    "expected_drawn": 188.7274,
+    "expected_exact": 188.69173881673882,
+    "hits": 552,
+    "observed": 198,
+    "p_drawn": 0.0552944705529447,
+    "p_exact": 0.056071213006122944,
+    "sd_drawn": 5.536523208657236,
+    "sd_exact": 5.55765464932553,
+    "units": 307
+   },
+   "1/all/o": {
+    "excess_points_drawn": -0.9342692307692329,
+    "excess_points_exact": -0.9156196524692,
+    "expected_drawn": 587.7164,
+    "expected_exact": 587.5224443856797,
+    "hits": 8387,
+    "observed": 578,
+    "p_drawn": 0.8387161283871613,
+    "p_exact": 0.835156546254809,
+    "sd_drawn": 10.321422917408261,
+    "sd_exact": 10.28216940406782,
+    "units": 1040
+   },
+   "1/all/pooled": {
+    "excess_points_drawn": 1.0409745579991396,
+    "excess_points_exact": 1.0406054514189358,
+    "expected_drawn": 1353.8598,
+    "expected_exact": 1353.8683595815949,
+    "hits": 604,
+    "observed": 1378,
+    "p_drawn": 0.060493950604939506,
+    "p_exact": 0.06162102431209689,
+    "sd_drawn": 15.267407899181899,
+    "sd_exact": 15.33609203444451,
+    "units": 2319
+   },
+   "1/all/tk": {
+    "excess_points_drawn": 2.4919238683127563,
+    "excess_points_exact": 2.5047143642822656,
+    "expected_drawn": 577.7785,
+    "expected_exact": 577.6541763791764,
+    "hits": 78,
+    "observed": 602,
+    "p_drawn": 0.007899210078992101,
+    "p_exact": 0.008064619848924828,
+    "sd_drawn": 9.881014004139386,
+    "sd_exact": 9.92900730354421,
+    "units": 972
+   },
+   "2/A/ch": {
+    "excess_points_drawn": 1.4496721311475462,
+    "excess_points_exact": 1.450039032006245,
+    "expected_drawn": 74.2314,
+    "expected_exact": 74.23095238095237,
+    "hits": 2738,
+    "observed": 76,
+    "p_drawn": 0.27387261273872615,
+    "p_exact": 0.2746575867000893,
+    "sd_drawn": 2.1110788805726535,
+    "sd_exact": 2.1164497183800135,
+    "units": 122
+   },
+   "2/A/o": {
+    "excess_points_drawn": 0.3847619047619047,
+    "excess_points_exact": 0.37037037037037035,
+    "expected_drawn": 31.7576,
+    "expected_exact": 31.766666666666666,
+    "hits": 5515,
+    "observed": 32,
+    "p_drawn": 0.5515448455154485,
+    "p_exact": 0.5568625356125356,
+    "sd_drawn": 1.7989002862860817,
+    "sd_exact": 1.8213594997557256,
+    "units": 63
+   },
+   "2/A/pooled": {
+    "excess_points_drawn": 1.5348260869565238,
+    "excess_points_exact": 1.548654244306418,
+    "expected_drawn": 132.4699,
+    "expected_exact": 132.43809523809523,
+    "hits": 1621,
+    "observed": 136,
+    "p_drawn": 0.1621837816218378,
+    "p_exact": 0.15809137777215135,
+    "sd_drawn": 3.0810540387990772,
+    "sd_exact": 3.0584115222767725,
+    "units": 230
+   },
+   "2/A/tk": {
+    "excess_points_drawn": 3.5037777777777754,
+    "excess_points_exact": 3.465608465608466,
+    "expected_drawn": 26.4233,
+    "expected_exact": 26.44047619047619,
+    "hits": 1877,
+    "observed": 28,
+    "p_drawn": 0.1877812218778122,
+    "p_exact": 0.19508928571428572,
+    "sd_drawn": 1.2486461107936215,
+    "sd_exact": 1.2478666602702626,
+    "units": 45
+   },
+   "2/B/ch": {
+    "excess_points_drawn": 2.848196286472146,
+    "excess_points_exact": 2.8533447101086358,
+    "expected_drawn": 208.2623,
+    "expected_exact": 208.24289044289046,
+    "hits": 587,
+    "observed": 219,
+    "p_drawn": 0.05879412058794121,
+    "p_exact": 0.06016922357979905,
+    "sd_drawn": 6.6027341844117755,
+    "sd_exact": 6.6090893230847225,
+    "units": 377
+   },
+   "2/B/o": {
+    "excess_points_drawn": 1.9661462450592835,
+    "excess_points_exact": 1.987928539529911,
+    "expected_drawn": 543.1026,
+    "expected_exact": 542.8821631799573,
+    "hits": 262,
+    "observed": 563,
+    "p_drawn": 0.026297370262973702,
+    "p_exact": 0.029545512607674088,
+    "sd_drawn": 10.262907640625015,
+    "sd_exact": 10.399207475019471,
+    "units": 1012
+   },
+   "2/B/pooled": {
+    "excess_points_drawn": 2.410244352236052,
+    "excess_points_exact": 2.4176565809671335,
+    "expected_drawn": 1199.7218,
+    "expected_exact": 1199.5610287588229,
+    "hits": 2,
+    "observed": 1252,
+    "p_drawn": 0.00029997000299970003,
+    "p_exact": 0.00035139435432006503,
+    "sd_drawn": 15.102205294592075,
+    "sd_exact": 15.348200738219315,
+    "units": 2169
+   },
+   "2/B/tk": {
+    "excess_points_drawn": 2.747769230769228,
+    "excess_points_exact": 2.76461857231088,
+    "expected_drawn": 448.5674,
+    "expected_exact": 448.4359751359751,
+    "hits": 108,
+    "observed": 470,
+    "p_drawn": 0.0108989101089891,
+    "p_exact": 0.010553515719024166,
+    "sd_drawn": 9.144783061397087,
+    "sd_exact": 9.151157747064719,
+    "units": 780
+   },
+   "2/all/ch": {
+    "excess_points_drawn": 2.4720396039603907,
+    "excess_points_exact": 2.4804271635954804,
+    "expected_drawn": 284.5162,
+    "expected_exact": 284.4738428238428,
+    "hits": 416,
+    "observed": 297,
+    "p_drawn": 0.041695830416958304,
+    "p_exact": 0.0413787605192978,
+    "sd_drawn": 6.887549459713547,
+    "sd_exact": 6.939698919329521,
+    "units": 505
+   },
+   "2/all/o": {
+    "excess_points_drawn": 1.873853296193134,
+    "excess_points_exact": 1.889616541631944,
+    "expected_drawn": 575.8186,
+    "expected_exact": 575.6488298466239,
+    "hits": 330,
+    "observed": 596,
+    "p_drawn": 0.033096690330966905,
+    "p_exact": 0.029969023245857675,
+    "sd_drawn": 10.609321092322348,
+    "sd_exact": 10.557502855119257,
+    "units": 1077
+   },
+   "2/all/pooled": {
+    "excess_points_drawn": 2.3240697674418622,
+    "excess_points_exact": 2.325617774214364,
+    "expected_drawn": 1335.0364,
+    "expected_exact": 1334.9991239969181,
+    "hits": 3,
+    "observed": 1391,
+    "p_drawn": 0.00039996000399960006,
+    "p_exact": 0.00019167713040419058,
+    "sd_drawn": 15.499641126168083,
+    "sd_exact": 15.64995677119497,
+    "units": 2408
+   },
+   "2/all/tk": {
+    "excess_points_drawn": 2.785072639225183,
+    "excess_points_exact": 2.7994610984925754,
+    "expected_drawn": 474.9953,
+    "expected_exact": 474.87645132645133,
+    "hits": 74,
+    "observed": 498,
+    "p_drawn": 0.007499250074992501,
+    "p_exact": 0.007049897012713571,
+    "sd_drawn": 9.319864693760232,
+    "sd_exact": 9.235846431891162,
+    "units": 826
+   },
+   "3/A/ch": {
+    "excess_points_drawn": 4.928863636363639,
+    "excess_points_exact": 4.924242424242424,
+    "expected_drawn": 53.6626,
+    "expected_exact": 53.666666666666664,
+    "hits": 147,
+    "observed": 58,
+    "p_drawn": 0.014798520147985201,
+    "p_exact": 0.01439284336419753,
+    "sd_drawn": 1.7507601891749875,
+    "sd_exact": 1.7787323825941015,
+    "units": 88
+   },
+   "3/A/o": {
+    "excess_points_drawn": 0.25653061224489465,
+    "excess_points_exact": 0.2485609628466771,
+    "expected_drawn": 28.8743,
+    "expected_exact": 28.878205128205128,
+    "hits": 5794,
+    "observed": 29,
+    "p_drawn": 0.5794420557944205,
+    "p_exact": 0.5860008047508047,
+    "sd_drawn": 1.71607095133038,
+    "sd_exact": 1.7212139572452776,
+    "units": 49
+   },
+   "3/A/pooled": {
+    "excess_points_drawn": 3.2709604519773974,
+    "excess_points_exact": 3.2797334492249743,
+    "expected_drawn": 110.2104,
+    "expected_exact": 110.1948717948718,
+    "hits": 203,
+    "observed": 116,
+    "p_drawn": 0.020397960203979604,
+    "p_exact": 0.021016552423361597,
+    "sd_drawn": 2.618230669746364,
+    "sd_exact": 2.6338754163472067,
+    "units": 177
+   },
+   "3/A/tk": {
+    "excess_points_drawn": 3.3915000000000006,
+    "excess_points_exact": 3.375,
+    "expected_drawn": 27.6434,
+    "expected_exact": 27.65,
+    "hits": 1664,
+    "observed": 29,
+    "p_drawn": 0.16648335166483352,
+    "p_exact": 0.175,
+    "sd_drawn": 0.8929929674974976,
+    "sd_exact": 0.90046284394934,
+    "units": 40
+   },
+   "3/B/ch": {
+    "excess_points_drawn": 3.4094306049822065,
+    "excess_points_exact": 3.416915725634587,
+    "expected_drawn": 158.4195,
+    "expected_exact": 158.39846681096682,
+    "hits": 605,
+    "observed": 168,
+    "p_drawn": 0.06059394060593941,
+    "p_exact": 0.06202177097812776,
+    "sd_drawn": 5.885976533252488,
+    "sd_exact": 5.930336196331846,
+    "units": 281
+   },
+   "3/B/o": {
+    "excess_points_drawn": 1.943053735255567,
+    "excess_points_exact": 1.9439858448030527,
+    "expected_drawn": 408.1745,
+    "expected_exact": 408.1673880041527,
+    "hits": 675,
+    "observed": 423,
+    "p_drawn": 0.0675932406759324,
+    "p_exact": 0.06414222897703523,
+    "sd_drawn": 9.451129548895247,
+    "sd_exact": 9.424171340903339,
+    "units": 763
+   },
+   "3/B/pooled": {
+    "excess_points_drawn": 1.8269107692307722,
+    "excess_points_exact": 1.8358560343628216,
+    "expected_drawn": 886.3127,
+    "expected_exact": 886.1673394416041,
+    "hits": 152,
+    "observed": 916,
+    "p_drawn": 0.015298470152984701,
+    "p_exact": 0.015246785408387802,
+    "sd_drawn": 13.54994164968984,
+    "sd_exact": 13.565624780506496,
+    "units": 1625
+   },
+   "3/B/tk": {
+    "excess_points_drawn": 0.9060929432013809,
+    "excess_points_exact": 0.9291764842539371,
+    "expected_drawn": 319.7356,
+    "expected_exact": 319.60148462648465,
+    "hits": 2674,
+    "observed": 325,
+    "p_drawn": 0.26747325267473254,
+    "p_exact": 0.26376225224944544,
+    "sd_drawn": 7.74842517160749,
+    "sd_exact": 7.748695556109071,
+    "units": 581
+   },
+   "3/all/ch": {
+    "excess_points_drawn": 3.751698113207549,
+    "excess_points_exact": 3.7560287122281735,
+    "expected_drawn": 213.0812,
+    "expected_exact": 213.06513347763348,
+    "hits": 142,
+    "observed": 227,
+    "p_drawn": 0.014298570142985701,
+    "p_exact": 0.014682326717240858,
+    "sd_drawn": 6.278837994406281,
+    "sd_exact": 6.191346888231394,
+    "units": 371
+   },
+   "3/all/o": {
+    "excess_points_drawn": 1.8252644526445279,
+    "excess_points_exact": 1.839410438824374,
+    "expected_drawn": 438.1606,
+    "expected_exact": 438.04559313235785,
+    "hits": 654,
+    "observed": 453,
+    "p_drawn": 0.0654934506549345,
+    "p_exact": 0.06566745295386,
+    "sd_drawn": 9.546559989860219,
+    "sd_exact": 9.580061740370976,
+    "units": 813
+   },
+   "3/all/pooled": {
+    "excess_points_drawn": 1.9646566998892605,
+    "excess_points_exact": 1.9732994885672237,
+    "expected_drawn": 998.5183,
+    "expected_exact": 998.3622112364759,
+    "hits": 53,
+    "observed": 1034,
+    "p_drawn": 0.0053994600539946005,
+    "p_exact": 0.005466019341057424,
+    "sd_drawn": 13.83731423036998,
+    "sd_exact": 13.818953484049729,
+    "units": 1806
+   },
+   "3/all/tk": {
+    "excess_points_drawn": 1.0819935691318356,
+    "excess_points_exact": 1.0849703172854297,
+    "expected_drawn": 347.27,
+    "expected_exact": 347.2514846264846,
+    "hits": 2167,
+    "observed": 354,
+    "p_drawn": 0.21677832216778323,
+    "p_exact": 0.21163306954176553,
+    "sd_drawn": 7.857130519470829,
+    "sd_exact": 7.800840733831053,
+    "units": 622
+   },
+   "break/A/ch": {
+    "excess_points_drawn": 0.0,
+    "excess_points_exact": 0.0,
+    "expected_drawn": 1.0,
+    "expected_exact": 1.0,
+    "hits": 10000,
+    "observed": 1,
+    "p_drawn": 1.0,
+    "p_exact": 1.0,
+    "sd_drawn": 0.0,
+    "sd_exact": 0.0,
+    "units": 1
+   },
+   "break/A/o": {
+    "excess_points_drawn": 0.0,
+    "excess_points_exact": 0.0,
+    "expected_drawn": 3.0,
+    "expected_exact": 3.0,
+    "hits": 10000,
+    "observed": 3,
+    "p_drawn": 1.0,
+    "p_exact": 1.0,
+    "sd_drawn": 0.0,
+    "sd_exact": 0.0,
+    "units": 6
+   },
+   "break/A/pooled": {
+    "excess_points_drawn": 4.210833333333334,
+    "excess_points_exact": 4.166666666666667,
+    "expected_drawn": 6.4947,
+    "expected_exact": 6.5,
+    "hits": 4947,
+    "observed": 7,
+    "p_drawn": 0.49475052494750527,
+    "p_exact": 0.5,
+    "sd_drawn": 0.499971909210929,
+    "sd_exact": 0.5,
+    "units": 12
+   },
+   "break/A/tk": {
+    "excess_points_drawn": 10.106000000000002,
+    "excess_points_exact": 10.0,
+    "expected_drawn": 2.4947,
+    "expected_exact": 2.5,
+    "hits": 4947,
+    "observed": 3,
+    "p_drawn": 0.49475052494750527,
+    "p_exact": 0.5,
+    "sd_drawn": 0.499971909210929,
+    "sd_exact": 0.5,
+    "units": 5
+   },
+   "break/B/ch": {
+    "excess_points_drawn": -15.13166666666667,
+    "excess_points_exact": -15.277777777777777,
+    "expected_drawn": 3.9079,
+    "expected_exact": 3.9166666666666665,
+    "hits": 9594,
+    "observed": 3,
+    "p_drawn": 0.9594040595940406,
+    "p_exact": 0.9583333333333334,
+    "sd_drawn": 0.8021331497949952,
+    "sd_exact": 0.8122328620674136,
+    "units": 6
+   },
+   "break/B/o": {
+    "excess_points_drawn": -0.9743589743589718,
+    "excess_points_exact": -0.9971509971509972,
+    "expected_drawn": 22.38,
+    "expected_exact": 22.38888888888889,
+    "hits": 6875,
+    "observed": 22,
+    "p_drawn": 0.6875312468753124,
+    "p_exact": 0.6930505215049323,
+    "sd_drawn": 1.7805055461862547,
+    "sd_exact": 1.7779615657550336,
+    "units": 39
+   },
+   "break/B/pooled": {
+    "excess_points_drawn": -4.109452054794516,
+    "excess_points_exact": -4.130245705588171,
+    "expected_drawn": 44.9999,
+    "expected_exact": 45.015079365079366,
+    "hits": 9227,
+    "observed": 42,
+    "p_drawn": 0.9227077292270773,
+    "p_exact": 0.9257232503013944,
+    "sd_drawn": 2.4445653990024203,
+    "sd_exact": 2.4413938286914862,
+    "units": 73
+   },
+   "break/B/tk": {
+    "excess_points_drawn": -6.101071428571433,
+    "excess_points_exact": -6.105442176870747,
+    "expected_drawn": 18.7083,
+    "expected_exact": 18.70952380952381,
+    "hits": 9399,
+    "observed": 17,
+    "p_drawn": 0.9399060093990601,
+    "p_exact": 0.9382568753997326,
+    "sd_drawn": 1.4515547216691642,
+    "sd_exact": 1.4627146937282614,
+    "units": 28
+   },
+   "break/all/ch": {
+    "excess_points_drawn": -12.969999999999995,
+    "excess_points_exact": -13.095238095238093,
+    "expected_drawn": 4.9079,
+    "expected_exact": 4.916666666666667,
+    "hits": 9594,
+    "observed": 4,
+    "p_drawn": 0.9594040595940406,
+    "p_exact": 0.9583333333333334,
+    "sd_drawn": 0.8021331497949952,
+    "sd_exact": 0.8122328620674136,
+    "units": 7
+   },
+   "break/all/o": {
+    "excess_points_drawn": -0.8444444444444422,
+    "excess_points_exact": -0.8641975308641976,
+    "expected_drawn": 25.38,
+    "expected_exact": 25.38888888888889,
+    "hits": 6875,
+    "observed": 25,
+    "p_drawn": 0.6875312468753124,
+    "p_exact": 0.6930505215049323,
+    "sd_drawn": 1.7805055461862547,
+    "sd_exact": 1.7779615657550336,
+    "units": 45
+   },
+   "break/all/pooled": {
+    "excess_points_drawn": -2.9443529411764673,
+    "excess_points_exact": -2.958916900093371,
+    "expected_drawn": 51.5027,
+    "expected_exact": 51.515079365079366,
+    "hits": 8837,
+    "observed": 49,
+    "p_drawn": 0.8837116288371163,
+    "p_exact": 0.8874791096640093,
+    "sd_drawn": 2.5003985102379374,
+    "sd_exact": 2.4920681826091506,
+    "units": 85
+   },
+   "break/all/tk": {
+    "excess_points_drawn": -3.6527272727272755,
+    "excess_points_exact": -3.665223665223665,
+    "expected_drawn": 21.2054,
+    "expected_exact": 21.20952380952381,
+    "hits": 8704,
+    "observed": 20,
+    "p_drawn": 0.8704129587041296,
+    "p_exact": 0.8673306587592302,
+    "sd_drawn": 1.531604008874378,
+    "sd_exact": 1.5458118498861888,
+    "units": 33
+   }
+  },
+  "control_planted": {
+   "below_01": 20,
+   "below_05": 20,
+   "p": [
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.0038996100389961006,
+    0.0004999500049995,
+    0.0008999100089991,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.00029997000299970003,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05
+   ]
+  },
+  "control_unplanted": {
+   "below_01": 0,
+   "below_05": 1,
+   "p": [
+    0.2191780821917808,
+    0.5343465653434657,
+    0.6603339666033397,
+    0.04709529047095291,
+    0.6468353164683531,
+    0.6461353864613538,
+    0.0700929907009299,
+    0.5891410858914109,
+    0.5128487151284872,
+    0.762023797620238,
+    0.82001799820018,
+    0.09009099090090991,
+    0.270972902709729,
+    0.6662333766623337,
+    0.08709129087091291,
+    0.16768323167683233,
+    0.8011198880111989,
+    0.7728227177282272,
+    0.6879312068793121,
+    0.7124287571242875
+   ]
+  },
+  "double_twin_tokens": {},
+  "forecast": {
+   "c": 0.13158559799194336,
+   "c_se": 0.002302827246006108,
+   "null_p01_p05": [
+    13,
+    46
+   ],
+   "planted_at_logged_c": [
+    980,
+    998
+   ],
+   "planted_p01_p05": [
+    983,
+    998
+   ],
+   "share_sd": 0.007424876824217922
+  },
+  "lines": 3840,
+  "main": {
+   "band95_points": 1.2903889384388323,
+   "excess_points_drawn": 1.0409745579991396,
+   "excess_points_exact": 1.0406054514189358,
+   "expected_drawn": 1353.8598,
+   "expected_exact": 1353.8683595815949,
+   "hits": 604,
+   "observed": 1378,
+   "p_drawn": 0.060493950604939506,
+   "p_drawn_se": 0.002383878135941089,
+   "p_exact": 0.06162102431209689,
+   "sd_drawn": 15.267407899181899,
+   "sd_exact": 15.33609203444451,
+   "seed_chance_p_le_05": 2.819056924322674e-07,
+   "units": 2319
+  },
+  "midline": {
+   "excess_points_drawn": 1.1430239374694668,
+   "excess_points_exact": 1.1533103954581583,
+   "expected_drawn": 1200.6023,
+   "expected_exact": 1200.3917362049715,
+   "hits": 513,
+   "observed": 1224,
+   "p_drawn": 0.051394860513948606,
+   "p_exact": 0.054058484574671356,
+   "sd_drawn": 14.224476605836841,
+   "sd_exact": 14.38767404239077,
+   "units": 2047
+  },
+  "strata": 8783,
+  "tokens": 16625,
+  "tokens_both_first_and_second": 507,
+  "twin_list": {
+   "ch": [
+    [
+     "chedy",
+     "shedy"
+    ],
+    [
+     "chey",
+     "shey"
+    ],
+    [
+     "chol",
+     "shol"
+    ],
+    [
+     "cheey",
+     "sheey"
+    ],
+    [
+     "chor",
+     "shor"
+    ],
+    [
+     "cheol",
+     "sheol"
+    ],
+    [
+     "chy",
+     "shy"
+    ],
+    [
+     "cho",
+     "sho"
+    ],
+    [
+     "cheo",
+     "sheo"
+    ],
+    [
+     "chckhy",
+     "shckhy"
+    ],
+    [
+     "chdy",
+     "shdy"
+    ],
+    [
+     "cheedy",
+     "sheedy"
+    ],
+    [
+     "cheor",
+     "sheor"
+    ],
+    [
+     "chody",
+     "shody"
+    ],
+    [
+     "char",
+     "shar"
+    ],
+    [
+     "chcthy",
+     "shcthy"
+    ],
+    [
+     "cheody",
+     "sheody"
+    ],
+    [
+     "cheky",
+     "sheky"
+    ],
+    [
+     "checkhy",
+     "sheckhy"
+    ]
+   ],
+   "o": [
+    [
+     "ol",
+     "qol"
+    ],
+    [
+     "okeey",
+     "qokeey"
+    ],
+    [
+     "okaiin",
+     "qokaiin"
+    ],
+    [
+     "okeedy",
+     "qokeedy"
+    ],
+    [
+     "okain",
+     "qokain"
+    ],
+    [
+     "okedy",
+     "qokedy"
+    ],
+    [
+     "o",
+     "qo"
+    ],
+    [
+     "okal",
+     "qokal"
+    ],
+    [
+     "okar",
+     "qokar"
+    ],
+    [
+     "otedy",
+     "qotedy"
+    ],
+    [
+     "otaiin",
+     "qotaiin"
+    ],
+    [
+     "otar",
+     "qotar"
+    ],
+    [
+     "oky",
+     "qoky"
+    ],
+    [
+     "otal",
+     "qotal"
+    ],
+    [
+     "okol",
+     "qokol"
+    ],
+    [
+     "oteedy",
+     "qoteedy"
+    ],
+    [
+     "otain",
+     "qotain"
+    ],
+    [
+     "oty",
+     "qoty"
+    ],
+    [
+     "okey",
+     "qokey"
+    ],
+    [
+     "oteey",
+     "qoteey"
+    ],
+    [
+     "otol",
+     "qotol"
+    ],
+    [
+     "okeol",
+     "qokeol"
+    ],
+    [
+     "otchy",
+     "qotchy"
+    ]
+   ],
+   "tk": [
+    [
+     "qoteedy",
+     "qokeedy"
+    ],
+    [
+     "qotedy",
+     "qokedy"
+    ],
+    [
+     "qoteey",
+     "qokeey"
+    ],
+    [
+     "otaiin",
+     "okaiin"
+    ],
+    [
+     "qotain",
+     "qokain"
+    ],
+    [
+     "qotaiin",
+     "qokaiin"
+    ],
+    [
+     "otal",
+     "okal"
+    ],
+    [
+     "otar",
+     "okar"
+    ],
+    [
+     "otedy",
+     "okedy"
+    ],
+    [
+     "oteey",
+     "okeey"
+    ],
+    [
+     "qotal",
+     "qokal"
+    ],
+    [
+     "otain",
+     "okain"
+    ],
+    [
+     "qotar",
+     "qokar"
+    ],
+    [
+     "chcthy",
+     "chckhy"
+    ],
+    [
+     "oteedy",
+     "okeedy"
+    ],
+    [
+     "qoty",
+     "qoky"
+    ],
+    [
+     "oty",
+     "oky"
+    ],
+    [
+     "qotol",
+     "qokol"
+    ],
+    [
+     "otol",
+     "okol"
+    ],
+    [
+     "cthy",
+     "ckhy"
+    ],
+    [
+     "otey",
+     "okey"
+    ],
+    [
+     "tedy",
+     "kedy"
+    ],
+    [
+     "qotchy",
+     "qokchy"
+    ],
+    [
+     "shcthy",
+     "shckhy"
+    ],
+    [
+     "cthey",
+     "ckhey"
+    ]
+   ]
+  },
+  "twins": {
+   "ch": 19,
+   "o": 23,
+   "tk": 25
+  },
+  "words": 34964
+ },
+ "IT2a": {
+  "cells": {
+   "1/A/ch": {
+    "excess_points_drawn": 4.61011904761905,
+    "excess_points_exact": 4.613095238095238,
+    "expected_drawn": 115.255,
+    "expected_exact": 115.25,
+    "hits": 122,
+    "observed": 123,
+    "p_drawn": 0.0122987701229877,
+    "p_exact": 0.011275656827453993,
+    "sd_drawn": 3.2203687677034463,
+    "sd_exact": 3.2177890960513036,
+    "units": 168
+   },
+   "1/A/o": {
+    "excess_points_drawn": -0.20645569620253168,
+    "excess_points_exact": -0.24357499041043346,
+    "expected_drawn": 50.1631,
+    "expected_exact": 50.192424242424245,
+    "hits": 6213,
+    "observed": 50,
+    "p_drawn": 0.6213378662133786,
+    "p_exact": 0.6292436972606725,
+    "sd_drawn": 2.03191987784955,
+    "sd_exact": 2.057615365352703,
+    "units": 79
+   },
+   "1/A/pooled": {
+    "excess_points_drawn": 2.6033439490445844,
+    "excess_points_exact": 2.61653155761436,
+    "expected_drawn": 202.8255,
+    "expected_exact": 202.7840909090909,
+    "hits": 336,
+    "observed": 211,
+    "p_drawn": 0.0336966303369663,
+    "p_exact": 0.03102801634749973,
+    "sd_drawn": 4.170425607776765,
+    "sd_exact": 4.151422260549549,
+    "units": 314
+   },
+   "1/A/tk": {
+    "excess_points_drawn": 0.9922388059701487,
+    "excess_points_exact": 0.9825870646766168,
+    "expected_drawn": 37.3352,
+    "expected_exact": 37.34166666666667,
+    "hits": 4618,
+    "observed": 38,
+    "p_drawn": 0.46185381461853814,
+    "p_exact": 0.4645124716553288,
+    "sd_drawn": 1.615500219746148,
+    "sd_exact": 1.6267633899815077,
+    "units": 67
+   },
+   "1/B/ch": {
+    "excess_points_drawn": 0.8397872340425537,
+    "excess_points_exact": 0.8628789945279307,
+    "expected_drawn": 109.4212,
+    "expected_exact": 109.37778749028749,
+    "hits": 4136,
+    "observed": 111,
+    "p_drawn": 0.4136586341365863,
+    "p_exact": 0.4080741741552642,
+    "sd_drawn": 4.828414911748965,
+    "sd_exact": 4.806664984156487,
+    "units": 188
+   },
+   "1/B/o": {
+    "excess_points_drawn": -0.8791215526046944,
+    "excess_points_exact": -0.8715232106447633,
+    "expected_drawn": 548.6066,
+    "expected_exact": 548.5322122322123,
+    "hits": 8169,
+    "observed": 540,
+    "p_drawn": 0.8169183081691831,
+    "p_exact": 0.8176483451626656,
+    "sd_drawn": 10.005030556675505,
+    "sd_exact": 9.96449920596575,
+    "units": 979
+   },
+   "1/B/pooled": {
+    "excess_points_drawn": 0.7799307798800204,
+    "excess_points_exact": 0.7877862219603167,
+    "expected_drawn": 1266.0989,
+    "expected_exact": 1265.92867257012,
+    "hits": 1392,
+    "observed": 1283,
+    "p_drawn": 0.13928607139286073,
+    "p_exact": 0.13388154826115475,
+    "sd_drawn": 14.95060262297143,
+    "sd_exact": 14.95325359862228,
+    "units": 2167
+   },
+   "1/B/tk": {
+    "excess_points_drawn": 2.3889099999999983,
+    "excess_points_exact": 2.3981327152379786,
+    "expected_drawn": 608.1109,
+    "expected_exact": 608.0186728476202,
+    "hits": 87,
+    "observed": 632,
+    "p_drawn": 0.008799120087991202,
+    "p_exact": 0.009736992338435991,
+    "sd_drawn": 10.076953963872029,
+    "sd_exact": 10.060045749851344,
+    "units": 1000
+   },
+   "1/all/ch": {
+    "excess_points_drawn": 2.609271708683474,
+    "excess_points_exact": 2.625269610563728,
+    "expected_drawn": 225.6849,
+    "expected_exact": 225.6277874902875,
+    "hits": 609,
+    "observed": 235,
+    "p_drawn": 0.060993900609939006,
+    "p_exact": 0.06221744362384992,
+    "sd_drawn": 5.774288873099487,
+    "sd_exact": 5.78430591658003,
+    "units": 357
+   },
+   "1/all/o": {
+    "excess_points_drawn": -0.8379867674858233,
+    "excess_points_exact": -0.8246348274703662,
+    "expected_drawn": 598.8659,
+    "expected_exact": 598.7246364746364,
+    "hits": 8193,
+    "observed": 590,
+    "p_drawn": 0.8193180681931806,
+    "p_exact": 0.817694667464977,
+    "sd_drawn": 10.275714923546744,
+    "sd_exact": 10.174724832516484,
+    "units": 1058
+   },
+   "1/all/pooled": {
+    "excess_points_drawn": 1.008992747784048,
+    "excess_points_exact": 1.018825000837597,
+    "expected_drawn": 1469.9568,
+    "expected_exact": 1469.712763479211,
+    "hits": 559,
+    "observed": 1495,
+    "p_drawn": 0.05599440055994401,
+    "p_exact": 0.05507447896534109,
+    "sd_drawn": 15.451547940578923,
+    "sd_exact": 15.518830496209969,
+    "units": 2482
+   },
+   "1/all/tk": {
+    "excess_points_drawn": 2.301443298969077,
+    "excess_points_exact": 2.309246530994669,
+    "expected_drawn": 645.4436,
+    "expected_exact": 645.3603395142869,
+    "hits": 89,
+    "observed": 670,
+    "p_drawn": 0.008999100089991,
+    "p_exact": 0.008865068605514564,
+    "sd_drawn": 10.215450016518828,
+    "sd_exact": 10.190725176163186,
+    "units": 1067
+   },
+   "2/A/ch": {
+    "excess_points_drawn": 2.2831395348837247,
+    "excess_points_exact": 2.296511627906977,
+    "expected_drawn": 99.073,
+    "expected_exact": 99.05,
+    "hits": 1195,
+    "observed": 103,
+    "p_drawn": 0.11958804119588042,
+    "p_exact": 0.12149298974451332,
+    "sd_drawn": 2.9440229278998693,
+    "sd_exact": 2.9595602035842177,
+    "units": 172
+   },
+   "2/A/o": {
+    "excess_points_drawn": 0.7730555555555598,
+    "excess_points_exact": 0.8038720538720538,
+    "expected_drawn": 37.4434,
+    "expected_exact": 37.42121212121212,
+    "hits": 4895,
+    "observed": 38,
+    "p_drawn": 0.48955104489551043,
+    "p_exact": 0.48558412052625016,
+    "sd_drawn": 2.0215331904274305,
+    "sd_exact": 2.038011148117958,
+    "units": 72
+   },
+   "2/A/pooled": {
+    "excess_points_drawn": 1.7255244755244763,
+    "excess_points_exact": 1.7408349226531044,
+    "expected_drawn": 162.065,
+    "expected_exact": 162.02121212121213,
+    "hits": 1199,
+    "observed": 167,
+    "p_drawn": 0.11998800119988001,
+    "p_exact": 0.11671242006435326,
+    "sd_drawn": 3.7406383145126636,
+    "sd_exact": 3.7629756893305237,
+    "units": 286
+   },
+   "2/A/tk": {
+    "excess_points_drawn": 1.0835714285714324,
+    "excess_points_exact": 1.0714285714285714,
+    "expected_drawn": 25.5449,
+    "expected_exact": 25.55,
+    "hits": 5190,
+    "observed": 26,
+    "p_drawn": 0.519048095190481,
+    "p_exact": 0.5125,
+    "sd_drawn": 1.1004471772875444,
+    "sd_exact": 1.116915395184434,
+    "units": 42
+   },
+   "2/B/ch": {
+    "excess_points_drawn": 2.8396848137535855,
+    "excess_points_exact": 2.846119973627137,
+    "expected_drawn": 189.0895,
+    "expected_exact": 189.0670412920413,
+    "hits": 692,
+    "observed": 199,
+    "p_drawn": 0.06929307069293071,
+    "p_exact": 0.07060998085800523,
+    "sd_drawn": 6.394410821178139,
+    "sd_exact": 6.414106723393227,
+    "units": 349
+   },
+   "2/B/o": {
+    "excess_points_drawn": 2.3231595092024557,
+    "excess_points_exact": 2.3320161732334803,
+    "expected_drawn": 542.2795,
+    "expected_exact": 542.1928818257766,
+    "hits": 165,
+    "observed": 565,
+    "p_drawn": 0.0165983401659834,
+    "p_exact": 0.01477271435898432,
+    "sd_drawn": 10.384670420865564,
+    "sd_exact": 10.258870900141764,
+    "units": 978
+   },
+   "2/B/pooled": {
+    "excess_points_drawn": 2.4866467341306357,
+    "excess_points_exact": 2.490944096279883,
+    "expected_drawn": 1217.9403,
+    "expected_exact": 1217.8468753468753,
+    "hits": 1,
+    "observed": 1272,
+    "p_drawn": 0.00019998000199980003,
+    "p_exact": 0.0002391420877881868,
+    "sd_drawn": 15.185662182137516,
+    "sd_exact": 15.383206060604145,
+    "units": 2174
+   },
+   "2/B/tk": {
+    "excess_points_drawn": 2.524273907910273,
+    "excess_points_exact": 2.528104813570544,
+    "expected_drawn": 486.6194,
+    "expected_exact": 486.5869522290575,
+    "hits": 130,
+    "observed": 508,
+    "p_drawn": 0.013098690130986902,
+    "p_exact": 0.013713803043960976,
+    "sd_drawn": 9.490824181281559,
+    "sd_exact": 9.500412175171896,
+    "units": 847
+   },
+   "2/all/ch": {
+    "excess_points_drawn": 2.638133333333328,
+    "excess_points_exact": 2.64437308723023,
+    "expected_drawn": 289.1498,
+    "expected_exact": 289.1170412920413,
+    "hits": 297,
+    "observed": 303,
+    "p_drawn": 0.029797020297970205,
+    "p_exact": 0.02896861946090811,
+    "sd_drawn": 7.053762113936086,
+    "sd_exact": 7.063976334736524,
+    "units": 525
+   },
+   "2/all/o": {
+    "excess_points_drawn": 2.21281636536632,
+    "excess_points_exact": 2.2251099955291447,
+    "expected_drawn": 580.7433,
+    "expected_exact": 580.6140939469886,
+    "hits": 174,
+    "observed": 604,
+    "p_drawn": 0.0174982501749825,
+    "p_exact": 0.014268507212070854,
+    "sd_drawn": 10.561524753083754,
+    "sd_exact": 10.459346135663958,
+    "units": 1051
+   },
+   "2/all/pooled": {
+    "excess_points_drawn": 2.3895294117647086,
+    "excess_points_exact": 2.3988605489619688,
+    "expected_drawn": 1382.0981,
+    "expected_exact": 1381.8680874680874,
+    "hits": 3,
+    "observed": 1441,
+    "p_drawn": 0.00039996000399960006,
+    "p_exact": 0.00010453571062908939,
+    "sd_drawn": 15.688036090919669,
+    "sd_exact": 15.836761497904192,
+    "units": 2465
+   },
+   "2/all/tk": {
+    "excess_points_drawn": 2.452204724409454,
+    "excess_points_exact": 2.4592854635480887,
+    "expected_drawn": 512.1999,
+    "expected_exact": 512.1369522290574,
+    "hits": 114,
+    "observed": 534,
+    "p_drawn": 0.011498850114988501,
+    "p_exact": 0.012628714272857831,
+    "sd_drawn": 9.49201453802088,
+    "sd_exact": 9.565841912667928,
+    "units": 889
+   },
+   "3/A/ch": {
+    "excess_points_drawn": 5.102142857142861,
+    "excess_points_exact": 5.13416477702192,
+    "expected_drawn": 77.5713,
+    "expected_exact": 77.53095238095239,
+    "hits": 163,
+    "observed": 84,
+    "p_drawn": 0.0163983601639836,
+    "p_exact": 0.015636438315630455,
+    "sd_drawn": 2.8007349588992234,
+    "sd_exact": 2.8128521447471457,
+    "units": 126
+   },
+   "3/A/o": {
+    "excess_points_drawn": -1.7511320754716992,
+    "excess_points_exact": -1.761006289308176,
+    "expected_drawn": 28.9281,
+    "expected_exact": 28.933333333333334,
+    "hits": 7913,
+    "observed": 28,
+    "p_drawn": 0.7913208679132087,
+    "p_exact": 0.7940897065897066,
+    "sd_drawn": 1.735779476200867,
+    "sd_exact": 1.7388357551965004,
+    "units": 53
+   },
+   "3/A/pooled": {
+    "excess_points_drawn": 3.5029816513761523,
+    "excess_points_exact": 3.514089121887287,
+    "expected_drawn": 135.3635,
+    "expected_exact": 135.33928571428572,
+    "hits": 200,
+    "observed": 143,
+    "p_drawn": 0.020097990200979902,
+    "p_exact": 0.021009458258566975,
+    "sd_drawn": 3.535699046864745,
+    "sd_exact": 3.5507128821911804,
+    "units": 218
+   },
+   "3/A/tk": {
+    "excess_points_drawn": 5.47410256410256,
+    "excess_points_exact": 5.448717948717949,
+    "expected_drawn": 28.8651,
+    "expected_exact": 28.875,
+    "hits": 992,
+    "observed": 31,
+    "p_drawn": 0.09929007099290071,
+    "p_exact": 0.1015625,
+    "sd_drawn": 1.2851077736906762,
+    "sd_exact": 1.2930100540985752,
+    "units": 39
+   },
+   "3/B/ch": {
+    "excess_points_drawn": 2.4894422310757,
+    "excess_points_exact": 2.5011088955312064,
+    "expected_drawn": 138.7515,
+    "expected_exact": 138.72221667221666,
+    "hits": 1501,
+    "observed": 145,
+    "p_drawn": 0.1501849815018498,
+    "p_exact": 0.14988329128330116,
+    "sd_drawn": 5.50593749964525,
+    "sd_exact": 5.572767467109894,
+    "units": 251
+   },
+   "3/B/o": {
+    "excess_points_drawn": 1.5218424753867756,
+    "excess_points_exact": 1.530894505022864,
+    "expected_drawn": 394.1797,
+    "expected_exact": 394.1153400692874,
+    "hits": 1226,
+    "observed": 405,
+    "p_drawn": 0.12268773122687732,
+    "p_exact": 0.12078955272940983,
+    "sd_drawn": 8.896303047333708,
+    "sd_exact": 8.867915976531137,
+    "units": 711
+   },
+   "3/B/pooled": {
+    "excess_points_drawn": 1.904458204334362,
+    "excess_points_exact": 1.9075344929182312,
+    "expected_drawn": 896.243,
+    "expected_exact": 896.1933179393706,
+    "hits": 103,
+    "observed": 927,
+    "p_drawn": 0.0103989601039896,
+    "p_exact": 0.010927621004518828,
+    "sd_drawn": 13.126627556230844,
+    "sd_exact": 13.228708940035718,
+    "units": 1615
+   },
+   "3/B/tk": {
+    "excess_points_drawn": 2.0735068912710597,
+    "excess_points_exact": 2.0894699543849216,
+    "expected_drawn": 363.46,
+    "expected_exact": 363.35576119786646,
+    "hits": 532,
+    "observed": 377,
+    "p_drawn": 0.0532946705329467,
+    "p_exact": 0.051690526363148595,
+    "sd_drawn": 8.146140190298697,
+    "sd_exact": 8.081031444740596,
+    "units": 653
+   },
+   "3/all/ch": {
+    "excess_points_drawn": 3.3202617801047136,
+    "excess_points_exact": 3.336866740008101,
+    "expected_drawn": 219.3166,
+    "expected_exact": 219.25316905316905,
+    "hits": 233,
+    "observed": 232,
+    "p_drawn": 0.023397660233976603,
+    "p_exact": 0.024547607849305177,
+    "sd_drawn": 6.249365122954499,
+    "sd_exact": 6.242425364446661,
+    "units": 382
+   },
+   "3/all/o": {
+    "excess_points_drawn": 1.2870887728459546,
+    "excess_points_exact": 1.2991287986134763,
+    "expected_drawn": 425.1409,
+    "expected_exact": 425.04867340262075,
+    "hits": 1514,
+    "observed": 435,
+    "p_drawn": 0.15148485151484853,
+    "p_exact": 0.14780949291405748,
+    "sd_drawn": 9.080806527506,
+    "sd_exact": 9.036785022914177,
+    "units": 766
+   },
+   "3/all/pooled": {
+    "excess_points_drawn": 2.0758251900108537,
+    "excess_points_exact": 2.0883494216256087,
+    "expected_drawn": 1037.7633,
+    "expected_exact": 1037.5326036536562,
+    "hits": 25,
+    "observed": 1076,
+    "p_drawn": 0.0025997400259974,
+    "p_exact": 0.0027574679799215467,
+    "sd_drawn": 13.744077746797027,
+    "sd_exact": 13.696944994849739,
+    "units": 1842
+   },
+   "3/all/tk": {
+    "excess_points_drawn": 2.2643371757925053,
+    "excess_points_exact": 2.272224611258435,
+    "expected_drawn": 393.2855,
+    "expected_exact": 393.23076119786646,
+    "hits": 310,
+    "observed": 409,
+    "p_drawn": 0.031096890310968902,
+    "p_exact": 0.030793904771707802,
+    "sd_drawn": 8.227125242148636,
+    "sd_exact": 8.183822102837176,
+    "units": 694
+   },
+   "break/A/ch": {
+    "excess_points_drawn": 5.683333333333337,
+    "excess_points_exact": 5.5555555555555545,
+    "expected_drawn": 1.8295,
+    "expected_exact": 1.8333333333333333,
+    "hits": 8295,
+    "observed": 2,
+    "p_drawn": 0.8295170482951705,
+    "p_exact": 0.8333333333333334,
+    "sd_drawn": 0.3760714692714516,
+    "sd_exact": 0.37267799624996495,
+    "units": 3
+   },
+   "break/A/o": {
+    "excess_points_drawn": 0.0,
+    "excess_points_exact": 0.0,
+    "expected_drawn": 3.0,
+    "expected_exact": 3.0,
+    "hits": 10000,
+    "observed": 3,
+    "p_drawn": 1.0,
+    "p_exact": 1.0,
+    "sd_drawn": 0.0,
+    "sd_exact": 0.0,
+    "units": 6
+   },
+   "break/A/pooled": {
+    "excess_points_drawn": 4.499333333333328,
+    "excess_points_exact": 4.444444444444444,
+    "expected_drawn": 8.3251,
+    "expected_exact": 8.333333333333334,
+    "hits": 4081,
+    "observed": 9,
+    "p_drawn": 0.40815918408159185,
+    "p_exact": 0.4166666666666667,
+    "sd_drawn": 0.6208139737474236,
+    "sd_exact": 0.6236095644623235,
+    "units": 15
+   },
+   "break/A/tk": {
+    "excess_points_drawn": 8.421666666666669,
+    "excess_points_exact": 8.333333333333334,
+    "expected_drawn": 3.4947,
+    "expected_exact": 3.5,
+    "hits": 4947,
+    "observed": 4,
+    "p_drawn": 0.49475052494750527,
+    "p_exact": 0.5,
+    "sd_drawn": 0.499971909210929,
+    "sd_exact": 0.5,
+    "units": 6
+   },
+   "break/B/ch": {
+    "excess_points_drawn": -22.697500000000005,
+    "excess_points_exact": -22.916666666666664,
+    "expected_drawn": 2.9079,
+    "expected_exact": 2.9166666666666665,
+    "hits": 9594,
+    "observed": 2,
+    "p_drawn": 0.9594040595940406,
+    "p_exact": 0.9583333333333334,
+    "sd_drawn": 0.8021331497949952,
+    "sd_exact": 0.8122328620674136,
+    "units": 4
+   },
+   "break/B/o": {
+    "excess_points_drawn": 2.88277777777778,
+    "excess_points_exact": 2.8538359788359786,
+    "expected_drawn": 20.9622,
+    "expected_exact": 20.972619047619048,
+    "hits": 3817,
+    "observed": 22,
+    "p_drawn": 0.38176182381761825,
+    "p_exact": 0.3794319927340267,
+    "sd_drawn": 1.6769529391131788,
+    "sd_exact": 1.6772499864381585,
+    "units": 36
+   },
+   "break/B/pooled": {
+    "excess_points_drawn": -0.8214492753623197,
+    "excess_points_exact": -0.8391729043902958,
+    "expected_drawn": 42.5668,
+    "expected_exact": 42.579029304029305,
+    "hits": 6726,
+    "observed": 42,
+    "p_drawn": 0.6726327367263274,
+    "p_exact": 0.6755711167473726,
+    "sd_drawn": 2.386783978494953,
+    "sd_exact": 2.383895023999299,
+    "units": 69
+   },
+   "break/B/tk": {
+    "excess_points_drawn": -2.3544827586206907,
+    "excess_points_exact": -2.37842617152962,
+    "expected_drawn": 18.6828,
+    "expected_exact": 18.68974358974359,
+    "hits": 7853,
+    "observed": 18,
+    "p_drawn": 0.7853214678532147,
+    "p_exact": 0.7884384298828744,
+    "sd_drawn": 1.4904308638779697,
+    "sd_exact": 1.486628987414006,
+    "units": 29
+   },
+   "break/all/ch": {
+    "excess_points_drawn": -10.575714285714293,
+    "excess_points_exact": -10.714285714285714,
+    "expected_drawn": 4.7403,
+    "expected_exact": 4.75,
+    "hits": 9190,
+    "observed": 4,
+    "p_drawn": 0.919008099190081,
+    "p_exact": 0.9166666666666666,
+    "sd_drawn": 0.8843392505142487,
+    "sd_exact": 0.8936504412303007,
+    "units": 7
+   },
+   "break/all/o": {
+    "excess_points_drawn": 2.4709523809523826,
+    "excess_points_exact": 2.446145124716553,
+    "expected_drawn": 23.9622,
+    "expected_exact": 23.972619047619048,
+    "hits": 3817,
+    "observed": 25,
+    "p_drawn": 0.38176182381761825,
+    "p_exact": 0.3794319927340267,
+    "sd_drawn": 1.6769529391131788,
+    "sd_exact": 1.6772499864381585,
+    "units": 42
+   },
+   "break/all/pooled": {
+    "excess_points_drawn": 0.1011904761904772,
+    "excess_points_exact": 0.1043301936159079,
+    "expected_drawn": 50.915,
+    "expected_exact": 50.91236263736264,
+    "hits": 5683,
+    "observed": 51,
+    "p_drawn": 0.5683431656834317,
+    "p_exact": 0.5677566864917559,
+    "sd_drawn": 2.4672606266870423,
+    "sd_exact": 2.4641112747474505,
+    "units": 84
+   },
+   "break/all/tk": {
+    "excess_points_drawn": -0.5257142857142887,
+    "excess_points_exact": -0.5421245421245421,
+    "expected_drawn": 22.184,
+    "expected_exact": 22.18974358974359,
+    "hits": 6644,
+    "observed": 22,
+    "p_drawn": 0.6644335566443356,
+    "p_exact": 0.667252690724913,
+    "sd_drawn": 1.5710964324317738,
+    "sd_exact": 1.568459673125067,
+    "units": 35
+   }
+  },
+  "control_planted": {
+   "below_01": 18,
+   "below_05": 20,
+   "p": [
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.0112988701129887,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.0188981101889811,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.0005999400059994001,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    9.999000099990002e-05,
+    0.00019998000199980003,
+    9.999000099990002e-05,
+    9.999000099990002e-05
+   ]
+  },
+  "control_unplanted": {
+   "below_01": 0,
+   "below_05": 0,
+   "p": [
+    0.5892410758924107,
+    0.7462253774622538,
+    0.5965403459654035,
+    0.1817818218178182,
+    0.458054194580542,
+    0.6081391860813918,
+    0.135986401359864,
+    0.8137186281371863,
+    0.8774122587741225,
+    0.32386761323867613,
+    0.5756424357564244,
+    0.42575742425757424,
+    0.34466553344665535,
+    0.49025097490250974,
+    0.09559044095590441,
+    0.47705229477052297,
+    0.33666633336666335,
+    0.7501249875012499,
+    0.677032296770323,
+    0.6288371162883711
+   ]
+  },
+  "double_twin_tokens": {},
+  "forecast": {
+   "c": 0.14162015914916992,
+   "c_se": 0.0020326675408893504,
+   "null_p01_p05": [
+    9,
+    63
+   ],
+   "planted_at_logged_c": [
+    991,
+    1000
+   ],
+   "planted_p01_p05": [
+    991,
+    1000
+   ],
+   "share_sd": 0.006089442395895237
+  },
+  "lines": 3833,
+  "main": {
+   "band95_points": 1.2201867028015587,
+   "excess_points_drawn": 1.008992747784048,
+   "excess_points_exact": 1.018825000837597,
+   "expected_drawn": 1469.9568,
+   "expected_exact": 1469.712763479211,
+   "hits": 559,
+   "observed": 1495,
+   "p_drawn": 0.05599440055994401,
+   "p_drawn_se": 0.002298994177714406,
+   "p_exact": 0.05507447896534109,
+   "sd_drawn": 15.451547940578923,
+   "sd_exact": 15.518830496209969,
+   "seed_chance_p_le_05": 0.011486353892222812,
+   "units": 2482
+  },
+  "midline": {
+   "excess_points_drawn": 1.08611845102506,
+   "excess_points_exact": 1.0964266754040164,
+   "expected_drawn": 1311.1597,
+   "expected_exact": 1310.9334344748818,
+   "hits": 533,
+   "observed": 1335,
+   "p_drawn": 0.053394660533946606,
+   "p_exact": 0.05294239401436462,
+   "sd_drawn": 14.411946291531889,
+   "sd_exact": 14.57738563430165,
+   "units": 2195
+  },
+  "strata": 8326,
+  "tokens": 15688,
+  "tokens_both_first_and_second": 550,
+  "twin_list": {
+   "ch": [
+    [
+     "chedy",
+     "shedy"
+    ],
+    [
+     "chey",
+     "shey"
+    ],
+    [
+     "chol",
+     "shol"
+    ],
+    [
+     "cheey",
+     "sheey"
+    ],
+    [
+     "chor",
+     "shor"
+    ],
+    [
+     "cheol",
+     "sheol"
+    ],
+    [
+     "chy",
+     "shy"
+    ],
+    [
+     "chckhy",
+     "shckhy"
+    ],
+    [
+     "chdy",
+     "shdy"
+    ],
+    [
+     "cheedy",
+     "sheedy"
+    ],
+    [
+     "cho",
+     "sho"
+    ],
+    [
+     "cheor",
+     "sheor"
+    ],
+    [
+     "chody",
+     "shody"
+    ],
+    [
+     "cheody",
+     "sheody"
+    ],
+    [
+     "chcthy",
+     "shcthy"
+    ],
+    [
+     "cheo",
+     "sheo"
+    ],
+    [
+     "cheky",
+     "sheky"
+    ],
+    [
+     "checkhy",
+     "sheckhy"
+    ]
+   ],
+   "o": [
+    [
+     "ol",
+     "qol"
+    ],
+    [
+     "okeey",
+     "qokeey"
+    ],
+    [
+     "okaiin",
+     "qokaiin"
+    ],
+    [
+     "okain",
+     "qokain"
+    ],
+    [
+     "okeedy",
+     "qokeedy"
+    ],
+    [
+     "okedy",
+     "qokedy"
+    ],
+    [
+     "okal",
+     "qokal"
+    ],
+    [
+     "okar",
+     "qokar"
+    ],
+    [
+     "otedy",
+     "qotedy"
+    ],
+    [
+     "otaiin",
+     "qotaiin"
+    ],
+    [
+     "oky",
+     "qoky"
+    ],
+    [
+     "otar",
+     "qotar"
+    ],
+    [
+     "otal",
+     "qotal"
+    ],
+    [
+     "okol",
+     "qokol"
+    ],
+    [
+     "otain",
+     "qotain"
+    ],
+    [
+     "oteedy",
+     "qoteedy"
+    ],
+    [
+     "okey",
+     "qokey"
+    ],
+    [
+     "oty",
+     "qoty"
+    ],
+    [
+     "oteey",
+     "qoteey"
+    ],
+    [
+     "otol",
+     "qotol"
+    ],
+    [
+     "okeol",
+     "qokeol"
+    ],
+    [
+     "odaiin",
+     "qodaiin"
+    ],
+    [
+     "otchy",
+     "qotchy"
+    ]
+   ],
+   "tk": [
+    [
+     "qoteedy",
+     "qokeedy"
+    ],
+    [
+     "qotedy",
+     "qokedy"
+    ],
+    [
+     "qotain",
+     "qokain"
+    ],
+    [
+     "otaiin",
+     "okaiin"
+    ],
+    [
+     "qoteey",
+     "qokeey"
+    ],
+    [
+     "qotaiin",
+     "qokaiin"
+    ],
+    [
+     "oteey",
+     "okeey"
+    ],
+    [
+     "otedy",
+     "okedy"
+    ],
+    [
+     "otal",
+     "okal"
+    ],
+    [
+     "otar",
+     "okar"
+    ],
+    [
+     "qotal",
+     "qokal"
+    ],
+    [
+     "otain",
+     "okain"
+    ],
+    [
+     "qotar",
+     "qokar"
+    ],
+    [
+     "chcthy",
+     "chckhy"
+    ],
+    [
+     "qoty",
+     "qoky"
+    ],
+    [
+     "oteedy",
+     "okeedy"
+    ],
+    [
+     "oty",
+     "oky"
+    ],
+    [
+     "qotol",
+     "qokol"
+    ],
+    [
+     "otol",
+     "okol"
+    ],
+    [
+     "qotchy",
+     "qokchy"
+    ],
+    [
+     "otey",
+     "okey"
+    ],
+    [
+     "shcthy",
+     "shckhy"
+    ],
+    [
+     "tedy",
+     "kedy"
+    ],
+    [
+     "ytaiin",
+     "ykaiin"
+    ]
+   ]
+  },
+  "twins": {
+   "ch": 18,
+   "o": 23,
+   "tk": 24
+  },
+  "words": 33392
+ }
+}

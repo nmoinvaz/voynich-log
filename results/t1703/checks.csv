@@ -1,0 +1,1198 @@
+section,file,name,target,mine,tolerance,deciding,result,where
+blind,IT2a,units,2482,2482,exact,yes,pass,results/t1693/README.md:23
+blind,IT2a,observed,1495,1495,exact,yes,pass,results/t1693/README.md:24
+blind,IT2a,expected,1469.8,1469.9568,0.924072,yes,pass,results/t1693/README.md:24
+blind,IT2a,excess points,1.02,1.008992747784048,0.0402164,yes,pass,results/t1693/README.md:25
+blind,IT2a,p,0.0507,0.05599440055994401,0.0127615,yes,pass,results/t1693/README.md:26
+blind,IT2a,exact p,0.0551,0.05507447896534109,5e-05,yes,pass,results/t1693/README.md:27
+blind,IT2a,mid excess,1.09,1.08611845102506,0.0421418,no,pass,results/t1693/README.md:28
+blind,IT2a,mid p,0.0511,0.053394660533946606,0.0126378,no,pass,results/t1693/README.md:28
+blind,IT2a,forecast p<.01,991.0,991.0,17.394,yes,pass,results/t1693/README.md:18
+blind,IT2a,null p<.01,5.0,9.0,15.4099,no,pass,results/t1693/README.md:22
+blind,IT2a,null p<.05,38.0,63.0,39.6074,no,pass,results/t1693/README.md:22
+blind,IT2a,planted rate c,0.1418,0.14162015914916992,0.0115485,no,pass,results/t1693/README.md:19
+blind,IT2a,control planted p<.01,20.0,18.0,7.01529,yes,pass,results/t1693/README.md:20
+blind,IT2a,control unplanted p<.01,0.0,0.0,4.35685,no,pass,results/t1693/README.md:21
+blind,IT2a,control unplanted p<.05,3.0,0.0,7.92613,no,pass,results/t1693/README.md:21
+blind,GC2a,units,2319,2319,exact,no,pass,results/t1693/README.md:23
+blind,GC2a,observed,1378,1378,exact,no,pass,results/t1693/README.md:24
+blind,GC2a,expected,1353.9,1353.8598,0.913655,no,pass,results/t1693/README.md:24
+blind,GC2a,excess points,1.04,1.0409745579991396,0.0422426,yes,pass,results/t1693/README.md:25
+blind,GC2a,p,0.0614,0.060493950604939506,0.013583,yes,pass,results/t1693/README.md:26
+blind,GC2a,exact p,0.0616,0.06162102431209689,5e-05,no,pass,results/t1693/README.md:27
+blind,GC2a,mid excess,1.16,1.1430239374694668,0.0443091,no,pass,results/t1693/README.md:28
+blind,GC2a,mid p,0.0578,0.051394860513948606,0.0129007,no,pass,results/t1693/README.md:28
+blind,GC2a,forecast p<.01,981.0,983.0,24.2823,no,pass,results/t1693/README.md:18
+blind,GC2a,null p<.01,5.0,13.0,17.3789,no,pass,results/t1693/README.md:22
+blind,GC2a,null p<.05,43.0,46.0,37.3858,no,pass,results/t1693/README.md:22
+blind,GC2a,planted rate c,0.1299,0.13158559799194336,0.0130768,no,pass,results/t1693/README.md:19
+blind,GC2a,control planted p<.01,20.0,20.0,4.35685,no,pass,results/t1693/README.md:20
+blind,GC2a,control unplanted p<.01,0.0,0.0,4.35685,no,pass,results/t1693/README.md:21
+blind,GC2a,control unplanted p<.05,1.0,1.0,6.01362,no,pass,results/t1693/README.md:21
+blind,IT2a,excess points distance 2,2.41,2.3895294117647086,0.041002,yes,pass,results/t1693/README.md:40
+blind,IT2a,excess points distance 3,2.08,2.0758251900108537,0.0472086,yes,pass,results/t1693/README.md:41
+gate,IT2a,forecast at least 970,True,True,exact,yes,pass,results/t1693/README.md:18
+gate,IT2a,control at least 18,True,True,exact,yes,pass,results/t1693/README.md:20
+gate,IT2a,call refuted: exact p above .05,True,True,exact,yes,pass,results/t1693/README.md:3
+exact,IT2a,lines,3833,3833,exact,no,pass,results/t1693/counts_IT2a.json:2
+exact,IT2a,lines with unknown gap,0,0,exact,no,pass,results/t1693/counts_IT2a.json:3
+exact,IT2a,twins ch,18,18,exact,yes,pass,results/t1693/counts_IT2a.json:7
+exact,IT2a,twin chckhy/shckhy counts,chckhy shckhy 122 58 14 23,chckhy shckhy 122 58 14 23,exact,no,pass,results/t1693/counts_IT2a.json:8
+exact,IT2a,twin chcthy/shcthy counts,chcthy shcthy 69 30 8 10,chcthy shcthy 69 30 8 10,exact,no,pass,results/t1693/counts_IT2a.json:16
+exact,IT2a,twin chdy/shdy counts,chdy shdy 119 39 8 14,chdy shdy 119 39 8 14,exact,no,pass,results/t1693/counts_IT2a.json:24
+exact,IT2a,twin checkhy/sheckhy counts,checkhy sheckhy 46 34 7 5,checkhy sheckhy 46 34 7 5,exact,no,pass,results/t1693/counts_IT2a.json:32
+exact,IT2a,twin chedy/shedy counts,chedy shedy 436 381 41 34,chedy shedy 436 381 41 34,exact,no,pass,results/t1693/counts_IT2a.json:40
+exact,IT2a,twin cheedy/sheedy counts,cheedy sheedy 54 80 9 7,cheedy sheedy 54 80 9 7,exact,no,pass,results/t1693/counts_IT2a.json:48
+exact,IT2a,twin cheey/sheey counts,cheey sheey 157 133 12 18,cheey sheey 157 133 12 18,exact,no,pass,results/t1693/counts_IT2a.json:56
+exact,IT2a,twin cheky/sheky counts,cheky sheky 50 31 8 17,cheky sheky 50 31 8 17,exact,no,pass,results/t1693/counts_IT2a.json:64
+exact,IT2a,twin cheo/sheo counts,cheo sheo 56 41 3 3,cheo sheo 56 41 3 3,exact,no,pass,results/t1693/counts_IT2a.json:72
+exact,IT2a,twin cheody/sheody counts,cheody sheody 66 41 3 10,cheody sheody 66 41 3 10,exact,no,pass,results/t1693/counts_IT2a.json:80
+exact,IT2a,twin cheol/sheol counts,cheol sheol 146 97 33 21,cheol sheol 146 97 33 21,exact,no,pass,results/t1693/counts_IT2a.json:88
+exact,IT2a,twin cheor/sheor counts,cheor sheor 86 45 26 14,cheor sheor 86 45 26 14,exact,no,pass,results/t1693/counts_IT2a.json:96
+exact,IT2a,twin chey/shey counts,chey shey 298 251 18 48,chey shey 298 251 18 48,exact,no,pass,results/t1693/counts_IT2a.json:104
+exact,IT2a,twin cho/sho counts,cho sho 53 81 20 12,cho sho 53 81 20 12,exact,no,pass,results/t1693/counts_IT2a.json:112
+exact,IT2a,twin chody/shody counts,chody shody 79 39 18 14,chody shody 79 39 18 14,exact,no,pass,results/t1693/counts_IT2a.json:120
+exact,IT2a,twin chol/shol counts,chol shol 347 153 62 57,chol shol 347 153 62 57,exact,no,pass,results/t1693/counts_IT2a.json:128
+exact,IT2a,twin chor/shor counts,chor shor 192 73 53 20,chor shor 192 73 53 20,exact,no,pass,results/t1693/counts_IT2a.json:136
+exact,IT2a,twin chy/shy counts,chy shy 125 84 14 30,chy shy 125 84 14 30,exact,no,pass,results/t1693/counts_IT2a.json:144
+exact,IT2a,twins o,23,23,exact,yes,pass,results/t1693/counts_IT2a.json:153
+exact,IT2a,twin odaiin/qodaiin counts,odaiin qodaiin 47 38 11 14,odaiin qodaiin 47 38 11 14,exact,no,pass,results/t1693/counts_IT2a.json:154
+exact,IT2a,twin okaiin/qokaiin counts,okaiin qokaiin 172 219 80 71,okaiin qokaiin 172 219 80 71,exact,no,pass,results/t1693/counts_IT2a.json:162
+exact,IT2a,twin okain/qokain counts,okain qokain 122 241 64 65,okain qokain 122 241 64 65,exact,no,pass,results/t1693/counts_IT2a.json:170
+exact,IT2a,twin okal/qokal counts,okal qokal 108 159 43 64,okal qokal 108 159 43 64,exact,no,pass,results/t1693/counts_IT2a.json:178
+exact,IT2a,twin okar/qokar counts,okar qokar 106 137 53 52,okar qokar 106 137 53 52,exact,no,pass,results/t1693/counts_IT2a.json:186
+exact,IT2a,twin okedy/qokedy counts,okedy qokedy 103 240 105 77,okedy qokedy 103 240 105 77,exact,no,pass,results/t1693/counts_IT2a.json:194
+exact,IT2a,twin okeedy/qokeedy counts,okeedy qokeedy 90 267 116 69,okeedy qokeedy 90 267 116 69,exact,no,pass,results/t1693/counts_IT2a.json:202
+exact,IT2a,twin okeey/qokeey counts,okeey qokeey 140 258 103 58,okeey qokeey 140 258 103 58,exact,no,pass,results/t1693/counts_IT2a.json:210
+exact,IT2a,twin okeol/qokeol counts,okeol qokeol 50 46 14 13,okeol qokeol 50 46 14 13,exact,no,pass,results/t1693/counts_IT2a.json:218
+exact,IT2a,twin okey/qokey counts,okey qokey 49 91 36 33,okey qokey 49 91 36 33,exact,no,pass,results/t1693/counts_IT2a.json:226
+exact,IT2a,twin okol/qokol counts,okol qokol 58 88 22 17,okol qokol 58 88 22 17,exact,no,pass,results/t1693/counts_IT2a.json:234
+exact,IT2a,twin oky/qoky counts,oky qoky 68 113 20 48,oky qoky 68 113 20 48,exact,no,pass,results/t1693/counts_IT2a.json:242
+exact,IT2a,twin ol/qol counts,ol qol 439 125 40 118,ol qol 439 125 40 118,exact,no,pass,results/t1693/counts_IT2a.json:250
+exact,IT2a,twin otaiin/qotaiin counts,otaiin qotaiin 125 65 49 40,otaiin qotaiin 125 65 49 40,exact,no,pass,results/t1693/counts_IT2a.json:258
+exact,IT2a,twin otain/qotain counts,otain qotain 85 57 35 38,otain qotain 85 57 35 38,exact,no,pass,results/t1693/counts_IT2a.json:266
+exact,IT2a,twin otal/qotal counts,otal qotal 115 52 20 54,otal qotal 115 52 20 54,exact,no,pass,results/t1693/counts_IT2a.json:274
+exact,IT2a,twin otar/qotar counts,otar qotar 117 55 30 40,otar qotar 117 55 30 40,exact,no,pass,results/t1693/counts_IT2a.json:282
+exact,IT2a,twin otchy/qotchy counts,otchy qotchy 36 41 12 13,otchy qotchy 36 41 12 13,exact,no,pass,results/t1693/counts_IT2a.json:290
+exact,IT2a,twin otedy/qotedy counts,otedy qotedy 128 83 63 57,otedy qotedy 128 83 63 57,exact,no,pass,results/t1693/counts_IT2a.json:298
+exact,IT2a,twin oteedy/qoteedy counts,oteedy qoteedy 83 59 58 45,oteedy qoteedy 83 59 58 45,exact,no,pass,results/t1693/counts_IT2a.json:306
+exact,IT2a,twin oteey/qoteey counts,oteey qoteey 96 35 45 23,oteey qoteey 96 35 45 23,exact,no,pass,results/t1693/counts_IT2a.json:314
+exact,IT2a,twin otol/qotol counts,otol qotol 61 38 20 16,otol qotol 61 38 20 16,exact,no,pass,results/t1693/counts_IT2a.json:322
+exact,IT2a,twin oty/qoty counts,oty qoty 74 64 19 33,oty qoty 74 64 19 33,exact,no,pass,results/t1693/counts_IT2a.json:330
+exact,IT2a,twins t,24,24,exact,yes,pass,results/t1693/counts_IT2a.json:339
+exact,IT2a,twin chcthy/chckhy counts,chcthy chckhy 69 122 56 62,chcthy chckhy 69 122 56 62,exact,no,pass,results/t1693/counts_IT2a.json:340
+exact,IT2a,twin otaiin/okaiin counts,otaiin okaiin 125 172 70 53,otaiin okaiin 125 172 70 53,exact,no,pass,results/t1693/counts_IT2a.json:348
+exact,IT2a,twin otain/okain counts,otain okain 85 122 38 54,otain okain 85 122 38 54,exact,no,pass,results/t1693/counts_IT2a.json:356
+exact,IT2a,twin otal/okal counts,otal okal 115 108 29 70,otal okal 115 108 29 70,exact,no,pass,results/t1693/counts_IT2a.json:364
+exact,IT2a,twin otar/okar counts,otar okar 117 106 30 57,otar okar 117 106 30 57,exact,no,pass,results/t1693/counts_IT2a.json:372
+exact,IT2a,twin otedy/okedy counts,otedy okedy 128 103 64 71,otedy okedy 128 103 64 71,exact,no,pass,results/t1693/counts_IT2a.json:380
+exact,IT2a,twin oteedy/okeedy counts,oteedy okeedy 83 90 57 50,oteedy okeedy 83 90 57 50,exact,no,pass,results/t1693/counts_IT2a.json:388
+exact,IT2a,twin oteey/okeey counts,oteey okeey 96 140 55 51,oteey okeey 96 140 55 51,exact,no,pass,results/t1693/counts_IT2a.json:396
+exact,IT2a,twin otey/okey counts,otey okey 39 49 16 22,otey okey 39 49 16 22,exact,no,pass,results/t1693/counts_IT2a.json:404
+exact,IT2a,twin otol/okol counts,otol okol 61 58 16 15,otol okol 61 58 16 15,exact,no,pass,results/t1693/counts_IT2a.json:412
+exact,IT2a,twin oty/oky counts,oty oky 74 68 13 38,oty oky 74 68 13 38,exact,no,pass,results/t1693/counts_IT2a.json:420
+exact,IT2a,twin qotaiin/qokaiin counts,qotaiin qokaiin 65 219 59 50,qotaiin qokaiin 65 219 59 50,exact,no,pass,results/t1693/counts_IT2a.json:428
+exact,IT2a,twin qotain/qokain counts,qotain qokain 57 241 72 68,qotain qokain 57 241 72 68,exact,no,pass,results/t1693/counts_IT2a.json:436
+exact,IT2a,twin qotal/qokal counts,qotal qokal 52 159 26 55,qotal qokal 52 159 26 55,exact,no,pass,results/t1693/counts_IT2a.json:444
+exact,IT2a,twin qotar/qokar counts,qotar qokar 55 137 42 36,qotar qokar 55 137 42 36,exact,no,pass,results/t1693/counts_IT2a.json:452
+exact,IT2a,twin qotchy/qokchy counts,qotchy qokchy 41 49 21 11,qotchy qokchy 41 49 21 11,exact,no,pass,results/t1693/counts_IT2a.json:460
+exact,IT2a,twin qotedy/qokedy counts,qotedy qokedy 83 240 101 69,qotedy qokedy 83 240 101 69,exact,no,pass,results/t1693/counts_IT2a.json:468
+exact,IT2a,twin qoteedy/qokeedy counts,qoteedy qokeedy 59 267 114 68,qoteedy qokeedy 59 267 114 68,exact,no,pass,results/t1693/counts_IT2a.json:476
+exact,IT2a,twin qoteey/qokeey counts,qoteey qokeey 35 258 91 49,qoteey qokeey 35 258 91 49,exact,no,pass,results/t1693/counts_IT2a.json:484
+exact,IT2a,twin qotol/qokol counts,qotol qokol 38 88 18 20,qotol qokol 38 88 18 20,exact,no,pass,results/t1693/counts_IT2a.json:492
+exact,IT2a,twin qoty/qoky counts,qoty qoky 64 113 26 46,qoty qoky 64 113 26 46,exact,no,pass,results/t1693/counts_IT2a.json:500
+exact,IT2a,twin shcthy/shckhy counts,shcthy shckhy 30 58 24 28,shcthy shckhy 30 58 24 28,exact,no,pass,results/t1693/counts_IT2a.json:508
+exact,IT2a,twin tedy/kedy counts,tedy kedy 37 42 20 13,tedy kedy 37 42 20 13,exact,no,pass,results/t1693/counts_IT2a.json:516
+exact,IT2a,twin ytaiin/ykaiin counts,ytaiin ykaiin 31 32 9 11,ytaiin ykaiin 31 32 9 11,exact,no,pass,results/t1693/counts_IT2a.json:524
+exact,IT2a,same twin neighbors left out,437,437,exact,no,pass,results/t1693/counts_IT2a.json:5
+exact,IT2a,mid-line units,2195,2195,exact,no,pass,results/t1693/counts_IT2a.json:4
+exact,IT2a,units 1 ch,357,357,exact,no,pass,results/t1693/counts_IT2a.json:536
+exact,IT2a,units 1 o,1058,1058,exact,no,pass,results/t1693/counts_IT2a.json:537
+exact,IT2a,units 1 t,1067,1067,exact,no,pass,results/t1693/counts_IT2a.json:538
+exact,IT2a,units 2 ch,525,525,exact,no,pass,results/t1693/counts_IT2a.json:541
+exact,IT2a,units 2 o,1051,1051,exact,no,pass,results/t1693/counts_IT2a.json:542
+exact,IT2a,units 2 t,889,889,exact,no,pass,results/t1693/counts_IT2a.json:543
+exact,IT2a,units 3 ch,382,382,exact,no,pass,results/t1693/counts_IT2a.json:546
+exact,IT2a,units 3 o,766,766,exact,no,pass,results/t1693/counts_IT2a.json:547
+exact,IT2a,units 3 t,694,694,exact,no,pass,results/t1693/counts_IT2a.json:548
+exact,IT2a,units break ch,7,7,exact,no,pass,results/t1693/counts_IT2a.json:551
+exact,IT2a,units break o,42,42,exact,no,pass,results/t1693/counts_IT2a.json:552
+exact,IT2a,units break t,35,35,exact,no,pass,results/t1693/counts_IT2a.json:553
+exact,IT2a,deciding units,2482,2482,exact,yes,pass,results/t1693/score_IT2a.json:24
+exact,IT2a,deciding agree,1495,1495,exact,yes,pass,results/t1693/score_IT2a.json:15
+exact,IT2a,deciding exact_mean,1469.7127634792105,1469.712763479211,1e-08,yes,pass,results/t1693/score_IT2a.json:16
+exact,IT2a,deciding exact_sd,15.51883049620999,15.518830496209969,1e-08,yes,pass,results/t1693/score_IT2a.json:17
+exact,IT2a,mid-line units,2195,2195,exact,no,pass,results/t1693/score_IT2a.json:12
+exact,IT2a,mid-line agree,1335,1335,exact,no,pass,results/t1693/score_IT2a.json:3
+exact,IT2a,mid-line exact_mean,1310.933434474881,1310.9334344748818,1e-08,no,pass,results/t1693/score_IT2a.json:4
+exact,IT2a,mid-line exact_sd,14.57738563430167,14.57738563430165,1e-08,no,pass,results/t1693/score_IT2a.json:5
+exact,IT2a,1/all/pooled units,2482,2482,exact,no,pass,results/t1693/score_IT2a.json:40
+exact,IT2a,1/all/pooled agree,1495,1495,exact,no,pass,results/t1693/score_IT2a.json:28
+exact,IT2a,1/all/pooled exact_mean,1469.7127634792105,1469.712763479211,1e-08,no,pass,results/t1693/score_IT2a.json:30
+exact,IT2a,1/all/pooled exact_sd,15.51883049620999,15.518830496209969,1e-08,no,pass,results/t1693/score_IT2a.json:31
+exact,IT2a,1/all/ch units,357,357,exact,no,pass,results/t1693/score_IT2a.json:55
+exact,IT2a,1/all/ch agree,235,235,exact,no,pass,results/t1693/score_IT2a.json:43
+exact,IT2a,1/all/ch exact_mean,225.62778749028743,225.6277874902875,1e-08,no,pass,results/t1693/score_IT2a.json:45
+exact,IT2a,1/all/ch exact_sd,5.7843059165800295,5.78430591658003,1e-08,no,pass,results/t1693/score_IT2a.json:46
+exact,IT2a,1/all/o units,1058,1058,exact,no,pass,results/t1693/score_IT2a.json:70
+exact,IT2a,1/all/o agree,590,590,exact,no,pass,results/t1693/score_IT2a.json:58
+exact,IT2a,1/all/o exact_mean,598.7246364746368,598.7246364746364,1e-08,no,pass,results/t1693/score_IT2a.json:60
+exact,IT2a,1/all/o exact_sd,10.174724832516487,10.174724832516484,1e-08,no,pass,results/t1693/score_IT2a.json:61
+exact,IT2a,1/all/t units,1067,1067,exact,no,pass,results/t1693/score_IT2a.json:85
+exact,IT2a,1/all/t agree,670,670,exact,no,pass,results/t1693/score_IT2a.json:73
+exact,IT2a,1/all/t exact_mean,645.3603395142861,645.3603395142869,1e-08,no,pass,results/t1693/score_IT2a.json:75
+exact,IT2a,1/all/t exact_sd,10.190725176163191,10.190725176163186,1e-08,no,pass,results/t1693/score_IT2a.json:76
+exact,IT2a,1/A/pooled units,314,314,exact,no,pass,results/t1693/score_IT2a.json:100
+exact,IT2a,1/A/pooled agree,211,211,exact,no,pass,results/t1693/score_IT2a.json:88
+exact,IT2a,1/A/pooled exact_mean,202.7840909090909,202.7840909090909,1e-08,no,pass,results/t1693/score_IT2a.json:90
+exact,IT2a,1/A/pooled exact_sd,4.151422260549548,4.151422260549549,1e-08,no,pass,results/t1693/score_IT2a.json:91
+exact,IT2a,1/A/ch units,168,168,exact,no,pass,results/t1693/score_IT2a.json:115
+exact,IT2a,1/A/ch agree,123,123,exact,no,pass,results/t1693/score_IT2a.json:103
+exact,IT2a,1/A/ch exact_mean,115.25000000000004,115.25,1e-08,no,pass,results/t1693/score_IT2a.json:105
+exact,IT2a,1/A/ch exact_sd,3.2177890960513036,3.2177890960513036,1e-08,no,pass,results/t1693/score_IT2a.json:106
+exact,IT2a,1/A/o units,79,79,exact,no,pass,results/t1693/score_IT2a.json:130
+exact,IT2a,1/A/o agree,50,50,exact,no,pass,results/t1693/score_IT2a.json:118
+exact,IT2a,1/A/o exact_mean,50.192424242424245,50.192424242424245,1e-08,no,pass,results/t1693/score_IT2a.json:120
+exact,IT2a,1/A/o exact_sd,2.057615365352703,2.057615365352703,1e-08,no,pass,results/t1693/score_IT2a.json:121
+exact,IT2a,1/A/t units,67,67,exact,no,pass,results/t1693/score_IT2a.json:145
+exact,IT2a,1/A/t agree,38,38,exact,no,pass,results/t1693/score_IT2a.json:133
+exact,IT2a,1/A/t exact_mean,37.34166666666666,37.34166666666667,1e-08,no,pass,results/t1693/score_IT2a.json:135
+exact,IT2a,1/A/t exact_sd,1.6267633899815077,1.6267633899815077,1e-08,no,pass,results/t1693/score_IT2a.json:136
+exact,IT2a,1/B/pooled units,2167,2167,exact,no,pass,results/t1693/score_IT2a.json:160
+exact,IT2a,1/B/pooled agree,1283,1283,exact,no,pass,results/t1693/score_IT2a.json:148
+exact,IT2a,1/B/pooled exact_mean,1265.9286725701193,1265.92867257012,1e-08,no,pass,results/t1693/score_IT2a.json:150
+exact,IT2a,1/B/pooled exact_sd,14.953253598622302,14.95325359862228,1e-08,no,pass,results/t1693/score_IT2a.json:151
+exact,IT2a,1/B/ch units,188,188,exact,no,pass,results/t1693/score_IT2a.json:175
+exact,IT2a,1/B/ch agree,111,111,exact,no,pass,results/t1693/score_IT2a.json:163
+exact,IT2a,1/B/ch exact_mean,109.37778749028749,109.37778749028749,1e-08,no,pass,results/t1693/score_IT2a.json:165
+exact,IT2a,1/B/ch exact_sd,4.806664984156486,4.806664984156487,1e-08,no,pass,results/t1693/score_IT2a.json:166
+exact,IT2a,1/B/o units,979,979,exact,no,pass,results/t1693/score_IT2a.json:190
+exact,IT2a,1/B/o agree,540,540,exact,no,pass,results/t1693/score_IT2a.json:178
+exact,IT2a,1/B/o exact_mean,548.5322122322125,548.5322122322123,1e-08,no,pass,results/t1693/score_IT2a.json:180
+exact,IT2a,1/B/o exact_sd,9.964499205965755,9.96449920596575,1e-08,no,pass,results/t1693/score_IT2a.json:181
+exact,IT2a,1/B/t units,1000,1000,exact,no,pass,results/t1693/score_IT2a.json:205
+exact,IT2a,1/B/t agree,632,632,exact,no,pass,results/t1693/score_IT2a.json:193
+exact,IT2a,1/B/t exact_mean,608.0186728476195,608.0186728476202,1e-08,no,pass,results/t1693/score_IT2a.json:195
+exact,IT2a,1/B/t exact_sd,10.060045749851348,10.060045749851344,1e-08,no,pass,results/t1693/score_IT2a.json:196
+exact,IT2a,2/all/pooled units,2465,2465,exact,no,pass,results/t1693/score_IT2a.json:220
+exact,IT2a,2/all/pooled agree,1441,1441,exact,no,pass,results/t1693/score_IT2a.json:208
+exact,IT2a,2/all/pooled exact_mean,1381.8680874680879,1381.8680874680874,1e-08,no,pass,results/t1693/score_IT2a.json:210
+exact,IT2a,2/all/pooled exact_sd,15.83676149790422,15.836761497904192,1e-08,no,pass,results/t1693/score_IT2a.json:211
+exact,IT2a,2/all/ch units,525,525,exact,no,pass,results/t1693/score_IT2a.json:235
+exact,IT2a,2/all/ch agree,303,303,exact,no,pass,results/t1693/score_IT2a.json:223
+exact,IT2a,2/all/ch exact_mean,289.1170412920412,289.1170412920413,1e-08,no,pass,results/t1693/score_IT2a.json:225
+exact,IT2a,2/all/ch exact_sd,7.063976334736522,7.063976334736524,1e-08,no,pass,results/t1693/score_IT2a.json:226
+exact,IT2a,2/all/o units,1051,1051,exact,no,pass,results/t1693/score_IT2a.json:250
+exact,IT2a,2/all/o agree,604,604,exact,no,pass,results/t1693/score_IT2a.json:238
+exact,IT2a,2/all/o exact_mean,580.6140939469885,580.6140939469886,1e-08,no,pass,results/t1693/score_IT2a.json:240
+exact,IT2a,2/all/o exact_sd,10.45934613566397,10.459346135663958,1e-08,no,pass,results/t1693/score_IT2a.json:241
+exact,IT2a,2/all/t units,889,889,exact,no,pass,results/t1693/score_IT2a.json:265
+exact,IT2a,2/all/t agree,534,534,exact,no,pass,results/t1693/score_IT2a.json:253
+exact,IT2a,2/all/t exact_mean,512.1369522290573,512.1369522290574,1e-08,no,pass,results/t1693/score_IT2a.json:255
+exact,IT2a,2/all/t exact_sd,9.56584191266793,9.565841912667928,1e-08,no,pass,results/t1693/score_IT2a.json:256
+exact,IT2a,2/A/pooled units,286,286,exact,no,pass,results/t1693/score_IT2a.json:280
+exact,IT2a,2/A/pooled agree,167,167,exact,no,pass,results/t1693/score_IT2a.json:268
+exact,IT2a,2/A/pooled exact_mean,162.02121212121213,162.02121212121213,1e-08,no,pass,results/t1693/score_IT2a.json:270
+exact,IT2a,2/A/pooled exact_sd,3.7629756893305233,3.7629756893305237,1e-08,no,pass,results/t1693/score_IT2a.json:271
+exact,IT2a,2/A/ch units,172,172,exact,no,pass,results/t1693/score_IT2a.json:295
+exact,IT2a,2/A/ch agree,103,103,exact,no,pass,results/t1693/score_IT2a.json:283
+exact,IT2a,2/A/ch exact_mean,99.05000000000001,99.05,1e-08,no,pass,results/t1693/score_IT2a.json:285
+exact,IT2a,2/A/ch exact_sd,2.9595602035842177,2.9595602035842177,1e-08,no,pass,results/t1693/score_IT2a.json:286
+exact,IT2a,2/A/o units,72,72,exact,no,pass,results/t1693/score_IT2a.json:310
+exact,IT2a,2/A/o agree,38,38,exact,no,pass,results/t1693/score_IT2a.json:298
+exact,IT2a,2/A/o exact_mean,37.42121212121212,37.42121212121212,1e-08,no,pass,results/t1693/score_IT2a.json:300
+exact,IT2a,2/A/o exact_sd,2.038011148117958,2.038011148117958,1e-08,no,pass,results/t1693/score_IT2a.json:301
+exact,IT2a,2/A/t units,42,42,exact,no,pass,results/t1693/score_IT2a.json:325
+exact,IT2a,2/A/t agree,26,26,exact,no,pass,results/t1693/score_IT2a.json:313
+exact,IT2a,2/A/t exact_mean,25.55,25.55,1e-08,no,pass,results/t1693/score_IT2a.json:315
+exact,IT2a,2/A/t exact_sd,1.116915395184434,1.116915395184434,1e-08,no,pass,results/t1693/score_IT2a.json:316
+exact,IT2a,2/B/pooled units,2174,2174,exact,no,pass,results/t1693/score_IT2a.json:340
+exact,IT2a,2/B/pooled agree,1272,1272,exact,no,pass,results/t1693/score_IT2a.json:328
+exact,IT2a,2/B/pooled exact_mean,1217.8468753468755,1217.8468753468753,1e-08,no,pass,results/t1693/score_IT2a.json:330
+exact,IT2a,2/B/pooled exact_sd,15.38320606060417,15.383206060604145,1e-08,no,pass,results/t1693/score_IT2a.json:331
+exact,IT2a,2/B/ch units,349,349,exact,no,pass,results/t1693/score_IT2a.json:355
+exact,IT2a,2/B/ch agree,199,199,exact,no,pass,results/t1693/score_IT2a.json:343
+exact,IT2a,2/B/ch exact_mean,189.06704129204135,189.0670412920413,1e-08,no,pass,results/t1693/score_IT2a.json:345
+exact,IT2a,2/B/ch exact_sd,6.414106723393226,6.414106723393227,1e-08,no,pass,results/t1693/score_IT2a.json:346
+exact,IT2a,2/B/o units,978,978,exact,no,pass,results/t1693/score_IT2a.json:370
+exact,IT2a,2/B/o agree,565,565,exact,no,pass,results/t1693/score_IT2a.json:358
+exact,IT2a,2/B/o exact_mean,542.1928818257763,542.1928818257766,1e-08,no,pass,results/t1693/score_IT2a.json:360
+exact,IT2a,2/B/o exact_sd,10.258870900141774,10.258870900141764,1e-08,no,pass,results/t1693/score_IT2a.json:361
+exact,IT2a,2/B/t units,847,847,exact,no,pass,results/t1693/score_IT2a.json:385
+exact,IT2a,2/B/t agree,508,508,exact,no,pass,results/t1693/score_IT2a.json:373
+exact,IT2a,2/B/t exact_mean,486.5869522290574,486.5869522290575,1e-08,no,pass,results/t1693/score_IT2a.json:375
+exact,IT2a,2/B/t exact_sd,9.500412175171897,9.500412175171896,1e-08,no,pass,results/t1693/score_IT2a.json:376
+exact,IT2a,3/all/pooled units,1842,1842,exact,no,pass,results/t1693/score_IT2a.json:400
+exact,IT2a,3/all/pooled agree,1076,1076,exact,no,pass,results/t1693/score_IT2a.json:388
+exact,IT2a,3/all/pooled exact_mean,1037.5326036536571,1037.5326036536562,1e-08,no,pass,results/t1693/score_IT2a.json:390
+exact,IT2a,3/all/pooled exact_sd,13.69694499484976,13.696944994849739,1e-08,no,pass,results/t1693/score_IT2a.json:391
+exact,IT2a,3/all/ch units,382,382,exact,no,pass,results/t1693/score_IT2a.json:415
+exact,IT2a,3/all/ch agree,232,232,exact,no,pass,results/t1693/score_IT2a.json:403
+exact,IT2a,3/all/ch exact_mean,219.25316905316896,219.25316905316905,1e-08,no,pass,results/t1693/score_IT2a.json:405
+exact,IT2a,3/all/ch exact_sd,6.242425364446661,6.242425364446661,1e-08,no,pass,results/t1693/score_IT2a.json:406
+exact,IT2a,3/all/o units,766,766,exact,no,pass,results/t1693/score_IT2a.json:430
+exact,IT2a,3/all/o agree,435,435,exact,no,pass,results/t1693/score_IT2a.json:418
+exact,IT2a,3/all/o exact_mean,425.048673402621,425.04867340262075,1e-08,no,pass,results/t1693/score_IT2a.json:420
+exact,IT2a,3/all/o exact_sd,9.036785022914183,9.036785022914177,1e-08,no,pass,results/t1693/score_IT2a.json:421
+exact,IT2a,3/all/t units,694,694,exact,no,pass,results/t1693/score_IT2a.json:445
+exact,IT2a,3/all/t agree,409,409,exact,no,pass,results/t1693/score_IT2a.json:433
+exact,IT2a,3/all/t exact_mean,393.23076119786657,393.23076119786646,1e-08,no,pass,results/t1693/score_IT2a.json:435
+exact,IT2a,3/all/t exact_sd,8.183822102837173,8.183822102837176,1e-08,no,pass,results/t1693/score_IT2a.json:436
+exact,IT2a,3/A/pooled units,218,218,exact,no,pass,results/t1693/score_IT2a.json:460
+exact,IT2a,3/A/pooled agree,143,143,exact,no,pass,results/t1693/score_IT2a.json:448
+exact,IT2a,3/A/pooled exact_mean,135.33928571428572,135.33928571428572,1e-08,no,pass,results/t1693/score_IT2a.json:450
+exact,IT2a,3/A/pooled exact_sd,3.55071288219118,3.5507128821911804,1e-08,no,pass,results/t1693/score_IT2a.json:451
+exact,IT2a,3/A/ch units,126,126,exact,no,pass,results/t1693/score_IT2a.json:475
+exact,IT2a,3/A/ch agree,84,84,exact,no,pass,results/t1693/score_IT2a.json:463
+exact,IT2a,3/A/ch exact_mean,77.53095238095239,77.53095238095239,1e-08,no,pass,results/t1693/score_IT2a.json:465
+exact,IT2a,3/A/ch exact_sd,2.8128521447471453,2.8128521447471457,1e-08,no,pass,results/t1693/score_IT2a.json:466
+exact,IT2a,3/A/o units,53,53,exact,no,pass,results/t1693/score_IT2a.json:490
+exact,IT2a,3/A/o agree,28,28,exact,no,pass,results/t1693/score_IT2a.json:478
+exact,IT2a,3/A/o exact_mean,28.933333333333334,28.933333333333334,1e-08,no,pass,results/t1693/score_IT2a.json:480
+exact,IT2a,3/A/o exact_sd,1.7388357551965004,1.7388357551965004,1e-08,no,pass,results/t1693/score_IT2a.json:481
+exact,IT2a,3/A/t units,39,39,exact,no,pass,results/t1693/score_IT2a.json:505
+exact,IT2a,3/A/t agree,31,31,exact,no,pass,results/t1693/score_IT2a.json:493
+exact,IT2a,3/A/t exact_mean,28.875,28.875,1e-08,no,pass,results/t1693/score_IT2a.json:495
+exact,IT2a,3/A/t exact_sd,1.2930100540985752,1.2930100540985752,1e-08,no,pass,results/t1693/score_IT2a.json:496
+exact,IT2a,3/B/pooled units,1615,1615,exact,no,pass,results/t1693/score_IT2a.json:520
+exact,IT2a,3/B/pooled agree,927,927,exact,no,pass,results/t1693/score_IT2a.json:508
+exact,IT2a,3/B/pooled exact_mean,896.1933179393694,896.1933179393706,1e-08,no,pass,results/t1693/score_IT2a.json:510
+exact,IT2a,3/B/pooled exact_sd,13.228708940035736,13.228708940035718,1e-08,no,pass,results/t1693/score_IT2a.json:511
+exact,IT2a,3/B/ch units,251,251,exact,no,pass,results/t1693/score_IT2a.json:535
+exact,IT2a,3/B/ch agree,145,145,exact,no,pass,results/t1693/score_IT2a.json:523
+exact,IT2a,3/B/ch exact_mean,138.72221667221652,138.72221667221666,1e-08,no,pass,results/t1693/score_IT2a.json:525
+exact,IT2a,3/B/ch exact_sd,5.572767467109894,5.572767467109894,1e-08,no,pass,results/t1693/score_IT2a.json:526
+exact,IT2a,3/B/o units,711,711,exact,no,pass,results/t1693/score_IT2a.json:550
+exact,IT2a,3/B/o agree,405,405,exact,no,pass,results/t1693/score_IT2a.json:538
+exact,IT2a,3/B/o exact_mean,394.11534006928764,394.1153400692874,1e-08,no,pass,results/t1693/score_IT2a.json:540
+exact,IT2a,3/B/o exact_sd,8.867915976531144,8.867915976531137,1e-08,no,pass,results/t1693/score_IT2a.json:541
+exact,IT2a,3/B/t units,653,653,exact,no,pass,results/t1693/score_IT2a.json:565
+exact,IT2a,3/B/t agree,377,377,exact,no,pass,results/t1693/score_IT2a.json:553
+exact,IT2a,3/B/t exact_mean,363.35576119786657,363.35576119786646,1e-08,no,pass,results/t1693/score_IT2a.json:555
+exact,IT2a,3/B/t exact_sd,8.081031444740592,8.081031444740596,1e-08,no,pass,results/t1693/score_IT2a.json:556
+exact,IT2a,break/all/pooled units,84,84,exact,no,pass,results/t1693/score_IT2a.json:580
+exact,IT2a,break/all/pooled agree,51,51,exact,no,pass,results/t1693/score_IT2a.json:568
+exact,IT2a,break/all/pooled exact_mean,50.91236263736263,50.91236263736264,1e-08,no,pass,results/t1693/score_IT2a.json:570
+exact,IT2a,break/all/pooled exact_sd,2.464111274747451,2.4641112747474505,1e-08,no,pass,results/t1693/score_IT2a.json:571
+exact,IT2a,break/all/ch units,7,7,exact,no,pass,results/t1693/score_IT2a.json:595
+exact,IT2a,break/all/ch agree,4,4,exact,no,pass,results/t1693/score_IT2a.json:583
+exact,IT2a,break/all/ch exact_mean,4.75,4.75,1e-08,no,pass,results/t1693/score_IT2a.json:585
+exact,IT2a,break/all/ch exact_sd,0.8936504412303007,0.8936504412303007,1e-08,no,pass,results/t1693/score_IT2a.json:586
+exact,IT2a,break/all/o units,42,42,exact,no,pass,results/t1693/score_IT2a.json:610
+exact,IT2a,break/all/o agree,25,25,exact,no,pass,results/t1693/score_IT2a.json:598
+exact,IT2a,break/all/o exact_mean,23.972619047619048,23.972619047619048,1e-08,no,pass,results/t1693/score_IT2a.json:600
+exact,IT2a,break/all/o exact_sd,1.6772499864381585,1.6772499864381585,1e-08,no,pass,results/t1693/score_IT2a.json:601
+exact,IT2a,break/all/t units,35,35,exact,no,pass,results/t1693/score_IT2a.json:625
+exact,IT2a,break/all/t agree,22,22,exact,no,pass,results/t1693/score_IT2a.json:613
+exact,IT2a,break/all/t exact_mean,22.189743589743593,22.18974358974359,1e-08,no,pass,results/t1693/score_IT2a.json:615
+exact,IT2a,break/all/t exact_sd,1.5684596731250673,1.568459673125067,1e-08,no,pass,results/t1693/score_IT2a.json:616
+exact,IT2a,break/A/pooled units,15,15,exact,no,pass,results/t1693/score_IT2a.json:640
+exact,IT2a,break/A/pooled agree,9,9,exact,no,pass,results/t1693/score_IT2a.json:628
+exact,IT2a,break/A/pooled exact_mean,8.333333333333332,8.333333333333334,1e-08,no,pass,results/t1693/score_IT2a.json:630
+exact,IT2a,break/A/pooled exact_sd,0.6236095644623235,0.6236095644623235,1e-08,no,pass,results/t1693/score_IT2a.json:631
+exact,IT2a,break/A/ch units,3,3,exact,no,pass,results/t1693/score_IT2a.json:655
+exact,IT2a,break/A/ch agree,2,2,exact,no,pass,results/t1693/score_IT2a.json:643
+exact,IT2a,break/A/ch exact_mean,1.8333333333333335,1.8333333333333333,1e-08,no,pass,results/t1693/score_IT2a.json:645
+exact,IT2a,break/A/ch exact_sd,0.37267799624996495,0.37267799624996495,1e-08,no,pass,results/t1693/score_IT2a.json:646
+exact,IT2a,break/A/o units,6,6,exact,no,pass,results/t1693/score_IT2a.json:670
+exact,IT2a,break/A/o agree,3,3,exact,no,pass,results/t1693/score_IT2a.json:658
+exact,IT2a,break/A/o exact_mean,3.0,3.0,1e-08,no,pass,results/t1693/score_IT2a.json:660
+exact,IT2a,break/A/o exact_sd,0.0,0.0,1e-08,no,pass,results/t1693/score_IT2a.json:661
+exact,IT2a,break/A/t units,6,6,exact,no,pass,results/t1693/score_IT2a.json:685
+exact,IT2a,break/A/t agree,4,4,exact,no,pass,results/t1693/score_IT2a.json:673
+exact,IT2a,break/A/t exact_mean,3.5,3.5,1e-08,no,pass,results/t1693/score_IT2a.json:675
+exact,IT2a,break/A/t exact_sd,0.5,0.5,1e-08,no,pass,results/t1693/score_IT2a.json:676
+exact,IT2a,break/B/pooled units,69,69,exact,no,pass,results/t1693/score_IT2a.json:700
+exact,IT2a,break/B/pooled agree,42,42,exact,no,pass,results/t1693/score_IT2a.json:688
+exact,IT2a,break/B/pooled exact_mean,42.57902930402929,42.579029304029305,1e-08,no,pass,results/t1693/score_IT2a.json:690
+exact,IT2a,break/B/pooled exact_sd,2.3838950239992993,2.383895023999299,1e-08,no,pass,results/t1693/score_IT2a.json:691
+exact,IT2a,break/B/ch units,4,4,exact,no,pass,results/t1693/score_IT2a.json:715
+exact,IT2a,break/B/ch agree,2,2,exact,no,pass,results/t1693/score_IT2a.json:703
+exact,IT2a,break/B/ch exact_mean,2.9166666666666665,2.9166666666666665,1e-08,no,pass,results/t1693/score_IT2a.json:705
+exact,IT2a,break/B/ch exact_sd,0.8122328620674136,0.8122328620674136,1e-08,no,pass,results/t1693/score_IT2a.json:706
+exact,IT2a,break/B/o units,36,36,exact,no,pass,results/t1693/score_IT2a.json:730
+exact,IT2a,break/B/o agree,22,22,exact,no,pass,results/t1693/score_IT2a.json:718
+exact,IT2a,break/B/o exact_mean,20.972619047619048,20.972619047619048,1e-08,no,pass,results/t1693/score_IT2a.json:720
+exact,IT2a,break/B/o exact_sd,1.6772499864381585,1.6772499864381585,1e-08,no,pass,results/t1693/score_IT2a.json:721
+exact,IT2a,break/B/t units,29,29,exact,no,pass,results/t1693/score_IT2a.json:745
+exact,IT2a,break/B/t agree,18,18,exact,no,pass,results/t1693/score_IT2a.json:733
+exact,IT2a,break/B/t exact_mean,18.689743589743593,18.68974358974359,1e-08,no,pass,results/t1693/score_IT2a.json:735
+exact,IT2a,break/B/t exact_sd,1.486628987414006,1.486628987414006,1e-08,no,pass,results/t1693/score_IT2a.json:736
+exact,IT2a,exact p,0.055074478965340394,0.05507447896534109,1e-10,yes,pass,results/t1693/exact_IT2a.json:2
+replay,IT2a,deciding hits,506,506,exact,yes,pass,results/t1693/score_IT2a.json:22
+replay,IT2a,deciding expected,1469.8022,1469.8022,1e-08,yes,pass,results/t1693/score_IT2a.json:20
+replay,IT2a,deciding p,0.05069493050694931,0.05069493050694931,1e-08,yes,pass,results/t1693/score_IT2a.json:23
+replay,IT2a,mid-line hits,510,510,exact,no,pass,results/t1693/score_IT2a.json:10
+replay,IT2a,mid-line expected,1311.0743,1311.0743,1e-08,no,pass,results/t1693/score_IT2a.json:8
+replay,IT2a,mid-line p,0.051094890510948905,0.051094890510948905,1e-08,no,pass,results/t1693/score_IT2a.json:11
+replay,IT2a,1/all/pooled hits,582,582,exact,no,pass,results/t1693/score_IT2a.json:36
+replay,IT2a,1/all/pooled expected,1469.8073,1469.8073,1e-08,no,pass,results/t1693/score_IT2a.json:34
+replay,IT2a,1/all/pooled p,0.05829417058294171,0.05829417058294171,1e-08,no,pass,results/t1693/score_IT2a.json:38
+replay,IT2a,1/all/ch hits,624,624,exact,no,pass,results/t1693/score_IT2a.json:51
+replay,IT2a,1/all/ch expected,225.7072,225.7072,1e-08,no,pass,results/t1693/score_IT2a.json:49
+replay,IT2a,1/all/ch p,0.062493750624937505,0.062493750624937505,1e-08,no,pass,results/t1693/score_IT2a.json:53
+replay,IT2a,1/all/o hits,8136,8136,exact,no,pass,results/t1693/score_IT2a.json:66
+replay,IT2a,1/all/o expected,598.496,598.496,1e-08,no,pass,results/t1693/score_IT2a.json:64
+replay,IT2a,1/all/o p,0.8136186381361864,0.8136186381361864,1e-08,no,pass,results/t1693/score_IT2a.json:68
+replay,IT2a,1/all/t hits,89,89,exact,no,pass,results/t1693/score_IT2a.json:81
+replay,IT2a,1/all/t expected,645.3895,645.3895,1e-08,no,pass,results/t1693/score_IT2a.json:79
+replay,IT2a,1/all/t p,0.008999100089991,0.008999100089991,1e-08,no,pass,results/t1693/score_IT2a.json:83
+replay,IT2a,1/A/pooled hits,281,281,exact,no,pass,results/t1693/score_IT2a.json:96
+replay,IT2a,1/A/pooled expected,202.7372,202.7372,1e-08,no,pass,results/t1693/score_IT2a.json:94
+replay,IT2a,1/A/pooled p,0.028197180281971802,0.028197180281971802,1e-08,no,pass,results/t1693/score_IT2a.json:98
+replay,IT2a,1/A/ch hits,101,101,exact,no,pass,results/t1693/score_IT2a.json:111
+replay,IT2a,1/A/ch expected,115.22,115.22,1e-08,no,pass,results/t1693/score_IT2a.json:109
+replay,IT2a,1/A/ch p,0.010198980101989802,0.010198980101989802,1e-08,no,pass,results/t1693/score_IT2a.json:113
+replay,IT2a,1/A/o hits,6303,6303,exact,no,pass,results/t1693/score_IT2a.json:126
+replay,IT2a,1/A/o expected,50.1855,50.1855,1e-08,no,pass,results/t1693/score_IT2a.json:124
+replay,IT2a,1/A/o p,0.6303369663033697,0.6303369663033697,1e-08,no,pass,results/t1693/score_IT2a.json:128
+replay,IT2a,1/A/t hits,4638,4638,exact,no,pass,results/t1693/score_IT2a.json:141
+replay,IT2a,1/A/t expected,37.349,37.349,1e-08,no,pass,results/t1693/score_IT2a.json:139
+replay,IT2a,1/A/t p,0.46385361463853614,0.46385361463853614,1e-08,no,pass,results/t1693/score_IT2a.json:143
+replay,IT2a,1/B/pooled hits,1333,1333,exact,no,pass,results/t1693/score_IT2a.json:156
+replay,IT2a,1/B/pooled expected,1265.9268,1265.9268,1e-08,no,pass,results/t1693/score_IT2a.json:154
+replay,IT2a,1/B/pooled p,0.13338666133386662,0.13338666133386662,1e-08,no,pass,results/t1693/score_IT2a.json:158
+replay,IT2a,1/B/ch hits,4150,4150,exact,no,pass,results/t1693/score_IT2a.json:171
+replay,IT2a,1/B/ch expected,109.4423,109.4423,1e-08,no,pass,results/t1693/score_IT2a.json:169
+replay,IT2a,1/B/ch p,0.41505849415058493,0.41505849415058493,1e-08,no,pass,results/t1693/score_IT2a.json:173
+replay,IT2a,1/B/o hits,8089,8089,exact,no,pass,results/t1693/score_IT2a.json:186
+replay,IT2a,1/B/o expected,548.242,548.242,1e-08,no,pass,results/t1693/score_IT2a.json:184
+replay,IT2a,1/B/o p,0.8089191080891911,0.8089191080891911,1e-08,no,pass,results/t1693/score_IT2a.json:188
+replay,IT2a,1/B/t hits,112,112,exact,no,pass,results/t1693/score_IT2a.json:201
+replay,IT2a,1/B/t expected,608.2091,608.2091,1e-08,no,pass,results/t1693/score_IT2a.json:199
+replay,IT2a,1/B/t p,0.0112988701129887,0.0112988701129887,1e-08,no,pass,results/t1693/score_IT2a.json:203
+replay,IT2a,2/all/pooled hits,0,0,exact,no,pass,results/t1693/score_IT2a.json:216
+replay,IT2a,2/all/pooled expected,1381.5436,1381.5436,1e-08,no,pass,results/t1693/score_IT2a.json:214
+replay,IT2a,2/all/pooled p,9.999000099990002e-05,9.999000099990002e-05,1e-08,no,pass,results/t1693/score_IT2a.json:218
+replay,IT2a,2/all/ch hits,269,269,exact,no,pass,results/t1693/score_IT2a.json:231
+replay,IT2a,2/all/ch expected,289.083,289.083,1e-08,no,pass,results/t1693/score_IT2a.json:229
+replay,IT2a,2/all/ch p,0.026997300269973004,0.026997300269973004,1e-08,no,pass,results/t1693/score_IT2a.json:233
+replay,IT2a,2/all/o hits,147,147,exact,no,pass,results/t1693/score_IT2a.json:246
+replay,IT2a,2/all/o expected,580.587,580.587,1e-08,no,pass,results/t1693/score_IT2a.json:244
+replay,IT2a,2/all/o p,0.014798520147985201,0.014798520147985201,1e-08,no,pass,results/t1693/score_IT2a.json:248
+replay,IT2a,2/all/t hits,126,126,exact,no,pass,results/t1693/score_IT2a.json:261
+replay,IT2a,2/all/t expected,512.1044,512.1044,1e-08,no,pass,results/t1693/score_IT2a.json:259
+replay,IT2a,2/all/t p,0.012698730126987301,0.012698730126987301,1e-08,no,pass,results/t1693/score_IT2a.json:263
+replay,IT2a,2/A/pooled hits,1180,1180,exact,no,pass,results/t1693/score_IT2a.json:276
+replay,IT2a,2/A/pooled expected,162.0424,162.0424,1e-08,no,pass,results/t1693/score_IT2a.json:274
+replay,IT2a,2/A/pooled p,0.11808819118088192,0.11808819118088192,1e-08,no,pass,results/t1693/score_IT2a.json:278
+replay,IT2a,2/A/ch hits,1214,1214,exact,no,pass,results/t1693/score_IT2a.json:291
+replay,IT2a,2/A/ch expected,99.0239,99.0239,1e-08,no,pass,results/t1693/score_IT2a.json:289
+replay,IT2a,2/A/ch p,0.12148785121487851,0.12148785121487851,1e-08,no,pass,results/t1693/score_IT2a.json:293
+replay,IT2a,2/A/o hits,4851,4851,exact,no,pass,results/t1693/score_IT2a.json:306
+replay,IT2a,2/A/o expected,37.4272,37.4272,1e-08,no,pass,results/t1693/score_IT2a.json:304
+replay,IT2a,2/A/o p,0.4851514848515148,0.4851514848515148,1e-08,no,pass,results/t1693/score_IT2a.json:308
+replay,IT2a,2/A/t hits,5070,5070,exact,no,pass,results/t1693/score_IT2a.json:321
+replay,IT2a,2/A/t expected,25.5373,25.5373,1e-08,no,pass,results/t1693/score_IT2a.json:319
+replay,IT2a,2/A/t p,0.5070492950704929,0.5070492950704929,1e-08,no,pass,results/t1693/score_IT2a.json:323
+replay,IT2a,2/B/pooled hits,1,1,exact,no,pass,results/t1693/score_IT2a.json:336
+replay,IT2a,2/B/pooled expected,1217.9625,1217.9625,1e-08,no,pass,results/t1693/score_IT2a.json:334
+replay,IT2a,2/B/pooled p,0.00019998000199980003,0.00019998000199980003,1e-08,no,pass,results/t1693/score_IT2a.json:338
+replay,IT2a,2/B/ch hits,710,710,exact,no,pass,results/t1693/score_IT2a.json:351
+replay,IT2a,2/B/ch expected,189.0254,189.0254,1e-08,no,pass,results/t1693/score_IT2a.json:349
+replay,IT2a,2/B/ch p,0.0710928907109289,0.0710928907109289,1e-08,no,pass,results/t1693/score_IT2a.json:353
+replay,IT2a,2/B/o hits,135,135,exact,no,pass,results/t1693/score_IT2a.json:366
+replay,IT2a,2/B/o expected,542.0592,542.0592,1e-08,no,pass,results/t1693/score_IT2a.json:364
+replay,IT2a,2/B/o p,0.013598640135986401,0.013598640135986401,1e-08,no,pass,results/t1693/score_IT2a.json:368
+replay,IT2a,2/B/t hits,153,153,exact,no,pass,results/t1693/score_IT2a.json:381
+replay,IT2a,2/B/t expected,486.5584,486.5584,1e-08,no,pass,results/t1693/score_IT2a.json:379
+replay,IT2a,2/B/t p,0.015398460153984602,0.015398460153984602,1e-08,no,pass,results/t1693/score_IT2a.json:383
+replay,IT2a,3/all/pooled hits,21,21,exact,no,pass,results/t1693/score_IT2a.json:396
+replay,IT2a,3/all/pooled expected,1037.6464,1037.6464,1e-08,no,pass,results/t1693/score_IT2a.json:394
+replay,IT2a,3/all/pooled p,0.0021997800219978004,0.0021997800219978004,1e-08,no,pass,results/t1693/score_IT2a.json:398
+replay,IT2a,3/all/ch hits,248,248,exact,no,pass,results/t1693/score_IT2a.json:411
+replay,IT2a,3/all/ch expected,219.3114,219.3114,1e-08,no,pass,results/t1693/score_IT2a.json:409
+replay,IT2a,3/all/ch p,0.024897510248975102,0.024897510248975102,1e-08,no,pass,results/t1693/score_IT2a.json:413
+replay,IT2a,3/all/o hits,1519,1519,exact,no,pass,results/t1693/score_IT2a.json:426
+replay,IT2a,3/all/o expected,425.124,425.124,1e-08,no,pass,results/t1693/score_IT2a.json:424
+replay,IT2a,3/all/o p,0.15198480151984803,0.15198480151984803,1e-08,no,pass,results/t1693/score_IT2a.json:428
+replay,IT2a,3/all/t hits,333,333,exact,no,pass,results/t1693/score_IT2a.json:441
+replay,IT2a,3/all/t expected,393.1829,393.1829,1e-08,no,pass,results/t1693/score_IT2a.json:439
+replay,IT2a,3/all/t p,0.033396660333966606,0.033396660333966606,1e-08,no,pass,results/t1693/score_IT2a.json:443
+replay,IT2a,3/A/pooled hits,174,174,exact,no,pass,results/t1693/score_IT2a.json:456
+replay,IT2a,3/A/pooled expected,135.231,135.231,1e-08,no,pass,results/t1693/score_IT2a.json:454
+replay,IT2a,3/A/pooled p,0.0174982501749825,0.0174982501749825,1e-08,no,pass,results/t1693/score_IT2a.json:458
+replay,IT2a,3/A/ch hits,149,149,exact,no,pass,results/t1693/score_IT2a.json:471
+replay,IT2a,3/A/ch expected,77.5194,77.5194,1e-08,no,pass,results/t1693/score_IT2a.json:469
+replay,IT2a,3/A/ch p,0.014998500149985002,0.014998500149985002,1e-08,no,pass,results/t1693/score_IT2a.json:473
+replay,IT2a,3/A/o hits,7929,7929,exact,no,pass,results/t1693/score_IT2a.json:486
+replay,IT2a,3/A/o expected,28.932,28.932,1e-08,no,pass,results/t1693/score_IT2a.json:484
+replay,IT2a,3/A/o p,0.7929207079292071,0.7929207079292071,1e-08,no,pass,results/t1693/score_IT2a.json:488
+replay,IT2a,3/A/t hits,1047,1047,exact,no,pass,results/t1693/score_IT2a.json:501
+replay,IT2a,3/A/t expected,28.871,28.871,1e-08,no,pass,results/t1693/score_IT2a.json:499
+replay,IT2a,3/A/t p,0.10478952104789521,0.10478952104789521,1e-08,no,pass,results/t1693/score_IT2a.json:503
+replay,IT2a,3/B/pooled hits,103,103,exact,no,pass,results/t1693/score_IT2a.json:516
+replay,IT2a,3/B/pooled expected,896.6258,896.6258,1e-08,no,pass,results/t1693/score_IT2a.json:514
+replay,IT2a,3/B/pooled p,0.0103989601039896,0.0103989601039896,1e-08,no,pass,results/t1693/score_IT2a.json:518
+replay,IT2a,3/B/ch hits,1465,1465,exact,no,pass,results/t1693/score_IT2a.json:531
+replay,IT2a,3/B/ch expected,138.6975,138.6975,1e-08,no,pass,results/t1693/score_IT2a.json:529
+replay,IT2a,3/B/ch p,0.14658534146585342,0.14658534146585342,1e-08,no,pass,results/t1693/score_IT2a.json:533
+replay,IT2a,3/B/o hits,1230,1230,exact,no,pass,results/t1693/score_IT2a.json:546
+replay,IT2a,3/B/o expected,394.2096,394.2096,1e-08,no,pass,results/t1693/score_IT2a.json:544
+replay,IT2a,3/B/o p,0.12308769123087691,0.12308769123087691,1e-08,no,pass,results/t1693/score_IT2a.json:548
+replay,IT2a,3/B/t hits,556,556,exact,no,pass,results/t1693/score_IT2a.json:561
+replay,IT2a,3/B/t expected,363.4097,363.4097,1e-08,no,pass,results/t1693/score_IT2a.json:559
+replay,IT2a,3/B/t p,0.055694430556944306,0.055694430556944306,1e-08,no,pass,results/t1693/score_IT2a.json:563
+replay,IT2a,break/all/pooled hits,5629,5629,exact,no,pass,results/t1693/score_IT2a.json:576
+replay,IT2a,break/all/pooled expected,50.9101,50.9101,1e-08,no,pass,results/t1693/score_IT2a.json:574
+replay,IT2a,break/all/pooled p,0.5629437056294371,0.5629437056294371,1e-08,no,pass,results/t1693/score_IT2a.json:578
+replay,IT2a,break/all/ch hits,9148,9148,exact,no,pass,results/t1693/score_IT2a.json:591
+replay,IT2a,break/all/ch expected,4.7437,4.7437,1e-08,no,pass,results/t1693/score_IT2a.json:589
+replay,IT2a,break/all/ch p,0.9148085191480851,0.9148085191480851,1e-08,no,pass,results/t1693/score_IT2a.json:593
+replay,IT2a,break/all/o hits,3825,3825,exact,no,pass,results/t1693/score_IT2a.json:606
+replay,IT2a,break/all/o expected,23.972,23.972,1e-08,no,pass,results/t1693/score_IT2a.json:604
+replay,IT2a,break/all/o p,0.3825617438256174,0.3825617438256174,1e-08,no,pass,results/t1693/score_IT2a.json:608
+replay,IT2a,break/all/t hits,6723,6723,exact,no,pass,results/t1693/score_IT2a.json:621
+replay,IT2a,break/all/t expected,22.2097,22.2097,1e-08,no,pass,results/t1693/score_IT2a.json:619
+replay,IT2a,break/all/t p,0.6723327667233276,0.6723327667233276,1e-08,no,pass,results/t1693/score_IT2a.json:623
+replay,IT2a,break/A/pooled hits,4274,4274,exact,no,pass,results/t1693/score_IT2a.json:636
+replay,IT2a,break/A/pooled expected,8.3475,8.3475,1e-08,no,pass,results/t1693/score_IT2a.json:634
+replay,IT2a,break/A/pooled p,0.42745725427457254,0.42745725427457254,1e-08,no,pass,results/t1693/score_IT2a.json:638
+replay,IT2a,break/A/ch hits,8343,8343,exact,no,pass,results/t1693/score_IT2a.json:651
+replay,IT2a,break/A/ch expected,1.8343,1.8343,1e-08,no,pass,results/t1693/score_IT2a.json:649
+replay,IT2a,break/A/ch p,0.8343165683431657,0.8343165683431657,1e-08,no,pass,results/t1693/score_IT2a.json:653
+replay,IT2a,break/A/o hits,10000,10000,exact,no,pass,results/t1693/score_IT2a.json:666
+replay,IT2a,break/A/o expected,3.0,3.0,1e-08,no,pass,results/t1693/score_IT2a.json:664
+replay,IT2a,break/A/o p,1.0,1.0,1e-08,no,pass,results/t1693/score_IT2a.json:668
+replay,IT2a,break/A/t hits,4880,4880,exact,no,pass,results/t1693/score_IT2a.json:681
+replay,IT2a,break/A/t expected,3.488,3.488,1e-08,no,pass,results/t1693/score_IT2a.json:679
+replay,IT2a,break/A/t p,0.48805119488051196,0.48805119488051196,1e-08,no,pass,results/t1693/score_IT2a.json:683
+replay,IT2a,break/B/pooled hits,6730,6730,exact,no,pass,results/t1693/score_IT2a.json:696
+replay,IT2a,break/B/pooled expected,42.5833,42.5833,1e-08,no,pass,results/t1693/score_IT2a.json:694
+replay,IT2a,break/B/pooled p,0.673032696730327,0.673032696730327,1e-08,no,pass,results/t1693/score_IT2a.json:698
+replay,IT2a,break/B/ch hits,9577,9577,exact,no,pass,results/t1693/score_IT2a.json:711
+replay,IT2a,break/B/ch expected,2.9037,2.9037,1e-08,no,pass,results/t1693/score_IT2a.json:709
+replay,IT2a,break/B/ch p,0.9577042295770423,0.9577042295770423,1e-08,no,pass,results/t1693/score_IT2a.json:713
+replay,IT2a,break/B/o hits,3915,3915,exact,no,pass,results/t1693/score_IT2a.json:726
+replay,IT2a,break/B/o expected,21.0067,21.0067,1e-08,no,pass,results/t1693/score_IT2a.json:724
+replay,IT2a,break/B/o p,0.3915608439156084,0.3915608439156084,1e-08,no,pass,results/t1693/score_IT2a.json:728
+replay,IT2a,break/B/t hits,7904,7904,exact,no,pass,results/t1693/score_IT2a.json:741
+replay,IT2a,break/B/t expected,18.7162,18.7162,1e-08,no,pass,results/t1693/score_IT2a.json:739
+replay,IT2a,break/B/t p,0.7904209579042096,0.7904209579042096,1e-08,no,pass,results/t1693/score_IT2a.json:743
+replay,IT2a,forecast c,0.14183640480041504,0.14183640480041504,1e-09,no,pass,results/t1693/forecast_IT2a.json:2
+replay,IT2a,forecast calibrated_excess_share,0.029999389572063117,0.02999938957206311,1e-09,no,pass,results/t1693/forecast_IT2a.json:3
+replay,IT2a,forecast p_below_01,991,991,exact,yes,pass,results/t1693/forecast_IT2a.json:6
+replay,IT2a,forecast planted_mean_excess_share,0.030106070525616018,0.030106070525616018,1e-09,no,pass,results/t1693/forecast_IT2a.json:8
+replay,IT2a,forecast unplanted_mean_excess_share,-9.278105936325957e-05,-9.278105936331738e-05,1e-09,no,pass,results/t1693/forecast_IT2a.json:10
+replay,IT2a,forecast unplanted_p_below_01,5,5,exact,no,pass,results/t1693/forecast_IT2a.json:13
+replay,IT2a,forecast unplanted_p_below_05,38,38,exact,no,pass,results/t1693/forecast_IT2a.json:14
+replay,IT2a,forecast unplanted_mean_z,-0.04701308785484735,-0.047013087854856514,1e-09,no,pass,results/t1693/forecast_IT2a.json:11
+replay,IT2a,forecast unplanted_mean_z_squared,0.9943924710270023,0.9943924710270045,1e-09,no,pass,results/t1693/forecast_IT2a.json:12
+replay,IT2a,control planted 0 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:9
+replay,IT2a,control planted 0 excess_share,0.027485132957292525,0.027485132957292525,1e-09,no,pass,results/t1693/control_IT2a.json:8
+replay,IT2a,control planted 1 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:13
+replay,IT2a,control planted 1 excess_share,0.03243396454472198,0.03243396454472198,1e-09,no,pass,results/t1693/control_IT2a.json:12
+replay,IT2a,control planted 2 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:17
+replay,IT2a,control planted 2 excess_share,0.030554713940370685,0.030554713940370685,1e-09,no,pass,results/t1693/control_IT2a.json:16
+replay,IT2a,control planted 3 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:21
+replay,IT2a,control planted 3 excess_share,0.04498315874294927,0.04498315874294927,1e-09,no,pass,results/t1693/control_IT2a.json:20
+replay,IT2a,control planted 4 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:25
+replay,IT2a,control planted 4 excess_share,0.03710926672038677,0.03710926672038677,1e-09,no,pass,results/t1693/control_IT2a.json:24
+replay,IT2a,control planted 5 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:29
+replay,IT2a,control planted 5 excess_share,0.02592252215954875,0.02592252215954875,1e-09,no,pass,results/t1693/control_IT2a.json:28
+replay,IT2a,control planted 6 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:33
+replay,IT2a,control planted 6 excess_share,0.033324738114423845,0.033324738114423845,1e-09,no,pass,results/t1693/control_IT2a.json:32
+replay,IT2a,control planted 7 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:37
+replay,IT2a,control planted 7 excess_share,0.038653303787268334,0.038653303787268334,1e-09,no,pass,results/t1693/control_IT2a.json:36
+replay,IT2a,control planted 8 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:41
+replay,IT2a,control planted 8 excess_share,0.0326709508460919,0.0326709508460919,1e-09,no,pass,results/t1693/control_IT2a.json:40
+replay,IT2a,control planted 9 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:45
+replay,IT2a,control planted 9 excess_share,0.0274901289282836,0.0274901289282836,1e-09,no,pass,results/t1693/control_IT2a.json:44
+replay,IT2a,control planted 10 p,0.00029997000299970003,0.00029997000299970003,1e-09,no,pass,results/t1693/control_IT2a.json:49
+replay,IT2a,control planted 10 excess_share,0.023755358581788906,0.023755358581788906,1e-09,no,pass,results/t1693/control_IT2a.json:48
+replay,IT2a,control planted 11 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:53
+replay,IT2a,control planted 11 excess_share,0.03422050765511688,0.03422050765511688,1e-09,no,pass,results/t1693/control_IT2a.json:52
+replay,IT2a,control planted 12 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:57
+replay,IT2a,control planted 12 excess_share,0.035106768734891214,0.035106768734891214,1e-09,no,pass,results/t1693/control_IT2a.json:56
+replay,IT2a,control planted 13 p,0.0023997600239976003,0.0023997600239976003,1e-09,no,pass,results/t1693/control_IT2a.json:61
+replay,IT2a,control planted 13 excess_share,0.0183534649476229,0.0183534649476229,1e-09,no,pass,results/t1693/control_IT2a.json:60
+replay,IT2a,control planted 14 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:65
+replay,IT2a,control planted 14 excess_share,0.02738372280419018,0.02738372280419018,1e-09,no,pass,results/t1693/control_IT2a.json:64
+replay,IT2a,control planted 15 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:69
+replay,IT2a,control planted 15 excess_share,0.0389789282836422,0.0389789282836422,1e-09,no,pass,results/t1693/control_IT2a.json:68
+replay,IT2a,control planted 16 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:73
+replay,IT2a,control planted 16 excess_share,0.03246756647864623,0.03246756647864623,1e-09,no,pass,results/t1693/control_IT2a.json:72
+replay,IT2a,control planted 17 p,0.00019998000199980003,0.00019998000199980003,1e-09,no,pass,results/t1693/control_IT2a.json:77
+replay,IT2a,control planted 17 excess_share,0.024471112006446416,0.024471112006446416,1e-09,no,pass,results/t1693/control_IT2a.json:76
+replay,IT2a,control planted 18 p,0.0004999500049995,0.0004999500049995,1e-09,no,pass,results/t1693/control_IT2a.json:81
+replay,IT2a,control planted 18 excess_share,0.020279170024174096,0.020279170024174096,1e-09,no,pass,results/t1693/control_IT2a.json:80
+replay,IT2a,control planted 19 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_IT2a.json:85
+replay,IT2a,control planted 19 excess_share,0.03463948428686547,0.03463948428686547,1e-09,no,pass,results/t1693/control_IT2a.json:84
+replay,IT2a,control planted p_below_01,20,20,exact,yes,pass,results/t1693/control_IT2a.json:88
+replay,IT2a,control planted p_below_05,20,20,exact,no,pass,results/t1693/control_IT2a.json:89
+replay,IT2a,control unplanted 0 p,0.5938406159384062,0.5938406159384062,1e-09,no,pass,results/t1693/control_IT2a.json:95
+replay,IT2a,control unplanted 0 excess_share,-0.001295165189363424,-0.001295165189363424,1e-09,no,pass,results/t1693/control_IT2a.json:94
+replay,IT2a,control unplanted 1 p,0.30356964303569645,0.30356964303569645,1e-09,no,pass,results/t1693/control_IT2a.json:99
+replay,IT2a,control unplanted 1 excess_share,0.0033817082997582306,0.0033817082997582306,1e-09,no,pass,results/t1693/control_IT2a.json:98
+replay,IT2a,control unplanted 2 p,0.7326267373262674,0.7326267373262674,1e-09,no,pass,results/t1693/control_IT2a.json:103
+replay,IT2a,control unplanted 2 excess_share,-0.0036622481869460085,-0.0036622481869460085,1e-09,no,pass,results/t1693/control_IT2a.json:102
+replay,IT2a,control unplanted 3 p,0.9275072492750724,0.9275072492750724,1e-09,no,pass,results/t1693/control_IT2a.json:107
+replay,IT2a,control unplanted 3 excess_share,-0.008946051571313427,-0.008946051571313427,1e-09,no,pass,results/t1693/control_IT2a.json:106
+replay,IT2a,control unplanted 4 p,0.0326967303269673,0.0326967303269673,1e-09,no,pass,results/t1693/control_IT2a.json:111
+replay,IT2a,control unplanted 4 excess_share,0.0117177276390008,0.0117177276390008,1e-09,no,pass,results/t1693/control_IT2a.json:110
+replay,IT2a,control unplanted 5 p,0.0923907609239076,0.0923907609239076,1e-09,no,pass,results/t1693/control_IT2a.json:115
+replay,IT2a,control unplanted 5 excess_share,0.008473529411764746,0.008473529411764746,1e-09,no,pass,results/t1693/control_IT2a.json:114
+replay,IT2a,control unplanted 6 p,0.3645635436456354,0.3645635436456354,1e-09,no,pass,results/t1693/control_IT2a.json:119
+replay,IT2a,control unplanted 6 excess_share,0.002367526188557585,0.002367526188557585,1e-09,no,pass,results/t1693/control_IT2a.json:118
+replay,IT2a,control unplanted 7 p,0.975002499750025,0.975002499750025,1e-09,no,pass,results/t1693/control_IT2a.json:123
+replay,IT2a,control unplanted 7 excess_share,-0.012071796937953239,-0.012071796937953239,1e-09,no,pass,results/t1693/control_IT2a.json:122
+replay,IT2a,control unplanted 8 p,0.25547445255474455,0.25547445255474455,1e-09,no,pass,results/t1693/control_IT2a.json:127
+replay,IT2a,control unplanted 8 excess_share,0.0043738920225624475,0.0043738920225624475,1e-09,no,pass,results/t1693/control_IT2a.json:126
+replay,IT2a,control unplanted 9 p,0.037196280371962806,0.037196280371962806,1e-09,no,pass,results/t1693/control_IT2a.json:131
+replay,IT2a,control unplanted 9 excess_share,0.01125165189363417,0.01125165189363417,1e-09,no,pass,results/t1693/control_IT2a.json:130
+replay,IT2a,control unplanted 10 p,0.6792320767923208,0.6792320767923208,1e-09,no,pass,results/t1693/control_IT2a.json:135
+replay,IT2a,control unplanted 10 excess_share,-0.00267844480257854,-0.00267844480257854,1e-09,no,pass,results/t1693/control_IT2a.json:134
+replay,IT2a,control unplanted 11 p,0.47095290470952905,0.47095290470952905,1e-09,no,pass,results/t1693/control_IT2a.json:139
+replay,IT2a,control unplanted 11 excess_share,0.0006871474617244275,0.0006871474617244275,1e-09,no,pass,results/t1693/control_IT2a.json:138
+replay,IT2a,control unplanted 12 p,0.04279572042795721,0.04279572042795721,1e-09,no,pass,results/t1693/control_IT2a.json:143
+replay,IT2a,control unplanted 12 excess_share,0.010916317485898459,0.010916317485898459,1e-09,no,pass,results/t1693/control_IT2a.json:142
+replay,IT2a,control unplanted 13 p,0.1887811218878112,0.1887811218878112,1e-09,no,pass,results/t1693/control_IT2a.json:147
+replay,IT2a,control unplanted 13 excess_share,0.0056454472199838615,0.0056454472199838615,1e-09,no,pass,results/t1693/control_IT2a.json:146
+replay,IT2a,control unplanted 14 p,0.45435456454354567,0.45435456454354567,1e-09,no,pass,results/t1693/control_IT2a.json:151
+replay,IT2a,control unplanted 14 excess_share,0.0010235697018533706,0.0010235697018533706,1e-09,no,pass,results/t1693/control_IT2a.json:150
+replay,IT2a,control unplanted 15 p,0.8412158784121588,0.8412158784121588,1e-09,no,pass,results/t1693/control_IT2a.json:155
+replay,IT2a,control unplanted 15 excess_share,-0.005910797743755005,-0.005910797743755005,1e-09,no,pass,results/t1693/control_IT2a.json:154
+replay,IT2a,control unplanted 16 p,0.9007099290070993,0.9007099290070993,1e-09,no,pass,results/t1693/control_IT2a.json:159
+replay,IT2a,control unplanted 16 excess_share,-0.007678283642223969,-0.007678283642223969,1e-09,no,pass,results/t1693/control_IT2a.json:158
+replay,IT2a,control unplanted 17 p,0.40345965403459655,0.40345965403459655,1e-09,no,pass,results/t1693/control_IT2a.json:163
+replay,IT2a,control unplanted 17 excess_share,0.001642022562449605,0.001642022562449605,1e-09,no,pass,results/t1693/control_IT2a.json:162
+replay,IT2a,control unplanted 18 p,0.39616038396160386,0.39616038396160386,1e-09,no,pass,results/t1693/control_IT2a.json:167
+replay,IT2a,control unplanted 18 excess_share,0.0018822320709105966,0.0018822320709105966,1e-09,no,pass,results/t1693/control_IT2a.json:166
+replay,IT2a,control unplanted 19 p,0.45195480451954806,0.45195480451954806,1e-09,no,pass,results/t1693/control_IT2a.json:171
+replay,IT2a,control unplanted 19 excess_share,0.00089210314262687,0.00089210314262687,1e-09,no,pass,results/t1693/control_IT2a.json:170
+replay,IT2a,control unplanted p_below_01,0,0,exact,no,pass,results/t1693/control_IT2a.json:174
+replay,IT2a,control unplanted p_below_05,3,3,exact,no,pass,results/t1693/control_IT2a.json:175
+report,IT2a,"line break cells hold, smallest to largest",3 to 69,3 to 84,exact,no,FAIL,results/t1693/README.md:57
+mutant,IT2a,drawing gap ignored is caught,True,True,exact,no,pass,results/t1693/score_IT2a.json:24
+mutant,IT2a,twin floor 31 is caught,True,True,exact,no,pass,results/t1693/score_IT2a.json:24
+mutant,IT2a,twin floor over all words is caught,True,True,exact,no,pass,results/t1693/score_IT2a.json:24
+exact,GC2a,lines,3840,3840,exact,no,pass,results/t1693/counts_GC2a.json:2
+exact,GC2a,lines with unknown gap,630,630,exact,no,pass,results/t1693/counts_GC2a.json:3
+exact,GC2a,twins ch,19,19,exact,no,pass,results/t1693/counts_GC2a.json:7
+exact,GC2a,twin char/shar counts,char shar 73 31 8 5,char shar 73 31 8 5,exact,no,pass,results/t1693/counts_GC2a.json:8
+exact,GC2a,twin chckhy/shckhy counts,chckhy shckhy 112 54 12 20,chckhy shckhy 112 54 12 20,exact,no,pass,results/t1693/counts_GC2a.json:16
+exact,GC2a,twin chcthy/shcthy counts,chcthy shcthy 72 31 8 10,chcthy shcthy 72 31 8 10,exact,no,pass,results/t1693/counts_GC2a.json:24
+exact,GC2a,twin chdy/shdy counts,chdy shdy 124 39 7 15,chdy shdy 124 39 7 15,exact,no,pass,results/t1693/counts_GC2a.json:32
+exact,GC2a,twin checkhy/sheckhy counts,checkhy sheckhy 45 30 7 6,checkhy sheckhy 45 30 7 6,exact,no,pass,results/t1693/counts_GC2a.json:40
+exact,GC2a,twin chedy/shedy counts,chedy shedy 479 407 46 34,chedy shedy 479 407 46 34,exact,no,pass,results/t1693/counts_GC2a.json:48
+exact,GC2a,twin cheedy/sheedy counts,cheedy sheedy 57 83 11 9,cheedy sheedy 57 83 11 9,exact,no,pass,results/t1693/counts_GC2a.json:56
+exact,GC2a,twin cheey/sheey counts,cheey sheey 177 139 12 18,cheey sheey 177 139 12 18,exact,no,pass,results/t1693/counts_GC2a.json:64
+exact,GC2a,twin cheky/sheky counts,cheky sheky 51 32 7 9,cheky sheky 51 32 7 9,exact,no,pass,results/t1693/counts_GC2a.json:72
+exact,GC2a,twin cheo/sheo counts,cheo sheo 120 59 3 7,cheo sheo 120 59 3 7,exact,no,pass,results/t1693/counts_GC2a.json:80
+exact,GC2a,twin cheody/sheody counts,cheody sheody 61 41 3 7,cheody sheody 61 41 3 7,exact,no,pass,results/t1693/counts_GC2a.json:88
+exact,GC2a,twin cheol/sheol counts,cheol sheol 154 96 29 21,cheol sheol 154 96 29 21,exact,no,pass,results/t1693/counts_GC2a.json:96
+exact,GC2a,twin cheor/sheor counts,cheor sheor 79 36 22 9,cheor sheor 79 36 22 9,exact,no,pass,results/t1693/counts_GC2a.json:104
+exact,GC2a,twin chey/shey counts,chey shey 329 268 20 39,chey shey 329 268 20 39,exact,no,pass,results/t1693/counts_GC2a.json:112
+exact,GC2a,twin cho/sho counts,cho sho 100 86 12 16,cho sho 100 86 12 16,exact,no,pass,results/t1693/counts_GC2a.json:120
+exact,GC2a,twin chody/shody counts,chody shody 77 38 10 9,chody shody 77 38 10 9,exact,no,pass,results/t1693/counts_GC2a.json:128
+exact,GC2a,twin chol/shol counts,chol shol 353 143 48 43,chol shol 353 143 48 43,exact,no,pass,results/t1693/counts_GC2a.json:136
+exact,GC2a,twin chor/shor counts,chor shor 191 70 35 12,chor shor 191 70 35 12,exact,no,pass,results/t1693/counts_GC2a.json:144
+exact,GC2a,twin chy/shy counts,chy shy 156 74 7 18,chy shy 156 74 7 18,exact,no,pass,results/t1693/counts_GC2a.json:152
+exact,GC2a,twins o,23,23,exact,no,pass,results/t1693/counts_GC2a.json:161
+exact,GC2a,twin o/qo counts,o qo 141 146 16 39,o qo 141 146 16 39,exact,no,pass,results/t1693/counts_GC2a.json:162
+exact,GC2a,twin okaiin/qokaiin counts,okaiin qokaiin 164 197 73 57,okaiin qokaiin 164 197 73 57,exact,no,pass,results/t1693/counts_GC2a.json:170
+exact,GC2a,twin okain/qokain counts,okain qokain 115 228 64 65,okain qokain 115 228 64 65,exact,no,pass,results/t1693/counts_GC2a.json:178
+exact,GC2a,twin okal/qokal counts,okal qokal 123 159 43 57,okal qokal 123 159 43 57,exact,no,pass,results/t1693/counts_GC2a.json:186
+exact,GC2a,twin okar/qokar counts,okar qokar 112 135 51 46,okar qokar 112 135 51 46,exact,no,pass,results/t1693/counts_GC2a.json:194
+exact,GC2a,twin okedy/qokedy counts,okedy qokedy 105 231 105 69,okedy qokedy 105 231 105 69,exact,no,pass,results/t1693/counts_GC2a.json:202
+exact,GC2a,twin okeedy/qokeedy counts,okeedy qokeedy 88 263 109 66,okeedy qokeedy 88 263 109 66,exact,no,pass,results/t1693/counts_GC2a.json:210
+exact,GC2a,twin okeey/qokeey counts,okeey qokeey 133 255 103 56,okeey qokeey 133 255 103 56,exact,no,pass,results/t1693/counts_GC2a.json:218
+exact,GC2a,twin okeol/qokeol counts,okeol qokeol 50 45 15 8,okeol qokeol 50 45 15 8,exact,no,pass,results/t1693/counts_GC2a.json:226
+exact,GC2a,twin okey/qokey counts,okey qokey 47 86 37 29,okey qokey 47 86 37 29,exact,no,pass,results/t1693/counts_GC2a.json:234
+exact,GC2a,twin okol/qokol counts,okol qokol 54 94 18 19,okol qokol 54 94 18 19,exact,no,pass,results/t1693/counts_GC2a.json:242
+exact,GC2a,twin oky/qoky counts,oky qoky 65 109 18 40,oky qoky 65 109 18 40,exact,no,pass,results/t1693/counts_GC2a.json:250
+exact,GC2a,twin ol/qol counts,ol qol 617 135 48 146,ol qol 617 135 48 146,exact,no,pass,results/t1693/counts_GC2a.json:258
+exact,GC2a,twin otaiin/qotaiin counts,otaiin qotaiin 124 67 49 34,otaiin qotaiin 124 67 49 34,exact,no,pass,results/t1693/counts_GC2a.json:266
+exact,GC2a,twin otain/qotain counts,otain qotain 85 56 38 37,otain qotain 85 56 38 37,exact,no,pass,results/t1693/counts_GC2a.json:274
+exact,GC2a,twin otal/qotal counts,otal qotal 119 54 21 54,otal qotal 119 54 21 54,exact,no,pass,results/t1693/counts_GC2a.json:282
+exact,GC2a,twin otar/qotar counts,otar qotar 127 54 27 37,otar qotar 127 54 27 37,exact,no,pass,results/t1693/counts_GC2a.json:290
+exact,GC2a,twin otchy/qotchy counts,otchy qotchy 35 39 10 8,otchy qotchy 35 39 10 8,exact,no,pass,results/t1693/counts_GC2a.json:298
+exact,GC2a,twin otedy/qotedy counts,otedy qotedy 126 84 62 55,otedy qotedy 126 84 62 55,exact,no,pass,results/t1693/counts_GC2a.json:306
+exact,GC2a,twin oteedy/qoteedy counts,oteedy qoteedy 85 61 56 46,oteedy qoteedy 85 61 56 46,exact,no,pass,results/t1693/counts_GC2a.json:314
+exact,GC2a,twin oteey/qoteey counts,oteey qoteey 98 35 41 24,oteey qoteey 98 35 41 24,exact,no,pass,results/t1693/counts_GC2a.json:322
+exact,GC2a,twin otol/qotol counts,otol qotol 57 41 18 16,otol qotol 57 41 18 16,exact,no,pass,results/t1693/counts_GC2a.json:330
+exact,GC2a,twin oty/qoty counts,oty qoty 74 62 18 32,oty qoty 74 62 18 32,exact,no,pass,results/t1693/counts_GC2a.json:338
+exact,GC2a,twins t,25,25,exact,no,pass,results/t1693/counts_GC2a.json:347
+exact,GC2a,twin chcthy/chckhy counts,chcthy chckhy 72 112 45 53,chcthy chckhy 72 112 45 53,exact,no,pass,results/t1693/counts_GC2a.json:348
+exact,GC2a,twin cthey/ckhey counts,cthey ckhey 39 32 7 0,cthey ckhey 39 32 7 0,exact,no,pass,results/t1693/counts_GC2a.json:356
+exact,GC2a,twin cthy/ckhy counts,cthy ckhy 76 34 11 6,cthy ckhy 76 34 11 6,exact,no,pass,results/t1693/counts_GC2a.json:364
+exact,GC2a,twin otaiin/okaiin counts,otaiin okaiin 124 164 62 47,otaiin okaiin 124 164 62 47,exact,no,pass,results/t1693/counts_GC2a.json:372
+exact,GC2a,twin otain/okain counts,otain okain 85 115 34 48,otain okain 85 115 34 48,exact,no,pass,results/t1693/counts_GC2a.json:380
+exact,GC2a,twin otal/okal counts,otal okal 119 123 29 69,otal okal 119 123 29 69,exact,no,pass,results/t1693/counts_GC2a.json:388
+exact,GC2a,twin otar/okar counts,otar okar 127 112 25 49,otar okar 127 112 25 49,exact,no,pass,results/t1693/counts_GC2a.json:396
+exact,GC2a,twin otedy/okedy counts,otedy okedy 126 105 57 65,otedy okedy 126 105 57 65,exact,no,pass,results/t1693/counts_GC2a.json:404
+exact,GC2a,twin oteedy/okeedy counts,oteedy okeedy 85 88 55 47,oteedy okeedy 85 88 55 47,exact,no,pass,results/t1693/counts_GC2a.json:412
+exact,GC2a,twin oteey/okeey counts,oteey okeey 98 133 47 49,oteey okeey 98 133 47 49,exact,no,pass,results/t1693/counts_GC2a.json:420
+exact,GC2a,twin otey/okey counts,otey okey 41 47 13 21,otey okey 41 47 13 21,exact,no,pass,results/t1693/counts_GC2a.json:428
+exact,GC2a,twin otol/okol counts,otol okol 57 54 13 14,otol okol 57 54 13 14,exact,no,pass,results/t1693/counts_GC2a.json:436
+exact,GC2a,twin oty/oky counts,oty oky 74 65 11 32,oty oky 74 65 11 32,exact,no,pass,results/t1693/counts_GC2a.json:444
+exact,GC2a,twin qotaiin/qokaiin counts,qotaiin qokaiin 67 197 55 38,qotaiin qokaiin 67 197 55 38,exact,no,pass,results/t1693/counts_GC2a.json:452
+exact,GC2a,twin qotain/qokain counts,qotain qokain 56 228 63 63,qotain qokain 56 228 63 63,exact,no,pass,results/t1693/counts_GC2a.json:460
+exact,GC2a,twin qotal/qokal counts,qotal qokal 54 159 22 49,qotal qokal 54 159 22 49,exact,no,pass,results/t1693/counts_GC2a.json:468
+exact,GC2a,twin qotar/qokar counts,qotar qokar 54 135 35 34,qotar qokar 54 135 35 34,exact,no,pass,results/t1693/counts_GC2a.json:476
+exact,GC2a,twin qotchy/qokchy counts,qotchy qokchy 39 47 15 8,qotchy qokchy 39 47 15 8,exact,no,pass,results/t1693/counts_GC2a.json:484
+exact,GC2a,twin qotedy/qokedy counts,qotedy qokedy 84 231 101 65,qotedy qokedy 84 231 101 65,exact,no,pass,results/t1693/counts_GC2a.json:492
+exact,GC2a,twin qoteedy/qokeedy counts,qoteedy qokeedy 61 263 102 68,qoteedy qokeedy 61 263 102 68,exact,no,pass,results/t1693/counts_GC2a.json:500
+exact,GC2a,twin qoteey/qokeey counts,qoteey qokeey 35 255 89 50,qoteey qokeey 35 255 89 50,exact,no,pass,results/t1693/counts_GC2a.json:508
+exact,GC2a,twin qotol/qokol counts,qotol qokol 41 94 16 20,qotol qokol 41 94 16 20,exact,no,pass,results/t1693/counts_GC2a.json:516
+exact,GC2a,twin qoty/qoky counts,qoty qoky 62 109 22 42,qoty qoky 62 109 22 42,exact,no,pass,results/t1693/counts_GC2a.json:524
+exact,GC2a,twin shcthy/shckhy counts,shcthy shckhy 31 54 24 26,shcthy shckhy 31 54 24 26,exact,no,pass,results/t1693/counts_GC2a.json:532
+exact,GC2a,twin tedy/kedy counts,tedy kedy 37 50 19 9,tedy kedy 37 50 19 9,exact,no,pass,results/t1693/counts_GC2a.json:540
+exact,GC2a,same twin neighbors left out,387,387,exact,no,pass,results/t1693/counts_GC2a.json:5
+exact,GC2a,mid-line units,2047,2047,exact,no,pass,results/t1693/counts_GC2a.json:4
+exact,GC2a,units 1 ch,307,307,exact,no,pass,results/t1693/counts_GC2a.json:552
+exact,GC2a,units 1 o,1040,1040,exact,no,pass,results/t1693/counts_GC2a.json:553
+exact,GC2a,units 1 t,972,972,exact,no,pass,results/t1693/counts_GC2a.json:554
+exact,GC2a,units 2 ch,505,505,exact,no,pass,results/t1693/counts_GC2a.json:557
+exact,GC2a,units 2 o,1077,1077,exact,no,pass,results/t1693/counts_GC2a.json:558
+exact,GC2a,units 2 t,826,826,exact,no,pass,results/t1693/counts_GC2a.json:559
+exact,GC2a,units 3 ch,371,371,exact,no,pass,results/t1693/counts_GC2a.json:562
+exact,GC2a,units 3 o,813,813,exact,no,pass,results/t1693/counts_GC2a.json:563
+exact,GC2a,units 3 t,622,622,exact,no,pass,results/t1693/counts_GC2a.json:564
+exact,GC2a,units break ch,9,9,exact,no,pass,results/t1693/counts_GC2a.json:567
+exact,GC2a,units break o,45,45,exact,no,pass,results/t1693/counts_GC2a.json:568
+exact,GC2a,units break t,33,33,exact,no,pass,results/t1693/counts_GC2a.json:569
+exact,GC2a,deciding units,2319,2319,exact,yes,pass,results/t1693/score_GC2a.json:24
+exact,GC2a,deciding agree,1378,1378,exact,yes,pass,results/t1693/score_GC2a.json:15
+exact,GC2a,deciding exact_mean,1353.8683595815953,1353.8683595815949,1e-08,yes,pass,results/t1693/score_GC2a.json:16
+exact,GC2a,deciding exact_sd,15.336092034444532,15.33609203444451,1e-08,yes,pass,results/t1693/score_GC2a.json:17
+exact,GC2a,mid-line units,2047,2047,exact,no,pass,results/t1693/score_GC2a.json:12
+exact,GC2a,mid-line agree,1224,1224,exact,no,pass,results/t1693/score_GC2a.json:3
+exact,GC2a,mid-line exact_mean,1200.3917362049729,1200.3917362049715,1e-08,no,pass,results/t1693/score_GC2a.json:4
+exact,GC2a,mid-line exact_sd,14.387674042390788,14.38767404239077,1e-08,no,pass,results/t1693/score_GC2a.json:5
+exact,GC2a,1/all/pooled units,2319,2319,exact,no,pass,results/t1693/score_GC2a.json:40
+exact,GC2a,1/all/pooled agree,1378,1378,exact,no,pass,results/t1693/score_GC2a.json:28
+exact,GC2a,1/all/pooled exact_mean,1353.8683595815953,1353.8683595815949,1e-08,no,pass,results/t1693/score_GC2a.json:30
+exact,GC2a,1/all/pooled exact_sd,15.336092034444532,15.33609203444451,1e-08,no,pass,results/t1693/score_GC2a.json:31
+exact,GC2a,1/all/ch units,307,307,exact,no,pass,results/t1693/score_GC2a.json:55
+exact,GC2a,1/all/ch agree,198,198,exact,no,pass,results/t1693/score_GC2a.json:43
+exact,GC2a,1/all/ch exact_mean,188.6917388167389,188.69173881673882,1e-08,no,pass,results/t1693/score_GC2a.json:45
+exact,GC2a,1/all/ch exact_sd,5.557654649325529,5.55765464932553,1e-08,no,pass,results/t1693/score_GC2a.json:46
+exact,GC2a,1/all/o units,1040,1040,exact,no,pass,results/t1693/score_GC2a.json:70
+exact,GC2a,1/all/o agree,578,578,exact,no,pass,results/t1693/score_GC2a.json:58
+exact,GC2a,1/all/o exact_mean,587.5224443856797,587.5224443856797,1e-08,no,pass,results/t1693/score_GC2a.json:60
+exact,GC2a,1/all/o exact_sd,10.282169404067826,10.28216940406782,1e-08,no,pass,results/t1693/score_GC2a.json:61
+exact,GC2a,1/all/t units,972,972,exact,no,pass,results/t1693/score_GC2a.json:85
+exact,GC2a,1/all/t agree,602,602,exact,no,pass,results/t1693/score_GC2a.json:73
+exact,GC2a,1/all/t exact_mean,577.6541763791762,577.6541763791764,1e-08,no,pass,results/t1693/score_GC2a.json:75
+exact,GC2a,1/all/t exact_sd,9.929007303544212,9.92900730354421,1e-08,no,pass,results/t1693/score_GC2a.json:76
+exact,GC2a,1/A/pooled units,221,221,exact,no,pass,results/t1693/score_GC2a.json:100
+exact,GC2a,1/A/pooled agree,139,139,exact,no,pass,results/t1693/score_GC2a.json:88
+exact,GC2a,1/A/pooled exact_mean,135.81428571428575,135.81428571428572,1e-08,no,pass,results/t1693/score_GC2a.json:90
+exact,GC2a,1/A/pooled exact_sd,3.4186423943851234,3.4186423943851234,1e-08,no,pass,results/t1693/score_GC2a.json:91
+exact,GC2a,1/A/ch units,97,97,exact,no,pass,results/t1693/score_GC2a.json:115
+exact,GC2a,1/A/ch agree,72,72,exact,no,pass,results/t1693/score_GC2a.json:103
+exact,GC2a,1/A/ch exact_mean,67.43333333333334,67.43333333333334,1e-08,no,pass,results/t1693/score_GC2a.json:105
+exact,GC2a,1/A/ch exact_sd,2.1548395145191983,2.1548395145191983,1e-08,no,pass,results/t1693/score_GC2a.json:106
+exact,GC2a,1/A/o units,59,59,exact,no,pass,results/t1693/score_GC2a.json:130
+exact,GC2a,1/A/o agree,34,34,exact,no,pass,results/t1693/score_GC2a.json:118
+exact,GC2a,1/A/o exact_mean,34.81666666666666,34.81666666666667,1e-08,no,pass,results/t1693/score_GC2a.json:120
+exact,GC2a,1/A/o exact_sd,2.1184325361588483,2.1184325361588483,1e-08,no,pass,results/t1693/score_GC2a.json:121
+exact,GC2a,1/A/t units,65,65,exact,no,pass,results/t1693/score_GC2a.json:145
+exact,GC2a,1/A/t agree,33,33,exact,no,pass,results/t1693/score_GC2a.json:133
+exact,GC2a,1/A/t exact_mean,33.56428571428571,33.56428571428572,1e-08,no,pass,results/t1693/score_GC2a.json:135
+exact,GC2a,1/A/t exact_sd,1.598757666783026,1.598757666783026,1e-08,no,pass,results/t1693/score_GC2a.json:136
+exact,GC2a,1/B/pooled units,2097,2097,exact,no,pass,results/t1693/score_GC2a.json:160
+exact,GC2a,1/B/pooled agree,1238,1238,exact,no,pass,results/t1693/score_GC2a.json:148
+exact,GC2a,1/B/pooled exact_mean,1217.0540738673096,1217.0540738673092,1e-08,no,pass,results/t1693/score_GC2a.json:150
+exact,GC2a,1/B/pooled exact_sd,14.950204114602105,14.950204114602085,1e-08,no,pass,results/t1693/score_GC2a.json:151
+exact,GC2a,1/B/ch units,210,210,exact,no,pass,results/t1693/score_GC2a.json:175
+exact,GC2a,1/B/ch agree,126,126,exact,no,pass,results/t1693/score_GC2a.json:163
+exact,GC2a,1/B/ch exact_mean,121.25840548340553,121.25840548340548,1e-08,no,pass,results/t1693/score_GC2a.json:165
+exact,GC2a,1/B/ch exact_sd,5.122908535962392,5.122908535962393,1e-08,no,pass,results/t1693/score_GC2a.json:166
+exact,GC2a,1/B/o units,981,981,exact,no,pass,results/t1693/score_GC2a.json:190
+exact,GC2a,1/B/o agree,544,544,exact,no,pass,results/t1693/score_GC2a.json:178
+exact,GC2a,1/B/o exact_mean,552.7057777190131,552.705777719013,1e-08,no,pass,results/t1693/score_GC2a.json:180
+exact,GC2a,1/B/o exact_sd,10.061573000465291,10.061573000465284,1e-08,no,pass,results/t1693/score_GC2a.json:181
+exact,GC2a,1/B/t units,906,906,exact,no,pass,results/t1693/score_GC2a.json:205
+exact,GC2a,1/B/t agree,568,568,exact,no,pass,results/t1693/score_GC2a.json:193
+exact,GC2a,1/B/t exact_mean,543.0898906648906,543.0898906648906,1e-08,no,pass,results/t1693/score_GC2a.json:195
+exact,GC2a,1/B/t exact_sd,9.799446920961245,9.799446920961241,1e-08,no,pass,results/t1693/score_GC2a.json:196
+exact,GC2a,2/all/pooled units,2408,2408,exact,no,pass,results/t1693/score_GC2a.json:220
+exact,GC2a,2/all/pooled agree,1391,1391,exact,no,pass,results/t1693/score_GC2a.json:208
+exact,GC2a,2/all/pooled exact_mean,1334.9991239969188,1334.9991239969181,1e-08,no,pass,results/t1693/score_GC2a.json:210
+exact,GC2a,2/all/pooled exact_sd,15.649956771194999,15.64995677119497,1e-08,no,pass,results/t1693/score_GC2a.json:211
+exact,GC2a,2/all/ch units,505,505,exact,no,pass,results/t1693/score_GC2a.json:235
+exact,GC2a,2/all/ch agree,297,297,exact,no,pass,results/t1693/score_GC2a.json:223
+exact,GC2a,2/all/ch exact_mean,284.4738428238427,284.4738428238428,1e-08,no,pass,results/t1693/score_GC2a.json:225
+exact,GC2a,2/all/ch exact_sd,6.939698919329518,6.939698919329521,1e-08,no,pass,results/t1693/score_GC2a.json:226
+exact,GC2a,2/all/o units,1077,1077,exact,no,pass,results/t1693/score_GC2a.json:250
+exact,GC2a,2/all/o agree,596,596,exact,no,pass,results/t1693/score_GC2a.json:238
+exact,GC2a,2/all/o exact_mean,575.6488298466239,575.6488298466239,1e-08,no,pass,results/t1693/score_GC2a.json:240
+exact,GC2a,2/all/o exact_sd,10.557502855119264,10.557502855119257,1e-08,no,pass,results/t1693/score_GC2a.json:241
+exact,GC2a,2/all/t units,826,826,exact,no,pass,results/t1693/score_GC2a.json:265
+exact,GC2a,2/all/t agree,498,498,exact,no,pass,results/t1693/score_GC2a.json:253
+exact,GC2a,2/all/t exact_mean,474.87645132645133,474.87645132645133,1e-08,no,pass,results/t1693/score_GC2a.json:255
+exact,GC2a,2/all/t exact_sd,9.235846431891165,9.235846431891162,1e-08,no,pass,results/t1693/score_GC2a.json:256
+exact,GC2a,2/A/pooled units,230,230,exact,no,pass,results/t1693/score_GC2a.json:280
+exact,GC2a,2/A/pooled agree,136,136,exact,no,pass,results/t1693/score_GC2a.json:268
+exact,GC2a,2/A/pooled exact_mean,132.43809523809526,132.43809523809523,1e-08,no,pass,results/t1693/score_GC2a.json:270
+exact,GC2a,2/A/pooled exact_sd,3.058411522276773,3.0584115222767725,1e-08,no,pass,results/t1693/score_GC2a.json:271
+exact,GC2a,2/A/ch units,122,122,exact,no,pass,results/t1693/score_GC2a.json:295
+exact,GC2a,2/A/ch agree,76,76,exact,no,pass,results/t1693/score_GC2a.json:283
+exact,GC2a,2/A/ch exact_mean,74.23095238095236,74.23095238095237,1e-08,no,pass,results/t1693/score_GC2a.json:285
+exact,GC2a,2/A/ch exact_sd,2.116449718380014,2.1164497183800135,1e-08,no,pass,results/t1693/score_GC2a.json:286
+exact,GC2a,2/A/o units,63,63,exact,no,pass,results/t1693/score_GC2a.json:310
+exact,GC2a,2/A/o agree,32,32,exact,no,pass,results/t1693/score_GC2a.json:298
+exact,GC2a,2/A/o exact_mean,31.766666666666662,31.766666666666666,1e-08,no,pass,results/t1693/score_GC2a.json:300
+exact,GC2a,2/A/o exact_sd,1.8213594997557256,1.8213594997557256,1e-08,no,pass,results/t1693/score_GC2a.json:301
+exact,GC2a,2/A/t units,45,45,exact,no,pass,results/t1693/score_GC2a.json:325
+exact,GC2a,2/A/t agree,28,28,exact,no,pass,results/t1693/score_GC2a.json:313
+exact,GC2a,2/A/t exact_mean,26.44047619047619,26.44047619047619,1e-08,no,pass,results/t1693/score_GC2a.json:315
+exact,GC2a,2/A/t exact_sd,1.2478666602702626,1.2478666602702626,1e-08,no,pass,results/t1693/score_GC2a.json:316
+exact,GC2a,2/B/pooled units,2169,2169,exact,no,pass,results/t1693/score_GC2a.json:340
+exact,GC2a,2/B/pooled agree,1252,1252,exact,no,pass,results/t1693/score_GC2a.json:328
+exact,GC2a,2/B/pooled exact_mean,1199.561028758824,1199.5610287588229,1e-08,no,pass,results/t1693/score_GC2a.json:330
+exact,GC2a,2/B/pooled exact_sd,15.348200738219342,15.348200738219315,1e-08,no,pass,results/t1693/score_GC2a.json:331
+exact,GC2a,2/B/ch units,377,377,exact,no,pass,results/t1693/score_GC2a.json:355
+exact,GC2a,2/B/ch agree,219,219,exact,no,pass,results/t1693/score_GC2a.json:343
+exact,GC2a,2/B/ch exact_mean,208.24289044289048,208.24289044289046,1e-08,no,pass,results/t1693/score_GC2a.json:345
+exact,GC2a,2/B/ch exact_sd,6.609089323084722,6.6090893230847225,1e-08,no,pass,results/t1693/score_GC2a.json:346
+exact,GC2a,2/B/o units,1012,1012,exact,no,pass,results/t1693/score_GC2a.json:370
+exact,GC2a,2/B/o agree,563,563,exact,no,pass,results/t1693/score_GC2a.json:358
+exact,GC2a,2/B/o exact_mean,542.8821631799572,542.8821631799573,1e-08,no,pass,results/t1693/score_GC2a.json:360
+exact,GC2a,2/B/o exact_sd,10.399207475019479,10.399207475019471,1e-08,no,pass,results/t1693/score_GC2a.json:361
+exact,GC2a,2/B/t units,780,780,exact,no,pass,results/t1693/score_GC2a.json:385
+exact,GC2a,2/B/t agree,470,470,exact,no,pass,results/t1693/score_GC2a.json:373
+exact,GC2a,2/B/t exact_mean,448.4359751359751,448.4359751359751,1e-08,no,pass,results/t1693/score_GC2a.json:375
+exact,GC2a,2/B/t exact_sd,9.151157747064724,9.151157747064719,1e-08,no,pass,results/t1693/score_GC2a.json:376
+exact,GC2a,3/all/pooled units,1806,1806,exact,no,pass,results/t1693/score_GC2a.json:400
+exact,GC2a,3/all/pooled agree,1034,1034,exact,no,pass,results/t1693/score_GC2a.json:388
+exact,GC2a,3/all/pooled exact_mean,998.3622112364769,998.3622112364759,1e-08,no,pass,results/t1693/score_GC2a.json:390
+exact,GC2a,3/all/pooled exact_sd,13.818953484049752,13.818953484049729,1e-08,no,pass,results/t1693/score_GC2a.json:391
+exact,GC2a,3/all/ch units,371,371,exact,no,pass,results/t1693/score_GC2a.json:415
+exact,GC2a,3/all/ch agree,227,227,exact,no,pass,results/t1693/score_GC2a.json:403
+exact,GC2a,3/all/ch exact_mean,213.06513347763342,213.06513347763348,1e-08,no,pass,results/t1693/score_GC2a.json:405
+exact,GC2a,3/all/ch exact_sd,6.191346888231391,6.191346888231394,1e-08,no,pass,results/t1693/score_GC2a.json:406
+exact,GC2a,3/all/o units,813,813,exact,no,pass,results/t1693/score_GC2a.json:430
+exact,GC2a,3/all/o agree,453,453,exact,no,pass,results/t1693/score_GC2a.json:418
+exact,GC2a,3/all/o exact_mean,438.04559313235814,438.04559313235785,1e-08,no,pass,results/t1693/score_GC2a.json:420
+exact,GC2a,3/all/o exact_sd,9.580061740370983,9.580061740370976,1e-08,no,pass,results/t1693/score_GC2a.json:421
+exact,GC2a,3/all/t units,622,622,exact,no,pass,results/t1693/score_GC2a.json:445
+exact,GC2a,3/all/t agree,354,354,exact,no,pass,results/t1693/score_GC2a.json:433
+exact,GC2a,3/all/t exact_mean,347.2514846264844,347.2514846264846,1e-08,no,pass,results/t1693/score_GC2a.json:435
+exact,GC2a,3/all/t exact_sd,7.800840733831048,7.800840733831053,1e-08,no,pass,results/t1693/score_GC2a.json:436
+exact,GC2a,3/A/pooled units,177,177,exact,no,pass,results/t1693/score_GC2a.json:460
+exact,GC2a,3/A/pooled agree,116,116,exact,no,pass,results/t1693/score_GC2a.json:448
+exact,GC2a,3/A/pooled exact_mean,110.1948717948718,110.1948717948718,1e-08,no,pass,results/t1693/score_GC2a.json:450
+exact,GC2a,3/A/pooled exact_sd,2.6338754163472062,2.6338754163472067,1e-08,no,pass,results/t1693/score_GC2a.json:451
+exact,GC2a,3/A/ch units,88,88,exact,no,pass,results/t1693/score_GC2a.json:475
+exact,GC2a,3/A/ch agree,58,58,exact,no,pass,results/t1693/score_GC2a.json:463
+exact,GC2a,3/A/ch exact_mean,53.66666666666667,53.666666666666664,1e-08,no,pass,results/t1693/score_GC2a.json:465
+exact,GC2a,3/A/ch exact_sd,1.7787323825941015,1.7787323825941015,1e-08,no,pass,results/t1693/score_GC2a.json:466
+exact,GC2a,3/A/o units,49,49,exact,no,pass,results/t1693/score_GC2a.json:490
+exact,GC2a,3/A/o agree,29,29,exact,no,pass,results/t1693/score_GC2a.json:478
+exact,GC2a,3/A/o exact_mean,28.878205128205128,28.878205128205128,1e-08,no,pass,results/t1693/score_GC2a.json:480
+exact,GC2a,3/A/o exact_sd,1.7212139572452776,1.7212139572452776,1e-08,no,pass,results/t1693/score_GC2a.json:481
+exact,GC2a,3/A/t units,40,40,exact,no,pass,results/t1693/score_GC2a.json:505
+exact,GC2a,3/A/t agree,29,29,exact,no,pass,results/t1693/score_GC2a.json:493
+exact,GC2a,3/A/t exact_mean,27.65,27.65,1e-08,no,pass,results/t1693/score_GC2a.json:495
+exact,GC2a,3/A/t exact_sd,0.90046284394934,0.90046284394934,1e-08,no,pass,results/t1693/score_GC2a.json:496
+exact,GC2a,3/B/pooled units,1625,1625,exact,no,pass,results/t1693/score_GC2a.json:520
+exact,GC2a,3/B/pooled agree,916,916,exact,no,pass,results/t1693/score_GC2a.json:508
+exact,GC2a,3/B/pooled exact_mean,886.1673394416039,886.1673394416041,1e-08,no,pass,results/t1693/score_GC2a.json:510
+exact,GC2a,3/B/pooled exact_sd,13.565624780506521,13.565624780506496,1e-08,no,pass,results/t1693/score_GC2a.json:511
+exact,GC2a,3/B/ch units,281,281,exact,no,pass,results/t1693/score_GC2a.json:535
+exact,GC2a,3/B/ch agree,168,168,exact,no,pass,results/t1693/score_GC2a.json:523
+exact,GC2a,3/B/ch exact_mean,158.39846681096677,158.39846681096682,1e-08,no,pass,results/t1693/score_GC2a.json:525
+exact,GC2a,3/B/ch exact_sd,5.930336196331845,5.930336196331846,1e-08,no,pass,results/t1693/score_GC2a.json:526
+exact,GC2a,3/B/o units,763,763,exact,no,pass,results/t1693/score_GC2a.json:550
+exact,GC2a,3/B/o agree,423,423,exact,no,pass,results/t1693/score_GC2a.json:538
+exact,GC2a,3/B/o exact_mean,408.167388004153,408.1673880041527,1e-08,no,pass,results/t1693/score_GC2a.json:540
+exact,GC2a,3/B/o exact_sd,9.424171340903346,9.424171340903339,1e-08,no,pass,results/t1693/score_GC2a.json:541
+exact,GC2a,3/B/t units,581,581,exact,no,pass,results/t1693/score_GC2a.json:565
+exact,GC2a,3/B/t agree,325,325,exact,no,pass,results/t1693/score_GC2a.json:553
+exact,GC2a,3/B/t exact_mean,319.6014846264844,319.60148462648465,1e-08,no,pass,results/t1693/score_GC2a.json:555
+exact,GC2a,3/B/t exact_sd,7.748695556109066,7.748695556109071,1e-08,no,pass,results/t1693/score_GC2a.json:556
+exact,GC2a,break/all/pooled units,87,87,exact,no,pass,results/t1693/score_GC2a.json:580
+exact,GC2a,break/all/pooled agree,50,50,exact,no,pass,results/t1693/score_GC2a.json:568
+exact,GC2a,break/all/pooled exact_mean,51.84841269841269,51.8484126984127,1e-08,no,pass,results/t1693/score_GC2a.json:570
+exact,GC2a,break/all/pooled exact_sd,2.5362622200780223,2.536262220078022,1e-08,no,pass,results/t1693/score_GC2a.json:571
+exact,GC2a,break/all/ch units,9,9,exact,no,pass,results/t1693/score_GC2a.json:595
+exact,GC2a,break/all/ch agree,5,5,exact,no,pass,results/t1693/score_GC2a.json:583
+exact,GC2a,break/all/ch exact_mean,5.25,5.25,1e-08,no,pass,results/t1693/score_GC2a.json:585
+exact,GC2a,break/all/ch exact_sd,0.9391189724653871,0.9391189724653871,1e-08,no,pass,results/t1693/score_GC2a.json:586
+exact,GC2a,break/all/o units,45,45,exact,no,pass,results/t1693/score_GC2a.json:610
+exact,GC2a,break/all/o agree,25,25,exact,no,pass,results/t1693/score_GC2a.json:598
+exact,GC2a,break/all/o exact_mean,25.388888888888886,25.38888888888889,1e-08,no,pass,results/t1693/score_GC2a.json:600
+exact,GC2a,break/all/o exact_sd,1.7779615657550336,1.7779615657550336,1e-08,no,pass,results/t1693/score_GC2a.json:601
+exact,GC2a,break/all/t units,33,33,exact,no,pass,results/t1693/score_GC2a.json:625
+exact,GC2a,break/all/t agree,20,20,exact,no,pass,results/t1693/score_GC2a.json:613
+exact,GC2a,break/all/t exact_mean,21.209523809523812,21.20952380952381,1e-08,no,pass,results/t1693/score_GC2a.json:615
+exact,GC2a,break/all/t exact_sd,1.5458118498861888,1.5458118498861888,1e-08,no,pass,results/t1693/score_GC2a.json:616
+exact,GC2a,break/A/pooled units,14,14,exact,no,pass,results/t1693/score_GC2a.json:640
+exact,GC2a,break/A/pooled agree,8,8,exact,no,pass,results/t1693/score_GC2a.json:628
+exact,GC2a,break/A/pooled exact_mean,6.833333333333333,6.833333333333333,1e-08,no,pass,results/t1693/score_GC2a.json:630
+exact,GC2a,break/A/pooled exact_sd,0.6871842709362768,0.6871842709362768,1e-08,no,pass,results/t1693/score_GC2a.json:631
+exact,GC2a,break/A/ch units,3,3,exact,no,pass,results/t1693/score_GC2a.json:655
+exact,GC2a,break/A/ch agree,2,2,exact,no,pass,results/t1693/score_GC2a.json:643
+exact,GC2a,break/A/ch exact_mean,1.3333333333333333,1.3333333333333333,1e-08,no,pass,results/t1693/score_GC2a.json:645
+exact,GC2a,break/A/ch exact_sd,0.4714045207910317,0.4714045207910317,1e-08,no,pass,results/t1693/score_GC2a.json:646
+exact,GC2a,break/A/o units,6,6,exact,no,pass,results/t1693/score_GC2a.json:670
+exact,GC2a,break/A/o agree,3,3,exact,no,pass,results/t1693/score_GC2a.json:658
+exact,GC2a,break/A/o exact_mean,3.0,3.0,1e-08,no,pass,results/t1693/score_GC2a.json:660
+exact,GC2a,break/A/o exact_sd,0.0,0.0,1e-08,no,pass,results/t1693/score_GC2a.json:661
+exact,GC2a,break/A/t units,5,5,exact,no,pass,results/t1693/score_GC2a.json:685
+exact,GC2a,break/A/t agree,3,3,exact,no,pass,results/t1693/score_GC2a.json:673
+exact,GC2a,break/A/t exact_mean,2.5,2.5,1e-08,no,pass,results/t1693/score_GC2a.json:675
+exact,GC2a,break/A/t exact_sd,0.5,0.5,1e-08,no,pass,results/t1693/score_GC2a.json:676
+exact,GC2a,break/B/pooled units,73,73,exact,no,pass,results/t1693/score_GC2a.json:700
+exact,GC2a,break/B/pooled agree,42,42,exact,no,pass,results/t1693/score_GC2a.json:688
+exact,GC2a,break/B/pooled exact_mean,45.01507936507935,45.015079365079366,1e-08,no,pass,results/t1693/score_GC2a.json:690
+exact,GC2a,break/B/pooled exact_sd,2.4413938286914862,2.4413938286914862,1e-08,no,pass,results/t1693/score_GC2a.json:691
+exact,GC2a,break/B/ch units,6,6,exact,no,pass,results/t1693/score_GC2a.json:715
+exact,GC2a,break/B/ch agree,3,3,exact,no,pass,results/t1693/score_GC2a.json:703
+exact,GC2a,break/B/ch exact_mean,3.9166666666666665,3.9166666666666665,1e-08,no,pass,results/t1693/score_GC2a.json:705
+exact,GC2a,break/B/ch exact_sd,0.8122328620674136,0.8122328620674136,1e-08,no,pass,results/t1693/score_GC2a.json:706
+exact,GC2a,break/B/o units,39,39,exact,no,pass,results/t1693/score_GC2a.json:730
+exact,GC2a,break/B/o agree,22,22,exact,no,pass,results/t1693/score_GC2a.json:718
+exact,GC2a,break/B/o exact_mean,22.388888888888886,22.38888888888889,1e-08,no,pass,results/t1693/score_GC2a.json:720
+exact,GC2a,break/B/o exact_sd,1.7779615657550336,1.7779615657550336,1e-08,no,pass,results/t1693/score_GC2a.json:721
+exact,GC2a,break/B/t units,28,28,exact,no,pass,results/t1693/score_GC2a.json:745
+exact,GC2a,break/B/t agree,17,17,exact,no,pass,results/t1693/score_GC2a.json:733
+exact,GC2a,break/B/t exact_mean,18.709523809523812,18.70952380952381,1e-08,no,pass,results/t1693/score_GC2a.json:735
+exact,GC2a,break/B/t exact_sd,1.4627146937282614,1.4627146937282614,1e-08,no,pass,results/t1693/score_GC2a.json:736
+exact,GC2a,exact p,0.06162102431209615,0.06162102431209689,1e-10,no,pass,results/t1693/exact_GC2a.json:2
+replay,GC2a,deciding hits,613,613,exact,no,pass,results/t1693/score_GC2a.json:22
+replay,GC2a,deciding expected,1353.9487,1353.9487,1e-08,no,pass,results/t1693/score_GC2a.json:20
+replay,GC2a,deciding p,0.0613938606139386,0.0613938606139386,1e-08,no,pass,results/t1693/score_GC2a.json:23
+replay,GC2a,mid-line hits,577,577,exact,no,pass,results/t1693/score_GC2a.json:10
+replay,GC2a,mid-line expected,1200.3064,1200.3064,1e-08,no,pass,results/t1693/score_GC2a.json:8
+replay,GC2a,mid-line p,0.05779422057794221,0.05779422057794221,1e-08,no,pass,results/t1693/score_GC2a.json:11
+replay,GC2a,1/all/pooled hits,653,653,exact,no,pass,results/t1693/score_GC2a.json:36
+replay,GC2a,1/all/pooled expected,1354.0581,1354.0581,1e-08,no,pass,results/t1693/score_GC2a.json:34
+replay,GC2a,1/all/pooled p,0.0653934606539346,0.0653934606539346,1e-08,no,pass,results/t1693/score_GC2a.json:38
+replay,GC2a,1/all/ch hits,531,531,exact,no,pass,results/t1693/score_GC2a.json:51
+replay,GC2a,1/all/ch expected,188.5545,188.5545,1e-08,no,pass,results/t1693/score_GC2a.json:49
+replay,GC2a,1/all/ch p,0.05319468053194681,0.05319468053194681,1e-08,no,pass,results/t1693/score_GC2a.json:53
+replay,GC2a,1/all/o hits,8367,8367,exact,no,pass,results/t1693/score_GC2a.json:66
+replay,GC2a,1/all/o expected,587.45,587.45,1e-08,no,pass,results/t1693/score_GC2a.json:64
+replay,GC2a,1/all/o p,0.8367163283671633,0.8367163283671633,1e-08,no,pass,results/t1693/score_GC2a.json:68
+replay,GC2a,1/all/t hits,83,83,exact,no,pass,results/t1693/score_GC2a.json:81
+replay,GC2a,1/all/t expected,577.6416,577.6416,1e-08,no,pass,results/t1693/score_GC2a.json:79
+replay,GC2a,1/all/t p,0.008399160083991601,0.008399160083991601,1e-08,no,pass,results/t1693/score_GC2a.json:83
+replay,GC2a,1/A/pooled hits,2165,2165,exact,no,pass,results/t1693/score_GC2a.json:96
+replay,GC2a,1/A/pooled expected,135.8551,135.8551,1e-08,no,pass,results/t1693/score_GC2a.json:94
+replay,GC2a,1/A/pooled p,0.21657834216578342,0.21657834216578342,1e-08,no,pass,results/t1693/score_GC2a.json:98
+replay,GC2a,1/A/ch hits,271,271,exact,no,pass,results/t1693/score_GC2a.json:111
+replay,GC2a,1/A/ch expected,67.4611,67.4611,1e-08,no,pass,results/t1693/score_GC2a.json:109
+replay,GC2a,1/A/ch p,0.027197280271972803,0.027197280271972803,1e-08,no,pass,results/t1693/score_GC2a.json:113
+replay,GC2a,1/A/o hits,7322,7322,exact,no,pass,results/t1693/score_GC2a.json:126
+replay,GC2a,1/A/o expected,34.7943,34.7943,1e-08,no,pass,results/t1693/score_GC2a.json:124
+replay,GC2a,1/A/o p,0.7322267773222678,0.7322267773222678,1e-08,no,pass,results/t1693/score_GC2a.json:128
+replay,GC2a,1/A/t hits,7487,7487,exact,no,pass,results/t1693/score_GC2a.json:141
+replay,GC2a,1/A/t expected,33.5773,33.5773,1e-08,no,pass,results/t1693/score_GC2a.json:139
+replay,GC2a,1/A/t p,0.7487251274872513,0.7487251274872513,1e-08,no,pass,results/t1693/score_GC2a.json:143
+replay,GC2a,1/B/pooled hits,860,860,exact,no,pass,results/t1693/score_GC2a.json:156
+replay,GC2a,1/B/pooled expected,1217.2135,1217.2135,1e-08,no,pass,results/t1693/score_GC2a.json:154
+replay,GC2a,1/B/pooled p,0.08609139086091391,0.08609139086091391,1e-08,no,pass,results/t1693/score_GC2a.json:158
+replay,GC2a,1/B/ch hits,2028,2028,exact,no,pass,results/t1693/score_GC2a.json:171
+replay,GC2a,1/B/ch expected,121.2839,121.2839,1e-08,no,pass,results/t1693/score_GC2a.json:169
+replay,GC2a,1/B/ch p,0.20287971202879712,0.20287971202879712,1e-08,no,pass,results/t1693/score_GC2a.json:173
+replay,GC2a,1/B/o hits,8203,8203,exact,no,pass,results/t1693/score_GC2a.json:186
+replay,GC2a,1/B/o expected,552.7061,552.7061,1e-08,no,pass,results/t1693/score_GC2a.json:184
+replay,GC2a,1/B/o p,0.8203179682031797,0.8203179682031797,1e-08,no,pass,results/t1693/score_GC2a.json:188
+replay,GC2a,1/B/t hits,63,63,exact,no,pass,results/t1693/score_GC2a.json:201
+replay,GC2a,1/B/t expected,543.2065,543.2065,1e-08,no,pass,results/t1693/score_GC2a.json:199
+replay,GC2a,1/B/t p,0.006399360063993601,0.006399360063993601,1e-08,no,pass,results/t1693/score_GC2a.json:203
+replay,GC2a,2/all/pooled hits,4,4,exact,no,pass,results/t1693/score_GC2a.json:216
+replay,GC2a,2/all/pooled expected,1335.0919,1335.0919,1e-08,no,pass,results/t1693/score_GC2a.json:214
+replay,GC2a,2/all/pooled p,0.0004999500049995,0.0004999500049995,1e-08,no,pass,results/t1693/score_GC2a.json:218
+replay,GC2a,2/all/ch hits,412,412,exact,no,pass,results/t1693/score_GC2a.json:231
+replay,GC2a,2/all/ch expected,284.3798,284.3798,1e-08,no,pass,results/t1693/score_GC2a.json:229
+replay,GC2a,2/all/ch p,0.04129587041295871,0.04129587041295871,1e-08,no,pass,results/t1693/score_GC2a.json:233
+replay,GC2a,2/all/o hits,301,301,exact,no,pass,results/t1693/score_GC2a.json:246
+replay,GC2a,2/all/o expected,575.689,575.689,1e-08,no,pass,results/t1693/score_GC2a.json:244
+replay,GC2a,2/all/o p,0.0301969803019698,0.0301969803019698,1e-08,no,pass,results/t1693/score_GC2a.json:248
+replay,GC2a,2/all/t hits,69,69,exact,no,pass,results/t1693/score_GC2a.json:261
+replay,GC2a,2/all/t expected,474.7582,474.7582,1e-08,no,pass,results/t1693/score_GC2a.json:259
+replay,GC2a,2/all/t p,0.006999300069993001,0.006999300069993001,1e-08,no,pass,results/t1693/score_GC2a.json:263
+replay,GC2a,2/A/pooled hits,1609,1609,exact,no,pass,results/t1693/score_GC2a.json:276
+replay,GC2a,2/A/pooled expected,132.5259,132.5259,1e-08,no,pass,results/t1693/score_GC2a.json:274
+replay,GC2a,2/A/pooled p,0.16098390160983903,0.16098390160983903,1e-08,no,pass,results/t1693/score_GC2a.json:278
+replay,GC2a,2/A/ch hits,2775,2775,exact,no,pass,results/t1693/score_GC2a.json:291
+replay,GC2a,2/A/ch expected,74.2486,74.2486,1e-08,no,pass,results/t1693/score_GC2a.json:289
+replay,GC2a,2/A/ch p,0.27757224277572246,0.27757224277572246,1e-08,no,pass,results/t1693/score_GC2a.json:293
+replay,GC2a,2/A/o hits,5547,5547,exact,no,pass,results/t1693/score_GC2a.json:306
+replay,GC2a,2/A/o expected,31.7545,31.7545,1e-08,no,pass,results/t1693/score_GC2a.json:304
+replay,GC2a,2/A/o p,0.5547445255474452,0.5547445255474452,1e-08,no,pass,results/t1693/score_GC2a.json:308
+replay,GC2a,2/A/t hits,1912,1912,exact,no,pass,results/t1693/score_GC2a.json:321
+replay,GC2a,2/A/t expected,26.4362,26.4362,1e-08,no,pass,results/t1693/score_GC2a.json:319
+replay,GC2a,2/A/t p,0.1912808719128087,0.1912808719128087,1e-08,no,pass,results/t1693/score_GC2a.json:323
+replay,GC2a,2/B/pooled hits,3,3,exact,no,pass,results/t1693/score_GC2a.json:336
+replay,GC2a,2/B/pooled expected,1199.6447,1199.6447,1e-08,no,pass,results/t1693/score_GC2a.json:334
+replay,GC2a,2/B/pooled p,0.00039996000399960006,0.00039996000399960006,1e-08,no,pass,results/t1693/score_GC2a.json:338
+replay,GC2a,2/B/ch hits,589,589,exact,no,pass,results/t1693/score_GC2a.json:351
+replay,GC2a,2/B/ch expected,208.1777,208.1777,1e-08,no,pass,results/t1693/score_GC2a.json:349
+replay,GC2a,2/B/ch p,0.058994100589941006,0.058994100589941006,1e-08,no,pass,results/t1693/score_GC2a.json:353
+replay,GC2a,2/B/o hits,288,288,exact,no,pass,results/t1693/score_GC2a.json:366
+replay,GC2a,2/B/o expected,542.9063,542.9063,1e-08,no,pass,results/t1693/score_GC2a.json:364
+replay,GC2a,2/B/o p,0.028897110288971104,0.028897110288971104,1e-08,no,pass,results/t1693/score_GC2a.json:368
+replay,GC2a,2/B/t hits,101,101,exact,no,pass,results/t1693/score_GC2a.json:381
+replay,GC2a,2/B/t expected,448.425,448.425,1e-08,no,pass,results/t1693/score_GC2a.json:379
+replay,GC2a,2/B/t p,0.010198980101989802,0.010198980101989802,1e-08,no,pass,results/t1693/score_GC2a.json:383
+replay,GC2a,3/all/pooled hits,52,52,exact,no,pass,results/t1693/score_GC2a.json:396
+replay,GC2a,3/all/pooled expected,998.5498,998.5498,1e-08,no,pass,results/t1693/score_GC2a.json:394
+replay,GC2a,3/all/pooled p,0.0052994700529947,0.0052994700529947,1e-08,no,pass,results/t1693/score_GC2a.json:398
+replay,GC2a,3/all/ch hits,136,136,exact,no,pass,results/t1693/score_GC2a.json:411
+replay,GC2a,3/all/ch expected,213.0352,213.0352,1e-08,no,pass,results/t1693/score_GC2a.json:409
+replay,GC2a,3/all/ch p,0.0136986301369863,0.0136986301369863,1e-08,no,pass,results/t1693/score_GC2a.json:413
+replay,GC2a,3/all/o hits,666,666,exact,no,pass,results/t1693/score_GC2a.json:426
+replay,GC2a,3/all/o expected,437.9917,437.9917,1e-08,no,pass,results/t1693/score_GC2a.json:424
+replay,GC2a,3/all/o p,0.06669333066693331,0.06669333066693331,1e-08,no,pass,results/t1693/score_GC2a.json:428
+replay,GC2a,3/all/t hits,2114,2114,exact,no,pass,results/t1693/score_GC2a.json:441
+replay,GC2a,3/all/t expected,347.3104,347.3104,1e-08,no,pass,results/t1693/score_GC2a.json:439
+replay,GC2a,3/all/t p,0.21147885211478853,0.21147885211478853,1e-08,no,pass,results/t1693/score_GC2a.json:443
+replay,GC2a,3/A/pooled hits,238,238,exact,no,pass,results/t1693/score_GC2a.json:456
+replay,GC2a,3/A/pooled expected,110.1884,110.1884,1e-08,no,pass,results/t1693/score_GC2a.json:454
+replay,GC2a,3/A/pooled p,0.023897610238976102,0.023897610238976102,1e-08,no,pass,results/t1693/score_GC2a.json:458
+replay,GC2a,3/A/ch hits,156,156,exact,no,pass,results/t1693/score_GC2a.json:471
+replay,GC2a,3/A/ch expected,53.668,53.668,1e-08,no,pass,results/t1693/score_GC2a.json:469
+replay,GC2a,3/A/ch p,0.0156984301569843,0.0156984301569843,1e-08,no,pass,results/t1693/score_GC2a.json:473
+replay,GC2a,3/A/o hits,5826,5826,exact,no,pass,results/t1693/score_GC2a.json:486
+replay,GC2a,3/A/o expected,28.8872,28.8872,1e-08,no,pass,results/t1693/score_GC2a.json:484
+replay,GC2a,3/A/o p,0.5826417358264173,0.5826417358264173,1e-08,no,pass,results/t1693/score_GC2a.json:488
+replay,GC2a,3/A/t hits,1771,1771,exact,no,pass,results/t1693/score_GC2a.json:501
+replay,GC2a,3/A/t expected,27.6508,27.6508,1e-08,no,pass,results/t1693/score_GC2a.json:499
+replay,GC2a,3/A/t p,0.17718228177182282,0.17718228177182282,1e-08,no,pass,results/t1693/score_GC2a.json:503
+replay,GC2a,3/B/pooled hits,166,166,exact,no,pass,results/t1693/score_GC2a.json:516
+replay,GC2a,3/B/pooled expected,886.1592,886.1592,1e-08,no,pass,results/t1693/score_GC2a.json:514
+replay,GC2a,3/B/pooled p,0.016698330166983303,0.016698330166983303,1e-08,no,pass,results/t1693/score_GC2a.json:518
+replay,GC2a,3/B/ch hits,614,614,exact,no,pass,results/t1693/score_GC2a.json:531
+replay,GC2a,3/B/ch expected,158.3978,158.3978,1e-08,no,pass,results/t1693/score_GC2a.json:529
+replay,GC2a,3/B/ch p,0.061493850614938506,0.061493850614938506,1e-08,no,pass,results/t1693/score_GC2a.json:533
+replay,GC2a,3/B/o hits,635,635,exact,no,pass,results/t1693/score_GC2a.json:546
+replay,GC2a,3/B/o expected,408.1219,408.1219,1e-08,no,pass,results/t1693/score_GC2a.json:544
+replay,GC2a,3/B/o p,0.06359364063593641,0.06359364063593641,1e-08,no,pass,results/t1693/score_GC2a.json:548
+replay,GC2a,3/B/t hits,2697,2697,exact,no,pass,results/t1693/score_GC2a.json:561
+replay,GC2a,3/B/t expected,319.601,319.601,1e-08,no,pass,results/t1693/score_GC2a.json:559
+replay,GC2a,3/B/t p,0.26977302269773024,0.26977302269773024,1e-08,no,pass,results/t1693/score_GC2a.json:563
+replay,GC2a,break/all/pooled hits,8285,8285,exact,no,pass,results/t1693/score_GC2a.json:576
+replay,GC2a,break/all/pooled expected,51.8649,51.8649,1e-08,no,pass,results/t1693/score_GC2a.json:574
+replay,GC2a,break/all/pooled p,0.8285171482851715,0.8285171482851715,1e-08,no,pass,results/t1693/score_GC2a.json:578
+replay,GC2a,break/all/ch hits,7920,7920,exact,no,pass,results/t1693/score_GC2a.json:591
+replay,GC2a,break/all/ch expected,5.2481,5.2481,1e-08,no,pass,results/t1693/score_GC2a.json:589
+replay,GC2a,break/all/ch p,0.792020797920208,0.792020797920208,1e-08,no,pass,results/t1693/score_GC2a.json:593
+replay,GC2a,break/all/o hits,6961,6961,exact,no,pass,results/t1693/score_GC2a.json:606
+replay,GC2a,break/all/o expected,25.4096,25.4096,1e-08,no,pass,results/t1693/score_GC2a.json:604
+replay,GC2a,break/all/o p,0.6961303869613039,0.6961303869613039,1e-08,no,pass,results/t1693/score_GC2a.json:608
+replay,GC2a,break/all/t hits,8663,8663,exact,no,pass,results/t1693/score_GC2a.json:621
+replay,GC2a,break/all/t expected,21.2151,21.2151,1e-08,no,pass,results/t1693/score_GC2a.json:619
+replay,GC2a,break/all/t p,0.8663133686631337,0.8663133686631337,1e-08,no,pass,results/t1693/score_GC2a.json:623
+replay,GC2a,break/A/pooled hits,1728,1728,exact,no,pass,results/t1693/score_GC2a.json:636
+replay,GC2a,break/A/pooled expected,6.8448,6.8448,1e-08,no,pass,results/t1693/score_GC2a.json:634
+replay,GC2a,break/A/pooled p,0.1728827117288271,0.1728827117288271,1e-08,no,pass,results/t1693/score_GC2a.json:638
+replay,GC2a,break/A/ch hits,3316,3316,exact,no,pass,results/t1693/score_GC2a.json:651
+replay,GC2a,break/A/ch expected,1.3316,1.3316,1e-08,no,pass,results/t1693/score_GC2a.json:649
+replay,GC2a,break/A/ch p,0.33166683331666835,0.33166683331666835,1e-08,no,pass,results/t1693/score_GC2a.json:653
+replay,GC2a,break/A/o hits,10000,10000,exact,no,pass,results/t1693/score_GC2a.json:666
+replay,GC2a,break/A/o expected,3.0,3.0,1e-08,no,pass,results/t1693/score_GC2a.json:664
+replay,GC2a,break/A/o p,1.0,1.0,1e-08,no,pass,results/t1693/score_GC2a.json:668
+replay,GC2a,break/A/t hits,5051,5051,exact,no,pass,results/t1693/score_GC2a.json:681
+replay,GC2a,break/A/t expected,2.5051,2.5051,1e-08,no,pass,results/t1693/score_GC2a.json:679
+replay,GC2a,break/A/t p,0.5051494850514948,0.5051494850514948,1e-08,no,pass,results/t1693/score_GC2a.json:683
+replay,GC2a,break/B/pooled hits,9225,9225,exact,no,pass,results/t1693/score_GC2a.json:696
+replay,GC2a,break/B/pooled expected,45.0274,45.0274,1e-08,no,pass,results/t1693/score_GC2a.json:694
+replay,GC2a,break/B/pooled p,0.9225077492250775,0.9225077492250775,1e-08,no,pass,results/t1693/score_GC2a.json:698
+replay,GC2a,break/B/ch hits,9519,9519,exact,no,pass,results/t1693/score_GC2a.json:711
+replay,GC2a,break/B/ch expected,3.9109,3.9109,1e-08,no,pass,results/t1693/score_GC2a.json:709
+replay,GC2a,break/B/ch p,0.9519048095190481,0.9519048095190481,1e-08,no,pass,results/t1693/score_GC2a.json:713
+replay,GC2a,break/B/o hits,6826,6826,exact,no,pass,results/t1693/score_GC2a.json:726
+replay,GC2a,break/B/o expected,22.3486,22.3486,1e-08,no,pass,results/t1693/score_GC2a.json:724
+replay,GC2a,break/B/o p,0.6826317368263174,0.6826317368263174,1e-08,no,pass,results/t1693/score_GC2a.json:728
+replay,GC2a,break/B/t hits,9418,9418,exact,no,pass,results/t1693/score_GC2a.json:741
+replay,GC2a,break/B/t expected,18.7156,18.7156,1e-08,no,pass,results/t1693/score_GC2a.json:739
+replay,GC2a,break/B/t p,0.9418058194180582,0.9418058194180582,1e-08,no,pass,results/t1693/score_GC2a.json:743
+replay,GC2a,forecast c,0.12989354133605957,0.12989354133605957,1e-09,no,pass,results/t1693/forecast_GC2a.json:2
+replay,GC2a,forecast calibrated_excess_share,0.03000109134130508,0.030001091341305228,1e-09,no,pass,results/t1693/forecast_GC2a.json:3
+replay,GC2a,forecast p_below_01,981,981,exact,no,pass,results/t1693/forecast_GC2a.json:6
+replay,GC2a,forecast planted_mean_excess_share,0.028833663164969714,0.028833663164969832,1e-09,no,pass,results/t1693/forecast_GC2a.json:8
+replay,GC2a,forecast unplanted_mean_excess_share,2.0360992532063317e-05,2.0360992532110704e-05,1e-09,no,pass,results/t1693/forecast_GC2a.json:10
+replay,GC2a,forecast unplanted_p_below_01,5,5,exact,no,pass,results/t1693/forecast_GC2a.json:13
+replay,GC2a,forecast unplanted_p_below_05,43,43,exact,no,pass,results/t1693/forecast_GC2a.json:14
+replay,GC2a,forecast unplanted_mean_z,-0.0297817237268957,-0.029781723726888563,1e-09,no,pass,results/t1693/forecast_GC2a.json:11
+replay,GC2a,forecast unplanted_mean_z_squared,0.9693535519256273,0.9693535519256274,1e-09,no,pass,results/t1693/forecast_GC2a.json:12
+replay,GC2a,control planted 0 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:9
+replay,GC2a,control planted 0 excess_share,0.027768995256576157,0.027768995256576157,1e-09,no,pass,results/t1693/control_GC2a.json:8
+replay,GC2a,control planted 1 p,0.0072992700729927005,0.0072992700729927005,1e-09,no,pass,results/t1693/control_GC2a.json:13
+replay,GC2a,control planted 1 excess_share,0.0167114273393704,0.0167114273393704,1e-09,no,pass,results/t1693/control_GC2a.json:12
+replay,GC2a,control planted 2 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:17
+replay,GC2a,control planted 2 excess_share,0.02938503665373007,0.02938503665373007,1e-09,no,pass,results/t1693/control_GC2a.json:16
+replay,GC2a,control planted 3 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:21
+replay,GC2a,control planted 3 excess_share,0.03741655886157827,0.03741655886157827,1e-09,no,pass,results/t1693/control_GC2a.json:20
+replay,GC2a,control planted 4 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:25
+replay,GC2a,control planted 4 excess_share,0.02808865890470031,0.02808865890470031,1e-09,no,pass,results/t1693/control_GC2a.json:24
+replay,GC2a,control planted 5 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:29
+replay,GC2a,control planted 5 excess_share,0.02791341095299696,0.02791341095299696,1e-09,no,pass,results/t1693/control_GC2a.json:28
+replay,GC2a,control planted 6 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:33
+replay,GC2a,control planted 6 excess_share,0.025870720137990553,0.025870720137990553,1e-09,no,pass,results/t1693/control_GC2a.json:32
+replay,GC2a,control planted 7 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:37
+replay,GC2a,control planted 7 excess_share,0.04014225959465284,0.04014225959465284,1e-09,no,pass,results/t1693/control_GC2a.json:36
+replay,GC2a,control planted 8 p,0.00029997000299970003,0.00029997000299970003,1e-09,no,pass,results/t1693/control_GC2a.json:41
+replay,GC2a,control planted 8 excess_share,0.025501768003449762,0.025501768003449762,1e-09,no,pass,results/t1693/control_GC2a.json:40
+replay,GC2a,control planted 9 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:45
+replay,GC2a,control planted 9 excess_share,0.03402501078050884,0.03402501078050884,1e-09,no,pass,results/t1693/control_GC2a.json:44
+replay,GC2a,control planted 10 p,0.00019998000199980003,0.00019998000199980003,1e-09,no,pass,results/t1693/control_GC2a.json:49
+replay,GC2a,control planted 10 excess_share,0.022863561880120765,0.022863561880120765,1e-09,no,pass,results/t1693/control_GC2a.json:48
+replay,GC2a,control planted 11 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:53
+replay,GC2a,control planted 11 excess_share,0.03211241914618366,0.03211241914618366,1e-09,no,pass,results/t1693/control_GC2a.json:52
+replay,GC2a,control planted 12 p,0.00019998000199980003,0.00019998000199980003,1e-09,no,pass,results/t1693/control_GC2a.json:57
+replay,GC2a,control planted 12 excess_share,0.024311039241052223,0.024311039241052223,1e-09,no,pass,results/t1693/control_GC2a.json:56
+replay,GC2a,control planted 13 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:61
+replay,GC2a,control planted 13 excess_share,0.029441095299698107,0.029441095299698107,1e-09,no,pass,results/t1693/control_GC2a.json:60
+replay,GC2a,control planted 14 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:65
+replay,GC2a,control planted 14 excess_share,0.03072539887882704,0.03072539887882704,1e-09,no,pass,results/t1693/control_GC2a.json:64
+replay,GC2a,control planted 15 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:69
+replay,GC2a,control planted 15 excess_share,0.02761561017680036,0.02761561017680036,1e-09,no,pass,results/t1693/control_GC2a.json:68
+replay,GC2a,control planted 16 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:73
+replay,GC2a,control planted 16 excess_share,0.027495558430357867,0.027495558430357867,1e-09,no,pass,results/t1693/control_GC2a.json:72
+replay,GC2a,control planted 17 p,0.00019998000199980003,0.00019998000199980003,1e-09,no,pass,results/t1693/control_GC2a.json:77
+replay,GC2a,control planted 17 excess_share,0.02702199223803363,0.02702199223803363,1e-09,no,pass,results/t1693/control_GC2a.json:76
+replay,GC2a,control planted 18 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:81
+replay,GC2a,control planted 18 excess_share,0.03025722294092283,0.03025722294092283,1e-09,no,pass,results/t1693/control_GC2a.json:80
+replay,GC2a,control planted 19 p,9.999000099990002e-05,9.999000099990002e-05,1e-09,no,pass,results/t1693/control_GC2a.json:85
+replay,GC2a,control planted 19 excess_share,0.031471323846485544,0.031471323846485544,1e-09,no,pass,results/t1693/control_GC2a.json:84
+replay,GC2a,control planted p_below_01,20,20,exact,no,pass,results/t1693/control_GC2a.json:88
+replay,GC2a,control planted p_below_05,20,20,exact,no,pass,results/t1693/control_GC2a.json:89
+replay,GC2a,control unplanted 0 p,0.46455354464553544,0.46455354464553544,1e-09,no,pass,results/t1693/control_GC2a.json:95
+replay,GC2a,control unplanted 0 excess_share,0.0007724881414403049,0.0007724881414403049,1e-09,no,pass,results/t1693/control_GC2a.json:94
+replay,GC2a,control unplanted 1 p,0.95000499950005,0.95000499950005,1e-09,no,pass,results/t1693/control_GC2a.json:99
+replay,GC2a,control unplanted 1 excess_share,-0.01076705476498495,-0.01076705476498495,1e-09,no,pass,results/t1693/control_GC2a.json:98
+replay,GC2a,control unplanted 2 p,0.939006099390061,0.939006099390061,1e-09,no,pass,results/t1693/control_GC2a.json:103
+replay,GC2a,control unplanted 2 excess_share,-0.009915739542906421,-0.009915739542906421,1e-09,no,pass,results/t1693/control_GC2a.json:102
+replay,GC2a,control unplanted 3 p,0.1561843815618438,0.1561843815618438,1e-09,no,pass,results/t1693/control_GC2a.json:107
+replay,GC2a,control unplanted 3 excess_share,0.00675028029322985,0.00675028029322985,1e-09,no,pass,results/t1693/control_GC2a.json:106
+replay,GC2a,control unplanted 4 p,0.3084691530846915,0.3084691530846915,1e-09,no,pass,results/t1693/control_GC2a.json:111
+replay,GC2a,control unplanted 4 excess_share,0.0035207416990082206,0.0035207416990082206,1e-09,no,pass,results/t1693/control_GC2a.json:110
+replay,GC2a,control unplanted 5 p,0.839016098390161,0.839016098390161,1e-09,no,pass,results/t1693/control_GC2a.json:115
+replay,GC2a,control unplanted 5 excess_share,-0.006354376886589015,-0.006354376886589015,1e-09,no,pass,results/t1693/control_GC2a.json:114
+replay,GC2a,control unplanted 6 p,0.918008199180082,0.918008199180082,1e-09,no,pass,results/t1693/control_GC2a.json:119
+replay,GC2a,control unplanted 6 excess_share,-0.00894187149633465,-0.00894187149633465,1e-09,no,pass,results/t1693/control_GC2a.json:118
+replay,GC2a,control unplanted 7 p,0.5967403259674032,0.5967403259674032,1e-09,no,pass,results/t1693/control_GC2a.json:123
+replay,GC2a,control unplanted 7 excess_share,-0.0013614489003881426,-0.0013614489003881426,1e-09,no,pass,results/t1693/control_GC2a.json:122
+replay,GC2a,control unplanted 8 p,0.7070292970702929,0.7070292970702929,1e-09,no,pass,results/t1693/control_GC2a.json:127
+replay,GC2a,control unplanted 8 excess_share,-0.0032431220353600727,-0.0032431220353600727,1e-09,no,pass,results/t1693/control_GC2a.json:126
+replay,GC2a,control unplanted 9 p,0.07599240075992401,0.07599240075992401,1e-09,no,pass,results/t1693/control_GC2a.json:131
+replay,GC2a,control unplanted 9 excess_share,0.00961690383786115,0.00961690383786115,1e-09,no,pass,results/t1693/control_GC2a.json:130
+replay,GC2a,control unplanted 10 p,0.44735526447355267,0.44735526447355267,1e-09,no,pass,results/t1693/control_GC2a.json:135
+replay,GC2a,control unplanted 10 excess_share,0.0011201379905131767,0.0011201379905131767,1e-09,no,pass,results/t1693/control_GC2a.json:134
+replay,GC2a,control unplanted 11 p,0.17898210178982102,0.17898210178982102,1e-09,no,pass,results/t1693/control_GC2a.json:139
+replay,GC2a,control unplanted 11 excess_share,0.006394782233721454,0.006394782233721454,1e-09,no,pass,results/t1693/control_GC2a.json:138
+replay,GC2a,control unplanted 12 p,0.3454654534546545,0.3454654534546545,1e-09,no,pass,results/t1693/control_GC2a.json:143
+replay,GC2a,control unplanted 12 excess_share,0.002906942647692943,0.002906942647692943,1e-09,no,pass,results/t1693/control_GC2a.json:142
+replay,GC2a,control unplanted 13 p,0.7882211778822118,0.7882211778822118,1e-09,no,pass,results/t1693/control_GC2a.json:147
+replay,GC2a,control unplanted 13 excess_share,-0.005091246226821858,-0.005091246226821858,1e-09,no,pass,results/t1693/control_GC2a.json:146
+replay,GC2a,control unplanted 14 p,0.025097490250974904,0.025097490250974904,1e-09,no,pass,results/t1693/control_GC2a.json:151
+replay,GC2a,control unplanted 14 excess_share,0.013045278137128052,0.013045278137128052,1e-09,no,pass,results/t1693/control_GC2a.json:150
+replay,GC2a,control unplanted 15 p,0.2333766623337666,0.2333766623337666,1e-09,no,pass,results/t1693/control_GC2a.json:155
+replay,GC2a,control unplanted 15 excess_share,0.0049697714532125434,0.0049697714532125434,1e-09,no,pass,results/t1693/control_GC2a.json:154
+replay,GC2a,control unplanted 16 p,0.7714228577142286,0.7714228577142286,1e-09,no,pass,results/t1693/control_GC2a.json:159
+replay,GC2a,control unplanted 16 excess_share,-0.004670288917636936,-0.004670288917636936,1e-09,no,pass,results/t1693/control_GC2a.json:158
+replay,GC2a,control unplanted 17 p,0.7375262473752625,0.7375262473752625,1e-09,no,pass,results/t1693/control_GC2a.json:163
+replay,GC2a,control unplanted 17 excess_share,-0.004022509702457923,-0.004022509702457923,1e-09,no,pass,results/t1693/control_GC2a.json:162
+replay,GC2a,control unplanted 18 p,0.6774322567743226,0.6774322567743226,1e-09,no,pass,results/t1693/control_GC2a.json:167
+replay,GC2a,control unplanted 18 excess_share,-0.00279560155239325,-0.00279560155239325,1e-09,no,pass,results/t1693/control_GC2a.json:166
+replay,GC2a,control unplanted 19 p,0.7246275372462754,0.7246275372462754,1e-09,no,pass,results/t1693/control_GC2a.json:171
+replay,GC2a,control unplanted 19 excess_share,-0.003682751185855924,-0.003682751185855924,1e-09,no,pass,results/t1693/control_GC2a.json:170
+replay,GC2a,control unplanted p_below_01,0,0,exact,no,pass,results/t1693/control_GC2a.json:174
+replay,GC2a,control unplanted p_below_05,1,1,exact,no,pass,results/t1693/control_GC2a.json:175
+report,IT2a,1/all/pooled excess,1.02,1.0150161160354576,0.005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/pooled p,0.058,0.05829417058294171,0.0005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/ch excess,2.6,2.6030252100840334,0.005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/ch p,0.063,0.062493750624937505,0.0005,no,FAIL,results/t1693/README.md:39
+report,IT2a,1/all/o excess,-0.8,-0.8030245746691853,0.005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/o p,0.81,0.8136186381361864,0.005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/t excess,2.31,2.3065135895032807,0.005,no,pass,results/t1693/README.md:39
+report,IT2a,1/all/t p,0.009,0.008999100089991,0.0005,no,pass,results/t1693/README.md:39
+report,IT2a,2/all/pooled excess,2.41,2.412024340770792,0.005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/pooled p,0.0001,9.999000099990002e-05,5e-05,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/ch excess,2.65,2.650857142857138,0.005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/ch p,0.027,0.026997300269973004,0.0005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/o excess,2.23,2.2276879162702197,0.005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/o p,0.015,0.014798520147985201,0.0005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/t excess,2.46,2.462947131608543,0.005,no,pass,results/t1693/README.md:40
+report,IT2a,2/all/t p,0.013,0.012698730126987301,0.0005,no,pass,results/t1693/README.md:40
+report,IT2a,3/all/pooled excess,2.08,2.0821715526601476,0.005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/pooled p,0.002,0.0021997800219978004,0.0005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/ch excess,3.32,3.3216230366492168,0.005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/ch p,0.025,0.024897510248975102,0.0005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/o excess,1.29,1.2892950391644877,0.005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/o p,0.15,0.15198480151984803,0.005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/t excess,2.28,2.279121037463974,0.005,no,pass,results/t1693/README.md:41
+report,IT2a,3/all/t p,0.033,0.033396660333966606,0.0005,no,pass,results/t1693/README.md:41
+report,IT2a,break/all/pooled excess,0.11,0.10702380952380963,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/pooled p,0.56,0.5629437056294371,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/ch excess,-10.62,-10.624285714285708,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/ch p,0.91,0.9148085191480851,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/o excess,2.45,2.4476190476190447,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/o p,0.38,0.3825617438256174,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/t excess,-0.6,-0.5991428571428615,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,break/all/t p,0.67,0.6723327667233276,0.005,no,pass,results/t1693/README.md:42
+report,IT2a,1/A/pooled excess,2.63,2.6314649681528657,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/pooled p,0.028,0.028197180281971802,0.0005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/ch excess,4.63,4.630952380952381,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/ch p,0.01,0.010198980101989802,0.0005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/o excess,-0.23,-0.2348101265822754,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/o p,0.63,0.6303369663033697,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/t excess,0.97,0.9716417910447811,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/A/t p,0.46,0.46385361463853614,0.005,no,pass,results/t1693/README.md:48
+report,IT2a,1/B/pooled excess,0.79,0.7878726349792359,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/pooled p,0.13,0.13338666133386662,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/ch excess,0.83,0.8285638297872324,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/ch p,0.42,0.41505849415058493,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/o excess,-0.84,-0.841879468845757,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/o p,0.81,0.8089191080891911,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/t excess,2.38,2.3790899999999966,0.005,no,pass,results/t1693/README.md:49
+report,IT2a,1/B/t p,0.011,0.0112988701129887,0.0005,no,pass,results/t1693/README.md:49
+report,IT2a,2/A/pooled excess,1.73,1.7334265734265781,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/pooled p,0.12,0.11808819118088192,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/ch excess,2.31,2.311686046511629,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/ch p,0.12,0.12148785121487851,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/o excess,0.8,0.7955555555555568,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/o p,0.49,0.4851514848515148,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/t excess,1.1,1.1016666666666706,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/A/t p,0.51,0.5070492950704929,0.005,no,pass,results/t1693/README.md:50
+report,IT2a,2/B/pooled excess,2.49,2.485625574976997,0.005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/pooled p,0.0002,0.00019998000199980003,5e-05,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/ch excess,2.86,2.858051575931235,0.005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/ch p,0.071,0.0710928907109289,0.0005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/o excess,2.35,2.3456850715746387,0.005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/o p,0.014,0.013598640135986401,0.0005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/t excess,2.53,2.5314757969303416,0.005,no,pass,results/t1693/README.md:51
+report,IT2a,2/B/t p,0.015,0.015398460153984602,0.0005,no,pass,results/t1693/README.md:51
+report,IT2a,3/A/pooled excess,3.56,3.5637614678899108,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/pooled p,0.018,0.0174982501749825,0.0005,no,FAIL,results/t1693/README.md:52
+report,IT2a,3/A/ch excess,5.14,5.14333333333333,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/ch p,0.015,0.014998500149985002,0.0005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/o excess,-1.76,-1.758490566037733,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/o p,0.79,0.7929207079292071,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/t excess,5.46,5.458974358974363,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/A/t p,0.1,0.10478952104789521,0.005,no,pass,results/t1693/README.md:52
+report,IT2a,3/B/pooled excess,1.88,1.8807554179566546,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/pooled p,0.01,0.0103989601039896,0.0005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/ch excess,2.51,2.5109561752988085,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/ch p,0.15,0.14658534146585342,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/o excess,1.52,1.5176371308016845,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/o p,0.12,0.12308769123087691,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/t excess,2.08,2.0812098009188382,0.005,no,pass,results/t1693/README.md:53
+report,IT2a,3/B/t p,0.056,0.055694430556944306,0.0005,no,pass,results/t1693/README.md:53
+report,IT2a,break/A/pooled excess,4.35,4.349999999999999,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/pooled p,0.43,0.42745725427457254,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/ch excess,5.52,5.5233333333333325,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/ch p,0.83,0.8343165683431657,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/o excess,0.0,0.0,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/o p,1.0,1.0,0.5,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/t excess,8.53,8.533333333333333,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/A/t p,0.49,0.48805119488051196,0.005,no,pass,results/t1693/README.md:54
+report,IT2a,break/B/pooled excess,-0.85,-0.8453623188405816,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/pooled p,0.67,0.673032696730327,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/ch excess,-22.59,-22.592500000000005,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/ch p,0.96,0.9577042295770423,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/o excess,2.76,2.7591666666666703,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/o p,0.39,0.3915608439156084,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/t excess,-2.47,-2.469655172413795,0.005,no,pass,results/t1693/README.md:55
+report,IT2a,break/B/t p,0.79,0.7904209579042096,0.005,no,pass,results/t1693/README.md:55
+report,GC2a,distance 1 excess,1.03,1.0324234583872371,0.005,no,pass,results/t1693/README.md:61
+report,GC2a,distance 2 excess,2.32,2.3217649501661173,0.005,no,pass,results/t1693/README.md:61
+report,GC2a,distance 3 excess,1.96,1.9629125138427461,0.005,no,pass,results/t1693/README.md:61
+report,IT2a,95% band points,1.23,1.22549991025671,0.005,no,pass,results/t1693/README.md:9
