@@ -56,6 +56,10 @@ Every run is in `score.md`, and every planted run in `gate.md`.
 Nothing in it had to change. The negative control is an addition to the issue's rule. It could only
 have taken "supported" away, and it passed.
 
+One line of the issue disagrees with the ledger. Its hypothesis says the merge lowers the link in all
+77 Bibles. `results/t1776/score.json` has 6 of the 77 above 1, the highest 1.064 (Zulu-NT). The 95th
+percentile of 1.003 is right, and no bar here depends on the sentence.
+
 ## Commands
 
 Run from the worktree root. Each step runs under `PYTHONHASHSEED` 0 and 1 and compares its JSON and
