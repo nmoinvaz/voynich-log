@@ -1,0 +1,4 @@
+seed 0: python3.14 -B -s scripts/t1768_gate.py, exit 1
+seed 0: python3.14 -B -s scripts/t1768_gate.py, exit 0
+seed 1: python3.14 -B -s scripts/t1768_gate.py, exit 0
+cmp seed 0 vs seed 1, json and md: exit 0
