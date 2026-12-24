@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="528" viewBox="0 0 880 528" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="880" height="528" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">Can the solver recover a planted text?</text>
+<text x="16.0" y="42.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Share of scorable tokens read correctly. The bar is 40% in all 3 seeds of a language.</text>
+<text x="864.0" y="64" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">best-objective restart (judged)</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">other restarts</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">rank key, no solve</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">best any key could do</tspan></text>
+<line x1="80.0" y1="80.0" x2="80.0" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="244.4" y1="80.0" x2="244.4" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="244.4" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="408.9" y1="80.0" x2="408.9" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="408.9" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="573.3" y1="80.0" x2="573.3" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="573.3" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="737.8" y1="80.0" x2="737.8" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="737.8" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="80.0" y1="440.0" x2="820.0" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="444.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="80.0" y1="368.0" x2="820.0" y2="368.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="372.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="80.0" y1="296.0" x2="820.0" y2="296.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="300.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="80.0" y1="224.0" x2="820.0" y2="224.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="228.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">60</text>
+<line x1="80.0" y1="152.0" x2="820.0" y2="152.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="156.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">80</text>
+<line x1="80.0" y1="80.0" x2="820.0" y2="80.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="84.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">100</text>
+<line x1="80.0" y1="440.0" x2="820.0" y2="440.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="80.0" x2="80.0" y2="440.0" stroke="#52514e" stroke-width="1"/>
+<text x="450.0" y="474.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">planted language and seed</text>
+<text x="42.9" y="260.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 42.9 260.0)">tokens recovered (%)</text>
+<g opacity="0.35"><line x1="838.0" y1="172.0" x2="838.0" y2="116.0" stroke="#52514e" stroke-width="2"/><polygon points="838.0,110.0 842.0,119.0 834.0,119.0" fill="#52514e"/><text x="838.0" y="134.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 838.0 141.0)">better</text></g>
+<line x1="80.0" y1="296.0" x2="820.0" y2="296.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="88.0" y="281.6" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="normal">pass bar 40%</text>
+<text x="121.1" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Latin 1</text>
+<g><polygon points="107.1,294.4 113.6,306.4 100.6,306.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 38.6%</title></g>
+<g><polygon points="110.1,319.6 116.6,331.6 103.6,331.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 31.6%</title></g>
+<g><polygon points="113.1,304.0 119.6,316.0 106.6,316.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 36.0%</title></g>
+<g><polygon points="116.1,340.5 122.6,352.5 109.6,352.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 25.8%</title></g>
+<g><polygon points="119.1,287.5 125.6,299.5 112.6,299.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 40.6%</title></g>
+<g><polygon points="122.1,319.0 128.6,331.0 115.6,331.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 31.8%</title></g>
+<g><polygon points="125.1,286.3 131.6,298.3 118.6,298.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: restart 40.9%</title></g>
+<g><circle cx="135.1" cy="325.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: best objective 31.8%</title></g>
+<g><rect x="115.6" y="340.9" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: rank key 26.0%</title></g>
+<g><polygon points="121.1,88.7 127.6,95.2 121.1,101.7 114.6,95.2" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 1: ceiling 95.8%</title></g>
+<text x="203.3" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Latin 2</text>
+<g><polygon points="189.3,308.4 195.8,320.4 182.8,320.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 34.8%</title></g>
+<g><polygon points="192.3,313.0 198.8,325.0 185.8,325.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 33.5%</title></g>
+<g><polygon points="195.3,312.7 201.8,324.7 188.8,324.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 33.5%</title></g>
+<g><polygon points="198.3,306.9 204.8,318.9 191.8,318.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 35.2%</title></g>
+<g><polygon points="201.3,312.7 207.8,324.7 194.8,324.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 33.6%</title></g>
+<g><polygon points="204.3,320.5 210.8,332.5 197.8,332.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 31.4%</title></g>
+<g><polygon points="207.3,306.6 213.8,318.6 200.8,318.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: restart 35.3%</title></g>
+<g><circle cx="217.3" cy="322.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: best objective 32.8%</title></g>
+<g><rect x="197.8" y="340.9" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: rank key 26.0%</title></g>
+<g><polygon points="203.3,88.1 209.8,94.6 203.3,101.1 196.8,94.6" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 2: ceiling 95.9%</title></g>
+<text x="285.6" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Latin 3</text>
+<g><polygon points="271.6,307.2 278.1,319.2 265.1,319.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 35.1%</title></g>
+<g><polygon points="274.6,310.9 281.1,322.9 268.1,322.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 34.1%</title></g>
+<g><polygon points="277.6,278.5 284.1,290.5 271.1,290.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 43.1%</title></g>
+<g><polygon points="280.6,341.5 287.1,353.5 274.1,353.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 25.6%</title></g>
+<g><polygon points="283.6,312.0 290.1,324.0 277.1,324.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 33.8%</title></g>
+<g><polygon points="286.6,323.5 293.1,335.5 280.1,335.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 30.5%</title></g>
+<g><polygon points="289.6,310.2 296.1,322.2 283.1,322.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: restart 34.3%</title></g>
+<g><circle cx="299.6" cy="320.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: best objective 33.1%</title></g>
+<g><rect x="280.1" y="340.5" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: rank key 26.1%</title></g>
+<g><polygon points="285.6,88.7 292.1,95.2 285.6,101.7 279.1,95.2" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Latin seed 3: ceiling 95.8%</title></g>
+<text x="367.8" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Italian 1</text>
+<g><polygon points="353.8,338.8 360.3,350.8 347.3,350.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 26.3%</title></g>
+<g><polygon points="356.8,296.5 363.3,308.5 350.3,308.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 38.1%</title></g>
+<g><polygon points="359.8,308.8 366.3,320.8 353.3,320.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 34.6%</title></g>
+<g><polygon points="362.8,284.5 369.3,296.5 356.3,296.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 41.4%</title></g>
+<g><polygon points="365.8,336.4 372.3,348.4 359.3,348.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 27.0%</title></g>
+<g><polygon points="368.8,265.9 375.3,277.9 362.3,277.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 46.6%</title></g>
+<g><polygon points="371.8,285.1 378.3,297.1 365.3,297.1" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: restart 41.2%</title></g>
+<g><circle cx="381.8" cy="298.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: best objective 39.3%</title></g>
+<g><rect x="362.3" y="391.8" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: rank key 11.9%</title></g>
+<g><polygon points="367.8,82.7 374.3,89.2 367.8,95.7 361.3,89.2" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 1: ceiling 97.5%</title></g>
+<text x="450.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Italian 2</text>
+<g><polygon points="436.0,298.0 442.5,310.0 429.5,310.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 37.6%</title></g>
+<g><polygon points="439.0,308.0 445.5,320.0 432.5,320.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 34.9%</title></g>
+<g><polygon points="442.0,295.8 448.5,307.8 435.5,307.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 38.3%</title></g>
+<g><polygon points="445.0,303.2 451.5,315.2 438.5,315.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 36.2%</title></g>
+<g><polygon points="448.0,282.5 454.5,294.5 441.5,294.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 41.9%</title></g>
+<g><polygon points="451.0,324.5 457.5,336.5 444.5,336.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 30.3%</title></g>
+<g><polygon points="454.0,317.7 460.5,329.7 447.5,329.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: restart 32.2%</title></g>
+<g><circle cx="464.0" cy="304.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: best objective 37.7%</title></g>
+<g><rect x="444.5" y="388.7" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: rank key 12.7%</title></g>
+<g><polygon points="450.0,82.9 456.5,89.4 450.0,95.9 443.5,89.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 2: ceiling 97.4%</title></g>
+<text x="532.2" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Italian 3</text>
+<g><polygon points="518.2,284.5 524.7,296.5 511.7,296.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 41.4%</title></g>
+<g><polygon points="521.2,297.7 527.7,309.7 514.7,309.7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 37.7%</title></g>
+<g><polygon points="524.2,282.5 530.7,294.5 517.7,294.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 41.9%</title></g>
+<g><polygon points="527.2,322.6 533.7,334.6 520.7,334.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 30.8%</title></g>
+<g><polygon points="530.2,261.2 536.7,273.2 523.7,273.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 47.9%</title></g>
+<g><polygon points="533.2,283.6 539.7,295.6 526.7,295.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 41.6%</title></g>
+<g><polygon points="536.2,346.0 542.7,358.0 529.7,358.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: restart 24.3%</title></g>
+<g><circle cx="546.2" cy="282.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: best objective 43.8%</title></g>
+<g><rect x="526.7" y="388.3" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: rank key 12.8%</title></g>
+<g><polygon points="532.2,82.9 538.7,89.4 532.2,95.9 525.7,89.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Italian seed 3: ceiling 97.4%</title></g>
+<text x="614.4" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">German 1</text>
+<g><polygon points="600.4,283.4 606.9,295.4 593.9,295.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 41.7%</title></g>
+<g><polygon points="603.4,337.0 609.9,349.0 596.9,349.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 26.8%</title></g>
+<g><polygon points="606.4,277.6 612.9,289.6 599.9,289.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 43.3%</title></g>
+<g><polygon points="609.4,325.4 615.9,337.4 602.9,337.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 30.0%</title></g>
+<g><polygon points="612.4,355.5 618.9,367.5 605.9,367.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 21.7%</title></g>
+<g><polygon points="615.4,365.0 621.9,377.0 608.9,377.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 19.0%</title></g>
+<g><polygon points="618.4,276.9 624.9,288.9 611.9,288.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: restart 43.5%</title></g>
+<g><circle cx="628.4" cy="266.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: best objective 48.3%</title></g>
+<g><rect x="608.9" y="396.1" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: rank key 10.7%</title></g>
+<g><polygon points="614.4,83.9 620.9,90.4 614.4,96.9 607.9,90.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>German seed 1: ceiling 97.1%</title></g>
+<text x="696.7" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">German 2</text>
+<g><polygon points="682.7,277.0 689.2,289.0 676.2,289.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 43.5%</title></g>
+<g><polygon points="685.7,363.3 692.2,375.3 679.2,375.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 19.5%</title></g>
+<g><polygon points="688.7,330.4 695.2,342.4 682.2,342.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 28.6%</title></g>
+<g><polygon points="691.7,297.4 698.2,309.4 685.2,309.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 37.8%</title></g>
+<g><polygon points="694.7,370.1 701.2,382.1 688.2,382.1" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 17.6%</title></g>
+<g><polygon points="697.7,329.5 704.2,341.5 691.2,341.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 28.9%</title></g>
+<g><polygon points="700.7,359.6 707.2,371.6 694.2,371.6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: restart 20.5%</title></g>
+<g><circle cx="710.7" cy="270.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: best objective 47.2%</title></g>
+<g><rect x="691.2" y="396.7" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: rank key 10.5%</title></g>
+<g><polygon points="696.7,84.2 703.2,90.7 696.7,97.2 690.2,90.7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>German seed 2: ceiling 97.0%</title></g>
+<text x="778.9" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">German 3</text>
+<g><polygon points="764.9,285.2 771.4,297.2 758.4,297.2" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 41.2%</title></g>
+<g><polygon points="767.9,350.5 774.4,362.5 761.4,362.5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 23.1%</title></g>
+<g><polygon points="770.9,356.3 777.4,368.3 764.4,368.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 21.5%</title></g>
+<g><polygon points="773.9,328.8 780.4,340.8 767.4,340.8" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 29.1%</title></g>
+<g><polygon points="776.9,382.9 783.4,394.9 770.4,394.9" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 14.1%</title></g>
+<g><polygon points="779.9,345.4 786.4,357.4 773.4,357.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 24.5%</title></g>
+<g><polygon points="782.9,367.3 789.4,379.3 776.4,379.3" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: restart 18.4%</title></g>
+<g><circle cx="792.9" cy="329.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: best objective 30.7%</title></g>
+<g><rect x="773.4" y="393.7" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: rank key 11.3%</title></g>
+<g><polygon points="778.9,83.2 785.4,89.7 778.9,96.2 772.4,89.7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>German seed 3: ceiling 97.3%</title></g>
+<circle cx="121.1" cy="95.2" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="127.4" y1="103.1" x2="161.1" y2="145.2" stroke="#0b0b0b" stroke-width="1"/>
+<text x="165.1" y="149.2" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">at least 96% was reachable</text>
+<text x="16.0" y="516.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t1784_gate.py  ·  solver/ 73d38a1c  ·  Bible corpus as in gate.json  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<text x="16.0" y="500.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="500.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">load average above the core count while solving: timing only, values repeat byte for byte</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="864" y="516" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
