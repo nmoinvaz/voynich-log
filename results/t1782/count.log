@@ -1,0 +1,27 @@
+# T1782 count step: deciding languages, s and type removal, from letter and type counts only
+
+Deciding languages (at least 90% a to z): **65 of 77**. Of them, reaching 60 to 65% in every seed: **65** (needed 40). All languages reaching it: 77. IT2a A and B in range: yes. Languages whose side of 90% would differ on the whole text instead of its first 11,000 tokens: none.
+
+Deciding: Achuar-NT, Afrikaans, Aguaruna-NT, Albanian, Ashaninka-NT, Aukan-NT, Barasana-NT, Basque-NT, Cabecar-NT, Camsa-NT, Cebuano, Chamorro-PART, Creole, Croatian, Czech, Danish, Dinka-NT, Dutch, English, Esperanto, Estonian-PART, Ewe-NT, Finnish, French, Galela-NT, German, Hungarian, Icelandic, Indonesian, Jakalteko-NT, Kabyle-NT, Latvian-NT, Lithuanian, Malagasy, Manx-PART, Maori, Nahuatl-NT, Norwegian, Paite, Polish, Portuguese, Potawatomi-PART, Q'eqchi', Quichua-NT, Romani-NT, Romanian, Serbian, Shona, Shuar-NT, Slovak, Slovene, Somali, Spanish, Swahili-NT, Swedish, Tachelhit-NT, Tagalog, Turkish, Uma-NT, Vietnamese, Wolaytta-NT, Wolof-NT, Xhosa, Zarma, Zulu-NT.
+
+Not deciding: Akawaio-NT, Arabic, Armenian-PART, Bulgarian, Farsi, Greek, Hebrew, Lukpa-NT, Russian, Syriac-NT, Tuareg-PART, Ukranian-NT.
+
+## Voynich
+
+| Text | Letters a to z | Types | s | Removed | Seeds in range |
+|---|---:|---:|---|---|---|
+| ZL A |  | 3169 | 0.662 to 0.665 | 62.51% to 62.51% | 5 of 5 |
+| ZL B |  | 2529 | 0.666 to 0.671 | 62.51% to 62.51% | 5 of 5 |
+| IT A |  | 3228 | 0.664 to 0.666 | 62.52% to 62.52% | 5 of 5 |
+| IT B |  | 2593 | 0.663 to 0.666 | 62.51% to 62.51% | 5 of 5 |
+| ZL A, random classes |  | 3169 | 0.651 to 0.672 | 62.51% to 62.51% | 5 of 5 |
+| ZL B, random classes |  | 2529 | 0.657 to 0.679 | 62.51% to 62.51% | 5 of 5 |
+| IT A, random classes |  | 3228 | 0.652 to 0.671 | 62.52% to 62.52% | 5 of 5 |
+| IT B, random classes |  | 2593 | 0.653 to 0.665 | 62.51% to 62.51% | 5 of 5 |
+| planted Latin |  | 4174 | 0.700 to 0.706 | 62.50% to 62.51% | 5 of 5 |
+
+## Languages
+
+| Text | Letters a to z | Types | s | Removed | Seeds in range |
+|---|---:|---:|---|---|---|
+| Achuar-NT | 100.0% | 3180 | 0.795 to 0.800 | 62.52% to 62.52% | 5 of 5 |

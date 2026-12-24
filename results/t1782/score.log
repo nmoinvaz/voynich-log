@@ -1,0 +1,41 @@
+# T1782 scores
+
+Verdict under the plan: **refuted**.
+
+Deciding languages with a G: 65. Undefined: none. Median of their median G 0.6711; 95th percentile 0.9269.
+
+Deciding languages with median G above 1: 1 of 65 (not deciding).
+
+## Deciding: IT2a
+
+| Section | Median G | Above the 95th percentile | At or below the median | Languages at or above it |
+|---|---:|---|---|---:|
+| IT A | 0.6550 | no | yes | 41 of 65 |
+| IT B | 0.8013 | no | no | 8 of 65 |
+
+## All languages in range (not deciding)
+
+77 languages. Median 0.6646; 95th percentile 0.9119. IT A: 44 at or above. IT B: 8 at or above.
+
+## Voynich (ZL3b and the random classes are not deciding)
+
+| Text | Removed | Link before | Median link after | Median G | G over 5 seeds |
+|---|---:|---:|---:|---:|---|
+| ZL A | 62.51% | 0.0958 | 0.0622 | 0.6490 | 0.5971 to 0.8408 |
+| ZL B | 62.51% | 0.1677 | 0.1382 | 0.8239 | 0.7432 to 0.9147 |
+| IT A | 62.52% | 0.0789 | 0.0517 | 0.6550 | 0.5384 to 0.8229 |
+| IT B | 62.51% | 0.1584 | 0.1269 | 0.8013 | 0.7760 to 0.9115 |
+| ZL A, random classes | 62.51% | 0.0958 | 0.0671 | 0.7003 | 0.5138 to 0.9446 |
+| ZL B, random classes | 62.51% | 0.1677 | 0.1243 | 0.7408 | 0.6552 to 0.8904 |
+| IT A, random classes | 62.52% | 0.0789 | 0.0618 | 0.7830 | 0.3425 to 0.9472 |
+| IT B, random classes | 62.51% | 0.1584 | 0.1107 | 0.6992 | 0.5861 to 0.9638 |
+
+## Languages in range, highest median G first
+
+| Text | Removed | Link before | Median link after | Median G | G over 5 seeds |
+|---|---:|---:|---:|---:|---|
+| Chamorro-PART | 62.51% | 0.2798 | 0.3011 | 1.0763 | 0.7841 to 1.3967 |
+| Tagalog | 62.56% | 0.8752 | 0.8413 | 0.9612 | 0.8960 to 0.9650 |
+| Slovene | 62.53% | 0.4669 | 0.4481 | 0.9599 | 0.9271 to 0.9755 |
+| Serbian | 62.54% | 0.4402 | 0.4102 | 0.9319 | 0.9082 to 0.9975 |
+| Hungarian | 62.53% | 0.4615 | 0.4185 | 0.9068 | 0.8614 to 0.9633 |
