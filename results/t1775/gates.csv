@@ -1,0 +1,9 @@
+transcription,control,role,draws_true,draws,bar,result
+ZL,latin~italian above every writer pair,gate,200,200,195,pass
+ZL,spanish~portuguese above every writer pair,gate,200,200,195,pass
+ZL,german~dutch above every writer pair,gate,0,200,195,FAIL
+ZL,one scribe split below every writer pair,not a gate,182,200,195,FAIL
+IT,latin~italian above every writer pair,gate,200,200,195,pass
+IT,spanish~portuguese above every writer pair,gate,200,200,195,pass
+IT,german~dutch above every writer pair,gate,0,200,195,FAIL
+IT,one scribe split below every writer pair,not a gate,183,200,195,FAIL

@@ -1,0 +1,7 @@
+splitter,control,role,draws_true,draws,bar,result
+t1765,latin~italian above every writer pair,gate,200,200,195,pass
+t1765,spanish~portuguese above every writer pair,gate,180,200,195,FAIL
+t1765,german~dutch above every writer pair,gate,0,200,195,FAIL
+untagged,latin~italian above every writer pair,gate,200,200,195,pass
+untagged,spanish~portuguese above every writer pair,gate,200,200,195,pass
+untagged,german~dutch above every writer pair,gate,0,200,195,FAIL
