@@ -12,7 +12,7 @@ Bars, all to hold in all 3 seeds: recovery at least .40, at least .05 above the 
 |---|---|---|---|---:|---:|
 | Latin | .318 / .328 / .331 | +.058 to +.070 | 1.90 to 1.95 | 0.68 | 0 of 3 |
 | Italian | .393 / .377 / .438 | +.249 to +.309 | 2.64 to 2.85 | 1.35 | 1 of 3 |
-| German | .483 / .472 / .307 | +.194 to +.377 | 1.89 to 1.94 | 0.79 | 2 of 3 |
+| German | .483 / .472 / .307 | +.194 to +.377 | 1.88 to 1.94 | 0.79 | 2 of 3 |
 
 The rank-key bar and the H bar held in all 9 runs. Only recovery failed.
 
@@ -25,7 +25,7 @@ In T1777 a planted text could not be told from text with no plaintext. Here the 
 ![Gate recovery by restart](t1784_gate.svg)
 
 * A key could have read .96 to .98 of the scorable tokens ([diag.md](diag.md)). The bar was within reach of the alphabet.
-* The search does not settle. Over the 72 restarts recovery runs from .14 to .48, and the restart with the best objective is not the one that reads best.
+* The search does not settle. Over the 72 restarts recovery runs from .14 to .48, and in 7 of 9 texts the restart with the best objective is not the one that reads best.
 * The chosen setting is at the grid's edge in moves and temperature. A longer or hotter search was not tried.
 * On the development texts the solved key outscored the same key with every known family reset to its true word, in all three languages. The other families kept their solved values, which favors the solved key, so this does not show that the objective peaks away from the truth.
 
