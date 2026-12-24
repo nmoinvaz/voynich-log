@@ -41,3 +41,30 @@ Command, from the ledger root: `python3 -B scripts/t1776_explore.py "$PWD"`
   language the edge letters carry grammar, so removing them loses word-to-word structure. In the
   Voynich, removing them uncovers some, as removing free spelling choices would.
 * After merging, the one-off share is near Latin's, but the link is still below both languages'.
+
+## Where the merge gain sits (exploratory, after T1780)
+
+Run by the coordinator on 2026-12-24 on texts already seen (ZL3b, Latin, Italian) and T1776's merge, so the running T1782 stays blind. Scripts `scripts/t1776_explore_diag.py`, `_dist.py` and `_page.py`, each run as `python3 -B <script> "$PWD"`.
+
+**Same-word neighbors do not carry it.** With pairs of one word written twice taken out, the link still rises in the Voynich (A .076 to .126, B .163 to .245) and falls in Latin and Italian. Same-word neighbors sit above chance in the Voynich (1.0% against .6%) and below it in the languages (.1% against about 1%).
+
+**Distance.** Gain from the merge in the link at distance 1, then 2, 3 and 4 words: A +.061, then +.035, +.041, +.068; B +.097, then +.041, +.031, +.038. Latin and Italian gain nothing at any distance.
+
+**Page topic.** Link beyond page topic: the real value minus the value with neighbors shuffled within each folio (Bibles cut into pages of the Voynich section's mean size).
+
+| text | words per page | merge | link (whole-text shuffle) | link beyond page topic | topic share |
+|---|---:|---|---:|---:|---:|
+| Voynich ZL A | 97 | none | 0.099 | 0.069 | 30% |
+| Voynich ZL A | 97 | full | 0.161 | 0.091 | 44% |
+| Latin (pages as A) | 97 | none | 0.362 | 0.342 | 5% |
+| Latin (pages as A) | 97 | full | 0.339 | 0.319 | 6% |
+| Italian (pages as A) | 97 | none | 0.735 | 0.703 | 4% |
+| Italian (pages as A) | 97 | full | 0.582 | 0.548 | 6% |
+| Voynich ZL B | 212 | none | 0.172 | 0.138 | 20% |
+| Voynich ZL B | 212 | full | 0.254 | 0.209 | 18% |
+| Latin (pages as B) | 212 | none | 0.358 | 0.345 | 4% |
+| Latin (pages as B) | 212 | full | 0.336 | 0.323 | 4% |
+| Italian (pages as B) | 212 | none | 0.725 | 0.722 | 0% |
+| Italian (pages as B) | 212 | full | 0.575 | 0.560 | 3% |
+
+About half of A's gain is page topic; most of B's is word order. With topic removed the Voynich's link still rises under the merge (A +32%, B +51%) while Latin's and Italian's falls. Page topic is a far larger share of the Voynich's neighbor link (18 to 44%) than of the languages' (6% or less).
