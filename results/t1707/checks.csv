@@ -1,0 +1,193 @@
+id,deciding,what,target,mine,tolerance,result,where
+C1,yes,retain/ZL3b quire A eligible_conj,3,3,exact,pass,counts.csv:2
+C1,yes,retain/ZL3b quire B eligible_conj,3,3,exact,pass,counts.csv:3
+C1,yes,retain/ZL3b quire C eligible_conj,4,4,exact,pass,counts.csv:4
+C1,yes,retain/ZL3b quire D eligible_conj,4,4,exact,pass,counts.csv:5
+C1,yes,retain/ZL3b quire E eligible_conj,4,4,exact,pass,counts.csv:6
+C1,yes,retain/ZL3b quire F eligible_conj,4,4,exact,pass,counts.csv:7
+C1,yes,retain/ZL3b quire G eligible_conj,4,4,exact,pass,counts.csv:8
+C1,yes,retain/ZL3b quire H eligible_conj,0,0,exact,pass,counts.csv:9
+C1,yes,retain/ZL3b quire O eligible_conj,1,1,exact,pass,counts.csv:16
+C1,yes,retain/ZL3b quire Q eligible_conj,2,2,exact,pass,counts.csv:17
+C1,yes,retain/ZL3b quires outside the table with eligible_conj>0,none,none,exact,pass,counts.csv
+C1,yes,retain/ZL3b total eligible_conj,29,29,exact,pass,counts.csv
+C2,yes,retain/ZL3b quire A other_pairs,18,18,exact,pass,counts.csv:2
+C2,yes,retain/ZL3b quire B other_pairs,18,18,exact,pass,counts.csv:3
+C2,yes,retain/ZL3b quire C other_pairs,24,24,exact,pass,counts.csv:4
+C2,yes,retain/ZL3b quire D other_pairs,12,12,exact,pass,counts.csv:5
+C2,yes,retain/ZL3b quire E other_pairs,8,8,exact,pass,counts.csv:6
+C2,yes,retain/ZL3b quire F other_pairs,4,4,exact,pass,counts.csv:7
+C2,yes,retain/ZL3b quire G other_pairs,12,12,exact,pass,counts.csv:8
+C2,yes,retain/ZL3b quire H other_pairs,0,0,exact,pass,counts.csv:9
+C2,yes,retain/ZL3b quire O other_pairs,0,0,exact,pass,counts.csv:16
+C2,yes,retain/ZL3b quire Q other_pairs,0,0,exact,pass,counts.csv:17
+C2,yes,retain/ZL3b quires outside the table with other_pairs>0,none,none,exact,pass,counts.csv
+C2,yes,retain/ZL3b total other_pairs,96,96,exact,pass,counts.csv
+C3,yes,retain/ZL3b quire A matched_conj,3,3,exact,pass,counts.csv:2
+C3,yes,retain/ZL3b quire B matched_conj,2,2,exact,pass,counts.csv:3
+C3,yes,retain/ZL3b quire C matched_conj,3,3,exact,pass,counts.csv:4
+C3,yes,retain/ZL3b quire D matched_conj,2,2,exact,pass,counts.csv:5
+C3,yes,retain/ZL3b quire E matched_conj,1,1,exact,pass,counts.csv:6
+C3,yes,retain/ZL3b quire F matched_conj,0,0,exact,pass,counts.csv:7
+C3,yes,retain/ZL3b quire G matched_conj,2,2,exact,pass,counts.csv:8
+C3,yes,retain/ZL3b quires outside the table with matched_conj>0,none,none,exact,pass,counts.csv
+C3,yes,retain/ZL3b total matched_conj,13,13,exact,pass,counts.csv
+C5,yes,retain/ZL3b eligible_leaves,60,60,exact,pass,context.csv:3
+C6,yes,retain/ZL3b unmatched,16,16,exact,pass,context.csv:7
+C4,yes,retain/ZL3b pool_union_distinct,37,37,exact,pass,context.csv:8
+C4s,no,retain/ZL3b pool_size_sum,37,37,exact,pass,context.csv:9
+C7,yes,retain/ZL3b matched hand and language,H1LA,H1LA,exact,pass,context.csv:10
+D1,yes,retain/ZL3b D,0.0678697697,0.0678697697,5e-11,pass,scores.csv
+P1,yes,retain/ZL3b upper hits of 20000,0,0,share 2.25e-04,pass,scores.csv
+P2,yes,retain/ZL3b lower hits of 20000,20000,20000,share 2.25e-04,pass,scores.csv
+P3,yes,"retain/ZL3b upper p, lower p","1/20001, 1","4.99975e-05, 1","follows P1,P2",pass,scores.csv
+A1,no,retain/ZL3b positive contrasts of 13,9,9,exact,pass,scores.csv
+A2,no,retain/ZL3b max pseudo-D,0.0499026001,0.0499026001,5e-11,pass,scores.csv
+A3,no,retain/ZL3b max pseudo-D below D,yes,yes,exact,pass,scores.csv
+C1,yes,retain/IT2a quire A eligible_conj,3,3,exact,pass,counts.csv:20
+C1,yes,retain/IT2a quire B eligible_conj,3,3,exact,pass,counts.csv:21
+C1,yes,retain/IT2a quire C eligible_conj,4,4,exact,pass,counts.csv:22
+C1,yes,retain/IT2a quire D eligible_conj,4,4,exact,pass,counts.csv:23
+C1,yes,retain/IT2a quire E eligible_conj,4,4,exact,pass,counts.csv:24
+C1,yes,retain/IT2a quire F eligible_conj,4,4,exact,pass,counts.csv:25
+C1,yes,retain/IT2a quire G eligible_conj,4,4,exact,pass,counts.csv:26
+C1,yes,retain/IT2a quire H eligible_conj,0,0,exact,pass,counts.csv:27
+C1,yes,retain/IT2a quire O eligible_conj,1,1,exact,pass,counts.csv:34
+C1,yes,retain/IT2a quire Q eligible_conj,2,2,exact,pass,counts.csv:35
+C1,yes,retain/IT2a quires outside the table with eligible_conj>0,none,none,exact,pass,counts.csv
+C1,yes,retain/IT2a total eligible_conj,29,29,exact,pass,counts.csv
+C2,yes,retain/IT2a quire A other_pairs,18,18,exact,pass,counts.csv:20
+C2,yes,retain/IT2a quire B other_pairs,18,18,exact,pass,counts.csv:21
+C2,yes,retain/IT2a quire C other_pairs,24,24,exact,pass,counts.csv:22
+C2,yes,retain/IT2a quire D other_pairs,12,12,exact,pass,counts.csv:23
+C2,yes,retain/IT2a quire E other_pairs,8,8,exact,pass,counts.csv:24
+C2,yes,retain/IT2a quire F other_pairs,4,4,exact,pass,counts.csv:25
+C2,yes,retain/IT2a quire G other_pairs,12,12,exact,pass,counts.csv:26
+C2,yes,retain/IT2a quire H other_pairs,0,0,exact,pass,counts.csv:27
+C2,yes,retain/IT2a quire O other_pairs,0,0,exact,pass,counts.csv:34
+C2,yes,retain/IT2a quire Q other_pairs,0,0,exact,pass,counts.csv:35
+C2,yes,retain/IT2a quires outside the table with other_pairs>0,none,none,exact,pass,counts.csv
+C2,yes,retain/IT2a total other_pairs,96,96,exact,pass,counts.csv
+C3,yes,retain/IT2a quire A matched_conj,3,3,exact,pass,counts.csv:20
+C3,yes,retain/IT2a quire B matched_conj,2,2,exact,pass,counts.csv:21
+C3,yes,retain/IT2a quire C matched_conj,3,3,exact,pass,counts.csv:22
+C3,yes,retain/IT2a quire D matched_conj,2,2,exact,pass,counts.csv:23
+C3,yes,retain/IT2a quire E matched_conj,1,1,exact,pass,counts.csv:24
+C3,yes,retain/IT2a quire F matched_conj,0,0,exact,pass,counts.csv:25
+C3,yes,retain/IT2a quire G matched_conj,2,2,exact,pass,counts.csv:26
+C3,yes,retain/IT2a quires outside the table with matched_conj>0,none,none,exact,pass,counts.csv
+C3,yes,retain/IT2a total matched_conj,13,13,exact,pass,counts.csv
+C5,yes,retain/IT2a eligible_leaves,60,60,exact,pass,context.csv:25
+C6,yes,retain/IT2a unmatched,16,16,exact,pass,context.csv:29
+C4,yes,retain/IT2a pool_union_distinct,37,37,exact,pass,context.csv:30
+C4s,no,retain/IT2a pool_size_sum,37,37,exact,pass,context.csv:31
+C7,yes,retain/IT2a matched hand and language,H1LA,H1LA,exact,pass,context.csv:32
+D2,yes,retain/IT2a D,0.0686256004,0.0686256004,5e-11,pass,scores.csv
+P1,yes,retain/IT2a upper hits of 20000,0,0,share 2.25e-04,pass,scores.csv
+P2,yes,retain/IT2a lower hits of 20000,20000,20000,share 2.25e-04,pass,scores.csv
+P3,yes,"retain/IT2a upper p, lower p","1/20001, 1","4.99975e-05, 1","follows P1,P2",pass,scores.csv
+A1,no,retain/IT2a positive contrasts of 13,10,10,exact,pass,scores.csv
+A2,no,retain/IT2a max pseudo-D,0.0454500237,0.0454500237,5e-11,pass,scores.csv
+A3,no,retain/IT2a max pseudo-D below D,yes,yes,exact,pass,scores.csv
+C1,no,delete/ZL3b quire A eligible_conj,3,3,exact,pass,counts.csv:38
+C1,no,delete/ZL3b quire B eligible_conj,3,3,exact,pass,counts.csv:39
+C1,no,delete/ZL3b quire C eligible_conj,4,4,exact,pass,counts.csv:40
+C1,no,delete/ZL3b quire D eligible_conj,4,4,exact,pass,counts.csv:41
+C1,no,delete/ZL3b quire E eligible_conj,4,4,exact,pass,counts.csv:42
+C1,no,delete/ZL3b quire F eligible_conj,4,4,exact,pass,counts.csv:43
+C1,no,delete/ZL3b quire G eligible_conj,4,4,exact,pass,counts.csv:44
+C1,no,delete/ZL3b quire H eligible_conj,0,0,exact,pass,counts.csv:45
+C1,no,delete/ZL3b quire O eligible_conj,1,1,exact,pass,counts.csv:52
+C1,no,delete/ZL3b quire Q eligible_conj,2,2,exact,pass,counts.csv:53
+C1,no,delete/ZL3b quires outside the table with eligible_conj>0,none,none,exact,pass,counts.csv
+C1,no,delete/ZL3b total eligible_conj,29,29,exact,pass,counts.csv
+C2,no,delete/ZL3b quire A other_pairs,18,18,exact,pass,counts.csv:38
+C2,no,delete/ZL3b quire B other_pairs,18,18,exact,pass,counts.csv:39
+C2,no,delete/ZL3b quire C other_pairs,24,24,exact,pass,counts.csv:40
+C2,no,delete/ZL3b quire D other_pairs,12,12,exact,pass,counts.csv:41
+C2,no,delete/ZL3b quire E other_pairs,8,8,exact,pass,counts.csv:42
+C2,no,delete/ZL3b quire F other_pairs,4,4,exact,pass,counts.csv:43
+C2,no,delete/ZL3b quire G other_pairs,12,12,exact,pass,counts.csv:44
+C2,no,delete/ZL3b quire H other_pairs,0,0,exact,pass,counts.csv:45
+C2,no,delete/ZL3b quire O other_pairs,0,0,exact,pass,counts.csv:52
+C2,no,delete/ZL3b quire Q other_pairs,0,0,exact,pass,counts.csv:53
+C2,no,delete/ZL3b quires outside the table with other_pairs>0,none,none,exact,pass,counts.csv
+C2,no,delete/ZL3b total other_pairs,96,96,exact,pass,counts.csv
+C3,no,delete/ZL3b quire A matched_conj,3,3,exact,pass,counts.csv:38
+C3,no,delete/ZL3b quire B matched_conj,2,2,exact,pass,counts.csv:39
+C3,no,delete/ZL3b quire C matched_conj,3,3,exact,pass,counts.csv:40
+C3,no,delete/ZL3b quire D matched_conj,2,2,exact,pass,counts.csv:41
+C3,no,delete/ZL3b quire E matched_conj,1,1,exact,pass,counts.csv:42
+C3,no,delete/ZL3b quire F matched_conj,0,0,exact,pass,counts.csv:43
+C3,no,delete/ZL3b quire G matched_conj,2,2,exact,pass,counts.csv:44
+C3,no,delete/ZL3b quires outside the table with matched_conj>0,none,none,exact,pass,counts.csv
+C3,no,delete/ZL3b total matched_conj,13,13,exact,pass,counts.csv
+C5,no,delete/ZL3b eligible_leaves,60,60,exact,pass,context.csv:47
+C6,no,delete/ZL3b unmatched,16,16,exact,pass,context.csv:51
+C4,no,delete/ZL3b pool_union_distinct,37,37,exact,pass,context.csv:52
+C4s,no,delete/ZL3b pool_size_sum,37,37,exact,pass,context.csv:53
+C7,no,delete/ZL3b matched hand and language,H1LA,H1LA,exact,pass,context.csv:54
+D1,no,delete/ZL3b D,0.0678697697,0.0665121063,5e-11,fail,scores.csv
+P1,no,delete/ZL3b upper hits of 20000,0,0,share 2.25e-04,pass,scores.csv
+P2,no,delete/ZL3b lower hits of 20000,20000,20000,share 2.25e-04,pass,scores.csv
+P3,no,"delete/ZL3b upper p, lower p","1/20001, 1","4.99975e-05, 1","follows P1,P2",pass,scores.csv
+A1,no,delete/ZL3b positive contrasts of 13,9,10,exact,fail,scores.csv
+A2,no,delete/ZL3b max pseudo-D,0.0499026001,0.0463502629,5e-11,fail,scores.csv
+A3,no,delete/ZL3b max pseudo-D below D,yes,yes,exact,pass,scores.csv
+C1,no,delete/IT2a quire A eligible_conj,3,3,exact,pass,counts.csv:56
+C1,no,delete/IT2a quire B eligible_conj,3,3,exact,pass,counts.csv:57
+C1,no,delete/IT2a quire C eligible_conj,4,4,exact,pass,counts.csv:58
+C1,no,delete/IT2a quire D eligible_conj,4,4,exact,pass,counts.csv:59
+C1,no,delete/IT2a quire E eligible_conj,4,4,exact,pass,counts.csv:60
+C1,no,delete/IT2a quire F eligible_conj,4,4,exact,pass,counts.csv:61
+C1,no,delete/IT2a quire G eligible_conj,4,4,exact,pass,counts.csv:62
+C1,no,delete/IT2a quire H eligible_conj,0,0,exact,pass,counts.csv:63
+C1,no,delete/IT2a quire O eligible_conj,1,1,exact,pass,counts.csv:70
+C1,no,delete/IT2a quire Q eligible_conj,2,2,exact,pass,counts.csv:71
+C1,no,delete/IT2a quires outside the table with eligible_conj>0,none,none,exact,pass,counts.csv
+C1,no,delete/IT2a total eligible_conj,29,29,exact,pass,counts.csv
+C2,no,delete/IT2a quire A other_pairs,18,18,exact,pass,counts.csv:56
+C2,no,delete/IT2a quire B other_pairs,18,18,exact,pass,counts.csv:57
+C2,no,delete/IT2a quire C other_pairs,24,24,exact,pass,counts.csv:58
+C2,no,delete/IT2a quire D other_pairs,12,12,exact,pass,counts.csv:59
+C2,no,delete/IT2a quire E other_pairs,8,8,exact,pass,counts.csv:60
+C2,no,delete/IT2a quire F other_pairs,4,4,exact,pass,counts.csv:61
+C2,no,delete/IT2a quire G other_pairs,12,12,exact,pass,counts.csv:62
+C2,no,delete/IT2a quire H other_pairs,0,0,exact,pass,counts.csv:63
+C2,no,delete/IT2a quire O other_pairs,0,0,exact,pass,counts.csv:70
+C2,no,delete/IT2a quire Q other_pairs,0,0,exact,pass,counts.csv:71
+C2,no,delete/IT2a quires outside the table with other_pairs>0,none,none,exact,pass,counts.csv
+C2,no,delete/IT2a total other_pairs,96,96,exact,pass,counts.csv
+C3,no,delete/IT2a quire A matched_conj,3,3,exact,pass,counts.csv:56
+C3,no,delete/IT2a quire B matched_conj,2,2,exact,pass,counts.csv:57
+C3,no,delete/IT2a quire C matched_conj,3,3,exact,pass,counts.csv:58
+C3,no,delete/IT2a quire D matched_conj,2,2,exact,pass,counts.csv:59
+C3,no,delete/IT2a quire E matched_conj,1,1,exact,pass,counts.csv:60
+C3,no,delete/IT2a quire F matched_conj,0,0,exact,pass,counts.csv:61
+C3,no,delete/IT2a quire G matched_conj,2,2,exact,pass,counts.csv:62
+C3,no,delete/IT2a quires outside the table with matched_conj>0,none,none,exact,pass,counts.csv
+C3,no,delete/IT2a total matched_conj,13,13,exact,pass,counts.csv
+C5,no,delete/IT2a eligible_leaves,60,60,exact,pass,context.csv:69
+C6,no,delete/IT2a unmatched,16,16,exact,pass,context.csv:73
+C4,no,delete/IT2a pool_union_distinct,37,37,exact,pass,context.csv:74
+C4s,no,delete/IT2a pool_size_sum,37,37,exact,pass,context.csv:75
+C7,no,delete/IT2a matched hand and language,H1LA,H1LA,exact,pass,context.csv:76
+D2,no,delete/IT2a D,0.0686256004,0.0686256004,5e-11,pass,scores.csv
+P1,no,delete/IT2a upper hits of 20000,0,0,share 2.25e-04,pass,scores.csv
+P2,no,delete/IT2a lower hits of 20000,20000,20000,share 2.25e-04,pass,scores.csv
+P3,no,"delete/IT2a upper p, lower p","1/20001, 1","4.99975e-05, 1","follows P1,P2",pass,scores.csv
+A1,no,delete/IT2a positive contrasts of 13,10,10,exact,pass,scores.csv
+A2,no,delete/IT2a max pseudo-D,0.0454500237,0.0454500237,5e-11,pass,scores.csv
+A3,no,delete/IT2a max pseudo-D below D,yes,yes,exact,pass,scores.csv
+G1,yes,retain/ZL3b gate detections of 20,20,20,share 0.218,pass,gate.csv:2
+G3,yes,retain/ZL3b gate pass (>=16/20),pass,pass,exact,pass,gate.csv:2
+G2,yes,retain/IT2a gate detections of 20,20,20,share 0.218,pass,gate.csv:3
+G3,yes,retain/IT2a gate pass (>=16/20),pass,pass,exact,pass,gate.csv:3
+V,yes,retain call: D>0 and upper p<.01 both readings,supported,supported,follows,pass,scores.csv
+V,no,delete call: D>0 and upper p<.01 both readings,supported,supported,follows,pass,scores.csv
+X1,no,"post-read: leaf ledger (tokens and eligibility) vs results/t1286/control/leaves.csv, both readings, 134 leaves",0 differences,0 differences,exact,pass,results/t1707/leaves.csv
+X2,no,"post-read: target and comparator pool of each of 29 conjugates vs results/t1286/control/pairs.csv, both readings",0 differences,0 differences,exact,pass,results/t1707/pairs.csv
+X3,no,"post-read: T1286 code draws N=20000 per test, 20 trials, null seed base+100(+trial), choice per pool per draw","20000, 20, same seeds","20000, 20, same seeds",as plan,pass,"scripts/t1286_count.py:17,116-121,197-199"
+X4,no,post-read: upper/lower hits equal in both runs; max pseudo-D below D so floor p holds for any draws,0 / 20000,0 / 20000,analytic,pass,results/t1707/scores.csv:2-3
+X5,no,hash seeds 0 to 4 and a repeat of seed 0: outputs byte-identical (diff -r),identical,identical,exact,pass,results/t1707/
+X6,no,"post-read: plant order of random calls differs (coin, sample, choice); planted D mean ZL3b .0934 theirs vs .0899 mine, IT2a .0916 vs .0912",both 20/20,both 20/20,not judged,pass,results/t1707/trials.csv
