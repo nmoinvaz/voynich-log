@@ -1,0 +1,83 @@
+dioscorides notes kept: words 169889 chapters 834 cut 4.3321 title word recurs 60.192%
+  chapter first: title 834 odd 5.995% else 4.995% (n 169055) p 0.1092 hapax 8.393% / 10.466%
+dioscorides notes removed: words 93677 chapters 834 cut 4.1668 title word recurs 18.225%
+  chapter first: title 834 odd 11.990% else 4.937% (n 92843) p 1.115e-15 hapax 40.408% / 9.647%
+voynich braces kept: words 34190 clean 18636 cut +1.54
+  A: title 44 odd 11.364% else 5.518% (n 4476) p 0.09581 hapax 81.818% / 22.855%
+  B: title 14 odd 14.286% else 5.080% (n 1870) p 0.1599 hapax 92.857% / 28.930%
+  herbal: title 58 odd 12.069% else 4.964% (n 6346) p 0.02526 hapax 77.586% / 21.510%
+voynich braces deleted: words 34271 clean 18935 cut +1.53
+  A: title 44 odd 11.364% else 5.320% (n 4530) p 0.08513 hapax 81.818% / 23.068%
+  B: title 15 odd 13.333% else 5.031% (n 1928) p 0.1757 hapax 93.333% / 29.098%
+  herbal: title 59 odd 11.864% else 4.986% (n 6458) p 0.02801 hapax 77.966% / 21.725%
+notes nested 3, typed footnte 1
+F149 call without footnotes: refuted; with braces deleted: refuted
+words with footnotes | 169,889 | 169,889 | exact | yes | pass
+words without footnotes | 93,677 | 93,677 | exact | yes | pass
+chapters with footnotes | 834 | 834 | exact | yes | pass
+chapters without footnotes | 834 | 834 | exact | yes | pass
+footnote share of words | 45% | 45% | 0.5 | no | pass
+nested notes | 3 | 3 | exact | no | pass
+notes typed footnte | 1 | 1 | exact | no | pass
+chapter-first odd, without | 12.0% | 12.0% | 0.05 | yes | pass
+odd elsewhere, without | 4.9% | 4.9% | 0.05 | yes | pass
+p, without | 1.1e-15 | 1.1e-15 | 5e-17 | yes | pass
+chapter-first odd, with | 6.0% | 6.0% | 0.05 | no | pass
+odd elsewhere, with | 5.0% | 5.0% | 0.05 | no | pass
+p, with | .11 | .11 | 0.005 | no | pass
+chapter-first hapax, with (8%) | 8% | 8% | 0.5 | no | pass
+chapter-first hapax, without | 40.4% | 40.4% | 0.05 | no | pass
+Voynich herbal odd at title | 12.1% | 12.1% | 0.05 | yes | pass
+Voynich herbal odd elsewhere | 5.0% | 5.0% | 0.05 | yes | pass
+Voynich herbal p | .025 | .025 | 0.0005 | yes | pass
+Voynich A p (misses p < .01) | p >= .01 | .096 | gate | no | pass
+Voynich B p (misses p < .01) | p >= .01 | .160 | gate | no | pass
+Voynich herbal title hapax (78%) | 78% | 78% | 0.5 | no | pass
+control passes without footnotes | yes | yes | gate | yes | pass
+F149 call without footnotes | refuted | refuted | exact | yes | pass
+T154 title word recurs, with | 60.2% | 60.2% | 0.05 | no | pass
+T154 title word recurs, without | 18.2% | 18.2% | 0.05 | no | pass
+T228 C stretch at word 100,000 is empty | text ends at 93,677 | text ends at 93,677 | exact | no | pass
+T215 words left after word 60,000 | 33,677 | 33,677 | exact | no | pass
+F149 title words (braces deleted) | 59 | 59 | last digit | no | pass
+F149 odd at title (braces deleted) | 11.9% | 11.9% | last digit | no | pass
+F149 odd elsewhere (braces deleted) | 5.0% | 5.0% | last digit | no | pass
+F149 p (braces deleted) | 0.028 | 0.028 | last digit | no | pass
+F149 title hapax (braces deleted) | 78.0% | 78.0% | last digit | no | pass
+F149 hapax elsewhere (braces deleted) | 21.7% | 21.7% | last digit | no | pass
+
+sensitivity, Dioscorides without footnotes, one step changed
+add-one smoothing: words 93677 chapters 834
+  : title 834 odd 12.110% else 4.936% (n 92843) p 4.182e-16 hapax 40.408% / 9.647%
+all Greek letters: words 93677 chapters 834
+  : title 834 odd 11.990% else 4.937% (n 92843) p 1.115e-15 hapax 40.408% / 9.647%
+every preface left out: words 93420 chapters 830
+  : title 830 odd 12.169% else 4.936% (n 92590) p 3.033e-16 hapax 40.602% / 9.659%
+short chapters kept: words 93677 chapters 834
+  : title 834 odd 11.990% else 4.937% (n 92843) p 1.115e-15 hapax 40.408% / 9.647%
+
+sensitivity, Voynich herbal (braces kept), one step changed
+one threshold over all words, A: title 44 odd 11.364% else 5.831% (n 4476) p 0.114 hapax 81.818% / 22.855%
+one threshold over all words, B: title 14 odd 14.286% else 4.064% (n 1870) p 0.1117 hapax 92.857% / 28.930%
+one threshold over all words, herbal: title 58 odd 12.069% else 5.310% (n 6346) p 0.03455 hapax 77.586% / 21.510%
+one threshold over all words, braces deleted, A: title 44 odd 11.364% else 5.695% (n 4530) p 0.1059 hapax 81.818% / 23.068%
+one threshold over all words, braces deleted, B: title 15 odd 13.333% else 4.201% (n 1928) p 0.1322 hapax 93.333% / 29.098%
+one threshold over all words, braces deleted, herbal: title 59 odd 11.864% else 5.249% (n 6458) p 0.03551 hapax 77.966% / 21.725%
+add-one smoothing, A: title 44 odd 11.364% else 5.496% (n 4476) p 0.09458 hapax 81.818% / 22.855%
+add-one smoothing, B: title 14 odd 14.286% else 5.080% (n 1870) p 0.1599 hapax 92.857% / 28.930%
+add-one smoothing, herbal: title 58 odd 12.069% else 4.948% (n 6346) p 0.02488 hapax 77.586% / 21.510%
+one model for A and B, A: title 44 odd 13.636% else 5.027% (n 4476) p 0.0231 hapax 81.818% / 22.855%
+one model for A and B, B: title 14 odd 14.286% else 5.080% (n 1870) p 0.1599 hapax 92.857% / 28.930%
+one model for A and B, herbal: title 58 odd 13.793% else 4.995% (n 6346) p 0.008405 hapax 77.586% / 21.510%
+each language's own model, A: title 44 odd 18.182% else 4.870% (n 4476) p 0.001281 hapax 81.818% / 22.855%
+each language's own model, B: title 14 odd 14.286% else 5.080% (n 1870) p 0.1599 hapax 92.857% / 28.930%
+each language's own model, herbal: title 58 odd 17.241% else 4.932% (n 6346) p 0.0005555 hapax 77.586% / 21.510%
+each language's own model, braces deleted, A: title 44 odd 18.182% else 5.033% (n 4530) p 0.00157 hapax 81.818% / 23.068%
+each language's own model, braces deleted, B: title 15 odd 13.333% else 5.031% (n 1928) p 0.1757 hapax 93.333% / 29.098%
+each language's own model, braces deleted, herbal: title 59 odd 16.949% else 4.909% (n 6458) p 0.0006148 hapax 77.966% / 21.725%
+scores not centered or rounded, A: title 44 odd 11.364% else 4.937% (n 4476) p 0.06653 hapax 81.818% / 22.855%
+scores not centered or rounded, B: title 14 odd 14.286% else 4.973% (n 1870) p 0.1546 hapax 92.857% / 28.930%
+scores not centered or rounded, herbal: title 58 odd 13.793% else 4.932% (n 6346) p 0.007821 hapax 77.586% / 21.510%
+first clean word as title, A: title 95 odd 8.421% else 5.514% (n 4425) p 0.1582 hapax 57.895% / 22.689%
+first clean word as title, B: title 32 odd 9.375% else 5.076% (n 1852) p 0.2255 hapax 59.375% / 28.888%
+first clean word as title, herbal: title 127 odd 8.661% else 4.955% (n 6277) p 0.05398 hapax 52.756% / 21.396%

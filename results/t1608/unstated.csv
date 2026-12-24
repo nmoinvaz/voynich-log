@@ -1,0 +1,14 @@
+step,blind pass,reviewed code (judged),effect
+Voynich letter model,one model over all words,"Currier B model scores A and B words (scripts/anomaly_map.py:57, late-bound closure in the loop at line 44), then the language mean is subtracted","decides the call: with each language's own model herbal p .00056 (F149 supported); one model over A and B p .0084 (supported); B model p .025 (refuted)"
+Voynich 5% threshold,one over all words,each table row takes its own over its clean words (scripts/t153_odd.py:56),"one threshold over all words with the B model: 12.1% against 5.3%, p .035; call the same"
+Voynich score rounding,none,"language mean subtracted, rounded to 2 decimals in the JSON","without either: 13.8% against 4.9%, p .0078 (F149 supported)"
+Voynich loci,all loci,paragraph loci only,38461 words against 34190
+Voynich title word,first word of the page if clean,same: a page whose first word is flagged has no title word,"taking the first clean word instead: 127 title words, 8.7% against 5.0%, p .054"
+Voynich hapax counts,whole text,within the row's own words,title hapax 62.7% against 77.6%
+Voynich smoothing,add one,add one half,add one changes p from .02526 to .02488
+Dioscorides smoothing,add one,add one half,"add one without footnotes: 12.1% against 4.9%, p 4.2e-16, so 12.0% would fail"
+Dioscorides letters,all Greek letters,alpha to omega,same words in the chapter text
+Dioscorides chapter list,every preface left out (830),"flat split at chapter tags; header and first preface dropped, later prefaces kept (834)","all prefaces out: 830 chapters, 93420 words, 12.2%"
+Dioscorides words outside chapters,"body text, with first book head and first preface",only the text after the second chapter tag,"94621 words against 93677 without footnotes"
+Dioscorides short chapters,all kept,chapters of 5 words or fewer dropped,none dropped in effect: same 834 and 93677
+Loader and braces,both run,letters kept (committed) for T1402; deleted reproduces the F149 row and results/t153_before_ligature_fix.md,"deleted: 11.9% against 5.0%, p .028; call the same"

@@ -1,0 +1,49 @@
+name,T1402,recount,tolerance,deciding,pass
+words with footnotes,"169,889","169,889",exact,yes,pass
+words without footnotes,"93,677","93,677",exact,yes,pass
+chapters with footnotes,834,834,exact,yes,pass
+chapters without footnotes,834,834,exact,yes,pass
+footnote share of words,45%,45%,0.5,no,pass
+nested notes,3,3,exact,no,pass
+notes typed footnte,1,1,exact,no,pass
+"chapter-first odd, without",12.0%,12.0%,0.05,yes,pass
+"odd elsewhere, without",4.9%,4.9%,0.05,yes,pass
+"p, without",1.1e-15,1.1e-15,5e-17,yes,pass
+"chapter-first odd, with",6.0%,6.0%,0.05,no,pass
+"odd elsewhere, with",5.0%,5.0%,0.05,no,pass
+"p, with",.11,.11,0.005,no,pass
+"chapter-first hapax, with (8%)",8%,8%,0.5,no,pass
+"chapter-first hapax, without",40.4%,40.4%,0.05,no,pass
+Voynich herbal odd at title,12.1%,12.1%,0.05,yes,pass
+Voynich herbal odd elsewhere,5.0%,5.0%,0.05,yes,pass
+Voynich herbal p,.025,.025,0.0005,yes,pass
+Voynich A p (misses p < .01),p >= .01,.096,gate,no,pass
+Voynich B p (misses p < .01),p >= .01,.160,gate,no,pass
+Voynich herbal title hapax (78%),78%,78%,0.5,no,pass
+control passes without footnotes,yes,yes,gate,yes,pass
+F149 call without footnotes,refuted,refuted,exact,yes,pass
+"T154 title word recurs, with",60.2%,60.2%,0.05,no,pass
+"T154 title word recurs, without",18.2%,18.2%,0.05,no,pass
+"T228 C stretch at word 100,000 is empty","text ends at 93,677","text ends at 93,677",exact,no,pass
+"T215 words left after word 60,000","33,677","33,677",exact,no,pass
+calls changed of 9,1,,,no,not recounted
+T094 control bands passing,2 to 0 of 4,,,no,not recounted
+T177 median,.89 to .95,,,no,not recounted
+"T177 A, B, Timm",".90, .87, .78",,,no,not recounted
+T179 with a neighbor,62.2% to 59.2%,,,no,not recounted
+T200 second and other one-off,5.8/10.5% to 8.3/9.7%,,,no,not recounted
+T215 columns matching all 7,none either way,,,no,not recounted
+T215 drift in B at k = 1,+.09 (p .025),,,no,not recounted
+"T215 untuned misses B, A","5 to 2, 2 to 4",,,no,not recounted
+T215 values not reproduced,27 of 78,,,no,not recounted
+T215 k = 3 types per 10k,"4,700 to 5,100 against 3,707, 2,884",,,no,not recounted
+T215 second run,"33 rows differ, 45 of 78 against 51",,,no,not recounted
+T226 gain on coded Pliny,+.085 to +.086,,,no,not recounted
+T228 normalizer,+.151 to +.319,,,no,not recounted
+T154 Voynich recurrence,"14.7%, 1.1%",,,no,not recounted
+F149 title words (braces deleted),59,59,last digit,no,pass
+F149 odd at title (braces deleted),11.9%,11.9%,last digit,no,pass
+F149 odd elsewhere (braces deleted),5.0%,5.0%,last digit,no,pass
+F149 p (braces deleted),0.028,0.028,last digit,no,pass
+F149 title hapax (braces deleted),78.0%,78.0%,last digit,no,pass
+F149 hapax elsewhere (braces deleted),21.7%,21.7%,last digit,no,pass
