@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="682" viewBox="0 0 920 682" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="920" height="682" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">How many word types lose 1 or 2 first letters and are still a word?</text>
+<text x="16.0" y="42.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">One point per text, first 30,000 tokens. The excess E2_start is the height above the lower dashed line.</text>
+<text x="16.0" y="56.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Surrogate words keep each word's length and follow the text's own letter-to-letter chain.</text>
+<text x="904.0" y="76" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">counted language</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">Coptic, Latin, Vietnamese-tok</tspan><tspan dx="16" font-size="14" fill="#1baf7a">●</tspan><tspan dx="5" fill="#0b0b0b">planted control</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">Voynich</tspan></text>
+<line x1="80.0" y1="110.0" x2="80.0" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="625.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="253.3" y1="110.0" x2="253.3" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="253.3" y="625.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="426.7" y1="110.0" x2="426.7" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="426.7" y="625.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="600.0" y1="110.0" x2="600.0" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="600.0" y="625.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="773.3" y1="110.0" x2="773.3" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="773.3" y="625.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="80.0" y1="610.0" x2="860.0" y2="610.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="614.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="80.0" y1="510.0" x2="860.0" y2="510.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="514.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="80.0" y1="410.0" x2="860.0" y2="410.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="414.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="80.0" y1="310.0" x2="860.0" y2="310.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="314.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="80.0" y1="210.0" x2="860.0" y2="210.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="214.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="80.0" y1="110.0" x2="860.0" y2="110.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="114.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="80.0" y1="610.0" x2="860.0" y2="610.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="110.0" x2="80.0" y2="610.0" stroke="#52514e" stroke-width="1"/>
+<text x="470.0" y="644.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">share expected from the letter chain (mean of 20 surrogates)</text>
+<text x="42.9" y="360.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 42.9 360.0)">start share F, observed</text>
+<line x1="80.0" y1="610.0" x2="860.0" y2="160.0" stroke="#52514e" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="625.3" y="314.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">chain level</text>
+<line x1="80.0" y1="429.0" x2="632.9" y2="110.0" stroke="#52514e" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="400.0" y="263.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">largest language excess +0.36</text>
+<g><circle cx="122.7" cy="576.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Achuar-NT: F 0.067, letter chain 0.049, excess +0.018</title></g>
+<g><circle cx="211.8" cy="517.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Afrikaans: F 0.186, letter chain 0.152, excess +0.034</title></g>
+<g><circle cx="133.5" cy="573.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Aguaruna-NT: F 0.072, letter chain 0.062, excess +0.011</title></g>
+<g><circle cx="388.3" cy="353.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Akawaio-NT: F 0.513, letter chain 0.356, excess +0.158</title></g>
+<g><circle cx="248.3" cy="551.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Albanian: F 0.116, letter chain 0.194, excess -0.078</title></g>
+<g><circle cx="311.0" cy="379.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Arabic: F 0.460, letter chain 0.267, excess +0.194</title></g>
+<g><circle cx="184.9" cy="572.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Armenian-PART: F 0.075, letter chain 0.121, excess -0.046</title></g>
+<g><circle cx="115.8" cy="548.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Ashaninka-NT: F 0.124, letter chain 0.041, excess +0.083</title></g>
+<g><circle cx="285.2" cy="511.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Aukan-NT: F 0.197, letter chain 0.237, excess -0.040</title></g>
+<g><circle cx="166.1" cy="529.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Barasana-NT: F 0.161, letter chain 0.099, excess +0.062</title></g>
+<g><circle cx="144.2" cy="578.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Basque-NT: F 0.063, letter chain 0.074, excess -0.011</title></g>
+<g><circle cx="173.1" cy="561.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Bulgarian: F 0.097, letter chain 0.107, excess -0.010</title></g>
+<g><circle cx="337.8" cy="422.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Cabecar-NT: F 0.376, letter chain 0.297, excess +0.079</title></g>
+<g><circle cx="117.0" cy="573.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Camsa-NT: F 0.074, letter chain 0.043, excess +0.031</title></g>
+<g><circle cx="221.4" cy="525.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Cebuano: F 0.169, letter chain 0.163, excess +0.006</title></g>
+<g><circle cx="127.9" cy="507.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Chamorro-PART: F 0.206, letter chain 0.055, excess +0.150</title></g>
+<g><circle cx="174.0" cy="412.3" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Coptic-NT: F 0.395, letter chain 0.108, excess +0.287</title></g>
+<g><circle cx="357.2" cy="521.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Creole: F 0.178, letter chain 0.320, excess -0.142</title></g>
+<g><circle cx="217.8" cy="531.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Croatian: F 0.157, letter chain 0.159, excess -0.002</title></g>
+<g><circle cx="176.5" cy="539.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Czech: F 0.141, letter chain 0.111, excess +0.030</title></g>
+<g><circle cx="248.8" cy="532.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Danish: F 0.155, letter chain 0.195, excess -0.040</title></g>
+<g><circle cx="279.2" cy="532.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Dinka-NT: F 0.155, letter chain 0.230, excess -0.075</title></g>
+<g><circle cx="208.5" cy="538.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Dutch: F 0.143, letter chain 0.148, excess -0.005</title></g>
+<g><circle cx="250.3" cy="553.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>English: F 0.112, letter chain 0.197, excess -0.084</title></g>
+<g><circle cx="164.5" cy="560.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Esperanto: F 0.099, letter chain 0.097, excess +0.001</title></g>
+<g><circle cx="171.4" cy="576.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Estonian-PART: F 0.067, letter chain 0.105, excess -0.039</title></g>
+<g><circle cx="439.4" cy="389.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Ewe-NT: F 0.441, letter chain 0.415, excess +0.026</title></g>
+<g><circle cx="339.1" cy="467.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Farsi: F 0.285, letter chain 0.299, excess -0.013</title></g>
+<g><circle cx="143.7" cy="580.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Finnish: F 0.059, letter chain 0.073, excess -0.014</title></g>
+<g><circle cx="168.2" cy="545.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>French: F 0.129, letter chain 0.102, excess +0.028</title></g>
+<g><circle cx="182.5" cy="495.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Galela-NT: F 0.228, letter chain 0.118, excess +0.110</title></g>
+<g><circle cx="217.0" cy="531.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German: F 0.157, letter chain 0.158, excess -0.002</title></g>
+<g><circle cx="196.9" cy="566.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Greek: F 0.088, letter chain 0.135, excess -0.047</title></g>
+<g><circle cx="475.8" cy="320.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Hebrew: F 0.579, letter chain 0.457, excess +0.123</title></g>
+<g><circle cx="147.8" cy="557.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Hungarian: F 0.104, letter chain 0.078, excess +0.026</title></g>
+<g><circle cx="213.1" cy="559.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Icelandic: F 0.102, letter chain 0.154, excess -0.052</title></g>
+<g><circle cx="173.3" cy="553.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Indonesian: F 0.113, letter chain 0.108, excess +0.006</title></g>
+<g><circle cx="183.3" cy="558.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian: F 0.104, letter chain 0.119, excess -0.016</title></g>
+<g><circle cx="166.0" cy="517.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Jakalteko-NT: F 0.185, letter chain 0.099, excess +0.086</title></g>
+<g><circle cx="168.4" cy="520.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Kabyle-NT: F 0.179, letter chain 0.102, excess +0.077</title></g>
+<g><circle cx="153.3" cy="563.4" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin: F 0.093, letter chain 0.085, excess +0.009</title></g>
+<g><circle cx="169.9" cy="530.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latvian-NT: F 0.158, letter chain 0.104, excess +0.055</title></g>
+<g><circle cx="144.2" cy="546.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Lithuanian: F 0.127, letter chain 0.074, excess +0.053</title></g>
+<g><circle cx="239.4" cy="539.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Lukpa-NT: F 0.140, letter chain 0.184, excess -0.043</title></g>
+<g><circle cx="286.2" cy="501.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Malagasy: F 0.216, letter chain 0.238, excess -0.021</title></g>
+<g><circle cx="181.2" cy="516.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Manx-PART: F 0.187, letter chain 0.117, excess +0.070</title></g>
+<g><circle cx="352.8" cy="453.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Maori: F 0.313, letter chain 0.315, excess -0.002</title></g>
+<g><circle cx="122.2" cy="544.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Nahuatl-NT: F 0.130, letter chain 0.049, excess +0.081</title></g>
+<g><circle cx="239.3" cy="534.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Norwegian: F 0.150, letter chain 0.184, excess -0.033</title></g>
+<g><circle cx="383.2" cy="486.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Paite: F 0.248, letter chain 0.350, excess -0.102</title></g>
+<g><circle cx="175.4" cy="553.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Polish: F 0.112, letter chain 0.110, excess +0.002</title></g>
+<g><circle cx="226.0" cy="530.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Portuguese: F 0.158, letter chain 0.169, excess -0.010</title></g>
+<g><circle cx="342.3" cy="366.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Potawatomi-PART: F 0.488, letter chain 0.303, excess +0.185</title></g>
+<g><circle cx="172.6" cy="530.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Q'eqchi': F 0.160, letter chain 0.107, excess +0.053</title></g>
+<g><circle cx="172.0" cy="549.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Quichua-NT: F 0.121, letter chain 0.106, excess +0.015</title></g>
+<g><circle cx="182.5" cy="573.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Romani-NT: F 0.074, letter chain 0.118, excess -0.044</title></g>
+<g><circle cx="204.6" cy="547.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Romanian: F 0.126, letter chain 0.144, excess -0.018</title></g>
+<g><circle cx="150.6" cy="551.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Russian: F 0.118, letter chain 0.081, excess +0.036</title></g>
+<g><circle cx="239.5" cy="535.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Serbian: F 0.150, letter chain 0.184, excess -0.034</title></g>
+<g><circle cx="186.2" cy="367.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Shona: F 0.485, letter chain 0.123, excess +0.362</title></g>
+<g><circle cx="135.8" cy="564.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Shuar-NT: F 0.091, letter chain 0.064, excess +0.027</title></g>
+<g><circle cx="168.4" cy="542.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Slovak: F 0.136, letter chain 0.102, excess +0.034</title></g>
+<g><circle cx="197.6" cy="536.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Slovene: F 0.148, letter chain 0.136, excess +0.012</title></g>
+<g><circle cx="176.9" cy="558.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Somali: F 0.103, letter chain 0.112, excess -0.009</title></g>
+<g><circle cx="193.7" cy="559.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Spanish: F 0.100, letter chain 0.131, excess -0.031</title></g>
+<g><circle cx="185.9" cy="514.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Swahili-NT: F 0.191, letter chain 0.122, excess +0.069</title></g>
+<g><circle cx="245.0" cy="540.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Swedish: F 0.140, letter chain 0.190, excess -0.051</title></g>
+<g><circle cx="385.0" cy="345.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Syriac-NT: F 0.529, letter chain 0.352, excess +0.177</title></g>
+<g><circle cx="241.5" cy="518.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Tachelhit-NT: F 0.184, letter chain 0.186, excess -0.003</title></g>
+<g><circle cx="237.9" cy="536.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Tagalog: F 0.147, letter chain 0.182, excess -0.035</title></g>
+<g><circle cx="240.8" cy="514.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Tuareg-PART: F 0.192, letter chain 0.186, excess +0.006</title></g>
+<g><circle cx="149.3" cy="568.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Turkish: F 0.082, letter chain 0.080, excess +0.002</title></g>
+<g><circle cx="143.5" cy="552.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Ukranian-NT: F 0.114, letter chain 0.073, excess +0.041</title></g>
+<g><circle cx="276.5" cy="422.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Uma-NT: F 0.376, letter chain 0.227, excess +0.149</title></g>
+<g><circle cx="564.1" cy="316.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Vietnamese: F 0.587, letter chain 0.559, excess +0.029</title></g>
+<g><circle cx="569.3" cy="316.4" r="5.5" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Vietnamese-tok: F 0.587, letter chain 0.565, excess +0.023</title></g>
+<g><circle cx="137.5" cy="551.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Wolaytta-NT: F 0.118, letter chain 0.066, excess +0.051</title></g>
+<g><circle cx="239.9" cy="546.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Wolof-NT: F 0.126, letter chain 0.184, excess -0.058</title></g>
+<g><circle cx="171.3" cy="395.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Xhosa: F 0.429, letter chain 0.105, excess +0.323</title></g>
+<g><circle cx="266.5" cy="557.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Zarma: F 0.106, letter chain 0.215, excess -0.109</title></g>
+<g><circle cx="162.6" cy="436.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Zulu-NT: F 0.348, letter chain 0.095, excess +0.253</title></g>
+<g><rect x="140.1" y="283.4" width="11.0" height="11.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>planted control: F 0.642, letter chain 0.076, excess +0.566</title></g>
+<g><polygon points="767.4,150.3 773.9,156.8 767.4,163.3 760.9,156.8" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Voynich IT2a: F 0.906, letter chain 0.793, excess +0.113</title></g>
+<g><polygon points="762.7,148.9 769.2,155.4 762.7,161.9 756.2,155.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Voynich ZL3b: F 0.909, letter chain 0.788, excess +0.122</title></g>
+<circle cx="186.2" cy="367.7" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="187.8" y1="357.8" x2="210.2" y2="217.7" stroke="#0b0b0b" stroke-width="1"/>
+<text x="214.2" y="221.7" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">highest language: Shona +0.36</text>
+<circle cx="153.3" cy="563.4" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="163.1" y1="565.1" x2="343.3" y2="597.4" stroke="#0b0b0b" stroke-width="1"/>
+<text x="347.3" y="601.4" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">Latin +0.01</text>
+<circle cx="762.7" cy="155.4" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="758.2" y1="164.3" x2="722.7" y2="235.4" stroke="#0b0b0b" stroke-width="1"/>
+<text x="718.7" y="239.4" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">Voynich +0.12 (ZL3b), +0.11 (IT2a)</text>
+<circle cx="632.9" cy="110.0" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="623.2" y1="112.6" x2="482.9" y2="150.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="478.9" y="154.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">right of here, even F = 1 stays under the bar</text>
+<g opacity="0.35"><line x1="878.0" y1="202.0" x2="878.0" y2="146.0" stroke="#52514e" stroke-width="2"/><polygon points="878.0,140.0 882.0,149.0 874.0,149.0" fill="#52514e"/><text x="878.0" y="164.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 878.0 171.0)">larger share</text></g>
+<text x="16.0" y="670.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t1772.py and scripts/t1769.py  ·  XML Bible translations in dl/bible  ·  ZL3b and IT2a paragraph text  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="904" y="670" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>

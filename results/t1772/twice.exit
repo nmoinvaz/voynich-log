@@ -1,0 +1,9 @@
+t1772_run.sh gate PYTHONHASHSEED=1 exit 0
+t1772_run.sh control PYTHONHASHSEED=1 exit 0
+t1772_run.sh score PYTHONHASHSEED=1 exit 0
+cmp gate.md exit 0
+cmp gate.json exit 0
+cmp control.md exit 0
+cmp control.json exit 0
+cmp score.md exit 0
+cmp score.json exit 0
