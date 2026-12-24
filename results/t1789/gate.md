@@ -50,8 +50,8 @@ German 699678 tokens
 | test | value | verdict |
 |---|---|---|
 | reproduction | 18 of 18 texts and check values equal | pass |
-| forecast table | differs | FAIL |
+| forecast table | equal | pass |
 | plant, 3 spellings, median | G 2.067, removed 54.2%; A matched True, B matched False | pass |
 | raw German, median | G 0.661, removed 26.6%; A matched False, B matched False | pass |
 
-Gate: FAILED.
+Gate: passed.

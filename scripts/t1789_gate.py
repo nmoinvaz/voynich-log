@@ -27,8 +27,8 @@ def forecast():
                        capture_output=True, text=True, check=True)
     got = p.stdout.strip().splitlines()
     doc = (T.ROOT / "results/t1776/explore.md").read_text()
-    section = doc.split("## Planted spellings against the merge bands", 1)[1]
-    want = section[section.index("German "):].strip().splitlines()
+    section = doc.split("## Planted spellings against the merge bands (power forecast for T1789)\n", 1)[1]
+    want = re.search(r"^German \d+ tokens\n(?:\|.*\n)+(?=\n)", section, flags=re.M)[0].splitlines()
     return got, got == want
 
 
