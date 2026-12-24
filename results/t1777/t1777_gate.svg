@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="528" viewBox="0 0 880 528" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="880" height="528" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="normal">Does the solver recover a planted text?</text>
+<text x="16.0" y="42.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Share of known-word tokens read correctly, one mark per control seed. The bar is 40% in all 3 seeds.</text>
+<text x="864.0" y="64" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">solver, best restart</tspan><tspan dx="16" font-size="14" fill="#7a7668">●</tspan><tspan dx="5" fill="#0b0b0b">rank match, no solve (not deciding)</tspan></text>
+<line x1="80.0" y1="80.0" x2="80.0" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="80.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="326.7" y1="80.0" x2="326.7" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="326.7" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="573.3" y1="80.0" x2="573.3" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="573.3" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="820.0" y1="80.0" x2="820.0" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="820.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="80.0" y1="440.0" x2="820.0" y2="440.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="444.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0</text>
+<line x1="80.0" y1="368.0" x2="820.0" y2="368.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="372.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">10</text>
+<line x1="80.0" y1="296.0" x2="820.0" y2="296.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="300.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">20</text>
+<line x1="80.0" y1="224.0" x2="820.0" y2="224.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="228.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">30</text>
+<line x1="80.0" y1="152.0" x2="820.0" y2="152.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="156.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">40</text>
+<line x1="80.0" y1="80.0" x2="820.0" y2="80.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="74.0" y="84.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50</text>
+<line x1="80.0" y1="440.0" x2="820.0" y2="440.0" stroke="#52514e" stroke-width="1"/>
+<line x1="80.0" y1="80.0" x2="80.0" y2="440.0" stroke="#52514e" stroke-width="1"/>
+<text x="450.0" y="474.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">planted language and arm</text>
+<text x="49.2" y="260.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 49.2 260.0)">tokens recovered (%)</text>
+<g opacity="0.35"><line x1="838.0" y1="172.0" x2="838.0" y2="116.0" stroke="#52514e" stroke-width="2"/><polygon points="838.0,110.0 842.0,119.0 834.0,119.0" fill="#52514e"/><text x="838.0" y="134.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 838.0 141.0)">better</text></g>
+<line x1="80" y1="152.0" x2="820" y2="152.0" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="88.0" y="146.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="normal">pass bar 40%</text>
+<text x="141.7" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Latin, words</text>
+<g><circle cx="117.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 1: recovery 0.0%</title></g>
+<g><rect x="152.2" y="250.3" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 1: rank match 25.6%</title></g>
+<g><circle cx="125.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 2: recovery 0.0%</title></g>
+<g><rect x="160.2" y="247.2" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 2: rank match 26.0%</title></g>
+<g><circle cx="133.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 3: recovery 0.0%</title></g>
+<g><rect x="168.2" y="250.3" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin words seed 3: rank match 25.6%</title></g>
+<text x="265.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Italian, words</text>
+<g><circle cx="241.0" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 1: recovery 0.0%</title></g>
+<g><rect x="275.5" y="342.2" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 1: rank match 12.8%</title></g>
+<g><circle cx="249.0" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 2: recovery 0.0%</title></g>
+<g><rect x="283.5" y="349.4" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 2: rank match 11.8%</title></g>
+<g><circle cx="257.0" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 3: recovery 0.0%</title></g>
+<g><rect x="291.5" y="331.4" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian words seed 3: rank match 14.3%</title></g>
+<text x="388.3" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">German, words</text>
+<g><circle cx="364.3" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 1: recovery 0.0%</title></g>
+<g><rect x="398.8" y="348.5" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 1: rank match 12.0%</title></g>
+<g><circle cx="372.3" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 2: recovery 0.0%</title></g>
+<g><rect x="406.8" y="361.4" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 2: rank match 10.2%</title></g>
+<g><circle cx="380.3" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 3: recovery 0.0%</title></g>
+<g><rect x="414.8" y="352.2" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German words seed 3: rank match 11.4%</title></g>
+<text x="511.7" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Latin, stems</text>
+<g><circle cx="487.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 1: recovery 0.0%</title></g>
+<g><rect x="522.2" y="327.0" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 1: rank match 14.9%</title></g>
+<g><circle cx="495.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 2: recovery 0.0%</title></g>
+<g><rect x="530.2" y="308.1" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 2: rank match 17.6%</title></g>
+<g><circle cx="503.7" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 3: recovery 0.0%</title></g>
+<g><rect x="538.2" y="323.2" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Latin stems seed 3: rank match 15.5%</title></g>
+<text x="635.0" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">Italian, stems</text>
+<g><circle cx="611.0" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 1: recovery 0.0%</title></g>
+<g><rect x="645.5" y="347.1" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 1: rank match 12.1%</title></g>
+<g><circle cx="619.0" cy="428.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 2: recovery 1.6%</title></g>
+<g><rect x="653.5" y="348.6" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 2: rank match 11.9%</title></g>
+<g><circle cx="627.0" cy="428.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 3: recovery 1.6%</title></g>
+<g><rect x="661.5" y="347.2" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>Italian stems seed 3: rank match 12.1%</title></g>
+<text x="758.3" y="455.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal">German, stems</text>
+<g><circle cx="734.3" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 1: recovery 0.0%</title></g>
+<g><rect x="768.8" y="190.0" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 1: rank match 34.0%</title></g>
+<g><circle cx="742.3" cy="423.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 2: recovery 2.2%</title></g>
+<g><rect x="776.8" y="190.4" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 2: rank match 33.9%</title></g>
+<g><circle cx="750.3" cy="440.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 3: recovery 0.0%</title></g>
+<g><rect x="784.8" y="189.7" width="11.0" height="11.0" fill="#7a7668" stroke="#fcfcfb" stroke-width="2"/><title>German stems seed 3: rank match 34.0%</title></g>
+<circle cx="249.0" cy="440.0" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="251.6" y1="430.3" x2="289.0" y2="290.0" stroke="#0b0b0b" stroke-width="1"/>
+<text x="293.0" y="294.0" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">solver: at most 2.2% in any seed</text>
+<text x="16.0" y="516.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t1777_control.py  ·  solver/ 73d38a1c  ·  Bible corpus 44e5fca1  ·  Apple M5 Pro, 48 GB, macOS 27.2.1</text>
+<text x="16.0" y="500.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="500.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">load average above the core count while solving: timing only, values repeat byte for byte</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="864" y="516" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
