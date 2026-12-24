@@ -1,0 +1,66 @@
+{
+ "inputs": {
+  "ZL3b-n": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "timm": "1e954a17b157e83f04ea21353ba877f70084b828b812fab3944347ac2888dc11",
+  "naibbe": "0a513353388ab77af3650c2e9906bc8d5d9563f90bee3fa34ebc7f4089891f60",
+  "Latin": "5bba9f75c06858a28ebe7b2fcc19cc32b3fbf587d6bc237ceac6fe7addd3df31",
+  "Italian": "b0b16b82485b17874e09d101f183169d53c5c7edf7e645b0a09b83f337cce752",
+  "German": "49be6f5e464ff94982c8ca58a9ff3afafbcea14eccdaf41b88c02f53792952a3"
+ },
+ "rows": [
+  {
+   "arm": "words",
+   "language": "Latin",
+   "q_other": 0.4599054071727363,
+   "other_all": 0.45481818181818184,
+   "other_keyed": 0.1828002842928216,
+   "keyed": 7035,
+   "kl": 0.5243632910568645
+  },
+  {
+   "arm": "words",
+   "language": "Italian",
+   "q_other": 0.3370263099880651,
+   "other_all": 0.3357272727272727,
+   "other_keyed": 0.11165230423379544,
+   "keyed": 8007,
+   "kl": 0.3850854843161485
+  },
+  {
+   "arm": "words",
+   "language": "German",
+   "q_other": 0.3067622086005448,
+   "other_all": 0.32072727272727275,
+   "other_keyed": 0.1295206055508831,
+   "keyed": 8323,
+   "kl": 0.3339575783459585
+  },
+  {
+   "arm": "stems",
+   "language": "Latin",
+   "q_other": 0.36950542747330184,
+   "other_all": 0.3730909090909091,
+   "other_keyed": 0.14742609582059124,
+   "keyed": 7848,
+   "kl": 0.36849102813017554
+  },
+  {
+   "arm": "stems",
+   "language": "Italian",
+   "q_other": 0.23644780952815345,
+   "other_all": 0.24072727272727273,
+   "other_keyed": 0.08349167318654298,
+   "keyed": 8947,
+   "kl": 0.2701318588145734
+  },
+  {
+   "arm": "stems",
+   "language": "German",
+   "q_other": 0.20214762763436323,
+   "other_all": 0.20681818181818182,
+   "other_keyed": 0.0838592362819553,
+   "keyed": 9349,
+   "kl": 0.24706972437863542
+  }
+ ]
+}
