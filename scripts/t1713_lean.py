@@ -33,6 +33,7 @@ NULL_SEED, CALIBRATION_SEED, FORECAST_SEED, CONTROL_SEED, BOTH_SEED = 1713, 1713
 PERMS, MIN_TOKENS, ALPHA, BETA = 10000, 10, 0.01, 0.05
 DRAWS, NEED_DRAWS, MOST_FALSE, COPIES, NEED_COPIES, BOTH_COPIES = 20, 18, 1, 1000, 970, 200
 SIZE_GRID = [round(0.4 + 0.05 * i, 2) for i in range(1, 53)]  # .45 to 3.0
+GLYPH_PAIRS = t1663.GLYPHS
 
 
 def checked():
@@ -43,6 +44,7 @@ def checked():
 
 def plume_index():
     """word -> [("ch", twin number, 1 for sh)]: T1663's ch/sh twins with the plumed form as A."""
+    t1663.GLYPHS = GLYPH_PAIRS  # build() narrows it and twin_index() reads it
     out = {}
     for word, entries in t1663.twin_index().items():
         for glyph, number, label in entries:
@@ -293,6 +295,7 @@ def check():
         stream = [(p, k, ("AB"[p % 2], k, 0, t % 5), int(rng.random() < 0.4))
                   for p in range(80) for k in kinds for t in range(40)]
         design[side] = build(pages, stream, kinds)
+    assert plume_index() == plume
     fields = {page: f for page, f, _ in pages}
     reading = Reading(design, fields)
     assert len(reading.pages) == 80 and reading.weights[0] == 120
