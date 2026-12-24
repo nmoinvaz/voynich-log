@@ -10,6 +10,7 @@ py -3.10 -B -s scripts/t1713_premise.py "$dl" | tr -d '\r' > "$out/premise.json"
 for phase in calibration forecast control score; do
     bash scripts/t1713_phase.sh "$phase" "$dl" "$out" || status=1
 done
+py -3.10 -B -s scripts/t1713_crosscheck.py | tr -d '\r' > "$out/crosscheck.json" || status=1
 for file in results/t1713/*.json; do
     if cmp "$file" "$out/$(basename "$file")"; then
         echo "same $(basename "$file")"
