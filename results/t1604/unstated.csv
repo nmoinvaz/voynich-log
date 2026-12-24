@@ -1,0 +1,21 @@
+step,reviewed_convention,code,alternative,text,units,real_pct,shuffled_pct,ratio,p
+chant sample,"20,000 rows with volpiano, random.Random(3).sample",scripts/t093_094_145_146_148.py:114,chant_all_chants,chant,9293,21.08,20.84,1.012,0.910
+chant sample,"20,000 rows with volpiano, random.Random(3).sample",scripts/t093_094_145_146_148.py:114,chant_sample_seed_0,chant,2887,21.15,20.92,1.011,0.771
+chant sample,"20,000 rows with volpiano, random.Random(3).sample",scripts/t093_094_145_146_148.py:114,chant_sample_seed_1,chant,2887,21.68,20.85,1.040,1.000
+chant sample,"20,000 rows with volpiano, random.Random(3).sample",scripts/t093_094_145_146_148.py:114,chant_sample_seed_2,chant,2929,20.50,20.40,1.005,0.627
+chant sample,"20,000 rows with volpiano, random.Random(3).sample",scripts/t093_094_145_146_148.py:114,chant_sample_seed_4,chant,2911,21.86,21.33,1.025,0.975
+row order before sampling,"sorted by source_id, folio, sequence",scripts/mx.py:59,chant_rows_in_csv_order,chant,2946,20.69,20.76,0.997,0.413
+minimum lines,a chant or page needs 4 lines,scripts/t093_094_145_146_148.py:118;122,chant_min_2_lines,chant,11773,22.44,22.20,1.011,0.950
+minimum lines,a chant or page needs 4 lines,scripts/t093_094_145_146_148.py:118;122,voynich_min_2_lines,A,114,4.71,12.20,0.386,0.005
+minimum lines,a chant or page needs 4 lines,scripts/t093_094_145_146_148.py:118;122,voynich_min_2_lines,B,82,8.35,14.34,0.582,0.005
+volpiano note set,"i w x y z 0 1 2 8 dropped, capitals lowercased",scripts/mx.py:69,chant_keep_note_8,chant,2853,20.74,20.33,1.020,0.950
+loci,P loci only,scripts/vx.py:33,voynich_all_loci,A,114,8.22,13.53,0.607,0.005
+loci,P loci only,scripts/vx.py:33,voynich_all_loci,B,82,9.91,14.24,0.696,0.005
+pages,"f<n>r/v pages, so no fRos",scripts/vx.py:30,voynich_with_fRos,A,114,4.71,12.20,0.386,0.005
+pages,"f<n>r/v pages, so no fRos",scripts/vx.py:30,voynich_with_fRos,B,83,8.35,14.46,0.578,0.005
+first glyph,cth ckh cph cfh ch sh are one glyph,scripts/song_check.py:22,voynich_single_letters,A,114,5.75,13.39,0.430,0.005
+first glyph,cth ckh cph cfh ch sh are one glyph,scripts/song_check.py:22,voynich_single_letters,B,82,9.02,15.28,0.590,0.005
+words,only all a-z words; the line starts at the first one,scripts/vx.py:38,voynich_first_letter_any_word,A,114,4.85,12.29,0.395,0.005
+words,only all a-z words; the line starts at the first one,scripts/vx.py:38,voynich_first_letter_any_word,B,82,8.05,14.33,0.562,0.005
+braces,letters inside {} kept,scripts/vx.py:37,braces_deleted,A,114,4.85,12.26,0.396,0.005
+braces,letters inside {} kept,scripts/vx.py:37,braces_deleted,B,82,8.09,14.31,0.565,0.005

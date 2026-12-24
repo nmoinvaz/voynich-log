@@ -1,0 +1,59 @@
+{
+ "cache_equals_csv": true,
+ "chant_units_differing": 0,
+ "voynich": {
+  "A": {
+   "reviewed_pages": 114,
+   "own_pages": 114,
+   "same": true
+  },
+  "B": {
+   "reviewed_pages": 82,
+   "own_pages": 82,
+   "same": true
+  }
+ },
+ "merged_break_kinds_in_sample": {
+  "6 after the last 7": 54,
+  "6 only before the 7": 127
+ },
+ "chants_read_differently": 48,
+ "membership_changes": 36,
+ "other_readings": {
+  "split_unless_start_missing": {
+   "units": 2871,
+   "pairs": 11594,
+   "real_pairs": 2400,
+   "real": 0.20700362256339486,
+   "shuffled_total": 471654,
+   "shuffled": 0.20340434707607383,
+   "sd": 0.0027691988449584544,
+   "se": 0.0001958119281724078,
+   "ratio": 1.0176951748527523,
+   "hits": 181,
+   "p": 0.9054726368159204,
+   "draws": 200,
+   "exact_shuffled": 0.203226342495875,
+   "exact_ratio": 1.0185865671798748,
+   "exact_p": 0.9147699468414286
+  },
+  "drop_lines_with_missing_start": {
+   "units": 2871,
+   "pairs": 11594,
+   "real_pairs": 2400,
+   "real": 0.20700362256339486,
+   "shuffled_total": 471654,
+   "shuffled": 0.20340434707607383,
+   "sd": 0.0027691988449584544,
+   "se": 0.0001958119281724078,
+   "ratio": 1.0176951748527523,
+   "hits": 181,
+   "p": 0.9054726368159204,
+   "draws": 200,
+   "exact_shuffled": 0.203226342495875,
+   "exact_ratio": 1.0185865671798748,
+   "exact_p": 0.9147699468414286
+  }
+ },
+ "vx_repo": "voynich-research"
+}
