@@ -1,0 +1,147 @@
+phase,id,quantity,target,own,tolerance,status,deciding,location,note
+own-1,C01,Latin tokens,60010,60010,exact,match,yes,,
+own-1,C02,last verse id of the 60k stream,b.NUM.2.18,b.NUM.2.18,exact,match,no,,target from F548 note (Genesis 1 to Numbers 2:18)
+own-1,C03,"Latin Bible types per 10k, layout A",2649,2649,exact,match,no,,
+own-1,C04,"Latin Bible types per 10k, layout B (stream from word 30,000)",3068,3068,exact,match,no,,
+own-1,C05,Timm types per 10k,2121,2121,exact,match,no,,
+own-1,C06,Pliny words (books 20-27),78499,78515,exact (source note),differs,no,dl/pliny/SOURCE.md,"target from dl/pliny/SOURCE.md, not from the T452 report"
+own-1,C07,"Pliny types per 10k, layout A",4272,3481,exact,differs,yes,results/t448/t448.md:28,Pliny tokenization unstated
+own-1,C08,"Pliny types per 10k, layout B (from 30,000)",4896,3870,exact,differs,yes,results/t448/t448.md:50,Pliny tokenization/offset unstated
+own-1,C09I,verses with no Italian content word (no vernacular filter),14,14,exact,match,yes,,
+own-1,C09G,verses with no German content word (no vernacular filter),0,0,exact,match,yes,,
+own-1,C10dA,"Voynich A types per 10k, loader delete",2966,2957,exact,differs,yes,results/t452/REPORT.md:26,11559 tokens; no loader variant tried reproduces both
+own-1,C10dB,"Voynich B types per 10k, loader delete",2307,2327,exact,differs,yes,results/t452/REPORT.md:26,23455 tokens; no loader variant tried reproduces both
+own-1,C10kA,"Voynich A types per 10k, loader keep",2966,3046,exact,differs,no,results/t452/REPORT.md:26,11574 tokens; no loader variant tried reproduces both
+own-1,C10kB,"Voynich B types per 10k, loader keep",2307,2366,exact,differs,no,results/t452/REPORT.md:26,23458 tokens; no loader variant tried reproduces both
+own-1,C10PA,"Voynich A types per 10k, loader P_delete",2966,2913,exact,differs,no,results/t452/REPORT.md:26,11285 tokens; no loader variant tried reproduces both
+own-1,C10PB,"Voynich B types per 10k, loader P_delete",2307,2281,exact,differs,no,results/t452/REPORT.md:26,23088 tokens; no loader variant tried reproduces both
+own-1,V_edge_A,Voynich A edge (own definition),0.119,0.138,last printed digit,differs,yes,results/t452/REPORT.md:21,sign unit / loader unstated
+own-1,V_edge_B,Voynich B edge (own definition),0.225,0.249,last printed digit,differs,yes,results/t452/REPORT.md:21,sign unit / loader unstated
+own-1,V_R_A,Voynich A R (own definition),0.08,0.099,last printed digit,differs,yes,results/t452/REPORT.md:22,sign unit / loader unstated
+own-1,V_R_B,Voynich B R (own definition),0.14,0.153,last printed digit,differs,yes,results/t452/REPORT.md:22,sign unit / loader unstated
+own-1,V_halves_A,Voynich A halves (own definition),0.189,0.157,last printed digit,differs,yes,results/t452/REPORT.md:23,definition unstated
+own-1,V_halves_B,Voynich B halves (own definition),0.259,0.188,last printed digit,differs,yes,results/t452/REPORT.md:23,definition unstated
+own-1,V_wp_A,Voynich A wp (own definition),0.06,0.1,last printed digit,differs,yes,results/t452/REPORT.md:24,definition unstated
+own-1,V_wp_B,Voynich B wp (own definition),0.082,0.191,last printed digit,differs,yes,results/t452/REPORT.md:24,definition unstated
+own-1,V_types_A,Voynich A types (own definition),2966,2957,last printed digit,differs,yes,results/t452/REPORT.md:26,sign unit / loader unstated
+own-1,V_types_B,Voynich B types (own definition),2307,2327,last printed digit,differs,yes,results/t452/REPORT.md:26,sign unit / loader unstated
+own-1,V_RLAST,Last-sign share R_last,.491/.615,definition not recoverable,last printed digit,differs,yes,results/t452/REPORT.md:25,no report defines it
+own-1,V_JSD,"Glyph-bigram JSD, Voynich A vs B",0.094,0.092,last printed digit,differs,yes,results/t452/REPORT.md:28,bigram unit and boundary marks unstated
+own-1,V_LF,"Latin function tokens in 60,010",23245,24325,exact,differs,yes,results/t452/REPORT.md:15,the 190-word list is not in any report
+own-1,S_Italian_0.25,realized share Italian f=0.25,0.248,0.2495,+-0.0100 (4 SE + half digit),match,yes,,
+own-1,S_Italian_0.5,realized share Italian f=0.5,0.496,0.4974,+-0.0114 (4 SE + half digit),match,yes,,
+own-1,S_Italian_0.75,realized share Italian f=0.75,0.745,0.7466,+-0.0102 (4 SE + half digit),match,yes,,
+own-1,S_German_0.25,realized share German f=0.25,0.248,0.2505,+-0.0100 (4 SE + half digit),match,yes,,
+own-1,S_German_0.5,realized share German f=0.5,0.498,0.4992,+-0.0114 (4 SE + half digit),match,yes,,
+own-1,S_German_0.75,realized share German f=0.75,0.748,0.7493,+-0.0102 (4 SE + half digit),match,yes,,
+own-1,S_Italian_1,"content replaced at f=1, Italian",0.996,0.9964,exact to printed digits,match,yes,,
+own-1,S_German_1,"content replaced at f=1, German",1.0,1.0,exact to printed digits,match,yes,,
+own-1,S_types_German,"German f=1 types per 10k, layout B",1926,1401,exact (f=1 draws nothing),differs,no,results/t452/REPORT.md:47,Italian pick depends on verses lacking a vernacular word
+own-1,S_types_Italian,"Italian f=1 types per 10k, layout B",2129,1583,exact (f=1 draws nothing),differs,no,results/t452/REPORT.md:47,Italian pick depends on verses lacking a vernacular word
+own-1,S_f0,f=0 stream equals plain Latin,identical,identical,exact,match,yes,,
+own-1,P_best_0.0,"best mix pair of 48, own five-trait score (floor 0.0 x |Voynich diff|)",4,4,modal over 12 seeds; target scored 6 traits,differs,yes,results/t452/REPORT.md:35,own scale is 5 traits (R_last not definable): not comparable; see own_scores.md
+own-1,P_base_0.0,Pliny(A) Bible(B) own score (floor 0.0),4,3,exact,differs,yes,results/t452/REPORT.md:34,"['halves', 'wp', 'types']; R_last missing so the target 4 cannot be reached by 3 traits + R_last unless R_last passes"
+own-1,P_base2_0.0,Bible(A) Pliny(B) own score (floor 0.0),0,0,exact,match,yes,,
+own-1,P_timm_0.0,Timm one text in both layouts (floor 0.0),0,4,exact,differs,yes,results/t452/REPORT.md:37,
+own-1,P_best_0.25,"best mix pair of 48, own five-trait score (floor 0.25 x |Voynich diff|)",4,3,modal over 12 seeds; target scored 6 traits,differs,yes,results/t452/REPORT.md:35,own scale is 5 traits (R_last not definable): not comparable; see own_scores.md
+own-1,P_base_0.25,Pliny(A) Bible(B) own score (floor 0.25),4,3,exact,differs,yes,results/t452/REPORT.md:34,"['halves', 'wp', 'types']; R_last missing so the target 4 cannot be reached by 3 traits + R_last unless R_last passes"
+own-1,P_base2_0.25,Bible(A) Pliny(B) own score (floor 0.25),0,0,exact,match,yes,,
+own-1,P_timm_0.25,Timm one text in both layouts (floor 0.25),0,0,exact,match,yes,,
+rev-2,R_voy_edge_A,Voynich A edge,0.119,0.1187,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_R_A,Voynich A R,0.08,0.0845,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_halves_A,Voynich A halves,0.189,0.1895,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_wordmi_A,Voynich A wordmi,0.06,0.06,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_Rlast_A,Voynich A Rlast,0.491,0.4915,"last printed digit (+ tolerance .0025 = 4 SE + half digit, SE .0003 from 20 reseeded runs)",match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_types_A,Voynich A types,2966,2966,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_edge_B,Voynich B edge,0.225,0.2252,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_R_B,Voynich B R,0.14,0.1377,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_halves_B,Voynich B halves,0.259,0.2589,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_wordmi_B,Voynich B wordmi,0.082,0.0817,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_Rlast_B,Voynich B Rlast,0.615,0.6147,"last printed digit (+ tolerance .0025 = 4 SE + half digit, SE .0003 from 20 reseeded runs)",match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_voy_types_B,Voynich B types,2307,2307,last printed digit,match,yes,,"reviewed loader: letters in {..} kept, P loci, A/B by $L"
+rev-2,R_Bible_edge_A,"Bible plain, layout A, edge",0.05,0.0496,last printed digit,match,yes,,
+rev-2,R_Bible_R_A,"Bible plain, layout A, R",0.07,0.0742,last printed digit,match,yes,,
+rev-2,R_Bible_halves_A,"Bible plain, layout A, halves",0.29,0.2902,last printed digit,match,yes,,
+rev-2,R_Bible_wordmi_A,"Bible plain, layout A, wordmi",0.197,0.1973,last printed digit,match,yes,,
+rev-2,R_Bible_Rlast_A,"Bible plain, layout A, Rlast",0.75,0.751,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Bible_types_A,"Bible plain, layout A, types",2649,2649,last printed digit,match,yes,,
+rev-2,R_Bible_edge_B,"Bible plain, layout B, edge",0.031,0.0306,last printed digit,match,yes,,
+rev-2,R_Bible_R_B,"Bible plain, layout B, R",0.05,0.0469,last printed digit,match,yes,,
+rev-2,R_Bible_halves_B,"Bible plain, layout B, halves",0.315,0.3151,last printed digit,match,yes,,
+rev-2,R_Bible_wordmi_B,"Bible plain, layout B, wordmi",0.106,0.1058,last printed digit,match,yes,,
+rev-2,R_Bible_Rlast_B,"Bible plain, layout B, Rlast",0.768,0.768,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Bible_types_B,"Bible plain, layout B, types",2649,2649,last printed digit,match,yes,,
+rev-2,R_Pliny_edge_A,"Pliny plain, layout A, edge",0.062,0.0623,last printed digit,match,yes,,
+rev-2,R_Pliny_R_A,"Pliny plain, layout A, R",0.09,0.0925,last printed digit,match,yes,,
+rev-2,R_Pliny_halves_A,"Pliny plain, layout A, halves",0.185,0.1854,last printed digit,match,yes,,
+rev-2,R_Pliny_wordmi_A,"Pliny plain, layout A, wordmi",0.168,0.1683,last printed digit,match,yes,,
+rev-2,R_Pliny_Rlast_A,"Pliny plain, layout A, Rlast",0.757,0.7566,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Pliny_types_A,"Pliny plain, layout A, types",4272,4272,last printed digit,match,yes,,
+rev-2,R_Pliny_edge_B,"Pliny plain, layout B, edge",0.034,0.0341,last printed digit,match,yes,,
+rev-2,R_Pliny_R_B,"Pliny plain, layout B, R",0.05,0.0547,last printed digit,match,yes,,
+rev-2,R_Pliny_halves_B,"Pliny plain, layout B, halves",0.174,0.1742,last printed digit,match,yes,,
+rev-2,R_Pliny_wordmi_B,"Pliny plain, layout B, wordmi",0.048,0.0476,last printed digit,match,yes,,
+rev-2,R_Pliny_Rlast_B,"Pliny plain, layout B, Rlast",0.722,0.7218,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Pliny_types_B,"Pliny plain, layout B, types",4896,4896,last printed digit,match,yes,,
+rev-2,R_Timm_edge_A,"Timm plain, layout A, edge",0.018,0.0179,last printed digit,match,yes,,
+rev-2,R_Timm_R_A,"Timm plain, layout A, R",0.01,0.0118,last printed digit,match,yes,,
+rev-2,R_Timm_halves_A,"Timm plain, layout A, halves",0.281,0.2808,last printed digit,match,yes,,
+rev-2,R_Timm_wordmi_A,"Timm plain, layout A, wordmi",0.056,0.0555,last printed digit,match,yes,,
+rev-2,R_Timm_Rlast_A,"Timm plain, layout A, Rlast",0.515,0.5145,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Timm_types_A,"Timm plain, layout A, types",2121,2121,last printed digit,match,yes,,
+rev-2,R_Timm_edge_B,"Timm plain, layout B, edge",0.018,0.0177,last printed digit,match,yes,,
+rev-2,R_Timm_R_B,"Timm plain, layout B, R",0.01,0.0117,last printed digit,match,yes,,
+rev-2,R_Timm_halves_B,"Timm plain, layout B, halves",0.281,0.2806,last printed digit,match,yes,,
+rev-2,R_Timm_wordmi_B,"Timm plain, layout B, wordmi",0.056,0.0559,last printed digit,match,yes,,
+rev-2,R_Timm_Rlast_B,"Timm plain, layout B, Rlast",0.514,0.5136,last printed digit (+ draw tolerance),match,yes,,
+rev-2,R_Timm_types_B,"Timm plain, layout B, types",2121,2121,last printed digit,match,yes,,
+rev-2,R_tokens,Latin tokens,60010,60010,exact,match,yes,,
+rev-2,R_func,Latin function tokens,23245,23245,exact,match,yes,,function list copied from the reviewed script
+rev-2,R_latinB_types,"Latin types per 10k, layout B",3068,3068,exact,match,no,,
+rev-2,R_f0_Italian_452,"f=0 Italian identical to Latin, seed 452",True,True,exact,match,yes,,
+rev-2,R_funcunch_Italian_452,"f=1 Italian function tokens unchanged, seed 452",True,True,exact,match,yes,,
+rev-2,R_f0_German_452,"f=0 German identical to Latin, seed 452",True,True,exact,match,yes,,
+rev-2,R_funcunch_German_452,"f=1 German function tokens unchanged, seed 452",True,True,exact,match,yes,,
+rev-2,R_share1_Italian_452,"content replaced at f=1, Italian, seed 452",0.996,0.9964,last printed digit,match,yes,,
+rev-2,R_share1_German_452,"content replaced at f=1, German, seed 452",1.0,1.0,last printed digit,match,yes,,
+rev-2,R_empty_It_452,"Italian verses lacking vernacular content word, seed 452",14,14,exact,match,yes,,
+rev-2,R_f0_Italian_453,"f=0 Italian identical to Latin, seed 453",True,True,exact,match,yes,,
+rev-2,R_funcunch_Italian_453,"f=1 Italian function tokens unchanged, seed 453",True,True,exact,match,yes,,
+rev-2,R_f0_German_453,"f=0 German identical to Latin, seed 453",True,True,exact,match,yes,,
+rev-2,R_funcunch_German_453,"f=1 German function tokens unchanged, seed 453",True,True,exact,match,yes,,
+rev-2,R_share1_Italian_453,"content replaced at f=1, Italian, seed 453",0.996,0.9964,last printed digit,match,yes,,
+rev-2,R_share1_German_453,"content replaced at f=1, German, seed 453",1.0,1.0,last printed digit,match,yes,,
+rev-2,R_empty_It_453,"Italian verses lacking vernacular content word, seed 453",14,14,exact,match,yes,,
+rev-2,R_f0_Italian_454,"f=0 Italian identical to Latin, seed 454",True,True,exact,match,yes,,
+rev-2,R_funcunch_Italian_454,"f=1 Italian function tokens unchanged, seed 454",True,True,exact,match,yes,,
+rev-2,R_f0_German_454,"f=0 German identical to Latin, seed 454",True,True,exact,match,yes,,
+rev-2,R_funcunch_German_454,"f=1 German function tokens unchanged, seed 454",True,True,exact,match,yes,,
+rev-2,R_share1_Italian_454,"content replaced at f=1, Italian, seed 454",0.996,0.9964,last printed digit,match,yes,,
+rev-2,R_share1_German_454,"content replaced at f=1, German, seed 454",1.0,1.0,last printed digit,match,yes,,
+rev-2,R_empty_It_454,"Italian verses lacking vernacular content word, seed 454",14,14,exact,match,yes,,
+rev-2,R_share_Italian_0.25,realized share Italian f=0.25 (seed 452 / mean of 452-454),0.248,0.2475 / 0.2480,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_share_Italian_0.5,realized share Italian f=0.5 (seed 452 / mean of 452-454),0.496,0.4965 / 0.4957,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_share_Italian_0.75,realized share Italian f=0.75 (seed 452 / mean of 452-454),0.745,0.7451 / 0.7456,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_share_German_0.25,realized share German f=0.25 (seed 452 / mean of 452-454),0.248,0.2482 / 0.2489,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_share_German_0.5,realized share German f=0.5 (seed 452 / mean of 452-454),0.498,0.4984 / 0.4975,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_share_German_0.75,realized share German f=0.75 (seed 452 / mean of 452-454),0.748,0.7479 / 0.7484,"seed 452 same draws: last printed digit; seeds 453,454 within 4 SE + half digit",match,yes,,
+rev-2,R_types_German,"German f=1 types per 10k, layout B",1926,1926,exact,match,no,,
+rev-2,R_types_Italian,"Italian f=1 types per 10k, layout B",2129,2129,exact,match,no,,
+rev-2,R_call_all,call over seeds 452-463 (12 seeds): best mix <= better baseline order,refuted in every seed,"best mix [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]; baseline [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]",exact,match,no,,
+rev-2,R_j4_all,"JSD range of pairs scoring 4, over seeds 452-463",.025-.054,0.024-0.094 (max at seed 453),last printed digit,differs,no,results/t452/REPORT.md:41,"the .025-.054 range is seed 452 and 454; seed 453 adds German .25 -> German 1 with JSD .094, equal to the Voynich A-B JSD"
+rev-2,R_wrongway,edge and R: B <= A for every text in its own two layouts (seed 452),True,True,exact,match,yes,,
+rev-2,R_ceiling,"no mix pair (X in A, Y in B) can reach R or edge, so a mix scores at most 4 of 6 (seed 452; 72 ordered mix/Latin pairs)",none reach R or edge,"edge reached by 0 pairs; R reached by 1 pairs, e.g. [('German_0.75', 'Latin', 0.021)]",exact,differs,no,results/t452/REPORT.md:43,"the sentence holds for each text against itself, not for pairs; the one pair that reaches R (German .75 in A, Latin in B) scores 2 of 6 (R, word-pair MI)"
+rev-2,R_JSD,"glyph-bigram JSD, Voynich A vs B",0.094,0.0938,last printed digit,match,yes,,
+rev-2,R_base_BP,Bible(A) vs Pliny(B) score,0,0,exact,match,yes,,[]
+rev-2,R_base_PB,Pliny(A) vs Bible(B) score,4,4,exact,match,yes,,"['halves', 'wordmi', 'Rlast', 'types']"
+rev-2,R_timm,Timm one text in both layouts,0,0,exact,match,yes,,[]
+rev-2,R_same,best same-text pair,2,2,exact,match,no,,
+rev-2,R_best_452,"best mix pair of 48, seed 452",4,4,exact,match,yes,,
+rev-2,R_n4_452,"mix pairs scoring 4, seed 452",3,3,exact,match,yes,,Italian_0.75->Italian_1 German_0.5->German_1 German_0.75->German_1
+rev-2,R_best_453,"best mix pair of 48, seed 453",4,4,exact,match,yes,,
+rev-2,R_n4_453,"mix pairs scoring 4, seed 453",4,4,exact,match,yes,,Italian_0.75->Italian_1 German_0.25->German_1 German_0.5->German_1 German_0.75->German_1
+rev-2,R_best_454,"best mix pair of 48, seed 454",4,4,exact,match,yes,,
+rev-2,R_n4_454,"mix pairs scoring 4, seed 454",3,3,exact,match,yes,,Italian_0.75->Italian_1 German_0.5->German_1 German_0.75->German_1
+rev-2,R_j4,JSD range of the pairs scoring 4 (seed 452),.025-.054,0.025-0.054,last printed digit,match,yes,,
+rev-2,R_band,best score among mix pairs with JSD within 25% of the Voynich (n=9),3 (9 pairs),3 (9 pairs),exact,match,no,,
+rev-2,R_call,call: no mix beats the better baseline order,refuted,refuted,exact,match,yes,,
