@@ -4,10 +4,10 @@ import os
 from collections import Counter
 
 import t1763_load
-from t1763_load import BROKEN, line_units, pages
+from t1763_load import BROKEN, Unit, digest, line_units, pages
+from t1763_stats import Table, by_word
 from t1766_load import EDGES, PAIRS, classify, words
 from t1766_test import HEADER, run
-from t1763_load import Unit, digest
 
 OUT = os.environ.get('T1766_OUT') or os.path.join(os.path.dirname(__file__), '..', 'results',
                                                   't1766')
@@ -98,6 +98,19 @@ def main():
             for edge in EDGES[k]:
                 run(f, f'{edge} {"/".join(pair)}, no expanded words',
                     [u for u in full if u.pair == k and u.edge == edge])
+        run(f, 'across the space, no expanded words, word held',
+            [u for u in full if u.edge != 'internal'], by_word)
+        for k, edge in ((0, 'initial'), (1, 'final')):
+            run(f, f'{edge} {"/".join(PAIRS[k])}, no expanded words, word held',
+                [u for u in full if u.pair == k and u.edge == edge], by_word)
+
+    # only units in a cell with both forms move under the word-held permutation
+    with open(os.path.join(OUT, 'held_cells.tsv'), 'w') as f:
+        f.write('pair\tedge\tunits, no expanded words\tof which can move with the word held\n')
+        for k, edge in ((0, 'initial'), (1, 'final')):
+            sel = [u for u in full if u.pair == k and u.edge == edge]
+            moving = sum(len(where) for where, _ in Table(sel, by_word).mixed)
+            f.write(f'{"/".join(PAIRS[k])}\t{edge}\t{len(sel)}\t{moving}\n')
 
     print('pair\tedge\tform\tunits\tof which in expanded words')
     for k, pair in enumerate(PAIRS):
