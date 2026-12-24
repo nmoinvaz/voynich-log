@@ -19,3 +19,5 @@ A reading is supported at p <= .005 and p_D <= .01, refuted at p > .05 and p_D >
 | no-message generator (T795 texts) | 0 / 6 / 14 | 0 / 3 / 17 | 27.4 vs 16.5 |
 
 The within-page test cannot see even a fully sorted list: a sorted list cut into pages gives each page a narrow range of keys, and shuffles inside the page keep it. The between-page test separates a sorted list from a page habit and from copying drift, but its power falls fast once part of the list is unsorted. Both page-habit arms raise T889's whole-section count as much as a 50% to 75% sorted list does, which is why T889 could not tell them apart.
+
+The forecast built its Naibbe keys without seeding `random`, so a rerun gives slightly different counts. T1797 seeds them with `random.seed("1797")`. Its generator arm reads past the end of the texts at seeds 40 and above.
