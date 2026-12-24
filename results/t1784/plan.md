@@ -89,3 +89,7 @@ Assignments: the 30 commonest families of the best scored language and section, 
 ## Runs
 
 Tuning, gate and score each run twice, with `PYTHONHASHSEED` 0 and 1, and the outputs must be byte-identical. At most 2 solver processes, nice 10.
+
+## Chosen setting (appended after tuning, before the gate)
+
+lambda 1, 20,000,000 moves, t0 30, t1 1 (`tune.md`).
