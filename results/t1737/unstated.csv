@@ -1,0 +1,14 @@
+step,blind reading,reviewed code,effect,where
+locus types scored,all paragraph loci (P*); Rosettes page included,P0 only; page pattern f<n><r|v> leaves out fRos,"Voynich F unchanged in ZL (.218), .177 vs .179 in IT2a; 2434 and 2584 lines instead of 2323 and 2465",t434b_last_word_fill.py full_line; t434_load.py LOCUS
+lines with a drawing gap,"kept, gap splits words",dropped,"keeping them: F .185 ZL, .155 IT2a; 2868 and 3044 lines",full_line
+tokens outside a-z,kept with ?,token dropped and the line not used,"keeping such lines (token removed): F .174 ZL, .175 IT2a",t434_load.py vlines; full_line
+minimum words per line,1,3,"1 word allowed: F .214 ZL, .175 IT2a",targets
+full neighbor,not paragraph-final,"not paragraph-final, all tokens a-z, no gap, P0; @ locator also starts a paragraph",part of the line counts above,targets; vlines
+pour width,"Voynich width + U(0, mean source length + 1)","(Voynich width + U(0, mean Voynich length + 1)) times (source mean + 1)/(Voynich mean + 1)",changes every pour; Bible pours most,t434a_lookahead.py pour; fit_pour
+threshold rule,stop once the length reaches the width,"stop once the room left is under U(0, 2 (source mean + 1))",blind Naibbe and Timm threshold F .038 and .042 (ZL); reviewed about .025 and .040 at seed 0,pour
+fit rule,closer chosen among the next 5 words,"when the next word does not fit, longest fitting of 5 words with the same first letter drawn by frequency","blind Naibbe and Timm fit F .101 and .099 (ZL); reviewed about .125 and .128 at seed 0; stated in the docstring, not in the report",fit_pour
+interval ends,sorted draws 25 and 975,sorted draws 25 and 974,below the draw noise,fstat
+line-final shortening,last words against all others,last words against words 2 to n-1,"Voynich -8.45% blind, -8.81% reviewed (ZL)",shortening
+source words,NFC letters; all Naibbe and Timm tokens,"verse seg elements only, no NFC; alphabetic tokens only",not measured alone,t434_load.py
+G pairs and regressors,both word lengths of line k+1,"also line k+1 length and line k's last word; P0, clean, no gap",G is not deciding; blind Voynich G -.267 ZL,"t434a_lookahead.py eligible, rows_from, gstat"
+paragraph-final line set,all paragraph-final lines with a full neighbor,"clean P0, at least 3 words, not also first line, previous line only",484 and 535 lines against 742 and 744 blind,t434r_robustness.py

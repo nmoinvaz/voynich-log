@@ -1,0 +1,965 @@
+ZL|targets	2323
+ZL|pairs	2273
+ZL|Latin|greedy|n	2310
+ZL|Latin|greedy|F	0.179493
+ZL|Latin|greedy|lo	0.161404
+ZL|Latin|greedy|hi	0.199756
+ZL|Latin|greedy|short	0.112081
+ZL|Latin|greedy|G	0.432641
+ZL|Latin|greedy|Glo	0.286222
+ZL|Latin|greedy|Ghi	0.560113
+ZL|Latin|threshold|n	2311
+ZL|Latin|threshold|F	0.086087
+ZL|Latin|threshold|lo	0.067026
+ZL|Latin|threshold|hi	0.103552
+ZL|Latin|threshold|short	23.462552
+ZL|Latin|threshold|G	0.012876
+ZL|Latin|threshold|Glo	-0.118763
+ZL|Latin|threshold|Ghi	0.163455
+ZL|Latin|fit|n	2319
+ZL|Latin|fit|F	0.208369
+ZL|Latin|fit|lo	0.177245
+ZL|Latin|fit|hi	0.240824
+ZL|Latin|fit|short	-9.138430
+ZL|Latin|fit|G	0.123409
+ZL|Latin|fit|Glo	-0.009037
+ZL|Latin|fit|Ghi	0.259682
+ZL|Italian|greedy|n	2300
+ZL|Italian|greedy|F	0.197647
+ZL|Italian|greedy|lo	0.176397
+ZL|Italian|greedy|hi	0.220238
+ZL|Italian|greedy|short	-2.951013
+ZL|Italian|greedy|G	0.456392
+ZL|Italian|greedy|Glo	0.335244
+ZL|Italian|greedy|Ghi	0.577420
+ZL|Italian|threshold|n	2306
+ZL|Italian|threshold|F	0.094604
+ZL|Italian|threshold|lo	0.076973
+ZL|Italian|threshold|hi	0.114072
+ZL|Italian|threshold|short	32.371620
+ZL|Italian|threshold|G	-0.013309
+ZL|Italian|threshold|Glo	-0.172097
+ZL|Italian|threshold|Ghi	0.119902
+ZL|Italian|fit|n	2318
+ZL|Italian|fit|F	0.232566
+ZL|Italian|fit|lo	0.197737
+ZL|Italian|fit|hi	0.269298
+ZL|Italian|fit|short	-9.324481
+ZL|Italian|fit|G	0.076833
+ZL|Italian|fit|Glo	-0.054521
+ZL|Italian|fit|Ghi	0.195788
+ZL|German|greedy|n	2309
+ZL|German|greedy|F	0.140113
+ZL|German|greedy|lo	0.121020
+ZL|German|greedy|hi	0.162334
+ZL|German|greedy|short	0.541211
+ZL|German|greedy|G	0.488025
+ZL|German|greedy|Glo	0.348619
+ZL|German|greedy|Ghi	0.628009
+ZL|German|threshold|n	2307
+ZL|German|threshold|F	0.095105
+ZL|German|threshold|lo	0.074281
+ZL|German|threshold|hi	0.114489
+ZL|German|threshold|short	19.817602
+ZL|German|threshold|G	0.055703
+ZL|German|threshold|Glo	-0.132372
+ZL|German|threshold|Ghi	0.257343
+ZL|German|fit|n	2316
+ZL|German|fit|F	0.177720
+ZL|German|fit|lo	0.143986
+ZL|German|fit|hi	0.213378
+ZL|German|fit|short	-4.409096
+ZL|German|fit|G	0.059158
+ZL|German|fit|Glo	-0.072796
+ZL|German|fit|Ghi	0.195197
+ZL|Naibbe|greedy|n	2319
+ZL|Naibbe|greedy|F	0.092076
+ZL|Naibbe|greedy|lo	0.078956
+ZL|Naibbe|greedy|hi	0.106212
+ZL|Naibbe|greedy|short	0.992274
+ZL|Naibbe|greedy|G	0.510215
+ZL|Naibbe|greedy|Glo	0.277005
+ZL|Naibbe|greedy|Ghi	0.757829
+ZL|Naibbe|threshold|n	2315
+ZL|Naibbe|threshold|F	0.024666
+ZL|Naibbe|threshold|lo	0.015193
+ZL|Naibbe|threshold|hi	0.034394
+ZL|Naibbe|threshold|short	9.566481
+ZL|Naibbe|threshold|G	0.096662
+ZL|Naibbe|threshold|Glo	-0.146617
+ZL|Naibbe|threshold|Ghi	0.348360
+ZL|Naibbe|fit|n	2320
+ZL|Naibbe|fit|F	0.124524
+ZL|Naibbe|fit|lo	0.103311
+ZL|Naibbe|fit|hi	0.147850
+ZL|Naibbe|fit|short	-6.783239
+ZL|Naibbe|fit|G	0.106537
+ZL|Naibbe|fit|Glo	-0.125911
+ZL|Naibbe|fit|Ghi	0.329315
+ZL|Timm|greedy|n	2315
+ZL|Timm|greedy|F	0.105468
+ZL|Timm|greedy|lo	0.091219
+ZL|Timm|greedy|hi	0.121157
+ZL|Timm|greedy|short	1.506353
+ZL|Timm|greedy|G	0.647644
+ZL|Timm|greedy|Glo	0.458927
+ZL|Timm|greedy|Ghi	0.857921
+ZL|Timm|threshold|n	2317
+ZL|Timm|threshold|F	0.039525
+ZL|Timm|threshold|lo	0.027651
+ZL|Timm|threshold|hi	0.050936
+ZL|Timm|threshold|short	10.587608
+ZL|Timm|threshold|G	0.081033
+ZL|Timm|threshold|Glo	-0.151315
+ZL|Timm|threshold|Ghi	0.307515
+ZL|Timm|fit|n	2322
+ZL|Timm|fit|F	0.128252
+ZL|Timm|fit|lo	0.109011
+ZL|Timm|fit|hi	0.147732
+ZL|Timm|fit|short	-5.659581
+ZL|Timm|fit|G	0.115607
+ZL|Timm|fit|Glo	-0.098875
+ZL|Timm|fit|Ghi	0.317055
+ZL|mean|greedy	0.098772
+ZL|mean|threshold	0.032095
+ZL|mean|fit	0.126388
+ZL|mean|bar	0.079242
+ZL|median|greedy	0.140113
+ZL|median|threshold	0.086087
+ZL|median|fit	0.177720
+ZL|median|bar	0.131904
+ZL|gate	1
+ZL|gate1	1
+ZL|V|all|n	2323
+ZL|V|all|F	0.218455
+ZL|V|all|lo	0.179775
+ZL|V|all|hi	0.262092
+ZL|V|all|short	-8.807042
+ZL|V|A|n	780
+ZL|V|A|F	0.180445
+ZL|V|A|lo	0.129811
+ZL|V|A|hi	0.268140
+ZL|V|A|short	-3.421206
+ZL|V|B|n	1524
+ZL|V|B|F	0.242646
+ZL|V|B|lo	0.196396
+ZL|V|B|hi	0.295217
+ZL|V|B|short	-10.720857
+ZL|V|quire T|n	675
+ZL|V|quire T|F	0.240210
+ZL|V|quire T|lo	0.172873
+ZL|V|quire T|hi	0.305066
+ZL|V|quire T|short	-10.619173
+ZL|V|hand1|n	714
+ZL|V|hand1|F	0.168318
+ZL|V|hand1|lo	0.117242
+ZL|V|hand1|hi	0.248975
+ZL|V|hand1|short	-3.452607
+ZL|V|hand2|n	773
+ZL|V|hand2|F	0.245094
+ZL|V|hand2|lo	0.185338
+ZL|V|hand2|hi	0.310161
+ZL|V|hand2|short	-9.849105
+ZL|V|hand3|n	746
+ZL|V|hand3|F	0.249803
+ZL|V|hand3|lo	0.186151
+ZL|V|hand3|hi	0.311657
+ZL|V|hand3|short	-10.476370
+ZL|V|hand2 M|n	553
+ZL|V|hand2 M|F	0.305281
+ZL|V|hand2 M|lo	0.266875
+ZL|V|hand2 M|hi	0.350994
+ZL|V|hand2 M|short	-12.428638
+ZL|V|hand2 other|n	220
+ZL|V|hand2 other|F	0.172715
+ZL|V|hand2 other|lo	0.096540
+ZL|V|hand2 other|hi	0.290476
+ZL|V|hand2 other|short	-3.475855
+ZL|V|nom|n	1929
+ZL|V|nom|F	0.213561
+ZL|V|nom|lo	0.170369
+ZL|V|nom|hi	0.266798
+ZL|V|final|n	484
+ZL|V|final|F	0.027517
+ZL|V|final|lo	0.013966
+ZL|V|final|hi	0.042607
+ZL|V|penult|n	2323
+ZL|V|penult|F	0.149850
+ZL|V|penult|lo	0.120067
+ZL|V|penult|hi	0.182453
+ZL|b2|Naibbe|greedy|0.0|n	2304
+ZL|b2|Naibbe|greedy|0.0|F	0.105473
+ZL|b2|Naibbe|greedy|0.0|lo	0.084454
+ZL|b2|Naibbe|greedy|0.0|hi	0.127235
+ZL|b2|Naibbe|greedy|0.0|pen|n	2304
+ZL|b2|Naibbe|greedy|0.0|pen|F	0.103101
+ZL|b2|Naibbe|greedy|0.0|pen|lo	0.086255
+ZL|b2|Naibbe|greedy|0.0|pen|hi	0.120857
+ZL|b2|Naibbe|greedy|0.5|n	2313
+ZL|b2|Naibbe|greedy|0.5|F	0.098883
+ZL|b2|Naibbe|greedy|0.5|lo	0.081813
+ZL|b2|Naibbe|greedy|0.5|hi	0.118204
+ZL|b2|Naibbe|greedy|0.5|pen|n	2313
+ZL|b2|Naibbe|greedy|0.5|pen|F	0.092155
+ZL|b2|Naibbe|greedy|0.5|pen|lo	0.079408
+ZL|b2|Naibbe|greedy|0.5|pen|hi	0.105634
+ZL|b2|Naibbe|greedy|1.0|n	2317
+ZL|b2|Naibbe|greedy|1.0|F	0.090815
+ZL|b2|Naibbe|greedy|1.0|lo	0.074184
+ZL|b2|Naibbe|greedy|1.0|hi	0.109160
+ZL|b2|Naibbe|greedy|1.0|pen|n	2317
+ZL|b2|Naibbe|greedy|1.0|pen|F	0.092755
+ZL|b2|Naibbe|greedy|1.0|pen|lo	0.078974
+ZL|b2|Naibbe|greedy|1.0|pen|hi	0.106907
+ZL|b2|Naibbe|threshold|0.0|n	2302
+ZL|b2|Naibbe|threshold|0.0|F	0.026341
+ZL|b2|Naibbe|threshold|0.0|lo	0.014820
+ZL|b2|Naibbe|threshold|0.0|hi	0.038095
+ZL|b2|Naibbe|threshold|0.0|pen|n	2302
+ZL|b2|Naibbe|threshold|0.0|pen|F	0.054869
+ZL|b2|Naibbe|threshold|0.0|pen|lo	0.042850
+ZL|b2|Naibbe|threshold|0.0|pen|hi	0.067145
+ZL|b2|Naibbe|threshold|0.5|n	2308
+ZL|b2|Naibbe|threshold|0.5|F	0.036095
+ZL|b2|Naibbe|threshold|0.5|lo	0.025559
+ZL|b2|Naibbe|threshold|0.5|hi	0.047110
+ZL|b2|Naibbe|threshold|0.5|pen|n	2308
+ZL|b2|Naibbe|threshold|0.5|pen|F	0.059433
+ZL|b2|Naibbe|threshold|0.5|pen|lo	0.050542
+ZL|b2|Naibbe|threshold|0.5|pen|hi	0.068236
+ZL|b2|Naibbe|threshold|1.0|n	2314
+ZL|b2|Naibbe|threshold|1.0|F	0.030060
+ZL|b2|Naibbe|threshold|1.0|lo	0.018755
+ZL|b2|Naibbe|threshold|1.0|hi	0.041973
+ZL|b2|Naibbe|threshold|1.0|pen|n	2314
+ZL|b2|Naibbe|threshold|1.0|pen|F	0.050473
+ZL|b2|Naibbe|threshold|1.0|pen|lo	0.039816
+ZL|b2|Naibbe|threshold|1.0|pen|hi	0.062201
+ZL|b2|Naibbe|fit|0.0|n	2314
+ZL|b2|Naibbe|fit|0.0|F	0.147145
+ZL|b2|Naibbe|fit|0.0|lo	0.123660
+ZL|b2|Naibbe|fit|0.0|hi	0.171653
+ZL|b2|Naibbe|fit|0.0|pen|n	2314
+ZL|b2|Naibbe|fit|0.0|pen|F	0.109309
+ZL|b2|Naibbe|fit|0.0|pen|lo	0.092549
+ZL|b2|Naibbe|fit|0.0|pen|hi	0.126695
+ZL|b2|Naibbe|fit|0.5|n	2317
+ZL|b2|Naibbe|fit|0.5|F	0.151199
+ZL|b2|Naibbe|fit|0.5|lo	0.125328
+ZL|b2|Naibbe|fit|0.5|hi	0.178497
+ZL|b2|Naibbe|fit|0.5|pen|n	2317
+ZL|b2|Naibbe|fit|0.5|pen|F	0.089370
+ZL|b2|Naibbe|fit|0.5|pen|lo	0.068880
+ZL|b2|Naibbe|fit|0.5|pen|hi	0.109629
+ZL|b2|Naibbe|fit|1.0|n	2323
+ZL|b2|Naibbe|fit|1.0|F	0.119362
+ZL|b2|Naibbe|fit|1.0|lo	0.101067
+ZL|b2|Naibbe|fit|1.0|hi	0.139412
+ZL|b2|Naibbe|fit|1.0|pen|n	2323
+ZL|b2|Naibbe|fit|1.0|pen|F	0.084285
+ZL|b2|Naibbe|fit|1.0|pen|lo	0.069626
+ZL|b2|Naibbe|fit|1.0|pen|hi	0.100175
+ZL|b2|Naibbe|fit K=20|0.0|n	2316
+ZL|b2|Naibbe|fit K=20|0.0|F	0.174443
+ZL|b2|Naibbe|fit K=20|0.0|lo	0.143538
+ZL|b2|Naibbe|fit K=20|0.0|hi	0.206319
+ZL|b2|Naibbe|fit K=20|0.0|pen|n	2316
+ZL|b2|Naibbe|fit K=20|0.0|pen|F	0.116884
+ZL|b2|Naibbe|fit K=20|0.0|pen|lo	0.097710
+ZL|b2|Naibbe|fit K=20|0.0|pen|hi	0.138676
+ZL|b2|Naibbe|fit K=20|0.5|n	2321
+ZL|b2|Naibbe|fit K=20|0.5|F	0.150485
+ZL|b2|Naibbe|fit K=20|0.5|lo	0.125068
+ZL|b2|Naibbe|fit K=20|0.5|hi	0.180915
+ZL|b2|Naibbe|fit K=20|0.5|pen|n	2321
+ZL|b2|Naibbe|fit K=20|0.5|pen|F	0.097153
+ZL|b2|Naibbe|fit K=20|0.5|pen|lo	0.080898
+ZL|b2|Naibbe|fit K=20|0.5|pen|hi	0.115370
+ZL|b2|Naibbe|fit K=20|1.0|n	2320
+ZL|b2|Naibbe|fit K=20|1.0|F	0.140049
+ZL|b2|Naibbe|fit K=20|1.0|lo	0.118130
+ZL|b2|Naibbe|fit K=20|1.0|hi	0.162562
+ZL|b2|Naibbe|fit K=20|1.0|pen|n	2320
+ZL|b2|Naibbe|fit K=20|1.0|pen|F	0.091262
+ZL|b2|Naibbe|fit K=20|1.0|pen|lo	0.075581
+ZL|b2|Naibbe|fit K=20|1.0|pen|hi	0.108392
+ZL|b2|Timm|greedy|0.0|n	2303
+ZL|b2|Timm|greedy|0.0|F	0.113750
+ZL|b2|Timm|greedy|0.0|lo	0.095202
+ZL|b2|Timm|greedy|0.0|hi	0.137883
+ZL|b2|Timm|greedy|0.0|pen|n	2303
+ZL|b2|Timm|greedy|0.0|pen|F	0.107073
+ZL|b2|Timm|greedy|0.0|pen|lo	0.088184
+ZL|b2|Timm|greedy|0.0|pen|hi	0.126080
+ZL|b2|Timm|greedy|0.5|n	2306
+ZL|b2|Timm|greedy|0.5|F	0.119814
+ZL|b2|Timm|greedy|0.5|lo	0.101240
+ZL|b2|Timm|greedy|0.5|hi	0.140410
+ZL|b2|Timm|greedy|0.5|pen|n	2306
+ZL|b2|Timm|greedy|0.5|pen|F	0.106530
+ZL|b2|Timm|greedy|0.5|pen|lo	0.087982
+ZL|b2|Timm|greedy|0.5|pen|hi	0.124187
+ZL|b2|Timm|greedy|1.0|n	2316
+ZL|b2|Timm|greedy|1.0|F	0.091623
+ZL|b2|Timm|greedy|1.0|lo	0.075274
+ZL|b2|Timm|greedy|1.0|hi	0.109839
+ZL|b2|Timm|greedy|1.0|pen|n	2316
+ZL|b2|Timm|greedy|1.0|pen|F	0.089447
+ZL|b2|Timm|greedy|1.0|pen|lo	0.076554
+ZL|b2|Timm|greedy|1.0|pen|hi	0.104735
+ZL|b2|Timm|threshold|0.0|n	2298
+ZL|b2|Timm|threshold|0.0|F	0.039174
+ZL|b2|Timm|threshold|0.0|lo	0.028641
+ZL|b2|Timm|threshold|0.0|hi	0.049709
+ZL|b2|Timm|threshold|0.0|pen|n	2298
+ZL|b2|Timm|threshold|0.0|pen|F	0.057883
+ZL|b2|Timm|threshold|0.0|pen|lo	0.047941
+ZL|b2|Timm|threshold|0.0|pen|hi	0.069940
+ZL|b2|Timm|threshold|0.5|n	2304
+ZL|b2|Timm|threshold|0.5|F	0.044004
+ZL|b2|Timm|threshold|0.5|lo	0.032545
+ZL|b2|Timm|threshold|0.5|hi	0.056371
+ZL|b2|Timm|threshold|0.5|pen|n	2304
+ZL|b2|Timm|threshold|0.5|pen|F	0.062410
+ZL|b2|Timm|threshold|0.5|pen|lo	0.049042
+ZL|b2|Timm|threshold|0.5|pen|hi	0.075464
+ZL|b2|Timm|threshold|1.0|n	2310
+ZL|b2|Timm|threshold|1.0|F	0.029058
+ZL|b2|Timm|threshold|1.0|lo	0.017366
+ZL|b2|Timm|threshold|1.0|hi	0.043005
+ZL|b2|Timm|threshold|1.0|pen|n	2310
+ZL|b2|Timm|threshold|1.0|pen|F	0.055435
+ZL|b2|Timm|threshold|1.0|pen|lo	0.046077
+ZL|b2|Timm|threshold|1.0|pen|hi	0.066254
+ZL|b2|Timm|fit|0.0|n	2319
+ZL|b2|Timm|fit|0.0|F	0.156689
+ZL|b2|Timm|fit|0.0|lo	0.129692
+ZL|b2|Timm|fit|0.0|hi	0.189341
+ZL|b2|Timm|fit|0.0|pen|n	2319
+ZL|b2|Timm|fit|0.0|pen|F	0.115240
+ZL|b2|Timm|fit|0.0|pen|lo	0.092582
+ZL|b2|Timm|fit|0.0|pen|hi	0.138232
+ZL|b2|Timm|fit|0.5|n	2320
+ZL|b2|Timm|fit|0.5|F	0.143771
+ZL|b2|Timm|fit|0.5|lo	0.119279
+ZL|b2|Timm|fit|0.5|hi	0.168007
+ZL|b2|Timm|fit|0.5|pen|n	2320
+ZL|b2|Timm|fit|0.5|pen|F	0.108733
+ZL|b2|Timm|fit|0.5|pen|lo	0.091223
+ZL|b2|Timm|fit|0.5|pen|hi	0.126881
+ZL|b2|Timm|fit|1.0|n	2319
+ZL|b2|Timm|fit|1.0|F	0.124597
+ZL|b2|Timm|fit|1.0|lo	0.105184
+ZL|b2|Timm|fit|1.0|hi	0.147295
+ZL|b2|Timm|fit|1.0|pen|n	2319
+ZL|b2|Timm|fit|1.0|pen|F	0.085965
+ZL|b2|Timm|fit|1.0|pen|lo	0.069910
+ZL|b2|Timm|fit|1.0|pen|hi	0.103318
+ZL|b2|Timm|fit K=20|0.0|n	2318
+ZL|b2|Timm|fit K=20|0.0|F	0.166935
+ZL|b2|Timm|fit K=20|0.0|lo	0.139369
+ZL|b2|Timm|fit K=20|0.0|hi	0.199975
+ZL|b2|Timm|fit K=20|0.0|pen|n	2318
+ZL|b2|Timm|fit K=20|0.0|pen|F	0.118963
+ZL|b2|Timm|fit K=20|0.0|pen|lo	0.092695
+ZL|b2|Timm|fit K=20|0.0|pen|hi	0.149409
+ZL|b2|Timm|fit K=20|0.5|n	2322
+ZL|b2|Timm|fit K=20|0.5|F	0.149943
+ZL|b2|Timm|fit K=20|0.5|lo	0.120833
+ZL|b2|Timm|fit K=20|0.5|hi	0.180869
+ZL|b2|Timm|fit K=20|0.5|pen|n	2322
+ZL|b2|Timm|fit K=20|0.5|pen|F	0.103818
+ZL|b2|Timm|fit K=20|0.5|pen|lo	0.084584
+ZL|b2|Timm|fit K=20|0.5|pen|hi	0.125485
+ZL|b2|Timm|fit K=20|1.0|n	2320
+ZL|b2|Timm|fit K=20|1.0|F	0.140580
+ZL|b2|Timm|fit K=20|1.0|lo	0.119987
+ZL|b2|Timm|fit K=20|1.0|hi	0.163541
+ZL|b2|Timm|fit K=20|1.0|pen|n	2320
+ZL|b2|Timm|fit K=20|1.0|pen|F	0.095855
+ZL|b2|Timm|fit K=20|1.0|pen|lo	0.078284
+ZL|b2|Timm|fit K=20|1.0|pen|hi	0.116065
+ZL|b2|Latin|greedy|0.0|n	2290
+ZL|b2|Latin|greedy|0.0|F	0.202415
+ZL|b2|Latin|greedy|0.0|lo	0.178738
+ZL|b2|Latin|greedy|0.0|hi	0.227637
+ZL|b2|Latin|greedy|0.0|pen|n	2290
+ZL|b2|Latin|greedy|0.0|pen|F	0.161914
+ZL|b2|Latin|greedy|0.0|pen|lo	0.138190
+ZL|b2|Latin|greedy|0.0|pen|hi	0.187510
+ZL|b2|Latin|greedy|0.5|n	2303
+ZL|b2|Latin|greedy|0.5|F	0.183965
+ZL|b2|Latin|greedy|0.5|lo	0.156426
+ZL|b2|Latin|greedy|0.5|hi	0.211504
+ZL|b2|Latin|greedy|0.5|pen|n	2303
+ZL|b2|Latin|greedy|0.5|pen|F	0.153534
+ZL|b2|Latin|greedy|0.5|pen|lo	0.133915
+ZL|b2|Latin|greedy|0.5|pen|hi	0.174154
+ZL|b2|Latin|greedy|1.0|n	2311
+ZL|b2|Latin|greedy|1.0|F	0.166832
+ZL|b2|Latin|greedy|1.0|lo	0.144309
+ZL|b2|Latin|greedy|1.0|hi	0.191642
+ZL|b2|Latin|greedy|1.0|pen|n	2311
+ZL|b2|Latin|greedy|1.0|pen|F	0.128378
+ZL|b2|Latin|greedy|1.0|pen|lo	0.108297
+ZL|b2|Latin|greedy|1.0|pen|hi	0.149253
+ZL|b2|Latin|threshold|0.0|n	2287
+ZL|b2|Latin|threshold|0.0|F	0.091521
+ZL|b2|Latin|threshold|0.0|lo	0.074258
+ZL|b2|Latin|threshold|0.0|hi	0.111899
+ZL|b2|Latin|threshold|0.0|pen|n	2287
+ZL|b2|Latin|threshold|0.0|pen|F	0.120228
+ZL|b2|Latin|threshold|0.0|pen|lo	0.101112
+ZL|b2|Latin|threshold|0.0|pen|hi	0.141224
+ZL|b2|Latin|threshold|0.5|n	2305
+ZL|b2|Latin|threshold|0.5|F	0.075972
+ZL|b2|Latin|threshold|0.5|lo	0.056482
+ZL|b2|Latin|threshold|0.5|hi	0.095963
+ZL|b2|Latin|threshold|0.5|pen|n	2305
+ZL|b2|Latin|threshold|0.5|pen|F	0.127597
+ZL|b2|Latin|threshold|0.5|pen|lo	0.107997
+ZL|b2|Latin|threshold|0.5|pen|hi	0.147984
+ZL|b2|Latin|threshold|1.0|n	2309
+ZL|b2|Latin|threshold|1.0|F	0.076484
+ZL|b2|Latin|threshold|1.0|lo	0.059210
+ZL|b2|Latin|threshold|1.0|hi	0.094924
+ZL|b2|Latin|threshold|1.0|pen|n	2309
+ZL|b2|Latin|threshold|1.0|pen|F	0.121064
+ZL|b2|Latin|threshold|1.0|pen|lo	0.103250
+ZL|b2|Latin|threshold|1.0|pen|hi	0.138223
+ZL|b2|Latin|fit|0.0|n	2310
+ZL|b2|Latin|fit|0.0|F	0.270816
+ZL|b2|Latin|fit|0.0|lo	0.232296
+ZL|b2|Latin|fit|0.0|hi	0.310763
+ZL|b2|Latin|fit|0.0|pen|n	2310
+ZL|b2|Latin|fit|0.0|pen|F	0.195751
+ZL|b2|Latin|fit|0.0|pen|lo	0.165229
+ZL|b2|Latin|fit|0.0|pen|hi	0.225904
+ZL|b2|Latin|fit|0.5|n	2314
+ZL|b2|Latin|fit|0.5|F	0.244504
+ZL|b2|Latin|fit|0.5|lo	0.215587
+ZL|b2|Latin|fit|0.5|hi	0.277131
+ZL|b2|Latin|fit|0.5|pen|n	2314
+ZL|b2|Latin|fit|0.5|pen|F	0.211527
+ZL|b2|Latin|fit|0.5|pen|lo	0.180686
+ZL|b2|Latin|fit|0.5|pen|hi	0.241111
+ZL|b2|Latin|fit|1.0|n	2322
+ZL|b2|Latin|fit|1.0|F	0.219398
+ZL|b2|Latin|fit|1.0|lo	0.187935
+ZL|b2|Latin|fit|1.0|hi	0.249649
+ZL|b2|Latin|fit|1.0|pen|n	2322
+ZL|b2|Latin|fit|1.0|pen|F	0.167151
+ZL|b2|Latin|fit|1.0|pen|lo	0.143074
+ZL|b2|Latin|fit|1.0|pen|hi	0.192602
+ZL|b2|Latin|fit K=20|0.0|n	2315
+ZL|b2|Latin|fit K=20|0.0|F	0.280417
+ZL|b2|Latin|fit K=20|0.0|lo	0.239880
+ZL|b2|Latin|fit K=20|0.0|hi	0.330725
+ZL|b2|Latin|fit K=20|0.0|pen|n	2315
+ZL|b2|Latin|fit K=20|0.0|pen|F	0.240810
+ZL|b2|Latin|fit K=20|0.0|pen|lo	0.208521
+ZL|b2|Latin|fit K=20|0.0|pen|hi	0.278428
+ZL|b2|Latin|fit K=20|0.5|n	2323
+ZL|b2|Latin|fit K=20|0.5|F	0.247322
+ZL|b2|Latin|fit K=20|0.5|lo	0.208842
+ZL|b2|Latin|fit K=20|0.5|hi	0.290774
+ZL|b2|Latin|fit K=20|0.5|pen|n	2323
+ZL|b2|Latin|fit K=20|0.5|pen|F	0.204447
+ZL|b2|Latin|fit K=20|0.5|pen|lo	0.174513
+ZL|b2|Latin|fit K=20|0.5|pen|hi	0.233058
+ZL|b2|Latin|fit K=20|1.0|n	2320
+ZL|b2|Latin|fit K=20|1.0|F	0.215483
+ZL|b2|Latin|fit K=20|1.0|lo	0.182942
+ZL|b2|Latin|fit K=20|1.0|hi	0.249608
+ZL|b2|Latin|fit K=20|1.0|pen|n	2320
+ZL|b2|Latin|fit K=20|1.0|pen|F	0.181727
+ZL|b2|Latin|fit K=20|1.0|pen|lo	0.155614
+ZL|b2|Latin|fit K=20|1.0|pen|hi	0.206180
+IT2a|targets	2465
+IT2a|pairs	2487
+IT2a|Latin|greedy|n	2445
+IT2a|Latin|greedy|F	0.159205
+IT2a|Latin|greedy|lo	0.132928
+IT2a|Latin|greedy|hi	0.186189
+IT2a|Latin|greedy|short	-0.250884
+IT2a|Latin|greedy|G	0.520232
+IT2a|Latin|greedy|Glo	0.415732
+IT2a|Latin|greedy|Ghi	0.622442
+IT2a|Latin|threshold|n	2449
+IT2a|Latin|threshold|F	0.080126
+IT2a|Latin|threshold|lo	0.063482
+IT2a|Latin|threshold|hi	0.097669
+IT2a|Latin|threshold|short	22.964105
+IT2a|Latin|threshold|G	0.127691
+IT2a|Latin|threshold|Glo	-0.011533
+IT2a|Latin|threshold|Ghi	0.276782
+IT2a|Latin|fit|n	2462
+IT2a|Latin|fit|F	0.211781
+IT2a|Latin|fit|lo	0.169633
+IT2a|Latin|fit|hi	0.260501
+IT2a|Latin|fit|short	-6.872813
+IT2a|Latin|fit|G	0.031050
+IT2a|Latin|fit|Glo	-0.087041
+IT2a|Latin|fit|Ghi	0.151122
+IT2a|Italian|greedy|n	2444
+IT2a|Italian|greedy|F	0.181578
+IT2a|Italian|greedy|lo	0.151187
+IT2a|Italian|greedy|hi	0.213488
+IT2a|Italian|greedy|short	-3.324621
+IT2a|Italian|greedy|G	0.563643
+IT2a|Italian|greedy|Glo	0.460471
+IT2a|Italian|greedy|Ghi	0.666634
+IT2a|Italian|threshold|n	2446
+IT2a|Italian|threshold|F	0.078075
+IT2a|Italian|threshold|lo	0.054134
+IT2a|Italian|threshold|hi	0.104126
+IT2a|Italian|threshold|short	26.844466
+IT2a|Italian|threshold|G	0.039760
+IT2a|Italian|threshold|Glo	-0.090847
+IT2a|Italian|threshold|Ghi	0.168341
+IT2a|Italian|fit|n	2462
+IT2a|Italian|fit|F	0.216880
+IT2a|Italian|fit|lo	0.172952
+IT2a|Italian|fit|hi	0.262063
+IT2a|Italian|fit|short	-12.066714
+IT2a|Italian|fit|G	0.115563
+IT2a|Italian|fit|Glo	-0.004509
+IT2a|Italian|fit|Ghi	0.234807
+IT2a|German|greedy|n	2439
+IT2a|German|greedy|F	0.145266
+IT2a|German|greedy|lo	0.119431
+IT2a|German|greedy|hi	0.171857
+IT2a|German|greedy|short	-0.235838
+IT2a|German|greedy|G	0.593528
+IT2a|German|greedy|Glo	0.457179
+IT2a|German|greedy|Ghi	0.722941
+IT2a|German|threshold|n	2447
+IT2a|German|threshold|F	0.075191
+IT2a|German|threshold|lo	0.056227
+IT2a|German|threshold|hi	0.095665
+IT2a|German|threshold|short	18.359158
+IT2a|German|threshold|G	-0.036055
+IT2a|German|threshold|Glo	-0.208535
+IT2a|German|threshold|Ghi	0.130968
+IT2a|German|fit|n	2455
+IT2a|German|fit|F	0.173026
+IT2a|German|fit|lo	0.137707
+IT2a|German|fit|hi	0.213300
+IT2a|German|fit|short	-1.969141
+IT2a|German|fit|G	0.065495
+IT2a|German|fit|Glo	-0.072993
+IT2a|German|fit|Ghi	0.210443
+IT2a|Naibbe|greedy|n	2461
+IT2a|Naibbe|greedy|F	0.092229
+IT2a|Naibbe|greedy|lo	0.074914
+IT2a|Naibbe|greedy|hi	0.111391
+IT2a|Naibbe|greedy|short	0.475770
+IT2a|Naibbe|greedy|G	0.339093
+IT2a|Naibbe|greedy|Glo	0.116278
+IT2a|Naibbe|greedy|Ghi	0.565648
+IT2a|Naibbe|threshold|n	2451
+IT2a|Naibbe|threshold|F	0.018657
+IT2a|Naibbe|threshold|lo	0.009456
+IT2a|Naibbe|threshold|hi	0.027927
+IT2a|Naibbe|threshold|short	9.049566
+IT2a|Naibbe|threshold|G	-0.139698
+IT2a|Naibbe|threshold|Glo	-0.375561
+IT2a|Naibbe|threshold|Ghi	0.110726
+IT2a|Naibbe|fit|n	2464
+IT2a|Naibbe|fit|F	0.117303
+IT2a|Naibbe|fit|lo	0.092983
+IT2a|Naibbe|fit|hi	0.142013
+IT2a|Naibbe|fit|short	-6.915644
+IT2a|Naibbe|fit|G	0.093457
+IT2a|Naibbe|fit|Glo	-0.132102
+IT2a|Naibbe|fit|Ghi	0.304100
+IT2a|Timm|greedy|n	2454
+IT2a|Timm|greedy|F	0.090413
+IT2a|Timm|greedy|lo	0.070306
+IT2a|Timm|greedy|hi	0.112432
+IT2a|Timm|greedy|short	2.602221
+IT2a|Timm|greedy|G	0.482131
+IT2a|Timm|greedy|Glo	0.255218
+IT2a|Timm|greedy|Ghi	0.679712
+IT2a|Timm|threshold|n	2454
+IT2a|Timm|threshold|F	0.028035
+IT2a|Timm|threshold|lo	0.016711
+IT2a|Timm|threshold|hi	0.038807
+IT2a|Timm|threshold|short	9.550135
+IT2a|Timm|threshold|G	0.097193
+IT2a|Timm|threshold|Glo	-0.117898
+IT2a|Timm|threshold|Ghi	0.330784
+IT2a|Timm|fit|n	2459
+IT2a|Timm|fit|F	0.121240
+IT2a|Timm|fit|lo	0.096198
+IT2a|Timm|fit|hi	0.150482
+IT2a|Timm|fit|short	-4.202038
+IT2a|Timm|fit|G	0.348821
+IT2a|Timm|fit|Glo	0.128793
+IT2a|Timm|fit|Ghi	0.578832
+IT2a|mean|greedy	0.091321
+IT2a|mean|threshold	0.023346
+IT2a|mean|fit	0.119272
+IT2a|mean|bar	0.071309
+IT2a|median|greedy	0.145266
+IT2a|median|threshold	0.075191
+IT2a|median|fit	0.173026
+IT2a|median|bar	0.124109
+IT2a|gate	1
+IT2a|gate1	1
+IT2a|V|all|n	2465
+IT2a|V|all|F	0.179428
+IT2a|V|all|lo	0.130485
+IT2a|V|all|hi	0.241771
+IT2a|V|all|short	-11.965779
+IT2a|V|A|n	821
+IT2a|V|A|F	0.168608
+IT2a|V|A|lo	0.114896
+IT2a|V|A|hi	0.256890
+IT2a|V|A|short	-6.566583
+IT2a|V|B|n	1624
+IT2a|V|B|F	0.188167
+IT2a|V|B|lo	0.123464
+IT2a|V|B|hi	0.265223
+IT2a|V|B|short	-13.898984
+IT2a|V|quire T|n	724
+IT2a|V|quire T|F	0.161885
+IT2a|V|quire T|lo	0.094697
+IT2a|V|quire T|hi	0.277755
+IT2a|V|quire T|short	-14.109537
+IT2a|V|hand1|n	750
+IT2a|V|hand1|F	0.157349
+IT2a|V|hand1|lo	0.107678
+IT2a|V|hand1|hi	0.256134
+IT2a|V|hand1|short	-6.407833
+IT2a|V|hand2|n	821
+IT2a|V|hand2|F	0.233836
+IT2a|V|hand2|lo	0.185019
+IT2a|V|hand2|hi	0.275953
+IT2a|V|hand2|short	-13.146745
+IT2a|V|hand3|n	799
+IT2a|V|hand3|F	0.171065
+IT2a|V|hand3|lo	0.102072
+IT2a|V|hand3|hi	0.289083
+IT2a|V|hand3|short	-14.116964
+IT2a|V|hand2 M|n	594
+IT2a|V|hand2 M|F	0.268878
+IT2a|V|hand2 M|lo	0.235446
+IT2a|V|hand2 M|hi	0.308043
+IT2a|V|hand2 M|short	-14.557279
+IT2a|V|hand2 other|n	227
+IT2a|V|hand2 other|F	0.178595
+IT2a|V|hand2 other|lo	0.071684
+IT2a|V|hand2 other|hi	0.270511
+IT2a|V|hand2 other|short	-9.539928
+IT2a|V|nom|n	2027
+IT2a|V|nom|F	0.174571
+IT2a|V|nom|lo	0.123458
+IT2a|V|nom|hi	0.246465
+IT2a|V|final|n	535
+IT2a|V|final|F	0.023815
+IT2a|V|final|lo	0.013534
+IT2a|V|final|hi	0.034995
+IT2a|V|penult|n	2465
+IT2a|V|penult|F	0.129762
+IT2a|V|penult|lo	0.102329
+IT2a|V|penult|hi	0.165387
+IT2a|b2|Naibbe|greedy|0.0|n	2442
+IT2a|b2|Naibbe|greedy|0.0|F	0.102439
+IT2a|b2|Naibbe|greedy|0.0|lo	0.076238
+IT2a|b2|Naibbe|greedy|0.0|hi	0.130457
+IT2a|b2|Naibbe|greedy|0.0|pen|n	2442
+IT2a|b2|Naibbe|greedy|0.0|pen|F	0.091590
+IT2a|b2|Naibbe|greedy|0.0|pen|lo	0.073422
+IT2a|b2|Naibbe|greedy|0.0|pen|hi	0.111853
+IT2a|b2|Naibbe|greedy|0.5|n	2450
+IT2a|b2|Naibbe|greedy|0.5|F	0.091146
+IT2a|b2|Naibbe|greedy|0.5|lo	0.063130
+IT2a|b2|Naibbe|greedy|0.5|hi	0.120934
+IT2a|b2|Naibbe|greedy|0.5|pen|n	2450
+IT2a|b2|Naibbe|greedy|0.5|pen|F	0.081298
+IT2a|b2|Naibbe|greedy|0.5|pen|lo	0.060153
+IT2a|b2|Naibbe|greedy|0.5|pen|hi	0.105729
+IT2a|b2|Naibbe|greedy|1.0|n	2453
+IT2a|b2|Naibbe|greedy|1.0|F	0.084713
+IT2a|b2|Naibbe|greedy|1.0|lo	0.062365
+IT2a|b2|Naibbe|greedy|1.0|hi	0.107599
+IT2a|b2|Naibbe|greedy|1.0|pen|n	2453
+IT2a|b2|Naibbe|greedy|1.0|pen|F	0.081274
+IT2a|b2|Naibbe|greedy|1.0|pen|lo	0.060918
+IT2a|b2|Naibbe|greedy|1.0|pen|hi	0.101883
+IT2a|b2|Naibbe|threshold|0.0|n	2446
+IT2a|b2|Naibbe|threshold|0.0|F	0.034281
+IT2a|b2|Naibbe|threshold|0.0|lo	0.023194
+IT2a|b2|Naibbe|threshold|0.0|hi	0.044978
+IT2a|b2|Naibbe|threshold|0.0|pen|n	2446
+IT2a|b2|Naibbe|threshold|0.0|pen|F	0.064933
+IT2a|b2|Naibbe|threshold|0.0|pen|lo	0.050499
+IT2a|b2|Naibbe|threshold|0.0|pen|hi	0.078192
+IT2a|b2|Naibbe|threshold|0.5|n	2442
+IT2a|b2|Naibbe|threshold|0.5|F	0.025047
+IT2a|b2|Naibbe|threshold|0.5|lo	0.016315
+IT2a|b2|Naibbe|threshold|0.5|hi	0.035288
+IT2a|b2|Naibbe|threshold|0.5|pen|n	2442
+IT2a|b2|Naibbe|threshold|0.5|pen|F	0.054039
+IT2a|b2|Naibbe|threshold|0.5|pen|lo	0.042014
+IT2a|b2|Naibbe|threshold|0.5|pen|hi	0.069277
+IT2a|b2|Naibbe|threshold|1.0|n	2457
+IT2a|b2|Naibbe|threshold|1.0|F	0.029715
+IT2a|b2|Naibbe|threshold|1.0|lo	0.020235
+IT2a|b2|Naibbe|threshold|1.0|hi	0.039582
+IT2a|b2|Naibbe|threshold|1.0|pen|n	2457
+IT2a|b2|Naibbe|threshold|1.0|pen|F	0.055996
+IT2a|b2|Naibbe|threshold|1.0|pen|lo	0.046918
+IT2a|b2|Naibbe|threshold|1.0|pen|hi	0.065715
+IT2a|b2|Naibbe|fit|0.0|n	2449
+IT2a|b2|Naibbe|fit|0.0|F	0.145014
+IT2a|b2|Naibbe|fit|0.0|lo	0.109833
+IT2a|b2|Naibbe|fit|0.0|hi	0.185798
+IT2a|b2|Naibbe|fit|0.0|pen|n	2449
+IT2a|b2|Naibbe|fit|0.0|pen|F	0.106717
+IT2a|b2|Naibbe|fit|0.0|pen|lo	0.083615
+IT2a|b2|Naibbe|fit|0.0|pen|hi	0.131626
+IT2a|b2|Naibbe|fit|0.5|n	2461
+IT2a|b2|Naibbe|fit|0.5|F	0.128591
+IT2a|b2|Naibbe|fit|0.5|lo	0.097805
+IT2a|b2|Naibbe|fit|0.5|hi	0.164758
+IT2a|b2|Naibbe|fit|0.5|pen|n	2461
+IT2a|b2|Naibbe|fit|0.5|pen|F	0.103970
+IT2a|b2|Naibbe|fit|0.5|pen|lo	0.080664
+IT2a|b2|Naibbe|fit|0.5|pen|hi	0.129543
+IT2a|b2|Naibbe|fit|1.0|n	2463
+IT2a|b2|Naibbe|fit|1.0|F	0.120902
+IT2a|b2|Naibbe|fit|1.0|lo	0.094746
+IT2a|b2|Naibbe|fit|1.0|hi	0.148685
+IT2a|b2|Naibbe|fit|1.0|pen|n	2463
+IT2a|b2|Naibbe|fit|1.0|pen|F	0.085782
+IT2a|b2|Naibbe|fit|1.0|pen|lo	0.070942
+IT2a|b2|Naibbe|fit|1.0|pen|hi	0.101622
+IT2a|b2|Naibbe|fit K=20|0.0|n	2458
+IT2a|b2|Naibbe|fit K=20|0.0|F	0.149689
+IT2a|b2|Naibbe|fit K=20|0.0|lo	0.109030
+IT2a|b2|Naibbe|fit K=20|0.0|hi	0.198392
+IT2a|b2|Naibbe|fit K=20|0.0|pen|n	2458
+IT2a|b2|Naibbe|fit K=20|0.0|pen|F	0.112731
+IT2a|b2|Naibbe|fit K=20|0.0|pen|lo	0.085348
+IT2a|b2|Naibbe|fit K=20|0.0|pen|hi	0.141926
+IT2a|b2|Naibbe|fit K=20|0.5|n	2460
+IT2a|b2|Naibbe|fit K=20|0.5|F	0.150466
+IT2a|b2|Naibbe|fit K=20|0.5|lo	0.113754
+IT2a|b2|Naibbe|fit K=20|0.5|hi	0.193415
+IT2a|b2|Naibbe|fit K=20|0.5|pen|n	2460
+IT2a|b2|Naibbe|fit K=20|0.5|pen|F	0.103110
+IT2a|b2|Naibbe|fit K=20|0.5|pen|lo	0.083037
+IT2a|b2|Naibbe|fit K=20|0.5|pen|hi	0.127120
+IT2a|b2|Naibbe|fit K=20|1.0|n	2463
+IT2a|b2|Naibbe|fit K=20|1.0|F	0.118142
+IT2a|b2|Naibbe|fit K=20|1.0|lo	0.091549
+IT2a|b2|Naibbe|fit K=20|1.0|hi	0.148452
+IT2a|b2|Naibbe|fit K=20|1.0|pen|n	2463
+IT2a|b2|Naibbe|fit K=20|1.0|pen|F	0.082484
+IT2a|b2|Naibbe|fit K=20|1.0|pen|lo	0.066289
+IT2a|b2|Naibbe|fit K=20|1.0|pen|hi	0.100861
+IT2a|b2|Timm|greedy|0.0|n	2433
+IT2a|b2|Timm|greedy|0.0|F	0.117825
+IT2a|b2|Timm|greedy|0.0|lo	0.094104
+IT2a|b2|Timm|greedy|0.0|hi	0.143910
+IT2a|b2|Timm|greedy|0.0|pen|n	2433
+IT2a|b2|Timm|greedy|0.0|pen|F	0.097174
+IT2a|b2|Timm|greedy|0.0|pen|lo	0.079355
+IT2a|b2|Timm|greedy|0.0|pen|hi	0.117945
+IT2a|b2|Timm|greedy|0.5|n	2453
+IT2a|b2|Timm|greedy|0.5|F	0.107165
+IT2a|b2|Timm|greedy|0.5|lo	0.078325
+IT2a|b2|Timm|greedy|0.5|hi	0.135366
+IT2a|b2|Timm|greedy|0.5|pen|n	2453
+IT2a|b2|Timm|greedy|0.5|pen|F	0.097278
+IT2a|b2|Timm|greedy|0.5|pen|lo	0.074480
+IT2a|b2|Timm|greedy|0.5|pen|hi	0.118887
+IT2a|b2|Timm|greedy|1.0|n	2457
+IT2a|b2|Timm|greedy|1.0|F	0.094797
+IT2a|b2|Timm|greedy|1.0|lo	0.076406
+IT2a|b2|Timm|greedy|1.0|hi	0.116714
+IT2a|b2|Timm|greedy|1.0|pen|n	2457
+IT2a|b2|Timm|greedy|1.0|pen|F	0.100048
+IT2a|b2|Timm|greedy|1.0|pen|lo	0.085540
+IT2a|b2|Timm|greedy|1.0|pen|hi	0.116198
+IT2a|b2|Timm|threshold|0.0|n	2432
+IT2a|b2|Timm|threshold|0.0|F	0.026378
+IT2a|b2|Timm|threshold|0.0|lo	0.014679
+IT2a|b2|Timm|threshold|0.0|hi	0.039327
+IT2a|b2|Timm|threshold|0.0|pen|n	2432
+IT2a|b2|Timm|threshold|0.0|pen|F	0.074019
+IT2a|b2|Timm|threshold|0.0|pen|lo	0.064392
+IT2a|b2|Timm|threshold|0.0|pen|hi	0.085135
+IT2a|b2|Timm|threshold|0.5|n	2446
+IT2a|b2|Timm|threshold|0.5|F	0.037123
+IT2a|b2|Timm|threshold|0.5|lo	0.024489
+IT2a|b2|Timm|threshold|0.5|hi	0.050087
+IT2a|b2|Timm|threshold|0.5|pen|n	2446
+IT2a|b2|Timm|threshold|0.5|pen|F	0.062991
+IT2a|b2|Timm|threshold|0.5|pen|lo	0.051512
+IT2a|b2|Timm|threshold|0.5|pen|hi	0.076368
+IT2a|b2|Timm|threshold|1.0|n	2455
+IT2a|b2|Timm|threshold|1.0|F	0.018627
+IT2a|b2|Timm|threshold|1.0|lo	0.006989
+IT2a|b2|Timm|threshold|1.0|hi	0.031990
+IT2a|b2|Timm|threshold|1.0|pen|n	2455
+IT2a|b2|Timm|threshold|1.0|pen|F	0.059692
+IT2a|b2|Timm|threshold|1.0|pen|lo	0.045064
+IT2a|b2|Timm|threshold|1.0|pen|hi	0.073880
+IT2a|b2|Timm|fit|0.0|n	2454
+IT2a|b2|Timm|fit|0.0|F	0.137181
+IT2a|b2|Timm|fit|0.0|lo	0.107580
+IT2a|b2|Timm|fit|0.0|hi	0.174376
+IT2a|b2|Timm|fit|0.0|pen|n	2454
+IT2a|b2|Timm|fit|0.0|pen|F	0.114420
+IT2a|b2|Timm|fit|0.0|pen|lo	0.088456
+IT2a|b2|Timm|fit|0.0|pen|hi	0.145365
+IT2a|b2|Timm|fit|0.5|n	2458
+IT2a|b2|Timm|fit|0.5|F	0.132654
+IT2a|b2|Timm|fit|0.5|lo	0.102702
+IT2a|b2|Timm|fit|0.5|hi	0.166469
+IT2a|b2|Timm|fit|0.5|pen|n	2458
+IT2a|b2|Timm|fit|0.5|pen|F	0.102537
+IT2a|b2|Timm|fit|0.5|pen|lo	0.079263
+IT2a|b2|Timm|fit|0.5|pen|hi	0.128276
+IT2a|b2|Timm|fit|1.0|n	2459
+IT2a|b2|Timm|fit|1.0|F	0.118706
+IT2a|b2|Timm|fit|1.0|lo	0.097688
+IT2a|b2|Timm|fit|1.0|hi	0.143149
+IT2a|b2|Timm|fit|1.0|pen|n	2459
+IT2a|b2|Timm|fit|1.0|pen|F	0.099098
+IT2a|b2|Timm|fit|1.0|pen|lo	0.081005
+IT2a|b2|Timm|fit|1.0|pen|hi	0.119303
+IT2a|b2|Timm|fit K=20|0.0|n	2452
+IT2a|b2|Timm|fit K=20|0.0|F	0.159976
+IT2a|b2|Timm|fit K=20|0.0|lo	0.119559
+IT2a|b2|Timm|fit K=20|0.0|hi	0.205517
+IT2a|b2|Timm|fit K=20|0.0|pen|n	2452
+IT2a|b2|Timm|fit K=20|0.0|pen|F	0.125961
+IT2a|b2|Timm|fit K=20|0.0|pen|lo	0.092227
+IT2a|b2|Timm|fit K=20|0.0|pen|hi	0.158982
+IT2a|b2|Timm|fit K=20|0.5|n	2460
+IT2a|b2|Timm|fit K=20|0.5|F	0.142612
+IT2a|b2|Timm|fit K=20|0.5|lo	0.106406
+IT2a|b2|Timm|fit K=20|0.5|hi	0.185654
+IT2a|b2|Timm|fit K=20|0.5|pen|n	2460
+IT2a|b2|Timm|fit K=20|0.5|pen|F	0.107736
+IT2a|b2|Timm|fit K=20|0.5|pen|lo	0.079019
+IT2a|b2|Timm|fit K=20|0.5|pen|hi	0.137927
+IT2a|b2|Timm|fit K=20|1.0|n	2461
+IT2a|b2|Timm|fit K=20|1.0|F	0.127137
+IT2a|b2|Timm|fit K=20|1.0|lo	0.101880
+IT2a|b2|Timm|fit K=20|1.0|hi	0.156295
+IT2a|b2|Timm|fit K=20|1.0|pen|n	2461
+IT2a|b2|Timm|fit K=20|1.0|pen|F	0.097944
+IT2a|b2|Timm|fit K=20|1.0|pen|lo	0.079288
+IT2a|b2|Timm|fit K=20|1.0|pen|hi	0.118120
+IT2a|b2|Latin|greedy|0.0|n	2420
+IT2a|b2|Latin|greedy|0.0|F	0.197673
+IT2a|b2|Latin|greedy|0.0|lo	0.166355
+IT2a|b2|Latin|greedy|0.0|hi	0.233655
+IT2a|b2|Latin|greedy|0.0|pen|n	2420
+IT2a|b2|Latin|greedy|0.0|pen|F	0.155420
+IT2a|b2|Latin|greedy|0.0|pen|lo	0.127452
+IT2a|b2|Latin|greedy|0.0|pen|hi	0.183896
+IT2a|b2|Latin|greedy|0.5|n	2440
+IT2a|b2|Latin|greedy|0.5|F	0.178422
+IT2a|b2|Latin|greedy|0.5|lo	0.152925
+IT2a|b2|Latin|greedy|0.5|hi	0.207137
+IT2a|b2|Latin|greedy|0.5|pen|n	2440
+IT2a|b2|Latin|greedy|0.5|pen|F	0.146858
+IT2a|b2|Latin|greedy|0.5|pen|lo	0.120249
+IT2a|b2|Latin|greedy|0.5|pen|hi	0.176133
+IT2a|b2|Latin|greedy|1.0|n	2446
+IT2a|b2|Latin|greedy|1.0|F	0.162604
+IT2a|b2|Latin|greedy|1.0|lo	0.131663
+IT2a|b2|Latin|greedy|1.0|hi	0.191343
+IT2a|b2|Latin|greedy|1.0|pen|n	2446
+IT2a|b2|Latin|greedy|1.0|pen|F	0.155078
+IT2a|b2|Latin|greedy|1.0|pen|lo	0.132919
+IT2a|b2|Latin|greedy|1.0|pen|hi	0.177160
+IT2a|b2|Latin|threshold|0.0|n	2428
+IT2a|b2|Latin|threshold|0.0|F	0.082127
+IT2a|b2|Latin|threshold|0.0|lo	0.065881
+IT2a|b2|Latin|threshold|0.0|hi	0.099122
+IT2a|b2|Latin|threshold|0.0|pen|n	2428
+IT2a|b2|Latin|threshold|0.0|pen|F	0.120189
+IT2a|b2|Latin|threshold|0.0|pen|lo	0.104255
+IT2a|b2|Latin|threshold|0.0|pen|hi	0.136357
+IT2a|b2|Latin|threshold|0.5|n	2445
+IT2a|b2|Latin|threshold|0.5|F	0.086504
+IT2a|b2|Latin|threshold|0.5|lo	0.066892
+IT2a|b2|Latin|threshold|0.5|hi	0.108318
+IT2a|b2|Latin|threshold|0.5|pen|n	2445
+IT2a|b2|Latin|threshold|0.5|pen|F	0.124464
+IT2a|b2|Latin|threshold|0.5|pen|lo	0.106814
+IT2a|b2|Latin|threshold|0.5|pen|hi	0.144514
+IT2a|b2|Latin|threshold|1.0|n	2441
+IT2a|b2|Latin|threshold|1.0|F	0.078176
+IT2a|b2|Latin|threshold|1.0|lo	0.061100
+IT2a|b2|Latin|threshold|1.0|hi	0.096526
+IT2a|b2|Latin|threshold|1.0|pen|n	2441
+IT2a|b2|Latin|threshold|1.0|pen|F	0.122624
+IT2a|b2|Latin|threshold|1.0|pen|lo	0.105566
+IT2a|b2|Latin|threshold|1.0|pen|hi	0.140973
+IT2a|b2|Latin|fit|0.0|n	2449
+IT2a|b2|Latin|fit|0.0|F	0.248334
+IT2a|b2|Latin|fit|0.0|lo	0.200625
+IT2a|b2|Latin|fit|0.0|hi	0.306868
+IT2a|b2|Latin|fit|0.0|pen|n	2449
+IT2a|b2|Latin|fit|0.0|pen|F	0.202754
+IT2a|b2|Latin|fit|0.0|pen|lo	0.160077
+IT2a|b2|Latin|fit|0.0|pen|hi	0.250162
+IT2a|b2|Latin|fit|0.5|n	2456
+IT2a|b2|Latin|fit|0.5|F	0.228990
+IT2a|b2|Latin|fit|0.5|lo	0.183422
+IT2a|b2|Latin|fit|0.5|hi	0.277331
+IT2a|b2|Latin|fit|0.5|pen|n	2456
+IT2a|b2|Latin|fit|0.5|pen|F	0.169089
+IT2a|b2|Latin|fit|0.5|pen|lo	0.136447
+IT2a|b2|Latin|fit|0.5|pen|hi	0.206011
+IT2a|b2|Latin|fit|1.0|n	2460
+IT2a|b2|Latin|fit|1.0|F	0.199741
+IT2a|b2|Latin|fit|1.0|lo	0.162306
+IT2a|b2|Latin|fit|1.0|hi	0.238924
+IT2a|b2|Latin|fit|1.0|pen|n	2460
+IT2a|b2|Latin|fit|1.0|pen|F	0.175354
+IT2a|b2|Latin|fit|1.0|pen|lo	0.149245
+IT2a|b2|Latin|fit|1.0|pen|hi	0.205530
+IT2a|b2|Latin|fit K=20|0.0|n	2455
+IT2a|b2|Latin|fit K=20|0.0|F	0.257097
+IT2a|b2|Latin|fit K=20|0.0|lo	0.200322
+IT2a|b2|Latin|fit K=20|0.0|hi	0.324520
+IT2a|b2|Latin|fit K=20|0.0|pen|n	2455
+IT2a|b2|Latin|fit K=20|0.0|pen|F	0.208610
+IT2a|b2|Latin|fit K=20|0.0|pen|lo	0.173276
+IT2a|b2|Latin|fit K=20|0.0|pen|hi	0.248476
+IT2a|b2|Latin|fit K=20|0.5|n	2458
+IT2a|b2|Latin|fit K=20|0.5|F	0.247019
+IT2a|b2|Latin|fit K=20|0.5|lo	0.196916
+IT2a|b2|Latin|fit K=20|0.5|hi	0.304661
+IT2a|b2|Latin|fit K=20|0.5|pen|n	2458
+IT2a|b2|Latin|fit K=20|0.5|pen|F	0.197998
+IT2a|b2|Latin|fit K=20|0.5|pen|lo	0.158018
+IT2a|b2|Latin|fit K=20|0.5|pen|hi	0.243698
+IT2a|b2|Latin|fit K=20|1.0|n	2463
+IT2a|b2|Latin|fit K=20|1.0|F	0.211720
+IT2a|b2|Latin|fit K=20|1.0|lo	0.165719
+IT2a|b2|Latin|fit K=20|1.0|hi	0.255673
+IT2a|b2|Latin|fit K=20|1.0|pen|n	2463
+IT2a|b2|Latin|fit K=20|1.0|pen|F	0.203498
+IT2a|b2|Latin|fit K=20|1.0|pen|lo	0.177538
+IT2a|b2|Latin|fit K=20|1.0|pen|hi	0.232031
+own|Timm own|n	1189
+own|Timm own|F	0.018311
+own|Timm own|lo	0.010828
+own|Timm own|hi	0.025408
+own|Timm own|short	-13.580716
+own|gibberish|n	1494
+own|gibberish|F	0.018509
+own|gibberish|lo	0.008706
+own|gibberish|hi	0.107777
+own|gibberish|short	11.025024
+call	supported
