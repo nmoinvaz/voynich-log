@@ -74,7 +74,7 @@ def score(lines, seed=SHUFFLE):
 
 def median_of(values):
     """Median G and removed; G is undefined if any value's G is."""
-    keys = ("removed", "types", "one", "link")
+    keys = ("removed", "types", "one", "link", "after")
     m = {k: statistics.median(v[k] for v in values) for k in keys}
     m["G"] = None if any(v["G"] is None for v in values) else statistics.median(v["G"] for v in values)
     return m
@@ -152,7 +152,7 @@ def self_test():
     assert s["tokens"] == 1000 and s["types"] == 4 and s["removed"] == 0 and s["G"] == 1 and s["one"] == 0
     assert score([[("a",), ("b",)]] * 3)["G"] is None
     assert take([["a"] * 9] * 2000)[-1] == ["a"] * 2
-    m = dict(G=1.926, removed=.632, types=3228, one=.6976, link=.0817)
+    m = dict(G=1.926, removed=.632, types=3228, one=.6976, link=.0817, after=.16)
     assert matches(m, "A") and matches({**m, "G": 1.4445}, "A") and matches({**m, "G": 2.4075}, "A")
     assert not matches({**m, "G": 2.408}, "A") and not matches({**m, "removed": .531}, "A") and not matches({**m, "G": None}, "A")
     assert matches({**m, "G": 1.23075, "removed": .5}, "B") and not matches({**m, "G": 2.067}, "B")
