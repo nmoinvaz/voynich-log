@@ -1,0 +1,28 @@
+# T1776 scores
+
+Verdict under the plan: **supported**.
+
+Languages with a G: 77 of 77. Undefined (link before at or below 0): none. Median G 0.8380; 95th percentile 1.0031.
+
+## Deciding: IT2a
+
+| Section | G | Above 1.3 | Above the 95th percentile | At or below the median | Languages at or above it |
+|---|---:|---|---|---|---:|
+| IT A | 1.9261 | yes | yes | no | 0 of 77 |
+| IT B | 1.6408 | yes | yes | no | 0 of 77 |
+
+## Voynich and the seen languages
+
+| Text | Tokens | Types before | Types after | One-off after | Link before | Link after | G |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ZL A | 11000 | 3169 | 1175 | 59.1% | 0.0958 | 0.1628 | 1.6993 |
+| ZL B | 11000 | 2529 | 1036 | 61.8% | 0.1677 | 0.2505 | 1.4934 |
+| IT A | 11000 | 3228 | 1189 | 61.0% | 0.0789 | 0.1519 | 1.9261 |
+| IT B | 11000 | 2593 | 1036 | 58.8% | 0.1584 | 0.2598 | 1.6408 |
+| Italian | 11000 | 1936 | 1432 | 52.4% | 0.7304 | 0.5712 | 0.7820 |
+
+## IT2a G by shuffle seed (not deciding)
+
+| Section | 1776 | 1777 | 1778 | 1779 | 1780 |
+|---|---:|---:|---:|---:|---:|
+| IT A | 1.9261 | 2.0151 | 1.9232 | 1.8650 | 1.9618 |

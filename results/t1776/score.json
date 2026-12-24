@@ -1,0 +1,846 @@
+{
+ "verdict": "supported",
+ "median": 0.8380116166528649,
+ "p95": 1.003141279273755,
+ "undefined": [],
+ "voynich": {
+  "ZL A": {
+   "tokens": 11000,
+   "types_before": 3169,
+   "types_after": 1175,
+   "one_off_before": 0.6888608393815083,
+   "one_off_after": 0.5914893617021276,
+   "before": 0.09581433585895471,
+   "after": 0.16281335041840972,
+   "G": 1.6992587691478878
+  },
+  "ZL B": {
+   "tokens": 11000,
+   "types_before": 2529,
+   "types_after": 1036,
+   "one_off_before": 0.6836694345591142,
+   "one_off_after": 0.6177606177606177,
+   "before": 0.16772668481829012,
+   "after": 0.25049099657354645,
+   "G": 1.4934474907491353
+  },
+  "IT A": {
+   "tokens": 11000,
+   "types_before": 3228,
+   "types_after": 1189,
+   "one_off_before": 0.6976456009913259,
+   "one_off_after": 0.6097560975609756,
+   "before": 0.07888471910731631,
+   "after": 0.15193988452688156,
+   "G": 1.9261003429597001
+  },
+  "IT B": {
+   "tokens": 11000,
+   "types_before": 2593,
+   "types_after": 1036,
+   "one_off_before": 0.6787504820671038,
+   "one_off_after": 0.5878378378378378,
+   "before": 0.1583565510597591,
+   "after": 0.2598288443472945,
+   "G": 1.6407836784045815
+  }
+ },
+ "italian": {
+  "tokens": 11000,
+  "types_before": 1936,
+  "types_after": 1432,
+  "one_off_before": 0.5449380165289256,
+  "one_off_after": 0.5244413407821229,
+  "before": 0.7304349368523475,
+  "after": 0.5712307814811792,
+  "G": 0.782041976172136
+ },
+ "spread": {
+  "IT A": [
+   1.9261003429597001,
+   2.015064642488564,
+   1.9232376976238088,
+   1.8649542479410948,
+   1.9617847950591527
+  ],
+  "IT B": [
+   1.6407836784045815,
+   1.5649319889010582,
+   1.6200132990861364,
+   1.6337101319314014,
+   1.6318576378489904
+  ]
+ },
+ "languages": {
+  "Achuar-NT": {
+   "tokens": 11000,
+   "types_before": 3180,
+   "types_after": 2810,
+   "one_off_before": 0.6411949685534591,
+   "one_off_after": 0.6241992882562277,
+   "before": 0.5913894477314408,
+   "after": 0.5661336288669068,
+   "G": 0.9572940995795328
+  },
+  "Afrikaans": {
+   "tokens": 11000,
+   "types_before": 1199,
+   "types_after": 844,
+   "one_off_before": 0.4628857381150959,
+   "one_off_after": 0.476303317535545,
+   "before": 0.8195457223346803,
+   "after": 0.3985275093217189,
+   "G": 0.4862785546441679
+  },
+  "Aguaruna-NT": {
+   "tokens": 11000,
+   "types_before": 3974,
+   "types_after": 3412,
+   "one_off_before": 0.6937594363361852,
+   "one_off_after": 0.6708675263774913,
+   "before": 0.37391738626513327,
+   "after": 0.3719743657622363,
+   "G": 0.9948036101709397
+  },
+  "Akawaio-NT": {
+   "tokens": 11000,
+   "types_before": 1226,
+   "types_after": 790,
+   "one_off_before": 0.45106035889070145,
+   "one_off_after": 0.43291139240506327,
+   "before": 1.2265736675288106,
+   "after": 0.882332483035174,
+   "G": 0.7193473220510411
+  },
+  "Albanian": {
+   "tokens": 11000,
+   "types_before": 2093,
+   "types_after": 1564,
+   "one_off_before": 0.5542283803153368,
+   "one_off_after": 0.5300511508951407,
+   "before": 0.5920210447666285,
+   "after": 0.47388275083791775,
+   "G": 0.8004491648176455
+  },
+  "Arabic": {
+   "tokens": 11000,
+   "types_before": 3439,
+   "types_after": 2014,
+   "one_off_before": 0.6135504507124164,
+   "one_off_after": 0.5536246276067527,
+   "before": 0.43946621761503124,
+   "after": 0.40736621577086574,
+   "G": 0.9269568386430903
+  },
+  "Armenian-PART": {
+   "tokens": 11000,
+   "types_before": 2833,
+   "types_after": 2100,
+   "one_off_before": 0.5912460289445817,
+   "one_off_after": 0.5419047619047619,
+   "before": 0.49576719264680236,
+   "after": 0.46027631587812845,
+   "G": 0.9284122118303246
+  },
+  "Ashaninka-NT": {
+   "tokens": 11000,
+   "types_before": 3686,
+   "types_after": 3442,
+   "one_off_before": 0.7032013022246337,
+   "one_off_after": 0.684485764090645,
+   "before": 0.3499647711021687,
+   "after": 0.3192618394982638,
+   "G": 0.91226850774948
+  },
+  "Aukan-NT": {
+   "tokens": 11000,
+   "types_before": 659,
+   "types_after": 408,
+   "one_off_before": 0.2503793626707132,
+   "one_off_after": 0.23284313725490197,
+   "before": 0.9090733776287503,
+   "after": 0.6790930359960272,
+   "G": 0.7470167455210166
+  },
+  "Barasana-NT": {
+   "tokens": 11000,
+   "types_before": 2369,
+   "types_after": 2043,
+   "one_off_before": 0.63064584212748,
+   "one_off_after": 0.6304454233969653,
+   "before": 0.8295574650125763,
+   "after": 0.7590106807635753,
+   "G": 0.9149585324412317
+  },
+  "Basque-NT": {
+   "tokens": 11000,
+   "types_before": 3040,
+   "types_after": 2621,
+   "one_off_before": 0.5763157894736842,
+   "one_off_after": 0.5551316291491797,
+   "before": 0.4192528042372947,
+   "after": 0.4217137607765178,
+   "G": 1.0058698630381258
+  },
+  "Bulgarian": {
+   "tokens": 11000,
+   "types_before": 2145,
+   "types_after": 1724,
+   "one_off_before": 0.5594405594405595,
+   "one_off_after": 0.5342227378190255,
+   "before": 0.5460024527159932,
+   "after": 0.5027572205432769,
+   "G": 0.9207966338656529
+  },
+  "Cabecar-NT": {
+   "tokens": 11000,
+   "types_before": 1615,
+   "types_after": 1181,
+   "one_off_before": 0.530030959752322,
+   "one_off_after": 0.5004233700254022,
+   "before": 0.7735421595133039,
+   "after": 0.6659150582761524,
+   "G": 0.8608645955317185
+  },
+  "Camsa-NT": {
+   "tokens": 11000,
+   "types_before": 2841,
+   "types_after": 2722,
+   "one_off_before": 0.6596268919394579,
+   "one_off_after": 0.6524614254224834,
+   "before": 0.5854229523967414,
+   "after": 0.5598808041498451,
+   "G": 0.9563697525996788
+  },
+  "Cebuano": {
+   "tokens": 11000,
+   "types_before": 1303,
+   "types_after": 1081,
+   "one_off_before": 0.5402916346891788,
+   "one_off_after": 0.5208140610545791,
+   "before": 0.8932473122400455,
+   "after": 0.7079498567780265,
+   "G": 0.7925575001201645
+  },
+  "Chamorro-PART": {
+   "tokens": 11000,
+   "types_before": 2310,
+   "types_after": 2073,
+   "one_off_before": 0.6519480519480519,
+   "one_off_after": 0.6401350699469368,
+   "before": 0.27977026476243605,
+   "after": 0.14828457583670973,
+   "G": 0.5300226454109553
+  },
+  "Creole": {
+   "tokens": 11000,
+   "types_before": 939,
+   "types_after": 620,
+   "one_off_before": 0.4249201277955272,
+   "one_off_after": 0.38870967741935486,
+   "before": 1.039199395494565,
+   "after": 0.7069789386892376,
+   "G": 0.6803111527531052
+  },
+  "Croatian": {
+   "tokens": 11000,
+   "types_before": 2861,
+   "types_after": 2000,
+   "one_off_before": 0.6025865082139112,
+   "one_off_after": 0.5685,
+   "before": 0.41979711561897126,
+   "after": 0.42082945269894534,
+   "G": 1.0024591333326622
+  },
+  "Czech": {
+   "tokens": 11000,
+   "types_before": 2486,
+   "types_after": 1799,
+   "one_off_before": 0.5627514078841512,
+   "one_off_after": 0.5441912173429683,
+   "before": 0.4531347253412017,
+   "after": 0.38561520016190265,
+   "G": 0.8509945907843233
+  },
+  "Danish": {
+   "tokens": 11000,
+   "types_before": 1743,
+   "types_after": 1231,
+   "one_off_before": 0.5140562248995983,
+   "one_off_after": 0.50446791226645,
+   "before": 0.6550328681864777,
+   "after": 0.4238570128029071,
+   "G": 0.6470774725799585
+  },
+  "Dinka-NT": {
+   "tokens": 11000,
+   "types_before": 1496,
+   "types_after": 734,
+   "one_off_before": 0.45187165775401067,
+   "one_off_after": 0.42370572207084467,
+   "before": 0.6245976029400433,
+   "after": 0.34222587916883795,
+   "G": 0.547914173153958
+  },
+  "Dutch": {
+   "tokens": 11000,
+   "types_before": 1889,
+   "types_after": 1386,
+   "one_off_before": 0.5500264690312334,
+   "one_off_after": 0.5627705627705628,
+   "before": 0.5101925789698791,
+   "after": 0.2289117375593106,
+   "G": 0.44867712114022174
+  },
+  "English": {
+   "tokens": 11000,
+   "types_before": 1212,
+   "types_after": 841,
+   "one_off_before": 0.4381188118811881,
+   "one_off_after": 0.441141498216409,
+   "before": 0.8956428309683733,
+   "after": 0.6354785845238693,
+   "G": 0.7095223258101523
+  },
+  "Esperanto": {
+   "tokens": 11000,
+   "types_before": 1656,
+   "types_after": 1322,
+   "one_off_before": 0.5211352657004831,
+   "one_off_after": 0.5204236006051437,
+   "before": 0.803386794451165,
+   "after": 0.6731116515542119,
+   "G": 0.8378425637603979
+  },
+  "Estonian-PART": {
+   "tokens": 11000,
+   "types_before": 2510,
+   "types_after": 1810,
+   "one_off_before": 0.5597609561752988,
+   "one_off_after": 0.5397790055248619,
+   "before": 0.5391833599691962,
+   "after": 0.48155099823163194,
+   "G": 0.8931117574903334
+  },
+  "Ewe-NT": {
+   "tokens": 11000,
+   "types_before": 1880,
+   "types_after": 1222,
+   "one_off_before": 0.5127659574468085,
+   "one_off_after": 0.47381342062193127,
+   "before": 0.5708931768245655,
+   "after": 0.5059913906723472,
+   "G": 0.8863153584822708
+  },
+  "Farsi": {
+   "tokens": 11000,
+   "types_before": 2074,
+   "types_after": 1286,
+   "one_off_before": 0.5617164898746384,
+   "one_off_after": 0.5536547433903577,
+   "before": 0.6128641192719346,
+   "after": 0.40693545540616194,
+   "G": 0.6639896881050726
+  },
+  "Finnish": {
+   "tokens": 11000,
+   "types_before": 2982,
+   "types_after": 2369,
+   "one_off_before": 0.5985915492957746,
+   "one_off_after": 0.5723934149430139,
+   "before": 0.4883973346877539,
+   "after": 0.4526522989995252,
+   "G": 0.9268115668340379
+  },
+  "French": {
+   "tokens": 11000,
+   "types_before": 1542,
+   "types_after": 1155,
+   "one_off_before": 0.5136186770428015,
+   "one_off_after": 0.5038961038961038,
+   "before": 0.9914182851768567,
+   "after": 0.7671001407337634,
+   "G": 0.7737401581179454
+  },
+  "Galela-NT": {
+   "tokens": 11000,
+   "types_before": 1676,
+   "types_after": 1366,
+   "one_off_before": 0.545346062052506,
+   "one_off_after": 0.5021961932650073,
+   "before": 0.7810240514774085,
+   "after": 0.6911185038052743,
+   "G": 0.8848876068514584
+  },
+  "German": {
+   "tokens": 11000,
+   "types_before": 1708,
+   "types_after": 1253,
+   "one_off_before": 0.49004683840749413,
+   "one_off_after": 0.5067837190742218,
+   "before": 0.660815604119489,
+   "after": 0.4381212573813653,
+   "G": 0.6630007745733316
+  },
+  "Greek": {
+   "tokens": 11000,
+   "types_before": 1928,
+   "types_after": 1589,
+   "one_off_before": 0.5518672199170125,
+   "one_off_after": 0.5431088735053493,
+   "before": 0.9522971445346897,
+   "after": 0.694184761151031,
+   "G": 0.7289581462414473
+  },
+  "Hebrew": {
+   "tokens": 11000,
+   "types_before": 3076,
+   "types_after": 1317,
+   "one_off_before": 0.6011053315994799,
+   "one_off_after": 0.4905087319665907,
+   "before": 0.46312887264330893,
+   "after": 0.4083056893059749,
+   "G": 0.8816243456720143
+  },
+  "Hungarian": {
+   "tokens": 11000,
+   "types_before": 2914,
+   "types_after": 2371,
+   "one_off_before": 0.6352093342484557,
+   "one_off_after": 0.6098692534795445,
+   "before": 0.4615441224131729,
+   "after": 0.41190102328095435,
+   "G": 0.8924412711125845
+  },
+  "Icelandic": {
+   "tokens": 11000,
+   "types_before": 2137,
+   "types_after": 1431,
+   "one_off_before": 0.5287786616752457,
+   "one_off_after": 0.5108315863032844,
+   "before": 0.4803597418013297,
+   "after": 0.3480302819577399,
+   "G": 0.7245200870760742
+  },
+  "Indonesian": {
+   "tokens": 11000,
+   "types_before": 1716,
+   "types_after": 1433,
+   "one_off_before": 0.4696969696969697,
+   "one_off_after": 0.4612700628053036,
+   "before": 0.7438439011787423,
+   "after": 0.6964111145803398,
+   "G": 0.9362328755761289
+  },
+  "Jakalteko-NT": {
+   "tokens": 11000,
+   "types_before": 1811,
+   "types_after": 1584,
+   "one_off_before": 0.556046383213694,
+   "one_off_after": 0.5580808080808081,
+   "before": 0.9289159702582235,
+   "after": 0.5913600547757185,
+   "G": 0.6366130777268584
+  },
+  "Kabyle-NT": {
+   "tokens": 11000,
+   "types_before": 2194,
+   "types_after": 1470,
+   "one_off_before": 0.5597082953509571,
+   "one_off_after": 0.47210884353741495,
+   "before": 0.6643784366169845,
+   "after": 0.529543360879293,
+   "G": 0.7970507946882325
+  },
+  "Latvian-NT": {
+   "tokens": 11000,
+   "types_before": 2800,
+   "types_after": 2059,
+   "one_off_before": 0.6071428571428571,
+   "one_off_after": 0.5798931520155415,
+   "before": 0.41310452765791617,
+   "after": 0.33371649147940285,
+   "G": 0.8078257901732488
+  },
+  "Lithuanian": {
+   "tokens": 11000,
+   "types_before": 2897,
+   "types_after": 2355,
+   "one_off_before": 0.5819813600276148,
+   "one_off_after": 0.5664543524416136,
+   "before": 0.397345599296556,
+   "after": 0.34442105829124703,
+   "G": 0.8668047636641645
+  },
+  "Lukpa-NT": {
+   "tokens": 11000,
+   "types_before": 1346,
+   "types_after": 792,
+   "one_off_before": 0.4294205052005943,
+   "one_off_after": 0.3434343434343434,
+   "before": 0.6709475930252187,
+   "after": 0.6267224653802028,
+   "G": 0.9340855707587976
+  },
+  "Malagasy": {
+   "tokens": 11000,
+   "types_before": 1508,
+   "types_after": 1179,
+   "one_off_before": 0.5225464190981433,
+   "one_off_after": 0.4817642069550466,
+   "before": 1.0102778226922347,
+   "after": 0.8574523434985495,
+   "G": 0.8487292547049793
+  },
+  "Manx-PART": {
+   "tokens": 11000,
+   "types_before": 1474,
+   "types_after": 981,
+   "one_off_before": 0.4369063772048847,
+   "one_off_after": 0.4169215086646279,
+   "before": 0.7965441988546553,
+   "after": 0.5608605880606956,
+   "G": 0.7041173469936165
+  },
+  "Maori": {
+   "tokens": 11000,
+   "types_before": 837,
+   "types_after": 598,
+   "one_off_before": 0.43130227001194743,
+   "one_off_after": 0.4397993311036789,
+   "before": 1.121670530283298,
+   "after": 0.8208714717428491,
+   "G": 0.7318294005063352
+  },
+  "Nahuatl-NT": {
+   "tokens": 11000,
+   "types_before": 2266,
+   "types_after": 2120,
+   "one_off_before": 0.616504854368932,
+   "one_off_after": 0.6108490566037735,
+   "before": 0.615972863560355,
+   "after": 0.577252347547625,
+   "G": 0.9371392502765084
+  },
+  "Norwegian": {
+   "tokens": 11000,
+   "types_before": 1487,
+   "types_after": 962,
+   "one_off_before": 0.4586415601882986,
+   "one_off_after": 0.4365904365904366,
+   "before": 0.6784362219609914,
+   "after": 0.3854210213396785,
+   "G": 0.5681020689397085
+  },
+  "Paite": {
+   "tokens": 11000,
+   "types_before": 1749,
+   "types_after": 1170,
+   "one_off_before": 0.5220125786163522,
+   "one_off_after": 0.5418803418803418,
+   "before": 0.7122266048862063,
+   "after": 0.4721017102197984,
+   "G": 0.6628532365695985
+  },
+  "Polish": {
+   "tokens": 11000,
+   "types_before": 2508,
+   "types_after": 1927,
+   "one_off_before": 0.569377990430622,
+   "one_off_after": 0.5433316035288013,
+   "before": 0.4713224421017692,
+   "after": 0.32304225934424746,
+   "G": 0.6853954543384448
+  },
+  "Portuguese": {
+   "tokens": 11000,
+   "types_before": 1721,
+   "types_after": 1313,
+   "one_off_before": 0.515979081929111,
+   "one_off_after": 0.5019040365575019,
+   "before": 0.7145234806200333,
+   "after": 0.495373221766493,
+   "G": 0.6932917324657113
+  },
+  "Potawatomi-PART": {
+   "tokens": 11000,
+   "types_before": 3145,
+   "types_after": 2424,
+   "one_off_before": 0.7128775834658188,
+   "one_off_after": 0.709983498349835,
+   "before": 0.510988384701065,
+   "after": 0.41188208029559803,
+   "G": 0.8060497902247906
+  },
+  "Q'eqchi'": {
+   "tokens": 11000,
+   "types_before": 1298,
+   "types_after": 1077,
+   "one_off_before": 0.4714946070878274,
+   "one_off_after": 0.47818012999071496,
+   "before": 1.092744841706223,
+   "after": 0.7899738416106765,
+   "G": 0.7229261685437958
+  },
+  "Quichua-NT": {
+   "tokens": 11000,
+   "types_before": 3208,
+   "types_after": 2957,
+   "one_off_before": 0.6115960099750624,
+   "one_off_after": 0.6033141697666554,
+   "before": 0.44020420161867424,
+   "after": 0.431784240154208,
+   "G": 0.9808726008668132
+  },
+  "Romani-NT": {
+   "tokens": 11000,
+   "types_before": 1765,
+   "types_after": 1308,
+   "one_off_before": 0.5019830028328612,
+   "one_off_after": 0.4877675840978593,
+   "before": 0.6368684574048764,
+   "after": 0.49825179242157214,
+   "G": 0.7823464745794727
+  },
+  "Romanian": {
+   "tokens": 11000,
+   "types_before": 1688,
+   "types_after": 1261,
+   "one_off_before": 0.48933649289099523,
+   "one_off_after": 0.46788263283108644,
+   "before": 0.8766845331539672,
+   "after": 0.6725569151127075,
+   "G": 0.7671595536117325
+  },
+  "Russian": {
+   "tokens": 11000,
+   "types_before": 2673,
+   "types_after": 1969,
+   "one_off_before": 0.5824915824915825,
+   "one_off_after": 0.579989842559675,
+   "before": 0.44408092560478085,
+   "after": 0.4200040165719745,
+   "G": 0.9457826093295569
+  },
+  "Serbian": {
+   "tokens": 11000,
+   "types_before": 2357,
+   "types_after": 1602,
+   "one_off_before": 0.546457361052185,
+   "one_off_after": 0.519350811485643,
+   "before": 0.4401993941479603,
+   "after": 0.41697319967330415,
+   "G": 0.9472371048587829
+  },
+  "Shona": {
+   "tokens": 11000,
+   "types_before": 3515,
+   "types_after": 2880,
+   "one_off_before": 0.642674253200569,
+   "one_off_after": 0.6225694444444444,
+   "before": 0.556770914581814,
+   "after": 0.5688675809967627,
+   "G": 1.021726469716965
+  },
+  "Shuar-NT": {
+   "tokens": 11000,
+   "types_before": 3675,
+   "types_after": 3218,
+   "one_off_before": 0.6917006802721088,
+   "one_off_after": 0.6737103791174642,
+   "before": 0.3987933770309109,
+   "after": 0.387443519949894,
+   "G": 0.9715395045787404
+  },
+  "Slovak": {
+   "tokens": 11000,
+   "types_before": 2478,
+   "types_after": 1779,
+   "one_off_before": 0.5637610976594027,
+   "one_off_after": 0.5289488476672288,
+   "before": 0.48507427293399896,
+   "after": 0.4362734336968117,
+   "G": 0.8993951195514603
+  },
+  "Slovene": {
+   "tokens": 11000,
+   "types_before": 2439,
+   "types_after": 1688,
+   "one_off_before": 0.5522755227552275,
+   "one_off_after": 0.533175355450237,
+   "before": 0.46685022320664427,
+   "after": 0.43018957096613075,
+   "G": 0.9214723471937032
+  },
+  "Somali": {
+   "tokens": 11000,
+   "types_before": 2277,
+   "types_after": 1577,
+   "one_off_before": 0.5234958278436539,
+   "one_off_after": 0.48573240329740014,
+   "before": 0.6821724705171661,
+   "after": 0.6177255028108037,
+   "G": 0.9055268711481363
+  },
+  "Spanish": {
+   "tokens": 11000,
+   "types_before": 1731,
+   "types_after": 1378,
+   "one_off_before": 0.5563258232235702,
+   "one_off_after": 0.5384615384615384,
+   "before": 0.8297666008693834,
+   "after": 0.64781405995299,
+   "G": 0.7807184083744109
+  },
+  "Swahili-NT": {
+   "tokens": 11000,
+   "types_before": 2901,
+   "types_after": 2482,
+   "one_off_before": 0.6073767666321958,
+   "one_off_after": 0.6107977437550363,
+   "before": 0.4719818227702701,
+   "after": 0.4579939449535919,
+   "G": 0.9703635243099465
+  },
+  "Swedish": {
+   "tokens": 11000,
+   "types_before": 1682,
+   "types_after": 1160,
+   "one_off_before": 0.504756242568371,
+   "one_off_after": 0.496551724137931,
+   "before": 0.6765560659255687,
+   "after": 0.4294082672384416,
+   "G": 0.6346972392465149
+  },
+  "Syriac-NT": {
+   "tokens": 11000,
+   "types_before": 3427,
+   "types_after": 1912,
+   "one_off_before": 0.6285380799533119,
+   "one_off_after": 0.5428870292887029,
+   "before": 0.4233628184545264,
+   "after": 0.3621532379244705,
+   "G": 0.8554205096387546
+  },
+  "Tachelhit-NT": {
+   "tokens": 11000,
+   "types_before": 1923,
+   "types_after": 1125,
+   "one_off_before": 0.4877795111804472,
+   "one_off_after": 0.40444444444444444,
+   "before": 0.6500478540019357,
+   "after": 0.4418707534387978,
+   "G": 0.6797511148117443
+  },
+  "Tagalog": {
+   "tokens": 11000,
+   "types_before": 1429,
+   "types_after": 1189,
+   "one_off_before": 0.5535339398180545,
+   "one_off_after": 0.5365853658536586,
+   "before": 0.8752077744894096,
+   "after": 0.7787106243596602,
+   "G": 0.8897437237848519
+  },
+  "Tuareg-PART": {
+   "tokens": 11000,
+   "types_before": 1989,
+   "types_after": 1465,
+   "one_off_before": 0.5610859728506787,
+   "one_off_after": 0.5385665529010238,
+   "before": 0.7409585075248657,
+   "after": 0.565284073406374,
+   "G": 0.7629092151120267
+  },
+  "Turkish": {
+   "tokens": 11000,
+   "types_before": 3678,
+   "types_after": 3044,
+   "one_off_before": 0.6139206090266449,
+   "one_off_after": 0.5932982917214192,
+   "before": 0.3841301648602098,
+   "after": 0.38466454154304675,
+   "G": 1.001391134390686
+  },
+  "Ukranian-NT": {
+   "tokens": 11000,
+   "types_before": 2954,
+   "types_after": 2224,
+   "one_off_before": 0.6310088016249153,
+   "one_off_after": 0.6065647482014388,
+   "before": 0.4297278924548822,
+   "after": 0.3601169658769443,
+   "G": 0.8380116166528649
+  },
+  "Uma-NT": {
+   "tokens": 11000,
+   "types_before": 1402,
+   "types_after": 1012,
+   "one_off_before": 0.4550641940085592,
+   "one_off_after": 0.44367588932806323,
+   "before": 0.9502119059855305,
+   "after": 0.7769770208946065,
+   "G": 0.8176881556632885
+  },
+  "Vietnamese": {
+   "tokens": 11000,
+   "types_before": 641,
+   "types_after": 137,
+   "one_off_before": 0.20748829953198128,
+   "one_off_after": 0.08759124087591241,
+   "before": 1.2357145037396746,
+   "after": 0.5029745862034027,
+   "G": 0.4070313852279291
+  },
+  "Wolaytta-NT": {
+   "tokens": 11000,
+   "types_before": 3229,
+   "types_after": 2311,
+   "one_off_before": 0.6181480334468876,
+   "one_off_after": 0.5655560363479013,
+   "before": 0.6504176908803894,
+   "after": 0.643359663952551,
+   "G": 0.9891484702418152
+  },
+  "Wolof-NT": {
+   "tokens": 11000,
+   "types_before": 1546,
+   "types_after": 702,
+   "one_off_before": 0.4346701164294955,
+   "one_off_after": 0.3945868945868946,
+   "before": 0.7224874121914935,
+   "after": 0.5006700883603843,
+   "G": 0.6929810539421314
+  },
+  "Xhosa": {
+   "tokens": 11000,
+   "types_before": 4002,
+   "types_after": 3310,
+   "one_off_before": 0.6559220389805097,
+   "one_off_after": 0.6283987915407855,
+   "before": 0.45849466066337285,
+   "after": 0.48474541810956495,
+   "G": 1.0572542271445673
+  },
+  "Zarma": {
+   "tokens": 11000,
+   "types_before": 1026,
+   "types_after": 599,
+   "one_off_before": 0.4093567251461988,
+   "one_off_after": 0.38564273789649417,
+   "before": 0.9875800746751056,
+   "after": 0.7094336950606979,
+   "G": 0.7183556181954032
+  },
+  "Zulu-NT": {
+   "tokens": 11000,
+   "types_before": 4527,
+   "types_after": 3855,
+   "one_off_before": 0.6998011928429424,
+   "one_off_after": 0.669260700389105,
+   "before": 0.3898880808554974,
+   "after": 0.41470468250666226,
+   "G": 1.0636505778702234
+  }
+ }
+}
