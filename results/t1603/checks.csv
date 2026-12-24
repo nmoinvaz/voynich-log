@@ -1,0 +1,24 @@
+name,T103,recount,tolerance,deciding,pass,source
+Latin words rho,0.09,0.0893,exact at printed digits,yes,yes,results/t101_104.md:23
+Latin words cells,193,193.00,exact at printed digits,yes,yes,results/t101_104.md:23
+Latin recut rho,0.99,0.9847,0.01175,yes,yes,results/t101_104.md:24
+Latin recut cells,266,262.70,7.25156,yes,yes,results/t101_104.md:24
+Latin syllables rho,0.14,0.1360,exact at printed digits,yes,yes,results/t101_104.md:25
+Latin syllables cells,252,252.00,exact at printed digits,yes,yes,results/t101_104.md:25
+Latin blocks rho,0.99,0.9859,exact at printed digits,yes,yes,results/t101_104.md:26
+Latin blocks cells,289,289.00,exact at printed digits,yes,yes,results/t101_104.md:26
+F100 words rho,0.09,0.0893,exact at printed digits,yes,yes,findings.csv:101
+F100 syllables rho,0.14,0.1360,exact at printed digits,yes,yes,findings.csv:101
+F100 blocks rho,0.99,0.9859,exact at printed digits,yes,yes,findings.csv:101
+F100 re-cut rho,0.99,0.9847,0.01175,yes,yes,findings.csv:101
+F100 Voynich A rho,0.46,0.4589,exact at printed digits,yes,yes,findings.csv:101
+F100 Voynich A R (note),0.08,0.0837,0.00736,no,yes,findings.csv:101
+F100 Voynich B rho,0.62,0.6216,exact at printed digits,yes,yes,findings.csv:101
+F100 Voynich B R (note),0.14,0.1386,0.00606,no,yes,findings.csv:101
+F100 re-cut R (note),0.98,0.9938,0.06009,no,yes,findings.csv:101
+"Latin words rho, average ties",0.09,0.0936,exact at printed digits,no,yes,findings.csv:101
+"Latin re-cut rho, average ties",0.99,0.9847,0.01175,no,yes,findings.csv:101
+"Latin syllables rho, average ties",0.14,0.2459,exact at printed digits,no,no,findings.csv:101
+"Latin blocks rho, average ties",0.99,0.9859,exact at printed digits,no,yes,findings.csv:101
+"Voynich A rho, average ties",0.46,0.4711,exact at printed digits,no,no,findings.csv:101
+"Voynich B rho, average ties",0.62,0.6242,exact at printed digits,no,yes,findings.csv:101

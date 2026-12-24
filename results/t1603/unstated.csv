@@ -1,0 +1,23 @@
+step,reviewed_code,blind_choice,text,rho_reviewed,cells_reviewed,rho_blind_step,cells_blind_step
+lines of syllables and blocks,8 units per line,8 words per line,Latin syllables,+0.1360,252,+0.1377,253
+lines of syllables and blocks,8 units per line,8 words per line,Latin blocks,+0.9859,289,+0.9864,292
+block boundaries,whole letter stream,blocks cut inside each 8-word line,Latin blocks,+0.9859,289,+0.9844,292
+syllabifier,also gn sc sch st sp pf tz gl,onsets stop/f+l/r ch ph th qu,Latin syllables,+0.1360,252,+0.1456,249
+Latin letters,"all Unicode letters, NFC",a-z after removing marks,Latin words,+0.0893,193,+0.0893,193
+Latin letters,"all Unicode letters, NFC",a-z after removing marks,Latin syllables,+0.1360,252,+0.1360,252
+Latin letters,"all Unicode letters, NFC",a-z after removing marks,Latin blocks,+0.9859,289,+0.9859,289
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Latin words,+0.0893,193,+0.0936,186
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Latin syllables,+0.1360,252,+0.2254,214
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Latin blocks,+0.9859,289,+0.9892,317
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Latin re-cut (seed 1),+0.9859,266,+0.9888,289
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Voynich A,+0.4589,73,+0.7540,34
+cells kept,"across expected >= 20, observed cells only","both expected >= 20, all cells",Voynich B,+0.6216,72,+0.6809,45
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Latin words,+0.0893,193,+0.0936,193
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Latin syllables,+0.1360,252,+0.2459,252
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Latin blocks,+0.9859,289,+0.9859,289
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Latin re-cut (seed 1),+0.9859,266,+0.9859,266
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Voynich A,+0.4589,73,+0.4711,73
+tied ranks,ordinal ranks in first-seen cell order,average ranks,Voynich B,+0.6216,72,+0.6242,72
+re-cut method,"lengths drawn from the word lengths over the whole stream, seed 1","same number of spaces per line, random positions, seed 1",Latin re-cut,+0.9859,266,+0.9809,261
+brace letters,deleted (reader as logged),kept (committed reader),Voynich A,+0.4589,73,+0.4534,72
+brace letters,deleted (reader as logged),kept (committed reader),Voynich B,+0.6216,72,+0.6157,72

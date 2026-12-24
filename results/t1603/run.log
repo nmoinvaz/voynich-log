@@ -1,0 +1,27 @@
+reviewed run 1 exit 0
+reviewed run 2 exit 0
+cmp run1 run2 checks.csv exit 0
+cmp run1 run2 unstated.csv exit 0
+cmp run1 run2 reviewed.json exit 0
+hash seed 0 exit 0
+cmp run1 hash0 checks.csv exit 0
+cmp run1 hash0 unstated.csv exit 0
+cmp run1 hash0 reviewed.json exit 0
+hash seed 1 exit 0
+cmp run1 hash1 checks.csv exit 0
+cmp run1 hash1 unstated.csv exit 0
+cmp run1 hash1 reviewed.json exit 0
+hash seed 2 exit 0
+cmp run1 hash2 checks.csv exit 0
+cmp run1 hash2 unstated.csv exit 0
+cmp run1 hash2 reviewed.json exit 0
+hash seed 3 exit 0
+cmp run1 hash3 checks.csv exit 0
+cmp run1 hash3 unstated.csv exit 0
+cmp run1 hash3 reviewed.json exit 0
+hash seed 4 exit 0
+cmp run1 hash4 checks.csv exit 0
+cmp run1 hash4 unstated.csv exit 0
+cmp run1 hash4 reviewed.json exit 0
+blind rerun exit 0
+cmp blind exit 0
