@@ -1,0 +1,14 @@
+PYTHONHASHSEED=0 python3.14 -B -s scripts/t1627_blind.py exit 0
+PYTHONHASHSEED=1 python3.14 -B -s scripts/t1627_blind.py exit 0
+cmp of two blind runs exit 0
+PYTHONHASHSEED=0 python3.14 -B -s scripts/t1627_check.py exit 0
+PYTHONHASHSEED=1 python3.14 -B -s scripts/t1627_check.py exit 0
+cmp of two check runs exit 0
+PYTHONHASHSEED=0 python3.14 -B -s scripts/t1627_variants.py exit 0
+PYTHONHASHSEED=1 python3.14 -B -s scripts/t1627_variants.py exit 0
+cmp of two variants runs exit 0
+scripts/t1627_base.py exit 0
+python3.14 -I -B scripts/t069_naibbe_sr.py REPO x x dl exit 0
+python3.14 -I -B scripts/t069_naibbe_sr.py REPO x x dl exit 0
+cmp of two T069 reruns exit 0
+cmp of rerun with results/t069.md exit 0
