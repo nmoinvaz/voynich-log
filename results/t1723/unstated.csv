@@ -1,0 +1,16 @@
+step,in the reports,convention taken,from
+Source text and loader,not stated,"ZL3b-n paragraph loci, $L=A or B, brace letters kept, [a:b] takes a, comma splits words",t130_133.zl_lines
+Glyph units,not stated,"cth ckh cph cfh ch sh, else one letter",song_check.TOK
+Sheet,'T501's sheet',"prefix/core/suffix split on core set k t p f ckh cth cph cfh ch sh e; 200 rows per column by largest remainder, copies consecutive",t455_table_walk
+Finger walk,"three fingers, s = .05, jump","one stream Random(seed): initial rows, then per finger stay if random() < .05 else randrange(200)","t501_finger, t455_table_walk"
+Junction chart r4,named only,ending glyph to prefix head by Random('t486-4864-'+g).choice(heads); B uses the same heads on its own rows,t486_walk_unfitted.unfitted
+Junction use,"j_A .15, j_B .35",side stream Random('t467-'+seed); not at a paragraph start; a paragraph start or an over-long line redraws the prefix finger,t467_walk_junction.compose
+Line wrapping,'line rule' named only,paragraph token counts and mean non-final line width from the Voynich; a pilot run sets the width scale,"scorecard.skeleton, t467_walk_junction.run"
+T510 chart,named only,Random('t510-'+ending).randrange(200) on sheet A core column,t510_suffix_chart.core_chart
+Habit stream,'T510's draw stream',"Random('t510-'+seed), consumed only when a target exists and the word is not a paragraph's first",t555_two_way.compose
+Word-pair MI excess,'T448 wordmi',"mean of 10 samples of 4000 adjacent pairs within lines, each MI minus mean of 5 shuffles; rng 448 shared with line reset and near-repeat",scorecard.word_mi
+Near-repeat excess,'T448 near',"share of words equal to the previous or one edit from the previous 3 in the line, over the mean of 20 within-page shuffles, minus 1",scorecard.near
+Edge excess,'gates.edge_excess',"last-to-first glyph MI within lines minus 20 shuffles, seed 0; differs from the T448 edge trait (pages, 5 shuffles)",gates.edge_excess
+Misses,'T448 miss count out of 12',"12 traits, each within max(25%, floor) of Voynich; drift as a yes/no of rho >= .1 and p < .01","t448.misses, scorecard.match"
+Vocabulary drift,not stated,"pages of 80+ words cut to 80 (seed 5), JS of page pairs against page distance, 200 page permutations (seed 6), ties ranked by position","scorecard.equal_pages, t177_183.drift"
+Voynich values,"values stated, method not","same functions on the Voynich text, sample draws included",t555_two_way main
