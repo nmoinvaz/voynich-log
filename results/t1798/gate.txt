@@ -1,0 +1,9 @@
+| target beta | seed | D, A | D, B | reading | bar | result |
+|---:|---:|---:|---:|---|---|---|
+| 2 | 98 | +0.0707 | +0.0691 | supported | supported | passed |
+| 2 | 100 | +0.0571 | +0.0783 | supported | supported | passed |
+| 0 | 98 | +0.0040 | -0.0071 | refuted | not supported | passed |
+| 0 | 100 | +0.0079 | +0.0010 | undecided | not supported | passed |
+
+Rows checked against the forecast: 8. Values off at 5 decimals: 0.
+Gate: passed, 4 of 4.
