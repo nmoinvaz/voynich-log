@@ -1,0 +1,16 @@
+step,convention taken from the reviewed code,blind guess
+locus lines read,any P locus; page needs $L A or B,guessed all P loci
+uncertain space (comma),breaks a word,same
+<-> gap,breaks a word,same
+[a:b] and {..},first reading; brace letters kept,same
+words with other than a-z,dropped,kept
+paragraph start,"<%>, an @ locus or a new page",<%> or a new page
+paragraph end,<$> not used to close a paragraph,<$> closed it
+line order in a hand,all Currier A paragraphs then all B,file order
+glyph units,cth ckh cph cfh ch sh else one letter,same
+key statistic,one MI of opening with all glyphs of words 3-5; z from 1000 permutations,"three MIs, one per word, z summed over sqrt 3"
+permutation seed,Random(11),own
+planted-key ranks,"openings of all lines after the first, on the shuffled copy",openings of 6+ word lines
+planted-key lines,every line after the first; one draw per line,lines of 6+ words
+gate seeds,"Random(691-READING-5-HAND-K), shared by the two copies",own
+median of 20,upper of the two middle values,mean of the two

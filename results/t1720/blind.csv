@@ -1,0 +1,45 @@
+deciding,number,target,yours,tolerance,match
+yes,ZL3b hand 1 lines,1477,1477,0,pass
+yes,ZL3b hand 1 lines used,811,819,0,fail
+yes,ZL3b hand 1 observed z,-0.23,-1.979,0.285,fail
+yes,ZL3b hand 1 plants found of 20,20,16,8.69,pass
+yes,ZL3b hand 1 gate testable,True,True,0,pass
+yes,ZL3b hand 1 no key (z<3),True,True,0,pass
+no,ZL3b hand 1 false positives of 20,0,0,4.36,pass
+yes,ZL3b hand 2 lines,1227,1228,0,fail
+yes,ZL3b hand 2 lines used,916,921,0,fail
+yes,ZL3b hand 2 observed z,2.09,1.581,0.245,fail
+yes,ZL3b hand 2 plants found of 20,18,9,10.89,pass
+yes,ZL3b hand 2 gate testable,True,False,0,fail
+yes,ZL3b hand 2 no key (z<3),True,True,0,pass
+no,ZL3b hand 2 false positives of 20,0,0,4.36,pass
+yes,ZL3b hand 3 lines,1180,1186,0,fail
+yes,ZL3b hand 3 lines used,797,801,0,fail
+yes,ZL3b hand 3 observed z,-1.35,-0.174,0.223,fail
+yes,ZL3b hand 3 plants found of 20,17,15,10.54,pass
+yes,ZL3b hand 3 gate testable,True,False,0,fail
+yes,ZL3b hand 3 no key (z<3),True,True,0,pass
+no,ZL3b hand 3 false positives of 20,0,0,4.36,pass
+yes,IT2a hand 1 lines,1477,1477,0,pass
+yes,IT2a hand 1 lines used,804,806,0,fail
+yes,IT2a hand 1 observed z,-0.85,-1.636,0.244,fail
+yes,IT2a hand 1 plants found of 20,19,19,6.01,pass
+yes,IT2a hand 1 gate testable,True,True,0,pass
+yes,IT2a hand 1 no key (z<3),True,True,0,pass
+no,IT2a hand 1 false positives of 20,0,0,4.36,pass
+yes,IT2a hand 2 lines,1228,1228,0,pass
+yes,IT2a hand 2 lines used,914,916,0,fail
+yes,IT2a hand 2 observed z,1.16,-0.044,0.215,fail
+yes,IT2a hand 2 plants found of 20,16,6,11.38,pass
+yes,IT2a hand 2 gate testable,True,False,0,fail
+yes,IT2a hand 2 no key (z<3),True,True,0,pass
+no,IT2a hand 2 false positives of 20,0,0,4.36,pass
+yes,IT2a hand 3 lines,1179,1185,0,fail
+yes,IT2a hand 3 lines used,788,792,0,fail
+yes,IT2a hand 3 observed z,-1.24,-0.818,0.234,fail
+yes,IT2a hand 3 plants found of 20,18,16,9.44,pass
+yes,IT2a hand 3 gate testable,True,True,0,pass
+yes,IT2a hand 3 no key (z<3),True,True,0,pass
+no,IT2a hand 3 false positives of 20,0,0,4.36,pass
+yes,ZL3b call,shared,untestable,0,fail
+yes,IT2a call,shared,shared,0,pass
