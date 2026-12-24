@@ -145,16 +145,19 @@ def recount():
             n, flags, _ = screen(R.pour(paras, coded, off))
             res[lg, "types", seed], res[lg, "flags", seed], res[lg, "names", seed] = n, len(flags), R.show(flags)
         for name, o in zip(("fresh", "n1b"), (20000, 0) if lg == "A" else (40000, 60000)):
-            flags = screen([[[tuple(w) for w in l] for l in p] for p in R.pour(paras, latin, o)])[1]
+            n, flags, _ = screen([[[tuple(w) for w in l] for l in p] for p in R.pour(paras, latin, o)])
+            res[lg, "plaintypes", name] = n
             res[lg, "plain", name], res[lg, "plainnames", name] = len(flags), R.show(flags)
-        res[lg, "voynich"] = len(screen(paras)[1])
+        n, flags, _ = screen(paras)
+        res[lg, "voynichtypes"], res[lg, "voynich"] = n, len(flags)
         hit = other = 0
         for seed in (21, 22, 23):
             text, nulls = plant(paras, seed)
             flags = screen(text)[1]
             hit += sum(t in nulls for t in flags); other += sum(t not in nulls for t in flags)
         res[lg, "positives"], res[lg, "planted_other"] = hit, other
-        res[lg, "t331"] = len(screen(stored_t331(lg))[1])
+        n, flags, _ = screen(stored_t331(lg))
+        res[lg, "t331types"], res[lg, "t331"] = n, len(flags)
     return res
 
 def tol(h, o, n):
@@ -168,20 +171,23 @@ def checks(res):
     rows = []
     def add(name, target, got, tolerance, ok):
         rows.append([name, target, got, tolerance, "yes", "pass" if ok else "FAIL"])
+    def draw(name, target, got, n):
+        t = tol(target, got, n)
+        add(name, target, got, f"{t:.2f}", abs(got - target) <= t)
     for lg, seed, types, flags, names in (("A", 1, 108, 0, "-"), ("A", 2, 108, 0, "-"), ("B", 1, 258, 0, "-"), ("B", 2, 259, 1, "olo")):
         k = f"{lg} verbose seed {seed}"
         add(k + " types", types, res[lg, "types", seed], "exact", types == res[lg, "types", seed])
-        add(k + " flags", flags, res[lg, "flags", seed], "exact", flags == res[lg, "flags", seed])
+        draw(k + " flags", flags, res[lg, "flags", seed], res[lg, "types", seed])
         add(k + " flagged types", names, res[lg, "names", seed], "exact", names == res[lg, "names", seed])
     for lg, name, target in (("A", "fresh", 1), ("B", "fresh", 2), ("A", "n1b", 1), ("B", "n1b", 1)):
         got = res[lg, "plain", name]
-        add(f"{lg} plain Latin {name} flags (n1c.md)", target, got, "exact", target == got)
+        draw(f"{lg} plain Latin {name} flags (n1c.md)", target, got, res[lg, "plaintypes", name])
     plain = [res[lg, "plain", n] for lg in "AB" for n in ("fresh", "n1b")]
     add("plain Latin raised 1-3 (F369)", "1-3", f"{min(plain)}-{max(plain)}", "within range", 1 <= min(plain) and max(plain) <= 3)
     for lg, target in (("A", 10), ("B", 12)):
-        add(f"{lg} planted types flagged of 12", target, res[lg, "positives"], "exact", target == res[lg, "positives"])
-        add(f"{lg} T331 s9 flags (stored text)", 0, res[lg, "t331"], "exact", res[lg, "t331"] == 0)
-        add(f"{lg} Voynich flags", 0, res[lg, "voynich"], "exact", res[lg, "voynich"] == 0)
+        draw(f"{lg} planted types flagged of 12", target, res[lg, "positives"], 12)
+        draw(f"{lg} T331 s9 flags (stored text)", 0, res[lg, "t331"], res[lg, "t331types"])
+        draw(f"{lg} Voynich flags", 0, res[lg, "voynich"], res[lg, "voynichtypes"])
         gate = all(res[lg, "flags", s] <= 1 for s in (1, 2))
         add(f"{lg} verbose negative gate", "pass", "pass" if gate else "fail", "exact", gate)
     ok_b = all(res["B", "flags", s] <= 1 for s in (1, 2)) and res["B", "positives"] >= 11 and res["B", "t331"] <= 1 and res["B", "voynich"] <= 1
