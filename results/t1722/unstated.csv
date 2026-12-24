@@ -1,0 +1,12 @@
+step,blind_choice,reviewed_convention,causes_name
+private-use characters,deleted from the word,split the word like punctuation,pua
+initial pilcrow characters,"pilcrow, reversed pilcrow and capitulum",pilcrow and reversed pilcrow only,pilcrow
+page file order,natural number order,plain path order,file-order
+region order within a PAGE file,ReadingOrder element,XML document order,region-order
+"Berlin block, links and text","zone is the block; prev link, or a next link pointing back; abbreviation branch without whole metamarks","surface is the block; prev on the first word, or next on the previous line's last word, or a hyphen metamark; only expan, note and del dropped",berlin
+Herne row order and unlabeled regions,sorted by page and reading order; an empty region type counts,spreadsheet row order; paragraph or an absent cell,herne
+split guesses on block starts and pilcrow lines,a pilcrow line inside a block is still filtered,first lines are never filtered by the guesses,first-lines
+line-end split marks outside Vienna and Berlin,hyphen and equals sign,"five dash-like marks, equals sign and not sign",endings
+Berlin hyphen on the previous block,carries over a block boundary,stays inside the block,cross-block
+planting order in the power check,random lines and words; shuffles cumulative from a list copy,lines in order and first other word; random sample of each sorted line,planting
+adjacent-line pairs,later lines only,all lines of a block,adjacent

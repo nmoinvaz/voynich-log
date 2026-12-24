@@ -24,9 +24,11 @@ def draws_ok(a, b, n=20):
     return abs(a - b) <= tol, round(tol, 2)
 
 def main(name):
-    screen = {r["id"]: r for r in csv.DictReader(open(OUT / "screen.csv"))}
-    opening = {(r["id"], r["lines"], r["letter"]): r for r in csv.DictReader(open(OUT / "openings.csv"))}
-    adj = {r["id"]: r for r in csv.DictReader(open(OUT / "adjacent.csv"))}
+    prefix = "blind_" if name == "blind.csv" else ""
+    log = "blind_observe.log" if prefix else "observe.log"
+    screen = {r["id"]: r for r in csv.DictReader(open(OUT / (prefix + "screen.csv")))}
+    opening = {(r["id"], r["lines"], r["letter"]): r for r in csv.DictReader(open(OUT / (prefix + "openings.csv")))}
+    adj = {r["id"]: r for r in csv.DictReader(open(OUT / (prefix + "adjacent.csv")))}
     out = []
 
     def add(what, deciding, target, yours, tolerance="exact", ok=None):
@@ -89,7 +91,7 @@ def main(name):
     add("letters meeting the shortage rule", True, "1", str(len(short)))
     add("shortage row and O/E", True, "P1 b 0.249",
         " ".join("%s %s %s" % (r["id"], r["letter"], r["oe"]) for r in short))
-    log = (OUT / "observe.log").read_text()
+    log = (OUT / log).read_text()
     m = re.search(r"voynich-sized (\d+)/(\d+): (\w+)", log)
     add("Voynich-sized among admitted", True, "0", m.group(1))
     add("call", True, "unusual", m.group(3))

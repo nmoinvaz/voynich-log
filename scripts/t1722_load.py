@@ -6,6 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DL = ROOT / "dl"
 PILCROWS = "¶⁋⸿"
+# Blind choices for unstated steps. Each one left out takes the reviewed code's convention.
+ALL_CHOICES = ("pua", "pilcrow", "file-order", "region-order", "berlin", "herne", "first-lines",
+               "endings", "cross-block", "planting", "adjacent")
+CHOICES = set()
 
 def manifest(study):
     text = (ROOT / "results" / study / "SHA256SUMS").read_text()
@@ -20,14 +24,14 @@ def tag(e):
 def tokens(s):
     out = []
     for c in unicodedata.normalize("NFD", s.casefold()):
-        if unicodedata.category(c)[0] == "M" or unicodedata.category(c) == "Co":
+        if unicodedata.category(c)[0] == "M" or ("pua" in CHOICES and unicodedata.category(c) == "Co"):
             continue
         out.append(c if c.isalpha() else " ")
     return "".join(out).split()
 
 def line(raw, block, toks=None, mark=None):
     return dict(raw=raw.strip(), block=block, toks=tokens(raw) if toks is None else toks,
-                pil=raw.strip()[:1] in tuple(PILCROWS), mark=mark)
+                pil=raw.strip()[:1] in tuple(PILCROWS if "pilcrow" in CHOICES else PILCROWS[:2]), mark=mark)
 
 T641 = {
     "L1": "H318", "L2": "CLM13027", "L3": "Latin16195", "L4": "BIS-193", "L5": "Mazarine915",
@@ -39,7 +43,7 @@ def alto(wid):
     files = [f for f in manifest("t641")
              if f.endswith(".xml") and re.search("/data/" + T641[wid] + "/", f)]
     lines, block = [], 0
-    for f in sorted(files, key=natural):
+    for f in sorted(files, key=natural if "file-order" in CHOICES else Path):
         root = ET.parse(DL / f).getroot()
         labels = {e.get("ID"): e.get("LABEL") for e in root.iter() if tag(e) == "OtherTag"}
         refs = lambda e: [labels.get(r) for r in (e.get("TAGREFS") or "").split()]
@@ -66,7 +70,7 @@ def vienna(wid):
         regions = {e.get("id"): e for e in root.iter() if tag(e) == "TextRegion"}
         order = [e.get("regionRef") for e in root.iter() if tag(e) == "RegionRefIndexed"]
         ids = [r for r in order if r in regions] + [r for r in regions if r not in order]
-        for rid in ids:
+        for rid in (ids if "region-order" in CHOICES else regions):
             g = regions[rid]
             if "marginalia" in (g.get("custom") or "") or g.get("type") == "marginalia":
                 continue
@@ -88,15 +92,16 @@ def endp(wid):
     names = [n for n in z.namelist()
              if "/page_xml/LL123_" in n and n.endswith(".xml") and "__MACOSX" not in n]
     lines, block = [], 0
-    for n in sorted(names, key=natural):
+    for n in sorted(names, key=natural if "file-order" in CHOICES else str):
         root = ET.fromstring(z.read(n))
         regions = {e.get("id"): e for e in root.iter() if tag(e) == "TextRegion"}
         order = [e.get("regionRef") for e in root.iter() if tag(e) == "RegionRefIndexed"]
         ids = [r for r in order if r in regions] + [r for r in regions if r not in order]
-        for rid in ids:
+        for rid in (ids if "region-order" in CHOICES else regions):
             if "dummy" in rid:
                 continue
             got = page_lines(regions[rid], block + 1)
+            got = [x for x in got if x["toks"]]
             if sum(any(c.isalpha() for c in x["raw"]) for x in got) >= 10:
                 block += 1
                 lines += got
@@ -114,11 +119,39 @@ def tei_text(e):
         parts.append((c.tail or "").strip())
     return "".join(parts)
 
+def written(e):
+    if tag(e) in ("expan", "note", "del"):
+        return ""
+    return (e.text or "") + "".join(written(c) + (c.tail or "") for c in e)
+
+def berlin_reviewed(root):
+    lines, block = [], 0
+    for surface in (e for e in root.iter() if tag(e) == "surface"):
+        block += 1
+        for ln in (e for e in surface.iter() if tag(e) == "line"):
+            toks, prev, nxt = [], False, False
+            for w in (e for e in ln.iter() if tag(e) == "w"):
+                if got := tokens(written(w)):
+                    if not toks:
+                        prev = bool(w.get("prev"))
+                    toks += got
+                    nxt = bool(w.get("next"))
+            if not toks:
+                continue
+            rec = line(written(ln), block, toks=toks)
+            rec["linked"] = prev
+            rec["hyphen"] = nxt or any(
+                tag(x) == "metamark" and x.get("function") == "hyphen" for x in ln.iter())
+            lines.append(rec)
+    return lines
+
 def berlin(wid):
     name = BERLIN[wid]
     outer = zipfile.ZipFile(DL / "t652_berlin/Faithful_Transcriptions_all_transcriptions.zip")
     inner = zipfile.ZipFile(io.BytesIO(outer.read(name + ".zip")))
     root = ET.fromstring(inner.read(name + "_all_transcriptions.xml"))
+    if "berlin" not in CHOICES:
+        return berlin_reviewed(root)
     xid = "{http://www.w3.org/XML/1998/namespace}id"
     position = {e.get(xid): i for i, e in enumerate(root.iter()) if tag(e) == "w" and e.get(xid)}
     lines, block = [], 0
@@ -213,12 +246,23 @@ def herne_rows():
         if head is None:
             head = cells
         else:
-            _sheet.append({head[k]: cells.get(k, "") for k in head})
+            rec = {head[k]: cells.get(k, "") for k in head}
+            rec["_type"] = next((cells.get(k) for k in head if head[k] == "region_type"), None)
+            _sheet.append(rec)
     return _sheet
 
 def herne(wid):
     sig, contents = HERNE[wid]
     contents = contents.split()
+    if "herne" not in CHOICES:
+        kinds = ("paragraph", None)
+        rows = [r for r in herne_rows()
+                if r["codex_sig"].split(", ")[-1] == sig.split(", ")[-1] and r["content"] in contents
+                and r["language"] == "middledutch" and r["_type"] in kinds]
+        lines = []
+        for block, r in enumerate(rows):
+            lines += [line(s, block) for s in r["text"].splitlines()]
+        return lines
     rows = [r for r in herne_rows()
             if r["codex_sig"] == sig and r["content"] in contents
             and r["language"] == "middledutch" and r["region_type"] in ("paragraph", "")]

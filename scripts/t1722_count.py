@@ -1,49 +1,41 @@
 """Blind recount. Stages: power (sees no observed openings), observe."""
 import collections, csv, math, random, sys, unicodedata
+import t1722_load
 from t1722_load import IDS, ROOT, load, language, pool
 
 OUT = ROOT / "results" / "t1722"
+BLIND = "--blind" in sys.argv
 SHOWN = ("-", "=")
 
 def clean(lines):
     """Drop lines with no alphabetic token."""
     return [x for x in lines if x["toks"]]
 
-def vocabularies(data):
-    voc = collections.defaultdict(collections.Counter)
-    for wid, lines in data.items():
-        if pool(wid):
-            for x in lines:
-                voc[pool(wid)].update(x["toks"][1:-1])
-    return voc
-
-def terminal(raw):
-    return bool(raw) and raw[-1] not in SHOWN and unicodedata.category(raw[-1])[0] == "P"
-
 def split_filter(wid, lines, voc):
     """Return (kept lines as dict(init, block, first), counts)."""
+    choices = t1722_load.CHOICES
+    endings = SHOWN if "endings" in choices else ("-", "‐", "‑", "⸗", "=", "¬")
     c = collections.Counter(physical=len(clean(lines)))
     out, previous = [], None
     for x in clean(lines):
         toks, why = x["toks"], None
         same = previous is not None and previous["block"] == x["block"]
         first = not same or x["pil"]
+        near = same or ("cross-block" in choices and previous is not None)
         if wid[0] == "D":
-            if x["linked"] or (previous is not None and previous["hyphen"]):
+            if x.get("linked", False) or (near and previous["hyphen"]):
                 why = "marked"
-        elif same:
-            if wid[0] == "V":
-                if previous["raw"].endswith("¬"):
-                    why = "marked"
-            elif previous["raw"].endswith(SHOWN):
+        elif wid[0] == "V":
+            if same and previous["raw"].endswith("¬"):
                 why = "marked"
-            else:
-                v = voc[pool(wid)]
-                joined = previous["toks"][-1] + toks[0]
-                if v[joined] and v[toks[0]] < v[joined]:
-                    why = "joined"
-                elif not v[toks[0]] and not terminal(previous["raw"]):
-                    why = "rare"
+        elif (same if "first-lines" in choices else not first):
+            v = voc[pool(wid)]
+            if previous["raw"].endswith(endings):
+                why = "marked"
+            elif v[previous["toks"][-1] + toks[0]] > v[toks[0]]:
+                why = "joined"
+            elif not v[toks[0]] and not unicodedata.category(previous["raw"][-1]).startswith("P"):
+                why = "rare"
         if why:
             c[why] += 1
             toks = toks[1:]
@@ -54,6 +46,14 @@ def split_filter(wid, lines, voc):
         c["first" if first else "later"] += 1
         out.append(dict(init=[t[0] for t in toks], block=x["block"], first=first))
     return out, c
+
+def vocabularies(data):
+    voc = collections.defaultdict(collections.Counter)
+    for wid, lines in data.items():
+        if pool(wid):
+            for x in lines:
+                voc[pool(wid)].update(x["toks"][1:-1])
+    return voc
 
 def table(rows):
     """Letter -> (total, open, expected, variance) over lists of initials."""
@@ -107,6 +107,26 @@ def choose(rows):
 
 def plant(rows, a, b, t, rng):
     rows = [list(r) for r in rows]
+    if "planting" not in t1722_load.CHOICES:
+        excess = sum(r[0] == a for r in rows) - math.floor(0.4 * t[a][2])
+        for r in rows:
+            if excess <= 0:
+                break
+            if r[0] == a:
+                for j, x in enumerate(r):
+                    if x != a:
+                        r[0], r[j] = x, a
+                        excess -= 1
+                        break
+        need = math.ceil(2.4 * t[b][2]) - sum(r[0] == b for r in rows)
+        for r in rows:
+            if need <= 0:
+                break
+            if r[0] != b and b in r:
+                j = r.index(b)
+                r[0], r[j] = b, r[0]
+                need -= 1
+        return rows
     opened = sum(r[0] == a for r in rows)
     want = math.floor(0.4 * t[a][2])
     where = [i for i, r in enumerate(rows) if r[0] == a and any(x != a for x in r)]
@@ -137,9 +157,12 @@ def power(initials, seed=641, runs=20):
     rng = random.Random(seed)
     false = found = 0
     for _ in range(runs):
-        rows = [list(r) for r in base]
-        for r in rows:
-            rng.shuffle(r)
+        if "planting" in t1722_load.CHOICES:
+            rows = [list(r) for r in base]
+            for r in rows:
+                rng.shuffle(r)
+        else:
+            rows = [rng.sample(r, len(r)) for r in base]
         false += sized(table(rows))
         if pair:
             a, _, b, _ = pair
@@ -148,6 +171,8 @@ def power(initials, seed=641, runs=20):
     return len(t), pair, false, found
 
 def controls():
+    saved = set(t1722_load.CHOICES)
+    t1722_load.CHOICES.update(t1722_load.ALL_CHOICES)
     mk = lambda raw, block=1: dict(raw=raw, block=block, toks=raw.replace("-", "").replace(".", "").split(),
                                    pil=False, mark=None)
     voc = collections.defaultdict(collections.Counter)
@@ -160,9 +185,13 @@ def controls():
     syn = [[rng.choice("abcde") for _ in range(8)] for _ in range(2000)]
     n, pair, false, found = power(syn)
     assert pair and false <= 1 and found >= 18, (pair, false, found)
+    t1722_load.CHOICES.clear()
+    t1722_load.CHOICES.update(saved)
     print("controls: split fixture 1/1/1; synthetic shuffles flagged %d/20, plants %d/20" % (false, found))
 
 def write(name, head, rows):
+    if BLIND:
+        name = "blind_" + name
     OUT.mkdir(parents=True, exist_ok=True)
     with open(OUT / name, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -170,6 +199,8 @@ def write(name, head, rows):
         w.writerows(rows)
 
 def main(stage):
+    if BLIND:
+        t1722_load.CHOICES.update(t1722_load.ALL_CHOICES)
     controls()
     data = {w: load(w) for w in IDS}
     voc = vocabularies(data)
@@ -208,7 +239,7 @@ def main(stage):
                 passed.append(w)
         blocks = collections.defaultdict(list)
         for r in rows:
-            if not r["first"]:
+            if not ("adjacent" in t1722_load.CHOICES and r["first"]):
                 blocks[r["block"]].append(r["init"][0])
         same = expected = 0.0
         for s in blocks.values():
