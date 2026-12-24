@@ -4,7 +4,8 @@ from collections import Counter
 
 from t1763_load import PAIRS, digest, units
 
-OUT = os.path.join(os.path.dirname(__file__), '..', 'results', 't1763')
+OUT = os.environ.get('T1763_OUT') or os.path.join(os.path.dirname(__file__), '..', 'results',
+                                                  't1763')
 
 rows, stats = units()
 os.makedirs(OUT, exist_ok=True)
