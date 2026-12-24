@@ -1,0 +1,23 @@
+row,target,mine,tolerance,result
+"Voynich A units, logged loader",11232,10762,exact,fail
+"Voynich B units, logged loader",23039,22903,exact,fail
+"Voynich A units, committed loader",11194,10772,exact,fail
+"Voynich B units, committed loader",22996,22906,exact,fail
+"Voynich A rho first-seen, logged",+0.46,+0.6639,equal at 2 decimals,fail
+"Voynich A rho average, logged",+0.47,+0.6640,equal at 2 decimals,fail
+"Voynich B rho first-seen, logged",+0.62,+0.6006,equal at 2 decimals,fail
+"Voynich B rho average, logged (implied unchanged)",+0.62,+0.6046,equal at 2 decimals,fail
+"Voynich A rho first-seen, committed",+0.45,+0.6479,equal at 2 decimals,fail
+"Voynich B rho first-seen, committed",+0.62,+0.6006,equal at 2 decimals,fail
+Timm rho first-seen,+0.12,+0.1566,equal at 2 decimals,fail
+Timm rho average,+0.16,+0.1604,equal at 2 decimals,pass
+Latin rho first-seen,+0.09,+0.0990,equal at 2 decimals,fail
+Italian rho first-seen,-0.02,+0.0076,equal at 2 decimals,fail
+Italian rho average,+0.01,+0.0057,equal at 2 decimals,pass
+German rho first-seen,-0.04,-0.0374,equal at 2 decimals,pass
+Finnish rho first-seen,-0.02,-0.0231,equal at 2 decimals,pass
+Vietnamese rho first-seen,-0.18,-0.1906,equal at 2 decimals,fail
+Vietnamese rho average,-0.06,-0.0599,equal at 2 decimals,pass
+"F062 call, rho_first_seen: A and B each exceed all 5 languages by >= .2",supported,supported,bar .2,pass
+"F062 call, rho_average: A and B each exceed all 5 languages by >= .2",supported,supported,bar .2,pass
+"F094 chant sung-word rho +.94 / chant sample 1,659",+0.94,not run (dl/cantus absent),exact,cannot run

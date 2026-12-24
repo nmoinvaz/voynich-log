@@ -1,0 +1,14 @@
+step,where it matters,blind choice (stage A),convention in the reviewed code,effect
+Glyph unit,stream rho for Voynich and Timm,single characters (T1572 plan says "EVA letters"),"cth ckh cph cfh ch sh are one glyph each, else one letter (scripts/song_check.py:22)","A cells 55 vs 73, rho +.66 vs +.46. T1572 plan step 4 omits it"
+Word filter,Voynich words,drop words with '?' only,keep a word only if it matches [a-z]+ (scripts/vx.py:38),"unit counts differ: A 10762 vs 11232"
+Drawing gap <->,Voynich lines,removed with the tags,replaced by '.' as a word break (scripts/vx.py:36),word count
+Apostrophes and @NNN; codes,Voynich words,removed,a word containing them is dropped by [a-z]+,word count
+Cell order for first-seen ranks,rho with ties,sorted by cell key,insertion order of the across-pair Counter (scripts/t066_stream.py:21-23),"first-seen rho moves by up to .04 (Timm .157 vs .12). No report states it; T1584 says only first-seen"
+Cell filter,stream rho,"across expected >= 20, across count > 0, within expected > 0","across expected >= 20 and both glyphs occur in within-word pairs (scripts/t066_stream.py:22)",cell counts
+Timm cut,Timm rho,one line per line (T1572 plan),8-word lines (scripts/t066_stream.py:29; F062 row says so),+.09 vs +.12
+Timm tokens,Timm,whitespace words,characters outside the glyph pattern are dropped from each word (scripts/vx.py:57),none seen
+Bible text,languages,<seg type=verse> only; letters by isalpha,every <seg> element; letters and marks after NFC and html.unescape (scripts/slot_types.py:31),none seen: five language values match
+Tie rule in rank,all nine producers,not in any report,"distinct ranks in stable sort order, so ties follow list order (scripts/t063_two_processes.py:10)",the quantity under review
+All-tied vector under average ranks,T076 plain-Latin control,not in any report,"the producer's spearman divides by zero; the wrapper returns nan (T1584 does too)",T076 negative control undefined
+Bar on a control difference: signed or absolute,T075 and T076 call,"T1584 plan says Latin positive difference >= .2; sign not stated",both readings computed (calls.csv),control-failed under both
+Chant text,T097 and T101 to T104,not rebuilt (dl/cantus absent on this sprite),mx.load() reads results/mx_chants.json (scripts/mx.py:27),"chant counts come from the committed cache; the raw Cantus export was not recounted here"
