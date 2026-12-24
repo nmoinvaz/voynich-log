@@ -1,0 +1,7 @@
+B combined {'combined': (3, 1), 'copying': (0, 1), 'junction': (2, 0)} {'combined': 3, 'copying': 7, 'junction': 2} ['refuted', 'refuted', 'refuted', 'refuted', 'refuted']
+B copying {'combined': (0.5, 1), 'copying': (0, 1), 'junction': (0.5, 0)} {'combined': 4, 'copying': 1, 'junction': 7} ['refuted', 'refuted', 'refuted', 'refuted', 'refuted']
+B junction {'combined': (2.5, 0.5), 'copying': (0, 0.5), 'junction': (2.5, 0)} {'combined': 4, 'copying': 7, 'junction': 0} ['refuted', 'refuted', 'refuted', 'refuted', 'refuted']
+A combined {'combined': (3, 1), 'copying': (0, 1), 'junction': (3, 0)} {'combined': 4, 'copying': 7, 'junction': 4} ['refuted', 'refuted', 'refuted', 'undecided', 'refuted']
+A copying {'combined': (0.5, 1), 'copying': (0, 1), 'junction': (1, 0)} {'combined': 6, 'copying': 2, 'junction': 9} ['refuted', 'refuted', 'refuted', 'refuted', 'refuted']
+A junction {'combined': (3, 0.5), 'copying': (0, 1), 'junction': (2, 0)} {'combined': 3, 'copying': 9, 'junction': 1} ['refuted', 'refuted', 'refuted', 'refuted', 'refuted']
+{'passed': False, 'bars': {'combined': False, 'copying': True, 'junction': True}, 'bars_A': {'combined': False, 'copying': True, 'junction': True}}
