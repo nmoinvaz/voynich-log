@@ -1,0 +1,14 @@
+number,quantity,target,mine,tolerance,result
+1,p1 median D,-0.277,cannot run,0.0005,not run
+2,ZL B D,-0.245,-0.2407,0.0005,fail
+3a,band low end,-0.294,-0.2888,0.0005,fail
+3b,band high end,-0.196,-0.1926,0.0005,fail
+4,p1 traits kept of 12,12,cannot run,exact,not run
+5,p0 median D,-0.092,cannot run,0.0005,not run
+6a,p1 lowest seed D,-0.296,cannot run,0.0005,not run
+6b,p1 highest seed D,-0.218,cannot run,0.0005,not run
+7,p1 median respelled share of continuing lines,21.8%,cannot run,0.05 points,not run
+8,p1 median paragraph-final D,-0.117,cannot run,0.0005,not run
+beside,IT2a B D,-0.352,-0.3525,0.0005,pass
+beside,ZL B paragraph-final D,+0.265,+0.2595,0.0005,fail
+beside,ZL B first-word D,+0.148,+0.1898,0.0005,fail
