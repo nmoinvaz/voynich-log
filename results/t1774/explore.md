@@ -61,3 +61,22 @@ The Naibbe text is `voynich_20261028/controls/generated/naibbe_ciphertext.txt` i
   (cv .33 to .39). So the space looks placed by a rule, not like a letter, while the chain of glyphs
   runs across it.
 * Ranks are coarse: only 6 glyphs in A and 9 in B reach 1,500 triples. With seed 1 ZL A read 3 of 6.
+
+## Are Voynich words whole words? (exploratory)
+
+Run by the coordinator on 2026-12-24 after the user asked whether the spaces cut units smaller than plaintext words. `python3 -B scripts/t1774_explore_units.py "$PWD" Latin,Italian`. Latin and Italian are cut by a rough rule-based syllabifier; a word half is the first or second half of its syllables. The link is the mutual information between neighboring tokens in a 9-word line, minus its mean over 5 shuffles. 11,000 tokens each.
+
+| text and cut | tokens | types | one-off types | link to neighbor, bits |
+|---|---:|---:|---:|---:|
+| Voynich ZL A | 11000 | 3169 | 69% | 0.10 |
+| Voynich ZL B | 11000 | 2529 | 68% | 0.17 |
+| Latin, words | 11000 | 2851 | 61% | 0.35 |
+| Latin, word halves | 11000 | 1816 | 50% | 1.17 |
+| Latin, syllables | 11000 | 801 | 30% | 1.46 |
+| Latin, two words joined | 11000 | 8517 | 88% | 0.02 |
+| Italian, words | 11000 | 1936 | 54% | 0.73 |
+| Italian, word halves | 11000 | 1312 | 46% | 1.49 |
+| Italian, syllables | 11000 | 590 | 26% | 1.55 |
+| Italian, two words joined | 11000 | 6974 | 81% | 0.06 |
+
+Voynich words sit between whole words and two words joined, far from halves or syllables. A homophonic layer (several spellings per word) would push whole words the same way: more types, more one-offs, a weaker link.
