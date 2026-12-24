@@ -1,0 +1,20 @@
+# T1768 gates
+
+## Positive control: five languages re-cut at random places
+
+| Text | Qualifying pairs | rho | Bar | Result |
+|---|---:|---:|---:|---|
+| Dutch | 535 | +0.997 | .40 | pass |
+| English | 563 | +0.996 | .40 | pass |
+| French | 567 | +0.995 | .40 | pass |
+| German | 572 | +0.994 | .40 | pass |
+| Spanish | 542 | +0.991 | .40 | pass |
+
+5 of 5 reach .40 (needs 4): **pass**.
+
+## Power forecast, counts only
+
+80 texts selected. Counted: 78 (needs 60): **pass**. Left out for fewer than 30 qualifying pairs: none. Reported, never counted: Coptic-NT, Latin.
+
+| Text | Words | Sentences | Qualifying pairs | Counted |
+|---|---:|---:|---:|---|
