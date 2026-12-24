@@ -45,7 +45,7 @@ class Model4:
             if s in done: continue
             g = [s]; done.add(s)
             if k > 1:
-                for u in sorted(nb(s), key=lambda u: -stems[u]):
+                for u in sorted(nb(s), key=lambda u: (-stems[u], u)):
                     if len(g) >= k: break
                     if u not in done and stems[u] <= f: g.append(u); done.add(u)
             fams.append(g)

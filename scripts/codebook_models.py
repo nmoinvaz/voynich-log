@@ -40,7 +40,7 @@ def families(vc):
     for t, f in vc.most_common():
         if t in done: continue
         g = [t]; done.add(t)
-        for u in sorted(nb(t), key=lambda u: -vc[u]):
+        for u in sorted(nb(t), key=lambda u: (-vc[u], u)):
             if u not in done and vc[u] <= f: g.append(u); done.add(u)
         fam.append(g)
     fam.sort(key=lambda g: -sum(vc[x] for x in g)); return fam
