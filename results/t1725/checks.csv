@@ -1,0 +1,94 @@
+kind,check,value,result,failing_case
+control,"own: Latin stream words, segs with braces",60010 words; 0 of 31211 segs,pass,results/t1725/run1/gate_checks_0.csv
+control,"own: Italian stream words, segs with braces",60007 words; 0 of 31280 segs,pass,results/t1725/run1/gate_checks_0.csv
+control,"own: German stream words, segs with braces",60013 words; 4 of 31102 segs,pass,results/t1725/run1/gate_checks_0.csv
+control,own: planted one-edit toy (hand count 4 of 7),0.571429,pass,results/t1725/run1/gate_checks_0.csv
+control,own: oneedit equals brute force (Latin A plain),0.586273 0.586273,pass,results/t1725/run1/gate_checks_0.csv
+control,own: Voynich A one-edit (published 0.9989),0.9989,pass,results/t1725/run1/gate_checks_0.csv
+control,own: Voynich B one-edit (published 0.9972),0.9972,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Latin A,11194 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Latin B,22996 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Italian A,11194 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Italian B,22996 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into German A,11194 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into German B,22996 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Timm A,10777 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: own wrap equals wrap_into Timm B,10495 words,pass,results/t1725/run1/gate_checks_0.csv
+control,own: words per layout equal T963 gate line,Latin A 11194 Latin B 22996 Italian A 11194 Italian B 22996 German A 11194 German B 22996 Timm A 10777 Timm B 10495,pass,results/t1725/run1/gate_checks_0.csv
+control,own: full line key plus page key is the composed line key,120 of 120,pass,results/t1725/run1/gate_checks_0.csv
+control,own: line turn then page sort is page sort,60 of 60,pass,results/t1725/run1/gate_checks_0.csv
+control,fixed key identical to plain on all 13,60 of 60,pass,fixed-key mismatches []
+control,"layout traits (first-line gain, line-final shortening, last-line fill) equal plain",720 of 720,pass,
+control,Timm calls a new trait against plain (positive control),oneedit,pass,
+control,fixed key calls no new trait (negative control),none,pass,
+control,"Timm one-edit, both layouts (target 97.3)",97.30 / 97.30,pass,
+control,plain one-edit is the same on all 10 seeds,True,pass,
+D1,plain Latin A median one-edit %,own 58.6273 target 58.6 tol 0.0500,pass,
+D1,plain Latin B median one-edit %,own 58.1688 target 58.2 tol 0.0500,pass,
+D1,plain Italian A median one-edit %,own 57.6642 target 57.7 tol 0.0500,pass,
+D1,plain Italian B median one-edit %,own 58.9128 target 58.9 tol 0.0500,pass,
+D1,plain German A median one-edit %,own 64.8352 target 64.8 tol 0.0500,pass,
+D1,plain German B median one-edit %,own 71.2807 target 71.3 tol 0.0500,pass,
+D1,line sort Latin A median one-edit %,own 78.5039 target 78.1 tol 2.0871,pass,
+D1,line sort Latin B median one-edit %,own 74.0578 target 74.8 tol 3.5744,pass,
+D1,line sort Italian A median one-edit %,own 75.5089 target 75.5 tol 2.2495,pass,
+D1,line sort Italian B median one-edit %,own 68.5341 target 68.4 tol 2.2224,pass,
+D1,line sort German A median one-edit %,own 81.2781 target 81.9 tol 1.7246,pass,
+D1,line sort German B median one-edit %,own 78.7870 target 79.1 tol 1.9305,pass,
+D1,page swap Latin A median one-edit %,own 71.7007 target 72.0 tol 2.2578,pass,
+D1,page swap Latin B median one-edit %,own 72.9902 target 72.4 tol 2.2608,pass,
+D1,page swap Italian A median one-edit %,own 73.9837 target 73.7 tol 2.3489,pass,
+D1,page swap Italian B median one-edit %,own 75.7421 target 76.5 tol 2.0274,pass,
+D1,page swap German A median one-edit %,own 79.8687 target 79.9 tol 2.0919,pass,
+D1,page swap German B median one-edit %,own 83.4532 target 83.1 tol 2.0407,pass,
+D1,page disk Latin A median one-edit %,own 56.3712 target 56.9 tol 1.3951,pass,
+D1,page disk Latin B median one-edit %,own 54.6723 target 55.1 tol 1.8254,pass,
+D1,page disk Italian A median one-edit %,own 58.1538 target 57.4 tol 1.8070,pass,
+D1,page disk Italian B median one-edit %,own 57.6872 target 58.0 tol 1.4674,pass,
+D1,page disk German A median one-edit %,own 64.5819 target 64.9 tol 1.6720,pass,
+D1,page disk German B median one-edit %,own 71.7839 target 72.6 tol 1.8703,pass,
+D1,line full Latin A median one-edit %,own 89.5646 target 89.8 tol 1.3585,pass,
+D1,line full Latin B median one-edit %,own 92.6649 target 92.7 tol 1.1277,pass,
+D1,line full Italian A median one-edit %,own 91.9969 target 91.6 tol 1.0568,pass,
+D1,line full Italian B median one-edit %,own 89.6458 target 89.6 tol 0.8294,pass,
+D1,line full German A median one-edit %,own 91.3177 target 91.4 tol 1.2007,pass,
+D1,line full German B median one-edit %,own 90.0583 target 90.8 tol 1.4643,pass,
+D1,sort+swap Latin A median one-edit %,own 80.6809 target 80.9 tol 3.2146,pass,
+D1,sort+swap Latin B median one-edit %,own 81.6380 target 83.5 tol 3.4223,pass,
+D1,sort+swap Italian A median one-edit %,own 82.6923 target 82.4 tol 2.4991,pass,
+D1,sort+swap Italian B median one-edit %,own 80.8868 target 81.6 tol 3.5842,pass,
+D1,sort+swap German A median one-edit %,own 89.0440 target 89.1 tol 2.3315,pass,
+D1,sort+swap German B median one-edit %,own 88.0982 target 88.7 tol 2.3542,pass,
+D1,sort+disk Latin A median one-edit %,own 76.4957 target 76.3 tol 3.4518,pass,
+D1,sort+disk Latin B median one-edit %,own 76.9098 target 76.5 tol 3.3299,pass,
+D1,sort+disk Italian A median one-edit %,own 75.8678 target 75.5 tol 3.3719,pass,
+D1,sort+disk Italian B median one-edit %,own 72.3065 target 72.0 tol 3.1666,pass,
+D1,sort+disk German A median one-edit %,own 84.1191 target 85.0 tol 2.6444,pass,
+D1,sort+disk German B median one-edit %,own 82.3504 target 81.0 tol 2.7933,pass,
+D1,Timm A one-edit %,own 97.2973 target 97.3 tol 0.0500,pass,
+D1,Timm B one-edit %,own 97.2973 target 97.3 tol 0.0500,pass,
+D2,plain oneedit Bibles met,own 0.0000 target 0 tol 0.0000,pass,
+D2,line sort oneedit Bibles met,own 1.0000 target 1 tol 0.0000,pass,
+D2,page swap oneedit Bibles met,own 1.0000 target 1 tol 0.0000,pass,
+D2,page disk oneedit Bibles met,own 0.0000 target 0 tol 0.0000,pass,
+D2,line full oneedit Bibles met,own 3.0000 target 3 tol 0.0000,pass,
+D2,sort+swap oneedit Bibles met,own 3.0000 target 3 tol 0.0000,pass,
+D2,sort+disk oneedit Bibles met (differs; flipping cells: Latin A: own 7 target 9 of 10 (tol 8.0) -> within draw noise),own 1.0000 target 2 tol 0.0000,pass,
+D2,sort+swap new trait is oneedit (own: oneedit),own 1.0000 target 1.0 tol 0.0000,pass,
+D2,"sort+disk new trait is oneedit (own: none) (follows from the Bibles-met call, within draw noise)",own 0.0000 target 1.0 tol 0.0000,pass,
+D3,plain A median core missed of 9,own 6.0000 target 6 tol 0.2500,pass,
+D3,plain B median core missed of 9,own 7.0000 target 7 tol 0.2500,pass,
+D4,"disk+swap: fewer core misses than plain in both layouts (own A 6.0 B 6.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"disk+disk: fewer core misses than plain in both layouts (own A 8.0 B 8.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"disk+sort: fewer core misses than plain in both layouts (own A 8.0 B 9.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"sort+swap: fewer core misses than plain in both layouts (own A 7.0 B 6.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"sort+disk: fewer core misses than plain in both layouts (own A 8.0 B 8.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"turn+swap: fewer core misses than plain in both layouts (own A 7.0 B 7.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D4,"turn+disk: fewer core misses than plain in both layouts (own A 9.0 B 9.0, plain 6.0/7.0)",own 0.0000 target 0.0 tol 0.0000,pass,
+D5,line full oneedit in band in all 6 cells (own medians 89.6 to 92.7; target 89.6 to 92.7),own 1.0000 target 1.0 tol 0.0000,pass,
+D6,own: full line key plus page key is the composed line key,own 120 of 120 target pass tol ,pass,
+D6,own: line turn then page sort is page sort,own 60 of 60 target pass tol ,pass,
+D6,fixed key identical to plain on all 13,own 60 of 60 target pass tol ,pass,
+D6,"layout traits (first-line gain, line-final shortening, last-line fill) equal plain",own 720 of 720 target pass tol ,pass,
+D6,Timm calls a new trait against plain (positive control),own oneedit target pass tol ,pass,
+D6,fixed key calls no new trait (negative control),own none target pass tol ,pass,

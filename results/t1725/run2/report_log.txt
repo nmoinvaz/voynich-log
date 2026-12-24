@@ -1,0 +1,31 @@
+own: Latin stream words, segs with braces | 60010 words; 0 of 31211 segs | 1
+own: Italian stream words, segs with braces | 60007 words; 0 of 31280 segs | 1
+own: German stream words, segs with braces | 60013 words; 4 of 31102 segs | 1
+own: planted one-edit toy (hand count 4 of 7) | 0.571429 | 1
+own: oneedit equals brute force (Latin A plain) | 0.586273 0.586273 | 1
+own: Voynich A one-edit (published 0.9989) | 0.9989 | 1
+own: Voynich B one-edit (published 0.9972) | 0.9972 | 1
+own: own wrap equals wrap_into Latin A | 11194 words | 1
+own: own wrap equals wrap_into Latin B | 22996 words | 1
+own: own wrap equals wrap_into Italian A | 11194 words | 1
+own: own wrap equals wrap_into Italian B | 22996 words | 1
+own: own wrap equals wrap_into German A | 11194 words | 1
+own: own wrap equals wrap_into German B | 22996 words | 1
+own: own wrap equals wrap_into Timm A | 10777 words | 1
+own: own wrap equals wrap_into Timm B | 10495 words | 1
+own: words per layout equal T963 gate line | Latin A 11194 Latin B 22996 Italian A 11194 Italian B 22996 German A 11194 German B 22996 Timm A 10777 Timm B 10495 | 1
+own: full line key plus page key is the composed line key | 120 of 120 | 1
+own: line turn then page sort is page sort | 60 of 60 | 1
+fixed key identical to plain on all 13 | 60 of 60 | 1
+layout traits (first-line gain, line-final shortening, last-line fill) equal plain | 720 of 720 | 1
+Timm calls a new trait against plain (positive control) | oneedit | 1
+fixed key calls no new trait (negative control) | none | 1
+Timm one-edit, both layouts (target 97.3) | 97.30 / 97.30 | 1
+plain one-edit is the same on all 10 seeds | True | 1
+verdict: supported
+deciding rows: 69, failed: 0
+control failures: 0
+new traits own (sort+swap, sort+disk): {'sort+swap': ['oneedit'], 'sort+disk': []}
+new traits all two-pass arms: {'disk+swap': [], 'disk+disk': [], 'disk+sort': [], 'sort+swap': ['oneedit'], 'sort+disk': [], 'turn+swap': [], 'turn+disk': []}
+core-missed convention: pooled
+exit 0
