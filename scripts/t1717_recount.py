@@ -268,20 +268,105 @@ def row_of(design, sets, pairs, assign):
     return [(getters(pairs[0], sets[c], assign), getters(pairs[1], sets[c], assign)) for c in CLASSES]
 
 
-def build(design, places, pairs=None):
+class Fast:
+    """D over many page orders. Far sums are all same-group pairs less those 1 or 2 places apart."""
+
+    def __init__(self, design, places, n=ORDERS):
+        self.design, self.places = design, places
+        self.pad = design.npages
+        self.groups, self.weights, self.counts = {}, {}, {}
+        for c in CLASSES:
+            scored = set(design.scored[c])
+            groups = [[p for p in members if p in scored] for members in places.groups]
+            self.groups[c] = [g for g in groups if g]
+            self.weights[c] = [len(g) - 1 - k for g in groups for k in range(len(g))] + [0, 0]
+            self.counts[c] = sum(len(g) * (len(g) - 1) // 2 for g in groups)
+        self.near = []
+        for members in places.quires:
+            self.near += [(i, j) for i, j in zip(members, members[2:])
+                          if places.data.lang[i] == places.data.lang[j]]
+        self.sets = {c: set(design.scored[c]) for c in CLASSES}
+        self.rows = [self.row(a) for a in places.orders(n, 1701)]
+
+    def row(self, assign):
+        out, pad = [], self.pad
+        for c in CLASSES:
+            scored = self.sets[c]
+            got = []
+            for pairs in (self.places.cons, self.near):
+                a, b = [], []
+                for i, j in pairs:
+                    x, y = assign[i], assign[j]
+                    if x in scored and y in scored:
+                        a.append(x)
+                        b.append(y)
+                got += [len(a), itemgetter(*a, pad, pad), itemgetter(*b, pad, pad)]
+            seq = [assign[p] for members in self.places.groups for p in members if assign[p] in scored]
+            got.append(itemgetter(*seq, pad, pad))
+            out.append(tuple(got))
+        return out
+
+    def totals(self, z):
+        out = []
+        for c in CLASSES:
+            v = z[c] + [0.0]
+            sq = [x * x for x in v]
+            tx = txx = xy = 0.0
+            for g in self.groups[c]:
+                s1 = sum(v[p] for p in g)
+                s2 = sum(sq[p] for p in g)
+                tx += (len(g) - 1) * s1
+                txx += (len(g) - 1) * s2
+                xy += (s1 * s1 - s2) / 2
+            out.append((v, sq, tx, txx, xy, self.weights[c], self.counts[c]))
+        return out
+
+    @staticmethod
+    def d(totals, row):
+        top = weight = 0.0
+        sumprod = math.sumprod
+        for (v, sq, tx, txx, xy, w, pairs), (n1, a1, b1, n2, a2, b2, seq) in zip(totals, row):
+            far = pairs - n1 - n2
+            if n1 < 3 or far < 3:
+                continue
+            x, y = a1(v), b1(v)
+            sx, sy = sum(x), sum(y)
+            xx, yy, p1 = sumprod(x, x), sumprod(y, y), sumprod(x, y)
+            vx = n1 * xx - sx * sx
+            vy = n1 * yy - sy * sy
+            if vx <= 1e-9 or vy <= 1e-9:
+                continue
+            near = (n1 * p1 - sx * sy) / math.sqrt(vx * vy)
+            x2, y2 = a2(v), b2(v)
+            ax = sumprod(w, seq(v))
+            axx = sumprod(w, seq(sq))
+            fx = ax - sx - sum(x2)
+            fy = tx - ax - sy - sum(y2)
+            fxx = axx - xx - sumprod(x2, x2)
+            fyy = txx - axx - yy - sumprod(y2, y2)
+            fxy = xy - p1 - sumprod(x2, y2)
+            vx = far * fxx - fx * fx
+            vy = far * fyy - fy * fy
+            if vx <= 1e-9 or vy <= 1e-9:
+                continue
+            top += n1 * (near - (far * fxy - fx * fy) / math.sqrt(vx * vy))
+            weight += n1
+        return top / weight if weight else None
+
+
+def build(design, places):
     sets = {c: set(design.scored[c]) for c in CLASSES}
-    pairs = pairs or (places.cons, places.far)
-    identity = list(range(design.npages))
-    return (row_of(design, sets, pairs, identity),
-            [row_of(design, sets, pairs, a) for a in places.orders(ORDERS, 1701)])
+    observed_row = row_of(design, sets, (places.cons, places.far), list(range(design.npages)))
+    return observed_row, Fast(design, places)
 
 
-def judge(z, observed_row, rows, stop=None):
+def judge(z, observed_row, fast, stop=None):
     d = pooled(z, observed_row)[0]
+    totals = fast.totals(z)
     hits = 0
-    for row in rows:
-        got = pooled(z, row)
-        if got is not None and got[0] >= d - 1e-9:
+    for row in fast.rows:
+        got = fast.d(totals, row)
+        if got is not None and got >= d - 1e-9:
             hits += 1
             if stop and hits >= stop:
                 break
