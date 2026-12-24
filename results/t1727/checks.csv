@@ -1,0 +1,26 @@
+row,target,mine_blind,blind_result,mine_under_code_convention,final_result,where_it_differs
+D1 P lines,4118,4118,pass,4118,pass,
+D1 P lines on A/B pages,4023,4023,pass,4023,pass,
+D1 P lines off A/B pages,95,95,pass,95,pass,
+D2 T625 lines read,4117,4117,pass,4117,pass,
+D2 T625 lines skipped,f67r2.51,f67r2.51,pass,f67r2.51,pass,
+D2 S lines read,4023,4023,pass,4023,pass,
+D2 E lines read,4023,4023,pass,4023,pass,
+D3 S paragraphs,746,746,pass,746,pass,
+D3 T625 paragraphs,774,774,pass,774,pass,
+D3 E paragraphs,744,744,pass,744,pass,
+D3 E heads A,253,253,pass,253,pass,
+D3 E heads B,491,491,pass,491,pass,
+D4 T625 section S paragraphs,298,298,pass,298,pass,
+D5 S role differences vs T794,0,0,pass,0,pass,
+D5 E role differences vs T794,0,0,pass,0,pass,
+D5 T625 role differences vs T794,1,1,pass,1,pass,
+D6 S ZL vs IT2a compared,4022,4023,fail,4022,pass,"scripts/t760_heads.py:52 (page pattern leaves out fRos); scripts/t385_common.py:20-22 (letters inside {..} kept, so f84v.50 fails [a-z]+)"
+D6 S ZL vs IT2a differ,133,133,pass,133,pass,
+D6 T625 ZL vs IT2a compared,4116,4117,fail,4116,pass,"scripts/t760_heads.py:52 (page pattern leaves out fRos); scripts/t385_common.py:20-22 (letters inside {..} kept, so f84v.50 fails [a-z]+)"
+D6 T625 ZL vs IT2a differ,133,134,fail,133,pass,"compared with T794 IT2a roles (results/t794/lines.csv, f67r2.50 middle), not with the T625 reader's own IT2a role (last, scripts/t385_common.py:32 skips f67r2.51)"
+D6 E ZL vs IT2a compared,4023,4023,pass,4023,pass,
+D6 E ZL vs IT2a differ,139,139,pass,139,pass,
+D7 S ZL paragraphs,712,716,fail,712,pass,"scripts/t760_heads.py:52 (page pattern leaves out fRos); scripts/t385_common.py:20-22 (letters inside {..} kept, so f84v.50 fails [a-z]+)"
+D7 T625 ZL paragraphs,740,744,fail,740,pass,"scripts/t760_heads.py:52 (page pattern leaves out fRos); scripts/t385_common.py:20-22 (letters inside {..} kept, so f84v.50 fails [a-z]+)"
+D7 E ZL paragraphs,710,714,fail,710,pass,"scripts/t760_heads.py:52 (page pattern leaves out fRos); scripts/t385_common.py:20-22 (letters inside {..} kept, so f84v.50 fails [a-z]+)"

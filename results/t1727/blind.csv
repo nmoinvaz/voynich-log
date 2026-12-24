@@ -1,0 +1,26 @@
+row,target,mine,tolerance,result,note
+D1 P lines,4118,4118,exact,pass,V2 (IT2a rows do not depend on the variant)
+D1 P lines on A/B pages,4023,4023,exact,pass,V2 (IT2a rows do not depend on the variant)
+D1 P lines off A/B pages,95,95,exact,pass,V2 (IT2a rows do not depend on the variant)
+D2 T625 lines read,4117,4117,exact,pass,V2 (IT2a rows do not depend on the variant)
+D2 T625 lines skipped,f67r2.51,f67r2.51,exact,pass,V2 (IT2a rows do not depend on the variant)
+D2 S lines read,4023,4023,exact,pass,V2 (IT2a rows do not depend on the variant)
+D2 E lines read,4023,4023,exact,pass,V2 (IT2a rows do not depend on the variant)
+D3 S paragraphs,746,746,exact,pass,V2 (IT2a rows do not depend on the variant)
+D3 T625 paragraphs,774,774,exact,pass,V2 (IT2a rows do not depend on the variant)
+D3 E paragraphs,744,744,exact,pass,V2 (IT2a rows do not depend on the variant)
+D3 E heads A,253,253,exact,pass,V2 (IT2a rows do not depend on the variant)
+D3 E heads B,491,491,exact,pass,V2 (IT2a rows do not depend on the variant)
+D4 T625 section S paragraphs,298,298,exact,pass,V2 (IT2a rows do not depend on the variant)
+D5 S role differences vs T794,0,0,exact,pass,V2 (IT2a rows do not depend on the variant)
+D5 E role differences vs T794,0,0,exact,pass,V2 (IT2a rows do not depend on the variant)
+D5 T625 role differences vs T794,1,1,exact,pass,V2 (IT2a rows do not depend on the variant)
+D6 S ZL vs IT2a compared,4022,4023,exact,fail,"variants V1=4021,V2=4023,V3=4023"
+D6 S ZL vs IT2a differ,133,133,exact,pass,"variants V1=131,V2=133,V3=133"
+D6 T625 ZL vs IT2a compared,4116,4117,exact,fail,"variants V1=4115,V2=4117,V3=4117"
+D6 T625 ZL vs IT2a differ,133,134,exact,fail,"variants V1=131,V2=134,V3=134"
+D6 E ZL vs IT2a compared,4023,4023,exact,pass,"variants V1=4023,V2=4023,V3=4023"
+D6 E ZL vs IT2a differ,139,139,exact,pass,"variants V1=139,V2=139,V3=139"
+D7 S ZL paragraphs,712,716,exact,fail,"variants V1=716,V2=716,V3=716"
+D7 T625 ZL paragraphs,740,744,exact,fail,"variants V1=744,V2=744,V3=744"
+D7 E ZL paragraphs,710,714,exact,fail,"variants V1=714,V2=714,V3=714"
