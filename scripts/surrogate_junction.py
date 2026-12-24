@@ -88,3 +88,72 @@ def self_test():
     s = swap(v, 1)
     check(v, s)
     assert s != v and swap(v, 1) == s
+
+
+def swap_by(lines, seed, key):
+    """swap() with any class: key(folio, line, j) names the class word j may swap within."""
+    rng = random.Random(seed)
+    slots = collections.defaultdict(list)
+    for i, (f, l) in enumerate(lines):
+        for j in range(len(l)): slots[key(f, l, j)].append((i, j))
+    out = [(f, list(l)) for f, l in lines]
+    for k in sorted(slots):
+        words = [lines[i][1][j] for i, j in slots[k]]
+        rng.shuffle(words)
+        for (i, j), w in zip(slots[k], words): out[i][1][j] = w
+    return out
+
+
+def edge_key(f, l, j):
+    return T.odd(f), l[j][0], l[j][-1]
+
+
+def place_key(f, l, j):
+    return T.odd(f), place(l, j)
+
+
+def check_by(before, after, key):
+    assert [(f, len(l)) for f, l in before] == [(f, len(l)) for f, l in after]
+    for par in (True, False):
+        words = lambda x: collections.Counter(w for f, l in x if T.odd(f) == par for w in l)
+        assert words(before) == words(after)
+    classes = lambda x: [key(f, l, j) for f, l in x for j in range(len(l))]
+    assert classes(before) == classes(after)
+    if key is edge_key: assert glyph_pairs(before) == glyph_pairs(after)
+
+
+def junction_text(lines, seed):
+    """No message: each word drawn by its parity half's counts, its first glyph weighted by the section's
+    last-to-first ratio after the previous word in the line."""
+    rng, out = random.Random(seed), []
+    pairs = collections.Counter((a[-1], b[0]) for _, l in lines for a, b in zip(l, l[1:]))
+    n = sum(pairs.values()); cx, cy = collections.Counter(), collections.Counter()
+    for (x, y), v in pairs.items(): cx[x] += v; cy[y] += v
+    ratio = lambda x, y: (pairs[x, y] + .5) * n / ((cx[x] + 1) * (cy[y] + 1))
+    pools = {}
+    for par in (True, False):
+        c = collections.Counter(w for f, l in lines if T.odd(f) == par for w in l)
+        by = collections.defaultdict(list)
+        for w in sorted(c): by[w[0]].append(w)
+        pools[par] = {g: (ws, [c[w] for w in ws], sum(c[w] for w in ws)) for g, ws in by.items()}
+    for f, l in lines:
+        pool, line = pools[T.odd(f)], []
+        firsts = sorted(pool)
+        for _ in l:
+            wt = [pool[g][2] * (ratio(line[-1][-1], g) if line else 1) for g in firsts]
+            g = rng.choices(firsts, wt)[0]
+            line.append(rng.choices(pool[g][0], pool[g][1])[0])
+        out.append((f, line))
+    return out
+
+
+def place_text(lines, seed):
+    """No message: each word drawn by the counts of its parity half and line position, with no tie to its neighbors."""
+    rng, out = random.Random(seed), []
+    c = collections.defaultdict(collections.Counter)
+    for f, l in lines:
+        for j, w in enumerate(l): c[T.odd(f), place(l, j)][w] += 1
+    pools = {k: (sorted(v), [v[w] for w in sorted(v)]) for k, v in c.items()}
+    for f, l in lines:
+        out.append((f, [rng.choices(*pools[T.odd(f), place(l, j)])[0] for j in range(len(l))]))
+    return out
