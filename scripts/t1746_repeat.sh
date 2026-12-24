@@ -28,5 +28,15 @@ for seed in 1 2 3 4; do
     done
   done
 done
+for file in IT2a GC2a; do
+  env PYTHONHASHSEED=1 nice -n 10 python3.14 -B -s scripts/t1746_half.py "$file" "$dl" --out "$scratch/seed1"
+  echo "seed 1 half $file exit $?"
+  if cmp "results/t1746/half_$file.json" "$scratch/seed1/half_$file.json"; then
+    echo "seed 1 same half_$file.json"
+  else
+    echo "seed 1 DIFFERS half_$file.json"
+    status=1
+  fi
+done
 echo "repeat status $status"
 exit "$status"
