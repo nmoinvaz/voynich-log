@@ -4,13 +4,13 @@ Command: `python3.14 -B -s scripts/surrogate_junction_forecast.py`, exit 0. Plan
 
 | text | H | spread | keyed |
 |---|---:|---:|---:|
-planted: H +1.9143 spread 0.3421 keyed 75%
-planted J1: H +0.6024 spread 0.0308 keyed 75%
-planted J2: H +0.5898 spread 0.0955 keyed 75%
-planted J3: H +0.5940 spread 0.1204 keyed 75%
-null J0: H +0.5613 spread 0.1282 keyed 75%
-null J0 J1: H +0.6296 spread 0.0895 keyed 75%
-null J0 J2: H +0.6119 spread 0.1136 keyed 75%
-null J0 J3: H +0.5820 spread 0.0783 keyed 75%
+| planted | +1.9143 | 0.3421 | 75% |
+| planted J1 | +0.6024 | 0.0308 | 75% |
+| planted J2 | +0.5898 | 0.0955 | 75% |
+| planted J3 | +0.5940 | 0.1204 | 75% |
+| null J0 | +0.5613 | 0.1282 | 75% |
+| null J0 J1 | +0.6296 | 0.0895 | 75% |
+| null J0 J2 | +0.6119 | 0.1136 | 75% |
+| null J0 J3 | +0.5820 | 0.0783 | 75% |
 
 Planted H exceeds its three surrogates by 1.31, against a spread of .34. The null text J0, a surrogate itself, scores below the highest of its own surrogates.
