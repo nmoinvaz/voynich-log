@@ -1,0 +1,17 @@
+check,got,want,result
+P lines read,3,3,pass
+words,15,15,pass
+flag alt,1,1,pass
+flag lig,1,1,pass
+flag rare,1,1,pass
+flag space,2,2,pass
+rare word text,['?taiin'],['?taiin'],pass
+lig word text (letters deleted),['olar'],['olar'],pass
+it_diff vs identical IT,0,0,pass
+split vs identical IT,0,0,pass
+it_diff planted,2,2,pass
+it_diff planted words,['okal', 'sholdy'],['okal', 'sholdy'],pass
+split planted words (line 2 has 5 words),5,5,pass
+odd set size 20% of 15,3,3,pass
+negative control it_diff (ZL text as IT),0,0,pass
+glyph units,['cth', 'ckh', 'ch', 'sh', 'o'],['cth', 'ckh', 'ch', 'sh', 'o'],pass

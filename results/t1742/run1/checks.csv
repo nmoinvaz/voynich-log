@@ -1,0 +1,43 @@
+loader,row,logged,mine,result,deciding,source
+del,words matched,34271,34271,pass,yes,results/t153_before_ligature_fix.md
+del,odd threshold,+1.53,+1.53,pass,yes,results/t153_before_ligature_fix.md
+del,alt (odd) 124/1720,7.2,7.2,pass,yes,results/t153_before_ligature_fix.md
+del,alt (other) 450/32551,1.4,1.4,pass,yes,results/t153_before_ligature_fix.md
+del,lig (odd) 95/1720,5.5,5.5,pass,yes,results/t153_before_ligature_fix.md
+del,lig (other) 260/32551,0.8,0.8,pass,yes,results/t153_before_ligature_fix.md
+del,rare (odd) 22/1720,1.3,1.3,pass,yes,results/t153_before_ligature_fix.md
+del,rare (other) 85/32551,0.3,0.3,pass,yes,results/t153_before_ligature_fix.md
+del,space (odd) 329/1720,19.1,19.1,pass,yes,results/t153_before_ligature_fix.md
+del,space (other) 4261/32551,13.1,13.1,pass,yes,results/t153_before_ligature_fix.md
+del,it_diff (odd) 230/1720,13.4,13.4,pass,yes,results/t153_before_ligature_fix.md
+del,it_diff (other) 1523/32551,4.7,4.7,pass,yes,results/t153_before_ligature_fix.md
+del,any (odd) 1006/1720,58.5,58.5,pass,yes,results/t153_before_ligature_fix.md
+del,any (other) 14330/32551,44.0,44.0,pass,yes,results/t153_before_ligature_fix.md
+del,split (odd) 652/1720,37.9,37.9,pass,no (not named in task row),results/t153_before_ligature_fix.md
+del,split (other) 10942/32551,33.6,33.6,pass,no (not named in task row),results/t153_before_ligature_fix.md
+del,part2 Dioscorides control,834|6.0%|5.0%|8.4%|10.5%|0.11,834|6.0%|5.0%|8.4%|10.5%|0.11,pass,no (exploratory),results/t153_before_ligature_fix.md
+del,part2 Herbal A,44|11.4%|5.3%|81.8%|23.1%|0.085,44|11.4%|5.3%|81.8%|23.1%|0.085,pass,no (exploratory),results/t153_before_ligature_fix.md
+del,part2 Herbal B,15|13.3%|5.0%|93.3%|29.1%|0.18,15|13.3%|5.0%|93.3%|29.1%|0.18,pass,no (exploratory),results/t153_before_ligature_fix.md
+del,part2 Herbal all,59|11.9%|5.0%|78.0%|21.7%|0.028,59|11.9%|5.0%|78.0%|21.7%|0.028,pass,no (exploratory),results/t153_before_ligature_fix.md
+del,part2 gate outcome,control FAILS: abstain,control FAILS: abstain,pass,gate,results/t153_before_ligature_fix.md
+keep,words matched,34190,34190,pass,"no (committed loader, beside)",results/t153.md
+keep,odd threshold,+1.54,+1.54,pass,"no (committed loader, beside)",results/t153.md
+keep,alt (odd) 127/1737,7.3,7.3,pass,"no (committed loader, beside)",results/t153.md
+keep,alt (other) 444/32453,1.4,1.4,pass,"no (committed loader, beside)",results/t153.md
+keep,lig (odd) 127/1737,7.3,7.3,pass,"no (committed loader, beside)",results/t153.md
+keep,lig (other) 147/32453,0.5,0.5,pass,"no (committed loader, beside)",results/t153.md
+keep,rare (odd) 17/1737,1.0,1.0,pass,"no (committed loader, beside)",results/t153.md
+keep,rare (other) 51/32453,0.2,0.2,pass,"no (committed loader, beside)",results/t153.md
+keep,space (odd) 331/1737,19.1,19.1,pass,"no (committed loader, beside)",results/t153.md
+keep,space (other) 4248/32453,13.1,13.1,pass,"no (committed loader, beside)",results/t153.md
+keep,it_diff (odd) 198/1737,11.4,11.4,pass,"no (committed loader, beside)",results/t153.md
+keep,it_diff (other) 1382/32453,4.3,4.3,pass,"no (committed loader, beside)",results/t153.md
+keep,any (odd) 1045/1737,60.2,60.2,pass,"no (committed loader, beside)",results/t153.md
+keep,any (other) 14509/32453,44.7,44.7,pass,"no (committed loader, beside)",results/t153.md
+keep,split (odd) 682/1737,39.3,39.3,pass,no (not named in task row),results/t153.md
+keep,split (other) 11239/32453,34.6,34.6,pass,no (not named in task row),results/t153.md
+keep,part2 Dioscorides control,834|6.0%|5.0%|8.4%|10.5%|0.11,834|6.0%|5.0%|8.4%|10.5%|0.11,pass,no (exploratory),results/t153.md
+keep,part2 Herbal A,44|11.4%|5.5%|81.8%|22.9%|0.096,44|11.4%|5.5%|81.8%|22.9%|0.096,pass,no (exploratory),results/t153.md
+keep,part2 Herbal B,14|14.3%|5.1%|92.9%|28.9%|0.16,14|14.3%|5.1%|92.9%|28.9%|0.16,pass,no (exploratory),results/t153.md
+keep,part2 Herbal all,58|12.1%|5.0%|77.6%|21.5%|0.025,58|12.1%|5.0%|77.6%|21.5%|0.025,pass,no (exploratory),results/t153.md
+keep,part2 gate outcome,control FAILS: abstain,control FAILS: abstain,pass,gate,results/t153.md

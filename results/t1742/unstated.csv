@@ -1,0 +1,13 @@
+step,left unstated by,blind default (blind.csv),reviewed code's convention (used for the judged numbers),effect on the census
+lines used,row and reports,all ZL loci of type P*,"loci of type P* on pages with $L=A or $L=B only; a word counts only if it matches [a-z]+ after cleaning","blind count 34271 equalled the logged count by coincidence: my set kept words with ? or ' and differed in pages and gap handling"
+{..} ligature,row names it only as the pre-T796 loader,contents deleted,"deleted as logged (letters kept in the committed loader, which gives 34190 words)",moves 81 words and the ligature flag (5.5/0.8 against 7.3/0.5)
+[a:b] alternatives,neither report,first reading,first reading,none
+<-> gap,neither report,removed (word not split),"turned into a word break (<~> is removed)","+about 740 words against joining across the gap"
+comma,neither report,word break,"word break; a word beside a comma is flagged uncertain space",none
+apostrophe and ? words,neither report,kept as glyphs,"dropped: a word must fullmatch [a-z]+ (so rare glyph code can only fire on the unchosen half of [a:b])",lowers the rare code share to 1.3/0.3
+scorer tables,"report says only 'bits per glyph'",bigram per language with A by A tables and B by B,"bigram with ^ and $, add-0.5, V = glyphs + 2; one table set per language but every word is scored by B's tables (a closure binds the last loop value); score minus the language mean, rounded to 2 decimals",decides which words are odd; A-by-A tables move every share (see README)
+score denominator,report,glyph count,glyph count + 1 (the end symbol),changes the ranking of short words
+odd cut,report,top ceil(5%) by rank,"score >= sorted rounded scores[int(.95 n)]; ties at the cut all count",odd set is 1720 words not 1714
+IT alignment,report,difflib alignment per line,"IT is flagged 'splits' when the line's word count differs, else 'differs' by position; a split line never also gets 'differs'","IT differs 13.4/4.7 instead of 45.1/12.7"
+any flag,report,union of six flags,union of all six flags including the line-split flag,none
+glyph units,task notes,cth ckh cph cfh ch sh,same regex,none
