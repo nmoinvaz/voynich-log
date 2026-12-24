@@ -1,0 +1,14 @@
+value,target,yours,tolerance,result
+pages ch/sh and o/qo,21,21,exact,pass
+pages ch/sh and t/k,73,73,exact,pass
+pages o/qo and t/k,21,21,exact,pass
+r ch/sh and o/qo,-0.154,-0.154,exact,pass
+r ch/sh and t/k,0.019,0.019,exact,pass
+r o/qo and t/k,0.184,0.184,exact,pass
+mean r,0.016,0.016,exact,pass
+p of mean r,.400,0.4017,0.0282,pass
+forecast of 1000,997,1000,8.5,pass
+positive control of 20,20,19,5.9,pass
+null arm of 20,1,0,5.9,pass
+gates,pass,pass,exact,pass
+call,refuted,refuted,exact,pass
