@@ -1,0 +1,27 @@
+IT2a {'options': {'braces': 'keep', 'place': 'kept'}, 'lines': 3833, 'lines_target': 3833, 'mid_line_tokens': 25726, 'mid_line_tokens_target': 25726, 'word_count_mismatches': {}, 'dropped_twin': [['i', 'aiiin', 'aiin', 39, 391]], 'twins': {'e': 12, 'i': 8}, 'tokens': 5987, 'strata': 190, 'cells_all': 1502, 'cells': 323, 'units': 71, 'products': 574, 'units_by_class': {'e': 40, 'i': 31}, 'products_by_class': {'e': 440, 'i': 134}, 'pages': 48}
+GC2a {'options': {'braces': 'keep', 'place': 'kept'}, 'lines': 3840, 'lines_target': 3840, 'mid_line_tokens': 27284, 'mid_line_tokens_target': 27284, 'word_count_mismatches': {}, 'dropped_twin': [['i', 'aiiin', 'aiin', 52, 612]], 'twins': {'e': 12, 'i': 8}, 'tokens': 6458, 'strata': 201, 'cells_all': 1551, 'cells': 360, 'units': 77, 'products': 686, 'units_by_class': {'e': 40, 'i': 37}, 'products_by_class': {'e': 496, 'i': 190}, 'pages': 47}
+cells exit=0
+gate calibration exit=0
+gate forecast exit=0
+gate control exit=0
+score exit=0
+size exit=0
+seed 1 cells exit=0
+seed 1 score exit=0
+seed 2 cells exit=0
+seed 2 score exit=0
+seed 3 cells exit=0
+seed 3 score exit=0
+IT2a {'options': {'braces': 'delete', 'place': 'kept'}, 'lines': 3833, 'lines_target': 3833, 'mid_line_tokens': 25726, 'mid_line_tokens_target': 25726, 'word_count_mismatches': {}, 'dropped_twin': [['i', 'aiiin', 'aiin', 39, 391]], 'twins': {'e': 12, 'i': 8}, 'tokens': 5987, 'strata': 190, 'cells_all': 1502, 'cells': 323, 'units': 71, 'products': 574, 'units_by_class': {'e': 40, 'i': 31}, 'products_by_class': {'e': 440, 'i': 134}, 'pages': 48}
+GC2a {'options': {'braces': 'delete', 'place': 'kept'}, 'lines': 3840, 'lines_target': 3840, 'mid_line_tokens': 27284, 'mid_line_tokens_target': 27284, 'word_count_mismatches': {}, 'dropped_twin': [['i', 'aiiin', 'aiin', 52, 612]], 'twins': {'e': 12, 'i': 8}, 'tokens': 6458, 'strata': 201, 'cells_all': 1551, 'cells': 360, 'units': 77, 'products': 686, 'units_by_class': {'e': 40, 'i': 37}, 'products_by_class': {'e': 496, 'i': 190}, 'pages': 47}
+toggle braces=delete cells exit=0
+IT2a 574 71 1.0423221429402583 9.999000099990002e-05
+GC2a 686 77 0.9324314749623372 9.999000099990002e-05
+toggle braces=delete score exit=0
+IT2a {'options': {'braces': 'keep', 'place': 'inplace'}, 'lines': 3833, 'lines_target': 3833, 'mid_line_tokens': 25740, 'mid_line_tokens_target': 25726, 'word_count_mismatches': {'chedy': [437, 436], 'kaiin': [58, 57]}, 'dropped_twin': [['i', 'aiiin', 'aiin', 39, 391]], 'twins': {'e': 12, 'i': 8}, 'tokens': 5989, 'strata': 191, 'cells_all': 1502, 'cells': 324, 'units': 71, 'products': 579, 'units_by_class': {'e': 40, 'i': 31}, 'products_by_class': {'e': 445, 'i': 134}, 'pages': 48}
+GC2a {'options': {'braces': 'keep', 'place': 'inplace'}, 'lines': 3840, 'lines_target': 3840, 'mid_line_tokens': 27537, 'mid_line_tokens_target': 27284, 'word_count_mismatches': {'aiin': [624, 612], 'aiir': [32, 30], 'ain': [158, 157], 'air': [84, 83], 'chedy': [485, 479], 'cheedy': [58, 57], 'chey': [333, 329], 'daiin': [516, 506], 'dain': [136, 135], 'kaiin': [84, 83], 'okaiin': [165, 164], 'okain': [116, 115], 'okeedy': [90, 88], 'okeey': [135, 133], 'otain': [86, 85], 'otedy': [128, 126], 'qokaiin': [198, 197], 'qokain': [229, 228], 'qokedy': [234, 231], 'qokeedy': [264, 263], 'qotaiin': [68, 67], 'sheey': [141, 139]}, 'dropped_twin': [['i', 'aiiin', 'aiin', 52, 612]], 'twins': {'e': 12,
+toggle place=inplace cells exit=0
+IT2a 579 71 1.0334677250287398 9.999000099990002e-05
+GC2a 679 76 0.9443847614909591 9.999000099990002e-05
+toggle place=inplace score exit=0
+done

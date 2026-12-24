@@ -1,0 +1,51 @@
+file,row,target,mine,tolerance,deciding,result
+IT2a,lines,3833,3833,exact,yes,match
+IT2a,mid-line tokens,25726,25726,exact,yes,match
+IT2a,listed words with a different mid-line count,0,0,exact,yes,match
+IT2a,twins e / i,12 / 8,12 / 8,exact,yes,match
+IT2a,cells with V >= 1,323,323,exact,yes,match
+IT2a,products,574,574,exact,yes,match
+IT2a,products e / i,440 / 134,440 / 134,exact,yes,match
+IT2a,units,71,71,exact,yes,match
+IT2a,units e / i,40 / 31,40 / 31,exact,yes,match
+IT2a,pages,48,48,exact,yes,match
+IT2a,mean product,1.042,1.042322,3 decimals,yes,match
+IT2a,e mean product,0.533,0.533258,3 decimals,yes,match
+IT2a,i mean product,2.714,2.713875,3 decimals,yes,match
+IT2a,Currier A mean product,-0.015,-0.014907,3 decimals,yes,match
+IT2a,Currier A units,2,2,exact,yes,match
+IT2a,Currier B mean product,1.050,1.049741,3 decimals,yes,match
+IT2a,Currier B units,69,69,exact,yes,match
+IT2a,"e, Currier B mean product (T1696)",0.538,0.538287,3 decimals,no,match
+IT2a,"i, Currier B mean product (T1696)",2.714,2.713875,3 decimals,no,match
+IT2a,mean over page and class (T1696),1.126,1.125746,3 decimals,no,match
+IT2a,null mean,-0.003,-0.005442,0.0055,yes,match
+IT2a,null q99,0.222,0.219360,0.0265,yes,match
+IT2a,null largest,0.394,0.363680,0.2514,yes,match
+IT2a,p of the mean product,.0001 (0 of 10000),0.0001 (0 of 10000),tol 0.00045,yes,match
+IT2a,"calibration, p < .01",0 of 20,0 of 20,share tol 0.2178; bar max 1,yes,match
+IT2a,"forecast, p < .01",1000 of 1000,1000 of 1000,share tol 0.0045; bar min 970,yes,match
+IT2a,"control, p < .01",20 of 20,20 of 20,share tol 0.2178; bar min 18,yes,match
+GC2a,lines,3840,3840,exact,no,match
+GC2a,mid-line tokens,27284,27284,exact,no,match
+GC2a,listed words with a different mid-line count,0,0,exact,no,match
+GC2a,twins e / i,12 / 8,12 / 8,exact,no,match
+GC2a,products,686,686,exact,no,match
+GC2a,units,77,77,exact,no,match
+GC2a,units e / i,40 / 37,40 / 37,exact,no,match
+GC2a,mean product,0.932,0.932431,3 decimals,no,match
+GC2a,e mean product,0.488,0.488295,3 decimals,no,match
+GC2a,i mean product,2.092,2.091861,3 decimals,no,match
+GC2a,Currier B mean product,0.932,0.932177,3 decimals,no,match
+GC2a,mean over page and class (T1696),1.318,1.318183,3 decimals,no,match
+GC2a,null mean,-0.007,-0.005772,0.0052,no,match
+GC2a,null q99,0.212,0.207157,0.0245,no,match
+GC2a,null largest,0.368,0.426324,0.2181,no,match
+GC2a,p of the mean product,.0001 (0 of 10000),0.0001 (0 of 10000),tol 0.00045,no,match
+GC2a,"calibration, p < .01",0 of 20,0 of 20,share tol 0.2178; bar max 1,no,match
+GC2a,"forecast, p < .01",1000 of 1000,1000 of 1000,share tol 0.0045; bar min 970,no,match
+GC2a,"control, p < .01",20 of 20,20 of 20,share tol 0.2178; bar min 18,no,match
+IT2a,"size, independent copies with p < .01",7 of 1000,12 of 1000,share tol 0.0183,no,match
+IT2a,"size, independent copies with p <= .05",47 of 1000,59 of 1000,share tol 0.0407,no,match
+IT2a,"size, copy mean product median / largest",-.003 / .232,-0.0060 / 0.2647,reported,no,match
+IT2a,call,supported,supported,p < .01,yes,match
