@@ -67,7 +67,7 @@ voynich_20261028/data/ZL3b-n.txt.
 |---|---:|
 | scripts/t1723_blind.py | 0 |
 | PYTHONHASHSEED=0 scripts/t1723_recount.py `<data>` `<scratch>`/h0 (run.log), and again into h0r | 0, 0 |
-| PYTHONHASHSEED=0..4 scripts/t1723_hash.py `<data>` `<scratch>`/drift N.json | 0 |
+| PYTHONHASHSEED=0..4 scripts/t1723_hash.py `<data>` `<scratch>`/drift0.json to drift4.json | 0 |
 | scripts/t1723_compare.py `<scratch>`/h0/mine.json out `<scratch>`, twice | 0, 0 |
 
 The two recount runs gave byte-identical mine.json. The two compare runs gave byte-identical checks.csv and drift_hash.csv.
