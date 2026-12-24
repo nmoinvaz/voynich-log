@@ -1,0 +1,70 @@
+name,T1454,recount,tolerance,pass,deciding,where
+N,12000,12000,exact as printed,pass,yes,results/t1454/README.md:10
+stream length voynich,34820,34820,exact as printed,pass,yes,results/t1454/README.md:10
+stream length macer,13967,13967,exact as printed,pass,yes,results/t1454/README.md:10
+stream length gazetteer,14409,14409,exact as printed,pass,yes,results/t1454/README.md:10
+ratio first 12000 voynich,1.4218,1.4218,exact as printed,pass,yes,results/t1454/README.md:14
+ratio full stream voynich,1.2232,1.2232,exact as printed,pass,no,results/t1454/README.md:14
+ratio first 12000 macer,1.1756,1.1756,exact as printed,pass,yes,results/t1454/README.md:15
+ratio full stream macer,1.1842,1.1842,exact as printed,pass,no,results/t1454/README.md:15
+ratio first 12000 gazetteer,1.5721,1.5721,exact as printed,pass,yes,results/t1454/README.md:16
+ratio full stream gazetteer,1.5708,1.5708,exact as printed,pass,no,results/t1454/README.md:16
+call on the cut,fails,fails,exact,pass,yes,findings.csv:1535
+"windows holding, of 20",19,19,exact,pass,yes,findings.csv:1535
+F1534: 19 of 20 LATER windows hold,19 of 20,19 of 19,exact (row added after the plan),fail,yes,findings.csv:1535
+F1534: cut disagrees with 19 of 20 OTHER windows,19 of 20,19 of 19,exact,fail,no,findings.csv:1535
+distance first 12000 to macer,0.2462,0.2462,exact as printed,pass,no,results/t1454/README.md:20
+distance full stream to macer,0.0390,0.0390,exact as printed,pass,no,results/t1454/README.md:20
+distance first 12000 to gazetteer,0.1503,0.1503,exact as printed,pass,no,results/t1454/README.md:21
+distance full stream to gazetteer,0.3475,0.3475,exact as printed,pass,no,results/t1454/README.md:21
+distance difference,0.096,0.096,exact as printed,pass,no,results/t1454/README.md:23
+controls change by at most,0.009,0.009,exact as printed,pass,no,results/t1454/README.md:24
+"share of windows holds, %",95,95,exact as printed,pass,no,results/t1454/README.md:34
+"share of 8000 combinations holds, %",95,95,exact as printed,pass,no,results/t1454/README.md:34
+"share of windows fails, %",5,5,exact as printed,pass,no,results/t1454/README.md:35
+"share of 8000 combinations fails, %",5,5,exact as printed,pass,no,results/t1454/README.md:35
+"share of windows undecided, %",0,0,exact as printed,pass,no,results/t1454/README.md:36
+"share of 8000 combinations undecided, %",0,0,exact as printed,pass,no,results/t1454/README.md:36
+lowest window ratio voynich,1.139,1.139,exact as printed,pass,no,results/t1454/README.md:40
+highest window ratio voynich,1.422,1.422,exact as printed,pass,no,results/t1454/README.md:40
+lowest window ratio macer,1.136,1.136,exact as printed,pass,no,results/t1454/README.md:41
+highest window ratio macer,1.207,1.207,exact as printed,pass,no,results/t1454/README.md:41
+lowest window ratio gazetteer,1.558,1.558,exact as printed,pass,no,results/t1454/README.md:42
+highest window ratio gazetteer,1.588,1.588,exact as printed,pass,no,results/t1454/README.md:42
+only failing window,[0],[0],exact,pass,no,results/t1454/README.md:44
+window with highest Voynich ratio,0,0,exact,pass,no,results/t1454/README.md:44
+window 1 Voynich start,1201,1201,exact as printed,pass,no,results/t1454/README.md:46
+window 1 Voynich ratio,1.216,1.216,exact as printed,pass,no,results/t1454/README.md:46
+variant line left out: voynich,1.4218,1.4218,exact as printed,pass,no,results/t1454/README.md:57
+variant line left out: macer,1.1758,1.1758,exact as printed,pass,no,results/t1454/README.md:57
+variant line left out: gazetteer,1.5724,1.5724,exact as printed,pass,no,results/t1454/README.md:57
+variant line left out: call,fails,fails,exact,pass,no,results/t1454/README.md:57
+variant line kept whole: voynich,1.4218,1.4218,exact as printed,pass,no,results/t1454/README.md:58
+variant line kept whole: macer,1.1756,1.1756,exact as printed,pass,no,results/t1454/README.md:58
+variant line kept whole: gazetteer,1.5725,1.5725,exact as printed,pass,no,results/t1454/README.md:58
+variant line kept whole: call,fails,fails,exact,pass,no,results/t1454/README.md:58
+variant whole pages only: voynich,1.4280,1.4280,exact as printed,pass,no,results/t1454/README.md:59
+variant whole pages only: macer,1.1752,1.1752,exact as printed,pass,no,results/t1454/README.md:59
+variant whole pages only: gazetteer,1.5724,1.5724,exact as printed,pass,no,results/t1454/README.md:59
+variant whole pages only: call,fails,fails,exact,pass,no,results/t1454/README.md:59
+variant rounded to 2 decimals: voynich,1.42,1.42,exact as printed,pass,no,results/t1454/README.md:60
+variant rounded to 2 decimals: macer,1.18,1.18,exact as printed,pass,no,results/t1454/README.md:60
+variant rounded to 2 decimals: gazetteer,1.57,1.57,exact as printed,pass,no,results/t1454/README.md:60
+variant rounded to 2 decimals: call,fails,fails,exact,pass,no,results/t1454/README.md:60
+variant absolute log ratio: voynich,1.4218,1.4218,exact as printed,pass,no,results/t1454/README.md:61
+variant absolute log ratio: macer,1.1756,1.1756,exact as printed,pass,no,results/t1454/README.md:61
+variant absolute log ratio: gazetteer,1.5721,1.5721,exact as printed,pass,no,results/t1454/README.md:61
+variant absolute log ratio: call,fails,fails,exact,pass,no,results/t1454/README.md:61
+reader braces kept: Voynich,1.4131,1.4131,exact as printed,pass,no,results/t1454/README.md:67
+reader braces kept: call,fails,fails,exact,pass,no,results/t1454/README.md:67
+reader tilde breaks: Voynich,1.4199,1.4199,exact as printed,pass,no,results/t1454/README.md:68
+reader tilde breaks: call,fails,fails,exact,pass,no,results/t1454/README.md:68
+reader unreadable kept: Voynich,1.4203,1.4203,exact as printed,pass,no,results/t1454/README.md:69
+reader unreadable kept: call,fails,fails,exact,pass,no,results/t1454/README.md:69
+reader all pages: Voynich,1.4218,1.4218,exact as printed,pass,no,results/t1454/README.md:70
+reader all pages: call,fails,fails,exact,pass,no,results/t1454/README.md:70
+reader all loci: Voynich,1.6889,1.6889,exact as printed,pass,no,results/t1454/README.md:71
+reader all loci: call,fails,fails,exact,pass,no,results/t1454/README.md:71
+reader comma joins: Voynich,1.2744,1.2744,exact as printed,pass,no,results/t1454/README.md:72
+reader comma joins: call,holds,holds,exact,pass,no,results/t1454/README.md:72
+F1534: only the Latin file's hash differs by line ends,0726ba29,0726ba29,exact,pass,no,findings.csv:1535
