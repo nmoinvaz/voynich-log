@@ -1,9 +1,8 @@
 """T1770 wrapper: run a committed script unchanged, with bible_u replaced or left alone.
-Usage: t1770_reader.py {old|fixed} TARGET ARGS..."""
+Usage: t1770_reader.py {old|fixed} TARGET ARGS...
+sys.argv is rewritten before the first project import, because the shared loader reads it at import."""
 import html, multiprocessing, re, runpy, sys, unicodedata
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import t227_228  # noqa: E402
 
 SEG = r"""<seg id=['"]b\.\w+\.\d+\.\d+['"][^>]*>(.*?)</seg>"""
 LETTER = re.compile(r"[^\W\d_]")
@@ -34,6 +33,8 @@ if __name__ == "__main__":
     mode, target, args = sys.argv[1], sys.argv[2], sys.argv[3:]
     if mode not in ("old", "fixed"): sys.exit("mode must be old or fixed")
     multiprocessing.set_start_method("fork", force=True)
-    if mode == "fixed": t227_228.bible_u = fixed_bible_u
     sys.argv = [target, *args]
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import t227_228
+    if mode == "fixed": t227_228.bible_u = fixed_bible_u
     runpy.run_path(target, run_name="__main__")

@@ -1,5 +1,5 @@
 """T1770 positive control: combining marks planted inside Latin Bible words.
-Usage: t1770_control.py BIBLES WORK OUT.md"""
+Usage: t1770_control.py REPO BIBLES WORK DL OUT.md"""
 import html, random, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -39,7 +39,7 @@ def end_lock(ws):
 
 
 if __name__ == "__main__":
-    bib, work, outp = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[3])
+    bib, work, outp = Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve(), Path(sys.argv[5])
     here = Path(__file__).resolve().parent
     md = ["## T1770 positive control: marks planted inside Latin words\n"]
     orig = bible_u(bib, "Latin"); truth = normed(orig); ok = True
@@ -58,9 +58,9 @@ if __name__ == "__main__":
                   f"{end_lock(truth):.4f} | {end_lock(normed(old)):.4f} | {end_lock(fix):.4f} | {'pass' if good else 'FAIL'} |")
     md += ["", "| Wrapper mode | Reader in the script | Reader in a worker process | Start method | Pass |", "|---|---|---|---|---|"]
     for mode, want in (("old", "bible_u"), ("fixed", "fixed_bible_u")):
-        r = subprocess.run([sys.executable, "-B", "-s", str(here / "t1770_reader.py"), mode, str(here / "t1770_probe.py")],
+        r = subprocess.run([sys.executable, "-B", "-s", str(here / "t1770_reader.py"), mode, str(here / "t1770_probe.py"), *sys.argv[1:5]],
                            capture_output=True, text=True, check=True).stdout.split()
-        good = r[:2] == [want, want]; ok &= good
+        good = r[:2] == [want, want] and r[3] == "args-ok"; ok &= good
         md.append(f"| {mode} | {r[0]} | {r[1]} | {r[2]} | {'pass' if good else 'FAIL'} |")
     md.append(f"\nPositive control: {'pass' if ok else 'FAIL'}.\n")
     outp.write_text("\n".join(md), encoding="utf-8"); print("\n".join(md))
