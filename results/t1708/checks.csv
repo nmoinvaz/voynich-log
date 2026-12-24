@@ -1,0 +1,47 @@
+item,reading,scope,T841,recount,tolerance,result,deciding
+paragraphs,ZL,Pooled,258,258,exact,pass,yes
+pairs,ZL,Pooled,1628,1628,exact,pass,yes
+S,ZL,Pooled,2.916,2.916,3 decimals,pass,yes
+null_mean,ZL,Pooled,4.411,4.411,3 decimals,pass,yes
+reduction_pct,ZL,Pooled,33.89,33.89,2 decimals,pass,yes
+short_omitted,ZL,Pooled,452,452,exact,pass,yes
+empty_omitted,ZL,Pooled,0,0,exact,pass,yes
+paragraphs,ZL,A,123,123,exact,pass,yes
+pairs,ZL,A,740,740,exact,pass,yes
+S,ZL,A,3.054,3.054,3 decimals,pass,yes
+null_mean,ZL,A,4.785,4.785,3 decimals,pass,yes
+reduction_pct,ZL,A,36.17,36.17,2 decimals,pass,yes
+paragraphs,ZL,B,135,135,exact,pass,yes
+pairs,ZL,B,888,888,exact,pass,yes
+S,ZL,B,2.802,2.802,3 decimals,pass,yes
+null_mean,ZL,B,4.100,4.100,3 decimals,pass,yes
+reduction_pct,ZL,B,31.66,31.66,2 decimals,pass,yes
+paragraphs,IT,Pooled,258,258,exact,pass,yes
+pairs,IT,Pooled,1588,1588,exact,pass,yes
+S,IT,Pooled,2.936,2.936,3 decimals,pass,yes
+null_mean,IT,Pooled,4.455,4.455,3 decimals,pass,yes
+reduction_pct,IT,Pooled,34.10,34.10,2 decimals,pass,yes
+short_omitted,IT,Pooled,486,486,exact,pass,yes
+empty_omitted,IT,Pooled,0,0,exact,pass,yes
+paragraphs,IT,A,121,121,exact,pass,yes
+pairs,IT,A,710,710,exact,pass,yes
+S,IT,A,3.032,3.032,3 decimals,pass,yes
+null_mean,IT,A,4.778,4.778,3 decimals,pass,yes
+reduction_pct,IT,A,36.54,36.54,2 decimals,pass,yes
+paragraphs,IT,B,137,137,exact,pass,yes
+pairs,IT,B,878,878,exact,pass,yes
+S,IT,B,2.858,2.858,3 decimals,pass,yes
+null_mean,IT,B,4.194,4.194,3 decimals,pass,yes
+reduction_pct,IT,B,31.86,31.86,2 decimals,pass,yes
+negatives_called_of_100,ZL,gate,4,3,10.89,pass,yes
+plants_called_of_100,ZL,gate,100,100,4.47,pass,yes
+gate_bar_met,ZL,gate,1,1,neg<=10 and plants>=80,pass,yes
+negatives_called_of_100,IT,gate,3,6,12.20,pass,yes
+plants_called_of_100,IT,gate,100,100,4.47,pass,yes
+gate_bar_met,IT,gate,1,1,neg<=10 and plants>=80,pass,yes
+shuffle_p,IT,Pooled,.0001,0.0001,0.00045,pass,yes
+call_p_le_.05,IT,Pooled,1,1,p<=.05,pass,yes
+shuffle_p,ZL,Pooled,.0001,0.0001,0.00045,pass,yes
+call_p_le_.05,ZL,Pooled,1,1,p<=.05,pass,yes
+toy_checks,both,toy,all pass,"27 rows, 0 FAIL",toy.csv,pass,yes
+rerun_byte_identical_hashseed_0_vs_3,both,all outputs,identical,identical,cmp,pass,yes

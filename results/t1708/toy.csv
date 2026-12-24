@@ -1,0 +1,28 @@
+check,result,detail
+exact_mean_1-1-2-5-5,pass,48/5 vs 48/5
+reversal_1-1-2-5-5,pass,
+exact_mean_3-3-3-3,pass,0 vs 0
+reversal_3-3-3-3,pass,
+exact_mean_1-2-3-4-10-10,pass,70/3 vs 70/3
+reversal_1-2-3-4-10-10,pass,
+exact_mean_0-7-7-7-9-12,pass,22 vs 22
+reversal_0-7-7-7-9-12,pass,
+page_break_and_language,pass,"[('p1', 8), ('p2', 7)]"
+para_lengths,pass,"[8, 7]"
+end_and_start_marks,pass,"[5, 7]"
+nonP_breaks,pass,"[2, 2]"
+nonP_skipped_in_reviewed_mode,pass,[4]
+apostrophe_glyph_in_reviewed_mode,pass,
+empty_interior_rejected,pass,"([], 0, 1)"
+short_omitted,pass,"([], 1, 0)"
+min_interior_four_kept,pass,"[('p1', [3, 4, 4, 6, 7])]"
+bridge_is_detected,pass,
+glyphs_ochthy,pass,5 vs 5
+glyphs_qokeey,pass,6 vs 6
+glyphs_sh,pass,1 vs 1
+glyphs_cfhey,pass,3 vs 3
+glyphs_o{ck}y,pass,4 vs 4
+glyphs_[cth:oto]r,pass,2 vs 2
+glyphs_@175;a,pass,2 vs 2
+glyphs_o'y,pass,2 vs 2
+glyphs_ab<->cd,pass,4 vs 4

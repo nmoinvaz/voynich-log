@@ -1,0 +1,45 @@
+item,reading,scope,T841,recount,tolerance,result,deciding
+paragraphs,ZL,Pooled,258,254,exact,FAIL,yes
+pairs,ZL,Pooled,1628,1578,exact,FAIL,yes
+S,ZL,Pooled,2.916,2.928,3 decimals,FAIL,yes
+null_mean,ZL,Pooled,4.411,4.453,3 decimals,FAIL,yes
+reduction_pct,ZL,Pooled,33.89,34.25,2 decimals,FAIL,yes
+short_omitted,ZL,Pooled,452,498,exact,FAIL,yes
+empty_omitted,ZL,Pooled,0,0,exact,pass,yes
+paragraphs,ZL,A,123,120,exact,FAIL,yes
+pairs,ZL,A,740,721,exact,FAIL,yes
+S,ZL,A,3.054,3.067,3 decimals,FAIL,yes
+null_mean,ZL,A,4.785,4.832,3 decimals,FAIL,yes
+reduction_pct,ZL,A,36.17,36.54,2 decimals,FAIL,yes
+paragraphs,ZL,B,135,134,exact,FAIL,yes
+pairs,ZL,B,888,857,exact,FAIL,yes
+S,ZL,B,2.802,2.811,3 decimals,FAIL,yes
+null_mean,ZL,B,4.100,4.134,3 decimals,FAIL,yes
+reduction_pct,ZL,B,31.66,32.00,2 decimals,FAIL,yes
+paragraphs,IT,Pooled,258,255,exact,FAIL,yes
+pairs,IT,Pooled,1588,1541,exact,FAIL,yes
+S,IT,Pooled,2.936,2.951,3 decimals,FAIL,yes
+null_mean,IT,Pooled,4.455,4.493,3 decimals,FAIL,yes
+reduction_pct,IT,Pooled,34.10,34.31,2 decimals,FAIL,yes
+short_omitted,IT,Pooled,486,526,exact,FAIL,yes
+empty_omitted,IT,Pooled,0,0,exact,pass,yes
+paragraphs,IT,A,121,119,exact,FAIL,yes
+pairs,IT,A,710,694,exact,FAIL,yes
+S,IT,A,3.032,3.045,3 decimals,FAIL,yes
+null_mean,IT,A,4.778,4.820,3 decimals,FAIL,yes
+reduction_pct,IT,A,36.54,36.83,2 decimals,FAIL,yes
+paragraphs,IT,B,137,136,exact,FAIL,yes
+pairs,IT,B,878,847,exact,FAIL,yes
+S,IT,B,2.858,2.875,3 decimals,FAIL,yes
+null_mean,IT,B,4.194,4.225,3 decimals,FAIL,yes
+reduction_pct,IT,B,31.86,31.96,2 decimals,FAIL,yes
+negatives_called_of_100,ZL,gate,4,2,10.13,pass,yes
+plants_called_of_100,ZL,gate,100,100,4.47,pass,yes
+gate_bar_met,ZL,gate,1,1,neg<=10 and plants>=80,pass,yes
+negatives_called_of_100,IT,gate,3,6,12.20,pass,yes
+plants_called_of_100,IT,gate,100,100,4.47,pass,yes
+gate_bar_met,IT,gate,1,1,neg<=10 and plants>=80,pass,yes
+shuffle_p,IT,Pooled,.0001,0.0001,0.00045,pass,yes
+call_p_le_.05,IT,Pooled,1,1,p<=.05,pass,yes
+shuffle_p,ZL,Pooled,.0001,0.0001,0.00045,pass,yes
+call_p_le_.05,ZL,Pooled,1,1,p<=.05,pass,yes
