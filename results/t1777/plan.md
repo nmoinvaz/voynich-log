@@ -175,3 +175,6 @@ Italian case showed the solver beating the planted key on its own objective by s
 tokens to OTHER. `scripts/t1777_sweep.py` repeats the development solves at lambda 2 to 64 and scores
 the planted key beside them. No bar changes. If a larger lambda reaches recovery .40 on development
 text, that is recorded here before any gate run; else the gate runs with the setting above.
+
+Sweep result (`sweep.md`): no lambda from 2 to 64 passed recovery .011, so the gate runs with the
+setting above.
