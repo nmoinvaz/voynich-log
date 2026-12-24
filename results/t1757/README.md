@@ -57,9 +57,9 @@ the column's top". A score on these four would measure position down the column 
 
 ## Untagged rows
 
-T1731's loader also reads rows without a `region_type` as paragraphs. Taken as blocks on their own, they
-do not change the count. Their shares of columns with stacked text blocks are H3 14 of 110, H4 29 of 262
-and H5 9 of 175, all far under half.
+T1731's loader also reads rows without a `region_type` as paragraphs. Counted as blocks on their own,
+they stay far under half of columns: H3 14 of 110, H4 29 of 262, H5 9 of 175. Tagged and untagged rows
+were not merged into one count.
 
 ## What this does not show
 
