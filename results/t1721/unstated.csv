@@ -1,0 +1,15 @@
+number,step,convention_used,source
+1,"The pair's B generator (tables, deck, chart, lifting, run-on, plaintext) is not defined in the t699 or t695 reports","reviewed T595 desk code imported; not recounted",t595_two_scribes.py and what it imports
+2,"The 12 traits, their Voynich values and bands","inherited V.measure and T448.misses; Voynich values from results/t595/runs_B.json",t699_run.py
+3,"Which signs make one EVA glyph","cth ckh cph cfh ch sh, else one letter a-z",song_check.py TOK
+4,"Words with a sign outside a-z (? or @nnn;)","unreadable: kept in place, left out of sizes and vocabulary",t653_agreement.py opening
+5,"Uncertain space and drawing breaks","comma, <-> and <~> all split words; [a:b] reads a; braces keep their letters",t442_ivtff.py
+6,"Paragraph bounds","a new page, <%> or @ starts one; <$> ends one",t663_lines.py voynich
+7,"Split test","join with the word before counted strictly more often than the word, or word never inside a line",t663_lines.py boundary
+8,"Order of the four-word minimum and the cut","counted after the cut; a line with an unreadable last word is left out",t663_lines.py collect
+9,"First-word D sample","continuing lines, cut lines included with their first remaining word",t695_run.py score
+10,"Margin generator","Python Random('margin <seed>'); one draw per overrun when p is not 0; looks if draw < p",t699_run.py Hand
+11,"Which streams are put back","rnd, coin, alter and the deck",t699_run.py Hand
+12,"How the narrow spelling carries on","while the pen stays down",t699_run.py Hand
+13,"Draw of the chart rule and the tie","the scribe's own rnd; first of the fewest-glyph spellings in allowed order",t699_run.py hook
+14,"Lines counted for the respelled share","every line of a paragraph but its last, not only D's eligible lines",t699_run.py finals
