@@ -1,0 +1,269 @@
+{
+ "mtry": 6,
+ "n_features": 42,
+ "n_gibberish": 38,
+ "n_meaningful": 74,
+ "ntree": 500,
+ "seeds": {
+  "0": {
+   "gib_oob_max": 0.8160919540229885,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8160919540229885
+    ],
+    [
+     "Gibberish - DC_21",
+     0.7206703910614525
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6902173913043478
+    ]
+   ],
+   "meaningful_oob_min": 0.5076923076923077,
+   "oob_acc": 0.9375,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.378,
+    "Voynichese - Currier B - EVA Basic": 0.37,
+    "Voynichese - EVA Basic": 0.34,
+    "Voynichese - EVA Full": 0.264,
+    "Voynichese - v101": 0.288
+   }
+  },
+  "1": {
+   "gib_oob_max": 0.8263157894736842,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8263157894736842
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6979166666666666
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6861702127659575
+    ]
+   ],
+   "meaningful_oob_min": 0.4853801169590643,
+   "oob_acc": 0.9285714285714286,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.364,
+    "Voynichese - Currier B - EVA Basic": 0.336,
+    "Voynichese - EVA Basic": 0.304,
+    "Voynichese - EVA Full": 0.244,
+    "Voynichese - v101": 0.292
+   }
+  },
+  "2": {
+   "gib_oob_max": 0.7738095238095238,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.7738095238095238
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6758241758241759
+    ],
+    [
+     "Gibberish - DC_03",
+     0.6229508196721312
+    ]
+   ],
+   "meaningful_oob_min": 0.5059523809523809,
+   "oob_acc": 0.9375,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.356,
+    "Voynichese - Currier B - EVA Basic": 0.348,
+    "Voynichese - EVA Basic": 0.304,
+    "Voynichese - EVA Full": 0.232,
+    "Voynichese - v101": 0.318
+   }
+  },
+  "3": {
+   "gib_oob_max": 0.8032786885245902,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8032786885245902
+    ],
+    [
+     "Gibberish - DC_21",
+     0.7032967032967034
+    ],
+    [
+     "Gibberish - DC_03",
+     0.6858638743455497
+    ]
+   ],
+   "meaningful_oob_min": 0.46938775510204084,
+   "oob_acc": 0.9107142857142857,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.344,
+    "Voynichese - Currier B - EVA Basic": 0.322,
+    "Voynichese - EVA Basic": 0.292,
+    "Voynichese - EVA Full": 0.238,
+    "Voynichese - v101": 0.314
+   }
+  },
+  "4": {
+   "gib_oob_max": 0.75,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.75
+    ],
+    [
+     "Gibberish - DC_03",
+     0.6588235294117647
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6524064171122995
+    ]
+   ],
+   "meaningful_oob_min": 0.455026455026455,
+   "oob_acc": 0.9375,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.356,
+    "Voynichese - Currier B - EVA Basic": 0.382,
+    "Voynichese - EVA Basic": 0.318,
+    "Voynichese - EVA Full": 0.258,
+    "Voynichese - v101": 0.282
+   }
+  },
+  "5": {
+   "gib_oob_max": 0.8212290502793296,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8212290502793296
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6939890710382514
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6483516483516484
+    ]
+   ],
+   "meaningful_oob_min": 0.4918918918918919,
+   "oob_acc": 0.9196428571428571,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.336,
+    "Voynichese - Currier B - EVA Basic": 0.322,
+    "Voynichese - EVA Basic": 0.3,
+    "Voynichese - EVA Full": 0.248,
+    "Voynichese - v101": 0.276
+   }
+  },
+  "6": {
+   "gib_oob_max": 0.8333333333333334,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8333333333333334
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6855670103092784
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6666666666666666
+    ]
+   ],
+   "meaningful_oob_min": 0.48,
+   "oob_acc": 0.9285714285714286,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.29,
+    "Voynichese - Currier B - EVA Basic": 0.312,
+    "Voynichese - EVA Basic": 0.27,
+    "Voynichese - EVA Full": 0.202,
+    "Voynichese - v101": 0.322
+   }
+  },
+  "7": {
+   "gib_oob_max": 0.8263473053892215,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8263473053892215
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6379310344827587
+    ],
+    [
+     "Gibberish - DC_03",
+     0.6176470588235294
+    ]
+   ],
+   "meaningful_oob_min": 0.4624277456647399,
+   "oob_acc": 0.9285714285714286,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.318,
+    "Voynichese - Currier B - EVA Basic": 0.298,
+    "Voynichese - EVA Basic": 0.294,
+    "Voynichese - EVA Full": 0.22,
+    "Voynichese - v101": 0.296
+   }
+  },
+  "8": {
+   "gib_oob_max": 0.8556149732620321,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8556149732620321
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6847826086956522
+    ],
+    [
+     "Gibberish - DC_03",
+     0.6296296296296297
+    ]
+   ],
+   "meaningful_oob_min": 0.5029239766081871,
+   "oob_acc": 0.9553571428571429,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.338,
+    "Voynichese - Currier B - EVA Basic": 0.356,
+    "Voynichese - EVA Basic": 0.314,
+    "Voynichese - EVA Full": 0.244,
+    "Voynichese - v101": 0.256
+   }
+  },
+  "9": {
+   "gib_oob_max": 0.8125,
+   "gib_oob_top": [
+    [
+     "Gibberish - DC_18",
+     0.8125
+    ],
+    [
+     "Gibberish - DC_21",
+     0.6983240223463687
+    ],
+    [
+     "Gibberish - DC_06",
+     0.6600985221674877
+    ]
+   ],
+   "meaningful_oob_min": 0.5060240963855421,
+   "oob_acc": 0.9464285714285714,
+   "voynich": {
+    "Voynichese - Currier A - EVA Basic": 0.352,
+    "Voynichese - Currier B - EVA Basic": 0.378,
+    "Voynichese - EVA Basic": 0.314,
+    "Voynichese - EVA Full": 0.246,
+    "Voynichese - v101": 0.292
+   }
+  }
+ }
+}
