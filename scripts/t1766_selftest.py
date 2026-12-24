@@ -16,8 +16,8 @@ assert found == [
     ('final', 's', 'ı'),
     ('initial', 'ı', 's'),              # one letter, both edges
     ('final', 'ı', 'i'),                # capital I is lowercased as a neighbor
-    ('internal', 'ſ', 'i'),             # Iſaſ
-    ('final', 'ſ', 'e'),
+    ('final', 'ſ', 'e'),                # Iſaſ: line_units gives both ends before the inside
+    ('internal', 'ſ', 'i'),
 ], found
 assert classify('initial', 's') is None and classify('initial', 'ſ') is None
 assert classify('initial', 'I') == 'left out, capital'
