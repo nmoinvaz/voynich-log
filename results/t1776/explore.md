@@ -68,3 +68,28 @@ Run by the coordinator on 2026-12-24 on texts already seen (ZL3b, Latin, Italian
 | Italian (pages as B) | 212 | full | 0.575 | 0.560 | 3% |
 
 About half of A's gain is page topic; most of B's is word order. With topic removed the Voynich's link still rises under the merge (A +32%, B +51%) while Latin's and Italian's falls. Page topic is a far larger share of the Voynich's neighbor link (18 to 44%) than of the languages' (6% or less).
+
+## How many spellings per word? (exploratory, after T1785)
+
+Each Latin or Italian token is given one of n spellings of its word, chosen at random (a variant number appended to the word). Same 11,000 tokens, link and shuffles as above. `python3 -B scripts/t1776_explore_variants.py "$PWD"`.
+
+| text | types | one-off types | link |
+|---|---:|---:|---:|
+| Voynich ZL A | 3169 | 69% | 0.098 |
+| Voynich ZL B | 2529 | 68% | 0.170 |
+| Latin, 1 spelling per word | 2851 | 61% | 0.359 |
+| Latin, 2 spellings per word | 3705 | 65% | 0.130 |
+| Latin, 3 spellings per word | 4242 | 66% | 0.063 |
+| Latin, 4 spellings per word | 4655 | 68% | 0.036 |
+| Latin, 6 spellings per word | 5272 | 71% | 0.012 |
+| Latin, 10 spellings per word | 6083 | 75% | 0.005 |
+| Italian, 1 spelling per word | 1936 | 54% | 0.731 |
+| Italian, 2 spellings per word | 2627 | 60% | 0.326 |
+| Italian, 3 spellings per word | 3062 | 61% | 0.191 |
+| Italian, 4 spellings per word | 3437 | 63% | 0.114 |
+| Italian, 6 spellings per word | 3987 | 64% | 0.055 |
+| Italian, 10 spellings per word | 4773 | 67% | 0.021 |
+
+[exited with code 0]
+
+Two to four free spellings per word bring either language to the Voynich's link (.10 to .17) with a similar one-off share and somewhat more types. A plaintext with a smaller vocabulary than Latin's would match the type counts too. Random choice is the simplest case; the Voynich's choices also follow the previous word and the page.
