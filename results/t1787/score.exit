@@ -1,0 +1,3 @@
+seed 0: python -B -s scripts/t1787_score.py, exit 0
+seed 1: python -B -s scripts/t1787_score.py, exit 0
+cmp seed 0 vs seed 1, json and md: exit 0
