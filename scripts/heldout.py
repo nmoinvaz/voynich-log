@@ -45,7 +45,7 @@ class KN:
             for g, v in c.items():
                 tot[g[:-1]] += v; typ[g[:-1]] += 1
             n1 = sum(v == 1 for v in c.values()); n2 = sum(v == 2 for v in c.values())
-            self.tot[k], self.typ[k], self.d[k] = tot, typ, (n1 / (n1 + 2 * n2) if n1 + n2 else .75)
+            self.tot[k], self.typ[k], self.d[k] = tot, typ, min(max(n1 / (n1 + 2 * n2), .1), .9) if n1 + n2 else .75
         self.vocab = {g[-1] for g in self.counts[1]}
 
     def prob(self, w, h, V):
