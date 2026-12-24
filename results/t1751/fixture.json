@@ -1,0 +1,89 @@
+{
+ "checks": [
+  {
+   "check": "parse",
+   "got": "['ol', 'ke', 'kee', 'ke', 'kee', '?e', 'ee']",
+   "pass": true,
+   "want": "['ol', 'ke', 'kee', 'ke', 'kee', '?e', 'ee']"
+  },
+  {
+   "check": "kept runs",
+   "got": "5",
+   "pass": true,
+   "want": "5"
+  },
+  {
+   "check": "all end runs",
+   "got": "6",
+   "pass": true,
+   "want": "6"
+  },
+  {
+   "check": "unseen",
+   "got": "1",
+   "pass": true,
+   "want": "1"
+  },
+  {
+   "check": "D",
+   "got": "-1/20",
+   "pass": true,
+   "want": "-1/20"
+  },
+  {
+   "check": "SE",
+   "got": "49/2304",
+   "pass": true,
+   "want": "49/2304"
+  },
+  {
+   "check": "placebo runs",
+   "got": "4",
+   "pass": true,
+   "want": "4"
+  },
+  {
+   "check": "placebo D",
+   "got": "-1/24",
+   "pass": true,
+   "want": "-1/24"
+  },
+  {
+   "check": "placebo SE",
+   "got": "25/576",
+   "pass": true,
+   "want": "25/576"
+  },
+  {
+   "check": "final-line D",
+   "got": "-3/8",
+   "pass": true,
+   "want": "-3/8"
+  },
+  {
+   "check": "final-line runs",
+   "got": "1",
+   "pass": true,
+   "want": "1"
+  },
+  {
+   "check": "brute D",
+   "got": "-1/20",
+   "pass": true,
+   "want": "-1/20"
+  },
+  {
+   "check": "brute SE2",
+   "got": "49/2304",
+   "pass": true,
+   "want": "49/2304"
+  },
+  {
+   "check": "runs of chiiedy and eiei",
+   "got": "[('e', 0, True), ('e', 0, True), ('e', 0, True), ('i', 0, True), ('i', 0, True), ('i', 1, True)]",
+   "pass": true,
+   "want": "[('e', 0, True), ('e', 0, True), ('e', 0, True), ('i', 0, True), ('i', 0, True), ('i', 1, True)]"
+  }
+ ],
+ "pass": true
+}
