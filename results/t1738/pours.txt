@@ -1,0 +1,28 @@
+ZL	own_greedy	W=0.113065	lo=0.088154	hi=0.141089	se_boot=0.013789	hits=45	n=398
+ZL	own_fit	W=0.100503	lo=0.073879	hi=0.130435	se_boot=0.014503	hits=40	n=398
+ZL	naibbe_greedy	W=0.062814	lo=0.039813	hi=0.086124	se_boot=0.011600	hits=25	n=398
+ZL	naibbe_fit	W=0.075377	lo=0.048048	hi=0.103865	se_boot=0.014596	hits=30	n=398
+ZL	timm_greedy	W=0.080402	lo=0.055556	hi=0.107050	se_boot=0.013049	hits=32	n=398
+ZL	timm_fit	W=0.103015	lo=0.071259	hi=0.136240	se_boot=0.017413	hits=41	n=398
+ZL	own_greedy_pulled	W=0.005025	lo=0.000000	hi=0.012903	se_boot=0.003505	hits=2	n=398
+ZL	own_greedy	squeeze_short	ratio=0.977976	se=0.009524	n=60
+ZL	own_greedy	squeeze_long	ratio=0.980715	se=0.007617	n=159
+ZL	own_greedy	last_1	n=45
+ZL	own_greedy	last_2	n=32
+ZL	own_greedy	last_3	n=39
+ZL	gate	widow_hi=0.012903	lowest_lo=0.039813	pass=True
+ZL	bar	W0=0.089196	Wc=0.005025	bar=0.047111
+IT2a	own_greedy	W=0.101365	lo=0.075676	hi=0.133981	se_boot=0.015017	hits=52	n=513
+IT2a	own_fit	W=0.095517	lo=0.070240	hi=0.122596	se_boot=0.012866	hits=49	n=513
+IT2a	naibbe_greedy	W=0.079922	lo=0.056034	hi=0.104505	se_boot=0.012295	hits=41	n=513
+IT2a	naibbe_fit	W=0.099415	lo=0.074597	hi=0.127451	se_boot=0.013439	hits=51	n=513
+IT2a	timm_greedy	W=0.076023	lo=0.058468	hi=0.096033	se_boot=0.010099	hits=39	n=513
+IT2a	timm_fit	W=0.083821	lo=0.059961	hi=0.111345	se_boot=0.012776	hits=43	n=513
+IT2a	own_greedy_pulled	W=0.019493	lo=0.008621	hi=0.031250	se_boot=0.005781	hits=10	n=513
+IT2a	own_greedy	squeeze_short	ratio=0.978822	se=0.008345	n=80
+IT2a	own_greedy	squeeze_long	ratio=0.997478	se=0.006919	n=229
+IT2a	own_greedy	last_1	n=52
+IT2a	own_greedy	last_2	n=49
+IT2a	own_greedy	last_3	n=57
+IT2a	gate	widow_hi=0.031250	lowest_lo=0.056034	pass=True
+IT2a	bar	W0=0.089344	Wc=0.019493	bar=0.054418

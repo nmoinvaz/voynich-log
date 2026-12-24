@@ -1,0 +1,16 @@
+step,reviewed_code_convention,blind_reading,effect
+source files,"voynich-research at 816e49d8: ZL/IT2a, Naibbe ciphertext, Timm text",dl/ivtff and results/naibbe/sr_0.02.txt,Naibbe pour is a different text; ZL/IT2a files identical
+loci,"page names f<n><r|v><n>, any P locator; @ counts as a start",P0 loci,any-locus count 736/771 against 740/772
+paragraph filter,"P0 lines, start and end marks, 2+ lines, every line all [a-z] tokens and no <-> gap","<%> to <$>, 2+ lines",398/513 paragraphs against 700/706; manuscript W .000/.004 against .004/.004
+paragraph marks on other loci,an end mark on a non-P0 line does not close a P0 paragraph,marks count on dropped loci,part of the paragraph count
+non-[a-z] tokens,"dropped, and the line marked unclean",kept,part of the paragraph count
+braces and <~>,"brace letters kept; <~> deleted, joining words",<~> splits,negligible; the loader is the committed one
+pour widths,"(width + U(0, mw+1)) * (ms+1)/(mv+1); mw = mv = mean manuscript word length, ms = mean stream word length",line widths unchanged,changes every pour draw
+own-word stream,"all clean P0 lines, including gap lines and dropped paragraphs",words of analyzed paragraphs,changes own-word pours
+fit pour,"K=5 types drawn by frequency sharing the overflow word's first letter; longest that fits replaces it",longest of next 20 stream words,changes fit pours
+widow pull-up,only if the joined line is within width + ms + 1,always,Wc .013/.021 against .000; bar .050/.054 against .051/.056
+random seed,"4352 (+ length of the stream name for pours), one bootstrap generator per edition",1738,draw-based values only
+A/B split,$L of the page; pages without $L are in neither,same,none
+call,"supported if Voynich CI high < bar in both editions; refuted if CI low > bar in both",supported side only,none
+Timm own lines,"empty lines kept, so a line after one is not after a full line",empty lines dropped,218 against 219 lines
+"last-1/2/3, any-locus and addendum",not in the script; rebuilt from the report's wording (base = lines above the last two),same base,all match but one rounding
