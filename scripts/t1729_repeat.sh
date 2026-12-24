@@ -11,6 +11,7 @@ for seed in 1 2 3 4; do
     for phase in align calibration forecast control score; do
         file=${phase}_IT2a.json
         [ "$phase" = align ] && file=alignment.json
+        [ -f "results/t1729/$file" ] || continue
         PYTHONHASHSEED=$seed nice -n 10 python3.14 -B -s scripts/t1729.py "$phase" "$1" --out "$out"
         code=$?
         echo "seed $seed $phase exit $code"
