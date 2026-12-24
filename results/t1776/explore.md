@@ -107,3 +107,17 @@ G is the link after the full merge (`cut(w, 9, 9)`) over the link before, on fiv
 | 4 | 0.633 | 1.088 | 1.834 |
 
 The raw gain varies by .07 over runs. Two planted edge spellings per word bring G to about 1.0 to 1.3 and three to 1.7 to 2.4, the range of the Voynich's IT2a values (B 1.64, A 1.93).
+
+## Planted abbreviation does not move the merge gain (exploratory, after T1788)
+
+Latin Bible, five 11,000-token runs, lines of 9 words. Each word takes a prefix mark (per, pro, con) and an ending suspension (-orum, -arum, -us, -um, -am, -em, -que, -ur, final m) with probability p. `python3 -B scripts/t1776_explore_abbrev.py "$PWD"`.
+
+| run | raw G | abbreviated p .5 | p .8 | abbreviated words p .5 | types raw | types p .5 |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 0.937 | 0.941 | 0.940 | 14% | 2851 | 3128 |
+| 1 | 0.881 | 0.813 | 0.780 | 13% | 3377 | 3653 |
+| 2 | 0.906 | 0.858 | 0.868 | 13% | 3040 | 3291 |
+| 3 | 0.905 | 0.927 | 0.942 | 14% | 3096 | 3424 |
+| 4 | 0.930 | 0.911 | 0.911 | 14% | 2730 | 3008 |
+
+Abbreviation adds about 9% more types but leaves G where it was, because a suspension changes the word's length and core, which the merge keeps. The merge collapses only words that differ in their first or last glyph alone or in a doubled glyph. So the Voynich's merge gain says its variants are one-glyph swaps at word edges, not abbreviation-style shortenings, and an abbreviated diplomatic corpus (CREMMA-LAT, 52% of words marked) cannot test abbreviation with this statistic. Not filed as a task.
