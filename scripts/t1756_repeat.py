@@ -185,14 +185,18 @@ def page_record(tokens, scored, gt):
             "scored": scored, "gt": gt}
 
 
+def marked(pages, ms, scored):
+    """[(tokens, scored, hand-made)] per page; only the Herne pages carry a hand-made mark."""
+    return list(zip(pages, scored, (page.get("gt", False) for page in ms["pages"])))
+
+
 def corpus_pages(dl):
     """key -> (language, [(tokens, scored, gt)]), after T1752's check of the committed counts."""
     keys, entries = p.committed(ROOT / "results" / "t1752")
     out = {}
     for key, entry, (ms, twins) in zip(keys, entries, p.designs_of(dl, keys, entries)):
         scored = [c[2] >= FLOOR for c in entry["cells"]]
-        rows = zip(page_tokens(ms, twins), scored, (page["gt"] for page in ms["pages"]))
-        out[key] = ms["language"], list(rows)
+        out[key] = ms["language"], marked(page_tokens(ms, twins), ms, scored)
     return out
 
 
@@ -528,6 +532,8 @@ def check():
     tokens = page_tokens(ms, {"de": (5, 5)})[0]
     assert tokens == [(0, "de", 0, 0), (2, "de", 1, 0), (0, "de", 1, 1)], tokens
     assert subset_masks(tokens) == [3, 3, 0, 1, 2]
+    unmarked = {**ms, "language": "German", "pages": [{"id": "a"}]}
+    assert marked([tokens], unmarked, [True]) == [(tokens, True, False)]
 
     # a planted habit is found and its absence is not
     pages = [([0] + [1] * 18 + [2], [rng.randrange(2), 9, rng.randrange(2)]) for _ in range(60)]
