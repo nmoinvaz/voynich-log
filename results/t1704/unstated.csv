@@ -1,0 +1,3 @@
+step,left_open_by,changes,convention_taken,under_it,under_the_other
+order in which the move probabilities are set,"T1653 plan says all at once; its README says aiiin after the others, without saying aiiin stays unmoved meanwhile",planted mean D and copy p values,"T1653 code: aiiin unmoved while the other 20 are set, then aiiin alone","mean D .0344, 19 of 20","blind order (all 21, then aiiin again): mean D .0342, 19 of 20"
+weights of the Longer and Shorter columns,"T1653 README and plan do not define the two columns; T1600 code does",the Longer and Shorter columns only,"each side weighted by its own tokens (T1600 side_means)","GC2a pooled .5045 and .4974","each side weighted by the twin's tokens, as D is: .5046 and .4981"
