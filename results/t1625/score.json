@@ -1,0 +1,351 @@
+{
+ "GC2a": {
+  "label_tokens": 991,
+  "labels": {
+   "ch": {
+    "A": {
+     "A": 11,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "B": {
+     "A": 1,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "C": {
+     "A": 8,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 0,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 24,
+     "B": 3,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "T": {
+     "A": 1,
+     "B": 2,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 23,
+     "B": 8,
+     "twin A": 0,
+     "twin B": 0
+    }
+   },
+   "o": {
+    "A": {
+     "A": 66,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "B": {
+     "A": 75,
+     "B": 3,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "C": {
+     "A": 17,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 4,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 119,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "T": {
+     "A": 7,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 230,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    }
+   },
+   "t": {
+    "A": {
+     "A": 34,
+     "B": 44,
+     "twin A": 0,
+     "twin B": 4
+    },
+    "B": {
+     "A": 29,
+     "B": 43,
+     "twin A": 3,
+     "twin B": 2
+    },
+    "C": {
+     "A": 18,
+     "B": 5,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 1,
+     "B": 3,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 56,
+     "B": 59,
+     "twin A": 3,
+     "twin B": 3
+    },
+    "T": {
+     "A": 5,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 98,
+     "B": 101,
+     "twin A": 12,
+     "twin B": 9
+    }
+   }
+  },
+  "one_word_tokens": 707,
+  "pairs": {
+   "ch": {
+    "decidable": false,
+    "gap": null,
+    "twins": 0
+   },
+   "o": {
+    "decidable": false,
+    "gap": null,
+    "twins": 0
+   },
+   "t": {
+    "L_mid": 0.7330372310349882,
+    "decidable": false,
+    "gap": 0.15812420375978053,
+    "left": 0.4003281705583267,
+    "left_tokens": [
+     48,
+     53,
+     29
+    ],
+    "mid": 0.5162390990420085,
+    "right": 0.5584523743181072,
+    "right_tokens": [
+     101,
+     123,
+     65
+    ],
+    "twins": 3,
+    "weights": [
+     14,
+     12,
+     10
+    ]
+   }
+  },
+  "paragraph_lines": 3840,
+  "verdict": "undecided"
+ },
+ "IT2a": {
+  "label_tokens": 1023,
+  "labels": {
+   "ch": {
+    "A": {
+     "A": 11,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "B": {
+     "A": 1,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "C": {
+     "A": 8,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 0,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 25,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "T": {
+     "A": 1,
+     "B": 2,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 21,
+     "B": 10,
+     "twin A": 0,
+     "twin B": 0
+    }
+   },
+   "o": {
+    "A": {
+     "A": 66,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "B": {
+     "A": 76,
+     "B": 3,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "C": {
+     "A": 19,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 4,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 122,
+     "B": 0,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "T": {
+     "A": 7,
+     "B": 4,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 239,
+     "B": 1,
+     "twin A": 0,
+     "twin B": 0
+    }
+   },
+   "t": {
+    "A": {
+     "A": 35,
+     "B": 44,
+     "twin A": 1,
+     "twin B": 2
+    },
+    "B": {
+     "A": 31,
+     "B": 45,
+     "twin A": 3,
+     "twin B": 2
+    },
+    "C": {
+     "A": 17,
+     "B": 5,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "H": {
+     "A": 1,
+     "B": 3,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "P": {
+     "A": 58,
+     "B": 60,
+     "twin A": 3,
+     "twin B": 3
+    },
+    "T": {
+     "A": 5,
+     "B": 5,
+     "twin A": 0,
+     "twin B": 0
+    },
+    "Z": {
+     "A": 97,
+     "B": 106,
+     "twin A": 9,
+     "twin B": 4
+    }
+   }
+  },
+  "one_word_tokens": 736,
+  "pairs": {
+   "ch": {
+    "decidable": false,
+    "gap": null,
+    "twins": 0
+   },
+   "o": {
+    "decidable": false,
+    "gap": null,
+    "twins": 0
+   },
+   "t": {
+    "L_mid": 0.5923731584155425,
+    "decidable": false,
+    "gap": 0.1168722596027561,
+    "left": 0.4452041785375119,
+    "left_tokens": [
+     39,
+     30
+    ],
+    "mid": 0.5144361680895577,
+    "right": 0.562076438140268,
+    "right_tokens": [
+     94,
+     40
+    ],
+    "twins": 2,
+    "weights": [
+     16,
+     11
+    ]
+   }
+  },
+  "paragraph_lines": 3833,
+  "verdict": "undecided"
+ }
+}
