@@ -1,0 +1,22 @@
+finding,script,quantity,logged,reproduced,corrected,bar,call_as_logged,call_corrected,crosses
+F148,t153_odd.py,"any flag, odd/other",58.5%/44.0%,58.5%/44.0%,59.6%/44.0%,odd words carry it more often,supported,supported,no
+F148,t153_odd.py,"IT reads it differently, odd/other",13.4%/4.7%,13.4%/4.7%,14.2%/4.6%,odd words carry it more often,supported,supported,no
+F148,t153_odd.py,"alternative reading, odd/other",7.2%/1.4%,7.2%/1.4%,7.1%/1.4%,odd words carry it more often,supported,supported,no
+F148,t153_odd.py,"ligature, odd/other",5.5%/0.8%,5.5%/0.8%,5.2%/0.8%,odd words carry it more often,supported,supported,no
+F148,t153_odd.py,"rare glyph code, odd/other",1.3%/0.3%,1.3%/0.3%,1.3%/0.3%,not in the finding's claim,supported,supported,no
+F148,t153_odd.py,"uncertain space next to it, odd/other",19.1%/13.1%,19.1%/13.1%,20.0%/13.0%,not in the finding's claim,supported,supported,no
+F149,t153_odd.py,Dioscorides control (decides the call),n 834; odd 6.0% vs 5.0%; hapax 8.4% vs 10.5%; p 0.11,n 834; odd 6.0% vs 5.0%; hapax 8.4% vs 10.5%; p 0.11,n 834; odd 6.0% vs 5.0%; hapax 8.4% vs 10.5%; p 0.11,p < .01,control-failed,control-failed,no
+F149,t153_odd.py,Voynich A (not reached: control failed),n 44; odd 11.4% vs 5.3%; hapax 81.8% vs 23.1%; p 0.085,n 44; odd 11.4% vs 5.3%; hapax 81.8% vs 23.1%; p 0.085,n 44; odd 18.2% vs 5.0%; hapax 81.8% vs 23.1%; p 0.0016,"p < .01, only if the control passes",control-failed,control-failed,no
+F149,t153_odd.py,Voynich B (not reached: control failed),n 15; odd 13.3% vs 5.0%; hapax 93.3% vs 29.1%; p 0.18,n 15; odd 13.3% vs 5.0%; hapax 93.3% vs 29.1%; p 0.18,n 15; odd 13.3% vs 5.0%; hapax 93.3% vs 29.1%; p 0.18,"p < .01, only if the control passes",control-failed,control-failed,no
+F149,t153_odd.py,Voynich herbal (not reached: control failed),n 59; odd 11.9% vs 5.0%; hapax 78.0% vs 21.7%; p 0.028,n 59; odd 11.9% vs 5.0%; hapax 78.0% vs 21.7%; p 0.028,n 59; odd 16.9% vs 4.9%; hapax 78.0% vs 21.7%; p 0.00061,"p < .01, only if the control passes",control-failed,control-failed,no
+F1544,t153_odd.py,"F149 without footnotes, committed loader, as F1544: control",p 1.1e-15; odd 12.0% vs 4.9%,n 834; odd 12.0% vs 4.9%; hapax 40.4% vs 9.6%; p 1.1e-15,n 834; odd 12.0% vs 4.9%; hapax 40.4% vs 9.6%; p 1.1e-15,p < .01,refuted,supported,yes
+F1544,t153_odd.py,"F149 without footnotes, committed loader, as F1544: Voynich herbal",odd 12.1% vs 5.0%; p .025,n 58; odd 12.1% vs 5.0%; hapax 77.6% vs 21.5%; p 0.025,n 58; odd 17.2% vs 4.9%; hapax 77.6% vs 21.5%; p 0.00056,p < .01,refuted,supported,yes
+F1544,t153_odd.py,"F149 without footnotes, braces deleted: control",-,n 834; odd 12.0% vs 4.9%; hapax 40.4% vs 9.6%; p 1.1e-15,n 834; odd 12.0% vs 4.9%; hapax 40.4% vs 9.6%; p 1.1e-15,p < .01,refuted,supported,yes
+F1544,t153_odd.py,"F149 without footnotes, braces deleted: Voynich herbal",-,n 59; odd 11.9% vs 5.0%; hapax 78.0% vs 21.7%; p 0.028,n 59; odd 16.9% vs 4.9%; hapax 78.0% vs 21.7%; p 0.00061,p < .01,refuted,supported,yes
+F1544,t153_odd.py,T1402 verdict (at least one call changes),F149 control-failed to refuted,F149 control-failed to refuted,F149 control-failed to supported,at least one logged call changes,supported,supported,no
+F152,t153_odd.py,"any flag, odd words",60.2%,60.2%,60.9%,no numeric bar,made,-,-
+F152,t153_odd.py,"ligature, odd/other",7.3%/0.5%,7.3%/0.5%,6.5%/0.5%,ligatures stay a class of odd spelling,made,-,-
+F152,t153_odd.py,T153 conclusions unchanged by the ligature fix,unchanged,unchanged,unchanged,both loaders give the same T153 calls,made,made,no
+F192,t184_192.py,"T190 odd share, first lines vs random line",6.6% vs 4.8%; p .002,6.55% vs 4.83%; p 0.002,7.31% vs 4.98%; p 0.002,p < .01,supported,supported,no
+F197,t193_200.py,"T195 odd share without p, f words",5.1% vs 4.3%; p .004,5.1% vs 4.3%; p 0.004,5.6% vs 4.4%; p 0.002,p < .01 beyond p/f; p >= .05 just p/f,supported,supported,no
+F1491,t1400_reviewed.py,both calls of F192 and F197 follow,both supported,"F192 supported, F197 supported","F192 supported, F197 supported",both calls follow,supported,supported,no

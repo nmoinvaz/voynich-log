@@ -1,0 +1,8 @@
+finding,task,script,deciding_values_as_logged,bar,call_as_logged
+F148,T153,t153_odd.py,"flag shares, odd vs other: any flag 58.5/44.0%; IT differs 13.4/4.7%; alternatives 7.2/1.4%; ligature dropped 5.5/0.8%",no numeric bar; the finding holds while odd words carry these flags more often than other words,supported
+F149,T153,t153_odd.py,"Dioscorides chapter-first p .11 (no Voynich score); exploratory Voynich herbal odd 11.9 vs 5.0%, p .028","control p < .01, else abstain; then Voynich clean title words p < .01",control-failed
+F152,T155,t153_odd.py,any flag 60.2% (from 58.5%); ligature 7.3% odd vs 0.5%; T153 conclusions unchanged,no numeric bar,made
+F192,T190,t184_192.py,"first-line odd share 6.6% vs 4.8% random line, p .002",p < .01,supported
+F197,T195,t193_200.py,"first-line odd share without p, f words 5.1% vs 4.3%, p .004",p < .01 beyond p/f; p >= .05 just p/f,supported
+F1491,T1400,t1400_recount.py; t1400_reviewed.py,9 values of F192 and F197,every deciding value matches and both calls follow,supported
+F1544,T1402,t1402_wrap.py (reads results/t153.md),"F149 without footnotes: control p 1.1e-15; Voynich herbal 12.1 vs 5.0%, p .025",F149 reads refuted if Voynich p >= .01; T1402 supported if at least one call changes,supported (F149 without footnotes: refuted)
