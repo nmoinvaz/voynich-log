@@ -102,7 +102,9 @@ def load(path):
 
 
 def gate(out):
-    return old.gate(out)
+    ok = old.gate(out); md = out / "gate.md"
+    md.write_text(md.read_text(encoding="utf-8").replace("## T1769", "## T1772"), encoding="utf-8")
+    return ok
 
 
 def part(k, out, parts):
