@@ -1,0 +1,19 @@
+step,planned_reading,reviewed_code,effect
+paragraph locus types,all P loci,P0 and P1 only,"ZL LS 3071 (all P: 3192), R .670 (.664)"
+lines with an unreadable word,drop the word,drop the whole line,"ZL PG 599 (kept: 631), R .670 (.644); IT .641 (.600)"
+last word of a line,counted in PG or MID,in neither,"ZL PG 599 (kept: 690), MID 23905 (kept: 27516), R .670 (.654); IT .641 (.601)"
+paragraph-first word,in MID,in no class,"ZL MID 23905 (in: 24539), R .670 (.704); IT .641 (.675)"
+paragraph start,<%>,<%> or locus marker @,part of the class counts
+drawing gap before an unreadable or first token,first word after <->,gap flag needs an earlier token,no separate effect on clean lines
+uncertain break <~>,splits words,removed with the comments so the words join,6 lines in ZL and none in IT2a
+rosette page fRos,a page like any other,excluded by the page pattern,part of the class counts
+page halves,alternate paragraph pages,alternate pages in order of first token,changes s
+smoothing inventory,all glyphs seen anywhere,union of the two pools (absent glyph scores 0),small
+pages without LS words,left out,kept for D_PG and skipped for D_LS,none seen in the all-pages counts
+bootstrap quantiles,interpolated,v[25] and v[974] of 1000 with seed 4343,within draw tolerance
+positive control,half of PG replaced by a same-page LS word,all PG replaced by a same-page MID word then half by another-page LS word of the same language,"expected R .5 instead of about .83; ZL .63, IT .53"
+poured generators,into stem pages only,into every P locus line then classed; Timm from voynich_phase6/data (dl copy plus a final newline),changes which words land after gaps
+own-line shift,Voynich s,own s over pages of 10 (Naibbe) or 29 (Timm) lines,descriptive only
+label table,label words of the other half,all label words against MID of the other half,descriptive only
+gate and call,positive D_PG CI above 0; call needs CI above 0,positive R >= .3 with CI above 0; call R >= .25 and CI above 0 in both,same outcome
+given the rest of the word,page-weighted as the main statistic,"unweighted token means, pages with a kept PG token",exploratory only
