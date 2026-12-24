@@ -24,7 +24,7 @@ def types(words):
 
 def jsd(a, b):
     na, nb, d = sum(a.values()), sum(b.values()), 0.0
-    for k in a.keys() | b.keys():
+    for k in sorted(a.keys() | b.keys(), key=repr):
         p, q = a[k] / na, b[k] / nb; m = (p + q) / 2
         d += (p * math.log2(p / m) if p else 0) + (q * math.log2(q / m) if q else 0)
     return d / 2

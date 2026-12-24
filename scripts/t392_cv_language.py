@@ -53,7 +53,7 @@ def profile(words, mode, V=None):
 
 def jsd(p, q):
     out = 0.
-    for k in set(p) | set(q):
+    for k in sorted(set(p) | set(q), key=repr):
         a, b = p.get(k, 0.), q.get(k, 0.); m = (a + b) / 2
         if a: out += a / 2 * math.log2(a / m)
         if b: out += b / 2 * math.log2(b / m)
