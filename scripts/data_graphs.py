@@ -12,12 +12,14 @@ import math
 import platform
 import subprocess
 import sys
+import textwrap
 
 SURFACE = "#fcfcfb"
 INK = "#0b0b0b"
 INK_SOFT = "#52514e"
 GRID = "#e7e6e2"
 WARN = "#c98500"
+FILL_INK = "#111111"  # Text on a colored fill. It must differ from INK, which dark mode swaps.
 # Categorical slots in fixed order, assigned by series position, never cycled.
 # The neutral last slot is for a series of least interest, order inputs so.
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100",
@@ -266,13 +268,15 @@ def bar_path(x, y, w, h):
             f"a{r} {r} 0 0 1 {-r} {r} h{-(w - r):.1f} z")
 
 
-def segment(svg, x0, x1, y, h, fill, tip, label=None, ink=INK, stroke=None, opacity=None):
+def segment(svg, x0, x1, y, h, fill, tip, label=None, ink=None, stroke=None, opacity=None):
     """A stacked or timeline segment with a 2px surface gap after it, labeled when it fits.
 
     label is a list of candidate texts, longest first, the first that fits is
-    drawn. ink is the label color, pick it for contrast with fill, it doesn't
-    change with the theme since it sits on the fill, not the surface.
+    drawn. ink is the label color, pick it for contrast with fill. The default
+    doesn't change with the theme since it sits on the fill, except over a
+    see-through fill, where the surface shows.
     """
+    ink = ink or (FILL_INK if opacity is None else INK)
     w = x1 - x0
     if w < 0.5:
         return
@@ -502,18 +506,24 @@ def host_specs():
 def footnote(svg, sources, machine, warnings, body_bottom, repo_url=None):
     """Source, machine, warning, and repository lines below the body, returns the height.
 
-    sources are short "name version" strings for each series' origin.
+    sources are short "name version" strings for each series' origin. They wrap to
+    the chart's width, and the repository link takes its own line when it needs one.
     """
-    note = "  ·  ".join(sources + ([machine] if machine else []))
-    two_lines = machine and len(note) > 155
-    height = body_bottom + 28 + (14 if two_lines else 0) + (16 if warnings else 0)
-    y = height - 12
-    if two_lines:
-        svg.text(16, y, machine, size=10)
-        y -= 14
-        svg.text(16, y, "  ·  ".join(sources), size=10)
-    else:
-        svg.text(16, y, note, size=10)
+    room = svg.w - 32
+    link = repo_url.removeprefix("https://") if repo_url else ""
+    link_room = text_width(link, 10) + 16 if link else 0
+    lines = ["  ·  ".join(sources + ([machine] if machine else []))]
+    if text_width(lines[0], 10) + link_room > room:
+        chars = int(room / text_width(" ", 10))
+        lines = [line.strip(" ·") for part in ("  ·  ".join(sources), machine) if part
+                 for line in textwrap.wrap(part, chars)] or [""]
+        if text_width(lines[-1], 10) + link_room > room:
+            lines.append("")
+    height = body_bottom + 28 + 14 * (len(lines) - 1) + (16 if warnings else 0)
+    y = height - 12 - 14 * (len(lines) - 1)
+    for k, line in enumerate(lines):
+        if line:
+            svg.text(16, y + 14 * k, line, size=10)
 
     # Warning badge above the footnote, never color alone
     if warnings:
@@ -521,9 +531,9 @@ def footnote(svg, sources, machine, warnings, body_bottom, repo_url=None):
         svg.text(30, y - 16, " · ".join(warnings), size=10)
 
     # Repository link on the bottom line
-    if repo_url:
+    if link:
         svg.add(f'<a href="{repo_url}"><text x="{svg.w - 16}" y="{height - 12}" '
                 f'font-size="10" fill="{INK_SOFT}" text-anchor="end" '
-                f'text-decoration="underline">{esc(repo_url.removeprefix("https://"))}'
+                f'text-decoration="underline">{esc(link)}'
                 f'</text></a>')
     return height
