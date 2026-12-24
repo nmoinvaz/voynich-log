@@ -1,0 +1,441 @@
+deciding,table,row,column,target,mine,tolerance,match
+D11,Voynich A,line,wordmi,+0.060,+0.060,printed digits,yes
+D13,Voynich A,line,near,+24.9%,+24.9%,printed digits,yes
+D12,Voynich A,line,edge,+0.138,+0.138,printed digits,yes
+no,Voynich A,line,singletons,68.8%,68.8%,printed digits,yes
+no,grid A,k 0,misses per seed,4 2 2 3 3,4 2 2 3 3,printed digits,yes
+no,grid A,k 0,median,3,3,printed digits,yes
+D1,grid A,k 0,wordmi,+0.010 ✗,+0.010 ✗,printed digits,yes
+no,grid A,k 0,wordmi off,-83.7%,-83.7%,printed digits,yes
+no,grid A,k 0,near,+29.5% ✓,+29.5% ✓,printed digits,yes
+no,grid A,k 0,near off,+18.4%,+18.4%,printed digits,yes
+no,grid A,k 0,edge,+0.141 ✓,+0.141 ✓,printed digits,yes
+no,grid A,k 0,edge off,+1.6%,+1.6%,printed digits,yes
+no,grid A,k 0,singletons,61.3%,61.3%,printed digits,yes
+no,grid A,k 0.25,misses per seed,4 2 3 2 3,4 2 3 2 3,printed digits,yes
+no,grid A,k 0.25,median,3,3,printed digits,yes
+no,grid A,k 0.25,wordmi,+0.012 ✗,+0.012 ✗,printed digits,yes
+no,grid A,k 0.25,wordmi off,-80.2%,-80.2%,printed digits,yes
+no,grid A,k 0.25,near,+28.3% ✓,+28.3% ✓,printed digits,yes
+no,grid A,k 0.25,near off,+13.6%,+13.6%,printed digits,yes
+no,grid A,k 0.25,edge,+0.137 ✓,+0.137 ✓,printed digits,yes
+no,grid A,k 0.25,edge off,-1.1%,-1.1%,printed digits,yes
+no,grid A,k 0.25,singletons,60.1%,60.1%,printed digits,yes
+no,grid A,k 0.5,misses per seed,3 2 2 2 3,3 2 2 2 3,printed digits,yes
+no,grid A,k 0.5,median,2,2,printed digits,yes
+D2,grid A,k 0.5,wordmi,+0.018 ✗,+0.018 ✗,printed digits,yes
+no,grid A,k 0.5,wordmi off,-69.5%,-69.5%,printed digits,yes
+no,grid A,k 0.5,near,+27.0% ✓,+27.0% ✓,printed digits,yes
+no,grid A,k 0.5,near off,+8.5%,+8.5%,printed digits,yes
+no,grid A,k 0.5,edge,+0.137 ✓,+0.137 ✓,printed digits,yes
+no,grid A,k 0.5,edge off,-1.0%,-1.0%,printed digits,yes
+no,grid A,k 0.5,singletons,58.6%,58.6%,printed digits,yes
+no,grid A,k 0.75,misses per seed,3 2 3 2 2,3 2 3 2 2,printed digits,yes
+no,grid A,k 0.75,median,2,2,printed digits,yes
+D3,grid A,k 0.75,wordmi,+0.037 ✗,+0.037 ✗,printed digits,yes
+no,grid A,k 0.75,wordmi off,-39.0%,-39.0%,printed digits,yes
+no,grid A,k 0.75,near,+25.0% ✓,+25.0% ✓,printed digits,yes
+no,grid A,k 0.75,near off,+0.4%,+0.4%,printed digits,yes
+no,grid A,k 0.75,edge,+0.142 ✓,+0.142 ✓,printed digits,yes
+no,grid A,k 0.75,edge off,+2.4%,+2.4%,printed digits,yes
+no,grid A,k 0.75,singletons,57.1%,57.1%,printed digits,yes
+no,grid A,k 1,misses per seed,1 1 1 2 1,1 1 1 2 1,printed digits,yes
+D7,grid A,k 1,median,1,1,printed digits,yes
+D4,grid A,k 1,wordmi,+0.058 ✓,+0.058 ✓,printed digits,yes
+no,grid A,k 1,wordmi off,-3.7%,-3.7%,printed digits,yes
+D6,grid A,k 1,near,+25.8% ✓,+25.8% ✓,printed digits,yes
+no,grid A,k 1,near off,+3.8%,+3.8%,printed digits,yes
+D5,grid A,k 1,edge,+0.139 ✓,+0.139 ✓,printed digits,yes
+no,grid A,k 1,edge off,+0.8%,+0.8%,printed digits,yes
+no,grid A,k 1,singletons,54.6%,54.6%,printed digits,yes
+no,followed A,k 0,prefixed,40.1%,40.1%,printed digits,yes
+no,followed A,k 0,prefixed followed,0.0%,0.0%,printed digits,yes
+no,followed A,k 0,bare,59.9%,59.9%,printed digits,yes
+no,followed A,k 0,bare followed,0.0%,0.0%,printed digits,yes
+no,followed A,k 0,no core,27.3%,27.3%,printed digits,yes
+no,followed A,k 0,changed,0,0,printed digits,yes
+no,followed A,k 0.25,prefixed,40.0%,40.0%,printed digits,yes
+no,followed A,k 0.25,prefixed followed,20.6%,20.6%,printed digits,yes
+no,followed A,k 0.25,bare,60.0%,60.0%,printed digits,yes
+no,followed A,k 0.25,bare followed,15.6%,15.6%,printed digits,yes
+no,followed A,k 0.25,no core,26.9%,26.9%,printed digits,yes
+no,followed A,k 0.25,changed,0,0,printed digits,yes
+no,followed A,k 0.5,prefixed,40.2%,40.2%,printed digits,yes
+no,followed A,k 0.5,prefixed followed,41.1%,41.1%,printed digits,yes
+no,followed A,k 0.5,bare,59.8%,59.8%,printed digits,yes
+no,followed A,k 0.5,bare followed,30.5%,30.5%,printed digits,yes
+no,followed A,k 0.5,no core,26.6%,26.6%,printed digits,yes
+no,followed A,k 0.5,changed,0,0,printed digits,yes
+no,followed A,k 0.75,prefixed,40.1%,40.1%,printed digits,yes
+no,followed A,k 0.75,prefixed followed,61.7%,61.7%,printed digits,yes
+no,followed A,k 0.75,bare,59.9%,59.9%,printed digits,yes
+no,followed A,k 0.75,bare followed,45.7%,45.7%,printed digits,yes
+no,followed A,k 0.75,no core,26.9%,26.9%,printed digits,yes
+no,followed A,k 0.75,changed,0,0,printed digits,yes
+no,followed A,k 1,prefixed,40.3%,40.3%,printed digits,yes
+no,followed A,k 1,prefixed followed,82.6%,82.6%,printed digits,yes
+no,followed A,k 1,bare,59.7%,59.7%,printed digits,yes
+no,followed A,k 1,bare followed,61.4%,61.4%,printed digits,yes
+no,followed A,k 1,no core,27.2%,27.2%,printed digits,yes
+no,followed A,k 1,changed,0,0,printed digits,yes
+no,gates A,Voynich,tokens,"11,194","11,194",printed digits,yes
+no,gates A,Voynich,edge,+0.138,+0.138,printed digits,yes
+no,gates A,Voynich,singletons,68.8%,68.8%,printed digits,yes
+no,gates A,Voynich,h2,2.143 / 2.324,2.143 / 2.324,printed digits,yes
+no,gates A,Voynich,reset,-0.00,-0.00,printed digits,yes
+no,gates A,k 0,tokens,"11,194","11,194",printed digits,yes
+no,gates A,k 0,edge,+0.141 ✓,+0.141 ✓,printed digits,yes
+no,gates A,k 0,singletons,61.3% ✓,61.3% ✓,printed digits,yes
+no,gates A,k 0,h2,2.216 / 2.396 ✓,2.216 / 2.396 ✓,printed digits,yes
+no,gates A,k 0,reset,0.01 ✓,0.01 ✓,printed digits,yes
+no,gates A,k 0.25,tokens,"11,194","11,194",printed digits,yes
+no,gates A,k 0.25,edge,+0.137 ✓,+0.137 ✓,printed digits,yes
+no,gates A,k 0.25,singletons,60.1% ✓,60.1% ✓,printed digits,yes
+no,gates A,k 0.25,h2,2.210 / 2.391 ✓,2.210 / 2.391 ✓,printed digits,yes
+no,gates A,k 0.25,reset,0.02 ✓,0.02 ✓,printed digits,yes
+no,gates A,k 0.5,tokens,"11,194","11,194",printed digits,yes
+no,gates A,k 0.5,edge,+0.137 ✓,+0.137 ✓,printed digits,yes
+no,gates A,k 0.5,singletons,58.6% ✓,58.6% ✓,printed digits,yes
+no,gates A,k 0.5,h2,2.202 / 2.382 ✓,2.202 / 2.382 ✓,printed digits,yes
+no,gates A,k 0.5,reset,-0.02 ✓,-0.02 ✓,printed digits,yes
+no,gates A,k 0.75,tokens,"11,194","11,194",printed digits,yes
+no,gates A,k 0.75,edge,+0.142 ✓,+0.142 ✓,printed digits,yes
+no,gates A,k 0.75,singletons,57.1% ✓,57.1% ✓,printed digits,yes
+no,gates A,k 0.75,h2,2.192 / 2.369 ✓,2.192 / 2.369 ✓,printed digits,yes
+no,gates A,k 0.75,reset,0.02 ✓,0.02 ✓,printed digits,yes
+no,gates A,k 1,tokens,"11,194","11,194",printed digits,yes
+no,gates A,k 1,edge,+0.139 ✓,+0.139 ✓,printed digits,yes
+no,gates A,k 1,singletons,54.6% ✓,54.6% ✓,printed digits,yes
+no,gates A,k 1,h2,2.172 / 2.348 ✓,2.172 / 2.348 ✓,printed digits,yes
+no,gates A,k 1,reset,0.02 ✓,0.02 ✓,printed digits,yes
+no,traits A,edge,Voynich,+0.119,+0.119,printed digits,yes
+no,traits A,edge,k 0,+0.114 (5/5),+0.114 (5/5),printed digits,yes
+no,traits A,edge,k 0.25,+0.112 (5/5),+0.112 (5/5),printed digits,yes
+no,traits A,edge,k 0.5,+0.110 (5/5),+0.110 (5/5),printed digits,yes
+no,traits A,edge,k 0.75,+0.114 (5/5),+0.114 (5/5),printed digits,yes
+no,traits A,edge,k 1,+0.112 (5/5),+0.112 (5/5),printed digits,yes
+no,traits A,R,Voynich,0.08,0.08,printed digits,yes
+no,traits A,R,k 0,0.09 (5/5),0.09 (5/5),printed digits,yes
+no,traits A,R,k 0.25,0.08 (5/5),0.08 (5/5),printed digits,yes
+no,traits A,R,k 0.5,0.08 (5/5),0.08 (5/5),printed digits,yes
+no,traits A,R,k 0.75,0.08 (5/5),0.08 (5/5),printed digits,yes
+no,traits A,R,k 1,0.08 (5/5),0.08 (5/5),printed digits,yes
+no,traits A,reset,Voynich,0.00,0.00,printed digits,yes
+no,traits A,reset,k 0,0.00 (5/5),0.00 (5/5),printed digits,yes
+no,traits A,reset,k 0.25,0.02 (5/5),0.02 (5/5),printed digits,yes
+no,traits A,reset,k 0.5,-0.04 (5/5),-0.04 (5/5),printed digits,yes
+no,traits A,reset,k 0.75,0.02 (5/5),0.02 (5/5),printed digits,yes
+no,traits A,reset,k 1,0.03 (5/5),0.03 (5/5),printed digits,yes
+no,traits A,wordmi,Voynich,+0.060,+0.060,printed digits,yes
+no,traits A,wordmi,k 0,+0.010 (0/5),+0.010 (0/5),printed digits,yes
+no,traits A,wordmi,k 0.25,+0.012 (0/5),+0.012 (0/5),printed digits,yes
+no,traits A,wordmi,k 0.5,+0.018 (0/5),+0.018 (0/5),printed digits,yes
+no,traits A,wordmi,k 0.75,+0.037 (0/5),+0.037 (0/5),printed digits,yes
+no,traits A,wordmi,k 1,+0.058 (5/5),+0.058 (5/5),printed digits,yes
+no,traits A,near,Voynich,+24.9%,+24.9%,printed digits,yes
+no,traits A,near,k 0,+29.5% (3/5),+29.5% (3/5),printed digits,yes
+no,traits A,near,k 0.25,+28.3% (3/5),+28.3% (3/5),printed digits,yes
+no,traits A,near,k 0.5,+27.0% (4/5),+27.0% (4/5),printed digits,yes
+no,traits A,near,k 0.75,+25.0% (5/5),+25.0% (5/5),printed digits,yes
+no,traits A,near,k 1,+25.8% (4/5),+25.8% (4/5),printed digits,yes
+no,traits A,oneedit,Voynich,99.9%,99.9%,printed digits,yes
+no,traits A,oneedit,k 0,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits A,oneedit,k 0.25,99.8% (5/5),99.8% (5/5),printed digits,yes
+no,traits A,oneedit,k 0.5,99.8% (5/5),99.8% (5/5),printed digits,yes
+no,traits A,oneedit,k 0.75,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits A,oneedit,k 1,100.0% (5/5),100.0% (5/5),printed digits,yes
+no,traits A,halves,Voynich,+0.189,+0.189,printed digits,yes
+no,traits A,halves,k 0,+0.145 (4/5),+0.145 (4/5),printed digits,yes
+no,traits A,halves,k 0.25,+0.150 (4/5),+0.150 (4/5),printed digits,yes
+no,traits A,halves,k 0.5,+0.158 (5/5),+0.158 (5/5),printed digits,yes
+no,traits A,halves,k 0.75,+0.168 (5/5),+0.168 (5/5),printed digits,yes
+no,traits A,halves,k 1,+0.184 (5/5),+0.184 (5/5),printed digits,yes
+no,traits A,drift,Voynich,"+0.27, p 0.005","+0.27, p 0.005",printed digits,yes
+no,traits A,drift,k 0,"+0.01, p 0.358 (0/5)","+0.01, p 0.363 (0/5) [p 0.363 to 0.363]",spread over hash seeds 0-4,NO
+no,traits A,drift,k 0.25,"+0.01, p 0.428 (0/5)","+0.01, p 0.428 (0/5) [p 0.423 to 0.428]",spread over hash seeds 0-4,yes
+no,traits A,drift,k 0.5,"-0.01, p 0.637 (0/5)","-0.01, p 0.632 (0/5) [p 0.632 to 0.637]",spread over hash seeds 0-4,yes
+no,traits A,drift,k 0.75,"-0.01, p 0.652 (0/5)","-0.01, p 0.652 (0/5) [p 0.652 to 0.657]",spread over hash seeds 0-4,yes
+D10,traits A,drift,k 1,"-0.02, p 0.711 (0/5)","-0.02, p 0.711 (0/5) [p 0.711 to 0.711]",spread over hash seeds 0-4,yes
+no,traits A,types,Voynich,"2,966","2,966",printed digits,yes
+no,traits A,types,k 0,"3,125 (5/5)","3,125 (5/5)",printed digits,yes
+no,traits A,types,k 0.25,"3,113 (5/5)","3,113 (5/5)",printed digits,yes
+no,traits A,types,k 0.5,"3,027 (5/5)","3,027 (5/5)",printed digits,yes
+no,traits A,types,k 0.75,"2,936 (5/5)","2,936 (5/5)",printed digits,yes
+no,traits A,types,k 1,"2,742 (5/5)","2,742 (5/5)",printed digits,yes
+no,traits A,MF,Voynich,0.775,0.775,printed digits,yes
+no,traits A,MF,k 0,0.803 (5/5),0.803 (5/5),printed digits,yes
+no,traits A,MF,k 0.25,0.803 (5/5),0.803 (5/5),printed digits,yes
+no,traits A,MF,k 0.5,0.803 (5/5),0.803 (5/5),printed digits,yes
+no,traits A,MF,k 0.75,0.802 (5/5),0.802 (5/5),printed digits,yes
+no,traits A,MF,k 1,0.802 (5/5),0.802 (5/5),printed digits,yes
+no,traits A,CV,Voynich,0.390,0.390,printed digits,yes
+no,traits A,CV,k 0,0.446 (5/5),0.446 (5/5),printed digits,yes
+no,traits A,CV,k 0.25,0.444 (5/5),0.444 (5/5),printed digits,yes
+no,traits A,CV,k 0.5,0.441 (5/5),0.441 (5/5),printed digits,yes
+no,traits A,CV,k 0.75,0.440 (5/5),0.440 (5/5),printed digits,yes
+no,traits A,CV,k 1,0.438 (5/5),0.438 (5/5),printed digits,yes
+no,traits A,Rlast,Voynich,0.491,0.491,printed digits,yes
+no,traits A,Rlast,k 0,0.375 (4/5),0.375 (4/5),printed digits,yes
+no,traits A,Rlast,k 0.25,0.378 (4/5),0.378 (4/5),printed digits,yes
+no,traits A,Rlast,k 0.5,0.371 (4/5),0.371 (4/5),printed digits,yes
+no,traits A,Rlast,k 0.75,0.379 (3/5),0.379 (3/5),printed digits,yes
+no,traits A,Rlast,k 1,0.377 (5/5),0.377 (5/5),printed digits,yes
+no,Voynich B,line,wordmi,+0.082,+0.082,printed digits,yes
+no,Voynich B,line,near,+29.4%,+29.4%,printed digits,yes
+no,Voynich B,line,edge,+0.250,+0.250,printed digits,yes
+no,Voynich B,line,singletons,67.9%,67.9%,printed digits,yes
+no,grid B,k 0,misses per seed,4 4 4 4 4,4 4 4 4 4,printed digits,yes
+no,grid B,k 0,median,4,4,printed digits,yes
+no,grid B,k 0,wordmi,+0.011 ✗,+0.011 ✗,printed digits,yes
+no,grid B,k 0,wordmi off,-86.2%,-86.2%,printed digits,yes
+no,grid B,k 0,near,+28.6% ✓,+28.6% ✓,printed digits,yes
+no,grid B,k 0,near off,-2.6%,-2.6%,printed digits,yes
+no,grid B,k 0,edge,+0.240 ✓,+0.240 ✓,printed digits,yes
+no,grid B,k 0,edge off,-3.8%,-3.8%,printed digits,yes
+no,grid B,k 0,singletons,51.7%,51.7%,printed digits,yes
+no,grid B,k 0.25,misses per seed,4 5 4 4 4,4 5 4 4 4,printed digits,yes
+no,grid B,k 0.25,median,4,4,printed digits,yes
+no,grid B,k 0.25,wordmi,+0.015 ✗,+0.015 ✗,printed digits,yes
+no,grid B,k 0.25,wordmi off,-81.3%,-81.3%,printed digits,yes
+no,grid B,k 0.25,near,+29.1% ✓,+29.1% ✓,printed digits,yes
+no,grid B,k 0.25,near off,-1.0%,-1.0%,printed digits,yes
+no,grid B,k 0.25,edge,+0.235 ✓,+0.235 ✓,printed digits,yes
+no,grid B,k 0.25,edge off,-5.8%,-5.8%,printed digits,yes
+no,grid B,k 0.25,singletons,49.9%,49.9%,printed digits,yes
+no,grid B,k 0.5,misses per seed,4 4 4 4 4,4 4 4 4 4,printed digits,yes
+no,grid B,k 0.5,median,4,4,printed digits,yes
+no,grid B,k 0.5,wordmi,+0.035 ✗,+0.035 ✗,printed digits,yes
+no,grid B,k 0.5,wordmi off,-57.6%,-57.6%,printed digits,yes
+no,grid B,k 0.5,near,+25.6% ✓,+25.6% ✓,printed digits,yes
+no,grid B,k 0.5,near off,-13.0%,-13.0%,printed digits,yes
+no,grid B,k 0.5,edge,+0.237 ✓,+0.237 ✓,printed digits,yes
+no,grid B,k 0.5,edge off,-5.1%,-5.1%,printed digits,yes
+no,grid B,k 0.5,singletons,49.7%,49.7%,printed digits,yes
+no,grid B,k 0.75,misses per seed,1 3 2 1 2,1 3 2 1 2,printed digits,yes
+no,grid B,k 0.75,median,2,2,printed digits,yes
+D9,grid B,k 0.75,wordmi,+0.072 ✓,+0.072 ✓,printed digits,yes
+no,grid B,k 0.75,wordmi off,-12.3%,-12.3%,printed digits,yes
+no,grid B,k 0.75,near,+25.6% ✓,+25.6% ✓,printed digits,yes
+no,grid B,k 0.75,near off,-12.9%,-12.9%,printed digits,yes
+no,grid B,k 0.75,edge,+0.240 ✓,+0.240 ✓,printed digits,yes
+no,grid B,k 0.75,edge off,-3.9%,-3.9%,printed digits,yes
+no,grid B,k 0.75,singletons,48.8%,48.8%,printed digits,yes
+no,grid B,k 1,misses per seed,2 2 2 2 2,2 2 2 2 2,printed digits,yes
+D8,grid B,k 1,median,2,2,printed digits,yes
+no,grid B,k 1,wordmi,+0.126 ✗,+0.126 ✗,printed digits,yes
+no,grid B,k 1,wordmi off,+54.7%,+54.7%,printed digits,yes
+no,grid B,k 1,near,+24.6% ✓,+24.6% ✓,printed digits,yes
+no,grid B,k 1,near off,-16.1%,-16.1%,printed digits,yes
+no,grid B,k 1,edge,+0.236 ✓,+0.236 ✓,printed digits,yes
+no,grid B,k 1,edge off,-5.3%,-5.3%,printed digits,yes
+no,grid B,k 1,singletons,45.0%,45.0%,printed digits,yes
+no,followed B,k 0,prefixed,60.5%,60.5%,printed digits,yes
+no,followed B,k 0,prefixed followed,0.0%,0.0%,printed digits,yes
+no,followed B,k 0,bare,39.5%,39.5%,printed digits,yes
+no,followed B,k 0,bare followed,0.0%,0.0%,printed digits,yes
+no,followed B,k 0,no core,24.4%,24.4%,printed digits,yes
+no,followed B,k 0,changed,0,0,printed digits,yes
+no,followed B,k 0.25,prefixed,60.4%,60.4%,printed digits,yes
+no,followed B,k 0.25,prefixed followed,21.8%,21.8%,printed digits,yes
+no,followed B,k 0.25,bare,39.6%,39.6%,printed digits,yes
+no,followed B,k 0.25,bare followed,15.8%,15.8%,printed digits,yes
+no,followed B,k 0.25,no core,24.5%,24.5%,printed digits,yes
+no,followed B,k 0.25,changed,0,0,printed digits,yes
+no,followed B,k 0.5,prefixed,60.5%,60.5%,printed digits,yes
+no,followed B,k 0.5,prefixed followed,43.9%,43.9%,printed digits,yes
+no,followed B,k 0.5,bare,39.5%,39.5%,printed digits,yes
+no,followed B,k 0.5,bare followed,32.1%,32.1%,printed digits,yes
+no,followed B,k 0.5,no core,24.2%,24.2%,printed digits,yes
+no,followed B,k 0.5,changed,0,0,printed digits,yes
+no,followed B,k 0.75,prefixed,60.5%,60.5%,printed digits,yes
+no,followed B,k 0.75,prefixed followed,65.7%,65.7%,printed digits,yes
+no,followed B,k 0.75,bare,39.5%,39.5%,printed digits,yes
+no,followed B,k 0.75,bare followed,47.8%,47.8%,printed digits,yes
+no,followed B,k 0.75,no core,24.2%,24.2%,printed digits,yes
+no,followed B,k 0.75,changed,0,0,printed digits,yes
+no,followed B,k 1,prefixed,60.4%,60.4%,printed digits,yes
+no,followed B,k 1,prefixed followed,87.3%,87.3%,printed digits,yes
+no,followed B,k 1,bare,39.6%,39.6%,printed digits,yes
+no,followed B,k 1,bare followed,63.6%,63.6%,printed digits,yes
+no,followed B,k 1,no core,24.2%,24.2%,printed digits,yes
+no,followed B,k 1,changed,0,0,printed digits,yes
+no,gates B,Voynich,tokens,"22,996","22,996",printed digits,yes
+no,gates B,Voynich,edge,+0.250,+0.250,printed digits,yes
+no,gates B,Voynich,singletons,67.9%,67.9%,printed digits,yes
+no,gates B,Voynich,h2,1.996 / 2.090,1.996 / 2.090,printed digits,yes
+no,gates B,Voynich,reset,0.01,0.01,printed digits,yes
+no,gates B,k 0,tokens,"22,996","22,996",printed digits,yes
+no,gates B,k 0,edge,+0.240 ✓,+0.240 ✓,printed digits,yes
+no,gates B,k 0,singletons,51.7% ✓,51.7% ✓,printed digits,yes
+no,gates B,k 0,h2,2.138 / 2.232 ✓,2.138 / 2.232 ✓,printed digits,yes
+no,gates B,k 0,reset,-0.01 ✓,-0.01 ✓,printed digits,yes
+no,gates B,k 0.25,tokens,"22,996","22,996",printed digits,yes
+no,gates B,k 0.25,edge,+0.235 ✓,+0.235 ✓,printed digits,yes
+no,gates B,k 0.25,singletons,49.9% ✗,49.9% ✗,printed digits,yes
+no,gates B,k 0.25,h2,2.138 / 2.258 ✗,2.138 / 2.258 ✗,printed digits,yes
+no,gates B,k 0.25,reset,-0.01 ✓,-0.01 ✓,printed digits,yes
+no,gates B,k 0.5,tokens,"22,996","22,996",printed digits,yes
+no,gates B,k 0.5,edge,+0.237 ✓,+0.237 ✓,printed digits,yes
+no,gates B,k 0.5,singletons,49.7% ✗,49.7% ✗,printed digits,yes
+no,gates B,k 0.5,h2,2.118 / 2.259 ✗,2.118 / 2.259 ✗,printed digits,yes
+no,gates B,k 0.5,reset,-0.02 ✓,-0.02 ✓,printed digits,yes
+no,gates B,k 0.75,tokens,"22,996","22,996",printed digits,yes
+no,gates B,k 0.75,edge,+0.240 ✓,+0.240 ✓,printed digits,yes
+no,gates B,k 0.75,singletons,48.8% ✗,48.8% ✗,printed digits,yes
+no,gates B,k 0.75,h2,2.084 / 2.245 ✗,2.084 / 2.245 ✗,printed digits,yes
+no,gates B,k 0.75,reset,-0.01 ✓,-0.01 ✓,printed digits,yes
+no,gates B,k 1,tokens,"22,996","22,996",printed digits,yes
+no,gates B,k 1,edge,+0.236 ✓,+0.236 ✓,printed digits,yes
+no,gates B,k 1,singletons,45.0% ✗,45.0% ✗,printed digits,yes
+no,gates B,k 1,h2,2.035 / 2.212 ✓,2.035 / 2.212 ✓,printed digits,yes
+no,gates B,k 1,reset,0.01 ✓,0.01 ✓,printed digits,yes
+no,traits B,edge,Voynich,+0.225,+0.225,printed digits,yes
+no,traits B,edge,k 0,+0.200 (5/5),+0.200 (5/5),printed digits,yes
+no,traits B,edge,k 0.25,+0.197 (5/5),+0.197 (5/5),printed digits,yes
+no,traits B,edge,k 0.5,+0.198 (5/5),+0.198 (5/5),printed digits,yes
+no,traits B,edge,k 0.75,+0.201 (5/5),+0.201 (5/5),printed digits,yes
+no,traits B,edge,k 1,+0.198 (5/5),+0.198 (5/5),printed digits,yes
+no,traits B,R,Voynich,0.14,0.14,printed digits,yes
+no,traits B,R,k 0,0.14 (5/5),0.14 (5/5),printed digits,yes
+no,traits B,R,k 0.25,0.14 (5/5),0.14 (5/5),printed digits,yes
+no,traits B,R,k 0.5,0.15 (5/5),0.15 (5/5),printed digits,yes
+no,traits B,R,k 0.75,0.15 (5/5),0.15 (5/5),printed digits,yes
+no,traits B,R,k 1,0.14 (5/5),0.14 (5/5),printed digits,yes
+no,traits B,reset,Voynich,0.01,0.01,printed digits,yes
+no,traits B,reset,k 0,-0.01 (5/5),-0.01 (5/5),printed digits,yes
+no,traits B,reset,k 0.25,-0.01 (5/5),-0.01 (5/5),printed digits,yes
+no,traits B,reset,k 0.5,-0.02 (5/5),-0.02 (5/5),printed digits,yes
+no,traits B,reset,k 0.75,-0.02 (5/5),-0.02 (5/5),printed digits,yes
+no,traits B,reset,k 1,0.02 (5/5),0.02 (5/5),printed digits,yes
+no,traits B,wordmi,Voynich,+0.082,+0.082,printed digits,yes
+no,traits B,wordmi,k 0,+0.011 (0/5),+0.011 (0/5),printed digits,yes
+no,traits B,wordmi,k 0.25,+0.015 (0/5),+0.015 (0/5),printed digits,yes
+no,traits B,wordmi,k 0.5,+0.035 (0/5),+0.035 (0/5),printed digits,yes
+no,traits B,wordmi,k 0.75,+0.072 (5/5),+0.072 (5/5),printed digits,yes
+no,traits B,wordmi,k 1,+0.126 (0/5),+0.126 (0/5),printed digits,yes
+no,traits B,near,Voynich,+29.4%,+29.4%,printed digits,yes
+no,traits B,near,k 0,+28.6% (5/5),+28.6% (5/5),printed digits,yes
+no,traits B,near,k 0.25,+29.1% (4/5),+29.1% (4/5),printed digits,yes
+no,traits B,near,k 0.5,+25.6% (5/5),+25.6% (5/5),printed digits,yes
+no,traits B,near,k 0.75,+25.6% (4/5),+25.6% (4/5),printed digits,yes
+no,traits B,near,k 1,+24.6% (5/5),+24.6% (5/5),printed digits,yes
+no,traits B,oneedit,Voynich,99.7%,99.7%,printed digits,yes
+no,traits B,oneedit,k 0,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits B,oneedit,k 0.25,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits B,oneedit,k 0.5,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits B,oneedit,k 0.75,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits B,oneedit,k 1,99.9% (5/5),99.9% (5/5),printed digits,yes
+no,traits B,halves,Voynich,+0.259,+0.259,printed digits,yes
+no,traits B,halves,k 0,+0.171 (0/5),+0.171 (0/5),printed digits,yes
+no,traits B,halves,k 0.25,+0.167 (0/5),+0.167 (0/5),printed digits,yes
+no,traits B,halves,k 0.5,+0.176 (0/5),+0.176 (0/5),printed digits,yes
+no,traits B,halves,k 0.75,+0.194 (2/5),+0.194 (2/5),printed digits,yes
+no,traits B,halves,k 1,+0.220 (5/5),+0.220 (5/5),printed digits,yes
+no,traits B,drift,Voynich,"+0.25, p 0.005","+0.25, p 0.005",printed digits,yes
+no,traits B,drift,k 0,"+0.00, p 0.473 (0/5)","+0.00, p 0.463 (0/5) [p 0.463 to 0.478]",spread over hash seeds 0-4,yes
+no,traits B,drift,k 0.25,"-0.01, p 0.672 (0/5)","-0.01, p 0.672 (0/5) [p 0.672 to 0.672]",spread over hash seeds 0-4,yes
+no,traits B,drift,k 0.5,"-0.01, p 0.642 (0/5)","-0.01, p 0.642 (0/5) [p 0.642 to 0.652]",spread over hash seeds 0-4,yes
+no,traits B,drift,k 0.75,"-0.00, p 0.522 (0/5)","-0.00, p 0.517 (0/5) [p 0.517 to 0.517]",spread over hash seeds 0-4,NO
+no,traits B,drift,k 1,"-0.00, p 0.483 (0/5)","-0.00, p 0.478 (0/5) [p 0.478 to 0.483]",spread over hash seeds 0-4,yes
+no,traits B,types,Voynich,"2,307","2,307",printed digits,yes
+no,traits B,types,k 0,"3,247 (0/5)","3,247 (0/5)",printed digits,yes
+no,traits B,types,k 0.25,"3,169 (0/5)","3,169 (0/5)",printed digits,yes
+no,traits B,types,k 0.5,"2,989 (0/5)","2,989 (0/5)",printed digits,yes
+no,traits B,types,k 0.75,"2,737 (5/5)","2,737 (5/5)",printed digits,yes
+no,traits B,types,k 1,"2,361 (5/5)","2,361 (5/5)",printed digits,yes
+no,traits B,MF,Voynich,0.814,0.814,printed digits,yes
+no,traits B,MF,k 0,0.837 (5/5),0.837 (5/5),printed digits,yes
+no,traits B,MF,k 0.25,0.835 (5/5),0.835 (5/5),printed digits,yes
+no,traits B,MF,k 0.5,0.836 (5/5),0.836 (5/5),printed digits,yes
+no,traits B,MF,k 0.75,0.837 (5/5),0.837 (5/5),printed digits,yes
+no,traits B,MF,k 1,0.837 (5/5),0.837 (5/5),printed digits,yes
+no,traits B,CV,Voynich,0.354,0.354,printed digits,yes
+no,traits B,CV,k 0,0.393 (5/5),0.393 (5/5),printed digits,yes
+no,traits B,CV,k 0.25,0.392 (5/5),0.392 (5/5),printed digits,yes
+no,traits B,CV,k 0.5,0.390 (5/5),0.390 (5/5),printed digits,yes
+no,traits B,CV,k 0.75,0.386 (5/5),0.386 (5/5),printed digits,yes
+no,traits B,CV,k 1,0.381 (5/5),0.381 (5/5),printed digits,yes
+no,traits B,Rlast,Voynich,0.615,0.615,printed digits,yes
+no,traits B,Rlast,k 0,0.508 (5/5),0.508 (5/5),printed digits,yes
+no,traits B,Rlast,k 0.25,0.507 (5/5),0.507 (5/5),printed digits,yes
+no,traits B,Rlast,k 0.5,0.513 (5/5),0.513 (5/5),printed digits,yes
+no,traits B,Rlast,k 0.75,0.525 (5/5),0.525 (5/5),printed digits,yes
+no,traits B,Rlast,k 1,0.537 (5/5),0.537 (5/5),printed digits,yes
+no,null,A 0.75,wordmi,+0.026,+0.026,printed digits,yes
+no,null,A 0.75,Voynich wordmi,+0.060,+0.060,printed digits,yes
+no,null,A 0.75,edge,+0.138,+0.138,printed digits,yes
+no,null,A 0.75,Voynich edge,+0.138,+0.138,printed digits,yes
+no,null,A 0.75,misses,2,2,printed digits,yes
+no,null,A 0.75,singletons,56.9%,56.9%,printed digits,yes
+no,null,A 1,wordmi,+0.047,+0.047,printed digits,yes
+no,null,A 1,Voynich wordmi,+0.060,+0.060,printed digits,yes
+no,null,A 1,edge,+0.137,+0.137,printed digits,yes
+no,null,A 1,Voynich edge,+0.138,+0.138,printed digits,yes
+no,null,A 1,misses,2,2,printed digits,yes
+no,null,A 1,singletons,54.7%,54.7%,printed digits,yes
+no,null,B 0.75,wordmi,+0.066,+0.066,printed digits,yes
+no,null,B 0.75,Voynich wordmi,+0.082,+0.082,printed digits,yes
+no,null,B 0.75,edge,+0.238,+0.238,printed digits,yes
+no,null,B 0.75,Voynich edge,+0.250,+0.250,printed digits,yes
+no,null,B 0.75,misses,1,1,printed digits,yes
+no,null,B 0.75,singletons,49.8%,49.8%,printed digits,yes
+no,null,B 1,wordmi,+0.136,+0.136,printed digits,yes
+no,null,B 1,Voynich wordmi,+0.082,+0.082,printed digits,yes
+no,null,B 1,edge,+0.234,+0.234,printed digits,yes
+no,null,B 1,Voynich edge,+0.250,+0.250,printed digits,yes
+no,null,B 1,misses,2,2,printed digits,yes
+no,null,B 1,singletons,46.6%,46.6%,printed digits,yes
+no,chart,two-way,entries,891,891,printed digits,yes
+no,chart,two-way,endings,81,81,printed digits,yes
+no,chart,two-way,on A,891,891,printed digits,yes
+no,chart,two-way,on B,633,633,printed digits,yes
+no,chart,two-way,core first glyphs,"cfh, ch, ckh, cph, cth, e, f, k, p, sh, t","cfh, ch, ckh, cph, cth, e, f, k, p, sh, t",printed digits,yes
+no,controls,chart.json equal,count,1,1,printed digits,yes
+no,controls,k0 A same as T501,count,5,5,printed digits,yes
+no,controls,k0 A legal,count,5,5,printed digits,yes
+no,controls,link-off k1 A same as T510,count,5,5,printed digits,yes
+no,controls,link-off k1 A legal,count,5,5,printed digits,yes
+no,controls,k1 A same as T555,count,5,5,printed digits,yes
+no,controls,k0 B same as T501,count,5,5,printed digits,yes
+no,controls,k0 B legal,count,5,5,printed digits,yes
+no,controls,link-off k1 B same as T510,count,5,5,printed digits,yes
+no,controls,link-off k1 B legal,count,5,5,printed digits,yes
+no,controls,k1 B same as T555,count,5,5,printed digits,yes
+no,controls,first glyph changed,count,0,0,printed digits,yes
+no,controls,followed prefix-less words,count,9939,9939,printed digits,yes
+no,log,A 0,wordmi per seed,"[0.003, 0.01, 0.005, 0.018, 0.01]","[0.003, 0.01, 0.005, 0.018, 0.01]",printed digits,yes
+no,log,A 0,edge per seed,"[0.141, 0.141, 0.134, 0.146, 0.14]","[0.141, 0.141, 0.134, 0.146, 0.14]",printed digits,yes
+no,log,A 0.25,wordmi per seed,"[0.009, 0.012, 0.007, 0.014, 0.013]","[0.009, 0.012, 0.007, 0.014, 0.013]",printed digits,yes
+no,log,A 0.25,edge per seed,"[0.142, 0.136, 0.134, 0.137, 0.139]","[0.142, 0.136, 0.134, 0.137, 0.139]",printed digits,yes
+no,log,A 0.5,wordmi per seed,"[0.013, 0.022, 0.015, 0.024, 0.018]","[0.013, 0.022, 0.015, 0.024, 0.018]",printed digits,yes
+no,log,A 0.5,edge per seed,"[0.144, 0.133, 0.133, 0.146, 0.137]","[0.144, 0.133, 0.133, 0.146, 0.137]",printed digits,yes
+no,log,A 0.75,wordmi per seed,"[0.031, 0.039, 0.031, 0.037, 0.037]","[0.031, 0.039, 0.031, 0.037, 0.037]",printed digits,yes
+no,log,A 0.75,edge per seed,"[0.128, 0.145, 0.142, 0.149, 0.137]","[0.128, 0.145, 0.142, 0.149, 0.137]",printed digits,yes
+no,log,A 1,wordmi per seed,"[0.049, 0.069, 0.055, 0.058, 0.06]","[0.049, 0.069, 0.055, 0.058, 0.06]",printed digits,yes
+no,log,A 1,edge per seed,"[0.136, 0.145, 0.128, 0.146, 0.139]","[0.136, 0.145, 0.128, 0.146, 0.139]",printed digits,yes
+no,log,B 1,wordmi per seed,"[0.127, 0.125, 0.126, 0.126, 0.129]","[0.127, 0.125, 0.126, 0.126, 0.129]",printed digits,yes
+no,log,B 1,edge per seed,"[0.244, 0.23, 0.238, 0.236, 0.23]","[0.244, 0.23, 0.238, 0.236, 0.23]",printed digits,yes
+no,log,B 0,wordmi per seed,"[0.012, 0.011, 0.012, 0.009, 0.009]","[0.012, 0.011, 0.012, 0.009, 0.009]",printed digits,yes
+no,log,B 0,edge per seed,"[0.242, 0.243, 0.24, 0.239, 0.24]","[0.242, 0.243, 0.24, 0.239, 0.24]",printed digits,yes
+no,log,B 0.25,wordmi per seed,"[0.013, 0.014, 0.016, 0.017, 0.015]","[0.013, 0.014, 0.016, 0.017, 0.015]",printed digits,yes
+no,log,B 0.25,edge per seed,"[0.235, 0.238, 0.237, 0.234, 0.235]","[0.235, 0.238, 0.237, 0.234, 0.235]",printed digits,yes
+no,log,B 0.5,wordmi per seed,"[0.032, 0.035, 0.039, 0.033, 0.037]","[0.032, 0.035, 0.039, 0.033, 0.037]",printed digits,yes
+no,log,B 0.5,edge per seed,"[0.241, 0.24, 0.237, 0.235, 0.234]","[0.241, 0.24, 0.237, 0.235, 0.234]",printed digits,yes
+no,log,B 0.75,wordmi per seed,"[0.075, 0.074, 0.065, 0.072, 0.07]","[0.075, 0.074, 0.065, 0.072, 0.07]",printed digits,yes
+no,log,B 0.75,edge per seed,"[0.24, 0.242, 0.242, 0.234, 0.229]","[0.24, 0.242, 0.242, 0.234, 0.229]",printed digits,yes
+no,json,per-seed floats differing by over 1e-9,wordmi,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,near,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,gate edge,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,edge,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,R,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,reset,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,wordmi,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,near,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,oneedit,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,halves,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,drift rho: outside the spread,0,15,spread over hash seeds 0-4,NO
+no,json,per-seed floats differing by over 1e-9,drift p: outside the spread,0,2,spread over hash seeds 0-4,NO
+no,json,per-seed floats differing by over 1e-9,types,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,MF,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,CV,0,0,printed digits,yes
+no,json,per-seed floats differing by over 1e-9,Rlast,0,0,printed digits,yes
