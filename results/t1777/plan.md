@@ -162,3 +162,16 @@ Also undecided if the two runs differ.
 Python 3.14 standard library. At most 2 solver processes at `nice -n 10`. No value depends on set
 order. The control and score steps each run twice, with `PYTHONHASHSEED` 0 and 1, and the outputs
 must be byte-identical.
+
+## Chosen setting (appended after tuning, before the gate)
+
+lambda 2, moves 20,000,000, t0 3, t1 0.3 (`tune.md`). Every setting recovered .003 or less, so the
+tie rules hardly matter.
+
+## Amendment before the gate: a lambda sweep
+
+Added after seeing the tuning values, which are development values that judge nothing. A check of one
+Italian case showed the solver beating the planted key on its own objective by sending about half the
+tokens to OTHER. `scripts/t1777_sweep.py` repeats the development solves at lambda 2 to 64 and scores
+the planted key beside them. No bar changes. If a larger lambda reaches recovery .40 on development
+text, that is recorded here before any gate run; else the gate runs with the setting above.

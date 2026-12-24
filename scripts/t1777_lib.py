@@ -230,6 +230,49 @@ class Text:
         return out
 
 
+COMPARATORS = ("Timm", "Naibbe", "S1", "S2", "S3", "S4", "S5")
+
+
+def compare(solver, model, lines, p, shuffle_seed):
+    """Solve a text and its no-plaintext comparisons; margins are the text's S minus each comparison's."""
+    timm = plain_text("timm")
+    cutv = take(lines, ntok(timm))
+    texts = {"V": lines, "V-T": cutv, "Timm": lay(timm, cutv), "Naibbe": lay(take(plain_text("naibbe"), ntok(lines)), lines),
+             **{f"S{i}": shuffled(lines, f"{shuffle_seed}-{i}") for i in range(1, 6)}}
+    jobs = {name: Text(solver, model, l, p) for name, l in texts.items()}
+
+    def finish():
+        rep = {name: j.report() for name, j in jobs.items()}
+        margins = {}
+        for x in COMPARATORS:
+            v = rep["V-T" if x == "Timm" else "V"]
+            margins[x] = {}
+            for split in ("full", "held"):
+                d = v[split]["best"] - rep[x][split]["best"]
+                spread = max(v[split]["spread"], rep[x][split]["spread"])
+                d_obj = v[split]["at_best_objective"] - rep[x][split]["at_best_objective"]
+                margins[x][split] = {"d": d, "spread": spread, "beats": d > spread, "d_obj": d_obj, "beats_obj": d_obj > spread}
+        beats_all = all(m[s]["beats"] for m in margins.values() for s in ("full", "held"))
+        held = rep["V"]["held"]["best"]
+        above_shuffles = all(held > rep[f"S{i}"]["held"]["best"] for i in range(1, 6))
+        return {"texts": rep, "margins": margins, "beats_all": beats_all, "held_above_shuffles": above_shuffles}
+
+    return jobs, finish
+
+
+def tables(res):
+    """Markdown rows of one comparison."""
+    md = ["| text | tokens | S full | spread | S held | spread | keyed | to OTHER |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for name, r in res["texts"].items():
+        md.append(f"| {name} | {r['tokens']:,} | {r['full']['best']:.4f} | {r['full']['spread']:.4f} | {r['held']['best']:.4f} | "
+                  f"{r['held']['spread']:.4f} | {r['full']['coverage']:.0%} | {r['full']['other']:.0%} |")
+    md += ["", "| compared with | margin full | spread | beats | margin held | spread | beats |", "|---|---:|---:|---|---:|---:|---|"]
+    for name, m in res["margins"].items():
+        md.append(f"| {name} | " + " | ".join(f"{m[s]['d']:+.4f} | {m[s]['spread']:.4f} | {'yes' if m[s]['beats'] else 'no'}"
+                                            for s in ("full", "held")) + " |")
+    return md
+
+
 # Planted text
 
 def chain():
