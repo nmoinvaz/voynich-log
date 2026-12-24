@@ -79,11 +79,13 @@ def gates(first):
           [f'{k}\t{ordered[k]:.4f}\n' for k in (99, 499)])
     if found < 970:
         shift = SHIFT
+        steps = ['shift\tcopies below .01\n', f'{shift:.2f}\t{found}\n']
         while found < 970 and shift < 3:
             shift = round(shift + 0.05, 2)
             found = sum(extreme(null, value)[1] < 0.01
                         for value in copies(margins, shift, COPIES))
-        write('needed.tsv', ['shift\tcopies below .01\n', f'{shift:.2f}\t{found}\n'])
+            steps.append(f'{shift:.2f}\t{found}\n')
+        write('needed.tsv', steps)
     return 0 if passed else 3
 
 
