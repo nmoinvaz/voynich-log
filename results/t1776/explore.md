@@ -121,3 +121,23 @@ Latin Bible, five 11,000-token runs, lines of 9 words. Each word takes a prefix 
 | 4 | 0.930 | 0.911 | 0.911 | 14% | 2730 | 3008 |
 
 Abbreviation adds about 9% more types but leaves G where it was, because a suspension changes the word's length and core, which the merge keeps. The merge collapses only words that differ in their first or last glyph alone or in a doubled glyph. So the Voynich's merge gain says its variants are one-glyph swaps at word edges, not abbreviation-style shortenings, and an abbreviated diplomatic corpus (CREMMA-LAT, 52% of words marked) cannot test abbreviation with this statistic. Not filed as a task.
+
+## Planted spellings against the merge bands (power forecast for T1789)
+
+German Bible, five 11,000-token runs, planting as `scripts/t1776_explore_plant_german.py`, seed 1789. `python3 -B scripts/t1776_explore_plant_band.py "$PWD" German`. IT2a (T1776 score.json): A G 1.926 with 63.2% of types removed, B 1.641 with 60.0%.
+
+German 699678 tokens
+| run | n | G | types removed |
+|---|---:|---:|---:|
+| 0 | 2 | 1.185 | 45.8% |
+| 1 | 2 | 1.191 | 45.6% |
+| 2 | 2 | 1.214 | 47.0% |
+| 3 | 2 | 1.012 | 44.8% |
+| 4 | 2 | 1.102 | 45.4% |
+| 0 | 3 | 2.067 | 54.2% |
+| 1 | 3 | 2.207 | 54.8% |
+| 2 | 3 | 2.207 | 54.6% |
+| 3 | 3 | 1.599 | 53.1% |
+| 4 | 3 | 1.762 | 53.3% |
+
+Three spellings: median G 2.067 with 54.2% removed, inside A's band (G within 25%, removed within 10 points) and outside B's on G. Two spellings miss both on removal.
