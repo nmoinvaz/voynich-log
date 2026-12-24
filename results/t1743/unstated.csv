@@ -1,0 +1,15 @@
+step,convention in the reviewed code,my blind reading,effect
+transliteration and loci,ZL3b; P loci with locator @ + * = ~ &; page language from $L,same,none found
+alternative readings,first of [x:y],same,none
+<-> drawing break,splits words,joined the two sides,blind A length 4.35 against 4.15 and SD 1.90 against 1.62
+comma,splits words,same,none
+braces,letters kept (braces_kept),same,"deleting them gives 22 glyph types in A not 24, and fails 9 deciding values and 4 token counts"
+other marks,words holding anything but a-z are dropped,same,none
+glyph units,cth ckh cph cfh ch sh count as one,same,none
+h1,glyphs only,same,none
+h2,"one stream with a word-boundary symbol, across lines and pages",pairs inside words only,blind h2 A: Naibbe 2.08 not 2.15; Timm 2.11 not 2.17
+SD,population SD,same,none
+check mark bands,"glyph types within 25% of the Voynich; h1 .3, h2 .25, length .5, SD .4; unrounded values",none stated,decides every mark and miss count
+Timm source,voynich_phase6/data/timm_generated_text.txt,copy in dl/timm_gen (differs by one trailing blank line),none
+wrapping,"by paragraph at a width scaled by mean word length; whole pages only","by line lengths, whole pages only",paragraph ends and page starts decide the token counts
+B layout stream,Naibbe and Timm start from the first word as in A,same,none
