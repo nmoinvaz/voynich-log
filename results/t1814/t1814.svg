@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="760" height="530" fill="#fcfcfb"/>
+<text x="18.0" y="26.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="bold">The decipherer reads all three ciphers blind</text>
+<text x="18.0" y="48.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">One dot per restart, 48 blind and 12 with true splits. Each cell's result, its highest joint, is in the top cluster.</text>
+<text x="18.0" y="66.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Dashed: the most a one-letter key can reach on that cipher. Diamonds: the merged or shared units only.</text>
+<line x1="70.0" y1="118.0" x2="70.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="70.0" y="463.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="280.0" y1="118.0" x2="280.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="280.0" y="463.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="490.0" y1="118.0" x2="490.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="490.0" y="463.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="700.0" y1="118.0" x2="700.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="700.0" y="463.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums"></text>
+<line x1="70.0" y1="448.0" x2="700.0" y2="448.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="452.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="70.0" y1="295.2" x2="700.0" y2="295.2" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="299.2" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="70.0" y1="142.4" x2="700.0" y2="142.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="146.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="70.0" y1="448.0" x2="700.0" y2="448.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="118.0" x2="70.0" y2="448.0" stroke="#52514e" stroke-width="1"/>
+<text x="385.0" y="482.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">cipher, 23,000 words of Latin</text>
+<text x="32.9" y="283.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 32.9 283.0)">share of letters recovered</text>
+<line x1="70.0" y1="412.4" x2="700.0" y2="412.4" stroke="#52514e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="696.0" y="407.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">chance 0.116</text>
+<text x="175.0" y="463.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">(a) plain</text>
+<line x1="80.0" y1="142.4" x2="270.0" y2="142.4" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="175.0" y="136.4" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">ceiling 1.000</text>
+<g><circle cx="85.9" cy="430.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 0: 0.0575 recovered, joint -193,106.0</title></g>
+<g><circle cx="88.5" cy="444.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 1: 0.0127 recovered, joint -188,914.0</title></g>
+<g><circle cx="91.1" cy="436.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 2: 0.0386 recovered, joint -192,834.7</title></g>
+<g><circle cx="93.7" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 3: 0.9930 recovered, joint -160,710.9</title></g>
+<g><circle cx="96.3" cy="424.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 4: 0.0773 recovered, joint -192,719.8</title></g>
+<g><circle cx="98.9" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 5: 0.9931 recovered, joint -160,710.6</title></g>
+<g><circle cx="101.5" cy="407.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 6: 0.1322 recovered, joint -190,031.5</title></g>
+<g><circle cx="104.1" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 7: 0.9929 recovered, joint -160,711.3</title></g>
+<g><circle cx="106.7" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 8: 0.9929 recovered, joint -160,711.3</title></g>
+<g><circle cx="109.3" cy="417.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 9: 0.0996 recovered, joint -189,322.4</title></g>
+<g><circle cx="111.9" cy="430.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 10: 0.0570 recovered, joint -192,507.6</title></g>
+<g><circle cx="114.5" cy="144.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 11: 0.9926 recovered, joint -160,715.8</title></g>
+<g><circle cx="117.1" cy="434.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 12: 0.0438 recovered, joint -192,170.9</title></g>
+<g><circle cx="119.7" cy="418.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 13: 0.0957 recovered, joint -192,050.0</title></g>
+<g><circle cx="122.3" cy="430.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 14: 0.0574 recovered, joint -192,414.9</title></g>
+<g><circle cx="124.9" cy="436.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 15: 0.0388 recovered, joint -193,192.7</title></g>
+<g><circle cx="127.5" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 16: 0.9929 recovered, joint -160,711.6</title></g>
+<g><circle cx="130.1" cy="442.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 17: 0.0195 recovered, joint -190,121.3</title></g>
+<g><circle cx="132.7" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 18: 0.9932 recovered, joint -160,711.8</title></g>
+<g><circle cx="135.3" cy="414.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 19: 0.1093 recovered, joint -191,697.7</title></g>
+<g><circle cx="137.9" cy="144.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 20: 0.9925 recovered, joint -160,716.0</title></g>
+<g><circle cx="140.5" cy="422.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 21: 0.0844 recovered, joint -192,908.4</title></g>
+<g><circle cx="143.1" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 22: 0.9930 recovered, joint -160,710.9</title></g>
+<g><circle cx="145.7" cy="445.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 23: 0.0082 recovered, joint -185,555.1</title></g>
+<g><circle cx="148.3" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 24: 0.9932 recovered, joint -160,710.2</title></g>
+<g><circle cx="150.9" cy="423.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 25: 0.0798 recovered, joint -192,713.1</title></g>
+<g><circle cx="153.5" cy="436.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 26: 0.0385 recovered, joint -193,099.7</title></g>
+<g><circle cx="156.1" cy="434.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 27: 0.0452 recovered, joint -193,014.4</title></g>
+<g><circle cx="158.7" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 28: 0.9930 recovered, joint -160,712.9</title></g>
+<g><circle cx="161.3" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 29: 0.9934 recovered, joint -160,721.8</title></g>
+<g><circle cx="163.9" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 30: 0.9929 recovered, joint -160,711.3</title></g>
+<g><circle cx="166.5" cy="144.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 31: 0.9920 recovered, joint -160,718.2</title></g>
+<g><circle cx="169.1" cy="428.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 32: 0.0639 recovered, joint -191,991.0</title></g>
+<g><circle cx="171.7" cy="144.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 33: 0.9923 recovered, joint -160,719.1</title></g>
+<g><circle cx="174.3" cy="435.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 34: 0.0413 recovered, joint -193,116.4</title></g>
+<g><circle cx="176.9" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 35: 0.9930 recovered, joint -160,710.9</title></g>
+<g><circle cx="179.5" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 36: 0.9931 recovered, joint -160,710.6</title></g>
+<g><circle cx="182.1" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 37: 0.9933 recovered, joint -160,713.4</title></g>
+<g><circle cx="184.7" cy="144.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 38: 0.9922 recovered, joint -160,717.4</title></g>
+<g><circle cx="187.3" cy="444.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 39: 0.0111 recovered, joint -186,728.9</title></g>
+<g><circle cx="189.9" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 40: 0.9929 recovered, joint -160,711.3</title></g>
+<g><circle cx="192.5" cy="442.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 41: 0.0185 recovered, joint -188,728.4</title></g>
+<g><circle cx="195.1" cy="144.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 42: 0.9926 recovered, joint -160,713.8</title></g>
+<g><circle cx="197.7" cy="441.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 43: 0.0205 recovered, joint -189,448.8</title></g>
+<g><circle cx="200.3" cy="144.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 44: 0.9933 recovered, joint -160,711.7</title></g>
+<g><circle cx="202.9" cy="144.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 45: 0.9921 recovered, joint -160,714.6</title></g>
+<g><circle cx="205.5" cy="144.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 46: 0.9931 recovered, joint -160,710.6</title></g>
+<g><circle cx="208.1" cy="391.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, blind restart 47: 0.1834 recovered, joint -190,313.5</title></g>
+<g><rect x="215.7" y="441.4" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 0: 0.0035 recovered, joint -166,821.7</title></g>
+<g><rect x="219.3" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 1: 0.9933 recovered, joint -144,993.2</title></g>
+<g><rect x="222.9" y="442.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 2: 0.0017 recovered, joint -166,994.6</title></g>
+<g><rect x="226.5" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 3: 0.9933 recovered, joint -144,993.2</title></g>
+<g><rect x="230.1" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 4: 0.9933 recovered, joint -144,993.2</title></g>
+<g><rect x="233.7" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 5: 0.9933 recovered, joint -144,993.2</title></g>
+<g><rect x="237.3" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 6: 0.9933 recovered, joint -144,996.0</title></g>
+<g><rect x="240.9" y="441.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 7: 0.0029 recovered, joint -167,060.0</title></g>
+<g><rect x="244.5" y="139.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 8: 0.9931 recovered, joint -144,994.2</title></g>
+<g><rect x="248.1" y="139.0" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 9: 0.9933 recovered, joint -144,993.2</title></g>
+<g><rect x="251.7" y="442.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 10: 0.0012 recovered, joint -167,359.3</title></g>
+<g><rect x="255.3" y="441.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(a) plain, true restart 11: 0.0033 recovered, joint -167,740.6</title></g>
+<text x="385.0" y="463.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">(b) k and t merged</text>
+<line x1="290.0" y1="159.9" x2="480.0" y2="159.9" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="385.0" y="153.9" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">ceiling 0.943</text>
+<g><circle cx="295.9" cy="185.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 0: 0.8593 recovered, joint -163,797.1</title></g>
+<g><circle cx="298.5" cy="178.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 1: 0.8806 recovered, joint -162,474.3</title></g>
+<g><circle cx="301.1" cy="417.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 2: 0.1002 recovered, joint -184,650.6</title></g>
+<g><circle cx="303.7" cy="440.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 3: 0.0258 recovered, joint -185,246.5</title></g>
+<g><circle cx="306.3" cy="183.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 4: 0.8664 recovered, joint -163,277.1</title></g>
+<g><circle cx="308.9" cy="419.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 5: 0.0937 recovered, joint -188,986.2</title></g>
+<g><circle cx="311.5" cy="178.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 6: 0.8826 recovered, joint -162,593.2</title></g>
+<g><circle cx="314.1" cy="416.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 7: 0.1022 recovered, joint -186,557.0</title></g>
+<g><circle cx="316.7" cy="417.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 8: 0.1014 recovered, joint -185,543.4</title></g>
+<g><circle cx="319.3" cy="422.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 9: 0.0850 recovered, joint -185,733.7</title></g>
+<g><circle cx="321.9" cy="187.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 10: 0.8521 recovered, joint -163,836.4</title></g>
+<g><circle cx="324.5" cy="184.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 11: 0.8622 recovered, joint -163,548.2</title></g>
+<g><circle cx="327.1" cy="174.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 12: 0.8950 recovered, joint -162,232.4</title></g>
+<g><circle cx="329.7" cy="436.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 13: 0.0380 recovered, joint -187,103.8</title></g>
+<g><circle cx="332.3" cy="439.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 14: 0.0272 recovered, joint -184,063.1</title></g>
+<g><circle cx="334.9" cy="177.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 15: 0.8867 recovered, joint -162,735.8</title></g>
+<g><circle cx="337.5" cy="419.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 16: 0.0948 recovered, joint -188,070.2</title></g>
+<g><circle cx="340.1" cy="174.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 17: 0.8947 recovered, joint -162,303.1</title></g>
+<g><circle cx="342.7" cy="183.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 18: 0.8646 recovered, joint -163,399.2</title></g>
+<g><circle cx="345.3" cy="177.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 19: 0.8870 recovered, joint -162,726.8</title></g>
+<g><circle cx="347.9" cy="425.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 20: 0.0728 recovered, joint -184,249.1</title></g>
+<g><circle cx="350.5" cy="439.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 21: 0.0276 recovered, joint -182,673.5</title></g>
+<g><circle cx="353.1" cy="188.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 22: 0.8490 recovered, joint -164,431.3</title></g>
+<g><circle cx="355.7" cy="438.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 23: 0.0318 recovered, joint -185,403.1</title></g>
+<g><circle cx="358.3" cy="431.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 24: 0.0543 recovered, joint -186,426.3</title></g>
+<g><circle cx="360.9" cy="192.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 25: 0.8369 recovered, joint -164,013.2</title></g>
+<g><circle cx="363.5" cy="177.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 26: 0.8851 recovered, joint -162,761.9</title></g>
+<g><circle cx="366.1" cy="436.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 27: 0.0393 recovered, joint -186,362.4</title></g>
+<g><circle cx="368.7" cy="184.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 28: 0.8615 recovered, joint -163,900.7</title></g>
+<g><circle cx="371.3" cy="175.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 29: 0.8910 recovered, joint -162,660.8</title></g>
+<g><circle cx="373.9" cy="177.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 30: 0.8849 recovered, joint -162,498.3</title></g>
+<g><circle cx="376.5" cy="181.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 31: 0.8732 recovered, joint -162,880.2</title></g>
+<g><circle cx="379.1" cy="178.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 32: 0.8816 recovered, joint -162,439.7</title></g>
+<g><circle cx="381.7" cy="427.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 33: 0.0671 recovered, joint -187,029.7</title></g>
+<g><circle cx="384.3" cy="174.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 34: 0.8949 recovered, joint -161,979.8</title></g>
+<g><circle cx="386.9" cy="441.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 35: 0.0218 recovered, joint -183,719.8</title></g>
+<g><circle cx="389.5" cy="187.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 36: 0.8542 recovered, joint -163,793.9</title></g>
+<g><circle cx="392.1" cy="176.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 37: 0.8890 recovered, joint -162,305.6</title></g>
+<g><circle cx="394.7" cy="419.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 38: 0.0926 recovered, joint -185,759.4</title></g>
+<g><circle cx="397.3" cy="181.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 39: 0.8713 recovered, joint -163,066.5</title></g>
+<g><circle cx="399.9" cy="427.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 40: 0.0670 recovered, joint -187,899.3</title></g>
+<g><circle cx="402.5" cy="437.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 41: 0.0337 recovered, joint -187,843.7</title></g>
+<g><circle cx="405.1" cy="175.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 42: 0.8921 recovered, joint -162,601.5</title></g>
+<g><circle cx="407.7" cy="193.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 43: 0.8321 recovered, joint -164,714.9</title></g>
+<g><circle cx="410.3" cy="308.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 44: 0.4575 recovered, joint -178,714.6</title></g>
+<g><circle cx="412.9" cy="409.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 45: 0.1246 recovered, joint -187,916.1</title></g>
+<g><circle cx="415.5" cy="183.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 46: 0.8665 recovered, joint -163,380.9</title></g>
+<g><circle cx="418.1" cy="441.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind restart 47: 0.0208 recovered, joint -184,182.1</title></g>
+<g><rect x="425.7" y="439.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 0: 0.0105 recovered, joint -164,157.5</title></g>
+<g><rect x="429.3" y="162.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 1: 0.9152 recovered, joint -147,214.9</title></g>
+<g><rect x="432.9" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 2: 0.9156 recovered, joint -147,214.1</title></g>
+<g><rect x="436.5" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 3: 0.9156 recovered, joint -147,214.1</title></g>
+<g><rect x="440.1" y="163.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 4: 0.9130 recovered, joint -147,217.9</title></g>
+<g><rect x="443.7" y="439.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 5: 0.0096 recovered, joint -164,132.2</title></g>
+<g><rect x="447.3" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 6: 0.9156 recovered, joint -147,214.1</title></g>
+<g><rect x="450.9" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 7: 0.9156 recovered, joint -147,214.1</title></g>
+<g><rect x="454.5" y="163.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 8: 0.9126 recovered, joint -147,303.3</title></g>
+<g><rect x="458.1" y="162.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 9: 0.9152 recovered, joint -147,214.9</title></g>
+<g><rect x="461.7" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 10: 0.9156 recovered, joint -147,214.1</title></g>
+<g><rect x="465.3" y="162.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, true restart 11: 0.9156 recovered, joint -147,214.1</title></g>
+<line x1="369.0" y1="195.0" x2="401.0" y2="195.0" stroke="#1baf7a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g><polygon points="385.0,207.9 391.5,214.4 385.0,220.9 378.5,214.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>(b) k and t merged, blind result, merged or shared tokens: 0.7645</title></g>
+<text x="385.0" y="236.4" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.764 of 0.828</text>
+<text x="595.0" y="463.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">(c) four shared units</text>
+<line x1="500.0" y1="155.1" x2="690.0" y2="155.1" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="595.0" y="149.1" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">ceiling 0.959</text>
+<g><circle cx="505.9" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 0: 0.9461 recovered, joint -161,964.7</title></g>
+<g><circle cx="508.5" cy="159.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 1: 0.9445 recovered, joint -161,891.1</title></g>
+<g><circle cx="511.1" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 2: 0.9462 recovered, joint -161,961.6</title></g>
+<g><circle cx="513.7" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 3: 0.9443 recovered, joint -161,888.5</title></g>
+<g><circle cx="516.3" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 4: 0.9442 recovered, joint -161,891.8</title></g>
+<g><circle cx="518.9" cy="160.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 5: 0.9420 recovered, joint -161,895.7</title></g>
+<g><circle cx="521.5" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 6: 0.9442 recovered, joint -161,886.7</title></g>
+<g><circle cx="524.1" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 7: 0.9443 recovered, joint -161,886.4</title></g>
+<g><circle cx="526.7" cy="159.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 8: 0.9444 recovered, joint -161,889.2</title></g>
+<g><circle cx="529.3" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 9: 0.9443 recovered, joint -161,890.2</title></g>
+<g><circle cx="531.9" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 10: 0.9463 recovered, joint -161,961.2</title></g>
+<g><circle cx="534.5" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 11: 0.9462 recovered, joint -161,963.1</title></g>
+<g><circle cx="537.1" cy="434.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 12: 0.0435 recovered, joint -191,079.5</title></g>
+<g><circle cx="539.7" cy="434.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 13: 0.0434 recovered, joint -186,532.2</title></g>
+<g><circle cx="542.3" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 14: 0.9443 recovered, joint -161,888.0</title></g>
+<g><circle cx="544.9" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 15: 0.9462 recovered, joint -161,962.4</title></g>
+<g><circle cx="547.5" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 16: 0.9462 recovered, joint -161,963.9</title></g>
+<g><circle cx="550.1" cy="438.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 17: 0.0302 recovered, joint -187,786.0</title></g>
+<g><circle cx="552.7" cy="159.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 18: 0.9450 recovered, joint -161,966.0</title></g>
+<g><circle cx="555.3" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 19: 0.9442 recovered, joint -161,890.5</title></g>
+<g><circle cx="557.9" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 20: 0.9443 recovered, joint -161,888.0</title></g>
+<g><circle cx="560.5" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 21: 0.9462 recovered, joint -161,961.6</title></g>
+<g><circle cx="563.1" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 22: 0.9443 recovered, joint -161,887.3</title></g>
+<g><circle cx="565.7" cy="444.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 23: 0.0106 recovered, joint -183,029.6</title></g>
+<g><circle cx="568.3" cy="424.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 24: 0.0755 recovered, joint -192,455.3</title></g>
+<g><circle cx="570.9" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 25: 0.9442 recovered, joint -161,886.7</title></g>
+<g><circle cx="573.5" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 26: 0.9443 recovered, joint -161,889.0</title></g>
+<g><circle cx="576.1" cy="424.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 27: 0.0763 recovered, joint -192,601.7</title></g>
+<g><circle cx="578.7" cy="426.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 28: 0.0699 recovered, joint -187,967.7</title></g>
+<g><circle cx="581.3" cy="416.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 29: 0.1048 recovered, joint -187,551.8</title></g>
+<g><circle cx="583.9" cy="424.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 30: 0.0784 recovered, joint -192,233.0</title></g>
+<g><circle cx="586.5" cy="159.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 31: 0.9437 recovered, joint -161,895.0</title></g>
+<g><circle cx="589.1" cy="444.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 32: 0.0118 recovered, joint -187,812.1</title></g>
+<g><circle cx="591.7" cy="159.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 33: 0.9432 recovered, joint -161,889.5</title></g>
+<g><circle cx="594.3" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 34: 0.9443 recovered, joint -161,886.4</title></g>
+<g><circle cx="596.9" cy="390.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 35: 0.1894 recovered, joint -189,105.6</title></g>
+<g><circle cx="599.5" cy="159.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 36: 0.9459 recovered, joint -161,960.2</title></g>
+<g><circle cx="602.1" cy="412.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 37: 0.1173 recovered, joint -191,723.3</title></g>
+<g><circle cx="604.7" cy="159.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 38: 0.9455 recovered, joint -161,962.8</title></g>
+<g><circle cx="607.3" cy="432.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 39: 0.0518 recovered, joint -191,182.1</title></g>
+<g><circle cx="609.9" cy="158.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 40: 0.9461 recovered, joint -161,966.9</title></g>
+<g><circle cx="612.5" cy="159.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 41: 0.9451 recovered, joint -161,965.0</title></g>
+<g><circle cx="615.1" cy="422.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 42: 0.0843 recovered, joint -191,073.9</title></g>
+<g><circle cx="617.7" cy="439.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 43: 0.0295 recovered, joint -185,399.8</title></g>
+<g><circle cx="620.3" cy="430.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 44: 0.0565 recovered, joint -192,220.6</title></g>
+<g><circle cx="622.9" cy="159.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 45: 0.9443 recovered, joint -161,888.3</title></g>
+<g><circle cx="625.5" cy="159.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 46: 0.9444 recovered, joint -161,886.0</title></g>
+<g><circle cx="628.1" cy="436.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind restart 47: 0.0363 recovered, joint -189,792.3</title></g>
+<g><rect x="635.7" y="441.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 0: 0.0026 recovered, joint -165,325.7</title></g>
+<g><rect x="639.3" y="153.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 1: 0.9457 recovered, joint -146,187.4</title></g>
+<g><rect x="642.9" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 2: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="646.5" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 3: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="650.1" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 4: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="653.7" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 5: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="657.3" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 6: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="660.9" y="441.9" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 7: 0.0021 recovered, joint -165,263.8</title></g>
+<g><rect x="664.5" y="153.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 8: 0.9457 recovered, joint -146,187.4</title></g>
+<g><rect x="668.1" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 9: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="671.7" y="153.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 10: 0.9450 recovered, joint -146,186.8</title></g>
+<g><rect x="675.3" y="153.5" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, true restart 11: 0.9457 recovered, joint -146,187.4</title></g>
+<line x1="579.0" y1="285.2" x2="611.0" y2="285.2" stroke="#1baf7a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g><polygon points="595.0,297.5 601.5,304.0 595.0,310.5 588.5,304.0" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/><title>(c) four shared units, blind result, merged or shared tokens: 0.4711</title></g>
+<text x="595.0" y="326.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">0.471 of 0.533</text>
+<g opacity="0.35"><line x1="718.0" y1="210.0" x2="718.0" y2="154.0" stroke="#52514e" stroke-width="2"/><polygon points="718.0,148.0 722.0,157.0 714.0,157.0" fill="#52514e"/><text x="718.0" y="172.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 718.0 179.0)">more letters</text></g>
+<text x="700" y="100" font-size="11" text-anchor="end"><tspan dx="0" fill="#2a78d6" font-size="13">●</tspan><tspan dx="5" fill="#0b0b0b">blind splits</tspan><tspan dx="16" fill="#eb6834" font-size="13">■</tspan><tspan dx="5" fill="#0b0b0b">true splits</tspan><tspan dx="16" fill="#1baf7a" font-size="13">◆</tspan><tspan dx="5" fill="#0b0b0b">merged or shared units, blind result</tspan></text>
+<text x="16.0" y="504.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">gibbs_t1801 at e14541c1, round 2 settings  ·  results/t1814/restarts.jsonl</text>
+<text x="16.0" y="518.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">solves on 8-core AMD EPYC Linux sprites</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="744" y="518" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>

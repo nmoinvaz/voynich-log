@@ -1,0 +1,349 @@
+{
+ "jobs": 192,
+ "identical": 192,
+ "differ": [],
+ "missing": [],
+ "ciphers": {
+  "a": {
+   "chance": 0.11644585253456222,
+   "ceiling": 1.0,
+   "ceiling_marked": null,
+   "true_units": 397,
+   "marked_units": 0,
+   "notes": {},
+   "modes": {
+    "blind": {
+     "complete": true,
+     "restarts": 48,
+     "units": 11197,
+     "word_types": 4686,
+     "result": {
+      "cipher": "a",
+      "mode": "blind",
+      "restart": 24,
+      "cpu": 372.128,
+      "acc": 0.9932027649769585,
+      "split_match": 0.9985217391304347,
+      "joint": -160710.17826592963,
+      "units_in_use": 401
+     },
+     "restarts_reading": 24,
+     "share_reading": 0.5,
+     "best_acc": 0.9934043778801843,
+     "joint_low": -193192.7400343412,
+     "joint_high": -160710.17826592963,
+     "cpu_total": 13822.2,
+     "cpu_low": 192.174,
+     "cpu_high": 376.662,
+     "reference_built": {
+      "acc": 1.0,
+      "split_match": 1.0,
+      "joint": -161372.90028118377,
+      "units_in_use": 397
+     },
+     "reference_climbed": {
+      "acc": 0.9938076036866359,
+      "split_match": 0.9986086956521739,
+      "joint": -160804.27360329515,
+      "units_in_use": 403
+     },
+     "result_minus_reference": 94.09533736552112
+    },
+    "true": {
+     "complete": true,
+     "restarts": 12,
+     "units": 397,
+     "word_types": 4686,
+     "result": {
+      "cipher": "a",
+      "mode": "true",
+      "restart": 1,
+      "cpu": 96.625,
+      "acc": 0.9932891705069125,
+      "split_match": 1.0,
+      "joint": -144993.2393762821,
+      "units_in_use": 397
+     },
+     "restarts_reading": 7,
+     "share_reading": 0.5833333333333334,
+     "best_acc": 0.9932891705069125,
+     "joint_low": -167740.6197595375,
+     "joint_high": -144993.2393762821,
+     "cpu_total": 1165.8,
+     "cpu_low": 92.696,
+     "cpu_high": 105.456,
+     "reference_built": {
+      "acc": 1.0,
+      "split_match": 1.0,
+      "joint": -145430.51512830151,
+      "units_in_use": 397
+     },
+     "reference_climbed": {
+      "acc": 0.9932891705069125,
+      "split_match": 1.0,
+      "joint": -144993.2393762821,
+      "units_in_use": 397
+     },
+     "result_minus_reference": 0.0
+    }
+   }
+  },
+  "b": {
+   "chance": 0.11644585253456222,
+   "ceiling": 0.9430011520737327,
+   "ceiling_marked": 0.8278831101061054,
+   "true_units": 346,
+   "marked_units": 62,
+   "notes": {
+    "words_changed_by_plant": 0.19678260869565217,
+    "glyph_changes": {
+     "cph>ckh": 11,
+     "cth>ckh": 455,
+     "f>k": 39,
+     "m>r": 82,
+     "p>k": 240,
+     "t>k": 3095
+    },
+    "units_before": 397,
+    "units_after": 346
+   },
+   "modes": {
+    "blind": {
+     "complete": true,
+     "restarts": 48,
+     "units": 9902,
+     "word_types": 4174,
+     "result": {
+      "cipher": "b",
+      "mode": "blind",
+      "restart": 34,
+      "cpu": 265.464,
+      "acc": 0.8948732718894009,
+      "split_match": 0.9706956521739131,
+      "joint": -161979.77679702357,
+      "units_in_use": 424,
+      "acc_marked": 0.7644807792659593,
+      "marked_tokens": 11498
+     },
+     "restarts_reading": 26,
+     "share_reading": 0.5416666666666666,
+     "best_acc": 0.8950172811059908,
+     "joint_low": -188986.15135413216,
+     "joint_high": -161979.77679702357,
+     "cpu_total": 12939.6,
+     "cpu_low": 190.962,
+     "cpu_high": 354.47,
+     "reference_built": {
+      "acc": 0.93963133640553,
+      "split_match": 0.9965217391304347,
+      "joint": -165791.37688509753,
+      "units_in_use": 344,
+      "acc_marked": 0.8235345277439555,
+      "marked_tokens": 11498
+     },
+     "reference_climbed": {
+      "acc": 0.8939516129032258,
+      "split_match": 0.9742608695652174,
+      "joint": -162326.38374022493,
+      "units_in_use": 416,
+      "acc_marked": 0.7520438337102104,
+      "marked_tokens": 11498
+     },
+     "result_minus_reference": 346.606943201361
+    },
+    "true": {
+     "complete": true,
+     "restarts": 12,
+     "units": 346,
+     "word_types": 4208,
+     "result": {
+      "cipher": "b",
+      "mode": "true",
+      "restart": 2,
+      "cpu": 95.018,
+      "acc": 0.915639400921659,
+      "split_match": 1.0,
+      "joint": -147214.14891732673,
+      "units_in_use": 346,
+      "acc_marked": 0.784745173073578,
+      "marked_tokens": 11498
+     },
+     "restarts_reading": 10,
+     "share_reading": 0.8333333333333334,
+     "best_acc": 0.915639400921659,
+     "joint_low": -164157.48307512264,
+     "joint_high": -147214.14891732673,
+     "cpu_total": 1157.3,
+     "cpu_low": 90.626,
+     "cpu_high": 107.298,
+     "reference_built": {
+      "acc": 0.9430011520737327,
+      "split_match": 1.0,
+      "joint": -149432.17310793363,
+      "units_in_use": 346,
+      "acc_marked": 0.8278831101061054,
+      "marked_tokens": 11498
+     },
+     "reference_climbed": {
+      "acc": 0.9147753456221198,
+      "split_match": 1.0,
+      "joint": -147223.37943459337,
+      "units_in_use": 346,
+      "acc_marked": 0.784745173073578,
+      "marked_tokens": 11498
+     },
+     "result_minus_reference": 9.230517266638344
+    }
+   }
+  },
+  "c": {
+   "chance": 0.11644585253456222,
+   "ceiling": 0.9585253456221198,
+   "ceiling_marked": 0.5327709279688514,
+   "true_units": 393,
+   "marked_units": 4,
+   "notes": {
+    "pairs": [
+     [
+      [
+       "P",
+       "k"
+      ],
+      [
+       "P",
+       "ch"
+      ],
+      "i",
+      "e"
+     ],
+     [
+      [
+       "U",
+       "ol"
+      ],
+      [
+       "U",
+       "qokain"
+      ],
+      "a",
+      "u"
+     ],
+     [
+      [
+       "U",
+       "qokeey"
+      ],
+      [
+       "U",
+       "qokaiin"
+      ],
+      "s",
+      "t"
+     ],
+     [
+      [
+       "U",
+       "qokeedy"
+      ],
+      [
+       "U",
+       "daiin"
+      ],
+      "r",
+      "n"
+     ]
+    ],
+    "units_before": 397,
+    "units_after": 393
+   },
+   "modes": {
+    "blind": {
+     "complete": true,
+     "restarts": 48,
+     "units": 11068,
+     "word_types": 4599,
+     "result": {
+      "cipher": "c",
+      "mode": "blind",
+      "restart": 46,
+      "cpu": 346.635,
+      "acc": 0.9443836405529954,
+      "split_match": 0.9964782608695653,
+      "joint": -161886.0356648463,
+      "units_in_use": 403,
+      "acc_marked": 0.47112264763140815,
+      "marked_tokens": 3082
+     },
+     "restarts_reading": 31,
+     "share_reading": 0.6458333333333334,
+     "best_acc": 0.9462845622119815,
+     "joint_low": -192601.7200310203,
+     "joint_high": -161886.0356648463,
+     "cpu_total": 13727.2,
+     "cpu_low": 195.627,
+     "cpu_high": 362.108,
+     "reference_built": {
+      "acc": 0.9585253456221198,
+      "split_match": 1.0,
+      "joint": -163765.2220453144,
+      "units_in_use": 393,
+      "acc_marked": 0.5327709279688514,
+      "marked_tokens": 3082
+     },
+     "reference_climbed": {
+      "acc": 0.9434331797235023,
+      "split_match": 0.9968695652173913,
+      "joint": -161936.57955763643,
+      "units_in_use": 404,
+      "acc_marked": 0.47112264763140815,
+      "marked_tokens": 3082
+     },
+     "result_minus_reference": 50.54389279012685
+    },
+    "true": {
+     "complete": true,
+     "restarts": 12,
+     "units": 393,
+     "word_types": 4599,
+     "result": {
+      "cipher": "c",
+      "mode": "true",
+      "restart": 2,
+      "cpu": 99.679,
+      "acc": 0.9450172811059908,
+      "split_match": 1.0,
+      "joint": -146186.7548068916,
+      "units_in_use": 393,
+      "acc_marked": 0.4746917585983128,
+      "marked_tokens": 3082
+     },
+     "restarts_reading": 10,
+     "share_reading": 0.8333333333333334,
+     "best_acc": 0.9457085253456221,
+     "joint_low": -165325.65957578534,
+     "joint_high": -146186.7548068916,
+     "cpu_total": 1179.3,
+     "cpu_low": 93.101,
+     "cpu_high": 110.321,
+     "reference_built": {
+      "acc": 0.9585253456221198,
+      "split_match": 1.0,
+      "joint": -147822.83689243215,
+      "units_in_use": 393,
+      "acc_marked": 0.5327709279688514,
+      "marked_tokens": 3082
+     },
+     "reference_climbed": {
+      "acc": 0.947955069124424,
+      "split_match": 1.0,
+      "joint": -146254.97457091662,
+      "units_in_use": 393,
+      "acc_marked": 0.49870214146658015,
+      "marked_tokens": 3082
+     },
+     "result_minus_reference": 68.21976402500877
+    }
+   }
+  }
+ }
+}
