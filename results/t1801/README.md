@@ -51,17 +51,17 @@ The time is from a shared machine. It puts a 1,200-sweep blind restart near a mi
 
 | Command | Exit |
 |---|---:|
-| `cargo test --release` in `gibbs_t1801/` | 0 |
+| `cargo test --release` in `gibbs_t1801/` (log/test.log) | 0 |
 | `scripts/t1801_run.sh check1pre` | 0 |
 | `scripts/t1801_run.sh check1` (4 states, then 7) | 0, 0 |
 | `scripts/t1801_run.sh dev` | 0 |
 | `scripts/t1801_run.sh check2` | 3 (bar not met) |
 | `scripts/t1801_run.sh stuck` | 0 |
-| `scripts/t1801_repeat.sh` | REPEAT |
-| `scripts/t1801_hashseeds.sh` | HASHSEEDS |
+| `scripts/t1801_repeat.sh` | 0 |
+| `scripts/t1801_hashseeds.sh` | 0 |
 | `python3.14 -B scripts/t1801_graph.py` | 0 |
 
-The repeat runs every solving and scoring phase again and compares 13 output files. COMPARED. The problem files are identical under `PYTHONHASHSEED` 0 to 4.
+The repeat runs every solving and scoring phase again and compares 13 output files. All 13 are byte-identical. The problem files are identical under `PYTHONHASHSEED` 0 to 4.
 
 ## Files
 
@@ -69,7 +69,7 @@ The repeat runs every solving and scoring phase again and compares 13 output fil
 gibbs_t1801/        the sampler (std only); tests/exact.rs
 scripts/t1801_*     driver, independent joint, run scripts, graph
 results/t1801/
-  plan.md  dev.md  dev.json
+  plan.md  dev.md  dev.json  problems.json  t1801.svg
   check1.json  check2.jsonl  stuck.json  blind.json
   states/           the state each joint check read
   log/              stderr and stdout per phase, exit codes
