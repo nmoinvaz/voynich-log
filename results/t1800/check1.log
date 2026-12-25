@@ -1,0 +1,14 @@
+inputs PYTHONHASHSEED=0 exit 0
+inputs PYTHONHASHSEED=1 exit 0
+inputs PYTHONHASHSEED=2 exit 0
+inputs PYTHONHASHSEED=3 exit 0
+inputs PYTHONHASHSEED=4 exit 0
+distinct input hash rows: 1
+{'config': 'plain', 'variant': 'none', 'bytes': 9309, 'sha256': '70cb1df382799248d15e1375474b041d15d0f8118dd85a7b82ad0247bf981cd4', 't844_sha256': '70cb1df382799248d15e1375474b041d15d0f8118dd85a7b82ad0247bf981cd4', 'identical': True, 'reported': None, 'types_moved': 111}
+{'config': 'plain', 'variant': 'current', 'bytes': 9309, 'sha256': '70cb1df382799248d15e1375474b041d15d0f8118dd85a7b82ad0247bf981cd4', 't844_sha256': '70cb1df382799248d15e1375474b041d15d0f8118dd85a7b82ad0247bf981cd4', 'identical': True, 'reported': -263722.5881284786, 'types_moved': 111}
+{'config': 'temper', 'variant': 'none', 'bytes': 9291, 'sha256': '8e0a0ac825e42ef2322dae6f912af3c0d057059cda96aa14396ec343a12c644b', 't844_sha256': '8e0a0ac825e42ef2322dae6f912af3c0d057059cda96aa14396ec343a12c644b', 'identical': True, 'reported': None, 'types_moved': 123}
+{'config': 'temper', 'variant': 'current', 'bytes': 9291, 'sha256': '8e0a0ac825e42ef2322dae6f912af3c0d057059cda96aa14396ec343a12c644b', 't844_sha256': '8e0a0ac825e42ef2322dae6f912af3c0d057059cda96aa14396ec343a12c644b', 'identical': True, 'reported': -263206.4533364495, 'types_moved': 123}
+{'config': 'joint', 'variant': 'none', 'bytes': 9288, 'sha256': 'f6300dd3020ca3835fbc65fbf721828cc9fd16ca78caeb2461d698cc91c0068e', 't844_sha256': 'f6300dd3020ca3835fbc65fbf721828cc9fd16ca78caeb2461d698cc91c0068e', 'identical': True, 'reported': None, 'types_moved': 110}
+{'config': 'joint', 'variant': 'current', 'bytes': 9288, 'sha256': 'f6300dd3020ca3835fbc65fbf721828cc9fd16ca78caeb2461d698cc91c0068e', 't844_sha256': 'f6300dd3020ca3835fbc65fbf721828cc9fd16ca78caeb2461d698cc91c0068e', 'identical': True, 'reported': -263287.494170807, 'types_moved': 110}
+{'config': 'nolattice', 'variant': 'none', 'bytes': 1963, 'sha256': '14edba2f834a1e5c635c6270cab99521ddcfaf5bec803078f2ff27c21bf7ee1d', 't844_sha256': '14edba2f834a1e5c635c6270cab99521ddcfaf5bec803078f2ff27c21bf7ee1d', 'identical': True, 'reported': None, 'types_moved': 0}
+check1 exit 0
