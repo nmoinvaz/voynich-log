@@ -4,15 +4,14 @@ Usage: t1814_run.py SCRATCH PHASE [ARG]
   setup            copy the decipherer's source and the driver to each sprite and build the binary
   run PHASE PASS   solve SCRATCH/PHASE.jobs; job i goes to sprite (i + PASS) mod 4, so two passes use different sprites
   pull PHASE PASS  copy that pass's reports and logs to SCRATCH/PHASE/passPASS
-SCRATCH is t1814_prep.py's OUT."""
-import json, subprocess, sys, time
+SCRATCH is t1814_prep.py's OUT. SPRITE_RSH is the remote shell rsync uses to reach a sprite."""
+import json, os, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 WORKTREE = Path(__file__).resolve().parent.parent
 SPRITES = [f"voynich-sprite{i}" for i in range(1, 5)]
-REMOTE = "/home/sprite/t1814"
-RSH = str(Path.home() / ".claude/skills/fly-sprites/sprite_rsh.sh")
+REMOTE = "t1814"  # relative to the sprite user's home, where hc starts
 BATCH = 14  # two waves of 7, kept under 20 minutes
 CHECK_IN = 1500
 
@@ -29,7 +28,7 @@ def on(sprite, script, timeout=600):
 
 
 def rsync(src, dst):
-    sh("rsync", "-a", "-e", RSH, "--exclude", "target", src, dst)
+    sh("rsync", "-a", "-e", os.environ["SPRITE_RSH"], "--exclude", "target", src, dst)
 
 
 def setup(scratch):
