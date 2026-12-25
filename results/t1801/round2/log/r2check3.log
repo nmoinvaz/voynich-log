@@ -1,0 +1,13 @@
+  check3 seed 3 restart 0 T0 5 sweeps 1000: joint -125574.5 71s
+  check3 seed 3 restart 2 T0 5 sweeps 1000: joint -125571.5 72s
+  check3 seed 3 restart 1 T0 5 sweeps 1000: joint -125572.5 72s
+  check3 seed 3 restart 3 T0 5 sweeps 1000: joint -125573.4 73s
+  check3 seed 4 restart 1 T0 5 sweeps 1000: joint -125574.2 89s
+  check3 seed 4 restart 2 T0 5 sweeps 1000: joint -125572.2 89s
+  check3 seed 4 restart 3 T0 5 sweeps 1000: joint -125574.5 89s
+  check3 seed 4 restart 0 T0 5 sweeps 1000: joint -125572.2 90s
+  check3 seed 5 restart 2 T0 5 sweeps 1000: joint -156178.1 91s
+  check3 seed 5 restart 0 T0 5 sweeps 1000: joint -154872.0 91s
+  check3 seed 5 restart 3 T0 5 sweeps 1000: joint -161752.7 92s
+  check3 seed 5 restart 1 T0 5 sweeps 1000: joint -155671.2 92s
+check3: passed: seed 3 restart 2 has the highest joint -125571.5 (truth -125640.7) and recovers 0.9971 (bar 0.9)

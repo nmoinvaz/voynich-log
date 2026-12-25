@@ -1,0 +1,13 @@
+  check2 seed 0 restart 2 T0 5 sweeps 1000: joint -122628.5 7s
+  check2 seed 0 restart 3 T0 5 sweeps 1000: joint -106799.2 7s
+  check2 seed 0 restart 0 T0 5 sweeps 1000: joint -127639.0 7s
+  check2 seed 0 restart 1 T0 5 sweeps 1000: joint -117992.2 7s
+  check2 seed 1 restart 2 T0 5 sweeps 1000: joint -121280.5 7s
+  check2 seed 1 restart 1 T0 5 sweeps 1000: joint -120458.7 7s
+  check2 seed 1 restart 0 T0 5 sweeps 1000: joint -122057.1 8s
+  check2 seed 1 restart 3 T0 5 sweeps 1000: joint -123662.0 7s
+  check2 seed 2 restart 1 T0 5 sweeps 1000: joint -117963.1 7s
+  check2 seed 2 restart 0 T0 5 sweeps 1000: joint -124081.4 7s
+  check2 seed 2 restart 3 T0 5 sweeps 1000: joint -73986.3 7s
+  check2 seed 2 restart 2 T0 5 sweeps 1000: joint -124150.6 7s
+check2: FAILED: seed 0 recovers 0.0160 (bar 0.95); seeds 1, 2: 0.0000, 1.0000
