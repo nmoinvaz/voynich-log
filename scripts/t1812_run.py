@@ -43,6 +43,7 @@ def run(work, name, text):
         _, status, used = os.wait4(p.pid, 0)
         p.returncode = os.waitstatus_to_exitcode(status)
     assert p.returncode == 0, (name, p.returncode, (work / f"{name}.err").read_text()[-500:])
+    (work / f"{name}.in").write_bytes(b"")
     return (work / f"{name}.out").read_bytes(), used.ru_utime + used.ru_stime, time.time() - began
 
 
