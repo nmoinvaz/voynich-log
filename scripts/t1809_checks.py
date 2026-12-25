@@ -146,7 +146,7 @@ def check3():
     with open(source, encoding="utf-8", newline="") as f:
         rows = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
         glyphs = "".join(r["consensus"] for r in rows if (r["section"], r["language"]) == ("H", "B"))
-    built = "".join(u[1] for w, o in enumerate(of) for u in cands[w][0][0])
+    built = "".join(u[1] for w in of for u in cands[w][0][0])
     same = built == glyphs
     for k, (got, exp) in pairs.items():
         emit("check3", count=k, harness=got, t1802=exp, passed=got == exp)
