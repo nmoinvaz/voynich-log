@@ -13,7 +13,7 @@ WORKTREE = Path(__file__).resolve().parent.parent
 SPRITES = [f"voynich-sprite{i}" for i in range(1, 5)]
 REMOTE = "/home/sprite/t1814"
 RSH = str(Path.home() / ".claude/skills/fly-sprites/sprite_rsh.sh")
-BATCH = 21  # three waves of 7, kept under 20 minutes
+BATCH = 14  # two waves of 7, kept under 20 minutes
 CHECK_IN = 1500
 
 
