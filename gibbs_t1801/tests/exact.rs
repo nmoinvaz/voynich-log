@@ -54,12 +54,13 @@ fn posterior(p: &Problem) -> HashMap<(Vec<u32>, Vec<u8>), f64> {
 
 #[test]
 fn sampler_matches_the_exact_posterior() {
-    for q in [0.5, 0.2] {
+    for (q, swaps) in [(0.5, 0), (0.2, 0), (0.5, 1), (0.2, 1)] {
         let p = tiny(q);
         let exact = posterior(&p);
         let mut rng = Rng::new(1801);
         let start = p.random_state(&mut rng);
         let mut s = Sampler::new(&p, start);
+        s.swaps = swaps;
         let sweeps = 3_200_000;
         let mut seen: HashMap<(Vec<u32>, Vec<u8>), f64> = HashMap::new();
         for _ in 0..sweeps {
@@ -68,7 +69,7 @@ fn sampler_matches_the_exact_posterior() {
         }
         assert!(seen.keys().all(|k| exact.contains_key(k)), "the sampler left the state space");
         let tv: f64 = exact.iter().map(|(k, &v)| (v - seen.get(k).copied().unwrap_or(0.0)).abs()).sum::<f64>() / 2.0;
-        println!("q {q}: {} states, total variation {tv:.4}", exact.len());
+        println!("q {q}, swaps {swaps}: {} states, total variation {tv:.4}", exact.len());
         assert!(tv < 0.01, "total variation {tv}");
     }
 }

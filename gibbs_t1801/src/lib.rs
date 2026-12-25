@@ -1,4 +1,4 @@
-//! Gibbs-sampling decipherer for word-halves ciphers. Model and moves: results/t1801/plan.md.
+//! Gibbs-sampling decipherer for word-halves ciphers. Model and moves: results/t1801/plan.md and round2.md.
 
 use std::fmt::Write as _;
 use std::str::SplitWhitespace;
@@ -282,6 +282,8 @@ pub struct Sampler<'a> {
     pub p: &'a Problem,
     pub tab: Tables,
     pub st: State,
+    /// Swap proposals per unit in use in each sweep.
+    pub swaps: usize,
     /// Text positions of each word type.
     tokens: Vec<Vec<u32>>,
     n_u: Vec<usize>,
@@ -310,7 +312,7 @@ impl<'a> Sampler<'a> {
                 n_rc[p.role[u] as usize * p.lm.a + st.key[u] as usize] += m;
             }
         }
-        Sampler { p, tab: Tables::new(p), st, tokens, n_u, users, n_rc }
+        Sampler { p, tab: Tables::new(p), st, swaps: 0, tokens, n_u, users, n_rc }
     }
 
     fn units_of(&self, token: usize) -> &'a [u32] {
@@ -394,6 +396,49 @@ impl<'a> Sampler<'a> {
         c != old
     }
 
+    /// Proposes exchanging the letters of two units and accepts by the Metropolis rule.
+    fn move_swap(&mut self, u: usize, v: usize, temp: f64, rng: &mut Rng, b: &mut Block) -> bool {
+        let p = self.p;
+        let a = p.lm.a;
+        let (cu, cv) = (self.st.key[u] as usize, self.st.key[v] as usize);
+        if cu == cv {
+            return false;
+        }
+        let mut at: Vec<u32> = [u, v].iter().flat_map(|&x| &self.users[x]).flat_map(|&t| self.tokens[t as usize].iter().copied()).collect();
+        at.sort_unstable();
+        at.dedup();
+        self.block(&at, |w, items| {
+            items.extend(self.units_of(w).iter().map(|&x| match x as usize {
+                x if x == u => -1,
+                x if x == v => -2,
+                x => self.st.key[x] as i32,
+            }));
+        }, b);
+        let (nu, nv) = (self.n_u[u], self.n_u[v]);
+        let (ru, rv) = (p.role[u] as usize * a, p.role[v] as usize * a);
+        // The restaurant counts the exchange touches; two units of one role share theirs.
+        let mut touched = [ru + cu, ru + cv, rv + cv, rv + cu];
+        touched.sort_unstable();
+        let restaurants = |s: &Self| (0..4).filter(|&i| i == 0 || touched[i] != touched[i - 1]).map(|i| s.tab.restaurant[s.n_rc[touched[i]]]).sum::<f64>();
+        let before = b.eval(&p.lm, &[cu, cv]) - restaurants(self);
+        self.n_rc[ru + cu] -= nu;
+        self.n_rc[ru + cv] += nu;
+        self.n_rc[rv + cv] -= nv;
+        self.n_rc[rv + cu] += nv;
+        let gain = b.eval(&p.lm, &[cv, cu]) - restaurants(self) - before;
+        let take = if temp == 0.0 { gain > 1e-9 } else { gain >= 0.0 || rng.unit() < (gain / temp).exp() };
+        if take {
+            self.st.key[u] = cv as u8;
+            self.st.key[v] = cu as u8;
+        } else {
+            self.n_rc[ru + cu] += nu;
+            self.n_rc[ru + cv] -= nu;
+            self.n_rc[rv + cv] += nv;
+            self.n_rc[rv + cu] -= nv;
+        }
+        take
+    }
+
     /// Resamples one word type's split together with the letters of the units no other word holds.
     fn move_split(&mut self, t: usize, temp: f64, rng: &mut Rng, b: &mut Block) -> bool {
         let p = self.p;
@@ -465,15 +510,25 @@ impl<'a> Sampler<'a> {
         o != was_choice || was.iter().any(|&(u, c)| self.st.key[u] != c)
     }
 
-    /// One pass over every unit in use, then every word type with a choice of split.
+    /// One pass over every unit in use, then the swap proposals, then every word type with a choice
+    /// of split.
     pub fn sweep(&mut self, temp: f64, rng: &mut Rng) -> bool {
         let mut b = Block::default();
         let mut changed = false;
         let mut units: Vec<usize> = (0..self.p.role.len()).filter(|&u| self.n_u[u] > 0).collect();
         rng.shuffle(&mut units);
-        for u in units {
+        for &u in &units {
             if self.n_u[u] > 0 {
                 changed |= self.move_unit(u, temp, rng, &mut b);
+            }
+        }
+        let n = units.len();
+        if n > 1 {
+            for _ in 0..self.swaps * n {
+                let i = rng.below(n);
+                let j = rng.below(n - 1);
+                let j = if j >= i { j + 1 } else { j };
+                changed |= self.move_swap(units[i], units[j], temp, rng, &mut b);
             }
         }
         let mut types: Vec<usize> = (0..self.p.options.len()).filter(|&t| self.p.options[t].len() > 1).collect();
@@ -518,6 +573,8 @@ pub struct Schedule {
     /// Most argmax sweeps run from the best state seen.
     pub greedy: usize,
     pub seed: u64,
+    /// Swap proposals per unit in use in each sweep.
+    pub swaps: usize,
 }
 
 pub struct Outcome {
@@ -531,6 +588,7 @@ pub fn solve(p: &Problem, init: Option<State>, sch: Schedule, mut trace: impl Fn
     let mut rng = Rng::new(sch.seed);
     let start = init.unwrap_or_else(|| p.random_state(&mut rng));
     let mut s = Sampler::new(p, start);
+    s.swaps = sch.swaps;
     let mut best = (p.joint(&s.tab, &s.st), s.st.clone(), 0);
     for i in 0..sch.sweeps + sch.hold {
         let temp = if i + 1 < sch.sweeps {
@@ -547,6 +605,7 @@ pub fn solve(p: &Problem, init: Option<State>, sch: Schedule, mut trace: impl Fn
     }
     let best_sweep = best.2;
     let mut s = Sampler::new(p, best.1);
+    s.swaps = sch.swaps;
     let mut greedy_sweeps = 0;
     while greedy_sweeps < sch.greedy {
         greedy_sweeps += 1;
@@ -570,7 +629,7 @@ fn tag(it: &mut SplitWhitespace, want: &str) -> Result<(), String> {
     }
 }
 
-/// Reads a problem, its schedule and, after `I 1`, a state.
+/// Reads a problem, its schedule with an optional `X swaps` and, after `I 1`, a state.
 pub fn parse(input: &str) -> Result<(Problem, Schedule, Option<State>), String> {
     let it = &mut input.split_whitespace();
     tag(it, "A")?;
@@ -634,8 +693,15 @@ pub fn parse(input: &str) -> Result<(Problem, Schedule, Option<State>), String> 
         return Err("word type without a word".into());
     }
     tag(it, "S")?;
-    let sch = Schedule { sweeps: next(it)?, t0: next(it)?, hold: next(it)?, greedy: next(it)?, seed: next(it)? };
-    tag(it, "I")?;
+    let mut sch = Schedule { sweeps: next(it)?, t0: next(it)?, hold: next(it)?, greedy: next(it)?, seed: next(it)?, swaps: 0 };
+    match it.next() {
+        Some("X") => {
+            sch.swaps = next(it)?;
+            tag(it, "I")?;
+        }
+        Some("I") => {}
+        t => return Err(format!("expected X or I, got {t:?}")),
+    }
     let given: u8 = next(it)?;
     let state = if given == 1 {
         let choice = (0..nt).map(|_| next::<u32>(it)).collect::<Result<Vec<_>, _>>()?;

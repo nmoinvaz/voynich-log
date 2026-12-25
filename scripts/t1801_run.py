@@ -2,6 +2,7 @@
 
 Phases: build (digest of the problem files), check1pre (random starts and a blind state), dev (schedule
 choice), check2, check3, check1 (every state). Each check writes its rows and states under OUTDIR.
+Round 2 (results/t1801/round2.md): r2check2, r2check3, r2blind.
 
 Usage: t1801_run.py REPO BIBLES WORK DL OUTDIR WORKERS PHASE
 """
@@ -28,6 +29,7 @@ GRID = [(t0, sweeps) for sweeps in (1000, 3000) for t0 in (5, 20)]  # cheapest f
 NEAR = 10.0  # nats within which a cheaper cell wins
 BARS = {"check2": .95, "check3": .90}
 BLIND_SWEEPS, BLIND_T0 = 100, 10
+SEEDS2, SWAPS = (3, 4, 5), 10
 
 
 class Ctx:
@@ -113,7 +115,7 @@ def dev_problem(ctx):
 BUILD = dict(sub=sub_problem, true=true_problem, blind=blind_problem, dev=dev_problem)
 
 
-def text(prob, sweeps, t0, hold, greedy, seed, state=None):
+def text(prob, sweeps, t0, hold, greedy, seed, state=None, swaps=0):
     out = ["A", prob["alphabet"], "T", prob["train"], "P", repr(prob["alpha"]), repr(prob["p_end"]), str(prob["glyphs"]),
            repr(-1.0 if prob["q"] is None else prob["q"]), "U", str(len(prob["units"]))]
     out += [f"{r} {n}" for r, n in prob["units"]]
@@ -121,6 +123,7 @@ def text(prob, sweeps, t0, hold, greedy, seed, state=None):
     out += [f"{len(c)} " + " ".join(f"{len(s)} " + " ".join(map(str, s)) for s in c) for c in prob["types"]]
     out += ["W", str(len(prob["words"])), " ".join(map(str, prob["words"]))]
     out += ["S", str(sweeps), repr(float(t0)), str(hold), str(greedy), str(seed)]
+    out += ["X", str(swaps)] if swaps else []
     out += ["I", "0"] if state is None else ["I", "1", " ".join(map(str, state["choice"])), " ".join(map(str, state["key"]))]
     return "\n".join(out) + "\n"
 
@@ -149,11 +152,11 @@ def scored(prob, got):
     return dict(acc=s["acc_all"], split_match=s["split_all"])
 
 
-def solve(ctx, prob, name, seed, sweeps, t0, hold=HOLD, greedy=GREEDY, restarts=RESTARTS):
+def solve(ctx, prob, name, seed, sweeps, t0, hold=HOLD, greedy=GREEDY, restarts=RESTARTS, swaps=0):
     """One binary run per restart; returns the runs and the index of the one with the highest joint."""
     def one(r):
         t = time.time()
-        got = binary("solve", text(prob, sweeps, t0, hold, greedy, restart_seed(name, seed, r)))
+        got = binary("solve", text(prob, sweeps, t0, hold, greedy, restart_seed(name, seed, r), swaps=swaps))
         print(f"  {name} seed {seed} restart {r} T0 {t0} sweeps {sweeps}: joint {got['joint']:.1f} {time.time() - t:.0f}s", file=sys.stderr, flush=True)
         return got
     with ThreadPoolExecutor(ctx.workers) as ex:
@@ -274,6 +277,71 @@ def stuck(ctx):
     (ctx.od / "stuck.json").write_text(json.dumps(rows, indent=1) + "\n")
 
 
+def reference(prob):
+    """A state read off the truth: each word type's most common true split that it may take (else its first), and each
+    unit's most common true letter under those (else the first letter)."""
+    ids = {u: i for i, u in enumerate(prob["labels"])}
+    splits, letters = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
+    at = 0
+    for t, true in zip(prob["words"], prob["tw"]):
+        said = prob["truth"][at:at + len(true)]
+        at += len(true)
+        want = [ids.get(u, ids.get(("W", u[1])) if u[0] in ("U", "B") else None) for u in true]
+        if want in prob["types"][t]:
+            splits[t][prob["types"][t].index(want)] += 1
+            for u, c in zip(want, said):
+                letters[u][c.translate(O.NORM)] += 1
+    choice = [splits[t].most_common(1)[0][0] if splits[t] else 0 for t in range(len(prob["types"]))]
+    key = [-1] * len(prob["units"])
+    for t, c in enumerate(choice):
+        for u in prob["types"][t][c]:
+            key[u] = prob["alphabet"].index(letters[u].most_common(1)[0][0]) if letters[u] else 0
+    return dict(choice=choice, key=key)
+
+
+def restarts2(ctx, prob, name):
+    """Round 2's 12 restarts: one row each, the best state of each seed saved, the highest joint of all kept."""
+    chosen = json.loads((HERE.parent / "results" / "t1801" / "dev.json").read_text())["chosen"]
+    rows = []
+    for seed in SEEDS2:
+        runs, best = solve(ctx, prob, name, seed, chosen["sweeps"], chosen["t0"], swaps=SWAPS)
+        for i, r in enumerate(runs):
+            rows.append(dict(seed=seed, restart=i, seed_best=i == best, joint=r["joint"], lm=r["lm"], crp=r["crp"], prior=r["prior"],
+                             best_sweep=r["best_sweep"], greedy_sweeps=r["greedy_sweeps"],
+                             units_in_use=sum(c >= 0 for c in r["key"]), **scored(prob, r)))
+        save(ctx, f"{name}_seed{seed}", runs[best])
+    kept = max(rows, key=lambda r: r["joint"])
+    for r in rows:
+        r["kept"] = r is kept
+    (ctx.od / f"{name}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    return kept
+
+
+def check_round2(ctx, name):
+    prob = sub_problem(ctx) if name == "check2" else true_problem(ctx)
+    kept = restarts2(ctx, prob, name)
+    truth = binary("score", text(prob, 0, 1, 0, 0, 0, reference(prob)))
+    res = dict(bar=BARS[name], passed=kept["acc"] >= BARS[name], kept=kept, truth_joint=truth["joint"], truth_acc=scored(prob, truth)["acc"])
+    (ctx.od / f"{name}.json").write_text(json.dumps(res, indent=1) + "\n")
+    print(f"{name}: {'passed' if res['passed'] else 'FAILED'}: seed {kept['seed']} restart {kept['restart']} has the highest joint "
+          f"{kept['joint']:.1f} (truth {truth['joint']:.1f}) and recovers {kept['acc']:.4f} (bar {BARS[name]})")
+    return res["passed"]
+
+
+def blind_round2(ctx):
+    prob = blind_problem(ctx)
+    kept = restarts2(ctx, prob, "blind")
+    start = reference(prob)
+    built = binary("score", text(prob, 0, 1, 0, 0, 0, start))
+    climbed = binary("solve", text(prob, 0, 1, 0, GREEDY, restart_seed("reference", 0, 0), start, swaps=SWAPS))
+    save(ctx, "blind_reference", climbed)
+    row = lambda g: dict(joint=g["joint"], lm=g["lm"], crp=g["crp"], prior=g["prior"], greedy_sweeps=g["greedy_sweeps"],
+                         units_in_use=sum(c >= 0 for c in g["key"]), **scored(prob, g))
+    res = dict(kept=kept, reference_as_built=row(built), reference_climbed=row(climbed))
+    (ctx.od / "blind.json").write_text(json.dumps(res, indent=1) + "\n")
+    print(json.dumps(res, indent=1))
+
+
 if __name__ == "__main__":
     repo, bib, work, dl, od = (Path(a).resolve() for a in sys.argv[1:6])
     od.mkdir(parents=True, exist_ok=True)
@@ -281,6 +349,8 @@ if __name__ == "__main__":
     phase = sys.argv[7]
     if phase in BARS:
         sys.exit(0 if check(ctx, phase) else 3)
+    if phase.removeprefix("r2") in BARS:
+        sys.exit(0 if check_round2(ctx, phase.removeprefix("r2")) else 3)
     if phase == "check1":
         sys.exit(0 if check1(ctx) else 3)
-    dict(build=build, check1pre=check1pre, dev=dev, stuck=stuck)[phase](ctx)
+    dict(build=build, check1pre=check1pre, dev=dev, stuck=stuck, r2blind=blind_round2)[phase](ctx)
