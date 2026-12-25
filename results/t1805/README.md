@@ -49,11 +49,12 @@ well once searched equally hard. That is the thing to test next, on plants.
 | `python3.14 -B -s scripts/t1805_align.py run ~/Source/voynich-research` | 0 |
 | `python3.14 -B -s scripts/t1805_diag.py ~/Source/voynich-research` | 0 |
 | `python3.14 -B -s scripts/t1805_graph.py` | 0 |
-| `sh scripts/t1805_rerun.sh ~/Source/voynich-research <scratch>` | RERUN |
+| `sh scripts/t1805_rerun.sh ~/Source/voynich-research <scratch>` | 0 |
 
 All ran under nice 10 with at most 2 worker processes.
 
-RERUNTEXT
+The repeat run (`PYTHONHASHSEED=1`: dev, control, forecast, diagnostic, graph) gave byte-identical CSV and SVG
+outputs. The first run used Python's default random hash seed.
 
 ## Where the plan falls short
 
