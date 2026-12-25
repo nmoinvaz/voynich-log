@@ -290,7 +290,7 @@ def reference(prob):
         if want in prob["types"][t]:
             splits[t][prob["types"][t].index(want)] += 1
             for u, c in zip(want, said):
-                letters[u][c.translate(O.NORM)] += 1
+                letters[u][c if c in prob["alphabet"] else c.translate(O.NORM)] += 1
     choice = [splits[t].most_common(1)[0][0] if splits[t] else 0 for t in range(len(prob["types"]))]
     key = [-1] * len(prob["units"])
     for t, c in enumerate(choice):
