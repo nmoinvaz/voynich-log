@@ -41,6 +41,8 @@ def main():
                 svg.text(px, ym(max(g["seeds"])) - 10, f"{g['mean']:.3f}", size=10, fill=D.INK, anchor="middle",
                          tabular=True)
                 print(f"| {sec} | {name} | {split} | {g['mean']:.4f} | {min(g['seeds']):.4f} | {max(g['seeds']):.4f} |")
+    b = got["t1799"]["B"]
+    D.callout(svg, xm(1) - 18, ym(b["gaps"]["1"]["mean"]), f"B misses by {.015 - b['D']:.4f}", dx=28, dy=42)
     D.better_hint(svg, 440, y, w, h, "right", reverse=True)
     height = D.footnote(svg, [f"scripts/t1799_run.py at {sys.argv[1]}", "T1798 at 3c771333b", "ZL3b-n.txt"],
                         D.host_specs(), [], y + h + 40, repo_url="https://github.com/nmoinvaz/voynich-log")

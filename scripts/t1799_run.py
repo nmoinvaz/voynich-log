@@ -3,6 +3,7 @@
 units: page lists and word counts per section, no scoring.
 selftest: heldout.selftest().
 manuscript SECTION: each candidate's gap on the section's odd-numbered pages after the first.
+check SECTION: the same gaps from one five-seed heldout.cgap call each, against the stored ones.
 The gate is scripts/heldout_junction_forecast.py SECTION swap, run unchanged by t1799_run.sh.
 Usage: python3.14 -B -s scripts/t1799_run.py STEP [SECTION]"""
 import hashlib, json, statistics, sys
@@ -46,6 +47,20 @@ def manuscript(mods, sec):
     emit(rounded(dict(section=sec, D=redraw - min(one, two), ref_bits=ref, gaps=gaps)))
 
 
+def check(mods, sec):
+    """One heldout.cgap call with all five seeds, against the stored per-seed run."""
+    stored = json.loads((HERE.parent / f"results/t1799/manuscript_{sec}.jsonl").read_text())
+    pages = H.manuscript(mods, sec)
+    same = True
+    for b in F.CANDS:
+        mean, spread, ref = H.cgap(mods, pages, b, 1, SEEDS, swap=True)
+        g = stored["gaps"][f"{b:g}"]
+        ok = rounded([mean, spread, ref]) == [g["mean"], g["spread"], stored["ref_bits"]]
+        same = same and ok
+        print(f"{sec} beta {b:g}: mean {mean:.9f}, spread {spread:.9f}, {'same' if ok else 'differs'}")
+    if not same: sys.exit(1)
+
+
 def units(mods):
     B = mods[2].B
     path = Path(B.RACINE) / "voynich_20261028/data/ZL3b-n.txt"
@@ -71,4 +86,5 @@ if __name__ == "__main__":
     if step == "units": units(mods)
     elif step == "selftest": H.selftest()
     elif step == "manuscript": manuscript(mods, ARGS[1])
+    elif step == "check": check(mods, ARGS[1])
     else: sys.exit(f"unknown step {step}")
