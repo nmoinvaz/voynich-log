@@ -134,7 +134,7 @@ def report(od):
         md += ["### Voynich\n", "| Layout | Crib | Place | Pins | z | Decoys | Decoded from the place |", "|---|---|---|---:|---:|---:|---|"]
         for r in sorted(vz, key=lambda r: -(r["z"] if r["z"] is not None else -99)):
             zz = "inconsistent" if r["score"] is None else "n/a" if r["z"] is None else f"{r['z']:.2f}"
-            md.append(f"| {r['group'].split('|')[0]} | {r['crib']} | {r['label']} | {r['nfixed']} | {zz} | {r['ndecoy']} | `{r.get('text', '')[:40]}` |")
+            md.append(f"| {r['group'].split('|')[0]} | {r['crib']} | {r['label']} | {r['nfixed']} | {zz} | {r['ndecoy']} | `{r.get('text', '')[:60] if r['z'] is not None and r['z'] >= ZBAR else r.get('text', '')[:40]}` |")
         hits = [r for r in vz if r["z"] is not None and r["z"] >= ZBAR]
         md.append(f"\n- Places at z >= {ZBAR}: {len(hits)} of {sum(r['score'] is not None for r in vz)} scored\n")
     rr = load(od / "rerun.jsonl")
