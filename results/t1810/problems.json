@@ -1,0 +1,63 @@
+{
+ "clean": {
+  "sha256": "a5a0b3baaf395eddefb82d88617eee4682aadc084481a92836db54a062d5ef11",
+  "words": 23000,
+  "unit_types": 10712,
+  "word_types": 3672,
+  "glyphs": 22,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 2706353
+ },
+ "noisy": {
+  "sha256": "d902b08284b63b8c3a3b159617be816ede0d1e85da1c2ea1730c6029c1d5d332",
+  "words": 22767,
+  "unit_types": 21222,
+  "word_types": 4960,
+  "glyphs": 22,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 2706353,
+  "moves": {
+   "slots": 23000,
+   "spaces": 20413,
+   "removed_doubtful": 1506,
+   "inner_added": 1450,
+   "removed_some": 177
+  }
+ },
+ "shuffle": {
+  "sha256": "8acab642cdaca225e0440aa9054d33081e491d57ab8d2836a5c443073a3d55c5",
+  "words": 23000,
+  "unit_types": 12378,
+  "word_types": 4273,
+  "glyphs": 22,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 2706353
+ },
+ "timm": {
+  "sha256": "a87589c3734e16226c9fc0701f3364ef37ccbf6a929547387ea011a3ea84a5d4",
+  "words": 10832,
+  "unit_types": 6414,
+  "word_types": 2228,
+  "glyphs": 24,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 2706353
+ },
+ "small": {
+  "sha256": "d7e532c12680c0236358683e0bef085851de41b7ab2daf9ee06fbbb9b255b376",
+  "words": 10832,
+  "unit_types": 7044,
+  "word_types": 2373,
+  "glyphs": 22,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 2706353
+ },
+ "domain": {
+  "sha256": "6402407f8107322f2e42c5b934fb83b200ee56e4a1809009069373a3497e52b3",
+  "words": 23000,
+  "unit_types": 10712,
+  "word_types": 3672,
+  "glyphs": 22,
+  "alphabet": "abcdefghilmnopqrstuvxyz",
+  "train_letters": 1047637
+ }
+}
