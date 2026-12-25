@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="720" height="430" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Domain model's gain over the Bible model, by order</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Bible minus domain cross-entropy, v written as u. Above zero the domain model predicts the text better. Bar: +.05 on herbal.</text>
+<line x1="147.1" y1="78.0" x2="147.1" y2="378.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="147.1" y="393.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">3</text>
+<line x1="340.0" y1="78.0" x2="340.0" y2="378.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="340.0" y="393.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">4</text>
+<line x1="532.9" y1="78.0" x2="532.9" y2="378.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="532.9" y="393.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">5</text>
+<line x1="70.0" y1="340.5" x2="610.0" y2="340.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="344.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-1.0</text>
+<line x1="70.0" y1="278.0" x2="610.0" y2="278.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="282.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-0.5</text>
+<line x1="70.0" y1="215.5" x2="610.0" y2="215.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="219.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.0</text>
+<line x1="70.0" y1="153.0" x2="610.0" y2="153.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="157.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+0.5</text>
+<line x1="70.0" y1="90.5" x2="610.0" y2="90.5" stroke="#e7e6e2" stroke-width="1"/>
+<text x="64.0" y="94.5" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+1.0</text>
+<line x1="70.0" y1="378.0" x2="610.0" y2="378.0" stroke="#52514e" stroke-width="1"/>
+<line x1="70.0" y1="78.0" x2="70.0" y2="378.0" stroke="#52514e" stroke-width="1"/>
+<text x="340.0" y="412.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">letter model order</text>
+<text x="26.5" y="228.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 26.5 228.0)">gain (bits per letter)</text>
+<line x1="70.0" y1="209.2" x2="610.0" y2="209.2" stroke="#52514e" stroke-width="1"/>
+<text x="606.0" y="204.2" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal">bar +.05</text>
+<line x1="147.1" y1="199.2" x2="340.0" y2="153.9" stroke="#2a78d6" stroke-width="2"/>
+<line x1="340.0" y1="153.9" x2="532.9" y2="114.9" stroke="#2a78d6" stroke-width="2"/>
+<g><circle cx="147.1" cy="199.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>herbal held-out, order 3: +0.131</title></g>
+<text x="157.1" y="203.2" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">+0.131</text>
+<g><circle cx="340.0" cy="153.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>herbal held-out, order 4: +0.493</title></g>
+<text x="350.0" y="157.9" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">+0.493</text>
+<g><circle cx="532.9" cy="114.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>herbal held-out, order 5: +0.805</title></g>
+<text x="542.9" y="118.9" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">+0.805</text>
+<line x1="147.1" y1="237.7" x2="340.0" y2="295.2" stroke="#eb6834" stroke-width="2"/>
+<line x1="340.0" y1="295.2" x2="532.9" y2="351.6" stroke="#eb6834" stroke-width="2"/>
+<g><rect x="141.6" y="232.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Bible held-out, order 3: -0.178</title></g>
+<text x="157.1" y="241.7" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">-0.178</text>
+<g><rect x="334.5" y="289.7" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Bible held-out, order 4: -0.637</title></g>
+<text x="350.0" y="299.2" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">-0.637</text>
+<g><rect x="527.4" y="346.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>Bible held-out, order 5: -1.089</title></g>
+<text x="542.9" y="355.6" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">-1.089</text>
+<text x="610.0" y="70" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">●</tspan><tspan dx="5" fill="#0b0b0b">herbal held-out</tspan><tspan dx="16" font-size="14" fill="#eb6834">●</tspan><tspan dx="5" fill="#0b0b0b">Bible held-out</tspan></text>
+<g opacity="0.35"><line x1="628.0" y1="170.0" x2="628.0" y2="114.0" stroke="#52514e" stroke-width="2"/><polygon points="628.0,108.0 632.0,117.0 624.0,117.0" fill="#52514e"/><text x="628.0" y="132.0" font-size="11" fill="#52514e" text-anchor="middle" transform="rotate(-90.0 628.0 139.0)">better</text></g>
+<text x="16.0" y="418.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">scripts/t1808_eval.py check  ·  Apple M5, 32 GB, macOS 27.0.1</text>
+<a href="github.com/nmoinvaz/voynich-log"><text x="704" y="418" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>

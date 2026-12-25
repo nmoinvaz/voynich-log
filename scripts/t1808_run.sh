@@ -1,5 +1,5 @@
 #!/bin/bash
-# T1808 runs. Usage: t1808_run.sh control|check|corpus|build|solve DL BIBLES OUT
+# T1808 runs. Usage: t1808_run.sh control|check|corpus|build|solve DL BIBLES OUT (solve needs ANNEAL and REPO set)
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 phase=$1 dl=$2 bib=$3 out=$4
@@ -18,5 +18,15 @@ case $phase in
       PYTHONHASHSEED=$k py "$here/t1808_lm.py" "$dl" "$bib" "$out/seed" > "$out/build_seed$k.sha256"
       echo "build seed $k exit $?"
       cmp "$out/build_a.sha256" "$out/build_seed$k.sha256"; echo "compare seed $k exit $?"
+    done ;;
+  solve)  # ANNEAL: the solver_obj binary; REPO: voynich-research
+    for run in 1 2; do
+      VOYNICH_ANNEAL=$ANNEAL VOYNICH_ORDER=5 VOYNICH_INIT_NOISE=0.001 py "$here/t1808_solve.py" "$REPO" "$bib" "$out/work" "$dl" "$out/od" > "$out/solve$run.jsonl"
+      echo "solve run $run exit $?"
+    done
+    cmp "$out/solve1.jsonl" "$out/solve2.jsonl"; echo "compare solve runs exit $?"
+    for p in control check corpus; do
+      py "$here/t1808_eval.py" "$dl" "$bib" "$p" > "$out/${p}2.jsonl"; echo "$p replay exit $?"
+      cmp "$here/../results/t1808/$p.jsonl" "$out/${p}2.jsonl"; echo "compare $p exit $?"
     done ;;
 esac
