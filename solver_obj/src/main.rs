@@ -20,6 +20,11 @@
 //! After the lattice, optional in any order: `joint JRATE` (a share of moves re-splits a word type and, in the same proposal,
 //! draws fresh letters for the units the new split brings in, accepted or rejected together) and `temper R SWAP SPACING` (R
 //! replica exchange: geometry spaced temperatures, cold replica 0 anneals as usual and is the one reported, swap each SWAP moves).
+//! `objective NAME`, lattice only, changes what is maximized and prints "objective NAME VALUE" of the returned state on stderr:
+//!   current  as above;
+//!   llr      each scored window also loses ln q(c), c its last letter and q the shares the share penalty uses;
+//!   chan     n ln(n / M) becomes n ln(n / m), m the tokens of the id's letter;
+//!   both     llr and chan.
 //! stdout, solve: "per_trigram score" / K / S, then the candidate of each word type if any has 2+; score: "trigram_sum score".
 
 use std::io::{self, Read, Write};
@@ -59,6 +64,11 @@ struct Problem {
     side: Vec<usize>,
     ns: usize,
     stot: Vec<f64>,
+    chan: bool,
+}
+
+fn nln(n: i64) -> f64 {
+    if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 }
 }
 
 impl Problem {
@@ -147,7 +157,7 @@ fn affected(idx: &[usize], n: usize, order: usize) -> Vec<usize> {
 }
 
 #[allow(clippy::too_many_arguments)]
-fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64, lat: Option<&Lattice>, temper: Option<(usize, usize, f64)>) -> (f64, Vec<usize>, Vec<usize>, Vec<u8>) {
+fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Option<usize>], moves: usize, restarts: usize, rng: &mut Rng, t0: f64, t1: f64, srate: f64, lat: Option<&Lattice>, temper: Option<(usize, usize, f64)>) -> (f64, Vec<usize>, Vec<usize>, Vec<u8>, f64) {
     let (a, n) = (p.a, p.toks.len());
     let mut occ = vec![Vec::new(); p.nt];
     let mut gocc = vec![Vec::new(); p.ng];
@@ -239,6 +249,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         let mut l = p.letters(&k, &s);
         if p.autokey { mass = p.mass(&l); }
         let (mut ts, mut score) = p.score(&l, &mass);
+        if p.chan { score += p.cnt.iter().map(|&c| nln(c)).sum::<f64>() - mass.iter().map(|&m| nln(m)).sum::<f64>(); }
         let (mut sb, mut kb, mut sbb, mut tb) = (score, k.clone(), s.clone(), ts);
         let mut temp = t0;
         let (mut cb, mut nb) = (Vec::new(), p.nsc);
@@ -251,7 +262,6 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                 stot: f64, dens: Vec<f64>, klv: Vec<f64>, score: f64, ts: f64, nok: i64,
             }
             let lk = |m: i64, d: f64| -> f64 { if m > 0 { let m = m as f64; m * (m / d).ln() } else { 0.0 } };
-            let nln = |n: i64| -> f64 { if n > 0 { n as f64 * (n as f64).ln() } else { 0.0 } };
             let mut reps: Vec<Rep> = (0..nrep).map(|_| {
                 let choice = vec![0u8; lat.cands.len()];
                 let mut unit = vec![EMPTY; ns];
@@ -337,6 +347,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                             let (k0, k1) = (lk(rep.mass[x0] + e0, rep.dens[x0]), lk(rep.mass[x1] + e1, rep.dens[x1]));
                             jtot += (new - old) - p.lambda * ((k0 - rep.klv[x0]) + (k1 - rep.klv[x1]));
                             jtt += new - old;
+                            if p.chan { jtot -= (nln(rep.mass[x0] + e0) - nln(rep.mass[x0])) + (nln(rep.mass[x1] + e1) - nln(rep.mass[x1])); }
                             rep.mass[x0] += e0;
                             rep.mass[x1] += e1;
                             rep.klv[x0] = k0;
@@ -386,7 +397,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         let k_old: f64 = rep.klv.iter().sum();
                         let k_new: f64 = (0..a).map(|x| lk(m2[x], stot2 * p.q[x])).sum();
                         let du: f64 = dn.iter().map(|&(u, d)| nln(rep.occ[u].len() as i64 + d) - nln(rep.occ[u].len() as i64)).sum::<f64>()
-                            - (stot2 * stot2.ln() - rep.stot * rep.stot.ln());
+                            - if p.chan { (0..a).map(|x| nln(m2[x]) - nln(rep.mass[x])).sum::<f64>() } else { stot2 * stot2.ln() - rep.stot * rep.stot.ln() };
                         let dt = new - old;
                         let d = dt - p.lambda * (k_new - k_old) + du;
                         let dv = if joint { d + jtot } else { d };
@@ -453,7 +464,8 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
                         let mut dk = 0.0;
                         dk += k0 - rep.klv[x0];
                         dk += k1 - rep.klv[x1];
-                        let d = dt - p.lambda * dk;
+                        let mut d = dt - p.lambda * dk;
+                        if p.chan { d -= (nln(rep.mass[x0] + e0) - nln(rep.mass[x0])) + (nln(rep.mass[x1] + e1) - nln(rep.mass[x1])); }
                         if d >= 0.0 || rng.unit() < (d / cur).exp() {
                             rep.mass[x0] += e0;
                             rep.mass[x1] += e1;
@@ -643,7 +655,7 @@ fn solve(p: &Problem, groups: &[Vec<usize>], pf: &[f64], grate: f64, fixed: &[Op
         }
         if sb > best.0 { best = (sb, kb, sbb, tb); bestc = cb; bestn = nb; }
     }
-    (best.3 / bestn, best.1, best.2, bestc)
+    (best.3 / bestn, best.1, best.2, bestc, best.0)
 }
 
 fn main() {
@@ -665,7 +677,7 @@ fn main() {
     let lpfile = next().to_string();
     let n: usize = next().parse().unwrap();
     let raw = std::fs::read(&lpfile).expect("read lpfile");
-    let lp: Vec<f64> = raw.chunks_exact(8).map(|b| f64::from_le_bytes(b.try_into().unwrap())).collect();
+    let mut lp: Vec<f64> = raw.chunks_exact(8).map(|b| f64::from_le_bytes(b.try_into().unwrap())).collect();
     assert_eq!(lp.len(), a.pow(order as u32), "lpfile size");
     let q: Vec<f64> = (0..a).map(|_| next().parse::<f64>().unwrap().max(1e-6)).collect();
     let toks: Vec<i64> = (0..n).map(|_| next().parse().unwrap()).collect();
@@ -699,7 +711,7 @@ fn main() {
     }
     let mut tail = next();
     let mut side: Vec<usize> = Vec::new();
-    if !tail.is_empty() && tail != "lattice" {
+    if !tail.is_empty() && tail != "lattice" && tail != "objective" {
         let c: usize = tail.parse().unwrap();
         side = (0..c).map(|_| next().parse().unwrap()).collect();
         tail = next();
@@ -714,9 +726,11 @@ fn main() {
         let nwords: usize = next().parse().unwrap();
         Some(Lattice { rate, jrate: 0.0, cands, words: (0..nwords).map(|_| next().parse().unwrap()).collect() })
     } else {
+        assert!(tail != "objective", "objective needs a lattice");
         None
     };
     let mut temper = None;
+    let mut objective: Option<&str> = None;
     if lattice.is_some() {
         loop {
             let t = next();
@@ -728,6 +742,10 @@ fn main() {
             } else if t == "joint" {
                 let jr: f64 = next().parse().unwrap();
                 lattice.as_mut().unwrap().jrate = jr;
+            } else if t == "objective" {
+                let name = next();
+                assert!(["current", "llr", "chan", "both"].contains(&name), "unknown objective {name:?}");
+                objective = Some(name);
             } else {
                 break;
             }
@@ -738,7 +756,13 @@ fn main() {
     let mut stot = vec![0f64; ns];
     for t in 0..nt { stot[side[t]] += cnt[t] as f64; }
     if ns == 1 { stot[0] = tot; }
-    let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, cnt, side, ns, stot };
+    let chan = matches!(objective, Some("chan" | "both"));
+    // The letter model's own table, kept when the scored one is changed.
+    let letters_lp = matches!(objective, Some("llr" | "both")).then(|| lp.clone());
+    if letters_lp.is_some() {
+        for (x, v) in lp.iter_mut().enumerate() { *v -= q[x % a].ln(); }
+    }
+    let p = Problem { a, order, lambda, lp, q, toks, prev, autokey, nt, ng, ok, nsc, cnt, side, ns, stot, chan };
     let out = io::stdout();
     let mut out = out.lock();
     if mode == "score" {
@@ -754,7 +778,17 @@ fn main() {
         assert!(lat.cands.iter().filter(|c| c.len() > 1).all(|c| c.len() <= 256 && c.iter().flatten().all(|&u| u >= 0 && (u as usize) < p.nt && p.cnt[u as usize] > 0)), "ids with a choice must be known and in toks");
     }
     let mut rng = Rng(seed);
-    let (per, k, s, choice) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate, lattice.as_ref(), temper);
+    let (mut per, k, s, choice, best) = solve(&p, &groups, &pf, grate, &fixed, moves, restarts, &mut rng, t0, t1, srate, lattice.as_ref(), temper);
+    if let (Some(lm), Some(lat)) = (&letters_lp, &lattice) {
+        let units: Vec<i64> = lat.words.iter().flat_map(|&w| lat.cands[w][choice[w] as usize].iter().copied()).collect();
+        let (sum, n) = (0..units.len()).filter_map(|j| p.window(&units, &k, j)).fold((0.0, 0u64), |(sum, n), x| (sum + lm[x], n + 1));
+        per = sum / n.max(1) as f64;
+    }
+    if let Some(name) = objective {
+        // The anneal's score leaves out the starting stream's unigram term, except under chan and both.
+        let rest = if p.chan { 0.0 } else { p.cnt.iter().map(|&c| nln(c)).sum::<f64>() - nln(p.cnt.iter().sum()) };
+        eprintln!("objective {name} {:.10}", best + rest);
+    }
     let join = |v: &[usize]| v.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" ");
     writeln!(out, "{per:.10}\n{}\n{}", join(&k), join(&s)).unwrap();
     if lattice.is_some_and(|l| l.cands.iter().any(|c| c.len() > 1)) {
