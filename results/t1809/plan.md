@@ -60,7 +60,7 @@ A failure stops the run as control-failed.
 Truth for checks 1 and 2 comes from the committed unit records (`results/t587/t580_B_units.jsonl`,
 `results/t587/t535_B_units.jsonl`, `results/t814/units/t580_pliny_B.jsonl`), cut to 23,000 words as T1806 cuts them
 and written to a scratch data folder for `t1806_score.py`. The t535 and pliny scratch truth files must have the
-SHA-256 that `results/t1806/sealed.csv` records for the sealed ones. `sealed/` is not opened.
+SHA-256 that `results/t1806/hashes.csv` records for the sealed ones. `sealed/` is not opened.
 
 1. T580 tune cipher, true splits pinned, Bible model order 5, `current`, 4 restarts x 1,000,000 moves, no temper,
    seed 0. Pass: `t1806_score.py`'s `acc` on the written guess equals T610's `score` `acc_all` on the same key and
