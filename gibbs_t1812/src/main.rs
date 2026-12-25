@@ -21,6 +21,9 @@ fn run() -> Result<(), String> {
                 }
             });
             print!("{}", gibbs_t1812::render(&p, &out.state, out.joint, out.best_sweep, out.greedy_sweeps));
+            if sch.replicas > 1 {
+                println!("exchange {} {}", out.exchanges.0, out.exchanges.1);
+            }
         }
         _ => return Err("usage: gibbs_t1812 solve|score".into()),
     }

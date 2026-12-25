@@ -1,4 +1,5 @@
-//! Gibbs-sampling decipherer for word-halves ciphers. Model and moves: results/t1801/plan.md and round2.md.
+//! Gibbs-sampling decipherer for word-halves ciphers. Model and moves: results/t1801/plan.md and round2.md;
+//! replica exchange and the frequency-matched start: results/t1812/plan.md.
 
 use std::fmt::Write as _;
 use std::str::SplitWhitespace;
@@ -249,6 +250,44 @@ impl Problem {
         }
         let key = used.iter().map(|&on| if on { rng.below(self.lm.a) as u8 } else { UNUSED }).collect();
         State { choice, key }
+    }
+
+    /// A random state's splits, with letters matched to the model's unigram frequencies: the units in
+    /// use, most written first (ties in random order), each take the letter whose share of the unit's
+    /// role is furthest below its frequency (ties: the more frequent letter).
+    pub fn frequency_state(&self, rng: &mut Rng) -> State {
+        let mut st = self.random_state(rng);
+        let a = self.lm.a;
+        let mut n_u = vec![0usize; self.role.len()];
+        for &t in &self.words {
+            for &u in &self.options[t as usize][st.choice[t as usize] as usize] {
+                n_u[u as usize] += 1;
+            }
+        }
+        let mut units: Vec<usize> = (0..self.role.len()).filter(|&u| n_u[u] > 0).collect();
+        rng.shuffle(&mut units);
+        units.sort_by_key(|&u| std::cmp::Reverse(n_u[u]));
+        let freq: Vec<f64> = self.lm.p1.iter().map(|&x| x.exp()).collect();
+        let mut letters: Vec<usize> = (0..a).collect();
+        letters.sort_by(|&x, &y| freq[y].total_cmp(&freq[x]));
+        let mut total = [0usize; ROLES];
+        for &u in &units {
+            total[self.role[u] as usize] += n_u[u];
+        }
+        let mut given = vec![0usize; ROLES * a];
+        for &u in &units {
+            let r = self.role[u] as usize;
+            let short = |c: usize| freq[c] * total[r] as f64 - given[r * a + c] as f64;
+            let mut best = letters[0];
+            for &c in &letters[1..] {
+                if short(c) > short(best) {
+                    best = c;
+                }
+            }
+            given[r * a + best] += n_u[u];
+            st.key[u] = best as u8;
+        }
+        st
     }
 }
 
@@ -575,6 +614,12 @@ pub struct Schedule {
     pub seed: u64,
     /// Swap proposals per unit in use in each sweep.
     pub swaps: usize,
+    /// Above 1: that many replicas exchange states, and `sweeps + hold` sweeps are run by each.
+    pub replicas: usize,
+    /// Highest temperature of the replica ladder.
+    pub tmax: f64,
+    /// Start from a frequency-matched key.
+    pub frequency: bool,
 }
 
 pub struct Outcome {
@@ -582,15 +627,71 @@ pub struct Outcome {
     pub joint: Joint,
     pub best_sweep: usize,
     pub greedy_sweeps: usize,
+    /// Exchanges accepted and offered.
+    pub exchanges: (usize, usize),
+}
+
+/// The temperatures of `k` replicas, geometric from 1 to `tmax`.
+pub fn ladder(k: usize, tmax: f64) -> Vec<f64> {
+    (0..k).map(|i| tmax.powf(i as f64 / (k - 1) as f64)).collect()
+}
+
+/// Offers each pair of neighbor rungs `(r, r + 1)`, `r` from `parity` in steps of 2, an exchange of
+/// replicas by the Metropolis rule. `order[r]` is the replica at rung `r`, `joints` is per replica.
+pub fn exchange(temps: &[f64], order: &mut [usize], joints: &[f64], parity: usize, rng: &mut Rng) -> (usize, usize) {
+    let (mut taken, mut tried) = (0, 0);
+    for r in (parity..temps.len().saturating_sub(1)).step_by(2) {
+        let x = (joints[order[r + 1]] - joints[order[r]]) * (1.0 / temps[r] - 1.0 / temps[r + 1]);
+        tried += 1;
+        if x >= 0.0 || rng.unit() < x.exp() {
+            order.swap(r, r + 1);
+            taken += 1;
+        }
+    }
+    (taken, tried)
 }
 
 pub fn solve(p: &Problem, init: Option<State>, sch: Schedule, mut trace: impl FnMut(usize, f64, f64)) -> Outcome {
     let mut rng = Rng::new(sch.seed);
-    let start = init.unwrap_or_else(|| p.random_state(&mut rng));
+    let begin = |rng: &mut Rng| if sch.frequency { p.frequency_state(rng) } else { p.random_state(rng) };
+    let start = init.clone().unwrap_or_else(|| begin(&mut rng));
     let mut s = Sampler::new(p, start);
     s.swaps = sch.swaps;
     let mut best = (p.joint(&s.tab, &s.st), s.st.clone(), 0);
-    for i in 0..sch.sweeps + sch.hold {
+    let mut exchanges = (0, 0);
+    let single = if sch.replicas > 1 { 0 } else { sch.sweeps + sch.hold };
+    if sch.replicas > 1 {
+        let temps = ladder(sch.replicas, sch.tmax);
+        let mut all = vec![s];
+        for _ in 1..sch.replicas {
+            let start = init.clone().unwrap_or_else(|| begin(&mut rng));
+            let mut s = Sampler::new(p, start);
+            s.swaps = sch.swaps;
+            let j = p.joint(&s.tab, &s.st);
+            if j.total() > best.0.total() {
+                best = (j, s.st.clone(), 0);
+            }
+            all.push(s);
+        }
+        let mut order: Vec<usize> = (0..sch.replicas).collect();
+        let mut joints = vec![0.0; sch.replicas];
+        for i in 0..sch.sweeps + sch.hold {
+            for (rung, &temp) in temps.iter().enumerate() {
+                let s = &mut all[order[rung]];
+                s.sweep(temp, &mut rng);
+                let j = p.joint(&s.tab, &s.st);
+                joints[order[rung]] = j.total();
+                if j.total() > best.0.total() {
+                    best = (j, s.st.clone(), i + 1);
+                }
+            }
+            trace(i + 1, 1.0, joints[order[0]]);
+            let (taken, tried) = exchange(&temps, &mut order, &joints, i % 2, &mut rng);
+            exchanges = (exchanges.0 + taken, exchanges.1 + tried);
+        }
+        s = all.swap_remove(0);
+    }
+    for i in 0..single {
         let temp = if i + 1 < sch.sweeps {
             sch.t0.powf(1.0 - i as f64 / (sch.sweeps - 1) as f64)
         } else {
@@ -614,7 +715,7 @@ pub fn solve(p: &Problem, init: Option<State>, sch: Schedule, mut trace: impl Fn
         }
     }
     let joint = p.joint(&s.tab, &s.st);
-    Outcome { state: s.st, joint, best_sweep, greedy_sweeps }
+    Outcome { state: s.st, joint, best_sweep, greedy_sweeps, exchanges }
 }
 
 fn next<'a, T: std::str::FromStr>(it: &mut SplitWhitespace<'a>) -> Result<T, String> {
@@ -629,7 +730,8 @@ fn tag(it: &mut SplitWhitespace, want: &str) -> Result<(), String> {
     }
 }
 
-/// Reads a problem, its schedule with an optional `X swaps` and, after `I 1`, a state.
+/// Reads a problem, its schedule with the optional `X swaps`, `R replicas tmax` and `F` (frequency
+/// start), and, after `I 1`, a state.
 pub fn parse(input: &str) -> Result<(Problem, Schedule, Option<State>), String> {
     let it = &mut input.split_whitespace();
     tag(it, "A")?;
@@ -693,14 +795,21 @@ pub fn parse(input: &str) -> Result<(Problem, Schedule, Option<State>), String> 
         return Err("word type without a word".into());
     }
     tag(it, "S")?;
-    let mut sch = Schedule { sweeps: next(it)?, t0: next(it)?, hold: next(it)?, greedy: next(it)?, seed: next(it)?, swaps: 0 };
-    match it.next() {
-        Some("X") => {
-            sch.swaps = next(it)?;
-            tag(it, "I")?;
+    let mut sch = Schedule { sweeps: next(it)?, t0: next(it)?, hold: next(it)?, greedy: next(it)?, seed: next(it)?, swaps: 0, replicas: 1, tmax: 1.0, frequency: false };
+    loop {
+        match it.next() {
+            Some("X") => sch.swaps = next(it)?,
+            Some("R") => {
+                sch.replicas = next(it)?;
+                sch.tmax = next(it)?;
+                if sch.replicas < 2 || sch.tmax < 1.0 {
+                    return Err("bad replica ladder".into());
+                }
+            }
+            Some("F") => sch.frequency = true,
+            Some("I") => break,
+            t => return Err(format!("expected X, R, F or I, got {t:?}")),
         }
-        Some("I") => {}
-        t => return Err(format!("expected X or I, got {t:?}")),
     }
     let given: u8 = next(it)?;
     let state = if given == 1 {

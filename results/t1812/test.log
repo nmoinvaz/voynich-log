@@ -1,0 +1,38 @@
+   Compiling gibbs_t1812 v0.1.0 (~/Source/voynich-log-wt/recount/t1812/gibbs_t1812)
+    Finished `release` profile [optimized] target(s) in 15.74s
+     Running unittests src/lib.rs (target/release/build/gibbs_t1812/67024a66544f72be/out/gibbs_t1812-67024a66544f72be)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/gibbs_t1812/fca18d14ded9397d/out/gibbs_t1812-fca18d14ded9397d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exact.rs (target/release/build/gibbs_t1812/e079691dc672c532/out/exact-e079691dc672c532)
+
+running 4 tests
+test frequency_start_is_a_valid_state_fixed_by_the_seed ... ok
+q 0.5, exchange: total variation per rung [0.0015, 0.0025, 0.0029]
+q 0.5, always exchange: total variation per rung [0.2763, 0.0448, 0.0612]
+q 0.2, exchange: total variation per rung [0.0005, 0.0013, 0.0021]
+test replica_exchange_keeps_every_rung_on_its_tempered_posterior ... ok
+q 0.2, always exchange: total variation per rung [0.2640, 0.0708, 0.1002]
+test exchange_that_always_accepts_is_caught ... ok
+q 0.5, swaps 0: 270 states, total variation 0.0033
+q 0.2, swaps 0: 270 states, total variation 0.0028
+q 0.5, swaps 1: 270 states, total variation 0.0022
+q 0.2, swaps 1: 270 states, total variation 0.0007
+test sampler_matches_the_exact_posterior ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 67.55s
+
+   Doc-tests gibbs_t1812
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
