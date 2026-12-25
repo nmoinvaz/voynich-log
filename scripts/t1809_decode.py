@@ -179,7 +179,7 @@ def parser():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--splits", type=Path, help="bench: pin the word splits of a unit record file (checks only)")
     ap.add_argument("--out", type=Path, help="bench: output folder; voynich: default DL/t1809_readings")
-    ap.add_argument("--section")
+    ap.add_argument("--section", help="consensus section code, e.g. H herbal, B biological, S stars, P pharmaceutical")
     ap.add_argument("--language")
     ap.add_argument("--consensus", type=Path, help="voynich: default DL/t1802_consensus/consensus.tsv")
     return ap

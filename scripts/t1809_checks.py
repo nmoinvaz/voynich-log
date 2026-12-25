@@ -134,18 +134,18 @@ def check2():
 
 def check3():
     with open(RES / "t1802/counts.csv", newline="") as f:
-        want = next(r for r in csv.DictReader(f) if (r["section"], r["language"]) == ("herbal", "B"))
+        want = next(r for r in csv.DictReader(f) if (r["section"], r["language"]) == ("H", "B"))
     source = DL / "t1802_consensus/consensus.tsv"
-    loci, lines, count = D.voynich_lines(source, "herbal", "B")
+    loci, lines, count = D.voynich_lines(source, "H", "B")
     words = [w for ln in lines for w in ln]
-    start, ok, seq, tid, of, cands = D.stream(words, "voy-herbal-B", 0)
+    start, ok, seq, tid, of, cands = D.stream(words, "voy-H-B", 0)
     pairs = {k: (count[k], int(want[k])) for k in ("words", "space_all", "space_some", "space_doubtful")}
     pairs["space_end"] = count["space_end"], int(want["space_line end" if "space_line end" in want else "space_end"])
     stream_words = len(of)
     expected_words = int(want["space_all"]) + pairs["space_end"][1] - count["dropped_empty"]
     with open(source, encoding="utf-8", newline="") as f:
         rows = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
-        glyphs = "".join(r["consensus"] for r in rows if (r["section"], r["language"]) == ("herbal", "B"))
+        glyphs = "".join(r["consensus"] for r in rows if (r["section"], r["language"]) == ("H", "B"))
     built = "".join(u[1] for w, o in enumerate(of) for u in cands[w][0][0])
     same = built == glyphs
     for k, (got, exp) in pairs.items():
