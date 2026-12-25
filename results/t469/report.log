@@ -6,6 +6,8 @@
 |---|---:|---:|---|
 | rev | 0.907 (0.903-0.909) | 0.138 (0.131-0.144) | yes |
 | mirror | 0.907 (0.903-0.909) | 0.115 (0.099-0.132) | yes |
+| mr | 0.910 (0.899-0.915) | 0.900 (0.895-0.902) | no |
+| kt | 0.148 (0.123-0.166) | 0.150 (0.137-0.171) | no |
 
 ### Per variant
 
@@ -13,8 +15,8 @@
 |---|---:|---|---|---|
 | rev | 9 of 16 | Polish 0.114, German 0.021 | Hungarian 0.053, Spanish 0.048 | refuted |
 | mirror | 6 of 16 | German 0.021, Greek 0.011 | Dutch 0.070, Turkish 0.055 | undecided |
-| mr | - | - | - | pending |
-| kt | - | - | - | pending |
+| mr | - | - | - | control-failed |
+| kt | - | - | - | control-failed |
 
 ### rev: language controls, letters recovered
 

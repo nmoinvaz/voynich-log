@@ -209,8 +209,8 @@ def report(od):
     md += ["\n### Per variant\n", "| Variant | Solvable controls | Best A (share), next | Best B (share), next | Verdict |", "|---|---:|---|---|---|"]
     fmt = lambda b: f"{b[0]} {b[1]:.3f}, {b[2]} {b[3]:.3f}" if b else "-"
     for v, j in J.items():
-        md.append(f"| {v} | {f'{j[chr(110) + chr(115) + chr(111) + chr(108) + chr(118)]} of {len(j[chr(99) + chr(116) + chr(108)])}' if j['ctl'] else '-'} "
-                  f"| {fmt(j['best'].get('A'))} | {fmt(j['best'].get('B'))} | {j['verdict']} |")
+        solv = f"{j['nsolv']} of {len(j['ctl'])}" if j["ctl"] else "-"
+        md.append(f"| {v} | {solv} | {fmt(j['best'].get('A'))} | {fmt(j['best'].get('B'))} | {j['verdict']} |")
     for v, j in J.items():
         if not j["ctl"]: continue
         md += [f"\n### {v}: language controls, letters recovered\n", "| Language | Accuracy | Gain |", "|---|---:|---:|"]
