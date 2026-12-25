@@ -5,6 +5,7 @@ even-numbered pages of a section. A generator reads only the odd pages: their la
 their junction counts. The reference is the same model trained on the odd pages themselves.
 Usage: python3.14 -B -s scripts/heldout.py selftest"""
 import collections, math, statistics, sys
+from itertools import islice
 from pathlib import Path
 ARGS = sys.argv[1:]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,9 +34,7 @@ class KN:
         self.n = order
         top = collections.Counter()
         for s in seqs:
-            p = [BOS] * (order - 1) + s
-            for i in range(order - 1, len(p)):
-                top[tuple(p[i - order + 1:i + 1])] += 1
+            top.update(self._grams(s))
         self.counts = {order: top}
         for k in range(order - 1, 0, -1):
             self.counts[k] = collections.Counter(g[1:] for g in self.counts[k + 1])
@@ -47,6 +46,10 @@ class KN:
             n1 = sum(v == 1 for v in c.values()); n2 = sum(v == 2 for v in c.values())
             self.tot[k], self.typ[k], self.d[k] = tot, typ, min(max(n1 / (n1 + 2 * n2), .1), .9) if n1 + n2 else .75
         self.vocab = {g[-1] for g in self.counts[1]}
+
+    def _grams(self, s):
+        p = [BOS] * (self.n - 1) + s
+        return zip(*(islice(p, i, None) for i in range(self.n)))
 
     def prob(self, w, h, V):
         p = 1 / V
@@ -61,10 +64,14 @@ class KN:
     def bits(self, seqs):
         V = len(self.vocab | {x for s in seqs for x in s}) + 1
         total, n = 0.0, 0
+        # V is fixed for this call. Subtract in input order to preserve rounding.
+        logs = {}
         for s in seqs:
-            p = [BOS] * (self.n - 1) + s
-            for i in range(self.n - 1, len(p)):
-                total -= math.log2(self.prob(p[i], p[i - self.n + 1:i], V)); n += 1
+            for gram in self._grams(s):
+                if gram not in logs:
+                    logs[gram] = math.log2(self.prob(gram[-1], gram[:-1], V))
+                total -= logs[gram]
+                n += 1
         return total / n
 
 
