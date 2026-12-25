@@ -1,6 +1,6 @@
 #!/bin/bash
 # T1809 runs. From the worktree root: t1809_run.sh PHASE SCRATCH
-# PHASE is build, control, check1, check2, check3 or check4. REPO and DL may be set in the environment.
+# PHASE is build, control, check1, check2, check3, check4 or unreadable. REPO and DL may be set in the environment.
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 phase=$1

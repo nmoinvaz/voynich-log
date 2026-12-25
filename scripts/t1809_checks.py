@@ -1,6 +1,6 @@
 """T1809 controls and checks. Plan: results/t1809/plan.md. Prints numbers only, no cipher or manuscript text.
 
-Usage: t1809_checks.py control|check1|check2|check3|check4 REPO DL SOLVER SCRATCH OUTDIR"""
+Usage: t1809_checks.py control|check1|check2|check3|check4|unreadable REPO DL SOLVER SCRATCH OUTDIR"""
 import collections, csv, hashlib, json, os, subprocess, sys
 from pathlib import Path
 
@@ -196,8 +196,28 @@ def check4():
     emit("check4", control="negative: seed 1", case="a", output=other["output"], passed=other["output"] != first["a"]["output"])
 
 
+def unreadable():
+    """Added after the plan: the Voynich path solves a stream holding unreadable words, on our own cipher."""
+    lines = D.bench_lines(DL, "t535")[:300]
+    rows = ["locus\ttype\tsection\tlanguage\tword\tconsensus\tflag\tZL\tIT\tGC\tmask\tspace\tsupport\tinner"]
+    for i, ln in enumerate(lines):
+        for j, w in enumerate(ln):
+            word = "".join(w) + ("?" if (i + j) % 50 == 0 else "")
+            rows.append("\t".join([f"x.{i}", "P0", "toy", "B", str(j + 1), word] + [""] * 5 + ["end" if j == len(ln) - 1 else "all", "", ""]))
+    path = WORK / "u/scratch.tsv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(rows) + "\n")
+    got = D.main(["voynich", "--section", "toy", "--language", "B", "--consensus", str(path), "--repo", str(REPO), "--bibles", str(BIB),
+                  "--dl", str(DL), "--solver", str(SOLVER), "--restarts", "4", "--moves", "20000", "--order", "3",
+                  "--objective", "llr", "--out", str(WORK / "u/out")])
+    words = [w for ln in D.voynich_lines(path, "toy", "B")[1] for w in ln]
+    marked = [r for w, r in zip(words, got["reading"]) if "?" in w]
+    blank = all(y == "" for r in marked for _, y in r)
+    emit("unreadable", unreadable_words=len(marked), words=len(words), all_blank=blank, passed=bool(marked) and blank)
+
+
 WORK.mkdir(parents=True, exist_ok=True); OUT.mkdir(parents=True, exist_ok=True)
 (OUT / f"{phase}.jsonl").unlink(missing_ok=True)
-dict(control=control, check1=check1, check2=check2, check3=check3, check4=check4)[phase]()
+dict(control=control, check1=check1, check2=check2, check3=check3, check4=check4, unreadable=unreadable)[phase]()
 rows = [json.loads(x) for x in (OUT / f"{phase}.jsonl").read_text().splitlines()]
 sys.exit(0 if all(r.get("passed", True) for r in rows) else 3)
