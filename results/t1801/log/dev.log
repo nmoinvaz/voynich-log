@@ -1,0 +1,28 @@
+  dev seed 0 restart 0 T0 5 sweeps 1000: joint -136144.1 11s
+  dev seed 0 restart 2 T0 5 sweeps 1000: joint -136144.1 11s
+  dev seed 0 restart 3 T0 5 sweeps 1000: joint -136144.1 11s
+  dev seed 0 restart 1 T0 5 sweeps 1000: joint -166644.8 11s
+  dev seed 0 restart 3 T0 20 sweeps 1000: joint -136144.1 10s
+  dev seed 0 restart 0 T0 20 sweeps 1000: joint -136144.1 10s
+  dev seed 0 restart 2 T0 20 sweeps 1000: joint -136144.1 10s
+  dev seed 0 restart 1 T0 20 sweeps 1000: joint -166383.6 10s
+  dev seed 0 restart 3 T0 5 sweeps 3000: joint -136144.1 28s
+  dev seed 0 restart 1 T0 5 sweeps 3000: joint -166390.2 28s
+  dev seed 0 restart 0 T0 5 sweeps 3000: joint -136144.1 28s
+  dev seed 0 restart 2 T0 5 sweeps 3000: joint -136144.1 28s
+  dev seed 0 restart 3 T0 20 sweeps 3000: joint -136144.1 28s
+  dev seed 0 restart 0 T0 20 sweeps 3000: joint -136144.1 28s
+  dev seed 0 restart 1 T0 20 sweeps 3000: joint -166342.6 28s
+  dev seed 0 restart 2 T0 20 sweeps 3000: joint -136144.1 28s
+# T1801 schedule choice, on the development cipher
+
+True splits given, 469 unit types, 34,397 letters. Rule: plan.md. The recovery column plays no part in the choice.
+
+| T0 | Annealing sweeps | Best joint | Behind the top (nats) | Letters recovered, best restart |
+|---:|---:|---:|---:|---:|
+| 5 | 1000 | -136,144.1 | 0.0 | 0.9999 |
+| 20 | 1000 | -136,144.1 | 0.0 | 0.9999 |
+| 5 | 3000 | -136,144.1 | 0.0 | 0.9999 |
+| 20 | 3000 | -136,144.1 | 0.0 | 0.9999 |
+
+Chosen: **T0 5, 1000 annealing sweeps**, then 200 sweeps at temperature 1 and up to 50 argmax sweeps.
