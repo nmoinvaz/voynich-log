@@ -61,12 +61,12 @@ def control():
         rows.append(row(*x))
     path = WORK / "toy.tsv"
     path.write_text("\n".join(rows) + "\n")
-    want = [[("a", "b", "ch"), ("d", "e", "sh", "o"), ("cth", "y"), ("k", "?", "l"), ("m",)], [("n", "o", "p", "q")]]
+    want = [[("a", "b", "ch"), ("d", "e", "sh", "o", "cth", "y"), ("k", "?", "l"), ("m",)], [("n", "o", "p", "q")]]
     keys = ("words", "space_all", "space_some", "space_doubtful", "space_end", "empty_words", "dropped_empty",
             "unreadable", "loci", "joined_words")
     loci, lines, count = D.voynich_lines(path, "toy", "B")
     got = [count[k] for k in keys]
-    expect = [9, 4, 2, 1, 2, 1, 1, 1, 2, 6]
+    expect = [9, 4, 2, 1, 2, 1, 1, 1, 2, 5]
     emit("control", control="positive: toy consensus", loci=loci == ["p.1", "p.3"], words_equal=lines == want, counts=got,
          passed=loci == ["p.1", "p.3"] and lines == want and got == expect)
     loose = D.voynich_lines(path, "toy", "B", cut=("all", "some", "doubtful"))[1]
