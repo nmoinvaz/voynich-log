@@ -248,6 +248,32 @@ def check(ctx, name):
     return passed
 
 
+def stuck(ctx):
+    """Post hoc, decides nothing: from each saved check 2 state, which one-unit changes and two-unit swaps raise the joint."""
+    prob = sub_problem(ctx)
+    lm = Q.Letters(prob["train"])
+    rows = []
+    for seed in (0, 1, 2):
+        said = dict(line.split(" ", 1) for line in (ctx.od / "states" / f"check2_seed{seed}.txt").read_text().splitlines())
+        choice, key = ([int(x) for x in said[k].split()] for k in ("choice", "key"))
+        here = Q.joint(prob, lm, choice, key)[0]
+
+        def gain(changes):
+            moved = list(key)
+            for u, c in changes:
+                moved[u] = c
+            return Q.joint(prob, lm, choice, moved)[0] - here
+
+        used = [u for u, c in enumerate(key) if c >= 0]
+        single = [gain([(u, c)]) for u in used for c in range(len(prob["alphabet"])) if c != key[u]]
+        swap = [gain([(u, key[v]), (v, key[u])]) for i, u in enumerate(used) for v in used[i + 1:] if key[u] != key[v]]
+        rows.append(dict(seed=seed, joint=here, units=len(used), distinct_letters=len({key[u] for u in used}),
+                         single_tried=len(single), single_up=sum(g > 0 for g in single), best_single=max(single),
+                         swap_tried=len(swap), swap_up=sum(g > 0 for g in swap), best_swap=max(swap)))
+        print(json.dumps(rows[-1]), flush=True)
+    (ctx.od / "stuck.json").write_text(json.dumps(rows, indent=1) + "\n")
+
+
 if __name__ == "__main__":
     repo, bib, work, dl, od = (Path(a).resolve() for a in sys.argv[1:6])
     od.mkdir(parents=True, exist_ok=True)
@@ -257,4 +283,4 @@ if __name__ == "__main__":
         sys.exit(0 if check(ctx, phase) else 3)
     if phase == "check1":
         sys.exit(0 if check1(ctx) else 3)
-    dict(build=build, check1pre=check1pre, dev=dev)[phase](ctx)
+    dict(build=build, check1pre=check1pre, dev=dev, stuck=stuck)[phase](ctx)
