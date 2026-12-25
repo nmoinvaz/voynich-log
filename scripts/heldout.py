@@ -68,9 +68,10 @@ class KN:
         return total / n
 
 
-def halves(pages):
-    """Odd-numbered pages to fit on, even-numbered pages to score."""
-    return pages[0::2], pages[1::2]
+def halves(pages, swap=False):
+    """Odd-numbered pages to fit on and even-numbered pages to score; with swap, the reverse, less the first page,
+    which has no page before it."""
+    return (pages[1::2], pages[2::2]) if swap else (pages[0::2], pages[1::2])
 
 
 def lines_of(pages):
@@ -123,12 +124,12 @@ def _from_memory():
 FROM = _from_memory()
 
 
-def continued(S, beta, c, seed, pages):
-    """Each even-numbered page written by the scribe with the real page before it as its memory and layout."""
+def continued(S, beta, c, seed, pages, swap=False):
+    """Each scored page written by the scribe with the real page before it as its memory and layout."""
     R = dict(C.T287)
     for k in C.COPY_KEYS: R[k] = C.T287[k] * c
     out = []
-    for i in range(1, len(pages), 2):
+    for i in range(2 if swap else 1, len(pages), 2):
         before = pages[i - 1]
         mep = [[n for n in (len([w for w in l if w]) for l in before) if n]]
         words = [w for l in before for w in l if w]
@@ -136,12 +137,12 @@ def continued(S, beta, c, seed, pages):
     return out
 
 
-def cgap(mods, pages, beta, c, seeds):
+def cgap(mods, pages, beta, c, seeds, swap=False):
     """Continuation gap: bits per symbol on the even pages of a model trained on the scribe's continued pages,
     less a model trained on the odd pages. The scribe reads only the odd pages."""
-    fit, test = halves(pages)
+    fit, test = halves(pages, swap)
     S, ref = Scribe(mods, fit), score(fit, test)
-    vals = [score(continued(S, beta, c, s, pages), test) - ref for s in seeds]
+    vals = [score(continued(S, beta, c, s, pages, swap), test) - ref for s in seeds]
     return statistics.mean(vals), max(vals) - min(vals), ref
 
 
