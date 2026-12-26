@@ -1,0 +1,69 @@
+{
+ "check1": {
+  "restart": 24,
+  "byte_identical": true,
+  "joint": -160710.17826592963,
+  "acc": 0.9932027649769585,
+  "two_letter_units": 0,
+  "two": [],
+  "passed": true
+ },
+ "positive": {
+  "joint": -144499.41937808384,
+  "acc": 0.969815668202765,
+  "two_letter_units": 4,
+  "two": [
+   [
+    [
+     "U",
+     "ol"
+    ],
+    "ua"
+   ],
+   [
+    [
+     "U",
+     "qokeedy"
+    ],
+    "rn"
+   ],
+   [
+    [
+     "P",
+     "k"
+    ],
+    "ei"
+   ],
+   [
+    [
+     "U",
+     "qokeey"
+    ],
+    "ts"
+   ]
+  ],
+  "acc_shared": 0.7439974042829332,
+  "shared_tokens": 3082,
+  "two_shared": 4,
+  "one_joint": -147822.83689243215,
+  "one_acc": 0.9585253456221198,
+  "one_acc_shared": 0.5327709279688514,
+  "passed": false
+ },
+ "negative": {
+  "joint": -144993.2393762821,
+  "acc": 0.9932891705069125,
+  "two_letter_units": 0,
+  "two": [],
+  "one_joint": -145430.51512830151,
+  "one_acc": 1.0,
+  "passed": true
+ },
+ "recount": {
+  "binary": -144499.41937808384,
+  "python": -144499.41937808646,
+  "relative": 1.812702606266154e-14,
+  "passed": true
+ },
+ "passed": false
+}
