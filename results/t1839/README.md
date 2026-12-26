@@ -7,6 +7,10 @@ MI (.070) in band together on held-out B, and misses one trait, as T1835's cell 
 bring the whole-word share of the link near the manuscript's: 79% against 18%. The plan's "supported" needs that too.
 Without the share the rule would say supported. Nothing here reads or decodes the manuscript.
 
+T535's six-table cell, with no joining step, already has both in band on these seeds (.192 and .099) and misses one
+trait. So the step brings the four-table scribe into both bands, but does not beat T535 on these two measures or on
+B's miss count. In A the chosen cell misses one trait and T535 two.
+
 ![Word-pair MI against edge coupling for every fit cell](t1839.svg)
 
 ## Deciding values
