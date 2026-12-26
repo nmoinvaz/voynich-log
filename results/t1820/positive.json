@@ -1,0 +1,27 @@
+{
+ "checks": {
+  "P1": {
+   "bar": "byte-identical",
+   "passed": true
+  },
+  "P2": {
+   "bar": "identical",
+   "passed": true
+  },
+  "P3": {
+   "bar": 0.05,
+   "tune": {
+    "share": 0.928650852483321,
+    "hits": 5011,
+    "tokens": 5396
+   },
+   "passage": {
+    "share": 0.929143897996357,
+    "hits": 5101,
+    "tokens": 5490
+   },
+   "difference": 0.0004930455130359723,
+   "passed": true
+  }
+ }
+}
