@@ -1,0 +1,45 @@
+{
+ "base": {
+  "restarts": 24,
+  "successes": 10,
+  "share": 0.4166666666666667,
+  "cpu_hours": 1.2908083333333333,
+  "per_cpu_hour": 7.747083545840139,
+  "mean_cpu": 193.62125,
+  "best_joint": -159009.62951406866,
+  "best_joint_acc": 0.9069977032880775,
+  "best_acc": 0.9080733784923104,
+  "largest_start_acc": 0.03613687240166293
+ },
+ "start": {
+  "restarts": 24,
+  "successes": 15,
+  "share": 0.625,
+  "cpu_hours": 1.3019777777777777,
+  "per_cpu_hour": 11.520933963713325,
+  "mean_cpu": 195.29666666666665,
+  "best_joint": -159039.52013946176,
+  "best_joint_acc": 0.9065616187458209,
+  "best_acc": 0.9089455475768236,
+  "largest_start_acc": 0.07925109747943135,
+  "fisher_p_over_base": 0.12382411012582084,
+  "cpu_over_base": 0.008653061927172967,
+  "better": false
+ },
+ "exchange": {
+  "restarts": 24,
+  "successes": 15,
+  "share": 0.625,
+  "cpu_hours": 1.3393111111111113,
+  "per_cpu_hour": 11.199787618842189,
+  "mean_cpu": 200.89666666666668,
+  "best_joint": -159370.8601478259,
+  "best_joint_acc": 0.9056313050556735,
+  "best_acc": 0.9067069802599064,
+  "largest_start_acc": 0.03613687240166293,
+  "exchange_rate": 0.006349206349206349,
+  "fisher_p_over_base": 0.12382411012582084,
+  "cpu_over_base": 0.037575507164976374,
+  "better": false
+ }
+}
