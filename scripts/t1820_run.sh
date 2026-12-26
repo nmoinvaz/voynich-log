@@ -24,6 +24,7 @@ positive) positive "$S/positive" ;;
 dry) dry ;;
 roundtrip) py "$W/scripts/t1820_roundtrip.py" "$DL" ;;
 negative) py "$W/scripts/t1820_checks.py" negative "$DL" ;;
+run-check) py "$W/scripts/t1820_runcheck.py" "$DL" "$S" "$S/target/release/gibbs_t1801" "$S/target/release/gibbs_t1818" ;;
 window)
     PYTHONHASHSEED=0 window controls
     PYTHONHASHSEED=0 window texts

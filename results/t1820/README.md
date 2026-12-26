@@ -1,6 +1,6 @@
 # T1820: the targeted decode window (issue #1428)
 
-**Verdict: PENDING** (under [plan.md](plan.md)). This is a verdict about the build. No manuscript text was decoded.
+**Verdict: supported** (under [plan.md](plan.md)). This is a verdict about the build. No manuscript text was decoded.
 
 The window is built: a job list of 440 runs, a runner and a scorer. The scorer puts real Latin at a .929 lexicon share and
 decoy readings at about .27.
@@ -17,7 +17,7 @@ decoy readings at about .27.
 | N1 | Tune plaintext with letters shuffled | .139 against .929 | lower by more than .05 | pass |
 | N2 | Dry-run Timm outputs, keys `one` and `two` | .278 and .270 against .929 | lower | pass |
 | C1 | 10 dry-run jobs run and score | 10 of 10, exit 0 | all exit 0 | pass |
-| C2 | Two builds, hash seeds 0 to 4 | PENDING | byte-identical | PENDING |
+| C2 | Two builds, hash seeds 0 to 4 | `jobs.csv`, `reserved.csv` and 480 hashes identical | byte-identical | pass |
 
 ## The window
 
@@ -30,6 +30,15 @@ That holds only with about 70 cores or more.
 | `control`, clean and noisy | 80 | 24 | 100.2 |
 | `shuffle` decoy | 120 | 8 | 50.3 |
 | `timm` decoy | 120 | 8 | 50.3 |
+
+The plan added two things to the issue's rule, and they cost about 98 of the 351.7 hours:
+
+| Plan's addition | Why | Extra CPU hours |
+|---|---|---:|
+| Decoys for each text, not only for each model, key and part | a transform that merges glyphs raises the joint by itself | 67 |
+| Controls at both part sizes | each cell gets a control of its own size | 31 |
+
+Dropping either is a choice to make before launch.
 
 Part A has 8,414 words and part B 18,746. A noisy control differs from its part by up to 1.5%, since the noise
 moves word cuts.
@@ -51,6 +60,9 @@ A machine needs the two solver binaries, `dl/` and the 738 MB of problem files, 
 PYTHONHASHSEED=0 python3.14 -B -s scripts/t1820_window.py run --shard N \
     --dl ~/Source/voynich-log/dl --gibbs1 .../gibbs_t1801 --gibbs2 .../gibbs_t1818
 ```
+
+`t1820_run.sh run-check` ran this phase on two development-text jobs ([runcheck.json](runcheck.json)). The key
+`one` job repeats the dry run's joint and share exactly.
 
 Each run keeps its best restart and writes `runs/<run_id>.json` under the data folder, with the joint per unit, the
 lexicon share and, for a control, the accuracy. A finished run is skipped, so a shard can be restarted. The data
@@ -115,9 +127,11 @@ Run from the worktree. `S` is a scratch folder outside the repo. Input data is u
 | `sh scripts/t1820_run.sh dry S` | the 10 dry-run jobs (first try exit 1, see above) | 0 |
 | `sh scripts/t1820_run.sh negative S` | N1, N2 | 0 |
 | `sh scripts/t1820_run.sh window S` | problems, `jobs.csv`, `reserved.csv`, `problems.sha256` | 0 |
-| `sh scripts/t1820_run.sh again-window S` | second build, hash seeds 1 to 4, compared | PENDING |
-| `sh scripts/t1820_run.sh again-checks S` | every check again, compared | PENDING |
+| `sh scripts/t1820_run.sh again-window S` | second build, hash seeds 1 to 4, compared | 0 |
+| `sh scripts/t1820_run.sh again-checks S` | every check again, compared | 0 |
 | `python3.14 -B -s scripts/t1820_roundtrip.py ~/Source/voynich-log/dl` | the reader round trip | 0 |
+| `sh scripts/t1820_run.sh run-check S` | the `run` phase on two dry-run jobs | 0 |
 | `python3.14 -B -s scripts/t1820_graph.py` | `share.svg` | 0 |
 
-Python 3.14, standard library only, at `nice -n 10`.
+The repeat of every check also gave the same `positive.json`, `negative.json`, `dry.csv` and `roundtrip.json` under
+hash seeds 0 to 4. Python 3.14, standard library only, at `nice -n 10`.
