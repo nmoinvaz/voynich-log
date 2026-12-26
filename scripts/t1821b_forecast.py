@@ -88,19 +88,23 @@ def graph(summary, keys):
     x0, y0, w, h = 70, y, 500, 320
     xm, ym = G.axes(svg, x0, y0, w, h, (45, 102), (0, 1), "letters read right (%)", "lexicon share of 3+ letter tokens")
     decoy = summary["best_decoy"]["share"]
-    for value, label in ((CEILING, "reader ceiling .860"), (CEILING / 2, "half the ceiling"),
-                         (decoy + MARGIN, "best decoy + .15"), (decoy, "best decoy")):
+    for value, label in ((CEILING, "reader ceiling .860"), (decoy + MARGIN, f"best decoy + .15: {decoy + MARGIN:.3f}"),
+                         (CEILING / 2, ""), (decoy, f"best decoy: {decoy:.3f}")):
         svg.line(x0, ym(value), x0 + w, ym(value), G.INK_SOFT)
-        svg.text(x0 + w + 6, ym(value) + 4, f"{label}" + (f" {value:.3f}" if "ceiling .860" not in label else ""), size=10)
+        if label:
+            svg.text(x0 + w + 6, ym(value) + 4, label, size=10)
+    svg.text(x0 + w + 6, ym(CEILING / 2) + 18, f"half the ceiling: {CEILING / 2:.3f}", size=10)
     for r in keys:
         if r["kind"] == "blind reading":
             G.marker(svg, "square", xm(BLIND[r["name"]]), ym(r["share"]), G.SERIES[1], f"{r['name']}: {r['share']:.3f}")
         else:
             G.marker(svg, "circle", xm(100 * r["letters_right"]), ym(r["share"]), G.SERIES[0],
                      f"level {r['level']} seed {r['seed']}: {r['share']:.3f}")
-    G.legend(svg, x0 + w, y0 + 12, [("degraded key", G.SERIES[0]), ("blind reading", G.SERIES[1])])
+    lowest = next(x for x in summary["levels"] if x["level"] == summary["lowest"]["screen"])
+    G.callout(svg, xm(lowest["level"]), ym(min(lowest["shares"])), "lowest level caught", dx=30, dy=-16)
+    G.legend(svg, x0 + 260, y0 + 12, [("degraded key", G.SERIES[0]), ("blind reading", G.SERIES[1])])
     height = G.footnote(svg, ["scripts/t1821b_forecast.py", "gibbs_t1801, T1820 scorer at main 01d60257"], "",
-                        [], y0 + h + 40)
+                        [], y0 + h + 40, "https://github.com/nmoinvaz/voynich-log")
     (DEG / "shares.svg").write_text(svg.finish(height))
 
 
