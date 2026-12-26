@@ -1,0 +1,134 @@
+{
+ "fit_lines": 2115,
+ "fit_words": 18408,
+ "held_words": 4592,
+ "fit_letters": 27546,
+ "held_letters": 6851,
+ "restarts": 36,
+ "kept": {
+  "seed": 2,
+  "restart": 2,
+  "joint": -128994.86536859843,
+  "fit": {
+   "words": 18408,
+   "acc_all": 0.9031438321353372,
+   "acc_fit": 0.9031438321353372,
+   "split_all": 0.9534984789222077,
+   "fit_words": 1.0,
+   "blank_words": 0,
+   "tokens_seen": 18408,
+   "acc_all_seen": 0.9031438321353372,
+   "acc_all_unseen": null,
+   "tokens_unseen": 0
+  },
+  "held": {
+   "words": 4592,
+   "acc_all": 0.9041015910086119,
+   "acc_fit": 0.9359323058325778,
+   "split_all": 0.9510017421602788,
+   "fit_words": 0.9788763066202091,
+   "blank_words": 97,
+   "tokens_seen": 4131,
+   "acc_all_seen": 0.9563296516567544,
+   "acc_all_unseen": 0.5859213250517599,
+   "tokens_unseen": 461
+  },
+  "ratio": 1.0010604721409768
+ },
+ "per_seed": {
+  "1": {
+   "joint": -129002.68314431579,
+   "fit_letters_equal_state": true,
+   "fit": {
+    "words": 18408,
+    "acc_all": 0.9029986204893633,
+    "acc_fit": 0.9029986204893633,
+    "split_all": 0.9530095610604086,
+    "fit_words": 1.0,
+    "blank_words": 0,
+    "tokens_seen": 18408,
+    "acc_all_seen": 0.9029986204893633,
+    "acc_all_unseen": null,
+    "tokens_unseen": 0
+   },
+   "held": {
+    "words": 4592,
+    "acc_all": 0.9032258064516129,
+    "acc_fit": 0.9344608879492601,
+    "split_all": 0.9507839721254355,
+    "fit_words": 0.9793118466898955,
+    "blank_words": 95,
+    "tokens_seen": 4131,
+    "acc_all_seen": 0.9554800339847069,
+    "acc_all_unseen": 0.5848861283643892,
+    "tokens_unseen": 461
+   },
+   "ratio": 1.0002515905972553
+  },
+  "2": {
+   "joint": -128994.86536859843,
+   "fit_letters_equal_state": true,
+   "fit": {
+    "words": 18408,
+    "acc_all": 0.9031438321353372,
+    "acc_fit": 0.9031438321353372,
+    "split_all": 0.9534984789222077,
+    "fit_words": 1.0,
+    "blank_words": 0,
+    "tokens_seen": 18408,
+    "acc_all_seen": 0.9031438321353372,
+    "acc_all_unseen": null,
+    "tokens_unseen": 0
+   },
+   "held": {
+    "words": 4592,
+    "acc_all": 0.9041015910086119,
+    "acc_fit": 0.9359323058325778,
+    "split_all": 0.9510017421602788,
+    "fit_words": 0.9788763066202091,
+    "blank_words": 97,
+    "tokens_seen": 4131,
+    "acc_all_seen": 0.9563296516567544,
+    "acc_all_unseen": 0.5859213250517599,
+    "tokens_unseen": 461
+   },
+   "ratio": 1.0010604721409768
+  },
+  "3": {
+   "joint": -129014.72454601762,
+   "fit_letters_equal_state": true,
+   "fit": {
+    "words": 18408,
+    "acc_all": 0.9015828069411167,
+    "acc_fit": 0.9015828069411167,
+    "split_all": 0.9521403737505433,
+    "fit_words": 1.0,
+    "blank_words": 0,
+    "tokens_seen": 18408,
+    "acc_all_seen": 0.9015828069411167,
+    "acc_all_unseen": null,
+    "tokens_unseen": 0
+   },
+   "held": {
+    "words": 4592,
+    "acc_all": 0.9035177346372792,
+    "acc_fit": 0.9361766485178463,
+    "split_all": 0.9501306620209059,
+    "fit_words": 0.9782229965156795,
+    "blank_words": 100,
+    "tokens_seen": 4131,
+    "acc_all_seen": 0.9553101104502973,
+    "acc_all_unseen": 0.587991718426501,
+    "tokens_unseen": 461
+   },
+   "ratio": 1.0021461452916647
+  }
+ },
+ "N3_shuffled_key_held_acc": 0.02554371624580353,
+ "bars": {
+  "fit_floor": 0.8,
+  "held_to_fit_ratio": 0.8,
+  "N3": 0.2
+ },
+ "verdict": "supported"
+}
