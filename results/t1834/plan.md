@@ -110,3 +110,9 @@ on seeds 610 to 614 are shown beside them for reference.
 ## Repeat
 
 The whole run is done twice. Result files and text hashes must be byte-identical.
+
+## Chosen cell
+
+**n 6, f .08**, T535's own cell. Three cells tie at a median of 1 miss on the fit seeds: n 6 f .08, n 6 f .04 and
+n 5 f .04. The first tie picks it, at distance .180 outside band against .185 (n 5 f .04) and .243 (n 6 f .04). The
+eligibility filter removes no cell. Held-out seeds therefore run one cell. Numbers: [fit.json](fit.json).
