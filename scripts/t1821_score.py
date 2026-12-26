@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-COMMIT = "75eb01f8"
+COMMIT = "36094fba"
 FILES = ("t1820_score.py", "t1820_text.py")
 
 

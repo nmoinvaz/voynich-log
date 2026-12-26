@@ -87,8 +87,8 @@ solved a second time and compared byte for byte. The other restarts are solved o
 
 ## Scorer switch, before any decoy was scored
 
-T1820 pushed its scorer (commit 75eb01f8) after the degraded keys were first scored. `scripts/t1821_score.py` now loads
-it from that commit, as the task asks. The first scores, by this task's own implementation of the same definition, are
+T1820 pushed its scorer (commit 75eb01f8, unchanged at 36094fba) after the degraded keys were first scored. `scripts/t1821_score.py` now loads
+it from 36094fba, as the task asks. The first scores, by this task's own implementation of the same definition, are
 in the history at 83eb5ee6. No bar changes.
 
 ## Amendment before any decoy restart: Timm's length
