@@ -1,0 +1,109 @@
+{
+ "extra": {
+  "excess": 0.03085335032971459,
+  "junction_share": 0.30306507576336666,
+  "obeys": {
+   "end": 0.9302487389111149,
+   "join": 0.5158986400547891
+  }
+ },
+ "extra_equal": true,
+ "fields": {
+  "codes_changed": true,
+  "edges_changed": true,
+  "fallback": true,
+  "gates": true,
+  "habit": true,
+  "layout_sha256": true,
+  "lines_sha256": true,
+  "misses": true,
+  "near": true,
+  "readable": true,
+  "recovered": true,
+  "shared": true,
+  "split": true,
+  "split_full": true,
+  "stuck": true,
+  "t448": true,
+  "tok_R": true,
+  "tried": true,
+  "typ_R": true
+ },
+ "join_obeys": {
+  "join_j005_n4_q080": 0.08967271659899222,
+  "join_j005_n4_q090": 0.09027233542319749,
+  "join_j020_n4_q080": 0.2321358653093187,
+  "none_j000_n4_q080": 0.04075741266268715
+ },
+ "junction_measure": {
+  "A": 0.2669094969161388,
+  "B": 0.1819931424855526,
+  "latin": 0.10180437403419224
+ },
+ "lever_lines_sha256": {
+  "join_j005_n4_q080": "9c254096d5bb6a06b1c1de945c93c67fc6eb1db273f7b30a9c29c2b0579d5f89",
+  "join_j005_n4_q090": "3be5ad69c4c7eab9ba054a71a89a0ba543b3a8f82e06dfa0d37bff7293a67afd",
+  "join_j020_n4_q080": "3fe49403720b28a66629393eff506edaabb4f68c3c5f3ec5f56e2cb76ac15412",
+  "none_j000_n4_q080": "7427f95c13c4c61e8107f605f16597f310013b3b57a873d3d91bfae3e40fb768"
+ },
+ "measure": true,
+ "negative": true,
+ "positive": true,
+ "reach": true,
+ "text": {
+  "codes_changed": 69,
+  "edges_changed": 0,
+  "fallback": 71,
+  "gates": {
+   "edge": 0.598590248520915,
+   "h1c": 3.857717271871852,
+   "h1g": 3.8340736312214836,
+   "h2c": 2.3156107764313254,
+   "h2g": 2.427915063185166,
+   "single": 0.6871857589346378,
+   "tokens": 22996
+  },
+  "habit": 10769,
+  "layout_sha256": "838d090ea1ab83c6a0ae1dfaa2b0988bb5f558d4d772e508d2c62e6dceab8c36",
+  "lines_sha256": "5d3fdb42c1401c1dffbed06a5e18aaa5d57804f3bd97547ff0c5bdd77fc8e74f",
+  "misses": [
+   "edge",
+   "R",
+   "wordmi",
+   "drift",
+   "types"
+  ],
+  "near": 0.2621908127208479,
+  "readable": 99.36510697512611,
+  "recovered": 0.9909360018861499,
+  "shared": 0,
+  "split": 0.20881945817678466,
+  "split_full": 0.20881945817678466,
+  "stuck": 35,
+  "t448": {
+   "CV": 0.39044332026068035,
+   "MF": 0.7145232898248701,
+   "R": 0.39167871237932067,
+   "Rlast": 0.4854591062985338,
+   "drift": [
+    0.03809168659987394,
+    0.15422885572139303
+   ],
+   "edge": 0.5025089394246331,
+   "halves": 0.23840561169278554,
+   "near": 0.2621908127208479,
+   "oneedit": 0.995697074010327,
+   "reset": 0.02866203240055084,
+   "types": 3983.0,
+   "wordmi": 0.022939726613016197
+  },
+  "tok_R": 58.048140043763674,
+  "tried": 120,
+  "typ_R": 34.354395604395606
+ },
+ "voynich_B": true,
+ "wrong_key_reader": {
+  "B_join_j005_n4_q080_seed690": 0.10905667285613412,
+  "B_join_j020_n4_q090_seed690": 0.11023354342652404
+ }
+}
