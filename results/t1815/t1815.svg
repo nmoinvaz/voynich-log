@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="798" viewBox="0 0 760 798" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="760" height="798" fill="#fcfcfb"/>
+<text x="18.0" y="26.0" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="bold">The blind read holds on 6 of 6 new ciphers</text>
+<text x="18.0" y="48.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">24 restarts per cipher, 1,000 annealing sweeps each. The result is the restart with the highest joint (square);</text>
+<text x="18.0" y="66.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">a cipher is read when that restart recovers at least .80 of its letters (dashed line). Restarts that read share its point.</text>
+<line x1="102.5" y1="112.0" x2="102.5" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="102.5" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="188.1" y1="112.0" x2="188.1" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="188.1" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="273.7" y1="112.0" x2="273.7" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="273.7" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="62.0" y1="255.4" x2="352.0" y2="255.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="259.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="62.0" y1="189.0" x2="352.0" y2="189.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="193.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="62.0" y1="122.6" x2="352.0" y2="122.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="126.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="62.0" y1="262.0" x2="352.0" y2="262.0" stroke="#52514e" stroke-width="1"/>
+<line x1="62.0" y1="112.0" x2="62.0" y2="262.0" stroke="#52514e" stroke-width="1"/>
+<text x="207.0" y="296.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="24.9" y="187.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 24.9 187.0)">letters recovered</text>
+<line x1="62" y1="149.2" x2="352" y2="149.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="62.0" y="104.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">901: 6 of 24 restarts read at least .5</text>
+<g><circle cx="97.3" cy="252.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -190,608.4, 0.0252 recovered</title></g>
+<g><circle cx="96.7" cy="242.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -190,686.3, 0.0966 recovered</title></g>
+<g><circle cx="331.8" cy="136.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -163,208.3, 0.8980 recovered</title></g>
+<g><circle cx="331.7" cy="136.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -163,217.0, 0.8992 recovered</title></g>
+<g><circle cx="98.1" cy="244.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -190,512.6, 0.0789 recovered</title></g>
+<g><circle cx="91.9" cy="247.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 1: joint -191,236.0, 0.0580 recovered</title></g>
+<g><circle cx="331.8" cy="135.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -163,204.8, 0.9004 recovered</title></g>
+<g><circle cx="103.2" cy="250.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -189,916.9, 0.0392 recovered</title></g>
+<g><circle cx="106.8" cy="242.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -189,501.2, 0.0965 recovered</title></g>
+<g><circle cx="92.4" cy="247.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 1: joint -191,185.7, 0.0584 recovered</title></g>
+<g><circle cx="129.0" cy="254.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 3: joint -186,900.1, 0.0064 recovered</title></g>
+<g><circle cx="92.1" cy="245.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -191,221.4, 0.0731 recovered</title></g>
+<g><circle cx="331.7" cy="135.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 1: joint -163,217.1, 0.9002 recovered</title></g>
+<g><circle cx="131.4" cy="253.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -186,622.6, 0.0155 recovered</title></g>
+<g><circle cx="331.8" cy="136.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -163,208.1, 0.8968 recovered</title></g>
+<g><circle cx="119.1" cy="253.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -188,057.0, 0.0151 recovered</title></g>
+<g><circle cx="177.8" cy="231.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -181,198.9, 0.1792 recovered</title></g>
+<g><circle cx="128.6" cy="253.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -186,954.6, 0.0144 recovered</title></g>
+<g><circle cx="82.0" cy="244.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -192,398.6, 0.0831 recovered</title></g>
+<g><circle cx="92.1" cy="245.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -191,222.7, 0.0774 recovered</title></g>
+<g><circle cx="107.4" cy="251.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 1: joint -189,427.1, 0.0325 recovered</title></g>
+<g><circle cx="106.1" cy="251.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -189,585.7, 0.0302 recovered</title></g>
+<g><circle cx="106.5" cy="240.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -189,535.5, 0.1113 recovered</title></g>
+<g><rect x="326.5" y="130.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 5 restart 2: joint -163,180.5, 0.8987 recovered</title></g>
+<circle cx="332.0" cy="136.1" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="323.2" y1="131.3" x2="292.0" y2="114.1" stroke="#0b0b0b" stroke-width="1"/>
+<text x="288.0" y="118.1" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.899</text>
+<line x1="475.4" y1="112.0" x2="475.4" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="475.4" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="561.6" y1="112.0" x2="561.6" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="561.6" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="647.7" y1="112.0" x2="647.7" y2="262.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="647.7" y="277.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="422.0" y1="255.4" x2="712.0" y2="255.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="259.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="422.0" y1="189.0" x2="712.0" y2="189.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="193.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="422.0" y1="122.6" x2="712.0" y2="122.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="126.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="422.0" y1="262.0" x2="712.0" y2="262.0" stroke="#52514e" stroke-width="1"/>
+<line x1="422.0" y1="112.0" x2="422.0" y2="262.0" stroke="#52514e" stroke-width="1"/>
+<text x="567.0" y="296.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="384.9" y="187.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 384.9 187.0)">letters recovered</text>
+<line x1="422" y1="149.2" x2="712" y2="149.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="422.0" y="104.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">902: 13 of 24 restarts read at least .5</text>
+<g><circle cx="469.5" cy="245.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -190,683.5, 0.0770 recovered</title></g>
+<g><circle cx="456.9" cy="241.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -192,144.6, 0.1036 recovered</title></g>
+<g><circle cx="691.9" cy="134.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -164,870.3, 0.9121 recovered</title></g>
+<g><circle cx="472.4" cy="253.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -190,351.2, 0.0150 recovered</title></g>
+<g><circle cx="453.1" cy="245.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -192,587.0, 0.0748 recovered</title></g>
+<g><circle cx="446.7" cy="247.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 1: joint -193,324.9, 0.0611 recovered</title></g>
+<g><circle cx="691.8" cy="134.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -164,886.2, 0.9112 recovered</title></g>
+<g><circle cx="691.9" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -164,868.8, 0.9126 recovered</title></g>
+<g><circle cx="691.7" cy="134.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -164,899.3, 0.9132 recovered</title></g>
+<g><circle cx="452.5" cy="250.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 2: joint -192,661.1, 0.0363 recovered</title></g>
+<g><circle cx="691.1" cy="134.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 3: joint -164,961.9, 0.9107 recovered</title></g>
+<g><circle cx="691.7" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -164,900.0, 0.9129 recovered</title></g>
+<g><circle cx="515.9" cy="224.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 1: joint -185,293.9, 0.2295 recovered</title></g>
+<g><circle cx="691.7" cy="134.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -164,894.1, 0.9115 recovered</title></g>
+<g><circle cx="487.9" cy="235.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -188,551.4, 0.1524 recovered</title></g>
+<g><circle cx="691.9" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -164,873.7, 0.9125 recovered</title></g>
+<g><circle cx="454.9" cy="246.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -192,381.3, 0.0692 recovered</title></g>
+<g><circle cx="691.8" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -164,884.2, 0.9128 recovered</title></g>
+<g><circle cx="442.0" cy="245.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -193,875.5, 0.0729 recovered</title></g>
+<g><circle cx="691.9" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -164,870.6, 0.9126 recovered</title></g>
+<g><circle cx="691.7" cy="134.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 1: joint -164,891.1, 0.9135 recovered</title></g>
+<g><circle cx="478.3" cy="248.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -189,666.2, 0.0557 recovered</title></g>
+<g><circle cx="691.8" cy="134.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -164,880.8, 0.9126 recovered</title></g>
+<g><rect x="686.5" y="128.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 5 restart 1: joint -164,861.7, 0.9134 recovered</title></g>
+<circle cx="692.0" cy="134.1" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="683.2" y1="129.3" x2="652.0" y2="112.1" stroke="#0b0b0b" stroke-width="1"/>
+<text x="648.0" y="116.1" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.913</text>
+<line x1="72.5" y1="324.0" x2="72.5" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="72.5" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="156.0" y1="324.0" x2="156.0" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="156.0" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="239.6" y1="324.0" x2="239.6" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="239.6" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="323.1" y1="324.0" x2="323.1" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="323.1" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-160</text>
+<line x1="62.0" y1="467.4" x2="352.0" y2="467.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="471.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="62.0" y1="401.0" x2="352.0" y2="401.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="405.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="62.0" y1="334.6" x2="352.0" y2="334.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="338.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="62.0" y1="474.0" x2="352.0" y2="474.0" stroke="#52514e" stroke-width="1"/>
+<line x1="62.0" y1="324.0" x2="62.0" y2="474.0" stroke="#52514e" stroke-width="1"/>
+<text x="207.0" y="508.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="24.9" y="399.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 24.9 399.0)">letters recovered</text>
+<line x1="62" y1="361.2" x2="352" y2="361.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="62.0" y="316.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">903: 9 of 24 restarts read at least .5</text>
+<g><circle cx="84.4" cy="462.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -188,571.3, 0.0338 recovered</title></g>
+<g><circle cx="93.2" cy="461.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -187,522.1, 0.0473 recovered</title></g>
+<g><circle cx="331.6" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -158,984.6, 0.9024 recovered</title></g>
+<g><circle cx="331.7" cy="347.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -158,972.9, 0.9012 recovered</title></g>
+<g><circle cx="118.7" cy="450.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -184,461.8, 0.1299 recovered</title></g>
+<g><circle cx="93.1" cy="460.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 1: joint -187,532.7, 0.0503 recovered</title></g>
+<g><circle cx="331.9" cy="347.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -158,957.6, 0.9013 recovered</title></g>
+<g><circle cx="91.6" cy="461.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -187,711.8, 0.0414 recovered</title></g>
+<g><circle cx="82.0" cy="461.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -188,857.6, 0.0430 recovered</title></g>
+<g><circle cx="92.9" cy="462.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 1: joint -187,554.4, 0.0396 recovered</title></g>
+<g><circle cx="331.4" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 2: joint -159,009.6, 0.9026 recovered</title></g>
+<g><circle cx="102.6" cy="451.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -186,388.7, 0.1211 recovered</title></g>
+<g><circle cx="103.7" cy="452.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 1: joint -186,266.2, 0.1105 recovered</title></g>
+<g><circle cx="105.4" cy="465.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -186,062.0, 0.0115 recovered</title></g>
+<g><circle cx="331.6" cy="347.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -158,989.4, 0.9030 recovered</title></g>
+<g><circle cx="103.4" cy="448.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -186,293.9, 0.1397 recovered</title></g>
+<g><circle cx="92.4" cy="464.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -187,610.8, 0.0206 recovered</title></g>
+<g><circle cx="118.1" cy="464.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -184,531.7, 0.0215 recovered</title></g>
+<g><circle cx="94.0" cy="455.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -187,415.7, 0.0899 recovered</title></g>
+<g><circle cx="331.6" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -158,988.3, 0.9019 recovered</title></g>
+<g><circle cx="331.7" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 1: joint -158,972.9, 0.9025 recovered</title></g>
+<g><circle cx="86.6" cy="461.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -188,304.7, 0.0477 recovered</title></g>
+<g><circle cx="331.7" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -158,982.2, 0.9022 recovered</title></g>
+<g><rect x="326.5" y="342.2" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 5 restart 3: joint -158,940.6, 0.9018 recovered</title></g>
+<circle cx="332.0" cy="347.7" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="323.2" y1="342.8" x2="292.0" y2="325.7" stroke="#0b0b0b" stroke-width="1"/>
+<text x="288.0" y="329.7" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.902</text>
+<line x1="453.4" y1="324.0" x2="453.4" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="453.4" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="542.8" y1="324.0" x2="542.8" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="542.8" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="632.1" y1="324.0" x2="632.1" y2="474.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="632.1" y="489.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="422.0" y1="467.4" x2="712.0" y2="467.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="471.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="422.0" y1="401.0" x2="712.0" y2="401.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="405.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="422.0" y1="334.6" x2="712.0" y2="334.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="338.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="422.0" y1="474.0" x2="712.0" y2="474.0" stroke="#52514e" stroke-width="1"/>
+<line x1="422.0" y1="324.0" x2="422.0" y2="474.0" stroke="#52514e" stroke-width="1"/>
+<text x="567.0" y="508.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="384.9" y="399.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 384.9 399.0)">letters recovered</text>
+<line x1="422" y1="361.2" x2="712" y2="361.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="422.0" y="316.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">904: 7 of 24 restarts read at least .5</text>
+<g><circle cx="442.7" cy="461.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -191,205.1, 0.0459 recovered</title></g>
+<g><circle cx="442.3" cy="463.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -191,244.3, 0.0304 recovered</title></g>
+<g><circle cx="692.0" cy="347.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -163,294.6, 0.9018 recovered</title></g>
+<g><circle cx="452.3" cy="460.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -190,127.8, 0.0546 recovered</title></g>
+<g><circle cx="459.8" cy="451.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -189,286.5, 0.1223 recovered</title></g>
+<g><circle cx="691.7" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 1: joint -163,326.7, 0.9023 recovered</title></g>
+<g><circle cx="499.0" cy="440.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -184,900.2, 0.2017 recovered</title></g>
+<g><circle cx="450.1" cy="462.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -190,370.8, 0.0363 recovered</title></g>
+<g><circle cx="443.5" cy="462.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -191,112.4, 0.0357 recovered</title></g>
+<g><circle cx="460.5" cy="447.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 1: joint -189,211.1, 0.1471 recovered</title></g>
+<g><circle cx="442.0" cy="459.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 2: joint -191,281.1, 0.0589 recovered</title></g>
+<g><circle cx="456.1" cy="454.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 3: joint -189,706.3, 0.0965 recovered</title></g>
+<g><circle cx="692.0" cy="347.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -163,297.4, 0.9030 recovered</title></g>
+<g><circle cx="691.9" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -163,299.2, 0.9018 recovered</title></g>
+<g><circle cx="692.0" cy="347.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -163,297.3, 0.9023 recovered</title></g>
+<g><circle cx="455.0" cy="453.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -189,826.3, 0.1064 recovered</title></g>
+<g><circle cx="445.4" cy="452.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -190,903.4, 0.1156 recovered</title></g>
+<g><circle cx="456.8" cy="455.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -189,624.1, 0.0866 recovered</title></g>
+<g><circle cx="691.8" cy="347.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -163,319.1, 0.9017 recovered</title></g>
+<g><circle cx="446.6" cy="460.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -190,771.2, 0.0539 recovered</title></g>
+<g><circle cx="457.3" cy="452.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 1: joint -189,568.2, 0.1106 recovered</title></g>
+<g><circle cx="447.7" cy="460.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -190,642.8, 0.0547 recovered</title></g>
+<g><circle cx="446.4" cy="451.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -190,785.5, 0.1161 recovered</title></g>
+<g><rect x="686.5" y="342.1" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 6 restart 1: joint -163,293.4, 0.9024 recovered</title></g>
+<circle cx="692.0" cy="347.6" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="683.2" y1="342.8" x2="652.0" y2="325.6" stroke="#0b0b0b" stroke-width="1"/>
+<text x="648.0" y="329.6" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.902</text>
+<line x1="108.7" y1="536.0" x2="108.7" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="108.7" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="193.5" y1="536.0" x2="193.5" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="193.5" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="278.3" y1="536.0" x2="278.3" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="278.3" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="62.0" y1="679.4" x2="352.0" y2="679.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="683.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="62.0" y1="613.0" x2="352.0" y2="613.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="617.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="62.0" y1="546.6" x2="352.0" y2="546.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="56.0" y="550.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="62.0" y1="686.0" x2="352.0" y2="686.0" stroke="#52514e" stroke-width="1"/>
+<line x1="62.0" y1="536.0" x2="62.0" y2="686.0" stroke="#52514e" stroke-width="1"/>
+<text x="207.0" y="720.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="24.9" y="611.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 24.9 611.0)">letters recovered</text>
+<line x1="62" y1="573.2" x2="352" y2="573.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="62.0" y="528.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">905: 12 of 24 restarts read at least .5</text>
+<g><circle cx="106.4" cy="676.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -190,271.0, 0.0256 recovered</title></g>
+<g><circle cx="330.8" cy="559.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -163,811.0, 0.9012 recovered</title></g>
+<g><circle cx="330.6" cy="559.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -163,837.5, 0.9031 recovered</title></g>
+<g><circle cx="82.0" cy="670.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -193,150.9, 0.0693 recovered</title></g>
+<g><circle cx="126.3" cy="654.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -187,929.4, 0.1866 recovered</title></g>
+<g><circle cx="88.3" cy="673.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -192,411.1, 0.0463 recovered</title></g>
+<g><circle cx="330.8" cy="559.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -163,811.5, 0.9030 recovered</title></g>
+<g><circle cx="330.9" cy="559.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -163,801.7, 0.9039 recovered</title></g>
+<g><circle cx="331.1" cy="559.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 1: joint -163,770.1, 0.9041 recovered</title></g>
+<g><circle cx="136.4" cy="654.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 2: joint -186,730.4, 0.1914 recovered</title></g>
+<g><circle cx="82.9" cy="671.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 3: joint -193,050.4, 0.0560 recovered</title></g>
+<g><circle cx="330.7" cy="559.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -163,818.0, 0.9010 recovered</title></g>
+<g><circle cx="91.8" cy="668.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 1: joint -191,989.5, 0.0853 recovered</title></g>
+<g><circle cx="100.8" cy="676.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -190,936.2, 0.0205 recovered</title></g>
+<g><circle cx="83.2" cy="671.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -193,014.3, 0.0631 recovered</title></g>
+<g><circle cx="85.6" cy="654.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -192,725.8, 0.1845 recovered</title></g>
+<g><circle cx="330.9" cy="559.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -163,797.9, 0.9017 recovered</title></g>
+<g><circle cx="330.6" cy="559.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -163,829.7, 0.9023 recovered</title></g>
+<g><circle cx="331.1" cy="559.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -163,774.4, 0.9041 recovered</title></g>
+<g><circle cx="330.8" cy="559.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -163,809.5, 0.9044 recovered</title></g>
+<g><circle cx="83.1" cy="668.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 1: joint -193,021.1, 0.0848 recovered</title></g>
+<g><circle cx="330.9" cy="559.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -163,799.4, 0.9027 recovered</title></g>
+<g><circle cx="144.5" cy="652.6" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -185,775.8, 0.2016 recovered</title></g>
+<g><rect x="326.5" y="554.3" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 4 restart 1: joint -163,667.2, 0.9010 recovered</title></g>
+<circle cx="332.0" cy="559.8" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="323.2" y1="554.9" x2="292.0" y2="537.8" stroke="#0b0b0b" stroke-width="1"/>
+<text x="288.0" y="541.8" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.901</text>
+<line x1="440.4" y1="536.0" x2="440.4" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="440.4" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-190</text>
+<line x1="527.6" y1="536.0" x2="527.6" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="527.6" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-180</text>
+<line x1="614.7" y1="536.0" x2="614.7" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="614.7" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-170</text>
+<line x1="701.9" y1="536.0" x2="701.9" y2="686.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="701.9" y="701.0" font-size="11" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">-160</text>
+<line x1="422.0" y1="679.4" x2="712.0" y2="679.4" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="683.4" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.0</text>
+<line x1="422.0" y1="613.0" x2="712.0" y2="613.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="617.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="422.0" y1="546.6" x2="712.0" y2="546.6" stroke="#e7e6e2" stroke-width="1"/>
+<text x="416.0" y="550.6" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">1.0</text>
+<line x1="422.0" y1="686.0" x2="712.0" y2="686.0" stroke="#52514e" stroke-width="1"/>
+<line x1="422.0" y1="536.0" x2="422.0" y2="686.0" stroke="#52514e" stroke-width="1"/>
+<text x="567.0" y="720.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="normal">joint (thousands of nats)</text>
+<text x="384.9" y="611.0" font-size="12" fill="#0b0b0b" text-anchor="middle" transform="rotate(-90 384.9 611.0)">letters recovered</text>
+<line x1="422" y1="573.2" x2="712" y2="573.2" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="422.0" y="528.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">906: 12 of 24 restarts read at least .5</text>
+<g><circle cx="464.5" cy="663.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 0: joint -187,234.4, 0.1173 recovered</title></g>
+<g><circle cx="691.1" cy="559.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 1: joint -161,239.1, 0.9005 recovered</title></g>
+<g><circle cx="691.2" cy="559.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 2: joint -161,232.4, 0.8996 recovered</title></g>
+<g><circle cx="691.1" cy="560.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 3 restart 3: joint -161,244.5, 0.8988 recovered</title></g>
+<g><circle cx="480.4" cy="661.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 0: joint -185,410.0, 0.1313 recovered</title></g>
+<g><circle cx="444.4" cy="672.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 1: joint -189,548.0, 0.0525 recovered</title></g>
+<g><circle cx="691.4" cy="559.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 2: joint -161,201.0, 0.8997 recovered</title></g>
+<g><circle cx="691.0" cy="559.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 4 restart 3: joint -161,253.7, 0.9018 recovered</title></g>
+<g><circle cx="691.0" cy="559.7" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 0: joint -161,246.7, 0.9012 recovered</title></g>
+<g><circle cx="691.2" cy="560.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 1: joint -161,227.5, 0.8993 recovered</title></g>
+<g><circle cx="444.5" cy="666.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 2: joint -189,532.1, 0.0966 recovered</title></g>
+<g><circle cx="691.7" cy="559.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 5 restart 3: joint -161,164.8, 0.9061 recovered</title></g>
+<g><circle cx="446.1" cy="669.8" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 0: joint -189,351.9, 0.0719 recovered</title></g>
+<g><circle cx="442.0" cy="670.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 1: joint -189,820.1, 0.0640 recovered</title></g>
+<g><circle cx="466.2" cy="664.4" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 2: joint -187,043.2, 0.1129 recovered</title></g>
+<g><circle cx="691.6" cy="559.2" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 6 restart 3: joint -161,183.9, 0.9052 recovered</title></g>
+<g><circle cx="470.8" cy="659.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 0: joint -186,515.8, 0.1513 recovered</title></g>
+<g><circle cx="445.9" cy="674.9" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 1: joint -189,368.2, 0.0334 recovered</title></g>
+<g><circle cx="465.7" cy="675.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 2: joint -187,106.5, 0.0303 recovered</title></g>
+<g><circle cx="691.3" cy="560.0" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 7 restart 3: joint -161,221.9, 0.8990 recovered</title></g>
+<g><circle cx="691.7" cy="559.5" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 0: joint -161,168.5, 0.9033 recovered</title></g>
+<g><circle cx="450.2" cy="669.1" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 2: joint -188,876.7, 0.0771 recovered</title></g>
+<g><circle cx="446.4" cy="676.3" r="5.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/><title>seed 8 restart 3: joint -189,317.2, 0.0228 recovered</title></g>
+<g><rect x="686.5" y="553.6" width="11.0" height="11.0" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/><title>kept: seed 8 restart 1: joint -161,136.0, 0.9060 recovered</title></g>
+<circle cx="692.0" cy="559.1" r="10" fill="none" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="683.2" y1="554.3" x2="652.0" y2="537.1" stroke="#0b0b0b" stroke-width="1"/>
+<text x="648.0" y="541.1" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold">kept 0.906</text>
+<text x="16.0" y="772.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">gibbs_t1801, T0 5, 1,000 annealing sweeps, 10 swaps  ·  scored.jsonl  ·  Python 3.14.10</text>
+<text x="16.0" y="786.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">12th Gen Intel(R) Core(TM) i7-12700</text>
+<a href="https://github.com/nmoinvaz/voynich-log"><text x="744" y="786" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/nmoinvaz/voynich-log</text></a>
+</svg>
