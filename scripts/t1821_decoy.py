@@ -153,6 +153,7 @@ def main():
     od.mkdir(parents=True, exist_ok=True)
     R.BIN = work / "target" / "release" / "gibbs_t1801"
     ctx = R.Ctx(repo, bib, dl, work, od, WORKERS)
+    ctx.dl_dir = dl
     if phase == "replay":
         return 0 if replay(ctx, work, od) else 3
     assert json.loads((od / "replay.json").read_text())["passed"], "the replay has not passed"
@@ -160,7 +161,7 @@ def main():
         solve(ctx, work)
     else:
         assert phase == "report"
-        report(ctx, work, od, S.Scorer(bib / "Latin.xml"))
+        report(ctx, work, od, S.Scorer(bib, ctx.dl_dir))
     return 0
 
 

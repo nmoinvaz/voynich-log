@@ -102,7 +102,7 @@ def run(us, scorer, od, states):
 
 
 if __name__ == "__main__":
-    scorer = S.Scorer(sys.argv[1])
+    scorer = S.Scorer(Path(sys.argv[1]).parent, Path(sys.argv[1]).parent.parent)
     od = Path(sys.argv[2])
     od.mkdir(parents=True, exist_ok=True)
     if sys.argv[3] == "controls":
