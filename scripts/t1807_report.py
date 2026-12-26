@@ -102,7 +102,7 @@ def graph(pinned, blind, true, nulls):
     best = max(NAMES, key=medians.get)
     top = max(SEEDS, key=lambda s: blind[best, s]["acc"])
     G.callout(svg, xmap(NAMES.index(best) + .44 + .14 * top), ymap(blind[best, top]["acc"]),
-              f"best blind median {medians[best]:.3f} ({best})", dx=20 if best != "chan" else -30, dy=-36)
+              f"best blind median {medians[best]:.3f} ({best})", dx=-24, dy=70)
     G.better_hint(svg, x, y, w, h, "right", label="better")
     height = G.footnote(svg, ["scripts/t1807_run.py (solver_obj, temper 8, 500,000 moves x 128 restarts, order 5)"], G.host_specs(), [],
                         y + h + 78, "https://github.com/nmoinvaz/voynich-log")
