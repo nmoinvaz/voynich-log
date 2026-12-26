@@ -1,0 +1,26 @@
+Planted errors passed (exit 1)
+tasks.csv record 4 (T001) duplicate task ID
+tasks.csv record 4 (T001) unknown status 'unknown'
+tasks.csv record 5 (T003) missing finding F404
+findings.csv record 4 (F1000) duplicate finding ID
+findings.csv record 4 (F1000) missing task T404
+findings.csv record 5 (F998) out of order after F1000
+findings.csv record 5 (F998) untracked result untracked.txt
+4 tasks, 4 findings, 7 hits
+Staged result absent from HEAD passed (exit 1)
+tasks.csv record 4 (T001) duplicate task ID
+tasks.csv record 4 (T001) unknown status 'unknown'
+tasks.csv record 5 (T003) missing finding F404
+findings.csv record 4 (F1000) duplicate finding ID
+findings.csv record 4 (F1000) missing task T404
+findings.csv record 5 (F998) out of order after F1000
+findings.csv record 5 (F998) untracked result untracked.txt
+4 tasks, 4 findings, 7 hits
+Clean ledger passed (exit 0)
+2 tasks, 2 findings, 0 hits
+Directories and ID gap passed (exit 1)
+findings.csv record 4 (F1002) result is a directory scripts
+findings.csv record 4 (F1002) result is a directory results/
+2 tasks, 3 findings, 2 hits
+Missing column passed (exit 2)
+Cannot check ledger: tasks.csv missing columns: status
