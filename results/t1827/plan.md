@@ -48,9 +48,14 @@ any value it judges. Steps the issue leaves open are chosen here and marked "cho
 | C1 | Both binaries build | exit 0 |
 | C2 | Hash check of the staged folder | exit 0, 480 files match, the folder holds 480 files |
 | C3 | Each timed restart's `joint` against the Mac's, for both keys | equal as printed |
-| C4 | No manuscript job has started, on the five machines and the Mac | no solver process before the timing, no `runs` folder, and no solver output but the two `latin-control-B` restarts |
+| C4 | No manuscript job has started, on the five machines and the Mac | see below |
 
 Whether the whole reports are byte-identical is recorded beside C3 and does not decide.
+
+C4's bar (amended before any value). On the five machines: no solver or `t1820_window.py` process before the timing,
+no `runs` folder under `~/t1827`, and no solver output there but the two `latin-control-B` restarts. On the Mac: no
+`runs` folder under `dl/t1820_window` and no `t1820_window.py run` process. T1821 runs development solves on the Mac,
+so a solver process there is expected and not counted.
 
 ## Shard plan (`scripts/t1827_shards.py`)
 
