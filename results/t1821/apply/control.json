@@ -1,0 +1,51 @@
+{
+ "passed": true,
+ "N2_wrong_size_state_raises": true,
+ "bars": {
+  "P1": "byte equal",
+  "P2": "relative 1e-9",
+  "P3": "equal",
+  "N1": 0.2
+ },
+ "rows": [
+  {
+   "state": "blind_seed3.txt",
+   "letters": 32400,
+   "P1_letters_byte_equal": true,
+   "P2_rescored_joint": -185892.9066167542,
+   "P2_state_joint": -185892.9066167542,
+   "P2_equal": true,
+   "P3_words_rejoin": true,
+   "words_seen": 23000,
+   "rule_alone_matches_fit_split": 0.8943355119825708,
+   "N1_rotated_agreement": 0.0,
+   "N1_below_bar": true
+  },
+  {
+   "state": "blind_seed4.txt",
+   "letters": 32245,
+   "P1_letters_byte_equal": true,
+   "P2_rescored_joint": -184858.3878576898,
+   "P2_state_joint": -184858.3878576898,
+   "P2_equal": true,
+   "P3_words_rejoin": true,
+   "words_seen": 23000,
+   "rule_alone_matches_fit_split": 0.9185729847494554,
+   "N1_rotated_agreement": 0.0,
+   "N1_below_bar": true
+  },
+  {
+   "state": "blind_seed5.txt",
+   "letters": 34199,
+   "P1_letters_byte_equal": true,
+   "P2_rescored_joint": -159073.9925497148,
+   "P2_state_joint": -159073.9925497148,
+   "P2_equal": true,
+   "P3_words_rejoin": true,
+   "words_seen": 23000,
+   "rule_alone_matches_fit_split": 0.9850217864923747,
+   "N1_rotated_agreement": 0.0,
+   "N1_below_bar": true
+  }
+ ]
+}

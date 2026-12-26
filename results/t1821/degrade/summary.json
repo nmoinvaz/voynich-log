@@ -1,0 +1,288 @@
+{
+ "verdict": "supported",
+ "confirmation": {
+  "part_a_commit": "e771794b",
+  "fit": {
+   "share": 0.7151149810225497,
+   "tokens": 4479,
+   "found": 3203,
+   "letters": 27415
+  },
+  "held": {
+   "share": 0.7125468164794008,
+   "tokens": 1068,
+   "found": 761,
+   "letters": 6629
+  },
+  "r": 0.9964087389982005,
+  "letters_ratio": 1.0010604721409768,
+  "levels": [
+   {
+    "level": 50,
+    "weakest": -0.10804151839963208,
+    "passes": false
+   },
+   {
+    "level": 60,
+    "weakest": -0.07014977816218598,
+    "passes": false
+   },
+   {
+    "level": 70,
+    "weakest": -0.026579142882107165,
+    "passes": false
+   },
+   {
+    "level": 80,
+    "weakest": 0.06225496384895185,
+    "passes": false
+   },
+   {
+    "level": 90,
+    "weakest": 0.23831105503387162,
+    "passes": true
+   },
+   {
+    "level": 100,
+    "weakest": 0.6406167606991263,
+    "passes": true
+   }
+  ],
+  "lowest": 90
+ },
+ "best_decoy": {
+  "arm": "timm",
+  "seed": 2,
+  "restart": 6,
+  "joint": -193347.75604653946,
+  "units": 32759,
+  "joint_per_unit": -5.902126317852788,
+  "units_in_use": 1294,
+  "state_sha256": "88d06fabaa66fc74346777b04fb45146d63a53e9ba42de9fc3b54bbe4816684b",
+  "share": 0.2821275189957053,
+  "tokens": 6054,
+  "found": 1708,
+  "letters": 32759,
+  "kept": true
+ },
+ "decoys": [
+  {
+   "arm": "shuffle",
+   "seed": 1,
+   "restart": 0,
+   "joint": -192471.70406348316,
+   "units": 33333,
+   "joint_per_unit": -5.774208863993135,
+   "units_in_use": 1278,
+   "state_sha256": "301d85e1d52000b37cfecb8271cfd530b7bd486a508c377fe0082c0f883d4424",
+   "share": 0.28182546036829464,
+   "tokens": 6245,
+   "found": 1760,
+   "letters": 33333,
+   "kept": true
+  },
+  {
+   "arm": "shuffle",
+   "seed": 2,
+   "restart": 6,
+   "joint": -192652.09896084375,
+   "units": 33580,
+   "joint_per_unit": -5.737108366910177,
+   "units_in_use": 1307,
+   "state_sha256": "d9ffa5cc2e3464736c6d8601df429691fee697f74939c1e3be1ce674ddd70555",
+   "share": 0.25870484868206967,
+   "tokens": 6146,
+   "found": 1590,
+   "letters": 33580,
+   "kept": true
+  },
+  {
+   "arm": "shuffle",
+   "seed": 3,
+   "restart": 2,
+   "joint": -192532.4844677635,
+   "units": 33052,
+   "joint_per_unit": -5.825138704700578,
+   "units_in_use": 1279,
+   "state_sha256": "453bc4786ac208462af597e9852c695526714cac6a22bb77e5cc109cc5269a18",
+   "share": 0.2652159685863874,
+   "tokens": 6112,
+   "found": 1621,
+   "letters": 33052,
+   "kept": true
+  },
+  {
+   "arm": "timm",
+   "seed": 1,
+   "restart": 2,
+   "joint": -193511.9239558315,
+   "units": 32775,
+   "joint_per_unit": -5.904253972717971,
+   "units_in_use": 1277,
+   "state_sha256": "4e2be26ec5b8c304f4f2d6c70ecfa59a293adb199ea40b05979e38652d471773",
+   "share": 0.2770534550195567,
+   "tokens": 6136,
+   "found": 1700,
+   "letters": 32775,
+   "kept": true
+  },
+  {
+   "arm": "timm",
+   "seed": 2,
+   "restart": 6,
+   "joint": -193347.75604653946,
+   "units": 32759,
+   "joint_per_unit": -5.902126317852788,
+   "units_in_use": 1294,
+   "state_sha256": "88d06fabaa66fc74346777b04fb45146d63a53e9ba42de9fc3b54bbe4816684b",
+   "share": 0.2821275189957053,
+   "tokens": 6054,
+   "found": 1708,
+   "letters": 32759,
+   "kept": true
+  },
+  {
+   "arm": "timm",
+   "seed": 3,
+   "restart": 1,
+   "joint": -193856.84140000565,
+   "units": 32060,
+   "joint_per_unit": -6.04668875233954,
+   "units_in_use": 1308,
+   "state_sha256": "d54db1cf237f999b711e0903433e40a43a786ca7f2480d45a4c199108e01898e",
+   "share": 0.2798021434460016,
+   "tokens": 6065,
+   "found": 1697,
+   "letters": 32060,
+   "kept": true
+  }
+ ],
+ "best_decoy_joint_per_unit": {
+  "shuffle": -5.737108366910177,
+  "timm": -5.902126317852788
+ },
+ "control_share": 0.7230824630896651,
+ "ceiling": 0.86,
+ "levels": [
+  {
+   "level": 50,
+   "shares": [
+    0.17471344216741924,
+    0.1804054054054054,
+    0.18350888742593813
+   ],
+   "mean": 0.1795425783329209,
+   "margins": [
+    -0.10741407682828608,
+    -0.10172211359029992,
+    -0.09861863156976719
+   ],
+   "weakest": -0.10741407682828608,
+   "of_ceiling": 0.20315516531095262,
+   "screen": false,
+   "half_control": false,
+   "half_ceiling": false
+  },
+  {
+   "level": 60,
+   "shares": [
+    0.21576832942751925,
+    0.21285475792988315,
+    0.21274175199089876
+   ],
+   "mean": 0.21378827978276704,
+   "margins": [
+    -0.06635918956818607,
+    -0.06927276106582217,
+    -0.06938576700480656
+   ],
+   "weakest": -0.06938576700480656,
+   "of_ceiling": 0.2473741302219753,
+   "screen": false,
+   "half_control": false,
+   "half_ceiling": false
+  },
+  {
+   "level": 70,
+   "shares": [
+    0.26504010695187163,
+    0.27906976744186046,
+    0.2564694247568815
+   ],
+   "mean": 0.26685976638353787,
+   "margins": [
+    -0.017087412043833683,
+    -0.0030577515538448563,
+    -0.025658094238823814
+   ],
+   "weakest": -0.025658094238823814,
+   "of_ceiling": 0.29822026134521107,
+   "screen": false,
+   "half_control": false,
+   "half_ceiling": false
+  },
+  {
+   "level": 80,
+   "shares": [
+    0.3567401332649923,
+    0.36710548241959673,
+    0.3456237077877326
+   ],
+   "mean": 0.35648977449077385,
+   "margins": [
+    0.074612614269287,
+    0.08497796342389141,
+    0.06349618879202729
+   ],
+   "weakest": 0.06349618879202729,
+   "of_ceiling": 0.401888032311317,
+   "screen": false,
+   "half_control": false,
+   "half_ceiling": false
+  },
+  {
+   "level": 90,
+   "shares": [
+    0.5314843886272458,
+    0.5303475704651565,
+    0.5223143411536426
+   ],
+   "mean": 0.5280487667486816,
+   "margins": [
+    0.24935686963154047,
+    0.24822005146945114,
+    0.2401868221579373
+   ],
+   "weakest": 0.2401868221579373,
+   "of_ceiling": 0.6073422571553984,
+   "screen": true,
+   "half_control": true,
+   "half_ceiling": true
+  },
+  {
+   "level": 100,
+   "shares": [
+    0.9260700389105059
+   ],
+   "mean": 0.9260700389105059,
+   "margins": [
+    0.6439425199148006
+   ],
+   "weakest": 0.6439425199148006,
+   "of_ceiling": 1.076825626640123,
+   "screen": true,
+   "half_control": true,
+   "half_ceiling": true
+  }
+ ],
+ "lowest": {
+  "screen": 90,
+  "half_control": 90,
+  "half_ceiling": 90
+ },
+ "crossing": {
+  "screen": 84.40884756371288,
+  "half_control": 80.29444431839893,
+  "half_ceiling": 84.28483663501106
+ }
+}
