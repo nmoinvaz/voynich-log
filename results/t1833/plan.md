@@ -91,7 +91,7 @@ A failed control 1 or 2 stops the run as control-failed: no arm is scored.
 
 | # | Control | Pass bar |
 |---|---|---|
-| 1 | Positive: the harness at seed 610, B and A | lines and layout byte-identical to T535's saved files, and every value T535 committed for the run (`t535.json`: recovered, t448, misses, near, split, gates, tok_R, typ_R, readable) equal |
+| 1 | Positive: the harness at seed 610, B and A | as amended (1 below): lines and layout byte-identical to T535's saved files; every value T535 committed for the run (`t535.json`) equal under the old page-distance sum; under current code only drift's rho differs |
 | 2 | Cycle code switched on with one group of all six tables and no head, seed 610, B and A | lines and layout byte-identical to T535's saved files |
 | 3 | Instrument: the T586 code here on the manuscript | observed counts of the directed pairs equal T586's (A q>ch 32, o>q 79; B q>ch 32, q>sh 33, d>q 84); each E within 4 Monte Carlo standard errors of T586's 2,000-draw mean; gallows-after-gallows O/E .30 (A) and .55 (B) at two decimals |
 | 4 | Negative: T535 seed 610 text with line order shuffled within each page, 200 shuffles (seeds `neg 0` to `neg 199`), B and A | mean O/E of each directed pair with E of at least 2 in [.9, 1.1]; mean absolute opening MI z (all pairs) at most 2 |
@@ -115,14 +115,31 @@ fewer than 3 of 5 writable seeds in a language is not summarized there.
 ## Runs
 
 `PYTHONHASHSEED=0 nice -n 10 python3.14 -P -s -B scripts/t1833_scribe.py REPO BIBLES WORK DL OUTDIR SLOTDL STAGE`,
-2 processes. SLOTDL is DL. The held-out stage runs twice and its outputs must be byte-identical. A probe before this
-plan found T535's text at seed 610 unchanged at PYTHONHASHSEED 1 and 2, so the values do not depend on set order.
+2 processes. SLOTDL is DL. The held-out stage runs twice, at PYTHONHASHSEED 0 and then 1 (amendment 3), and its
+outputs must be byte-identical. A probe before this plan found T535's text at seed 610 unchanged at PYTHONHASHSEED 1
+and 2.
 
 Inputs (SHA-256): ZL3b-n.txt `bf5b6d4ac1e3a51b`, Latin.xml `5bba9f75c06858a2`, naibbe_tables.csv `434683bbae338737`.
 The chain reads ZL3b-n from REPO; it is byte-identical to the copy in `dl/ivtff`.
 
 ## Output
 
-`results/t1833/`: `plan.md`, `controls.md`, `controls.json`, `fit.json`, `fit.md`, `t1833.json`, `t1833.md`,
+`results/t1833/`: `plan.md`, `controls_first.md`, `controls_first.json`, `controls.md`, `controls.json`, `fit.json`, `fit.md`, `t1833.json`, `t1833.md`,
 `README.md`, `t1833.svg`, and the held-out texts of arms (a) and (b).
 Scripts: `scripts/t1833_scribe.py`, `scripts/t1833_graph.py`.
+
+## Amendments, committed before any arm is scored
+
+1. **Control 1 failed as written** (`controls_first.md`). Both texts matched T535 byte for byte and 15 of 16 committed
+   values were equal. The sixteenth, the trait block, differed in drift's rho alone: .062269 against .062235 committed
+   (B), .175347 against .175287 (A). `7977b73d` made the page-distance sum in `t156_161.js` run in sorted order after
+   T535 committed its values. With the old sum put back, every value is equal. The coordinator set the amended bar
+   above. All scoring uses current code, T535's baseline included.
+2. **Pairs the deck never deals.** The s = 2 deck holds 44 alpha cards, 4 beta1 and one each of the other four. A group
+   of small tables has a deck of a few cards, dealt in turn, so it can go 10,000 tries without dealing a pair that it
+   can spell. One of the group's unambiguous spellings is then drawn uniformly, and the word is counted. Words with no
+   spelling in the group still go to all six tables, as above.
+3. **Set order.** The second held-out run uses PYTHONHASHSEED=1.
+
+Before these amendments, smoke tests of the code at fit seed 690 printed read-back shares and opening O/E for three
+arbitrary groupings. No order or bar was taken from them.
