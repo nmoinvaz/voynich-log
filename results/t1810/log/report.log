@@ -1,0 +1,52 @@
+{
+ "rate": {
+  "arms": {
+   "clean": {
+    "k": 20,
+    "n": 48,
+    "p": 0.4166666666666667,
+    "interval": [
+     0.27612742386446376,
+     0.5678682886592603
+    ]
+   },
+   "noisy": {
+    "k": 3,
+    "n": 48,
+    "p": 0.0625,
+    "interval": [
+     0.013079244409552642,
+     0.17195993079057037
+    ]
+   }
+  },
+  "p_low": 0.0625,
+  "needed": 47,
+  "run": 47,
+  "needed_at_lower_end": 228
+ },
+ "gate": {
+  "clean": {
+   "restarts": 47,
+   "restart": 37,
+   "acc": 0.9061836788091985,
+   "split": 0.9551739130434782,
+   "passed": true
+  },
+  "noisy": {
+   "restarts": 47,
+   "restart": 27,
+   "acc": 0.6511323661947263,
+   "split": 0.7533913043478261,
+   "passed": true
+  }
+ },
+ "competitor": {
+  "lowest_success_per_unit": -6.010851602113782,
+  "highest_failure_per_unit": -5.409526718316835,
+  "margin_needed": -0.19090318241999782,
+  "clean_over_shuffle": 1.1719706696351375,
+  "small_over_timm": 0.7703380520123835
+ },
+ "weakest_p": 0.06175013471082447
+}
