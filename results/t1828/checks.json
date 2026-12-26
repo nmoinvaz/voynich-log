@@ -1,0 +1,390 @@
+{
+ "machines": {
+  "voynich-sprite1": {
+   "C1": {
+    "passed": true
+   },
+   "C2": {
+    "files_unchanged": true,
+    "finished_before_kill": [
+     "control-latin-one-A"
+    ],
+    "passed": true,
+    "skipped": [
+     "control-latin-one-A"
+    ],
+    "stopped": {
+     "1": [
+      0,
+      5,
+      false
+     ],
+     "2": [
+      1,
+      4,
+      false
+     ],
+     "3": [
+      0,
+      5,
+      false
+     ],
+     "4": [
+      0,
+      5,
+      false
+     ]
+    }
+   },
+   "C3": {
+    "passed": true,
+    "unfinished": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "C4": {
+    "equal": {
+     "accuracy": true,
+     "joint": true,
+     "joints": true,
+     "share": true
+    },
+    "joint": -69816.06126307239,
+    "mac_joint": -69816.06126307239,
+    "passed": true,
+    "run_id": "control-latin-one-A"
+   },
+   "C5": {
+    "files": 40,
+    "match": 40,
+    "passed": true
+   },
+   "C6": {
+    "left": 116,
+    "passed": true,
+    "shards": {
+     "1": [
+      0,
+      29,
+      false
+     ],
+     "2": [
+      0,
+      29,
+      false
+     ],
+     "3": [
+      0,
+      29,
+      false
+     ],
+     "4": [
+      0,
+      29,
+      false
+     ]
+    },
+    "want": 116
+   },
+   "C7": {
+    "finished": 20,
+    "not_control": [],
+    "passed": true,
+    "peak_rss_mb": 383,
+    "processes": "",
+    "runs_started": 20,
+    "window_runs": ""
+   }
+  },
+  "voynich-sprite2": {
+   "C1": {
+    "passed": true
+   },
+   "C2": {
+    "files_unchanged": true,
+    "finished_before_kill": [
+     "control-latin-one-A-noisy"
+    ],
+    "passed": true,
+    "skipped": [
+     "control-latin-one-A-noisy"
+    ],
+    "stopped": {
+     "5": [
+      0,
+      6,
+      false
+     ],
+     "6": [
+      0,
+      6,
+      false
+     ],
+     "7": [
+      1,
+      4,
+      false
+     ],
+     "8": [
+      0,
+      5,
+      false
+     ]
+    }
+   },
+   "C3": {
+    "passed": true,
+    "unfinished": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "C4": {
+    "equal": {
+     "accuracy": true,
+     "joint": true,
+     "joints": true,
+     "share": true
+    },
+    "joint": -80087.38411721346,
+    "mac_joint": -80087.38411721346,
+    "passed": true,
+    "run_id": "control-latin-one-A-noisy"
+   },
+   "C5": {
+    "files": 44,
+    "match": 44,
+    "passed": true
+   },
+   "C6": {
+    "left": 131,
+    "passed": true,
+    "shards": {
+     "5": [
+      0,
+      32,
+      false
+     ],
+     "6": [
+      0,
+      33,
+      false
+     ],
+     "7": [
+      0,
+      33,
+      false
+     ],
+     "8": [
+      0,
+      33,
+      false
+     ]
+    },
+    "want": 131
+   },
+   "C7": {
+    "finished": 22,
+    "not_control": [],
+    "passed": true,
+    "peak_rss_mb": 546,
+    "processes": "",
+    "runs_started": 22,
+    "window_runs": ""
+   }
+  },
+  "voynich-sprite3": {
+   "C1": {
+    "passed": true
+   },
+   "C2": {
+    "files_unchanged": true,
+    "finished_before_kill": [
+     "control-latin-two-A-noisy"
+    ],
+    "passed": true,
+    "skipped": [
+     "control-latin-two-A-noisy"
+    ],
+    "stopped": {
+     "10": [
+      0,
+      5,
+      false
+     ],
+     "11": [
+      0,
+      5,
+      false
+     ],
+     "9": [
+      1,
+      5,
+      false
+     ]
+    }
+   },
+   "C3": {
+    "passed": true,
+    "unfinished": [
+     9,
+     10,
+     11
+    ]
+   },
+   "C4": {
+    "equal": {
+     "accuracy": true,
+     "joint": true,
+     "joints": true,
+     "share": true
+    },
+    "joint": -80087.38411721346,
+    "mac_joint": -80087.38411721346,
+    "passed": true,
+    "run_id": "control-latin-two-A-noisy"
+   },
+   "C5": {
+    "files": 32,
+    "match": 32,
+    "passed": true
+   },
+   "C6": {
+    "left": 77,
+    "passed": true,
+    "shards": {
+     "10": [
+      0,
+      26,
+      false
+     ],
+     "11": [
+      0,
+      26,
+      false
+     ],
+     "9": [
+      0,
+      25,
+      false
+     ]
+    },
+    "want": 77
+   },
+   "C7": {
+    "finished": 16,
+    "not_control": [],
+    "passed": true,
+    "peak_rss_mb": 448,
+    "processes": "",
+    "runs_started": 16,
+    "window_runs": ""
+   }
+  },
+  "voynich-sprite4": {
+   "C1": {
+    "passed": true
+   },
+   "C2": {
+    "files_unchanged": true,
+    "finished_before_kill": [
+     "control-italian-two-A-noisy"
+    ],
+    "passed": true,
+    "skipped": [
+     "control-italian-two-A-noisy"
+    ],
+    "stopped": {
+     "12": [
+      0,
+      6,
+      false
+     ],
+     "13": [
+      0,
+      6,
+      false
+     ],
+     "14": [
+      1,
+      4,
+      false
+     ],
+     "15": [
+      0,
+      5,
+      false
+     ]
+    }
+   },
+   "C3": {
+    "passed": true,
+    "unfinished": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "C4": {
+    "equal": {
+     "accuracy": true,
+     "joint": true,
+     "joints": true,
+     "share": true
+    },
+    "joint": -84262.22056379679,
+    "mac_joint": -84262.22056379679,
+    "passed": true,
+    "run_id": "control-italian-two-A-noisy"
+   },
+   "C5": {
+    "files": 44,
+    "match": 44,
+    "passed": true
+   },
+   "C6": {
+    "left": 116,
+    "passed": true,
+    "shards": {
+     "12": [
+      0,
+      30,
+      false
+     ],
+     "13": [
+      0,
+      29,
+      false
+     ],
+     "14": [
+      0,
+      28,
+      false
+     ],
+     "15": [
+      0,
+      29,
+      false
+     ]
+    },
+    "want": 116
+   },
+   "C7": {
+    "finished": 22,
+    "not_control": [],
+    "passed": true,
+    "peak_rss_mb": 515,
+    "processes": "",
+    "runs_started": 22,
+    "window_runs": ""
+   }
+  }
+ },
+ "verdict": "supported"
+}
