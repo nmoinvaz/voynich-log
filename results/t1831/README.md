@@ -112,7 +112,7 @@ Run from the repo root at `nice -n 10`, Python 3.14, on a MacBook Air M5. `DL` i
 |---|---:|
 | `shasum -a 256 -c --quiet results/t1820/problems.sha256` (in `DL/t1820_window/problems`) | 0 |
 | `bash scripts/t1831_wait.sh` | 0 |
-| `sh scripts/t1831_collect.sh` | 0 |
+| `sh scripts/t1831_collect.sh`, with `SPRITE_RSH` set to the sprite rsync shell | 0 |
 | `python3.14 -B -s scripts/t1831_score.py controls --dl DL --out results/t1831` | 0 |
 | `python3.14 -B -s scripts/t1831_score.py manuscript --dl DL --out results/t1831` | 0 |
 | `python3.14 -B -s scripts/t1831_score.py confirm --dl DL --out results/t1831` | 0 |
