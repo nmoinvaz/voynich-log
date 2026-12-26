@@ -8,21 +8,29 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import data_graphs as dg  # noqa: E402
 import t1836_report as R  # noqa: E402
-import t1839_scribe as M  # noqa: E402
 
 OUT = R.OUT = HERE.parent / "results/t1839"
-NAMED = {M.name(*c): text for c, text in zip(M.BESIDE, ("T535 (6 tables, q 0.70)", "T1835 (4 tables, q 1.00)",
-                                                        "T1836 (`join` j 0.5, q 0.50)"))}
+J_GRID, Q_GRID = (.05, .1, .15, .2), (.8, .9)
+T1836 = "join_j050_n4_q050"
+NAMED = {"none_j000_n6_q070": "T535 (6 tables, q 0.70)", "none_j000_n4_q100": "T1835 (4 tables, q 1.00)",
+         T1836: "T1836 (`join` j 0.5, q 0.50)"}
 
 
-def label(name):
-    if name in NAMED: return NAMED[name]
-    arm, j, _, q = M.parts(name)
+def name(arm, j, q): return f"{arm}_j{round(j * 100):03d}_n4_q{round(q * 100):03d}"
+
+
+GRID = [name("join", j, q) for j in J_GRID for q in Q_GRID]
+
+
+def label(k):
+    if k in NAMED: return NAMED[k]
+    arm, j, _, q = k.split("_")
+    j, q = int(j[1:]) / 100, int(q[1:]) / 100
     return f"no step, q {q:.2f}" if arm == "none" else f"`join` j {j:.2f}, q {q:.2f}"
 
 
 R.label = label
-STRICT = {q: dg.SERIES[i] for i, q in enumerate(M.Q_GRID)}
+STRICT = {q: dg.SERIES[i] for i, q in enumerate(Q_GRID)}
 OTHER = dg.SERIES[-1]
 
 
@@ -44,17 +52,19 @@ def graph(d):
     X, Y = dg.axes(svg, x0, y0, w, h, xlim, ylim, "edge coupling, last glyph to next first glyph (bits above shuffled)",
                    "word-pair MI (bits above shuffled)", xfmt=lambda v: f"{v:.1f}", yfmt=lambda v: f"{v:.2f}")
     at = lambda c: (X(c["edge"]), Y(c["wordmi"]))
-    for i, q in enumerate(M.Q_GRID):
-        chain = [cells[M.name("none", 0.0, M.TABLES, q)], *(cells[M.name("join", j, M.TABLES, q)] for j in M.J_GRID)]
+    for i, q in enumerate(Q_GRID):
+        chain = [cells[name("none", 0.0, q)], *(cells[name("join", j, q)] for j in J_GRID)]
         for a, b in zip(chain, chain[1:]): svg.line(*at(a), *at(b), STRICT[q], 1.5)
         for c in chain:
             step = c["arm"] == "join"
             dg.marker(svg, "circle" if step else "diamond", *at(c), STRICT[q],
                       f"j {c['j']:.2f}, q {q:.2f}: edge {c['edge']:.3f}, word-pair MI {c['wordmi']:.3f}")
             x, y = at(c)
-            svg.text(x, y - 11 if i else y + 19, f"{c['j']:g}".lstrip("0") or "0", size=10, fill=dg.INK, anchor="middle")
-    for name, text in NAMED.items():
-        c = cells[name]
+            if c is cells[d["chosen"]]: continue
+            svg.text(x + 8 if i else x, y - 6 if i else y + 19, f"{c['j']:g}".lstrip("0") or "0", size=10, fill=dg.INK,
+                     anchor="start" if i else "middle")
+    for k, text in NAMED.items():
+        c = cells[k]
         short = text.split()[0]
         dg.marker(svg, "square", *at(c), OTHER, f"{text.replace('`', '')}: edge {c['edge']:.3f}, word-pair MI {c['wordmi']:.3f}")
         svg.text(at(c)[0] + 10, at(c)[1] + 4, short, size=11, fill=dg.INK)
@@ -64,7 +74,7 @@ def graph(d):
     c = cells[d["chosen"]]
     dg.callout(svg, *at(c), f"chosen: j {c['j']:g}, q {c['q']:.2f}", dx=60, dy=-64)
     px = 16
-    for shape, color, text in [("circle", STRICT[q], f"joining step, strictness q {q:.2f}") for q in M.Q_GRID] + \
+    for shape, color, text in [("circle", STRICT[q], f"joining step, strictness q {q:.2f}") for q in Q_GRID] + \
                               [("diamond", dg.INK_SOFT, "no step"), ("square", OTHER, "earlier chosen cells")]:
         dg.marker(svg, shape, px + 6, 68, color, text)
         svg.text(px + 17, 72, text, size=11, fill=dg.INK)
@@ -78,9 +88,9 @@ if __name__ == "__main__":
     fit = json.loads((OUT / "fit.json").read_text())
     heldout = json.loads((OUT / "heldout.json").read_text())
     for k, c in fit["cells"].items():
-        if k not in [M.name(*g) for g in M.GRID]: fit["cells"][k] = {**c, "arm": "none"}
+        if k not in GRID: fit["cells"][k] = {**c, "arm": "none"}
     text = (OUT / "README.md").read_text()
-    held = R.held({**heldout, "best": {"t1836": M.name(*M.T1836)}})
+    held = R.held({**heldout, "best": {"t1836": T1836}})
     for mark, lines in (("held", held), ("grid", R.grid(fit))):
         body = "\n".join(lines).strip()
         print(body, end="\n\n")
