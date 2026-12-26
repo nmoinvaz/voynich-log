@@ -14,9 +14,9 @@ for r in rows:
     by.setdefault(r["arm"], []).append(r)
 
 DECOY = SERIES[-1]
-PANELS = [("Full size, 23,000 words", "Tune cipher and its noisy copy against the line-shuffled decoy",
+PANELS = [("Full size, 23,000 words", "Tune cipher and noisy copy; successful restarts overlap",
            [("clean", "circle", SERIES[0]), ("noisy", "square", SERIES[1])], "shuffle"),
-          ("Timm size, 10,832 words", "First 10,832 words of the tune cipher against Timm's generator text",
+          ("Timm size, 10,832 words", "First 10,832 words; successful restarts overlap",
            [("small", "circle", SERIES[0])], "timm")]
 W, PW, PH, LEFT, TOP = 980, 390, 300, 66, 86
 svg = Svg(W)
@@ -54,7 +54,7 @@ for i, (title, sub, series, decoy) in enumerate(PANELS):
     print(f'{decoy:8} best joint per unit {bar:.4f}')
     better_hint(svg, x, y, PW, PH, "corner")
 
-height = footnote(svg, ["gibbs_t1801 at round 2's schedule", "scripts/t1810_graph.py"], host_specs(), [], TOP + 16 + PH + 40,
+height = footnote(svg, ["gibbs_t1801 e14541c15 at round 2's schedule", "scripts/t1810_graph.py"], host_specs(), [], TOP + 16 + PH + 40,
                   repo_url="https://github.com/nmoinvaz/voynich-log")
 (OD / "restarts.svg").write_text(svg.finish(height))
 print(f"wrote {(OD / 'restarts.svg').name}")
