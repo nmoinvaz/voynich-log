@@ -1,0 +1,23 @@
+{
+ "checks": {
+  "N1": {
+   "bar": "lower than the true plaintext's by more than 0.05",
+   "true": 0.928650852483321,
+   "shuffled": {
+    "share": 0.13911945146156623,
+    "hits": 771,
+    "tokens": 5542
+   },
+   "passed": true
+  },
+  "N2": {
+   "bar": "lower than the true plaintext's",
+   "true": 0.928650852483321,
+   "timm": {
+    "one": 0.2776203966005666,
+    "two": 0.270237615787354
+   },
+   "passed": true
+  }
+ }
+}
