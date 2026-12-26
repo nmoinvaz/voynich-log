@@ -22,6 +22,7 @@ binaries)
 timm) py "$W/scripts/t1820_timm.py" "$DL" "$JAVA" "$D/timm/long" 2400 ;;
 positive) positive "$S/positive" ;;
 dry) dry ;;
+roundtrip) py "$W/scripts/t1820_roundtrip.py" "$DL" ;;
 negative) py "$W/scripts/t1820_checks.py" negative "$DL" ;;
 window)
     PYTHONHASHSEED=0 window controls
@@ -40,9 +41,10 @@ again-window)  # a second build, and the other hash seeds, against results/t1820
 again-checks)  # every check once more, against the committed values
     positive "$S/positive-again"
     dry
+    py "$W/scripts/t1820_roundtrip.py" "$DL"
     for k in 0 1 2 3 4; do
         PYTHONHASHSEED=$k py "$W/scripts/t1820_checks.py" negative "$DL"
-        git -C "$W" diff --exit-code --stat -- results/t1820/positive.json results/t1820/negative.json results/t1820/dry.csv
+        git -C "$W" diff --exit-code --stat -- results/t1820/positive.json results/t1820/negative.json results/t1820/dry.csv results/t1820/roundtrip.json
         echo "checks under PYTHONHASHSEED=$k: identical"
     done ;;
 *) echo "unknown step $1" >&2; exit 2 ;;
