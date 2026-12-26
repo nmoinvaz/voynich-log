@@ -1,0 +1,82 @@
+{
+ "fields": {
+  "codes_changed": true,
+  "edges_changed": true,
+  "fallback": true,
+  "gates": true,
+  "habit": true,
+  "layout_sha256": true,
+  "lines_sha256": true,
+  "misses": true,
+  "near": true,
+  "readable": true,
+  "recovered": true,
+  "shared": true,
+  "split": true,
+  "split_full": true,
+  "stuck": true,
+  "t448": true,
+  "tok_R": true,
+  "tried": true,
+  "typ_R": true
+ },
+ "lever": true,
+ "lever_lines_sha256": {
+  "B_n6_q070_seed690": "548f82a10ec2d3a928a124103b6d67b97ea61ce56acbcb73c5a9c5cdfac8b7ec",
+  "B_n6_q100_seed690": "3bfb2af815fc4c248d3af9add677d9a078185dc6d68cb5f954df3d1766a58b17"
+ },
+ "negative": true,
+ "positive": true,
+ "text": {
+  "codes_changed": 103,
+  "edges_changed": 0,
+  "fallback": 95,
+  "gates": {
+   "edge": 0.23674296606163353,
+   "h1c": 3.917976743694691,
+   "h1g": 3.8995700139940572,
+   "h2c": 2.216810906594569,
+   "h2g": 2.3119452301488037,
+   "single": 0.6709988860007426,
+   "tokens": 22996
+  },
+  "habit": 10792,
+  "layout_sha256": "c1e725c2ed3722457215fa6584893fa938cb29483407e21fbeedbc3b062798b9",
+  "lines_sha256": "e397ff848de1d59633e5d14cdfd233f53f5e80dc4688e4e2c8d4616fa1dc5936",
+  "misses": [
+   "types"
+  ],
+  "near": 0.31285074542259506,
+  "readable": 99.46512436945555,
+  "recovered": 0.9943153537840882,
+  "shared": 0,
+  "split": 0.2827891532927504,
+  "split_full": 0.2827891532927504,
+  "stuck": 34,
+  "t448": {
+   "CV": 0.4167210943406612,
+   "MF": 0.6850685015206621,
+   "R": 0.12601018619305157,
+   "Rlast": 0.6132405407152822,
+   "drift": [
+    0.22711968479547723,
+    0.004975124378109453
+   ],
+   "edge": 0.18881241149397987,
+   "halves": 0.2915025159591121,
+   "near": 0.31285074542259506,
+   "oneedit": 0.9875,
+   "reset": 0.04037666490574367,
+   "types": 3033.0,
+   "wordmi": 0.09927645344347855
+  },
+  "tok_R": 80.86827263585887,
+  "tried": 168,
+  "typ_R": 46.15673040869891
+ },
+ "voynich_B": true,
+ "wrong_key_reader": {
+  "B_n4_q100_seed690": 0.10876899338337212,
+  "B_n6_q070_seed700": 0.1057291803106908
+ }
+}
