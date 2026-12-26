@@ -1,0 +1,3022 @@
+{
+ "judged": {
+  "A": {
+   "H1": true,
+   "H2": true,
+   "count": {
+    "combined": {
+     "all": 16,
+     "all_with_reader": 17,
+     "misses_of_12": 1,
+     "reader_min": 0.9906731332942493,
+     "unfitted": 4
+    },
+    "t535": {
+     "all": 14,
+     "all_with_reader": 15,
+     "misses_of_12": 2,
+     "reader_min": 0.9925385066353994,
+     "unfitted": 3
+    }
+   },
+   "traits": [
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.109 (+0.106 to +0.123)"
+     },
+     "manuscript": "+0.119",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.094 (+0.091 to +0.100)"
+     },
+     "trait": "Edge MI excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.08 (0.08 to 0.09)"
+     },
+     "manuscript": "0.08",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "0.07 (0.06 to 0.07)"
+     },
+     "trait": "R (edge / within-word)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.03 (-0.04 to 0.14)"
+     },
+     "manuscript": "0.00",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.05 (-0.03 to 0.12)"
+     },
+     "trait": "Line reset (across / within)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.054 (+0.049 to +0.060)"
+     },
+     "manuscript": "+0.060",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.067 (+0.055 to +0.068)"
+     },
+     "trait": "Word-pair MI excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "+41.3% (+35.5% to +45.0%)"
+     },
+     "manuscript": "+24.9%",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "+35.2% (+31.5% to +41.4%)"
+     },
+     "trait": "Near-repeat excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "98.9% (98.5% to 99.1%)"
+     },
+     "manuscript": "99.9%",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "99.2% (98.6% to 99.4%)"
+     },
+     "trait": "Types with a one-edit neighbor",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 4,
+      "text": "+0.230 (+0.227 to +0.237)"
+     },
+     "manuscript": "+0.189",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "+0.236 (+0.232 to +0.242)"
+     },
+     "trait": "Halves MI / entropy",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.37, p 0.005"
+     },
+     "manuscript": "+0.27, p 0.005",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.32, p 0.005"
+     },
+     "trait": "Vocabulary drift (rho, p)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "3,476 (3,393 to 3,521)"
+     },
+     "manuscript": "2,966",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "3,256 (3,211 to 3,306)"
+     },
+     "trait": "Types per 10k tokens",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.692 (0.685 to 0.703)"
+     },
+     "manuscript": "0.775",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.701 (0.697 to 0.707)"
+     },
+     "trait": "End lock MF",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.418 (0.405 to 0.429)"
+     },
+     "manuscript": "0.390",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.411 (0.409 to 0.428)"
+     },
+     "trait": "Word-length CV (signs)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.555 (0.539 to 0.578)"
+     },
+     "manuscript": "0.491",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.568 (0.550 to 0.610)"
+     },
+     "trait": "Last-sign share R_last",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "+0.009 (-0.050 to +0.015)"
+     },
+     "manuscript": "+0.031",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "-0.010 (-0.036 to +0.008)"
+     },
+     "trait": "Echo peak (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.93 (0.90 to 0.97)"
+     },
+     "manuscript": "0.48",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.02 (0.95 to 1.07)"
+     },
+     "trait": "Same-opening O/E (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "6.3 (3.7 to 7.5)"
+     },
+     "manuscript": "15.3",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "-0.4 (-0.8 to 1.2)"
+     },
+     "trait": "Opening MI z in paragraphs (T549)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.67 (0.47 to 0.78)"
+     },
+     "manuscript": "0.94",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 1,
+      "text": "0.64 (0.60 to 0.79)"
+     },
+     "trait": "Same word twice O/E (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "1.53 (1.28 to 1.68)"
+     },
+     "manuscript": "2.02",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.97 (0.86 to 1.13)"
+     },
+     "trait": "Opening o>q O/E",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 1,
+      "text": "1.25 (0.85 to 2.15)"
+     },
+     "manuscript": "2.62",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.95 (0.94 to 1.20)"
+     },
+     "trait": "Opening q>ch O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "1.93 (1.56 to 2.28)"
+     },
+     "manuscript": "1.61",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.98 (0.89 to 1.12)"
+     },
+     "trait": "Opening q>sh O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 2,
+      "text": "0.87 (0.66 to 1.41)"
+     },
+     "manuscript": "1.43",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 1,
+      "text": "1.02 (0.83 to 1.17)"
+     },
+     "trait": "Opening d>q O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.73 (0.65 to 0.79)"
+     },
+     "manuscript": "0.30",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.17 (0.83 to 1.28)"
+     },
+     "trait": "Gallows after gallows O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 4,
+      "text": "-1.2 (-2.2 to -0.5)"
+     },
+     "manuscript": "0.9",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "-1.2 (-1.5 to 0.4)"
+     },
+     "trait": "Opening MI z, line 1 to line 2",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "69.4% (68.9% to 69.9%)"
+     },
+     "manuscript": "68.8%",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "69.2% (68.4% to 69.4%)"
+     },
+     "trait": "Singletons",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "14.8% (14.4% to 16.7%)"
+     },
+     "manuscript": "33.2%",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "15.6% (14.1% to 16.9%)"
+     },
+     "trait": "Split share, full section",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "2.284 / 2.383"
+     },
+     "manuscript": "2.143 / 2.324",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "2.242 / 2.334"
+     },
+     "trait": "h2, characters / glyphs",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "57% (51% to 66%)"
+     },
+     "manuscript": "27%",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "62% (49% to 62%)"
+     },
+     "trait": "Whole-word share of the link",
+     "unfitted": false
+    }
+   ]
+  },
+  "B": {
+   "H1": true,
+   "H2": true,
+   "count": {
+    "combined": {
+     "all": 14,
+     "all_with_reader": 15,
+     "misses_of_12": 2,
+     "reader_min": 0.9921414538310412,
+     "unfitted": 3
+    },
+    "t535": {
+     "all": 13,
+     "all_with_reader": 14,
+     "misses_of_12": 1,
+     "reader_min": 0.9941379671307443,
+     "unfitted": 2
+    }
+   },
+   "traits": [
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.192 (+0.189 to +0.200)"
+     },
+     "manuscript": "+0.225",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.191 (+0.187 to +0.198)"
+     },
+     "trait": "Edge MI excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.14 (0.14 to 0.15)"
+     },
+     "manuscript": "0.14",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.13 (0.13 to 0.14)"
+     },
+     "trait": "R (edge / within-word)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.03 (-0.03 to 0.04)"
+     },
+     "manuscript": "0.01",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.04 (0.03 to 0.07)"
+     },
+     "trait": "Line reset (across / within)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.074 (+0.067 to +0.082)"
+     },
+     "manuscript": "+0.082",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 4,
+      "text": "+0.094 (+0.081 to +0.104)"
+     },
+     "trait": "Word-pair MI excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 2,
+      "text": "+39.3% (+32.5% to +51.0%)"
+     },
+     "manuscript": "+29.4%",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+28.3% (+25.3% to +34.8%)"
+     },
+     "trait": "Near-repeat excess",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "98.6% (98.3% to 99.1%)"
+     },
+     "manuscript": "99.7%",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "98.6% (98.3% to 99.0%)"
+     },
+     "trait": "Types with a one-edit neighbor",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.273 (+0.271 to +0.283)"
+     },
+     "manuscript": "+0.259",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.280 (+0.275 to +0.288)"
+     },
+     "trait": "Halves MI / entropy",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.25, p 0.005"
+     },
+     "manuscript": "+0.25, p 0.005",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "+0.26, p 0.005"
+     },
+     "trait": "Vocabulary drift (rho, p)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "3,320 (3,289 to 3,399)"
+     },
+     "manuscript": "2,307",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "3,180 (3,073 to 3,217)"
+     },
+     "trait": "Types per 10k tokens",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.690 (0.676 to 0.694)"
+     },
+     "manuscript": "0.814",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.690 (0.680 to 0.701)"
+     },
+     "trait": "End lock MF",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.422 (0.412 to 0.427)"
+     },
+     "manuscript": "0.354",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.418 (0.407 to 0.420)"
+     },
+     "trait": "Word-length CV (signs)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.532 (0.527 to 0.547)"
+     },
+     "manuscript": "0.615",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "0.577 (0.541 to 0.601)"
+     },
+     "trait": "Last-sign share R_last",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 1,
+      "text": "+0.002 (-0.025 to +0.034)"
+     },
+     "manuscript": "+0.059",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "-0.002 (-0.037 to +0.021)"
+     },
+     "trait": "Echo peak (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.94 (0.88 to 1.03)"
+     },
+     "manuscript": "0.77",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.01 (0.99 to 1.03)"
+     },
+     "trait": "Same-opening O/E (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "8.1 (7.0 to 8.5)"
+     },
+     "manuscript": "11.6",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.3 (-0.3 to 0.9)"
+     },
+     "trait": "Opening MI z in paragraphs (T549)",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.69 (0.60 to 0.72)"
+     },
+     "manuscript": "0.89",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.71 (0.64 to 0.72)"
+     },
+     "trait": "Same word twice O/E (T549)",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "1.43 (1.36 to 1.47)"
+     },
+     "manuscript": "1.78",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.98 (0.87 to 1.01)"
+     },
+     "trait": "Opening o>q O/E",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.25 (1.16 to 1.29)"
+     },
+     "manuscript": "3.45",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.89 (0.85 to 0.95)"
+     },
+     "trait": "Opening q>ch O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.76 (1.51 to 1.94)"
+     },
+     "manuscript": "2.99",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.02 (0.97 to 1.11)"
+     },
+     "trait": "Opening q>sh O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.75 (0.70 to 1.13)"
+     },
+     "manuscript": "1.74",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "1.15 (0.94 to 1.20)"
+     },
+     "trait": "Opening d>q O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 4,
+      "text": "0.63 (0.54 to 0.71)"
+     },
+     "manuscript": "0.55",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "0.91 (0.78 to 1.08)"
+     },
+     "trait": "Gallows after gallows O/E",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 3,
+      "text": "-1.3 (-2.6 to -0.7)"
+     },
+     "manuscript": "0.4",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "-1.7 (-1.9 to -0.8)"
+     },
+     "trait": "Opening MI z, line 1 to line 2",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "67.3% (66.8% to 68.2%)"
+     },
+     "manuscript": "67.9%",
+     "t535": {
+      "in_band": true,
+      "seeds_in_band": 5,
+      "text": "66.0% (65.8% to 66.3%)"
+     },
+     "trait": "Singletons",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "27.0% (25.4% to 28.2%)"
+     },
+     "manuscript": "41.2%",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "24.6% (23.5% to 26.3%)"
+     },
+     "trait": "Split share, full section",
+     "unfitted": false
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "2.331 / 2.416"
+     },
+     "manuscript": "1.996 / 2.090",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "2.256 / 2.353"
+     },
+     "trait": "h2, characters / glyphs",
+     "unfitted": true
+    },
+    {
+     "combined": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "70% (68% to 82%)"
+     },
+     "manuscript": "18%",
+     "t535": {
+      "in_band": false,
+      "seeds_in_band": 0,
+      "text": "76% (66% to 77%)"
+     },
+     "trait": "Whole-word share of the link",
+     "unfitted": false
+    }
+   ]
+  }
+ },
+ "runs": {
+  "combined|A|720": {
+   "codes_changed": 85,
+   "edges_changed": 0,
+   "excess": 0.05785846327540489,
+   "fallback": 89,
+   "fell": 1,
+   "forced": 0,
+   "four": {
+    "echo": 0.9838076118658868,
+    "echo_z": -0.6373029322102631,
+    "mi_z": 7.313422491236787,
+    "n": 7894,
+    "open": 0.926969004473913,
+    "peak": -0.049993392312941975,
+    "word": 0.7799095304944627,
+    "word_n": 25
+   },
+   "gates": {
+    "edge": 0.14521937308250824,
+    "h1c": 3.872414078683706,
+    "h1g": 3.8431663068121282,
+    "h2c": 2.2837889902484365,
+    "h2g": 2.376181267462389,
+    "single": 0.6894261424017003,
+    "tokens": 11194
+   },
+   "habit": 5370,
+   "junction_share": 0.5683298367511441,
+   "layout_sha256": "9da58411b32a2219761b131f97a0a2cecdf69430105f6382c90bcf58d83972b3",
+   "lines": 1663,
+   "lines_sha256": "9bd29070a96dffbcf3e08ac88c71e4c8f9e782f35077aa39e1d6406d29f72aff",
+   "mi": {
+    "all": {
+     "mi": 0.1747598570772843,
+     "z": 6.358332502629229
+    },
+    "l1": {
+     "mi": 0.1492634962628388,
+     "z": -0.5474059974126212
+    }
+   },
+   "misses": [
+    "near",
+    "halves"
+   ],
+   "near": 0.3548092300662553,
+   "obeys_join": 0.1376560696674011,
+   "pairs": {
+    "d>q": {
+     "E": 10.60205935062477,
+     "O": 7,
+     "oe": 0.6602490863803263
+    },
+    "gal>gal": {
+     "E": 71.32529618029753,
+     "O": 52,
+     "oe": 0.729054105412382
+    },
+    "o>q": {
+     "E": 49.315718463483954,
+     "O": 78,
+     "oe": 1.5816458206475377
+    },
+    "q>ch": {
+     "E": 11.163698321685938,
+     "O": 14,
+     "oe": 1.2540647011935488
+    },
+    "q>sh": {
+     "E": 14.950969008143925,
+     "O": 28,
+     "oe": 1.8727883112290682
+    }
+   },
+   "readable": 99.47293192781848,
+   "recovered": 0.992198848657664,
+   "shared": 0,
+   "split": 0.14759152215799615,
+   "split_full": 0.14759152215799615,
+   "stuck": 36,
+   "t448": {
+    "CV": 0.40472906584769125,
+    "MF": 0.6924561262301681,
+    "R": 0.07972346477198804,
+    "Rlast": 0.5782719318687763,
+    "drift": [
+     0.15713149560060122,
+     0.004975124378109453
+    ],
+    "edge": 0.10883054883833705,
+    "halves": 0.23691083780397812,
+    "near": 0.3548092300662553,
+    "oneedit": 0.9914691943127962,
+    "reset": 0.06555846935236277,
+    "types": 3492.0,
+    "wordmi": 0.059867494815041146
+   },
+   "tok_R": 76.89268073641671,
+   "tried": 150,
+   "typ_R": 48.67185403810035,
+   "words": 11194
+  },
+  "combined|A|721": {
+   "codes_changed": 82,
+   "edges_changed": 0,
+   "excess": 0.06723221767917198,
+   "fallback": 95,
+   "fell": 1,
+   "forced": 0,
+   "four": {
+    "echo": 1.01529291460918,
+    "echo_z": 0.5817556728223078,
+    "mi_z": 6.253427647027493,
+    "n": 7919,
+    "open": 0.8958498385032604,
+    "peak": 0.015282183528324778,
+    "word": 0.7089765580331617,
+    "word_n": 31
+   },
+   "gates": {
+    "edge": 0.1449328990386973,
+    "h1c": 3.8632004099278294,
+    "h1g": 3.8328604935384005,
+    "h2c": 2.282598042131365,
+    "h2g": 2.3832699234524415,
+    "single": 0.6991869918699187,
+    "tokens": 11194
+   },
+   "habit": 5444,
+   "junction_share": 0.6604059827192811,
+   "layout_sha256": "ea4ee67ea531505f7909572883df7c8c09f07f2d26e44da22678298aacf749ae",
+   "lines": 1634,
+   "lines_sha256": "de52df9670fea4ac4a7e8a7e0292f31bc7e9612defab239f3834ae9ab4a9f036",
+   "mi": {
+    "all": {
+     "mi": 0.1847758255177462,
+     "z": 7.254592991164148
+    },
+    "l1": {
+     "mi": 0.12592098529001344,
+     "z": -1.1813659963121548
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.45020108824225225,
+   "obeys_join": 0.1387029288702929,
+   "pairs": {
+    "d>q": {
+     "E": 10.869908714806073,
+     "O": 9,
+     "oe": 0.8279738345678064
+    },
+    "gal>gal": {
+     "E": 72.65063101112483,
+     "O": 47,
+     "oe": 0.6469317519458708
+    },
+    "o>q": {
+     "E": 46.92293477864436,
+     "O": 60,
+     "oe": 1.2786923981427372
+    },
+    "q>ch": {
+     "E": 9.336282816632156,
+     "O": 16,
+     "oe": 1.7137441436003567
+    },
+    "q>sh": {
+     "E": 14.179031330054563,
+     "O": 29,
+     "oe": 2.0452737091094644
+    }
+   },
+   "readable": 99.46399857066285,
+   "recovered": 0.9908507223113965,
+   "shared": 0,
+   "split": 0.16744186046511628,
+   "split_full": 0.16744186046511628,
+   "stuck": 28,
+   "t448": {
+    "CV": 0.41783207072244405,
+    "MF": 0.7025567897960583,
+    "R": 0.08076979339568482,
+    "Rlast": 0.5550130282361171,
+    "drift": [
+     0.42839417001740465,
+     0.004975124378109453
+    ],
+    "edge": 0.10841864065337861,
+    "halves": 0.23010155332659324,
+    "near": 0.45020108824225225,
+    "oneedit": 0.98545101842871,
+    "reset": -0.04092395350036432,
+    "types": 3393.0,
+    "wordmi": 0.048846762398723875
+   },
+   "tok_R": 75.55236213400396,
+   "tried": 150,
+   "typ_R": 44.66921815199563,
+   "words": 11194
+  },
+  "combined|A|722": {
+   "codes_changed": 87,
+   "edges_changed": 0,
+   "excess": 0.05180958412639036,
+   "fallback": 90,
+   "fell": 2,
+   "forced": 0,
+   "four": {
+    "echo": 1.00132260258202,
+    "echo_z": 0.05121819851996783,
+    "mi_z": 3.7058216136060125,
+    "n": 7873,
+    "open": 0.9728665823140729,
+    "peak": 0.009308354387896234,
+    "word": 0.5930087390761548,
+    "word_n": 19
+   },
+   "gates": {
+    "edge": 0.1544570071369115,
+    "h1c": 3.8703702189426075,
+    "h1g": 3.8543609751483623,
+    "h2c": 2.3124406778586803,
+    "h2g": 2.4026032612610884,
+    "single": 0.691243013042321,
+    "tokens": 11194
+   },
+   "habit": 5406,
+   "junction_share": 0.5089131446256866,
+   "layout_sha256": "0555f6f299fda04cedce7f21d5646144818068849373a49b1b86e94f57c35656",
+   "lines": 1652,
+   "lines_sha256": "961c2b66dfebe6cf6d3f00e0e164c99243a3a791ef95b643e8cd6e769fb1d14b",
+   "mi": {
+    "all": {
+     "mi": 0.14841927666664118,
+     "z": 4.282397657399776
+    },
+    "l1": {
+     "mi": 0.09281549649206705,
+     "z": -2.154747321325408
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.4125326370757181,
+   "obeys_join": 0.14284217145252567,
+   "pairs": {
+    "d>q": {
+     "E": 10.32810599022303,
+     "O": 9,
+     "oe": 0.8714085630530647
+    },
+    "gal>gal": {
+     "E": 61.76263112446245,
+     "O": 49,
+     "oe": 0.7933599833410023
+    },
+    "o>q": {
+     "E": 50.361747105183305,
+     "O": 77,
+     "oe": 1.5289382204946391
+    },
+    "q>ch": {
+     "E": 8.823110121661404,
+     "O": 19,
+     "oe": 2.153435663616343
+    },
+    "q>sh": {
+     "E": 12.816874023816409,
+     "O": 20,
+     "oe": 1.5604428944870532
+    }
+   },
+   "readable": 99.46399857066285,
+   "recovered": 0.9913566328447951,
+   "shared": 0,
+   "split": 0.14439738159414708,
+   "split_full": 0.14439738159414708,
+   "stuck": 28,
+   "t448": {
+    "CV": 0.42279401039995296,
+    "MF": 0.6853445991304975,
+    "R": 0.08773884652545623,
+    "Rlast": 0.5394794118880545,
+    "drift": [
+     0.3735215534362859,
+     0.004975124378109453
+    ],
+    "edge": 0.11888835083478735,
+    "halves": 0.2309856089675377,
+    "near": 0.4125326370757181,
+    "oneedit": 0.9876190476190476,
+    "reset": -0.02203461075533718,
+    "types": 3476.0,
+    "wordmi": 0.04947804659859356
+   },
+   "tok_R": 75.30088018681516,
+   "tried": 150,
+   "typ_R": 45.703544575725026,
+   "words": 11194
+  },
+  "combined|A|723": {
+   "codes_changed": 89,
+   "edges_changed": 0,
+   "excess": 0.05933521108546813,
+   "fallback": 94,
+   "fell": 2,
+   "forced": 0,
+   "four": {
+    "echo": 1.0071629853365507,
+    "echo_z": 0.27983128045751265,
+    "mi_z": 6.301894805286598,
+    "n": 7910,
+    "open": 0.9013068949977466,
+    "peak": 0.014609870455123741,
+    "word": 0.6731848052572528,
+    "word_n": 21
+   },
+   "gates": {
+    "edge": 0.13925351123359547,
+    "h1c": 3.8719912782326094,
+    "h1g": 3.857782540445507,
+    "h2c": 2.3165848164521576,
+    "h2g": 2.403249307911424,
+    "single": 0.6944,
+    "tokens": 11194
+   },
+   "habit": 5392,
+   "junction_share": 0.5828355770405276,
+   "layout_sha256": "f4b1684cab3964a44dc8f52fa1c81bde979bd5d4de0047e21df3be61e9a0f428",
+   "lines": 1636,
+   "lines_sha256": "c1822bdbf4ca753f361eede2e073f275b662c5d31354b57a0639721445d48885",
+   "mi": {
+    "all": {
+     "mi": 0.1759472414125215,
+     "z": 6.822845136810178
+    },
+    "l1": {
+     "mi": 0.12096900174844914,
+     "z": -1.4106125601834894
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.3879003558718861,
+   "obeys_join": 0.13569784473739277,
+   "pairs": {
+    "d>q": {
+     "E": 9.210985686419122,
+     "O": 13,
+     "oe": 1.4113581806089965
+    },
+    "gal>gal": {
+     "E": 81.15378472756721,
+     "O": 62,
+     "oe": 0.7639816209204986
+    },
+    "o>q": {
+     "E": 42.21389140160273,
+     "O": 71,
+     "oe": 1.6819108033547543
+    },
+    "q>ch": {
+     "E": 8.055345265073022,
+     "O": 8,
+     "oe": 0.9931293739434122
+    },
+    "q>sh": {
+     "E": 14.000567511572354,
+     "O": 27,
+     "oe": 1.928493254125791
+    }
+   },
+   "readable": 99.52653207075218,
+   "recovered": 0.991656798363656,
+   "shared": 0,
+   "split": 0.14631336405529954,
+   "split_full": 0.14631336405529954,
+   "stuck": 29,
+   "t448": {
+    "CV": 0.40624236359084387,
+    "MF": 0.7018497638198372,
+    "R": 0.07865641635339027,
+    "Rlast": 0.541179826429479,
+    "drift": [
+     0.43057337790342975,
+     0.004975124378109453
+    ],
+    "edge": 0.10587328307414674,
+    "halves": 0.22967330995372032,
+    "near": 0.3879003558718861,
+    "oneedit": 0.9886255924170616,
+    "reset": 0.03337075071724909,
+    "types": 3454.0,
+    "wordmi": 0.056945695548304975
+   },
+   "tok_R": 75.0830266582892,
+   "tried": 150,
+   "typ_R": 47.155126140633385,
+   "words": 11194
+  },
+  "combined|A|724": {
+   "codes_changed": 83,
+   "edges_changed": 0,
+   "excess": 0.05407647631666568,
+   "fallback": 101,
+   "fell": 2,
+   "forced": 0,
+   "four": {
+    "echo": 0.998961883889729,
+    "echo_z": -0.04170382247347052,
+    "mi_z": 7.5451084309170895,
+    "n": 7889,
+    "open": 0.9564474807856532,
+    "peak": -0.025032674136999944,
+    "word": 0.4711133151500124,
+    "word_n": 19
+   },
+   "gates": {
+    "edge": 0.1614050229405771,
+    "h1c": 3.8750902021212092,
+    "h1g": 3.8406841362006565,
+    "h2c": 2.2743238609560588,
+    "h2g": 2.37792019325141,
+    "single": 0.6970172684458399,
+    "tokens": 11194
+   },
+   "habit": 5391,
+   "junction_share": 0.5311802840465719,
+   "layout_sha256": "6c93c10b6a3c6be98269eca1af9af23e81bc611f3b87a50fa22ab2ae31acaddb",
+   "lines": 1641,
+   "lines_sha256": "41248b9502b04a4f057e00d21750194b74bead8178d0ca41e5ccc2f86940dfc6",
+   "mi": {
+    "all": {
+     "mi": 0.1930061104416358,
+     "z": 8.393211670285096
+    },
+    "l1": {
+     "mi": 0.12456721102932518,
+     "z": -1.198402519386407
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.4151050539466212,
+   "obeys_join": 0.14288705118810846,
+   "pairs": {
+    "d>q": {
+     "E": 10.852472750091275,
+     "O": 13,
+     "oe": 1.1978836804626543
+    },
+    "gal>gal": {
+     "E": 63.19428227259751,
+     "O": 43,
+     "oe": 0.6804413066124146
+    },
+    "o>q": {
+     "E": 50.34450122283849,
+     "O": 74,
+     "oe": 1.469872542235662
+    },
+    "q>ch": {
+     "E": 9.433293490546484,
+     "O": 8,
+     "oe": 0.8480601189835925
+    },
+    "q>sh": {
+     "E": 15.801934461140076,
+     "O": 36,
+     "oe": 2.2782020826963154
+    }
+   },
+   "readable": 99.50866535644096,
+   "recovered": 0.9906731332942493,
+   "shared": 0,
+   "split": 0.14902402402402404,
+   "split_full": 0.14902402402402404,
+   "stuck": 32,
+   "t448": {
+    "CV": 0.42919364407229105,
+    "MF": 0.6900937294330487,
+    "R": 0.08925097241543146,
+    "Rlast": 0.5652201105364257,
+    "drift": [
+     0.12972769639092857,
+     0.004975124378109453
+    ],
+    "edge": 0.12308593805210269,
+    "halves": 0.22710876206471986,
+    "near": 0.4151050539466212,
+    "oneedit": 0.9887323943661972,
+    "reset": 0.13566568536977336,
+    "types": 3521.0,
+    "wordmi": 0.05428381876540165
+   },
+   "tok_R": 75.76084029086992,
+   "tried": 150,
+   "typ_R": 46.16807610993658,
+   "words": 11194
+  },
+  "combined|B|720": {
+   "codes_changed": 72,
+   "edges_changed": 0,
+   "excess": 0.06955779090278302,
+   "fallback": 73,
+   "fell": 1,
+   "forced": 0,
+   "four": {
+    "echo": 0.9865466772531751,
+    "echo_z": -0.6994651697701939,
+    "mi_z": 8.485822281052911,
+    "n": 16072,
+    "open": 0.9377810950986584,
+    "peak": -0.021393003371518948,
+    "word": 0.7181117193478134,
+    "word_n": 61
+   },
+   "gates": {
+    "edge": 0.24898858072949082,
+    "h1c": 3.8798386261531346,
+    "h1g": 3.8564226473350884,
+    "h2c": 2.3433846735637185,
+    "h2g": 2.433297236411712,
+    "single": 0.6680679062247372,
+    "tokens": 22996
+   },
+   "habit": 10784,
+   "junction_share": 0.6832495318857439,
+   "layout_sha256": "36b14bf12ccf29ba09d7d25e81b091c1099c558d8677451d7634ab3038070a96",
+   "lines": 2628,
+   "lines_sha256": "c70af2ffefd666b315719c136e8842a76f5379500a350c0e930018db0e11a62c",
+   "mi": {
+    "all": {
+     "mi": 0.13387789419859505,
+     "z": 12.013799709356165
+    },
+    "l1": {
+     "mi": 0.07254140184441485,
+     "z": -0.7222448125228814
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.331787109375,
+   "obeys_join": 0.13756873527101335,
+   "pairs": {
+    "d>q": {
+     "E": 15.919286883678136,
+     "O": 18,
+     "oe": 1.1307039147874893
+    },
+    "gal>gal": {
+     "E": 175.7630617249878,
+     "O": 111,
+     "oe": 0.631532011963236
+    },
+    "o>q": {
+     "E": 79.41017810032687,
+     "O": 114,
+     "oe": 1.4355842377783403
+    },
+    "q>ch": {
+     "E": 15.498976852494888,
+     "O": 20,
+     "oe": 1.2904077598374228
+    },
+    "q>sh": {
+     "E": 23.843368212526116,
+     "O": 42,
+     "oe": 1.7614960950833825
+    }
+   },
+   "readable": 99.43468429292051,
+   "recovered": 0.9939003638838713,
+   "shared": 0,
+   "split": 0.2536302032913843,
+   "split_full": 0.2536302032913843,
+   "stuck": 28,
+   "t448": {
+    "CV": 0.4217914698155486,
+    "MF": 0.6763776026497951,
+    "R": 0.14670569663858668,
+    "Rlast": 0.5269052309360484,
+    "drift": [
+     0.17210838113789986,
+     0.004975124378109453
+    ],
+    "edge": 0.19479007066781612,
+    "halves": 0.27066222291914827,
+    "near": 0.331787109375,
+    "oneedit": 0.982840800762631,
+    "reset": 0.03642548767489625,
+    "types": 3399.0,
+    "wordmi": 0.07581192861323008
+   },
+   "tok_R": 74.14501880521298,
+   "tried": 120,
+   "typ_R": 39.454782892588966,
+   "words": 22996
+  },
+  "combined|B|721": {
+   "codes_changed": 70,
+   "edges_changed": 0,
+   "excess": 0.07616369728023087,
+   "fallback": 78,
+   "fell": 1,
+   "forced": 0,
+   "four": {
+    "echo": 1.027220834893647,
+    "echo_z": 1.434396551131027,
+    "mi_z": 8.270416355912209,
+    "n": 16005,
+    "open": 0.9456264775413712,
+    "peak": 0.03418110729683177,
+    "word": 0.7083333333333334,
+    "word_n": 68
+   },
+   "gates": {
+    "edge": 0.24140552930829837,
+    "h1c": 3.8653600580073904,
+    "h1g": 3.838175715146742,
+    "h2c": 2.3104442388237563,
+    "h2g": 2.406444149656485,
+    "single": 0.6727365554799183,
+    "tokens": 22996
+   },
+   "habit": 10875,
+   "junction_share": 0.7481377691556785,
+   "layout_sha256": "32847e5e16510e4edfda9c922c37ed60f4d0a3bc5265c7c3ca335e45e8fad442",
+   "lines": 2568,
+   "lines_sha256": "58e518bb7bd147f0cd59042109b44013f30cf363259dc1b1ab82375219ee7eaf",
+   "mi": {
+    "all": {
+     "mi": 0.13142358513961133,
+     "z": 9.79432457817439
+    },
+    "l1": {
+     "mi": 0.0668031091339691,
+     "z": -1.3164473380316042
+    }
+   },
+   "misses": [
+    "near",
+    "types"
+   ],
+   "near": 0.5096582466567607,
+   "obeys_join": 0.13491286469551597,
+   "pairs": {
+    "d>q": {
+     "E": 15.600874137601103,
+     "O": 11,
+     "oe": 0.7050886958627457
+    },
+    "gal>gal": {
+     "E": 192.28405679727013,
+     "O": 128,
+     "oe": 0.665681815393325
+    },
+    "o>q": {
+     "E": 72.3964572932682,
+     "O": 102,
+     "oe": 1.4089087203095019
+    },
+    "q>ch": {
+     "E": 15.165170734814192,
+     "O": 19,
+     "oe": 1.252870826991899
+    },
+    "q>sh": {
+     "E": 20.00092322337376,
+     "O": 38,
+     "oe": 1.8999122978279275
+    }
+   },
+   "readable": 99.36510697512611,
+   "recovered": 0.9921414538310412,
+   "shared": 0,
+   "split": 0.28181128257019983,
+   "split_full": 0.28181128257019983,
+   "stuck": 22,
+   "t448": {
+    "CV": 0.42129925732151907,
+    "MF": 0.692722550243576,
+    "R": 0.14170124923806643,
+    "Rlast": 0.5317778745760898,
+    "drift": [
+     0.2467328309466802,
+     0.004975124378109453
+    ],
+    "edge": 0.18890006726518854,
+    "halves": 0.2723844673823399,
+    "near": 0.5096582466567607,
+    "oneedit": 0.9864995178399228,
+    "reset": 0.013472397239086723,
+    "types": 3289.0,
+    "wordmi": 0.07439869851677239
+   },
+   "tok_R": 74.00875273522976,
+   "tried": 120,
+   "typ_R": 37.21370759428276,
+   "words": 22996
+  },
+  "combined|B|722": {
+   "codes_changed": 77,
+   "edges_changed": 0,
+   "excess": 0.06883047438877088,
+   "fallback": 75,
+   "fell": 3,
+   "forced": 0,
+   "four": {
+    "echo": 1.0014232363895041,
+    "echo_z": 0.07379729005572074,
+    "mi_z": 7.011888454373602,
+    "n": 16009,
+    "open": 0.8996241296444636,
+    "peak": 0.0029205411307203777,
+    "word": 0.6003798321387,
+    "word_n": 49
+   },
+   "gates": {
+    "edge": 0.24477427115232211,
+    "h1c": 3.8814563379533236,
+    "h1g": 3.867717433041537,
+    "h2c": 2.3310728801543434,
+    "h2g": 2.4164583703199263,
+    "single": 0.6753988245172124,
+    "tokens": 22996
+   },
+   "habit": 10762,
+   "junction_share": 0.6761052758465302,
+   "layout_sha256": "bace3cda59aca222fd10a0e8698fbd3077c85414d1b481a29d4dca5780bd6a3b",
+   "lines": 2610,
+   "lines_sha256": "24cfb60a1349cda65a0bd78d8b62b37d32bf0b8eac43265002a6ece467f43700",
+   "mi": {
+    "all": {
+     "mi": 0.1400695997690175,
+     "z": 11.669410470630103
+    },
+    "l1": {
+     "mi": 0.054051464865885156,
+     "z": -2.0516159622353265
+    }
+   },
+   "misses": [
+    "near",
+    "types"
+   ],
+   "near": 0.4294830887045311,
+   "obeys_join": 0.1385264397135289,
+   "pairs": {
+    "d>q": {
+     "E": 17.096361725138415,
+     "O": 12,
+     "oe": 0.7019037262387384
+    },
+    "gal>gal": {
+     "E": 179.8509808065105,
+     "O": 97,
+     "oe": 0.5393353962542786
+    },
+    "o>q": {
+     "E": 78.31778735000181,
+     "O": 112,
+     "oe": 1.4300710450293055
+    },
+    "q>ch": {
+     "E": 16.576846413390406,
+     "O": 21,
+     "oe": 1.2668272044215039
+    },
+    "q>sh": {
+     "E": 22.53958517017254,
+     "O": 34,
+     "oe": 1.5084572206321458
+    }
+   },
+   "readable": 99.4085927987476,
+   "recovered": 0.9931213736249311,
+   "shared": 0,
+   "split": 0.27001491795126803,
+   "split_full": 0.27001491795126803,
+   "stuck": 18,
+   "t448": {
+    "CV": 0.42573693228349085,
+    "MF": 0.6903194236487077,
+    "R": 0.14076766217855552,
+    "Rlast": 0.5382752404670379,
+    "drift": [
+     0.3888893538021268,
+     0.004975124378109453
+    ],
+    "edge": 0.19097661908591368,
+    "halves": 0.2832404661274443,
+    "near": 0.4294830887045311,
+    "oneedit": 0.9913875598086125,
+    "reset": 0.02842173677701226,
+    "types": 3294.0,
+    "wordmi": 0.0733533163860649
+   },
+   "tok_R": 73.89763779527559,
+   "tried": 120,
+   "typ_R": 37.404580152671755,
+   "words": 22996
+  },
+  "combined|B|723": {
+   "codes_changed": 71,
+   "edges_changed": 0,
+   "excess": 0.08320746277712399,
+   "fallback": 75,
+   "fell": 1,
+   "forced": 0,
+   "four": {
+    "echo": 0.9889313829909814,
+    "echo_z": -0.5605871787180554,
+    "mi_z": 7.770765833610157,
+    "n": 15992,
+    "open": 0.8835801358095393,
+    "peak": -0.024641337172736533,
+    "word": 0.692709516238928,
+    "word_n": 61
+   },
+   "gates": {
+    "edge": 0.24527077355245586,
+    "h1c": 3.8891996171180403,
+    "h1g": 3.8796979979636337,
+    "h2c": 2.3491532034198324,
+    "h2g": 2.4298635792678716,
+    "single": 0.6689918618169739,
+    "tokens": 22996
+   },
+   "habit": 10875,
+   "junction_share": 0.8173269917575227,
+   "layout_sha256": "e2eb57660738bf1683e510b825c03461113a4f213796a164d4fba4718c388968",
+   "lines": 2577,
+   "lines_sha256": "66e00a4fa03aa84ce676408228e8735ea5ea3b4cbce72e0d86e5deb69699e387",
+   "mi": {
+    "all": {
+     "mi": 0.135054560219996,
+     "z": 10.408178393450402
+    },
+    "l1": {
+     "mi": 0.06942227384538106,
+     "z": -1.2039756060807196
+    }
+   },
+   "misses": [
+    "near",
+    "types"
+   ],
+   "near": 0.3928268112628208,
+   "obeys_join": 0.1349233556981243,
+   "pairs": {
+    "d>q": {
+     "E": 14.646112029839971,
+     "O": 15,
+     "oe": 1.0241625879577474
+    },
+    "gal>gal": {
+     "E": 183.6071466273497,
+     "O": 111,
+     "oe": 0.6045516312351739
+    },
+    "o>q": {
+     "E": 72.34712956899465,
+     "O": 106,
+     "oe": 1.4651583363637382
+    },
+    "q>ch": {
+     "E": 15.538532743994043,
+     "O": 18,
+     "oe": 1.1584105331281915
+    },
+    "q>sh": {
+     "E": 18.050203136114163,
+     "O": 29,
+     "oe": 1.6066301183047573
+    }
+   },
+   "readable": 99.42598712819621,
+   "recovered": 0.9938854773526479,
+   "shared": 0,
+   "split": 0.275571002979146,
+   "split_full": 0.275571002979146,
+   "stuck": 23,
+   "t448": {
+    "CV": 0.41208441208004876,
+    "MF": 0.6942716936675017,
+    "R": 0.1416115350145319,
+    "Rlast": 0.530120608131278,
+    "drift": [
+     0.35547007029810845,
+     0.004975124378109453
+    ],
+    "edge": 0.19243242282708678,
+    "halves": 0.2758895548070685,
+    "near": 0.3928268112628208,
+    "oneedit": 0.9878048780487805,
+    "reset": -0.030438237267992024,
+    "types": 3320.0,
+    "wordmi": 0.06721192912659228
+   },
+   "tok_R": 73.83222533240028,
+   "tried": 120,
+   "typ_R": 39.54111539105678,
+   "words": 22996
+  },
+  "combined|B|724": {
+   "codes_changed": 70,
+   "edges_changed": 0,
+   "excess": 0.07121585310088108,
+   "fallback": 82,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9983549832662091,
+    "echo_z": -0.08056290496457492,
+    "mi_z": 8.116348627382491,
+    "n": 16003,
+    "open": 1.0297596564817209,
+    "peak": 0.0020056029579786916,
+    "word": 0.6474181590351381,
+    "word_n": 62
+   },
+   "gates": {
+    "edge": 0.25025457423083164,
+    "h1c": 3.8839912706890667,
+    "h1g": 3.85198785250822,
+    "h2c": 2.293175329067643,
+    "h2g": 2.394629055775505,
+    "single": 0.6824675324675324,
+    "tokens": 22996
+   },
+   "habit": 10770,
+   "junction_share": 0.6995362800125108,
+   "layout_sha256": "95842c378ae2684834fed78f32fa436fea00d979c6d18af59755c939d2a369bb",
+   "lines": 2589,
+   "lines_sha256": "7133d798ba470c27c124c125abf5bffe37e160bba602d503b1f1416d9b4f0e24",
+   "mi": {
+    "all": {
+     "mi": 0.13126441999608768,
+     "z": 10.456897890155064
+    },
+    "l1": {
+     "mi": 0.0391460813999676,
+     "z": -2.610280628113131
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.32542147293700086,
+   "obeys_join": 0.14264713088646053,
+   "pairs": {
+    "d>q": {
+     "E": 13.337677772074095,
+     "O": 10,
+     "oe": 0.7497557049202078
+    },
+    "gal>gal": {
+     "E": 190.34006863366062,
+     "O": 135,
+     "oe": 0.7092568630929136
+    },
+    "o>q": {
+     "E": 75.2293221581889,
+     "O": 102,
+     "oe": 1.3558543008737858
+    },
+    "q>ch": {
+     "E": 14.825583272974013,
+     "O": 18,
+     "oe": 1.2141174932936853
+    },
+    "q>sh": {
+     "E": 19.627283356544282,
+     "O": 38,
+     "oe": 1.9360804707254478
+    }
+   },
+   "readable": 99.39119846929901,
+   "recovered": 0.9923845912278866,
+   "shared": 0,
+   "split": 0.2690294957183635,
+   "split_full": 0.2690294957183635,
+   "stuck": 22,
+   "t448": {
+    "CV": 0.4267503674330045,
+    "MF": 0.6853193226030336,
+    "R": 0.14575132024499227,
+    "Rlast": 0.546922944483252,
+    "drift": [
+     0.14694173385749748,
+     0.004975124378109453
+    ],
+    "edge": 0.2002244774645535,
+    "halves": 0.27285177933067756,
+    "near": 0.32542147293700086,
+    "oneedit": 0.9834307992202729,
+    "reset": 0.027300510651898886,
+    "types": 3340.0,
+    "wordmi": 0.08151280184117989
+   },
+   "tok_R": 74.16433321666084,
+   "tried": 120,
+   "typ_R": 38.066316480630334,
+   "words": 22996
+  },
+  "t535|A|720": {
+   "codes_changed": 124,
+   "edges_changed": 0,
+   "excess": 0.06282010200605703,
+   "fallback": 122,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 1.0196810248778547,
+    "echo_z": 0.7889273045517838,
+    "mi_z": -0.6821831329114678,
+    "n": 7873,
+    "open": 1.0728386657590196,
+    "peak": 0.007562303603303455,
+    "word": 0.6429214350006429,
+    "word_n": 25
+   },
+   "gates": {
+    "edge": 0.1219013105668035,
+    "h1c": 3.905784456254162,
+    "h1g": 3.8925296867198647,
+    "h2c": 2.2441973998532205,
+    "h2g": 2.345377791750895,
+    "single": 0.6843441466854725,
+    "tokens": 11194
+   },
+   "habit": 5347,
+   "junction_share": 0.6170668264701292,
+   "layout_sha256": "0d7f8f7b402d0b276f68b18a5a1162786fcf7b91b09a6b7d84d77088ce147432",
+   "lines": 1622,
+   "lines_sha256": "6d1490bba6e4e25a6a0090c064c40ece24504a4fa46dc70f3a7dab5cca9cdeab",
+   "mi": {
+    "all": {
+     "mi": 0.09875745325298269,
+     "z": -1.2968386137228254
+    },
+    "l1": {
+     "mi": 0.46931565214502663,
+     "z": -1.5184906397399196
+    }
+   },
+   "misses": [
+    "R",
+    "near"
+   ],
+   "near": 0.37474770127831336,
+   "obeys_join": 0.04816130380275804,
+   "pairs": {
+    "d>q": {
+     "E": 23.468173299052573,
+     "O": 24,
+     "oe": 1.02266161469708
+    },
+    "gal>gal": {
+     "E": 24.622356191052347,
+     "O": 22,
+     "oe": 0.8934969435619935
+    },
+    "o>q": {
+     "E": 62.183654406611026,
+     "O": 70,
+     "oe": 1.1256977523752285
+    },
+    "q>ch": {
+     "E": 38.82793105006954,
+     "O": 37,
+     "oe": 0.9529222649614687
+    },
+    "q>sh": {
+     "E": 39.57905936467878,
+     "O": 38,
+     "oe": 0.9601036661804054
+    }
+   },
+   "readable": 99.47293192781848,
+   "recovered": 0.9948889008446764,
+   "shared": 0,
+   "split": 0.15581203627370158,
+   "split_full": 0.15581203627370158,
+   "stuck": 41,
+   "t448": {
+    "CV": 0.41056963316447137,
+    "MF": 0.6973163837783756,
+    "R": 0.06318313757696654,
+    "Rlast": 0.5518712509410919,
+    "drift": [
+     0.3191466132526021,
+     0.004975124378109453
+    ],
+    "edge": 0.0908708973470246,
+    "halves": 0.23225311673118113,
+    "near": 0.37474770127831336,
+    "oneedit": 0.9861932938856016,
+    "reset": 0.10628590153071714,
+    "types": 3256.0,
+    "wordmi": 0.0643292132073646
+   },
+   "tok_R": 80.82622361921868,
+   "tried": 210,
+   "typ_R": 54.18803418803419,
+   "words": 11194
+  },
+  "t535|A|721": {
+   "codes_changed": 119,
+   "edges_changed": 0,
+   "excess": 0.06355901219084026,
+   "fallback": 109,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9870202470171026,
+    "echo_z": -0.5054427096518954,
+    "mi_z": -0.40287883674671343,
+    "n": 7885,
+    "open": 0.9542089388538525,
+    "peak": -0.0361306208624812,
+    "word": 0.6369426751592356,
+    "word_n": 22
+   },
+   "gates": {
+    "edge": 0.1263935714083022,
+    "h1c": 3.901642468649693,
+    "h1g": 3.881925300285269,
+    "h2c": 2.204618707323962,
+    "h2g": 2.300597317443282,
+    "single": 0.69038737446198,
+    "tokens": 11194
+   },
+   "habit": 5454,
+   "junction_share": 0.6243249643624663,
+   "layout_sha256": "26ce84a6519dcfbaf9becff1f0a86264e142d7365d3d961e637039b42381ac32",
+   "lines": 1657,
+   "lines_sha256": "84ab9343de81285cfe219f0713ccf6fc31d1fb37bc925ae0ae2fd3c89b7524ef",
+   "mi": {
+    "all": {
+     "mi": 0.10632073331180324,
+     "z": -0.7773682589167812
+    },
+    "l1": {
+     "mi": 0.5010851252217448,
+     "z": -1.1987309544416602
+    }
+   },
+   "misses": [
+    "R",
+    "near",
+    "halves"
+   ],
+   "near": 0.3519021739130437,
+   "obeys_join": 0.04760406836531404,
+   "pairs": {
+    "d>q": {
+     "E": 25.1763038922734,
+     "O": 21,
+     "oe": 0.8341176723103066
+    },
+    "gal>gal": {
+     "E": 28.863047246727902,
+     "O": 37,
+     "oe": 1.2819159281317587
+    },
+    "o>q": {
+     "E": 67.85252544436493,
+     "O": 63,
+     "oe": 0.9284842323467575
+    },
+    "q>ch": {
+     "E": 38.47601344632747,
+     "O": 36,
+     "oe": 0.9356478692944264
+    },
+    "q>sh": {
+     "E": 40.118015776304155,
+     "O": 45,
+     "oe": 1.1216905704139886
+    }
+   },
+   "readable": 99.51759871359657,
+   "recovered": 0.9930444087747459,
+   "shared": 0,
+   "split": 0.16874480465502908,
+   "split_full": 0.16874480465502908,
+   "stuck": 46,
+   "t448": {
+    "CV": 0.4092482492203745,
+    "MF": 0.706009256943868,
+    "R": 0.06252831033762787,
+    "Rlast": 0.6103855380089838,
+    "drift": [
+     0.15984439183026322,
+     0.004975124378109453
+    ],
+    "edge": 0.09236402529120856,
+    "halves": 0.24209634793229431,
+    "near": 0.3519021739130437,
+    "oneedit": 0.9918781725888325,
+    "reset": 0.053913059798850166,
+    "types": 3211.0,
+    "wordmi": 0.06798882562626903
+   },
+   "tok_R": 82.63913824057451,
+   "tried": 210,
+   "typ_R": 54.34027777777778,
+   "words": 11194
+  },
+  "t535|A|722": {
+   "codes_changed": 130,
+   "edges_changed": 0,
+   "excess": 0.049729582398005956,
+   "fallback": 116,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 1.0044756508577095,
+    "echo_z": 0.17999021554910913,
+    "mi_z": -0.08522890238232496,
+    "n": 7854,
+    "open": 1.0393733039782909,
+    "peak": -0.010878096086974987,
+    "word": 0.7940854326396495,
+    "word_n": 29
+   },
+   "gates": {
+    "edge": 0.13750784831135107,
+    "h1c": 3.9064519520000522,
+    "h1g": 3.8883917835785473,
+    "h2c": 2.2284322257355895,
+    "h2g": 2.3290482941621162,
+    "single": 0.6940256839754327,
+    "tokens": 11194
+   },
+   "habit": 5405,
+   "junction_share": 0.48848178548108034,
+   "layout_sha256": "176db5a676402b58289e46266f6dbd07e7d50395c36b5c111bfe6cc2763a8f1b",
+   "lines": 1651,
+   "lines_sha256": "f14e5081451c0f187690fa49738d6faabf56dde1a0aa8e82ab64294b5f6fd42b",
+   "mi": {
+    "all": {
+     "mi": 0.10858041188819129,
+     "z": -1.0002582781932994
+    },
+    "l1": {
+     "mi": 0.5261838841100297,
+     "z": -1.200294964165678
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.4135742187500002,
+   "obeys_join": 0.049879492821963745,
+   "pairs": {
+    "d>q": {
+     "E": 22.181155788415847,
+     "O": 20,
+     "oe": 0.9016662698183221
+    },
+    "gal>gal": {
+     "E": 22.950530555118128,
+     "O": 27,
+     "oe": 1.1764433913698267
+    },
+    "o>q": {
+     "E": 67.90738867888899,
+     "O": 66,
+     "oe": 0.9719119124443382
+    },
+    "q>ch": {
+     "E": 38.911168148020934,
+     "O": 37,
+     "oe": 0.950883814622303
+    },
+    "q>sh": {
+     "E": 42.525953898542774,
+     "O": 38,
+     "oe": 0.8935719605645844
+    }
+   },
+   "readable": 99.44613185635161,
+   "recovered": 0.994255650399957,
+   "shared": 0,
+   "split": 0.14963797264682221,
+   "split_full": 0.14963797264682221,
+   "stuck": 45,
+   "t448": {
+    "CV": 0.41954594017689195,
+    "MF": 0.7012916006132756,
+    "R": 0.06909213070381079,
+    "Rlast": 0.596499548692803,
+    "drift": [
+     0.23135155165467133,
+     0.004975124378109453
+    ],
+    "edge": 0.09966831033946737,
+    "halves": 0.2355020248493647,
+    "near": 0.4135742187500002,
+    "oneedit": 0.9920239282153539,
+    "reset": -0.027424570489626186,
+    "types": 3299.0,
+    "wordmi": 0.06803967219115617
+   },
+   "tok_R": 81.38699245418613,
+   "tried": 210,
+   "typ_R": 54.93513818386915,
+   "words": 11194
+  },
+  "t535|A|723": {
+   "codes_changed": 131,
+   "edges_changed": 0,
+   "excess": 0.053195284801824005,
+   "fallback": 114,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9801536064550818,
+    "echo_z": -0.786045812427696,
+    "mi_z": 1.2306185987299942,
+    "n": 7874,
+    "open": 0.9683388679053968,
+    "peak": -0.0097898109879615,
+    "word": 0.6086735987826528,
+    "word_n": 24
+   },
+   "gates": {
+    "edge": 0.12138027406015972,
+    "h1c": 3.899509165048907,
+    "h1g": 3.8920701860788416,
+    "h2c": 2.259506004624756,
+    "h2g": 2.345877515525724,
+    "single": 0.6940071803369235,
+    "tokens": 11194
+   },
+   "habit": 5396,
+   "junction_share": 0.5225245507030741,
+   "layout_sha256": "70878717d96969386192f54f3a74d8711242adc3662c597ec002a3c27fe7c42c",
+   "lines": 1653,
+   "lines_sha256": "e87cfe393df3b15dc5427a3491df0269c934c8fac64a75953466357d0175dede",
+   "mi": {
+    "all": {
+     "mi": 0.12332388860374993,
+     "z": 1.984389247358951
+    },
+    "l1": {
+     "mi": 0.5669742045167213,
+     "z": 0.3709550348161411
+    }
+   },
+   "misses": [
+    "near",
+    "halves"
+   ],
+   "near": 0.3183431952662721,
+   "obeys_join": 0.04779373231317472,
+   "pairs": {
+    "d>q": {
+     "E": 24.047195610315583,
+     "O": 25,
+     "oe": 1.0396222663600612
+    },
+    "gal>gal": {
+     "E": 24.033213904072884,
+     "O": 28,
+     "oe": 1.1650543332140388
+    },
+    "o>q": {
+     "E": 80.57510911185989,
+     "O": 69,
+     "oe": 0.8563438605365024
+    },
+    "q>ch": {
+     "E": 41.64998602883352,
+     "O": 45,
+     "oe": 1.0804325352917845
+    },
+    "q>sh": {
+     "E": 40.894908766211735,
+     "O": 40,
+     "oe": 0.9781168660547024
+    }
+   },
+   "readable": 99.49079864212972,
+   "recovered": 0.9939175368715685,
+   "shared": 0,
+   "split": 0.1408674890569041,
+   "split_full": 0.1408674890569041,
+   "stuck": 45,
+   "t448": {
+    "CV": 0.41112992793165104,
+    "MF": 0.7014336717074425,
+    "R": 0.06616172207151935,
+    "Rlast": 0.5499118869644946,
+    "drift": [
+     0.35432485427484317,
+     0.004975124378109453
+    ],
+    "edge": 0.09396025961255372,
+    "halves": 0.2396366848069485,
+    "near": 0.3183431952662721,
+    "oneedit": 0.993993993993994,
+    "reset": 0.12155163894926926,
+    "types": 3306.0,
+    "wordmi": 0.05471673651154285
+   },
+   "tok_R": 77.45353326748676,
+   "tried": 210,
+   "typ_R": 52.64329437952142,
+   "words": 11194
+  },
+  "t535|A|724": {
+   "codes_changed": 122,
+   "edges_changed": 0,
+   "excess": 0.06281244398378316,
+   "fallback": 120,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9995892099137341,
+    "echo_z": -0.016984105519779556,
+    "mi_z": -0.8223024563605223,
+    "n": 7862,
+    "open": 1.0191216642151713,
+    "peak": -0.008269945110731203,
+    "word": 0.6012024048096193,
+    "word_n": 21
+   },
+   "gates": {
+    "edge": 0.12883265432087088,
+    "h1c": 3.907623082938745,
+    "h1g": 3.896178194486992,
+    "h2c": 2.242426638313125,
+    "h2g": 2.3341292328852314,
+    "single": 0.6924586487244183,
+    "tokens": 11194
+   },
+   "habit": 5395,
+   "junction_share": 0.6169916035502251,
+   "layout_sha256": "2fa58abef8435aca81e4fde4e848ffda9a9f0df9dfd0a4f0295651a9abed07ed",
+   "lines": 1652,
+   "lines_sha256": "8d5f29be44e1ae6817a44f4029bbeebe39fa414a7c5c329402c93e27404c9ac2",
+   "mi": {
+    "all": {
+     "mi": 0.11167085443820408,
+     "z": -0.45077095304716797
+    },
+    "l1": {
+     "mi": 0.5427969375281684,
+     "z": -0.4434539423795162
+    }
+   },
+   "misses": [
+    "near"
+   ],
+   "near": 0.3151927437641726,
+   "obeys_join": 0.04422552923915322,
+   "pairs": {
+    "d>q": {
+     "E": 22.29102971259451,
+     "O": 26,
+     "oe": 1.1663884681518282
+    },
+    "gal>gal": {
+     "E": 24.178293898172743,
+     "O": 20,
+     "oe": 0.8271882244557994
+    },
+    "o>q": {
+     "E": 68.07742950708358,
+     "O": 71,
+     "oe": 1.0429300946595277
+    },
+    "q>ch": {
+     "E": 42.51651998442851,
+     "O": 51,
+     "oe": 1.1995337346207668
+    },
+    "q>sh": {
+     "E": 40.502583460118785,
+     "O": 44,
+     "oe": 1.086350455726484
+    }
+   },
+   "readable": 99.47293192781848,
+   "recovered": 0.9925385066353994,
+   "shared": 0,
+   "split": 0.16680161943319838,
+   "split_full": 0.16680161943319838,
+   "stuck": 46,
+   "t448": {
+    "CV": 0.4276801588048937,
+    "MF": 0.7065776995118723,
+    "R": 0.06642428195077325,
+    "Rlast": 0.5684229725662124,
+    "drift": [
+     0.33411799251253477,
+     0.004975124378109453
+    ],
+    "edge": 0.09613315327747918,
+    "halves": 0.23522792888427052,
+    "near": 0.3151927437641726,
+    "oneedit": 0.9869608826479438,
+    "reset": -0.007942102397613233,
+    "types": 3236.0,
+    "wordmi": 0.06731619997158607
+   },
+   "tok_R": 80.619667714414,
+   "tried": 210,
+   "typ_R": 54.419263456090654,
+   "words": 11194
+  },
+  "t535|B|720": {
+   "codes_changed": 104,
+   "edges_changed": 0,
+   "excess": 0.07852049693726648,
+   "fallback": 92,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 1.000753255138276,
+    "echo_z": 0.041712543760881425,
+    "mi_z": -0.28249230163782807,
+    "n": 15984,
+    "open": 1.024135339659903,
+    "peak": -0.0021218221733254605,
+    "word": 0.7188448906240317,
+    "word_n": 58
+   },
+   "gates": {
+    "edge": 0.2501010412309348,
+    "h1c": 3.917178374573513,
+    "h1g": 3.905647167126343,
+    "h2c": 2.2818198174187807,
+    "h2g": 2.3783765900668192,
+    "single": 0.6581954630735118,
+    "tokens": 22996
+   },
+   "habit": 10771,
+   "junction_share": 0.7712880481038508,
+   "layout_sha256": "a8d9e9cefe6214899dc3e97325e230b84c93c9e54714abf471146df6fbaf91f9",
+   "lines": 2589,
+   "lines_sha256": "548e00cbb7ee1f1264b7ab948dfd9a2f08a68f4db9c219acba4506932ba4b2b6",
+   "mi": {
+    "all": {
+     "mi": 0.06750462492519896,
+     "z": -0.9488435081592119
+    },
+    "l1": {
+     "mi": 0.3175497556648166,
+     "z": -1.731492434958331
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.2532800199925027,
+   "obeys_join": 0.047532709364433774,
+   "pairs": {
+    "d>q": {
+     "E": 39.26162666364659,
+     "O": 45,
+     "oe": 1.1461572997347746
+    },
+    "gal>gal": {
+     "E": 42.66136450016489,
+     "O": 39,
+     "oe": 0.9141761042324199
+    },
+    "o>q": {
+     "E": 105.6508775741415,
+     "O": 92,
+     "oe": 0.8707925775196531
+    },
+    "q>ch": {
+     "E": 75.22272819856794,
+     "O": 67,
+     "oe": 0.8906882481467286
+    },
+    "q>sh": {
+     "E": 61.76687759926508,
+     "O": 68,
+     "oe": 1.1009136715826005
+    }
+   },
+   "readable": 99.43033571055835,
+   "recovered": 0.9953925495431818,
+   "shared": 0,
+   "split": 0.23477584866545737,
+   "split_full": 0.23477584866545737,
+   "stuck": 36,
+   "t448": {
+    "CV": 0.41802309857330566,
+    "MF": 0.680293868794828,
+    "R": 0.13781492330769035,
+    "Rlast": 0.5630208561283663,
+    "drift": [
+     0.2955441619629624,
+     0.004975124378109453
+    ],
+    "edge": 0.19792095997744114,
+    "halves": 0.2746322374659928,
+    "near": 0.2532800199925027,
+    "oneedit": 0.9845559845559846,
+    "reset": 0.029559548493721617,
+    "types": 3198.0,
+    "wordmi": 0.09272150611216193
+   },
+   "tok_R": 78.55674611852176,
+   "tried": 168,
+   "typ_R": 46.28384204173133,
+   "words": 22996
+  },
+  "t535|B|721": {
+   "codes_changed": 103,
+   "edges_changed": 0,
+   "excess": 0.07136164343826823,
+   "fallback": 81,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9895030338134625,
+    "echo_z": -0.559427997943393,
+    "mi_z": 0.5360725329304298,
+    "n": 16008,
+    "open": 1.0079407881278708,
+    "peak": -0.0013003072536659221,
+    "word": 0.7141002337055311,
+    "word_n": 55
+   },
+   "gates": {
+    "edge": 0.23873460697656668,
+    "h1c": 3.9166328735678384,
+    "h1g": 3.898408417492701,
+    "h2c": 2.2447296946928486,
+    "h2g": 2.3411700430350524,
+    "single": 0.6621052631578948,
+    "tokens": 22996
+   },
+   "habit": 10897,
+   "junction_share": 0.7009683436028059,
+   "layout_sha256": "2ae1be7208eab04fce25de515f0f47decd86102c56bbfa18a18f4c4a3b4f3fa8",
+   "lines": 2609,
+   "lines_sha256": "491ff0ec8aa84a42b786a47d15e24d313bef7064bd415834006afe0257065f1c",
+   "mi": {
+    "all": {
+     "mi": 0.08163264137888927,
+     "z": 0.8287219252405403
+    },
+    "l1": {
+     "mi": 0.3346292693141397,
+     "z": -1.859479595770781
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.26462839286808415,
+   "obeys_join": 0.046304017265904746,
+   "pairs": {
+    "d>q": {
+     "E": 30.737280335389805,
+     "O": 37,
+     "oe": 1.203749960838257
+    },
+    "gal>gal": {
+     "E": 43.96523730750202,
+     "O": 39,
+     "oe": 0.88706447157844
+    },
+    "o>q": {
+     "E": 111.60268687077573,
+     "O": 111,
+     "oe": 0.9945997100278278
+    },
+    "q>ch": {
+     "E": 73.20783513481888,
+     "O": 62,
+     "oe": 0.8469038851623104
+    },
+    "q>sh": {
+     "E": 57.343732557505504,
+     "O": 57,
+     "oe": 0.9940057519422755
+    }
+   },
+   "readable": 99.4172899634719,
+   "recovered": 0.9941846758349705,
+   "shared": 0,
+   "split": 0.25834658187599363,
+   "split_full": 0.25834658187599363,
+   "stuck": 40,
+   "t448": {
+    "CV": 0.407384697800357,
+    "MF": 0.6941256858125519,
+    "R": 0.1310403207724779,
+    "Rlast": 0.6013168099557336,
+    "drift": [
+     0.1478302097084057,
+     0.004975124378109453
+    ],
+    "edge": 0.191285864216119,
+    "halves": 0.2867956759434094,
+    "near": 0.26462839286808415,
+    "oneedit": 0.9829145728643216,
+    "reset": 0.07381382227697428,
+    "types": 3180.0,
+    "wordmi": 0.09705720858983576
+   },
+   "tok_R": 81.4495669670195,
+   "tried": 168,
+   "typ_R": 47.783687943262414,
+   "words": 22996
+  },
+  "t535|B|722": {
+   "codes_changed": 107,
+   "edges_changed": 0,
+   "excess": 0.06736680315086285,
+   "fallback": 92,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9952068273390353,
+    "echo_z": -0.27192409407075807,
+    "mi_z": 0.28494354603251654,
+    "n": 16035,
+    "open": 0.9892213870372996,
+    "peak": -0.018168476700108238,
+    "word": 0.6502743344848608,
+    "word_n": 48
+   },
+   "gates": {
+    "edge": 0.23610548316360314,
+    "h1c": 3.915703524743181,
+    "h1g": 3.898041348720978,
+    "h2c": 2.2557960839003517,
+    "h2g": 2.3526596043076116,
+    "single": 0.6604130808950086,
+    "tokens": 22996
+   },
+   "habit": 10764,
+   "junction_share": 0.6617279835956449,
+   "layout_sha256": "a6d3cce022f72c56f8a4cd478ae4a7a0fc3f7c590f8def6748ccd01d964ff285",
+   "lines": 2626,
+   "lines_sha256": "011b7879961a07462e844142bac4ee171bfe23416c7c30868b91dd9c098eacbc",
+   "mi": {
+    "all": {
+     "mi": 0.07877793905101611,
+     "z": 0.06864225812139503
+    },
+    "l1": {
+     "mi": 0.3106329529009512,
+     "z": -1.7241345585309653
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.2831523111896945,
+   "obeys_join": 0.04874815905743741,
+   "pairs": {
+    "d>q": {
+     "E": 42.49181917555992,
+     "O": 40,
+     "oe": 0.9413576725142156
+    },
+    "gal>gal": {
+     "E": 33.43259582623721,
+     "O": 36,
+     "oe": 1.0767934439523221
+    },
+    "o>q": {
+     "E": 124.46027705561123,
+     "O": 126,
+     "oe": 1.0123711997178086
+    },
+    "q>ch": {
+     "E": 68.25759701430174,
+     "O": 65,
+     "oe": 0.952274953165738
+    },
+    "q>sh": {
+     "E": 64.70344406892416,
+     "O": 72,
+     "oe": 1.1127692047320281
+    }
+   },
+   "readable": 99.42163854583406,
+   "recovered": 0.9943815799837223,
+   "shared": 0,
+   "split": 0.2436799583007558,
+   "split_full": 0.2436799583007558,
+   "stuck": 39,
+   "t448": {
+    "CV": 0.41993820423416844,
+    "MF": 0.6838420410523569,
+    "R": 0.1295430253113503,
+    "Rlast": 0.5842931960697751,
+    "drift": [
+     0.2715598777900094,
+     0.004975124378109453
+    ],
+    "edge": 0.18719633500403485,
+    "halves": 0.27645861140437544,
+    "near": 0.2831523111896945,
+    "oneedit": 0.9868020304568528,
+    "reset": 0.03486537313738509,
+    "types": 3177.0,
+    "wordmi": 0.09417375642279949
+   },
+   "tok_R": 79.3640379652714,
+   "tried": 168,
+   "typ_R": 48.1230448383733,
+   "words": 22996
+  },
+  "t535|B|723": {
+   "codes_changed": 111,
+   "edges_changed": 0,
+   "excess": 0.07825356686620255,
+   "fallback": 91,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9994924452426502,
+    "echo_z": -0.026031334554553354,
+    "mi_z": 0.9051162589017342,
+    "n": 15949,
+    "open": 1.028701834459756,
+    "peak": 0.021241265232926243,
+    "word": 0.7223727165381677,
+    "word_n": 52
+   },
+   "gates": {
+    "edge": 0.24403874533375394,
+    "h1c": 3.90978395900404,
+    "h1g": 3.902921470675879,
+    "h2c": 2.2856059946624026,
+    "h2g": 2.3720078825435245,
+    "single": 0.658046479119343,
+    "tokens": 22996
+   },
+   "habit": 10894,
+   "junction_share": 0.7686660579035646,
+   "layout_sha256": "df4eceb153fa2382460c288ad02648e9ebbcc51bdb345f77479ce7c6a2560013",
+   "lines": 2623,
+   "lines_sha256": "a81201b5eaa73f860cb2fecc4c6f9bd9a062ebd850809e508e7948a1fd406a97",
+   "mi": {
+    "all": {
+     "mi": 0.07840964772756831,
+     "z": 1.0720540909785212
+    },
+    "l1": {
+     "mi": 0.3190010244470953,
+     "z": -0.8131144332055467
+    }
+   },
+   "misses": [
+    "types"
+   ],
+   "near": 0.2956097560975608,
+   "obeys_join": 0.04491238403769695,
+   "pairs": {
+    "d>q": {
+     "E": 38.179829475895204,
+     "O": 40,
+     "oe": 1.0476736158618507
+    },
+    "gal>gal": {
+     "E": 37.28038673171374,
+     "O": 34,
+     "oe": 0.9120077064832813
+    },
+    "o>q": {
+     "E": 111.20451562302082,
+     "O": 103,
+     "oe": 0.9262213806961416
+    },
+    "q>ch": {
+     "E": 74.30924525536187,
+     "O": 66,
+     "oe": 0.8881801957911515
+    },
+    "q>sh": {
+     "E": 71.64881221531866,
+     "O": 73,
+     "oe": 1.0188584812909496
+    }
+   },
+   "readable": 99.45207862236911,
+   "recovered": 0.9953025770219913,
+   "shared": 0,
+   "split": 0.24561869357408392,
+   "split_full": 0.24561869357408392,
+   "stuck": 35,
+   "t448": {
+    "CV": 0.4104336400456504,
+    "MF": 0.6900238407286209,
+    "R": 0.13650231810808885,
+    "Rlast": 0.5407250325923793,
+    "drift": [
+     0.21676096093345812,
+     0.004975124378109453
+    ],
+    "edge": 0.19371713068788282,
+    "halves": 0.2884502903970121,
+    "near": 0.2956097560975608,
+    "oneedit": 0.9864603481624759,
+    "reset": 0.043873340123622914,
+    "types": 3217.0,
+    "wordmi": 0.08084458820861969
+   },
+   "tok_R": 75.31263664188894,
+   "tried": 168,
+   "typ_R": 45.02996122664787,
+   "words": 22996
+  },
+  "t535|B|724": {
+   "codes_changed": 99,
+   "edges_changed": 0,
+   "excess": 0.07699179237574727,
+   "fallback": 93,
+   "fell": 0,
+   "forced": 0,
+   "four": {
+    "echo": 0.9719642522580099,
+    "echo_z": -1.555546286791637,
+    "mi_z": -0.2313192697862727,
+    "n": 15976,
+    "open": 1.0054923296775193,
+    "peak": -0.03706992449420232,
+    "word": 0.6395870736086176,
+    "word_n": 57
+   },
+   "gates": {
+    "edge": 0.2405741485426838,
+    "h1c": 3.913186818564723,
+    "h1g": 3.9003352169461287,
+    "h2c": 2.2551325162489033,
+    "h2g": 2.34663809905886,
+    "single": 0.6626440922190202,
+    "tokens": 22996
+   },
+   "habit": 10770,
+   "junction_share": 0.7562719490803866,
+   "layout_sha256": "4b7f4d98f1ed790e8b4e02404efed541a33fa2a112dfa3fd08cfa93563ab43cd",
+   "lines": 2590,
+   "lines_sha256": "fc357c398a1f128075736d33a49b3be56060ac0f54297477e002f5b2f5073bec",
+   "mi": {
+    "all": {
+     "mi": 0.08055209253317959,
+     "z": 0.0559264453689249
+    },
+    "l1": {
+     "mi": 0.3204384577780106,
+     "z": -1.7642275379945738
+    }
+   },
+   "misses": [
+    "wordmi",
+    "types"
+   ],
+   "near": 0.3482719331560955,
+   "obeys_join": 0.04596687248848378,
+   "pairs": {
+    "d>q": {
+     "E": 36.5331068814583,
+     "O": 43,
+     "oe": 1.1770145949953095
+    },
+    "gal>gal": {
+     "E": 42.34363932301694,
+     "O": 33,
+     "oe": 0.7793378303707124
+    },
+    "o>q": {
+     "E": 112.096645755057,
+     "O": 110,
+     "oe": 0.9812960883803928
+    },
+    "q>ch": {
+     "E": 71.39573047141202,
+     "O": 66,
+     "oe": 0.9244250260374806
+    },
+    "q>sh": {
+     "E": 61.037378013358264,
+     "O": 59,
+     "oe": 0.9666208136772786
+    }
+   },
+   "readable": 99.4433814576448,
+   "recovered": 0.9941379671307443,
+   "shared": 0,
+   "split": 0.26311497689589564,
+   "split_full": 0.26311497689589564,
+   "stuck": 36,
+   "t448": {
+    "CV": 0.41974854061636,
+    "MF": 0.7007526678645205,
+    "R": 0.13062238465815348,
+    "Rlast": 0.5768938068993463,
+    "drift": [
+     0.2598027302732946,
+     0.004975124378109453
+    ],
+    "edge": 0.1891973856922044,
+    "halves": 0.27954097675324024,
+    "near": 0.3482719331560955,
+    "oneedit": 0.9899799599198397,
+    "reset": 0.03621433684394096,
+    "types": 3073.0,
+    "wordmi": 0.10400683625969923
+   },
+   "tok_R": 80.10320097953472,
+   "tried": 168,
+   "typ_R": 47.386632671644506,
+   "words": 22996
+  }
+ },
+ "verdict": "supported",
+ "voynich": {
+  "A": {
+   "four": {
+    "echo": 1.0688880352630274,
+    "echo_z": 2.603883698863493,
+    "mi_z": 15.287694184240749,
+    "n": 5142,
+    "open": 0.4804263784108396,
+    "peak": 0.03125158046401744,
+    "word": 0.9390599515642761,
+    "word_n": 95
+   },
+   "gates": {
+    "edge": 0.13839893616923085,
+    "h1c": 3.8338837890497164,
+    "h1g": 3.857442512923003,
+    "h2c": 2.1430353422120083,
+    "h2g": 2.3238785506143826,
+    "single": 0.6876172607879925,
+    "tokens": 11194
+   },
+   "junction_share": 0.2669094969161388,
+   "mi": {
+    "all": {
+     "mi": 0.27305903496499223,
+     "z": 17.019688567632745
+    },
+    "l1": {
+     "mi": 0.42112972934971993,
+     "z": 0.8591117974777912
+    }
+   },
+   "near": 0.24909707173417783,
+   "pairs": {
+    "d>q": {
+     "E": 28.695979861937264,
+     "O": 41,
+     "oe": 1.4287715630293898
+    },
+    "gal>gal": {
+     "E": 49.37714914291695,
+     "O": 15,
+     "oe": 0.30378424555423567
+    },
+    "o>q": {
+     "E": 39.14660487710171,
+     "O": 79,
+     "oe": 2.0180549564391472
+    },
+    "q>ch": {
+     "E": 12.222243416123813,
+     "O": 32,
+     "oe": 2.618177278140689
+    },
+    "q>sh": {
+     "E": 13.624565762930452,
+     "O": 22,
+     "oe": 1.6147303615251596
+    }
+   },
+   "split": 0.3324238290131878,
+   "t448": {
+    "CV": 0.39014043765119377,
+    "MF": 0.7751262347739727,
+    "R": 0.08446725983068339,
+    "Rlast": 0.4909597797989336,
+    "drift": [
+     0.26747560999328995,
+     0.004975124378109453
+    ],
+    "edge": 0.1186888516347845,
+    "halves": 0.18945267626447396,
+    "near": 0.24909707173417783,
+    "oneedit": 0.9989047097480832,
+    "reset": 0.004943066178282847,
+    "types": 2966.0,
+    "wordmi": 0.060026772285273824
+   },
+   "tok_R": 80.80817294536168,
+   "typ_R": 50.36691127418279
+  },
+  "B": {
+   "four": {
+    "echo": 1.1057798167357478,
+    "echo_z": 6.330372323415215,
+    "mi_z": 11.628649475100598,
+    "n": 14842,
+    "open": 0.7711537646709885,
+    "peak": 0.05890335874835029,
+    "word": 0.8850599063154674,
+    "word_n": 188
+   },
+   "gates": {
+    "edge": 0.24951463221467907,
+    "h1c": 3.870364060738036,
+    "h1g": 3.8377985013175007,
+    "h2c": 1.9960669586554065,
+    "h2g": 2.0895196960069424,
+    "single": 0.6787891528274123,
+    "tokens": 22996
+   },
+   "junction_share": 0.1819931424855526,
+   "mi": {
+    "all": {
+     "mi": 0.1861817668247501,
+     "z": 15.53850664198729
+    },
+    "l1": {
+     "mi": 0.22609717569816137,
+     "z": 0.38143270560444464
+    }
+   },
+   "near": 0.293712521522294,
+   "pairs": {
+    "d>q": {
+     "E": 48.20190690143856,
+     "O": 84,
+     "oe": 1.7426696452437043
+    },
+    "gal>gal": {
+     "E": 150.10740346790882,
+     "O": 83,
+     "oe": 0.5529374173589273
+    },
+    "o>q": {
+     "E": 31.48146919987512,
+     "O": 56,
+     "oe": 1.7788242233695413
+    },
+    "q>ch": {
+     "E": 9.280387582432697,
+     "O": 32,
+     "oe": 3.448131849641105
+    },
+    "q>sh": {
+     "E": 11.045217837074981,
+     "O": 33,
+     "oe": 2.987718348951924
+    }
+   },
+   "split": 0.4118922266955714,
+   "t448": {
+    "CV": 0.3541482890945738,
+    "MF": 0.8135866467386323,
+    "R": 0.13769470731126773,
+    "Rlast": 0.6148364689316379,
+    "drift": [
+     0.25457056711759585,
+     0.004975124378109453
+    ],
+    "edge": 0.22515945612678373,
+    "halves": 0.25885378112066715,
+    "near": 0.293712521522294,
+    "oneedit": 0.9972260748959778,
+    "reset": 0.01359824275292117,
+    "types": 2307.0,
+    "wordmi": 0.08167558598277039
+   },
+   "tok_R": 84.95175438596492,
+   "typ_R": 49.64028776978417
+  }
+ }
+}
