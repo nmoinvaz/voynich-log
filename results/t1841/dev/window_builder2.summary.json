@@ -1,0 +1,34 @@
+{
+ "old-clean": {
+  "best_joint_accuracy": 0.884695,
+  "best_joint_split": 0.936415,
+  "highest_accuracy": 0.887227,
+  "at_80": 3,
+  "restarts": 8,
+  "seconds_per_restart": 37.7
+ },
+ "new-clean": {
+  "best_joint_accuracy": 0.921178,
+  "best_joint_split": 0.956976,
+  "highest_accuracy": 0.921178,
+  "at_80": 2,
+  "restarts": 8,
+  "seconds_per_restart": 183.6
+ },
+ "old-noisy": {
+  "best_joint_accuracy": 0.163739,
+  "best_joint_split": 0.684098,
+  "highest_accuracy": 0.163739,
+  "at_80": 0,
+  "restarts": 8,
+  "seconds_per_restart": 120.4
+ },
+ "new-noisy": {
+  "best_joint_accuracy": 0.259101,
+  "best_joint_split": 0.782743,
+  "highest_accuracy": 0.259101,
+  "at_80": 0,
+  "restarts": 8,
+  "seconds_per_restart": 399.4
+ }
+}

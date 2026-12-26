@@ -3,7 +3,9 @@ Plan: results/t1841/plan.md.
 
 Usage (from the repo root):
   t1841_space.py rebuild SRC OUT [NAME...]   rebuild window problems from SRC (each NAME.txt and NAME.lines.json) into
-                                             OUT, with the new splits and their priors; schedule and seed kept
+                                             OUT, with the new splits and their priors; schedule and seed kept. Two
+                                             neighbors whose joined form is a written word become one token, so OUT's
+                                             NAME.lines.json lists them as one word.
   t1841_space.py priors PROBLEM              the priors a rebuild of PROBLEM would use
 Nothing printed holds cipher or manuscript text."""
 import csv, json, math, shutil, sys
@@ -25,14 +27,15 @@ def rates(path=COUNTS):
 
 def priors(words, q, r=None):
     """Per written word: join, the chance it is two words run together; half, that it is the prefix (or the suffix)
-    of a two-unit word split at its unit boundary; one, that it is a whole word."""
+    of a two-unit word split at its unit boundary; one, that it is a whole word. Per space: space, the chance it
+    was put inside a word."""
     r = r or rates()
     per = 1 - r["p_space"] + r["p_inner"]  # written words per true word
     long = [len(w) for w in words if len(w) > 1]
     edge = sum(1 / (n - 1) for n in long) / len(long)  # a split falls on the unit boundary
     join = r["p_space"] / per
     half = r["p_inner"] * q * edge / per
-    return dict(join=join, half=half, one=1 - join - 2 * half, q=q, **r)
+    return dict(join=join, half=half, one=1 - join - 2 * half, space=r["p_inner"] / per, q=q, **r)
 
 
 def one_word(g):
@@ -42,7 +45,7 @@ def one_word(g):
 
 
 def splits(g, standalone, pr):
-    """Every split of the glyph word g with its log prior. Two words only where both occur as written words."""
+    """Every split of the glyph word g with its log prior. Two words only where both halves occur as written words."""
     whole = "".join(g)
     kind = lambda o: math.log(pr["q"] if len(o) == 2 else 1 - pr["q"])
     out = [(o, math.log(pr["one"]) + kind(o)) for o in one_word(g)]
@@ -56,16 +59,44 @@ def splits(g, standalone, pr):
     return out
 
 
-def problem(words, pr):
-    """Types, units and per-split priors over words (each a list of glyphs), in the layout of t1801_run.problem."""
-    standalone = {"".join(w) for w in words}
+def pair_splits(x, y, pr):
+    """Two neighbor words whose joined form is a written word elsewhere: two words at the space, or one word."""
+    kind = lambda o: math.log(pr["q"] if len(o) == 2 else 1 - pr["q"])
+    keep = math.log(1 - pr["space"]) + 2 * math.log(pr["one"])
+    out = [(lo + ro, keep + kind(lo) + kind(ro)) for lo in one_word(x) for ro in one_word(y)]
+    out += [(o, math.log(pr["space"]) + math.log(pr["one"]) + kind(o)) for o in one_word(x + y)]
+    return out
+
+
+def tokens(lines, written):
+    """Per line, its tokens: ("word", glyphs), or ("pair", glyphs, glyphs) for two neighbors whose joined form is in
+    written, taken from the left so that no word is in two pairs."""
+    out = []
+    for ln in lines:
+        row, i = [], 0
+        while i < len(ln):
+            if i + 1 < len(ln) and "".join(ln[i]) + "".join(ln[i + 1]) in written:
+                row.append(("pair", tuple(ln[i]), tuple(ln[i + 1])))
+                i += 2
+            else:
+                row.append(("word", tuple(ln[i])))
+                i += 1
+        out.append(row)
+    return out
+
+
+def glyphs(token):
+    return list(token[1]) + (list(token[2]) if token[0] == "pair" else [])
+
+
+def problem(toks, standalone, pr):
+    """Types, units and per-split priors over tokens, in the layout of t1801_run.problem."""
     ids, length, types, lps, tid = {}, {}, [], [], {}
-    for w in words:
-        key = tuple(w)
+    for key in toks:
         if key in tid:
             continue
         tid[key] = len(types)
-        opts = splits(list(w), standalone, pr)
+        opts = splits(list(key[1]), standalone, pr) if key[0] == "word" else pair_splits(list(key[1]), list(key[2]), pr)
         for o, _ in opts:
             for role, s, n in o:
                 ids.setdefault((role, s), len(ids))
@@ -73,7 +104,7 @@ def problem(words, pr):
         types.append([[ids[(role, s)] for role, s, _ in o] for o, _ in opts])
         lps.append([lp for _, lp in opts])
     units = [(ROLE[r], length[(r, s)]) for r, s in ids]
-    return dict(units=units, types=types, words=[tid[tuple(w)] for w in words], lps=lps)
+    return dict(units=units, types=types, words=[tid[k] for k in toks], lps=lps)
 
 
 def text(head, prob, tail):
@@ -104,14 +135,20 @@ def rebuild(src, out, name, pr_rates=None):
     words = [w for ln in lines for w in ln]
     assert len(words) == nwords, f"{name}: lines and problem differ in words"
     pr = priors(words, q, pr_rates)
-    prob = problem(words, pr)
+    written = {"".join(w) for w in words}
+    toks = tokens(lines, written)
+    prob = problem([t for row in toks for t in row], written, pr)
     out.mkdir(parents=True, exist_ok=True)
     (out / f"{name}.txt").write_text(text(head, prob, tail), encoding="utf-8")
-    for suffix in (".lines.json", ".truth.jsonl"):
+    merged = [[glyphs(t) for t in row] for row in toks]
+    assert ["".join(map("".join, a)) for a in merged] == ["".join(map("".join, b)) for b in lines]
+    (out / f"{name}.lines.json").write_text(json.dumps(merged, separators=(",", ":")) + "\n")
+    for suffix in (".truth.jsonl",):
         if (src / f"{name}{suffix}").exists():
             shutil.copyfile(src / f"{name}{suffix}", out / f"{name}{suffix}")
     n_opts = [len(c) for c in prob["types"]]
-    return dict(name=name, words=nwords, types=len(n_opts), units=len(prob["units"]), splits=sum(n_opts),
+    return dict(name=name, words=nwords, pairs=sum(t[0] == "pair" for row in toks for t in row), types=len(n_opts),
+                units=len(prob["units"]), splits=sum(n_opts),
                 most_splits=max(n_opts), join=round(pr["join"], 6), half=round(pr["half"], 6))
 
 

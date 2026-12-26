@@ -52,3 +52,17 @@ the window's schedule and restart seeds. Commands and numbers: `README.md`.
 
 The window's 40 noisy controls are not run here. The follow-on task freezes the solver and builder, writes its own
 plan, and then runs them.
+
+## Changes after the development runs
+
+Made on the development cipher alone, before any window control was run with the new solver:
+
+* **Pair tokens.** Two neighboring written words whose joined form occurs as a written word elsewhere become one token,
+  taken from the left so that no word is in two pairs. Its splits: the two words at the space (each W or P S), log prior
+  ln(1 − space) + 2 ln(one) + each word's ln(1 − q) or ln(q); or one word (W or P S), ln(space) + ln(one) + its
+  ln(1 − q) or ln(q). space = 0.0649 / per = .0660, the chance that a written space was put inside a word. The rebuilt
+  `lines.json` lists a pair as one word; the glyphs of every line are unchanged.
+* **The cut filter stays strict.** Allowing a cut when only one half occurs as a written word was tried (builder 2) and
+  dropped: it nearly tripled the splits and no noisy restart converged.
+
+The frozen builder is builder 3.
