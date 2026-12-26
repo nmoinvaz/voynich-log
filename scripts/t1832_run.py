@@ -132,10 +132,8 @@ def truth_job(cdir, od, c):
     votes, it = collections.defaultdict(collections.Counter), iter(truth)
     for w in tw:
         for u in w:
-            votes[u][next(it).translate(O.NORM)] += 1
-    ix = {}
-    for i, ch in enumerate(lm.al):
-        ix.setdefault(ch.translate(O.NORM), i)
+            votes[u][next(it)] += 1
+    ix = {ch: i for i, ch in enumerate(lm.al)}
     K = [0] * len(tid)
     for u, i in tid.items():
         K[i] = ix[votes[u].most_common(1)[0][0]]
