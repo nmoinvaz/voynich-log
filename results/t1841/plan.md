@@ -55,7 +55,11 @@ plan, and then runs them.
 
 ## Changes after the development runs
 
-Made on the development cipher alone, before any window control was run with the new solver:
+Made on development ciphers alone, before any window control was run with the new solver:
+
+* **A second development cipher.** The tune cipher proved harder than the window's controls (neither solver converged
+  on its noisy copy), so a cipher made the way T1820 made its controls was added: T1806's generator on the Latin Bible's
+  opening passage, which the training text and every control leave out, seed 1841, first 8,414 words.
 
 * **Pair tokens.** Two neighboring written words whose joined form occurs as a written word elsewhere become one token,
   taken from the left so that no word is in two pairs. Its splits: the two words at the space (each W or P S), log prior

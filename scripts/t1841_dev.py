@@ -1,8 +1,10 @@
-"""T1841 development runs: gibbs_t1818 and gibbs_t1841 on clean and noisy copies of the T580 tune cipher.
+"""T1841 development runs: gibbs_t1818 and gibbs_t1841 on clean and noisy copies of a development cipher.
 Plan: results/t1841/plan.md. The window's controls are not used.
 
-Usage (from the repo root; DL is ~/Source/voynich-log/dl):
-  t1841_dev.py DL OUT OLD_BIN NEW_BIN RESTARTS WORKERS
+Usage (from the repo root; DL is ~/Source/voynich-log/dl, REPO the voynich-research checkout):
+  t1841_dev.py DL OUT OLD_BIN NEW_BIN RESTARTS WORKERS SOURCE [REPO]
+SOURCE: tune, the T580 tune cipher; or window, a cipher made as the window makes its controls (T1806's generator)
+from the Latin Bible's opening passage, which the training text and every control leave out, with seed 1841.
 OUT gets the problems, one report per run, runs.csv and summary.json. A report already there is not solved again.
 Nothing printed holds cipher text."""
 import csv, json, subprocess, sys, time
@@ -28,9 +30,21 @@ def noise_rates():
                 p_inner=(int(row["inner_some"]) + int(row["inner_doubtful"])) / w)
 
 
-def problems(dl, out):
-    """The tune cipher's first WORDS words, clean and noisy, as window problems and as T1841 problems."""
-    lines, rec = W.stand_in(WORDS)
+def window_cipher(repo, dl, out):
+    bibles = dl / "bible"
+    T = W.N.generator(repo, bibles, dl, out / "work")
+    words, _ = W.X.bible(str(bibles), "latin")
+    end = W.X.span(words, 0)
+    assert end <= W.X.SKIP, "the development passage reaches the training text"
+    _, _, rec = W.N.make(T, "".join(words[:end]), 1841)
+    rec = W.X.cut(rec, WORDS)
+    assert sum(map(len, rec)) == WORDS, "the development cipher is too short"
+    return W.glyph_lines(rec), rec
+
+
+def problems(dl, out, source, repo):
+    """The source cipher's first WORDS words, clean and noisy, as window problems and as T1841 problems."""
+    lines, rec = W.stand_in(WORDS) if source == "tune" else window_cipher(repo, dl, out)
     truth = [[[[u[1], u[2]] for u in w] for w in ln] for ln in rec]
     train = (dl / "t1820_window/problems/latin-control-A.txt").read_text(encoding="utf-8").split("\n")[3]
     old, new = out / "problems_old", out / "problems_new"
@@ -66,9 +80,11 @@ def run(job):
 
 def main(a):
     dl, out, old_bin, new_bin = Path(a[0]), Path(a[1]), Path(a[2]).resolve(), Path(a[3]).resolve()
-    restarts, workers = int(a[4]), int(a[5])
+    restarts, workers, source = int(a[4]), int(a[5]), a[6]
+    repo = Path(a[7]) if len(a) > 7 else None
+    assert source in ("tune", "window") and (source == "tune" or repo), __doc__
     (out / "reports").mkdir(parents=True, exist_ok=True)
-    built = problems(dl, out)
+    built = problems(dl, out, source, repo)
     print(json.dumps(built.pop("rebuilt")), flush=True)
     jobs = [(kind, arm, d, r, old_bin if kind == "old" else new_bin, out)
             for (kind, arm), (d, _) in built.items() for r in range(restarts)]
