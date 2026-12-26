@@ -1,4 +1,4 @@
-"""T1821 lexicon share: T1820's scorer for the `latin` model, read from its pinned commit on runs/i1428-t1820.
+"""T1821 lexicon share: T1820's scorer for the `latin` model, read from a pinned commit on main.
 
 Usage: t1821_score.py BIBLES DL FILE...   (FILE: a solver state report with a `letters` line, or plain letters)
 """
@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-COMMIT = "36094fba"
+COMMIT = "01d60257"
 FILES = ("t1820_score.py", "t1820_text.py")
 
 

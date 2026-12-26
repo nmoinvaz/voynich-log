@@ -95,3 +95,10 @@ in the history at 83eb5ee6. No bar changes.
 
 The first solve stopped before any restart (exit 1, in `log/exits.txt`): 2,400 lines of Timm text, T1820's setting for
 its smaller parts, hold fewer than 23,000 words. The generator now writes 2,700 lines, cut to 23,000 words.
+
+## T1820 merged, before any decoy was scored
+
+The scorer is now read from main (01d60257; its two files are those of 36094fba). T1820 found that the solver's reader
+gives each word type one parse of one or two letters, so a perfect key on its Latin control reads 96.2% of units and
+scores .860 (`results/t1820/README.md`). The forecast states that ceiling beside rule (2)'s half and in the weakest
+effect, and gives the degraded-key shares against it, as information. No bar changes.
