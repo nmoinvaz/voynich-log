@@ -159,3 +159,28 @@ On held-out B medians. The bands are those above: edge coupling .169 to .281, wo
 ## Repeat
 
 The whole run is done twice. Result files and text hashes must be byte-identical.
+
+## Chosen cell (added after the fit, before any stepped text on seeds 700 to 704)
+
+**Arm `join`, j .5, 4 tables, q .50.** Eight of the twelve cells are eligible. The four `end` and `both` cells at j .5
+read under 99%. The choice is in `fit.json`, with every value of every cell.
+
+| Cell | Reader, lowest | Eligible | Misses | Edge coupling | Word-pair MI | Outside band |
+|---|---:|---|---:|---:|---:|---:|
+| `end` j .5, q .50 | 98.8% | no | 6 | .054 | .007 | 1.17 |
+| `end` j .5, q .70 | 98.9% | no | 6 | .108 | .008 | .92 |
+| `end` j 1, q .50 | 99.5% | yes | 7 | .055 | .004 | 1.21 |
+| `end` j 1, q .70 (best `end`) | 99.5% | yes | 7 | .109 | .004 | .96 |
+| `join` j .5, q .50 (**chosen**) | 99.3% | yes | 4 | .496 | .022 | 1.44 |
+| `join` j .5, q .70 | 99.3% | yes | 4 | .519 | .027 | 1.48 |
+| `join` j 1, q .50 | 99.4% | yes | 4 | 1.334 | .046 | 4.85 |
+| `join` j 1, q .70 | 99.4% | yes | 4 | 1.338 | .052 | 4.80 |
+| `both` j .5, q .50 | 98.8% | no | 8 | .554 | .002 | 1.93 |
+| `both` j .5, q .70 | 98.7% | no | 9 | .579 | .003 | 2.04 |
+| `both` j 1, q .50 (best `both`) | 99.4% | yes | 8 | 1.561 | .002 | 6.41 |
+| `both` j 1, q .70 | 99.5% | yes | 9 | 1.563 | .002 | 6.41 |
+| T535 (6 tables, q .70, no steps) | 99.3% | | 1 | .194 | .095 | 0 |
+| T1835 (4 tables, q 1.0, no steps) | 99.6% | | 1 | .203 | .112 | .12 |
+| Voynich B | | | | .225 | .082 | |
+
+The six fit texts without steps equal T1834's and T1835's committed values.
