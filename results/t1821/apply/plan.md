@@ -5,7 +5,7 @@ scored. The tune cipher and the planted controls are our own ciphers.
 
 Part B (branch `runs/i1429-t1821b`) writes `results/t1821_forecast.md` and the degraded-key runs. This part writes only
 `scripts/t1821_apply.py`, `scripts/t1821_transfer*`, `results/t1821/apply/`, `results/t1821/transfer.json`, and this
-folder (`results/t1821a/`, as the runner template asks for plan and README).
+folder (`results/t1821/apply/`, as the runner template asks for plan and README).
 
 ## Units
 

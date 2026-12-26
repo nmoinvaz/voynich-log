@@ -1,6 +1,6 @@
 #!/bin/bash
 # While the solver runs: commit and push its log every 10 minutes and post a progress comment every 30.
-# Usage: t1821b_tick.sh SOLVE_PID
+# Usage: t1821_b_tick.sh SOLVE_PID
 set -u
 cd "$(dirname "$0")/.."
 log=results/t1821/degrade/log/solve.log

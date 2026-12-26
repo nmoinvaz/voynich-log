@@ -81,4 +81,4 @@ all four, so the spread over seeds 0 to 4 is zero.
 * **P1 is close to a tautology for a seen word type**, which keeps its fit split. The unseen-word rule alone agrees with the fit
   split on .894, .919 and .985 of word types (`rule_alone_matches_fit_split` in `control.json`); that figure decides nothing.
 * **Output paths.** The task allows `results/t1821/apply/` and `transfer.json`; the runner template asks for plan and README
-  in `results/t1821a/`. Both are used.
+  in `results/t1821/apply/`. Both are used.

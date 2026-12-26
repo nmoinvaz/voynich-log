@@ -103,7 +103,7 @@ def graph(summary, keys):
     lowest = next(x for x in summary["levels"] if x["level"] == summary["lowest"]["screen"])
     G.callout(svg, xm(lowest["level"]), ym(min(lowest["shares"])), "lowest level caught", dx=30, dy=-16)
     G.legend(svg, x0 + 260, y0 + 12, [("degraded key", G.SERIES[0]), ("blind reading", G.SERIES[1])])
-    height = G.footnote(svg, ["scripts/t1821b_forecast.py", "gibbs_t1801, T1820 scorer at main 01d60257"], "",
+    height = G.footnote(svg, ["scripts/t1821_b_forecast.py", "gibbs_t1801, T1820 scorer at main 01d60257"], "",
                         [], y0 + h + 40, "https://github.com/nmoinvaz/voynich-log")
     (DEG / "shares.svg").write_text(svg.finish(height))
 

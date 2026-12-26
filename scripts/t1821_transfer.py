@@ -1,4 +1,4 @@
-"""T1821 part A: does a fitted key read text it was not fit on? Plan: results/t1821a/plan.md. Our own tune cipher only.
+"""T1821 part A: does a fitted key read text it was not fit on? Plan: results/t1821/apply/plan.md. Our own tune cipher only.
 
 Phases: control (positive and negative controls on T1801's kept round-2 blind states), fit (the 80% fit, 3 seeds of 12
 restarts), score (read the held-out 20% with the kept state, write transfer.json). Output goes under ROOT: ROOT/apply/ and

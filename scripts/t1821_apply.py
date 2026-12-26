@@ -1,4 +1,4 @@
-"""T1821 part A: read new text with a finished gibbs_t1801 run's units and key. Plan: results/t1821a/plan.md.
+"""T1821 part A: read new text with a finished gibbs_t1801 run's units and key. Plan: results/t1821/apply/plan.md.
 
 A run is its fit words, its training text and the binary's state file. The state file holds the word-type splits and the key
 by unit number, not the unit labels; the labels are rebuilt from the fit words, which t1801_run.problem numbers by first

@@ -44,14 +44,14 @@ Run from the worktree. `W` is a scratch folder outside the repo.
 
 | Command | What it does | Exit |
 |---|---|---:|
-| `scripts/t1821b_run.sh W build` | builds `gibbs_t1801` | 0 |
-| `scripts/t1821b_run.sh W controls` | P1, P2, N1, P3 | 0 |
-| `scripts/t1821b_run.sh W degrade` | degraded keys, own scorer, then T1820's | 0, 0 |
-| `scripts/t1821b_run.sh W solve` | 48 decoy restarts | 1, 1, 0 |
-| `scripts/t1821b_timm.sh W` | rerun at 2,700 lines | 0 |
-| `scripts/t1821b_run.sh W report` | decoy rows and kept states | 0 |
-| `python3.14 -B -s scripts/t1821b_forecast.py` | summary and graph | 0 |
-| `scripts/t1821b_repeat.sh W` | repeat and hash seeds | 0 |
+| `scripts/t1821_b_run.sh W build` | builds `gibbs_t1801` | 0 |
+| `scripts/t1821_b_run.sh W controls` | P1, P2, N1, P3 | 0 |
+| `scripts/t1821_b_run.sh W degrade` | degraded keys, own scorer, then T1820's | 0, 0 |
+| `scripts/t1821_b_run.sh W solve` | 48 decoy restarts | 1, 1, 0 |
+| `scripts/t1821_b_timm.sh W` | rerun at 2,700 lines | 0 |
+| `scripts/t1821_b_run.sh W report` | decoy rows and kept states | 0 |
+| `python3.14 -B -s scripts/t1821_b_forecast.py` | summary and graph | 0 |
+| `scripts/t1821_b_repeat.sh W` | repeat and hash seeds | 0 |
 
 A restart took 162 to 829 s on a loaded Mac (median 252 s), 4.3 CPU-slot hours in all.
 
