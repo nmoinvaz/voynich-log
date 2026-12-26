@@ -81,5 +81,5 @@ A machine passes when C1, C2 and C3 hold on it.
   fails. A transport failure or a sprite restart may be retried once, and is reported. A wrong value in the code is a
   bug: stop and report.
 
-No bar changes after a value is seen. `checks.py` and `shards.py` are run twice, the second time under
+No bar changes after a value is seen. `t1827_checks.py` and `t1827_shards.py` are run twice, the second time under
 `PYTHONHASHSEED` 0 to 4, and must write byte-identical files.
