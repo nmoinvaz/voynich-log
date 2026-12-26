@@ -137,3 +137,8 @@ A is reported and does not enter.
 ## Repeat
 
 The whole run is done twice. Result files and text hashes must be byte-identical.
+
+## Chosen cell
+
+**n 4, q 1.0** (A at .714). It has the fewest median misses on the fit seeds, 1 (word-pair MI), so no tie-break is used.
+The eligibility filter removes no cell. Numbers: [fit.json](fit.json).
