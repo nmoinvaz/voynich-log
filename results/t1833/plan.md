@@ -81,6 +81,9 @@ The choice is written below this line and pushed before any seed from 700 to 704
 and gallows O/E are fitted in B. The held-out seeds only redraw the scribe's chances on the same text and layout.
 A's values are not fitted.
 
+**Choice:** G = 3, order `beta3+gamma2|beta1+gamma1|alpha+beta2`. No finalist has median B misses of at most 2. This
+one has the fewest total misses over seeds 690 to 692 (13, against 16 for the next), at mean D 2.46 (`fit.md`).
+
 ## Held-out run
 
 Arms T535, (a), (b); languages B and A; seeds 700 to 704: 30 texts. Each table shows the median and range over seeds.
