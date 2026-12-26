@@ -93,8 +93,8 @@ A failed control 1 or 2 stops the run as control-failed: no arm is scored.
 |---|---|---|
 | 1 | Positive: the harness at seed 610, B and A | lines and layout byte-identical to T535's saved files, and every value T535 committed for the run (`t535.json`: recovered, t448, misses, near, split, gates, tok_R, typ_R, readable) equal |
 | 2 | Cycle code switched on with one group of all six tables and no head, seed 610, B and A | lines and layout byte-identical to T535's saved files |
-| 3 | Instrument: the T586 code here on the manuscript | observed counts of the directed pairs equal T586's (A q>ch 32, o>q 79; B q>ch 32, q>sh 33, d>q 84); E within 1% of T586's 2,000-draw means; gallows-after-gallows O/E .30 (A) and .55 (B) at two decimals |
-| 4 | Negative: T535 seed 610 text with line order shuffled within each page, 3 shuffles, B and A | mean O/E of each directed pair in [.8, 1.2]; mean absolute opening MI z (all pairs) at most 2 |
+| 3 | Instrument: the T586 code here on the manuscript | observed counts of the directed pairs equal T586's (A q>ch 32, o>q 79; B q>ch 32, q>sh 33, d>q 84); each E within 4 Monte Carlo standard errors of T586's 2,000-draw mean; gallows-after-gallows O/E .30 (A) and .55 (B) at two decimals |
+| 4 | Negative: T535 seed 610 text with line order shuffled within each page, 200 shuffles (seeds `neg 0` to `neg 199`), B and A | mean O/E of each directed pair with E of at least 2 in [.9, 1.1]; mean absolute opening MI z (all pairs) at most 2 |
 
 Controls on the arms, checked as they run:
 
