@@ -1,0 +1,83 @@
+{
+ "N1": {
+  "changed_exit": 1,
+  "clean_exit": 0,
+  "names_file": true,
+  "passed": true
+ },
+ "N2": {
+  "joint_equal": true,
+  "moved_aside": true,
+  "passed": true
+ },
+ "N3": {
+  "moved_run_reads_computed": true,
+  "passed": true,
+  "untouched_run_reads_skipped": true
+ },
+ "N4": {
+  "all_rows": 440,
+  "kinds": [
+   "control"
+  ],
+  "passed": true,
+  "selected": 80
+ },
+ "P1": {
+  "passed": true,
+  "values": [
+   {
+    "equal": true,
+    "got": "-152813.4899323373",
+    "run_id": "control-latin-one-B",
+    "value": "joint",
+    "want": "-152813.4899323373"
+   },
+   {
+    "equal": true,
+    "got": "0.2738046587658357",
+    "run_id": "control-latin-one-B",
+    "value": "share",
+    "want": "0.2738046587658357"
+   },
+   {
+    "equal": true,
+    "got": "0.032063197026022304",
+    "run_id": "control-latin-one-B",
+    "value": "accuracy",
+    "want": "0.032063197026022304"
+   },
+   {
+    "equal": true,
+    "run_id": "control-latin-one-B",
+    "value": "second run byte-identical"
+   },
+   {
+    "equal": true,
+    "got": "-152089.67706040302",
+    "run_id": "control-latin-two-B",
+    "value": "joint",
+    "want": "-152089.67706040302"
+   },
+   {
+    "equal": true,
+    "got": "0.2751664313092596",
+    "run_id": "control-latin-two-B",
+    "value": "share",
+    "want": "0.2751664313092596"
+   },
+   {
+    "equal": true,
+    "got": "0.023734629682585072",
+    "run_id": "control-latin-two-B",
+    "value": "accuracy",
+    "want": "0.023734629682585072"
+   },
+   {
+    "equal": true,
+    "run_id": "control-latin-two-B",
+    "value": "second run byte-identical"
+   }
+  ]
+ }
+}
