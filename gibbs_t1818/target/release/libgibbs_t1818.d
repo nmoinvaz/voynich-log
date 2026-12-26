@@ -1,0 +1,1 @@
+/Users/nathan/Source/voynich-log-wt/recount/t1818/gibbs_t1818/target/release/libgibbs_t1818.rlib: /Users/nathan/Source/voynich-log-wt/recount/t1818/gibbs_t1818/src/lib.rs /Users/nathan/Source/voynich-log-wt/recount/t1818/gibbs_t1818/src/two.rs
