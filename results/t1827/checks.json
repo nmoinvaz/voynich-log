@@ -1,0 +1,47 @@
+{
+ "verdict": "supported",
+ "machines": {
+  "voynich-sprite1": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true
+  },
+  "voynich-sprite2": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true
+  },
+  "voynich-sprite3": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true
+  },
+  "voynich-sprite4": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true
+  },
+  "dh370-fedora": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C4": true
+  }
+ },
+ "mac_C4": true,
+ "passing": [
+  "voynich-sprite1",
+  "voynich-sprite2",
+  "voynich-sprite3",
+  "voynich-sprite4",
+  "dh370-fedora"
+ ],
+ "mac_report_sha256": {
+  "one": "52a420f656902f5e37e95a77b898c08e1c3b2358b592d7b1088d4112b9d45d42",
+  "two": "fdd4ad15d817745bda18603c0fc7c1420cd464e72d3cd1c55ca7155321b4a001"
+ }
+}
