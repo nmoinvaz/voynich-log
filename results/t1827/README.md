@@ -51,8 +51,8 @@ CPU seconds for one restart on 18,746 words. The change is against the rate T182
 | `jobs.csv`, measured free cores | 15 | 240.16 | -31.7% | 8.05 |
 | every machine idle | 21 | 273.78 | -22.2% | 6.56 |
 
-The idle plan has more CPU hours because it uses `dh370-fedora`, the slowest rate. Only `shards_idle.csv` holds it.
-`jobs.csv` is the measured plan.
+The idle plan has more CPU hours because it uses `dh370-fedora`, the slowest rate. It has no job list of its own:
+`jobs.csv` holds the measured plan.
 
 ## How far the wall times hold
 
@@ -61,7 +61,7 @@ The idle plan has more CPU hours because it uses `dh370-fedora`, the slowest rat
 * Cost is taken as linear in words and alike for every letter model, text and decoy.
 * `dh370-fedora` was timed at load 28.04 on 12 threads. Its rate is a loaded one, and it got no shard.
 * `voynich-sprite3` had load 0.59 just after staging. It rounds to 1 busy core, which costs the machine a shard.
-* A shard runs about 8 hours. A sprite suspends processes with no open session and can restart, so each shard there
+* A shard runs 6.5 to 8 hours. A sprite suspends processes with no open session and can restart, so each shard there
   needs a hold. The runner skips finished runs, so a restart loses only the runs in flight.
 * T1821 (issue #1429) is still open. If it changes the job list, rerun `t1827_shards.py`.
 
@@ -94,7 +94,7 @@ PYTHONHASHSEED=0 python3.14 -B -s scripts/t1820_window.py run --shard N --result
 
 ## Commands
 
-All at `nice -n 10`. `<rsh>` is the sprite remote shell. `M` is the five machines.
+Solvers, builds and staging ran at `nice -n 10`. `<rsh>` is the sprite remote shell. `M` is the five machines.
 
 | Command | Exit |
 |---|---:|
