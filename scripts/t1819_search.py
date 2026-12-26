@@ -1,5 +1,6 @@
 """T1819: T1805's plants and nulls with a search that reaches higher tables (results/t1819/plan.md).
-Usage: python3.14 -B -s scripts/t1819_search.py clean|arms REPO OUT"""
+Usage: python3.14 -B -s scripts/t1819_search.py clean|arms REPO OUT
+Trials already in OUT are kept and skipped."""
 import csv
 import random
 import sys
@@ -92,18 +93,32 @@ def trial(job):
     return A.trial(job) + tuple(f"{s:.6f}" for s in TRUE_BOOK)
 
 
+def written(path, header):
+    """The rows an interrupted run left, typed as trial() returns them."""
+    if not path.exists() or not path.stat().st_size:
+        return []
+    assert path.read_bytes().endswith(b"\n")
+    with open(path, newline="", encoding="utf-8") as f:
+        head, *lines = csv.reader(f)
+    assert tuple(head) == header
+    return [(r[0], r[1], int(r[2]), r[3], int(r[4]), int(r[5]), r[6], *map(int, r[7:11]), *r[11:]) for r in lines]
+
+
 def main(mode, repo, out):
     arms = A.ARMS[:1] if mode == "clean" else A.ARMS[1:]
     jobs = [(PARAMS, name, a, s) for a in arms for name in A.BOOKS for s in A.SEEDS]
     header = ("book", "arm", "seed", "score", "nulls", "nulls_above", "p", "found_01", "found_05", "entries_right",
               "entries_present", "after_diagonals", "after_old_starts", "after_block_shifts")
-    rows = []
     out.mkdir(parents=True, exist_ok=True)
+    path = out / f"{mode}_trials.csv"
+    rows = written(path, header)
+    assert [(r[0], r[1], r[2]) for r in rows] == [(name, a["name"], s) for _, name, a, s in jobs[:len(rows)]]
     with Pool(2, initializer=A.init, initargs=(repo,)) as pool, \
-            open(out / f"{mode}_trials.csv", "w", newline="", encoding="utf-8") as f:
+            open(path, "a" if rows else "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(header)
-        for row in pool.imap(trial, jobs, chunksize=1):
+        if not rows:
+            w.writerow(header)
+        for row in pool.imap(trial, jobs[len(rows):], chunksize=1):
             rows.append(row)
             w.writerow(row)
             f.flush()
