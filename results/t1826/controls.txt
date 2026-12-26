@@ -1,0 +1,44 @@
+Planted mismatches passed (exit 1)
+T001 (done): no issue
+T002 (done) #9, #12: multiple issues
+T003 (dropped) #8: open for finished task
+T004 (running) #7: closed for active task
+T005 (open) #6: stale running label
+T900 #5: unknown task
+5 tasks, 6 issues, 0 without a leading task ID
+no issue: 1
+multiple issues: 1
+open for finished task: 1
+closed for active task: 1
+stale running label: 1
+unknown task: 1
+6 hits
+Overlapping checks passed (exit 1)
+T001 (done) #1, #2: multiple issues
+T001 (done) #2: open for finished task
+T001 (done) #2: stale running label
+T002 (superseded) #3: open for finished task
+T003 (open) #4: closed for active task
+3 tasks, 4 issues, 0 without a leading task ID
+no issue: 0
+multiple issues: 1
+open for finished task: 2
+closed for active task: 1
+stale running label: 1
+unknown task: 0
+5 hits
+Clean data passed (exit 0)
+7 tasks, 9 issues, 2 without a leading task ID
+no issue: 0
+multiple issues: 0
+open for finished task: 0
+closed for active task: 0
+stale running label: 0
+unknown task: 0
+0 hits
+Repeated number passed (exit 2)
+Cannot check issues: invalid or duplicate issue number
+Missing fields passed (exit 2)
+Cannot check issues: invalid fields on issue #1
+Request failure passed (exit 2)
+Cannot check issues: issue request failed
