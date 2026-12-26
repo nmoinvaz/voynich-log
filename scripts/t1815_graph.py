@@ -15,7 +15,7 @@ ciphers = sorted({r["cipher"] for r in rows})
 svg = g.Svg(760)
 svg.text(18, 26, f"The blind read holds on {summary['read']} of {summary['sound_ciphers']} new ciphers", 17, g.INK, weight="bold")
 svg.text(18, 48, "24 restarts per cipher, 1,000 annealing sweeps each. The result is the restart with the highest joint (square);")
-svg.text(18, 66, "a cipher is read when that restart recovers at least .80 of its letters (dashed line).")
+svg.text(18, 66, "a cipher is read when that restart recovers at least .80 of its letters (dashed line). Restarts that read share its point.")
 cols, pw, ph, gx, gy, left, top = 2, 290, 150, 70, 62, 62, 112
 for i, c in enumerate(ciphers):
     mine = [r for r in rows if r["cipher"] == c]
