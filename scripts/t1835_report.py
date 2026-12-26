@@ -74,7 +74,7 @@ def graph(d):
                "Medians of fit seeds 690-692, section B. Line and shading: Voynich B and the band the choice rule uses.")
     series = ((4, "4 tables", dg.SERIES[0]), (5, "5 tables", dg.SERIES[1]), (6, "6 tables (T535)", dg.SERIES[-1]))
     cells = [*d["cells"].values(), d["t535_from_t1834"]]
-    panels = (("edge", "edge coupling (T448 excess)", max(.25 * voy["edge"], .02), (0, .35), lambda v: f"{v:.2f}", lambda v: f"{v:.3f}"),
+    panels = (("edge", "edge coupling (T448 excess)", max(.25 * voy["edge"], .02), (0, .45), lambda v: f"{v:.2f}", lambda v: f"{v:.3f}"),
               ("types", "word types per 10,000 words", max(.25 * voy["types"], 300), (1500, 3500), lambda v: f"{v:,.0f}",
                lambda v: f"{v:,.0f}"))
     for x0, (key, label, band, (lo, hi), tick, value) in zip(LEFT, panels):
@@ -89,7 +89,7 @@ def graph(d):
         svg.text(x0 + w - 4, Y(target) - 5, f"Voynich B {value(target)}", size=11, fill=dg.INK, anchor="end")
         for i, (n, name, color) in enumerate(series):
             mine = [c for c in cells if c["n"] == n]
-            pts = [(X(c["q"]), Y(c[key])) for c in mine]
+            pts = [(X(c["q"]) - (10 if n == 6 else 0), Y(c[key])) for c in mine]  # beside the 5-table mark, not on it
             for a, b in zip(pts, pts[1:]): svg.line(*a, *b, color, 2)
             for c, (px, py) in zip(mine, pts):
                 dg.marker(svg, dg.SHAPES[i], px, py, color, f"{name}, q {c['q']:.2f}: {value(c[key])}")
@@ -105,7 +105,7 @@ def graph(d):
     (OUT / "t1835.svg").write_text(svg.finish(height))
 
 
-CALLOUT = {"edge": (24, 40), "types": (24, 40)}
+CALLOUT = {"edge": (-10, 48), "types": (-14, 36)}
 
 if __name__ == "__main__":
     fit = json.loads((OUT / "fit.json").read_text())
