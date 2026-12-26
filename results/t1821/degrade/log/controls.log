@@ -1,0 +1,41 @@
+{
+ "passed": true,
+ "rows": [
+  {
+   "control": "P2a true key reads the tune cipher",
+   "value": 0.9995057708521092,
+   "bar": ">= .999",
+   "passed": true
+  },
+  {
+   "control": "P2b tune plaintext share against a held Latin passage",
+   "value": {
+    "tune": {
+     "share": 0.9286111626182088,
+     "tokens": 5393,
+     "found": 5008,
+     "letters": 34397
+    },
+    "passage": {
+     "share": 0.9291051576453435,
+     "tokens": 5487,
+     "found": 5098,
+     "letters": 34397
+    }
+   },
+   "bar": "differ by at most .05",
+   "passed": true
+  },
+  {
+   "control": "N1 letters shuffled",
+   "value": {
+    "share": 0.1471698113207547,
+    "tokens": 5565,
+    "found": 819,
+    "letters": 34397
+   },
+   "bar": "lower than the plaintext by more than .05",
+   "passed": true
+  }
+ ]
+}
