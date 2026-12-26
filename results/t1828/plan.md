@@ -17,7 +17,7 @@ matching hash. No manuscript, shuffle or Timm run starts.
 * Machines: `voynich-sprite1` to `voynich-sprite4`.
 * Runs: the rows of `results/t1827/jobs.csv`, filtered by `shard` and, with `--only`, by `kind`.
 * Shards per machine: the `shards` column of `results/t1827/shards.csv`.
-* Named commit: `b865b1669e2a65f5b10fc02ed8c8e98def6dd0e4` (origin/main when this task started).
+* Named commit: `b865b1665d9ff5c0e5093cd1374fb97cd54e889a` (origin/main when this task started).
 * Loader: `t1820_window.py`'s own `run` function, unchanged. It reads the staged problem files, not the IVTFF files.
 
 ## Choices the rule leaves open
