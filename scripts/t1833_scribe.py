@@ -480,6 +480,8 @@ def report(res, voy, checks):
     md = ["## T1833 held-out results, seeds 700 to 704", "",
           f"Group order: `{order}` (G = {len(parse(order))}). Each cell is the median over seeds, with the range.", "",
           "| Control | Pass |", "|---|---|"] + [f"| {k} | {'yes' if v else 'NO'} |" for k, v in checks.items()]
+    if not (checks["5"] and checks["6"]): md += ["", "**Arm (b) is void** (control 5 or 6 failed). Its columns are for information only."]
+    if not checks["7"]: md += ["", "**The T535 column is void** (control 7 failed)."]
     head = "| Measure | Manuscript | T535 | Arm (a) | Arm (b) |"
     for L in "BA":
         runs = {a: [x for s in SEEDS if "undecodable" not in (x := res[f"{a}|{L}|{s}"])] for a in ARMS}
@@ -501,7 +503,7 @@ def report(res, voy, checks):
         for k in [f"{a}>{b}" for a, b in PAIRS] + ["gal>gal"]:
             v = voy[L]["pairs"][k]
             md.append(f"| {'Gallows after gallows' if k == 'gal>gal' else 'Opening ' + k} O/E (O) | {v['oe']:.2f} ({v['O']}) | "
-                      + " | ".join(f"{span([x['pairs'][k]['oe'] for x in runs[a]], '{:.2f}')} ({span([x['pairs'][k]['O'] for x in runs[a]], '{:g}')})"
+                      + " | ".join(f"{span([x['pairs'][k]['oe'] for x in runs[a]], '{:.2f}')} ; O {span([x['pairs'][k]['O'] for x in runs[a]], '{:g}')}"
                                    for a in ARMS) + " |")
         for k, label in (("all", "all pairs"), ("l1", "line 1 to line 2")):
             for q, f in (("mi", "{:.3f}"), ("z", "{:.1f}")):
