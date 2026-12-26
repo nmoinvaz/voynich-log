@@ -47,6 +47,6 @@ Per restart (letters, split match, joint) is in `rows.jsonl`, CPU seconds in `cp
 | `scripts/t1812_run.sh score` | 0 |
 | `scripts/t1812_run.sh summary` | 0 |
 | `python3.14 -B -s scripts/t1812_graph.py` | 0 |
-| `scripts/t1812_repeat.sh` (`repeat.txt`) | REPEAT_EXIT |
+| `scripts/t1812_repeat.sh` (`repeat.txt`) | 0, 81 comparisons identical |
 
 Build first with `CARGO_BUILD_JOBS=2 nice -n 10 cargo build --release` in `gibbs_t1812/`. `scripts/t1812_backup.sh` only commits partial results during a run. The solver ran on an Apple M5 shared with other jobs, two processes at nice 10.
