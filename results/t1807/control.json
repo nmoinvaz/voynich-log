@@ -1,0 +1,31 @@
+{
+ "passed": true,
+ "checks": {
+  "P0": {
+   "largest_rel": 0.0,
+   "passed": true
+  },
+  "P1": {
+   "key_same": true,
+   "choice_same": true,
+   "passed": true
+  },
+  "P1b": {
+   "acc": 0.11178300433177311,
+   "t844_acc": 0.11178300433177311,
+   "split_match": 0.6834782608695652,
+   "t844_split_match": 0.6834782608695652,
+   "objective_rel": 0.0,
+   "passed": true
+  },
+  "P2": {
+   "acc": 0.9902317062534524,
+   "bar": 0.9,
+   "passed": true
+  }
+ },
+ "true_splits_reported": {
+  "llr": 0.9905224292816234,
+  "chan": 0.9905224292816234
+ }
+}

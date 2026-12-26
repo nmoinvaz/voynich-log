@@ -1,0 +1,78 @@
+blind current 1: acc 0.106 split 0.690 objective -248,733.07 cpu 2699s wall 3946s job 3957s
+blind llr 0: acc 0.852 split 0.912 objective -160,560.27 cpu 2814s wall 4106s job 4117s
+blind llr 1: acc 0.852 split 0.911 objective -160,766.28 cpu 2821s wall 4115s job 4126s
+blind current 2: acc 0.102 split 0.710 objective -246,765.71 cpu 2866s wall 4168s job 4179s
+blind llr 2: acc 0.876 split 0.927 objective -156,276.32 cpu 3126s wall 5750s job 5767s
+blind chan 0: acc 0.851 split 0.912 objective -151,976.30 cpu 3049s wall 5691s job 5706s
+blind chan 1: acc 0.854 split 0.911 objective -152,401.38 cpu 3047s wall 5690s job 5705s
+blind chan 2: acc 0.875 split 0.927 objective -146,934.27 cpu 3220s wall 6127s job 6140s
+score exit 0
+current 0: acc 0.112 null mean 0.047 q99 0.094 max 0.129
+current 1: acc 0.106 null mean 0.048 q99 0.098 max 0.118
+current 2: acc 0.102 null mean 0.049 q99 0.098 max 0.114
+llr 0: acc 0.852 null mean 0.051 q99 0.108 max 0.129
+llr 1: acc 0.852 null mean 0.053 q99 0.109 max 0.143
+llr 2: acc 0.876 null mean 0.053 q99 0.109 max 0.130
+chan 0: acc 0.851 null mean 0.051 q99 0.101 max 0.116
+chan 1: acc 0.854 null mean 0.053 q99 0.105 max 0.139
+chan 2: acc 0.875 null mean 0.052 q99 0.105 max 0.119
+negative control passed: True
+null exit 0
+# T1807 forecast: blind solves of the tune cipher under the length-fair objectives
+
+Development cipher T580 B seed 900 only; T844's frozen search; `solver_obj`. Plan and controls: `results/t1807/plan.md`, `results/t1807/README.md`.
+
+## Every solve
+
+Accuracy: letters right over all true letters; a letter counts only where its word's split is the true one. Gap: found objective less the truth-pinned state's under the same option, in nats; positive means the found state ranks higher.
+
+| objective | seed | letter accuracy | split match | objective | truth-pinned objective | gap | truth-pinned accuracy | permuted-key mean |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| current | 0 | 0.112 | 0.683 | -248,047 | -249,428 | +1,381 | 0.806 | 0.047 |
+| current | 1 | 0.106 | 0.690 | -248,733 | -248,794 | +61 | 0.820 | 0.048 |
+| current | 2 | 0.102 | 0.710 | -246,766 | -244,358 | -2,407 | 0.841 | 0.049 |
+| llr | 0 | 0.852 | 0.912 | -160,560 | -170,544 | +9,984 | 0.806 | 0.051 |
+| llr | 1 | 0.852 | 0.911 | -160,766 | -169,655 | +8,889 | 0.820 | 0.053 |
+| llr | 2 | 0.876 | 0.927 | -156,276 | -165,411 | +9,135 | 0.841 | 0.053 |
+| chan | 0 | 0.851 | 0.912 | -151,976 | -162,592 | +10,616 | 0.806 | 0.051 |
+| chan | 1 | 0.854 | 0.911 | -152,401 | -162,026 | +9,625 | 0.820 | 0.053 |
+| chan | 2 | 0.875 | 0.927 | -146,934 | -156,871 | +9,937 | 0.841 | 0.052 |
+
+## Gate dry run
+
+The decode task's gate is a median found state at 0.30 of letters or more. Seeds 0, 1 and 2.
+
+| objective | accuracies | median | gate | solves at .30 or more |
+|---|---|---:|---|---:|
+| current | 0.112, 0.106, 0.102 | 0.106 | fails | 0 of 3 |
+| llr | 0.852, 0.852, 0.876 | 0.852 | passes | 3 of 3 |
+| chan | 0.851, 0.854, 0.875 | 0.854 | passes | 3 of 3 |
+
+Forecast: the gate passes under llr and chan on this cipher.
+
+## Strongest competitor
+
+`current` at the same search: 0.112, 0.106, 0.102, median 0.106, range 0.010. It prefers its found state to the truth-pinned one in 2 of 3 seeds.
+
+## Weakest effect
+
+A gain is a median less `current`'s median. Three seeds separate it when the objective's lowest seed is above `current`'s highest (1 in 20 by ranks if there is no difference). The smallest such gain, with the spreads seen, is (max - median) of `current` plus (median - min) of the objective.
+
+| objective | median gain over current | smallest separable gain | separated | gap positive (found above truth-pinned) |
+|---|---:|---:|---|---:|
+| llr | +0.747 | 0.006 | yes | 3 of 3 |
+| chan | +0.748 | 0.009 | yes | 3 of 3 |
+
+## True splits, seed 0
+
+The same search with every word's split fixed to the cipher's own, so only the key is searched.
+
+| objective | letter accuracy |
+|---|---:|
+| current | 0.990 |
+| llr | 0.991 |
+| chan | 0.991 |
+
+![Letter accuracy per solve](t1807/t1807.svg)
+
+report exit 0

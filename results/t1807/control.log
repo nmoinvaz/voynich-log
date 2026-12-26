@@ -1,0 +1,42 @@
+inputs PYTHONHASHSEED=0 exit 0
+inputs PYTHONHASHSEED=1 exit 0
+inputs PYTHONHASHSEED=2 exit 0
+inputs PYTHONHASHSEED=3 exit 0
+inputs PYTHONHASHSEED=4 exit 0
+distinct input sets: 1
+blind current 0: acc 0.112 split 0.683 objective -248,047.31 cpu 2756s wall 4133s job 4145s
+true current 0: acc 0.990 split 1.000 objective -229,819.85 cpu 4277s wall 6209s job 6215s
+true llr 0: acc 0.991 split 1.000 objective -139,059.32 cpu 4408s wall 6415s job 6420s
+true chan 0: acc 0.991 split 1.000 objective -135,995.37 cpu 4547s wall 6632s job 6638s
+{
+ "passed": true,
+ "checks": {
+  "P0": {
+   "largest_rel": 0.0,
+   "passed": true
+  },
+  "P1": {
+   "key_same": true,
+   "choice_same": true,
+   "passed": true
+  },
+  "P1b": {
+   "acc": 0.11178300433177311,
+   "t844_acc": 0.11178300433177311,
+   "split_match": 0.6834782608695652,
+   "t844_split_match": 0.6834782608695652,
+   "objective_rel": 0.0,
+   "passed": true
+  },
+  "P2": {
+   "acc": 0.9902317062534524,
+   "bar": 0.9,
+   "passed": true
+  }
+ },
+ "true_splits_reported": {
+  "llr": 0.9905224292816234,
+  "chan": 0.9905224292816234
+ }
+}
+control exit 0

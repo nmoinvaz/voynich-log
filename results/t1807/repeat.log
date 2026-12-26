@@ -1,0 +1,56 @@
+blind current 0: acc 0.112 split 0.683 objective -248,047.31 cpu 2824s wall 5642s job 5660s
+true current 0: acc 0.990 split 1.000 objective -229,819.85 cpu 4649s wall 10218s job 10225s
+true llr 0: acc 0.991 split 1.000 objective -139,059.32 cpu 4780s wall 10439s job 10446s
+true chan 0: acc 0.991 split 1.000 objective -135,995.37 cpu 4956s wall 10804s job 10811s
+{
+ "passed": true,
+ "checks": {
+  "P0": {
+   "largest_rel": 0.0,
+   "passed": true
+  },
+  "P1": {
+   "key_same": true,
+   "choice_same": true,
+   "passed": true
+  },
+  "P1b": {
+   "acc": 0.11178300433177311,
+   "t844_acc": 0.11178300433177311,
+   "split_match": 0.6834782608695652,
+   "t844_split_match": 0.6834782608695652,
+   "objective_rel": 0.0,
+   "passed": true
+  },
+  "P2": {
+   "acc": 0.9902317062534524,
+   "bar": 0.9,
+   "passed": true
+  }
+ },
+ "true_splits_reported": {
+  "llr": 0.9905224292816234,
+  "chan": 0.9905224292816234
+ }
+}
+control exit 0
+blind current 1: acc 0.106 split 0.690 objective -248,733.07 cpu 2786s wall 3923s job 3938s
+blind llr 0: acc 0.852 split 0.912 objective -160,560.27 cpu 2890s wall 4080s job 4093s
+blind llr 1: acc 0.852 split 0.911 objective -160,766.28 cpu 2890s wall 4081s job 4095s
+blind current 2: acc 0.102 split 0.710 objective -246,765.71 cpu 2939s wall 4140s job 4153s
+blind llr 2: acc 0.876 split 0.927 objective -156,276.32 cpu 3044s wall 3308s job 3317s
+blind chan 0: acc 0.851 split 0.912 objective -151,976.30 cpu 2975s wall 3188s job 3197s
+blind chan 1: acc 0.854 split 0.911 objective -152,401.38 cpu 2978s wall 3191s job 3200s
+blind chan 2: acc 0.875 split 0.927 objective -146,934.27 cpu 3138s wall 3343s job 3351s
+score exit 0
+current 0: acc 0.112 null mean 0.047 q99 0.094 max 0.129
+current 1: acc 0.106 null mean 0.048 q99 0.098 max 0.118
+current 2: acc 0.102 null mean 0.049 q99 0.098 max 0.114
+llr 0: acc 0.852 null mean 0.051 q99 0.108 max 0.129
+llr 1: acc 0.852 null mean 0.053 q99 0.109 max 0.143
+llr 2: acc 0.876 null mean 0.053 q99 0.109 max 0.130
+chan 0: acc 0.851 null mean 0.051 q99 0.101 max 0.116
+chan 1: acc 0.854 null mean 0.053 q99 0.105 max 0.139
+chan 2: acc 0.875 null mean 0.052 q99 0.105 max 0.119
+negative control passed: True
+null exit 0
