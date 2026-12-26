@@ -73,8 +73,9 @@ all four, so the spread over seeds 0 to 4 is zero.
 
 * **The held-out bar is the plan's own.** The issue sets no bar for part A; the plan borrowed rule (3)'s .8 ratio. The reading
   above holds under any bar up to a ratio of 1.0.
-* **"At least 12 restarts each"** was read as per seed (36 in all). Read as 12 in all (4 per seed, as round 2), seeds 1 to 3
-  each have a best state of the same quality, so the verdict does not depend on it (per-seed ratios 1.0003 to 1.0021).
+* **"At least 12 restarts each"** was read as per seed (36 in all). A run with 12 restarts in all was not made. The three
+  seeds' best states, each from 12 restarts, have held-out/fit ratios of 1.0003, 1.0011 and 1.0021, and their joints
+  differ by 20 nats (-129,014.7 to -128,994.9).
 * **A script bug, fixed before the committed run.** The first `score` run overwrote a held-out field named `tokens_seen`
   (a share) with a count; the field is now `share_seen`. No value that decides anything changed.
 * **P1 is close to a tautology for a seen word type**, which keeps its fit split. The unseen-word rule alone agrees with the fit
