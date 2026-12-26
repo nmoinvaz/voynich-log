@@ -1,0 +1,49 @@
+{
+ "passed": true,
+ "rows": [
+  {
+   "control": "P1 replay",
+   "value": {
+    "state_identical": true,
+    "acc": 0.9077535831613222,
+    "split": 0.9567826086956521
+   },
+   "bar": {
+    "state_identical": true,
+    "acc": 0.9077535831613222,
+    "split": 0.9567826086956521
+   },
+   "passed": true
+  },
+  {
+   "control": "P2 domain model",
+   "value": {
+    "domain_literal_o3.json": "b4953ce3d285b4fb4ff91f76fe5311636291923ab9bc4a44e5741fb5be7d1339",
+    "domain_literal_o3.lp": "16d0c0fcfe0fd094224c2464e72238a4a6667310f6b831884ed11d5a4a7dee36"
+   },
+   "bar": {
+    "domain_literal_o3.json": "b4953ce3d285b4fb4ff91f76fe5311636291923ab9bc4a44e5741fb5be7d1339",
+    "domain_literal_o3.lp": "16d0c0fcfe0fd094224c2464e72238a4a6667310f6b831884ed11d5a4a7dee36"
+   },
+   "passed": true
+  },
+  {
+   "control": "P3 truth on noisy",
+   "value": {
+    "acc": 1.0,
+    "split": 1.0
+   },
+   "bar": 1.0,
+   "passed": true
+  },
+  {
+   "control": "N1 permuted key",
+   "value": {
+    "acc": 0.07410529988080355,
+    "split": 0.9567826086956521
+   },
+   "bar": "acc < .15",
+   "passed": true
+  }
+ ]
+}
