@@ -1,5 +1,5 @@
 #!/bin/sh
-# Stages the T1820 window on one fleet machine: t1827_stage.sh STEP MACHINE. Plan: results/t1827/plan.md.
+# Stages the T1820 window on fleet machines: t1827_stage.sh STEP MACHINE... Plan: results/t1827/plan.md.
 #   copy   the 480 problem files, their hashes, both solvers' source and the timing script, to ~/t1827
 #   build  gibbs_t1801 and gibbs_t1818
 #   hash   checks every problem file
@@ -10,8 +10,8 @@
 set -eu
 W=$(cd "$(dirname "$0")/.." && pwd)
 DL=$HOME/Source/voynich-log/dl
-step=$1 m=$2
-case $m in *sprite*) rsh=$SPRITE_RSH ;; *) rsh=ssh ;; esac
+step=$1
+shift
 push() { rsync -az -e "$rsh" "$@"; }
 on() { hc exec --on "$m" --timeout 600 -- bash -c "set -e; export PATH=\"\$HOME/.cargo/bin:/.sprite/bin:\$PATH\"; $1"; }
 
@@ -41,6 +41,9 @@ check() {
         cat ../hash.txt'
 }
 
+for m; do
+case $m in *sprite*) rsh=$SPRITE_RSH ;; *) rsh=ssh ;; esac
+echo "$step $m: start $(date +%T)"
 case $step in
 copy) copy ;;
 build) build ;;
@@ -58,3 +61,5 @@ pull)
         "$m:t1827/" "$DL/t1827_stage/machines/$m/" ;;
 *) echo "unknown step $step" >&2; exit 2 ;;
 esac
+echo "$step $m: done $(date +%T)"
+done
