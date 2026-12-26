@@ -1,0 +1,46 @@
+{
+ "P1": {
+  "passed": true,
+  "keys": {
+   "one": {
+    "joints": [
+     -152813.4899323373,
+     -153585.7992557549
+    ],
+    "best": "-152813.4899323373",
+    "dry_csv": "-152813.4899323373",
+    "equal": true
+   },
+   "two": {
+    "joints": [
+     -152089.67706040302,
+     -153030.91589644068
+    ],
+    "best": "-152089.67706040302",
+    "dry_csv": "-152089.67706040302",
+    "equal": true
+   }
+  }
+ },
+ "N1": {
+  "passed": true,
+  "file": "coptic-asis-A-shuffle.lines.json",
+  "exit": 1,
+  "named": true
+ },
+ "N2": {
+  "passed": true,
+  "keys": {
+   "one": {
+    "restart0": "-152813.4899323373",
+    "restart1": "-153585.7992557549",
+    "unequal": true
+   },
+   "two": {
+    "restart0": "-152089.67706040302",
+    "restart1": "-153030.91589644068",
+    "unequal": true
+   }
+  }
+ }
+}
