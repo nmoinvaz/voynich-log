@@ -58,12 +58,24 @@ Scored as T535 scores them (`E.write` then `E.score`):
 
 Run first, in this order. A failure of 1 or 2 is control-failed: nothing is fitted or scored.
 
-1. **Positive.** B seed 610 at n 6, f .08 reproduces T535's committed values. `results/t535/B_seed610` lines and layout
-   byte for byte. Every field of `t535.json` `full|B|610` equal. The Voynich B values equal `t535.json`'s.
+1. **Positive** (amended, see below). B seed 610 at n 6, f .08. `results/t535/B_seed610` lines and layout byte for
+   byte. Every field of `t535.json` `full|B|610` equal, and the Voynich B values equal, when computed under the old
+   page-distance sum that T535 used (`js` over set order, before commit 7977b73d).
 2. **Negative.** The same text read with a wrong key: within each quire and role, spellings dealt at random over the
    codes (seed 1834). The reader must recover under 50% of the letters.
-3. **Set order.** The same text generated under `PYTHONHASHSEED` 1 to 4. Byte-identical means no value depends on set
-   order. If it differs, every cell is reported with the spread over hash seeds 0 to 4.
+3. **Set order** (tightened, see below). The same text generated and scored with current code under `PYTHONHASHSEED`
+   1 to 4. If the text, its values and the Voynich B values all equal those under 0, no value depends on set order.
+   Otherwise every cell is reported with the spread over hash seeds 0 to 4.
+
+### Amendment, before any fit or held-out text
+
+Control 1 first asked for T535's committed values under current code. It failed (commit d4b56558): drift rho was
+.062269 against .062235 on the text, .254571 against .254535 on Voynich B. Commit 7977b73d, later than T535, sums page
+distances in a fixed order. The coordinator approved control 1 as worded above. Everything else is scored with current
+code: T535's baseline and every grid cell alike.
+
+Control 3 is also tightened, by this task's own choice: it compared text bytes only, which cannot show that a value
+depends on set order.
 
 ## Choice rule (fit seeds, B only)
 
