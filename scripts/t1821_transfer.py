@@ -115,7 +115,7 @@ def read_score(run, part):
     units, readings, seen = run.read(words)
     s = T.score(run, units, tw, truth)
     out = dict(words=len(words), acc_all=s["acc_all"], acc_fit=s["acc_fit"], split_all=s["split_all"], fit_words=s["fit_words"],
-               blank_words=sum(all(c == "" for _, c in r) for r in readings), tokens_seen=sum(seen) / len(seen))
+               blank_words=sum(all(c == "" for _, c in r) for r in readings), share_seen=sum(seen) / len(seen))
     at, parts = 0, {True: ([], [], []), False: ([], [], [])}
     for w, u, y, was in zip(words, tw, units, seen):
         p = parts[was]
