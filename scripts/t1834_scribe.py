@@ -1,5 +1,5 @@
 """T1834: T535's scribe over tables on the desk n and run-together rate f. Plan: results/t1834/plan.md.
-Usage: PYTHONHASHSEED=0 python3 -P -s -B t1834_scribe.py REPO BIBLES WORK DL OUTDIR SLOTDL control|oldjs|hashseeds|fit|heldout"""
+Usage: PYTHONHASHSEED=0 python3 -P -s -B t1834_scribe.py REPO BIBLES WORK DL OUTDIR SLOTDL control|hashseeds|fit|heldout"""
 import collections, hashlib, json, math, multiprocessing, os, random, shutil, statistics, subprocess, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -130,43 +130,43 @@ def js_over_set(a, b):
     return d / 2
 
 
-def oldjs():
-    """Why the positive control failed. A diagnosis only: it does not stand in for the control."""
+def old_sum():
+    """B seed 610 against T535 under the page-distance sum T535 used. Run in its own fork: it patches drift."""
     SC.drift.__globals__["js"] = js_over_set
     E.VOY["B"]["t448"] = R.measure(U.V["B"])["t448"]
-    with multiprocessing.get_context("fork").Pool(1, maxtasksperchild=1) as pool:
-        x = pool.apply(score_text, ((*T535, "B", 610),))[1]
-    same, fields, voy = against_t535(x)
-    out = {"files": same, "fields": fields, "voynich_B": voy, "all_equal": all(same.values()) and all(fields.values()) and all(voy.values())}
-    dump("control_oldjs.json", out)
-    print(json.dumps(out, indent=1))
+    _, x = score_text((*T535, "B", 610))
+    return against_t535(x)
 
 
 def control():
     n, f = T535
     job = (n, f, "B", 610)
     with multiprocessing.get_context("fork").Pool(1, maxtasksperchild=1) as pool:
+        same, fields, voy = pool.apply(old_sum)
         x = pool.apply(score_text, (job,))[1]
         wrong = pool.apply(wrong_key, (job,))
-    same, fields, voy = against_t535(x)
+    old = json.loads((RES / "t535/t535.json").read_text())
+    want = old["runs"]["full|B|610"]
+    got = json.loads(json.dumps(x))
+    moved = {f"text {k}": [want["t448"][k], got["t448"][k]] for k in want["t448"] if want["t448"][k] != got["t448"][k]}
+    moved |= {k: [want[k], got[k]] for k in want if k != "t448" and want[k] != got[k]}
     out = {"files": same, "fields": fields, "voynich_B": voy, "positive": all(same.values()) and all(fields.values()) and all(voy.values()),
-           "split_is_full_section": x["split"] == x["split_full"], "wrong_key_reader": wrong, "negative": wrong < .5, "text": x}
+           "moved_under_current_code": moved, "split_is_full_section": x["split"] == x["split_full"],
+           "wrong_key_reader": wrong, "negative": wrong < .5, "text": x}
     dump("control.json", out)
     print(json.dumps({k: v for k, v in out.items() if k != "text"}, indent=1))
     sys.exit(0 if out["positive"] and out["negative"] else 1)
 
 
 def hashtext():
-    """One text's hashes under the caller's PYTHONHASHSEED."""
-    n, f, L, seed = *T535, "B", 610
-    put(n, f)
-    _, x = E.write(("full", L, seed))
-    p = E.path(("full", L, seed))
-    print(json.dumps({"lines_sha256": sha(f"{p}.lines.jsonl"), "layout_sha256": sha(f"{p}.layout.json"), "recovered": x["recovered"]}))
+    """One text written and scored under the caller's PYTHONHASHSEED."""
+    with multiprocessing.get_context("fork").Pool(1, maxtasksperchild=1) as pool:
+        x = pool.apply(score_text, ((*T535, "B", 610),))[1]
+    print(json.dumps({"text": x, "voynich_B": voynich("B")}))
 
 
 def hashseeds():
-    want = json.loads((OUT / "control.json").read_text())["text"]
+    want = {"text": json.loads((OUT / "control.json").read_text())["text"], "voynich_B": json.loads(json.dumps(voynich("B")))}
     res = {}
     for k in "1234":
         work = WORK / f"hash{k}"
@@ -174,7 +174,7 @@ def hashseeds():
         r = subprocess.run([sys.executable, "-P", "-s", "-B", __file__, *args], env=os.environ | {"PYTHONHASHSEED": k},
                            capture_output=True, text=True, check=True)
         got = json.loads(r.stdout.splitlines()[-1])
-        res[k] = all(got[x] == want[x] for x in got)
+        res[k] = got == want
         print("PYTHONHASHSEED", k, "identical" if res[k] else "DIFFERS", flush=True)
     dump("hashseeds.json", res)
 
@@ -241,4 +241,4 @@ if __name__ == "__main__":
     if stage != "hashtext": assert os.environ.get("PYTHONHASHSEED") == "0"
     assert not sys.flags.ignore_environment
     setup()
-    {"control": control, "oldjs": oldjs, "hashtext": hashtext, "hashseeds": hashseeds, "fit": fit, "heldout": heldout}[stage]()
+    {"control": control, "hashtext": hashtext, "hashseeds": hashseeds, "fit": fit, "heldout": heldout}[stage]()
