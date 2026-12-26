@@ -9,6 +9,7 @@ sys.path.insert(0, str(HERE))
 sys.modules["numpy"] = types.ModuleType("numpy")  # t586 only counts with it, and the counting is redone here
 import t549_glance_habits as G4  # noqa: E402
 import t586_openings as T586  # noqa: E402
+import t177_183 as D177  # noqa: E402
 del sys.modules["numpy"]
 
 S = G4.S
@@ -251,6 +252,15 @@ def pool(): return multiprocessing.get_context("fork").Pool(2)
 
 # ---------------------------------------------------------------- controls
 
+def js_over_set(a, b):
+    """t156_161.js as it ran for T535, before 7977b73d fixed the order of its sum."""
+    na, nb = sum(a.values()), sum(b.values()); d = 0
+    for k in set(a) | set(b):
+        p, q = a[k] / na, b[k] / nb; m = (p + q) / 2
+        d += (p * math.log2(p / m) if p else 0) + (q * math.log2(q / m) if q else 0)
+    return d / 2
+
+
 def control_job(L):
     saved = RES / f"t535/{L}_seed610"
     lines, layout = Path(f"{saved}.lines.jsonl").read_text(), Path(f"{saved}.layout.json").read_text()
@@ -259,6 +269,12 @@ def control_job(L):
     new = json.loads(json.dumps(committed(T_, truth, L, ds, count)))
     old = json.loads((RES / "t535/t535.json").read_text())["runs"][f"full|{L}|610"]
     one["values"] = {k: new.get(k) == v for k, v in old.items()}
+    now, D177.js = D177.js, js_over_set
+    past = {**new, **json.loads(json.dumps(traits(T_, L)))}
+    D177.js = now
+    one["old_sum"] = {k: past.get(k) == v for k, v in old.items()}
+    one["rho"] = [new["t448"]["drift"][0], old["t448"]["drift"][0]]
+    one["only_rho"] = {**new, "t448": {**new["t448"], "drift": [one["rho"][1], new["t448"]["drift"][1]]}} == {**new, **old}
     cyc = generate(L, 610, groups=[N.TABLES], head=False)[0]
     two = {"lines": F.dump(cyc) == lines, "layout": S22.layout(cyc) == layout}
 
@@ -290,17 +306,20 @@ def control():
                                      "pass": new["O"] == int(o["O"]) and abs(new["E"] - float(o["E"])) <= max(4 * se, .005)}
         g = ms[L]["pairs"]["gal>gal"]["oe"]
         third[f"{L} gal>gal"] = {"oe": g, "oe_t586": {"A": .30, "B": .55}[L], "pass": round(g, 2) == {"A": .30, "B": .55}[L]}
-    ok = {"1": all(x["one"]["lines"] and x["one"]["layout"] and all(x["one"]["values"].values()) for x in res.values()),
+    ok = {"1": all(x["one"]["lines"] and x["one"]["layout"] and all(x["one"]["old_sum"].values()) and x["one"]["only_rho"]
+                   for x in res.values()),
           "2": all(all(x["two"].values()) for x in res.values()),
           "3": all(x["pass"] for x in third.values()),
           "4": all(.9 <= v <= 1.1 for x in res.values() for v in x["four"]["oe"].values())
                and all(x["four"]["mean_abs_z"] <= 2 for x in res.values())}
     dump_json("controls.json", {"pass": ok, "arms": res, "instrument": third, "manuscript": ms})
     md = ["## T1833 controls", "", "Plaintext: Latin Bible, `vx.bible`, the first 60,000 words (Genesis on); 56,000 letters used.", "",
-          "### 1. The harness against T535, seed 610", "", "| Lang | Lines | Layout | Committed values equal | Misses | Letters read |",
-          "|---|---|---|---:|---|---:|"]
+          "### 1. The harness against T535, seed 610", "",
+          "| Lang | Lines | Layout | Equal, current code | Equal, old sum | Drift rho now | Committed | Misses | Letters read |",
+          "|---|---|---|---:|---:|---:|---:|---|---:|"]
     md += [f"| {L} | {'identical' if x['one']['lines'] else 'DIFFER'} | {'identical' if x['one']['layout'] else 'DIFFERS'} | "
-           f"{sum(x['one']['values'].values())}/{len(x['one']['values'])} | {', '.join(x['misses'])} | {x['recovered']:.2%} |"
+           f"{sum(x['one']['values'].values())}/{len(x['one']['values'])} | {sum(x['one']['old_sum'].values())}/{len(x['one']['old_sum'])} | "
+           f"{x['one']['rho'][0]:.6f} | {x['one']['rho'][1]:.6f} | {', '.join(x['misses'])} | {x['recovered']:.2%} |"
            for L, x in sorted(res.items())]
     md += ["", "### 2. Cycle code with one group of all six tables and no head, seed 610", "", "| Lang | Lines | Layout |", "|---|---|---|"]
     md += [f"| {L} | {'identical' if x['two']['lines'] else 'DIFFER'} | {'identical' if x['two']['layout'] else 'DIFFERS'} |"
@@ -502,7 +521,8 @@ def report(res, voy, checks):
 TARGET, CHOSEN = {}, []
 
 if __name__ == "__main__":
-    assert os.environ.get("PYTHONHASHSEED") == "0" and not sys.flags.ignore_environment
+    assert os.environ.get("PYTHONHASHSEED") in ("0", "1") and not sys.flags.ignore_environment
+    assert sys.argv[7] == "run" or os.environ["PYTHONHASHSEED"] == "0"  # the old sum of control 1 needs seed 0
     setup()
     OUT = Path(sys.argv[5]); OUT.mkdir(parents=True, exist_ok=True)
     {"control": control, "fit": fit, "run": run}[sys.argv[7]]()

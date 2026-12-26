@@ -1,0 +1,289 @@
+{
+ "arms": {
+  "A": {
+   "four": {
+    "E": {
+     "d>q": 17.921960236828983,
+     "gal>gal": 34.07882249713974,
+     "o>q": 66.79397240266961,
+     "q>ch": 43.27682471617488,
+     "q>sh": 35.77590359073848
+    },
+    "mean_abs_z": 0.7183041338786155,
+    "oe": {
+     "d>q": 0.977013661932894,
+     "o>q": 1.002261096202213,
+     "q>ch": 1.0052724589967397,
+     "q>sh": 1.0091988287151668
+    }
+   },
+   "misses": [
+    "R",
+    "near",
+    "halves"
+   ],
+   "one": {
+    "layout": true,
+    "lines": true,
+    "old_sum": {
+     "codes_changed": true,
+     "edges_changed": true,
+     "fallback": true,
+     "gates": true,
+     "habit": true,
+     "misses": true,
+     "near": true,
+     "readable": true,
+     "recovered": true,
+     "shared": true,
+     "split": true,
+     "stuck": true,
+     "t448": true,
+     "tok_R": true,
+     "tried": true,
+     "typ_R": true
+    },
+    "only_rho": true,
+    "rho": [
+     0.1753470197889794,
+     0.17528696270310215
+    ],
+    "values": {
+     "codes_changed": true,
+     "edges_changed": true,
+     "fallback": true,
+     "gates": true,
+     "habit": true,
+     "misses": true,
+     "near": true,
+     "readable": true,
+     "recovered": true,
+     "shared": true,
+     "split": true,
+     "stuck": true,
+     "t448": false,
+     "tok_R": true,
+     "tried": true,
+     "typ_R": true
+    }
+   },
+   "recovered": 0.9925668449197861,
+   "two": {
+    "layout": true,
+    "lines": true
+   }
+  },
+  "B": {
+   "four": {
+    "E": {
+     "d>q": 29.608424868733454,
+     "gal>gal": 46.54052562947634,
+     "o>q": 105.94431730751234,
+     "q>ch": 76.318450734982,
+     "q>sh": 62.318821546806404
+    },
+    "mean_abs_z": 0.7831069020855554,
+    "oe": {
+     "d>q": 1.000728682169423,
+     "o>q": 0.9940599238967609,
+     "q>ch": 1.000151329919656,
+     "q>sh": 0.9972910022587702
+    }
+   },
+   "misses": [
+    "wordmi",
+    "near",
+    "drift",
+    "types"
+   ],
+   "one": {
+    "layout": true,
+    "lines": true,
+    "old_sum": {
+     "codes_changed": true,
+     "edges_changed": true,
+     "fallback": true,
+     "gates": true,
+     "habit": true,
+     "misses": true,
+     "near": true,
+     "readable": true,
+     "recovered": true,
+     "shared": true,
+     "split": true,
+     "stuck": true,
+     "t448": true,
+     "tok_R": true,
+     "tried": true,
+     "typ_R": true
+    },
+    "only_rho": true,
+    "rho": [
+     0.06226897333988105,
+     0.062235106137707254
+    ],
+    "values": {
+     "codes_changed": true,
+     "edges_changed": true,
+     "fallback": true,
+     "gates": true,
+     "habit": true,
+     "misses": true,
+     "near": true,
+     "readable": true,
+     "recovered": true,
+     "shared": true,
+     "split": true,
+     "stuck": true,
+     "t448": false,
+     "tok_R": true,
+     "tried": true,
+     "typ_R": true
+    }
+   },
+   "recovered": 0.9930278884462151,
+   "two": {
+    "layout": true,
+    "lines": true
+   }
+  }
+ },
+ "instrument": {
+  "A gal>gal": {
+   "oe": 0.30378424555423567,
+   "oe_t586": 0.3,
+   "pass": true
+  },
+  "A o>q": {
+   "E": 39.14660487710171,
+   "E_t586": 39.06,
+   "O": 79,
+   "O_t586": 79,
+   "pass": true,
+   "se": 0.1119154824828842
+  },
+  "A q>ch": {
+   "E": 12.222243416123813,
+   "E_t586": 12.28,
+   "O": 32,
+   "O_t586": 32,
+   "pass": true,
+   "se": 0.06465580720864493
+  },
+  "B d>q": {
+   "E": 48.20190690143856,
+   "E_t586": 48.33,
+   "O": 84,
+   "O_t586": 84,
+   "pass": true,
+   "se": 0.1268053175793601
+  },
+  "B gal>gal": {
+   "oe": 0.5529374173589273,
+   "oe_t586": 0.55,
+   "pass": true
+  },
+  "B q>ch": {
+   "E": 9.280387582432697,
+   "E_t586": 9.32,
+   "O": 32,
+   "O_t586": 32,
+   "pass": true,
+   "se": 0.05822505365062597
+  },
+  "B q>sh": {
+   "E": 11.045217837074981,
+   "E_t586": 10.92,
+   "O": 33,
+   "O_t586": 33,
+   "pass": true,
+   "se": 0.06313603701175875
+  }
+ },
+ "manuscript": {
+  "A": {
+   "mi": {
+    "all": {
+     "mi": 0.27305903496499223,
+     "z": 17.019688567632745
+    },
+    "l1": {
+     "mi": 0.42112972934971993,
+     "z": 0.8591117974777912
+    }
+   },
+   "pairs": {
+    "d>q": {
+     "E": 28.695979861937264,
+     "O": 41,
+     "oe": 1.4287715630293898
+    },
+    "gal>gal": {
+     "E": 49.37714914291695,
+     "O": 15,
+     "oe": 0.30378424555423567
+    },
+    "o>q": {
+     "E": 39.14660487710171,
+     "O": 79,
+     "oe": 2.0180549564391472
+    },
+    "q>ch": {
+     "E": 12.222243416123813,
+     "O": 32,
+     "oe": 2.618177278140689
+    },
+    "q>sh": {
+     "E": 13.624565762930452,
+     "O": 22,
+     "oe": 1.6147303615251596
+    }
+   }
+  },
+  "B": {
+   "mi": {
+    "all": {
+     "mi": 0.1861817668247501,
+     "z": 15.53850664198729
+    },
+    "l1": {
+     "mi": 0.22609717569816137,
+     "z": 0.38143270560444464
+    }
+   },
+   "pairs": {
+    "d>q": {
+     "E": 48.20190690143856,
+     "O": 84,
+     "oe": 1.7426696452437043
+    },
+    "gal>gal": {
+     "E": 150.10740346790882,
+     "O": 83,
+     "oe": 0.5529374173589273
+    },
+    "o>q": {
+     "E": 31.48146919987512,
+     "O": 56,
+     "oe": 1.7788242233695413
+    },
+    "q>ch": {
+     "E": 9.280387582432697,
+     "O": 32,
+     "oe": 3.448131849641105
+    },
+    "q>sh": {
+     "E": 11.045217837074981,
+     "O": 33,
+     "oe": 2.987718348951924
+    }
+   }
+  }
+ },
+ "pass": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true
+ }
+}
