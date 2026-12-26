@@ -17,8 +17,8 @@ decoded. Written before any value it judges. Steps the issue leaves open are cho
 ## Loaders
 
 * **Manuscript:** `dl/t1802_consensus/consensus.tsv`, column `consensus`, every row of the part's `language` (all
-  sections, paragraphs and labels), cut into words at every space, as `t1809_decode.voynich_lines` does. A line is a
-  locus. Words holding a glyph outside `cth ckh cph cfh ch sh a-z` are left out. T1802's check 2 failed as written
+  sections, paragraphs and labels), cut into words as `t1809_decode.voynich_lines` does: at the `all` and `end`
+  spaces, so `some` and `doubtful` spaces join their words (chosen). A line is a locus. Words holding a glyph outside `cth ckh cph cfh ch sh a-z` are left out. T1802's check 2 failed as written
   (99.049% against 99.6%); the issue names this file, so it is used as it stands.
 * **Paragraph first lines** (chosen): loci whose line in `dl/ivtff/ZL3b-n.txt` holds `<%>`.
 * **Folios** (chosen): a folio is a leaf number (`f1` covers `f1r` and `f1v`). The draw is
