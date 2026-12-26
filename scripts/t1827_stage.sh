@@ -5,6 +5,7 @@
 #   hash   checks every problem file
 #   all    copy, build, hash
 #   time   starts the two timed restarts in a terminal that outlives this shell
+#   wait   returns when the timed restarts end, or after 2 hours (read "ended")
 #   pull   copies the machine's records to dl/t1827_stage/machines/MACHINE
 # SPRITE_RSH is the remote shell rsync uses to reach a sprite.
 set -eu
@@ -53,6 +54,7 @@ time)
     seed=$(python3.14 -B -s "$W/scripts/t1827_checks.py" seed)
     hc run --bg --outlive-parent --no-notify --on "$m" --name t1827-time -- \
         bash t1827/t1827_timing.sh t1827/out t1827/problems/latin-control-B.txt t1827/bin "$seed" "100 3 100 100 50" ;;
+wait) hc wait "$m/t1827-time" --timeout 7200 --json ;;
 pull)
     on 'cd t1827
         { echo "runs_dirs $(find . -type d -name runs | wc -l)"; echo "reports $(find . -name "*.report" | sort | tr "\n" " ")"; } > after.txt'
