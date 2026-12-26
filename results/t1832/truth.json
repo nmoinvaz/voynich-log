@@ -1,0 +1,96 @@
+[
+ {
+  "cipher": "a",
+  "true_solve": {
+   "acc": 0.994700460829493,
+   "objective": -182055.8158655363,
+   "rel": 1.694538575297292e-14
+  },
+  "common_letter": {
+   "acc": 0.9986175115207373,
+   "objective": -189014.3966715886
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9894297235023042
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9814804147465438
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.980213133640553
+   }
+  ]
+ },
+ {
+  "cipher": "b",
+  "true_solve": {
+   "acc": 0.9298675115207373,
+   "objective": -198887.7317970229,
+   "rel": 1.0682306063552483e-14,
+   "acc_marked": 0.7990085232214298,
+   "marked_tokens": 11498
+  },
+  "common_letter": {
+   "acc": 0.9418778801843318,
+   "objective": -206356.47840815107
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9909562211981566,
+    "acc_marked": 0.785440946251522,
+    "marked_tokens": 11498
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9908986175115208,
+    "acc_marked": 0.785440946251522,
+    "marked_tokens": 11498
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.9780529953917051,
+    "acc_marked": 0.7804835623586711,
+    "marked_tokens": 11498
+   }
+  ]
+ },
+ {
+  "cipher": "c",
+  "true_solve": {
+   "acc": 0.9498271889400922,
+   "objective": -190736.2263898092,
+   "rel": 8.23968720788101e-15,
+   "acc_marked": 0.5068137573004543,
+   "marked_tokens": 3082
+  },
+  "common_letter": {
+   "acc": 0.9571428571428572,
+   "objective": -198051.6206000152
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9860887096774194,
+    "acc_marked": 0.4954574951330305,
+    "marked_tokens": 3082
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9870391705069125,
+    "acc_marked": 0.4944841012329656,
+    "marked_tokens": 3082
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.9849942396313364,
+    "acc_marked": 0.49513303049967555,
+    "marked_tokens": 3082
+   }
+  ]
+ }
+]
