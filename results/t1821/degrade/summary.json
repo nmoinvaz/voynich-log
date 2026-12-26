@@ -1,5 +1,55 @@
 {
  "verdict": "supported",
+ "confirmation": {
+  "part_a_commit": "e771794b",
+  "fit": {
+   "share": 0.7151149810225497,
+   "tokens": 4479,
+   "found": 3203,
+   "letters": 27415
+  },
+  "held": {
+   "share": 0.7125468164794008,
+   "tokens": 1068,
+   "found": 761,
+   "letters": 6629
+  },
+  "r": 0.9964087389982005,
+  "letters_ratio": 1.0010604721409768,
+  "levels": [
+   {
+    "level": 50,
+    "weakest": -0.10804151839963208,
+    "passes": false
+   },
+   {
+    "level": 60,
+    "weakest": -0.07014977816218598,
+    "passes": false
+   },
+   {
+    "level": 70,
+    "weakest": -0.026579142882107165,
+    "passes": false
+   },
+   {
+    "level": 80,
+    "weakest": 0.06225496384895185,
+    "passes": false
+   },
+   {
+    "level": 90,
+    "weakest": 0.23831105503387162,
+    "passes": true
+   },
+   {
+    "level": 100,
+    "weakest": 0.6406167606991263,
+    "passes": true
+   }
+  ],
+  "lowest": 90
+ },
  "best_decoy": {
   "arm": "timm",
   "seed": 2,
