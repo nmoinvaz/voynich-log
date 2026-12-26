@@ -18,7 +18,7 @@ svg = g.Svg(760)
 svg.text(18, 26, "Blind restarts that read the tune cipher, by variant", 17, g.INK, weight="bold")
 counts = ", ".join(f"{v} {summary[v]['successes']} of {summary[v]['restarts']}" for v in variants)
 svg.text(18, 48, f"Restarts reading at least half the letters: {counts}.")
-svg.text(18, 66, "Same seeds 6 to 11 for each variant; blind splits, 34,397 letters; lower CPU cost is in the table.")
+svg.text(18, 66, "Same seeds 6 to 11 for each variant; blind splits, 34,397 letters; CPU per restart within 4% of base.")
 left, top, width, height = 70, 112, 640, 300
 xmap, ymap = g.axes(svg, left, top, width, height, (-2, max(behind) * 1.05 + 1), (-.05, 1.08),
                     "joint below the best restart (thousands of nats)", "share of letters recovered",
