@@ -1,0 +1,19 @@
+prep exit 0
+inputs PYTHONHASHSEED=0 exit 0
+inputs PYTHONHASHSEED=1 exit 0
+inputs PYTHONHASHSEED=2 exit 0
+inputs PYTHONHASHSEED=3 exit 0
+inputs PYTHONHASHSEED=4 exit 0
+distinct input sets: 1
+tune blind_llr_0.json start
+blind llr 0: acc 0.852 split 0.912 objective -160,560.27 cpu 2867s wall 3153s job 3162s
+{
+ "passed": true,
+ "check": "P1: T1807's blind llr seed 0 replayed, state byte-identical",
+ "sha256": "0fc74ff56bb45fab6ce14c9531fee603784a0e81be55aa7a04e12e5b64dc8f0a",
+ "t1807_sha256": "0fc74ff56bb45fab6ce14c9531fee603784a0e81be55aa7a04e12e5b64dc8f0a",
+ "acc": 0.8521382678721982,
+ "split_match": 0.9123913043478261,
+ "objective": -160560.2685961491
+}
+control exit 0

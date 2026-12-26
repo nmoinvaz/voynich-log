@@ -1,0 +1,145 @@
+tune blind_llr_0.json start
+blind llr 0: acc 0.852 split 0.912 objective -160,560.27 cpu 2800s wall 2931s job 2940s
+{
+ "passed": true,
+ "check": "P1: T1807's blind llr seed 0 replayed, state byte-identical",
+ "sha256": "0fc74ff56bb45fab6ce14c9531fee603784a0e81be55aa7a04e12e5b64dc8f0a",
+ "t1807_sha256": "0fc74ff56bb45fab6ce14c9531fee603784a0e81be55aa7a04e12e5b64dc8f0a",
+ "acc": 0.8521382678721982,
+ "split_match": 0.9123913043478261,
+ "objective": -160560.2685961491
+}
+control exit 0
+a true_llr_0.json start
+b true_llr_0.json start
+c true_llr_0.json start
+a blind_llr_0.json start
+true llr 0: acc 0.950 split 1.000 objective -190,736.23 cpu 5812s wall 7913s job 7918s
+b blind_llr_0.json start
+true llr 0: acc 0.995 split 1.000 objective -182,055.82 cpu 5893s wall 8038s job 8043s
+c blind_llr_0.json start
+blind llr 0: acc 0.985 split 0.988 objective -184,829.51 cpu 6266s wall 8558s job 8569s
+a blind_llr_1.json start
+true llr 0: acc 0.930 split 1.000 objective -198,887.73 cpu 6328s wall 8656s job 8660s
+b blind_llr_1.json start
+blind llr 0: acc 0.935 split 0.983 objective -193,459.35 cpu 5709s wall 6975s job 6985s
+c blind_llr_1.json start
+blind llr 1: acc 0.977 split 0.982 objective -185,089.51 cpu 5808s wall 7000s job 7009s
+a blind_llr_2.json start
+blind llr 0: acc 0.908 split 0.977 objective -199,861.43 cpu 6492s wall 7897s job 7907s
+b blind_llr_2.json start
+blind llr 1: acc 0.908 split 0.977 objective -199,740.75 cpu 6242s wall 7454s job 7465s
+c blind_llr_2.json start
+blind llr 1: acc 0.935 split 0.982 objective -193,498.43 cpu 5735s wall 6808s job 6816s
+blind llr 2: acc 0.976 split 0.981 objective -185,631.24 cpu 5874s wall 6889s job 6898s
+blind llr 2: acc 0.933 split 0.982 objective -193,069.73 cpu 5502s wall 6462s job 6470s
+blind llr 2: acc 0.890 split 0.963 objective -199,670.84 cpu 5808s wall 6803s job 6810s
+score exit 0
+[
+ {
+  "cipher": "a",
+  "true_solve": {
+   "acc": 0.994700460829493,
+   "objective": -182055.8158655363,
+   "rel": 1.694538575297292e-14
+  },
+  "common_letter": {
+   "acc": 0.9986175115207373,
+   "objective": -182324.3055687195
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9894297235023042
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9814804147465438
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.980213133640553
+   }
+  ]
+ },
+ {
+  "cipher": "b",
+  "true_solve": {
+   "acc": 0.9298675115207373,
+   "objective": -198887.7317970229,
+   "rel": 1.0682306063552483e-14,
+   "acc_marked": 0.7990085232214298,
+   "marked_tokens": 11498
+  },
+  "common_letter": {
+   "acc": 0.9418778801843318,
+   "objective": -200999.72228370194
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9909562211981566,
+    "acc_marked": 0.785440946251522,
+    "marked_tokens": 11498
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9908986175115208,
+    "acc_marked": 0.785440946251522,
+    "marked_tokens": 11498
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.9780529953917051,
+    "acc_marked": 0.7804835623586711,
+    "marked_tokens": 11498
+   }
+  ]
+ },
+ {
+  "cipher": "c",
+  "true_solve": {
+   "acc": 0.9498271889400922,
+   "objective": -190736.2263898092,
+   "rel": 8.23968720788101e-15,
+   "acc_marked": 0.5068137573004543,
+   "marked_tokens": 3082
+  },
+  "common_letter": {
+   "acc": 0.9571428571428572,
+   "objective": -191782.03841415874
+  },
+  "blind": [
+   {
+    "seed": 0,
+    "ceiling_lattice": 0.9860887096774194,
+    "acc_marked": 0.4954574951330305,
+    "marked_tokens": 3082
+   },
+   {
+    "seed": 1,
+    "ceiling_lattice": 0.9870391705069125,
+    "acc_marked": 0.4944841012329656,
+    "marked_tokens": 3082
+   },
+   {
+    "seed": 2,
+    "ceiling_lattice": 0.9849942396313364,
+    "acc_marked": 0.49513303049967555,
+    "marked_tokens": 3082
+   }
+  ]
+ }
+]
+truth exit 0
+a 0: acc 0.985 null mean 0.054 q99 0.100 max 0.126
+b 0: acc 0.908 null mean 0.054 q99 0.096 max 0.108
+c 0: acc 0.935 null mean 0.054 q99 0.097 max 0.110
+a 1: acc 0.977 null mean 0.052 q99 0.095 max 0.112
+b 1: acc 0.908 null mean 0.053 q99 0.094 max 0.113
+c 1: acc 0.935 null mean 0.052 q99 0.093 max 0.113
+a 2: acc 0.976 null mean 0.052 q99 0.096 max 0.119
+b 2: acc 0.890 null mean 0.054 q99 0.100 max 0.121
+c 2: acc 0.933 null mean 0.053 q99 0.092 max 0.106
+negative control passed: True
+null exit 0
