@@ -133,3 +133,23 @@ measure. The README also states what the rule would say without it.
 ## Repeat
 
 The whole run is done twice. Result files and text hashes must be byte-identical.
+
+## Chosen cell (added after the fit, before any grid cell ran on seeds 700 to 704)
+
+**j .10, q .90.** All eight grid cells are eligible. Three of them, j .05, .10 and .15 at q .90, tie on both of the
+issue's criteria: one median miss and no distance outside band. This plan's second tie-break, summed `|x - V| / V`,
+picks j .10. The choice is in `fit.json`, with every value of every cell.
+
+| Cell | Reader, lowest | Misses | Edge coupling | Word-pair MI | Outside band | Summed distance |
+|---|---:|---:|---:|---:|---:|---:|
+| j .05, q .80 | 99.4% | 3 | .140 | .074 | .127 | .469 |
+| j .05, q .90 | 99.5% | 1 | .170 | .087 | 0 | .305 |
+| j .10, q .80 | 99.4% | 2 | .162 | .066 | .030 | .468 |
+| j .10, q .90 (**chosen**) | 99.4% | 1 | .189 | .076 | 0 | .234 |
+| j .15, q .80 | 99.4% | 2 | .193 | .057 | .048 | .441 |
+| j .15, q .90 | 99.4% | 1 | .214 | .066 | 0 | .246 |
+| j .20, q .80 | 99.4% | 3 | .228 | .051 | .128 | .391 |
+| j .20, q .90 | 99.5% | 3 | .255 | .058 | .040 | .423 |
+| Voynich B | | | .225 | .082 | | |
+
+The 15 fit texts of the cells beside the grid equal their committed values.
