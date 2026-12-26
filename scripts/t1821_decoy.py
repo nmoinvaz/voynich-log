@@ -1,7 +1,7 @@
 """T1821 gate dry run, decoys: the T580 tune cipher with its units shuffled within lines, and Timm's generator text,
 each solved blind by gibbs_t1801 at round 2's schedule. Plan: results/t1821/degrade/plan.md.
 
-Usage: t1821_decoy.py REPO BIBLES WORK DL OUTDIR replay|solve|report
+Usage: t1821_decoy.py REPO BIBLES WORK DL OUTDIR replay|solve|report|repeat
 The binary is WORK/target/release/gibbs_t1801; Timm's long text is WORK/timm/long.txt. A report already in WORK is not
 solved again.
 """
@@ -147,6 +147,23 @@ def report(ctx, work, od, scorer):
             print(json.dumps(r))
 
 
+def repeat(ctx, work, od):
+    """Solve each kept restart again and compare it with the stored state, byte for byte."""
+    kept = [r for r in map(json.loads, (od / "runs.jsonl").read_text().splitlines()) if r["kept"]]
+    probs = {a: problem(ctx, lines_of(work, a))[0] for a in ARMS}
+
+    def one(r):
+        got = R.binary("solve", body(probs[r["arm"]], seed_of(r["arm"], r["seed"], r["restart"])))
+        stored = (od / "states" / f"{r['arm']}_seed{r['seed']}.txt").read_bytes()
+        return dict(arm=r["arm"], seed=r["seed"], restart=r["restart"], identical=got["report"].encode() == stored)
+
+    with ThreadPoolExecutor(WORKERS) as ex:
+        rows = list(ex.map(one, kept))
+    (od / "repeat.json").write_text(json.dumps(rows, indent=1) + "\n")
+    print(json.dumps(rows))
+    return all(r["identical"] for r in rows)
+
+
 def main():
     repo, bib, work, dl, od = (Path(a).resolve() for a in sys.argv[1:6])
     phase = sys.argv[6]
@@ -157,6 +174,8 @@ def main():
     if phase == "replay":
         return 0 if replay(ctx, work, od) else 3
     assert json.loads((od / "replay.json").read_text())["passed"], "the replay has not passed"
+    if phase == "repeat":
+        return 0 if repeat(ctx, work, od) else 3
     if phase == "solve":
         solve(ctx, work)
     else:

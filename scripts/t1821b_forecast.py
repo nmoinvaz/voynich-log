@@ -1,20 +1,46 @@
 """T1821 part B: the forecast's numbers and graph, from the degraded keys and the decoys. Plan:
 results/t1821/degrade/plan.md. Writes results/t1821/degrade/summary.json and shares.svg."""
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import data_graphs as G  # noqa: E402
+import t1821_score as S  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DEG, DEC = ROOT / "results/t1821/degrade", ROOT / "results/t1821/decoy"
-MARGIN, CEILING = .15, .860
+MARGIN, CEILING, FLOOR = .15, .860, .8
+PART_A = "e771794b"  # part A's pushed transfer, on runs/i1429-t1821a
 BLIND = {"T1801 clean seed 5": 90.78, "T1810 clean": 90.73, "T1810 noisy": 73.31}
 
 
 def rows(path):
     return [json.loads(x) for x in path.read_text().splitlines()]
+
+
+def part_a(name):
+    return subprocess.run(["git", "-C", str(ROOT), "show", f"{PART_A}:results/t1821/{name}"], capture_output=True, check=True,
+                          text=True).stdout
+
+
+def confirmation(levels, decoy):
+    """r is the held-out lexicon share over the fit share of part A's kept key; a decoy's share is taken unchanged."""
+    state = dict(x.split(" ", 1) for x in part_a("apply/states/fit_kept.txt").splitlines())
+    held = "".join(part_a("apply/heldout_letters.txt").split())
+    scorer = S.Scorer(Path.home() / "Source/voynich-log/dl/bible", Path.home() / "Source/voynich-log/dl")
+    fit, out = scorer.share(state["letters"]), scorer.share(held)
+    r = out["share"] / fit["share"]
+    transfer = json.loads(part_a("transfer.json"))
+    caught = [dict(level=x["level"], weakest=min(x["shares"]) * r - decoy, passes=r >= FLOOR and min(x["shares"]) * r - decoy >= MARGIN)
+              for x in levels]
+    lowest = None
+    for row in reversed(caught):
+        if not row["passes"]:
+            break
+        lowest = row["level"]
+    return dict(part_a_commit=PART_A, fit=fit, held=out, r=r, letters_ratio=transfer["kept"]["ratio"], levels=caught, lowest=lowest)
 
 
 def summarize():
@@ -48,7 +74,7 @@ def summarize():
 
     true, ninety = levels[-1], levels[-2]
     verdict = "refuted" if not true["screen"] else "supported" if ninety["screen"] else "mixed"
-    return dict(verdict=verdict, best_decoy=best, decoys=kept,
+    return dict(verdict=verdict, confirmation=confirmation(levels, best["share"]), best_decoy=best, decoys=kept,
                 best_decoy_joint_per_unit={a: max(r["joint_per_unit"] for r in kept if r["arm"] == a) for a in ("shuffle", "timm")},
                 control_share=control, ceiling=CEILING, levels=levels,
                 lowest=dict(screen=lowest("screen"), half_control=lowest("half_control"), half_ceiling=lowest("half_ceiling")),

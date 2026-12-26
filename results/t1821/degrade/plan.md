@@ -102,3 +102,9 @@ The scorer is now read from main (01d60257; its two files are those of 36094fba)
 gives each word type one parse of one or two letters, so a perfect key on its Latin control reads 96.2% of units and
 scores .860 (`results/t1820/README.md`). The forecast states that ceiling beside rule (2)'s half and in the weakest
 effect, and gives the degraded-key shares against it, as information. No bar changes.
+
+## Part A's transfer holds letter accuracy only, before any held-out lexicon share
+
+`transfer.json` (part A, e771794b) gives letters right on the held-out 20%, not a lexicon share. So r is computed here:
+the lexicon share of part A's pushed `heldout_letters.txt` over that of its kept fit state's letters, both read with
+`git show`. No rule or bar changes.
