@@ -1,5 +1,5 @@
 #!/bin/bash
-# T1821 part B: Timm's jar in a fresh folder. P1: shipped settings rebuild the shipped text; then 2,400 lines.
+# T1821 part B: Timm's jar in a fresh folder. P1: shipped settings rebuild the shipped text; then 2,700 lines.
 # Usage: t1821b_timm.sh WORK
 set -eu
 src=~/Source/voynich-log/dl/timm_gen/repo/executable
@@ -9,7 +9,7 @@ od=$(cd "$(dirname "$0")/.." && pwd)/results/t1821/decoy
 mkdir -p "$work/stock" "$work/long/generate" "$work/stock/generate" "$od"
 cp "$src/text-generator.jar" "$src/conf.properties" "$work/stock/"
 cp "$src/text-generator.jar" "$work/long/"
-sed 's/^text.lines_to_create=1200/text.lines_to_create=2400/' "$src/conf.properties" >"$work/long/conf.properties"
+sed 's/^text.lines_to_create=1200/text.lines_to_create=2700/' "$src/conf.properties" >"$work/long/conf.properties"
 for run in stock long; do
     (cd "$work/$run" && nice -n 10 "$java" -jar text-generator.jar >run.log 2>&1)
 done

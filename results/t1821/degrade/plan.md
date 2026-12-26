@@ -9,7 +9,7 @@ judges. Steps the issue leaves open are chosen here and marked "chosen".
 |---|---|
 | Tune cipher | T580 B seed 900, `results/t587/t580_B_units.jsonl`, first 23,000 words, lines kept |
 | Lexicon and word splitter | `dl/bible/Latin.xml` |
-| Timm text | `dl/timm_gen` jar, shipped settings with `text.lines_to_create=2400`, first 23,000 words |
+| Timm text | `dl/timm_gen` jar, shipped settings with `text.lines_to_create=2700` (amended, below), first 23,000 words |
 | Solver | `gibbs_t1801/` unchanged, round 2's schedule and moves: T0 5, 1,000 sweeps, 200, 50, 10 swaps |
 | Letter model | `bible_letters(dl/bible, "Latin", "tail")`, as T1801 |
 
@@ -90,3 +90,8 @@ solved a second time and compared byte for byte. The other restarts are solved o
 T1820 pushed its scorer (commit 75eb01f8) after the degraded keys were first scored. `scripts/t1821_score.py` now loads
 it from that commit, as the task asks. The first scores, by this task's own implementation of the same definition, are
 in the history at 83eb5ee6. No bar changes.
+
+## Amendment before any decoy restart: Timm's length
+
+The first solve stopped before any restart (exit 1, in `log/exits.txt`): 2,400 lines of Timm text, T1820's setting for
+its smaller parts, hold fewer than 23,000 words. The generator now writes 2,700 lines, cut to 23,000 words.
