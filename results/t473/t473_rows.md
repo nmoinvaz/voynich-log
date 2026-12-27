@@ -19,3 +19,8 @@
 | shared-oracle | 0.126 | 0.218 | - | - | [[3, 4], [0, 18], [1, 17], [2, 11]] |
 
 Part 2 gate: fail
+- part 1 all4: solvable 13 of 16, best share {'A': (0.03454862793544368, 'Spanish'), 'B': (0.08409807894240261, 'Turkish')}, verdict refuted
+- part 1 kt: solvable 9 of 16, best share {'A': (0.047272919473806, 'Hungarian'), 'B': (0.09169342741750419, 'Hungarian')}, verdict refuted
+- part 1 lr: solvable 6 of 16, best share {'A': (0.0423983297450544, 'Turkish'), 'B': (0.06605830145177387, 'Turkish')}, verdict undecided
+- part 1 chsh: solvable 9 of 16, best share {'A': (0.058979202221126986, 'French'), 'B': (0.08176730770304008, 'Hungarian')}, verdict refuted
+- part 1 ao: solvable 9 of 16, best share {'A': (0.09148171567258821, 'Polish'), 'B': (0.07507631241815697, 'Hungarian')}, verdict refuted
