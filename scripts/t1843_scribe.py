@@ -13,7 +13,7 @@ Z, T, S, SC, M, N, P, F, H = C.Z, C.T, C.S, C.SC, C.M, C.N, C.P, C.F, C.H
 WHO, FELL, FORCED, Y = C.WHO, C.FELL, C.FORCED, C.Y
 RES = HERE.parent / "results"
 FIT_SEEDS, SEEDS = range(730, 733), range(735, 740)
-GRID = (.25, .5, .75, 1.0)
+GRID = (.25, .5)  # .75 and 1 fail the reader bar: results/t1843/plan_amendment.md
 EIGHT = ("Echo peak (T549)", "Same-opening O/E (T549)", "Opening MI z in paragraphs (T549)", "Same word twice O/E (T549)",
          "Opening q>ch O/E", "Opening d>q O/E", "Split share, full section", "Whole-word share of the link")
 GLANCE = [0.0]  # share of words the scribe re-picks by the page
@@ -242,11 +242,10 @@ def control_zero():
 
 
 def control_negative():
-    """2 to 4. The page scribe at g = 1, B seed 700: a wrong key, lines shuffled in paragraphs, words shuffled in lines."""
-    C.SCRIBES["combined"] = C.SCRIBES["g100"]
-    GLANCE[0] = 1.0
+    """2 to 5. The page scribe at the grid's largest g, B seed 700: a wrong key, lines shuffled in paragraphs, words shuffled in lines."""
+    g = max(GRID)
     real = C.prepare
-    C.prepare = lambda scribe, L, seed: (GLANCE.__setitem__(0, 1.0), prepare(scribe, L, seed))[1]
+    C.prepare = lambda scribe, L, seed: (GLANCE.__setitem__(0, g), prepare(scribe, L, seed))[1]
     try: out = C.control_negative()
     finally: C.prepare = real
     out["glances"], out["changed"] = COUNT["glances"], COUNT["changed"]
@@ -266,7 +265,7 @@ def control():
     dump("controls.json", {"pass": ok, **res})
     rows = [("1", "No glances against T1840's combined B seed 720", f"{a['values'] - len(a['differ'])}/{a['values']} fields equal, "
              f"lines {'equal' if a['lines'] else 'DIFFER'}", "all equal"),
-            ("2", "Wrong key, page scribe g = 1, B seed 700", f"{d['wrong_key']:.1%} read (right key {d['recovered']:.2%})", "under 50%"),
+            ("2", f"Wrong key, page scribe g = {max(GRID):g}, B seed 700", f"{d['wrong_key']:.1%} read (right key {d['recovered']:.2%})", "under 50%"),
             ("3", f"Lines shuffled inside paragraphs, {Y.SHUFFLES} times", f"mean abs MI z {d['mean_abs_z']:.2f} (unshuffled {d['whole_mi_z']:.1f})",
              "at most 2"),
             ("4", "Words shuffled inside lines", f"edge MI excess {d['shuffled_edge']:+.4f} (unshuffled {d['edge']:+.3f})", "absolute value at most .01"),
