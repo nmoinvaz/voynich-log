@@ -69,13 +69,13 @@ From each sprite's earliest shard start to its latest shard end, 2026-12-26 to 2
 
 ## Commands
 
-The runs were staged and launched before the watching session started, with `t1842_fleet.py problems`, `kit` and
+`<rsh>` is the remote shell rsync uses to reach a sprite. The runs were staged and launched before the watching session started, with `t1842_fleet.py problems`, `kit` and
 `launch`. Their exit codes were not recorded here. The problem hashes are in [problems.sha256](problems.sha256).
 
 | Command (from the repo root) | Exit |
 |---|---:|
 | `python3.14 -B -s scripts/t1842_fleet.py launch voynich-spriteN --status` (N = 1 to 4) | 0 |
-| `SPRITE_RSH=~/.claude/skills/fly-sprites/sprite_rsh.sh python3.14 -B -s scripts/t1842_fleet.py collect voynich-sprite1 voynich-sprite2 voynich-sprite3 voynich-sprite4` | 0 |
+| `SPRITE_RSH=<rsh> python3.14 -B -s scripts/t1842_fleet.py collect voynich-sprite1 voynich-sprite2 voynich-sprite3 voynich-sprite4` | 0 |
 | `PYTHONHASHSEED=0 python3.14 -B -s scripts/t1842_score.py ~/Source/voynich-log/dl results/t1842` | 0 |
 | `PYTHONHASHSEED=0 python3.14 -B -s scripts/t1842_graph.py` | 0 |
 
