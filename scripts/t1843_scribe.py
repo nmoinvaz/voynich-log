@@ -1,6 +1,6 @@
 """T1843: T1840's combined scribe with a page-matching habit, scored beside it. Plan: results/t1843/plan.md.
 Usage: PYTHONHASHSEED=0 python3 -P -s -B t1843_scribe.py REPO BIBLES WORK DL OUTDIR SLOTDL STAGE
-STAGE: control | fit | run | sets | sethash"""
+STAGE: control | reads | fit | run | sets | sethash"""
 import collections, json, multiprocessing, os, random, statistics, subprocess, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -355,6 +355,15 @@ def run():
     (S.OUT / "t1843.md").write_text("\n".join(md) + "\n"); print("\n".join(md), flush=True)
 
 
+def reads():
+    """Readback alone at each g, B seed 700 (the controls' text); no trait is printed."""
+    jobs = [(f"g{round(g * 100)}", "B", 700) for g in (0.0, *GRID)]
+    with multiprocessing.get_context("fork").Pool(2, maxtasksperchild=1) as pool:
+        got = {key(j): {"recovered": x["recovered"], "glances": x["glances"], "changed": x["changed"]}
+               for j, x, _ in pool.imap_unordered(score, jobs, 1)}
+    dump("reads.json", got); print(json.dumps(got, indent=1, sort_keys=True))
+
+
 def sethash():
     chosen = load(S.OUT / "fit.json")["chosen"]
     with multiprocessing.get_context("fork").Pool(2, maxtasksperchild=1) as pool:
@@ -379,4 +388,4 @@ if __name__ == "__main__":
     if stage != "sethash": assert os.environ.get("PYTHONHASHSEED") in ("0", "1")
     assert not sys.flags.ignore_environment
     setup()
-    {"control": control, "fit": fit, "run": run, "sets": sets, "sethash": sethash}[stage]()
+    {"control": control, "reads": reads, "fit": fit, "run": run, "sets": sets, "sethash": sethash}[stage]()
